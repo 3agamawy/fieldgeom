@@ -46,8 +46,9 @@ in `docs/TASKS.md`.
 ## Build and test (Windows, MSVC)
 
 ```powershell
-./tools/build.ps1            # configure + build + run tests (loads the MSVC environment itself)
-./tools/build.ps1 -Bench     # also run the benchmark harness
+./tools/build.ps1                    # configure + build + run tests (loads the MSVC environment itself)
+./tools/build.ps1 -Preset clang-cl   # second compiler; run both before committing
+./tools/build.ps1 -Bench -Format     # also run the benchmark harness and the format check
 ```
 
 Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.

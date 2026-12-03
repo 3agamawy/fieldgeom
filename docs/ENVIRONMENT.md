@@ -91,8 +91,11 @@ but that is unverified until the toolkit is installed.
 ## How to build
 
 ```powershell
-./tools/build.ps1            # configure, build, run tests
-./tools/build.ps1 -Bench     # also run the benchmark harness
+./tools/build.ps1                    # configure, build, run tests (MSVC)
+./tools/build.ps1 -Preset clang-cl   # the same with clang-cl
+./tools/build.ps1 -Bench             # also run the benchmark harness
+./tools/build.ps1 -Format            # also check formatting
+./tools/build.ps1 -Clean             # delete this preset's build directory first
 ```
 
 On other platforms, or from a shell that already has a C++20 compiler, CMake 3.24 or later and

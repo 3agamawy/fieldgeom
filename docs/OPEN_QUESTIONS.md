@@ -91,9 +91,9 @@ does not block anything now.
 "Booleans about 1.4% of runtime, about 56% distance sampling" come from the first and are
 unverified. Can you supply them? `docs/refs/MISSING.md` has the file names to use.
 
-**D2. Four papers I added are not read yet** because no open copy could be downloaded: Hart 1996
+**D2. Five papers I added are not read yet** because no open copy could be downloaded: Hart 1996
 (sphere tracing), Barbier 2025 (Lipschitz pruning), Dekkers 2004 (Lipschitz blends), Saye 2015
-(quadrature for mass properties), plus Farjana 2018 (persistent naming). Hart and Barbier should be
+(quadrature for mass properties) and Farjana 2018 (persistent naming). Hart and Barbier should be
 read before the distance-class rules and the M2 culling rule are frozen. Links are in `MISSING.md`.
 
 **D3. libfive and nTop.** From slides and public pages I found no certified error bound and no
