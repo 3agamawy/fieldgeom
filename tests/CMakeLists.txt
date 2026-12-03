@@ -1,0 +1,29 @@
+# GoogleTest is fetched at configure time and pinned by archive hash. Nothing is copied into the
+# repository. See docs/DECISIONS.md, T3 and T9.
+include(FetchContent)
+set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
+set(INSTALL_GTEST OFF CACHE BOOL "" FORCE)
+set(BUILD_GMOCK OFF CACHE BOOL "" FORCE)
+FetchContent_Declare(
+  googletest
+  URL https://github.com/google/googletest/archive/refs/tags/v1.18.0.tar.gz
+  URL_HASH SHA256=6e3191c1455468b3fc35a417fb565c1c5071aee1b7e7f85e30cf48a98d37d8b5
+  DOWNLOAD_EXTRACT_TIMESTAMP FALSE)
+FetchContent_MakeAvailable(googletest)
+
+add_executable(fg_tests smoke_test.cpp)
+target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom GTest::gtest_main)
+target_compile_definitions(
+  fg_tests
+  PRIVATE FG_EXPECTED_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}
+          FG_EXPECTED_VERSION_MINOR=${PROJECT_VERSION_MINOR}
+          FG_EXPECTED_VERSION_PATCH=${PROJECT_VERSION_PATCH}
+          FG_EXPECTED_VERSION_STRING="${PROJECT_VERSION}")
+fg_set_compiler_flags(fg_tests)
+if(TARGET fg_bench_harness)
+  target_sources(fg_tests PRIVATE bench_harness_test.cpp)
+  target_link_libraries(fg_tests PRIVATE fg_bench_harness)
+endif()
+
+include(GoogleTest)
+gtest_discover_tests(fg_tests PROPERTIES LABELS unit DISCOVERY_TIMEOUT 60)

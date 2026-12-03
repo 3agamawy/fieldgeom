@@ -1,0 +1,23 @@
+# The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
+add_library(fg_bench_harness STATIC harness.cpp)
+target_include_directories(fg_bench_harness PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(fg_bench_harness PUBLIC fieldgeom::fieldgeom)
+target_compile_definitions(
+  fg_bench_harness
+  PRIVATE FG_BENCH_COMPILER="${CMAKE_CXX_COMPILER_ID} ${CMAKE_CXX_COMPILER_VERSION}"
+          FG_BENCH_BUILD_TYPE="${CMAKE_BUILD_TYPE}")
+fg_set_compiler_flags(fg_bench_harness)
+
+add_executable(fg_bench main.cpp)
+target_link_libraries(fg_bench PRIVATE fg_bench_harness)
+fg_set_compiler_flags(fg_bench)
+
+# The harness itself is tested: with a filter that matches nothing it must still write a valid
+# document with an empty result list.
+add_test(
+  NAME bench.empty_harness
+  COMMAND
+    ${CMAKE_COMMAND} -DFG_BENCH=$<TARGET_FILE:fg_bench>
+    -DFG_OUT=${CMAKE_CURRENT_BINARY_DIR}/empty_harness.json -P
+    ${CMAKE_CURRENT_SOURCE_DIR}/check_empty_harness.cmake)
+set_tests_properties(bench.empty_harness PROPERTIES LABELS unit)

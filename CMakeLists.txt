@@ -1,0 +1,32 @@
+cmake_minimum_required(VERSION 3.24)
+
+project(fieldgeom VERSION 0.0.1 DESCRIPTION "Field-based geometry engine" LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+option(FG_BUILD_TESTS "Build the unit and property tests" ON)
+option(FG_BUILD_BENCH "Build the benchmark harness" ON)
+
+include(cmake/FgCompilerFlags.cmake)
+
+add_library(fieldgeom STATIC src/version.cpp)
+add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
+target_include_directories(fieldgeom PUBLIC include)
+target_compile_definitions(
+  fieldgeom
+  PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
+          FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
+fg_set_compiler_flags(fieldgeom)
+
+if(FG_BUILD_TESTS OR FG_BUILD_BENCH)
+  enable_testing()
+endif()
+if(FG_BUILD_BENCH)
+  add_subdirectory(bench) # before tests: the harness has unit tests of its own
+endif()
+if(FG_BUILD_TESTS)
+  add_subdirectory(tests)
+endif()
