@@ -31,6 +31,16 @@ Liu-2020-InspectionPathPlanning.pdf	https://arxiv.org/pdf/2005.07823
 Bank-2026-FusionCut.pdf	https://arxiv.org/pdf/2603.03504
 Chen-2026-MachiningRoutePlanningReview.pdf	https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2026.1842661/pdf
 VanHook-1986-RealTimeShadedNCMilling.pdf	https://dl.acm.org/doi/pdf/10.1145/15886.15887
-Shapiro-RFunctionNotes.pdf	https://ftp1.cs.wisc.edu/pub/users/prem/rfuns.pdf
+Shapiro-2007-SemiAnalyticGeometryRFunctions.pdf	https://ftp1.cs.wisc.edu/pub/users/prem/rfuns.pdf
 Zhang-2025-BRepDistanceFunctions.pdf	https://arxiv.org/pdf/2511.14870
 Spainhour-2026-WindingNumbersCurvedGeometry.pdf	https://arxiv.org/pdf/2605.19200
+# Expected to be local already (brief section 10) but absent; open copies found
+Frisken-2000-AdaptivelySampledDistanceFields.pdf	https://www.merl.com/publications/docs/TR2000-15.pdf
+Frisken-2006-DesigningWithDistanceFields.pdf	https://www.merl.com/publications/docs/TR2006-054.pdf
+Karakoc-2024-SDFToolpathGeneratorAM.pdf	https://acris.aalto.fi/ws/portalfiles/portal/163440654/jmmp-08-00199.pdf
+# Added by Claude
+Balint-2019-OperationsOnSDFs.pdf	https://cyber.bibl.u-szeged.hu/index.php/actcybern/article/view/4004/3973
+Ju-2002-DualContouringHermiteData.pdf	https://www.cs.wustl.edu/~taoju/research/dualContour.pdf
+Kobbelt-2001-FeatureSensitiveSurfaceExtraction.pdf	https://www.graphics.rwth-aachen.de/media/papers/feature1.pdf
+Keeter-ImplicitKernelsSolidModeling.pdf	https://www.mattkeeter.com/research/kernels.pdf
+Barbier-2025-LipschitzPruningSlides.pdf	https://projet.liris.cnrs.fr/origami/topics/gdl/gdl_talk_59/LipschitzPruning.pdf
