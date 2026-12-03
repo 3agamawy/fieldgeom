@@ -1,0 +1,50 @@
+# Build outputs
+/build/
+/build-*/
+/out/
+/install/
+cmake-build-*/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+Testing/
+*.obj
+*.o
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.pyd
+
+# Caches and local tooling
+/.cache/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ccache/
+/_deps/
+
+# Benchmark and test artefacts written at run time
+/bench-results/
+*.log
+
+# Editors / OS
+.vs/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Reference PDFs stay local only (see docs/refs/READING_LIST.md)
+docs/refs/*.pdf
+docs/refs/**/*.pdf
