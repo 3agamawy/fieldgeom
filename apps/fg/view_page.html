@@ -12,7 +12,7 @@
                font: 13px/1.45 "Segoe UI", system-ui, sans-serif; }
   #app { display: flex; height: 100%; }
   #side { width: 400px; min-width: 300px; overflow-y: auto; overflow-x: hidden;
-          overflow-wrap: anywhere; background: var(--panel);
+          overflow-wrap: break-word; background: var(--panel);
           border-right: 1px solid var(--line); padding: 14px 16px 40px; }
   #stage { position: relative; flex: 1; min-width: 0; }
   canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; }
@@ -24,8 +24,9 @@
   .bad { color: var(--bad); } .warn { color: var(--warn); } .good { color: var(--good); }
   table { border-collapse: collapse; width: 100%; }
   td, th { text-align: left; padding: 2px 8px 2px 0; vertical-align: top; }
-  th { color: var(--dim); font-weight: 500; }
+  th { color: var(--dim); font-weight: 500; white-space: nowrap; }
   td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.long { overflow-wrap: anywhere; }
   .mono { font-family: Consolas, "Cascadia Mono", monospace; font-size: 12px; }
   details { margin: 4px 0; } summary { cursor: pointer; color: var(--accent); }
   .item { padding: 4px 0; border-bottom: 1px solid var(--line); }
@@ -424,12 +425,13 @@ function select(hit) {
 
 // ------------------------------------------------------------------------------------- report
 function section(parent, title) { parent.appendChild(el('h2', title)); }
-function table(parent, head, rows, numeric) {
+// `numeric` lists the columns of numbers, `long` those whose text may be broken anywhere (type names).
+function table(parent, head, rows, numeric, long) {
   const t = el('table');
   if (head) { const tr = el('tr'); head.forEach((h) => tr.appendChild(el('th', h))); t.appendChild(tr); }
   rows.forEach((r) => {
     const tr = el('tr');
-    r.forEach((c, i) => tr.appendChild(el('td', c, numeric && numeric.includes(i) ? 'n' : '')));
+    r.forEach((c, i) => tr.appendChild(el('td', c, numeric && numeric.includes(i) ? 'n' : long && long.includes(i) ? 'long' : '')));
     t.appendChild(tr);
   });
   parent.appendChild(t);
@@ -532,7 +534,7 @@ function buildReport() {
   } else {
     table(side, ['Entity type', 'Count', 'Treatment', 'Reported'],
           left.map((c) => [c.type.split('+').join(' + '), c.count,
-                           c.treatment + (c.kind && c.treatment !== 'read' ? ': ' + c.kind : ''), c.reported]), [1, 3]);
+                           c.treatment + (c.kind && c.treatment !== 'read' ? ': ' + c.kind : ''), c.reported]), [1, 3], [0]);
     side.appendChild(el('p', '"deferred": recognized, read in a later step (freeform geometry). "unsupported": recognized,' +
         ' not read. "unknown": a type this reader does not know.', 'dim'));
   }
@@ -572,7 +574,7 @@ function buildReport() {
   const a = report.accounting;
   side.appendChild(el('p', a.instances + ' instances = ' + a.used + ' read + ' + a.ignored + ' ignored by design + ' + a.reported + ' reported'));
   table(fold(side, 'All ' + report.census.length + ' entity types', false), ['Entity type', 'Count', 'Treatment'],
-        report.census.map((c) => [c.type, c.count, c.treatment]), [1]);
+        report.census.map((c) => [c.type.split('+').join(' + '), c.count, c.treatment]), [1], [0]);
 }
 
 function buildLegend() {
