@@ -7,6 +7,10 @@ Legend: `[x]` done, `[~]` in progress, `[ ]` not started, `[!]` blocked or needs
 committed. You wrote "approved", which I read as approval of the architecture and of the P1 and P2
 pass criteria (`DECISIONS.md` U15, `OPEN_QUESTIONS.md` A4).
 
+**Order and scope now follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard
+GATE S1, where you check the views and `samples/step/` before anything of step 2 starts. Where it
+differs from the Phase 1 list below, `COST_PLAN.md` wins.
+
 ## Waiting on you
 
 - [!] Three real STEP files in `samples/step/` (question A1). The folder is empty
@@ -52,7 +56,10 @@ None of these blocks P1 or P2.
   - [ ] P1.10 Engine facade, importer registry, import as a job
   - [ ] P1.11 `fg inspect` and its stored reports
   - [ ] P1.12 Real files where available, and the P1 report
-- [ ] P2. B-rep to field, CPU float64 reference (`specs/P2.md`)
+  - [ ] P1.13 `fg view`: 3D edge outline beside the inspect report (`COST_PLAN.md`, "The view")
+- [ ] GATE S1 (hard). You check the views and `samples/step/`. Step 2 starts only when you say so
+- [ ] P2. B-rep to field, CPU float64 reference (`specs/P2.md`), slimmed per `COST_PLAN.md`, with
+  the slice layers of the view
 - [!] P3. GPU evaluation. Needs the CUDA install approved first
 - [!] P4. Upload and viewer. Needs the Node.js install approved first
 - [ ] P5. Freeform faces
