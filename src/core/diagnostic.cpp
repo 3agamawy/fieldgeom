@@ -41,6 +41,17 @@ void Diagnostics::add(Severity severity, std::string_view code, SourceRef where,
   add(std::move(d));
 }
 
+void Diagnostics::add_once(Severity severity, std::string_view code, SourceRef where,
+                           std::uint32_t line, std::string message, std::string effect) {
+  const auto it = counts_.find(code);
+  if (it == counts_.end()) {
+    add(severity, code, where, line, std::move(message), std::move(effect));
+    return;
+  }
+  ++totals_[static_cast<int>(severity)];
+  ++it->second.total;
+}
+
 std::vector<Diagnostics::CodeCount> Diagnostics::by_code() const {
   std::vector<CodeCount> out;
   out.reserve(counts_.size());

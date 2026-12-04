@@ -41,7 +41,7 @@ None of these blocks P1 or P2.
     checked against four public schema files: 135 entities, no mismatch
   - [x] P1.1 Core additions (vectors, frames, diagnostics, job context), B-rep data model, byte
     sources. The importer interface itself comes with the reader (P1.6)
-  - [ ] P1.2 Exchange-file parser, tests first
+  - [x] P1.2 Exchange-file parser, tests first
   - [ ] P1.3 Damaged-input and random-corruption tests
   - [ ] P1.4 Test-file generator and the generated models
   - [ ] P1.5 Units and contexts

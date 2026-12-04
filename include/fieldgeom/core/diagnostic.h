@@ -44,6 +44,11 @@ class Diagnostics {
   void add(Severity severity, std::string_view code, SourceRef where, std::uint32_t line,
            std::string message, std::string effect = {});
 
+  // Like add(), but only the first entry under a code is kept. Later ones are counted. For
+  // findings that repeat without adding information, such as a spelling the reader tolerates.
+  void add_once(Severity severity, std::string_view code, SourceRef where, std::uint32_t line,
+                std::string message, std::string effect = {});
+
   // The kept entries, in the order they were added.
   const std::vector<Diagnostic>& items() const noexcept { return items_; }
 

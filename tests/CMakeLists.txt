@@ -11,7 +11,7 @@ FetchContent_Declare(
   DOWNLOAD_EXTRACT_TIMESTAMP FALSE)
 FetchContent_MakeAvailable(googletest)
 
-add_executable(fg_tests smoke_test.cpp core_test.cpp)
+add_executable(fg_tests smoke_test.cpp core_test.cpp part21_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom GTest::gtest_main)
 target_compile_definitions(
   fg_tests

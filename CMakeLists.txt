@@ -21,7 +21,8 @@ add_library(
   src/core/diagnostic.cpp
   src/core/job.cpp
   src/brep/model.cpp
-  src/io/source.cpp)
+  src/io/source.cpp
+  src/step/part21.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 target_include_directories(fieldgeom PUBLIC include)
 target_compile_definitions(
