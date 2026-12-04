@@ -326,6 +326,8 @@ derivation. The tests in section 4.11 are what make it usable.
 
 A foot point lies on the whole surface. Whether it lies inside the face is decided on the surface,
 by following a curve of the surface from the point and looking at where it crosses the boundary.
+The answer is one of three: inside, outside, or undecided. Comparisons are made on intervals, and
+an undecided point is known to be within a tiny, computed distance of the boundary.
 The curves used are the surface's own coordinate curves. Each is a line or a circle lying in a
 plane, and "where does this plane cut that edge" has a closed-form answer for line, circle and
 ellipse edges.
@@ -334,7 +336,8 @@ ellipse edges.
 |---|---|---|
 | Plane | a straight ray in the plane | an odd number of crossings means inside |
 | Cylinder, cone | the straight line of the surface through the point (away from the apex for a cone) | an odd number of crossings means inside, because the face is bounded and the line is not |
-| Sphere, torus | a coordinate circle through the point. There is no far end to count from | STEP orients every edge so that the face lies on its left. If the path leaves the face at its first crossing, the point is inside. If neither coordinate circle meets the boundary, a two-leg path to a known boundary point is used |
+| Sphere | a great circle through the point. There is no far end to count from | STEP orients every edge so that the face lies on its left. If the path leaves the face at its first crossing, the point is inside. If the circle does not meet the boundary, another great circle through the point is used, chosen to pass through a known boundary point |
+| Torus (P2: faces bounded by the torus's own coordinate circles) | none needed | the face is a rectangle in the torus's two angles, so the test is two interval checks |
 
 The classic failure of such tests is a path that passes through a vertex or runs along an edge.
 Three rules prevent it:
@@ -351,8 +354,8 @@ points within a distance `delta` of the face's boundary. A foot point wrongly ac
 within `delta` of a real boundary point, so the result is at most `delta` too small. A foot point
 wrongly rejected is within `delta` of a boundary point that the boundary term does find, so the
 result is at most `delta` too large. So `delta` is added to the error bound, and no decision near
-the boundary has to be exact. `delta` is the rounding error of the crossing computation plus the
-file's tolerance (section 4.5).
+the boundary has to be exact. `delta` is the computed width of the undecided band, plus the file's
+tolerance where the boundary itself is uncertain (section 4.5).
 
 Bao 2025 treats the same question in the surface's parameter domain with winding numbers, unrolling
 cylinders and tori onto the plane. A slow winding-number computation of that kind is the
@@ -412,9 +415,13 @@ can do better.
   ends of its edge curves, and between an edge curve and each of its two surfaces. For analytic
   pairs these gaps are bounded in closed form. The measured value `tau` is compared with the
   uncertainty the file itself states, and a disagreement is reported.
-- `tau` is stored with the leaf. Every sample's `error_bound` includes a small multiple of it. The
-  multiple is derived in `docs/specs/P2.md` and checked by tests that perturb a file by a known
-  amount.
+- `tau` is stored with the leaf. Every sample's `error_bound` includes `2 x tau`: once because the
+  file's edge curves may be that far off the surface, and once because two neighbouring faces may
+  disagree by that much about where their common boundary runs. This is my own derivation
+  (`docs/specs/P2.md`, section 3), checked by tests that perturb a file by a known amount.
+- The bound is relative to the file as stated: each face is its surface trimmed by its own edge
+  curves. If a file's curves are wrong in a way that still lies on its surfaces, no reader can
+  know.
 - Within about `tau` of the boundary the sign is not certified. The result contract already says
   this: a sign is promised only when `abs(value) > error_bound`.
 - A solid whose measured tolerance is unusually large loads anyway, with a warning and a
@@ -509,7 +516,8 @@ bound from an actual point of the face. The result has status bound-only while t
 differ by more than the requested tolerance, and becomes certified once an interval Newton step
 proves a unique foot point inside a box. Johnson and Cohen 2005 add a pruning test based on the
 range of surface normals. Surfaces of revolution and of linear extrusion reduce to a 2D profile
-problem, which the `Profile2D` machinery already solves for tools.
+problem, the same one that tool profiles pose. The `Profile2D` code is built with whichever of P5
+and C1 comes first.
 
 ### 4.11 What the tests must show before any of this is relied on
 
