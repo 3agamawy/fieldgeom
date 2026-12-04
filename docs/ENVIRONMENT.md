@@ -26,6 +26,7 @@ the command shown, unless it is marked "from vendor documentation".
 | clang-format | 16.0.5 (bundled with Build Tools, not on PATH) | `clang-format --version` inside the MSVC environment |
 | Python | 3.12.0 (python.org, default of the `py` launcher, development headers present), 3.10 (python.org), 3.11.4 (Miniconda base, first on PATH) | `py -0p`, `python --version` |
 | conda | 23.5.2 | `conda --version` |
+| Node.js and npm | **Not installed.** `node`, `npm`, `npx`, `yarn`, `pnpm`, `bun` and `deno` are not on PATH, and none of the usual install folders exist (Program Files, nvm, Volta, Scoop, Chocolatey, the conda environments) | `Get-Command`, `Test-Path` |
 | git | 2.42.0.windows.2 | `git --version` |
 | PowerShell | 7.6.10 | `$PSVersionTable` |
 | Free disk space | C: 20.5 GB, D: 930 GB, E: 1268 GB | `Get-PSDrive` |
@@ -44,9 +45,10 @@ capability 6.1 and the installed driver supports CUDA up to 12.6.
 
 | Missing | Needed for | Size | Action |
 |---|---|---|---|
-| CUDA Toolkit (nvcc, headers, runtime libraries) | M3 (GPU port). Not needed for M0, M1 or M2 | Large (multi-GB installer) | **Needs your approval.** See the next section for which version |
+| CUDA Toolkit (nvcc, headers, runtime libraries) | P3 (GPU evaluation). Not needed for P1 or P2 | Large (multi-GB installer) | **Needs your approval.** Not installed until you say so. I will ask again when P3 is next. See the next section for which version |
+| Node.js with npm | P4 (building and testing the browser UI). Not needed for P1 to P3, and not needed to run the engine or its service | Not checked | **Needs your approval.** Not installed until you say so. I will ask when P4 is next |
 | GCC or another non-MSVC compiler | Nothing yet. A second compiler family would catch portability problems early | Medium | Optional. clang-cl is already available as a second front end |
-| Python packages for bindings and tests (nanobind, numpy, pytest) | The Python bindings, from M1 or M2 on | Small | Will go in the project-local `.venv`, not a global Python |
+| Python packages for bindings and tests (nanobind, numpy, pytest) | The Python bindings, from P2 on | Small | Will go in the project-local `.venv`, not a global Python |
 
 One small thing was installed, inside the project only: a Python virtual environment at `.venv`
 (ignored by git) holding `pypdf`, used to extract text from the reference PDFs for reading.
@@ -67,9 +69,9 @@ toolkit is installed.
   ([CUDA release notes, driver table](https://docs.nvidia.com/cuda/archive/13.0.3/cuda-toolkit-release-notes/index.html))
 - **Caution 1, disk space.** Drive C: has 20.5 GB free. The toolkit should be installed to D: or E:.
 - **Caution 2, the hardware is a generation that NVIDIA has stopped developing for.** Any speedup
-  measured in M3 is a GTX 1080 number. The kill criterion in the brief ("roughly 10x faster than
-  the CPU reference") should name the hardware it applies to. This is listed in
-  `OPEN_QUESTIONS.md`.
+  measured in P3 or at the thesis check (gate G1) is a GTX 1080 number. The brief settles how this
+  is handled: the check names this GTX 1080 and the i7-8700K, and whether a newer card is also
+  tested is decided before G1 (brief section 10, C2).
 
 I could not confirm from the sources I found which MSVC versions CUDA 12.6 accepts as host compiler.
 MSVC 19.37 (Visual Studio 2022 17.7) is older than the toolkit, so it is expected to be accepted,
@@ -78,7 +80,7 @@ but that is unverified until the toolkit is installed.
 ## GPU backend plan
 
 - All GPU code sits behind the compute-backend interface described in `ARCHITECTURE.md`. The CPU
-  float64 reference backend is the only backend built until M3.
+  float64 reference backend is the only backend built until P3.
 - Primary GPU backend: CUDA 12.x, built only when CMake finds the toolkit. The build does not fail
   without it.
 - CUDA was chosen over the portable alternatives because it exposes floating-point operations with
