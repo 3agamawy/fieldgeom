@@ -14,7 +14,57 @@ part is what gets machined, simulated and measured.
 command-line tool, `fg`, that inspects a STEP file and writes a 3D outline view of it. The
 conversion to distance fields (P2) has not started, so the engine does not produce a field yet.
 
-## What works today
+## Why fields, and why on the GPU
+
+Five interactives explain the idea. Click a picture to open the live version. They show the
+planned design with simple shapes, not fieldgeom's code, and every timing in them is modelled from
+published peak specifications, not measured. Step 4 of the plan below is the speed check that will
+measure them.
+
+### 1. B-rep against field, in 2D
+
+[![A plate with a hole as a B-rep and as a distance field, in 2D](docs/interactives/img/plate-2d.png)](https://3agamawy.github.io/fieldgeom/interactives/#plate-2d)
+
+A B-rep kernel such as Parasolid or Open CASCADE holds the plate as a graph of faces, edges and
+vertices. Slide the hole across the plate's edge and that graph has to be cut and sewn again. As a
+field the same plate is one function, `max(box, -hole)`, and moving the hole changes one number.
+
+### 2. The same plate in 3D
+
+[![The plate in 3D: faces and edges on the left, shells of the field on the right](docs/interactives/img/plate-3d.png)](https://3agamawy.github.io/fieldgeom/interactives/#plate-3d)
+
+The field fills all of space. Each shell is the set of points at one distance from the part, and
+the probe sphere touches the part exactly at its closest point.
+
+### 3. CPU against GPU
+
+[![A 6-core CPU and a GTX 1080 rendering the same field](docs/interactives/img/cpu-gpu.png)](https://3agamawy.github.io/fieldgeom/interactives/#cpu-gpu)
+
+An i7-8700K and a GTX 1080 render the same field. Large jobs in single precision belong on the
+GPU. Small jobs and double precision favour the CPU. Modelled, not measured.
+
+### 4. GPU against a more powerful GPU
+
+[![A GTX 1080 and an RTX 5090 rendering the same field](docs/interactives/img/two-chip-race.png)](https://3agamawy.github.io/fieldgeom/interactives/#two-chips)
+
+The same race between any two chips, from the GTX 1080 of 2016 to an RTX 5090 and an H200. A
+bigger GPU needs a bigger batch of points before its advantage shows. Modelled, not measured.
+[All five chips on one chart](https://3agamawy.github.io/fieldgeom/interactives/#generations).
+
+### 5. Why fields through the whole stack
+
+[![A translated CAD, CAM and inspection stack beside one where every stage asks the same field](docs/interactives/img/whole-stack.png)](https://3agamawy.github.io/fieldgeom/interactives/#stack)
+
+Today a design is translated at every stage: tessellated for display, exported as a mesh to CAM,
+exported again for inspection. Each copy adds error and loses the identity of the faces. With a
+field, every stage asks the same function, so there is one copy of the geometry and nothing to
+translate. That is why fieldgeom uses fields from design to inspection. The values shown are
+typical examples, not measurements.
+
+All eleven interactives, with their explanations, are on one page:
+[fieldgeom explained](https://3agamawy.github.io/fieldgeom/interactives/).
+
+## Step 1, done: reading and viewing STEP
 
 - **`fg inspect model.stp`** reads a STEP file (AP203, AP214 or AP242) and reports its units, its
   parts and assembly tree, its faces and edges by kind, whether each solid is a closed shell,
@@ -35,6 +85,24 @@ files, which are not part of this repository) with 0 errors and 2,606 warnings: 
 closed, 7,987 faces and 19,265 edges, the slowest file in 0.12 s. One of the files holds only
 tessellated geometry, which is reported and not converted. 18.5% of the faces are not exact yet,
 because they lie on a B-spline surface or have a B-spline edge.
+
+### Where the imported solid goes next: the face-set leaf and its BVH
+
+Step 1 reads a solid as exact faces. Step 2 turns that solid into one building block of the field,
+the face-set leaf, and searches its faces through a bounding volume hierarchy (BVH). The two
+interactives show that design. Neither is built yet.
+
+[![A probe point measured against the five faces of a plate with a hole](docs/interactives/img/face-set.png)](https://3agamawy.github.io/fieldgeom/interactives/#face-set)
+
+**The face-set leaf.** To answer one query the leaf measures the distance to every face, keeps the
+closest, and reads inside or outside from the normal at the closest point. The answer names the
+face it came from.
+
+[![Nested boxes around the faces, with the boxes a query skips](docs/interactives/img/bvh.png)](https://3agamawy.github.io/fieldgeom/interactives/#bvh)
+
+**The BVH.** The faces are grouped into nested boxes. A query skips every box that is farther away
+than the closest face found so far, so it measures a handful of faces and still returns exactly
+the same answer.
 
 ## Design principles
 
@@ -155,6 +223,7 @@ errors, and 1 when it could not be read at all.
 | `bench/` | benchmark harness |
 | `tools/` | build script and helper scripts, including the STEP test-file generator |
 | `docs/` | architecture, specifications, reports, decisions, open questions, task list |
+| `docs/interactives/` | the interactive explainer pages shown above, and their pictures |
 
 ## Documents
 
