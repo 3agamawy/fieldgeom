@@ -12,7 +12,6 @@ Sign convention: NEGATIVE inside (union = min). Models are described in millimet
 written in the unit it declares, and the expected values are what a reader must hold after
 converting that file to millimetres.
 """
-import copy
 import math
 import os
 import sys
@@ -308,12 +307,10 @@ def shell_stats(s, faces):
             if loop[0] == 'v':
                 verts.add(loop[1])
                 continue
-            for k, ce in enumerate(loop):
+            for ce in loop:
                 uses.setdefault(ce[0], []).append(ce[1])
                 a, b = s.ends(ce)
                 verts.update((a, b))
-                if b != s.ends(loop[(k + 1) % len(loop)])[0]:
-                    open_loops_here = True
                 if ce[0] in first_face:
                     parent[find(f)] = find(first_face[ce[0]])
                 else:
@@ -934,7 +931,7 @@ class Shape:
         self.extra_absr_items = []
         self.absr = None
         self.indirect = indirect
-        self.stated = scaled(uncertainty, u.len) if False else uncertainty * u.len
+        self.stated = uncertainty * u.len
         for s in solids:
             self.solids.append(emit_solid(w, s, u))
         if solids and indirect:
@@ -1051,7 +1048,7 @@ class Out:
 # ----------------------------------------------------------------------------- single-part files
 def single(out, fname, group, solids, u=None, ap='AP214', indirect=False, genus=0, check=True,
            diags=(), measured=-1.0, exact_codes=True, extra=None, text_edit=None, parts=True,
-           uncertainty=1e-6):
+           uncertainty=1e-6, expected=None):
     u = u or Units()
     if check:
         for s, g in zip(solids, genus if isinstance(genus, (list, tuple)) else [genus]):
@@ -1065,8 +1062,10 @@ def single(out, fname, group, solids, u=None, ap='AP214', indirect=False, genus=
     if text_edit:
         text, instances = text_edit(w, text)
     d = diags(w, shape, more) if callable(diags) else list(diags)
-    out.file(fname, group, text, instances, [shape.expected_part(measured)] if parts else [], [],
-             d, exact_codes)
+    xparts = [shape.expected_part(measured)] if parts else []
+    if expected:
+        xparts = expected(w, shape, more)
+    out.file(fname, group, text, instances, xparts, [], d, exact_codes)
     return w, shape
 
 
@@ -1246,6 +1245,7 @@ def write_parts(out):
     def open_shell(w, shape):
         # Five faces of a second box as a surface model, tied to the same product.
         _, xp = emit_solid(w, box_solid('open', (50.0, 0.0, 0.0), (60.0, 10.0, 10.0)), shape.u)
+        del w.items[-2:]  # its closed shell and its solid: only the faces are wanted here
         faces = [xp['ids']['face'][f] for f in range(5)]
         sh = w.add("OPEN_SHELL('',(%s))" % ','.join('#%d' % f for f in faces))
         model = w.add("SHELL_BASED_SURFACE_MODEL('',(#%d))" % sh)
@@ -1262,6 +1262,22 @@ def write_parts(out):
         return inside
     single(out, 'box_unknown_type.stp', 'unsupported', [box()], extra=unknown,
            diags=[('step.unknown_type', 0, 0, 2)])
+
+    # --- a solid that no representation lists, and a shape without units -------------------------
+    def no_part(xp, name=''):
+        return dict(name=name, length=1.0, angle=1.0, stated=-1.0, measured=-1.0, solids=[xp])
+    single(out, 'box_loose_solid.stp', 'damaged', [],
+           extra=lambda w, shape: emit_solid(w, box(), shape.u),
+           expected=lambda w, sh, more: [no_part(more[1])],
+           diags=lambda w, sh, more: [
+               ('step.solid_without_representation', more[0], w.line_of(more[0]), 1)])
+
+    def drop_context(w, text):
+        old = [l for l in text.split('\n') if 'ADVANCED_BREP_SHAPE_REPRESENTATION(' in l][0]
+        return text.replace(old, old[:old.rindex(',')] + ',$);'), len(w.items)
+    single(out, 'box_no_units.stp', 'damaged', [box()], text_edit=drop_context,
+           expected=lambda w, sh, more: [no_part(sh.solids[0][1], sh.name)],
+           diags=lambda w, sh, more: [('step.no_units', sh.rep, w.line_of(sh.rep), 1)])
 
     # --- a vertex moved off its curves by a known amount ----------------------------------------
     for fname, u, delta in (('box_displaced_vertex.stp', Units(), (0.0, 0.006, 0.008)),
@@ -1282,7 +1298,7 @@ def write_parts(out):
 
 
 # ------------------------------------------------------------------------------------ assemblies
-def write_assembly(out, fname, mechanism, swapped=False):
+def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
     w = Writer(fname[:-4])
     mm, inch = Units(), Units('inch', 'deg')
     plate_s = box_solid('plate', (0.0, 0.0, 0.0), (80.0, 60.0, 8.0))
@@ -1310,7 +1326,10 @@ def write_assembly(out, fname, mechanism, swapped=False):
             item_c, fc = child.origin, IDENT
         item_p = w.placement(o, axis, ref, parent.u.len)
         fp = make_frame(tuple(scaled(c, parent.u.len) for c in o), axis, ref)
-        tree.setdefault(parent.name, []).append((name, child, compose(fp, inverse(fc))))
+        # An occurrence is named by its usage where there is one, else by its mapped item.
+        named = name + '_usage' if mechanism == 'mapped' and not geometric_only else name
+        if parent is not child:
+            tree.setdefault(parent.name, []).append((named, child, compose(fp, inverse(fc))))
         if mechanism == 'nauo':
             parent.items.append(item_p)
             nauo = w.add("NEXT_ASSEMBLY_USAGE_OCCURRENCE('%d','%s','',#%d,#%d,$)" %
@@ -1348,6 +1367,8 @@ def write_assembly(out, fname, mechanism, swapped=False):
     place(root, pin_set, 'pinset_2', (40.0, 30.0, 0.0), neg(Z), X)
     place(pin_set, pin, 'pin_1', (-5.0, 0.0, 0.0), Z, X, geometric_only=True)
     place(pin_set, pin, 'pin_2', (5.0, 0.0, 0.0), X, Z, geometric_only=True)
+    if cycle:
+        place(pin_set, pin_set, 'pinset_in_itself', (0.0, 0.0, 30.0), Z, X)
     for sh in (plate, bolt, pin, pin_set, root):
         sh.close()
 
@@ -1360,6 +1381,8 @@ def write_assembly(out, fname, mechanism, swapped=False):
     expand(root, root.name, IDENT)
     parts = [sh.expected_part() for sh in (plate, bolt, pin)]
     diags = [('step.placement_order', 0, 0, 1)] if swapped else []
+    if cycle:
+        diags.append(('step.assembly_cycle', 0, 0, 1))
     out.file(fname, 'assembly', w.text(), len(w.items), parts, occurrences, diags)
 
 
@@ -1372,6 +1395,7 @@ def main(argv):
     write_assembly(out, 'assembly_nauo.stp', 'nauo')
     write_assembly(out, 'assembly_mapped.stp', 'mapped')
     write_assembly(out, 'assembly_swapped.stp', 'nauo', swapped=True)
+    write_assembly(out, 'assembly_cycle.stp', 'nauo', cycle=True)
     out.finish()
     print('%d files written to %s' % (out.count, argv[1]))
 
