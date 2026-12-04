@@ -51,3 +51,7 @@ docs/refs/**/*.pdf
 
 # The user's sample CAD files stay local only (licences unverified, may be confidential)
 /samples/
+
+# Schema files and format guides stay local only, like the reference PDFs
+docs/refs/express/
+docs/refs/format/

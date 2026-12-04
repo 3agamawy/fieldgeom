@@ -116,9 +116,16 @@ exporting system (question A2). I will report what your files contain after P6.
 
 ## D. What I needed and could not get
 
-**D1. The text of the ISO STEP standards.** Paywalled and not used. The reader is written from
-public schema documentation, public EXPRESS schema files and real files. The first task of P1
-verifies each of those sources and records what was and was not obtainable here.
+**D1. The text of the ISO STEP standards.** Paywalled and not used. What was obtained instead is in
+`DECISIONS.md`, P6 to P9. What could not be obtained or verified:
+
+- The published text of the exchange-file format. A committee draft of the third edition is public
+  and its grammar is used. If the published text differs, real files would show it.
+- A recommended practice for units. None is listed at the implementor forum. Units are read as the
+  schemas define them.
+- Terms of use for the forum's test-round files found in the STEPcode repository. None are stated.
+  They are used for local reading tests only and are not redistributed.
+- Which CAD system wrote each NIST file. NIST removed that information from the files.
 
 **D2. Five reference papers are still missing** (Dekkers 2004, Saye 2015, Farjana 2018, Van Hook
 1986, the Kurfess slide deck). Each was retried once. **None blocks a decision in Phase 1 or

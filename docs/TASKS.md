@@ -37,7 +37,8 @@ None of these blocks P1 or P2.
 
 - [x] P0. Repository, build, test runner, benchmark harness (was M0)
 - [~] P1. STEP reader (`specs/P1.md`)
-  - [ ] P1.0 Verify the public format sources and the terms of public sample files
+  - [x] P1.0 Verify the public format sources and the terms of public sample files. Entity table
+    checked against four public schema files: 135 entities, no mismatch
   - [ ] P1.1 Core additions (diagnostics, job context), `io` interfaces
   - [ ] P1.2 Exchange-file parser, tests first
   - [ ] P1.3 Damaged-input and random-corruption tests
