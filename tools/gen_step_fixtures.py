@@ -861,7 +861,8 @@ def emit_solid(w, s, u):
         eid = w.add("EDGE_CURVE('',#%d,#%d,#%d,%s)" % (vert_ids[v0], vert_ids[v1], geom, flag(same)))
         g = s.curves[c]
         if g.written:
-            t0, t1 = 0.0, 0.0
+            # A curve the reader holds as data only: the hook says where the edge runs on it.
+            t0, t1 = getattr(g.written, 'edge_range', (0.0, 0.0))
         else:
             # The range a reader finds from the converted data, by the model's conventions.
             gc = Geo(g.kind, conv(g.o), g.axis, g.ref, lengths(g))
@@ -1216,13 +1217,30 @@ def write_parts(out):
     def bspline_curve(w, k, a=s.verts[edge0[1]], b=s.verts[edge0[2]]):
         return w.add("B_SPLINE_CURVE_WITH_KNOTS('',1,(#%d,#%d),.POLYLINE_FORM.,.F.,.F.,(2,2),"
                      "(0.,1.),.UNSPECIFIED.)" % (w.point(a, k), w.point(b, k))), 'b_spline'
+    bspline_curve.edge_range = (0.0, 1.0)
     line0.written = bspline_curve
+    edge3 = s.edges[3]
+
+    def rational_curve(w, k, a=s.verts[edge3[1]], b=s.verts[edge3[2]]):
+        # A quarter circle from a to b that leaves the box sideways: control points a, m, b with
+        # the weights 1, cos(45 degrees), 1. The reader draws it and does not evaluate it.
+        half = 0.5 * (b[0] - a[0])
+        m = (a[0] + half, a[1] + half, a[2])
+        return w.add("(BOUNDED_CURVE()B_SPLINE_CURVE(2,(#%d,#%d,#%d),.CIRCULAR_ARC.,.F.,.F.)"
+                     "B_SPLINE_CURVE_WITH_KNOTS((3,3),(0.,1.),.UNSPECIFIED.)CURVE()"
+                     "GEOMETRIC_REPRESENTATION_ITEM()RATIONAL_B_SPLINE_CURVE((1.,%s,1.))"
+                     "REPRESENTATION_ITEM(''))" %
+                     (w.point(a, k), w.point(m, k), w.point(b, k), real(math.sqrt(0.5)))), 'b_spline'
+    rational_curve.edge_range = (0.0, 1.0)
+    s.curves[edge3[0]].written = rational_curve
     single(out, 'box_bspline.stp', 'unsupported', [s], check=False,
            diags=lambda w, sh, m: [
                ('step.deferred_surface', sh.solids[0][1]['ids']['surface'][s.faces[5][0]],
                 w.line_of(sh.solids[0][1]['ids']['surface'][s.faces[5][0]]), 1),
                ('step.deferred_curve', sh.solids[0][1]['ids']['curve'][edge0[0]],
-                w.line_of(sh.solids[0][1]['ids']['curve'][edge0[0]]), 1)])
+                w.line_of(sh.solids[0][1]['ids']['curve'][edge0[0]]), 1),
+               ('step.deferred_curve', sh.solids[0][1]['ids']['curve'][edge3[0]],
+                w.line_of(sh.solids[0][1]['ids']['curve'][edge3[0]]), 1)])
 
     s1 = cylinder_solid('revolved', (0.0, 0.0, 0.0), 6.0, 10.0)
     s2 = cylinder_solid('extruded', (30.0, 0.0, 0.0), 6.0, 10.0)

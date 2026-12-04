@@ -3,7 +3,8 @@
 // The STEP importer: ISO 10303-21 files written to AP203, AP214 or AP242. Read-only and our own
 // code. It reads solids bounded by planes, cylinders, cones, spheres and tori with edges that are
 // lines, circles and ellipses, the units of each shape, and the assembly structure. Everything
-// else in a file is counted and reported: see io::ImportResult.
+// else in a file is counted and reported: see io::ImportResult. B-spline curves of edges are
+// read as data, so that the edges can be drawn and measured: they are not evaluated exactly.
 //
 // Diagnostic codes of this layer, besides those of the exchange-file layer (step/part21.h) and
 // of the checks (brep/check.h):
@@ -14,7 +15,7 @@
 //   step.unsupported_unit                                        recognized and not read
 //   step.unknown_type, step.unknown_schema, step.deferred_content   not known, or not needed
 //   step.no_units, step.mixed_units, step.edge_direction, step.coincident_vertices,
-//   step.shared_solid, step.placement_order, step.occurrence_without_placement,
+//   step.edge_curve_not_closed, step.shared_solid, step.placement_order, step.occurrence_without_placement,
 //   step.assembly_cycle, step.no_product_structure, step.solid_without_representation,
 //   step.limit
 #pragma once

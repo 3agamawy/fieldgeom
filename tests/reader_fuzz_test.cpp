@@ -14,7 +14,9 @@
 
 #include <gtest/gtest.h>
 
+#include "fieldgeom/brep/tessellate.h"
 #include "fieldgeom/core/job.h"
+#include "fieldgeom/core/vec.h"
 #include "fieldgeom/io/importer.h"
 #include "fieldgeom/step/reader.h"
 
@@ -69,9 +71,9 @@ void corrupt(std::string& text, std::mt19937_64& rng) {
 
 TEST(ReaderFuzz, TenThousandCorruptedCopiesNeitherCrashNorHang) {
   const char* const names[] = {
-      "box.stp",           "cylinder_seam.stp",  "sphere_vertex_loop.stp", "torus.stp",
-      "cone_apex.stp",     "bracket.stp",        "box_void.stp",           "box_inch.stp",
-      "assembly_nauo.stp", "assembly_mapped.stp"};
+      "box.stp",           "cylinder_seam.stp",   "sphere_vertex_loop.stp", "torus.stp",
+      "cone_apex.stp",     "bracket.stp",         "box_void.stp",           "box_inch.stp",
+      "assembly_nauo.stp", "assembly_mapped.stp", "box_bspline.stp"};
   std::vector<std::string> originals;
   for (const char* name : names) {
     originals.push_back(read_file(name));
@@ -99,6 +101,15 @@ TEST(ReaderFuzz, TenThousandCorruptedCopiesNeitherCrashNorHang) {
     const fg::io::ImportResult r = fg::step::read(text, names[which], fg::null_job_context());
     const auto& a = r.accounting;
     ASSERT_EQ(a.instances, a.used + a.ignored + a.reported) << names[which] << ", copy " << copy;
+    // What was read can be drawn and measured, and every number that comes out is finite.
+    for (const fg::io::Part& part : r.parts) {
+      for (const fg::brep::Solid& solid : part.model.solids) {
+        const fg::brep::Extent box = fg::brep::extent_of(part.model, solid, 0.05);
+        if (!box.valid) continue;
+        ASSERT_TRUE(fg::is_finite(box.min) && fg::is_finite(box.max))
+            << names[which] << ", copy " << copy;
+      }
+    }
     with_parts += r.parts.empty() ? 0 : 1;
     with_errors += r.diagnostics.has_errors() ? 1 : 0;
   }

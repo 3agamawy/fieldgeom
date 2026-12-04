@@ -277,8 +277,8 @@ TEST(BrepModel, KindNamesAndExactness) {
   fg::brep::Model m;
   m.surfaces.push_back({SurfaceKind::Plane, {}, {}, {}});
   m.surfaces.push_back({SurfaceKind::BSpline, {}, {}, {}});
-  m.curves.push_back({CurveKind::Line, {}, {}, {}});
-  m.curves.push_back({CurveKind::BSpline, {}, {}, {}});
+  m.curves.push_back({CurveKind::Line, {}, {}, fg::brep::kNoIndex, {}});
+  m.curves.push_back({CurveKind::BSpline, {}, {}, fg::brep::kNoIndex, {}});
   m.edges.push_back({0, 0, 1, 0.0, 1.0, true, {}});
   m.edges.push_back({1, 0, 1, 0.0, 0.0, true, {}});
   fg::brep::Face f;

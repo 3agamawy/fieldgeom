@@ -12,6 +12,9 @@ constexpr std::string_view kNoCurve =
     "the edge is kept without its curve: results near it are bounds only";
 constexpr std::string_view kNoSurface =
     "the face is kept without its surface: results near it are bounds only";
+constexpr std::string_view kNoData =
+    "the edge is kept and cannot be drawn or measured: only its two ends are known";
+constexpr std::int64_t kMaxSplineDegree = 32;  // what brep::point_at evaluates
 
 }  // namespace
 
@@ -155,6 +158,8 @@ std::uint32_t Reader::curve(Inst edge) {
          label(c) + " (" + std::string(what) + ") is the curve of " + edge_text,
          "the edge is kept and is not evaluated exactly: results near it are bounds only");
     reported(c);
+    // Its data are read all the same, so that the edge can be drawn and measured.
+    if (is(c, Ent::B_SPLINE_CURVE)) out.spline = spline(c);
     done = true;
   } else if (r != Role::Known || is(c, Ent::PCURVE) || !is(c, Ent::CURVE)) {
     const bool pcurve = r == Role::Known && is(c, Ent::PCURVE);
@@ -243,6 +248,145 @@ std::uint32_t Reader::curve(Inst edge) {
   const auto index = static_cast<std::uint32_t>(part_->model.curves.size() - 1);
   remember(c, 'c', index);
   return index;
+}
+
+std::uint32_t Reader::spline(Inst c) {
+  const auto missing = [&](const std::string& what) {
+    diag(Severity::Error, "step.invalid_instance", c, label(c) + " " + what, std::string(kNoData));
+    return brep::kNoIndex;
+  };
+  const auto wrong = [&](const std::string& what) {
+    diag(Severity::Error, "step.invalid_geometry", c, label(c) + " " + what, std::string(kNoData));
+    return brep::kNoIndex;
+  };
+  brep::BSplineCurve out;
+  const Value* degree_value = get(c, a_.spline_degree);
+  if (degree_value == nullptr || degree_value->kind != ValueKind::Integer) {
+    return missing("does not state its degree");
+  }
+  const std::int64_t degree = degree_value->integer;
+  if (degree < 1) return wrong("has degree " + std::to_string(degree) + ": 1 is the least");
+  if (degree > kMaxSplineDegree) {
+    diag(Severity::Warning, "step.unsupported_curve", c,
+         label(c) + " has degree " + std::to_string(degree) + ": curves are drawn up to degree " +
+             std::to_string(kMaxSplineDegree),
+         std::string(kNoData));
+    return brep::kNoIndex;
+  }
+  out.degree = static_cast<std::uint32_t>(degree);
+
+  const auto refs = list(get(c, a_.control_points_list));
+  if (refs.empty()) return missing("has no list of control points");
+  out.points.reserve(refs.size());
+  for (const Value& v : refs) {
+    if (stopped()) return brep::kNoIndex;
+    const Inst p = follow_item(c, a_.control_points_list, v, kNoData);
+    if (p == kNoInst) return brep::kNoIndex;
+    Vec3 q;
+    if (!point3(p, *ctx_, q)) {
+      unusable(c, a_.control_points_list, p, kNoData);
+      return brep::kNoIndex;
+    }
+    out.points.push_back(q);
+  }
+  const std::size_t n = out.points.size();
+  const std::string size_text =
+      std::to_string(n) + " control point(s) and degree " + std::to_string(degree);
+  if (n < out.degree + 1) return wrong("has " + size_text + ": too few points");
+
+  // The knots: stated with how often each one counts, or implied by the kind of the curve.
+  const std::size_t needed = n + out.degree + 1;
+  out.knots.reserve(needed);
+  if (is(c, Ent::B_SPLINE_CURVE_WITH_KNOTS)) {
+    const Value* mult_value = get(c, a_.knot_multiplicities);
+    const Value* knot_value = get(c, a_.spline_knots);
+    if (mult_value == nullptr || mult_value->kind != ValueKind::List || knot_value == nullptr ||
+        knot_value->kind != ValueKind::List) {
+      return missing("lacks its knots or how often each one counts");
+    }
+    const auto mults = list(mult_value);
+    const auto knots = list(knot_value);
+    if (mults.size() != knots.size()) {
+      return wrong("lists " + std::to_string(knots.size()) + " knot(s) and " +
+                   std::to_string(mults.size()) + " multiplicities");
+    }
+    for (std::size_t i = 0; i < knots.size(); ++i) {
+      double knot = 0.0;
+      if (mults[i].kind != ValueKind::Integer || !number(&knots[i], knot)) {
+        return missing("has a knot or a multiplicity that is not a number");
+      }
+      const std::int64_t mult = mults[i].integer;
+      if (mult < 1 || mult > degree + 1) {
+        return wrong("counts a knot " + std::to_string(mult) + " times: degree " +
+                     std::to_string(degree) + " allows 1 to " + std::to_string(degree + 1));
+      }
+      if (out.knots.size() + static_cast<std::size_t>(mult) > needed) {
+        return wrong("has more knots than " + size_text + " need, which is " +
+                     std::to_string(needed));
+      }
+      out.knots.insert(out.knots.end(), static_cast<std::size_t>(mult), knot);
+    }
+  } else if (is(c, Ent::BEZIER_CURVE)) {
+    // Pieces of `degree + 1` points that share their end points.
+    if ((n - 1) % out.degree != 0) {
+      return wrong("has " + size_text + ": that is not a whole number of Bezier pieces");
+    }
+    const std::size_t pieces = (n - 1) / out.degree;
+    out.knots.insert(out.knots.end(), out.degree + 1, 0.0);
+    for (std::size_t i = 1; i < pieces; ++i) {
+      out.knots.insert(out.knots.end(), out.degree, static_cast<double>(i));
+    }
+    out.knots.insert(out.knots.end(), out.degree + 1, static_cast<double>(pieces));
+  } else if (is(c, Ent::QUASI_UNIFORM_CURVE)) {
+    // It reaches its two end points, and its knots in between are evenly spaced.
+    const std::size_t spans = n - out.degree;
+    out.knots.insert(out.knots.end(), out.degree + 1, 0.0);
+    for (std::size_t i = 1; i < spans; ++i) out.knots.push_back(static_cast<double>(i));
+    out.knots.insert(out.knots.end(), out.degree + 1, static_cast<double>(spans));
+  } else if (is(c, Ent::UNIFORM_CURVE)) {
+    // Evenly spaced knots and none repeated, with the curve starting at parameter 0.
+    for (std::size_t i = 0; i < needed; ++i) {
+      out.knots.push_back(static_cast<double>(i) - static_cast<double>(out.degree));
+    }
+  } else {
+    return missing("does not say which kind of B-spline curve it is, so its knots are not known");
+  }
+  if (out.knots.size() != needed) {
+    return wrong("has " + std::to_string(out.knots.size()) + " knot(s): " + size_text + " need " +
+                 std::to_string(needed));
+  }
+  std::size_t run = 1;
+  for (std::size_t i = 0; i < needed; ++i) {
+    if (!std::isfinite(out.knots[i])) return wrong("has a knot that is not a finite number");
+    if (i == 0) continue;
+    if (out.knots[i] < out.knots[i - 1]) return wrong("has knots that decrease");
+    run = out.knots[i] == out.knots[i - 1] ? run + 1 : 1;
+    if (run > out.degree + 1) {
+      return wrong("counts a knot more than " + std::to_string(degree + 1) + " times");
+    }
+  }
+  if (!(out.knots[n] > out.knots[out.degree])) return wrong("has no range of parameters");
+
+  if (is(c, Ent::RATIONAL_B_SPLINE_CURVE)) {
+    const Value* weight_value = get(c, a_.weights_data);
+    if (weight_value == nullptr || weight_value->kind != ValueKind::List) {
+      return missing("lacks its weights");
+    }
+    const auto weights = list(weight_value);
+    if (weights.size() != n) {
+      return wrong("has " + std::to_string(weights.size()) + " weight(s) for " + std::to_string(n) +
+                   " control point(s)");
+    }
+    out.weights.reserve(n);
+    for (const Value& v : weights) {
+      double w = 0.0;
+      if (!number(&v, w)) return missing("has a weight that is not a number");
+      if (!(w > 0.0) || !std::isfinite(w)) return wrong("has a weight that is not positive");
+      out.weights.push_back(w);
+    }
+  }
+  part_->model.splines.push_back(std::move(out));
+  return static_cast<std::uint32_t>(part_->model.splines.size() - 1);
 }
 
 std::uint32_t Reader::surface(Inst face) {

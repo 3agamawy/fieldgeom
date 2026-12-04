@@ -22,6 +22,7 @@ add_library(
   src/core/job.cpp
   src/brep/model.cpp
   src/brep/check.cpp
+  src/brep/tessellate.cpp
   src/io/source.cpp
   src/io/importer.cpp
   src/step/part21.cpp

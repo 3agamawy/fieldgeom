@@ -1,0 +1,290 @@
+#include "fieldgeom/brep/tessellate.h"
+
+#include <algorithm>
+#include <cmath>
+
+#include "fieldgeom/brep/check.h"
+
+namespace fg::brep {
+namespace {
+
+constexpr double kPi = 3.1415926535897932384626433832795;
+constexpr std::uint32_t kMaxDegree = 32;
+constexpr std::uint32_t kMaxPieces = 4096;  // of one stretch between two knots
+
+bool usable(const BSplineCurve& c) {
+  return c.degree >= 1 && c.degree <= kMaxDegree && c.points.size() > c.degree &&
+         c.knots.size() == c.points.size() + c.degree + 1 &&
+         (c.weights.empty() || c.weights.size() == c.points.size());
+}
+double low(const BSplineCurve& c) { return c.knots[c.degree]; }
+double high(const BSplineCurve& c) { return c.knots[c.points.size()]; }
+
+double distance_to_chord(Vec3 p, Vec3 a, Vec3 b) {
+  const Vec3 d = b - a;
+  const double len2 = dot(d, d);
+  const double s = len2 > 0.0 ? std::clamp(dot(p - a, d) / len2, 0.0, 1.0) : 0.0;
+  return norm(p - (a + s * d));
+}
+
+void grow(Extent& e, Vec3 p) {
+  if (!e.valid) {
+    e.min = e.max = p;
+    e.valid = true;
+    return;
+  }
+  e.min = {std::min(e.min.x, p.x), std::min(e.min.y, p.y), std::min(e.min.z, p.z)};
+  e.max = {std::max(e.max.x, p.x), std::max(e.max.y, p.y), std::max(e.max.z, p.z)};
+}
+
+// Cuts the stretch of the curve between two neighbouring knots, from s0 up to s1, into equal
+// pieces and appends the parameters where they end. The pieces are made finer until the curve
+// lies within three quarters of `tol` of each chord at a quarter, a half and three quarters of
+// the piece. False when the curve has no finite points there.
+bool cut(const BSplineCurve& c, double s0, double s1, double tol, std::vector<double>& ts) {
+  std::uint32_t pieces = 1;
+  // A curve of degree 1 is straight between its knots, with weights or without.
+  if (c.degree > 1) {
+    const double goal = 0.75 * tol;
+    // A first guess from how much the curve bends: the chord of a piece of width w misses the
+    // curve by about w * w / 8 times its second derivative.
+    double bend = 0.0;
+    const double h = (s1 - s0) / 4;
+    for (int i = 1; i <= 3; ++i) {
+      const Vec3 d = point_at(c, s0 + (i - 1) * h) - 2.0 * point_at(c, s0 + i * h) +
+                     point_at(c, s0 + (i + 1) * h);
+      bend = std::max(bend, norm(d));
+    }
+    if (!std::isfinite(bend)) return false;
+    pieces = static_cast<std::uint32_t>(
+        std::clamp(std::ceil(std::sqrt(2.0 * bend / goal)), 1.0, double{kMaxPieces}));
+    for (;;) {
+      bool fine = true;
+      Vec3 a = point_at(c, s0);
+      for (std::uint32_t i = 0; i < pieces && fine; ++i) {
+        const double w = (s1 - s0) / pieces;
+        const Vec3 b = point_at(c, s0 + w * (i + 1));
+        for (const double part : {0.25, 0.5, 0.75}) {
+          const double miss = distance_to_chord(point_at(c, s0 + w * (i + part)), a, b);
+          if (!std::isfinite(miss)) return false;
+          fine = fine && miss <= goal;
+        }
+        a = b;
+      }
+      if (fine || pieces >= kMaxPieces) break;
+      pieces = std::min(kMaxPieces, pieces + pieces / 4 + 1);
+    }
+  }
+  for (std::uint32_t i = 1; i <= pieces; ++i) ts.push_back(s0 + (s1 - s0) * i / pieces);
+  return true;
+}
+
+// Appends the curve from parameter a to b (either order), without the point at a.
+bool stretch(const BSplineCurve& c, double a, double b, double tol, std::vector<Vec3>& out) {
+  const double lo = std::max(std::min(a, b), low(c));
+  const double hi = std::min(std::max(a, b), high(c));
+  if (!(hi > lo)) return true;
+  std::vector<double> ts;
+  for (std::size_t k = c.degree; k < c.points.size(); ++k) {
+    const double s0 = std::max(c.knots[k], lo);
+    const double s1 = std::min(c.knots[k + 1], hi);
+    if (s1 > s0 && !cut(c, s0, s1, tol, ts)) return false;
+  }
+  if (b >= a) {
+    for (double t : ts) out.push_back(point_at(c, t));
+  } else {
+    for (std::size_t i = ts.size(); i-- > 1;) out.push_back(point_at(c, ts[i - 1]));
+    out.push_back(point_at(c, lo));
+  }
+  return true;
+}
+
+bool spline_polyline(const BSplineCurve& s, const Edge& e, double tol, std::vector<Vec3>& out) {
+  const double lo = low(s);
+  const double hi = high(s);
+  const std::size_t first = out.size();
+  out.push_back(point_at(s, std::clamp(e.t0, lo, hi)));
+  bool good = true;
+  if (e.t1 > hi) {  // upwards over the place where a closed curve starts
+    good = stretch(s, e.t0, hi, tol, out) && stretch(s, lo, e.t1 - (hi - lo), tol, out);
+  } else if (e.t1 < lo) {  // downwards over it
+    good = stretch(s, e.t0, lo, tol, out) && stretch(s, hi, e.t1 + (hi - lo), tol, out);
+  } else {
+    good = stretch(s, e.t0, e.t1, tol, out);
+  }
+  if (good && out.size() == first + 1) out.push_back(out.back());  // an edge of no length
+  for (std::size_t i = first; good && i < out.size(); ++i) good = is_finite(out[i]);
+  if (!good) out.resize(first);
+  return good;
+}
+
+}  // namespace
+
+Vec3 point_at(const BSplineCurve& c, double t) noexcept {
+  if (!usable(c)) return {};
+  const std::uint32_t p = c.degree;
+  t = std::clamp(t, low(c), high(c));
+  // The stretch between two knots that holds t: the last k in [p, points - 1] with
+  // knots[k] <= t.
+  const auto from = c.knots.begin() + p;
+  const auto to = c.knots.begin() + static_cast<std::ptrdiff_t>(c.points.size());
+  std::size_t k = static_cast<std::size_t>(std::upper_bound(from, to, t) - c.knots.begin());
+  k = std::clamp<std::size_t>(k, p + 1, c.points.size()) - 1;
+  // At the curve's last parameter that stretch can be empty: the one before it ends there.
+  while (k > p && !(c.knots[k + 1] > c.knots[k])) --k;
+  // De Boor's scheme on the points times their weights, and on the weights.
+  Vec3 d[kMaxDegree + 1];
+  double w[kMaxDegree + 1];
+  for (std::uint32_t j = 0; j <= p; ++j) {
+    const std::size_t i = k - p + j;
+    w[j] = c.weights.empty() ? 1.0 : c.weights[i];
+    d[j] = w[j] * c.points[i];
+  }
+  for (std::uint32_t r = 1; r <= p; ++r) {
+    for (std::uint32_t j = p; j >= r; --j) {
+      const std::size_t i = k - p + j;
+      const double span = c.knots[i + p - r + 1] - c.knots[i];
+      const double a = span > 0.0 ? (t - c.knots[i]) / span : 0.0;
+      d[j] = (1.0 - a) * d[j - 1] + a * d[j];
+      w[j] = (1.0 - a) * w[j - 1] + a * w[j];
+    }
+  }
+  return w[p] != 0.0 ? d[p] / w[p] : d[p];
+}
+
+double parameter_of(const BSplineCurve& c, Vec3 p) noexcept {
+  if (!usable(c)) return 0.0;
+  const double lo = low(c);
+  const double hi = high(c);
+  const auto far = [&](double t) {
+    const Vec3 q = point_at(c, t) - p;
+    return dot(q, q);
+  };
+  // The nearest of evenly spread samples, eight or more to each stretch between knots.
+  const std::size_t spans = c.points.size() - c.degree;
+  const std::size_t n = std::min<std::size_t>(65536, 8 * spans + 16);
+  const double step = (hi - lo) / static_cast<double>(n);
+  std::size_t best = 0;
+  double best_d = INFINITY;
+  for (std::size_t i = 0; i <= n; ++i) {
+    const double d = far(lo + step * static_cast<double>(i));
+    if (d < best_d) {
+      best_d = d;
+      best = i;
+    }
+  }
+  // Narrowed between its two neighbours.
+  double a = std::max(lo, lo + step * (static_cast<double>(best) - 1.0));
+  double b = std::min(hi, lo + step * (static_cast<double>(best) + 1.0));
+  for (int i = 0; i < 64; ++i) {
+    const double m1 = a + (b - a) / 3;
+    const double m2 = b - (b - a) / 3;
+    if (far(m1) <= far(m2)) {
+      b = m2;
+    } else {
+      a = m1;
+    }
+  }
+  // An end of the curve wins when it is as near: a vertex at an end gets the end exactly.
+  double t = 0.5 * (a + b);
+  double d = far(t);
+  if (far(lo) <= d) {
+    t = lo;
+    d = far(lo);
+  }
+  if (far(hi) < d) t = hi;
+  return t;
+}
+
+bool is_closed(const BSplineCurve& c) noexcept {
+  if (!usable(c)) return false;
+  const Vec3 a = point_at(c, low(c));
+  const Vec3 b = point_at(c, high(c));
+  double size = 0.0;
+  for (const Vec3& q : c.points) size = std::max(size, norm(q - a));
+  return norm(b - a) <= 1e-7 * size;
+}
+
+bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>& out) {
+  if (e.curve >= m.curves.size() || !(tol > 0.0)) return false;
+  if (!std::isfinite(e.t0) || !std::isfinite(e.t1)) return false;
+  const Curve& c = m.curves[e.curve];
+  switch (c.kind) {
+    case CurveKind::Line:
+      out.push_back(point_at(c, e.t0));
+      out.push_back(point_at(c, e.t1));
+      return true;
+    case CurveKind::Circle:
+    case CurveKind::Ellipse: {
+      // A chord over the angle a of a circle of radius r misses it by r (1 - cos(a / 2)). An
+      // ellipse bends at most like the circle of its larger radius. No piece covers more than
+      // a twelfth of a turn, so that a circle smaller than the tolerance stays round.
+      const double r = std::max(c.params[0], c.kind == CurveKind::Ellipse ? c.params[1] : 0.0);
+      const double sweep = std::fabs(e.t1 - e.t0);
+      const double angle = tol < r ? 2.0 * std::acos(1.0 - tol / r) : kPi / 6;
+      const double wanted = std::ceil(sweep / std::min(angle, kPi / 6));
+      const int pieces = static_cast<int>(std::clamp(wanted, 1.0, double{kMaxPieces}));
+      for (int i = 0; i < pieces; ++i)
+        out.push_back(point_at(c, e.t0 + (e.t1 - e.t0) * i / pieces));
+      out.push_back(point_at(c, e.t1));
+      return true;
+    }
+    case CurveKind::BSpline:
+      if (c.spline >= m.splines.size() || !usable(m.splines[c.spline])) return false;
+      return spline_polyline(m.splines[c.spline], e, tol, out);
+    default:
+      return false;
+  }
+}
+
+Extent extent_of(const Model& m, const Solid& s, double chord_tolerance) {
+  Extent out;
+  std::vector<std::uint32_t> edges;
+  for (const Shell& shell : s.shells) {
+    for (std::uint32_t fi : shell.faces) {
+      if (fi >= m.faces.size()) continue;
+      const Face& face = m.faces[fi];
+      const SurfaceKind kind = face.surface < m.surfaces.size() ? m.surfaces[face.surface].kind
+                                                                : SurfaceKind::Unsupported;
+      if (kind != SurfaceKind::Plane && kind != SurfaceKind::Cylinder &&
+          kind != SurfaceKind::Cone) {
+        ++out.faces_beyond_edges;
+      }
+      for (const Loop& loop : face.loops) {
+        if (loop.coedges.empty() && loop.vertex < m.vertices.size()) {
+          grow(out, m.vertices[loop.vertex].point);
+        }
+        for (const CoEdge& ce : loop.coedges) {
+          if (ce.edge < m.edges.size()) edges.push_back(ce.edge);
+        }
+      }
+    }
+  }
+  // Each edge once, however many faces use it.
+  std::sort(edges.begin(), edges.end());
+  edges.erase(std::unique(edges.begin(), edges.end()), edges.end());
+  std::vector<Vec3> points;
+  for (std::uint32_t ei : edges) {
+    const Edge& e = m.edges[ei];
+    if (e.v0 < m.vertices.size()) grow(out, m.vertices[e.v0].point);
+    if (e.v1 < m.vertices.size()) grow(out, m.vertices[e.v1].point);
+    points.clear();
+    if (edge_polyline(m, e, chord_tolerance, points)) {
+      for (const Vec3& p : points) grow(out, p);
+    } else {
+      ++out.edges_not_measured;
+    }
+  }
+  return out;
+}
+
+void merge(Extent& into, const Extent& other) {
+  if (other.valid) {
+    grow(into, other.min);
+    grow(into, other.max);
+  }
+  into.faces_beyond_edges += other.faces_beyond_edges;
+  into.edges_not_measured += other.edges_not_measured;
+}
+
+}  // namespace fg::brep

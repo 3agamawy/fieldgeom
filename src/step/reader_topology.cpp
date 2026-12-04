@@ -3,6 +3,7 @@
 #include <cmath>
 
 #include "fieldgeom/brep/check.h"
+#include "fieldgeom/brep/tessellate.h"
 #include "reader_impl.h"
 
 namespace fg::step {
@@ -46,9 +47,51 @@ std::uint32_t Reader::vertex(Inst v) {
 void Reader::set_range(brep::Edge& e, Inst inst) {
   const brep::Model& m = part_->model;
   const brep::Curve& c = m.curves[e.curve];
-  if (!brep::is_exact(c.kind)) return;
   const Vec3 p0 = m.vertices[e.v0].point;
   const Vec3 p1 = m.vertices[e.v1].point;
+  if (c.kind == brep::CurveKind::BSpline && c.spline != brep::kNoIndex) {
+    // The parameters nearest to the two vertices. On a closed curve the edge may pass the place
+    // where the curve starts: its second parameter then lies beyond the curve's range.
+    const brep::BSplineCurve& s = m.splines[c.spline];
+    const double lo = s.knots[s.degree];
+    const double hi = s.knots[s.points.size()];
+    const double around = e.same_sense ? hi - lo : lo - hi;
+    const bool closed = brep::is_closed(s);
+    double size = 0.0;
+    for (const Vec3& q : s.points) size = std::max(size, norm(q - s.points[0]));
+    e.t0 = brep::parameter_of(s, p0);
+    if (e.v0 == e.v1 || (closed && norm(p1 - p0) <= 1e-7 * size)) {
+      if (e.v0 != e.v1) {
+        diag(Severity::Warning, "step.coincident_vertices", inst,
+             label(inst) + " has two different vertices at the same place on a closed curve",
+             "it is read as running once around the whole curve");
+      }
+      if (closed) {
+        e.t1 = e.t0 + around;
+        return;
+      }
+      diag(Severity::Warning, "step.edge_curve_not_closed", inst,
+           label(inst) + " starts and ends at one vertex, and its curve does not end where it " +
+               "starts",
+           "it is read as running along the whole curve");
+      e.t0 = e.same_sense ? lo : hi;
+      e.t1 = e.same_sense ? hi : lo;
+      return;
+    }
+    double t1 = brep::parameter_of(s, p1);
+    if (closed) {
+      if (e.same_sense ? t1 <= e.t0 : t1 >= e.t0) t1 += around;
+    } else if (t1 != e.t0 && (t1 > e.t0) != e.same_sense) {
+      diag(Severity::Warning, "step.edge_direction", inst,
+           label(inst) + " says it runs " + (e.same_sense ? "along" : "against") +
+               " its curve, and its vertices lie the other way round",
+           "the direction the vertices give is used");
+      e.same_sense = t1 > e.t0;
+    }
+    e.t1 = t1;
+    return;
+  }
+  if (!brep::is_exact(c.kind)) return;
   e.t0 = brep::parameter_of(c, p0);
   if (c.kind == brep::CurveKind::Line) {
     e.t1 = brep::parameter_of(c, p1);

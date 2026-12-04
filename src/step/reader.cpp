@@ -27,6 +27,11 @@ Attrs::Attrs() {
   semi_axis_2 = s.attr(Ent::ELLIPSE, "semi_axis_2");
   basis_curve = s.attr(Ent::TRIMMED_CURVE, "basis_curve");
   curve_3d = s.attr(Ent::SURFACE_CURVE, "curve_3d");
+  spline_degree = s.attr(Ent::B_SPLINE_CURVE, "degree");
+  control_points_list = s.attr(Ent::B_SPLINE_CURVE, "control_points_list");
+  knot_multiplicities = s.attr(Ent::B_SPLINE_CURVE_WITH_KNOTS, "knot_multiplicities");
+  spline_knots = s.attr(Ent::B_SPLINE_CURVE_WITH_KNOTS, "knots");
+  weights_data = s.attr(Ent::RATIONAL_B_SPLINE_CURVE, "weights_data");
   surface_position = s.attr(Ent::ELEMENTARY_SURFACE, "position");
   cylinder_radius = s.attr(Ent::CYLINDRICAL_SURFACE, "radius");
   cone_radius = s.attr(Ent::CONICAL_SURFACE, "radius");

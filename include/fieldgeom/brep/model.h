@@ -71,7 +71,18 @@ struct Curve {
   Frame3 frame;
   // Circle: {r}. Ellipse: {a, b}.
   std::array<double, 2> params{};
+  // BSpline: index into Model::splines, or kNoIndex when its data could not be read.
+  std::uint32_t spline = kNoIndex;
   SourceRef source;
+};
+
+// A B-spline curve: `points.size() + degree + 1` knots, not decreasing. It runs over
+// [knots[degree], knots[points.size()]]. `weights` is empty for a polynomial curve.
+struct BSplineCurve {
+  std::uint32_t degree = 1;
+  std::vector<Vec3> points;
+  std::vector<double> weights;
+  std::vector<double> knots;
 };
 
 struct Vertex {
@@ -81,7 +92,9 @@ struct Vertex {
 
 // An edge runs from v0 to v1. On its curve it runs from parameter t0 to t1: upwards when
 // `same_sense` is true and downwards otherwise. A closed edge has v0 == v1 and covers one whole
-// period. For curves that are not exact, t0 and t1 are 0.
+// period. On a B-spline curve with data, t0 and t1 are the parameters nearest to the two
+// vertices, and an edge that passes the point where a closed curve starts has t1 on the far side
+// of t0. For other curves that are not exact, t0 and t1 are 0.
 struct Edge {
   std::uint32_t curve = kNoIndex;
   std::uint32_t v0 = kNoIndex;
@@ -131,6 +144,7 @@ struct Solid {
 struct Model {
   std::vector<Surface> surfaces;
   std::vector<Curve> curves;
+  std::vector<BSplineCurve> splines;
   std::vector<Vertex> vertices;
   std::vector<Edge> edges;
   std::vector<Face> faces;

@@ -37,6 +37,7 @@ struct Attrs {
   Attr item_name, coordinates, direction_ratios, vector_orientation, location, axis, ref_direction;
   Attr line_pnt, line_dir, conic_position, circle_radius, semi_axis_1, semi_axis_2;
   Attr basis_curve, curve_3d;
+  Attr spline_degree, control_points_list, knot_multiplicities, spline_knots, weights_data;
   Attr surface_position, cylinder_radius, cone_radius, cone_semi_angle, sphere_radius;
   Attr major_radius, minor_radius;
   Attr vertex_geometry, edge_start, edge_end, edge_geometry, edge_same_sense;
@@ -151,6 +152,9 @@ class Reader {
   bool frame(Inst placement, const Context& c, Frame3& out);
   std::uint32_t curve(Inst edge);    // the curve of an edge: always an index into model.curves
   std::uint32_t surface(Inst face);  // the surface of a face: always an index into model.surfaces
+  // The data of a B-spline curve: an index into model.splines, or brep::kNoIndex after
+  // reporting why they cannot be used.
+  std::uint32_t spline(Inst curve);
   std::uint32_t placeholder_curve(brep::CurveKind kind, Inst source);
   std::uint32_t placeholder_surface(brep::SurfaceKind kind, Inst source);
 
