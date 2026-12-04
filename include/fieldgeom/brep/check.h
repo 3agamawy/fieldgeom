@@ -1,0 +1,70 @@
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// Checks on imported B-rep data: is each shell a closed, consistently oriented surface, how many
+// handles does it have, and how far apart are the pieces the file says coincide. Nothing here
+// repairs anything. A defect is reported and the data stays as the file gave it.
+#pragma once
+
+#include <cstdint>
+#include <vector>
+
+#include "fieldgeom/brep/model.h"
+#include "fieldgeom/core/diagnostic.h"
+#include "fieldgeom/core/vec.h"
+
+namespace fg::brep {
+
+// The point of a curve at parameter t. Line, circle and ellipse only: otherwise the origin.
+Vec3 point_at(const Curve& c, double t) noexcept;
+// The parameter of the curve point nearest to p. Line: millimetres along it. Circle and ellipse:
+// an angle in (-pi, pi]. Other kinds: 0.
+double parameter_of(const Curve& c, Vec3 p) noexcept;
+// The distance from p to the whole, untrimmed surface. The five exact kinds only: otherwise 0.
+double distance_to(const Surface& s, Vec3 p) noexcept;
+
+struct ShellCheck {
+  std::uint32_t vertices = 0;
+  std::uint32_t edges = 0;
+  std::uint32_t faces = 0;
+  std::uint32_t loops = 0;
+  std::uint32_t pieces = 0;             // groups of faces joined through shared edges
+  std::uint32_t open_loops = 0;         // loops whose edges do not join end to start
+  std::uint32_t boundary_edges = 0;     // used by one loop only: a hole in the shell
+  std::uint32_t nonmanifold_edges = 0;  // used more than twice
+  std::uint32_t misoriented_edges = 0;  // used twice in the same direction
+  std::uint32_t incomplete_faces = 0;   // faces whose boundary could not be read in full
+  bool closed = false;                  // none of the defects above
+  // Number of handles (0 for a ball, 1 for a ring). -1: not defined, because the shell is not
+  // closed or its counts do not describe a closed surface. Each face is taken to be a patch
+  // without handles of its own, which holds whenever every closed surface carries a seam. The
+  // one exception that is recognized is a whole torus without edges.
+  std::int32_t genus = -1;
+};
+
+struct SolidCheck {
+  std::vector<ShellCheck> shells;  // in the order of Solid::shells
+  // The largest gap found, in millimetres: between a vertex and the end of an edge's curve, and
+  // between an edge's curve and the surfaces of the faces that use it. The second is sampled at
+  // 17 points along each edge, so it is a lower bound of the true gap.
+  double measured_tolerance = 0.0;
+  std::uint32_t unmeasured = 0;  // uses of an edge whose curve or surface is not an exact kind
+  std::uint32_t faces_by_kind[kSurfaceKindCount] = {};
+  std::uint32_t edges_by_kind[kCurveKindCount] = {};
+};
+
+struct ModelCheck {
+  std::vector<SolidCheck> solids;  // in the order of Model::solids
+  double measured_tolerance = 0.0;
+  bool has_extent = false;  // false: the model has no vertex
+  Vec3 extent_min;          // the box of the vertices. Curved faces can reach beyond it
+  Vec3 extent_max;
+};
+
+// Checks every solid, sets Shell::closed, and reports what it finds:
+//   brep.open_loop, brep.boundary_edge, brep.nonmanifold_edge, brep.misoriented_edge,
+//   brep.shell_not_closed (errors); brep.euler, brep.shell_in_pieces, brep.face_orientation,
+//   brep.gap (warnings).
+// `stated_tolerance` is what the file claims, in millimetres. Negative: it claims nothing.
+ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diagnostics);
+
+}  // namespace fg::brep

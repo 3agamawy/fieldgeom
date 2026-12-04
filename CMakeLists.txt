@@ -21,8 +21,16 @@ add_library(
   src/core/diagnostic.cpp
   src/core/job.cpp
   src/brep/model.cpp
+  src/brep/check.cpp
   src/io/source.cpp
-  src/step/part21.cpp)
+  src/io/importer.cpp
+  src/step/part21.cpp
+  src/step/schema.cpp
+  src/step/reader.cpp
+  src/step/reader_units.cpp
+  src/step/reader_geometry.cpp
+  src/step/reader_topology.cpp
+  src/step/reader_assembly.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 target_include_directories(fieldgeom PUBLIC include)
 target_compile_definitions(
