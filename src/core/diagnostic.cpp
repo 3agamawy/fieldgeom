@@ -1,0 +1,56 @@
+#include "fieldgeom/core/diagnostic.h"
+
+#include <utility>
+
+namespace fg {
+
+const char* to_string(Severity s) noexcept {
+  switch (s) {
+    case Severity::Info:
+      return "info";
+    case Severity::Warning:
+      return "warning";
+    case Severity::Error:
+      return "error";
+  }
+  return "unknown";
+}
+
+Diagnostics::Diagnostics(std::size_t max_per_code) : max_per_code_(max_per_code) {}
+
+void Diagnostics::add(Diagnostic d) {
+  ++totals_[static_cast<int>(d.severity)];
+  auto it = counts_.find(d.code);
+  if (it == counts_.end()) it = counts_.emplace(d.code, Counts{}).first;
+  ++it->second.total;
+  if (it->second.kept >= max_per_code_) return;
+  ++it->second.kept;
+  items_.push_back(std::move(d));
+}
+
+void Diagnostics::add(Severity severity, std::string_view code, SourceRef where, std::uint32_t line,
+                      std::string message, std::string effect) {
+  Diagnostic d;
+  d.severity = severity;
+  d.code = std::string(code);
+  d.entity_id = where.entity_id;
+  d.entity_type = std::string(where.entity_type);
+  d.line = line;
+  d.message = std::move(message);
+  d.effect = std::move(effect);
+  add(std::move(d));
+}
+
+std::vector<Diagnostics::CodeCount> Diagnostics::by_code() const {
+  std::vector<CodeCount> out;
+  out.reserve(counts_.size());
+  for (const auto& [code, c] : counts_) out.push_back({code, c.total, c.kept});
+  return out;
+}
+
+std::uint64_t Diagnostics::count(std::string_view code) const {
+  const auto it = counts_.find(code);
+  return it == counts_.end() ? 0 : it->second.total;
+}
+
+}  // namespace fg

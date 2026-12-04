@@ -12,7 +12,16 @@ option(FG_BUILD_BENCH "Build the benchmark harness" ON)
 
 include(cmake/FgCompilerFlags.cmake)
 
-add_library(fieldgeom STATIC src/version.cpp)
+# One library, sources grouped by module. Which module may include which is checked by the
+# "layering" test (tools/check_layering.cmake), not by separate targets.
+add_library(
+  fieldgeom STATIC
+  src/version.cpp
+  src/core/vec.cpp
+  src/core/diagnostic.cpp
+  src/core/job.cpp
+  src/brep/model.cpp
+  src/io/source.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 target_include_directories(fieldgeom PUBLIC include)
 target_compile_definitions(

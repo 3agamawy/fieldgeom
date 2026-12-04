@@ -11,7 +11,7 @@ FetchContent_Declare(
   DOWNLOAD_EXTRACT_TIMESTAMP FALSE)
 FetchContent_MakeAvailable(googletest)
 
-add_executable(fg_tests smoke_test.cpp)
+add_executable(fg_tests smoke_test.cpp core_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom GTest::gtest_main)
 target_compile_definitions(
   fg_tests
@@ -24,6 +24,11 @@ if(TARGET fg_bench_harness)
   target_sources(fg_tests PRIVATE bench_harness_test.cpp)
   target_link_libraries(fg_tests PRIVATE fg_bench_harness)
 endif()
+
+# Module layering: which module may include which (docs/ARCHITECTURE.md, section 2).
+add_test(NAME layering COMMAND ${CMAKE_COMMAND} -DFG_ROOT=${PROJECT_SOURCE_DIR} -P
+                               ${PROJECT_SOURCE_DIR}/tools/check_layering.cmake)
+set_tests_properties(layering PROPERTIES LABELS unit)
 
 include(GoogleTest)
 gtest_discover_tests(fg_tests PROPERTIES LABELS unit DISCOVERY_TIMEOUT 60)

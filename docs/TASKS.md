@@ -39,7 +39,8 @@ None of these blocks P1 or P2.
 - [~] P1. STEP reader (`specs/P1.md`)
   - [x] P1.0 Verify the public format sources and the terms of public sample files. Entity table
     checked against four public schema files: 135 entities, no mismatch
-  - [ ] P1.1 Core additions (diagnostics, job context), `io` interfaces
+  - [x] P1.1 Core additions (vectors, frames, diagnostics, job context), B-rep data model, byte
+    sources. The importer interface itself comes with the reader (P1.6)
   - [ ] P1.2 Exchange-file parser, tests first
   - [ ] P1.3 Damaged-input and random-corruption tests
   - [ ] P1.4 Test-file generator and the generated models

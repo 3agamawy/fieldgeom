@@ -1,0 +1,144 @@
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// Neutral boundary-representation data: what an importer hands to the engine. It is read-only
+// data. Nothing here models, heals or edits a B-rep. This module knows nothing about STEP, and
+// the STEP reader knows nothing about fields.
+//
+// Conventions, all in millimetres and radians, in the part's own frame:
+//   Surface normals. Plane: frame z. Cylinder, cone, sphere, torus: away from the axis, the
+//   centre, or the tube's centre circle. A face's normal is its surface's normal when
+//   `same_sense` is true and the opposite otherwise, and it points out of the solid's material.
+//   Loops run with the face on their left when seen from the side the face normal points to.
+//   Curves. Line: origin + t * x, t in mm. Circle: origin + r (cos t * x + sin t * y).
+//   Ellipse: origin + a cos t * x + b sin t * y.
+//   Surfaces, with (c, s) the cosine and sine of the angle around frame z:
+//     Cylinder  origin + r (c x + s y) + v z
+//     Cone      origin + (r + v tan(a)) (c x + s y) + v z      r >= 0, 0 < a < pi/2
+//     Sphere    origin + r cos(v) (c x + s y) + r sin(v) z
+//     Torus     origin + (R + r cos(v)) (c x + s y) + r sin(v) z   R > r > 0
+#pragma once
+
+#include <array>
+#include <cstdint>
+#include <limits>
+#include <string>
+#include <vector>
+
+#include "fieldgeom/core/diagnostic.h"
+#include "fieldgeom/core/vec.h"
+
+namespace fg::brep {
+
+inline constexpr std::uint32_t kNoIndex = std::numeric_limits<std::uint32_t>::max();
+
+enum class SurfaceKind : std::uint8_t {
+  Plane,
+  Cylinder,
+  Cone,
+  Sphere,
+  Torus,  // these five are exact
+  BSpline,
+  Revolution,
+  Extrusion,   // recognized, read in P5
+  Unsupported  // anything else, or one of the above with invalid values
+};
+inline constexpr int kSurfaceKindCount = 9;
+
+enum class CurveKind : std::uint8_t {
+  Line,
+  Circle,
+  Ellipse,  // exact
+  BSpline,  // recognized, read in P5
+  Unsupported
+};
+inline constexpr int kCurveKindCount = 5;
+
+const char* to_string(SurfaceKind k) noexcept;
+const char* to_string(CurveKind k) noexcept;
+constexpr bool is_exact(SurfaceKind k) noexcept { return k <= SurfaceKind::Torus; }
+constexpr bool is_exact(CurveKind k) noexcept { return k <= CurveKind::Ellipse; }
+
+struct Surface {
+  SurfaceKind kind = SurfaceKind::Unsupported;
+  Frame3 frame;
+  // Cylinder, sphere: {r}. Cone: {r, half angle}. Torus: {R, r}.
+  std::array<double, 4> params{};
+  SourceRef source;
+};
+
+struct Curve {
+  CurveKind kind = CurveKind::Unsupported;
+  Frame3 frame;
+  // Circle: {r}. Ellipse: {a, b}.
+  std::array<double, 2> params{};
+  SourceRef source;
+};
+
+struct Vertex {
+  Vec3 point;
+  SourceRef source;
+};
+
+// An edge runs from v0 to v1. On its curve it runs from parameter t0 to t1: upwards when
+// `same_sense` is true and downwards otherwise. A closed edge has v0 == v1 and covers one whole
+// period. For curves that are not exact, t0 and t1 are 0.
+struct Edge {
+  std::uint32_t curve = kNoIndex;
+  std::uint32_t v0 = kNoIndex;
+  std::uint32_t v1 = kNoIndex;
+  double t0 = 0.0;
+  double t1 = 0.0;
+  bool same_sense = true;
+  SourceRef source;
+};
+
+// One use of an edge by a loop.
+struct CoEdge {
+  std::uint32_t edge = kNoIndex;
+  bool reversed = false;  // the loop runs the edge from v1 to v0
+};
+
+// A loop is either a cycle of edges or, when `coedges` is empty, a single vertex (the pole of a
+// sphere, the apex of a cone).
+struct Loop {
+  std::vector<CoEdge> coedges;
+  std::uint32_t vertex = kNoIndex;
+};
+
+struct Face {
+  std::uint32_t surface = kNoIndex;
+  bool same_sense = true;
+  std::vector<Loop> loops;
+  bool complete = true;  // false: part of its boundary could not be read
+  std::string name;
+  SourceRef source;
+};
+
+struct Shell {
+  std::vector<std::uint32_t> faces;
+  bool closed = false;   // set by the topology check
+  bool is_void = false;  // bounds a cavity inside the solid
+  SourceRef source;
+};
+
+struct Solid {
+  std::vector<Shell> shells;  // the outer shell first
+  std::string name;
+  SourceRef source;
+};
+
+// One part.
+struct Model {
+  std::vector<Surface> surfaces;
+  std::vector<Curve> curves;
+  std::vector<Vertex> vertices;
+  std::vector<Edge> edges;
+  std::vector<Face> faces;
+  std::vector<Solid> solids;
+};
+
+// True when the face can be evaluated exactly today: an exact surface, a complete boundary, and
+// exact curves on every edge.
+bool is_exact(const Model& m, const Face& f) noexcept;
+
+}  // namespace fg::brep

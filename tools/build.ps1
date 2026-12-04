@@ -15,6 +15,9 @@
 .PARAMETER Format
   Also check that every C++ source file matches .clang-format.
 
+.PARAMETER FixFormat
+  Rewrite every C++ source file to match .clang-format before building.
+
 .PARAMETER Clean
   Delete this preset's build directory first.
 #>
@@ -24,6 +27,7 @@ param(
   [string]$Preset = 'default',
   [switch]$Bench,
   [switch]$Format,
+  [switch]$FixFormat,
   [switch]$Clean
 )
 
@@ -75,6 +79,11 @@ try {
   if ($Clean -and (Test-Path $buildDir)) {
     Write-Host "== clean $buildDir"
     Remove-Item -Recurse -Force $buildDir
+  }
+
+  if ($FixFormat) {
+    $sources = @(git ls-files --cached --others --exclude-standard '*.h' '*.cpp')
+    Invoke-Step "format ($($sources.Count) files)" { clang-format -i $sources }
   }
 
   Invoke-Step 'configure' { cmake --preset $Preset }
