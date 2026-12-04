@@ -22,6 +22,7 @@
 #include <gtest/gtest.h>
 
 #include "fieldgeom/brep/model.h"
+#include "fieldgeom/brep/tessellate.h"
 #include "fieldgeom/core/job.h"
 #include "fieldgeom/io/importer.h"
 #include "fieldgeom/io/source.h"
@@ -71,6 +72,10 @@ struct XShell {
 struct XSolid {
   std::uint64_t id;
   const char* name;
+  // The box of its vertices and edges, from a fine sampling of the curves the file was written
+  // from. Not given when a curve is written as something the generator does not know.
+  bool has_box;
+  XV3 box_min, box_max;
   std::vector<XShell> shells;
 };
 struct XPart {
@@ -285,6 +290,22 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
     }
     const fg::brep::Solid& s = m.solids[it->second];
     EXPECT_EQ(s.name, xs.name) << tag;
+    // How far the solid reaches: the engine's box, exact along lines, circles and ellipses,
+    // against the generator's own fine sampling of the curves, which falls short of the true
+    // box by less than 3e-7 of the largest radius.
+    if (xs.has_box && !lenient) {
+      const fg::brep::Extent box = fg::brep::extent_of(m, s, 1e-4);
+      EXPECT_TRUE(box.valid) << tag;
+      EXPECT_EQ(box.edges_not_measured, 0u) << tag;
+      const double got[6] = {box.min.x, box.min.y, box.min.z, box.max.x, box.max.y, box.max.z};
+      const double want[6] = {xs.box_min.x, xs.box_min.y, xs.box_min.z,
+                              xs.box_max.x, xs.box_max.y, xs.box_max.z};
+      for (int k = 0; k < 6; ++k) {
+        const double outwards = k < 3 ? want[k] - got[k] : got[k] - want[k];
+        EXPECT_GE(outwards, -1e-11) << tag << ", box value " << k;
+        EXPECT_LE(outwards, 1e-4) << tag << ", box value " << k;
+      }
+    }
     ASSERT_EQ(s.shells.size(), xs.shells.size()) << tag;
     ASSERT_LT(it->second, part.check.solids.size()) << tag;
     const auto& sc = part.check.solids[it->second];

@@ -119,6 +119,8 @@ class Reader {
   std::string_view enum_text(const Value* v) const;
   std::span<const Value> list(const Value* v) const;
   Role role(Inst i, std::string_view* label = nullptr) const;
+  // A drawing, a saved view or a set of annotations: it shows shapes and is none itself.
+  bool is_view(Inst i) const;
 
   std::string type_text(Inst i) const;  // "ADVANCED_FACE", or "A+B+C" for several type names
   std::string label(Inst i) const;      // "ADVANCED_FACE #12"

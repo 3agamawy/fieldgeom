@@ -241,6 +241,18 @@ Role Reader::role(Inst i, std::string_view* label) const {
   return best;
 }
 
+bool Reader::is_view(Inst i) const {
+  if (role(i) != Role::Ignored) return false;  // something in it is reported: not a plain view
+  for (const Record& r : file_.records_of(file_.instances[i])) {
+    std::string_view l;
+    if (schema_.classify(file_.type_name(r), &l) == Role::Ignored &&
+        (l == "annotation" || l == "presentation")) {
+      return true;
+    }
+  }
+  return false;
+}
+
 std::string Reader::type_text(Inst i) const {
   const auto records = file_.records_of(file_.instances[i]);
   if (records.size() == 1) return std::string(file_.type_name(records[0]));
@@ -541,10 +553,11 @@ void Reader::account() {
         return io::Treatment::Unknown;
     }
   };
-  const auto entry = [&](std::string type, Role r, const Count& c) {
+  const auto entry = [&](std::string type, Role r, std::string_view kind, const Count& c) {
     io::CensusEntry e;
     e.type = std::move(type);
     e.treatment = treatment(r);
+    e.kind = std::string(kind);
     e.count = c.n;
     e.used = c.used;
     e.ignored = c.ignored;
@@ -552,9 +565,16 @@ void Reader::account() {
     out_.census.push_back(std::move(e));
   };
   for (std::size_t k = 0; k < simple.size(); ++k) {
-    if (simple[k].n != 0) entry(file_.names[k], schema_.classify(file_.names[k]), simple[k]);
+    if (simple[k].n == 0) continue;
+    std::string_view kind;
+    const Role r = schema_.classify(file_.names[k], &kind);
+    entry(file_.names[k], r, kind, simple[k]);
   }
-  for (const auto& [type, value] : complex) entry(type, role(value.second), value.first);
+  for (const auto& [type, value] : complex) {
+    std::string_view kind;
+    const Role r = role(value.second, &kind);
+    entry(type, r, kind, value.first);
+  }
   std::sort(out_.census.begin(), out_.census.end(),
             [](const io::CensusEntry& a, const io::CensusEntry& b) { return a.type < b.type; });
 }

@@ -28,6 +28,7 @@ double distance_to_chord(Vec3 p, Vec3 a, Vec3 b) {
 }
 
 void grow(Extent& e, Vec3 p) {
+  if (!is_finite(p)) return;  // a placement far outside the range of numbers: never in a box
   if (!e.valid) {
     e.min = e.max = p;
     e.valid = true;
@@ -237,8 +238,8 @@ bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>&
   }
 }
 
-Extent extent_of(const Model& m, const Solid& s, double chord_tolerance) {
-  Extent out;
+Reach reach_of(const Model& m, const Solid& s, double chord_tolerance) {
+  Reach out;
   std::vector<std::uint32_t> edges;
   for (const Shell& shell : s.shells) {
     for (std::uint32_t fi : shell.faces) {
@@ -252,7 +253,7 @@ Extent extent_of(const Model& m, const Solid& s, double chord_tolerance) {
       }
       for (const Loop& loop : face.loops) {
         if (loop.coedges.empty() && loop.vertex < m.vertices.size()) {
-          grow(out, m.vertices[loop.vertex].point);
+          out.points.push_back(m.vertices[loop.vertex].point);
         }
         for (const CoEdge& ce : loop.coedges) {
           if (ce.edge < m.edges.size()) edges.push_back(ce.edge);
@@ -263,19 +264,55 @@ Extent extent_of(const Model& m, const Solid& s, double chord_tolerance) {
   // Each edge once, however many faces use it.
   std::sort(edges.begin(), edges.end());
   edges.erase(std::unique(edges.begin(), edges.end()), edges.end());
-  std::vector<Vec3> points;
   for (std::uint32_t ei : edges) {
     const Edge& e = m.edges[ei];
-    if (e.v0 < m.vertices.size()) grow(out, m.vertices[e.v0].point);
-    if (e.v1 < m.vertices.size()) grow(out, m.vertices[e.v1].point);
-    points.clear();
-    if (edge_polyline(m, e, chord_tolerance, points)) {
-      for (const Vec3& p : points) grow(out, p);
-    } else {
+    if (e.v0 < m.vertices.size()) out.points.push_back(m.vertices[e.v0].point);
+    if (e.v1 < m.vertices.size()) out.points.push_back(m.vertices[e.v1].point);
+    const CurveKind kind =
+        e.curve < m.curves.size() ? m.curves[e.curve].kind : CurveKind::Unsupported;
+    const bool finite = std::isfinite(e.t0) && std::isfinite(e.t1);
+    if (finite && (kind == CurveKind::Circle || kind == CurveKind::Ellipse)) {
+      const Curve& c = m.curves[e.curve];
+      out.arcs.push_back({c.frame, c.params[0],
+                          kind == CurveKind::Circle ? c.params[0] : c.params[1], e.t0, e.t1});
+    } else if (!edge_polyline(m, e, chord_tolerance, out.points)) {
       ++out.edges_not_measured;
     }
   }
   return out;
+}
+
+Extent extent_of(const Reach& r, const Transform& placement) {
+  Extent out;
+  out.faces_beyond_edges = r.faces_beyond_edges;
+  out.edges_not_measured = r.edges_not_measured;
+  for (const Vec3& p : r.points) grow(out, to_world(placement, p));
+  for (const Reach::Arc& arc : r.arcs) {
+    const Frame3 f = compose(placement, arc.frame);
+    const auto at = [&](double t) {
+      return f.origin + (arc.a * std::cos(t)) * f.x + (arc.b * std::sin(t)) * f.y;
+    };
+    grow(out, at(arc.t0));
+    grow(out, at(arc.t1));
+    // Along each coordinate the curve is furthest out where its derivative there is zero, at
+    // one parameter and half a turn on. Those that the edge covers count.
+    const double lo = std::min(arc.t0, arc.t1);
+    const double hi = std::max(arc.t0, arc.t1);
+    const double along_x[3] = {f.x.x, f.x.y, f.x.z};
+    const double along_y[3] = {f.y.x, f.y.y, f.y.z};
+    for (int axis = 0; axis < 3; ++axis) {
+      const double peak = std::atan2(arc.b * along_y[axis], arc.a * along_x[axis]);
+      for (const double t : {peak, peak + kPi}) {
+        const double inside = t - 2.0 * kPi * std::floor((t - lo) / (2.0 * kPi));
+        if (inside <= hi) grow(out, at(inside));
+      }
+    }
+  }
+  return out;
+}
+
+Extent extent_of(const Model& m, const Solid& s, double chord_tolerance) {
+  return extent_of(reach_of(m, s, chord_tolerance), Transform{});
 }
 
 void merge(Extent& into, const Extent& other) {

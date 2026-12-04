@@ -38,8 +38,26 @@ struct Extent {
   std::uint32_t faces_beyond_edges = 0;
   std::uint32_t edges_not_measured = 0;  // their curve cannot be evaluated: vertices only
 };
-// The box of the vertices and edges of one solid, edges taken at `chord_tolerance`: along a
-// curved edge the box can be too small by that much, and never too large.
+
+// What decides how far a solid reaches, kept so that the solid can be measured again wherever
+// an assembly places it.
+struct Reach {
+  struct Arc {  // an edge on a circle or an ellipse: frame.origin + a cos t x + b sin t y
+    Frame3 frame;
+    double a = 0.0, b = 0.0, t0 = 0.0, t1 = 0.0;
+  };
+  std::vector<Vec3> points;  // vertices, the ends of line edges, the polylines of B-spline edges
+  std::vector<Arc> arcs;
+  std::uint32_t faces_beyond_edges = 0;
+  std::uint32_t edges_not_measured = 0;
+};
+Reach reach_of(const Model& m, const Solid& s, double chord_tolerance);
+
+// The box of the vertices and edges of one solid, after `placement` moved it. Exact along
+// lines, circles and ellipses. Along a B-spline edge the box can be too small by the chord
+// tolerance, and is never too large.
+Extent extent_of(const Reach& r, const Transform& placement);
+// The same in the solid's own frame.
 Extent extent_of(const Model& m, const Solid& s, double chord_tolerance);
 void merge(Extent& into, const Extent& other);
 

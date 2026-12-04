@@ -34,6 +34,9 @@ void Reader::read_structure() {
     if (principal_[i] == Ent::None) continue;
     if (is(i, Ent::REPRESENTATION)) {
       if (is(i, Ent::DEFINITIONAL_REPRESENTATION)) continue;
+      // A saved view shows a part through a mapped item, as an assembly places one: the view
+      // places nothing, and its camera is no placement.
+      if (is_view(i)) continue;
       rep_index_.emplace(i, static_cast<std::uint32_t>(reps_.size()));
       RepInfo rep;
       rep.inst = i;

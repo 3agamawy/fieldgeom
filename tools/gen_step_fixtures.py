@@ -765,6 +765,17 @@ def emit_solid(w, s, u):
     k = u.len
     conv = lambda p: tuple(scaled(c, k) for c in p)
     xp = dict(vertices=[], curves=[], surfaces=[], edges=[], faces=[], shells=[])
+    # How far the solid reaches: the box of its vertices and of its edge curves, sampled finely
+    # (short of the true box by less than 3e-7 of the largest radius). None when a curve is
+    # written as something else, whose shape this script does not know.
+    inf = float('inf')
+    box = None if any(g.written for g in s.curves) else [[inf] * 3, [-inf] * 3]
+    xp['box'] = box
+
+    def grow(b, p):
+        for i in range(3):
+            b[0][i] = min(b[0][i], p[i])
+            b[1][i] = max(b[1][i], p[i])
 
     def frame_of(g):
         axis = Z if g.omit == 'both' else g.axis
@@ -869,6 +880,13 @@ def emit_solid(w, s, u):
             if g.kind != 'line':
                 gc.frame = frame_of(g)
             t0, t1 = edge_range(gc, conv(s.verts[v0]), conv(s.verts[v1]), same, v0 == v1)
+            if box:
+                steps = 1 if g.kind == 'line' else 4096
+                for q in range(steps + 1):
+                    grow(box, curve_point(gc, t0 + (t1 - t0) * q / float(steps)))
+        if box:
+            grow(box, conv(s.verts[v0]))
+            grow(box, conv(s.verts[v1]))
         xp['edges'].append((eid, curve_ids[c], vert_ids[v0], vert_ids[v1], t0, t1, same))
         edge_ids.append(eid)
 
@@ -898,6 +916,10 @@ def emit_solid(w, s, u):
         face_ids[fi] = fid
         xloops = [(vert_ids[l[1]], []) if l[0] == 'v' else
                   (0, [(edge_ids[e], not fwd) for (e, fwd) in l]) for l in loops]
+        if box:
+            for l in loops:
+                if l[0] == 'v':
+                    grow(box, conv(s.verts[l[1]]))
         xp['faces'].append((fid, surf_ids[si], same, xloops))
 
     shell_ids = []
@@ -1008,7 +1030,10 @@ def dump_part(p):
                 cid, 'true' if is_void else 'false', 'true' if st['closed'] else 'false',
                 st['genus'], st['v'], st['e'], st['f'], st['l'], st['open_loops'], st['boundary'],
                 st['nonmanifold'], st['misoriented'], ', '.join(str(i) for i in face_ids)))
-        sol.append('{%d, %s, {%s}}' % (xp['id'], cstr(xp['name']), ', '.join(shells)))
+        box = xp['box'] or [(0.0,) * 3, (0.0,) * 3]
+        sol.append('{%d, %s, %s, %s, %s, {%s}}' % (
+            xp['id'], cstr(xp['name']), 'true' if xp['box'] else 'false', vec3(box[0]),
+            vec3(box[1]), ', '.join(shells)))
     out.append('     {%s}},' % ', '.join(sol))
     return '\n'.join(out)
 
@@ -1280,6 +1305,24 @@ def write_parts(out):
         return inside
     single(out, 'box_unknown_type.stp', 'unsupported', [box()], extra=unknown,
            diags=[('step.unknown_type', 0, 0, 2)])
+
+    # --- saved views: a part that a view shows is not a part placed in an assembly ---------------
+    def saved_views(w, shape):
+        # As CAD systems write them beside dimensions and notes: a draughting model whose items
+        # are a camera and a mapped item that shows the part's shape. In the first view the map
+        # starts at the camera, in the second at a placement. Neither is a placement of a part.
+        origin = w.placement((0.0, 0.0, 0.0), Z, X)
+        frame = w.add("PLANAR_BOX('view',100.,100.,#%d)" % origin)
+        volume = w.add("VIEW_VOLUME(.PARALLEL.,#%d,500.,0.,.F.,0.,.F.,.F.,#%d)"
+                       % (w.point((0.0, 0.0, 0.0)), frame))
+        for k, from_camera in enumerate((True, False)):
+            camera = w.add("CAMERA_MODEL_D3('view %d',#%d,#%d)" % (k + 1, origin, volume))
+            start = camera if from_camera else w.placement((5.0, 6.0, 7.0), X, Y)
+            source = w.add("REPRESENTATION_MAP(#%d,#%d)" % (start, shape.rep))
+            item = w.add("MAPPED_ITEM('',#%d,#%d)" % (source, w.placement((1.0, 2.0, 3.0), Z, X)))
+            w.add("(CHARACTERIZED_OBJECT(*,*)CHARACTERIZED_REPRESENTATION()DRAUGHTING_MODEL()"
+                  "REPRESENTATION('view %d',(#%d,#%d),#%d))" % (k + 1, camera, item, shape.ctx))
+    single(out, 'box_saved_view.stp', 'valid', [box()], ap='AP242', extra=saved_views)
 
     # --- a solid that no representation lists, and a shape without units -------------------------
     def no_part(xp, name=''):

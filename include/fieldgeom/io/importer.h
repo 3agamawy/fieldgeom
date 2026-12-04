@@ -84,6 +84,7 @@ const char* to_string(Treatment t) noexcept;
 struct CensusEntry {
   std::string type;  // for an instance written with several type names: the names joined by '+'
   Treatment treatment = Treatment::Unknown;  // what the importer does with this type as a rule
+  std::string kind;  // what the type is, in a few words: "tessellated geometry". May be empty
   std::uint64_t count = 0;
   std::uint64_t used = 0;      // read into the result
   std::uint64_t ignored = 0;   // left out by a stated rule
