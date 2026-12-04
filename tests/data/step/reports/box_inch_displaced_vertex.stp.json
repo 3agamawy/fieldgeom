@@ -1,0 +1,121 @@
+{
+  "report_version": 1,
+  "file": {
+    "name": "box_inch_displaced_vertex.stp",
+    "format": "STEP",
+    "bytes": 7085,
+    "lines": 183,
+    "schemas": ["AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }"],
+    "application_protocol": "AP214",
+    "originating_system": "fieldgeom test generator",
+    "preprocessor": "gen_step_fixtures.py 1",
+    "time_stamp": "2026-12-03T00:00:00",
+    "complete": true
+  },
+  "summary": {
+    "parts": 1,
+    "solids": 1,
+    "solids_closed": 1,
+    "faces": 6,
+    "edges": 12,
+    "vertices": 8,
+    "faces_by_kind": {"plane": 6, "cylinder": 0, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
+    "edges_by_kind": {"line": 12, "circle": 0, "ellipse": 0, "b_spline": 0, "unsupported": 0},
+    "faces_not_exact": 0,
+    "measured_tolerance_mm": 0.025399999999999066,
+    "edge_uses_not_measured_for_tolerance": 0,
+    "box_mm": {"min": [0, 0, 0], "max": [40, 30.51524, 12.72032], "size": [40, 30.51524, 12.72032]},
+    "box": {
+      "spline_tolerance_mm": 0.001,
+      "faces_beyond_edges": 0,
+      "edges_not_measured": 0,
+      "placed_parts": 1,
+      "tight": true,
+      "complete": true
+    },
+    "errors": 0,
+    "warnings": 1,
+    "infos": 0
+  },
+  "parts": [
+    {
+      "name": "box_inch_displaced_vertex",
+      "id": 31,
+      "type": "ADVANCED_BREP_SHAPE_REPRESENTATION",
+      "units": {"length": "inch", "length_to_mm": 25.4, "angle": "radian", "angle_to_rad": 1, "stated": true},
+      "stated_tolerance_mm": 2.5399999999999997e-05,
+      "measured_tolerance_mm": 0.025399999999999066,
+      "faces": 6,
+      "edges": 12,
+      "vertices": 8,
+      "solids": [
+        {
+          "name": "box",
+          "id": 182,
+          "type": "MANIFOLD_SOLID_BREP",
+          "closed": true,
+          "box_mm": {"min": [0, 0, 0], "max": [40, 30.51524, 12.72032], "size": [40, 30.51524, 12.72032]},
+          "faces_beyond_edges": 0,
+          "edges_not_measured": 0,
+          "measured_tolerance_mm": 0.025399999999999066,
+          "edge_uses_not_measured_for_tolerance": 0,
+          "faces_by_kind": {"plane": 6, "cylinder": 0, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
+          "edges_by_kind": {"line": 12, "circle": 0, "ellipse": 0, "b_spline": 0, "unsupported": 0},
+          "shells": [
+            {"id": 181, "void": false, "closed": true, "genus": 0, "vertices": 8, "edges": 12, "faces": 6, "loops": 6, "pieces": 1, "open_loops": 0, "boundary_edges": 0, "nonmanifold_edges": 0, "misoriented_edges": 0, "incomplete_faces": 0}
+          ]
+        }
+      ]
+    }
+  ],
+  "assembly": {
+    "roots": [0],
+    "components": [
+      {"name": "box_inch_displaced_vertex", "id": 16, "type": "PRODUCT_DEFINITION", "part": 0, "children": []}
+    ]
+  },
+  "census": [
+    {"type": "ADVANCED_BREP_SHAPE_REPRESENTATION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "ADVANCED_FACE", "treatment": "read", "kind": "", "count": 6, "used": 6, "ignored": 0, "reported": 0},
+    {"type": "APPLICATION_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "APPLICATION_PROTOCOL_DEFINITION", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "AXIS2_PLACEMENT_3D", "treatment": "read", "kind": "", "count": 7, "used": 6, "ignored": 1, "reported": 0},
+    {"type": "CARTESIAN_POINT", "treatment": "read", "kind": "", "count": 27, "used": 26, "ignored": 1, "reported": 0},
+    {"type": "CLOSED_SHELL", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "CONVERSION_BASED_UNIT+LENGTH_UNIT+NAMED_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "DIMENSIONAL_EXPONENTS", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "DIRECTION", "treatment": "read", "kind": "", "count": 26, "used": 24, "ignored": 2, "reported": 0},
+    {"type": "EDGE_CURVE", "treatment": "read", "kind": "", "count": 12, "used": 12, "ignored": 0, "reported": 0},
+    {"type": "EDGE_LOOP", "treatment": "read", "kind": "", "count": 6, "used": 6, "ignored": 0, "reported": 0},
+    {"type": "FACE_OUTER_BOUND", "treatment": "read", "kind": "", "count": 6, "used": 6, "ignored": 0, "reported": 0},
+    {"type": "GEOMETRIC_REPRESENTATION_CONTEXT+GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT+GLOBAL_UNIT_ASSIGNED_CONTEXT+REPRESENTATION_CONTEXT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "LENGTH_MEASURE_WITH_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "LENGTH_UNIT+NAMED_UNIT+SI_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "LINE", "treatment": "read", "kind": "", "count": 12, "used": 12, "ignored": 0, "reported": 0},
+    {"type": "MANIFOLD_SOLID_BREP", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "NAMED_UNIT+PLANE_ANGLE_UNIT+SI_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "NAMED_UNIT+SI_UNIT+SOLID_ANGLE_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "ORIENTED_EDGE", "treatment": "read", "kind": "", "count": 24, "used": 24, "ignored": 0, "reported": 0},
+    {"type": "PLANE", "treatment": "read", "kind": "", "count": 6, "used": 6, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "PRODUCT_DEFINITION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_FORMATION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_SHAPE", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_RELATED_PRODUCT_CATEGORY", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "SHAPE_DEFINITION_REPRESENTATION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "UNCERTAINTY_MEASURE_WITH_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "VECTOR", "treatment": "read", "kind": "", "count": 12, "used": 12, "ignored": 0, "reported": 0},
+    {"type": "VERTEX_POINT", "treatment": "read", "kind": "", "count": 8, "used": 8, "ignored": 0, "reported": 0}
+  ],
+  "accounting": {"instances": 173, "used": 164, "ignored": 9, "reported": 0},
+  "diagnostics": {
+    "by_code": [
+      {"code": "brep.gap", "count": 1, "listed": 1}
+    ],
+    "items": [
+      {"severity": "warning", "code": "brep.gap", "id": 182, "type": "MANIFOLD_SOLID_BREP", "line": 0, "message": "the largest gap in solid #182 is 0.025399999999999066 mm, more than the 2.5399999999999997e-05 mm the file states", "effect": "results are trusted only to the measured gap"}
+    ]
+  }
+}

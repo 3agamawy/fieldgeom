@@ -2,6 +2,7 @@
 // committed (docs/DECISIONS.md, P9), so these tests skip themselves when it holds no STEP file.
 #include <algorithm>
 #include <chrono>
+#include <cmath>
 #include <cstdio>
 #include <filesystem>
 #include <string>
@@ -10,8 +11,12 @@
 
 #include <gtest/gtest.h>
 
+#include "fieldgeom/api/engine.h"
+#include "fieldgeom/brep/check.h"
+#include "fieldgeom/brep/tessellate.h"
 #include "fieldgeom/core/diagnostic.h"
 #include "fieldgeom/core/job.h"
+#include "fieldgeom/io/report.h"
 #include "fieldgeom/io/source.h"
 #include "fieldgeom/step/part21.h"
 
@@ -68,6 +73,99 @@ TEST(RealFiles, ExchangeFileLayer) {
       }
     }
   }
+}
+
+// P1 criterion 12: every file is read to the end through the engine, as a client reads it,
+// without a crash or a hang, and every instance in it is accounted for (criterion 7). What the
+// reader made of each file is printed: the P1 report quotes these lines.
+TEST(RealFiles, WholeImport) {
+  const auto files = sample_files();
+  if (files.empty()) GTEST_SKIP() << "no STEP files under samples/";
+  const auto engine = fg::api::Engine::create();
+  std::uint64_t solids = 0, closed = 0, edges = 0, not_drawn = 0, errors = 0;
+  double slowest = 0.0;
+  for (const fs::path& path : files) {
+    SCOPED_TRACE(path.string());
+    const auto t0 = std::chrono::steady_clock::now();
+    const auto job = engine->import_file(path.string());
+    ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
+    const fg::io::ImportResult& r = job->result();
+    const fg::io::ModelExtent extent = fg::io::measure(r);
+    const double seconds =
+        std::chrono::duration<double>(std::chrono::steady_clock::now() - t0).count();
+    slowest = std::max(slowest, seconds);
+    EXPECT_LT(seconds, 60.0) << "reading took far longer than a file of this size should";
+
+    // Nothing is skipped silently: every instance is read, ignored by a rule, or reported.
+    const fg::io::Accounting& a = r.accounting;
+    EXPECT_GT(a.instances, 0u);
+    EXPECT_EQ(a.instances, a.used + a.ignored + a.reported);
+    fg::io::Accounting sum;
+    for (const fg::io::CensusEntry& c : r.census) {
+      EXPECT_EQ(c.count, c.used + c.ignored + c.reported) << c.type;
+      sum.instances += c.count;
+      sum.used += c.used;
+      sum.ignored += c.ignored;
+      sum.reported += c.reported;
+    }
+    EXPECT_EQ(sum.instances, a.instances);
+    EXPECT_EQ(sum.used, a.used);
+    EXPECT_EQ(sum.ignored, a.ignored);
+    EXPECT_EQ(sum.reported, a.reported);
+
+    // Every solid can be measured, and every edge is drawn or counted as not drawn.
+    std::uint64_t file_solids = 0, file_closed = 0, file_edges = 0, file_not_drawn = 0;
+    std::vector<fg::Vec3> points;
+    for (std::size_t p = 0; p < r.parts.size(); ++p) {
+      const fg::brep::Model& m = r.parts[p].model;
+      ASSERT_EQ(extent.solids[p].size(), m.solids.size());
+      for (std::size_t s = 0; s < m.solids.size(); ++s) {
+        ++file_solids;
+        const fg::brep::Extent& box = extent.solids[p][s];
+        if (box.valid) {
+          for (const double v :
+               {box.min.x, box.min.y, box.min.z, box.max.x, box.max.y, box.max.z}) {
+            EXPECT_TRUE(std::isfinite(v));
+          }
+        }
+        const bool is_closed = s < r.parts[p].check.solids.size() &&
+                               std::all_of(r.parts[p].check.solids[s].shells.begin(),
+                                           r.parts[p].check.solids[s].shells.end(),
+                                           [](const fg::brep::ShellCheck& c) { return c.closed; });
+        file_closed += is_closed ? 1 : 0;
+      }
+      for (const fg::brep::Edge& e : m.edges) {
+        points.clear();
+        ++file_edges;
+        if (!fg::brep::edge_polyline(m, e, 0.01, points)) {
+          ++file_not_drawn;
+          EXPECT_TRUE(points.empty());
+        } else {
+          EXPECT_GE(points.size(), 2u);
+        }
+      }
+    }
+    std::printf(
+        "[ measured ] %-44s %2zu parts %3llu solids (%llu closed) %5llu edges "
+        "(%llu not drawn) %llu errors %4llu warnings %6.3f s\n",
+        std::string(fg::io::base_name(path.string())).c_str(), r.parts.size(),
+        static_cast<unsigned long long>(file_solids), static_cast<unsigned long long>(file_closed),
+        static_cast<unsigned long long>(file_edges),
+        static_cast<unsigned long long>(file_not_drawn),
+        static_cast<unsigned long long>(r.diagnostics.total(fg::Severity::Error)),
+        static_cast<unsigned long long>(r.diagnostics.total(fg::Severity::Warning)), seconds);
+    solids += file_solids;
+    closed += file_closed;
+    edges += file_edges;
+    not_drawn += file_not_drawn;
+    errors += r.diagnostics.total(fg::Severity::Error);
+  }
+  std::printf(
+      "[ measured ] %zu files: %llu solids, %llu closed, %llu edges, %llu not drawn, "
+      "%llu errors, slowest file %.3f s (read and measured)\n",
+      files.size(), static_cast<unsigned long long>(solids),
+      static_cast<unsigned long long>(closed), static_cast<unsigned long long>(edges),
+      static_cast<unsigned long long>(not_drawn), static_cast<unsigned long long>(errors), slowest);
 }
 
 }  // namespace

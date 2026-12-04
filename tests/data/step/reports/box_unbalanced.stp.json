@@ -1,0 +1,132 @@
+{
+  "report_version": 1,
+  "file": {
+    "name": "box_unbalanced.stp",
+    "format": "STEP",
+    "bytes": 6577,
+    "lines": 180,
+    "schemas": ["AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }"],
+    "application_protocol": "AP214",
+    "originating_system": "fieldgeom test generator",
+    "preprocessor": "gen_step_fixtures.py 1",
+    "time_stamp": "2026-12-03T00:00:00",
+    "complete": true
+  },
+  "summary": {
+    "parts": 1,
+    "solids": 1,
+    "solids_closed": 0,
+    "faces": 6,
+    "edges": 9,
+    "vertices": 7,
+    "faces_by_kind": {"plane": 6, "cylinder": 0, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
+    "edges_by_kind": {"line": 9, "circle": 0, "ellipse": 0, "b_spline": 0, "unsupported": 0},
+    "faces_not_exact": 3,
+    "measured_tolerance_mm": 0,
+    "edge_uses_not_measured_for_tolerance": 0,
+    "box_mm": {"min": [0, 0, 0], "max": [40, 30.5, 12.7], "size": [40, 30.5, 12.7]},
+    "box": {
+      "spline_tolerance_mm": 0.001,
+      "faces_beyond_edges": 0,
+      "edges_not_measured": 0,
+      "placed_parts": 1,
+      "tight": true,
+      "complete": true
+    },
+    "errors": 9,
+    "warnings": 0,
+    "infos": 1
+  },
+  "parts": [
+    {
+      "name": "box_unbalanced",
+      "id": 28,
+      "type": "ADVANCED_BREP_SHAPE_REPRESENTATION",
+      "units": {"length": "millimetre", "length_to_mm": 1, "angle": "radian", "angle_to_rad": 1, "stated": true},
+      "stated_tolerance_mm": 1e-06,
+      "measured_tolerance_mm": 0,
+      "faces": 6,
+      "edges": 9,
+      "vertices": 7,
+      "solids": [
+        {
+          "name": "box",
+          "id": 179,
+          "type": "MANIFOLD_SOLID_BREP",
+          "closed": false,
+          "box_mm": {"min": [0, 0, 0], "max": [40, 30.5, 12.7], "size": [40, 30.5, 12.7]},
+          "faces_beyond_edges": 0,
+          "edges_not_measured": 0,
+          "measured_tolerance_mm": 0,
+          "edge_uses_not_measured_for_tolerance": 0,
+          "faces_by_kind": {"plane": 6, "cylinder": 0, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
+          "edges_by_kind": {"line": 9, "circle": 0, "ellipse": 0, "b_spline": 0, "unsupported": 0},
+          "shells": [
+            {"id": 178, "void": false, "closed": false, "genus": -1, "vertices": 7, "edges": 9, "faces": 6, "loops": 6, "pieces": 1, "open_loops": 0, "boundary_edges": 0, "nonmanifold_edges": 0, "misoriented_edges": 0, "incomplete_faces": 3}
+          ]
+        }
+      ]
+    }
+  ],
+  "assembly": {
+    "roots": [0],
+    "components": [
+      {"name": "box_unbalanced", "id": 16, "type": "PRODUCT_DEFINITION", "part": 0, "children": []}
+    ]
+  },
+  "census": [
+    {"type": "ADVANCED_BREP_SHAPE_REPRESENTATION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "ADVANCED_FACE", "treatment": "read", "kind": "", "count": 6, "used": 3, "ignored": 0, "reported": 3},
+    {"type": "APPLICATION_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "APPLICATION_PROTOCOL_DEFINITION", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "AXIS2_PLACEMENT_3D", "treatment": "read", "kind": "", "count": 7, "used": 6, "ignored": 1, "reported": 0},
+    {"type": "CARTESIAN_POINT", "treatment": "read", "kind": "", "count": 26, "used": 22, "ignored": 1, "reported": 3},
+    {"type": "CLOSED_SHELL", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "DIRECTION", "treatment": "read", "kind": "", "count": 26, "used": 21, "ignored": 2, "reported": 3},
+    {"type": "EDGE_CURVE", "treatment": "read", "kind": "", "count": 12, "used": 9, "ignored": 0, "reported": 3},
+    {"type": "EDGE_LOOP", "treatment": "read", "kind": "", "count": 6, "used": 3, "ignored": 0, "reported": 3},
+    {"type": "FACE_OUTER_BOUND", "treatment": "read", "kind": "", "count": 6, "used": 3, "ignored": 0, "reported": 3},
+    {"type": "GEOMETRIC_REPRESENTATION_CONTEXT+GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT+GLOBAL_UNIT_ASSIGNED_CONTEXT+REPRESENTATION_CONTEXT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "LENGTH_UNIT+NAMED_UNIT+SI_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "LINE", "treatment": "read", "kind": "", "count": 12, "used": 9, "ignored": 0, "reported": 3},
+    {"type": "MANIFOLD_SOLID_BREP", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "NAMED_UNIT+PLANE_ANGLE_UNIT+SI_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "NAMED_UNIT+SI_UNIT+SOLID_ANGLE_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "ORIENTED_EDGE", "treatment": "read", "kind": "", "count": 24, "used": 18, "ignored": 0, "reported": 6},
+    {"type": "PLANE", "treatment": "read", "kind": "", "count": 6, "used": 6, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "PRODUCT_DEFINITION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_FORMATION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_SHAPE", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_RELATED_PRODUCT_CATEGORY", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "SHAPE_DEFINITION_REPRESENTATION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "UNCERTAINTY_MEASURE_WITH_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "VECTOR", "treatment": "read", "kind": "", "count": 12, "used": 9, "ignored": 0, "reported": 3},
+    {"type": "VERTEX_POINT", "treatment": "read", "kind": "", "count": 8, "used": 7, "ignored": 0, "reported": 1}
+  ],
+  "accounting": {"instances": 169, "used": 129, "ignored": 9, "reported": 31},
+  "diagnostics": {
+    "by_code": [
+      {"code": "brep.shell_not_closed", "count": 1, "listed": 1},
+      {"code": "step.dangling_reference", "count": 1, "listed": 1},
+      {"code": "step.incomplete_face", "count": 3, "listed": 3},
+      {"code": "step.syntax", "count": 1, "listed": 1},
+      {"code": "step.undefined_references", "count": 1, "listed": 1},
+      {"code": "step.unusable", "count": 3, "listed": 3}
+    ],
+    "items": [
+      {"severity": "error", "code": "step.syntax", "id": 108, "type": "", "line": 106, "message": "expected ',' or ')' and found ';'", "effect": "this instance is not read. Anything that refers to a skipped instance is reported as unusable"},
+      {"severity": "info", "code": "step.undefined_references", "id": 0, "type": "", "line": 0, "message": "1 reference(s) name an instance that the file does not define, the first being #108", "effect": "each one that the reader needs is reported again where it is used"},
+      {"severity": "error", "code": "step.dangling_reference", "id": 109, "type": "VERTEX_POINT", "line": 107, "message": "VERTEX_POINT #109: its vertex_geometry refers to #108, which the file does not define or which could not be read", "effect": "the edges that end at this vertex cannot be used"},
+      {"severity": "error", "code": "step.unusable", "id": 128, "type": "EDGE_CURVE", "line": 126, "message": "EDGE_CURVE #128 cannot be used: its edge_start, VERTEX_POINT #109, could not be read", "effect": "the faces that use this edge lose it from their boundary"},
+      {"severity": "error", "code": "step.unusable", "id": 132, "type": "EDGE_CURVE", "line": 130, "message": "EDGE_CURVE #132 cannot be used: its edge_start, VERTEX_POINT #109, could not be read", "effect": "the faces that use this edge lose it from their boundary"},
+      {"severity": "error", "code": "step.incomplete_face", "id": 142, "type": "ADVANCED_FACE", "line": 140, "message": "ADVANCED_FACE #142 lost 2 part(s) of its boundary that could not be read", "effect": "the face is kept without them, so its shell is not closed"},
+      {"severity": "error", "code": "step.unusable", "id": 124, "type": "EDGE_CURVE", "line": 122, "message": "EDGE_CURVE #124 cannot be used: its edge_start, VERTEX_POINT #109, could not be read", "effect": "the faces that use this edge lose it from their boundary"},
+      {"severity": "error", "code": "step.incomplete_face", "id": 156, "type": "ADVANCED_FACE", "line": 154, "message": "ADVANCED_FACE #156 lost 2 part(s) of its boundary that could not be read", "effect": "the face is kept without them, so its shell is not closed"},
+      {"severity": "error", "code": "step.incomplete_face", "id": 170, "type": "ADVANCED_FACE", "line": 168, "message": "ADVANCED_FACE #170 lost 2 part(s) of its boundary that could not be read", "effect": "the face is kept without them, so its shell is not closed"},
+      {"severity": "error", "code": "brep.shell_not_closed", "id": 178, "type": "CLOSED_SHELL", "line": 0, "message": "shell #178 is not a closed surface: 3 face(s) that could not be read in full", "effect": "inside and outside are not defined for this solid"}
+    ]
+  }
+}

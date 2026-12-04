@@ -1,0 +1,259 @@
+#include "cli.h"
+
+#include <filesystem>
+#include <fstream>
+#include <map>
+#include <set>
+#include <system_error>
+
+#include "fieldgeom/api/engine.h"
+#include "fieldgeom/io/report.h"
+#include "fieldgeom/version.h"
+#include "view.h"
+
+namespace fg::cli {
+namespace {
+
+const char* const kUsage =
+    "usage:\n"
+    "  fg inspect <file> [--json]        report what is in a model file\n"
+    "  fg view <file>... [--out <dir>]   write one web page per model (default: out/view)\n"
+    "  fg version\n";
+
+std::string html_text(std::string_view s) {
+  std::string out;
+  for (const char c : s) {
+    if (c == '&') {
+      out += "&amp;";
+    } else if (c == '<') {
+      out += "&lt;";
+    } else if (c == '>') {
+      out += "&gt;";
+    } else if (c == '"') {
+      out += "&quot;";
+    } else {
+      out += c;
+    }
+  }
+  return out;
+}
+
+int inspect(const std::vector<std::string>& args, std::string& out, std::string& err) {
+  std::string path;
+  bool json = false;
+  for (std::size_t i = 1; i < args.size(); ++i) {
+    if (args[i] == "--json") {
+      json = true;
+    } else if (path.empty() && !args[i].starts_with("--")) {
+      path = args[i];
+    } else {
+      err += "fg inspect: unexpected \"" + args[i] + "\"\n" + kUsage;
+      return 1;
+    }
+  }
+  if (path.empty()) {
+    err += std::string("fg inspect: no file given\n") + kUsage;
+    return 1;
+  }
+  const auto engine = api::Engine::create();
+  const auto job = engine->import_file(path);
+  const api::JobState state = job->wait();
+  if (state != api::JobState::Succeeded) {
+    err += "fg inspect: " +
+           (state == api::JobState::Failed ? job->failure() : std::string("cancelled")) + "\n";
+    return 1;
+  }
+  const io::ImportResult& r = job->result();
+  const io::ModelExtent extent = io::measure(r);
+  out += json ? io::report_json(r, extent) : io::report_text(r, extent);
+  return r.diagnostics.has_errors() ? 2 : 0;
+}
+
+// One line of the index of a `fg view` run.
+struct Viewed {
+  std::string file;    // as given
+  std::string page;    // the page's file name, empty when none was written
+  std::string status;  // "loaded", "partly", "failed"
+  std::string note;    // what was left out, or why it failed
+  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
+  std::uint64_t spline_edges = 0, faces_not_exact = 0, errors = 0, warnings = 0;
+};
+
+std::string index_page(const std::vector<Viewed>& rows) {
+  std::string h =
+      "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">"
+      "<title>fieldgeom views</title>\n<style>"
+      "body{background:#14171c;color:#dfe3ea;font:13px/1.5 \"Segoe UI\",system-ui,sans-serif;"
+      "margin:24px}table{border-collapse:collapse}td,th{padding:4px 14px 4px 0;text-align:left;"
+      "border-bottom:1px solid #2c323c;vertical-align:top}th{color:#8e97a6;font-weight:500}"
+      "td.n{text-align:right}a{color:#6cb6ff}.loaded{color:#63d297}.partly{color:#f2c14e}"
+      ".failed{color:#ff6b6b}.dim{color:#8e97a6}</style></head><body>\n"
+      "<h1 style=\"font-size:18px\">Models read by fieldgeom</h1>\n"
+      "<p class=\"dim\">One page per model: its edges in 3D and the inspection report. "
+      "\"partly\" says what was left out.</p>\n<table>\n"
+      "<tr><th>Model</th><th>Status</th><th>Parts</th><th>Solids</th><th>Faces</th>"
+      "<th>not exact yet</th><th>Edges</th><th>on B-splines</th><th>not drawn</th>"
+      "<th>Errors</th><th>Warnings</th><th>Left out, or why it failed</th></tr>\n";
+  for (const Viewed& v : rows) {
+    const std::string name = html_text(std::filesystem::path(v.file).filename().string());
+    h += "<tr><td>" +
+         (v.page.empty() ? name : "<a href=\"" + html_text(v.page) + "\">" + name + "</a>") +
+         "</td><td class=\"" + v.status + "\">" + v.status + "</td>";
+    for (const std::uint64_t n : {v.parts, v.solids, v.faces, v.faces_not_exact, v.edges,
+                                  v.spline_edges, v.not_drawn, v.errors, v.warnings}) {
+      h += "<td class=\"n\">" + std::to_string(n) + "</td>";
+    }
+    h += "<td>" + html_text(v.note) + "</td></tr>\n";
+  }
+  h += "</table>\n</body></html>\n";
+  return h;
+}
+
+int view(const std::vector<std::string>& args, std::string& out, std::string& err) {
+  std::vector<std::string> files;
+  std::string dir = "out/view";
+  for (std::size_t i = 1; i < args.size(); ++i) {
+    if (args[i] == "--out" && i + 1 < args.size()) {
+      dir = args[++i];
+    } else if (!args[i].starts_with("--")) {
+      files.push_back(args[i]);
+    } else {
+      err += "fg view: unexpected \"" + args[i] + "\"\n" + kUsage;
+      return 1;
+    }
+  }
+  if (files.empty()) {
+    err += std::string("fg view: no file given\n") + kUsage;
+    return 1;
+  }
+  std::error_code ec;
+  std::filesystem::create_directories(dir, ec);
+  if (ec) {
+    err += "fg view: cannot create the folder \"" + dir + "\": " + ec.message() + "\n";
+    return 1;
+  }
+
+  const auto engine = api::Engine::create();
+  std::vector<Viewed> rows;
+  std::set<std::string> used_names;
+  int code = 0;
+  for (const std::string& file : files) {
+    Viewed v;
+    v.file = file;
+    const auto job = engine->import_file(file);
+    const api::JobState state = job->wait();
+    if (state != api::JobState::Succeeded) {
+      v.status = "failed";
+      v.note = state == api::JobState::Failed ? job->failure() : "cancelled";
+      out += file + ": failed: " + v.note + "\n";
+      rows.push_back(v);
+      code = 1;
+      continue;
+    }
+    const io::ImportResult& r = job->result();
+    const io::ModelExtent extent = io::measure(r);
+    ViewStats stats;
+    const std::string page = view_page(r, extent, stats);
+
+    // The page is named after the file. Two files of one name get a number.
+    const std::string base = std::filesystem::path(file).filename().string();
+    std::string name = base + ".html";
+    for (int n = 2; !used_names.insert(name).second; ++n) {
+      name = base + "-" + std::to_string(n) + ".html";
+    }
+    const std::filesystem::path target = std::filesystem::path(dir) / name;
+    std::ofstream stream(target, std::ios::binary);
+    stream.write(page.data(), static_cast<std::streamsize>(page.size()));
+    stream.close();
+    if (!stream) {
+      v.status = "failed";
+      v.note = "cannot write \"" + target.generic_string() + "\"";
+      out += file + ": failed: " + v.note + "\n";
+      rows.push_back(v);
+      code = 1;
+      continue;
+    }
+
+    v.page = name;
+    v.parts = r.parts.size();
+    v.edges = stats.edges;
+    v.not_drawn = stats.edges_not_drawn;
+    v.errors = r.diagnostics.total(Severity::Error);
+    v.warnings = r.diagnostics.total(Severity::Warning);
+    for (const io::Part& part : r.parts) {
+      v.solids += part.model.solids.size();
+      v.faces += part.model.faces.size();
+      for (const brep::Face& f : part.model.faces) {
+        v.faces_not_exact += brep::is_exact(part.model, f) ? 0 : 1;
+      }
+      for (const brep::Edge& e : part.model.edges) {
+        const bool spline = e.curve < part.model.curves.size() &&
+                            part.model.curves[e.curve].kind == brep::CurveKind::BSpline;
+        v.spline_edges += spline ? 1 : 0;
+      }
+    }
+    // What the page does not show of the file: content that is not converted, by kind.
+    std::map<std::string, std::uint64_t> not_converted;
+    for (const io::CensusEntry& c : r.census) {
+      if (c.reported == 0) continue;
+      if (c.treatment == io::Treatment::Unsupported) {
+        not_converted[c.kind.empty() ? c.type : c.kind] += c.reported;
+      } else if (c.treatment == io::Treatment::Unknown) {
+        not_converted["types this reader does not know"] += c.reported;
+      }
+    }
+    const auto add = [&](const std::string& what) {
+      v.note += (v.note.empty() ? "" : "; ") + what;
+    };
+    if (v.solids == 0) add("no solid was read");
+    if (v.not_drawn != 0) add(std::to_string(v.not_drawn) + " edge(s) not drawn");
+    if (v.errors != 0) add(std::to_string(v.errors) + " error(s): see the page");
+    if (!not_converted.empty()) {
+      std::string list;
+      for (const auto& [kind, n] : not_converted) {
+        list += (list.empty() ? "" : ", ") + kind + " (" + std::to_string(n) + ")";
+      }
+      add("not converted: " + list);
+    }
+    if (!stats.instances_complete) add("more placed parts than the page holds");
+    if (!r.file.complete) add("the file is not complete");
+    v.status = v.solids == 0 ? "failed" : v.note.empty() ? "loaded" : "partly";
+    if (v.errors != 0 && code == 0) code = 2;
+    if (v.solids == 0) code = 1;
+    out += file + ": " + v.status + " -> " + target.generic_string() + "  (" +
+           std::to_string(v.edges) + " edges, " + std::to_string(v.not_drawn) + " not drawn, " +
+           std::to_string(v.errors) + " errors, " + std::to_string(v.warnings) + " warnings)" +
+           (v.note.empty() ? "" : "  left out: " + v.note) + "\n";
+    rows.push_back(v);
+  }
+  if (files.size() > 1) {
+    const std::filesystem::path target = std::filesystem::path(dir) / "index.html";
+    const std::string page = index_page(rows);
+    std::ofstream stream(target, std::ios::binary);
+    stream.write(page.data(), static_cast<std::streamsize>(page.size()));
+    out += "index: " + target.generic_string() + "\n";
+  }
+  return code;
+}
+
+}  // namespace
+
+int run(const std::vector<std::string>& args, std::string& out, std::string& err) {
+  if (args.empty() || args[0] == "help" || args[0] == "--help" || args[0] == "-h") {
+    out += kUsage;
+    return args.empty() ? 1 : 0;
+  }
+  if (args[0] == "version" || args[0] == "--version") {
+    const api::ApiVersion api = api::Engine::create()->version();
+    out += std::string("fieldgeom ") + version_string() + ", engine interface " +
+           std::to_string(api.major) + "." + std::to_string(api.minor) + "." +
+           std::to_string(api.patch) + "\n";
+    return 0;
+  }
+  if (args[0] == "inspect") return inspect(args, out, err);
+  if (args[0] == "view") return view(args, out, err);
+  err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
+  return 1;
+}
+
+}  // namespace fg::cli

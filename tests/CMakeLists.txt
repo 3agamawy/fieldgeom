@@ -11,9 +11,19 @@ FetchContent_Declare(
   DOWNLOAD_EXTRACT_TIMESTAMP FALSE)
 FetchContent_MakeAvailable(googletest)
 
-add_executable(fg_tests smoke_test.cpp core_test.cpp part21_test.cpp reader_test.cpp
-                        reader_fuzz_test.cpp real_files_test.cpp spline_test.cpp)
-target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom GTest::gtest_main)
+add_executable(
+  fg_tests
+  smoke_test.cpp
+  core_test.cpp
+  part21_test.cpp
+  reader_test.cpp
+  reader_fuzz_test.cpp
+  real_files_test.cpp
+  spline_test.cpp
+  api_test.cpp
+  report_test.cpp
+  cli_test.cpp)
+target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)
 target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)
 target_compile_definitions(
   fg_tests
@@ -33,6 +43,21 @@ endif()
 add_test(NAME layering COMMAND ${CMAKE_COMMAND} -DFG_ROOT=${PROJECT_SOURCE_DIR} -P
                                ${PROJECT_SOURCE_DIR}/tools/check_layering.cmake)
 set_tests_properties(layering PROPERTIES LABELS unit)
+
+# The tool itself, as a user starts it: what `fg inspect --json` prints is the stored report,
+# byte for byte, and its exit code says whether the model has errors.
+foreach(case "box:0" "assembly_nauo:0" "box_bspline:0" "box_missing_face:2")
+  string(REPLACE ":" ";" case "${case}")
+  list(GET case 0 model)
+  list(GET case 1 code)
+  add_test(
+    NAME fg_inspect_${model}
+    COMMAND
+      ${CMAKE_COMMAND} -DFG=$<TARGET_FILE:fg> -DMODEL=${CMAKE_CURRENT_SOURCE_DIR}/data/step/${model}.stp
+      -DEXPECTED=${CMAKE_CURRENT_SOURCE_DIR}/data/step/reports/${model}.stp.json -DCODE=${code} -P
+      ${PROJECT_SOURCE_DIR}/tools/check_inspect.cmake)
+  set_tests_properties(fg_inspect_${model} PROPERTIES LABELS unit)
+endforeach()
 
 include(GoogleTest)
 gtest_discover_tests(fg_tests PROPERTIES LABELS unit DISCOVERY_TIMEOUT 60)

@@ -20,18 +20,21 @@ add_library(
   src/core/vec.cpp
   src/core/diagnostic.cpp
   src/core/job.cpp
+  src/core/json.cpp
   src/brep/model.cpp
   src/brep/check.cpp
   src/brep/tessellate.cpp
   src/io/source.cpp
   src/io/importer.cpp
+  src/io/report.cpp
   src/step/part21.cpp
   src/step/schema.cpp
   src/step/reader.cpp
   src/step/reader_units.cpp
   src/step/reader_geometry.cpp
   src/step/reader_topology.cpp
-  src/step/reader_assembly.cpp)
+  src/step/reader_assembly.cpp
+  src/api/engine.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 target_include_directories(fieldgeom PUBLIC include)
 target_compile_definitions(
@@ -39,6 +42,8 @@ target_compile_definitions(
   PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
           FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
 fg_set_compiler_flags(fieldgeom)
+
+add_subdirectory(apps)
 
 if(FG_BUILD_TESTS OR FG_BUILD_BENCH)
   enable_testing()

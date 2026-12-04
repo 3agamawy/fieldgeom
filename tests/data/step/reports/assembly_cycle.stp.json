@@ -1,0 +1,217 @@
+{
+  "report_version": 1,
+  "file": {
+    "name": "assembly_cycle.stp",
+    "format": "STEP",
+    "bytes": 20472,
+    "lines": 454,
+    "schemas": ["AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }"],
+    "application_protocol": "AP214",
+    "originating_system": "fieldgeom test generator",
+    "preprocessor": "gen_step_fixtures.py 1",
+    "time_stamp": "2026-12-03T00:00:00",
+    "complete": true
+  },
+  "summary": {
+    "parts": 3,
+    "solids": 3,
+    "solids_closed": 3,
+    "faces": 12,
+    "edges": 18,
+    "vertices": 12,
+    "faces_by_kind": {"plane": 10, "cylinder": 1, "cone": 1, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
+    "edges_by_kind": {"line": 14, "circle": 4, "ellipse": 0, "b_spline": 0, "unsupported": 0},
+    "faces_not_exact": 0,
+    "measured_tolerance_mm": 1.7763568394002505e-15,
+    "edge_uses_not_measured_for_tolerance": 0,
+    "box_mm": {"min": [0, 0, -20], "max": [80, 60, 28], "size": [80, 60, 48]},
+    "box": {
+      "spline_tolerance_mm": 0.001,
+      "faces_beyond_edges": 0,
+      "edges_not_measured": 0,
+      "placed_parts": 9,
+      "tight": true,
+      "complete": true
+    },
+    "errors": 1,
+    "warnings": 0,
+    "infos": 0
+  },
+  "parts": [
+    {
+      "name": "plate",
+      "id": 180,
+      "type": "ADVANCED_BREP_SHAPE_REPRESENTATION",
+      "units": {"length": "millimetre", "length_to_mm": 1, "angle": "radian", "angle_to_rad": 1, "stated": true},
+      "stated_tolerance_mm": 1e-06,
+      "measured_tolerance_mm": 0,
+      "faces": 6,
+      "edges": 12,
+      "vertices": 8,
+      "solids": [
+        {
+          "name": "plate",
+          "id": 179,
+          "type": "MANIFOLD_SOLID_BREP",
+          "closed": true,
+          "box_mm": {"min": [0, 0, 0], "max": [80, 60, 8], "size": [80, 60, 8]},
+          "faces_beyond_edges": 0,
+          "edges_not_measured": 0,
+          "measured_tolerance_mm": 0,
+          "edge_uses_not_measured_for_tolerance": 0,
+          "faces_by_kind": {"plane": 6, "cylinder": 0, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
+          "edges_by_kind": {"line": 12, "circle": 0, "ellipse": 0, "b_spline": 0, "unsupported": 0},
+          "shells": [
+            {"id": 178, "void": false, "closed": true, "genus": 0, "vertices": 8, "edges": 12, "faces": 6, "loops": 6, "pieces": 1, "open_loops": 0, "boundary_edges": 0, "nonmanifold_edges": 0, "misoriented_edges": 0, "incomplete_faces": 0}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bolt",
+      "id": 202,
+      "type": "ADVANCED_BREP_SHAPE_REPRESENTATION",
+      "units": {"length": "inch", "length_to_mm": 25.4, "angle": "degree", "angle_to_rad": 0.017453292519943295, "stated": true},
+      "stated_tolerance_mm": 2.5399999999999997e-05,
+      "measured_tolerance_mm": 9.797174393178824e-16,
+      "faces": 3,
+      "edges": 3,
+      "vertices": 2,
+      "solids": [
+        {
+          "name": "bolt",
+          "id": 256,
+          "type": "MANIFOLD_SOLID_BREP",
+          "closed": true,
+          "box_mm": {"min": [-3.9999999999999996, -3.9999999999999996, 0], "max": [3.9999999999999996, 3.9999999999999996, 20], "size": [7.999999999999999, 7.999999999999999, 20]},
+          "faces_beyond_edges": 0,
+          "edges_not_measured": 0,
+          "measured_tolerance_mm": 9.797174393178824e-16,
+          "edge_uses_not_measured_for_tolerance": 0,
+          "faces_by_kind": {"plane": 2, "cylinder": 1, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
+          "edges_by_kind": {"line": 1, "circle": 2, "ellipse": 0, "b_spline": 0, "unsupported": 0},
+          "shells": [
+            {"id": 255, "void": false, "closed": true, "genus": 0, "vertices": 2, "edges": 3, "faces": 3, "loops": 3, "pieces": 1, "open_loops": 0, "boundary_edges": 0, "nonmanifold_edges": 0, "misoriented_edges": 0, "incomplete_faces": 0}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pin",
+      "id": 326,
+      "type": "ADVANCED_BREP_SHAPE_REPRESENTATION",
+      "units": {"length": "millimetre", "length_to_mm": 1, "angle": "radian", "angle_to_rad": 1, "stated": true},
+      "stated_tolerance_mm": 1e-06,
+      "measured_tolerance_mm": 1.7763568394002505e-15,
+      "faces": 3,
+      "edges": 3,
+      "vertices": 2,
+      "solids": [
+        {
+          "name": "pin",
+          "id": 325,
+          "type": "MANIFOLD_SOLID_BREP",
+          "closed": true,
+          "box_mm": {"min": [-2.5, -2.5, 0], "max": [2.5, 2.5, 12.000000000000002], "size": [5, 5, 12.000000000000002]},
+          "faces_beyond_edges": 0,
+          "edges_not_measured": 0,
+          "measured_tolerance_mm": 1.7763568394002505e-15,
+          "edge_uses_not_measured_for_tolerance": 0,
+          "faces_by_kind": {"plane": 2, "cylinder": 0, "cone": 1, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
+          "edges_by_kind": {"line": 1, "circle": 2, "ellipse": 0, "b_spline": 0, "unsupported": 0},
+          "shells": [
+            {"id": 324, "void": false, "closed": true, "genus": 0, "vertices": 2, "edges": 3, "faces": 3, "loops": 3, "pieces": 1, "open_loops": 0, "boundary_edges": 0, "nonmanifold_edges": 0, "misoriented_edges": 0, "incomplete_faces": 0}
+          ]
+        }
+      ]
+    }
+  ],
+  "assembly": {
+    "roots": [4],
+    "components": [
+      {"name": "plate", "id": 16, "type": "PRODUCT_DEFINITION", "part": 0, "children": []},
+      {"name": "bolt", "id": 184, "type": "PRODUCT_DEFINITION", "part": 1, "children": []},
+      {"name": "pin", "id": 259, "type": "PRODUCT_DEFINITION", "part": 2, "children": []},
+      {
+        "name": "pin_set",
+        "id": 330,
+        "type": "PRODUCT_DEFINITION",
+        "part": null,
+        "children": [
+          {"component": 2, "name": "pin_1", "id": 431, "type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "to_parent": {"origin": [-5, 0, 0], "x": [1, 0, 0], "y": [0, 1, 0], "z": [0, 0, 1]}},
+          {"component": 2, "name": "pin_2", "id": 440, "type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "to_parent": {"origin": [5, 0, 0], "x": [0, 0, 1], "y": [0, -1, 0], "z": [1, 0, 0]}}
+        ]
+      },
+      {
+        "name": "plate_assembly",
+        "id": 346,
+        "type": "PRODUCT_DEFINITION",
+        "part": null,
+        "children": [
+          {"component": 0, "name": "plate_1", "id": 364, "type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "to_parent": {"origin": [0, 0, 0], "x": [1, 0, 0], "y": [0, 1, 0], "z": [0, 0, 1]}},
+          {"component": 1, "name": "bolt_1", "id": 373, "type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "to_parent": {"origin": [10, 10, 8], "x": [1, 0, 0], "y": [0, 1, 0], "z": [0, 0, 1]}},
+          {"component": 1, "name": "bolt_2", "id": 386, "type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "to_parent": {"origin": [70, 10, 5.46], "x": [0, -1, 0], "y": [1, 0, 0], "z": [0, 0, 1]}},
+          {"component": 1, "name": "bolt_3", "id": 395, "type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "to_parent": {"origin": [70, 50, 0], "x": [1, 0, 0], "y": [0, -1, 0], "z": [0, 0, -1]}},
+          {"component": 1, "name": "bolt_4", "id": 404, "type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "to_parent": {"origin": [10, 50, 8], "x": [0.8660254037844387, 0.49999999999999994, 0], "y": [-0.49999999999999994, 0.8660254037844387, 0], "z": [0, 0, 1]}},
+          {"component": 3, "name": "pinset_1", "id": 413, "type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "to_parent": {"origin": [40, 30, 8], "x": [0, 1, 0], "y": [-1, 0, 0], "z": [0, 0, 1]}},
+          {"component": 3, "name": "pinset_2", "id": 422, "type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "to_parent": {"origin": [40, 30, 0], "x": [1, 0, 0], "y": [0, -1, 0], "z": [0, 0, -1]}}
+        ]
+      }
+    ]
+  },
+  "census": [
+    {"type": "ADVANCED_BREP_SHAPE_REPRESENTATION", "treatment": "read", "kind": "", "count": 3, "used": 3, "ignored": 0, "reported": 0},
+    {"type": "ADVANCED_FACE", "treatment": "read", "kind": "", "count": 12, "used": 12, "ignored": 0, "reported": 0},
+    {"type": "APPLICATION_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "APPLICATION_PROTOCOL_DEFINITION", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "AXIS2_PLACEMENT_3D", "treatment": "read", "kind": "", "count": 32, "used": 31, "ignored": 1, "reported": 0},
+    {"type": "CARTESIAN_POINT", "treatment": "read", "kind": "", "count": 58, "used": 57, "ignored": 1, "reported": 0},
+    {"type": "CIRCLE", "treatment": "read", "kind": "", "count": 4, "used": 4, "ignored": 0, "reported": 0},
+    {"type": "CLOSED_SHELL", "treatment": "read", "kind": "", "count": 3, "used": 3, "ignored": 0, "reported": 0},
+    {"type": "CONICAL_SURFACE", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "CONTEXT_DEPENDENT_SHAPE_REPRESENTATION", "treatment": "read", "kind": "", "count": 10, "used": 10, "ignored": 0, "reported": 0},
+    {"type": "CONVERSION_BASED_UNIT+LENGTH_UNIT+NAMED_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "CONVERSION_BASED_UNIT+NAMED_UNIT+PLANE_ANGLE_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "CYLINDRICAL_SURFACE", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "DIMENSIONAL_EXPONENTS", "treatment": "read", "kind": "", "count": 2, "used": 2, "ignored": 0, "reported": 0},
+    {"type": "DIRECTION", "treatment": "read", "kind": "", "count": 78, "used": 76, "ignored": 2, "reported": 0},
+    {"type": "EDGE_CURVE", "treatment": "read", "kind": "", "count": 18, "used": 18, "ignored": 0, "reported": 0},
+    {"type": "EDGE_LOOP", "treatment": "read", "kind": "", "count": 12, "used": 12, "ignored": 0, "reported": 0},
+    {"type": "FACE_OUTER_BOUND", "treatment": "read", "kind": "", "count": 12, "used": 12, "ignored": 0, "reported": 0},
+    {"type": "GEOMETRIC_REPRESENTATION_CONTEXT+GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT+GLOBAL_UNIT_ASSIGNED_CONTEXT+REPRESENTATION_CONTEXT", "treatment": "read", "kind": "", "count": 5, "used": 5, "ignored": 0, "reported": 0},
+    {"type": "ITEM_DEFINED_TRANSFORMATION", "treatment": "read", "kind": "", "count": 10, "used": 10, "ignored": 0, "reported": 0},
+    {"type": "LENGTH_MEASURE_WITH_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "LENGTH_UNIT+NAMED_UNIT+SI_UNIT", "treatment": "read", "kind": "", "count": 5, "used": 5, "ignored": 0, "reported": 0},
+    {"type": "LINE", "treatment": "read", "kind": "", "count": 14, "used": 14, "ignored": 0, "reported": 0},
+    {"type": "MANIFOLD_SOLID_BREP", "treatment": "read", "kind": "", "count": 3, "used": 3, "ignored": 0, "reported": 0},
+    {"type": "NAMED_UNIT+PLANE_ANGLE_UNIT+SI_UNIT", "treatment": "read", "kind": "", "count": 5, "used": 5, "ignored": 0, "reported": 0},
+    {"type": "NAMED_UNIT+SI_UNIT+SOLID_ANGLE_UNIT", "treatment": "read", "kind": "", "count": 5, "used": 5, "ignored": 0, "reported": 0},
+    {"type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "treatment": "read", "kind": "", "count": 10, "used": 9, "ignored": 0, "reported": 1},
+    {"type": "ORIENTED_EDGE", "treatment": "read", "kind": "", "count": 36, "used": 36, "ignored": 0, "reported": 0},
+    {"type": "PLANE", "treatment": "read", "kind": "", "count": 10, "used": 10, "ignored": 0, "reported": 0},
+    {"type": "PLANE_ANGLE_MEASURE_WITH_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT", "treatment": "read", "kind": "", "count": 5, "used": 5, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "PRODUCT_DEFINITION", "treatment": "read", "kind": "", "count": 5, "used": 5, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_FORMATION", "treatment": "read", "kind": "", "count": 5, "used": 5, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_SHAPE", "treatment": "read", "kind": "", "count": 15, "used": 15, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_RELATED_PRODUCT_CATEGORY", "treatment": "ignored", "kind": "administrative data", "count": 5, "used": 0, "ignored": 5, "reported": 0},
+    {"type": "REPRESENTATION_RELATIONSHIP+REPRESENTATION_RELATIONSHIP_WITH_TRANSFORMATION+SHAPE_REPRESENTATION_RELATIONSHIP", "treatment": "read", "kind": "", "count": 10, "used": 10, "ignored": 0, "reported": 0},
+    {"type": "SHAPE_DEFINITION_REPRESENTATION", "treatment": "read", "kind": "", "count": 5, "used": 5, "ignored": 0, "reported": 0},
+    {"type": "SHAPE_REPRESENTATION", "treatment": "read", "kind": "", "count": 4, "used": 4, "ignored": 0, "reported": 0},
+    {"type": "SHAPE_REPRESENTATION_RELATIONSHIP", "treatment": "read", "kind": "", "count": 2, "used": 2, "ignored": 0, "reported": 0},
+    {"type": "UNCERTAINTY_MEASURE_WITH_UNIT", "treatment": "read", "kind": "", "count": 5, "used": 5, "ignored": 0, "reported": 0},
+    {"type": "VECTOR", "treatment": "read", "kind": "", "count": 14, "used": 14, "ignored": 0, "reported": 0},
+    {"type": "VERTEX_POINT", "treatment": "read", "kind": "", "count": 12, "used": 12, "ignored": 0, "reported": 0}
+  ],
+  "accounting": {"instances": 444, "used": 430, "ignored": 13, "reported": 1},
+  "diagnostics": {
+    "by_code": [
+      {"code": "step.assembly_cycle", "count": 1, "listed": 1}
+    ],
+    "items": [
+      {"severity": "error", "code": "step.assembly_cycle", "id": 449, "type": "NEXT_ASSEMBLY_USAGE_OCCURRENCE", "line": 447, "message": "\"pinset_in_itself\" puts \"pin_set\" inside itself, directly or through other components", "effect": "this use is left out"}
+    ]
+  }
+}
