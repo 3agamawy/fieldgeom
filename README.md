@@ -16,7 +16,7 @@ conversion to distance fields (P2) has not started, so the engine does not produ
 
 ## Why fields, and why on the GPU
 
-Five interactives explain the idea. Click a picture to open the live version. They show the
+Seven interactives explain the idea. Click a picture to open the live version. They show the
 planned design with simple shapes, not fieldgeom's code, and every timing in them is modelled from
 published peak specifications, not measured. Step 4 of the plan below is the speed check that will
 measure them.
@@ -51,7 +51,28 @@ The same race between any two chips, from the GTX 1080 of 2016 to an RTX 5090 an
 bigger GPU needs a bigger batch of points before its advantage shows. Modelled, not measured.
 [All five chips on one chart](https://3agamawy.github.io/fieldgeom/interactives/#generations).
 
-### 5. Why fields through the whole stack
+### 5. Why a GPU cannot shorten B-rep Booleans
+
+[![Drilling holes into a plate with a B-rep kernel, timed three ways](docs/interactives/img/brep-pipeline.png)](https://3agamawy.github.io/fieldgeom/interactives/#brep-race)
+
+A B-rep kernel drills the holes one after another. Each hole cuts the result of the one before, so
+the Booleans form a chain that cannot be spread over many processors. Tessellating and drawing can
+be, which is why the usual split keeps the kernel on the CPU and gives the GPU only the triangles.
+Pushing the kernel itself onto the GPU does not help in this model: every hole still waits for the
+one before, and each small step pays for launching GPU work and copying its data across.
+Illustrative model, not measured.
+
+### 6. How a field avoids that chain
+
+[![A B-rep kernel on the CPU and a field on the GPU doing the same job on a plate with holes](docs/interactives/img/brep-vs-field.png)](https://3agamawy.github.io/fieldgeom/interactives/#head-to-head)
+
+In a field each hole is one more `max()`, and there is no topology to rebuild. The interactive runs
+four jobs both ways. In its model, building or editing the plate is about even at twelve holes and
+tips towards the field as holes are added. Measuring a million scan points is far faster as a
+field on the GPU. Redrawing an unchanged part is faster from the B-rep's cached triangles, which
+is the case fieldgeom's brick cache and meshing are planned for. Illustrative model, not measured.
+
+### 7. Why fields through the whole stack
 
 [![A translated CAD, CAM and inspection stack beside one where every stage asks the same field](docs/interactives/img/whole-stack.png)](https://3agamawy.github.io/fieldgeom/interactives/#stack)
 
