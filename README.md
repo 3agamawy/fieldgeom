@@ -10,8 +10,31 @@ adaptive grid is kept only as a cache derived from the analytic fields.
 The aim is one kernel for design, machining and inspection: the same field graph that defines a
 part is what gets machined, simulated and measured.
 
-**Status:** early development. Phase 1, item P1 (the STEP reader) is in progress. Nothing is ready
-to use yet.
+**Status:** early development. The first step of Phase 1 is done: the STEP reader (P1) and a
+command-line tool, `fg`, that inspects a STEP file and writes a 3D outline view of it. The
+conversion to distance fields (P2) has not started, so the engine does not produce a field yet.
+
+## What works today
+
+- **`fg inspect model.stp`** reads a STEP file (AP203, AP214 or AP242) and reports its units, its
+  parts and assembly tree, its faces and edges by kind, whether each solid is a closed shell,
+  bounding boxes in millimetres, the tolerance the file states beside the gaps actually measured,
+  and every entity that was not converted. `--json` gives the same report in a fixed layout.
+- **`fg view model.stp`** writes a self-contained HTML page: a 3D outline of the model's edges
+  beside that report, with picking and colouring by face, instance or curve kind. The page needs no
+  server and loads nothing from the network.
+- **The engine API** (`fg::api::Engine`) runs an import as a cancellable job with progress. `fg` is
+  a client of it, as every later UI will be.
+
+What it does not do yet: there is no distance field, faces on B-spline surfaces are counted and
+reported but not converted, and no independent reader has cross-checked the results.
+
+Measured in December 2026, with details in [`docs/reports/P1.md`](docs/reports/P1.md): 183 tests
+pass with MSVC and with clang-cl. The reader loads 37 public sample files (NIST and STEPcode test
+files, which are not part of this repository) with 0 errors and 2,606 warnings: 42 solids, all
+closed, 7,987 faces and 19,265 edges, the slowest file in 0.12 s. One of the files holds only
+tessellated geometry, which is reported and not converted. 18.5% of the faces are not exact yet,
+because they lie on a B-spline surface or have a B-spline edge.
 
 ## Design principles
 
@@ -37,13 +60,13 @@ representation, and see, probe and check the result. To show real results early 
 at each step, it is being built in this order (details in
 [`docs/COST_PLAN.md`](docs/COST_PLAN.md)):
 
-| Step | What it delivers |
-|---|---|
-| **1. Finish P1, with a first view** | `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report |
-| **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts |
-| **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices coloured by distance and by face, then an error-bound heat map |
-| **3. Finish the view** | Legend, layout, and speed on the largest file |
-| **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field |
+| Step | What it delivers | Status |
+|---|---|---|
+| **1. Finish P1, with a first view** | `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report | done |
+| **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | the project is here |
+| **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices coloured by distance and by face, then an error-bound heat map | not started |
+| **3. Finish the view** | Legend, layout, and speed on the largest file | |
+| **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | |
 
 Deferred until these steps have been reviewed: the full web viewer (P4), freeform faces (P5),
 hardening on real files (P6), and the Python bindings.
@@ -55,7 +78,7 @@ hardening on real files (P6), and the Python bindings.
 | Item | Content | Status |
 |---|---|---|
 | P0 | Repository, build, test runner, benchmark harness | done |
-| P1 | STEP reader: ISO 10303-21 parsing; AP203, AP214 and AP242 geometry and topology; units; assemblies; topology validation and measured tolerance | in progress |
+| P1 | STEP reader: ISO 10303-21 parsing; AP203, AP214 and AP242 geometry and topology; units; assemblies; topology validation and measured tolerance | done ([report](docs/reports/P1.md)) |
 | P2 | B-rep to field: the CPU float64 reference with error bounds | |
 | P3 | GPU evaluation: face hierarchy with lower-bound culling, brick cache, GPU matching the CPU within the bound | |
 | P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | |
@@ -109,20 +132,35 @@ loads the compiler environment itself:
 The first configure downloads GoogleTest, so it needs network access. See
 [`docs/ENVIRONMENT.md`](docs/ENVIRONMENT.md) for the toolchain.
 
+## Trying it
+
+After a build, on one of the generated test models:
+
+```powershell
+./build/default/apps/fg.exe inspect tests/data/step/bracket.stp   # the report, as text
+./build/default/apps/fg.exe view tests/data/step/bracket.stp      # writes out/view/bracket.stp.html
+```
+
+Open the written page in a browser. `fg view` takes several files at once and then also writes an
+index page. `fg inspect` ends with exit code 0 when the model was read, 2 when it was read and has
+errors, and 1 when it could not be read at all.
+
 ## Repository layout
 
 | Path | Contents |
 |---|---|
-| `include/fieldgeom/`, `src/` | the C++20 library: core types, B-rep data model and checks, importers, STEP reader |
+| `include/fieldgeom/`, `src/` | the C++20 library: core types, B-rep data model and checks, importers, STEP reader, inspection report, engine API |
+| `apps/fg/` | the `fg` command-line tool and the page that `fg view` writes |
 | `tests/` | unit tests, and generated STEP test files in `tests/data/step/` |
 | `bench/` | benchmark harness |
 | `tools/` | build script and helper scripts, including the STEP test-file generator |
-| `docs/` | architecture, specifications, decisions, open questions, task list |
+| `docs/` | architecture, specifications, reports, decisions, open questions, task list |
 
 ## Documents
 
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): how the engine is built
 - [`docs/specs/`](docs/specs/): specifications and pass criteria per plan item
+- [`docs/reports/`](docs/reports/): what each finished plan item measured, starting with P1
 - [`docs/TASKS.md`](docs/TASKS.md): current status
 - [`docs/COST_PLAN.md`](docs/COST_PLAN.md): the current order of Phase 1
 - [`docs/DECISIONS.md`](docs/DECISIONS.md) and [`docs/OPEN_QUESTIONS.md`](docs/OPEN_QUESTIONS.md)
