@@ -1,8 +1,9 @@
 # Architecture
 
-**Status: proposal, awaiting your review at GATE 0.** Nothing in this document is approved. No P1
-code is written until you approve it. This version replaces the one written for the first brief.
-Sections 4, 12, 13 and 14 are new. The others are revised for the STEP-first plan.
+**Status: taken as approved at GATE 0 on 2026-12-03.** You answered "approved" while the GATE 0
+documents were being finished. What I take that to cover is recorded in `docs/DECISIONS.md` (U15)
+and asked back in `docs/OPEN_QUESTIONS.md` (A4). This version replaces the one written for the
+first brief. Sections 4, 12, 13 and 14 are new. The others are revised for the STEP-first plan.
 
 **Sign convention: NEGATIVE inside (union = min). Units: millimetres.** This line appears at the top
 of every API file.

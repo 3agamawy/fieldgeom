@@ -71,7 +71,8 @@ are in `docs/TASKS.md`.
 ## Gates (brief section 9)
 
 - GATE 0: after the documents in brief section 9 are revised. `docs/ARCHITECTURE.md` is not
-  approved until the user says so, and P1 does not start before that.
+  approved until the user says so, and P1 does not start before that. Passed on 2026-12-03: what
+  the user's approval is taken to cover is in `docs/DECISIONS.md` (U15).
 - After that approval, P1 to P6 run in order without waiting between items. Stop only when a pass
   criterion fails, when a decision is expensive to undo, and at GATE 1 (after P6).
 - Each stop ends with a summary of at most 15 lines: what exists, what the reading changed, and the

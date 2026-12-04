@@ -2,7 +2,28 @@
 
 Engineering decisions and why they were made. Decisions fixed by the brief (section 2) are in
 `CLAUDE.md` and are not repeated. Each entry says whether it is cheap or expensive to change later.
-Items marked "confirm" also appear in `OPEN_QUESTIONS.md`.
+
+## Decided by you
+
+From brief version 2, section 10, unless another source is named.
+
+| # | Decision |
+|---|---|
+| U1 | The CAD user model is both API-first and feature history. API-first comes first. Feature history is an ordered view over the same graph, added in M7 |
+| U2 | The names `fieldgeom` and `fg` are kept |
+| U3 | GoogleTest and nanobind are acceptable |
+| U4 | "Identical" for culling means value, gradient, patch id and status, bit for bit. It applies at C2 |
+| U5 | The 500,000-move workload is a raster finishing pattern of a ball-end tool over a smooth analytic surface on a 100 mm block. Design for 16 GB of RAM. It applies at C2 |
+| U6 | Coincident and tangent surfaces: ties are broken by index and reported as bound-only. This stands through Phase 2. Touching faces between assembly instances are listed in the P6 report |
+| U7 | A minimal command-line tool in P1 to inspect a STEP file. Python bindings from P2 |
+| U8 | Named parameters only. Expressions in M7. Angles in radians |
+| U9 | The platform is a web application |
+| U10 | CUDA is not installed until you approve it when P3 is next. If approved it is a 12.x release on D: or E: |
+| U11 | The three definitions for the thesis check (which CPU reference, which hardware, what "equal error" means) are settled with you before gate G1 |
+| U12 | Naming of faces that an edit splits or merges is done in M7, only as far as feature history needs it |
+| U13 | The project's own code has no licence yet |
+| U14 | The C1 pass criteria are not decided. They are explained and confirmed before C1 starts |
+| U15 | **GATE 0, 2026-12-03.** You wrote "approved" while the GATE 0 documents were being finished. I read it as approval of `ARCHITECTURE.md` and of the P1 and P2 pass criteria. It does not cover CUDA, Node.js or the Phase 4 roadmap. This reading is question A4 in `OPEN_QUESTIONS.md` |
 
 ## Tooling
 
@@ -10,13 +31,16 @@ Items marked "confirm" also appear in `OPEN_QUESTIONS.md`.
 |---|---|---|---|
 | T1 | **CMake 3.24 or later, Ninja, CMake presets** | Already installed with the compiler. Presets make the MSVC and clang-cl builds one command each. 3.24 is the first version that lets a dependency be taken from the system or downloaded with one declaration | Cheap |
 | T2 | **MSVC is the primary compiler, clang-cl the second** | Both are installed. Two front ends catch non-portable code and differing warnings early. No GCC is installed (see `ENVIRONMENT.md`) | Cheap |
-| T3 | **Unit tests: GoogleTest, a release archive pinned by its SHA-256 hash, downloaded by CMake at configure time** (confirm) | Its typed and parameterized suites let one test body run for both scalar types (`double`, `Interval`) and, from M3, for both backends, which is how "the GPU must match the CPU" will be tested. BSD-3-Clause, used only by tests, nothing copied into the repository. Alternatives considered: Catch2 (slower to build), doctest (lightest, but weaker parameterized suites) | Cheap now, moderate once there are many tests |
+| T3 | **Unit tests: GoogleTest, a release archive pinned by its SHA-256 hash, downloaded by CMake at configure time** | Its typed and parameterized suites let one test body run for both scalar types (`double`, `Interval`) and, from M3, for both backends, which is how "the GPU must match the CPU" will be tested. BSD-3-Clause, used only by tests, nothing copied into the repository. Alternatives considered: Catch2 (slower to build), doctest (lightest, but weaker parameterized suites) | Cheap now, moderate once there are many tests |
 | T4 | **Property tests: a small in-house seeded generator, no property-testing library** | The properties need domain-specific generators (random field graphs) and domain-specific failure output (the scene). A library would add a dependency for little | Cheap |
 | T5 | **Benchmarks: in-house harness, JSON output** | The brief requires accuracy to be reported with speed and comparisons at equal accuracy. A result record therefore needs error and bound fields, and memory, which general harnesses do not carry | Cheap |
-| T6 | **Python bindings: nanobind** (confirm) | Smaller and faster-compiling than pybind11, with direct support for exchanging arrays without copies, including arrays on a GPU, which fits the batch API. BSD-3-Clause. Not needed before M2 | Moderate once bindings exist |
+| T6 | **Python bindings: nanobind** | Smaller and faster-compiling than pybind11, with direct support for exchanging arrays without copies, including arrays on a GPU, which fits the batch API. BSD-3-Clause. Used from P2 | Moderate once bindings exist |
 | T7 | **clang-format 16** with a committed `.clang-format` | Already installed. One style, no discussion | Cheap |
 | T8 | **`tools/build.ps1` is the entry point on Windows** | The compiler, CMake and Ninja are installed but not on PATH. The script finds them and changes nothing on the machine | Cheap |
 | T9 | **Dependencies are declared in CMake and pinned by content hash. Nothing third-party is copied into the repository** | Keeps licences and versions explicit and honours the brief's rule about third-party code | Cheap |
+| T10 | **Test STEP files are generated by a Python script of ours and committed under `tests/data/step/`** | Unit variants and deliberately damaged copies are exact and repeatable. The script is a test fixture, not a product feature, and is written independently of the C++ reader | Cheap |
+| T11 | **Web stack, adopted when P4 starts: a C++ service with cpp-httplib and nlohmann/json, server-sent events for progress, and a browser UI in TypeScript with React, three.js and Vite** | One executable that also serves the UI, no Python runtime at a customer, permissive licences throughout. Reasons and alternatives are in `ARCHITECTURE.md` section 13.1 | Moderate. The protocol is the contract, the libraries behind it can change |
+| T12 | **Before any npm package is adopted, a licence report of its whole dependency tree is produced. A copyleft or unidentified licence stops the adoption until you decide** | The product ships, and npm packages bring dependencies of their own | Cheap |
 
 Third-party components in use:
 
@@ -25,14 +49,40 @@ Third-party components in use:
 | GoogleTest | 1.18.0 (release archive, SHA-256 `6e3191c1...37d8b5`, full value in `tests/CMakeLists.txt`) | BSD-3-Clause | tests only | No |
 | pypdf | 7.2.0, in the local `.venv` | BSD-3-Clause | reading the reference PDFs | No |
 
+Planned, not in use yet. Licences were read from each project's repository through the GitHub API
+on 2026-12-03. Versions are pinned when each is adopted.
+
+| Component | Licence | Planned for | Reaches customers |
+|---|---|---|---|
+| nanobind | BSD-3-Clause | Python bindings, P2 | Yes, compiled into the Python module |
+| NumPy | BSD-style licence text. GitHub does not classify the file because it also lists bundled components | arrays in the Python API, P2 | As a dependency of the Python module |
+| pytest | MIT | Python tests, P2 | No |
+| cpp-httplib | MIT | the service, P4 | Yes |
+| nlohmann/json | MIT | the service and the project file, P4 or earlier | Yes |
+| TypeScript | Apache-2.0 | the browser UI, P4 | No, build tool |
+| Vite | MIT | building the UI, P4 | No, build tool |
+| React | MIT | the browser UI, P4 | Yes |
+| three.js | MIT | 3D rendering in the browser, P4 | Yes |
+| Vitest | MIT | UI tests, P4 | No |
+| Node.js with npm | not checked yet | running the UI build tools, P4. Needs your approval to install | No |
+| OpenVDB with NanoVDB | Apache-2.0 | a candidate only. Compared with a hash grid at gate G1 | Only if chosen |
+
+Checked and excluded: Mongoose (an embedded web server), licensed under GPL version 2 or a
+commercial licence.
+
 ## Structure
 
 | # | Decision | Why | Cost to change |
 |---|---|---|---|
-| S1 | **The project lives in its own folder, `fieldgeom`, with namespace `fg`** (confirm) | The session started in your home folder. A repository there would have captured unrelated files. The names are placeholders | Cheap now, grows with every file |
+| S1 | **The project lives in its own folder, `fieldgeom`, with namespace `fg`** | The session started in your home folder. A repository there would have captured unrelated files. You confirmed the names (U2) | Cheap now, grows with every file |
 | S2 | **Modules and dependency order as in `ARCHITECTURE.md` section 2** | Keeps the model (graph) free of evaluation code and keeps the cache, sweep method and backend replaceable, as the brief requires | Expensive once M2 exists |
 | S3 | **The graph is an immutable value. An edit returns a new version** | No hidden state, safe to share across threads, old versions stay valid for diff and undo | Moderate |
 | S4 | **Line endings are LF in the repository, enforced by `.gitattributes`** | Byte-identical files across machines, which deterministic serialization will rely on | Cheap |
+| S5 | **The engine and the applications are separate. One facade (`fg::api`) has three faces: C++, Python and an HTTP service. Clients contain no geometry code** | Required by the brief. It keeps the Phase 1 viewer and the Phase 4 applications replaceable front ends of one engine | Expensive once clients exist |
+| S6 | **Every change to a project is a command that produces a new immutable revision. Undo and redo move between revisions** | No inverse operations to write and get wrong. The history is also a script and a recovery journal | Expensive once commands exist |
+| S7 | **The STEP reader produces neutral B-rep data (`fg::brep`) and knows nothing about fields. The kernel knows nothing about STEP** | A second CAD format is a second importer. The reader can be tested without the kernel | Moderate |
+| S8 | **An importer cannot skip an entity silently: every instance is used, ignored by a stated rule, or reported, and the three counts must add up** | The brief's "never fail silently", enforced by a test instead of by care | Cheap |
+| S9 | **Imported data is stored beside the project by content hash, not inside the graph** | The model file stays small and comparable as text, and revisions share data | Moderate |
 
 ## Numerics
 
@@ -45,12 +95,20 @@ Third-party components in use:
 | N5 | **Kernels use only correctly rounded operations (add, subtract, multiply, divide, square root)** | Makes results reproducible across compilers and makes interval enclosures simple to prove. Trigonometry is confined to building transforms | Moderate |
 | N6 | **No fast-math, no fused multiply-add contraction, checked by a test** | Both silently break N3 to N5 | Cheap |
 | N7 | **Culling is value-preserving: a primitive is dropped only when ranges prove it cannot win** | Makes "identical with and without culling" true by construction | Moderate |
-| N8 | **GPU backend: CUDA 12.x, behind the backend interface** (needs your approval to install) | The only GPU here is an NVIDIA GTX 1080. CUDA offers arithmetic with a chosen rounding direction, which interval bounds on the GPU need. CUDA 13 dropped this card, so 12.x is the ceiling | Moderate, the interface isolates it |
+| N8 | **GPU backend: CUDA 12.x, behind the backend interface** (needs your approval to install, asked when P3 is next) | The only GPU here is an NVIDIA GTX 1080. CUDA offers arithmetic with a chosen rounding direction, which interval bounds on the GPU need. CUDA 13 dropped this card, so 12.x is the ceiling | Moderate, the interface isolates it |
+| N9 | **An imported solid is one leaf whose value is the exact distance to its trimmed faces. It is not tessellated and not converted to a Boolean expression** | It is EXACT on both sides, where a Boolean expression is only a bound away from the surface, and every value keeps its face | Expensive after P2 |
+| N10 | **The sign of an imported solid comes from the nearest face, edge or vertex (Bærentzen and Aanæs 2005). Ray crossing parity is the fallback where that rule cannot decide, and the independent check in tests** | Local, exact for a valid shell, and uses the topology STEP states. Winding numbers are global, approximate and slow, and are kept as the replacement fallback if real files need them | Moderate |
+| N11 | **The tolerance of a file is measured at import and `2 x tau` is part of every error bound** | A STEP file defines its solid only up to the exporter's tolerance. Reporting less would be a false claim | Cheap |
+| N12 | **A face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume. Results that could depend on it report status unknown** | Real files load and are exact where they can be. Nothing is dropped or guessed | Moderate |
+| N13 | **The in-trim test is three-valued (inside, outside, undecided), computed on intervals** | No decision near a face boundary is ever forced, and the cost of an undecided one is a known, tiny addition to the error bound | Cheap |
+| N14 | **On the GPU, ranges may be formed from the value at the cell centre and the rate bound alone (Barbier 2025). Replacing far parts of a tree by a constant may classify cells but never answers a certified query** | Cheaper than interval kernels on the GPU with about the same pruning. The second half keeps certified results exact | Cheap, decided again with measurements in P3 |
 
 ## Process
 
 | # | Decision | Why |
 |---|---|---|
-| P1 | **Reference papers were taken only from the brief's links and legitimate open copies.** A suggestion made during the work to use a shadow library was not followed, because the brief rules it out | Brief section 10 |
+| P1 | **Reference papers were taken only from the brief's links and legitimate open copies.** A suggestion made during the work to use a shadow library was not followed, because the brief rules it out | Brief section 11 |
 | P2 | **Git author identity is set for this repository only** | No global identity existed and commits need one. Nothing global was changed |
 | P3 | **Legal and patent observations are reported in chat only** | Brief section 7 |
+| P4 | **Sample CAD files from anywhere but our own generator stay in `samples/`, which git ignores, and their terms are checked before use** | Brief section 7. Customer files may be confidential |
+| P5 | **Each plan item gets a spec with pass criteria in plain language before it starts, and a report with every measured number when it ends** | Brief sections 5 and 8 |

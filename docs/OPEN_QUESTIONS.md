@@ -1,107 +1,128 @@
 # Open questions
 
-What I need from you. Each question has my recommendation, so "agreed" is a sufficient answer.
+What I need from you. Each question says what is being decided, my recommendation, and what
+changes with your answer, so "agreed" is a sufficient reply. Questions that the brief (version 2,
+section 10) answered have been removed. The decisions are recorded in `DECISIONS.md`.
 
-## A. Needed at the approval gate (before M1 starts)
+## A. Affecting Phase 1 results now
 
-**A1. Do you approve `ARCHITECTURE.md`?** The seven positions in its section 1 are the ones that are
-expensive to undo. The two I most want checked are per-side distance classes (position 1) and
-primitive-level tapes (position 3).
+**A1. Three real STEP files.** `samples/step/` is empty. Please put three files there: a prismatic
+part (flat faces and holes), a part with fillets and chamfers, and a part with freeform surfaces.
 
-**A2. Do you approve the M1 pass criteria in `specs/M1.md`?** In particular:
+- What for: the test files I generate prove the reader agrees with my reading of the format. Only
+  files from real CAD systems prove it agrees with them.
+- With them: P1 and P2 are tested on your geometry, and `fg inspect` tells us at once which
+  entities your files use.
+- Without them: I proceed on generated files and on public test files whose terms allow it, and
+  the P1 and P2 reports open with "passed on synthetic files only".
+- The files stay on this machine. `samples/` is ignored by git.
 
-- the cube size (20 mm), depth of cut (1 mm) and number of moves (41), none of which the brief fixes;
-- the tighter bound I propose for the CPU reference, 1 nm in place of 50 nm (a target until measured);
-- requiring bit-identical results between MSVC and clang-cl;
-- pulling interval arithmetic and primitive ranges forward from M2 into M1, because a rigorous
-  cusp bound needs them.
+**A2. Which CAD systems and STEP exporters do your customers use?** Systems differ in how they
+write seams, units, assemblies and tolerances, and in which STEP flavour they export (AP203, AP214
+or AP242).
 
-**A3. Should the CAD user model be parametric feature history, programmatic/API-first, or both?**
-Recommendation: both, in this order. API-first is what the core already is, and it is all that M1
-to M6 need. Feature history can be an ordered, named view over the same graph, added in M7. I
-reserved what it needs (stable ids, node names, a suppress flag), so choosing "both" costs nothing
-now. What your answer changes: if feature history matters, later features will refer to faces of
-earlier ones ("fillet this edge"), and the naming of faces that an edit splits or merges becomes an
-M7 requirement and not an optional extra (see C3).
+- What your answer changes: which variants get tested first, and which public sample sets I look
+  for.
+- The sample files answer most of it. Each STEP file names the system that wrote it, and
+  `fg inspect` prints that. A list from you covers the systems you have no file from yet.
 
-**A4. Project name and location.** The repository is `C:\Users\3agamawy\fieldgeom`, the namespace
-is `fg`, the Python module will be `fieldgeom`. All are placeholders. Renaming is cheap today and
-gets more expensive with every file. Recommendation: confirm or give the real name now.
+**A3. Should B-spline edge curves be handled before P5?** The brief puts all B-spline geometry in
+P5. Until then a face with a B-spline edge is "bound-only" (architecture section 4.6), even when
+its surface is a plain cylinder. A hole drilled across a cylinder is the usual example.
 
-**A5. Dependencies.** Is GoogleTest (BSD-3-Clause, tests only, downloaded by CMake, not copied into
-the repository) acceptable? M0 uses it. Is nanobind (BSD-3-Clause) acceptable for the Python
-bindings?
+- Yes, pull edge curves forward (into P2 or P3): parts made of analytic surfaces become fully
+  exact before the viewer exists. It is a one-dimensional problem and much smaller than B-spline
+  surfaces.
+- No, keep the brief's order: less work before the viewer, and such parts show "unknown" regions
+  in P4 until P5.
+- Recommendation: decide after P1, when the census of real files shows how common these edges are.
+  I will bring the numbers.
 
-## B. Needed before M2
+**A4. What your "approved" covers.** You wrote "approved" while the GATE 0 documents were being
+finished. I read it as approval of `ARCHITECTURE.md` and of the pass criteria in `specs/P1.md` and
+`specs/P2.md`, and I started P1. It does not cover anything the brief reserves for a separate ask
+(B1, B2 below, and the Phase 4 roadmap). If you meant less, tell me and I stop.
 
-**B1. What does "identical" cover in the M2 criterion?** Recommendation: value, gradient, patch id
-and status, compared bit for bit between cached and uncached evaluation.
+## B. Needed before a later item can start
 
-**B2. The 500,000-move workload.** The brief says synthetic. Recommendation: a raster finishing
-pattern of a ball-end tool over a smooth analytic surface (so the right answer is known
-everywhere), with short linear moves, on a 100 mm block. Tell me if you have a real program you
-would rather use, and what memory ceiling to design for. This machine has 16 GB.
+**B1. CUDA Toolkit, before P3.** The brief says to ask again when P3 is next. Asking now only so
+that you can answer early.
 
-**B3. Coincident and tangent surfaces.** When two primitives share a face exactly, the winner is a
-tie. The architecture breaks ties by leaf order and reports such points as bound-only.
-Recommendation: accept that for M1 to M3 and revisit with real CAD models in M7.
+- What: CUDA 12.6 Update 1 or 2, which fits the installed driver, installed to D: or E:. A
+  multi-gigabyte download from NVIDIA. Details in `ENVIRONMENT.md`.
+- Yes: I install it when P2 is done and go straight on to P3.
+- No answer: I stop after P2 and ask again.
 
-**B4. Python bindings and CLI timing.** Recommendation: a minimal CLI in M1 (run the cusp test and
-print the numbers), Python bindings from M2.
+**B2. Node.js with npm, before P4.** Needed to build and test the browser UI. Not needed to run the
+engine. Its licence has not been checked yet and will be before I ask you to approve the install.
 
-**B5. Parameters.** Named parameters only for now, expressions between parameters in M7. Angles in
-radians in the API. Recommendation: agree, unless you already know you need expressions earlier.
+- Yes: installed when P3 is done. No answer: I stop after P3 and ask.
 
-## C. Needed before M3 or later, raised now because they take time
+**B3. Python packages for P2.** nanobind, NumPy and pytest go into the project's own `.venv`, as
+`ENVIRONMENT.md` has said since the first gate. Nothing system-wide. I will do this at the start of
+the bindings work unless you object.
 
-**C1. CUDA Toolkit installation.** M3 needs it and it is a multi-gigabyte install, so I am asking
-now. Recommendation: CUDA 12.6 Update 1 or 2, which matches the installed driver, installed to D:
-or E: because C: has 20 GB free. May I install it when M3 starts, or will you?
+**B4. Pass criteria for P3 to P6.** The brief says both "confirm pass criteria with me before each
+item starts" and "do P1 to P6 in order without waiting for me between items".
 
-**C2. The kill criterion needs three definitions.**
+- Proposal: before each item I write its spec with criteria in plain language and commit it. I go
+  on without waiting if the criteria stay within the outline in `specs/TEST_PLAN.md`. I stop if
+  they have to depart from it. You can change any criterion at any time.
+- If you prefer to confirm each one: say so, and I stop before every item with its spec.
 
-- *Which CPU reference?* The M1 reference computes intervals on one thread and is built to be
-  right, not fast. Beating it by 10x would prove little. Recommendation: compare against an
-  optimized multi-threaded float64 CPU path that passes the same tests, and report the
-  single-thread reference as well.
-- *Which hardware?* A GTX 1080 from 2016 against a 6-core i7-8700K. Schnös 2021 reported 18 to 25x
-  on a Tesla V100 against sequential code, and under 2x on a laptop GPU. Recommendation: state the
-  criterion for this pair, and say whether a result on a newer card should also be sought.
-- *What is "equal error"?* Recommendation: the largest certified surface deviation over the whole
-  machined surface, with the voxel or dexel baseline refined until it reaches the same figure, and
-  time and memory reported at that point. A voxel grid matching a sub-micron bound over a
-  100 mm part may not fit in memory at all. If so, that is itself the result, and the comparison
-  would also be reported at the finest resolution the baseline can reach.
+## C. Product questions that do not block Phase 1
 
-**C3. How far must identity go when an edit splits a face?** The core identifies a surface point by
-(node, face of that node, instance), which survives any edit. It does not yet give separate names
-to the pieces when another feature cuts one face in two. Recommendation: enough for M1 to M6,
-required in M7 only if you choose feature history in A3.
+**C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
 
-**C4. NanoVDB.** The brief says to ask about its licence before adopting it. I have not checked its
-current terms. Recommendation: I check and report at the start of M3, and build nothing on it
-before you answer.
+| Option | Customer needs | Their CAD files | Cost in outline | Main drawback |
+|---|---|---|---|---|
+| A. On the customer's workstation | a supported NVIDIA card, an installer | never leave the machine | none for us to run. Support for many hardware combinations | NVIDIA only until another backend exists |
+| B. Hosted on our GPU servers | a browser | uploaded to us, stored per customer, technically visible to whoever runs the servers | GPU time, paid by us | confidentiality terms that many machining customers work under. Needs a security programme and contracts |
+| C. On a server at the customer's site | one GPU server for several seats | stay on their network | the customer buys the server. Installation and support effort for us | slower to sell and update |
+| D. In the browser's own GPU (WebGPU) | a recent browser | never leave the machine | none to run, no installer | a second GPU backend. Single precision only and no rounding control, so wider error margins |
 
-**C5. Licence of this project's own code.** None has been chosen and no licence file exists. It
-does not block anything now.
+- Hosting prices, as an indication only: about $0.53 per hour for an AWS instance with one T4
+  card, about $0.80 with one L4, about $1.01 with one A10G (Linux, on demand, US East). These are
+  from third-party trackers of AWS's price list, checked in late 2026, not from AWS's own page:
+  [cloud-credits.org](https://cloud-credits.org/prices/ec2),
+  [cloudprice.net](https://cloudprice.net/aws/ec2/instances/g4dn.xlarge),
+  [opslyft.com](https://www.opslyft.com/blog/aws-gpu-pricing).
+- Not known: how many customers one GPU serves, because no job has been timed. P3 and P4 give the
+  timings that turn an hourly price into a cost per customer.
+- What your answer changes: A and C need an installer and a hardware support list. B needs
+  accounts, storage per customer and security work. D needs a second backend. A, B and C run the
+  same software.
+- Recommendation: keep all four possible, build nothing specific to any in Phase 1, decide after
+  GATE 1 with measurements.
 
-## D. Reading that is still owed
+**C2. No STEP export in the product.** The brief rules out STEP export and a B-rep kernel. A design
+made in the Phase 4 CAD application can therefore leave it only as a mesh, a drawing or a toolpath.
+Local edits of imported geometry (move a face, remove a fillet) are also unavailable. Both follow
+from decisions already made. Recorded here so they are a choice and not a surprise. No action
+needed now.
 
-**D1. Two papers could not be found:** Hasegawa 2018 and Kabaldin 2020. The brief's figures
-"Booleans about 1.4% of runtime, about 56% distance sampling" come from the first and are
-unverified. Can you supply them? `docs/refs/MISSING.md` has the file names to use.
+**C3. NanoVDB licence (the brief asked for a report before anything is built on it).** The OpenVDB
+repository, which contains NanoVDB, carries the Apache License 2.0, read from the repository on
+2026-12-03. That is permissive. Nothing is built on it. Gate G1 compares it with a hash grid, and
+the choice is yours then.
 
-**D2. Five papers I added are not read yet** because no open copy could be downloaded: Hart 1996
-(sphere tracing), Barbier 2025 (Lipschitz pruning), Dekkers 2004 (Lipschitz blends), Saye 2015
-(quadrature for mass properties) and Farjana 2018 (persistent naming). Hart and Barbier should be
-read before the distance-class rules and the M2 culling rule are frozen. Links are in `MISSING.md`.
+**C4. The Mazak machine (for Q3, later).** Which control options the VARIAXIS 630-5X with the M640M
+has, and two or three programs that run on it today, will be needed when the post-processor is
+planned. Nothing is needed now.
 
-**D3. libfive and nTop.** From slides and public pages I found no certified error bound and no
-persistent identity in either, but I did not review libfive's source or nTop's full documentation.
-Recommendation: do that properly before any external claim of a differentiator, at the latest
-before M7.
+**C5. Matching faces between two exports of the same part.** When a customer revises a part and
+exports again, entity ids change. Whether faces can be matched by names in the file depends on the
+exporting system (question A2). I will report what your files contain after P6.
 
-**D4. Section 4 of the brief should be corrected in one place.** "Volumetric field-based
-subtractive toolpaths are not established" is too strong: Dutta 2025 demonstrates field-based
-5-axis roughing layers, though sampled and without guarantees or engagement control. M5 is still
-the riskiest milestone, for a narrower reason. I have not edited the brief, which is kept verbatim.
+## D. What I needed and could not get
+
+**D1. The text of the ISO STEP standards.** Paywalled and not used. The reader is written from
+public schema documentation, public EXPRESS schema files and real files. The first task of P1
+verifies each of those sources and records what was and was not obtainable here.
+
+**D2. Five reference papers are still missing** (Dekkers 2004, Saye 2015, Farjana 2018, Van Hook
+1986, the Kurfess slide deck). Each was retried once. **None blocks a decision in Phase 1 or
+Phase 2.** The first three matter for M7. `refs/MISSING.md` has the links and file names.
+
+**D3. Review of libfive and nTop.** Still owed before any external claim of a differentiator on the
+CAD side, at the latest before M7, as the brief says.

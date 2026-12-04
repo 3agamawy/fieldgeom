@@ -1,40 +1,77 @@
 # Task list
 
-Status of the work authorized by `PROJECT_BRIEF.md` sections 0, 9 and 10.
+Status of the work authorized by `PROJECT_BRIEF.md` (version 2, STEP first).
 Legend: `[x]` done, `[~]` in progress, `[ ]` not started, `[!]` blocked or needs the user.
 
-**Current state (2026-12-03): stopped at the approval gate.** Everything the brief authorized
-before approval is done. Nothing further starts until `docs/ARCHITECTURE.md` and `docs/specs/M1.md`
-are approved.
+**Current state (2026-12-03): GATE 0 passed, P1 in progress.** The GATE 0 documents are complete and
+committed. You wrote "approved", which I read as approval of the architecture and of the P1 and P2
+pass criteria (`DECISIONS.md` U15, `OPEN_QUESTIONS.md` A4).
 
-## Section 0 - first actions
+## Waiting on you
 
-- [x] 0a. Git repository and `.gitignore`
-- [x] 0b. Brief saved verbatim to `docs/PROJECT_BRIEF.md`; `CLAUDE.md` written
-- [x] 0c. `docs/ENVIRONMENT.md`
-- [x] 0d. Reference documents gathered and read
+- [!] Three real STEP files in `samples/step/` (question A1). The folder is empty
+- [!] Which CAD systems and exporters your customers use (A2)
+- [!] CUDA install, needed before P3 (B1). Node.js install, needed before P4 (B2)
 
-## Section 9 - deliverables, in order
+None of these blocks P1 or P2.
 
-- [x] 1. `docs/ENVIRONMENT.md`
-- [x] 2. `docs/refs/READING_LIST.md`, `docs/refs/MISSING.md`, downloaded PDFs (local only).
-  7 priority-A papers read, 24 of the 26 priority-B documents skimmed, 3 of the papers expected to be local
-  found and skimmed, 9 papers added (4 skimmed, 5 not read). 2 listed documents and 2 expected
-  papers could not be retrieved
-- [x] 3. `docs/ARCHITECTURE.md` (with the "CAD readiness" section)
-- [x] 4. `docs/specs/M0.md`, `docs/specs/M1.md`, `docs/specs/TEST_PLAN.md`
-- [x] 5. Tooling choices in `docs/DECISIONS.md`
-- [x] 6. `docs/OPEN_QUESTIONS.md`
-- [x] 7. M0 built: CMake skeleton, test runner, empty benchmark harness, passing tests
-  (measured outcome in `docs/specs/M0.md`)
-- [x] 8. M0 committed. Stopped at the approval gate
+## Brief section 0: first actions
 
-## Approval gate
+- [x] 0a. Brief placed and verified, earlier versions archived, `CLAUDE.md` updated
+- [x] 0b. `docs/ENVIRONMENT.md`: Node and npm are not installed. Nothing was installed
+- [x] 0c. `.gitignore` covers `docs/refs/*.pdf` and `samples/`. `samples/step/` is empty
+- [x] 0d. Reading (brief section 11): Hasegawa and Kabaldin read; Barbier and Hart retrieved and
+  read; five papers still missing after one retry; three of the eleven priority papers re-read in
+  depth, the rest reviewed through notes; nine papers added
+- [x] 0e. Documents of section 9 revised
 
-- [!] Approve `docs/ARCHITECTURE.md` (questions A1, A3 in `OPEN_QUESTIONS.md`)
-- [!] Approve the M1 pass criteria in `docs/specs/M1.md` (question A2)
-- [!] Confirm name, location and dependencies (questions A4, A5)
+## Brief section 9: deliverables
 
-## Next, after approval
+- [x] 1. `docs/ARCHITECTURE.md`: face-set leaf, engine and app split, service, jobs, commands,
+  project model, importers, web stack, where the GPU runs, product readiness
+- [x] 2. `docs/PRODUCT_ROADMAP.md`
+- [x] 3. `docs/specs/P1.md`, `docs/specs/P2.md`, `docs/specs/C1.md` (the old M1 text), test plan
+- [x] 4. `docs/TASKS.md`, `docs/DECISIONS.md`, `docs/OPEN_QUESTIONS.md`
 
-- [ ] M1: tests first, then implementation, then a report with every measured number
+## Phase 1: STEP in, SDF engine, see it
+
+- [x] P0. Repository, build, test runner, benchmark harness (was M0)
+- [~] P1. STEP reader (`specs/P1.md`)
+  - [ ] P1.0 Verify the public format sources and the terms of public sample files
+  - [ ] P1.1 Core additions (diagnostics, job context), `io` interfaces
+  - [ ] P1.2 Exchange-file parser, tests first
+  - [ ] P1.3 Damaged-input and random-corruption tests
+  - [ ] P1.4 Test-file generator and the generated models
+  - [ ] P1.5 Units and contexts
+  - [ ] P1.6 Geometry and topology into `brep::Model`
+  - [ ] P1.7 Validation and measured tolerance
+  - [ ] P1.8 Assemblies
+  - [ ] P1.9 Census, accounting, diagnostics
+  - [ ] P1.10 Engine facade, importer registry, import as a job
+  - [ ] P1.11 `fg inspect` and its stored reports
+  - [ ] P1.12 Real files where available, and the P1 report
+- [ ] P2. B-rep to field, CPU float64 reference (`specs/P2.md`)
+- [!] P3. GPU evaluation. Needs the CUDA install approved first
+- [!] P4. Upload and viewer. Needs the Node.js install approved first
+- [ ] P5. Freeform faces
+- [ ] P6. Hardening on real files
+- [ ] GATE 1. Stop for your review of Phase 1
+
+## Phase 2: cuts (only after you approve Phase 1)
+
+- [ ] C1. Cusp test and sweep tests (`specs/C1.md`). Criteria confirmed with you first
+- [ ] C2. Guaranteed culling for sweeps, 500,000-move workload
+- [ ] C3. Cut playback, 3-axis and 3+2
+- [ ] C4. Simple toolpath generators
+- [ ] Gate G1. Thesis check
+
+## Phase 3: deeper engine
+
+- [ ] M4. Continuous 5-axis swept volumes
+- [ ] M5. Curve tracing and 3D constant engagement
+- [ ] M6. Accessibility and sequencing
+- [ ] M7. CAD modeling layer
+
+## Phase 4: the product
+
+Plan only, in `docs/PRODUCT_ROADMAP.md`, until you approve it after Phase 3.
