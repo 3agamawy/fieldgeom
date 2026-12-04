@@ -11,14 +11,15 @@ FetchContent_Declare(
   DOWNLOAD_EXTRACT_TIMESTAMP FALSE)
 FetchContent_MakeAvailable(googletest)
 
-add_executable(fg_tests smoke_test.cpp core_test.cpp part21_test.cpp)
+add_executable(fg_tests smoke_test.cpp core_test.cpp part21_test.cpp real_files_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom GTest::gtest_main)
 target_compile_definitions(
   fg_tests
   PRIVATE FG_EXPECTED_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}
           FG_EXPECTED_VERSION_MINOR=${PROJECT_VERSION_MINOR}
           FG_EXPECTED_VERSION_PATCH=${PROJECT_VERSION_PATCH}
-          FG_EXPECTED_VERSION_STRING="${PROJECT_VERSION}")
+          FG_EXPECTED_VERSION_STRING="${PROJECT_VERSION}"
+          FG_SAMPLES_DIR="${PROJECT_SOURCE_DIR}/samples")
 fg_set_compiler_flags(fg_tests)
 if(TARGET fg_bench_harness)
   target_sources(fg_tests PRIVATE bench_harness_test.cpp)
