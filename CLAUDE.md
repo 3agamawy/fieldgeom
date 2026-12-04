@@ -1,27 +1,59 @@
 # fieldgeom
 
-GPU-native, field-based geometry engine for design and manufacturing (C++20 library, GPU backend,
-Python bindings, CLI, benchmark harness).
+GPU-native, field-based geometry engine and, ultimately, a CAD/CAM product built on it (C++20
+library, GPU backend, Python bindings, CLI, benchmark harness, and a web app).
 
-**The full brief is `docs/PROJECT_BRIEF.md`. Read it before doing anything.** It is the authority;
-this file only restates the parts that must never be forgotten. Current status and the next gate are
-in `docs/TASKS.md`.
+**The full brief is `docs/PROJECT_BRIEF.md` (version 2, STEP first). Read it before doing anything.**
+It is the authority; this file only restates the parts that must never be forgotten. Earlier
+versions are in `docs/archive/` and are kept for reference only. Current status and the next gate
+are in `docs/TASKS.md`.
+
+## Where the project is going (brief sections 1, 5 and 6)
+
+- End goal (Phase 4, built last): a CAD/CAM product for customers: design, toolpaths, simulation,
+  drawings, inspection, and G-code for our own controllers. Nothing built in Phases 1 to 3 may have
+  to be thrown away or redesigned for it.
+- First deliverable (Phase 1, items P1 to P6): upload a STEP model in the browser UI, the engine
+  converts it to its signed-distance representation on the GPU, and the user can see it, probe it
+  and check that it is correct.
+- Phase 2 (cuts, items C1 to C4) starts only after the user approves Phase 1.
+- Out of scope until their phase: cutting, toolpaths and machining simulation (Phase 2), everything
+  in Phase 4. Not planned at all: STEP export, B-rep modeling operations, a B-rep kernel, force and
+  wear physics, error compensation, controller firmware.
 
 ## Decisions already made (brief section 2)
 
 - Source of truth: analytic composite fields. ADF/bricks are a cache.
 - 3D-native. No 2D slicing.
+- STEP reading is our own and read-only: parse STEP and convert it to fields. No B-rep modeling
+  kernel (no B-rep Booleans, fillets or healing). Do not use OpenCascade or another B-rep kernel. If
+  our own reader cannot reach the goal, stop and ask before using any external reader.
 - One model for all uses: the field graph IS the design model. It must be parametric (named
   parameters), editable, serializable (deterministic, versioned format) and diffable.
+- Product-ready from day one:
+  - The engine and the app are separate. The engine exposes a stable, versioned API (C++, Python
+    and a service interface). Every UI, including the Phase 1 viewer, is a client of it.
+  - Long-running work runs as cancellable jobs with progress reporting. The engine never blocks the
+    UI.
+  - Edits are commands on the field graph (undo/redo, history).
+  - Picking and selection use persistent identity (patch_id).
+  - Importers and exporters are plugins behind interfaces.
+  - The project model is designed now and implemented only as far as each phase needs: Project >
+    Parts and assemblies > Stock > Setups (work coordinate system, fixture) > Tools > Operations >
+    Toolpaths (controller-neutral internal format) > Post-processors (one per target controller).
 - Every result carries an error bound. Interval arithmetic for bounds and culling, not sampled
   culling.
-- Persistent identity from day one: each surface patch maps back to the primitive, feature or tool
-  move that created it, and that identity must survive edits.
+- Persistent identity from day one: each surface patch maps back to the face (and assembly
+  instance) that created it, later also the feature or tool move. Identity survives edits.
 - CPU reference implementation first, in float64. The GPU must match it within the stated bound.
 - Local coordinate frame per brick for FP32 precision on the GPU.
 - Sign convention: NEGATIVE inside (union = min). State it at the top of every API file. Several
   reference papers use positive inside.
-- Units: millimetres. Deterministic, seeded, no hidden global state.
+- Units: millimetres internally. Convert STEP units on import. Deterministic, seeded, no hidden
+  global state.
+- Platform: a web application. The browser UI is a client of the engine's versioned service
+  interface. In Phase 1 the service runs locally and uses the local GPU. Where the GPU runs for
+  customers is not decided, so the engine must not depend on that choice.
 
 ## Working agreements (brief section 8)
 
@@ -29,19 +61,37 @@ in `docs/TASKS.md`.
 - Tests before implementation. Every accuracy or speed claim comes from a test or benchmark that was
   actually run, with the numbers shown.
 - Never state a number that was not measured. Say what could not be verified.
-- Keep `docs/DECISIONS.md` (engineering rationale) and `docs/OPEN_QUESTIONS.md` current.
+- Keep `docs/DECISIONS.md` (engineering rationale), `docs/OPEN_QUESTIONS.md` and `docs/TASKS.md`
+  current.
 - Small commits, one concern each.
-- Confirm pass criteria with the user before each milestone starts. Do not start a milestone that
-  has not been approved.
+- Before asking the user to confirm something, explain it in plain language: what is being measured
+  or decided, what counts as a pass, and what changes if the answer is yes or no.
+- Confirm pass criteria with the user before each plan item starts.
+
+## Gates (brief section 9)
+
+- GATE 0: after the documents in brief section 9 are revised. `docs/ARCHITECTURE.md` is not
+  approved until the user says so, and P1 does not start before that.
+- After that approval, P1 to P6 run in order without waiting between items. Stop only when a pass
+  criterion fails, when a decision is expensive to undo, and at GATE 1 (after P6).
+- Each stop ends with a summary of at most 15 lines: what exists, what the reading changed, and the
+  questions.
 
 ## Other standing rules from the brief
 
 - Legal or patent observations: one line in chat only. Never in the repo, commits or docs.
 - Ask before copying third-party code or documents, or adopting a dependency whose license would
-  constrain us. Reference PDFs live in `docs/refs/` and are never committed; never copy their text
-  or figures into code or docs.
+  constrain us. This ships as a product: prefer permissively licensed dependencies and flag any
+  copyleft one before adding it.
+- The ISO STEP standards are paywalled. Do not copy their text. Use public documentation, public
+  EXPRESS schemas and sample files, and list anything that could not be obtained in
+  `docs/OPEN_QUESTIONS.md`.
+- Verify the license of sample STEP files before using them. `samples/` is never committed.
+- Reference PDFs live in `docs/refs/` and are never committed. Never copy their text or figures into
+  code or docs. Download from open sources only, never from shadow libraries.
 - Keep the spatial structure, the swept-volume method and all GPU code behind interfaces.
-- Do not install anything large without asking.
+- Do not install anything without asking. CUDA and Node.js are not installed. The user is asked
+  about CUDA when P3 is next and about Node.js when P4 is next.
 
 ## Build and test (Windows, MSVC)
 
