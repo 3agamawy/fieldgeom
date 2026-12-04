@@ -1,6 +1,6 @@
 # Reading list
 
-Reference documents for the project (brief section 10). The PDFs live next to this file and are
+Reference documents for the project (brief section 11). The PDFs live next to this file and are
 ignored by git. `sources.tsv` lists where each one came from and `tools/fetch_refs.py` re-downloads
 them. Documents that could not be retrieved are in `MISSING.md`.
 
@@ -15,6 +15,33 @@ sections relevant to us and the results were read. *Not read*: not opened beyond
 "Brief section 4" below means the literature claims listed in `PROJECT_BRIEF.md` section 4. Each
 entry says whether the paper confirms or contradicts them.
 
+**Phase names.** The "Phase it matters for" field uses the plan of brief version 2 (P1 to P6, C1 to
+C4, gate G1, M4 to M7, Q1 to Q5). Notes written during the first pass still use the first brief's
+names: M1 is now C1 (its non-sweep foundation moved into P2), M2 is now C2 (culling for imported
+faces is in P3), and M3 is now P3 plus gate G1. M4 to M7 are unchanged.
+
+---
+
+## Second pass (brief version 2, STEP first)
+
+What brief section 11 asked for and what was actually done, in December 2026.
+
+| Paper | Asked | Done in this pass |
+|---|---|---|
+| Hasegawa 2018 | read | Skimmed: the method, the results and the conclusions |
+| Kabaldin 2020 | read | Read in full (five pages) |
+| Barbier 2025, Hart 1996 | retry | Both retrieved from open copies and skimmed. Entries updated |
+| Dekkers 2004, Saye 2015, Farjana 2018, Van Hook 1986, the Kurfess deck | retry | Retried once, still refused. See `MISSING.md`. None of them blocks a Phase 1 or Phase 2 decision |
+| Spainhour 2026 | re-read | Re-read in depth |
+| Snyder 1992 | re-read | Re-read: range bounds, mean value forms, the uniqueness test, minimization |
+| Shapiro 2007 | re-read | Re-read: trimming and joining, and turning a B-rep into a Boolean expression |
+| Zhang 2025 | re-read | Keyword check only. Nothing new |
+| Keeter 2020, Pei 2026, Galin 2020, Museth 2021, Sifakis 2026 | re-read | Not re-read. Reviewed through the existing notes and keyword checks |
+| Bálint 2019, Ju 2002, Kobbelt 2001 | re-read | Not re-read. The existing notes stand |
+| New papers | up to 15 | Nine added, see "Added by Claude, second pass". Four of the nine are not read beyond the abstract |
+
+What the pass changed in the design is summarized in `docs/ARCHITECTURE.md` section 15.
+
 ---
 
 ## Priority A
@@ -25,6 +52,8 @@ entry says whether the paper confirms or contradicts them.
 - **Link:** https://merl.com/publications/docs/TR2012-025.pdf
 - **File:** `Sullivan-2012-CompositeADFMilling.pdf`
 - **Status:** Read.
+- **Phase it matters for:** Phase 2: C1 (the cusp test), C2 (culling and stock update), C3
+  (playback).
 - **Sign convention:** POSITIVE inside. Their union is max and their difference is
   min(dA, -dB). Opposite to ours.
 - **Summary:** The workpiece is never sampled into a grid. Each octree cell near the surface holds
@@ -83,6 +112,8 @@ entry says whether the paper confirms or contradicts them.
 - **Link:** https://www.mattkeeter.com/research/mpr/keeter_mpr20.pdf
 - **File:** `Keeter-2020-MassivelyParallelRendering.pdf`
 - **Status:** Read.
+- **Phase it matters for:** Phase 1: P3 (GPU hierarchy and per-region simplification). Then Phase 2:
+  C2.
 - **Sign convention:** Negative inside, union = min. Same as ours.
 - **Summary:** A shape written as one arithmetic expression is flattened into an instruction tape
   and run by an interpreter on the GPU. Space is split into tiles, each tile is evaluated once with
@@ -136,6 +167,7 @@ entry says whether the paper confirms or contradicts them.
 - **Link:** https://link.springer.com/article/10.1007/s00170-021-07001-w
 - **File:** `Schnoes-2021-GPUVoxelMachiningSimulation.pdf`
 - **Status:** Read.
+- **Phase it matters for:** Phase 2: C3 and gate G1 (it defines the voxel baseline).
 - **Sign convention:** Not applicable. The workpiece is one bit per voxel (material or no material).
 - **Summary:** The workpiece is a sparse hierarchy of bit-voxel bricks held entirely on the GPU, the
   tool is a cloud of sample points, and each small step along the toolpath clears the voxels the
@@ -181,6 +213,7 @@ entry says whether the paper confirms or contradicts them.
 - **Link:** https://arxiv.org/abs/2610.39650
 - **File:** `Pei-2026-WitnessedBooleanContracts.pdf`
 - **Status:** Read.
+- **Phase it matters for:** Phase 1: P2 (the witness check and the result status).
 - **Sign convention:** Negative inside, union = min. Same as ours.
 - **Summary:** The minimum of two signed distance fields has the right sign but under-reports depth
   wherever the nearest point of the winning shape is buried inside the other shape. The paper
@@ -231,6 +264,8 @@ entry says whether the paper confirms or contradicts them.
 - **File:** `Wang-2024-ImplicitSweptVolumeSDF.pdf`
 - **Status:** Read (the swept-volume sections, implementation notes, results and limitations in
   full; the robot trajectory-optimization sections were skimmed, they are not relevant to us).
+- **Phase it matters for:** Phase 2: C3 (one pruning idea for the inverted-trajectory sweep). Phase
+  3: M4.
 - **Sign convention:** Negative inside. Same as ours.
 - **Summary:** The usual swept-volume field, the smallest tool distance over the whole motion, is a
   true distance outside the swept volume and under-reports depth inside it. The paper recovers the
@@ -268,6 +303,7 @@ entry says whether the paper confirms or contradicts them.
   author-hosted file)
 - **File:** `Sellan-2021-SweptVolumesSpacetime.pdf`
 - **Status:** Read.
+- **Phase it matters for:** Phase 2: C3 (reusing the neighbouring answer). Phase 3: M4.
 - **Sign convention:** Negative inside. Same as ours.
 - **Summary:** To mesh the surface of a swept volume, the method grows outward from a few seed
   points on that surface across a sparse voxel grid, and carries along the instant at which the
@@ -309,6 +345,7 @@ entry says whether the paper confirms or contradicts them.
 - **File:** `Behandish-2018-HybridManufacturingPlanning.pdf`
 - **Status:** Read (sections 1 to 5 and the results and conclusion in full; the Boolean-algebra
   proofs in sections 6 to 8 were skimmed).
+- **Phase it matters for:** Phase 3: M6.
 - **Sign convention:** Not applicable. Shapes are point sets and indicator functions.
 - **Summary:** Each additive or subtractive capability, in each setup, contributes one
   "primitive": the best shape that capability alone can make. A process plan is a Boolean
@@ -357,6 +394,7 @@ less than that was read, the entry says so.
 - **Link:** https://arxiv.org/abs/2509.09325
 - **File:** `Wang-2025-SweptVolumeDetailPreservation.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M4.
 - **Summary:** Keeps the moving object still and follows each point of space backward along the
   motion, then stores several distance fields in each tetrahedral cell so that the sharp detail
   created where different instants of the motion meet is not rounded off.
@@ -372,6 +410,7 @@ less than that was read, the entry says so.
 - **Link:** https://www.staff.uni-mainz.de/schoemer/publications/SPM10.pdf
 - **File:** `vonDziegielewski-2010-ConservativeSweptVolume.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M4.
 - **Summary:** Renders offset copies of the object's triangles, at every pose of a sampled
   trajectory, into depth buffers. The result is a voxel set guaranteed to contain the swept
   volume, from which a simplified mesh with a one-sided distance bound is extracted.
@@ -388,6 +427,7 @@ less than that was read, the entry says so.
 - **Link:** https://webapps.math.uci.edu/~zhao/publication/mypapers/pdf/swept_volume.pdf
 - **File:** `Peternell-2005-SweptVolumes.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M4.
 - **Summary:** Finds the boundary of a swept volume from the points of the moving surface whose
   velocity is tangent to the surface at each instant, and marches over a grid to output a mesh, a
   spline surface or a point set. NC verification is named as an application.
@@ -403,6 +443,7 @@ less than that was read, the entry says so.
 - **Link:** https://user.engineering.uiowa.edu/~amalek/papers/swept-volume-review.pdf
 - **File:** `AbdelMalek-2006-SweptVolumesReview.pdf`
 - **Status:** Skimmed (abstract and opening sections only).
+- **Phase it matters for:** Phase 3: M4.
 - **Summary:** A review that brings the formulations of swept volumes used in solid modelling,
   robotics and NC verification under one vocabulary.
 - **What it means for our design:** Vocabulary and history. In the classical formulations the hard
@@ -417,7 +458,10 @@ less than that was read, the entry says so.
 - **Venue / year:** SIGGRAPH 1992.
 - **Link:** https://microsoft.com/en-us/research/wp-content/uploads/2017/01/snyder0_siggraph92.pdf
 - **File:** `Snyder-1992-IntervalAnalysis.pdf`
-- **Status:** Skimmed.
+- **Status:** Skimmed. Second pass: re-read the parts on range bounds, mean value forms, the
+  uniqueness test and constrained minimization.
+- **Phase it matters for:** Phase 1: P2 (ranges and the interval evaluator) and P5 (certified
+  closest point on B-spline faces). Every later phase uses it.
 - **Summary:** Shows that two generic algorithms, constraint solving and constrained global
   minimization, can be driven entirely by functions that return a guaranteed range over a box,
   and that the answers stay correct in floating point.
@@ -429,6 +473,13 @@ less than that was read, the entry says so.
     in M1.
   - The guarantee only holds if every interval operation rounds outward, which we must do
     explicitly on the CPU and plan for on the GPU.
+  - Second pass, for P5 (trimmed B-spline faces): its minimization keeps a lower and an upper
+    bound on the minimum while it subdivides, and its uniqueness test (an interval Newton step
+    that maps a box into itself) proves that a box holds exactly one solution. Together they are
+    the plan for certified closest points on spline faces: the result stays LOWER BOUND until the
+    two bounds are closer than the tolerance.
+  - Mean value forms give tighter ranges than plain interval evaluation on small boxes. That is
+    the same idea as the "centre value plus rate times radius" enclosure in the architecture.
 - **Brief section 4:** No claim concerns it. It is the basis of the "interval arithmetic, not
   sampled culling" decision in section 2.
 
@@ -440,6 +491,7 @@ less than that was read, the entry says so.
   copy, see `sources.tsv`)
 - **File:** `Galin-2020-SegmentTracing.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 1: P2 and P3 (ranges from a bound on the rate of change).
 - **Sign convention:** Their fields are not signed distances. Check before reusing any formula.
 - **Summary:** Bounds how fast the field can change along a piece of a ray, per primitive and per
   operator, and uses that local bound to take longer safe steps than a single global bound
@@ -459,6 +511,8 @@ less than that was read, the entry says so.
 - **Link:** https://research.nvidia.com/labs/prl/nanovdb/nanovdb2021.pdf
 - **File:** `Museth-2021-NanoVDB.pdf`
 - **Status:** Read (it is two pages).
+- **Phase it matters for:** Phase 1: P3 (candidate for the brick cache). Phase 2: gate G1 (NanoVDB
+  against a hash grid).
 - **Summary:** A pointer-free copy of the VDB tree laid out in one block of memory, so the same
   bytes can be read from C++, CUDA and shader languages. In this version the tree's shape cannot
   be changed after it is built.
@@ -474,6 +528,7 @@ less than that was read, the entry says so.
 - **Link:** https://arxiv.org/abs/2611.08665
 - **File:** `Sifakis-2026-DynamicGPUSparseGridsNanoVDB.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 1: P3 (candidate for the brick cache). Phase 2: C2 and gate G1.
 - **Summary:** Adds operations that change the tree's shape on the GPU (grow, merge, prune,
   change resolution), keeps the tree's shape separate from the data stored per voxel, and adds a
   way to stream over active voxels for stencil computations. Rebuilds of very large grids are
@@ -496,6 +551,8 @@ less than that was read, the entry says so.
 - **Link:** https://par.nsf.gov//servlets/purl/10064948
 - **File:** `Kurfess-2018-VoxelCNCCompressor.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 2: gate G1 (what the voxel competitor is). Phase 3: M6
+  (accessibility maps).
 - **Summary:** A case study: an impeller and its housing were planned with a GPU-accelerated
   voxel CAM system and cut on a 5-axis mill-turn machine. Tool orientations were chosen from
   accessibility maps, which mark, over the two orientation angles, where the tool can reach a
@@ -512,6 +569,7 @@ less than that was read, the entry says so.
 #### Kurfess et al. Converting Multi-Axis Machine Tools into Subtractive 3D Printers by using Intelligent Discrete Geometry Data Structures
 
 - **Status:** Not read. Not retrieved, see `MISSING.md`.
+- **Phase it matters for:** Phase 2: gate G1 (context for the voxel baseline). Blocks no decision.
 
 #### Miers, Tucker, Kurfess, Saldana. Voxel-Based Modeling of Transient Material Removal in Machining
 
@@ -520,6 +578,7 @@ less than that was read, the entry says so.
 - **Link:** https://par.nsf.gov/servlets/purl/10327432
 - **File:** `Miers-VoxelTransientMaterialRemoval.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 2: C3 (engagement) and gate G1.
 - **Summary:** Models each cutting tooth sweeping through a voxel workpiece and casts rays from
   the cutting edge to read the instantaneous uncut chip thickness, then predicts cutting forces
   and compares them with measured ones.
@@ -540,6 +599,7 @@ less than that was read, the entry says so.
 - **Link:** https://arxiv.org/abs/2205.11805
 - **File:** `Harabin-2022-HybridPlanningArbitraryShapes.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M6.
 - **Summary:** Defines each additive or subtractive action for arbitrary part and tool shapes by
   morphological operations computed as convolutions on voxel grids, allows plans that overshoot
   and then correct, scores plans by deposited and removed volume, and searches the plan space.
@@ -557,6 +617,7 @@ less than that was read, the entry says so.
 - **Link:** https://arxiv.org/abs/1905.09434
 - **File:** `Behandish-2019-TurningFeatureFree.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M6.
 - **Summary:** Extends the feature-free planner from milling to turning. The largest volume a
   turning tool can remove in a given setup is computed by convolution on the axisymmetric cross
   section, and plans are found with standard search (A* and iterative deepening are both named).
@@ -571,6 +632,7 @@ less than that was read, the entry says so.
 - **Link:** https://arxiv.org/abs/2409.02115
 - **File:** `Harabin-2024-NeuralAccessibility.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M6.
 - **Summary:** Trains a neural network to stand in for the collision measure over positions and
   tool orientations, because storing one voxel array per orientation becomes too large.
 - **What it means for our design:** It states the weak point of the FFT baseline: time and memory
@@ -588,6 +650,7 @@ less than that was read, the entry says so.
 - **Link:** https://link.springer.com/article/10.1007/s00170-019-03834-8
 - **File:** `Jacso-2019-FastConstantEngagementOffsetting.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M5.
 - **Summary:** Generates each new pass as a non-equidistant offset of the current workpiece
   contour so that the cutter engagement angle stays constant, using simple plane geometry in
   place of the pixel simulation that earlier general methods needed.
@@ -604,6 +667,7 @@ less than that was read, the entry says so.
 - **Link:** https://mecdes.hiroshima-u.ac.jp/~ibaraki.h0523/pubs/papers/jusfa04_ibaraki.pdf
 - **File:** `Ibaraki-2004-ConstantEngagement2D.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M5.
 - **Summary:** Two algorithms that modify contour-parallel offset paths so the engagement angle
   stays constant, with cutting tests on hardened steel showing a steadier force and a better
   finished contour.
@@ -620,6 +684,7 @@ less than that was read, the entry says so.
 - **File:** `Dutta-2025-NeuralFieldProcessPlanning.pdf`
 - **Status:** Skimmed (abstract, introduction, the milling formulation and the conclusion, of 76
   pages).
+- **Phase it matters for:** Phase 3: M5.
 - **Sign convention:** Negative inside for the part's distance field, same as ours.
 - **Summary:** Represents manufacturing layers and the toolpaths within them as level sets of
   neural networks and optimizes them together. Collision avoidance is a penalty evaluated at
@@ -641,6 +706,7 @@ less than that was read, the entry says so.
 - **Link:** https://arxiv.org/abs/2509.05345
 - **File:** `Qu-2025-INF3DP.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M5 and M6.
 - **Summary:** Uses neural fields for the whole multi-axis printing pipeline: a distance field for
   the part, a guidance field whose level sets give toolpaths, and a distance field of the growing
   part that depends on time, used for collision-free motion planning.
@@ -655,6 +721,7 @@ less than that was read, the entry says so.
 - **Link:** https://arxiv.org/abs/2512.22502
 - **File:** `Shen-2025-SpiralToolpathsScalarField.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M5.
 - **Summary:** Toolpaths for finishing a freeform surface with holes are level sets of a scalar
   field on the surface mesh, initialized by a conformal map and optimized for even spacing,
   smoothness and boundary conformity. Validated by milling tests against an earlier method.
@@ -672,6 +739,7 @@ less than that was read, the entry says so.
 - **Link:** https://arxiv.org/abs/2005.07823
 - **File:** `Liu-2020-InspectionPathPlanning.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 4: Q5 (CMM).
 - **Summary:** Plans the route of a five-axis touch-trigger measuring machine over a car body:
   collision detection in a volume around each local path, local paths that include stylus
   rotations, and a global visiting order found by simulated annealing.
@@ -691,6 +759,7 @@ less than that was read, the entry says so.
 - **Link:** https://arxiv.org/abs/2603.03504
 - **File:** `Bank-2026-FusionCut.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 2: C3 (engagement).
 - **Summary:** Computes cutter-workpiece engagement with a commercial B-rep kernel through its
   scripting interface: build the swept volume of each move, subtract it from the in-process
   workpiece, and extract the contact region. Offered as a reproducible exact-geometry baseline
@@ -710,6 +779,7 @@ less than that was read, the entry says so.
 - **Link:** https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2026.1842661/full
 - **File:** `Chen-2026-MachiningRoutePlanningReview.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 3: M6.
 - **Summary:** Surveys knowledge-based, optimization-based, data-driven and hybrid methods for
   choosing machining process routes, and the supporting roles of model-based definition,
   knowledge graphs and digital twins.
@@ -724,6 +794,7 @@ less than that was read, the entry says so.
 #### Van Hook. Real-time shaded NC milling display
 
 - **Status:** Not read. Not retrieved (paywalled as the brief expected), see `MISSING.md`.
+- **Phase it matters for:** None. Historical background. Blocks no decision.
 
 ### R-functions
 
@@ -733,6 +804,10 @@ less than that was read, the entry says so.
 - **Link:** https://ftp1.cs.wisc.edu/pub/users/prem/rfuns.pdf
 - **File:** `Shapiro-2007-SemiAnalyticGeometryRFunctions.pdf`
 - **Status:** Skimmed (the definitions, the normalization section and the blending section).
+  Second pass: the parts on trimming, joining, and turning a boundary representation into a
+  Boolean expression.
+- **Phase it matters for:** Phase 3: M7 (blends). Re-read for Phase 1 because it also covers turning
+  a B-rep into a Boolean expression, a route P2 does not take.
 - **What the linked file is:** The brief asked to verify this. The file at that address is the
   author's copy of the Acta Numerica 2007 survey itself, not separate notes. So the survey is not
   missing.
@@ -752,6 +827,13 @@ less than that was read, the entry says so.
     length. Dividing by that constant gives a guaranteed lower bound on distance. So an
     R-function node can declare a Lipschitz bound and still take part in culling and casting,
     at the price of looser bounds.
+  - Second pass, for STEP import: the survey describes two ways to get one function from a
+    boundary. The first joins per-face functions, each trimmed to its face. The result is an
+    approximate normalized function, not a distance. The second converts the B-rep into a
+    Boolean expression of half-spaces, which in general needs extra separating half-spaces that
+    are not faces of the model. Neither gives an exact distance with the face that owns it, so
+    P2 computes the distance to the trimmed faces directly. The conversion is recorded as an
+    alternative that was considered and not taken.
 - **Brief section 4, verified:** "A route to smoother Boolean composition with guaranteed
   differential properties": **confirmed.**
 
@@ -762,7 +844,8 @@ less than that was read, the entry says so.
 - **Venue / year:** arXiv 2511.14870, 2025.
 - **Link:** https://arxiv.org/abs/2511.14870
 - **File:** `Zhang-2025-BRepDistanceFunctions.pdf`
-- **Status:** Skimmed.
+- **Status:** Skimmed. Second pass: keyword check only, nothing new.
+- **Phase it matters for:** Phase 1: P2 (context only: it is not a route to exact import).
 - **Summary:** Encodes a B-rep as one signed distance grid for the shape plus one unsigned
   distance grid per face, and converts back to a watertight faceted model with an extended
   marching-cubes step. Built for generative models.
@@ -776,22 +859,37 @@ less than that was read, the entry says so.
 - **Venue / year:** arXiv 2605.19200, 2026.
 - **Link:** https://arxiv.org/abs/2605.19200
 - **File:** `Spainhour-2026-WindingNumbersCurvedGeometry.pdf`
-- **Status:** Skimmed.
-- **Summary:** Makes the generalized winding number fast for trimmed NURBS models by evaluating
-  nearby patches exactly and approximating distant clusters through a hierarchy, giving robust
-  inside/outside answers even for models with gaps.
-- **What it means for our design:** For a later B-rep import node, the sign can come from the
-  winding number and the magnitude from a closest-point search on the patches. Such a node would
-  declare its distance class from what its closest-point solver can guarantee. Import is out of
-  scope for now.
-- **Brief section 4:** No claim concerns it.
+- **Status:** Skimmed. Second pass: re-read in depth (the method, the accuracy controls, the STEP
+  test set and its failures).
+- **Phase it matters for:** Phase 1: P2 (independent check of the sign) and P5 (trimmed B-spline
+  faces).
+- **Summary:** Makes the generalized winding number fast for trimmed NURBS models by integrating
+  nearby patches numerically to a tolerance and approximating distant clusters through a
+  hierarchy. The result is an approximate winding number that is rounded to decide containment,
+  and it stays usable for models with gaps.
+- **What it means for our design:**
+  - It answers inside or outside only. It gives no distance and no bound on one. So it cannot be
+    the P2 leaf by itself, and the exact distance to trimmed faces is our own work.
+  - Its role in P2 is an independent check of our sign. Our primary sign comes from the nearest
+    face, edge or vertex and from the topology that STEP states explicitly, which is local and
+    exact for a valid closed shell. A winding number is global and tolerant of gaps, which makes
+    it the right cross-check in tests and the candidate fallback for shells that fail validation.
+  - Cost is why it is not the primary path. One of the paper's own accelerated examples takes
+    about two seconds for 125,000 query points on 14 CPU threads.
+  - Two warnings for P1 and P6. The paper reads STEP through an existing B-rep kernel and still
+    reports that roughly 800 of 10,000 files of a public CAD collection failed to load. And
+    trimming loops that are not closed break the method. Our reader must validate every loop
+    and report what it finds.
+- **Brief section 4, verified:** "addresses inside/outside on curved B-reps" and does not give a
+  certified distance: **confirmed.**
 
 ---
 
 ## Papers the brief expected to be local already
 
 None of the six was in `docs/refs/` when the work started. Sullivan 2012 is in priority A. For
-three of the others an open copy was found. Two remain missing, see `MISSING.md`.
+three of the others an open copy was found. The last two, Hasegawa 2018 and Kabaldin 2020, were
+supplied by the user before the second pass.
 
 #### Frisken, Perry, Rockwood, Jones. Adaptively Sampled Distance Fields: A General Representation of Shape for Computer Graphics
 
@@ -799,6 +897,7 @@ three of the others an open copy was found. Two remain missing, see `MISSING.md`
 - **Link:** https://www.merl.com/publications/docs/TR2000-15.pdf
 - **File:** `Frisken-2000-AdaptivelySampledDistanceFields.pdf`
 - **Status:** Skimmed.
+- **Phase it matters for:** Phase 1: P3 (what a sampled brick may and may not be used for).
 - **Summary:** Samples a distance field into an octree whose cells are refined until
   reconstruction from the cell's corner samples is within a tolerance of the true field.
 - **What it means for our design:** This is the sampled cache that the brief calls "ADF/bricks".
@@ -814,6 +913,7 @@ three of the others an open copy was found. Two remain missing, see `MISSING.md`
 - **Link:** https://www.merl.com/publications/docs/TR2006-054.pdf
 - **File:** `Frisken-2006-DesigningWithDistanceFields.pdf`
 - **Status:** Skimmed (abstract only).
+- **Phase it matters for:** Phase 3: M7.
 - **Summary:** An overview of distance fields in digital design, from their early use for offsets,
   rounds and fillets to freeform sculpting with adaptively sampled fields.
 - **What it means for our design:** Using distance fields for offsets and fillets in CAD is old.
@@ -828,24 +928,68 @@ three of the others an open copy was found. Two remain missing, see `MISSING.md`
 - **Link:** https://doi.org/10.3390/jmmp8050199
 - **File:** `Karakoc-2024-SDFToolpathGeneratorAM.pdf`
 - **Status:** Skimmed (abstract only).
+- **Phase it matters for:** None in particular. Background.
 - **Summary:** Builds infill toolpaths for filament printing from a signed distance field of each
   layer, groups the path points into clusters and orders the clusters to shorten travel.
 - **What it means for our design:** Little. It is planar and additive. It is one more example of
   level sets of a distance field used directly as toolpaths.
 - **Brief section 4:** No claim concerns it.
 
-#### Hasegawa 2018, Kabaldin 2020
+#### Hasegawa, Rosso, Tsuzuki. Interactive CNC simulation using distance fields
 
-- **Status:** Not read. Not available, see `MISSING.md`. The section 4 claim attributed to
-  Hasegawa 2018 could not be verified.
+- **Venue / year:** International Journal of Computer Integrated Manufacturing, published online
+  30 June 2018.
+- **Link:** https://doi.org/10.1080/0951192X.2018.1481298 (paywalled; the copy was supplied by the
+  user)
+- **File:** `Hasegawa-2018-InteractiveCNCSimulationDistanceFields.pdf`
+- **Status:** Skimmed (the swept-volume and Boolean method, the results and the conclusions).
+- **Phase it matters for:** Phase 2: C3 (playback) and gate G1 (a sampled-field CPU baseline and
+  the accuracy class it lives in).
+- **Sign convention:** POSITIVE inside (union = max). The opposite of ours.
+- **Summary:** A three-axis milling simulator on one CPU. Each linear move of a ball-end or
+  flat-end tool becomes a sampled signed distance field in a sparse narrow-band grid (VDB), and
+  that field is subtracted from the sampled stock field. The accuracy it states is the voxel
+  spacing. It reports running up to about 4.8 times faster than the open-source simulator it
+  compares with, and names a GPU version as future work.
+- **What it means for our design:**
+  - It is the closest published relative of the Phase 2 playback: distance fields for stock and
+    swept tool, combined by a Boolean. The difference is the one we claim. Its fields are samples
+    on a grid, so its accuracy is the grid spacing (0.039 mm in its finest case, at 2048 cells
+    per side and about 2.2 GB of memory). Ours are analytic and carry a bound.
+  - Its time profile says where the work is. Computing distance samples of the swept tool
+    dominates and combining fields is cheap. That supports spending the effort on evaluating and
+    culling swept-tool distances, not on the Boolean.
+  - Linear moves and three axes only.
+- **Brief section 4, verified:** "Boolean operations about 1.4% of runtime. Swept-volume creation
+  is 59.8% of runtime and 94% of that is distance sampling, so about 56% of the total":
+  **confirmed** for the one case the paper profiles (its largest model at 2048 cells per side on
+  a Core i7-4770K). The paper gives 59.8% and, inside it, 94% for distance samples and 6% for
+  storing voxels. The 56% is the product of the two, as the brief says. The earlier "unverified"
+  flag is removed.
+
+#### Kabaldin, Shatagin. Artificial Intelligence and Cyberphysical Machining Systems in Digital Production
+
+- **Venue / year:** Russian Engineering Research 40(4), 2020, 292-296 (translated from Vestnik
+  Mashinostroeniya 2020, No. 1).
+- **Link:** none recorded. The copy was supplied by the user.
+- **File:** `Kabaldin-2020-AIAndCyberphysicalMachining.pdf`
+- **Status:** Read.
+- **Phase it matters for:** None of Phases 1 to 3. Background for Phase 4 at most.
+- **Summary:** A position paper on machine tools as cyber-physical systems: neural-network models
+  for monitoring and adaptive control of cutting, neuromorphic controllers, and a distributed
+  ledger for production data.
+- **What it means for our design:** Nothing for the geometry engine. It has no geometry or
+  distance-field content. Adaptive control and controller firmware are outside the brief's scope.
+- **Brief section 4:** No claim concerns it.
 
 ---
 
 ## Added by Claude
 
-Nine papers found during the reading and the CAD-side searches the brief asked for. Four of them
-could not be downloaded from an open source and are marked "Not read". They are listed because
-the design should not be finalized without them.
+Nine papers found during the first pass. Barbier 2025 and Hart 1996 were retrieved and read in
+the second pass. Dekkers, Saye and Farjana still could not be downloaded from an open source and
+are marked "Not read". They matter for M7 only. Nine more papers, found in the second pass for the
+STEP-first plan, have their own section after this one.
 
 #### Bálint, Valasek, Gergó. Operations on Signed Distance Functions
 
@@ -853,6 +997,7 @@ the design should not be finalized without them.
 - **Link:** https://cyber.bibl.u-szeged.hu/index.php/actcybern/article/view/4004
 - **File:** `Balint-2019-OperationsOnSDFs.pdf`
 - **Status:** Skimmed (the offset theorem, its corollary and the remarks).
+- **Phase it matters for:** Phase 1: P2 (the offset rows of the distance-class table).
 - **Summary:** Proves that subtracting a constant from an exact signed distance function gives an
   exact signed distance function of the offset shape only on the far side of the offset surface,
   and shows by counterexample that it fails on the near side at convex features.
@@ -864,19 +1009,36 @@ the design should not be finalized without them.
 
 #### Barbier, Sanchez, Paris, Michel, Lambert, Boubekeur, Paulin, Thonat. Lipschitz Pruning: Hierarchical Simplification of Primitive-Based SDFs
 
-- **Venue / year:** Computer Graphics Forum 44(2) (Eurographics 2025).
+- **Venue / year:** Computer Graphics Forum 44(2) (Eurographics 2025). Open access (CC BY).
 - **Link:** https://diglib.eg.org/handle/10.1111/cgf70057
-- **File:** `Barbier-2025-LipschitzPruningSlides.pdf` (a talk slide deck with almost no extractable
-  text; the paper itself was not retrieved because the publisher site blocked automated access)
-- **Status:** Not read (publisher abstract and search summaries only).
-- **Why it is listed:** From the abstract, it builds for each region of space a smaller tree that
-  equals the full tree inside that region, using the bounded rate of change of distance fields
-  instead of interval arithmetic, works with smooth operators, and runs on the GPU. That is our
-  per-region simplification with a cheaper test. My reading of the idea, to be confirmed against
-  the paper: a branch of a union can be dropped over a region when its value at the region's
-  centre exceeds the smallest value there by more than twice the region's radius.
-- **Brief section 4:** Would extend the Keeter claim. It is the direct competitor of interval
-  culling for our M2 and M3.
+- **File:** `Barbier-2025-LipschitzPruning.pdf`, retrieved in the second pass.
+  (`Barbier-2025-LipschitzPruningSlides.pdf` is a talk deck with almost no extractable text.)
+- **Status:** Skimmed (the method, the pruning rule, the far-field treatment, the comparison with
+  interval and affine arithmetic, the limitations).
+- **Phase it matters for:** Phase 1: P2 (range rule) and P3 (culling on the GPU). Phase 2: C2.
+- **Summary:** For each cell of a grid hierarchy over a tree of distance primitives joined by
+  Boolean or smooth operators, builds a smaller tree that gives the same value inside the cell.
+  A branch is judged from values at the cell centre and the cell radius, using only the fact that
+  each field changes by at most a known amount per unit length. It runs on the GPU and splits a
+  cell into 4 x 4 x 4 children per level.
+- **What it means for our design:**
+  - It confirms the pruning rule of the architecture from an independent source. For a union, a
+    branch is dropped over a cell when its value at the centre exceeds the smallest value there
+    by more than twice the cell radius times the rate bound. With ranges formed as centre value
+    plus and minus rate times radius, that is our rule "lower bound above the smallest upper
+    bound". The pruned tree gives the same value inside the cell, which is the property the
+    "identical with and without culling" criterion rests on.
+  - It reports that these centre-based bounds prune about as well as interval or affine
+    arithmetic for trees of distance primitives. Consequence for P3: the GPU can form ranges
+    from one point evaluation per leaf plus a rounding margin, and needs interval kernels only
+    where no rate bound exists. The CPU reference keeps both enclosures and intersects them.
+  - It also replaces far-away parts of the tree by a constant. That keeps a lower bound, not the
+    same value. In our terms it may classify cells and step rays, and it may not answer a value
+    query that is reported as certified.
+  - It names sweeps as future work, so the sweep leaves of Phase 2 are not covered by it.
+- **Brief section 4:** Extends the Keeter claim (a simplified expression per region, on the GPU)
+  to distance trees without interval arithmetic. It does not address certified error bounds or
+  identity.
 
 #### Keeter. Implicit kernels for solid modeling
 
@@ -884,6 +1046,8 @@ the design should not be finalized without them.
 - **Link:** https://www.mattkeeter.com/research/kernels.pdf
 - **File:** `Keeter-ImplicitKernelsSolidModeling.pdf`
 - **Status:** Skimmed (slide text only).
+- **Phase it matters for:** Phase 3: M7, and the review of libfive that the brief requires before
+  any external claim.
 - **Sign convention:** Negative inside, same as ours.
 - **Summary:** Design notes for the libfive kernel: shapes are trees of arithmetic operations,
   deduplicated and simplified, flattened into tapes for evaluation, with interval evaluation used
@@ -904,6 +1068,7 @@ the design should not be finalized without them.
 - **Link:** https://www.cs.wustl.edu/~taoju/research/dualContour.pdf
 - **File:** `Ju-2002-DualContouringHermiteData.pdf`
 - **Status:** Skimmed (abstract and method outline).
+- **Phase it matters for:** Phase 1: P4 (meshes for the viewer). Phase 3: M7.
 - **Summary:** Places one mesh vertex per cell at the point that best fits the surface crossings
   and normals found on the cell's edges, which reproduces sharp edges and corners, and extends
   this to adaptive octrees without crack patching.
@@ -920,6 +1085,7 @@ the design should not be finalized without them.
 - **Link:** https://www.graphics.rwth-aachen.de/media/papers/feature1.pdf
 - **File:** `Kobbelt-2001-FeatureSensitiveSurfaceExtraction.pdf`
 - **Status:** Skimmed (abstract and conclusion).
+- **Phase it matters for:** Phase 1: P4 (meshes for the viewer). Phase 3: M7.
 - **Summary:** Extends marching cubes to detect cells that contain a sharp feature from the
   spread of surface normals and to insert an extra vertex on the feature.
 - **What it means for our design:** The alternative to dual contouring for M7. Both need normals
@@ -928,18 +1094,38 @@ the design should not be finalized without them.
 #### Hart. Sphere Tracing: A Geometric Method for the Antialiased Ray Tracing of Implicit Surfaces
 
 - **Venue / year:** The Visual Computer 12 (1996), 527-545.
-- **Link:** https://doi.org/10.1007/s003710050084
-- **Status:** Not read (no open author copy retrieved).
-- **Why it is listed:** It is the origin of treating a function as a "distance bound" with a known
-  Lipschitz constant and of propagating such bounds through operations. It is the classical
-  precedent for our LOWER BOUND class and should be read before the distance-class algebra is
-  frozen.
+- **Link:** https://doi.org/10.1007/s003710050084 (the open copy used is on a university course
+  page, see `sources.tsv`)
+- **File:** `Hart-1996-SphereTracing.pdf`, retrieved in the second pass.
+- **Status:** Skimmed (the definition of distance bounds, the rules for operations and
+  transformations, the primitive list).
+- **Phase it matters for:** Phase 1: P2 (distance-class rules) and P4 (ray casting for picking).
+- **Summary:** Defines a signed distance bound as a function whose magnitude never exceeds the
+  true distance, shows that dividing a function by a bound on its rate of change gives one, gives
+  the rules by which such bounds pass through union, intersection, complement and
+  transformations, and uses them to step along rays safely.
+- **What it means for our design:**
+  - It is the classical precedent for our LOWER BOUND class and for treating an UNKNOWN node with
+    a finite rate bound as usable after dividing by that bound. Its rules for union,
+    intersection, complement and difference agree with our table.
+  - One addition. Uniform scaling by a factor `s` keeps the class when the value is multiplied by
+    `s`. Our table had rigid transforms only. A uniform-scale transform is now listed in the
+    architecture as class-preserving.
+  - One caution. The cone distance it gives does not treat the region nearest the apex
+    separately, so there it is a bound and not the exact distance. Our cone kernel must handle
+    the apex region to declare EXACT, and the P2 kernel tests compare it with brute force.
+  - It does not track the two sides separately and has no certificate. The per-side classes and
+    the witness check remain our own derivation, with Bálint 2019 for offsets and Pei 2026 for
+    the idea of a certificate.
+- **Brief section 4:** No claim concerns it. It supports "min/max composition gives an exact zero
+  surface but only bounds elsewhere".
 
 #### Dekkers, van Overveld, Golsteijn. Combining CSG modeling with soft blending using Lipschitz-based implicit surfaces
 
 - **Venue / year:** The Visual Computer 20(6), 2004, 380-391.
 - **Link:** https://doi.org/10.1007/s00371-002-0198-3
 - **Status:** Not read (abstract via search only).
+- **Phase it matters for:** Phase 3: M7 (blends). Blocks no decision before then.
 - **Why it is listed:** Blends that keep a Lipschitz property would let M7 fillets stay in the
   LOWER BOUND class instead of UNKNOWN.
 
@@ -949,6 +1135,7 @@ the design should not be finalized without them.
 - **Link:** https://doi.org/10.1137/140966290 (repository copy: https://escholarship.org/uc/item/2fj3v12g,
   which refused automated download)
 - **Status:** Not read (abstract via search only).
+- **Phase it matters for:** Phase 3: M7 (mass properties). Blocks no decision before then.
 - **Why it is listed:** Mass properties of implicit solids. It integrates over the inside of an
   implicit surface to high order by reducing to one-dimensional root finding. Our plan is a
   certified but low-order enclosure by interval subdivision. This is the candidate for making the
@@ -959,6 +1146,8 @@ the design should not be finalized without them.
 - **Venue / year:** Alexandria Engineering Journal 57(4), 2018, 2837-2849.
 - **Link:** https://doaj.org/article/bf42fdae16584d0ba2d824137aba6599
 - **Status:** Not read (abstract via search only; publisher download refused).
+- **Phase it matters for:** Phase 3: M7 (naming of split faces). Phase 4: Q1. Blocks no decision
+  before then.
 - **Why it is listed:** "Identity must survive edits" is the persistent-naming problem of
   history-based CAD. In a field graph the primitive that owns a patch is stable by construction.
   What can still split, merge or vanish under an edit is the set of separate patches one
@@ -967,21 +1156,176 @@ the design should not be finalized without them.
 
 ---
 
+## Added by Claude, second pass
+
+Nine papers found for the STEP-first plan, on the topics brief section 11 names. Six further
+additions are still allowed. Read status is stated honestly: four of the nine were not read
+beyond the abstract.
+
+#### Bærentzen, Aanæs. Signed Distance Computation Using the Angle Weighted Pseudonormal
+
+- **Venue / year:** IEEE Transactions on Visualization and Computer Graphics 11(3), 2005, 243-253.
+- **Link:** https://doi.org/10.1109/TVCG.2005.49 (open copy: the university's repository, see
+  `sources.tsv`)
+- **File:** `Baerentzen-2005-AngleWeightedPseudonormal.pdf`
+- **Status:** Skimmed (the theorem, the idea of its proof, the edge and vertex cases).
+- **Phase it matters for:** Phase 1: P2 (the sign of the face-set leaf).
+- **Summary:** For a closed triangle mesh, proves that the sign of the distance at a point is the
+  sign of the dot product between the direction to the closest surface point and a normal chosen
+  by where that closest point lies: the face normal inside a face, the sum of the two face
+  normals on an edge, and at a vertex the sum of the incident face normals weighted by each
+  face's corner angle. It shows that other weightings can give the wrong sign.
+- **What it means for our design:**
+  - This is the basis of the primary sign rule in P2. STEP gives the same information
+    explicitly: which faces meet at each edge and vertex, and their surface normals.
+  - Extension to curved faces, my own argument and to be validated by the P2 tests: the sign
+    depends only on the tangent planes at the closest point, so the rule applies with the face
+    normals taken at the closest point and the corner angles measured between the edge tangents
+    at the vertex.
+  - Known failure case, also to be tested: where two faces meet with opposite normals (a knife
+    edge of the solid) the summed normal vanishes. The leaf must detect this and take the sign
+    from the fallback, or report the sign as not certified.
+- **Brief section 4:** No claim concerns it.
+
+#### Bao, Shen, Wang. Fast and Robust Point Containment Queries on Trimmed Surface
+
+- **Venue / year:** arXiv 2510.25159, 2025.
+- **Link:** https://arxiv.org/abs/2510.25159
+- **File:** `Bao-2025-PointContainmentTrimmedSurface.pdf`
+- **Status:** Skimmed (the parameter-domain method, the periodic case, the tolerance near the
+  boundary).
+- **Phase it matters for:** Phase 1: P2 (the test "is this surface point inside the face") and P5.
+- **Summary:** Decides whether a point of a surface lies inside the trimmed region by computing
+  the winding number of the trimming curves in the surface's parameter domain. Periodic surfaces
+  such as cylinders and tori are handled by unrolling the curves onto the covering plane.
+- **What it means for our design:**
+  - This is the test P2 needs to decide whether a closest point on the untrimmed surface belongs
+    to the face. For our analytic surfaces the common trim curves have exact images in the
+    parameter domain (lines and sinusoids on a cylinder, coordinate lines on a torus), which
+    makes the test cheap.
+  - The paper treats points within a tolerance of the trim boundary as on the boundary. We go
+    one step further, by my own argument: a wrong decision can only happen within a band of
+    width `delta` around the boundary, and then the distance error is at most `delta`, because
+    the boundary edges are always candidates too. So `delta` is added to the reported error
+    bound and no decision near the boundary has to be exact.
+- **Brief section 4:** No claim concerns it.
+
+#### Pujol, Chica. Triangle Influence Supersets for Fast Distance Computation
+
+- **Venue / year:** Computer Graphics Forum 42(6), 2023.
+- **Link:** https://doi.org/10.1111/cgf.14861
+- **File:** `Pujol-2023-TriangleInfluenceSupersets.pdf`
+- **Status:** Skimmed (the structure and the rule for discarding triangles per node).
+- **Phase it matters for:** Phase 1: P3 (per-cell face lists).
+- **Summary:** Stores in each node of an octree the triangles that can be closest for some point
+  of the node, so a distance query reads one short list. A triangle is discarded for a node when
+  another triangle is provably closer for every point of the node.
+- **What it means for our design:** The same structure as our per-cell face list, for meshes. Its
+  discarding test is tighter than comparing one face's lower bound with another's upper bound
+  over the cell, and costs more per test. P3 starts with the bound comparison, which is the
+  value-preserving rule we already have, and keeps this test as a refinement to measure.
+- **Brief section 4:** No claim concerns it.
+
+#### Koch, Matveev, Jiang, Williams and others. ABC: A Big CAD Model Dataset For Geometric Deep Learning
+
+- **Venue / year:** arXiv 1812.06216, 2019.
+- **Link:** https://arxiv.org/abs/1812.06216
+- **File:** `Koch-2019-ABCDataset.pdf`
+- **Status:** Skimmed (keyword check only: where the models come from, the licence statement, the
+  lists of surface and curve types).
+- **Phase it matters for:** Phase 1: P6 (a possible public test corpus).
+- **Why it is listed:** A collection of about a million CAD models taken from a public online CAD
+  service, with exact B-rep geometry. The paper states a permissive licence for the dataset and a
+  copyleft one for its processing code. Before any file is used, the licence of the files must
+  be checked at the source, and they stay out of git in any case. Its statistics on how often
+  each surface type occurs were not read.
+- **Brief section 4:** No claim concerns it.
+
+#### Johnson, Cohen. Distance Extrema for Spline Models Using Tangent Cones
+
+- **Venue / year:** Graphics Interface 2005 (taken from the name of the authors' copy; not checked
+  in the text).
+- **Link:** https://users.cs.utah.edu/~dejohnso/GraphicsInterface2005_splinecones.pdf
+- **File:** `Johnson-2005-DistanceExtremaTangentCones.pdf`
+- **Status:** Skimmed (abstract only).
+- **Phase it matters for:** Phase 1: P5.
+- **Why it is listed:** Finds all local distance extrema from a point to a spline curve or surface
+  by subdividing patches and discarding those whose cone of normals cannot contain the direction
+  to the point. A candidate pruning test for the P5 closest-point search, next to interval
+  bounds.
+- **Brief section 4:** No claim concerns it.
+
+#### Krishnamurthy, Khardekar, McMains, Haller, Elber. Performing Efficient NURBS Modeling Operations on the GPU
+
+- **Venue / year:** IEEE Transactions on Visualization and Computer Graphics 15(4), 2009.
+- **Link:** https://mcmains.me.berkeley.edu/pubs/TVCG09krishnamurthyMcMainsEtAl.pdf
+- **File:** `Krishnamurthy-2009-NURBSModelingOperationsGPU.pdf`
+- **Status:** Skimmed (abstract only).
+- **Phase it matters for:** Phase 1: P5.
+- **Why it is listed:** Evaluating NURBS surfaces and their normals on a GPU, and finding the
+  parameters of a given point. Background for evaluating trimmed B-spline faces on the GPU. A
+  later paper from the same group on minimum distance between NURBS models on the GPU was looked
+  for and no open copy was found.
+- **Brief section 4:** No claim concerns it.
+
+#### Jacobson, Kavan, Sorkine-Hornung. Robust Inside-Outside Segmentation using Generalized Winding Numbers
+
+- **Venue / year:** SIGGRAPH 2013.
+- **Link:** https://igl.ethz.ch/projects/winding-number/
+- **File:** `Jacobson-2013-GeneralizedWindingNumbers.pdf`
+- **Status:** Not read (title page only; what it does is known from the two Spainhour papers).
+- **Phase it matters for:** Phase 1: P2 (the independent sign check).
+- **Why it is listed:** The origin of the generalized winding number as an inside/outside measure
+  that degrades gracefully on meshes with holes and self-intersections. The P2 tests use a
+  winding-number computation as the independent reference for the sign.
+- **Brief section 4:** No claim concerns it.
+
+#### Spainhour, Weiss. Robust Containment Queries over Collections of Trimmed NURBS Surfaces via Generalized Winding Numbers
+
+- **Venue / year:** arXiv 2504.11435 (version 3, February 2026).
+- **Link:** https://arxiv.org/abs/2504.11435
+- **File:** `Spainhour-2025-WindingNumbersTrimmedNURBS.pdf`
+- **Status:** Not read (abstract only).
+- **Phase it matters for:** Phase 1: P2 (sign check and fallback) and P5.
+- **Why it is listed:** The method paper behind Spainhour 2026. From the abstract: the winding
+  number of a trimmed patch is turned into a line integral over the patch boundary and evaluated
+  with adaptive quadrature to a tolerance, so it works on CAD faces directly, without meshing and
+  without needing a watertight model. It is the candidate for the fallback sign on shells that
+  fail validation.
+- **Brief section 4:** No claim concerns it.
+
+#### Karras. Maximizing Parallelism in the Construction of BVHs, Octrees, and k-d Trees
+
+- **Venue / year:** High Performance Graphics 2012.
+- **Link:** https://research.nvidia.com/sites/default/files/pubs/2012-06_Maximizing-Parallelism-in/karras2012hpg_paper.pdf
+- **File:** `Karras-2012-ParallelBVHConstruction.pdf`
+- **Status:** Not read (abstract only).
+- **Phase it matters for:** Phase 1: P3. Phase 2: C2.
+- **Why it is listed:** The standard way to build a bounding volume hierarchy on a GPU, all levels
+  at once from an ordering along a space-filling curve. Our face hierarchy per part is built once
+  on the CPU in P2. This is the reference if P3 or Phase 2 has to build hierarchies on the GPU.
+- **Brief section 4:** No claim concerns it.
+
+---
+
 ## Brief section 4, claim by claim
+
+Claims as worded in brief version 2.
 
 | Claim in the brief | Result |
 |---|---|
 | Sullivan 2012: cusp accuracy near float precision on one CPU core | Confirmed. About 4 nm, read from a rendered depth buffer. Precision type not stated |
 | Sullivan 2012: 25-ray culling differed from a 625-ray reference by up to 2 um | Confirmed. The counts are per direction |
-| Hasegawa 2018: Booleans about 1.4% of runtime, about 56% distance sampling | **Not verified.** Paper not available |
-| Schnös 2021: 18-25x over their own CPU voxel code on roughing | Confirmed, with context: a Tesla V100 against sequential CPU code; under 2x on a laptop GPU |
+| Hasegawa 2018: Boolean operations about 1.4% of runtime; swept-volume creation 59.8%, of which 94% is distance sampling, so about 56% of the total | Confirmed for the one case the paper profiles (2048 cells per side, one CPU). The 56% is derived, as the brief says |
+| Schnös 2021: about 25x (big tool) and 18x (small tool) on a Tesla V100 over sequential CPU code; about 1.8x on a laptop GPU; 0.66x on one small part | Confirmed against the paper's two timing tables. The times give 62.54 s / 2.55 s = 24.5, 34.61 s / 1.82 s = 19.0 (the paper's text says about 18), 62.54 s / 33.99 s = 1.8 and 0.40 s / 0.61 s = 0.66 |
 | Kurfess/Saldana GPU voxel CAM uses 5-axis accessibility maps | Confirmed (Kurfess 2018) |
 | Keeter MPR: intervals over a hierarchy with a per-region expression; C0 only; no distance exactness | Confirmed |
 | Pei 2026: per-query certificates that can return Unknown; proves hard union only | Confirmed |
+| B-rep to field: BR-DF is approximate and ML-focused; the winding-number paper addresses inside/outside; neither gives certified distance | Confirmed for both (Zhang 2025, Spainhour 2026). Exact distance to trimmed analytic faces is our own work |
 | libfive and nTop: what they do for error bounds and persistent identity | Partly checked. Nothing found for either. Evidence is weak, see the Keeter slides entry |
 | R-functions give smoother Booleans with guaranteed differential properties | Confirmed (Shapiro 2007). The "notes" file is the Acta Numerica survey itself |
 | Constant-engagement toolpaths only in 2D/2.5D (Ibaraki, Jacso) | Confirmed for both papers |
-| Volumetric field-based subtractive toolpaths are not established | **Narrow it.** Dutta 2025 shows field-based 5-axis roughing layers, sampled and without guarantees or engagement control |
+| Dutta 2025 shows sampled, unguaranteed field-based 5-axis roughing layers; volumetric toolpaths with certified bounds or engagement control are not established in the sources found | Agrees with the reading. This is the narrower wording the first pass asked for |
 | PARC: C-space accessibility by FFT convolution on voxels | Confirmed |
 | PARC: A*/IDA* over Boolean plans | Confirmed across two papers: A* in the 2018 paper, IDA* in Harabin and Behandish 2022 |
 | No distance-field CMM prior work was found | Nothing in the listed papers contradicts it. No further search was done |

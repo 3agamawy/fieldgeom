@@ -44,3 +44,19 @@ Ju-2002-DualContouringHermiteData.pdf	https://www.cs.wustl.edu/~taoju/research/d
 Kobbelt-2001-FeatureSensitiveSurfaceExtraction.pdf	https://www.graphics.rwth-aachen.de/media/papers/feature1.pdf
 Keeter-ImplicitKernelsSolidModeling.pdf	https://www.mattkeeter.com/research/kernels.pdf
 Barbier-2025-LipschitzPruningSlides.pdf	https://projet.liris.cnrs.fr/origami/topics/gdl/gdl_talk_59/LipschitzPruning.pdf
+# Retrieved in the second pass (brief version 2, section 11)
+Hart-1996-SphereTracing.pdf	https://graphics.stanford.edu/courses/cs348b-20-spring-content/uploads/hart.pdf
+Barbier-2025-LipschitzPruning.pdf	https://diglib.eg.org/bitstreams/d7139fe4-fb28-4a06-8011-c813fa4d59b5/download
+# Supplied by the user. The links are paywalled publisher pages and will not download; they record where each paper is published
+Hasegawa-2018-InteractiveCNCSimulationDistanceFields.pdf	https://doi.org/10.1080/0951192X.2018.1481298
+Kabaldin-2020-AIAndCyberphysicalMachining.pdf	https://doi.org/10.3103/S1068798X20040115
+# Added by Claude, second pass
+Baerentzen-2005-AngleWeightedPseudonormal.pdf	https://backend.orbit.dtu.dk/ws/portalfiles/portal/3977815/B_rentzen.pdf
+Bao-2025-PointContainmentTrimmedSurface.pdf	https://arxiv.org/pdf/2510.25159
+Pujol-2023-TriangleInfluenceSupersets.pdf	https://diglib.eg.org/bitstream/handle/10.1111/cgf14861/v42i6_40_14861.pdf
+Koch-2019-ABCDataset.pdf	https://arxiv.org/pdf/1812.06216
+Johnson-2005-DistanceExtremaTangentCones.pdf	https://users.cs.utah.edu/~dejohnso/GraphicsInterface2005_splinecones.pdf
+Krishnamurthy-2009-NURBSModelingOperationsGPU.pdf	https://mcmains.me.berkeley.edu/pubs/TVCG09krishnamurthyMcMainsEtAl.pdf
+Jacobson-2013-GeneralizedWindingNumbers.pdf	https://igl.ethz.ch/projects/winding-number/robust-inside-outside-segmentation-using-generalized-winding-numbers-siggraph-2013-jacobson-et-al.pdf
+Spainhour-2025-WindingNumbersTrimmedNURBS.pdf	https://arxiv.org/pdf/2504.11435
+Karras-2012-ParallelBVHConstruction.pdf	https://research.nvidia.com/sites/default/files/pubs/2012-06_Maximizing-Parallelism-in/karras2012hpg_paper.pdf
