@@ -142,7 +142,7 @@ std::uint32_t Reader::curve(Inst edge) {
     use(c);
     c = inner;
   }
-  if (built_stamp_[c] == stamp_) return built_[c];
+  if (std::uint32_t known = 0; built(c, 'c', known)) return known;
   const std::string edge_text = "edge #" + std::to_string(id(edge));
   brep::Curve out;
   out.source = src(c);
@@ -241,15 +241,14 @@ std::uint32_t Reader::curve(Inst edge) {
   if (!brep::is_exact(out.kind)) out.frame = Frame3{};
   part_->model.curves.push_back(out);
   const auto index = static_cast<std::uint32_t>(part_->model.curves.size() - 1);
-  built_[c] = index;
-  built_stamp_[c] = stamp_;
+  remember(c, 'c', index);
   return index;
 }
 
 std::uint32_t Reader::surface(Inst face) {
   const Inst s = follow(face, a_.face_geometry, kNoSurface);
   if (s == kNoInst) return placeholder_surface(brep::SurfaceKind::Unsupported, kNoInst);
-  if (built_stamp_[s] == stamp_) return built_[s];
+  if (std::uint32_t known = 0; built(s, 's', known)) return known;
   const std::string face_text = "face #" + std::to_string(id(face));
   brep::Surface out;
   out.source = src(s);
@@ -344,8 +343,7 @@ std::uint32_t Reader::surface(Inst face) {
   if (!brep::is_exact(out.kind)) out.frame = Frame3{};
   part_->model.surfaces.push_back(out);
   const auto index = static_cast<std::uint32_t>(part_->model.surfaces.size() - 1);
-  built_[s] = index;
-  built_stamp_[s] = stamp_;
+  remember(s, 's', index);
   return index;
 }
 

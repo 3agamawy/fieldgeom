@@ -18,7 +18,7 @@ constexpr std::string_view kNoSolid = "the solid is not part of the result";
 }  // namespace
 
 std::uint32_t Reader::vertex(Inst v) {
-  if (built_stamp_[v] == stamp_) return built_[v];
+  if (std::uint32_t known = 0; built(v, 'v', known)) return known;
   std::uint32_t result = kFailed;
   if (!is(v, Ent::VERTEX_POINT)) {
     diag(Severity::Error, "step.unexpected_type", v,
@@ -38,8 +38,7 @@ std::uint32_t Reader::vertex(Inst v) {
       use(v);
     }
   }
-  built_[v] = result;
-  built_stamp_[v] = stamp_;
+  remember(v, 'v', result);
   return result;
 }
 
@@ -85,7 +84,7 @@ void Reader::set_range(brep::Edge& e, Inst inst) {
 }
 
 std::uint32_t Reader::edge(Inst e) {
-  if (built_stamp_[e] == stamp_) return built_[e];
+  if (std::uint32_t known = 0; built(e, 'e', known)) return known;
   std::uint32_t result = kFailed;
   if (!is(e, Ent::EDGE_CURVE)) {
     diag(Severity::Error, "step.unexpected_type", e,
@@ -117,8 +116,7 @@ std::uint32_t Reader::edge(Inst e) {
       }
     }
   }
-  built_[e] = result;
-  built_stamp_[e] = stamp_;
+  remember(e, 'e', result);
   return result;
 }
 

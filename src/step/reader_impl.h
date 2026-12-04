@@ -211,6 +211,19 @@ class Reader {
   const Context* ctx_ = nullptr;
   std::vector<std::uint32_t> built_;
   std::vector<std::uint32_t> built_stamp_;
+  // What the entry was built as: 'v'ertex, 'e'dge, 'c'urve or 's'urface. A damaged file can use
+  // one instance in two of these places, and an index into one list must never serve another.
+  std::vector<char> built_as_;
+  bool built(Inst i, char as, std::uint32_t& index) const {
+    if (built_stamp_[i] != stamp_ || built_as_[i] != as) return false;
+    index = built_[i];
+    return true;
+  }
+  void remember(Inst i, char as, std::uint32_t index) {
+    built_[i] = index;
+    built_stamp_[i] = stamp_;
+    built_as_[i] = as;
+  }
   std::uint32_t stamp_ = 0;
 
   std::vector<RepInfo> reps_;

@@ -12,7 +12,7 @@ FetchContent_Declare(
 FetchContent_MakeAvailable(googletest)
 
 add_executable(fg_tests smoke_test.cpp core_test.cpp part21_test.cpp reader_test.cpp
-                        real_files_test.cpp)
+                        reader_fuzz_test.cpp real_files_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom GTest::gtest_main)
 target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)
 target_compile_definitions(

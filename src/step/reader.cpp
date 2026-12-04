@@ -121,6 +121,7 @@ Reader::Reader(const ExchangeFile& file, io::ImportResult& out, JobContext& job)
   state_.assign(n, State::Unseen);
   built_.assign(n, 0);
   built_stamp_.assign(n, 0);
+  built_as_.assign(n, 0);
   work_limit_ = file.values.size() + 1024;
 }
 
