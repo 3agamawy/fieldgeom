@@ -3,16 +3,19 @@
 Status of the work authorized by `PROJECT_BRIEF.md` (version 2, STEP first).
 Legend: `[x]` done, `[~]` in progress, `[ ]` not started, `[!]` blocked or needs the user.
 
-**Current state (2026-12-03): GATE 0 passed, P1 in progress.** The GATE 0 documents are complete and
-committed. You wrote "approved", which I read as approval of the architecture and of the P1 and P2
-pass criteria (`DECISIONS.md` U15, `OPEN_QUESTIONS.md` A4).
+**Current state (2026-12-03): step 1 is done. Stopped at GATE S1 (hard).** P1 passes its twelve
+criteria (`reports/P1.md`), and `fg view` has written a page for each of the 37 public files under
+`out/view/` (start at `out/view/index.html`). Nothing of step 2 has been started, and nothing will
+be until you say explicitly to start step 2.
 
-**Order and scope now follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard
-GATE S1, where you check the views and `samples/step/` before anything of step 2 starts. Where it
-differs from the Phase 1 list below, `COST_PLAN.md` wins.
+**Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
+where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
+from the Phase 1 list below, `COST_PLAN.md` wins.
 
 ## Waiting on you
 
+- [!] GATE S1: look at the views, then say whether to start step 2
+- [!] B-spline edge curves before P5? (A3, now with numbers.) Open CASCADE in tests only? (A5)
 - [!] Three real STEP files in `samples/step/` (question A1). The folder is empty
 - [!] Which CAD systems and exporters your customers use (A2)
 - [!] CUDA install, needed before P3 (B1). Node.js install, needed before P4 (B2)
@@ -40,24 +43,25 @@ None of these blocks P1 or P2.
 ## Phase 1: STEP in, SDF engine, see it
 
 - [x] P0. Repository, build, test runner, benchmark harness (was M0)
-- [~] P1. STEP reader (`specs/P1.md`)
+- [x] P1. STEP reader (`specs/P1.md`). Report: `reports/P1.md`
   - [x] P1.0 Verify the public format sources and the terms of public sample files. Entity table
     checked against four public schema files: 135 entities, no mismatch
   - [x] P1.1 Core additions (vectors, frames, diagnostics, job context), B-rep data model, byte
     sources. The importer interface itself comes with the reader (P1.6)
   - [x] P1.2 Exchange-file parser, tests first
-  - [ ] P1.3 Damaged-input and random-corruption tests
-  - [ ] P1.4 Test-file generator and the generated models
-  - [ ] P1.5 Units and contexts
-  - [ ] P1.6 Geometry and topology into `brep::Model`
-  - [ ] P1.7 Validation and measured tolerance
-  - [ ] P1.8 Assemblies
-  - [ ] P1.9 Census, accounting, diagnostics
-  - [ ] P1.10 Engine facade, importer registry, import as a job
-  - [ ] P1.11 `fg inspect` and its stored reports
-  - [ ] P1.12 Real files where available, and the P1 report
-  - [ ] P1.13 `fg view`: 3D edge outline beside the inspect report (`COST_PLAN.md`, "The view")
-- [ ] GATE S1 (hard). You check the views and `samples/step/`. Step 2 starts only when you say so
+  - [x] P1.3 Damaged-input and random-corruption tests
+  - [x] P1.4 Test-file generator and the generated models (38 files)
+  - [x] P1.5 Units and contexts
+  - [x] P1.6 Geometry and topology into `brep::Model`. B-spline edge curves are read as data for
+    drawing and measuring. B-spline surfaces wait for P5
+  - [x] P1.7 Validation and measured tolerance
+  - [x] P1.8 Assemblies
+  - [x] P1.9 Census, accounting, diagnostics
+  - [x] P1.10 Engine facade, importer registry, import as a job
+  - [x] P1.11 `fg inspect` and its stored reports, with bounding boxes in mm
+  - [x] P1.12 Real files: the 37 public files. None of yours yet (`samples/step/` is empty)
+  - [x] P1.13 `fg view`: 3D edge outline beside the inspect report (`COST_PLAN.md`, "The view")
+- [!] GATE S1 (hard). You check the views and `samples/step/`. Step 2 starts only when you say so
 - [ ] P2. B-rep to field, CPU float64 reference (`specs/P2.md`), slimmed per `COST_PLAN.md`, with
   the slice layers of the view
 - [!] P3. GPU evaluation. Needs the CUDA install approved first

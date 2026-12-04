@@ -35,13 +35,33 @@ its surface is a plain cylinder. A hole drilled across a cylinder is the usual e
   surfaces.
 - No, keep the brief's order: less work before the viewer, and such parts show "unknown" regions
   in P4 until P5.
-- Recommendation: decide after P1, when the census of real files shows how common these edges are.
-  I will bring the numbers.
+- The numbers, measured on the 37 public files on 2026-12-03 (`reports/P1.md`): 9.2% of the edges
+  are B-splines and 22 of the 37 files have some. 1,478 of 7,987 faces (18.5%) are not exact yet.
+  Only 228 of those lie on a B-spline surface: the other 1,250 (15.7% of all faces) are planes,
+  cylinders and the like that merely have a B-spline edge.
+- Recommendation now: yes. Edge curves alone would make about five in six of the not-exact faces
+  exact, and the reader already reads their data (for drawing). It is your decision at GATE S1,
+  because it adds work to step 2 or 3. I have not estimated that work yet.
 
 **A4. What your "approved" covers.** You wrote "approved" while the GATE 0 documents were being
 finished. I read it as approval of `ARCHITECTURE.md` and of the pass criteria in `specs/P1.md` and
 `specs/P2.md`, and I started P1. It does not cover anything the brief reserves for a separate ask
 (B1, B2 below, and the Phase 4 roadmap). If you meant less, tell me and I stop.
+
+**A5. An independent check against Open CASCADE, in tests only?** Raised again at GATE S1, as
+`COST_PLAN.md` asks. Today nothing but my own generator and my own eyes checks the reader: the
+generated files prove it agrees with my reading of the format, and the views of the real files look
+right, but no second program has confirmed a number in them (`reports/P1.md`).
+
+- What it would be: a test-only tool that reads the same files with Open CASCADE and compares
+  bounding boxes, volumes, face counts and, in step 2, distances at sample points. It never ships
+  and the product never links it.
+- Yes: errors of mine that look plausible get caught. Estimated at $90 to $155, mostly in step 2.
+  It changes the brief's rule "do not use OpenCascade", so it needs your explicit yes, and it means
+  installing it (LGPL with an exception, used here as a separate test tool only).
+- No: the brief stays as it is. Real files remain checked by eye and by the files you add (A1).
+- Recommendation: yes, for tests only. A reader that only its author has checked is the largest
+  risk left in P1.
 
 ## B. Needed before a later item can start
 
@@ -126,6 +146,10 @@ exporting system (question A2). I will report what your files contain after P6.
 - Terms of use for the forum's test-round files found in the STEPcode repository. None are stated.
   They are used for local reading tests only and are not redistributed.
 - Which CAD system wrote each NIST file. NIST removed that information from the files.
+- The rule for the knots of B-spline curves that are written without them (uniform, quasi-uniform
+  and Bezier forms). The public schema files name the forms and do not contain the rule. The reader
+  follows my understanding of it. 31 such curves occur in the public samples, all in one file,
+  and its view looks right.
 
 **D2. Five reference papers are still missing** (Dekkers 2004, Saye 2015, Farjana 2018, Van Hook
 1986, the Kurfess slide deck). Each was retried once. **None blocks a decision in Phase 1 or
