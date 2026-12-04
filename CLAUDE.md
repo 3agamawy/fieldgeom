@@ -88,6 +88,10 @@ are in `docs/TASKS.md`.
   EXPRESS schemas and sample files, and list anything that could not be obtained in
   `docs/OPEN_QUESTIONS.md`.
 - Verify the license of sample STEP files before using them. `samples/` is never committed.
+- The user's own STEP files (in `samples/step/`) are private and secret. They, and anything made
+  from them (reports, view pages, pictures), stay on this computer only: never committed, pushed or
+  sent to any service. Write nothing about the parts into the repo (no file names, sizes, shapes,
+  counts or writing system). `docs/DECISIONS.md`, U16.
 - Reference PDFs live in `docs/refs/` and are never committed. Never copy their text or figures into
   code or docs. Download from open sources only, never from shadow libraries.
 - Keep the spatial structure, the swept-volume method and all GPU code behind interfaces.

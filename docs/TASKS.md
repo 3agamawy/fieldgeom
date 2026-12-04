@@ -8,6 +8,11 @@ criteria (`reports/P1.md`), and `fg view` has written a page for each of the 37 
 `out/view/` (start at `out/view/index.html`). Nothing of step 2 has been started, and nothing will
 be until you say explicitly to start step 2.
 
+**2026-12-04:** your first two STEP files are in `samples/step/`. Both were read without an error,
+and their views are among the pages under `out/view/` (39 files now). They are private and secret:
+the files and everything made from them stay on this computer only (`DECISIONS.md`, U16; `samples/`
+and `out/` are ignored by git). Still stopped at GATE S1.
+
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
 from the Phase 1 list below, `COST_PLAN.md` wins.
@@ -16,8 +21,9 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 
 - [!] GATE S1: look at the views, then say whether to start step 2
 - [!] B-spline edge curves before P5? (A3, now with numbers.) Open CASCADE in tests only? (A5)
-- [!] Three real STEP files in `samples/step/` (question A1). The folder is empty
-- [!] Which CAD systems and exporters your customers use (A2)
+- [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
+  without an error. Still wanted: a part with freeform surfaces
+- [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
 - [!] CUDA install, needed before P3 (B1). Node.js install, needed before P4 (B2)
 
 None of these blocks P1 or P2.
@@ -59,7 +65,7 @@ None of these blocks P1 or P2.
   - [x] P1.9 Census, accounting, diagnostics
   - [x] P1.10 Engine facade, importer registry, import as a job
   - [x] P1.11 `fg inspect` and its stored reports, with bounding boxes in mm
-  - [x] P1.12 Real files: the 37 public files. None of yours yet (`samples/step/` is empty)
+  - [x] P1.12 Real files: the 37 public files and, since 2026-12-04, two of yours
   - [x] P1.13 `fg view`: 3D edge outline beside the inspect report (`COST_PLAN.md`, "The view")
 - [!] GATE S1 (hard). You check the views and `samples/step/`. Step 2 starts only when you say so
 - [ ] P2. B-rep to field, CPU float64 reference (`specs/P2.md`), slimmed per `COST_PLAN.md`, with

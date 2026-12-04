@@ -6,16 +6,15 @@ section 10) answered have been removed. The decisions are recorded in `DECISIONS
 
 ## A. Affecting Phase 1 results now
 
-**A1. Three real STEP files.** `samples/step/` is empty. Please put three files there: a prismatic
-part (flat faces and holes), a part with fillets and chamfers, and a part with freeform surfaces.
+**A1. One more real STEP file: a part with freeform surfaces.** Three files were asked for in
+`samples/step/`. Two of yours arrived on 2026-12-04, and both were read without an error.
 
-- What for: the test files I generate prove the reader agrees with my reading of the format. Only
-  files from real CAD systems prove it agrees with them.
-- With them: P1 and P2 are tested on your geometry, and `fg inspect` tells us at once which
-  entities your files use.
-- Without them: I proceed on generated files and on public test files whose terms allow it, and
-  the P1 and P2 reports open with "passed on synthetic files only".
-- The files stay on this machine. `samples/` is ignored by git.
+- Still wanted: a part with freeform surfaces. Without one, P5 (freeform faces) is tested on
+  public files only.
+- What real files are for: the test files I generate prove the reader agrees with my reading of the
+  format. Only files from real CAD systems prove it agrees with them.
+- Your files are private and secret (`DECISIONS.md`, U16). They stay on this computer only:
+  `samples/` is ignored by git, and nothing about the parts is written into this repository.
 
 **A2. Which CAD systems and STEP exporters do your customers use?** Systems differ in how they
 write seams, units, assemblies and tolerances, and in which STEP flavour they export (AP203, AP214
@@ -25,6 +24,8 @@ or AP242).
   for.
 - The sample files answer most of it. Each STEP file names the system that wrote it, and
   `fg inspect` prints that. A list from you covers the systems you have no file from yet.
+- Your first two files (2026-12-04) name one system. It is not recorded here, because the files
+  are private (`DECISIONS.md`, U16). A list from you is what answers this question in the repo.
 
 **A3. Should B-spline edge curves be handled before P5?** The brief puts all B-spline geometry in
 P5. Until then a face with a B-spline edge is "bound-only" (architecture section 4.6), even when
