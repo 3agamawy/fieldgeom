@@ -100,7 +100,7 @@ All eleven interactives, with their explanations, are on one page:
 What it does not do yet: there is no distance field, faces on B-spline surfaces are counted and
 reported but not converted, and no independent reader has cross-checked the results.
 
-Measured in December 2026, with details in [`docs/reports/P1.md`](docs/reports/P1.md): 183 tests
+Measured in December 2026, with details in [`docs/reports/P1.md`](docs/reports/P1.md): 184 tests
 pass with MSVC and with clang-cl. The reader loads 37 public sample files (NIST and STEPcode test
 files, which are not part of this repository) with 0 errors and 2,606 warnings: 42 solids, all
 closed, 7,987 faces and 19,265 edges, the slowest file in 0.12 s. One of the files holds only

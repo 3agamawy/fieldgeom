@@ -73,7 +73,7 @@ int inspect(const std::vector<std::string>& args, std::string& out, std::string&
 struct Viewed {
   std::string file;    // as given
   std::string page;    // the page's file name, empty when none was written
-  std::string status;  // "loaded", "partly", "failed"
+  std::string status;  // "loaded", "partly", "no solid", "failed" (could not be read or written)
   std::string note;    // what was left out, or why it failed
   std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
   std::uint64_t spline_edges = 0, faces_not_exact = 0, errors = 0, warnings = 0;
@@ -87,7 +87,7 @@ std::string index_page(const std::vector<Viewed>& rows) {
       "margin:24px}table{border-collapse:collapse}td,th{padding:4px 14px 4px 0;text-align:left;"
       "border-bottom:1px solid #2c323c;vertical-align:top}th{color:#8e97a6;font-weight:500}"
       "td.n{text-align:right}a{color:#6cb6ff}.loaded{color:#63d297}.partly{color:#f2c14e}"
-      ".failed{color:#ff6b6b}.dim{color:#8e97a6}</style></head><body>\n"
+      ".failed,.nosolid{color:#ff6b6b}.dim{color:#8e97a6}</style></head><body>\n"
       "<h1 style=\"font-size:18px\">Models read by fieldgeom</h1>\n"
       "<p class=\"dim\">One page per model: its edges in 3D and the inspection report. "
       "\"partly\" says what was left out.</p>\n<table>\n"
@@ -96,9 +96,11 @@ std::string index_page(const std::vector<Viewed>& rows) {
       "<th>Errors</th><th>Warnings</th><th>Left out, or why it failed</th></tr>\n";
   for (const Viewed& v : rows) {
     const std::string name = html_text(std::filesystem::path(v.file).filename().string());
+    std::string css = v.status;  // the class that colours it: "no solid" is "nosolid"
+    std::erase(css, ' ');
     h += "<tr><td>" +
          (v.page.empty() ? name : "<a href=\"" + html_text(v.page) + "\">" + name + "</a>") +
-         "</td><td class=\"" + v.status + "\">" + v.status + "</td>";
+         "</td><td class=\"" + css + "\">" + v.status + "</td>";
     for (const std::uint64_t n : {v.parts, v.solids, v.faces, v.faces_not_exact, v.edges,
                                   v.spline_edges, v.not_drawn, v.errors, v.warnings}) {
       h += "<td class=\"n\">" + std::to_string(n) + "</td>";
@@ -217,7 +219,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     }
     if (!stats.instances_complete) add("more placed parts than the page holds");
     if (!r.file.complete) add("the file is not complete");
-    v.status = v.solids == 0 ? "failed" : v.note.empty() ? "loaded" : "partly";
+    // A file without a solid was read: that is not a failure of the reader, and is not called one.
+    v.status = v.solids == 0 ? "no solid" : v.note.empty() ? "loaded" : "partly";
     if (v.errors != 0 && code == 0) code = 2;
     if (v.solids == 0) code = 1;
     out += file + ": " + v.status + " -> " + target.generic_string() + "  (" +

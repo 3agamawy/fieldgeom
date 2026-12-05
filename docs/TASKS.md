@@ -13,6 +13,11 @@ and their views are among the pages under `out/view/` (39 files now). They are p
 the files and everything made from them stay on this computer only (`DECISIONS.md`, U16; `samples/`
 and `out/` are ignored by git). Still stopped at GATE S1.
 
+**2026-12-04, from your check of the views:** on the index page a file that holds no solid is now
+called "no solid" instead of "failed" (`DECISIONS.md`, U17). "Partly" means that the solid is
+complete and that other content of the file was reported and not converted. Neither is a failed
+test: all 184 tests pass with both compilers. Still stopped at GATE S1.
+
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
 from the Phase 1 list below, `COST_PLAN.md` wins.

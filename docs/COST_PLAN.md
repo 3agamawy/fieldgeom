@@ -66,7 +66,7 @@ rule in `PROJECT_BRIEF.md` section 9 that P1 to P6 run without waiting does not 
 
 Besides the usual stop report, the gate report lists:
 1. Every file in `samples/step/` and every public sample, with the path of its view and whether it
-   loaded, partly loaded (and what was left out) or failed.
+   loaded, partly loaded (and what was left out), holds no solid, or failed.
 2. How to open the views. Claude can open them in the browser pane when asked.
 
 What the user checks:

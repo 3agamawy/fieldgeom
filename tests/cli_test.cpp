@@ -143,6 +143,34 @@ TEST(Cli, ViewWritesOnePagePerModelAndAnIndex) {
   EXPECT_FALSE(fs::exists(single / "index.html"));
 }
 
+TEST(Cli, ViewCallsAFileWithoutASolidNoSolidAndNotFailed) {
+  // A file that is read in good order and holds no solid: one line and nothing else.
+  const fs::path in = fresh_folder("no_solid_in");
+  fs::create_directories(in);
+  const fs::path file = in / "line_only.stp";
+  {
+    std::ofstream stream(file, std::ios::binary);
+    stream << "ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION((''),'2;1');\n"
+              "FILE_NAME('line_only.stp','2026-12-04T00:00:00',(''),(''),'','','');\n"
+              "FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));\nENDSEC;\nDATA;\n"
+              "#1=CARTESIAN_POINT('',(0.,0.,0.));\n#2=DIRECTION('',(1.,0.,0.));\n"
+              "#3=VECTOR('',#2,10.);\n#4=LINE('',#1,#3);\nENDSEC;\nEND-ISO-10303-21;\n";
+  }
+  const fs::path dir = fresh_folder("no_solid");
+  const Ran r = run({"view", file.string(), data("box.stp"), "--out", dir.string()});
+  EXPECT_EQ(r.code, 1) << "no solid was read";
+  // Nothing went wrong in reading it, so it is not called a failure.
+  EXPECT_NE(r.out.find("line_only.stp: no solid -> "), std::string::npos) << r.out;
+  EXPECT_EQ(r.out.find("failed"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("(0 edges, 0 not drawn, 0 errors, 0 warnings)"), std::string::npos) << r.out;
+
+  const std::string index = read_file(dir / "index.html");
+  EXPECT_NE(index.find("<td class=\"nosolid\">no solid</td>"), std::string::npos) << index;
+  EXPECT_NE(index.find("no solid was read"), std::string::npos) << index;
+  // It keeps the colour of "failed".
+  EXPECT_NE(index.find(".failed,.nosolid{color:#ff6b6b}"), std::string::npos) << index;
+}
+
 TEST(View, ThePageHoldsTheReportAndTheEdges) {
   std::string bytes = read_file(data("box_bspline.stp"));
   const fg::io::ImportResult r = fg::step::read(bytes, "box_bspline.stp", fg::null_job_context());
