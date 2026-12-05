@@ -245,6 +245,7 @@ errors, and 1 when it could not be read at all.
 | `tools/` | build script and helper scripts, including the STEP test-file generator |
 | `docs/` | architecture, specifications, reports, decisions, open questions, task list |
 | `docs/interactives/` | the interactive explainer pages shown above, and their pictures |
+| `research/references/` | the list of the papers the design draws on, each with a link to where it can be read; the PDF files themselves are not in the repository |
 
 ## Documents
 

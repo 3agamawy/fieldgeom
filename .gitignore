@@ -48,6 +48,7 @@ Thumbs.db
 # Reference PDFs stay local only (see docs/refs/READING_LIST.md)
 docs/refs/*.pdf
 docs/refs/**/*.pdf
+research/references/*.pdf
 
 # The user's sample CAD files stay local only (licences unverified, may be confidential)
 /samples/
