@@ -70,7 +70,7 @@ Two consequences of decisions already made, stated here so they are not a surpri
 | Step | Delivers | Needs |
 |---|---|---|
 | Q4.1 Views and sections | projected views with visible and hidden edges, sections with hatching | M5 curve tracing for edges and silhouettes. M7 meshing with identity |
-| Q4.2 Dimensions and annotations | dimensions attached to faces and edges, following the model through edits | `PatchId` and `FeatureRef`. M7 naming of split faces |
+| Q4.2 Dimensions and annotations | dimensions attached to faces and edges, following the model through edits | `PatchId` and `ElementRef`. M7 naming of split faces |
 | Q4.3 Drawing output | DXF and PDF | exporter plugins |
 | Q4.4 DXF, DWG and PDF import | 2D geometry brought into sketches | importer plugins. **Third-party readers for DWG and PDF carry licences that must be checked before any is considered** |
 
@@ -102,7 +102,7 @@ is built and expensive to add afterwards.
 | P2 | Every result carries a `PatchId`. Each imported solid has a face table with a geometric signature. The graph has a canonical text form | Q1.3 face selection, Q2.3 target faces, Q4.2, Q5.1 |
 | P2 | Selections are stored in the project as lists of `PatchId`, not as screen state | Q2.3, Q4.2, Q5.1 |
 | P3 | Nothing above the backend interface knows which GPU technology is used. Cache builds are jobs and can be cancelled | every option for where the GPU runs |
-| P4 | The service protocol is versioned from its first release. Picking returns `PatchId` and `FeatureRef`. Meshes carry patch ids. The UI keeps no model state of its own | the Q1 to Q5 front ends |
+| P4 | The service protocol is versioned from its first release. Picking returns `PatchId` and `ElementRef`. Meshes carry patch ids. The UI keeps no model state of its own | the Q1 to Q5 front ends |
 | P5 | B-spline faces become evaluated faces, so real parts are complete | Q2 on real customer parts |
 | P6 | The census of your real files, and the data needed to match faces between two exports of the same part | Q1.5, re-import of revised designs under existing toolpaths |
 | C1, C2 | A sweep is a leaf with the move index as its instance. Cells record the first move that cut them | Q2.4, Q3.3 |
@@ -119,7 +119,7 @@ Sketches of what the project file will hold. Field names are indicative. The fir
 project model (parts, assemblies, resources, graph) is in the architecture, section 12.4.
 
 ```
-Selection      id, name, items: [ PatchId, optional FeatureRef ]
+Selection      id, name, items: [ PatchId, optional ElementRef ]
 
 Sketch         id, plane (frame), entities: [ line | arc | circle, by parameter ids ],
                constraints: [ kind, entity refs, optional dimension parameter ],
@@ -137,7 +137,7 @@ Machine        id, name, axes: [ name, linear | rotary, direction, limits, paren
                links: [ axis, solid (NodeId) ], tool-side chain, table-side chain
 
 Drawing        id, sheets: [ size, views: [ model revision, direction, scale, section plane ],
-               dimensions: [ kind, references (PatchId, FeatureRef), placement ] ]
+               dimensions: [ kind, references (PatchId, ElementRef), placement ] ]
 
 InspectionPlan id, target, items: [ Selection, characteristic, nominal, tolerance ],
                probe (radius, stylus), points: [ position, approach direction, PatchId ]

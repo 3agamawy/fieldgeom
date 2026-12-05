@@ -24,6 +24,24 @@ The hours and costs below are estimates, not measurements.
 
 Total: 14.5 to 26 hours, about $377 to $676 (before the view moved forward: $338 to $598).
 
+**Changed on 2026-12-05** (`DECISIONS.md`, U18 to U20). GATE S1 is open. Step 2 grows and is built
+in three parts with a cost line after each, and a new step follows it:
+
+| Step | Deliverable | Est. hours | Est. cost |
+|---|---|---|---|
+| 2a | Step 2 as above | 7-12 | $182-312 |
+| 2b | Fields without STEP (`specs/P2.md`, section 9) | 0.5-1 | $13-26 |
+| 2c | Feature layer with datums, face names and status (same section) | 3.5-6.5 | $91-169 |
+| 2d | B-spline edge curves, behind its own gate; then raise A5 again | 2-4 | $52-104 |
+
+Steps 2a to 2c: 11 to 19.5 hours, about $286 to $507 at $26 an hour (given in chat as $275 to $490,
+at $25). Steps 2a to 4, with 2d: 18.5 to 33.5 hours, about $481 to $871. All of these are
+estimates. The hourly rate was measured on Fable 5.2 only, and step 1 came in below its estimate.
+
+Later, as their own steps and after step 4 unless you say otherwise: commands that design features
+from primitives (3-6 h), recognising features on imported parts (8-15 h, plus 3-6 h for features
+that interact), fillets, shells, patterns, drafts and threads (M7, 10-20 h).
+
 **The view (`fg view`):**
 - One self-contained HTML file per model, written under `out/view/`, which git ignores because the
   file holds the geometry of the sample files. It works offline: plain WebGL and JavaScript inside

@@ -40,9 +40,8 @@ its surface is a plain cylinder. A hole drilled across a cylinder is the usual e
   are B-splines and 22 of the 37 files have some. 1,478 of 7,987 faces (18.5%) are not exact yet.
   Only 228 of those lie on a B-spline surface: the other 1,250 (15.7% of all faces) are planes,
   cylinders and the like that merely have a B-spline edge.
-- Recommendation now: yes. Edge curves alone would make about five in six of the not-exact faces
-  exact, and the reader already reads their data (for drawing). It is your decision at GATE S1,
-  because it adds work to step 2 or 3. I have not estimated that work yet.
+- **Answered on 2026-12-05** (`DECISIONS.md`, U20): yes, as its own step right after step 2,
+  behind its own gate and before step 3. My estimate is 2 to 4 hours. Not measured.
 
 **A4. What your "approved" covers.** You wrote "approved" while the GATE 0 documents were being
 finished. I read it as approval of `ARCHITECTURE.md` and of the pass criteria in `specs/P1.md` and
@@ -63,6 +62,8 @@ right, but no second program has confirmed a number in them (`reports/P1.md`).
 - No: the brief stays as it is. Real files remain checked by eye and by the files you add (A1).
 - Recommendation: yes, for tests only. A reader that only its author has checked is the largest
   risk left in P1.
+- **Still open, by your choice on 2026-12-05.** To be raised again after the B-spline edge-curve
+  step and before step 3.
 
 ## B. Needed before a later item can start
 
