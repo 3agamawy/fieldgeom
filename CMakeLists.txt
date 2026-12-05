@@ -26,6 +26,7 @@ add_library(
   src/brep/model.cpp
   src/brep/check.cpp
   src/brep/tessellate.cpp
+  src/compile/compile.cpp
   src/io/source.cpp
   src/io/importer.cpp
   src/io/report.cpp

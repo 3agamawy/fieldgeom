@@ -18,6 +18,7 @@ add_executable(
   interval_test.cpp
   prim_test.cpp
   graph_test.cpp
+  compile_test.cpp
   part21_test.cpp
   reader_test.cpp
   reader_fuzz_test.cpp
