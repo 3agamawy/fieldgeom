@@ -20,6 +20,7 @@ add_executable(
   graph_test.cpp
   compile_test.cpp
   eval_test.cpp
+  kernel_test.cpp
   part21_test.cpp
   reader_test.cpp
   reader_fuzz_test.cpp
