@@ -60,3 +60,6 @@ Krishnamurthy-2009-NURBSModelingOperationsGPU.pdf	https://mcmains.me.berkeley.ed
 Jacobson-2013-GeneralizedWindingNumbers.pdf	https://igl.ethz.ch/projects/winding-number/robust-inside-outside-segmentation-using-generalized-winding-numbers-siggraph-2013-jacobson-et-al.pdf
 Spainhour-2025-WindingNumbersTrimmedNURBS.pdf	https://arxiv.org/pdf/2504.11435
 Karras-2012-ParallelBVHConstruction.pdf	https://research.nvidia.com/sites/default/files/pubs/2012-06_Maximizing-Parallelism-in/karras2012hpg_paper.pdf
+# Retrieved on 2026-12-04, in a third try for the missing documents
+Saye-2015-ImplicitQuadrature.pdf	https://math.lbl.gov/saye/96629.pdf
+Barill-2018-FastWindingNumbers.pdf	https://www.dgp.toronto.edu/projects/fast-winding-numbers/fast-winding-numbers-for-soups-and-clouds-siggraph-2018-barill-et-al.pdf

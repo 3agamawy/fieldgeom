@@ -1300,8 +1300,8 @@ mechanism.
 
 **Mass properties.** `query::mass_properties` uses only `range`, which every leaf must provide
 anyway for culling. Results are enclosures, so the error bound is the half-width. Closed forms for
-sphere, box and torus give the pass criteria in M7. Saye 2015, still not retrieved, is the
-candidate for faster convergence.
+sphere, box and torus give the pass criteria in M7. Saye 2015, retrieved on 2026-12-04 and not read
+yet, is the candidate for faster convergence.
 
 **Mesh extraction.** Dual contouring (Ju 2002) over the cache's boundary cells. The inputs it needs
 are surface crossings on cell edges and normals there, which `eval` returns with bounds. Because

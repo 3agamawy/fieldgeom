@@ -987,9 +987,10 @@ supplied by the user before the second pass.
 ## Added by Claude
 
 Nine papers found during the first pass. Barbier 2025 and Hart 1996 were retrieved and read in
-the second pass. Dekkers, Saye and Farjana still could not be downloaded from an open source and
-are marked "Not read". They matter for M7 only. Nine more papers, found in the second pass for the
-STEP-first plan, have their own section after this one.
+the second pass. Saye was retrieved from the author's own page on 2026-12-04 and is not read yet.
+Dekkers and Farjana still could not be downloaded from an open source. All three are marked "Not
+read". They matter for M7 only. Nine more papers, found in the second pass for the STEP-first plan,
+have their own section after this one.
 
 #### Bálint, Valasek, Gergó. Operations on Signed Distance Functions
 
@@ -1131,10 +1132,12 @@ STEP-first plan, have their own section after this one.
 
 #### Saye. High-Order Quadrature Methods for Implicitly Defined Surfaces and Volumes in Hyperrectangles
 
-- **Venue / year:** SIAM Journal on Scientific Computing 37(2), 2015.
-- **Link:** https://doi.org/10.1137/140966290 (repository copy: https://escholarship.org/uc/item/2fj3v12g,
-  which refused automated download)
-- **Status:** Not read (abstract via search only).
+- **Venue / year:** SIAM Journal on Scientific Computing 37(2), 2015, A993-A1019.
+- **Link:** https://math.lbl.gov/saye/96629.pdf (the author's own copy). Publisher:
+  https://doi.org/10.1137/140966290
+- **File:** `Saye-2015-ImplicitQuadrature.pdf`
+- **Status:** Not read (retrieved on 2026-12-04; only the title page was checked, to confirm that
+  it is the right paper).
 - **Phase it matters for:** Phase 3: M7 (mass properties). Blocks no decision before then.
 - **Why it is listed:** Mass properties of implicit solids. It integrates over the inside of an
   implicit surface to high order by reducing to one-dimensional root finding. Our plan is a
@@ -1304,6 +1307,25 @@ beyond the abstract.
 - **Why it is listed:** The standard way to build a bounding volume hierarchy on a GPU, all levels
   at once from an ordering along a space-filling curve. Our face hierarchy per part is built once
   on the CPU in P2. This is the reference if P3 or Phase 2 has to build hierarchies on the GPU.
+- **Brief section 4:** No claim concerns it.
+
+---
+
+## Added after the second pass
+
+One paper. It was looked for in the second pass, when its download failed, and was retrieved on
+2026-12-04 in a third try for the missing documents. Five further additions are still allowed.
+
+#### Barill, Dickson, Schmidt, Levin, Jacobson. Fast Winding Numbers for Soups and Clouds
+
+- **Venue / year:** ACM Transactions on Graphics 37, Article 43, SIGGRAPH 2018.
+- **Link:** https://www.dgp.toronto.edu/projects/fast-winding-numbers/fast-winding-numbers-for-soups-and-clouds-siggraph-2018-barill-et-al.pdf
+- **File:** `Barill-2018-FastWindingNumbers.pdf`
+- **Status:** Not read (only the title, the authors and the venue were checked).
+- **Phase it matters for:** None at present. Background for the winding-number sign check of P2.
+- **Why it is listed:** By its title, a fast way to evaluate generalized winding numbers for
+  triangle soups and point clouds. Nothing depends on it: Spainhour 2026, which was read,
+  describes the same kind of hierarchy for curved patches.
 - **Brief section 4:** No claim concerns it.
 
 ---
