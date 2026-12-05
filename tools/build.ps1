@@ -20,6 +20,9 @@
 
 .PARAMETER Clean
   Delete this preset's build directory first.
+.PARAMETER Only
+  Run only the tests whose names match this pattern (a ctest -R pattern), for a quick look while
+  developing. Without it every test runs.
 #>
 [CmdletBinding()]
 param(
@@ -28,7 +31,8 @@ param(
   [switch]$Bench,
   [switch]$Format,
   [switch]$FixFormat,
-  [switch]$Clean
+  [switch]$Clean,
+  [string]$Only = ''
 )
 
 $ErrorActionPreference = 'Stop'
@@ -88,7 +92,7 @@ try {
 
   Invoke-Step 'configure' { cmake --preset $Preset }
   Invoke-Step 'build' { cmake --build --preset $Preset }
-  Invoke-Step 'test' { ctest --preset $Preset }
+  Invoke-Step 'test' { if ($Only) { ctest --preset $Preset -R $Only } else { ctest --preset $Preset } }
 
   if ($Format) {
     # Tracked files and new files that are not ignored.
