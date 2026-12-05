@@ -62,6 +62,9 @@ constexpr IVec3 operator-(const IVec3& a) { return {-a.x, -a.y, -a.z}; }
 inline IVec3 operator*(const Interval& s, const IVec3& a) { return {s * a.x, s * a.y, s * a.z}; }
 inline IVec3 operator*(const IVec3& a, const Interval& s) { return s * a; }
 inline Interval dot(const IVec3& a, const IVec3& b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
+inline IVec3 cross(const IVec3& a, const IVec3& b) {
+  return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
+}
 inline Interval sqr_norm(const IVec3& a) { return sqr(a.x) + sqr(a.y) + sqr(a.z); }
 inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 constexpr IVec3 hull(const IVec3& a, const IVec3& b) {
