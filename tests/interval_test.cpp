@@ -89,8 +89,11 @@ bool encloses(const Interval& r, const Exact& v) {
   return above_lo && below_hi;
 }
 
+// One step either side of the rounded result, or the result itself where the operation is exact
+// by its nature (adding 0, multiplying by 0, 1 or -1).
 bool one_step_wide(const Interval& r, double rounded) {
-  return r.lo() == std::nextafter(rounded, -kInf) && r.hi() == std::nextafter(rounded, kInf);
+  return (r.lo() == std::nextafter(rounded, -kInf) && r.hi() == std::nextafter(rounded, kInf)) ||
+         (r.lo() == rounded && r.hi() == rounded);
 }
 
 TEST(FloatingPoint, RoundsToNearestWithoutContractionOrReassociation) {
@@ -195,6 +198,25 @@ TEST(Interval, MinMaxAbsNegationAndHullAreExact) {
   EXPECT_EQ(hull(a, b), Interval(-3.0, 5.0));
   EXPECT_EQ(Interval(4.0).lo(), 4.0);
   EXPECT_EQ(Interval(4.0).hi(), 4.0);
+}
+
+TEST(Interval, OperationsThatAreExactByNatureAddNoWidth) {
+  const Interval a(0.1, 0.3);
+  EXPECT_EQ(a + Interval(0.0), a);
+  EXPECT_EQ(Interval(0.0) + a, a);
+  EXPECT_EQ(a - Interval(0.0), a);
+  EXPECT_EQ(Interval(0.0) - a, -a);
+  EXPECT_EQ(a * Interval(1.0), a);
+  EXPECT_EQ(Interval(1.0) * a, a);
+  EXPECT_EQ(a * Interval(-1.0), -a);
+  EXPECT_EQ(Interval(-1.0) * a, -a);
+  EXPECT_EQ(a * Interval(0.0), Interval(0.0));
+  EXPECT_EQ(Interval(0.0) * a, Interval(0.0));
+  EXPECT_EQ(sqr(Interval(0.0)), Interval(0.0));
+  EXPECT_EQ(sqrt(Interval(0.0)), Interval(0.0));
+  // Anything else is still stepped outward, even when the float64 result happens to be exact.
+  EXPECT_EQ(Interval(2.0) * Interval(3.0),
+            Interval(std::nextafter(6.0, 0.0), std::nextafter(6.0, 7.0)));
 }
 
 TEST(Interval, ZeroAndInfinity) {

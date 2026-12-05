@@ -60,17 +60,56 @@ inline double down(double x) { return std::nextafter(x, -std::numeric_limits<dou
 inline double up(double x) { return std::nextafter(x, std::numeric_limits<double>::infinity()); }
 // A product in which zero times infinity is zero, as it is for sets of real numbers.
 inline double product(double x, double y) { return (x == 0.0 || y == 0.0) ? 0.0 : x * y; }
+// Is the interval exactly this one number?
+constexpr bool is(const Interval& a, double x) { return a.lo() == x && a.hi() == x; }
 }  // namespace detail
 
 constexpr Interval operator-(const Interval& a) { return {-a.hi(), -a.lo()}; }
 
+// Adding exactly 0 and multiplying by exactly 0, 1 or -1 have exact results, so nothing is
+// stepped outward there. That keeps a transform whose matrix is the identity, or a turn by a
+// right angle, exact instead of a rounding step wide per entry.
 inline Interval operator+(const Interval& a, const Interval& b) {
+  if (detail::is(a, 0.0)) {
+    return b;
+  }
+  if (detail::is(b, 0.0)) {
+    return a;
+  }
   return {detail::down(a.lo() + b.lo()), detail::up(a.hi() + b.hi())};
 }
 inline Interval operator-(const Interval& a, const Interval& b) {
+  if (detail::is(a, 0.0)) {
+    return -b;
+  }
+  if (detail::is(b, 0.0)) {
+    return a;
+  }
   return {detail::down(a.lo() - b.hi()), detail::up(a.hi() - b.lo())};
 }
 inline Interval operator*(const Interval& a, const Interval& b) {
+  if (a.lo() == a.hi() && a.is_valid() && b.is_valid()) {
+    if (a.lo() == 0.0) {
+      return Interval(0.0);
+    }
+    if (a.lo() == 1.0) {
+      return b;
+    }
+    if (a.lo() == -1.0) {
+      return -b;
+    }
+  }
+  if (b.lo() == b.hi() && a.is_valid() && b.is_valid()) {
+    if (b.lo() == 0.0) {
+      return Interval(0.0);
+    }
+    if (b.lo() == 1.0) {
+      return a;
+    }
+    if (b.lo() == -1.0) {
+      return -a;
+    }
+  }
   const double p1 = detail::product(a.lo(), b.lo());
   const double p2 = detail::product(a.lo(), b.hi());
   const double p3 = detail::product(a.hi(), b.lo());
@@ -97,6 +136,9 @@ inline Interval& operator/=(Interval& a, const Interval& b) { return a = a / b; 
 
 // The square. Unlike a * a it knows both factors are the same number, so it is never negative.
 inline Interval sqr(const Interval& a) {
+  if (detail::is(a, 0.0)) {
+    return a;
+  }
   const double l = a.lo() * a.lo();
   const double h = a.hi() * a.hi();
   if (a.lo() >= 0.0) {
@@ -113,7 +155,7 @@ inline Interval sqrt(const Interval& a) {
     return Interval::invalid();
   }
   const double lo = a.lo() <= 0.0 ? 0.0 : std::max(0.0, detail::down(std::sqrt(a.lo())));
-  return {lo, detail::up(std::sqrt(a.hi()))};
+  return {lo, a.hi() == 0.0 ? 0.0 : detail::up(std::sqrt(a.hi()))};
 }
 constexpr Interval abs(const Interval& a) {
   if (a.lo() >= 0.0) {
