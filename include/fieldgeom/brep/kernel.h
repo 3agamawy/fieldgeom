@@ -110,7 +110,10 @@ void roots(std::span<const Interval> c, double lo, double hi, std::vector<Root>&
 
 // Where the ray p + t d, t > 0, crosses the whole surface: one interval of t per crossing.
 // Returns false when a crossing cannot be placed for certain: the ray touches the surface, runs
-// along it, or starts on it. `d` must have length 1 within rounding.
-bool ray_hits(const SurfaceGeom& s, const Vec3& p, const Vec3& d, std::vector<Interval>& t);
+// along it, or starts on it. `d` must have length 1 within rounding. With `starts_on`, a ray
+// that starts on the surface is not a failure (except on a torus): the crossing at its start is
+// left out of `t` and reported there instead.
+bool ray_hits(const SurfaceGeom& s, const Vec3& p, const Vec3& d, std::vector<Interval>& t,
+              bool* starts_on = nullptr);
 
 }  // namespace fg::brep

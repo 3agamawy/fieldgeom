@@ -563,5 +563,72 @@ TEST(Kernel, RaysCrossSurfacesWhereTheImplicitFunctionChangesSign) {
   EXPECT_TRUE(hits[0].contains(24.0) || hits[1].contains(24.0));
 }
 
+// A ray that starts on a surface is refused, unless the caller asks to be told: then the
+// crossing at the start is reported and left out of the list, and what it means is the caller's
+// to decide (the face set looks at the face there).
+TEST(Kernel, ARayMayStartOnASurfaceWhenTheCallerAsks) {
+  const auto surface = [](SurfaceKind kind, double a, double b) {
+    Surface s;
+    s.kind = kind;
+    s.params = {a, b, 0.0, 0.0};
+    SurfaceGeom g;
+    EXPECT_TRUE(prepare(s, g));
+    return g;
+  };
+  struct Case {
+    const char* what;
+    SurfaceGeom g;
+    Vec3 p, d;
+    std::vector<double> later;  // the crossings after the start
+  };
+  const SurfaceGeom plane = surface(SurfaceKind::Plane, 0.0, 0.0);
+  const SurfaceGeom ball = surface(SurfaceKind::Sphere, 5.0, 0.0);
+  const SurfaceGeom tube = surface(SurfaceKind::Cylinder, 5.0, 0.0);
+  const SurfaceGeom cone = surface(SurfaceKind::Cone, 2.0, std::atan(0.5));
+  const std::vector<Case> cases = {
+      {"plane, upwards", plane, {1.0, 2.0, 0.0}, {0.6, 0.0, 0.8}, {}},
+      {"plane, downwards", plane, {1.0, 2.0, 0.0}, {0.6, 0.0, -0.8}, {}},
+      {"sphere, inwards", ball, {3.0, 0.0, 4.0}, {-0.6, 0.0, -0.8}, {10.0}},
+      {"sphere, outwards", ball, {3.0, 0.0, 4.0}, {0.6, 0.0, 0.8}, {}},
+      {"cylinder, inwards", tube, {3.0, 4.0, 7.0}, {-0.6, -0.8, 0.0}, {10.0}},
+      {"cylinder, outwards", tube, {3.0, 4.0, 7.0}, {0.6, 0.8, 0.0}, {}},
+      {"cone, inwards", cone, {2.0, 0.0, 0.0}, {-1.0, 0.0, 0.0}, {4.0}},
+      {"cone, outwards", cone, {2.0, 0.0, 0.0}, {1.0, 0.0, 0.0}, {}},
+  };
+  std::vector<Interval> hits;
+  for (const Case& c : cases) {
+    EXPECT_FALSE(ray_hits(c.g, c.p, c.d, hits)) << c.what;
+    bool starts_on = false;
+    ASSERT_TRUE(ray_hits(c.g, c.p, c.d, hits, &starts_on)) << c.what;
+    EXPECT_TRUE(starts_on) << c.what;
+    ASSERT_EQ(hits.size(), c.later.size()) << c.what;
+    for (std::size_t i = 0; i < hits.size(); ++i) {
+      EXPECT_TRUE(hits[i].contains(c.later[i])) << c.what;
+      EXPECT_GT(hits[i].lo(), 0.0) << c.what;
+      EXPECT_LE(hits[i].hi() - hits[i].lo(), 1e-9) << c.what;
+    }
+  }
+  // Away from the surface nothing changes: the flag stays down and the crossings are the same.
+  std::vector<Interval> plain;
+  bool starts_on = true;
+  ASSERT_TRUE(ray_hits(ball, {-20.0, 3.0, 0.0}, {1.0, 0.0, 0.0}, plain));
+  ASSERT_TRUE(ray_hits(ball, {-20.0, 3.0, 0.0}, {1.0, 0.0, 0.0}, hits, &starts_on));
+  EXPECT_FALSE(starts_on);
+  ASSERT_EQ(hits.size(), plain.size());
+  for (std::size_t i = 0; i < hits.size(); ++i) {
+    EXPECT_EQ(hits[i].lo(), plain[i].lo());
+    EXPECT_EQ(hits[i].hi(), plain[i].hi());
+  }
+  // A ray that touches the surface where it starts is still refused: the crossing cannot be
+  // counted.
+  EXPECT_FALSE(ray_hits(ball, {3.0, 0.0, 4.0}, {0.0, 1.0, 0.0}, hits, &starts_on));
+  EXPECT_FALSE(ray_hits(plane, {1.0, 2.0, 0.0}, {1.0, 0.0, 0.0}, hits, &starts_on));
+  // And on a torus a start on the surface is refused as before, with the flag down.
+  const SurfaceGeom ring = surface(SurfaceKind::Torus, 10.0, 2.0);
+  starts_on = true;
+  EXPECT_FALSE(ray_hits(ring, {12.0, 0.0, 0.0}, {-1.0, 0.0, 0.0}, hits, &starts_on));
+  EXPECT_FALSE(starts_on);
+}
+
 }  // namespace
 }  // namespace fg::brep

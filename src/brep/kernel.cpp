@@ -212,8 +212,10 @@ Nearest nearest_on_ellipse(const Stretch& st, const IVec3& p) {
   return out;
 }
 
-// A x^2 + 2 B x + C = 0 for x > 0. False when a root cannot be placed.
-bool quadratic(const Interval& A, const Interval& B, const Interval& C, std::vector<Interval>& x) {
+// A x^2 + 2 B x + C = 0 for x > 0. False when a root cannot be placed. A root that may be 0 is
+// one: with `at_zero` it is left out and reported there instead.
+bool quadratic(const Interval& A, const Interval& B, const Interval& C, std::vector<Interval>& x,
+               bool* at_zero) {
   if (!(A.lo() > 0.0 || A.hi() < 0.0)) {
     return false;
   }
@@ -229,7 +231,10 @@ bool quadratic(const Interval& A, const Interval& B, const Interval& C, std::vec
     if (r.lo() > 0.0) {
       x.push_back(r);
     } else if (!(r.hi() < 0.0)) {
-      return false;
+      if (at_zero == nullptr) {
+        return false;
+      }
+      *at_zero = true;
     }
   }
   return true;
@@ -567,8 +572,12 @@ void roots(std::span<const Interval> c, double lo, double hi, std::vector<Root>&
   }
 }
 
-bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<Interval>& t) {
+bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<Interval>& t,
+              bool* starts_on) {
   t.clear();
+  if (starts_on != nullptr) {
+    *starts_on = false;
+  }
   const IVec3 o = local(g.frame, IVec3(p));
   const IVec3 dw(d);
   const IVec3 v{dot(dw, IVec3(g.frame.x)), dot(dw, IVec3(g.frame.y)), dot(dw, IVec3(g.frame.z))};
@@ -583,12 +592,20 @@ bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<In
         t.push_back(at);
         return true;
       }
-      return at.hi() < 0.0;
+      if (at.hi() < 0.0) {
+        return true;
+      }
+      if (starts_on == nullptr) {
+        return false;
+      }
+      *starts_on = true;
+      return true;
     }
     case SurfaceKind::Sphere:
-      return quadratic(sqr_norm(v), dot(o, v), sqr_norm(o) - sqr(r), t);
+      return quadratic(sqr_norm(v), dot(o, v), sqr_norm(o) - sqr(r), t, starts_on);
     case SurfaceKind::Cylinder:
-      return quadratic(sqr(v.x) + sqr(v.y), o.x * v.x + o.y * v.y, sqr(o.x) + sqr(o.y) - sqr(r), t);
+      return quadratic(sqr(v.x) + sqr(v.y), o.x * v.x + o.y * v.y, sqr(o.x) + sqr(o.y) - sqr(r), t,
+                       starts_on);
     case SurfaceKind::Cone: {
       // Both halves of the double cone answer the quadratic. Only the half whose radius
       // r + k v is positive is the surface.
@@ -596,7 +613,7 @@ bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<In
       const Interval w0 = r + k * o.z;
       std::vector<Interval> both;
       if (!quadratic(sqr(v.x) + sqr(v.y) - sqr(k * v.z), o.x * v.x + o.y * v.y - k * w0 * v.z,
-                     sqr(o.x) + sqr(o.y) - sqr(w0), both)) {
+                     sqr(o.x) + sqr(o.y) - sqr(w0), both, starts_on)) {
         return false;
       }
       for (const Interval& at : both) {
