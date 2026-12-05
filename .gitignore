@@ -56,3 +56,6 @@ research/references/*.pdf
 # Schema files and format guides stay local only, like the reference PDFs
 docs/refs/express/
 docs/refs/format/
+
+# The knowledge graph that Graphify builds from the code and the documents is local output
+/graphify-out/
