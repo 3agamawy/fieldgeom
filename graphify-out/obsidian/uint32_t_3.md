@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Assembly Data Model"
+community: "Community 129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Data_Model
+  - community/Community_129
 ---
 
 # uint32_t
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Assembly]] - `references` [EXTRACTED]
-- [[FileInfo]] - `references` [EXTRACTED]
-- [[Occurrence]] - `references` [EXTRACTED]
-- [[Placed]] - `references` [EXTRACTED]
+- [[Sample]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model
+#graphify/code #graphify/EXTRACTED #community/Community_129

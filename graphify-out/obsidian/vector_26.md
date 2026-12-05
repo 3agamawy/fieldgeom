@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Schema Classification"
+community: "Step 1 Commands and Report"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Schema_Classification
+  - community/Step_1_Commands_and_Report
 ---
 
 # vector
@@ -17,6 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[words()]] - `references` [EXTRACTED]
+- [[index_page()]] - `references` [EXTRACTED]
+- [[inspect()]] - `references` [EXTRACTED]
+- [[run()_2]] - `references` [EXTRACTED]
+- [[view()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Schema_Classification
+#graphify/code #graphify/EXTRACTED #community/Step_1_Commands_and_Report

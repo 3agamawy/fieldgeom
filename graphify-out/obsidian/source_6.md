@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Assembly Data Model"
-location: "L49"
+community: "Community 30"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Data_Model
+  - community/Community_30
 ---
 
 # source
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:49)
+in [[model.h]] · [include/fieldgeom/brep/model.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:76)
 
 ```cpp
   SourceRef source;
@@ -22,6 +22,6 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:49](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Occurrence]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model
+#graphify/code #graphify/EXTRACTED #community/Community_30

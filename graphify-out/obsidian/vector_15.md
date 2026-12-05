@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Edge Tessellation"
+community: "CLI Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/CLI_Tests
 ---
 
 # vector
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[cut()]] - `references` [EXTRACTED]
-- [[edge_polyline()]] - `references` [EXTRACTED]
-- [[spline_polyline()]] - `references` [EXTRACTED]
-- [[stretch()]] - `references` [EXTRACTED]
+- [[run()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

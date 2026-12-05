@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-spline Forms"
+community: "Community 36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_36
 ---
 
 # vector
@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Form]] - `references` [EXTRACTED]
-- [[basis()]] - `references` [EXTRACTED]
-- [[distance_to_polyline()]] - `references` [EXTRACTED]
-- [[length_of()]] - `references` [EXTRACTED]
+- [[codes()_1]] - `references` [EXTRACTED]
+- [[ops()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_36

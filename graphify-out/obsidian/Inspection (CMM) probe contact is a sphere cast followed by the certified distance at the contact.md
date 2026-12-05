@@ -15,11 +15,18 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
+> **Drawing generation.** A view is a projection of the model: visible edges are where the patch id
+> changes or where the surface turns away from the viewer, both of which the field and the mesh with
+> identity give. A section is the field restricted to a plane, which is a 2D field of the same kind
+> as a sketch profile. A dimension is attached to faces and edges by `PatchId`, so it follows the
+> model through edits. Output formats (DXF, PDF) are exporters. Nothing in the kernel is specific to
+> drawings.
+>
 > **Inspection (CMM).** Probe contact is a sphere cast followed by the certified distance at the
 > contact. A deviation report is the certified distance from measured points to the design, grouped
 > by face through `PatchId`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1373](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1373)
+Open in VS Code: [docs/ARCHITECTURE.md:1380](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1380)
 <!-- context:end -->
 
 ## Connections

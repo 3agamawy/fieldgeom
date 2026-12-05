@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Exchange-File Parser"
+community: "Community 112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Parser
+  - community/Community_112
 ---
 
 # uint32_t
@@ -27,4 +27,4 @@ tags:
 - [[Parser]] - `references` [EXTRACTED]
 - [[append_utf8()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Parser
+#graphify/code #graphify/EXTRACTED #community/Community_112

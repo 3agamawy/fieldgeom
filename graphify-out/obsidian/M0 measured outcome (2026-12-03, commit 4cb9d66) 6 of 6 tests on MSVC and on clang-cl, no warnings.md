@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/M0.md"
 type: "concept"
-community: "Build Script and M0"
+community: "Community 94"
 location: "L57"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Build_Script_and_M0
+  - community/Community_94
 ---
 
 # M0 measured outcome (2026-12-03, commit 4cb9d66): 6 of 6 tests on MSVC and on clang-cl, no warnings
@@ -35,4 +35,4 @@ Open in VS Code: [docs/specs/M0.md:57](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 - [[specsM0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Build_Script_and_M0
+#graphify/concept #graphify/EXTRACTED #community/Community_94

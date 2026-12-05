@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Entity Roles"
-location: "L37"
+community: "Surface and Curve Kinds"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Roles
+  - community/Surface_and_Curve_Kinds
 ---
 
 # Unsupported
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.h]] · [src/step/schema.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:37)
+in [[model.h]] · [include/fieldgeom/brep/model.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:43)
 
 ```cpp
-  Known,        // read
-  Deferred,     // geometry that is read in P5. Today its faces are bound-only
-  Unsupported,  // geometry that is not read
+  Extrusion,   // recognized, read in P5
+  Unsupported  // anything else, or one of the above with invalid values
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Role]] - `case_of` [EXTRACTED]
+- [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Roles
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

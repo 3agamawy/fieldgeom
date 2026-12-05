@@ -1,0 +1,60 @@
+---
+source_file: "include/fieldgeom/core/ivec.h"
+type: "code"
+community: "Community 27"
+location: "L18"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_27
+---
+
+# Box3
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::Box3` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:18](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:18)
+
+```cpp
+// An axis-aligned box. Empty when lo > hi in any coordinate.
+struct Box3 {
+  Vec3 lo{};
+  Vec3 hi{};
+  friend constexpr bool operator==(const Box3&, const Box3&) = default;
+
+  static constexpr Box3 everything() {
+    const double inf = std::numeric_limits<double>::infinity();
+    return {{-inf, -inf, -inf}, {inf, inf, inf}};
+  }
+  constexpr bool contains(Vec3 p) const {
+    return lo.x <= p.x && p.x <= hi.x && lo.y <= p.y && p.y <= hi.y && lo.z <= p.z && p.z <= hi.z;
+  }
+  constexpr bool is_finite() const {
+    const double inf = std::numeric_limits<double>::infinity();
+    return lo.x > -inf && lo.y > -inf && lo.z > -inf && hi.x < inf && hi.y < inf && hi.z < inf;
+  }
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-IVec3()]] - `references` [EXTRACTED]
+- [[dot-box()_1]] - `references` [EXTRACTED]
+- [[dot-contains()]] - `method` [EXTRACTED]
+- [[dot-emit()]] - `references` [EXTRACTED]
+- [[dot-everything()]] - `method` [EXTRACTED]
+- [[dot-is_finite()]] - `method` [EXTRACTED]
+- [[dot-range()_1]] - `references` [EXTRACTED]
+- [[Leaf]] - `references` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[Slot]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[bounds()]] - `references` [EXTRACTED]
+- [[hi]] - `defines` [EXTRACTED]
+- [[hull()_1]] - `references` [EXTRACTED]
+- [[intersection()]] - `references` [EXTRACTED]
+- [[ivec.h]] - `contains` [EXTRACTED]
+- [[lo]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_27

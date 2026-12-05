@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Assembly Data Model"
+community: "Benchmark Harness API"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Data_Model
+  - community/Benchmark_Harness_API
 ---
 
 # vector
@@ -17,11 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Assembly]] - `references` [EXTRACTED]
-- [[Component]] - `references` [EXTRACTED]
-- [[FileInfo]] - `references` [EXTRACTED]
-- [[ImportResult]] - `references` [EXTRACTED]
-- [[ImporterInfo]] - `references` [EXTRACTED]
-- [[Placed]] - `references` [EXTRACTED]
+- [[dot-all()]] - `references` [EXTRACTED]
+- [[dot-metrics()]] - `references` [EXTRACTED]
+- [[Context]] - `references` [EXTRACTED]
+- [[Registry]] - `references` [EXTRACTED]
+- [[Result]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model
+#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API

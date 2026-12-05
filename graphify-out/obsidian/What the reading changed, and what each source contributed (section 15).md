@@ -14,41 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture
-> **15. What the reading changed, and what each source contributed**
->
-> Changes from the second reading pass:
->
-> | Source | Change |
-> |---|---|
-> | Bærentzen and Aanæs 2005 | The sign of an imported solid comes from the nearest face, edge or vertex (section 4.4) |
-> | Spainhour 2026, Spainhour and Weiss 2025, Jacobson 2013 | Winding numbers are the check and the replacement fallback, not the primary sign. Their reported loading failures on public CAD files are why the reader validates every loop and reports instead of guessing |
-> | Bao 2025 | The in-trim test works on the surface with tolerance near the boundary. Extended here into an error-bound term (section 4.3) |
-> | Barbier 2025 | Confirms value-preserving pruning. The GPU may form ranges from centre values. Far-field constants only classify (sections 6.3, 7.2) |
-> | Hart 1996 | Uniform scale added to the class table. The cone kernel must treat the apex region to claim EXACT |
-> | Pujol and Chica 2023 | Per-cell face lists as in section 4.7, with a tighter optional test |
-> | Snyder 1992, second pass | The plan for certified closest points on B-spline faces (section 4.10) |
-> | Shapiro 2007, second pass | Converting a B-rep to a Boolean expression was considered and not taken: it needs extra separating surfaces and loses exact distance |
-> | Hasegawa 2018 | The brief's profile figures are confirmed. Effort belongs in swept-distance evaluation (section 8) |
->
-> What each source is used for:
->
-> | Source | Used for |
-> |---|---|
-> | Sullivan 2012 | per-cell reference lists, count-based subdivision, inverted trajectory, the C1 test |
-> | Keeter 2020 | interval pruning rule, per-region tapes, wide shallow hierarchy on the GPU |
-> | Pei 2026 | the idea of a per-query certificate with an honest "unknown" |
-> | Snyder 1992 | range functions as the universal interface, branch-and-bound queries |
-> | Bálint 2019, Hart 1996 | the offset rule; the classical rules for distance bounds |
-> | Galin 2020, Barbier 2025 | rate-of-change bounds as a second range enclosure |
-> | Bærentzen 2005, Bao 2025, Pujol 2023 | the face-set leaf: sign, in-trim test, per-cell face lists |
-> | Wang 2024, Sellán 2021, von Dziegielewski 2010 | M4 alternatives and two ideas reused in our own sweep |
-> | Schnös 2021, Kurfess 2018, Miers 2021, Hasegawa 2018 | what the voxel and sampled-field baselines are and how their accuracy is stated |
-> | Sifakis 2026 | NanoVDB as a dynamic GPU index |
-> | Bank 2026 | engagement as a region on the tool surface |
-> | Ju 2002, Kobbelt 2001 | mesh extraction |
-> | Shapiro 2007 | R-function blends for M7 |
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
+> **Drawing generation.** A view is a projection of the model: visible edges are where the patch id
+> changes or where the surface turns away from the viewer, both of which the field and the mesh with
+> identity give. A section is the field restricted to a plane, which is a 2D field of the same kind
+> as a sketch profile. A dimension is attached to faces and edges by `PatchId`, so it follows the
+> model through edits. Output formats (DXF, PDF) are exporters. Nothing in the kernel is specific to
+> drawings.
 
 Open in VS Code: [docs/ARCHITECTURE.md:1377](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1377)
 <!-- context:end -->

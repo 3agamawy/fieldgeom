@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | Component | Licence | Planned for | Reaches customers |
 > |---|---|---|---|
-> | OpenVDB with NanoVDB | Apache-2.0 | a candidate only. Compared with a hash grid at gate G1 | Only if chosen |
+> | Node.js with npm | not checked yet | running the UI build tools, P4. Needs your approval to install | No |
 
-Open in VS Code: [docs/DECISIONS.md:70](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:70)
+Open in VS Code: [docs/DECISIONS.md:73](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:73)
 <!-- context:end -->
 
 ## Connections

@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | Component | Licence | Planned for | Reaches customers |
 > |---|---|---|---|
-> | TypeScript | Apache-2.0 | the browser UI, P4 | No, build tool |
+> | NumPy | BSD-style licence text. GitHub does not classify the file because it also lists bundled components | arrays in the Python API, P2 | As a dependency of the Python module |
 
 Open in VS Code: [docs/DECISIONS.md:64](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:64)
 <!-- context:end -->

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "GoogleTest and Dependencies"
+community: "Community 94"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GoogleTest_and_Dependencies
+  - community/Community_94
 ---
 
 # T9: dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in
@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | T9 | **Dependencies are declared in CMake and pinned by content hash. Nothing third-party is copied into the repository** | Keeps licences and versions explicit and honours the brief's rule about third-party code | Cheap |
+> | T8 | **`tools/build.ps1` is the entry point on Windows** | The compiler, CMake and Ninja are installed but not on PATH. The script finds them and changes nothing on the machine | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:42](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:42)
+Open in VS Code: [docs/DECISIONS.md:45](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:45)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:42](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GoogleTest_and_Dependencies
+#graphify/rationale #graphify/EXTRACTED #community/Community_94

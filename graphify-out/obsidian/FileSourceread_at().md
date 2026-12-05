@@ -34,7 +34,7 @@ std::size_t FileSource::read_at(std::uint64_t offset, std::span<char> out) {
 - [[FileSource]] - `method` [EXTRACTED]
 - [[size_t_3]] - `references` [EXTRACTED]
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[span_2]] - `references` [EXTRACTED]
-- [[uint64_t_9]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Byte_Sources

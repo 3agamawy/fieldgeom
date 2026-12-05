@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "P2 Pass Criteria"
+community: "Face-Set Leaf and Numerics"
 location: "L150"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/P2_Pass_Criteria
+  - community/Face-Set_Leaf_and_Numerics
 ---
 
 # P2 criterion 10: the largest error bound on the test models is at most 1 nm (a target until measured)
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference › 8. Proposed pass criteria
 > | # | Criterion | In plain language | Pass |
 > |---|---|---|---|
-> | 10 | The bound is small | "certified" must mean something | on the test models, which have exact geometry, the largest reported error bound is at most 1 nm. **This figure is a target until measured** |
+> | 8 | Distance against closed forms | for the simple shapes the distance equals the textbook formula | box, cylinder, sphere, torus: difference within the two reported bounds at every point: zero failures |
 
 Open in VS Code: [docs/specs/P2.md:150](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:150)
 <!-- context:end -->
@@ -25,4 +25,4 @@ Open in VS Code: [docs/specs/P2.md:150](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/P2_Pass_Criteria
+#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics

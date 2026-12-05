@@ -88,9 +88,9 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[report.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
-- [[string_29]] - `imports` [EXTRACTED]
+- [[string_36]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_27]] - `imports` [EXTRACTED]
+- [[vector_36]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 30"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_30
 ---
 
 # Vertex
@@ -30,6 +30,6 @@ struct Vertex {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[point]] - `defines` [EXTRACTED]
-- [[source_4]] - `defines` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_30

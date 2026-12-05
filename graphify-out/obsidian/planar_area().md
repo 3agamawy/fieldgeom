@@ -62,9 +62,9 @@ bool planar_area(const Model& m, const Face& face, double& twice_area) {
 ## Connections
 - [[Face]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[check()]] - `calls` [EXTRACTED]
+- [[check()_1]] - `calls` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
 - [[is_exact()_1]] - `calls` [INFERRED]
 - [[point_at()_1]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]

@@ -1,0 +1,37 @@
+---
+source_file: "tests/compile_test.cpp"
+type: "code"
+community: "Community 36"
+location: "L39"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_36
+---
+
+# ops()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[compile_test.cpp]] · [tests/compile_test.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:39)
+
+```cpp
+std::vector<Op> ops(const Program& p) {
+  std::vector<Op> out;
+  for (const fg::compile::Instr& i : p.tape) {
+    out.push_back(i.op);
+  }
+  return out;
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[Op]] - `references` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[TEST()_13]] - `calls` [EXTRACTED]
+- [[compile_test.cpp]] - `contains` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_36

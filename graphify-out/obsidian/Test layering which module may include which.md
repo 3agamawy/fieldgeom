@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Modules and Layering"
+community: "Community 18"
 location: "L42"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Modules_and_Layering
+  - community/Community_18
 ---
 
 # Test layering: which module may include which
@@ -14,13 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:42-45](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:42)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:42)
 
 ```cmake
-# Module layering: which module may include which (docs/ARCHITECTURE.md, section 2).
-add_test(NAME layering COMMAND ${CMAKE_COMMAND} -DFG_ROOT=${PROJECT_SOURCE_DIR} -P
-                               ${PROJECT_SOURCE_DIR}/tools/check_layering.cmake)
-set_tests_properties(layering PROPERTIES LABELS unit)
+if(TARGET fg_bench_harness)
 ```
 
 Groups it belongs to:
@@ -34,4 +31,4 @@ Groups it belongs to:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Modules_and_Layering
+#graphify/concept #graphify/EXTRACTED #community/Community_18

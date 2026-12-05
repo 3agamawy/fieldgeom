@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Bounding Box Reach"
-location: "L685"
+community: "CLI Tests"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bounding_Box_Reach
+  - community/CLI_Tests
 ---
 
 # code
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:685](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:685)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:48)
 
 ```cpp
-  const char* code;
+  int code = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fault]] - `defines` [EXTRACTED]
+- [[Ran]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bounding_Box_Reach
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

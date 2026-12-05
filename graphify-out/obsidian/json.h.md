@@ -97,9 +97,9 @@ Opening comment:
 - [[json.cpp]] - `imports` [EXTRACTED]
 - [[report.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
-- [[string_29]] - `imports` [EXTRACTED]
-- [[string_view_18]] - `imports` [EXTRACTED]
-- [[vector_27]] - `imports` [EXTRACTED]
+- [[string_36]] - `imports` [EXTRACTED]
+- [[string_view_21]] - `imports` [EXTRACTED]
+- [[vector_36]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

@@ -30,8 +30,8 @@ const fg::Diagnostic* first(const fg::Diagnostics& d, std::string_view code) {
 - [[dot-items()]] - `calls` [INFERRED]
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

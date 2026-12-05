@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Assembly Representation Mapping"
+community: "Model Check Results"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Model_Check_Results
 ---
 
 # int32_t
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Group]] - `references` [EXTRACTED]
+- [[ShellCheck]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Model_Check_Results

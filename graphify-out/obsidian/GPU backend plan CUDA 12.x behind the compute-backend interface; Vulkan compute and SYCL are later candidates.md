@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "rationale"
-community: "Face-Set Leaf and Numerics"
+community: "GPU Plan and Thesis Check"
 location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/GPU_Plan_and_Thesis_Check
 ---
 
 # GPU backend plan: CUDA 12.x behind the compute-backend interface; Vulkan compute and SYCL are later candidates
@@ -41,4 +41,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:80](vscode://file/C:/Users/3agamawy/fieldg
 - [[N8 the GPU backend is CUDA 12.x behind the backend interface]] - `references` [INFERRED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/rationale #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Schema Classification"
+community: "Community 45"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Schema_Classification
+  - community/Community_45
 ---
 
 # matches()
@@ -32,9 +32,9 @@ bool matches(std::string_view pattern, std::string_view name) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-classify()]] - `calls` [EXTRACTED]
+- [[dot-classify()_1]] - `calls` [EXTRACTED]
 - [[SchemaSchema()]] - `calls` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_17]] - `references` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Schema_Classification
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Reader and CLI Tests"
+community: "Fuzz Test"
 location: "L162"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Reader_and_CLI_Tests
+  - community/Fuzz_Test
 ---
 
 # P1 criterion 2: damaged input (10,000 randomly corrupted copies, no crash and no hang)
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/P1.md:162](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[part21_test.cpp]] - `implements` [INFERRED]
 - [[reader_fuzz_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Reader_and_CLI_Tests
+#graphify/concept #graphify/INFERRED #community/Fuzz_Test

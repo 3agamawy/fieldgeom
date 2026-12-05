@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Topology Checks"
-location: "L27"
+community: "Community 95"
+location: "L66"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Topology_Checks
+  - graphify/EXTRACTED
+  - community/Community_95
 ---
 
 # norm()
@@ -14,30 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:27)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:66)
 
 ```cpp
-inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
+inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Readercurve()]] - `calls` [INFERRED]
-- [[Readerset_range()]] - `calls` [INFERRED]
-- [[TEST()_3]] - `calls` [INFERRED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[any_perpendicular()]] - `calls` [INFERRED]
-- [[check()]] - `calls` [INFERRED]
-- [[cut()]] - `calls` [INFERRED]
-- [[distance_to()]] - `calls` [INFERRED]
-- [[distance_to_chord()]] - `calls` [INFERRED]
-- [[distance_to_segment()]] - `calls` [INFERRED]
-- [[dot()_1]] - `calls` [EXTRACTED]
-- [[is_closed()]] - `calls` [INFERRED]
-- [[length_of()]] - `calls` [INFERRED]
-- [[make_frame()_1]] - `calls` [INFERRED]
-- [[orthonormality_error()]] - `calls` [INFERRED]
-- [[vec.h]] - `contains` [EXTRACTED]
-- [[view_model_json()]] - `calls` [INFERRED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[changes_sign_near()]] - `calls` [INFERRED]
+- [[direction()]] - `calls` [EXTRACTED]
+- [[evaluate_with()]] - `calls` [INFERRED]
+- [[ivec.h]] - `contains` [EXTRACTED]
+- [[sqr_norm()]] - `calls` [EXTRACTED]
+- [[sqrt()]] - `calls` [INFERRED]
+- [[surface_cloud()]] - `calls` [INFERRED]
+- [[to_world()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Topology_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_95

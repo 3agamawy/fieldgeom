@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "View Page Builder"
-location: "L22"
+community: "Community 107"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_107
 ---
 
 # instances
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:22)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:105)
 
 ```cpp
-  std::uint64_t edges_not_drawn = 0;  // listed in the page and shown as a chord between ends
-  std::uint64_t segments = 0;         // straight pieces, of all parts, each part counted once
-  std::uint64_t instances = 0;        // how often a part is placed
+  std::uint64_t instances;  // 0: the text itself is damaged, so the count is not fixed
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ViewStats]] - `defines` [EXTRACTED]
+- [[XFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_107

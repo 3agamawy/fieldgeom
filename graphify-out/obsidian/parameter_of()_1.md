@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Topology Checks"
+community: "Community 99"
 location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Checks
+  - community/Community_99
 ---
 
 # parameter_of()
@@ -59,6 +59,6 @@ double parameter_of(const Curve& c, Vec3 p) noexcept {
 - [[Curve]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_99

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Face Loops"
-location: "L61"
+community: "Expected Shell Data"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Expected_Shell_Data
 ---
 
 # id
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:61)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:66](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:66)
 
 ```cpp
-  std::uint64_t id, surface;
+  std::uint64_t id;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFace]] - `defines` [EXTRACTED]
+- [[XShell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

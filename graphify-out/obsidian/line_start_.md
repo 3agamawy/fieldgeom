@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Exchange-File Parser"
+community: "Community 0"
 location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Parser
+  - community/Community_0
 ---
 
 # line_start_
@@ -24,4 +24,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:233](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Parser]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Parser
+#graphify/code #graphify/EXTRACTED #community/Community_0

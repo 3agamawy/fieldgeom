@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Importer Registry Tests"
-location: "L130"
+community: "Community 27"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Registry_Tests
+  - community/Community_27
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:130)
+in [[compile.cpp]] · [src/compile/compile.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:41)
 
 ```cpp
-  std::string name;                     // "STEP"
+  std::string_view name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ImporterInfo]] - `defines` [EXTRACTED]
+- [[Size]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Registry_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_27

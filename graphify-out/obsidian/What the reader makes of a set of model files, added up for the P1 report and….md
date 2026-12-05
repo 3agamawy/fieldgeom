@@ -1,12 +1,12 @@
 ---
 source_file: "tools/samples_census.py"
 type: "rationale"
-community: "Python Tools and Fixtures"
+community: "Community 91"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Python_Tools_and_Fixtures
+  - community/Community_91
 ---
 
 # What the reader makes of a set of model files, added up: for the P1 report and…
@@ -25,4 +25,4 @@ From [[samples_census.py|tools/samples_census.py]] · [tools/samples_census.py:1
 ## Connections
 - [[samples_census.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Python_Tools_and_Fixtures
+#graphify/rationale #graphify/EXTRACTED #community/Community_91

@@ -37,10 +37,10 @@ struct XSolid {
 - [[box_min]] - `defines` [EXTRACTED]
 - [[has_box]] - `defines` [EXTRACTED]
 - [[id_1]] - `defines` [EXTRACTED]
-- [[name]] - `defines` [EXTRACTED]
+- [[name_1]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[shells]] - `defines` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
+- [[uint64_t_20]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Solid_Data

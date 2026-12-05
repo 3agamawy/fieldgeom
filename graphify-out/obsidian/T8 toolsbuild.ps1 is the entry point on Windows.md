@@ -19,9 +19,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | T8 | **`tools/build.ps1` is the entry point on Windows** | The compiler, CMake and Ninja are installed but not on PATH. The script finds them and changes nothing on the machine | Cheap |
+> | T7 | **clang-format 16** with a committed `.clang-format` | Already installed. One style, no discussion | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:41](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:41)
+Open in VS Code: [docs/DECISIONS.md:44](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:44)
 <!-- context:end -->
 
 ## Connections

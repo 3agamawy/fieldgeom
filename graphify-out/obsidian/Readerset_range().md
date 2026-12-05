@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Reader Main Pass"
+community: "Geometry Reader"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Main_Pass
+  - community/Geometry_Reader
 ---
 
 # Reader::set_range()
@@ -107,7 +107,7 @@ void Reader::set_range(brep::Edge& e, Inst inst) {
 - [[Edge]] - `references` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Main_Pass
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

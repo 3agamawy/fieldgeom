@@ -37,8 +37,8 @@ struct Shell {
 - [[is_void]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[source_2]] - `defines` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

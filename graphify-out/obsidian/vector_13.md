@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Engine Facade"
+community: "Model Check Results"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Engine_Facade
+  - community/Model_Check_Results
 ---
 
 # vector
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ImporterRegistry]] - `references` [EXTRACTED]
+- [[ModelCheck]] - `references` [EXTRACTED]
+- [[SolidCheck]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Engine_Facade
+#graphify/code #graphify/EXTRACTED #community/Model_Check_Results

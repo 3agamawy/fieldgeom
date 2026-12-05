@@ -30,7 +30,7 @@ BSplineCurve uniform() {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[TEST()_5]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

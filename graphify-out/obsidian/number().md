@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/check.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Topology Checks"
-location: "L15"
+community: "Community 27"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Checks
+  - community/Community_27
 ---
 
 # number()
@@ -14,20 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.cpp]] · [src/brep/check.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:15)
+in [[compile.cpp]] · [src/compile/compile.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:26)
 
 ```cpp
-std::string number(double v) {
-  char buf[32];
-  const auto r = std::to_chars(buf, buf + sizeof buf, v);
-  return std::string(buf, r.ptr);
+std::string number(double x) {
+  char buffer[40];
+  std::snprintf(buffer, sizeof buffer, "%.17g", x);
+  return buffer;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[check()]] - `calls` [EXTRACTED]
-- [[check.cpp]] - `contains` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[dot-sizes()]] - `calls` [EXTRACTED]
+- [[dot-transform_of()]] - `calls` [EXTRACTED]
+- [[compile.cpp]] - `contains` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_27

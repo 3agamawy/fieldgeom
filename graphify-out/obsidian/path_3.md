@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Python Tools and Fixtures"
+community: "CLI Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Python_Tools_and_Fixtures
+  - community/CLI_Tests
 ---
 
 # path
@@ -17,6 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[read_file()_2]] - `references` [EXTRACTED]
+- [[fresh_folder()]] - `references` [EXTRACTED]
+- [[read_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Python_Tools_and_Fixtures
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

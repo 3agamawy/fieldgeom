@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Community 121"
 location: "L81"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_121
 ---
 
 # Q1: CAD application
@@ -38,4 +38,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:81](vscode://file/C:/Users/3agamawy/fiel
 - [[Q1.4 Assemblies parts placed by transforms, then by mates]] - `references` [EXTRACTED]
 - [[Q1.5 Imported parts as a base feature]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Community_121

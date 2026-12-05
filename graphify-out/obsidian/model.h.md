@@ -222,7 +222,7 @@ Opening comment:
 - [[Surface]] - `contains` [EXTRACTED]
 - [[SurfaceKind]] - `contains` [EXTRACTED]
 - [[Vertex]] - `contains` [EXTRACTED]
-- [[array_3]] - `imports` [EXTRACTED]
+- [[array_4]] - `imports` [EXTRACTED]
 - [[check.h]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -234,9 +234,9 @@ Opening comment:
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_29]] - `imports` [EXTRACTED]
+- [[string_36]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_27]] - `imports` [EXTRACTED]
+- [[vector_36]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

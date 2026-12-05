@@ -30,22 +30,28 @@ struct Diagnostic {
 <!-- context:end -->
 
 ## Connections
+- [[dot-Lowering()]] - `references` [EXTRACTED]
 - [[dot-items()]] - `references` [EXTRACTED]
+- [[Compiled]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[Diagnosticsadd()]] - `references` [EXTRACTED]
+- [[Graphvalidate()]] - `references` [EXTRACTED]
 - [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - `implements` [EXTRACTED]
+- [[Lowering]] - `references` [EXTRACTED]
 - [[Severity]] - `references` [EXTRACTED]
+- [[check_node()]] - `references` [EXTRACTED]
 - [[code_4]] - `defines` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
 - [[effect]] - `defines` [EXTRACTED]
 - [[entity_id_1]] - `defines` [EXTRACTED]
 - [[entity_type_1]] - `defines` [EXTRACTED]
+- [[error()]] - `references` [EXTRACTED]
 - [[first()]] - `references` [EXTRACTED]
 - [[line_3]] - `defines` [EXTRACTED]
 - [[message]] - `defines` [EXTRACTED]
 - [[severity_1]] - `defines` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
-- [[uint64_t_5]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[uint64_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

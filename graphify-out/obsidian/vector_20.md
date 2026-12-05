@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Model Extent"
+community: "Engine Facade"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Extent
+  - community/Engine_Facade
 ---
 
 # vector
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `references` [EXTRACTED]
+- [[ImporterRegistry]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Extent
+#graphify/code #graphify/EXTRACTED #community/Engine_Facade

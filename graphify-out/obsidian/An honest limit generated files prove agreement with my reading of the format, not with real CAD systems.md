@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "rationale"
-community: "Open Questions and Later Items"
+community: "Community 10"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Open_Questions_and_Later_Items
+  - community/Community_10
 ---
 
 # An honest limit: generated files prove agreement with my reading of the format, not with real CAD systems
@@ -27,4 +27,4 @@ Open in VS Code: [docs/specs/P1.md:133](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[A5 an independent check against Open CASCADE, in tests only Recommendation yes]] - `conceptually_related_to` [INFERRED]
 - [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Open_Questions_and_Later_Items
+#graphify/rationale #graphify/INFERRED #community/Community_10

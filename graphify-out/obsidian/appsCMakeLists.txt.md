@@ -1,11 +1,11 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "document"
-community: "fg Tool Build"
+community: "View Page Builder"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/fg_Tool_Build
+  - community/View_Page_Builder
 ---
 
 # apps/CMakeLists.txt
@@ -62,4 +62,4 @@ Opening comment:
 - [[The executable fg, from main.cpp, linked to the command library]] - `references` [EXTRACTED]
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/fg_Tool_Build
+#graphify/document #graphify/EXTRACTED #community/View_Page_Builder

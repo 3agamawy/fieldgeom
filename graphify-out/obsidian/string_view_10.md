@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Entity Schema Table"
+community: "Geometry Reader"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Schema_Table
+  - community/Geometry_Reader
 ---
 
 # string_view
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-attr_name()]] - `references` [EXTRACTED]
-- [[EntityInfo]] - `references` [EXTRACTED]
-- [[Schema]] - `references` [EXTRACTED]
+- [[Readernot_a_representation()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Schema_Table
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

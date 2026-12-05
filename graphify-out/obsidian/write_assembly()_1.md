@@ -103,7 +103,7 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
 
 ## Connections
 - [[dot-text()_2]] - `calls` [INFERRED]
-- [[Shape]] - `calls` [EXTRACTED]
+- [[Shape_1]] - `calls` [EXTRACTED]
 - [[Units_1]] - `calls` [EXTRACTED]
 - [[Writer]] - `calls` [EXTRACTED]
 - [[box_solid()]] - `calls` [EXTRACTED]
@@ -112,7 +112,7 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
 - [[expand()]] - `contains` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_6]] - `calls` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[place()]] - `contains` [EXTRACTED]

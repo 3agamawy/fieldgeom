@@ -225,9 +225,9 @@ Opening comment:
 - [[report.h]] - `imports` [EXTRACTED]
 - [[sample_files()]] - `contains` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_29]] - `imports` [EXTRACTED]
+- [[string_36]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_27]] - `imports` [EXTRACTED]
+- [[vector_36]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

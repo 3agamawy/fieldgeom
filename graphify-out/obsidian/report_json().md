@@ -42,7 +42,7 @@ std::string report_json(const ImportResult& r, const ModelExtent& x) {
 - [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - `rationale_for` [INFERRED]
 - [[The inspection tool fg inspect file --json]] - `implements` [INFERRED]
 - [[report.cpp]] - `contains` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[totals_of()]] - `calls` [EXTRACTED]
 - [[write_assembly()]] - `calls` [EXTRACTED]
 - [[write_census()]] - `calls` [EXTRACTED]

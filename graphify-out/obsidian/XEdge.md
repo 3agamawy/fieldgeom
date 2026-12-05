@@ -27,14 +27,14 @@ struct XEdge {
 
 ## Connections
 - [[XPart]] - `references` [EXTRACTED]
-- [[curve_2]] - `defines` [EXTRACTED]
+- [[curve_1]] - `defines` [EXTRACTED]
 - [[id]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same]] - `defines` [EXTRACTED]
-- [[t0_1]] - `defines` [EXTRACTED]
-- [[t1_1]] - `defines` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
-- [[v0_1]] - `defines` [EXTRACTED]
-- [[v1_1]] - `defines` [EXTRACTED]
+- [[t0]] - `defines` [EXTRACTED]
+- [[t1]] - `defines` [EXTRACTED]
+- [[uint64_t_20]] - `references` [EXTRACTED]
+- [[v0]] - `defines` [EXTRACTED]
+- [[v1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

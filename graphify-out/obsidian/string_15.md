@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Topology Checks"
+community: "Diagnostics Test Helpers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Checks
+  - community/Diagnostics_Test_Helpers
 ---
 
 # string
@@ -17,7 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[number()]] - `references` [EXTRACTED]
-- [[ref()]] - `references` [EXTRACTED]
+- [[RecordingJob]] - `references` [EXTRACTED]
+- [[all_messages()]] - `references` [EXTRACTED]
+- [[codes()_2]] - `references` [EXTRACTED]
+- [[dump()]] - `references` [EXTRACTED]
+- [[many_instances()]] - `references` [EXTRACTED]
+- [[wrap()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Checks
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

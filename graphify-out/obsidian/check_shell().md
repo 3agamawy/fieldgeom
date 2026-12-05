@@ -104,10 +104,10 @@ ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
 ## Connections
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[Scratch]] - `references` [EXTRACTED]
+- [[Scratch_1]] - `references` [EXTRACTED]
 - [[Shell]] - `references` [EXTRACTED]
 - [[ShellCheck]] - `references` [EXTRACTED]
-- [[check()]] - `calls` [EXTRACTED]
+- [[check()_1]] - `calls` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
 - [[ref()]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]

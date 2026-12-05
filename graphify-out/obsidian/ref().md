@@ -25,9 +25,9 @@ std::string ref(const SourceRef& s) {
 
 ## Connections
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[check()]] - `calls` [EXTRACTED]
+- [[check()_1]] - `calls` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Topology_Checks

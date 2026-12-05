@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Cost Plan and README"
+community: "Step 1 Commands and Report"
 location: "L27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cost_Plan_and_README
+  - community/Step_1_Commands_and_Report
 ---
 
 # The view (fg view): one self-contained offline HTML page per model under out/view
@@ -15,21 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsCOST_PLAN|docs/COST_PLAN.md]] › Cost plan › New order
-> **The view (`fg view`):**
 > - One self-contained HTML file per model, written under `out/view/`, which git ignores because the
 >   file holds the geometry of the sample files. It works offline: plain WebGL and JavaScript inside
 >   the file, no web service, no Node, no React, nothing loaded from the internet.
-> - Step 1: a 3D outline of every edge that can be rotated, zoomed and panned, coloured by face or by
->   assembly instance. Clicking an edge shows its edge id, face ids, instance and STEP entity number.
->   Beside it, the `fg inspect` report: units and the conversion applied, bounding box in mm, entity
->   census, unsupported list, warnings, measured tolerance.
-> - Edges are drawn from the reader's curves, B-spline edges included, at a stated chord tolerance.
->   An edge that cannot be drawn is listed in the page, never left out silently.
-> - `fg view` reads the model through the engine facade like any other client. The page is laid out
->   so that step 2 adds slice layers to it rather than replacing it.
-> - It is not the P4 viewer. Expect part of it to be redone when P4 is built.
 
-Open in VS Code: [docs/COST_PLAN.md:27](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:27)
+Open in VS Code: [docs/COST_PLAN.md:46](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:46)
 <!-- context:end -->
 
 ## Connections
@@ -43,4 +33,4 @@ Open in VS Code: [docs/COST_PLAN.md:27](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[view()]] - `implements` [INFERRED]
 - [[view_page()]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cost_Plan_and_README
+#graphify/concept #graphify/EXTRACTED #community/Step_1_Commands_and_Report

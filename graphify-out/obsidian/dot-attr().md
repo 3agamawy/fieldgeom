@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Schema Classification"
+community: "Community 45"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Schema_Classification
+  - community/Community_45
 ---
 
 # .attr()
@@ -41,7 +41,7 @@ Attr Schema::attr(Ent owner, std::string_view name) const {
 - [[Ent]] - `references` [EXTRACTED]
 - [[Schema]] - `method` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_17]] - `references` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
 - [[table_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Schema_Classification
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "No Silent Skips"
+community: "Community 18"
 location: "L167"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/No_Silent_Skips
+  - community/Community_18
 ---
 
 # P1 criterion 7: nothing skipped silently (instances = used + ignored + reported)
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/P1.md:167](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `semantically_similar_to` [INFERRED]
 - [[reader_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/No_Silent_Skips
+#graphify/concept #graphify/INFERRED #community/Community_18

@@ -19,9 +19,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | N8 | **GPU backend: CUDA 12.x, behind the backend interface** (needs your approval to install, asked when P3 is next) | The only GPU here is an NVIDIA GTX 1080. CUDA offers arithmetic with a chosen rounding direction, which interval bounds on the GPU need. CUDA 13 dropped this card, so 12.x is the ceiling | Moderate, the interface isolates it |
+> | N7 | **Culling is value-preserving: a primitive is dropped only when ranges prove it cannot win** | Makes "identical with and without culling" true by construction | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:100](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:100)
+Open in VS Code: [docs/DECISIONS.md:103](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:103)
 <!-- context:end -->
 
 ## Connections

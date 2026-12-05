@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Open Questions and Later Items"
+community: "Community 124"
 location: "L65"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/Community_124
 ---
 
 # GATE 1: stop after P6 for the review of Phase 1
@@ -34,4 +34,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:65](vscode://file/C:/Users/3agamawy/fiel
 - [[Phase 1 STEP in, SDF engine, see it]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/concept #graphify/EXTRACTED #community/Community_124

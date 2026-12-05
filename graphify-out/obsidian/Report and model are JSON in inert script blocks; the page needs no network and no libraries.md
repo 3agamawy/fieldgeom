@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "rationale"
-community: "View Page and Decisions"
+community: "View Page Builder"
 location: "L76"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/View_Page_and_Decisions
+  - community/View_Page_Builder
 ---
 
 # Report and model are JSON in inert script blocks; the page needs no network and no libraries
@@ -43,4 +43,4 @@ Groups it belongs to:
 - [[R8 fg view holds its data as JSON in inert script blocks and builds all text with textContent]] - `semantically_similar_to` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/View_Page_and_Decisions
+#graphify/rationale #graphify/EXTRACTED #community/View_Page_Builder

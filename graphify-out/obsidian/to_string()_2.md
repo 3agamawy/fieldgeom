@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/brep/model.cpp"
 type: "code"
-community: "Job Progress"
-location: "L15"
+community: "Surface and Curve Kinds"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Job_Progress
+  - community/Surface_and_Curve_Kinds
 ---
 
 # to_string()
@@ -14,21 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:15)
+in [[model.cpp]] · [src/brep/model.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:5)
 
 ```cpp
-const char* to_string(JobState s) noexcept {
-  switch (s) {
-    case JobState::Queued:
-      return "queued";
-    case JobState::Running:
-      return "running";
-    case JobState::Succeeded:
-      return "succeeded";
-    case JobState::Failed:
-      return "failed";
-    case JobState::Cancelled:
-      return "cancelled";
+const char* to_string(SurfaceKind k) noexcept {
+  switch (k) {
+    case SurfaceKind::Plane:
+      return "plane";
+    case SurfaceKind::Cylinder:
+      return "cylinder";
+    case SurfaceKind::Cone:
+      return "cone";
+    case SurfaceKind::Sphere:
+      return "sphere";
+    case SurfaceKind::Torus:
+      return "torus";
+    case SurfaceKind::BSpline:
+      return "b_spline";
+    case SurfaceKind::Revolution:
+      return "revolution";
+    case SurfaceKind::Extrusion:
+      return "extrusion";
+    case SurfaceKind::Unsupported:
+      return "unsupported";
   }
   return "unknown";
 }
@@ -36,7 +44,8 @@ const char* to_string(JobState s) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[JobState]] - `references` [EXTRACTED]
-- [[engine.cpp]] - `contains` [EXTRACTED]
+- [[CurveKind]] - `references` [EXTRACTED]
+- [[SurfaceKind]] - `references` [EXTRACTED]
+- [[model.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Job_Progress
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

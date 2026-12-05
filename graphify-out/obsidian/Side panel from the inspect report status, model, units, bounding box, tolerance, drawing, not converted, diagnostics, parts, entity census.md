@@ -23,7 +23,7 @@ function buildReport() {
   side.appendChild(el('p', [f.format, f.application_protocol, plural(report.accounting.instances, 'instance', 'instances'),
                             plural(f.lines, 'line', 'lines')].filter(Boolean).join(' · '), 'dim'));
   if (f.originating_system || f.preprocessor) {
-    side.appendChild(el('p', 'Written by ' + [f.originating_system, f.preprocessor].filter(Boolean).join(' / '), 'dim'));
+    side.appendChild(el('p', 'File exported by ' + [f.originating_system, f.preprocessor].filter(Boolean).join(' / '), 'dim'));
   }
   const status = s.errors > 0 ? ['Read, with ' + plural(s.errors, 'error', 'errors') + ' and ' + plural(s.warnings, 'warning', 'warnings'), 'bad']
                : s.warnings > 0 ? ['Read, with ' + plural(s.warnings, 'warning', 'warnings'), 'warn']

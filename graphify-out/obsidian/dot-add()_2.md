@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Harness JSON Output"
+community: "Benchmark Harness API"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Harness_JSON_Output
+  - community/Benchmark_Harness_API
 ---
 
 # .add()
@@ -33,6 +33,6 @@ void Registry::add(std::string name, std::function<void(Context&)> body) {
 - [[Registry]] - `method` [EXTRACTED]
 - [[function_1]] - `references` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Harness_JSON_Output
+#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API

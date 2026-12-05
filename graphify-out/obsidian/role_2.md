@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Entity Schema Table"
+community: "Community 45"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Schema_Table
+  - community/Community_45
 ---
 
 # role
@@ -24,4 +24,4 @@ in [[schema.h]] · [src/step/schema.h:49](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[EntityInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Schema_Table
+#graphify/code #graphify/EXTRACTED #community/Community_45

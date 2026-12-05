@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Core Headers and Tests"
+type: "code"
+community: "File Header"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Headers_and_Tests
+  - community/File_Header
 ---
 
 # string
@@ -17,30 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[api_test.cpp]] - `imports` [EXTRACTED]
-- [[bench_harness_test.cpp]] - `imports` [EXTRACTED]
-- [[check.cpp]] - `imports` [EXTRACTED]
-- [[cli.h]] - `imports` [EXTRACTED]
-- [[cli_test.cpp]] - `imports` [EXTRACTED]
-- [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[engine.h]] - `imports` [EXTRACTED]
-- [[fgmain.cpp]] - `imports` [EXTRACTED]
-- [[harness.h]] - `imports` [EXTRACTED]
-- [[importer.h]] - `imports` [EXTRACTED]
-- [[json.h]] - `imports` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
-- [[part21.h]] - `imports` [EXTRACTED]
-- [[part21_test.cpp]] - `imports` [EXTRACTED]
-- [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
-- [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
-- [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[report.h]] - `imports` [EXTRACTED]
-- [[report_test.cpp]] - `imports` [EXTRACTED]
-- [[smoke_test.cpp]] - `imports` [EXTRACTED]
-- [[source.h]] - `imports` [EXTRACTED]
-- [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[view.h]] - `imports` [EXTRACTED]
+- [[ExchangeFile]] - `references` [EXTRACTED]
+- [[Header]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests
+#graphify/code #graphify/EXTRACTED #community/File_Header

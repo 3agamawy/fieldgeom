@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 16"
 location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_16
 ---
 
 # Reader::role()
@@ -51,13 +51,13 @@ Role Reader::role(Inst i, std::string_view* label) const {
 <!-- context:end -->
 
 ## Connections
-- [[dot-classify()]] - `calls` [INFERRED]
+- [[dot-classify()_1]] - `calls` [INFERRED]
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[dot-type_name()]] - `calls` [INFERRED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Role]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_3]] - `references` [EXTRACTED]
+- [[string_view_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_16

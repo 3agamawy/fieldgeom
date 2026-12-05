@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Step 1 Commands and Report"
+community: "Byte Sources"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Step_1_Commands_and_Report
+  - community/Byte_Sources
 ---
 
 # string
@@ -17,11 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Viewed]] - `references` [EXTRACTED]
-- [[html_text()_1]] - `references` [EXTRACTED]
-- [[index_page()]] - `references` [EXTRACTED]
-- [[inspect()]] - `references` [EXTRACTED]
-- [[run()_2]] - `references` [EXTRACTED]
-- [[view()]] - `references` [EXTRACTED]
+- [[dot-name()_1]] - `references` [EXTRACTED]
+- [[dot-name()_2]] - `references` [EXTRACTED]
+- [[FileSource]] - `references` [EXTRACTED]
+- [[MemorySource]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Step_1_Commands_and_Report
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

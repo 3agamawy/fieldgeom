@@ -1,11 +1,11 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "document"
-community: "GoogleTest and Dependencies"
+community: "Community 94"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GoogleTest_and_Dependencies
+  - community/Community_94
 ---
 
 # tests/CMakeLists.txt
@@ -13,18 +13,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 63 lines
+File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 68 lines
 
 Recent commits:
 
+- 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
+- 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
+- 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
+- 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
+- 2026-12-05 · `e33642b` · core: Interval with outward rounding (P2 criterion 1)
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `02b021f` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
 - 2026-12-03 · `120dcd9` · P1: reader test against the generated STEP files
 - 2026-12-03 · `1041823` · P1: exchange-file test on the real sample files
-- 2026-12-03 · `a617feb` · P1.2: exchange-file parser
-- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
-- 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- and 3 earlier
 
 Opening comment:
 
@@ -33,7 +36,7 @@ Opening comment:
 # repository. See docs/DECISIONS.md, T3 and T9.
 ```
 
-> [!abstract]- Full source (63 lines)
+> [!abstract]- Full source (68 lines)
 > ```cmake
 > # GoogleTest is fetched at configure time and pinned by archive hash. Nothing is copied into the
 > # repository. See docs/DECISIONS.md, T3 and T9.
@@ -52,6 +55,11 @@ Opening comment:
 >   fg_tests
 >   smoke_test.cpp
 >   core_test.cpp
+>   interval_test.cpp
+>   prim_test.cpp
+>   graph_test.cpp
+>   compile_test.cpp
+>   eval_test.cpp
 >   part21_test.cpp
 >   reader_test.cpp
 >   reader_fuzz_test.cpp
@@ -110,4 +118,4 @@ Opening comment:
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GoogleTest_and_Dependencies
+#graphify/document #graphify/EXTRACTED #community/Community_94

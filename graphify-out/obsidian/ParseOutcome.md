@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Harness JSON Output"
+community: "Benchmark Harness API"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Harness_JSON_Output
+  - community/Benchmark_Harness_API
 ---
 
 # ParseOutcome
@@ -32,6 +32,6 @@ struct ParseOutcome {
 - [[help]] - `defines` [EXTRACTED]
 - [[options_1]] - `defines` [EXTRACTED]
 - [[parse_arguments()]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Harness_JSON_Output
+#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API

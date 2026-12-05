@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 45"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_45
 ---
 
 # Reader::Reader()
@@ -31,4 +31,4 @@ Reader::Reader(const ExchangeFile& file, io::ImportResult& out, JobContext& job)
 - [[JobContext]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_45

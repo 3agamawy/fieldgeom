@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "fg Tool Build"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fg_Tool_Build
+  - community/Community_60
 ---
 
 # core_test.cpp
@@ -332,7 +332,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_6]] - `contains` [EXTRACTED]
+- [[TEST()_10]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
@@ -344,8 +344,8 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[random_vec()]] - `contains` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_29]] - `imports` [EXTRACTED]
+- [[string_36]] - `imports` [EXTRACTED]
 - [[uniform()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fg_Tool_Build
+#graphify/code #graphify/EXTRACTED #community/Community_60

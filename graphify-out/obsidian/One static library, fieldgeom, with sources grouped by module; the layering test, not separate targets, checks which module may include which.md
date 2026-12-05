@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "rationale"
-community: "Library Sources and Version"
+community: "Topology Reader"
 location: "L15"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Library_Sources_and_Version
+  - community/Topology_Reader
 ---
 
 # One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which
@@ -28,9 +28,13 @@ add_library(
   src/core/diagnostic.cpp
   src/core/job.cpp
   src/core/json.cpp
+  src/graph/graph.cpp
+  src/prim/primitive.cpp
   src/brep/model.cpp
   src/brep/check.cpp
   src/brep/tessellate.cpp
+  src/compile/compile.cpp
+  src/eval/reference.cpp
   src/io/source.cpp
   src/io/importer.cpp
   src/io/report.cpp
@@ -40,10 +44,6 @@ add_library(
   src/step/reader_units.cpp
   src/step/reader_geometry.cpp
   src/step/reader_topology.cpp
-  src/step/reader_assembly.cpp
-  src/api/engine.cpp)
-add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
-target_include_directories(fieldgeom PUBLIC include)
 ```
 
 Groups it belongs to:
@@ -76,4 +76,4 @@ Groups it belongs to:
 - [[vec.cpp]] - `references` [EXTRACTED]
 - [[version.cpp]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Library_Sources_and_Version
+#graphify/rationale #graphify/EXTRACTED #community/Topology_Reader

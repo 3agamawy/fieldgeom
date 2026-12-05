@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Open Questions and Later Items"
+community: "CAM, CMM and Queries"
 location: "L106"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/CAM_CMM_and_Queries
 ---
 
 # Hook P5: B-spline faces become evaluated faces
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:106](vscode://file/C:/Users/3agamawy/f
 - [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - `references` [EXTRACTED]
 - [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries

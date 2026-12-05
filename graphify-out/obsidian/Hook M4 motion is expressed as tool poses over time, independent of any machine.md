@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Open Questions and Later Items"
+community: "CAM, CMM and Queries"
 location: "L111"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/CAM_CMM_and_Queries
 ---
 
 # Hook M4: motion is expressed as tool poses over time, independent of any machine
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:111](vscode://file/C:/Users/3agamawy/f
 - [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - `references` [EXTRACTED]
 - [[M4 continuous 5-axis swept volumes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries

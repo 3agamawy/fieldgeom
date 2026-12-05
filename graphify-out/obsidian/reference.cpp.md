@@ -1,0 +1,384 @@
+---
+source_file: "src/eval/reference.cpp"
+type: "code"
+community: "Community 75"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_75
+---
+
+# reference.cpp
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [src/eval/reference.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp) · 312 lines
+
+Recent commits:
+
+- 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
+
+Opening comment:
+
+```cpp
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// The CPU reference backend. It runs the tape on intervals and keeps, for every position, two
+// facts about the true signed distance d of the shape that position stands for:
+//
+//   lower_ok   d >= f.lo()        upper_ok   d <= f.hi()
+//
+// where f is the interval that contains the value of the min/max expression. A leaf that is an
+// exact distance sets both. The operators then follow from what is true of any shapes A and B:
+//
+//   union         d <= min(dA, dB) everywhere, with equality outside both
+//   intersection  d >= max(dA, dB) everywhere, with equality inside both
+//   complement    d = -dA
+//   grow by r     d <= dA - r everywhere, with equality where dA > r   (shrink: the mirror image)
+//
+// So the facts are decided per query, not per graph: at a point outside both parts of a union
+// both facts hold and the value is exact, inside it only upper_ok survives. The witness check
+// (docs/ARCHITECTURE.md, section 6.2) can then supply the missing side.
+```
+
+> [!abstract]- Full source (312 lines)
+> ```cpp
+> // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+> //
+> // The CPU reference backend. It runs the tape on intervals and keeps, for every position, two
+> // facts about the true signed distance d of the shape that position stands for:
+> //
+> //   lower_ok   d >= f.lo()        upper_ok   d <= f.hi()
+> //
+> // where f is the interval that contains the value of the min/max expression. A leaf that is an
+> // exact distance sets both. The operators then follow from what is true of any shapes A and B:
+> //
+> //   union         d <= min(dA, dB) everywhere, with equality outside both
+> //   intersection  d >= max(dA, dB) everywhere, with equality inside both
+> //   complement    d = -dA
+> //   grow by r     d <= dA - r everywhere, with equality where dA > r   (shrink: the mirror image)
+> //
+> // So the facts are decided per query, not per graph: at a point outside both parts of a union
+> // both facts hold and the value is exact, inside it only upper_ok survives. The witness check
+> // (docs/ARCHITECTURE.md, section 6.2) can then supply the missing side.
+> #include <algorithm>
+> #include <cmath>
+> #include <limits>
+> #include <thread>
+> #include <vector>
+>
+> #include "fieldgeom/eval/evaluator.h"
+>
+> namespace fg::eval {
+> namespace {
+>
+> using compile::Instr;
+> using compile::LeafSample;
+> using compile::Op;
+> using compile::Program;
+>
+> constexpr double kInf = std::numeric_limits<double>::infinity();
+>
+> struct Slot {
+>   Interval f;
+>   bool lower_ok = false;
+>   bool upper_ok = false;
+>   std::uint32_t winner = 0;  // the leaf that decides the value
+>   bool took_b = false;       // Min and Max: the winner is under operand b
+>   bool flipped = false;      // an odd number of Neg between the winner and here
+> };
+>
+> // A later operand wins only when it is certainly smaller (for max: larger). Values that the
+> // arithmetic cannot tell apart are a tie, and a tie keeps the lower leaf.
+> Slot min_of(const Slot& a, const Slot& b) {
+>   Slot s;
+>   s.f = min(a.f, b.f);
+>   s.upper_ok = a.f.hi() < b.f.hi()
+>                    ? a.upper_ok
+>                    : (b.f.hi() < a.f.hi() ? b.upper_ok : (a.upper_ok || b.upper_ok));
+>   s.lower_ok = a.lower_ok && b.lower_ok && s.f.lo() > 0.0;
+>   s.took_b = b.f.hi() < a.f.lo();
+>   const Slot& w = s.took_b ? b : a;
+>   s.winner = w.winner;
+>   s.flipped = w.flipped;
+>   return s;
+> }
+> Slot max_of(const Slot& a, const Slot& b) {
+>   Slot s;
+>   s.f = max(a.f, b.f);
+>   s.lower_ok = a.f.lo() > b.f.lo()
+>                    ? a.lower_ok
+>                    : (b.f.lo() > a.f.lo() ? b.lower_ok : (a.lower_ok || b.lower_ok));
+>   s.upper_ok = a.upper_ok && b.upper_ok && s.f.hi() < 0.0;
+>   s.took_b = b.f.lo() > a.f.hi();
+>   const Slot& w = s.took_b ? b : a;
+>   s.winner = w.winner;
+>   s.flipped = w.flipped;
+>   return s;
+> }
+> Slot neg_of(const Slot& a) {
+>   Slot s = a;
+>   s.f = -a.f;
+>   s.lower_ok = a.upper_ok;
+>   s.upper_ok = a.lower_ok;
+>   s.flipped = !a.flipped;
+>   s.took_b = false;
+>   return s;
+> }
+> Slot offset_of(const Slot& a, const Interval& r) {
+>   Slot s = a;
+>   s.f = a.f - r;
+>   s.took_b = false;
+>   if (r.lo() > 0.0) {
+>     s.lower_ok = a.lower_ok && s.f.lo() > 0.0;
+>   } else {
+>     s.upper_ok = a.upper_ok && s.f.hi() < 0.0;
+>   }
+>   return s;
+> }
+>
+> // Runs the tape. `leaf` gives what is known of one leaf, at a point or over a box.
+> template <class LeafFn>
+> void run(const Program& program, std::vector<Slot>& slots, LeafFn&& leaf) {
+>   slots.resize(program.tape.size());
+>   for (std::size_t i = 0; i < program.tape.size(); ++i) {
+>     const Instr& in = program.tape[i];
+>     switch (in.op) {
+>       case Op::Leaf:
+>         slots[i] = leaf(in.a);
+>         break;
+>       case Op::Min:
+>         slots[i] = min_of(slots[in.a], slots[in.b]);
+>         break;
+>       case Op::Max:
+>         slots[i] = max_of(slots[in.a], slots[in.b]);
+>         break;
+>       case Op::Neg:
+>         slots[i] = neg_of(slots[in.a]);
+>         break;
+>       case Op::Offset:
+>         slots[i] = offset_of(slots[in.a], in.c);
+>         break;
+>       case Op::MinRange:
+>       case Op::MaxRange:
+>         // Reserved: nothing emits these yet. Until then they say that nothing is known.
+>         slots[i] = Slot{};
+>         slots[i].f = Interval::entire();
+>         break;
+>     }
+>   }
+> }
+>
+> // Scratch space, so that a batch does not allocate per point.
+> struct Scratch {
+>   std::vector<LeafSample> samples;
+>   std::vector<Slot> at_point;
+>   std::vector<Slot> over_box;
+> };
+>
+> // Is the surface point in `q` (a point of the winning leaf's surface) on the surface of the whole
+> // shape? Yes when, on the way from that leaf up to the root, every other operand of a union is
+> // certainly outside at q and every other operand of an intersection certainly inside: then near q
+> // the whole shape and the leaf are the same. A tie, as where two parts touch, fails.
+> bool witness(const Program& program, Scratch& scratch, const IVec3& q) {
+>   run(program, scratch.over_box, [&](std::uint32_t leaf) {
+>     const compile::LeafRange r = compile::leaf_range(program, leaf, q);
+>     Slot s;
+>     s.f = r.value;
+>     s.lower_ok = r.lower_ok;
+>     s.upper_ok = r.upper_ok;
+>     s.winner = leaf;
+>     return s;
+>   });
+>   std::size_t i = program.tape.size() - 1;
+>   for (;;) {
+>     const Instr& in = program.tape[i];
+>     const bool took_b = scratch.at_point[i].took_b;
+>     switch (in.op) {
+>       case Op::Leaf:
+>         return true;
+>       case Op::Neg:
+>         i = in.a;
+>         break;
+>       case Op::Min: {
+>         const Slot& other = scratch.over_box[took_b ? in.a : in.b];
+>         if (!(other.lower_ok && other.f.lo() > 0.0)) {
+>           return false;
+>         }
+>         i = took_b ? in.b : in.a;
+>         break;
+>       }
+>       case Op::Max: {
+>         const Slot& other = scratch.over_box[took_b ? in.a : in.b];
+>         if (!(other.upper_ok && other.f.hi() < 0.0)) {
+>           return false;
+>         }
+>         i = took_b ? in.b : in.a;
+>         break;
+>       }
+>       case Op::Offset:
+>       case Op::MinRange:
+>       case Op::MaxRange:
+>         return false;  // an offset moves the surface away from the leaf's
+>     }
+>   }
+> }
+>
+> Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& options,
+>                      bool want_closest, Scratch& scratch) {
+>   Detail out;
+>   out.field = Interval::entire();
+>   out.distance = Interval::entire();
+>   out.sample.error_bound = kInf;
+>   if (program.tape.empty()) {
+>     return out;
+>   }
+>   scratch.samples.resize(program.leaves.size());
+>   run(program, scratch.at_point, [&](std::uint32_t leaf) {
+>     const LeafSample& sample = scratch.samples[leaf] = compile::leaf_eval(program, leaf, p);
+>     Slot s;
+>     s.f = sample.value;
+>     s.lower_ok = sample.lower_ok;
+>     s.upper_ok = sample.upper_ok;
+>     s.winner = leaf;
+>     return s;
+>   });
+>   const Slot root = scratch.at_point.back();
+>   const LeafSample& win = scratch.samples[root.winner];
+>
+>   double lo = root.lower_ok ? root.f.lo() : -kInf;
+>   double hi = root.upper_ok ? root.f.hi() : kInf;
+>   const bool two_sided = std::isfinite(lo) && std::isfinite(hi);
+>   if (options.certify != Certify::None && win.has_closest && (!two_sided || want_closest) &&
+>       witness(program, scratch, win.closest)) {
+>     // A point of the surface is this near, so the surface is no farther, on either side. A value
+>     // that was two-sided already is left as it is, so that asking for the closest point never
+>     // changes the value.
+>     if (!two_sided) {
+>       const double reach = norm(IVec3(p) - win.closest).hi();
+>       lo = std::max(lo, -reach);
+>       hi = std::min(hi, reach);
+>     }
+>     out.has_closest = true;
+>     out.closest = win.closest;
+>   }
+>
+>   Sample& s = out.sample;
+>   out.field = root.f;
+>   s.value = root.f.mid();
+>   s.status = Status::Unknown;
+>   if (lo <= hi) {
+>     out.distance = Interval(lo, hi);
+>     const bool outside = root.lower_ok && root.f.lo() > 0.0;
+>     const bool inside = root.upper_ok && root.f.hi() < 0.0;
+>     const bool at_surface = (root.lower_ok || root.upper_ok) && root.f.contains(0.0);
+>     if (std::isfinite(lo) && std::isfinite(hi)) {
+>       s.status = Status::Certified;
+>       s.value = out.distance.mid();
+>       s.error_bound = out.distance.rad();
+>     } else if (outside || inside || at_surface) {
+>       s.status = Status::BoundOnly;
+>       s.error_bound = root.f.rad();
+>     }
+>   }
+>   if (options.gradient) {
+>     s.gradient = root.flipped ? -win.gradient : win.gradient;
+>   }
+>   const compile::Leaf& leaf = program.leaves[root.winner];
+>   s.patch = {leaf.source.v, win.face, leaf.instance};
+>   return out;
+> }
+>
+> class Reference final : public Evaluator {
+>  public:
+>   Reference(std::shared_ptr<const Program> program, unsigned threads)
+>       : program_(std::move(program)), threads_(std::max(1U, threads)) {}
+>
+>   void eval(std::span<const Vec3> points, const EvalOptions& options,
+>             std::span<Sample> out) const override {
+>     const std::size_t n = std::min(points.size(), out.size());
+>     // Each thread takes one stretch of the batch. A point's result depends on nothing but the
+>     // point, so how the batch is split cannot change it.
+>     const std::size_t parts = std::min<std::size_t>(threads_, std::max<std::size_t>(n, 1));
+>     const auto work = [&](std::size_t part) {
+>       Scratch scratch;
+>       for (std::size_t i = n * part / parts; i < n * (part + 1) / parts; ++i) {
+>         out[i] = evaluate_with(*program_, points[i], options, false, scratch).sample;
+>       }
+>     };
+>     std::vector<std::thread> pool;
+>     for (std::size_t part = 1; part < parts; ++part) {
+>       pool.emplace_back(work, part);
+>     }
+>     work(0);
+>     for (std::thread& t : pool) {
+>       t.join();
+>     }
+>   }
+>
+>   void range(std::span<const Box3> boxes, std::span<Range> out) const override {
+>     const std::size_t n = std::min(boxes.size(), out.size());
+>     for (std::size_t i = 0; i < n; ++i) {
+>       const Interval r = field_range(*program_, IVec3(boxes[i]));
+>       out[i] = {r.lo(), r.hi()};
+>     }
+>   }
+>
+>  private:
+>   std::shared_ptr<const Program> program_;
+>   unsigned threads_;
+> };
+>
+> }  // namespace
+>
+> Detail evaluate(const Program& program, const Vec3& p, const EvalOptions& options) {
+>   Scratch scratch;
+>   return evaluate_with(program, p, options, true, scratch);
+> }
+>
+> Interval field_range(const Program& program, const IVec3& box) {
+>   if (program.tape.empty()) {
+>     return Interval::entire();
+>   }
+>   std::vector<Slot> slots;
+>   run(program, slots, [&](std::uint32_t leaf) {
+>     Slot s;
+>     s.f = compile::leaf_range(program, leaf, box).value;
+>     return s;
+>   });
+>   return slots.back().f;
+> }
+>
+> std::unique_ptr<Evaluator> make_reference_evaluator(std::shared_ptr<const Program> program,
+>                                                     unsigned threads) {
+>   return std::make_unique<Reference>(std::move(program), threads);
+> }
+>
+> }  // namespace fg::eval
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Reference]] - `contains` [EXTRACTED]
+- [[Scratch]] - `contains` [EXTRACTED]
+- [[Slot_1]] - `contains` [EXTRACTED]
+- [[algorithm]] - `imports` [EXTRACTED]
+- [[cmath]] - `imports` [EXTRACTED]
+- [[evaluate()]] - `contains` [EXTRACTED]
+- [[evaluate_with()]] - `contains` [EXTRACTED]
+- [[evaluator.h]] - `imports` [EXTRACTED]
+- [[field_range()]] - `contains` [EXTRACTED]
+- [[limits]] - `imports` [EXTRACTED]
+- [[make_reference_evaluator()]] - `contains` [EXTRACTED]
+- [[max_of()]] - `contains` [EXTRACTED]
+- [[min_of()]] - `contains` [EXTRACTED]
+- [[neg_of()]] - `contains` [EXTRACTED]
+- [[offset_of()]] - `contains` [EXTRACTED]
+- [[run()_3]] - `contains` [EXTRACTED]
+- [[thread_2]] - `imports` [EXTRACTED]
+- [[vector_36]] - `imports` [EXTRACTED]
+- [[witness()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_75

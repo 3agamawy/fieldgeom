@@ -433,21 +433,21 @@ Recent commits:
 
 ## Connections
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
-- [[Scratch]] - `contains` [EXTRACTED]
+- [[Scratch_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
-- [[check()]] - `contains` [EXTRACTED]
+- [[check()_1]] - `contains` [EXTRACTED]
 - [[check.h]] - `imports` [EXTRACTED]
 - [[check_shell()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[distance_to()]] - `contains` [EXTRACTED]
-- [[number()]] - `contains` [EXTRACTED]
+- [[number()_2]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[parameter_of()_1]] - `contains` [EXTRACTED]
 - [[planar_area()]] - `contains` [EXTRACTED]
 - [[point_at()_1]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]
-- [[string_29]] - `imports` [EXTRACTED]
+- [[string_36]] - `imports` [EXTRACTED]
 - [[valid()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Topology_Checks

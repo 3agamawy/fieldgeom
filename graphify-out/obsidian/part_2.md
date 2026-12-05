@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Assembly Representation Mapping"
-location: "L87"
+community: "Assembly Data Model"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Assembly_Data_Model
 ---
 
 # part
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:87)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:55)
 
 ```cpp
-    std::vector<std::uint32_t> reps;  // indices into reps_, in file order
-    std::vector<Inst> products;       // the product definitions whose shape this is
-    std::int32_t part = -1;
+  std::int32_t part = -1;  // index into ImportResult::parts. -1: it has no solid of its own
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Group]] - `defines` [EXTRACTED]
+- [[Component]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model

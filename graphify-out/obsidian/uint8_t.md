@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Topology Scratch State"
+community: "Community 134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Scratch_State
+  - community/Community_134
 ---
 
 # uint8_t
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Scratch]] - `references` [EXTRACTED]
+- [[ResourceId]] - `references` [EXTRACTED]
+- [[Scratch_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State
+#graphify/code #graphify/EXTRACTED #community/Community_134

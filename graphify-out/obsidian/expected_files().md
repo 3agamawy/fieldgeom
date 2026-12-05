@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Generated-File Test Cases"
+community: "Community 55"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Generated-File_Test_Cases
+  - community/Community_55
 ---
 
 # expected_files()
@@ -31,6 +31,6 @@ const std::vector<XFile>& expected_files() {
 - [[XFile]] - `references` [EXTRACTED]
 - [[file_label()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Generated-File_Test_Cases
+#graphify/code #graphify/EXTRACTED #community/Community_55

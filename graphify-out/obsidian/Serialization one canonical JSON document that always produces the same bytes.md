@@ -15,11 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> **Serialization.** One canonical JSON document: a schema version, the parameter table, and the
-> nodes sorted by id, each with its kind, inputs, arguments, resources and name. Numbers are written
-> in the shortest form that reads back to the same float64. The same project always produces the
-> same bytes, so files can be compared as text and `diff` can report added, removed and changed nodes
-> by id. Imported data is referenced by hash and stored beside it.
+> **Parametric editing.** Numeric arguments are literals or named parameters. An edit is a command
+> that produces a new `Graph` value. Recompiling and comparing leaves by id gives the region to
+> rebuild (section 5), so re-evaluation after a parameter change costs in proportion to what changed.
+> Feature history is an ordered view over the same nodes: `suppressed` and stable ids are already
+> there (the brief decides both views, API first, history in M7).
 
 Open in VS Code: [docs/ARCHITECTURE.md:1289](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1289)
 <!-- context:end -->

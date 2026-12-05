@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Bounding Box Reach"
-location: "L46"
+community: "Community 30"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bounding_Box_Reach
+  - community/Community_30
 ---
 
 # frame
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:46)
+in [[model.h]] · [include/fieldgeom/brep/model.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:63)
 
 ```cpp
-  struct Arc {  // an edge on a circle or an ellipse: frame.origin + a cos t x + b sin t y
-    Frame3 frame;
+  Frame3 frame;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Arc]] - `defines` [EXTRACTED]
+- [[Surface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bounding_Box_Reach
+#graphify/code #graphify/EXTRACTED #community/Community_30

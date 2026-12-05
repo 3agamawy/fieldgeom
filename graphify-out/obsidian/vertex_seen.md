@@ -24,6 +24,6 @@ in [[check.cpp]] · [src/brep/check.cpp:31](vscode://file/C:/Users/3agamawy/fiel
 <!-- context:end -->
 
 ## Connections
-- [[Scratch]] - `defines` [EXTRACTED]
+- [[Scratch_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State

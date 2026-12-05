@@ -1,11 +1,11 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Cost Plan and README"
+community: "Build Script and M0"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cost_Plan_and_README
+  - community/Build_Script_and_M0
 ---
 
 # README.md
@@ -298,4 +298,4 @@ errors, and 1 when it could not be read at all.
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 - [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cost_Plan_and_README
+#graphify/document #graphify/EXTRACTED #community/Build_Script_and_M0

@@ -30,8 +30,8 @@ tags:
 - [[Reader]] - `contains` [EXTRACTED]
 - [[child]] - `defines` [EXTRACTED]
 - [[parent]] - `defines` [EXTRACTED]
-- [[placed_1]] - `defines` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[placed_2]] - `defines` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 - [[valid]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Entity Lookup"
+community: "Community 45"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Lookup
+  - community/Community_45
 ---
 
 # Reader::is()
@@ -36,4 +36,4 @@ bool Reader::is(Inst i, Ent e) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Lookup
+#graphify/code #graphify/EXTRACTED #community/Community_45

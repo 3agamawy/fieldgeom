@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Bounding Box Reach"
+community: "B-rep Topology Types"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bounding_Box_Reach
+  - community/B-rep_Topology_Types
 ---
 
 # vector
@@ -17,6 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Reach]] - `references` [EXTRACTED]
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[Face]] - `references` [EXTRACTED]
+- [[Loop]] - `references` [EXTRACTED]
+- [[Model]] - `references` [EXTRACTED]
+- [[Shell]] - `references` [EXTRACTED]
+- [[Solid]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bounding_Box_Reach
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

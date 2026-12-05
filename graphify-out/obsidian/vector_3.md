@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Topology Types"
+community: "Real Files Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Real_Files_Tests
 ---
 
 # vector
@@ -17,11 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `references` [EXTRACTED]
-- [[Face]] - `references` [EXTRACTED]
-- [[Loop]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
-- [[Shell]] - `references` [EXTRACTED]
-- [[Solid]] - `references` [EXTRACTED]
+- [[sample_files()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

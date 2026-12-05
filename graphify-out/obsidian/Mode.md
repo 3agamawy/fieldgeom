@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Exchange-File Parser"
+community: "Community 0"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Parser
+  - community/Community_0
 ---
 
 # Mode
@@ -27,4 +27,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:110](vscode://file/C:/Users/3agamawy/f
 - [[Header_1]] - `case_of` [EXTRACTED]
 - [[Parser]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Parser
+#graphify/code #graphify/EXTRACTED #community/Community_0

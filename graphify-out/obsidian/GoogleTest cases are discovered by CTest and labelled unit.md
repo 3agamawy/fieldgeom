@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "GoogleTest and Dependencies"
+community: "Community 94"
 location: "L62"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GoogleTest_and_Dependencies
+  - community/Community_94
 ---
 
 # GoogleTest cases are discovered by CTest and labelled unit
@@ -17,7 +17,7 @@ tags:
 From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:62](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:62)
 
 ```cmake
-include(GoogleTest)
+      -DEXPECTED=${CMAKE_CURRENT_SOURCE_DIR}/data/step/reports/${model}.stp.json -DCODE=${code} -P
 ```
 <!-- context:end -->
 
@@ -25,4 +25,4 @@ include(GoogleTest)
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GoogleTest_and_Dependencies
+#graphify/concept #graphify/EXTRACTED #community/Community_94

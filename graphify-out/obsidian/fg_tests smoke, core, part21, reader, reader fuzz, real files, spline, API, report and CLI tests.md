@@ -14,13 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:14-25](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:14)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:14-30](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:14)
 
 ```cmake
 add_executable(
   fg_tests
   smoke_test.cpp
   core_test.cpp
+  interval_test.cpp
+  prim_test.cpp
+  graph_test.cpp
+  compile_test.cpp
+  eval_test.cpp
   part21_test.cpp
   reader_test.cpp
   reader_fuzz_test.cpp

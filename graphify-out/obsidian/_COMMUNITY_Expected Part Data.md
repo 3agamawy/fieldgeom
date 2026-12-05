@@ -25,8 +25,8 @@ Where its members come from:
 - [[id_4]] - code - tests/reader_test.cpp
 - [[length]] - code - tests/reader_test.cpp
 - [[measured]] - code - tests/reader_test.cpp
-- [[name_15]] - code - tests/reader_test.cpp
-- [[p]] - code - tests/reader_test.cpp
+- [[name_17]] - code - tests/reader_test.cpp
+- [[p_1]] - code - tests/reader_test.cpp
 - [[solids_5]] - code - tests/reader_test.cpp
 - [[stated_1]] - code - tests/reader_test.cpp
 - [[surfaces_1]] - code - tests/reader_test.cpp
@@ -40,10 +40,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Expected Geometry Checks]]
-- 2 edges to [[_COMMUNITY_Expected Face Loops]]
+- 3 edges to [[_COMMUNITY_Expected Face Loops]]
+- 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
 - 2 edges to [[_COMMUNITY_Reader and CLI Tests]]
-- 1 edge to [[_COMMUNITY_Generated-File Test Cases]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Expected Geometry Data]]
 - 1 edge to [[_COMMUNITY_Expected Edge Data]]
 - 1 edge to [[_COMMUNITY_Expected Solid Data]]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Exchange-File Parser"
+community: "Community 0"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Parser
+  - community/Community_0
 ---
 
 # unordered_map
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[Parser]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Parser
+#graphify/code #graphify/EXTRACTED #community/Community_0

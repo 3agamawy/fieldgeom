@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Open Questions and Later Items"
+community: "Community 124"
 location: "L104"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/Community_124
 ---
 
 # Hook P3: nothing above the backend interface knows the GPU technology; cache builds are cancellable jobs
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:104](vscode://file/C:/Users/3agamawy/f
 - [[P3 GPU evaluation]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers is not decided]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/concept #graphify/EXTRACTED #community/Community_124

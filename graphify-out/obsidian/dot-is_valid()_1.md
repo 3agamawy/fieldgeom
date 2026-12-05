@@ -1,0 +1,28 @@
+---
+source_file: "include/fieldgeom/core/interval.h"
+type: "code"
+community: "Community 95"
+location: "L39"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_95
+---
+
+# .is_valid()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::Interval::is_valid` · in [[interval.h]] · [include/fieldgeom/core/interval.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:39)
+
+```cpp
+  constexpr bool is_valid() const { return lo_ <= hi_; }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-is_valid()]] - `calls` [INFERRED]
+- [[Interval]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_95

@@ -1,0 +1,27 @@
+---
+source_file: "src/prim/primitive.cpp"
+type: "code"
+community: "Community 35"
+location: "L18"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_35
+---
+
+# point
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[primitive.cpp]] · [src/prim/primitive.cpp:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:18)
+
+```cpp
+  IVec3 point;
+```
+<!-- context:end -->
+
+## Connections
+- [[Foot]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_35

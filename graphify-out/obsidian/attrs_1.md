@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.cpp"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Raw Entity"
-location: "L12"
+community: "Community 45"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Raw_Entity
+  - community/Community_45
 ---
 
 # attrs
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.cpp]] · [src/step/schema.cpp:12](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.cpp:12)
+in [[schema.h]] · [src/step/schema.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:52)
 
 ```cpp
-  const char* attrs;
+  std::vector<std::string_view> attrs;  // its own attributes
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RawEntity]] - `defines` [EXTRACTED]
+- [[EntityInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Raw_Entity
+#graphify/code #graphify/EXTRACTED #community/Community_45

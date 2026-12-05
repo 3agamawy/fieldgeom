@@ -18,7 +18,7 @@ tags:
 > **B1. CUDA Toolkit, before P3.** The brief says to ask again when P3 is next. Asking now only so
 > that you can answer early.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:69](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:69)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:70](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:70)
 <!-- context:end -->
 
 ## Connections

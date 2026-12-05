@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Fixture STEP Writer"
-location: "L673"
+community: "Community 101"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_STEP_Writer
+  - community/Community_101
 ---
 
 # .add()
@@ -14,24 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:673](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:673)
+`fg::graph::Graph::add` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:110)
 
-```python
-    def add(self, text):
-        self.items.append([self.next, text])
-        self.next += 1
-        return self.next - 1
+```cpp
+  // Adds a node and returns its new id. Nothing is checked here: see validate.
+  NodeId add(Kind kind, std::span<const NodeId> inputs, std::span<const Scalar> args,
+             std::string_view name = {});
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `calls` [EXTRACTED]
-- [[dot-context()]] - `calls` [EXTRACTED]
-- [[dot-direction()]] - `calls` [EXTRACTED]
-- [[dot-placement()]] - `calls` [EXTRACTED]
-- [[dot-point()]] - `calls` [EXTRACTED]
-- [[dot-product()]] - `calls` [EXTRACTED]
-- [[dot-reserve()]] - `calls` [EXTRACTED]
-- [[Writer]] - `method` [EXTRACTED]
+- [[Graph]] - `method` [EXTRACTED]
+- [[Graphadd()]] - `calls` [EXTRACTED]
+- [[Graphadd_face_set()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_STEP_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_101

@@ -34,7 +34,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:964](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Shape]] - `method` [EXTRACTED]
+- [[Shape_1]] - `method` [EXTRACTED]
 - [[single()]] - `calls` [INFERRED]
 - [[single_unbalanced()]] - `calls` [INFERRED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "concept"
-community: "Cuts, Culling, User Decisions"
+community: "Community 51"
 location: "L39"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cuts_Culling_User_Decisions
+  - community/Community_51
 ---
 
 # Expected cusp height: R - sqrt(R^2 - (s/2)^2) = 0.000625097686779504 mm
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/C1.md:39](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[Expected cusp height 0.6251 um for R = 2 mm and s = 100 um]] - `semantically_similar_to` [INFERRED]
 - [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cuts_Culling_User_Decisions
+#graphify/concept #graphify/EXTRACTED #community/Community_51

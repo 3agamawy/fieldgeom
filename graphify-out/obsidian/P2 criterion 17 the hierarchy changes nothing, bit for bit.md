@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "P2 Pass Criteria"
+community: "Face-Set Leaf and Numerics"
 location: "L157"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/P2_Pass_Criteria
+  - community/Face-Set_Leaf_and_Numerics
 ---
 
 # P2 criterion 17: the hierarchy changes nothing, bit for bit
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference › 8. Proposed pass criteria
 > | # | Criterion | In plain language | Pass |
 > |---|---|---|---|
-> | 17 | Hierarchy | the search structure changes nothing | value, gradient, patch id and status identical, bit for bit, with the face hierarchy and with exhaustive search |
+> | 15 | File tolerance | a file whose curves are off its surfaces gets a larger bound, and the bound holds | the measured tolerance equals the constructed displacement within rounding, and every result on the perturbed models satisfies its promise against a brute-force reference of the same model: zero failures |
 
 Open in VS Code: [docs/specs/P2.md:157](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:157)
 <!-- context:end -->
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:157](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box]] - `references` [INFERRED]
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/P2_Pass_Criteria
+#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics

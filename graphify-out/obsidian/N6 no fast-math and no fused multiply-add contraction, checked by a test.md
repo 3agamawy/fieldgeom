@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | N6 | **No fast-math, no fused multiply-add contraction, checked by a test** | Both silently break N3 to N5 | Cheap |
+> | N5 | **Kernels use only correctly rounded operations (add, subtract, multiply, divide, square root)** | Makes results reproducible across compilers and makes interval enclosures simple to prove. Trigonometry is confined to building transforms | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:98](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:98)
+Open in VS Code: [docs/DECISIONS.md:101](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:101)
 <!-- context:end -->
 
 ## Connections

@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 102 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 112 lines
 
 Recent commits:
 
+- 2026-12-05 · `3d4ec6f` · docs: step 2 starts, with fields without STEP and the feature layer
 - 2026-12-04 · `f0e0731` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-04 · `ade89c4` · docs: two references retrieved in a third try; four still missing
 - 2026-12-04 · `a3f2621` · docs: the user's first two STEP files read at GATE S1; they are private
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
 - 2026-12-03 · `9f2e69c` · P1.0: verify format sources, add checked entity table
 - 2026-12-03 · `1d56650` · Update tasks, decisions and open questions for GATE 0
-- 2026-12-03 · `453721d` · Record M0 outcome and update the task list
-- and 1 earlier
+- and 2 earlier
 
 ### Full text
 
@@ -51,14 +51,24 @@ called "no solid" instead of "failed" (`DECISIONS.md`, U17). "Partly" means that
 complete and that other content of the file was reported and not converted. Neither is a failed
 test: all 184 tests pass with both compilers. Still stopped at GATE S1.
 
+**Current state (2026-12-05): GATE S1 is open and step 2 has started** (`DECISIONS.md`, U18 to
+U20). The agreed scope is in `specs/P2.md`, and you confirmed pass criteria 23 to 29 the same day
+(U21). Part 2a is in progress. The paragraphs above that say "stopped at GATE S1" are history.
+
+- [x] Confirm pass criteria 23 to 29
+- [~] 2a. P2 slimmed, with slices
+- [ ] 2b. Fields without STEP
+- [ ] 2c. Feature layer
+- [ ] 2d. B-spline edge curves (own gate), then raise A5 again
+
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
 from the Phase 1 list below, `COST_PLAN.md` wins.
 
 ##### Waiting on you
 
-- [!] GATE S1: look at the views, then say whether to start step 2
-- [!] B-spline edge curves before P5? (A3, now with numbers.) Open CASCADE in tests only? (A5)
+- [x] GATE S1: step 2 started on 2026-12-05
+- [!] Open CASCADE in tests only? (A5, to be raised after the B-spline edge-curve step)
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system

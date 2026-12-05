@@ -1,0 +1,37 @@
+---
+source_file: "src/graph/graph.cpp"
+type: "code"
+community: "Community 71"
+location: "L256"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_71
+---
+
+# Graph::with_node()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::graph::Graph::with_node` · in [[graph.cpp]] · [src/graph/graph.cpp:256](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:256)
+
+```cpp
+Graph Graph::with_node(const Node& node) const {
+  Graph out = *this;
+  for (Node& n : out.nodes_) {
+    if (n.id == node.id) {
+      n = node;
+    }
+  }
+  return out;
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[Graph]] - `method` [EXTRACTED]
+- [[Node]] - `references` [EXTRACTED]
+- [[graph.cpp]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_71

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Modules and Layering"
+community: "Community 18"
 location: "L99"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Modules_and_Layering
+  - community/Community_18
 ---
 
 # Module step (fg::step, P1): ISO 10303-21 parser, entity mapping, units, assembly tree
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:99](vscode://file/C:/Users/3agamawy/field
 - [[part21.h]] - `implements` [INFERRED]
 - [[reader.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Modules_and_Layering
+#graphify/concept #graphify/EXTRACTED #community/Community_18

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Exchange-File Parser"
+community: "Community 0"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Parser
+  - community/Community_0
 ---
 
 # Parser
@@ -170,11 +170,11 @@ class Parser {
 - [[pending_word_]] - `defines` [EXTRACTED]
 - [[prev_line_]] - `defines` [EXTRACTED]
 - [[stack_]] - `defines` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[token_]] - `defines` [EXTRACTED]
 - [[truncation_reported_]] - `defines` [EXTRACTED]
 - [[uint32_t]] - `references` [EXTRACTED]
 - [[unordered_map]] - `references` [EXTRACTED]
 - [[vector]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Parser
+#graphify/code #graphify/EXTRACTED #community/Community_0

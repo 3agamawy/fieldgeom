@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Model Geometry"
-location: "L65"
+community: "Community 30"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Community_30
 ---
 
 # params
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:65)
+in [[model.h]] · [include/fieldgeom/brep/model.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:73)
 
 ```cpp
-  // Cylinder, sphere: {r}. Cone: {r, half angle}. Torus: {R, r}.
-  std::array<double, 4> params{};
+  // Circle: {r}. Ellipse: {a, b}.
+  std::array<double, 2> params{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_30

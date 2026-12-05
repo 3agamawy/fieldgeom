@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Entity Census Entries"
-location: "L80"
+community: "Surface and Curve Kinds"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Census_Entries
+  - community/Surface_and_Curve_Kinds
 ---
 
 # Unsupported
@@ -14,14 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:80)
+in [[model.h]] · [include/fieldgeom/brep/model.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:52)
 
 ```cpp
-enum class Treatment : std::uint8_t { Read, Ignored, Deferred, Unsupported, Unknown };
+  Ellipse,  // exact
+  BSpline,  // recognized, read in P5
+  Unsupported
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Treatment]] - `case_of` [EXTRACTED]
+- [[CurveKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Census_Entries
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

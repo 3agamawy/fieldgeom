@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Open Questions and Later Items"
+community: "Community 10"
 location: "L44"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/Community_10
 ---
 
 # An independent check against Open CASCADE in tests only: discussed and deferred
@@ -22,7 +22,7 @@ tags:
 > discussed on 2026-12-03 and deferred. Estimate if added: $90-155, mostly in step 2. It would change
 > the brief's rule against OpenCascade, so it needs the user's yes. Raise it again at GATE S1.
 
-Open in VS Code: [docs/COST_PLAN.md:44](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:44)
+Open in VS Code: [docs/COST_PLAN.md:62](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:62)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/COST_PLAN.md:44](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - `references` [EXTRACTED]
 - [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/concept #graphify/EXTRACTED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Importer Interface"
+community: "Part Record"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Interface
+  - community/Part_Record
 ---
 
 # Probe
@@ -27,9 +27,9 @@ struct Probe {
 ## Connections
 - [[dot-probe()_2]] - `references` [EXTRACTED]
 - [[dot-probe()_1]] - `references` [EXTRACTED]
-- [[detail]] - `defines` [EXTRACTED]
+- [[detail_1]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[recognized]] - `defines` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Interface
+#graphify/code #graphify/EXTRACTED #community/Part_Record

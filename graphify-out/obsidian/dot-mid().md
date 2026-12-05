@@ -1,0 +1,35 @@
+---
+source_file: "include/fieldgeom/core/ivec.h"
+type: "code"
+community: "Community 35"
+location: "L51"
+tags:
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_35
+---
+
+# .mid()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::IVec3::mid` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:51)
+
+```cpp
+  Vec3 mid() const { return {x.mid(), y.mid(), z.mid()}; }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-mid()_1]] - `calls` [INFERRED]
+- [[IVec3]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[capsule_foot()]] - `calls` [INFERRED]
+- [[eval()]] - `calls` [INFERRED]
+- [[leaf_eval()]] - `calls` [INFERRED]
+- [[leaf_range()]] - `calls` [INFERRED]
+- [[plane_foot()]] - `calls` [INFERRED]
+- [[sphere_foot()]] - `calls` [INFERRED]
+
+#graphify/code #graphify/INFERRED #community/Community_35

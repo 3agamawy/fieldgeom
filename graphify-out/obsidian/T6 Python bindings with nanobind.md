@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Python Bindings Plan"
+community: "Web Stack Licences"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Python_Bindings_Plan
+  - community/Web_Stack_Licences
 ---
 
 # T6: Python bindings with nanobind
@@ -19,13 +19,13 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | T6 | **Python bindings: nanobind** | Smaller and faster-compiling than pybind11, with direct support for exchanging arrays without copies, including arrays on a GPU, which fits the batch API. BSD-3-Clause. Used from P2 | Moderate once bindings exist |
+> | T5 | **Benchmarks: in-house harness, JSON output** | The brief requires accuracy to be reported with speed and comparisons at equal accuracy. A result record therefore needs error and bound fields, and memory, which general harnesses do not carry | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:39](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:39)
+Open in VS Code: [docs/DECISIONS.md:42](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:42)
 <!-- context:end -->
 
 ## Connections
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Python_Bindings_Plan
+#graphify/rationale #graphify/EXTRACTED #community/Web_Stack_Licences

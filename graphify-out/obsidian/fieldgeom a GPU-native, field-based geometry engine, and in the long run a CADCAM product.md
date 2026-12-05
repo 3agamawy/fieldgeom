@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Cost Plan and README"
+community: "Build Script and M0"
 location: "L3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cost_Plan_and_README
+  - community/Build_Script_and_M0
 ---
 
 # fieldgeom: a GPU-native, field-based geometry engine, and in the long run a CAD/CAM product
@@ -23,4 +23,4 @@ Open in VS Code: [README.md:3](vscode://file/C:/Users/3agamawy/fieldgeom/README.
 ## Connections
 - [[README]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cost_Plan_and_README
+#graphify/concept #graphify/EXTRACTED #community/Build_Script_and_M0

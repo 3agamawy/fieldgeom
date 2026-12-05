@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Harness JSON Output"
+community: "Benchmark Harness API"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Harness_JSON_Output
+  - community/Benchmark_Harness_API
 ---
 
 # parse_arguments()
@@ -63,4 +63,4 @@ ParseOutcome parse_arguments(int argc, char** argv) {
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[run()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Harness_JSON_Output
+#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API

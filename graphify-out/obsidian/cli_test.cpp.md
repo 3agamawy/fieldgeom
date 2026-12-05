@@ -286,7 +286,7 @@ Opening comment:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
-- [[TEST()_4]] - `contains` [EXTRACTED]
+- [[TEST()_6]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[count()]] - `contains` [EXTRACTED]
@@ -301,8 +301,8 @@ Opening comment:
 - [[report.h]] - `imports` [EXTRACTED]
 - [[run()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_29]] - `imports` [EXTRACTED]
-- [[vector_27]] - `imports` [EXTRACTED]
+- [[string_36]] - `imports` [EXTRACTED]
+- [[vector_36]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Reader_and_CLI_Tests

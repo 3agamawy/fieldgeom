@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Schema Classification"
+community: "Community 45"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Schema_Classification
+  - community/Community_45
 ---
 
 # Schema::Schema()
@@ -82,4 +82,4 @@ Schema::Schema() {
 - [[table_error()]] - `calls` [EXTRACTED]
 - [[words()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Schema_Classification
+#graphify/code #graphify/EXTRACTED #community/Community_45

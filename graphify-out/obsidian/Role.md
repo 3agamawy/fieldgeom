@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Entity Roles"
+community: "Community 16"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Roles
+  - community/Community_16
 ---
 
 # Role
@@ -29,15 +29,15 @@ enum class Role : std::uint8_t {
 <!-- context:end -->
 
 ## Connections
-- [[dot-classify()]] - `references` [EXTRACTED]
-- [[Deferred_1]] - `case_of` [EXTRACTED]
+- [[dot-classify()_1]] - `references` [EXTRACTED]
+- [[Deferred]] - `case_of` [EXTRACTED]
 - [[EntityInfo]] - `references` [EXTRACTED]
-- [[Ignored_4]] - `case_of` [EXTRACTED]
+- [[Ignored_1]] - `case_of` [EXTRACTED]
 - [[Known]] - `case_of` [EXTRACTED]
 - [[RawClass]] - `references` [EXTRACTED]
 - [[Readerrole()]] - `references` [EXTRACTED]
 - [[Unknown_1]] - `case_of` [EXTRACTED]
-- [[Unsupported_4]] - `case_of` [EXTRACTED]
+- [[Unsupported_1]] - `case_of` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Roles
+#graphify/code #graphify/EXTRACTED #community/Community_16

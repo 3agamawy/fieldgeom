@@ -103,7 +103,7 @@ class Writer:
 
 ## Connections
 - [[dot-__init__()_4]] - `method` [EXTRACTED]
-- [[dot-add()_3]] - `method` [EXTRACTED]
+- [[dot-add()_4]] - `method` [EXTRACTED]
 - [[dot-context()]] - `method` [EXTRACTED]
 - [[dot-data_lines()]] - `method` [EXTRACTED]
 - [[dot-direction()]] - `method` [EXTRACTED]

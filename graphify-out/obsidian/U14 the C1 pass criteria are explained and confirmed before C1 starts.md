@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Cuts, Culling, User Decisions"
+community: "Community 51"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Cuts_Culling_User_Decisions
+  - community/Community_51
 ---
 
 # U14: the C1 pass criteria are explained and confirmed before C1 starts
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:25](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[C1 cusp test and sweep tests]] - `references` [EXTRACTED]
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Cuts_Culling_User_Decisions
+#graphify/rationale #graphify/EXTRACTED #community/Community_51

@@ -35,7 +35,7 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 ## Connections
 - [[Face]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[check()]] - `calls` [INFERRED]
+- [[check()_1]] - `calls` [INFERRED]
 - [[is_exact()_1]] - `calls` [EXTRACTED]
 - [[model.cpp]] - `contains` [EXTRACTED]
 - [[planar_area()]] - `calls` [INFERRED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Entity Roles"
+community: "Community 45"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Roles
+  - community/Community_45
 ---
 
 # label
@@ -24,4 +24,4 @@ in [[schema.cpp]] · [src/step/schema.cpp:25](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[RawClass]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Roles
+#graphify/code #graphify/EXTRACTED #community/Community_45

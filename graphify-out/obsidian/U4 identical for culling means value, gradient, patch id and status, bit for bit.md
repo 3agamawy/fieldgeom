@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Cuts, Culling, User Decisions"
+community: "GPU Plan and Thesis Check"
 location: "L15"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Cuts_Culling_User_Decisions
+  - community/GPU_Plan_and_Thesis_Check
 ---
 
 # U4: "identical" for culling means value, gradient, patch id and status, bit for bit
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:15](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 - [[N7 culling is value-preserving a primitive is dropped only when ranges prove it cannot win]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Cuts_Culling_User_Decisions
+#graphify/rationale #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check

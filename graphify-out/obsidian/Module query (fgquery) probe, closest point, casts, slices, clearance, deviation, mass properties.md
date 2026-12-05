@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Modules and Layering"
+community: "Community 18"
 location: "L95"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Modules_and_Layering
+  - community/Community_18
 ---
 
 # Module query (fg::query): probe, closest point, casts, slices, clearance, deviation, mass properties
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:95](vscode://file/C:/Users/3agamawy/field
 - [[Module mesh (fgmesh, first version in P4) feature-preserving extraction]] - `references` [EXTRACTED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Modules_and_Layering
+#graphify/concept #graphify/EXTRACTED #community/Community_18

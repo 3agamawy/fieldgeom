@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Bounding Box Reach"
+community: "Reader Test Helpers"
 location: "L684"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bounding_Box_Reach
+  - community/Reader_Test_Helpers
 ---
 
 # written
@@ -24,4 +24,4 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:684](vscode://file/C:/Users/3ag
 ## Connections
 - [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bounding_Box_Reach
+#graphify/code #graphify/EXTRACTED #community/Reader_Test_Helpers

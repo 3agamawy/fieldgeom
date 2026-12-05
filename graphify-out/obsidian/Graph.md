@@ -1,0 +1,122 @@
+---
+source_file: "include/fieldgeom/graph/graph.h"
+type: "code"
+community: "Community 71"
+location: "L107"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_71
+---
+
+# Graph
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::graph::Graph` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:107)
+
+```cpp
+class Graph {
+ public:
+  // Adds a node and returns its new id. Nothing is checked here: see validate.
+  NodeId add(Kind kind, std::span<const NodeId> inputs, std::span<const Scalar> args,
+             std::string_view name = {});
+  NodeId add(Kind kind, std::initializer_list<NodeId> inputs, std::initializer_list<Scalar> args,
+             std::string_view name = {});
+  // An imported solid. `exact` records what the importer found: every face is of a kind the kernel
+  // evaluates exactly and the shell is closed and consistent.
+  NodeId add_face_set(const ResourceId& solid, bool exact, std::string_view name = {});
+  ParamId add_param(std::string_view name, double value);
+
+  // Edits. Each returns the edited graph; this one is unchanged. An id that does not exist gives
+  // back an equal graph.
+  Graph with_param(ParamId id, double value) const;
+  Graph with_node(const Node& node) const;  // replaces the node that has node.id
+
+  const Node* find(NodeId id) const;  // null when there is no such node
+  const Param* find_param(ParamId id) const;
+  std::span<const Node> nodes() const { return nodes_; }     // in id order
+  std::span<const Param> params() const { return params_; }  // in id order
+
+  // The number a scalar stands for now. NaN for a parameter that does not exist.
+  double value(const Scalar& s) const;
+  // The node's inputs without the suppressed ones.
+  std::vector<NodeId> active_inputs(const Node& node) const;
+
+  // What the field under `id` promises, by the rules of docs/ARCHITECTURE.md, section 3.2.
+  // Unknown on both sides for a node that validate rejects.
+  DistanceClass classify(NodeId id) const;
+  // Everything wrong with the graph under `root`. Empty when it can be compiled. Sizes of
+  // primitives and imported data are checked later, by compile, which knows them.
+  std::vector<Diagnostic> validate(NodeId root) const;
+
+  friend bool operator==(const Graph&, const Graph&) = default;
+
+ private:
+  std::vector<Node> nodes_;
+  std::vector<Param> params_;
+  std::uint64_t next_node_ = 1;
+  std::uint64_t next_param_ = 1;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-Classifier()]] - `references` [EXTRACTED]
+- [[dot-Lowering()]] - `references` [EXTRACTED]
+- [[dot-active_inputs()]] - `method` [EXTRACTED]
+- [[dot-add()_3]] - `method` [EXTRACTED]
+- [[dot-add_face_set()]] - `method` [EXTRACTED]
+- [[dot-add_param()]] - `method` [EXTRACTED]
+- [[dot-classify()]] - `method` [EXTRACTED]
+- [[dot-find()_1]] - `method` [EXTRACTED]
+- [[dot-find_param()]] - `method` [EXTRACTED]
+- [[dot-nodes()]] - `method` [EXTRACTED]
+- [[dot-params()]] - `method` [EXTRACTED]
+- [[dot-validate()]] - `method` [EXTRACTED]
+- [[dot-value()]] - `method` [EXTRACTED]
+- [[dot-with_node()]] - `method` [EXTRACTED]
+- [[dot-with_param()]] - `method` [EXTRACTED]
+- [[Block]] - `references` [EXTRACTED]
+- [[Classifier]] - `references` [EXTRACTED]
+- [[Graphactive_inputs()]] - `method` [EXTRACTED]
+- [[Graphadd()]] - `method` [EXTRACTED]
+- [[Graphadd_face_set()]] - `method` [EXTRACTED]
+- [[Graphadd_param()]] - `method` [EXTRACTED]
+- [[Graphclassify()]] - `method` [EXTRACTED]
+- [[Graphfind()]] - `method` [EXTRACTED]
+- [[Graphfind_param()]] - `method` [EXTRACTED]
+- [[Graphvalidate()]] - `method` [EXTRACTED]
+- [[Graphvalue()]] - `method` [EXTRACTED]
+- [[Graphwith_node()]] - `method` [EXTRACTED]
+- [[Graphwith_param()]] - `method` [EXTRACTED]
+- [[Lowering]] - `references` [EXTRACTED]
+- [[Node]] - `references` [EXTRACTED]
+- [[Param]] - `references` [EXTRACTED]
+- [[Scene]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `references` [EXTRACTED]
+- [[box()]] - `references` [EXTRACTED]
+- [[build()]] - `references` [EXTRACTED]
+- [[changes_sign_near()]] - `references` [EXTRACTED]
+- [[check_node()]] - `references` [EXTRACTED]
+- [[codes()]] - `references` [EXTRACTED]
+- [[collect()]] - `references` [EXTRACTED]
+- [[compile()]] - `references` [EXTRACTED]
+- [[frame_of()]] - `references` [EXTRACTED]
+- [[graph.h]] - `contains` [EXTRACTED]
+- [[has_kind()]] - `references` [EXTRACTED]
+- [[kernel_sizes()]] - `references` [EXTRACTED]
+- [[next_node_]] - `defines` [EXTRACTED]
+- [[next_param_]] - `defines` [EXTRACTED]
+- [[placed_primitives()]] - `references` [EXTRACTED]
+- [[plain_field()]] - `references` [EXTRACTED]
+- [[random_part()]] - `references` [EXTRACTED]
+- [[random_tree()]] - `references` [EXTRACTED]
+- [[sides()]] - `references` [EXTRACTED]
+- [[sphere()]] - `references` [EXTRACTED]
+- [[surface_cloud()]] - `references` [EXTRACTED]
+- [[uint64_t_16]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_71

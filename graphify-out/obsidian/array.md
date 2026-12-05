@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Model Geometry"
+community: "Community 134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Community_134
 ---
 
 # array
@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Curve]] - `references` [EXTRACTED]
-- [[Surface]] - `references` [EXTRACTED]
+- [[ResourceId]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_134

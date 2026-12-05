@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Bounding Box Reach"
-location: "L49"
+community: "Community 102"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bounding_Box_Reach
+  - community/Community_102
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:49)
+in [[prim_support.h]] · [tests/prim_support.h:177](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:177)
 
 ```cpp
-  std::vector<Vec3> points;  // vertices, the ends of line edges, the polylines of B-spline edges
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Reach]] - `defines` [EXTRACTED]
+- [[Cloud]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bounding_Box_Reach
+#graphify/code #graphify/EXTRACTED #community/Community_102

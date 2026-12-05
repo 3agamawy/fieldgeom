@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Harness JSON Output"
+community: "Benchmark Harness API"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Harness_JSON_Output
+  - community/Benchmark_Harness_API
 ---
 
 # error
@@ -24,4 +24,4 @@ in [[harness.cpp]] · [bench/harness.cpp:93](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[ParseOutcome]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Harness_JSON_Output
+#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API

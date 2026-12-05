@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Entity Schema Table"
+community: "Community 45"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Schema_Table
+  - community/Community_45
 ---
 
 # EntityInfo
@@ -37,18 +37,18 @@ struct EntityInfo {
 - [[Role]] - `references` [EXTRACTED]
 - [[Schema]] - `references` [EXTRACTED]
 - [[ancestors]] - `defines` [EXTRACTED]
-- [[array_1]] - `references` [EXTRACTED]
-- [[attrs_2]] - `defines` [EXTRACTED]
+- [[array_2]] - `references` [EXTRACTED]
+- [[attrs_1]] - `defines` [EXTRACTED]
 - [[label]] - `defines` [EXTRACTED]
 - [[layout]] - `defines` [EXTRACTED]
-- [[name_11]] - `defines` [EXTRACTED]
-- [[pair_1]] - `references` [EXTRACTED]
+- [[name_13]] - `defines` [EXTRACTED]
+- [[pair_2]] - `references` [EXTRACTED]
 - [[role_2]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
-- [[supers_1]] - `defines` [EXTRACTED]
+- [[string_view_14]] - `references` [EXTRACTED]
+- [[supers]] - `defines` [EXTRACTED]
 - [[uint16_t_1]] - `references` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Schema_Table
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Generated-File Test Cases"
-location: "L103"
+community: "Assembly Representation Mapping"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Generated-File_Test_Cases
+  - community/Assembly_Representation_Mapping
 ---
 
 # group
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:103)
+in [[reader_impl.h]] · [src/step/reader_impl.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:77)
 
 ```cpp
-  const char* group;
+    std::uint32_t group = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFile]] - `defines` [EXTRACTED]
+- [[RepInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Generated-File_Test_Cases
+#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

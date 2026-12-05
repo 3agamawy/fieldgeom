@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Reference Rules and Papers"
+community: "GPU Plan and Thesis Check"
 location: "L12"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Reference_Rules_and_Papers
+  - community/GPU_Plan_and_Thesis_Check
 ---
 
 # U1: the CAD user model is API-first first; feature history comes later as a view over the same graph
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:12](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[M7 CAD modeling layer]] - `references` [EXTRACTED]
 - [[Question for the user parametric feature history, API-first, or both]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Reference_Rules_and_Papers
+#graphify/rationale #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check

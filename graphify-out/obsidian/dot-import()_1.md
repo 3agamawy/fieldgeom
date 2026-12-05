@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Importer Interface"
+community: "Import Job Internals"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Interface
+  - community/Import_Job_Internals
 ---
 
 # .import()
@@ -26,4 +26,4 @@ tags:
 - [[dot-run()_2]] - `calls` [INFERRED]
 - [[Importer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Interface
+#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Topology Scratch State"
+community: "Topology Reader"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Scratch_State
+  - community/Topology_Reader
 ---
 
 # uint32_t
@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-find()_3]] - `references` [EXTRACTED]
-- [[Scratch]] - `references` [EXTRACTED]
+- [[Readerbound()]] - `references` [EXTRACTED]
+- [[Readeredge()]] - `references` [EXTRACTED]
+- [[Readervertex()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State
+#graphify/code #graphify/EXTRACTED #community/Topology_Reader

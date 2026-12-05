@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Bounding Box Reach"
+community: "Community 34"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bounding_Box_Reach
+  - community/Community_34
 ---
 
 # Reach
@@ -39,10 +39,10 @@ struct Reach {
 - [[edges_not_measured_1]] - `defines` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[faces_beyond_edges_1]] - `defines` [EXTRACTED]
-- [[points]] - `defines` [EXTRACTED]
+- [[points_1]] - `defines` [EXTRACTED]
 - [[reach_of()]] - `references` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
+- [[vector_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bounding_Box_Reach
+#graphify/code #graphify/EXTRACTED #community/Community_34

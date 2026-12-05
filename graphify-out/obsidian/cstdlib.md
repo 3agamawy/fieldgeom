@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Reader and CLI Tests"
+community: "Fuzz Test"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reader_and_CLI_Tests
+  - community/Fuzz_Test
 ---
 
 # cstdlib
@@ -21,4 +21,4 @@ tags:
 - [[report_test.cpp]] - `imports` [EXTRACTED]
 - [[schema.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_and_CLI_Tests
+#graphify/concept #graphify/EXTRACTED #community/Fuzz_Test

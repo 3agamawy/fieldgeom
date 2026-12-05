@@ -32,6 +32,6 @@ std::string box_text(const brep::Extent& e) {
 - [[point()]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

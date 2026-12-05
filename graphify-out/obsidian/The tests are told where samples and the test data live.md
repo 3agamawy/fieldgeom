@@ -14,9 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:34-40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:34)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:34-45](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:34)
 
 ```cmake
+  fg_tests
+  PRIVATE FG_EXPECTED_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}
+          FG_EXPECTED_VERSION_MINOR=${PROJECT_VERSION_MINOR}
+          FG_EXPECTED_VERSION_PATCH=${PROJECT_VERSION_PATCH}
+          FG_EXPECTED_VERSION_STRING="${PROJECT_VERSION}"
           FG_SAMPLES_DIR="${PROJECT_SOURCE_DIR}/samples"
           FG_TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data")
 fg_set_compiler_flags(fg_tests)

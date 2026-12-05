@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Schema Classification"
+community: "Community 45"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Schema_Classification
+  - community/Community_45
 ---
 
 # words()
@@ -35,7 +35,7 @@ std::vector<std::string_view> words(std::string_view text) {
 ## Connections
 - [[SchemaSchema()]] - `calls` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_17]] - `references` [EXTRACTED]
-- [[vector_26]] - `references` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Schema_Classification
+#graphify/code #graphify/EXTRACTED #community/Community_45

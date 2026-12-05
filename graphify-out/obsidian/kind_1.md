@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "B-rep Model Geometry"
-location: "L62"
+community: "Community 100"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Community_100
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:62)
+in [[program.h]] · [include/fieldgeom/compile/program.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:55)
 
 ```cpp
-  SurfaceKind kind = SurfaceKind::Unsupported;
+  LeafKind kind = LeafKind::Sphere;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_100

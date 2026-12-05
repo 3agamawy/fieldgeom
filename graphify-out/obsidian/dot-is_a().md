@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Entity Lookup"
+community: "Community 45"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Lookup
+  - community/Community_45
 ---
 
 # .is_a()
@@ -30,4 +30,4 @@ tags:
 - [[Readeris()]] - `calls` [INFERRED]
 - [[Schema]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Lookup
+#graphify/code #graphify/EXTRACTED #community/Community_45

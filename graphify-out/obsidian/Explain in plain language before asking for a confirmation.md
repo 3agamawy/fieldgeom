@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Working Agreements"
+community: "Brief, Phases and Plan"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Working_Agreements
+  - community/Brief_Phases_and_Plan
 ---
 
 # Explain in plain language before asking for a confirmation
@@ -23,4 +23,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:100](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Working_Agreements
+#graphify/rationale #graphify/EXTRACTED #community/Brief_Phases_and_Plan

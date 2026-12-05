@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Face-Set Leaf and Numerics"
+community: "Community 10"
 location: "L104"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_10
 ---
 
 # N12: a face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume
@@ -19,9 +19,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | N12 | **A face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume. Results that could depend on it report status unknown** | Real files load and are exact where they can be. Nothing is dropped or guessed | Moderate |
+> | N11 | **The tolerance of a file is measured at import and `2 x tau` is part of every error bound** | A STEP file defines its solid only up to the exporter's tolerance. Reporting less would be a false claim | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:104](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:104)
+Open in VS Code: [docs/DECISIONS.md:107](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:107)
 
 Groups it belongs to:
 
@@ -34,4 +34,4 @@ Groups it belongs to:
 - [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - `semantically_similar_to` [INFERRED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Face-Set_Leaf_and_Numerics
+#graphify/rationale #graphify/INFERRED #community/Community_10

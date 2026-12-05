@@ -18,7 +18,7 @@ tags:
 > **D3. Review of libfive and nTop.** Still owed before any external claim of a differentiator on the
 > CAD side, at the latest before M7, as the brief says.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:161](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:161)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:162](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:162)
 <!-- context:end -->
 
 ## Connections

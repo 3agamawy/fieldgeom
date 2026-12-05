@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Benchmark Build and Tests"
+community: "Community 94"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Benchmark_Build_and_Tests
+  - community/Community_94
 ---
 
 # CMakeLists.txt
@@ -13,10 +13,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 56 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 60 lines
 
 Recent commits:
 
+- 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
+- 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
+- 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
+- 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
@@ -24,7 +28,7 @@ Recent commits:
 - 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
 - 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
-> [!abstract]- Full source (56 lines)
+> [!abstract]- Full source (60 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -49,9 +53,13 @@ Recent commits:
 >   src/core/diagnostic.cpp
 >   src/core/job.cpp
 >   src/core/json.cpp
+>   src/graph/graph.cpp
+>   src/prim/primitive.cpp
 >   src/brep/model.cpp
 >   src/brep/check.cpp
 >   src/brep/tessellate.cpp
+>   src/compile/compile.cpp
+>   src/eval/reference.cpp
 >   src/io/source.cpp
 >   src/io/importer.cpp
 >   src/io/report.cpp
@@ -94,4 +102,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Benchmark_Build_and_Tests
+#graphify/document #graphify/EXTRACTED #community/Community_94

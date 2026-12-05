@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Edge Record"
+community: "Community 30"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Record
+  - community/Community_30
 ---
 
 # Edge
@@ -39,16 +39,16 @@ struct Edge {
 - [[Model]] - `references` [EXTRACTED]
 - [[Readerset_range()]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[curve_1]] - `defines` [EXTRACTED]
+- [[curve_2]] - `defines` [EXTRACTED]
 - [[edge_polyline()]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[same_sense]] - `defines` [EXTRACTED]
-- [[source]] - `defines` [EXTRACTED]
+- [[same_sense_1]] - `defines` [EXTRACTED]
+- [[source_7]] - `defines` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
-- [[t0]] - `defines` [EXTRACTED]
-- [[t1]] - `defines` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
-- [[v0]] - `defines` [EXTRACTED]
-- [[v1]] - `defines` [EXTRACTED]
+- [[t0_1]] - `defines` [EXTRACTED]
+- [[t1_1]] - `defines` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[v0_1]] - `defines` [EXTRACTED]
+- [[v1_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Record
+#graphify/code #graphify/EXTRACTED #community/Community_30

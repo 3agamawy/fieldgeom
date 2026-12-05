@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Reader and CLI Tests"
+type: "code"
+community: "Expected Geometry Data"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_and_CLI_Tests
+  - community/Expected_Geometry_Data
 ---
 
 # array
@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[model.h]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
-- [[schema.h]] - `imports` [EXTRACTED]
+- [[XGeo]] - `references` [EXTRACTED]
+- [[XOcc]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_and_CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

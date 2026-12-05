@@ -41,11 +41,11 @@ struct Value {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Value()]] - `method` [EXTRACTED]
+- [[dot-Value()_1]] - `method` [EXTRACTED]
 - [[dot-enum_name()]] - `references` [EXTRACTED]
 - [[dot-inner()]] - `references` [EXTRACTED]
 - [[dot-items()_1]] - `references` [EXTRACTED]
-- [[dot-params()]] - `references` [EXTRACTED]
+- [[dot-params()_1]] - `references` [EXTRACTED]
 - [[dot-push()]] - `references` [EXTRACTED]
 - [[dot-string()]] - `references` [EXTRACTED]
 - [[dot-target()_1]] - `references` [EXTRACTED]
@@ -63,9 +63,9 @@ struct Value {
 - [[ValueKind]] - `references` [EXTRACTED]
 - [[append_value()]] - `references` [EXTRACTED]
 - [[aux]] - `defines` [EXTRACTED]
-- [[kind_2]] - `defines` [EXTRACTED]
+- [[kind_5]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

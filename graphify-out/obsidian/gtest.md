@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Reader and CLI Tests"
+community: "Community 60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reader_and_CLI_Tests
+  - community/Community_60
 ---
 
 # gtest
@@ -20,8 +20,13 @@ tags:
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[bench_harness_test.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
+- [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
+- [[eval_test.cpp]] - `imports` [EXTRACTED]
+- [[graph_test.cpp]] - `imports` [EXTRACTED]
+- [[interval_test.cpp]] - `imports` [EXTRACTED]
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
+- [[prim_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
@@ -29,4 +34,4 @@ tags:
 - [[smoke_test.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_and_CLI_Tests
+#graphify/concept #graphify/EXTRACTED #community/Community_60

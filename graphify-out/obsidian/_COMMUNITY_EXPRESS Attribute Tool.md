@@ -25,7 +25,7 @@ Where its members come from:
 - [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - concept - docs/TASKS.md
 - [[cmd_check()]] - code - tools/express_attrs.py
 - [[cmd_show()]] - code - tools/express_attrs.py
-- [[describe()]] - code - tools/express_attrs.py
+- [[describe()_2]] - code - tools/express_attrs.py
 - [[express_attrs.py]] - code - tools/express_attrs.py
 - [[full_order()]] - code - tools/express_attrs.py
 - [[main()_2]] - code - tools/express_attrs.py
@@ -43,8 +43,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Format Sources and Process]]
-- 1 edge to [[_COMMUNITY_Python Tools and Fixtures]]
-- 1 edge to [[_COMMUNITY_P1 Work Items]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
 - [[express_attrs.py]] - degree 14, connects to 2 communities

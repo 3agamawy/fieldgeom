@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "P2 Pass Criteria"
+community: "Face-Set Leaf and Numerics"
 location: "L151"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/P2_Pass_Criteria
+  - community/Face-Set_Leaf_and_Numerics
 ---
 
 # P2 criterion 11: the in-trim test against the slow method
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference › 8. Proposed pass criteria
 > | # | Criterion | In plain language | Pass |
 > |---|---|---|---|
-> | 11 | In-trim test | a surface point is assigned to the right side of a face boundary | random points on every face, compared with the slow method outside the undecided band: zero disagreements |
+> | 9 | Distance against brute force | the distance is never too large and is as tight as the reference can tell | every model: `abs(value)` at most the brute-force upper bound, and within the sample spacing of it: zero failures |
 
 Open in VS Code: [docs/specs/P2.md:151](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:151)
 
@@ -30,4 +30,4 @@ Groups it belongs to:
 - [[In-trim test is a surface point inside the face Three-valued, decided along the surface's coordinate curves]] - `references` [INFERRED]
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/P2_Pass_Criteria
+#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics

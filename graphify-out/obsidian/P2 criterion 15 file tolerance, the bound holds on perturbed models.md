@@ -17,7 +17,7 @@ tags:
 > [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference › 8. Proposed pass criteria
 > | # | Criterion | In plain language | Pass |
 > |---|---|---|---|
-> | 15 | File tolerance | a file whose curves are off its surfaces gets a larger bound, and the bound holds | the measured tolerance equals the constructed displacement within rounding, and every result on the perturbed models satisfies its promise against a brute-force reference of the same model: zero failures |
+> | 13 | Special positions and features | points on axes, centres, the apex, faces, edges and vertices do not break anything | every promise holds at these points: zero failures |
 
 Open in VS Code: [docs/specs/P2.md:155](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:155)
 <!-- context:end -->

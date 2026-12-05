@@ -115,8 +115,8 @@ Opening comment:
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[source.cpp]] - `imports` [EXTRACTED]
-- [[span_3]] - `imports` [EXTRACTED]
-- [[string_29]] - `imports` [EXTRACTED]
-- [[string_view_18]] - `imports` [EXTRACTED]
+- [[span_7]] - `imports` [EXTRACTED]
+- [[string_36]] - `imports` [EXTRACTED]
+- [[string_view_21]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

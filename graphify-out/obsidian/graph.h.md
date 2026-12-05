@@ -1,0 +1,237 @@
+---
+source_file: "include/fieldgeom/graph/graph.h"
+type: "code"
+community: "Core Headers and Tests"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Core_Headers_and_Tests
+---
+
+# graph.h
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [include/fieldgeom/graph/graph.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h) · 150 lines
+
+Recent commits:
+
+- 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
+
+Opening comment:
+
+```cpp
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// The field graph: the design model. Nodes are primitives, imported solids, placements and
+// Booleans; sizes are numbers or named parameters. A Graph is a value: an edit gives a new graph
+// and the old one stays valid. This module is pure data. It knows nothing about how a node is
+// evaluated (that is fieldgeom/compile and fieldgeom/eval).
+//
+// What each kind of node takes. Every round size is a DIAMETER, every other size a full length,
+// because those are the numbers a drawing gives and a named parameter can then be used directly.
+//
+//   kind          inputs  numbers
+//   Plane         0       normal x, y, z; offset. Points with dot(normal, p) <= offset are inside
+//   Sphere        0       diameter. Centred on the origin, like every primitive
+//   Box           0       size along x, y, z
+//   Cylinder      0       diameter, height. Axis z
+//   Capsule       0       diameter, length between the centres of its two round ends. Axis z
+//   Cone          0       diameter at the z- end, diameter at the z+ end, height. 0 gives a tip
+//   Torus         0       diameter of the ring's centre circle, diameter of the tube. Axis z
+//   FaceSet       0       exact (1 or 0), and one resource: an imported solid
+//   Transform     1       3 numbers: move by (x, y, z). 12 numbers: origin, then the x, y and z
+//                         axes of the frame the input is placed in (unit length, perpendicular)
+//   Scale         1       factor, above 0, about the origin
+//   Union         1+      none
+//   Intersection  1+      none
+//   Difference    2+      none. The first input minus all the others
+//   Complement    1       none. Inside and outside swapped
+//   Offset        1       distance. Above 0 grows the shape, below 0 shrinks it
+//
+// Profile2D, Revolve and Sweep are reserved and not accepted yet.
+```
+
+> [!abstract]- Full source (150 lines)
+> ```cpp
+> // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+> //
+> // The field graph: the design model. Nodes are primitives, imported solids, placements and
+> // Booleans; sizes are numbers or named parameters. A Graph is a value: an edit gives a new graph
+> // and the old one stays valid. This module is pure data. It knows nothing about how a node is
+> // evaluated (that is fieldgeom/compile and fieldgeom/eval).
+> //
+> // What each kind of node takes. Every round size is a DIAMETER, every other size a full length,
+> // because those are the numbers a drawing gives and a named parameter can then be used directly.
+> //
+> //   kind          inputs  numbers
+> //   Plane         0       normal x, y, z; offset. Points with dot(normal, p) <= offset are inside
+> //   Sphere        0       diameter. Centred on the origin, like every primitive
+> //   Box           0       size along x, y, z
+> //   Cylinder      0       diameter, height. Axis z
+> //   Capsule       0       diameter, length between the centres of its two round ends. Axis z
+> //   Cone          0       diameter at the z- end, diameter at the z+ end, height. 0 gives a tip
+> //   Torus         0       diameter of the ring's centre circle, diameter of the tube. Axis z
+> //   FaceSet       0       exact (1 or 0), and one resource: an imported solid
+> //   Transform     1       3 numbers: move by (x, y, z). 12 numbers: origin, then the x, y and z
+> //                         axes of the frame the input is placed in (unit length, perpendicular)
+> //   Scale         1       factor, above 0, about the origin
+> //   Union         1+      none
+> //   Intersection  1+      none
+> //   Difference    2+      none. The first input minus all the others
+> //   Complement    1       none. Inside and outside swapped
+> //   Offset        1       distance. Above 0 grows the shape, below 0 shrinks it
+> //
+> // Profile2D, Revolve and Sweep are reserved and not accepted yet.
+> #pragma once
+>
+> #include <array>
+> #include <compare>
+> #include <cstdint>
+> #include <initializer_list>
+> #include <span>
+> #include <string>
+> #include <string_view>
+> #include <variant>
+> #include <vector>
+>
+> #include "fieldgeom/core/diagnostic.h"
+> #include "fieldgeom/core/distance_class.h"
+>
+> namespace fg::graph {
+>
+> // Ids are given out once, in increasing order, and never reused, so they survive edits.
+> struct NodeId {
+>   std::uint64_t v = 0;
+>   friend constexpr auto operator<=>(const NodeId&, const NodeId&) = default;
+> };
+> struct ParamId {
+>   std::uint64_t v = 0;
+>   friend constexpr auto operator<=>(const ParamId&, const ParamId&) = default;
+> };
+> // The content hash of a blob kept outside the graph, such as an imported solid.
+> struct ResourceId {
+>   std::array<std::uint8_t, 32> hash{};
+>   friend constexpr auto operator<=>(const ResourceId&, const ResourceId&) = default;
+> };
+> // A number, or a named parameter that stands for one.
+> using Scalar = std::variant<double, ParamId>;
+>
+> enum class Kind : std::uint8_t {
+>   Plane,
+>   Sphere,
+>   Box,
+>   Cylinder,
+>   Capsule,
+>   Cone,
+>   Torus,
+>   Profile2D,
+>   Revolve,
+>   FaceSet,
+>   Transform,
+>   Scale,
+>   Union,
+>   Intersection,
+>   Difference,
+>   Complement,
+>   Offset,
+>   Sweep,
+> };
+> inline constexpr int kKindCount = 18;
+> std::string_view kind_name(Kind);
+>
+> struct Node {
+>   NodeId id;
+>   Kind kind = Kind::Union;
+>   std::string name;  // optional, for people
+>   std::vector<NodeId> inputs;
+>   std::vector<Scalar> args;
+>   std::vector<ResourceId> resources;
+>   // A suppressed node is treated as absent: a Boolean leaves it out. Nothing else can do without
+>   // its input, so there it is an error (see validate).
+>   bool suppressed = false;
+>   friend bool operator==(const Node&, const Node&) = default;
+> };
+>
+> struct Param {
+>   ParamId id;
+>   std::string name;
+>   double value = 0.0;
+>   friend bool operator==(const Param&, const Param&) = default;
+> };
+>
+> class Graph {
+>  public:
+>   // Adds a node and returns its new id. Nothing is checked here: see validate.
+>   NodeId add(Kind kind, std::span<const NodeId> inputs, std::span<const Scalar> args,
+>              std::string_view name = {});
+>   NodeId add(Kind kind, std::initializer_list<NodeId> inputs, std::initializer_list<Scalar> args,
+>              std::string_view name = {});
+>   // An imported solid. `exact` records what the importer found: every face is of a kind the kernel
+>   // evaluates exactly and the shell is closed and consistent.
+>   NodeId add_face_set(const ResourceId& solid, bool exact, std::string_view name = {});
+>   ParamId add_param(std::string_view name, double value);
+>
+>   // Edits. Each returns the edited graph; this one is unchanged. An id that does not exist gives
+>   // back an equal graph.
+>   Graph with_param(ParamId id, double value) const;
+>   Graph with_node(const Node& node) const;  // replaces the node that has node.id
+>
+>   const Node* find(NodeId id) const;  // null when there is no such node
+>   const Param* find_param(ParamId id) const;
+>   std::span<const Node> nodes() const { return nodes_; }     // in id order
+>   std::span<const Param> params() const { return params_; }  // in id order
+>
+>   // The number a scalar stands for now. NaN for a parameter that does not exist.
+>   double value(const Scalar& s) const;
+>   // The node's inputs without the suppressed ones.
+>   std::vector<NodeId> active_inputs(const Node& node) const;
+>
+>   // What the field under `id` promises, by the rules of docs/ARCHITECTURE.md, section 3.2.
+>   // Unknown on both sides for a node that validate rejects.
+>   DistanceClass classify(NodeId id) const;
+>   // Everything wrong with the graph under `root`. Empty when it can be compiled. Sizes of
+>   // primitives and imported data are checked later, by compile, which knows them.
+>   std::vector<Diagnostic> validate(NodeId root) const;
+>
+>   friend bool operator==(const Graph&, const Graph&) = default;
+>
+>  private:
+>   std::vector<Node> nodes_;
+>   std::vector<Param> params_;
+>   std::uint64_t next_node_ = 1;
+>   std::uint64_t next_param_ = 1;
+> };
+>
+> }  // namespace fg::graph
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Graph]] - `contains` [EXTRACTED]
+- [[Kind]] - `contains` [EXTRACTED]
+- [[Node]] - `contains` [EXTRACTED]
+- [[NodeId]] - `contains` [EXTRACTED]
+- [[Param]] - `contains` [EXTRACTED]
+- [[ParamId]] - `contains` [EXTRACTED]
+- [[ResourceId]] - `contains` [EXTRACTED]
+- [[Scalar]] - `contains` [EXTRACTED]
+- [[array_4]] - `imports` [EXTRACTED]
+- [[compare]] - `imports` [EXTRACTED]
+- [[cstdint]] - `imports` [EXTRACTED]
+- [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[distance_class.h]] - `imports` [EXTRACTED]
+- [[graph.cpp]] - `imports` [EXTRACTED]
+- [[graph_test.cpp]] - `imports` [EXTRACTED]
+- [[initializer_list_2]] - `imports` [EXTRACTED]
+- [[program.h]] - `imports` [EXTRACTED]
+- [[scene_support.h]] - `imports` [EXTRACTED]
+- [[span_7]] - `imports` [EXTRACTED]
+- [[string_36]] - `imports` [EXTRACTED]
+- [[string_view_21]] - `imports` [EXTRACTED]
+- [[variant]] - `imports` [EXTRACTED]
+- [[vector_36]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

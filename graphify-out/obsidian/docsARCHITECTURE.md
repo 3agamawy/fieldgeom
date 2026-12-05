@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,416 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,424 lines
 
 Recent commits:
 
+- 2026-12-05 · `3d4ec6f` · docs: step 2 starts, with fields without STEP and the feature layer
 - 2026-12-04 · `ade89c4` · docs: two references retrieved in a third try; four still missing
 - 2026-12-03 · `1d56650` · Update tasks, decisions and open questions for GATE 0
 - 2026-12-03 · `22a93d7` · Add the P1 and P2 specs and keep the M1 spec as C1
@@ -915,6 +916,14 @@ What this does **not** give yet:
   retrieved). It is derived data and is left to M7. The core does not need to change for it,
   because the pieces are always subsets of one `(node, face, instance)`.
 
+**Features, from step 2** (`specs/P2.md`, section 9; `DECISIONS.md`, U19). The feature layer is the
+`Feature` record of `PRODUCT_ROADMAP.md`, section 4, built early, with datums beside it. A feature
+names its faces by role, and a reference is stored as data (feature, role, origin, number) that
+resolves to a `PatchId`, so it survives a feature being rebuilt from other nodes. A name that is
+lost is reported and never replaced by the nearest face. The layer is records over the graph: it
+adds no evaluation code. "Feature" means a design feature everywhere; the part of a patch that a
+point lies on (face interior, edge or vertex) is an `ElementRef`.
+
 ##### 10. Queries
 
 All queries take a **scene** (program, spatial index, evaluator) and return an enclosure or a
@@ -926,7 +935,7 @@ namespace fg::query {
 struct Enclosure { double lo, hi; };
 
 struct Closest { Vec3 point; double distance, error_bound; eval::PatchId patch;
-                 FeatureRef feature;                 // face interior, edge or vertex, with its index
+                 ElementRef element;                 // face interior, edge or vertex, with its index
                  eval::Status status; };
 Closest closest_point(const Scene&, const Vec3& p, const ClosestOptions&);
 

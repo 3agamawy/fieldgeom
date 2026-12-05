@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Vectors and Frames"
+community: "Community 34"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vectors_and_Frames
+  - community/Community_34
 ---
 
 # Frame3
@@ -32,22 +32,27 @@ struct Frame3 {
 ## Connections
 - [[Arc]] - `references` [EXTRACTED]
 - [[Curve]] - `references` [EXTRACTED]
+- [[Placed_1]] - `references` [EXTRACTED]
 - [[Readerframe()]] - `references` [EXTRACTED]
 - [[Readerplacement_frame()]] - `references` [EXTRACTED]
 - [[Surface]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `references` [EXTRACTED]
+- [[TEST()_10]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[collect()]] - `references` [EXTRACTED]
 - [[compose()]] - `references` [EXTRACTED]
+- [[frame_of()]] - `references` [EXTRACTED]
 - [[inverse()_1]] - `references` [EXTRACTED]
 - [[make_frame()_1]] - `references` [EXTRACTED]
 - [[origin_1]] - `defines` [EXTRACTED]
 - [[orthonormality_error()]] - `references` [EXTRACTED]
+- [[random_frame()]] - `references` [EXTRACTED]
 - [[rotate()]] - `references` [EXTRACTED]
 - [[to_local()]] - `references` [EXTRACTED]
 - [[to_world()]] - `references` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
+- [[world_to_frame()]] - `references` [EXTRACTED]
 - [[x]] - `defines` [EXTRACTED]
 - [[y]] - `defines` [EXTRACTED]
 - [[z]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vectors_and_Frames
+#graphify/code #graphify/EXTRACTED #community/Community_34

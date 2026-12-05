@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Open Questions and Later Items"
+community: "Community 124"
 location: "L96"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/Community_124
 ---
 
 # C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU
@@ -19,7 +19,7 @@ tags:
 > [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › C. Product questions that do not block Phase 1
 > **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:96](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:96)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:97](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:97)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:96](vscode://file/C:/Users/3agamawy/fie
 - [[Where the GPU runs for customers is not decided]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/concept #graphify/EXTRACTED #community/Community_124

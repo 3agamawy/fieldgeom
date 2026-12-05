@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Reader Main Pass"
+community: "Geometry Reader"
 location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Main_Pass
+  - community/Geometry_Reader
 ---
 
 # Reader::follow_item()
@@ -47,6 +47,6 @@ Inst Reader::follow_item(Inst from, Attr a, const Value& v, std::string_view eff
 - [[Reader]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_3]] - `references` [EXTRACTED]
+- [[string_view_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Main_Pass
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

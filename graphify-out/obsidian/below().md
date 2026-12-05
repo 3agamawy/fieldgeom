@@ -24,8 +24,8 @@ std::size_t below(std::mt19937_64& rng, std::size_t n) { return n == 0 ? 0 : rng
 
 ## Connections
 - [[corrupt()]] - `calls` [EXTRACTED]
-- [[mt19937_64_1]] - `references` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_8]] - `references` [EXTRACTED]
+- [[size_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fuzz_Test

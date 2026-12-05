@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Vectors and Frames"
+community: "Community 99"
 location: "L24"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Vectors_and_Frames
+  - community/Community_99
 ---
 
 # cross()
@@ -29,6 +29,7 @@ constexpr Vec3 cross(Vec3 a, Vec3 b) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[make_frame()_1]] - `calls` [INFERRED]
+- [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Vectors_and_Frames
+#graphify/code #graphify/INFERRED #community/Community_99

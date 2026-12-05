@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Harness JSON Output"
+community: "Benchmark Harness API"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Harness_JSON_Output
+  - community/Benchmark_Harness_API
 ---
 
 # harness.cpp
@@ -375,7 +375,7 @@ Recent commits:
 - [[parse_arguments()]] - `contains` [EXTRACTED]
 - [[peak_memory_bytes()]] - `contains` [EXTRACTED]
 - [[psapi]] - `imports` [EXTRACTED]
-- [[resource]] - `imports` [EXTRACTED]
+- [[resource_1]] - `imports` [EXTRACTED]
 - [[run()]] - `contains` [EXTRACTED]
 - [[run_benchmarks()]] - `contains` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
@@ -385,4 +385,4 @@ Recent commits:
 - [[version.h]] - `imports` [EXTRACTED]
 - [[windows]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Harness_JSON_Output
+#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API

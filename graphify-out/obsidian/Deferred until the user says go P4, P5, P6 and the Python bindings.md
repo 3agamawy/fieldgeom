@@ -18,7 +18,7 @@ tags:
 > **Deferred until the user says go:** the full web viewer (P4), freeform faces (P5), real-file
 > hardening (P6), Python bindings.
 
-Open in VS Code: [docs/COST_PLAN.md:57](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:57)
+Open in VS Code: [docs/COST_PLAN.md:75](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:75)
 <!-- context:end -->
 
 ## Connections

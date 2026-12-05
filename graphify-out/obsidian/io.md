@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "fg Tool Build"
+community: "Community 132"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/fg_Tool_Build
+  - community/Community_132
 ---
 
 # io
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[fgmain.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/fg_Tool_Build
+#graphify/concept #graphify/EXTRACTED #community/Community_132

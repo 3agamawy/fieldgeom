@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Exchange-File Parser"
+community: "Community 0"
 location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Parser
+  - community/Community_0
 ---
 
 # .rollback()
@@ -32,4 +32,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:212](vscode://file/C:/Users/3agamawy/f
 - [[Parser]] - `method` [EXTRACTED]
 - [[size_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Parser
+#graphify/code #graphify/EXTRACTED #community/Community_0

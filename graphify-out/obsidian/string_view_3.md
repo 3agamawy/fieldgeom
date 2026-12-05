@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Reader Main Pass"
+community: "Community 127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Main_Pass
+  - community/Community_127
 ---
 
 # string_view
@@ -17,14 +17,15 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerdiag()]] - `references` [EXTRACTED]
-- [[Readerenum_text()]] - `references` [EXTRACTED]
-- [[Readerfollow()]] - `references` [EXTRACTED]
-- [[Readerfollow_item()]] - `references` [EXTRACTED]
-- [[Readerfollow_optional()]] - `references` [EXTRACTED]
-- [[Readerrole()]] - `references` [EXTRACTED]
-- [[Readertext()]] - `references` [EXTRACTED]
-- [[Readerunusable()]] - `references` [EXTRACTED]
-- [[read()]] - `references` [EXTRACTED]
+- [[dot-Parser()]] - `references` [EXTRACTED]
+- [[dot-expect_semicolon()]] - `references` [EXTRACTED]
+- [[dot-fail_eof()]] - `references` [EXTRACTED]
+- [[dot-intern()]] - `references` [EXTRACTED]
+- [[dot-lenient()]] - `references` [EXTRACTED]
+- [[dot-looking_at()]] - `references` [EXTRACTED]
+- [[dot-operator()()_1]] - `references` [EXTRACTED]
+- [[dot-operator()()]] - `references` [EXTRACTED]
+- [[dot-skip_section()]] - `references` [EXTRACTED]
+- [[parse_exchange_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Main_Pass
+#graphify/code #graphify/EXTRACTED #community/Community_127

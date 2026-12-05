@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Generated-File Test Cases"
-location: "L105"
+community: "Community 36"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Generated-File_Test_Cases
+  - community/Community_36
 ---
 
 # instances
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:105)
+in [[program.h]] · [include/fieldgeom/compile/program.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:86)
 
 ```cpp
-  std::uint64_t instances;  // 0: the text itself is damaged, so the count is not fixed
+  std::vector<InstanceInfo> instances;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFile]] - `defines` [EXTRACTED]
+- [[Program]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Generated-File_Test_Cases
+#graphify/code #graphify/EXTRACTED #community/Community_36

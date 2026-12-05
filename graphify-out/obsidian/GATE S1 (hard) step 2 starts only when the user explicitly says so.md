@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Open Questions and Later Items"
+community: "Community 10"
 location: "L60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/Community_10
 ---
 
 # GATE S1 (hard): step 2 starts only when the user explicitly says so
@@ -16,25 +16,13 @@ tags:
 
 **Why:** The user checks the views and samples/step before more is spent
 
-> [!quote] [[docsCOST_PLAN|docs/COST_PLAN.md]] › Cost plan
-> **GATE S1: hard stop after step 1**
->
-> After step 1, stop and wait for the user. Do not start step 2 in any form: no spec changes, tests,
-> code or prototypes for it. Step 2 starts only when the user, having checked, says explicitly to
-> start step 2. A general "continue", or a reply about something else, does not open the gate. The
-> rule in `PROJECT_BRIEF.md` section 9 that P1 to P6 run without waiting does not apply here.
->
-> Besides the usual stop report, the gate report lists:
-> 1. Every file in `samples/step/` and every public sample, with the path of its view and whether it
->    loaded, partly loaded (and what was left out), holds no solid, or failed.
-> 2. How to open the views. Claude can open them in the browser pane when asked.
->
-> What the user checks:
-> - In each view: is the shape right, is the size right in mm, are the assembly parts in the right
->   places, are faces missing or extra?
-> - In `samples/step/`: are the right files there, and did each one load? The folder was empty on
->   2026-12-03, so until the user adds files only the public samples can be checked.
->
+> [!quote] [[docsCOST_PLAN|docs/COST_PLAN.md]] › Cost plan › New order
+> **Kept cheap to check independently later:** step 1 adds the model's bounding box (per solid and in
+> total, in mm) to `fg inspect --json`. Step 2 adds `fg probe --points <file> --json`, which takes a
+> list of points and writes the results in a fixed machine-readable form, besides the one-point form.
+> An independent check against Open CASCADE (OCCT), used only in tests and never in the product, was
+> discussed on 2026-12-03 and deferred. Estimate if added: $90-155, mostly in step 2. It would change
+> the brief's rule against OpenCascade, so it needs the user's yes. Raise it again at GATE S1.
 
 Open in VS Code: [docs/COST_PLAN.md:60](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:60)
 
@@ -54,4 +42,4 @@ Groups it belongs to:
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/concept #graphify/EXTRACTED #community/Community_10

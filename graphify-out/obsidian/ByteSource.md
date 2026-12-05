@@ -48,7 +48,7 @@ class ByteSource {
 - [[ImporterRegistryfind()]] - `references` [EXTRACTED]
 - [[MemorySource]] - `inherits` [EXTRACTED]
 - [[P1.1 core additions, B-rep data model, byte sources]] - `implements` [INFERRED]
-- [[TEST()_6]] - `references` [EXTRACTED]
+- [[TEST()_10]] - `references` [EXTRACTED]
 - [[read_all()]] - `references` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
 

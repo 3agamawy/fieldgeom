@@ -1,12 +1,12 @@
 ---
 source_file: "tools/samples_census.py"
 type: "code"
-community: "Python Tools and Fixtures"
+community: "Community 91"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Python_Tools_and_Fixtures
+  - community/Community_91
 ---
 
 # samples_census.py
@@ -117,10 +117,10 @@ The files are data: nothing in them is run, and their paths are passed as argume
 - [[Json]] - `imports` [EXTRACTED]
 - [[What the reader makes of a set of model files, added up for the P1 report and…]] - `rationale_for` [EXTRACTED]
 - [[collections]] - `imports` [EXTRACTED]
-- [[main()_5]] - `contains` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
 - [[os]] - `imports` [EXTRACTED]
 - [[subprocess]] - `imports` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 - [[time]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Python_Tools_and_Fixtures
+#graphify/code #graphify/EXTRACTED #community/Community_91

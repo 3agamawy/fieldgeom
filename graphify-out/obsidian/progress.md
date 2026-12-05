@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Engine Import Jobs"
+community: "Job Progress"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Engine_Import_Jobs
+  - community/Job_Progress
 ---
 
 # progress
@@ -25,4 +25,4 @@ in [[engine.cpp]] · [src/api/engine.cpp:78](vscode://file/C:/Users/3agamawy/fie
 - [[ImportJobImpl]] - `defines` [EXTRACTED]
 - [[ImportJobwait()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Engine_Import_Jobs
+#graphify/code #graphify/EXTRACTED #community/Job_Progress

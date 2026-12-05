@@ -54,10 +54,10 @@ void corrupt(std::string& text, std::mt19937_64& rng) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_15]] - `calls` [EXTRACTED]
 - [[below()]] - `calls` [EXTRACTED]
-- [[mt19937_64_1]] - `references` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
-- [[string_26]] - `references` [EXTRACTED]
+- [[string_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fuzz_Test

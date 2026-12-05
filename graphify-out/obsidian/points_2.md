@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-spline Forms"
-location: "L524"
+community: "Edge Tessellation"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Edge_Tessellation
 ---
 
 # points
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:524](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:524)
+in [[model.h]] · [include/fieldgeom/brep/model.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:83)
 
 ```cpp
   std::vector<Vec3> points;
@@ -22,6 +22,6 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:524](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Form]] - `defines` [EXTRACTED]
+- [[BSplineCurve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

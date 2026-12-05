@@ -26,6 +26,6 @@ tags:
 - [[Registry]] - `method` [EXTRACTED]
 - [[run()]] - `calls` [INFERRED]
 - [[run_benchmarks()]] - `calls` [INFERRED]
-- [[vector_2]] - `references` [EXTRACTED]
+- [[vector_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API

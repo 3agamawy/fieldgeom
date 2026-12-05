@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Bounding Box Reach"
+community: "Community 34"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bounding_Box_Reach
+  - community/Community_34
 ---
 
 # arcs
@@ -25,4 +25,4 @@ in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:50](vscode://file/C:
 ## Connections
 - [[Reach]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bounding_Box_Reach
+#graphify/code #graphify/EXTRACTED #community/Community_34

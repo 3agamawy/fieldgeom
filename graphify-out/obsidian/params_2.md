@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Expected Geometry Data"
-location: "L45"
+community: "Community 30"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_30
 ---
 
 # params
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:45)
+in [[model.h]] · [include/fieldgeom/brep/model.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:65)
 
 ```cpp
-  std::array<double, 2> params;
+  // Cylinder, sphere: {r}. Cone: {r, half angle}. Torus: {R, r}.
+  std::array<double, 4> params{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XGeo]] - `defines` [EXTRACTED]
+- [[Surface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_30

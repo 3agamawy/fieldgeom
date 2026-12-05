@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Core Headers and Tests"
+type: "code"
+community: "Exchange-File Records"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Headers_and_Tests
+  - community/Exchange-File_Records
 ---
 
 # span
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[part21.h]] - `imports` [EXTRACTED]
-- [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[source.h]] - `imports` [EXTRACTED]
+- [[Readerlist()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

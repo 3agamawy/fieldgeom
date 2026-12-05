@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "CLI Tests"
-location: "L48"
+community: "Community 126"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_126
 ---
 
 # code
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:48)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:60)
 
 ```cpp
-  int code = 0;
+    std::string code;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ran]] - `defines` [EXTRACTED]
+- [[CodeCount]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_126

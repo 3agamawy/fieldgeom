@@ -23,7 +23,7 @@ Where its members come from:
 - [[WholeImport]] - code
 - [[path]] - code
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[vector_1]] - code
+- [[vector_3]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Reference Rules and Papers"
+community: "Product Readiness and Identity"
 location: "L84"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reference_Rules_and_Papers
+  - community/Product_Readiness_and_Identity
 ---
 
 # Q4: drawings and 2D import
@@ -34,4 +34,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:84](vscode://file/C:/Users/3agamawy/fiel
 - [[Q4.3 Drawing output (DXF and PDF)]] - `references` [EXTRACTED]
 - [[Q4.4 DXF, DWG and PDF import]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reference_Rules_and_Papers
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

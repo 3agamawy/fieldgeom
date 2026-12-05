@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "fg Tool Build"
+community: "Community 60"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fg_Tool_Build
+  - community/Community_60
 ---
 
 # random_vec()
@@ -25,10 +25,10 @@ Vec3 random_vec(std::mt19937_64& rng, double extent) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
 - [[mt19937_64]] - `references` [EXTRACTED]
 - [[uniform()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fg_Tool_Build
+#graphify/code #graphify/EXTRACTED #community/Community_60

@@ -21,7 +21,7 @@ tags:
 > project model (parts, assemblies, resources, graph) is in the architecture, section 12.4.
 >
 > ```
-> Selection      id, name, items: [ PatchId, optional FeatureRef ]
+> Selection      id, name, items: [ PatchId, optional ElementRef ]
 >
 > Sketch         id, plane (frame), entities: [ line | arc | circle, by parameter ids ],
 >                constraints: [ kind, entity refs, optional dimension parameter ],
@@ -39,7 +39,7 @@ tags:
 >                links: [ axis, solid (NodeId) ], tool-side chain, table-side chain
 >
 > Drawing        id, sheets: [ size, views: [ model revision, direction, scale, section plane ],
->                dimensions: [ kind, references (PatchId, FeatureRef), placement ] ]
+>                dimensions: [ kind, references (PatchId, ElementRef), placement ] ]
 >
 > InspectionPlan id, target, items: [ Selection, characteristic, nominal, tolerance ],
 >                probe (radius, stylus), points: [ position, approach direction, PatchId ]

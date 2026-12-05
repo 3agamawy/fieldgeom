@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "rationale"
-community: "GoogleTest and Dependencies"
+community: "Community 94"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GoogleTest_and_Dependencies
+  - community/Community_94
 ---
 
 # GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository
@@ -42,4 +42,4 @@ Groups it belongs to:
 - [[T9 dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GoogleTest_and_Dependencies
+#graphify/rationale #graphify/EXTRACTED #community/Community_94

@@ -15,14 +15,7 @@ tags:
 ## Context
 
 > [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference › 8. Proposed pass criteria
-> | # | Criterion | In plain language | Pass |
-> |---|---|---|---|
-> | 1 | Interval operations enclose | the arithmetic that all bounds rest on never loses the true result | every operation checked against exact error-free computations: zero failures |
-> | 2 | Primitive kernels | each primitive's distance, gradient, closest point and range are right | hand-computed values; gradient against finite differences; closest point on the surface at the stated distance; ranges contain all sampled values: zero failures |
-> | 3 | Lower bound never violated | no field ever claims a point is farther from the surface than it is | at least 100 random Boolean scenes with at least 200 points each, against brute force: zero violations |
-> | 4 | Declared classes are true | where a node says "exact", it is, and the classifier never says "exact" where it is not | exact sides within the sampling step of brute force; the known crease case is declared a lower bound: zero failures |
-> | 5 | Booleans and offsets | union, intersection, difference and complement behave as set operations; invalid offsets are refused | zero failures |
-> | 6 | Witness check | a result marked "certified" really is the distance | every certified result within its bound of brute force: zero failures. Reported as well: what share of results is certified |
+> Foundation:
 
 Open in VS Code: [docs/specs/P2.md:134](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:134)
 <!-- context:end -->

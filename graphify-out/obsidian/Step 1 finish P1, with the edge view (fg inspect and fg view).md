@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Cost Plan and README"
+community: "Step 1 Commands and Report"
 location: "L19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cost_Plan_and_README
+  - community/Step_1_Commands_and_Report
 ---
 
 # Step 1: finish P1, with the edge view (fg inspect and fg view)
@@ -35,4 +35,4 @@ Groups it belongs to:
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[inspect()]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cost_Plan_and_README
+#graphify/concept #graphify/EXTRACTED #community/Step_1_Commands_and_Report

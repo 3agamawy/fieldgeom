@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Cuts, Culling, User Decisions"
+community: "Reference Rules and Papers"
 location: "L225"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cuts_Culling_User_Decisions
+  - community/Reference_Rules_and_Papers
 ---
 
 # Stock = base minus the union of sweeps: exact inside, lower bound outside
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:225](vscode://file/C:/Users/3agamawy/fiel
 - [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - `references` [EXTRACTED]
 - [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cuts_Culling_User_Decisions
+#graphify/concept #graphify/EXTRACTED #community/Reference_Rules_and_Papers

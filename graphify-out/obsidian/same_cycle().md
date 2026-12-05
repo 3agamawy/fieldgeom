@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "B-rep Topology Types"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/B-rep_Topology_Types
 ---
 
 # same_cycle()
@@ -44,4 +44,4 @@ bool same_cycle(const fg::brep::Model& m, const fg::brep::Loop& loop, const XLoo
 - [[expect_part()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

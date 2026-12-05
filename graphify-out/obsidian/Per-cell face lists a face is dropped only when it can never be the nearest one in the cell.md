@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Cuts, Culling, User Decisions"
+community: "GPU Plan and Thesis Check"
 location: "L472"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cuts_Culling_User_Decisions
+  - community/GPU_Plan_and_Thesis_Check
 ---
 
 # Per-cell face lists: a face is dropped only when it can never be the nearest one in the cell
@@ -37,4 +37,4 @@ Groups it belongs to:
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `conceptually_related_to` [INFERRED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cuts_Culling_User_Decisions
+#graphify/concept #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check

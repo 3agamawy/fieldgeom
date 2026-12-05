@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Modules and Layering"
+community: "Product Readiness and Identity"
 location: "L21"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Modules_and_Layering
+  - community/Product_Readiness_and_Identity
 ---
 
 # Edits are commands on the field graph (undo, redo, history)
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:21](vscode://file/C:/Users/3agamawy/fiel
 - [[S6 every change to a project is a command that produces a new immutable revision]] - `references` [INFERRED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Modules_and_Layering
+#graphify/concept #graphify/INFERRED #community/Product_Readiness_and_Identity

@@ -46,7 +46,7 @@ def single(out, fname, group, solids, u=None, ap='AP214', indirect=False, genus=
 - [[dot-close()_1]] - `calls` [INFERRED]
 - [[dot-expected_part()]] - `calls` [INFERRED]
 - [[dot-text()_2]] - `calls` [INFERRED]
-- [[Shape]] - `calls` [EXTRACTED]
+- [[Shape_1]] - `calls` [EXTRACTED]
 - [[Units_1]] - `calls` [EXTRACTED]
 - [[Writer]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]

@@ -1,18 +1,18 @@
 ---
 type: community
-members: 30
+members: 29
 ---
 
 # Fixture Generator Geometry
 
-**Members:** 30 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 29
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 28
 - names from outside the repository: 1
 <!-- context:end -->
 
@@ -35,7 +35,6 @@ Where its members come from:
 - [[div()]] - code - tools/gen_step_fixtures.py
 - [[dot()]] - code - tools/gen_step_fixtures.py
 - [[edge_range()]] - code - tools/gen_step_fixtures.py
-- [[frame_of()]] - code - tools/gen_step_fixtures.py
 - [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
 - [[inverse()]] - code - tools/gen_step_fixtures.py
 - [[make_frame()]] - code - tools/gen_step_fixtures.py
@@ -59,16 +58,15 @@ SORT file.name ASC
 - 37 edges to [[_COMMUNITY_Fixture Solid Builders]]
 - 16 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 16 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 9 edges to [[_COMMUNITY_Model Dump Functions]]
+- 6 edges to [[_COMMUNITY_Model Dump Functions]]
+- 4 edges to [[_COMMUNITY_Community 91]]
 - 2 edges to [[_COMMUNITY_Fixture STEP Writer]]
-- 1 edge to [[_COMMUNITY_Python Tools and Fixtures]]
-- 1 edge to [[_COMMUNITY_fg Tool Build]]
-- 1 edge to [[_COMMUNITY_P1 Work Items]]
-- 1 edge to [[_COMMUNITY_Test Plan Rules]]
-- 1 edge to [[_COMMUNITY_Open Questions and Later Items]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Build Script and M0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[gen_step_fixtures.py]] - degree 62, connects to 10 communities
+- [[gen_step_fixtures.py]] - degree 62, connects to 9 communities
 - [[check_solid()]] - degree 17, connects to 3 communities
 - [[add()]] - degree 14, connects to 2 communities
 - [[sub()]] - degree 12, connects to 2 communities

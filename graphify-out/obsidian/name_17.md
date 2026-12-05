@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "File Header"
-location: "L78"
+community: "Expected Part Data"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Expected_Part_Data
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:78)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:82)
 
 ```cpp
-  std::string name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Header]] - `defines` [EXTRACTED]
+- [[XPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "document"
-community: "Test Plan Rules"
+community: "Community 51"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Test_Plan_Rules
+  - community/Community_51
 ---
 
 # specs/TEST_PLAN.md
@@ -161,4 +161,4 @@ second evaluator without change, which is also how P3 compares the GPU with the 
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - `references` [EXTRACTED]
 - [[What an item's report contains]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Test_Plan_Rules
+#graphify/document #graphify/EXTRACTED #community/Community_51

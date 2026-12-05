@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Exchange-File Parser"
+community: "Community 103"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Parser
+  - community/Community_103
 ---
 
 # .looking_at()
@@ -35,7 +35,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:140](vscode://file/C:/Users/3agamawy/f
 - [[dot-skip_signature()]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
 - [[is_ignored()]] - `calls` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[string_view_3]] - `references` [EXTRACTED]
 - [[to_upper()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Parser
+#graphify/code #graphify/EXTRACTED #community/Community_103

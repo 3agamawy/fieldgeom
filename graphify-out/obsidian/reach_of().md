@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Bounding Box Reach"
+community: "Community 34"
 location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bounding_Box_Reach
+  - community/Community_34
 ---
 
 # reach_of()
@@ -71,4 +71,4 @@ Reach reach_of(const Model& m, const Solid& s, double chord_tolerance) {
 - [[extent_of()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bounding_Box_Reach
+#graphify/code #graphify/EXTRACTED #community/Community_34

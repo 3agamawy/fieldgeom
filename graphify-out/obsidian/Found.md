@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "B-rep Model Geometry"
+community: "Community 30"
 location: "L474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Community_30
 ---
 
 # Found
@@ -35,4 +35,4 @@ struct Found {
 - [[model_1]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_30

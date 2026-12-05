@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "P2 Pass Criteria"
+community: "Face-Set Leaf and Numerics"
 location: "L167"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/P2_Pass_Criteria
+  - community/Face-Set_Leaf_and_Numerics
 ---
 
 # P2 criterion 22: on real files the normal rule agrees with ray parity
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference › 8. Proposed pass criteria
 > | # | Criterion | In plain language | Pass |
 > |---|---|---|---|
-> | 22 | Real files | it works on real exporter output | for every file in `samples/`: the sign by the normal rule agrees with ray parity on random points away from bound-only faces, and the share of certified, bound-only and unknown results is reported. **If no real file is available, the report says so in its first line** |
+> | 20 | Determinism | same input, same output | bit-identical across runs, thread counts, and the two compilers |
 
 Open in VS Code: [docs/specs/P2.md:167](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:167)
 <!-- context:end -->
@@ -25,4 +25,4 @@ Open in VS Code: [docs/specs/P2.md:167](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/P2_Pass_Criteria
+#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics

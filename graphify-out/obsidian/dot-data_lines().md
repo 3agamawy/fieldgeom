@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture STEP Writer"
+community: "Fixture Part Writers"
 location: "L695"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_STEP_Writer
+  - community/Fixture_Part_Writers
 ---
 
 # .data_lines()
@@ -26,4 +26,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:695](vscode://file/C:
 - [[dot-text()_2]] - `calls` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_STEP_Writer
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

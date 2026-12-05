@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Modules and Layering"
+community: "Community 18"
 location: "L26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Modules_and_Layering
+  - community/Community_18
 ---
 
 # Pipeline: importers, project, graph, compile to a program (flat tape), evaluator, spatial cache, queries
@@ -39,4 +39,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:26](vscode://file/C:/Users/3agamawy/field
 - [[Layers and modules (kernel, import, product, client) and their dependency order]] - `references` [INFERRED]
 - [[The design in one page every solid is a field, and the graph of fields is the model]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Modules_and_Layering
+#graphify/concept #graphify/EXTRACTED #community/Community_18

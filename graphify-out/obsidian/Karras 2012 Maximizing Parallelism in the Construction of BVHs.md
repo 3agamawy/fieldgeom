@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Face-Set Leaf and Numerics"
+community: "Reading List Papers"
 location: "L1300"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Reading_List_Papers
 ---
 
 # Karras 2012: Maximizing Parallelism in the Construction of BVHs
@@ -39,4 +39,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1300](vscode://file/C:/Users/3agamaw
 - [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - `references` [EXTRACTED]
 - [[P3 GPU evaluation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/paper #graphify/EXTRACTED #community/Reading_List_Papers

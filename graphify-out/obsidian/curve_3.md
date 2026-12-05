@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "B-rep Model Geometry"
+community: "Community 30"
 location: "L476"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Community_30
 ---
 
 # curve
@@ -24,4 +24,4 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:476](vscode://file/C:/Users/3ag
 ## Connections
 - [[Found]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_30

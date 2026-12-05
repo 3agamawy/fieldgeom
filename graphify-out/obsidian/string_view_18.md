@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Core Headers and Tests"
+type: "code"
+community: "Import Job Internals"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Headers_and_Tests
+  - community/Import_Job_Internals
 ---
 
 # string_view
@@ -17,16 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[harness.h]] - `imports` [EXTRACTED]
-- [[importer.h]] - `imports` [EXTRACTED]
-- [[job.h]] - `imports` [EXTRACTED]
-- [[json.h]] - `imports` [EXTRACTED]
-- [[part21.h]] - `imports` [EXTRACTED]
-- [[part21_test.cpp]] - `imports` [EXTRACTED]
-- [[reader.h]] - `imports` [EXTRACTED]
-- [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[schema.h]] - `imports` [EXTRACTED]
-- [[source.h]] - `imports` [EXTRACTED]
+- [[dot-finish()]] - `references` [EXTRACTED]
+- [[dot-report()_3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests
+#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals

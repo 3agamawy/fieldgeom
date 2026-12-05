@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | S5 | **The engine and the applications are separate. One facade (`fg::api`) has three faces: C++, Python and an HTTP service. Clients contain no geometry code** | Required by the brief. It keeps the Phase 1 viewer and the Phase 4 applications replaceable front ends of one engine | Expensive once clients exist |
+> | S4 | **Line endings are LF in the repository, enforced by `.gitattributes`** | Byte-identical files across machines, which deterministic serialization will rely on | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:83](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:83)
+Open in VS Code: [docs/DECISIONS.md:86](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:86)
 <!-- context:end -->
 
 ## Connections

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Entity Roles"
+community: "Community 16"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Roles
+  - community/Community_16
 ---
 
 # Known
@@ -24,4 +24,4 @@ in [[schema.h]] · [src/step/schema.h:35](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Role]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Roles
+#graphify/code #graphify/EXTRACTED #community/Community_16

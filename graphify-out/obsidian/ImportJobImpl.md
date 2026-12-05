@@ -91,10 +91,10 @@ struct ImportJob::Impl final : JobContext {
 - [[mutex]] - `references` [EXTRACTED]
 - [[progress]] - `defines` [EXTRACTED]
 - [[result_1]] - `defines` [EXTRACTED]
-- [[source_10]] - `defines` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[source_11]] - `defines` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[thread_1]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Import_Job_Internals

@@ -29,8 +29,8 @@ Where its members come from:
 - [[parts_2]] - code - apps/fg/cli.cpp
 - [[solids_4]] - code - apps/fg/cli.cpp
 - [[spline_edges]] - code - apps/fg/cli.cpp
-- [[status]] - code - apps/fg/cli.cpp
-- [[uint64_t_13]] - code
+- [[status_2]] - code - apps/fg/cli.cpp
+- [[uint64_t_15]] - code
 - [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)

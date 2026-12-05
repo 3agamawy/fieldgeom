@@ -133,13 +133,13 @@ Opening comment:
 - [[EntityInfo]] - `contains` [EXTRACTED]
 - [[Role]] - `contains` [EXTRACTED]
 - [[Schema]] - `contains` [EXTRACTED]
-- [[array_3]] - `imports` [EXTRACTED]
+- [[array_4]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[schema.cpp]] - `imports` [EXTRACTED]
-- [[string_view_18]] - `imports` [EXTRACTED]
+- [[string_view_21]] - `imports` [EXTRACTED]
 - [[unordered_map_3]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_27]] - `imports` [EXTRACTED]
+- [[vector_36]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

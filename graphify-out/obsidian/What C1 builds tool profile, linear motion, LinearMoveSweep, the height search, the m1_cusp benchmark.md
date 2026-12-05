@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "concept"
-community: "Cuts, Culling, User Decisions"
+community: "Community 51"
 location: "L59"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cuts_Culling_User_Decisions
+  - community/Community_51
 ---
 
 # What C1 builds: tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark
@@ -45,4 +45,4 @@ Open in VS Code: [docs/specs/C1.md:59](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[Sweep methods LinearMoveSweep (C1), InvertedTrajectorySweep (C3, M4), alternatives in M4]] - `references` [INFERRED]
 - [[specsC1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cuts_Culling_User_Decisions
+#graphify/concept #graphify/EXTRACTED #community/Community_51

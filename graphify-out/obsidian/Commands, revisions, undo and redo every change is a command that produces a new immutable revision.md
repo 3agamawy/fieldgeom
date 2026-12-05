@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Modules and Layering"
+community: "Product Readiness and Identity"
 location: "L1047"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Modules_and_Layering
+  - community/Product_Readiness_and_Identity
 ---
 
 # Commands, revisions, undo and redo: every change is a command that produces a new immutable revision
@@ -16,34 +16,11 @@ tags:
 
 **Why:** Undo is moving the head back one revision, so there are no inverse operations to get wrong
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model
-> **12.3 Commands, revisions, undo and redo**
->
-> ```cpp
-> struct Command { std::string type; std::uint32_t version; Json args; };
-> // examples: "project.import", "graph.set_param", "graph.add_node", "part.rename", "setup.set_wcs"
-> ```
->
-> - **Every change is a command.** The UI, a Python script and the service all send the same
->   commands. Nothing reaches into the model directly.
-> - **A command produces a new revision.** The project state is an immutable value, like the `Graph`
->   inside it. A revision shares everything it did not change with the one before it.
-> - **Undo is moving the head back one revision. Redo is moving it forward.** There are no inverse
->   operations to write and get wrong. Applying a new command after an undo starts a new branch.
-> - **The history is a list of commands with their revisions.** It is also a replayable script and a
->   journal for recovery after a crash.
-> - **Derived data follows by itself.** Caches and meshes are keyed by the content of what they were
->   built from, so after an undo the old cache is found again if it is still stored, and after an
->   edit only the changed region is rebuilt (section 5).
-> - **Several steps can form one history entry** (an import creates many nodes).
->
-> Open CASCADE's application framework and FreeCAD, read as public documentation only, use
-> transactions with recorded changes for undo and a dependency graph for recomputation. Immutable
-> revisions give the same behaviour with less to get wrong, and the field graph already is the
-> dependency graph.
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 1. The design in one page
+> 12. **One engine facade with three faces (C++, Python, HTTP service).** Every change to a project
+>     is a command, and undo is a walk back through immutable revisions (section 12).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1047](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1047)
+Open in VS Code: [docs/ARCHITECTURE.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:76)
 
 Groups it belongs to:
 
@@ -57,4 +34,4 @@ Groups it belongs to:
 - [[S6 every change to a project is a command that produces a new immutable revision]] - `semantically_similar_to` [INFERRED]
 - [[The Graph is a value an edit returns a new version and old versions stay valid]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Modules_and_Layering
+#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity

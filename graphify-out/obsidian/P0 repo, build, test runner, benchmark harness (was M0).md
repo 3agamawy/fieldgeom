@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Build Script and M0"
+community: "Community 94"
 location: "L58"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Build_Script_and_M0
+  - community/Community_94
 ---
 
 # P0: repo, build, test runner, benchmark harness (was M0)
@@ -32,4 +32,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:58](vscode://file/C:/Users/3agamawy/fiel
 - [[Phase 1 STEP in, SDF engine, see it]] - `references` [EXTRACTED]
 - [[specsM0]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Build_Script_and_M0
+#graphify/concept #graphify/EXTRACTED #community/Community_94

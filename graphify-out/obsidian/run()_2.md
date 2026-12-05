@@ -40,8 +40,8 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[inspect()]] - `calls` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
 - [[view()]] - `calls` [EXTRACTED]
 

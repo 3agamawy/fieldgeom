@@ -33,11 +33,11 @@ struct Component {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[children]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[int32_t_1]] - `references` [EXTRACTED]
-- [[name_7]] - `defines` [EXTRACTED]
-- [[part_1]] - `defines` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
+- [[int32_t]] - `references` [EXTRACTED]
+- [[name_9]] - `defines` [EXTRACTED]
+- [[part_2]] - `defines` [EXTRACTED]
+- [[source_4]] - `defines` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model

@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Harness JSON Output"
+source_file: "include/fieldgeom/compile/program.h"
+type: "code"
+community: "Community 100"
+location: "L58"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Harness_JSON_Output
+  - community/Community_100
 ---
 
 # resource
@@ -13,10 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`<resource>`, a header or library from outside this repository, included by the files in the connections below.
+in [[program.h]] · [include/fieldgeom/compile/program.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:58)
+
+```cpp
+  prim::Params params{};       // primitives: the sizes, in the leaf's own frame
+  std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets
+```
 <!-- context:end -->
 
 ## Connections
-- [[harness.cpp]] - `imports` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Harness_JSON_Output
+#graphify/code #graphify/EXTRACTED #community/Community_100

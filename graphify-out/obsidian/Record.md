@@ -29,15 +29,15 @@ struct Record {
 ## Connections
 - [[dot-ent()]] - `references` [EXTRACTED]
 - [[dot-list_param()]] - `references` [EXTRACTED]
-- [[dot-params()]] - `references` [EXTRACTED]
+- [[dot-params()_1]] - `references` [EXTRACTED]
 - [[dot-records_of()]] - `references` [EXTRACTED]
 - [[dot-string_param()]] - `references` [EXTRACTED]
 - [[dot-type_name()]] - `references` [EXTRACTED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
-- [[count]] - `defines` [EXTRACTED]
+- [[count_1]] - `defines` [EXTRACTED]
 - [[first]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
-- [[type]] - `defines` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[type_1]] - `defines` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

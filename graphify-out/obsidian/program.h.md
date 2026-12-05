@@ -1,0 +1,194 @@
+---
+source_file: "include/fieldgeom/compile/program.h"
+type: "code"
+community: "Core Headers and Tests"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Core_Headers_and_Tests
+---
+
+# program.h
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [include/fieldgeom/compile/program.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h) · 126 lines
+
+Recent commits:
+
+- 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
+
+Opening comment:
+
+```cpp
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// A program: a field graph lowered to a flat list of leaves and a short tape of min, max, negate
+// and offset instructions over them (docs/ARCHITECTURE.md, section 5). Every transform above a
+// leaf is folded into the leaf, so evaluation never walks a transform stack. A program is
+// immutable: an edit of the graph compiles a new one.
+```
+
+> [!abstract]- Full source (126 lines)
+> ```cpp
+> // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+> //
+> // A program: a field graph lowered to a flat list of leaves and a short tape of min, max, negate
+> // and offset instructions over them (docs/ARCHITECTURE.md, section 5). Every transform above a
+> // leaf is folded into the leaf, so evaluation never walks a transform stack. A program is
+> // immutable: an edit of the graph compiles a new one.
+> #pragma once
+>
+> #include <cstdint>
+> #include <functional>
+> #include <memory>
+> #include <vector>
+>
+> #include "fieldgeom/core/diagnostic.h"
+> #include "fieldgeom/core/distance_class.h"
+> #include "fieldgeom/core/interval.h"
+> #include "fieldgeom/core/ivec.h"
+> #include "fieldgeom/core/vec.h"
+> #include "fieldgeom/graph/graph.h"
+> #include "fieldgeom/prim/primitive.h"
+>
+> namespace fg::brep {
+> class FaceSet;
+> }
+>
+> namespace fg::compile {
+>
+> enum class LeafKind : std::uint8_t {
+>   Plane,
+>   Sphere,
+>   Box,
+>   Cylinder,
+>   Capsule,
+>   Cone,
+>   Torus,
+>   Revolve,
+>   FaceSet,
+>   Sweep
+> };
+>
+> // How a leaf sits in the world. The map from world coordinates to the leaf's own frame is the
+> // composition of every Transform and Scale node above it, each taken exactly as its numbers state
+> // it. The composition is carried as intervals, so `to_local` contains that exact map. A frame
+> // whose axes are not perfectly perpendicular shears the leaf by about 1e-16 of its size: that is
+> // the shape the numbers describe, and `stretch` and `back` bound what it does to distances.
+> struct Placement {
+>   bool identity = true;   // no transform above the leaf: the two frames are the same
+>   IAffine to_local;       // world -> the leaf's own frame
+>   Interval stretch{1.0};  // a world distance is an own-frame distance times a factor in here
+>   double g = 1.0;         // transpose(M) * M = g * (I + E), M the matrix of to_local, and
+>   double back = 0.0;      // the norm of E * inverse(I + E) is at most this
+> };
+>
+> struct Leaf {
+>   LeafKind kind = LeafKind::Sphere;
+>   Placement place;
+>   prim::Params params{};       // primitives: the sizes, in the leaf's own frame
+>   std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets
+>   graph::NodeId source;        // the node this leaf came from, for identity
+>   std::uint32_t instance = 0;  // index into Program::instances
+>   Box3 bounds;                 // a world box that contains the leaf's surface
+> };
+>
+> // Operands a and b are the positions of earlier instructions, except for Leaf, where a is the
+> // position of the leaf. Offset subtracts c, which is the node's distance in world millimetres
+> // (an interval, because a scale above the node multiplies it).
+> enum class Op : std::uint8_t { Leaf, Min, Max, Neg, Offset, MinRange, MaxRange };
+> struct Instr {
+>   Op op = Op::Leaf;
+>   std::uint32_t a = 0;
+>   std::uint32_t b = 0;
+>   Interval c{0.0};
+> };
+>
+> // One placement of a sub-shape: the Transform and Scale nodes above it, outermost first. Leaves
+> // below the same nodes share an entry. Entry 0 is "placed nowhere": no transform above.
+> struct InstanceInfo {
+>   std::vector<graph::NodeId> path;
+>   friend bool operator==(const InstanceInfo&, const InstanceInfo&) = default;
+> };
+>
+> struct Program {
+>   std::vector<Leaf> leaves;
+>   std::vector<Instr> tape;  // postfix order: the last instruction is the root
+>   std::vector<std::shared_ptr<const brep::FaceSet>> face_sets;
+>   std::vector<InstanceInfo> instances;
+>   DistanceClass root_class;
+>   Box3 bounds;  // a world box that contains the whole shape, infinite when it has no end
+> };
+>
+> // The whole leaf interface. Every kind of leaf answers through these two functions.
+> //
+> // `value` is the leaf's field at the point. When lower_ok, the true signed distance to the leaf's
+> // shape is at least value.lo(); when upper_ok, it is at most value.hi(). A primitive sets both,
+> // so its value contains the true distance. `closest`, when has_closest, is a world box that
+> // contains a point lying exactly on the leaf's surface, a nearest one up to rounding.
+> struct LeafSample {
+>   Interval value;
+>   bool lower_ok = true;
+>   bool upper_ok = true;
+>   IVec3 closest;
+>   bool has_closest = true;
+>   Vec3 gradient;  // unit vector in world axes
+>   std::uint32_t face = 0;
+> };
+> // The same promises for every point of a box.
+> struct LeafRange {
+>   Interval value;
+>   bool lower_ok = true;
+>   bool upper_ok = true;
+> };
+> LeafSample leaf_eval(const Program& program, std::uint32_t leaf, const Vec3& p);
+> LeafRange leaf_range(const Program& program, std::uint32_t leaf, const IVec3& box);
+>
+> // Where the imported solids come from: the blob a FaceSet node names by its content hash.
+> using Resources = std::function<std::shared_ptr<const brep::FaceSet>(const graph::ResourceId&)>;
+>
+> struct Compiled {
+>   std::shared_ptr<const Program> program;  // null when there are errors
+>   std::vector<Diagnostic> diagnostics;
+> };
+> // Lowers the graph under `root`, with the parameter values the graph holds now. Reports what
+> // validate reports, and also sizes that describe no shape and frames that are not rigid.
+> Compiled compile(const graph::Graph& graph, graph::NodeId root, const Resources& resources = {});
+>
+> }  // namespace fg::compile
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Compiled]] - `contains` [EXTRACTED]
+- [[FaceSet]] - `contains` [EXTRACTED]
+- [[InstanceInfo]] - `contains` [EXTRACTED]
+- [[Instr]] - `contains` [EXTRACTED]
+- [[Leaf]] - `contains` [EXTRACTED]
+- [[LeafKind]] - `contains` [EXTRACTED]
+- [[LeafRange]] - `contains` [EXTRACTED]
+- [[LeafSample]] - `contains` [EXTRACTED]
+- [[Op]] - `contains` [EXTRACTED]
+- [[Placement]] - `contains` [EXTRACTED]
+- [[Program]] - `contains` [EXTRACTED]
+- [[Resources]] - `contains` [EXTRACTED]
+- [[compile.cpp]] - `imports` [EXTRACTED]
+- [[compile_test.cpp]] - `imports` [EXTRACTED]
+- [[cstdint]] - `imports` [EXTRACTED]
+- [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[distance_class.h]] - `imports` [EXTRACTED]
+- [[eval_test.cpp]] - `imports` [EXTRACTED]
+- [[evaluator.h]] - `imports` [EXTRACTED]
+- [[functional]] - `imports` [EXTRACTED]
+- [[graph.h]] - `imports` [EXTRACTED]
+- [[interval.h]] - `imports` [EXTRACTED]
+- [[ivec.h]] - `imports` [EXTRACTED]
+- [[memory]] - `imports` [EXTRACTED]
+- [[primitive.h]] - `imports` [EXTRACTED]
+- [[vec.h]] - `imports` [EXTRACTED]
+- [[vector_36]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

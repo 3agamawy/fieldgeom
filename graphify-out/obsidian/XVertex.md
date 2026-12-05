@@ -28,8 +28,8 @@ struct XVertex {
 - [[XPart]] - `references` [EXTRACTED]
 - [[XV3]] - `references` [EXTRACTED]
 - [[id_4]] - `defines` [EXTRACTED]
-- [[p]] - `defines` [EXTRACTED]
+- [[p_1]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[uint64_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

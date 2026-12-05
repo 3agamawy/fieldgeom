@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "fg Tool Build"
+community: "Community 60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/fg_Tool_Build
+  - community/Community_60
 ---
 
 # limits
@@ -18,8 +18,15 @@ tags:
 
 ## Connections
 - [[core_test.cpp]] - `imports` [EXTRACTED]
+- [[graph.cpp]] - `imports` [EXTRACTED]
+- [[graph_test.cpp]] - `imports` [EXTRACTED]
+- [[interval.h]] - `imports` [EXTRACTED]
+- [[interval_test.cpp]] - `imports` [EXTRACTED]
+- [[ivec.h]] - `imports` [EXTRACTED]
 - [[model.h]] - `imports` [EXTRACTED]
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
+- [[prim_support.h]] - `imports` [EXTRACTED]
+- [[reference.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/fg_Tool_Build
+#graphify/concept #graphify/EXTRACTED #community/Community_60

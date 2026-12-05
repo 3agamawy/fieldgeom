@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "View Page and Decisions"
+community: "View Page Builder"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/View_Page_and_Decisions
+  - community/View_Page_Builder
 ---
 
 # R8: fg view holds its data as JSON in inert script blocks and builds all text with textContent
@@ -19,7 +19,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | R8 | **`fg view` writes one page that holds its data as JSON in inert script blocks, with every "<" escaped, and builds all text with `textContent`** | A name inside an uploaded file must not be able to run as script in the page. Tested with a hostile name | Cheap |
+> | R4 | **B-spline curves of edges are read as data, for drawing and measuring only.** The edge stays "not exact yet" with a warning until P5 | The edge view and the bounding box need them now. Nothing in the field model depends on them yet | Cheap |
 
 Open in VS Code: [docs/DECISIONS.md:133](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:133)
 <!-- context:end -->
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:133](vscode://file/C:/Users/3agamawy/fieldge
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [INFERRED]
 - [[view_page()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/View_Page_and_Decisions
+#graphify/rationale #graphify/INFERRED #community/View_Page_Builder

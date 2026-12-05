@@ -1,0 +1,493 @@
+---
+source_file: "src/compile/compile.cpp"
+type: "code"
+community: "Community 27"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_27
+---
+
+# compile.cpp
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [src/compile/compile.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp) · 436 lines
+
+Recent commits:
+
+- 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
+
+Opening comment:
+
+```cpp
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+```
+
+> [!abstract]- Full source (436 lines)
+> ```cpp
+> // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+> #include "fieldgeom/compile/program.h"
+>
+> #include <algorithm>
+> #include <cmath>
+> #include <cstdio>
+> #include <string>
+>
+> namespace fg::compile {
+> namespace {
+>
+> using graph::Graph;
+> using graph::Kind;
+> using graph::Node;
+> using graph::NodeId;
+>
+> // The axes of a Transform given as a frame must be this close to unit length and perpendicular.
+> constexpr double kFrameTolerance = 1e-9;
+>
+> // The first seven leaf kinds are the seven primitive shapes, in the same order.
+> static_assert(static_cast<int>(LeafKind::Torus) == static_cast<int>(prim::Shape::Torus));
+> static_assert(static_cast<int>(Kind::Torus) == static_cast<int>(prim::Shape::Torus));
+> prim::Shape shape_of(LeafKind k) { return static_cast<prim::Shape>(k); }
+> bool is_primitive(LeafKind k) { return static_cast<int>(k) <= static_cast<int>(LeafKind::Torus); }
+>
+> std::string number(double x) {
+>   char buffer[40];
+>   std::snprintf(buffer, sizeof buffer, "%.17g", x);
+>   return buffer;
+> }
+> std::string describe(const Node& n) {
+>   std::string s = std::string(graph::kind_name(n.kind)) + " #" + std::to_string(n.id.v);
+>   if (!n.name.empty()) {
+>     s += " \"" + n.name + "\"";
+>   }
+>   return s;
+> }
+>
+> // The names of a primitive's numbers as the graph gives them, and whether 0 is allowed.
+> struct Size {
+>   std::string_view name;
+>   bool zero_ok = false;
+> };
+> constexpr Size kSphere[] = {{"diameter"}};
+> constexpr Size kBox[] = {{"size along x"}, {"size along y"}, {"size along z"}};
+> constexpr Size kCylinder[] = {{"diameter"}, {"height"}};
+> constexpr Size kCapsule[] = {{"diameter"}, {"length", true}};
+> constexpr Size kCone[] = {
+>     {"diameter at the z- end", true}, {"diameter at the z+ end", true}, {"height"}};
+> constexpr Size kTorus[] = {{"ring diameter"}, {"tube diameter"}};
+> std::span<const Size> sizes_of(Kind k) {
+>   switch (k) {
+>     case Kind::Sphere:
+>       return kSphere;
+>     case Kind::Box:
+>       return kBox;
+>     case Kind::Cylinder:
+>       return kCylinder;
+>     case Kind::Capsule:
+>       return kCapsule;
+>     case Kind::Cone:
+>       return kCone;
+>     case Kind::Torus:
+>       return kTorus;
+>     default:
+>       return {};
+>   }
+> }
+>
+> // What is known on the way down to a leaf: the map from world coordinates to the coordinates the
+> // current node works in, and the nodes that made it.
+> struct Context {
+>   bool identity = true;
+>   IAffine to_local;
+>   Interval scale{1.0};  // the product of the Scale factors above
+>   std::vector<NodeId> path;
+> };
+>
+> // A point of a leaf's own frame, in world coordinates: the solution x of M x + c = q. With
+> // transpose(M) M = g (I + E), x is transpose(M) (q - c) / g, off by at most `back` times its
+> // length.
+> IVec3 to_world(const Placement& place, const IVec3& q) {
+>   if (place.identity) {
+>     return q;
+>   }
+>   const IVec3 y = place.to_local.transposed(q - place.to_local.c);
+>   const Interval g(place.g);
+>   const IVec3 x{y.x / g, y.y / g, y.z / g};
+>   return inflate(x, (Interval(place.back) * norm(y) / g).hi());
+> }
+>
+> // Fills in how distances and points carry over. False when the map is too far from a rotation
+> // with a uniform scale for that to mean anything.
+> bool finish_placement(Placement& place) {
+>   if (place.identity) {
+>     return true;
+>   }
+>   const auto& m = place.to_local.m;
+>   Interval gram[3][3];
+>   for (int i = 0; i < 3; ++i) {
+>     for (int j = 0; j < 3; ++j) {
+>       gram[i][j] = m[0][i] * m[0][j] + m[1][i] * m[1][j] + m[2][i] * m[2][j];
+>     }
+>   }
+>   const double g = (gram[0][0].mid() + gram[1][1].mid() + gram[2][2].mid()) / 3.0;
+>   Interval off(0.0);
+>   for (int i = 0; i < 3; ++i) {
+>     for (int j = 0; j < 3; ++j) {
+>       off += sqr(gram[i][j] - Interval(i == j ? g : 0.0));
+>     }
+>   }
+>   // Every singular value s of M has |s^2 - g| <= rho.
+>   const double rho = sqrt(off).hi();
+>   if (!(g > 0.0) || !(rho < 0.25 * g)) {
+>     return false;
+>   }
+>   place.g = g;
+>   place.stretch = Interval(1.0) / sqrt(Interval(detail::down(g - rho), detail::up(g + rho)));
+>   const Interval e = Interval(rho) / Interval(g);
+>   place.back = (e / (Interval(1.0) - e)).hi();
+>   return true;
+> }
+>
+> Box3 intersection(const Box3& a, const Box3& b) {
+>   return {{std::max(a.lo.x, b.lo.x), std::max(a.lo.y, b.lo.y), std::max(a.lo.z, b.lo.z)},
+>           {std::min(a.hi.x, b.hi.x), std::min(a.hi.y, b.hi.y), std::min(a.hi.z, b.hi.z)}};
+> }
+>
+> // The position of a result on the tape, and a world box that contains the solid it stands for.
+> struct Slot {
+>   std::uint32_t at = 0;
+>   Box3 box = Box3::everything();
+> };
+>
+> class Lowering {
+>  public:
+>   Lowering(const Graph& g, const Resources& resources, Program& out, std::vector<Diagnostic>& d)
+>       : g_(g), resources_(resources), out_(out), diagnostics_(d) {
+>     out_.instances.push_back({});
+>   }
+>
+>   Slot lower(NodeId id, const Context& ctx) {
+>     const Node& n = *g_.find(id);
+>     switch (n.kind) {
+>       case Kind::Plane:
+>       case Kind::Sphere:
+>       case Kind::Box:
+>       case Kind::Cylinder:
+>       case Kind::Capsule:
+>       case Kind::Cone:
+>       case Kind::Torus:
+>         return primitive(n, ctx);
+>       case Kind::FaceSet:
+>         error(n, "compile.face_set", describe(n) + ": imported solids cannot be evaluated yet",
+>               "The shape cannot be built.");
+>         return {};
+>       case Kind::Transform: {
+>         Context inner = ctx;
+>         inner.identity = false;
+>         inner.path.push_back(id);
+>         IAffine step;
+>         if (!transform_of(n, step)) {
+>           return lower(n.inputs[0], inner);
+>         }
+>         inner.to_local = then(ctx.to_local, step);
+>         return lower(n.inputs[0], inner);
+>       }
+>       case Kind::Scale: {
+>         const double s = g_.value(n.args[0]);
+>         Context inner = ctx;
+>         inner.identity = false;
+>         inner.path.push_back(id);
+>         inner.to_local = then_divide(ctx.to_local, s);
+>         inner.scale = ctx.scale * Interval(s);
+>         return lower(n.inputs[0], inner);
+>       }
+>       case Kind::Union:
+>       case Kind::Intersection:
+>       case Kind::Difference: {
+>         const std::vector<NodeId> in = g_.active_inputs(n);
+>         Slot acc = lower(in[0], ctx);
+>         for (std::size_t i = 1; i < in.size(); ++i) {
+>           Slot next = lower(in[i], ctx);
+>           if (n.kind == Kind::Difference) {
+>             next = negate(next);
+>           }
+>           acc = n.kind == Kind::Union ? emit(Op::Min, acc, next, hull(acc.box, next.box))
+>                                       : emit(Op::Max, acc, next, intersection(acc.box, next.box));
+>         }
+>         return acc;
+>       }
+>       case Kind::Complement:
+>         return negate(lower(n.inputs[0], ctx));
+>       case Kind::Offset: {
+>         const Slot a = lower(n.inputs[0], ctx);
+>         const double r = g_.value(n.args[0]);
+>         if (r == 0.0) {
+>           return a;
+>         }
+>         const Interval world = Interval(r) * ctx.scale;
+>         Box3 box = a.box;
+>         if (r > 0.0) {
+>           box = inflate(IVec3(a.box), world.hi()).box();
+>         }
+>         out_.tape.push_back({Op::Offset, a.at, 0, world});
+>         return {static_cast<std::uint32_t>(out_.tape.size() - 1), box};
+>       }
+>       case Kind::Profile2D:
+>       case Kind::Revolve:
+>       case Kind::Sweep:
+>         break;  // validate has rejected these
+>     }
+>     return {};
+>   }
+>
+>  private:
+>   void error(const Node& n, std::string_view code, std::string message, std::string effect) {
+>     Diagnostic d;
+>     d.severity = Severity::Error;
+>     d.code = std::string(code);
+>     d.entity_id = n.id.v;
+>     d.entity_type = std::string(graph::kind_name(n.kind));
+>     d.message = std::move(message);
+>     d.effect = std::move(effect);
+>     diagnostics_.push_back(std::move(d));
+>   }
+>
+>   Slot emit(Op op, const Slot& a, const Slot& b, const Box3& box) {
+>     out_.tape.push_back({op, a.at, b.at, Interval(0.0)});
+>     return {static_cast<std::uint32_t>(out_.tape.size() - 1), box};
+>   }
+>   Slot negate(const Slot& a) {
+>     out_.tape.push_back({Op::Neg, a.at, 0, Interval(0.0)});
+>     return {static_cast<std::uint32_t>(out_.tape.size() - 1), Box3::everything()};
+>   }
+>
+>   // The map from the coordinates a Transform node sits in to those of its input.
+>   bool transform_of(const Node& n, IAffine& out) {
+>     double v[12];
+>     for (std::size_t i = 0; i < n.args.size(); ++i) {
+>       v[i] = g_.value(n.args[i]);
+>     }
+>     if (n.args.size() == 3) {
+>       out = IAffine{};
+>       out.c = IVec3(Vec3{-v[0], -v[1], -v[2]});
+>       return true;
+>     }
+>     const Frame3 frame{
+>         {v[0], v[1], v[2]}, {v[3], v[4], v[5]}, {v[6], v[7], v[8]}, {v[9], v[10], v[11]}};
+>     const double off = orthonormality_error(frame);
+>     if (!(off <= kFrameTolerance)) {
+>       error(n, "compile.frame",
+>             describe(n) +
+>                 ": its three axes must have length 1 and be perpendicular to each "
+>                 "other, but they are off by " +
+>                 number(off),
+>             "The shape cannot be built. Give the axes with full precision.");
+>       return false;
+>     }
+>     out = world_to_frame(frame);
+>     return true;
+>   }
+>
+>   std::uint32_t instance_of(const std::vector<NodeId>& path) {
+>     const InstanceInfo wanted{path};
+>     const auto it = std::find(out_.instances.begin(), out_.instances.end(), wanted);
+>     if (it != out_.instances.end()) {
+>       return static_cast<std::uint32_t>(it - out_.instances.begin());
+>     }
+>     out_.instances.push_back(wanted);
+>     return static_cast<std::uint32_t>(out_.instances.size() - 1);
+>   }
+>
+>   // Reads a primitive's numbers and turns them into the kernel's: radii and half sizes.
+>   bool sizes(const Node& n, prim::Params& k) {
+>     double v[4] = {0.0, 0.0, 0.0, 0.0};
+>     for (std::size_t i = 0; i < n.args.size(); ++i) {
+>       v[i] = g_.value(n.args[i]);
+>     }
+>     if (n.kind == Kind::Plane) {
+>       k = {v[0], v[1], v[2], v[3]};
+>     } else {
+>       const std::span<const Size> names = sizes_of(n.kind);
+>       for (std::size_t i = 0; i < names.size(); ++i) {
+>         if (!(v[i] > 0.0 || (names[i].zero_ok && v[i] == 0.0))) {
+>           error(n, "compile.size",
+>                 describe(n) + ": the " + std::string(names[i].name) + " must be " +
+>                     (names[i].zero_ok ? "0 or more" : "greater than 0") + ", but it is " +
+>                     number(v[i]),
+>                 "The shape cannot be built.");
+>           return false;
+>         }
+>         k[i] = 0.5 * v[i];
+>       }
+>       if (n.kind == Kind::Cone && v[0] == 0.0 && v[1] == 0.0) {
+>         error(n, "compile.size", describe(n) + ": the two diameters must not both be 0",
+>               "The shape cannot be built.");
+>         return false;
+>       }
+>       if (n.kind == Kind::Torus && !(v[1] < v[0])) {
+>         error(n, "compile.size",
+>               describe(n) +
+>                   ": the tube diameter must be smaller than the ring diameter, but "
+>                   "they are " +
+>                   number(v[1]) + " and " + number(v[0]),
+>               "The shape cannot be built.");
+>         return false;
+>       }
+>     }
+>     const std::string kernel = prim::check(static_cast<prim::Shape>(n.kind), k);
+>     if (!kernel.empty()) {
+>       error(n, "compile.size", describe(n) + ": " + kernel, "The shape cannot be built.");
+>       return false;
+>     }
+>     return true;
+>   }
+>
+>   Slot primitive(const Node& n, const Context& ctx) {
+>     Leaf leaf;
+>     leaf.kind = static_cast<LeafKind>(n.kind);
+>     leaf.source = n.id;
+>     leaf.instance = instance_of(ctx.path);
+>     leaf.place.identity = ctx.identity;
+>     leaf.place.to_local = ctx.to_local;
+>     const bool sized = sizes(n, leaf.params);
+>     if (!finish_placement(leaf.place)) {
+>       error(n, "compile.placement",
+>             describe(n) +
+>                 ": the transforms above it do not add up to a rotation, a move and a "
+>                 "uniform scale",
+>             "The shape cannot be built.");
+>       return {};
+>     }
+>     if (!sized) {
+>       return {};
+>     }
+>     const Box3 own = prim::bounds(shape_of(leaf.kind), leaf.params);
+>     leaf.bounds = Box3::everything();
+>     if (own.is_finite()) {
+>       for (int corner = 0; corner < 8; ++corner) {
+>         const Vec3 q{(corner & 1) != 0 ? own.hi.x : own.lo.x,
+>                      (corner & 2) != 0 ? own.hi.y : own.lo.y,
+>                      (corner & 4) != 0 ? own.hi.z : own.lo.z};
+>         const Box3 at = to_world(leaf.place, IVec3(q)).box();
+>         leaf.bounds = corner == 0 ? at : hull(leaf.bounds, at);
+>       }
+>     }
+>     out_.leaves.push_back(leaf);
+>     out_.tape.push_back(
+>         {Op::Leaf, static_cast<std::uint32_t>(out_.leaves.size() - 1), 0, Interval(0.0)});
+>     return {static_cast<std::uint32_t>(out_.tape.size() - 1), leaf.bounds};
+>   }
+>
+>   const Graph& g_;
+>   [[maybe_unused]] const Resources& resources_;
+>   Program& out_;
+>   std::vector<Diagnostic>& diagnostics_;
+> };
+>
+> // The leaf's own-frame box that contains the image of a world box.
+> IVec3 to_own(const Placement& place, const IVec3& world) {
+>   return place.identity ? world : place.to_local.apply(world);
+> }
+>
+> }  // namespace
+>
+> Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
+>   Compiled result;
+>   result.diagnostics = graph.validate(root);
+>   if (!result.diagnostics.empty()) {
+>     return result;
+>   }
+>   auto program = std::make_shared<Program>();
+>   Lowering lowering(graph, resources, *program, result.diagnostics);
+>   const Slot top = lowering.lower(root, Context{});
+>   if (!result.diagnostics.empty()) {
+>     return result;
+>   }
+>   program->root_class = graph.classify(root);
+>   program->bounds = top.box;
+>   result.program = std::move(program);
+>   return result;
+> }
+>
+> LeafSample leaf_eval(const Program& program, std::uint32_t index, const Vec3& p) {
+>   const Leaf& leaf = program.leaves[index];
+>   LeafSample out;
+>   if (!is_primitive(leaf.kind)) {
+>     out.value = Interval::entire();
+>     out.lower_ok = out.upper_ok = out.has_closest = false;
+>     return out;
+>   }
+>   const Placement& place = leaf.place;
+>   const prim::Sample s = prim::eval(shape_of(leaf.kind), leaf.params, to_own(place, IVec3(p)));
+>   out.face = s.face;
+>   if (place.identity) {
+>     out.value = s.value;
+>     out.closest = s.closest;
+>     out.gradient = s.gradient;
+>     return out;
+>   }
+>   out.value = s.value * place.stretch;
+>   out.closest = to_world(place, s.closest);
+>   // The gradient of f(M p + c) is transpose(M) times the gradient of f.
+>   const IVec3 turned = place.to_local.transposed(IVec3(s.gradient));
+>   IVec3 unit;
+>   out.gradient = direction(turned, unit) ? unit.mid() : s.gradient;
+>   return out;
+> }
+>
+> LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& box) {
+>   const Leaf& leaf = program.leaves[index];
+>   LeafRange out;
+>   if (!is_primitive(leaf.kind)) {
+>     out.value = Interval::entire();
+>     out.lower_ok = out.upper_ok = false;
+>     return out;
+>   }
+>   const Placement& place = leaf.place;
+>   const prim::Shape shape = shape_of(leaf.kind);
+>   // First enclosure: the formula evaluated on the box.
+>   out.value = prim::range(shape, leaf.params, to_own(place, box)) * place.stretch;
+>   // Second: the value at the middle, give or take the distance to the farthest point of the box.
+>   // A distance changes by at most 1 per mm. This one does not get worse when the leaf is turned.
+>   const double reach = rad(box);
+>   if (reach > 0.0 && std::isfinite(reach)) {
+>     const Interval middle =
+>         prim::range(shape, leaf.params, to_own(place, IVec3(box.mid()))) * place.stretch;
+>     const Interval around = middle + Interval(-reach, reach);
+>     out.value =
+>         Interval(std::max(out.value.lo(), around.lo()), std::min(out.value.hi(), around.hi()));
+>   }
+>   return out;
+> }
+>
+> }  // namespace fg::compile
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Context_1]] - `contains` [EXTRACTED]
+- [[Lowering]] - `contains` [EXTRACTED]
+- [[Size]] - `contains` [EXTRACTED]
+- [[Slot]] - `contains` [EXTRACTED]
+- [[algorithm]] - `imports` [EXTRACTED]
+- [[cmath]] - `imports` [EXTRACTED]
+- [[compile()]] - `contains` [EXTRACTED]
+- [[cstdio]] - `imports` [EXTRACTED]
+- [[describe()_1]] - `contains` [EXTRACTED]
+- [[finish_placement()]] - `contains` [EXTRACTED]
+- [[intersection()]] - `contains` [EXTRACTED]
+- [[is_primitive()_1]] - `contains` [EXTRACTED]
+- [[leaf_eval()]] - `contains` [EXTRACTED]
+- [[leaf_range()]] - `contains` [EXTRACTED]
+- [[number()]] - `contains` [EXTRACTED]
+- [[program.h]] - `imports` [EXTRACTED]
+- [[shape_of()]] - `contains` [EXTRACTED]
+- [[sizes_of()]] - `contains` [EXTRACTED]
+- [[string_36]] - `imports` [EXTRACTED]
+- [[to_own()]] - `contains` [EXTRACTED]
+- [[to_world()_2]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -30,11 +30,11 @@ struct Box {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[max_1]] - `defines` [EXTRACTED]
-- [[min_1]] - `defines` [EXTRACTED]
-- [[placed_2]] - `defines` [EXTRACTED]
+- [[max_2]] - `defines` [EXTRACTED]
+- [[min_2]] - `defines` [EXTRACTED]
+- [[placed_3]] - `defines` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
 - [[walk()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Python_Tools_and_Fixtures

@@ -1,18 +1,18 @@
 ---
 type: community
-members: 49
+members: 46
 ---
 
 # JSON Writer
 
-**Members:** 49 nodes
+**Members:** 46 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[json.h|include/fieldgeom/core/json.h]]: 23
+- [[json.h|include/fieldgeom/core/json.h]]: 20
 - [[json.cpp|src/core/json.cpp]]: 20
 - names from outside the repository: 6
 <!-- context:end -->
@@ -51,22 +51,19 @@ Where its members come from:
 - [[JsonWritersingle()]] - code - src/core/json.cpp
 - [[JsonWritertake()]] - code - src/core/json.cpp
 - [[JsonWritertext()]] - code - src/core/json.cpp
-- [[Level]] - code - include/fieldgeom/core/json.h
 - [[after_key_]] - code - include/fieldgeom/core/json.h
 - [[append_string()_1]] - code - src/core/json.cpp
 - [[charconv]] - concept
-- [[empty]] - code - include/fieldgeom/core/json.h
 - [[json.cpp]] - code - src/core/json.cpp
 - [[json_string()]] - code - src/core/json.cpp
 - [[levels_]] - code - include/fieldgeom/core/json.h
-- [[one_line]] - code - include/fieldgeom/core/json.h
 - [[out_]] - code - include/fieldgeom/core/json.h
 - [[size_t_7]] - code
-- [[string_23]] - code
-- [[string_24]] - code
-- [[string_view_15]] - code
+- [[string_31]] - code
+- [[string_32]] - code
+- [[string_view_19]] - code
 - [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_25]] - code
+- [[vector_34]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,15 +73,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 11 edges to [[_COMMUNITY_Inspect Report Writer]]
 - 2 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 - 1 edge to [[_COMMUNITY_Topology Checks]]
-- 1 edge to [[_COMMUNITY_Library Sources and Version]]
-- 1 edge to [[_COMMUNITY_Exchange-File Parser]]
-- 1 edge to [[_COMMUNITY_Harness JSON Output]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Topology Reader]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Benchmark Harness API]]
 
 ## Top bridge nodes
-- [[JsonWriter]] - degree 54, connects to 3 communities
+- [[JsonWriter]] - degree 54, connects to 6 communities
+- [[json.cpp]] - degree 23, connects to 3 communities
 - [[charconv]] - degree 4, connects to 3 communities
-- [[json.cpp]] - degree 23, connects to 2 communities

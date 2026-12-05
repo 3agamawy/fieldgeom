@@ -1,0 +1,33 @@
+---
+source_file: "include/fieldgeom/prim/kernels.h"
+type: "code"
+community: "Community 74"
+location: "L45"
+tags:
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_74
+---
+
+# sphere_value()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[kernels.h]] · [include/fieldgeom/prim/kernels.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/kernels.h:45)
+
+```cpp
+template <class S>
+S sphere_value(double r, const S& x, const S& y, const S& z) {
+  return sqrt(sqr(x) + sqr(y) + sqr(z)) - S(r);
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[kernels.h]] - `contains` [EXTRACTED]
+- [[range()]] - `calls` [INFERRED]
+- [[sqr()]] - `calls` [INFERRED]
+- [[sqrt()]] - `calls` [INFERRED]
+
+#graphify/code #graphify/INFERRED #community/Community_74

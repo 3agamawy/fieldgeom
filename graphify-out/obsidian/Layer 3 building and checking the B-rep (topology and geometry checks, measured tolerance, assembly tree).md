@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Inspect Report Contract"
+community: "Format Sources and Process"
 location: "L67"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Inspect_Report_Contract
+  - community/Format_Sources_and_Process
 ---
 
 # Layer 3: building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)
@@ -40,7 +40,7 @@ Groups it belongs to:
 ## Connections
 - [[Reader]] - `implements` [INFERRED]
 - [[The tolerance of the file is measured on import and 2 x tau is part of every error bound]] - `references` [INFERRED]
-- [[check()]] - `implements` [INFERRED]
+- [[check()_1]] - `implements` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Inspect_Report_Contract
+#graphify/concept #graphify/INFERRED #community/Format_Sources_and_Process

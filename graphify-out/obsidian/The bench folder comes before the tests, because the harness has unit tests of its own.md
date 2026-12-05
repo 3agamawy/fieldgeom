@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Benchmark Build and Tests"
+community: "Community 94"
 location: "L52"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Benchmark_Build_and_Tests
+  - community/Community_94
 ---
 
 # The bench folder comes before the tests, because the harness has unit tests of its own
@@ -17,7 +17,7 @@ tags:
 From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:52](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:52)
 
 ```cmake
-  add_subdirectory(bench) # before tests: the harness has unit tests of its own
+if(FG_BUILD_TESTS OR FG_BUILD_BENCH)
 ```
 <!-- context:end -->
 
@@ -25,4 +25,4 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:52](vscode://file/C:/U
 - [[CMakeLists.txt]] - `references` [EXTRACTED]
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Benchmark_Build_and_Tests
+#graphify/concept #graphify/EXTRACTED #community/Community_94

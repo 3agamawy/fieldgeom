@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Assembly Data Model"
-location: "L104"
+community: "B-rep Topology Types"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Data_Model
+  - community/B-rep_Topology_Types
 ---
 
 # complete
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:104)
+in [[model.h]] · [include/fieldgeom/brep/model.h:125](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:125)
 
 ```cpp
-  bool complete = false;  // the end of the file was reached in good order
+  bool complete = true;  // false: part of its boundary could not be read
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FileInfo]] - `defines` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

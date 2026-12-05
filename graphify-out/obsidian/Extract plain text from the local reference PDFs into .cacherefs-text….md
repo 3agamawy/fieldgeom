@@ -1,12 +1,12 @@
 ---
 source_file: "tools/extract_ref_text.py"
 type: "rationale"
-community: "Python Tools and Fixtures"
+community: "Community 91"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Python_Tools_and_Fixtures
+  - community/Community_91
 ---
 
 # Extract plain text from the local reference PDFs into .cache/refs-text/…
@@ -24,4 +24,4 @@ From [[extract_ref_text.py|tools/extract_ref_text.py]] · [tools/extract_ref_tex
 ## Connections
 - [[extract_ref_text.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Python_Tools_and_Fixtures
+#graphify/rationale #graphify/EXTRACTED #community/Community_91

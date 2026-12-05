@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Vectors and Frames"
+community: "Community 34"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Vectors_and_Frames
+  - community/Community_34
 ---
 
 # rotate()
@@ -25,7 +25,9 @@ constexpr Vec3 rotate(const Frame3& f, Vec3 v) { return v.x * f.x + v.y * f.y + 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[collect()]] - `calls` [INFERRED]
 - [[compose()]] - `calls` [EXTRACTED]
+- [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Vectors_and_Frames
+#graphify/code #graphify/EXTRACTED #community/Community_34

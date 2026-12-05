@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Reader Main Pass"
+community: "Geometry Reader"
 location: "L673"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Main_Pass
+  - community/Geometry_Reader
 ---
 
 # Reader::remove_cycles()
@@ -82,4 +82,4 @@ void Reader::remove_cycles() {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Main_Pass
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

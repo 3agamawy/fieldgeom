@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Harness JSON Output"
+community: "Benchmark Harness API"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Harness_JSON_Output
+  - community/Benchmark_Harness_API
 ---
 
 # function
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[dot-add()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Harness_JSON_Output
+#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Python Bindings Plan"
+community: "Web Stack Licences"
 location: "L82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Python_Bindings_Plan
+  - community/Web_Stack_Licences
 ---
 
 # B3: Python packages for P2 go into the project's own .venv
@@ -19,7 +19,7 @@ tags:
 > `ENVIRONMENT.md` has said since the first gate. Nothing system-wide. I will do this at the start of
 > the bindings work unless you object.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:82](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:82)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:83](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:83)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:82](vscode://file/C:/Users/3agamawy/fie
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Python_Bindings_Plan
+#graphify/concept #graphify/EXTRACTED #community/Web_Stack_Licences

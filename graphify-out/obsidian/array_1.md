@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Entity Schema Table"
+community: "Community 30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Schema_Table
+  - community/Community_30
 ---
 
 # array
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[EntityInfo]] - `references` [EXTRACTED]
+- [[Curve]] - `references` [EXTRACTED]
+- [[Surface]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Schema_Table
+#graphify/code #graphify/EXTRACTED #community/Community_30

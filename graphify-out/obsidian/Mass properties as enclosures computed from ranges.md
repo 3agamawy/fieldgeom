@@ -14,13 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> **Mass properties.** `query::mass_properties` uses only `range`, which every leaf must provide
-> anyway for culling. Results are enclosures, so the error bound is the half-width. Closed forms for
-> sphere, box and torus give the pass criteria in M7. Saye 2015, retrieved on 2026-12-04 and not read
-> yet, is the candidate for faster convergence.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 10. Queries
+> | Query | Needs | Method | First used |
+> |---|---|---|---|
+> | Engagement | volume enclosure and the engaged region of the tool surface | interval subdivision of space and of the tool surface (the surface map because force models consume it, Bank 2026) | C3 |
 
-Open in VS Code: [docs/ARCHITECTURE.md:1301](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1301)
+Open in VS Code: [docs/ARCHITECTURE.md:946](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:946)
 <!-- context:end -->
 
 ## Connections

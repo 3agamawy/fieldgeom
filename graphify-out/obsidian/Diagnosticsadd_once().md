@@ -36,8 +36,8 @@ void Diagnostics::add_once(Severity severity, std::string_view code, SourceRef w
 - [[Severity]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[string_view_11]] - `references` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
+- [[string_view_15]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

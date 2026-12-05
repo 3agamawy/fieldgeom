@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Entity Schema Table"
+community: "Community 45"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Schema_Table
+  - community/Community_45
 ---
 
 # Schema::get()
@@ -28,4 +28,4 @@ const Schema& Schema::get() {
 - [[Schema]] - `references` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Schema_Table
+#graphify/code #graphify/EXTRACTED #community/Community_45

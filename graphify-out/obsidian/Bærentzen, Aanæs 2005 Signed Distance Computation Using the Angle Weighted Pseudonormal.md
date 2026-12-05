@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Face-Set Leaf and Numerics"
+community: "Reading List Papers"
 location: "L1168"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Reading_List_Papers
 ---
 
 # Bærentzen, Aanæs 2005: Signed Distance Computation Using the Angle Weighted Pseudonormal
@@ -55,4 +55,4 @@ Groups it belongs to:
 - [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/paper #graphify/EXTRACTED #community/Reading_List_Papers

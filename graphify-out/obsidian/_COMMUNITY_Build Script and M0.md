@@ -1,24 +1,21 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Build Script and M0
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[specsM0|docs/specs/M0.md]]: 3
+- [[README|README.md]]: 5
 - [[build.ps1|tools/build.ps1]]: 3
-- [[README|README.md]]: 1
 - [[docsDECISIONS|docs/DECISIONS.md]]: 1
 - [[docsENVIRONMENT|docs/ENVIRONMENT.md]]: 1
-- [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]: 1
-- [[archivePROJECT_BRIEF_v1|docs/archive/PROJECT_BRIEF_v1.md]]: 1
 - [[specsP1|docs/specs/P1.md]]: 1
 <!-- context:end -->
 
@@ -27,14 +24,13 @@ Where its members come from:
 - [[How to build toolsbuild.ps1 (default and clang-cl presets, -Bench, -Format, -Clean)]] - concept - docs/ENVIRONMENT.md
 - [[Import-MsvcEnvironment()]] - code - tools/build.ps1
 - [[Invoke-Step()]] - code - tools/build.ps1
-- [[M0 measured outcome (2026-12-03, commit 4cb9d66) 6 of 6 tests on MSVC and on clang-cl, no warnings]] - concept - docs/specs/M0.md
-- [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - concept - docs/specs/M0.md
-- [[Milestones M0 to M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[P0 repo, build, test runner, benchmark harness (was M0)]] - concept - docs/PROJECT_BRIEF.md
 - [[P1 criterion 11 a clean build on MSVC and clang-cl]] - concept - docs/specs/P1.md
+- [[README]] - document - README.md
+- [[Status early development; P1 and fg are done; the engine does not produce a field yet]] - concept - README.md
 - [[T8 toolsbuild.ps1 is the entry point on Windows]] - rationale - docs/DECISIONS.md
+- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - concept - README.md
 - [[build.ps1]] - code - tools/build.ps1
-- [[specsM0]] - document - docs/specs/M0.md
+- [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - concept - README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,17 +40,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 3 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
-- 2 edges to [[_COMMUNITY_Tooling Decisions]]
-- 2 edges to [[_COMMUNITY_Benchmark Build and Tests]]
+- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Explainer Pages]]
+- 2 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
+- 2 edges to [[_COMMUNITY_Step 1 Commands and Report]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
 - 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
-- 1 edge to [[_COMMUNITY_Cost Plan and README]]
-- 1 edge to [[_COMMUNITY_GoogleTest and Dependencies]]
+- 1 edge to [[_COMMUNITY_Face-Set Leaf and Numerics]]
+- 1 edge to [[_COMMUNITY_Reference Rules and Papers]]
 
 ## Top bridge nodes
-- [[specsM0]] - degree 6, connects to 2 communities
-- [[Building on Windows with toolsbuild.ps1]] - degree 3, connects to 2 communities
-- [[build.ps1]] - degree 8, connects to 1 community
-- [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - degree 4, connects to 1 community
-- [[Milestones M0 to M7]] - degree 3, connects to 1 community
+- [[README]] - degree 11, connects to 4 communities
+- [[build.ps1]] - degree 8, connects to 2 communities
+- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - degree 3, connects to 2 communities
+- [[How to build toolsbuild.ps1 (default and clang-cl presets, -Bench, -Format, -Clean)]] - degree 3, connects to 1 community
+- [[Building on Windows with toolsbuild.ps1]] - degree 3, connects to 1 community

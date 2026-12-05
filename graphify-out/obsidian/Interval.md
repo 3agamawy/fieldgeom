@@ -1,0 +1,110 @@
+---
+source_file: "include/fieldgeom/core/interval.h"
+type: "code"
+community: "Community 74"
+location: "L21"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_74
+---
+
+# Interval
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::Interval` · in [[interval.h]] · [include/fieldgeom/core/interval.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:21)
+
+```cpp
+class Interval {
+ public:
+  constexpr Interval() = default;
+  // A point. Implicit, so that kernels written once for double and Interval can mix constants in.
+  constexpr Interval(double x) : lo_(x), hi_(x) {}  // NOLINT(google-explicit-constructor)
+  // Requires lo <= hi.
+  constexpr Interval(double lo, double hi) : lo_(lo), hi_(hi) {}
+
+  static constexpr Interval entire() {
+    return {-std::numeric_limits<double>::infinity(), std::numeric_limits<double>::infinity()};
+  }
+  // What an operation outside its domain returns. Nothing is contained in it.
+  static constexpr Interval invalid() {
+    return {std::numeric_limits<double>::quiet_NaN(), std::numeric_limits<double>::quiet_NaN()};
+  }
+
+  constexpr double lo() const { return lo_; }
+  constexpr double hi() const { return hi_; }
+  constexpr bool is_valid() const { return lo_ <= hi_; }
+  constexpr bool contains(double x) const { return lo_ <= x && x <= hi_; }
+  constexpr bool contains(const Interval& o) const { return lo_ <= o.lo_ && o.hi_ <= hi_; }
+
+  // A point of the interval near its middle. Finite for a bounded interval.
+  double mid() const { return std::clamp(0.5 * lo_ + 0.5 * hi_, lo_, hi_); }
+  // A radius r with [mid - r, mid + r] containing the interval.
+  double rad() const {
+    const double m = mid();
+    return std::nextafter(std::max(m - lo_, hi_ - m), std::numeric_limits<double>::infinity());
+  }
+
+  friend constexpr bool operator==(const Interval&, const Interval&) = default;
+
+ private:
+  double lo_ = 0.0;
+  double hi_ = 0.0;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-IVec3()]] - `references` [EXTRACTED]
+- [[dot-Interval()]] - `method` [EXTRACTED]
+- [[dot-contains()_2]] - `method` [EXTRACTED]
+- [[dot-entire()]] - `method` [EXTRACTED]
+- [[dot-hi()]] - `method` [EXTRACTED]
+- [[dot-invalid()]] - `method` [EXTRACTED]
+- [[dot-is_valid()_1]] - `method` [EXTRACTED]
+- [[dot-lo()]] - `method` [EXTRACTED]
+- [[dot-mid()_1]] - `method` [EXTRACTED]
+- [[dot-offer()]] - `references` [EXTRACTED]
+- [[dot-rad()]] - `method` [EXTRACTED]
+- [[Context_1]] - `references` [EXTRACTED]
+- [[Detail]] - `references` [EXTRACTED]
+- [[IAffine]] - `references` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Instr]] - `references` [EXTRACTED]
+- [[LeafRange]] - `references` [EXTRACTED]
+- [[LeafSample]] - `references` [EXTRACTED]
+- [[Placement]] - `references` [EXTRACTED]
+- [[Sample]] - `references` [EXTRACTED]
+- [[Slot_1]] - `references` [EXTRACTED]
+- [[TEST()_14]] - `references` [EXTRACTED]
+- [[abs()]] - `references` [EXTRACTED]
+- [[certainly_less()]] - `references` [EXTRACTED]
+- [[clamp()]] - `references` [EXTRACTED]
+- [[dot()_1]] - `references` [EXTRACTED]
+- [[encloses()]] - `references` [EXTRACTED]
+- [[field_range()]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
+- [[interval.h]] - `contains` [EXTRACTED]
+- [[is()]] - `references` [EXTRACTED]
+- [[max()]] - `references` [EXTRACTED]
+- [[min()]] - `references` [EXTRACTED]
+- [[norm()_1]] - `references` [EXTRACTED]
+- [[offer_cap()]] - `references` [EXTRACTED]
+- [[offset_of()]] - `references` [EXTRACTED]
+- [[one_step_wide()]] - `references` [EXTRACTED]
+- [[operator+()]] - `references` [EXTRACTED]
+- [[operator-()]] - `references` [EXTRACTED]
+- [[pick()]] - `references` [EXTRACTED]
+- [[possibly_less()]] - `references` [EXTRACTED]
+- [[random_interval()]] - `references` [EXTRACTED]
+- [[range()]] - `references` [EXTRACTED]
+- [[rho_of()]] - `references` [EXTRACTED]
+- [[sqr()]] - `references` [EXTRACTED]
+- [[sqr_norm()]] - `references` [EXTRACTED]
+- [[sqrt()]] - `references` [EXTRACTED]
+- [[width()]] - `references` [EXTRACTED]
+- [[with_sign_of()]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_74

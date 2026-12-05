@@ -1,11 +1,11 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "document"
-community: "View Page and Decisions"
+community: "View Page Builder"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/View_Page_and_Decisions
+  - community/View_Page_Builder
 ---
 
 # fg/view_page.html
@@ -17,6 +17,7 @@ File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/
 
 Recent commits:
 
+- 2026-12-05 · `165530e` · fg view: the file's header line reads "File exported by"
 - 2026-12-03 · `903588c` · fg view: keep words whole in the report panel
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
@@ -478,7 +479,7 @@ Recent commits:
 >   side.appendChild(el('p', [f.format, f.application_protocol, plural(report.accounting.instances, 'instance', 'instances'),
 >                             plural(f.lines, 'line', 'lines')].filter(Boolean).join(' · '), 'dim'));
 >   if (f.originating_system || f.preprocessor) {
->     side.appendChild(el('p', 'Written by ' + [f.originating_system, f.preprocessor].filter(Boolean).join(' / '), 'dim'));
+>     side.appendChild(el('p', 'File exported by ' + [f.originating_system, f.preprocessor].filter(Boolean).join(' / '), 'dim'));
 >   }
 >   const status = s.errors > 0 ? ['Read, with ' + plural(s.errors, 'error', 'errors') + ' and ' + plural(s.warnings, 'warning', 'warnings'), 'bad']
 >                : s.warnings > 0 ? ['Read, with ' + plural(s.warnings, 'warning', 'warnings'), 'warn']
@@ -737,4 +738,4 @@ Recent commits:
 - [[Two layers of edge pieces drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends]] - `references` [EXTRACTED]
 - [[WebGL 2 draws each piece as an instanced screen-space quad with dashes, in parallel projection]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/View_Page_and_Decisions
+#graphify/document #graphify/EXTRACTED #community/View_Page_Builder

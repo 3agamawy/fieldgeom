@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Model Geometry"
+community: "Community 30"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Community_30
 ---
 
 # spline
@@ -25,4 +25,4 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:75](vscode://file/C:/Users/3ag
 ## Connections
 - [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Bounding Box Reach"
+community: "Community 34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Bounding_Box_Reach
+  - community/Community_34
 ---
 
 # Solid
@@ -20,4 +20,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[reach_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Bounding_Box_Reach
+#graphify/code #graphify/EXTRACTED #community/Community_34

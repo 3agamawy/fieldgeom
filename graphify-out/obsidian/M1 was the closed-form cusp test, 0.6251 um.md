@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v1.md"
 type: "concept"
-community: "Cuts, Culling, User Decisions"
+community: "Community 51"
 location: "L48"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Cuts_Culling_User_Decisions
+  - community/Community_51
 ---
 
 # M1 was the closed-form cusp test, 0.6251 um
@@ -35,4 +35,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v1.md:48](vscode://file/C:/Users/3a
 - [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - `semantically_similar_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Cuts_Culling_User_Decisions
+#graphify/concept #graphify/INFERRED #community/Community_51

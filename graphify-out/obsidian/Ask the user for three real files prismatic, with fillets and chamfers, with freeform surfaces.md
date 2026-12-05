@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v2_step_first_draft.md"
 type: "concept"
-community: "Open Questions and Later Items"
+community: "Brief, Phases and Plan"
 location: "L7"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/Brief_Phases_and_Plan
 ---
 
 # Ask the user for three real files: prismatic, with fillets and chamfers, with freeform surfaces
@@ -29,4 +29,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v2_step_first_draft.md:7](vscode://
 - [[A1 one more real STEP file is wanted, a part with freeform surfaces]] - `conceptually_related_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan

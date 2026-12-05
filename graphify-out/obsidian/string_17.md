@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostic Severity"
+community: "Exchange-File Records"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Exchange-File_Records
 ---
 
 # string
@@ -17,7 +17,17 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Diagnosticsadd()]] - `references` [EXTRACTED]
-- [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
+- [[dot-fail()]] - `references` [EXTRACTED]
+- [[dot-fail_expected()]] - `references` [EXTRACTED]
+- [[dot-lenient()]] - `references` [EXTRACTED]
+- [[dot-list_param()]] - `references` [EXTRACTED]
+- [[dot-read_word()]] - `references` [EXTRACTED]
+- [[dot-shown()]] - `references` [EXTRACTED]
+- [[dot-string_param()]] - `references` [EXTRACTED]
+- [[Parser]] - `references` [EXTRACTED]
+- [[append_real()]] - `references` [EXTRACTED]
+- [[append_utf8()]] - `references` [EXTRACTED]
+- [[append_value()]] - `references` [EXTRACTED]
+- [[to_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

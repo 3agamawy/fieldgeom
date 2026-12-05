@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Job Progress"
+community: "Product Readiness and Identity"
 location: "L1013"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Job_Progress
+  - community/Product_Readiness_and_Identity
 ---
 
 # Jobs: anything longer than a frame runs as a cancellable job with progress; JobContext lives in core
@@ -16,41 +16,15 @@ tags:
 
 **Why:** The engine never blocks its caller, and a cancelled job publishes nothing
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model
-> **12.2 Jobs**
->
-> Anything that can take longer than a frame runs as a job: importing a file, building a cache,
-> extracting a mesh, a large batch of probes.
->
-> ```cpp
-> enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
->
-> struct JobProgress { JobState state; std::string stage; double fraction; };   // fraction < 0: unknown
->
-> class Job {
->  public:
->   JobId id() const;
->   JobProgress progress() const;      // cheap, callable at any time from any thread
->   void cancel();                     // cooperative
->   JobResult wait();                  // output handles, diagnostics, or the failure
-> };
->
-> class JobContext {                   // what the running code sees. It lives in core, so kernels and
->  public:                             // importers report progress without depending on the facade
->   void report(std::string_view stage, double fraction);
->   bool cancelled() const;            // checked between chunks of work
-> };
-> ```
->
-> - **The engine never blocks its caller.** `start` returns at once. Progress is polled or pushed.
-> - **Cancellation is cooperative and clean.** Workers check between chunks. A cancelled job
->   publishes nothing: outputs appear only when a job succeeds, all at once.
-> - **Results do not depend on scheduling.** The output of a job is a function of its inputs, its
->   parameters, the engine version and the backend's precision class. It does not depend on the
->   number of threads or on what else is running.
-> - **Outputs are stored by content hash** (meshes, slices, reports). A repeated request is answered
->   from the store, and a large output can be fetched in pieces.
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.1 The facade
+> - **No global state.** Two `Engine` objects in one process do not know about each other. The seed
+>   for anything random is in `EngineConfig`.
+> - **One facade, three faces.** The C++ API is this facade. The Python module wraps it. The service
+>   exposes it over HTTP. A feature that exists in one exists in all three, because there is one
+>   implementation.
+> - **Versioned.** The facade, the service protocol and the file format each carry a version number.
+>   A client states the version it was built for and is refused clearly when it is too old or too
+>   new.
 
 Open in VS Code: [docs/ARCHITECTURE.md:1013](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1013)
 
@@ -69,4 +43,4 @@ Groups it belongs to:
 - [[Results of a job do not depend on scheduling or on the number of threads]] - `references` [EXTRACTED]
 - [[Service interface (section 12.6) versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Job_Progress
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

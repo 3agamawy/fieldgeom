@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Face-Set Leaf and Numerics"
+community: "Reading List Papers"
 location: "L109"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Reading_List_Papers
 ---
 
 # Keeter 2020: Massively Parallel Rendering of Complex Closed-Form Implicit Surfaces
@@ -84,4 +84,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:109](vscode://file/C:/Users/3agamawy
 - [[Subdivision a cell is split when its pruned program has too many leaves; the hierarchy is wide and shallow]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/paper #graphify/EXTRACTED #community/Reading_List_Papers

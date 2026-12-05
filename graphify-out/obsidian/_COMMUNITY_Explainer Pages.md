@@ -114,16 +114,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
+- 10 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
+- 8 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
 - 6 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 6 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
 - 4 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 4 edges to [[_COMMUNITY_CAM, CMM and Queries]]
-- 2 edges to [[_COMMUNITY_Cuts, Culling, User Decisions]]
-- 2 edges to [[_COMMUNITY_Cost Plan and README]]
-- 1 edge to [[_COMMUNITY_Open Questions and Later Items]]
-- 1 edge to [[_COMMUNITY_Working Agreements]]
-- 1 edge to [[_COMMUNITY_Python Bindings Plan]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_CAM, CMM and Queries]]
+- 2 edges to [[_COMMUNITY_Build Script and M0]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Reference Rules and Papers]]
 
 ## Top bridge nodes

@@ -1,0 +1,63 @@
+---
+source_file: "include/fieldgeom/compile/program.h"
+type: "code"
+community: "Community 36"
+location: "L82"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_36
+---
+
+# Program
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::compile::Program` · in [[program.h]] · [include/fieldgeom/compile/program.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:82)
+
+```cpp
+struct Program {
+  std::vector<Leaf> leaves;
+  std::vector<Instr> tape;  // postfix order: the last instruction is the root
+  std::vector<std::shared_ptr<const brep::FaceSet>> face_sets;
+  std::vector<InstanceInfo> instances;
+  DistanceClass root_class;
+  Box3 bounds;  // a world box that contains the whole shape, infinite when it has no end
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-Lowering()]] - `references` [EXTRACTED]
+- [[dot-Reference()]] - `references` [EXTRACTED]
+- [[Box3]] - `references` [EXTRACTED]
+- [[Compiled]] - `references` [EXTRACTED]
+- [[DistanceClass]] - `references` [EXTRACTED]
+- [[FaceSet]] - `references` [EXTRACTED]
+- [[InstanceInfo]] - `references` [EXTRACTED]
+- [[Instr]] - `references` [EXTRACTED]
+- [[Leaf]] - `references` [EXTRACTED]
+- [[Lowering]] - `references` [EXTRACTED]
+- [[Reference]] - `references` [EXTRACTED]
+- [[bounds_1]] - `defines` [EXTRACTED]
+- [[build()]] - `references` [EXTRACTED]
+- [[evaluate()]] - `references` [EXTRACTED]
+- [[evaluate_with()]] - `references` [EXTRACTED]
+- [[face_sets]] - `defines` [EXTRACTED]
+- [[field_range()]] - `references` [EXTRACTED]
+- [[instances_2]] - `defines` [EXTRACTED]
+- [[leaf_eval()]] - `references` [EXTRACTED]
+- [[leaf_range()]] - `references` [EXTRACTED]
+- [[leaves]] - `defines` [EXTRACTED]
+- [[make_reference_evaluator()]] - `references` [EXTRACTED]
+- [[ops()]] - `references` [EXTRACTED]
+- [[program.h]] - `contains` [EXTRACTED]
+- [[root_class]] - `defines` [EXTRACTED]
+- [[run()_3]] - `references` [EXTRACTED]
+- [[shared_ptr_1]] - `references` [EXTRACTED]
+- [[tape]] - `defines` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
+- [[witness()]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_36

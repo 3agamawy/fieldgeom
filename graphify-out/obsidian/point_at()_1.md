@@ -37,7 +37,7 @@ Vec3 point_at(const Curve& c, double t) noexcept {
 ## Connections
 - [[Curve]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[check()]] - `calls` [EXTRACTED]
+- [[check()_1]] - `calls` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "View Page Builder"
+community: "Inspect Report Writer"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Inspect_Report_Writer
 ---
 
 # ImportResult
@@ -54,20 +54,20 @@ struct ImportResult {
 - [[expect_accounting()]] - `references` [EXTRACTED]
 - [[expect_assembly()]] - `references` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [EXTRACTED]
-- [[file_1]] - `defines` [EXTRACTED]
+- [[file]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
 - [[import()]] - `references` [EXTRACTED]
 - [[import_text()]] - `references` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[measure()]] - `references` [EXTRACTED]
-- [[parts]] - `defines` [EXTRACTED]
+- [[parts_1]] - `defines` [EXTRACTED]
 - [[read()]] - `references` [EXTRACTED]
 - [[read_model()]] - `references` [EXTRACTED]
 - [[report_json()]] - `references` [EXTRACTED]
 - [[report_of()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
 - [[walk()]] - `references` [EXTRACTED]
@@ -75,4 +75,4 @@ struct ImportResult {
 - [[write_parts()]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

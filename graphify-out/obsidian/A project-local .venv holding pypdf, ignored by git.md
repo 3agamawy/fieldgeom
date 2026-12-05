@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Python Bindings Plan"
+community: "Web Stack Licences"
 location: "L53"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Python_Bindings_Plan
+  - community/Web_Stack_Licences
 ---
 
 # A project-local .venv holding pypdf, ignored by git
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:53](vscode://file/C:/Users/3agamawy/fieldg
 - [[extract_ref_text.py]] - `references` [INFERRED]
 - [[pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Python_Bindings_Plan
+#graphify/concept #graphify/EXTRACTED #community/Web_Stack_Licences

@@ -1,0 +1,36 @@
+---
+source_file: "include/fieldgeom/core/interval.h"
+type: "code"
+community: "Community 35"
+location: "L44"
+tags:
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_35
+---
+
+# .mid()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::Interval::mid` · in [[interval.h]] · [include/fieldgeom/core/interval.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:44)
+
+```cpp
+  // A point of the interval near its middle. Finite for a bounded interval.
+  double mid() const { return std::clamp(0.5 * lo_ + 0.5 * hi_, lo_, hi_); }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-mid()]] - `calls` [INFERRED]
+- [[dot-rad()]] - `calls` [EXTRACTED]
+- [[Interval]] - `method` [EXTRACTED]
+- [[capsule_foot()]] - `calls` [INFERRED]
+- [[cone_foot()]] - `calls` [INFERRED]
+- [[cylinder_foot()]] - `calls` [INFERRED]
+- [[eval()]] - `calls` [INFERRED]
+- [[evaluate_with()]] - `calls` [INFERRED]
+- [[torus_foot()]] - `calls` [INFERRED]
+
+#graphify/code #graphify/INFERRED #community/Community_35

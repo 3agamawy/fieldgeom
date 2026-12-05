@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "concept"
-community: "Test Plan Rules"
+community: "Community 51"
 location: "L81"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Test_Plan_Rules
+  - community/Community_51
 ---
 
 # Property tests on random scenes of two to eight primitives
@@ -54,4 +54,4 @@ Open in VS Code: [docs/specs/C1.md:81](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[specsC1]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Test_Plan_Rules
+#graphify/concept #graphify/EXTRACTED #community/Community_51

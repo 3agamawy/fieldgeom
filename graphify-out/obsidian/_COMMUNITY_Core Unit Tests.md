@@ -32,7 +32,7 @@ Where its members come from:
 - [[MakeFrameRejectsBadInput]] - code
 - [[NullContextNeverCancels]] - code
 - [[SeverityNames]] - code
-- [[TEST()_6]] - code - tests/core_test.cpp
+- [[TEST()_10]] - code - tests/core_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,11 +43,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Byte Sources]]
-- 2 edges to [[_COMMUNITY_Vectors and Frames]]
-- 2 edges to [[_COMMUNITY_fg Tool Build]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Job Context]]
 - 1 edge to [[_COMMUNITY_Importer Interface]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[TEST()_6]] - degree 24, connects to 6 communities
+- [[TEST()_10]] - degree 24, connects to 7 communities

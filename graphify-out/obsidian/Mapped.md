@@ -38,11 +38,11 @@ tags:
 - [[child_group]] - `defines` [EXTRACTED]
 - [[done]] - `defines` [EXTRACTED]
 - [[item]] - `defines` [EXTRACTED]
-- [[map_2]] - `defines` [EXTRACTED]
+- [[map_3]] - `defines` [EXTRACTED]
 - [[mapped_rep]] - `defines` [EXTRACTED]
 - [[origin]] - `defines` [EXTRACTED]
 - [[parent_group]] - `defines` [EXTRACTED]
 - [[rep]] - `defines` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

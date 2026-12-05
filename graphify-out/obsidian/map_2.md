@@ -1,12 +1,11 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: ""
 type: "code"
-community: "Assembly Representation Mapping"
-location: "L95"
+community: "Community 93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_93
 ---
 
 # map
@@ -14,15 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:95)
-
-```cpp
-    Inst rep = kNoInst;         // the first representation that lists it
-    Inst map = kNoInst;         // its REPRESENTATION_MAP
-```
+`std::map` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[Mapped]] - `defines` [EXTRACTED]
+- [[Classifier]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Community_93

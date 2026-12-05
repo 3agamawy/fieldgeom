@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w04-bvh.html"
 type: "rationale"
-community: "Cuts, Culling, User Decisions"
+community: "GPU Plan and Thesis Check"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Cuts_Culling_User_Decisions
+  - community/GPU_Plan_and_Thesis_Check
 ---
 
 # A box farther away than the closest face found so far is skipped, and the answer equals measuring every face
@@ -36,4 +36,4 @@ Groups it belongs to:
 - [[imgbvh.png]] - `references` [EXTRACTED]
 - [[interactivesw04-bvh.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Cuts_Culling_User_Decisions
+#graphify/rationale #graphify/INFERRED #community/GPU_Plan_and_Thesis_Check

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "P2 Pass Criteria"
+community: "Face-Set Leaf and Numerics"
 location: "L153"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/P2_Pass_Criteria
+  - community/Face-Set_Leaf_and_Numerics
 ---
 
 # P2 criteria 13 and 14: special positions, and the fallback
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | 13 | Special positions and features | points on axes, centres, the apex, faces, edges and vertices do not break anything | every promise holds at these points: zero failures |
 
-Open in VS Code: [docs/specs/P2.md:153](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:153)
+Open in VS Code: [docs/specs/P2.md:155](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:155)
 
 Groups it belongs to:
 
@@ -29,4 +29,4 @@ Groups it belongs to:
 ## Connections
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/P2_Pass_Criteria
+#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics

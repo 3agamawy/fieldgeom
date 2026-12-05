@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Open Questions and Later Items"
+community: "Community 10"
 location: "L1411"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/Community_10
 ---
 
 # Deliberately left open (section 16)
@@ -14,15 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture
-> **16. Deliberately left open**
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 15. What the reading changed, and what each source contributed
+> | Source | Used for |
+> |---|---|
+> | Sullivan 2012 | per-cell reference lists, count-based subdivision, inverted trajectory, the C1 test |
+> | Keeter 2020 | interval pruning rule, per-region tapes, wide shallow hierarchy on the GPU |
+> | Pei 2026 | the idea of a per-query certificate with an honest "unknown" |
+> | Snyder 1992 | range functions as the universal interface, branch-and-bound queries |
+> | Bálint 2019, Hart 1996 | the offset rule; the classical rules for distance bounds |
+> | Galin 2020, Barbier 2025 | rate-of-change bounds as a second range enclosure |
+> | Bærentzen 2005, Bao 2025, Pujol 2023 | the face-set leaf: sign, in-trim test, per-cell face lists |
+> | Wang 2024, Sellán 2021, von Dziegielewski 2010 | M4 alternatives and two ideas reused in our own sweep |
+> | Schnös 2021, Kurfess 2018, Miers 2021, Hasegawa 2018 | what the voxel and sampled-field baselines are and how their accuracy is stated |
+> | Sifakis 2026 | NanoVDB as a dynamic GPU index |
+> | Bank 2026 | engagement as a region on the tool surface |
+> | Ju 2002, Kobbelt 2001 | mesh extraction |
+> | Shapiro 2007 | R-function blends for M7 |
 >
-> Listed in `docs/OPEN_QUESTIONS.md`: where the GPU runs for customers, which CAD systems your files
-> come from, whether B-spline edge curves should be handled before P5, the tolerance policy for
-> coincident surfaces, the definition of "equal accuracy" for gate G1, the choice between NanoVDB and
-> a hash grid, matching faces across re-imports, and naming of split faces.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1411](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1411)
+Open in VS Code: [docs/ARCHITECTURE.md:1418](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1418)
 <!-- context:end -->
 
 ## Connections
@@ -37,4 +47,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1411](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/concept #graphify/EXTRACTED #community/Community_10

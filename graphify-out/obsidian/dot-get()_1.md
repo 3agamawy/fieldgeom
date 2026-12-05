@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Entity Schema Table"
+community: "Community 45"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Schema_Table
+  - community/Community_45
 ---
 
 # .get()
@@ -25,4 +25,4 @@ tags:
 - [[AttrsAttrs()]] - `calls` [EXTRACTED]
 - [[Schema]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Schema_Table
+#graphify/code #graphify/EXTRACTED #community/Community_45

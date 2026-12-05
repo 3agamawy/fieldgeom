@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "B-rep Model Geometry"
-location: "L71"
+community: "Community 111"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Community_111
 ---
 
 # frame
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:71)
+in [[scene_support.h]] · [tests/scene_support.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:100)
 
 ```cpp
   Frame3 frame;
@@ -22,6 +22,6 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:71](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Curve]] - `defines` [EXTRACTED]
+- [[Placed_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_111

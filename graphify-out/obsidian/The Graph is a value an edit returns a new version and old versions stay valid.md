@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Modules and Layering"
+community: "Product Readiness and Identity"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Modules_and_Layering
+  - community/Product_Readiness_and_Identity
 ---
 
 # The Graph is a value: an edit returns a new version and old versions stay valid
@@ -69,4 +69,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:148](vscode://file/C:/Users/3agamawy/fiel
 - [[Field graph (section 3) nodes, parameters and ids]] - `references` [EXTRACTED]
 - [[S3 the graph is an immutable value; an edit returns a new version]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Modules_and_Layering
+#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity

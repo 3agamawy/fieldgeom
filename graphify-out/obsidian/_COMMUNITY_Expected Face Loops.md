@@ -12,8 +12,8 @@ members: 13
 
 Where its members come from:
 
-- [[reader_test.cpp|tests/reader_test.cpp]]: 12
-- names from outside the repository: 1
+- [[reader_test.cpp|tests/reader_test.cpp]]: 11
+- names from outside the repository: 2
 <!-- context:end -->
 
 ## Members
@@ -22,13 +22,13 @@ Where its members come from:
 - [[XLoop]] - code - tests/reader_test.cpp
 - [[coedges_1]] - code - tests/reader_test.cpp
 - [[edge_3]] - code - tests/reader_test.cpp
-- [[id_7]] - code - tests/reader_test.cpp
+- [[id_9]] - code - tests/reader_test.cpp
 - [[loops_2]] - code - tests/reader_test.cpp
 - [[reversed_1]] - code - tests/reader_test.cpp
 - [[same_1]] - code - tests/reader_test.cpp
-- [[same_cycle()]] - code - tests/reader_test.cpp
 - [[surface_2]] - code - tests/reader_test.cpp
-- [[uint64_t_18]] - code
+- [[uint64_t_20]] - code
+- [[vector_32]] - code
 - [[vertex_3]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -39,21 +39,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Expected Geometry Checks]]
-- 4 edges to [[_COMMUNITY_Reader and CLI Tests]]
-- 2 edges to [[_COMMUNITY_Expected Part Data]]
+- 3 edges to [[_COMMUNITY_Expected Part Data]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Reader and CLI Tests]]
+- 3 edges to [[_COMMUNITY_Expected Geometry Checks]]
+- 2 edges to [[_COMMUNITY_Expected Shell Data]]
+- 2 edges to [[_COMMUNITY_Expected Solid Data]]
 - 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_B-rep Model Geometry]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Expected Solid Data]]
-- 1 edge to [[_COMMUNITY_Expected Diagnostics]]
 - 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Generated-File Test Cases]]
 - 1 edge to [[_COMMUNITY_Expected Geometry Data]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[uint64_t_18]] - degree 11, connects to 8 communities
-- [[same_cycle()]] - degree 5, connects to 4 communities
-- [[XFace]] - degree 9, connects to 3 communities
+- [[uint64_t_20]] - degree 11, connects to 7 communities
+- [[vector_32]] - degree 9, connects to 6 communities
+- [[XFace]] - degree 9, connects to 2 communities
 - [[XLoop]] - degree 8, connects to 2 communities
 - [[XCoEdge]] - degree 5, connects to 1 community

@@ -29,11 +29,11 @@ Where its members come from:
 - [[Warning]] - code - include/fieldgeom/core/diagnostic.h
 - [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
 - [[size_t_5]] - code
-- [[string_17]] - code
-- [[string_view_11]] - code
-- [[to_string()_3]] - code - src/core/diagnostic.cpp
-- [[uint32_t_11]] - code
-- [[uint64_t_11]] - code
+- [[string_24]] - code
+- [[string_view_15]] - code
+- [[to_string()_4]] - code - src/core/diagnostic.cpp
+- [[uint32_t_15]] - code
+- [[uint64_t_13]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,16 +43,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 5 edges to [[_COMMUNITY_Diagnostics Counts]]
 - 2 edges to [[_COMMUNITY_Diagnostic Record]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Reader Main Pass]]
-- 1 edge to [[_COMMUNITY_Library Sources and Version]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Topology Reader]]
 
 ## Top bridge nodes
 - [[Severity]] - degree 10, connects to 4 communities
+- [[diagnostic.cpp]] - degree 9, connects to 4 communities
 - [[Diagnosticsadd()]] - degree 9, connects to 3 communities
-- [[diagnostic.cpp]] - degree 9, connects to 3 communities
 - [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
 - [[Diagnosticscount()]] - degree 4, connects to 1 community

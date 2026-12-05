@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Cuts, Culling, User Decisions"
+community: "Community 51"
 location: "L68"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cuts_Culling_User_Decisions
+  - community/Community_51
 ---
 
 # C1: cusp test and sweep tests
@@ -36,4 +36,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:68](vscode://file/C:/Users/3agamawy/fiel
 - [[U14 the C1 pass criteria are explained and confirmed before C1 starts]] - `references` [EXTRACTED]
 - [[specsC1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cuts_Culling_User_Decisions
+#graphify/concept #graphify/EXTRACTED #community/Community_51

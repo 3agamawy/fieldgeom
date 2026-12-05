@@ -1,0 +1,56 @@
+---
+source_file: "include/fieldgeom/core/ivec.h"
+type: "code"
+community: "Community 95"
+location: "L104"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_95
+---
+
+# IAffine
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::IAffine` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:104)
+
+```cpp
+// The affine map p -> m p + c, known up to the widths of its entries.
+struct IAffine {
+  Interval m[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};
+  IVec3 c{};
+
+  IVec3 linear(const IVec3& v) const {
+    return {m[0][0] * v.x + m[0][1] * v.y + m[0][2] * v.z,
+            m[1][0] * v.x + m[1][1] * v.y + m[1][2] * v.z,
+            m[2][0] * v.x + m[2][1] * v.y + m[2][2] * v.z};
+  }
+  IVec3 transposed(const IVec3& v) const {
+    return {m[0][0] * v.x + m[1][0] * v.y + m[2][0] * v.z,
+            m[0][1] * v.x + m[1][1] * v.y + m[2][1] * v.z,
+            m[0][2] * v.x + m[1][2] * v.y + m[2][2] * v.z};
+  }
+  IVec3 apply(const IVec3& p) const { return linear(p) + c; }
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-apply()]] - `method` [EXTRACTED]
+- [[dot-linear()]] - `method` [EXTRACTED]
+- [[dot-transform_of()]] - `references` [EXTRACTED]
+- [[dot-transposed()]] - `method` [EXTRACTED]
+- [[Context_1]] - `references` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[Placement]] - `references` [EXTRACTED]
+- [[c_1]] - `defines` [EXTRACTED]
+- [[ivec.h]] - `contains` [EXTRACTED]
+- [[m]] - `defines` [EXTRACTED]
+- [[then()]] - `references` [EXTRACTED]
+- [[then_divide()]] - `references` [EXTRACTED]
+- [[world_to_frame()]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_95

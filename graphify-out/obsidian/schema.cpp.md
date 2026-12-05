@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Schema Classification"
+community: "Community 45"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Schema_Classification
+  - community/Community_45
 ---
 
 # schema.cpp
@@ -193,8 +193,8 @@ Recent commits:
 
 ## Connections
 - [[dot-attr()]] - `contains` [EXTRACTED]
-- [[dot-classify()]] - `contains` [EXTRACTED]
-- [[dot-find()_2]] - `contains` [EXTRACTED]
+- [[dot-classify()_1]] - `contains` [EXTRACTED]
+- [[dot-find()_3]] - `contains` [EXTRACTED]
 - [[dot-offset()]] - `contains` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[RawClass]] - `contains` [EXTRACTED]
@@ -209,4 +209,4 @@ Recent commits:
 - [[table_error()]] - `contains` [EXTRACTED]
 - [[words()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Schema_Classification
+#graphify/code #graphify/EXTRACTED #community/Community_45

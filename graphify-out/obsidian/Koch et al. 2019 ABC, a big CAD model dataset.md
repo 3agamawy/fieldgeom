@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Open Questions and Later Items"
+community: "Reading List Papers"
 location: "L1232"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/Reading_List_Papers
 ---
 
 # Koch et al. 2019: ABC, a big CAD model dataset
@@ -40,4 +40,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1232](vscode://file/C:/Users/3agamaw
 - [[P6 hardening on real files]] - `conceptually_related_to` [EXTRACTED]
 - [[Verify the licence of sample STEP files and keep them out of git]] - `conceptually_related_to` [INFERRED]
 
-#graphify/paper #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/paper #graphify/EXTRACTED #community/Reading_List_Papers

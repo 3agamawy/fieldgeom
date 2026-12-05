@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "fg Tool Build"
+community: "Community 60"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fg_Tool_Build
+  - community/Community_60
 ---
 
 # uniform()
@@ -30,4 +30,4 @@ double uniform(std::mt19937_64& rng, double lo, double hi) {
 - [[mt19937_64]] - `references` [EXTRACTED]
 - [[random_vec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fg_Tool_Build
+#graphify/code #graphify/EXTRACTED #community/Community_60

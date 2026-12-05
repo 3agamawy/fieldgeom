@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Community 10"
 location: "L114"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_10
 ---
 
 # Decisions inside the P2 spec that the user may change: sign method, B-spline edge curves, inside-out shells, contacts
@@ -14,16 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference
-> **7. Decisions inside this spec that you may want to change**
->
-> | Decision | Alternative | What changes |
-> |---|---|---|
-> | Sign from the nearest feature, ray parity as fallback and check | generalized winding number as the primary method | winding numbers tolerate gaps but are slow and approximate. Revisit in P6 if real files need it |
-> | A face with any unsupported curve or surface is bound-only until P5 | handle B-spline **edge curves** already in P2 or P3 | real parts with cross-holes would become fully exact before P5. I recommend deciding this after P1 reports how common such edges are in your files |
-> | An inside-out outer shell is read as the bounded solid, with a warning | refuse the solid | see P1, section 6 |
-> | Touching assembly parts report bound-only at the contact | treat coincident faces specially | the brief decides this stands through Phase 2 |
->
+> [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference › 6. Not in P2
+> Spatial cache, bricks, GPU (P3). Display (P4). B-spline evaluation (P5). Sweeps, tools and the cusp
+> test (C1). The exact-distance escalation for failed witness checks (when a query needs it).
+> Serialization of projects beyond what the tests need (grows in P4).
 
 Open in VS Code: [docs/specs/P2.md:114](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:114)
 <!-- context:end -->
@@ -34,4 +28,4 @@ Open in VS Code: [docs/specs/P2.md:114](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - `references` [INFERRED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/INFERRED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Modules and Layering"
+community: "Community 18"
 location: "L85"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Modules_and_Layering
+  - community/Community_18
 ---
 
 # S7: the STEP reader produces neutral B-rep data (fg::brep) and knows nothing about fields
@@ -19,9 +19,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | S7 | **The STEP reader produces neutral B-rep data (`fg::brep`) and knows nothing about fields. The kernel knows nothing about STEP** | A second CAD format is a second importer. The reader can be tested without the kernel | Moderate |
+> | S6 | **Every change to a project is a command that produces a new immutable revision. Undo and redo move between revisions** | No inverse operations to write and get wrong. The history is also a script and a recovery journal | Expensive once commands exist |
 
-Open in VS Code: [docs/DECISIONS.md:85](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:85)
+Open in VS Code: [docs/DECISIONS.md:88](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:88)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:85](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Reader]] - `rationale_for` [INFERRED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Modules_and_Layering
+#graphify/rationale #graphify/INFERRED #community/Community_18

@@ -24,7 +24,7 @@ bool valid(const Model& m, const CoEdge& ce) { return ce.edge < m.edges.size(); 
 ## Connections
 - [[CoEdge]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[check()]] - `calls` [EXTRACTED]
+- [[check()_1]] - `calls` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [EXTRACTED]

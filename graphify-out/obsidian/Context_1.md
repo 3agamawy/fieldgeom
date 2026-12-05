@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Units Context"
-location: "L68"
+community: "Community 27"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Units_Context
+  - community/Community_27
 ---
 
 # Context
@@ -14,20 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::Context` · in [[reader_impl.h]] · [src/step/reader_impl.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:68)
+in [[compile.cpp]] · [src/compile/compile.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:72)
 
 ```cpp
-  struct Context {
-    io::Units units;
-    double stated = -1.0;  // the stated uncertainty in millimetres. Negative: none
-  };
+// What is known on the way down to a leaf: the map from world coordinates to the coordinates the
+// current node works in, and the nodes that made it.
+struct Context {
+  bool identity = true;
+  IAffine to_local;
+  Interval scale{1.0};  // the product of the Scale factors above
+  std::vector<NodeId> path;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Reader]] - `contains` [EXTRACTED]
-- [[Units_4]] - `references` [EXTRACTED]
-- [[stated]] - `defines` [EXTRACTED]
-- [[units_3]] - `defines` [EXTRACTED]
+- [[dot-lower()]] - `references` [EXTRACTED]
+- [[dot-primitive()]] - `references` [EXTRACTED]
+- [[IAffine]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
+- [[compile.cpp]] - `contains` [EXTRACTED]
+- [[identity_1]] - `defines` [EXTRACTED]
+- [[path_2]] - `defines` [EXTRACTED]
+- [[scale_2]] - `defines` [EXTRACTED]
+- [[to_local_1]] - `defines` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Units_Context
+#graphify/code #graphify/EXTRACTED #community/Community_27

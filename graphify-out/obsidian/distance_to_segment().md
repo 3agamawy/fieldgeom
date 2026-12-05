@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Topology Checks"
+community: "Community 99"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Checks
+  - community/Community_99
 ---
 
 # distance_to_segment()
@@ -27,11 +27,11 @@ double distance_to_segment(Vec3 p, Vec3 a, Vec3 b) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[TEST()_5]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[distance_to_polyline()]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_99

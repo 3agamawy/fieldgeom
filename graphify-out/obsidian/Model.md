@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Model Geometry"
+community: "Topology Checks"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Topology_Checks
 ---
 
 # Model
@@ -43,11 +43,11 @@ struct Model {
 - [[Solid]] - `references` [EXTRACTED]
 - [[Surface]] - `references` [EXTRACTED]
 - [[Vertex]] - `references` [EXTRACTED]
-- [[check()]] - `references` [EXTRACTED]
+- [[check()_1]] - `references` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
 - [[curves]] - `defines` [EXTRACTED]
 - [[edge_polyline()]] - `references` [EXTRACTED]
-- [[edges_1]] - `defines` [EXTRACTED]
+- [[edges_2]] - `defines` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[faces_2]] - `defines` [EXTRACTED]
 - [[is_exact()_1]] - `references` [EXTRACTED]
@@ -61,7 +61,7 @@ struct Model {
 - [[splines]] - `defines` [EXTRACTED]
 - [[surfaces]] - `defines` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 - [[vertices_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Topology_Checks

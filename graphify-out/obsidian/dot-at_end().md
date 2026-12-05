@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Exchange-File Parser"
+community: "Community 112"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Parser
+  - community/Community_112
 ---
 
 # .at_end()
@@ -41,4 +41,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:125](vscode://file/C:/Users/3agamawy/f
 - [[dot-skip_signature()]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Parser
+#graphify/code #graphify/EXTRACTED #community/Community_112

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 16"
 location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_16
 ---
 
 # Reader::is_view()
@@ -32,7 +32,7 @@ bool Reader::is_view(Inst i) const {
 <!-- context:end -->
 
 ## Connections
-- [[dot-classify()]] - `calls` [INFERRED]
+- [[dot-classify()_1]] - `calls` [INFERRED]
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[dot-role()]] - `calls` [EXTRACTED]
 - [[dot-type_name()]] - `calls` [INFERRED]
@@ -40,4 +40,4 @@ bool Reader::is_view(Inst i) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_16

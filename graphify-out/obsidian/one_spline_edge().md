@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "B-rep Model Geometry"
+community: "Spline and Edge Tests"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Spline_and_Edge_Tests
 ---
 
 # one_spline_edge()
@@ -31,8 +31,8 @@ fg::brep::Model one_spline_edge(const BSplineCurve& s, double t0, double t1) {
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[TEST()_5]] - `calls` [EXTRACTED]
 - [[one_edge()]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests

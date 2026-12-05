@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Model Geometry"
+community: "Community 30"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Community_30
 ---
 
 # Curve
@@ -36,16 +36,16 @@ struct Curve {
 - [[Model]] - `references` [EXTRACTED]
 - [[Ring]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[array]] - `references` [EXTRACTED]
-- [[frame]] - `defines` [EXTRACTED]
-- [[kind]] - `defines` [EXTRACTED]
+- [[array_1]] - `references` [EXTRACTED]
+- [[frame_1]] - `defines` [EXTRACTED]
+- [[kind_3]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[one_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()_1]] - `references` [EXTRACTED]
-- [[params]] - `defines` [EXTRACTED]
+- [[params_1]] - `defines` [EXTRACTED]
 - [[point_at()_1]] - `references` [EXTRACTED]
-- [[source_7]] - `defines` [EXTRACTED]
+- [[source_6]] - `defines` [EXTRACTED]
 - [[spline]] - `defines` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_30

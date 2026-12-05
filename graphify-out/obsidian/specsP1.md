@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "document"
-community: "Inspect Report Contract"
+community: "Format Sources and Process"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Inspect_Report_Contract
+  - community/Format_Sources_and_Process
 ---
 
 # specs/P1.md
@@ -217,4 +217,4 @@ verified.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[reportsP1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Inspect_Report_Contract
+#graphify/document #graphify/EXTRACTED #community/Format_Sources_and_Process

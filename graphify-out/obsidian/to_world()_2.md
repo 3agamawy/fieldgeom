@@ -1,0 +1,47 @@
+---
+source_file: "src/compile/compile.cpp"
+type: "code"
+community: "Community 95"
+location: "L82"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_95
+---
+
+# to_world()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[compile.cpp]] · [src/compile/compile.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:82)
+
+```cpp
+// A point of a leaf's own frame, in world coordinates: the solution x of M x + c = q. With
+// transpose(M) M = g (I + E), x is transpose(M) (q - c) / g, off by at most `back` times its
+// length.
+IVec3 to_world(const Placement& place, const IVec3& q) {
+  if (place.identity) {
+    return q;
+  }
+  const IVec3 y = place.to_local.transposed(q - place.to_local.c);
+  const Interval g(place.g);
+  const IVec3 x{y.x / g, y.y / g, y.z / g};
+  return inflate(x, (Interval(place.back) * norm(y) / g).hi());
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-primitive()]] - `calls` [EXTRACTED]
+- [[dot-transposed()]] - `calls` [INFERRED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Placement_2]] - `references` [EXTRACTED]
+- [[collect()]] - `calls` [INFERRED]
+- [[compile.cpp]] - `contains` [EXTRACTED]
+- [[inflate()]] - `calls` [INFERRED]
+- [[leaf_eval()]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [INFERRED]
+- [[surface_cloud()]] - `calls` [INFERRED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_95

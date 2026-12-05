@@ -1,0 +1,40 @@
+---
+source_file: "include/fieldgeom/compile/program.h"
+type: "code"
+community: "Community 122"
+location: "L68"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_122
+---
+
+# Instr
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::compile::Instr` · in [[program.h]] · [include/fieldgeom/compile/program.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:68)
+
+```cpp
+struct Instr {
+  Op op = Op::Leaf;
+  std::uint32_t a = 0;
+  std::uint32_t b = 0;
+  Interval c{0.0};
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[Interval]] - `references` [EXTRACTED]
+- [[Op]] - `references` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[a]] - `defines` [EXTRACTED]
+- [[b]] - `defines` [EXTRACTED]
+- [[c]] - `defines` [EXTRACTED]
+- [[op_1]] - `defines` [EXTRACTED]
+- [[program.h]] - `contains` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_122

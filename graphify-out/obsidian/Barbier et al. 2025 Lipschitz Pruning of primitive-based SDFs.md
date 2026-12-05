@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Reference Rules and Papers"
+community: "GPU Plan and Thesis Check"
 location: "L1011"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Reference_Rules_and_Papers
+  - community/GPU_Plan_and_Thesis_Check
 ---
 
 # Barbier et al. 2025: Lipschitz Pruning of primitive-based SDFs
@@ -65,4 +65,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1011](vscode://file/C:/Users/3agamaw
 - [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Reference_Rules_and_Papers
+#graphify/paper #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check

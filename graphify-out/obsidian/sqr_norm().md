@@ -1,0 +1,32 @@
+---
+source_file: "include/fieldgeom/core/ivec.h"
+type: "code"
+community: "Community 95"
+location: "L65"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_95
+---
+
+# sqr_norm()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:65)
+
+```cpp
+inline Interval sqr_norm(const IVec3& a) { return sqr(a.x) + sqr(a.y) + sqr(a.z); }
+```
+<!-- context:end -->
+
+## Connections
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[ivec.h]] - `contains` [EXTRACTED]
+- [[norm()_1]] - `calls` [EXTRACTED]
+- [[plane_foot()]] - `calls` [INFERRED]
+- [[sqr()]] - `calls` [INFERRED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_95

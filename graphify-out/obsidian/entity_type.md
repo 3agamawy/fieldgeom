@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 30"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_30
 ---
 
 # entity_type
@@ -25,4 +25,4 @@ in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:24](vscode://file/C:
 ## Connections
 - [[SourceRef]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_30

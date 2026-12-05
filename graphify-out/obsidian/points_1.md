@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Edge Tessellation"
-location: "L83"
+community: "Community 34"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_34
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:83)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:49)
 
 ```cpp
-  std::vector<Vec3> points;
+  std::vector<Vec3> points;  // vertices, the ends of line edges, the polylines of B-spline edges
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `defines` [EXTRACTED]
+- [[Reach]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_34

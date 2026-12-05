@@ -18,7 +18,7 @@ Where its members come from:
 ## Members
 - [[Failed]] - code - src/step/reader_impl.h
 - [[Ok]] - code - src/step/reader_impl.h
-- [[Placement]] - code - src/step/reader_impl.h
+- [[Placement_1]] - code - src/step/reader_impl.h
 - [[Unsupported]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
@@ -30,7 +30,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Reader Main Pass]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
 
 ## Top bridge nodes
-- [[Placement]] - degree 5, connects to 2 communities
+- [[Placement_1]] - degree 5, connects to 2 communities

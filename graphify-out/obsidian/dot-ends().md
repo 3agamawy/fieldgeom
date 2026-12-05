@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Edge Use Ends"
+community: "Fixture Solid Builders"
 location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Use_Ends
+  - community/Fixture_Solid_Builders
 ---
 
 # .ends()
@@ -29,4 +29,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:279](vscode://file/C:
 - [[Solid_1]] - `method` [EXTRACTED]
 - [[Start and end vertex of one use of an edge.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Use_Ends
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

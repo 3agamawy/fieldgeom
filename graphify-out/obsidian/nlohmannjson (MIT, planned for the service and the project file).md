@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | Component | Licence | Planned for | Reaches customers |
 > |---|---|---|---|
-> | nlohmann/json | MIT | the service and the project file, P4 or earlier | Yes |
+> | nanobind | BSD-3-Clause | Python bindings, P2 | Yes, compiled into the Python module |
 
 Open in VS Code: [docs/DECISIONS.md:63](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:63)
 <!-- context:end -->

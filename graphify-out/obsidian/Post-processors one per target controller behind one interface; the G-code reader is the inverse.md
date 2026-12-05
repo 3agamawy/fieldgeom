@@ -15,9 +15,13 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
+> The tool axis is a direction, not a pair of machine angles, so a toolpath is independent of the
+> machine. The move index is what links a point on the machined surface to the move that cut it (C3)
+> and, later, to a line of G-code.
+>
 > **Post-processors.** One per target controller, behind one interface:
 
-Open in VS Code: [docs/ARCHITECTURE.md:1334](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1334)
+Open in VS Code: [docs/ARCHITECTURE.md:1341](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1341)
 <!-- context:end -->
 
 ## Connections

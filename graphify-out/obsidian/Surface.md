@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Model Geometry"
+community: "Community 30"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Community_30
 ---
 
 # Surface
@@ -32,12 +32,12 @@ struct Surface {
 - [[Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[array]] - `references` [EXTRACTED]
+- [[array_1]] - `references` [EXTRACTED]
 - [[distance_to()]] - `references` [EXTRACTED]
-- [[frame_1]] - `defines` [EXTRACTED]
-- [[kind_1]] - `defines` [EXTRACTED]
+- [[frame_2]] - `defines` [EXTRACTED]
+- [[kind_4]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[params_1]] - `defines` [EXTRACTED]
+- [[params_2]] - `defines` [EXTRACTED]
 - [[source_8]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_30

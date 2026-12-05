@@ -43,9 +43,9 @@ struct Viewed {
 - [[parts_2]] - `defines` [EXTRACTED]
 - [[solids_4]] - `defines` [EXTRACTED]
 - [[spline_edges]] - `defines` [EXTRACTED]
-- [[status]] - `defines` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
-- [[uint64_t_13]] - `references` [EXTRACTED]
+- [[status_2]] - `defines` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
+- [[uint64_t_15]] - `references` [EXTRACTED]
 - [[warnings]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/View_Index_Entries

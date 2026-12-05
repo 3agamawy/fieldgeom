@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Fixture Part Writers"
 location: "L945"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Fixture_Part_Writers
 ---
 
 # .__init__()
@@ -39,7 +39,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:945](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Shape]] - `method` [EXTRACTED]
+- [[Shape_1]] - `method` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

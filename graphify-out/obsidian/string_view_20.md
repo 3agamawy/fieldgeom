@@ -1,0 +1,23 @@
+---
+source_file: ""
+type: "code"
+community: "Units Reader"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Units_Reader
+---
+
+# string_view
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`std::string_view` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+<!-- context:end -->
+
+## Connections
+- [[lower()]] - `references` [EXTRACTED]
+- [[si_exponent()]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Units_Reader

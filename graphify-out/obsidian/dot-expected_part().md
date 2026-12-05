@@ -24,7 +24,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:978](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Shape]] - `method` [EXTRACTED]
+- [[Shape_1]] - `method` [EXTRACTED]
 - [[single()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

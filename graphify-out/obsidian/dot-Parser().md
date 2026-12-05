@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Exchange-File Parser"
+community: "Community 127"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Parser
+  - community/Community_127
 ---
 
 # .Parser()
@@ -29,6 +29,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:97](vscode://file/C:/Users/3agamawy/fi
 - [[JobContext]] - `references` [EXTRACTED]
 - [[ParseLimits]] - `references` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[string_view_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Parser
+#graphify/code #graphify/EXTRACTED #community/Community_127

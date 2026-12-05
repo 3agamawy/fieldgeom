@@ -1,25 +1,24 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Fixture STEP Writer
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 18
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 17
 <!-- context:end -->
 
 ## Members
 - [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
-- [[dot-add()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_4]] - code - tools/gen_step_fixtures.py
 - [[dot-context()]] - code - tools/gen_step_fixtures.py
-- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
 - [[dot-direction()]] - code - tools/gen_step_fixtures.py
 - [[dot-line_of()]] - code - tools/gen_step_fixtures.py
 - [[dot-placement()]] - code - tools/gen_step_fixtures.py
@@ -52,4 +51,3 @@ SORT file.name ASC
 - [[real()]] - degree 8, connects to 2 communities
 - [[extrusion()]] - degree 2, connects to 1 community
 - [[rational_curve()]] - degree 2, connects to 1 community
-- [[dot-data_lines()]] - degree 2, connects to 1 community

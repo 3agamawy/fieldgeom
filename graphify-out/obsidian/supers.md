@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.cpp"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Raw Entity"
-location: "L11"
+community: "Community 45"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Raw_Entity
+  - community/Community_45
 ---
 
 # supers
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.cpp]] · [src/step/schema.cpp:11](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.cpp:11)
+in [[schema.h]] · [src/step/schema.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:51)
 
 ```cpp
-  const char* supers;
+  Role role = Role::Known;  // Known, Deferred or Unsupported
+  std::string_view label;   // for Deferred and Unsupported: what it is, in words
+  std::vector<Ent> supers;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RawEntity]] - `defines` [EXTRACTED]
+- [[EntityInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Raw_Entity
+#graphify/code #graphify/EXTRACTED #community/Community_45

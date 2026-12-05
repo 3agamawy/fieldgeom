@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Inspect Report Writer"
-location: "L349"
+community: "Community 114"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Community_114
 ---
 
 # kinds()
@@ -14,25 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:349)
+in [[graph_test.cpp]] · [tests/graph_test.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:37)
 
 ```cpp
-template <typename Count, typename Name>
-std::string kinds(const Count* counts, int n, Name name) {
-  std::string out;
-  for (int k = 0; k < n; ++k) {
-    if (counts[k] == 0) continue;
-    if (!out.empty()) out += ", ";
-    out += std::to_string(counts[k]) + " " + name(k);
-  }
-  return out.empty() ? "none" : out;
-}
+std::pair<DistanceKind, DistanceKind> kinds(DistanceKind out, DistanceKind in) { return {out, in}; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[report.cpp]] - `contains` [EXTRACTED]
-- [[report_text()]] - `calls` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
+- [[DistanceKind]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[graph_test.cpp]] - `contains` [EXTRACTED]
+- [[pair]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_114

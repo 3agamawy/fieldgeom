@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Community 27"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_27
 ---
 
 # path
@@ -13,11 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[compile.cpp]] · [src/compile/compile.cpp:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:76)
+
+```cpp
+  Interval scale{1.0};  // the product of the Scale factors above
+  std::vector<NodeId> path;
+```
 <!-- context:end -->
 
 ## Connections
-- [[fresh_folder()]] - `references` [EXTRACTED]
-- [[read_file()]] - `references` [EXTRACTED]
+- [[Context_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_27

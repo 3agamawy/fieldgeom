@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Model Geometry"
+community: "Topology Checks"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Model_Geometry
+  - community/Topology_Checks
 ---
 
 # surfaces
@@ -24,4 +24,4 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:145](vscode://file/C:/Users/3a
 ## Connections
 - [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Model_Geometry
+#graphify/code #graphify/EXTRACTED #community/Topology_Checks

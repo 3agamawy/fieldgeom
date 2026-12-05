@@ -21,7 +21,7 @@ Where its members come from:
 - [[box_min]] - code - tests/reader_test.cpp
 - [[has_box]] - code - tests/reader_test.cpp
 - [[id_1]] - code - tests/reader_test.cpp
-- [[name]] - code - tests/reader_test.cpp
+- [[name_1]] - code - tests/reader_test.cpp
 - [[shells]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -32,10 +32,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
+- 2 edges to [[_COMMUNITY_Expected Face Loops]]
 - 1 edge to [[_COMMUNITY_Expected Part Data]]
 - 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
 - 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
 
 ## Top bridge nodes

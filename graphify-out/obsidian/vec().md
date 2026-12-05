@@ -26,7 +26,7 @@ void vec(JsonWriter& j, Vec3 v) {
 ## Connections
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[box()]] - `calls` [EXTRACTED]
+- [[box()_1]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[write_assembly()]] - `calls` [EXTRACTED]
 

@@ -24,6 +24,6 @@ tags:
 ## Connections
 - [[Context]] - `method` [EXTRACTED]
 - [[run_benchmarks()]] - `calls` [INFERRED]
-- [[string_1]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API

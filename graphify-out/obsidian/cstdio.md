@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "fg Tool Build"
+community: "Community 60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/fg_Tool_Build
+  - community/Community_60
 ---
 
 # cstdio
@@ -17,10 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[compile.cpp]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[fgmain.cpp]] - `imports` [EXTRACTED]
 - [[harness.cpp]] - `imports` [EXTRACTED]
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
+- [[primitive.cpp]] - `imports` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[report.cpp]] - `imports` [EXTRACTED]
@@ -28,4 +30,4 @@ tags:
 - [[source.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/fg_Tool_Build
+#graphify/concept #graphify/EXTRACTED #community/Community_60

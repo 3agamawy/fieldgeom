@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Generated-File Test Cases"
+community: "Community 55"
 location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Generated-File_Test_Cases
+  - community/Community_55
 ---
 
 # GeneratedFile
@@ -26,4 +26,4 @@ class GeneratedFile : public ::testing::TestWithParam<std::size_t> {};
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[testingTestWithParamstdsize_t]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Generated-File_Test_Cases
+#graphify/code #graphify/EXTRACTED #community/Community_55

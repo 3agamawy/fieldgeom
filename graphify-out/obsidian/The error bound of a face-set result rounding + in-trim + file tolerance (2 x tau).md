@@ -14,25 +14,8 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference
-> **3. The error bound of a face-set result**
->
-> Three parts, added together:
->
-> | Part | Where it comes from | How it is obtained |
-> |---|---|---|
-> | Rounding | float64 arithmetic in the kernels | rigorous: the kernels run on intervals, and the half-width of the result is the bound |
-> | In-trim | a foot point too close to the face boundary to classify | rigorous: the undecided distance from step 3 above |
-> | File tolerance | the file's curves do not lie exactly on its surfaces | `2 x tau`, with `tau` the measured tolerance of the solid |
->
-> Why `2 x tau` (my own derivation, tested by criterion 15): the boundary term uses the file's edge
-> curves, which are up to `tau` away from the surface, and two neighbouring faces may disagree by up
-> to `tau` each about where their common boundary runs.
->
-> What the bound is relative to: **the file as stated**, meaning each face is its surface trimmed by
-> its own edge curves. If a file's curves are wrong in a way that still lies on its surfaces, no
-> reader can know.
->
+> [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference › 2. What gets built › 2.3 Around it
+> - `fg probe <file> x y z` in the command-line tool.
 
 Open in VS Code: [docs/specs/P2.md:65](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:65)
 <!-- context:end -->

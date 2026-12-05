@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Exchange-File Parser"
+community: "Community 103"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exchange-File_Parser
+  - community/Community_103
 ---
 
 # cstring
@@ -20,4 +20,4 @@ tags:
 - [[part21.cpp]] - `imports` [EXTRACTED]
 - [[source.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Parser
+#graphify/concept #graphify/EXTRACTED #community/Community_103

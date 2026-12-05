@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Importer Registry Tests"
+community: "Assembly Data Model"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Registry_Tests
+  - community/Assembly_Data_Model
 ---
 
 # extensions
@@ -25,4 +25,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:131](vscode://file/C:/User
 ## Connections
 - [[ImporterInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Registry_Tests
+#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model

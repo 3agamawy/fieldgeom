@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Assembly Reader"
-location: "L41"
+community: "Community 116"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_116
 ---
 
 # Transform
@@ -14,22 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:41)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:75)
 
 ```cpp
-using Transform = Frame3;
+  Transform,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Occurrence]] - `references` [EXTRACTED]
-- [[Placed]] - `references` [EXTRACTED]
-- [[Readeradd_occurrence()]] - `references` [EXTRACTED]
-- [[Readerplacement_from_mapped_item()]] - `references` [EXTRACTED]
-- [[Readerplacement_from_relationship()]] - `references` [EXTRACTED]
-- [[extent_of()]] - `references` [EXTRACTED]
-- [[matrix()]] - `references` [EXTRACTED]
-- [[vec.h]] - `contains` [EXTRACTED]
-- [[walk()]] - `references` [EXTRACTED]
+- [[Kind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_116

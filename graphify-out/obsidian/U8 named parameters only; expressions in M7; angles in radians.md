@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Cuts, Culling, User Decisions"
+community: "GPU Plan and Thesis Check"
 location: "L19"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Cuts_Culling_User_Decisions
+  - community/GPU_Plan_and_Thesis_Check
 ---
 
 # U8: named parameters only; expressions in M7; angles in radians
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:19](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Cuts_Culling_User_Decisions
+#graphify/rationale #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check

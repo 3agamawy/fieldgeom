@@ -30,10 +30,10 @@ struct Solid {
 - [[Shell]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[name_6]] - `defines` [EXTRACTED]
+- [[name_8]] - `defines` [EXTRACTED]
 - [[shells_1]] - `defines` [EXTRACTED]
 - [[source_3]] - `defines` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

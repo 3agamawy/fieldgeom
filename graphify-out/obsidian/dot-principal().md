@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Entity Lookup"
+community: "Community 45"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Entity_Lookup
+  - community/Community_45
 ---
 
 # .principal()
@@ -26,4 +26,4 @@ tags:
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Entity_Lookup
+#graphify/code #graphify/EXTRACTED #community/Community_45

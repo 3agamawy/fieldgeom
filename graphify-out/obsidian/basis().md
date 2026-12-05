@@ -35,7 +35,7 @@ double basis(const std::vector<double>& u, std::size_t i, std::uint32_t p, doubl
 - [[by_definition()]] - `calls` [EXTRACTED]
 - [[size_t_6]] - `references` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_12]] - `references` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-spline_Forms

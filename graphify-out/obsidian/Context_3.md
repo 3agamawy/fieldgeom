@@ -17,7 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[Readerframe()]] - `references` [EXTRACTED]
-- [[Readerpoint3()]] - `references` [EXTRACTED]
+- [[Readerplacement_frame()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Geometry_Reader

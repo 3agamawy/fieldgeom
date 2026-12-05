@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "rationale"
-community: "Test Plan Rules"
+community: "Community 51"
 location: "L83"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Test_Plan_Rules
+  - community/Community_51
 ---
 
 # Five independent references: Boolean twin, closed forms, brute force, slow in-trim, ray parity
@@ -16,21 +16,12 @@ tags:
 
 **Why:** A test never compares the code with itself
 
-> [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference
-> **4. References the tests compare against**
->
-> A test never compares the code with itself. Five independent references are used.
->
-> | Reference | What it gives | Independent because |
-> |---|---|---|
-> | The Boolean twin: each test model is also a min/max expression of primitives | the **sign** everywhere, exactly. The **distance** wherever the expression's own witness check certifies it | it shares no code with the B-rep path, only the primitives, which have their own tests |
-> | Closed forms | the distance for the single-primitive models (box, cylinder, sphere, torus) | formulas checked by hand |
-> | Brute force: dense samples of every face and edge | an upper bound on the distance, within the sample spacing of the truth, and the nearest face | the samples are placed and filtered by separate test code, using the slow method below |
-> | Slow in-trim: winding number in the surface's parameter domain from finely sampled boundary curves | whether a surface point is inside a face | a different method from the production test |
-> | Ray parity | the sign | it does not use face normals at all, so it also catches a wrong normal convention in the reader, which the normal-based rule alone would not |
->
+> [!quote] [[specsP2|docs/specs/P2.md]] › P2 specification: B-rep to field, CPU float64 reference › 8. Proposed pass criteria
+> | # | Criterion | In plain language | Pass |
+> |---|---|---|---|
+> | 14 | Fallback | where the normal rule cannot decide, the sign is still right | the cylinder-on-slab model: sign equals the Boolean twin's: zero disagreements. On every model, ray parity agrees with the normal rule on random points |
 
-Open in VS Code: [docs/specs/P2.md:83](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:83)
+Open in VS Code: [docs/specs/P2.md:156](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:156)
 
 Groups it belongs to:
 
@@ -43,4 +34,4 @@ Groups it belongs to:
 - [[Rule 3 references are independent, never the same code path]] - `references` [INFERRED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Test_Plan_Rules
+#graphify/rationale #graphify/EXTRACTED #community/Community_51

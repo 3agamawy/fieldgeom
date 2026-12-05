@@ -48,7 +48,7 @@ def cmd_show(argv):
 <!-- context:end -->
 
 ## Connections
-- [[describe()]] - `calls` [EXTRACTED]
+- [[describe()_2]] - `calls` [EXTRACTED]
 - [[express_attrs.py]] - `contains` [EXTRACTED]
 - [[main()_2]] - `calls` [EXTRACTED]
 - [[parse_schema()]] - `calls` [EXTRACTED]

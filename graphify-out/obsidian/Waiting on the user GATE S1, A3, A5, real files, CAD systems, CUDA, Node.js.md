@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "Open Questions and Later Items"
+community: "Community 10"
 location: "L25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/Community_10
 ---
 
 # Waiting on the user: GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js
@@ -14,20 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsTASKS|docs/TASKS.md]] › Task list
-> **Waiting on you**
->
-> - [!] GATE S1: look at the views, then say whether to start step 2
-> - [!] B-spline edge curves before P5? (A3, now with numbers.) Open CASCADE in tests only? (A5)
-> - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
->   without an error. Still wanted: a part with freeform surfaces
+> [!quote] [[docsTASKS|docs/TASKS.md]] › Task list › Waiting on you
 > - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
-> - [!] CUDA install, needed before P3 (B1). Node.js install, needed before P4 (B2)
->
-> None of these blocks P1 or P2.
->
 
-Open in VS Code: [docs/TASKS.md:25](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md:25)
+Open in VS Code: [docs/TASKS.md:41](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md:41)
 <!-- context:end -->
 
 ## Connections
@@ -40,4 +30,4 @@ Open in VS Code: [docs/TASKS.md:25](vscode://file/C:/Users/3agamawy/fieldgeom/do
 - [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/concept #graphify/EXTRACTED #community/Community_10

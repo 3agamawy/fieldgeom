@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Python Bindings Plan"
+community: "Web Stack Licences"
 location: "L59"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Python_Bindings_Plan
+  - community/Web_Stack_Licences
 ---
 
 # nanobind (BSD-3-Clause, planned for the Python bindings in P2)
@@ -15,9 +15,8 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | Component | Licence | Planned for | Reaches customers |
-> |---|---|---|---|
-> | nanobind | BSD-3-Clause | Python bindings, P2 | Yes, compiled into the Python module |
+> Planned, not in use yet. Licences were read from each project's repository through the GitHub API
+> on 2026-12-03. Versions are pinned when each is adopted.
 
 Open in VS Code: [docs/DECISIONS.md:59](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:59)
 <!-- context:end -->
@@ -31,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:59](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[U3 GoogleTest and nanobind are acceptable]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Python_Bindings_Plan
+#graphify/concept #graphify/EXTRACTED #community/Web_Stack_Licences

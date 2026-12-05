@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Importer Interface"
+community: "Product Readiness and Identity"
 location: "L1099"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Importer_Interface
+  - community/Product_Readiness_and_Identity
 ---
 
 # Importers, exporters and diagnostics (section 12.5): Importer, Diagnostic, ImportResult
@@ -14,48 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model
-> **12.5 Importers, exporters and diagnostics**
->
-> ```cpp
-> class Importer {
->  public:
->   virtual ImporterInfo info() const = 0;                       // name, file extensions, version
->   virtual Probe probe(ByteSource&) const = 0;                  // cheap: is it mine, which schema, how big
->   virtual ImportResult import(ByteSource&, const ImportOptions&, JobContext&) const = 0;
->   virtual ~Importer() = default;
-> };
->
-> struct Diagnostic {
->   Severity severity;                 // info, warning, error
->   std::string code;                  // stable, e.g. "step.unsupported_surface"
->   brep::SourceRef where;             // entity id and type in the file
->   std::string message;               // plain language
->   std::string effect;                // what it does to results, e.g. "face treated as bound-only"
-> };
->
-> struct ImportResult {
->   std::vector<brep::Model> parts;
->   AssemblyTree assembly;             // occurrences and transforms
->   Units units;                       // as found in the file, converted to mm
->   double stated_tolerance, measured_tolerance;
->   std::vector<Diagnostic> diagnostics;
->   EntityCensus census;               // how many of each entity type the file contains
-> };
-> ```
->
-> - STEP is the first importer (P1). STL is the second (P4, for cross-checking): a triangle mesh is
->   a face set whose faces are all planar, so it uses the same leaf.
-> - **Never fail silently** is enforced by construction. An importer has no way to skip an entity
->   without either producing data for it or adding a `Diagnostic`. The census counts every entity
->   type seen, so "what is in my files and what is unsupported" (P6) is a report, not an
->   investigation.
-> - Exporters mirror this interface: meshes first (P4 uses one internally to send geometry to the
->   browser), drawings and others in Phase 4. A post-processor is not an exporter. It has its own
->   interface (section 14).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.4 Project model
+> - A project is saved as a small text file (the model, in canonical JSON) plus its resources, each
+>   in a file named by its hash. The text file can be read, compared and versioned. The original CAD
+>   file is kept as a resource, so a part can be re-imported by a newer reader.
+> - Toolpaths record the revision they were generated from. A toolpath whose inputs have changed
+>   since is known to be stale without recomputing anything.
+> - The later blocks are sketched in `docs/PRODUCT_ROADMAP.md`. Nothing of them is built before its
+>   phase.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1099](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1099)
+Open in VS Code: [docs/ARCHITECTURE.md:1106](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1106)
 
 Groups it belongs to:
 
@@ -73,4 +42,4 @@ Groups it belongs to:
 - [[STL is the second importer (P4) a triangle mesh is a face set of planar faces]] - `references` [EXTRACTED]
 - [[StepImporter]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Importer_Interface
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

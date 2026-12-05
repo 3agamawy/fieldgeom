@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Open Questions and Later Items"
+community: "Community 10"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/Community_10
 ---
 
 # U16: the user's own STEP files are private and secret and stay on this computer only
@@ -32,4 +32,4 @@ Open in VS Code: [docs/DECISIONS.md:27](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 - [[Process P4 sample CAD files from outside our generator stay in samples, which git ignores]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/rationale #graphify/EXTRACTED #community/Community_10

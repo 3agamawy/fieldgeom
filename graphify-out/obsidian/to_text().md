@@ -26,7 +26,7 @@ std::string to_text(const ExchangeFile& file, const Value& value) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-params()]] - `calls` [INFERRED]
+- [[dot-params()_1]] - `calls` [INFERRED]
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[dot-type_name()]] - `calls` [INFERRED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
@@ -34,6 +34,6 @@ std::string to_text(const ExchangeFile& file, const Value& value) {
 - [[Value]] - `references` [EXTRACTED]
 - [[append_value()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

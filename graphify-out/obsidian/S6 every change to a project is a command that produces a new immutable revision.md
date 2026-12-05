@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Modules and Layering"
+community: "Product Readiness and Identity"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Modules_and_Layering
+  - community/Product_Readiness_and_Identity
 ---
 
 # S6: every change to a project is a command that produces a new immutable revision
@@ -19,7 +19,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | S6 | **Every change to a project is a command that produces a new immutable revision. Undo and redo move between revisions** | No inverse operations to write and get wrong. The history is also a script and a recovery journal | Expensive once commands exist |
+> | S2 | **Modules and dependency order as in `ARCHITECTURE.md` section 2** | Keeps the model (graph) free of evaluation code and keeps the cache, sweep method and backend replaceable, as the brief requires | Expensive once M2 exists |
 
 Open in VS Code: [docs/DECISIONS.md:84](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:84)
 <!-- context:end -->
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:84](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Edits are commands on the field graph (undo, redo, history)]] - `references` [INFERRED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Modules_and_Layering
+#graphify/rationale #graphify/INFERRED #community/Product_Readiness_and_Identity

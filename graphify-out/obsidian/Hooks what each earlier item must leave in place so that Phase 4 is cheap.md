@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "rationale"
-community: "Open Questions and Later Items"
+community: "CAM, CMM and Queries"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Open_Questions_and_Later_Items
+  - community/CAM_CMM_and_Queries
 ---
 
 # Hooks: what each earlier item must leave in place so that Phase 4 is cheap
@@ -29,7 +29,7 @@ tags:
 > | P2 | Every result carries a `PatchId`. Each imported solid has a face table with a geometric signature. The graph has a canonical text form | Q1.3 face selection, Q2.3 target faces, Q4.2, Q5.1 |
 > | P2 | Selections are stored in the project as lists of `PatchId`, not as screen state | Q2.3, Q4.2, Q5.1 |
 > | P3 | Nothing above the backend interface knows which GPU technology is used. Cache builds are jobs and can be cancelled | every option for where the GPU runs |
-> | P4 | The service protocol is versioned from its first release. Picking returns `PatchId` and `FeatureRef`. Meshes carry patch ids. The UI keeps no model state of its own | the Q1 to Q5 front ends |
+> | P4 | The service protocol is versioned from its first release. Picking returns `PatchId` and `ElementRef`. Meshes carry patch ids. The UI keeps no model state of its own | the Q1 to Q5 front ends |
 > | P5 | B-spline faces become evaluated faces, so real parts are complete | Q2 on real customer parts |
 > | P6 | The census of your real files, and the data needed to match faces between two exports of the same part | Q1.5, re-import of revised designs under existing toolpaths |
 > | C1, C2 | A sweep is a leaf with the move index as its instance. Cells record the first move that cut them | Q2.4, Q3.3 |
@@ -62,4 +62,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:93](vscode://file/C:/Users/3agamawy/fi
 - [[Hook P6 the census of real files and the data to match faces between two exports]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Open_Questions_and_Later_Items
+#graphify/rationale #graphify/EXTRACTED #community/CAM_CMM_and_Queries

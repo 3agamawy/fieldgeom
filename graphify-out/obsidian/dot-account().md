@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Reader Main Pass"
+community: "Community 16"
 location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Main_Pass
+  - community/Community_16
 ---
 
 # .account()
@@ -108,7 +108,7 @@ void Reader::account() {
 <!-- context:end -->
 
 ## Connections
-- [[dot-classify()]] - `calls` [INFERRED]
+- [[dot-classify()_1]] - `calls` [INFERRED]
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-for_each_ref()]] - `calls` [EXTRACTED]
 - [[dot-records_of()]] - `calls` [INFERRED]
@@ -118,4 +118,4 @@ void Reader::account() {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Main_Pass
+#graphify/code #graphify/EXTRACTED #community/Community_16

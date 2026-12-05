@@ -22,6 +22,6 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:185](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[Placement]] - `case_of` [EXTRACTED]
+- [[Placement_1]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Placement_Result
