@@ -1,0 +1,158 @@
+# Chunk 6: the page of fg view, the four CMake files, the two archived briefs
+F vp apps/fg/view_page.html 696
+F cm CMakeLists.txt 56
+F cma apps/CMakeLists.txt 25
+F cmb bench/CMakeLists.txt 23
+F cmt tests/CMakeLists.txt 63
+F b1 docs/archive/PROJECT_BRIEF_v1.md 121
+F b2 docs/archive/PROJECT_BRIEF_v2_step_first_draft.md 154
+
+N vp:placeholders | Placeholders for the title, the report and the model that fg view fills in | c | @L6
+N vp:offline_page | Report and model are JSON in inert script blocks; the page needs no network and no libraries | r | @L76 | The page must open from the file alone, on any machine
+N vp:edge_layers | Two layers of edge pieces: drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends | c | @L129
+N vp:colour_modes | Colour by face (an edge shows the colours of its two faces in turns), by placed part, or by curve kind | c | @L163
+N vp:webgl2_lines | WebGL 2 draws each piece as an instanced screen-space quad with dashes, in parallel projection | c | @L250
+N vp:picking | Click an edge: the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part | c | @L362
+N vp:report_panel | Side panel from the inspect report: status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census | c | @L451
+N vp:box_caveats | The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges | c | @L481
+N vp:tolerance_table | Tolerance per part: stated by the file against measured (the largest gap between pieces the file joins) | c | @L500
+N vp:not_converted | Not converted: deferred, unsupported and unknown entity types, each with its count | c | @L529
+N vp:link_hash | A link can open the page on one colouring and one picked edge | c | @L672
+N vp:check_hooks | The page writes its counts and status into data attributes of the body for checks from outside | c | @L689
+
+N cm:one_library | One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which | r | @L15 | One target keeps the build simple while the rule is still enforced
+N cm:options | C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH | c | @L5
+N cm:version_defs | Project version 0.0.1, passed to the library as definitions | c | @L40
+N cm:bench_before_tests | The bench folder comes before the tests, because the harness has unit tests of its own | c | @L52
+
+N cma:embed_page | The page of fg view is embedded in the tool as bytes at build time | c | @L4
+N cma:cli_library | The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade | r | @L1 | A command the user runs is the same code the tests run
+N cma:fg_exe | The executable fg, from main.cpp, linked to the command library | c | @L23
+
+N cmb:harness_library | The benchmark harness is a library so that it can be unit tested | r | @L1
+N cmb:records_build | The harness records the compiler and the build type with every run | c | @L5
+N cmb:empty_harness_test | Test bench.empty_harness: with a filter that matches nothing the harness still writes a valid document | c | @L15
+
+N cmt:googletest_fetch | GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository | r | @L1
+N cmt:test_sources | fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests | c | @L14
+N cmt:samples_dir | The tests are told where samples/ and the test data live | c | @L34
+N cmt:layering_test | Test layering: which module may include which | c | @L42
+N cmt:inspect_tests | fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors | c | @L47
+N cmt:discovered | GoogleTest cases are discovered by CTest and labelled unit | c | @L62
+
+N b1:original_scope | Version 1: a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7 | c | @L10
+N b1:milestones | Milestones M0 to M7 | c | @L46
+N b1:m1_cusp | M1 was the closed-form cusp test, 0.6251 um | c | @L48
+N b1:kill_criterion | Kill criterion after M3: stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error | c | @L55
+N b1:step_out_of_scope | STEP, DWG, PDF and STL import were out of scope | c | @L58
+N b1:cad_question | Question for the user: parametric feature history, API-first, or both? | c | @L77
+N b1:priority_reading | Reading list in priority A (read fully) and B (skim) | c | @L86
+
+N b2:draft_scope | Step-first draft: Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it | c | @L13
+N b2:sample_request | Ask the user for three real files: prismatic, with fillets and chamfers, with freeform surfaces | c | @L7
+N b2:ui_default | Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE | c | @L38
+N b2:phases | Plan: Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5) | c | @L53
+N b2:p4_viewer | P4 as drafted: orbit view of GPU meshes, sections, click-to-probe, error-bound heat map, deviation against an uploaded STL, a runbook | c | @L60
+N b2:phase_reading | Reading split by phase: Phase 1 papers read now, the rest when their phase begins | c | @L115
+
+# the view page
+G ref X vp vp: vp:placeholders vp:offline_page vp:edge_layers vp:colour_modes vp:webgl2_lines vp:picking vp:report_panel vp:box_caveats vp:tolerance_table vp:not_converted vp:link_hash vp:check_hooks
+E vp: ref cp:the_view X vp
+E vp:placeholders ref apps_fg_view_view_page I85 vp
+E vp:placeholders ref apps_fg_view_view_model_json I75 vp
+E vp:offline_page sim de:r8 I95 vp
+E vp:edge_layers ref br:never_fail_silently I85 vp
+E vp:edge_layers ref de:r4 I75 vp
+E vp:colour_modes ref br:patch_id I75 vp
+E vp:picking ref ar:source_ref I85 vp
+E vp:picking rel ar:browser_draws I65 vp
+E vp:report_panel ref s1:inspect_tool I85 vp
+E vp:report_panel ref ta:p1_11 I85 vp
+E vp:report_panel ref de:r6 I75 vp
+E vp:box_caveats sim de:r5 I95 vp
+E vp:tolerance_table ref ar:file_tolerance I85 vp
+E vp:tolerance_table ref de:n11 I85 vp
+E vp:not_converted ref s1:entity_groups I85 vp
+E vp:not_converted ref br:never_fail_silently I85 vp
+E vp:not_converted ref de:s8 I75 vp
+E vp:check_hooks rel apps_fg_view_viewstats I75 vp
+E vp:link_hash rel vp:picking X vp
+
+# the root CMake file
+G ref X cm cm: cm:one_library cm:options cm:version_defs cm:bench_before_tests
+G ref X cm cm:one_library src_version src_core_vec src_core_diagnostic src_core_job src_core_json src_brep_model src_brep_check src_brep_tessellate src_io_source src_io_importer src_io_report src_step_part21 src_step_schema_cpp_src_step_schema src_step_reader src_step_reader_units src_step_reader_geometry src_step_reader_topology src_step_reader_assembly src_api_engine
+E cm:one_library ref ar:layers_modules I85 cm
+E cm:one_library sim de:s2 I85 cm
+E cm:one_library ref cmt:layering_test X cm
+E cm:options ref m0:compiler_settings I85 cm
+E cm:options ref de:t1 I85 cm
+E cm:version_defs ref include_fieldgeom_version I85 cm
+E cm:version_defs ref src_version I85 cm
+E cm:bench_before_tests ref cmb:harness_library X cm
+G ref X cm cm: cma: cmb: cmt:
+
+# apps
+G ref X cma cma: cma:embed_page cma:cli_library cma:fg_exe
+E cma:embed_page ref vp: X cma
+E cma:embed_page ref de:r8 I75 cma
+E cma:embed_page ref cp:the_view I85 cma
+G ref X cma cma:cli_library apps_fg_cli_cpp_apps_fg_cli apps_fg_view_cpp_apps_fg_view tests_cli_test
+E cma:cli_library ref ar:mod_cli I85 cma
+E cma:cli_library ref de:s5 I75 cma
+E cma:fg_exe ref apps_fg_main X cma
+
+# bench
+G ref X cmb cmb: cmb:harness_library cmb:records_build cmb:empty_harness_test
+G ref X cmb cmb:harness_library bench_harness_cpp_bench_harness tests_bench_harness_test
+E cmb:harness_library sim de:t5 I85 cmb
+E cmb:harness_library ref m0:bench_contract I85 cmb
+E cmb:records_build ref m0:bench_contract I75 cmb
+E cmb:empty_harness_test ref bench_main I85 cmb
+E cmb:empty_harness_test ref m0:criteria I75 cmb
+
+# tests
+G ref X cmt cmt: cmt:googletest_fetch cmt:test_sources cmt:samples_dir cmt:layering_test cmt:inspect_tests cmt:discovered
+E cmt:googletest_fetch sim de:t3 I95 cmt
+E cmt:googletest_fetch ref de:t9 X cmt
+E cmt:googletest_fetch ref de:googletest I95 cmt
+G ref X cmt cmt:test_sources tests_smoke_test tests_core_test tests_part21_test tests_reader_test tests_reader_fuzz_test tests_real_files_test tests_spline_test tests_api_test tests_report_test tests_cli_test
+E cmt:samples_dir ref tests_real_files_test I85 cmt
+E cmt:samples_dir ref s1:c12 I75 cmt
+E cmt:samples_dir ref tp:rule_test_data I75 cmt
+E cmt:layering_test ref ar:layers_modules X cmt
+E cmt:layering_test ref ar:module_rules I85 cmt
+E cmt:inspect_tests sim s1:c09 I95 cmt
+E cmt:inspect_tests ref de:r6 I95 cmt
+E cmt:inspect_tests ref ta:p1_11 I85 cmt
+E cmt:inspect_tests ref apps_fg_main I75 cmt
+E cmt:discovered ref tp:tiers I75 cmt
+
+# the archived briefs
+G ref X b1 b1: b1:original_scope b1:milestones b1:m1_cusp b1:kill_criterion b1:step_out_of_scope b1:cad_question b1:priority_reading
+E b1:milestones ref m0:scope I85 b1
+E b1:milestones rel br:phase3 I85 b1
+E b1:m1_cusp sim br:c1 I95 b1
+E b1:m1_cusp sim sc:cusp_test I95 b1
+E b1:m1_cusp sim br:cusp_height I95 b1
+E b1:kill_criterion sim br:gate_g1 I95 b1
+E b1:step_out_of_scope rel br:own_step_reader I85 b1
+E b1:cad_question rel de:u1 I95 b1
+E b1:priority_reading ref rl: I85 b1
+E b1:original_scope rel br:end_goal I75 b1
+G ref X b2 b2: b2:draft_scope b2:sample_request b2:ui_default b2:phases b2:p4_viewer b2:phase_reading
+E b2:draft_scope sim br:first_deliverable I95 b2
+E b2:sample_request rel oq:a1 I85 b2
+E b2:ui_default rel de:u9 I95 b2
+E b2:ui_default rel ar:web_stack I85 b2
+G sim I95 b2 b2:phases br:phase1 br:phase2 br:phase3 br:phase4
+E b2:p4_viewer sim br:p4 I95 b2
+E b2:p4_viewer rel cp:step3 I75 b2
+E b2:p4_viewer rel cp:deferred I75 b2
+E b2:phase_reading ref rl: I85 b2
+E b2:phase_reading sim br:reference_documents I85 b2
+G ref I95 cl cl: b1: b2:
+E b2: rel b1: I85 b2
+
+H cmt:build_and_tests | How the build is wired: one library, the command library, the harness library, GoogleTest and the CMake-script tests | form | X | cm:one_library cma:cli_library cmb:harness_library cmt:googletest_fetch cmt:layering_test cmt:inspect_tests
+H vp:view_page_parts | The page of fg view: offline data blocks, two edge layers, colour modes, picking and the report panel | form | X | vp:offline_page vp:edge_layers vp:colour_modes vp:picking vp:report_panel
+H b2:brief_lineage | The brief's lineage: version 1, the step-first draft, version 2 | participate_in | I85 | b1: b2: br:

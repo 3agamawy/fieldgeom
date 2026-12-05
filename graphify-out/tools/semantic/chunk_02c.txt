@@ -1,0 +1,110 @@
+# Chunk 2, part c: ARCHITECTURE.md sections 12 to 16 (lines 961 to 1416)
+N ar:engine_api | Engine API (section 12): what product-ready from day one means in code | c | @L965
+N ar:facade | The facade: Engine and Project; one facade with three faces, no global state, versioned | r | @L971 | A feature that exists in one face exists in all three, because there is one implementation
+N ar:jobs | Jobs: anything longer than a frame runs as a cancellable job with progress; JobContext lives in core | c | @L1013 | The engine never blocks its caller, and a cancelled job publishes nothing
+N ar:job_determinism | Results of a job do not depend on scheduling or on the number of threads | r | @L1041
+N ar:commands | Commands, revisions, undo and redo: every change is a command that produces a new immutable revision | r | @L1047 | Undo is moving the head back one revision, so there are no inverse operations to get wrong
+N ar:project_model | Project model (section 12.4): Project, Part, Assembly, Resources, Graph now; Stock, Setup, Tool, Operation, Toolpath, Post later | c | @L1072
+N ar:project_file | A project is saved as canonical JSON plus resources named by content hash | c | @L1091
+N ar:importers | Importers, exporters and diagnostics (section 12.5): Importer, Diagnostic, ImportResult | c | @L1099
+N ar:stl_importer | STL is the second importer (P4): a triangle mesh is a face set of planar faces | c | @L1128
+N ar:never_silent | Never fail silently is enforced by construction: an importer produces data or a Diagnostic for every entity | r | @L1130
+N ar:service_interface | Service interface (section 12.6): versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash | c | @L1138
+N ar:web_app | The web application (section 13) | c | @L1156
+N ar:web_stack | Proposed web stack and licences: cpp-httplib, nlohmann/json, TypeScript, Vite, React, three.js; nothing copyleft | c | @L1158
+N ar:cpp_service_choice | A C++ service, not a Python one | r | @L1192 | One executable that also serves the UI, with no Python runtime to install at a customer
+N ar:sse_choice | Server-sent events, not WebSockets | r | @L1201 | Progress flows one way, so there is one fewer protocol to secure and to proxy
+N ar:browser_draws | The browser draws and does not compute geometry: picking and probing are ray casts in the engine | r | @L1208 | What the user reads off is the engine's certified answer, at any zoom
+N ar:large_models | Large models: one mesh per part, coarse first and refined as jobs, binary transfer by content hash | c | @L1223
+N ar:file_privacy | Where customer CAD files are stored: in Phase 1 nothing leaves the machine; loopback only, with a random token | c | @L1237
+N ar:gpu_location | Where the GPU runs for customers (not decided): workstation, hosted, customer server, WebGPU | c | @L1252
+N ar:product_readiness | Product readiness (section 14): how each part of the Phase 4 product fits the core without redesign | c | @L1271
+N ar:serialization | Serialization: one canonical JSON document that always produces the same bytes | c | @L1289
+N ar:mass_properties | Mass properties as enclosures computed from ranges | c | @L1301
+N ar:mesh_extraction | Mesh extraction: dual contouring over boundary cells, with a patch id on every triangle | c | @L1306
+N ar:toolpath_format | Controller-neutral toolpath format: moves with the tool axis as a direction; arcs stay arcs | c | @L1319
+N ar:post_processors | Post-processors: one per target controller behind one interface; the G-code reader is the inverse | c | @L1334
+N ar:machine_models | Machine models: a chain of axes with solids that are fields; collision is query::clearance | c | @L1350
+N ar:drawing_generation | Drawing generation: views from patch-id changes, sections as 2D fields, dimensions attached by PatchId | c | @L1366
+N ar:cmm | Inspection (CMM): probe contact is a sphere cast followed by the certified distance at the contact | c | @L1373
+N ar:reading_changes | What the reading changed, and what each source contributed (section 15) | c | @L1377
+N ar:brep_to_csg_rejected | Considered and not taken: converting a B-rep to a Boolean expression | r | @L1390 | It needs extra separating surfaces and loses the exact distance
+N ar:left_open | Deliberately left open (section 16) | c | @L1411
+
+G ref X ar ar: ar:design_one_page ar:layers_modules ar:field_graph ar:face_set_leaf ar:program ar:evaluation_api ar:spatial_cache ar:sweeps ar:identity ar:queries ar:backends ar:engine_api ar:web_app ar:product_readiness ar:reading_changes ar:left_open
+G ref X ar ar:positions ar:distance_classes ar:witness_check ar:leaf_tape ar:pruning_rule ar:floating_point ar:identity ar:backends ar:face_set_leaf ar:sign_rule ar:file_tolerance ar:bound_only_faces ar:facade ar:web_stack ar:gpu_location
+G ref X ar ar:engine_api ar:facade ar:jobs ar:commands ar:project_model ar:importers ar:service_interface
+E ar:engine_api ref br:product_ready I95 ar
+E ar:engine_api ref ar:mod_api I95 ar
+E ar:facade sim de:s5 I95 ar
+E ar:facade ref br:versioned_api I95 ar
+E ar:facade ref br:determinism I85 ar
+E include_fieldgeom_api_engine_engine impl ar:facade X ar
+E include_fieldgeom_api_engine_apiversion impl ar:facade X ar
+E ar:jobs ref br:cancellable_jobs I95 ar
+E ar:jobs ref ar:job_determinism X ar
+E ar:jobs sim de:r7 I85 ar
+E include_fieldgeom_api_engine_importjob impl ar:jobs I95 ar
+E include_fieldgeom_api_engine_jobprogress impl ar:jobs X ar
+E include_fieldgeom_core_job_jobcontext impl ar:jobs X ar
+E ar:commands sim de:s6 I95 ar
+E ar:commands ref br:commands_undo I95 ar
+E ar:commands ref ar:graph_value X ar
+E ar:project_model ref br:project_model I95 ar
+E ar:project_model ref ar:project_file X ar
+E ar:project_model ref pr:data_model X ar
+E ar:project_model ref ar:mod_project I95 ar
+E ar:project_file ref ar:resource_by_hash I95 ar
+E ar:importers ref br:plugins I95 ar
+E ar:importers ref ar:never_silent X ar
+E ar:importers ref ar:stl_importer X ar
+E ar:importers ref ar:mod_io I95 ar
+E include_fieldgeom_io_importer_importer impl ar:importers X ar
+E include_fieldgeom_io_importer_importresult impl ar:importers X ar
+E include_fieldgeom_core_diagnostic_diagnostic impl ar:importers X ar
+E src_step_reader_stepimporter impl ar:importers I95 ar
+E ar:never_silent sim de:s8 I95 ar
+E ar:never_silent ref br:never_fail_silently I95 ar
+E include_fieldgeom_io_importer_censusentry impl ar:never_silent I85 ar
+E ar:stl_importer ref br:p4 X ar
+E ar:service_interface ref ar:mod_service I95 ar
+E ar:service_interface ref br:p4 I85 ar
+E ar:service_interface ref ar:jobs X ar
+G ref X ar ar:web_app ar:web_stack ar:browser_draws ar:large_models ar:file_privacy ar:gpu_location
+E ar:web_app ref br:web_platform I95 ar
+E ar:web_stack sim de:t11 I95 ar
+E ar:web_stack ref ar:cpp_service_choice X ar
+E ar:web_stack ref ar:sse_choice X ar
+G ref I95 ar ar:web_stack de:mongoose_excluded de:t12 de:cpp_httplib de:nlohmann_json de:browser_ui_stack
+E ar:web_stack ref oq:b2 I85 ar
+E ar:browser_draws ref ar:queries X ar
+E ar:browser_draws ref ar:module_rules I85 ar
+E ar:large_models ref br:p6 X ar
+E ar:file_privacy ref ar:gpu_location X ar
+E ar:gpu_location sim oq:c1 I95 ar
+E ar:gpu_location ref br:gpu_location_open I95 ar
+E ar:gpu_location ref br:gate1 X ar
+E ar:gpu_location ref ar:backends X ar
+G ref X ar ar:product_readiness ar:project_model ar:commands ar:serialization ar:identity ar:mass_properties ar:mesh_extraction ar:toolpath_format ar:post_processors ar:machine_models ar:drawing_generation ar:cmm pr:
+E ar:serialization ref br:field_graph_design_model I85 ar
+E ar:serialization ref ar:resource_by_hash X ar
+E ar:mass_properties ref ar:ranges X ar
+E ar:mass_properties ref br:m7 X ar
+G ref X ar ar:mesh_extraction br:p4 br:m7 ar:identity
+E ar:toolpath_format ref br:c3 X ar
+E ar:toolpath_format sim pr:hook_c3 I85 ar
+G ref X ar ar:post_processors br:mazak_target br:q3 br:c3
+E ar:machine_models ref ar:queries X ar
+E ar:machine_models ref pr:q2_5 I85 ar
+E ar:drawing_generation ref br:q4 I85 ar
+E ar:drawing_generation ref ar:identity X ar
+E ar:cmm ref br:q5 I85 ar
+E ar:cmm ref ar:queries X ar
+G ref X ar ar:reading_changes ar:brep_to_csg_rejected ar:sign_rule ar:in_trim_test ar:pruning_rule ar:per_cell_face_list ar:freeform_faces
+E ar:brep_to_csg_rejected rel ar:face_set_leaf I95 ar
+G ref X ar ar:left_open oq: oq:c1 oq:a2 oq:a3 oq:c5 oq:c3
+G ref I85 ar ar:left_open de:u6 de:u11 de:u12
+
+H ar:certified_distance_chain | How a certified distance is produced: exact leaves, the witness check, the tolerance term and outward-rounded intervals | participate_in | I85 | ar:face_set_leaf ar:witness_check ar:file_tolerance ar:floating_point ar:status_promises
+H ar:value_preserving_culling | The same value-preserving pruning rule at three levels: leaves, faces of a face set, moves of a stock | participate_in | X | ar:pruning_rule ar:per_cell_face_list ar:stock_provenance
+H ar:product_ready_mechanisms | Product-ready mechanisms: facade, jobs, commands, project model, importers | form | X | ar:facade ar:jobs ar:commands ar:project_model ar:importers

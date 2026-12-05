@@ -1,0 +1,149 @@
+---
+source_file: "docs/TASKS.md"
+type: "document"
+community: "Brief, Phases and Plan"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Brief_Phases_and_Plan
+---
+
+# docs/TASKS.md
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 102 lines
+
+Recent commits:
+
+- 2026-12-04 · `f0e0731` · fg view: a file without a solid is called "no solid", not "failed"
+- 2026-12-04 · `ade89c4` · docs: two references retrieved in a third try; four still missing
+- 2026-12-04 · `a3f2621` · docs: the user's first two STEP files read at GATE S1; they are private
+- 2026-12-03 · `5cf8622` · docs: P1 report, step 1 done, stopped at GATE S1
+- 2026-12-03 · `c5e9514` · docs: cost plan with early edge view and hard gate after step 1
+- 2026-12-03 · `a617feb` · P1.2: exchange-file parser
+- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `9f2e69c` · P1.0: verify format sources, add checked entity table
+- 2026-12-03 · `1d56650` · Update tasks, decisions and open questions for GATE 0
+- 2026-12-03 · `453721d` · Record M0 outcome and update the task list
+- and 1 earlier
+
+### Full text
+
+#### Task list
+
+Status of the work authorized by `PROJECT_BRIEF.md` (version 2, STEP first).
+Legend: `[x]` done, `[~]` in progress, `[ ]` not started, `[!]` blocked or needs the user.
+
+**Current state (2026-12-03): step 1 is done. Stopped at GATE S1 (hard).** P1 passes its twelve
+criteria (`reports/P1.md`), and `fg view` has written a page for each of the 37 public files under
+`out/view/` (start at `out/view/index.html`). Nothing of step 2 has been started, and nothing will
+be until you say explicitly to start step 2.
+
+**2026-12-04:** your first two STEP files are in `samples/step/`. Both were read without an error,
+and their views are among the pages under `out/view/` (39 files now). They are private and secret:
+the files and everything made from them stay on this computer only (`DECISIONS.md`, U16; `samples/`
+and `out/` are ignored by git). Still stopped at GATE S1.
+
+**2026-12-04, from your check of the views:** on the index page a file that holds no solid is now
+called "no solid" instead of "failed" (`DECISIONS.md`, U17). "Partly" means that the solid is
+complete and that other content of the file was reported and not converted. Neither is a failed
+test: all 184 tests pass with both compilers. Still stopped at GATE S1.
+
+**Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
+where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
+from the Phase 1 list below, `COST_PLAN.md` wins.
+
+##### Waiting on you
+
+- [!] GATE S1: look at the views, then say whether to start step 2
+- [!] B-spline edge curves before P5? (A3, now with numbers.) Open CASCADE in tests only? (A5)
+- [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
+  without an error. Still wanted: a part with freeform surfaces
+- [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
+- [!] CUDA install, needed before P3 (B1). Node.js install, needed before P4 (B2)
+
+None of these blocks P1 or P2.
+
+##### Brief section 0: first actions
+
+- [x] 0a. Brief placed and verified, earlier versions archived, `CLAUDE.md` updated
+- [x] 0b. `docs/ENVIRONMENT.md`: Node and npm are not installed. Nothing was installed
+- [x] 0c. `.gitignore` covers `docs/refs/*.pdf` and `samples/`. `samples/step/` is empty
+- [x] 0d. Reading (brief section 11): Hasegawa and Kabaldin read; Barbier and Hart retrieved and
+  read; five papers still missing after one retry (four since 2026-12-04, when Saye 2015 was
+  found); three of the eleven priority papers re-read in
+  depth, the rest reviewed through notes; nine papers added
+- [x] 0e. Documents of section 9 revised
+
+##### Brief section 9: deliverables
+
+- [x] 1. `docs/ARCHITECTURE.md`: face-set leaf, engine and app split, service, jobs, commands,
+  project model, importers, web stack, where the GPU runs, product readiness
+- [x] 2. `docs/PRODUCT_ROADMAP.md`
+- [x] 3. `docs/specs/P1.md`, `docs/specs/P2.md`, `docs/specs/C1.md` (the old M1 text), test plan
+- [x] 4. `docs/TASKS.md`, `docs/DECISIONS.md`, `docs/OPEN_QUESTIONS.md`
+
+##### Phase 1: STEP in, SDF engine, see it
+
+- [x] P0. Repository, build, test runner, benchmark harness (was M0)
+- [x] P1. STEP reader (`specs/P1.md`). Report: `reports/P1.md`
+  - [x] P1.0 Verify the public format sources and the terms of public sample files. Entity table
+    checked against four public schema files: 135 entities, no mismatch
+  - [x] P1.1 Core additions (vectors, frames, diagnostics, job context), B-rep data model, byte
+    sources. The importer interface itself comes with the reader (P1.6)
+  - [x] P1.2 Exchange-file parser, tests first
+  - [x] P1.3 Damaged-input and random-corruption tests
+  - [x] P1.4 Test-file generator and the generated models (38 files)
+  - [x] P1.5 Units and contexts
+  - [x] P1.6 Geometry and topology into `brep::Model`. B-spline edge curves are read as data for
+    drawing and measuring. B-spline surfaces wait for P5
+  - [x] P1.7 Validation and measured tolerance
+  - [x] P1.8 Assemblies
+  - [x] P1.9 Census, accounting, diagnostics
+  - [x] P1.10 Engine facade, importer registry, import as a job
+  - [x] P1.11 `fg inspect` and its stored reports, with bounding boxes in mm
+  - [x] P1.12 Real files: the 37 public files and, since 2026-12-04, two of yours
+  - [x] P1.13 `fg view`: 3D edge outline beside the inspect report (`COST_PLAN.md`, "The view")
+- [!] GATE S1 (hard). You check the views and `samples/step/`. Step 2 starts only when you say so
+- [ ] P2. B-rep to field, CPU float64 reference (`specs/P2.md`), slimmed per `COST_PLAN.md`, with
+  the slice layers of the view
+- [!] P3. GPU evaluation. Needs the CUDA install approved first
+- [!] P4. Upload and viewer. Needs the Node.js install approved first
+- [ ] P5. Freeform faces
+- [ ] P6. Hardening on real files
+- [ ] GATE 1. Stop for your review of Phase 1
+
+##### Phase 2: cuts (only after you approve Phase 1)
+
+- [ ] C1. Cusp test and sweep tests (`specs/C1.md`). Criteria confirmed with you first
+- [ ] C2. Guaranteed culling for sweeps, 500,000-move workload
+- [ ] C3. Cut playback, 3-axis and 3+2
+- [ ] C4. Simple toolpath generators
+- [ ] Gate G1. Thesis check
+
+##### Phase 3: deeper engine
+
+- [ ] M4. Continuous 5-axis swept volumes
+- [ ] M5. Curve tracing and 3D constant engagement
+- [ ] M6. Accessibility and sequencing
+- [ ] M7. CAD modeling layer
+
+##### Phase 4: the product
+
+Plan only, in `docs/PRODUCT_ROADMAP.md`, until you approve it after Phase 3.
+<!-- context:end -->
+
+## Connections
+- [[CLAUDE]] - `references` [EXTRACTED]
+- [[Current state step 1 is done, stopped at GATE S1]] - `references` [EXTRACTED]
+- [[Phase 1 STEP in, SDF engine, see it]] - `references` [EXTRACTED]
+- [[Phase 2 cuts (only after Phase 1 is approved)]] - `references` [EXTRACTED]
+- [[Phase 3 deeper engine]] - `references` [EXTRACTED]
+- [[Phase 4 the CADCAM product, built last]] - `references` [EXTRACTED]
+- [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
+- [[docsCOST_PLAN]] - `references` [EXTRACTED]
+- [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Brief_Phases_and_Plan

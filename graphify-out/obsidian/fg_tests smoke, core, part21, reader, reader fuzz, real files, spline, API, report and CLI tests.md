@@ -1,0 +1,48 @@
+---
+source_file: "tests/CMakeLists.txt"
+type: "concept"
+community: "Reader and CLI Tests"
+location: "L14"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Reader_and_CLI_Tests
+---
+
+# fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:14-25](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:14)
+
+```cmake
+add_executable(
+  fg_tests
+  smoke_test.cpp
+  core_test.cpp
+  part21_test.cpp
+  reader_test.cpp
+  reader_fuzz_test.cpp
+  real_files_test.cpp
+  spline_test.cpp
+  api_test.cpp
+  report_test.cpp
+  cli_test.cpp)
+```
+<!-- context:end -->
+
+## Connections
+- [[api_test.cpp]] - `references` [EXTRACTED]
+- [[cli_test.cpp]] - `references` [EXTRACTED]
+- [[core_test.cpp]] - `references` [EXTRACTED]
+- [[part21_test.cpp]] - `references` [EXTRACTED]
+- [[reader_fuzz_test.cpp]] - `references` [EXTRACTED]
+- [[reader_test.cpp]] - `references` [EXTRACTED]
+- [[real_files_test.cpp]] - `references` [EXTRACTED]
+- [[report_test.cpp]] - `references` [EXTRACTED]
+- [[smoke_test.cpp]] - `references` [EXTRACTED]
+- [[spline_test.cpp]] - `references` [EXTRACTED]
+- [[testsCMakeLists.txt]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Reader_and_CLI_Tests

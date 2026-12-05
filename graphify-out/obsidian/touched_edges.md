@@ -1,0 +1,27 @@
+---
+source_file: "src/brep/check.cpp"
+type: "code"
+community: "Topology Scratch State"
+location: "L32"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Topology_Scratch_State
+---
+
+# touched_edges
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[check.cpp]] · [src/brep/check.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:32)
+
+```cpp
+  std::vector<std::uint32_t> touched_edges;
+```
+<!-- context:end -->
+
+## Connections
+- [[Scratch]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State

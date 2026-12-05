@@ -1,0 +1,36 @@
+---
+source_file: "src/brep/tessellate.cpp"
+type: "code"
+community: "Edge Tessellation"
+location: "L15"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Edge_Tessellation
+---
+
+# usable()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:15)
+
+```cpp
+bool usable(const BSplineCurve& c) {
+  return c.degree >= 1 && c.degree <= kMaxDegree && c.points.size() > c.degree &&
+         c.knots.size() == c.points.size() + c.degree + 1 &&
+         (c.weights.empty() || c.weights.size() == c.points.size());
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[edge_polyline()]] - `calls` [EXTRACTED]
+- [[is_closed()]] - `calls` [EXTRACTED]
+- [[parameter_of()]] - `calls` [EXTRACTED]
+- [[point_at()]] - `calls` [EXTRACTED]
+- [[tessellate.cpp]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

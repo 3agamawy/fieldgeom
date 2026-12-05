@@ -1,0 +1,53 @@
+---
+source_file: "include/fieldgeom/core/vec.h"
+type: "code"
+community: "Vectors and Frames"
+location: "L34"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Vectors_and_Frames
+---
+
+# Frame3
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::Frame3` · in [[vec.h]] · [include/fieldgeom/core/vec.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:34)
+
+```cpp
+// A right-handed orthonormal frame. It doubles as a rigid transform: the motion that carries the
+// world frame onto this frame, p -> origin + p.x * x + p.y * y + p.z * z.
+struct Frame3 {
+  Vec3 origin{};
+  Vec3 x{1.0, 0.0, 0.0};
+  Vec3 y{0.0, 1.0, 0.0};
+  Vec3 z{0.0, 0.0, 1.0};
+  friend constexpr bool operator==(const Frame3&, const Frame3&) = default;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[Arc]] - `references` [EXTRACTED]
+- [[Curve]] - `references` [EXTRACTED]
+- [[Readerframe()]] - `references` [EXTRACTED]
+- [[Readerplacement_frame()]] - `references` [EXTRACTED]
+- [[Surface]] - `references` [EXTRACTED]
+- [[TEST()_6]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[compose()]] - `references` [EXTRACTED]
+- [[inverse()_1]] - `references` [EXTRACTED]
+- [[make_frame()_1]] - `references` [EXTRACTED]
+- [[origin_1]] - `defines` [EXTRACTED]
+- [[orthonormality_error()]] - `references` [EXTRACTED]
+- [[rotate()]] - `references` [EXTRACTED]
+- [[to_local()]] - `references` [EXTRACTED]
+- [[to_world()]] - `references` [EXTRACTED]
+- [[vec.h]] - `contains` [EXTRACTED]
+- [[x]] - `defines` [EXTRACTED]
+- [[y]] - `defines` [EXTRACTED]
+- [[z]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Vectors_and_Frames

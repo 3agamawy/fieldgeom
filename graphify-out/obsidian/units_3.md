@@ -1,0 +1,27 @@
+---
+source_file: "src/step/reader_impl.h"
+type: "code"
+community: "Units Context"
+location: "L69"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Units_Context
+---
+
+# units
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[reader_impl.h]] · [src/step/reader_impl.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:69)
+
+```cpp
+    io::Units units;
+```
+<!-- context:end -->
+
+## Connections
+- [[Context_1]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Units_Context

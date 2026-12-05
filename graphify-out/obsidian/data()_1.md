@@ -1,0 +1,31 @@
+---
+source_file: "tests/api_test.cpp"
+type: "code"
+community: "API Tests"
+location: "L23"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/API_Tests
+---
+
+# data()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[api_test.cpp]] · [tests/api_test.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:23)
+
+```cpp
+std::string data(const std::string& name) {
+  return std::string(FG_TEST_DATA_DIR) + "/step/" + name;
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[api_test.cpp]] - `contains` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/API_Tests

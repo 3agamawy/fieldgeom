@@ -1,0 +1,27 @@
+---
+source_file: "src/step/reader_impl.h"
+type: "code"
+community: "Reader Core"
+location: "L235"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Reader_Core
+---
+
+# reps_
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[reader_impl.h]] · [src/step/reader_impl.h:235](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:235)
+
+```cpp
+  std::vector<RepInfo> reps_;
+```
+<!-- context:end -->
+
+## Connections
+- [[Reader]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Reader_Core

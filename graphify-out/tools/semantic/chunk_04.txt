@@ -1,0 +1,274 @@
+# Chunk 4: README, the reading list, the missing papers, the references page
+F rd README.md 257
+F rl docs/refs/READING_LIST.md 1353
+F ms docs/refs/MISSING.md 40
+F rr research/references/README.md 84
+
+# ---- README.md
+N rd:what_it_is | fieldgeom: a GPU-native, field-based geometry engine, and in the long run a CAD/CAM product | c | @L3
+N rd:status | Status: early development; P1 and fg are done; the engine does not produce a field yet | c | @L13
+N rd:interactives | Why fields, and why on the GPU: seven interactives (modelled, not measured) | c | @L17
+N rd:step1_done | Step 1 done: fg inspect, fg view and the engine API | c | @L88
+N rd:measured | Measured in December 2026: 184 tests pass on both compilers; 37 public files load with 0 errors and 2,606 warnings | c | @L103
+N rd:face_set_next | Where the imported solid goes next: the face-set leaf and its BVH (not built yet) | c | @L110
+N rd:design_principles | Design principles | c | @L128
+N rd:build_plan | Phase 1 build plan in the current order (steps 1 to 4, Gate S1) | c | @L145
+N rd:all_phases | All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5) | c | @L163
+N rd:building | Building on Windows with tools/build.ps1 | c | @L210
+N rd:trying_it | Trying it: fg inspect and fg view on a generated test model; exit codes 0, 2 and 1 | c | @L224
+N rd:repo_layout | Repository layout | c | @L237
+G ref X rd rd: rd:what_it_is rd:status rd:interactives rd:step1_done rd:face_set_next rd:design_principles rd:build_plan rd:all_phases rd:building rd:trying_it rd:repo_layout
+G ref X rd rd:interactives iw02: iw05: iw06: iw10: iw07: iw08: iw11: iwix:
+G ref X rd rd:interactives im_plate2d: im_plate3d: im_cpugpu: im_twochip: im_pipeline: im_brepfield: im_stack:
+G ref X rd rd:face_set_next iw03: iw04: im_faceset: im_bvh: br:face_set_leaf ar:face_hierarchy
+G ref X rd rd:step1_done apps_fg_cli_inspect apps_fg_cli_view include_fieldgeom_api_engine_engine rp:
+E rd:measured ref rp:criteria_results X rd
+E rd:measured sim rp:public_files I95 rd
+E rd:status ref br:p2 X rd
+G ref I95 rd rd:design_principles br:analytic_composite_fields br:error_bound br:cpu_reference br:own_step_reader br:patch_id br:product_ready br:sign_convention
+E rd:build_plan ref cp: X rd
+E rd:build_plan sim cp:step1 I85 rd
+E rd:all_phases ref pr: X rd
+G ref X rd rd:all_phases br:phase1 br:phase2 br:phase3 br:phase4
+E rd:building ref tools_build X rd
+E rd:building ref en: X rd
+E rd:trying_it ref apps_fg_main I85 rd
+E rd:trying_it ref tools_gen_step_fixtures I75 rd
+G ref X rd rd:repo_layout rr: iwrd: ar: s1: s2:
+
+# ---- READING_LIST.md
+N rl:rules | Reading-list rules: own words only, the sign convention of each paper, read status, phase it matters for | r | @L1 | No text or figures are copied from the papers
+N rl:sign_warning | Sign convention warning: several papers use positive inside | c | @L9
+N rl:second_pass | Second pass (brief version 2): what was asked and what was done | c | @L25
+N rl:priority_a | Priority A papers | c | @L47
+N rl:priority_b | Priority B papers | c | @L383
+N rl:expected_local | Papers the brief expected to be local already | c | @L888
+N rl:added_by_claude | Added by Claude (first pass) | c | @L987
+N rl:added_second_pass | Added by Claude, second pass (nine papers for the STEP-first plan) | c | @L1162
+N rl:added_after | Added after the second pass | c | @L1314
+N rl:claim_by_claim | Brief section 4, claim by claim: confirmed, confirmed in part, or narrowed | c | @L1333
+N rl:libfive_weak | libfive and nTop: no certified distance bound and no persistent identity found (weak evidence) | c | @L1057
+N rl:gpu_speedup_context | A GPU speed-up depends heavily on which GPU is used (V100 about 25x, laptop GPU under 2x, one part below 1x) | c | @L197
+N rl:equal_accuracy | Equal accuracy needs a definition before the voxel baseline is built | c | @L185
+N rl:sullivan_2012 | Sullivan et al. 2012: High Accuracy NC Milling Simulation Using Composite ADFs | p | @L49
+N rl:keeter_2020 | Keeter 2020: Massively Parallel Rendering of Complex Closed-Form Implicit Surfaces | p | @L109
+N rl:schnoes_2021 | Schnös et al. 2021: GPU accelerated voxel-based machining simulation | p | @L163
+N rl:pei_2026 | Pei 2026: Witnessed Boolean Contracts (preprint) | p | @L209
+N rl:wang_2024 | Wang et al. 2024: Implicit Swept Volume SDF | p | @L260
+N rl:sellan_2021 | Sellán, Aigerman, Jacobson 2021: Swept Volumes via Spacetime Numerical Continuation | p | @L298
+N rl:behandish_2018 | Behandish, Nelaturi, de Kleer 2018: Automated Process Planning for Hybrid Manufacturing | p | @L341
+N rl:wang_2025 | Wang et al. 2025: Swept Volume Computation with Enhanced Geometric Detail Preservation | p | @L391
+N rl:vondziegielewski_2010 | von Dziegielewski, Erbes, Schömer 2010: Conservative Swept Volume Boundary Approximation | p | @L407
+N rl:peternell_2005 | Peternell et al. 2005: Swept Volumes | p | @L424
+N rl:abdelmalek_2006 | Abdel-Malek, Blackmore, Joy 2006: Swept Volumes review | p | @L440
+N rl:snyder_1992 | Snyder 1992: Interval Analysis for Computer Graphics | p | @L456
+N rl:galin_2020 | Galin et al. 2020: Segment Tracing Using Local Lipschitz Bounds | p | @L486
+N rl:museth_2021 | Museth 2021: NanoVDB | p | @L508
+N rl:sifakis_2026 | Sifakis et al. 2026: Dynamic GPU Sparse Grids in NanoVDB | p | @L525
+N rl:kurfess_2018 | Kurfess et al. 2018: Multi-Axis Voxel-Based CNC Machining of Centrifugal Compressor Assemblies | p | @L548
+N rl:kurfess_deck | Kurfess et al.: Converting Multi-Axis Machine Tools into Subtractive 3D Printers (slide deck, not retrieved) | p | @L569
+N rl:miers_2021 | Miers et al. 2021: Voxel-Based Modeling of Transient Material Removal | p | @L574
+N rl:harabin_2022 | Harabin, Behandish 2022: Hybrid Manufacturing Process Planning for Arbitrary Part and Tool Shapes | p | @L596
+N rl:behandish_2019 | Behandish et al. 2019: Automated Process Planning for Turning | p | @L614
+N rl:harabin_2024 | Harabin et al. 2024: Deep Neural Implicit Representation of Accessibility | p | @L629
+N rl:jacso_2019 | Jacso et al. 2019: The fast constant engagement offsetting method | p | @L646
+N rl:ibaraki_2004 | Ibaraki et al. 2004: Constant Engagement Tool Path Generation for 2D End Milling | p | @L664
+N rl:dutta_2025 | Dutta et al. 2025: Implicit Neural Field-Based Process Planning for Multi-Axis Manufacturing | p | @L680
+N rl:qu_2025 | Qu et al. 2025: INF-3DP, Implicit Neural Fields for Collision-Free Multi-Axis 3D Printing | p | @L703
+N rl:shen_2025 | Shen et al. 2025: Spiral Toolpaths by Scalar Field Optimization | p | @L718
+N rl:liu_2020 | Liu et al. 2020: Optimal Path Planning for Automated Dimensional Inspection | p | @L736
+N rl:bank_2026 | Bank, Bugdayci 2026: FusionCut, B-rep cutter-workpiece engagement | p | @L756
+N rl:chen_2026 | Chen, Zheng, Zhu 2026: review of machining process-route planning | p | @L776
+N rl:vanhook_1986 | Van Hook 1986: Real-time shaded NC milling display (not retrieved) | p | @L794
+N rl:shapiro_2007 | Shapiro 2007: Semi-Analytic Geometry with R-Functions | p | @L801
+N rl:zhang_2025 | Zhang et al. 2025: B-Rep Distance Functions (BR-DF) | p | @L842
+N rl:spainhour_2026 | Spainhour, Whitlock, Weiss 2026: Spatially Accelerated Winding Numbers for Curved Geometry | p | @L857
+N rl:frisken_2000 | Frisken et al. 2000: Adaptively Sampled Distance Fields | p | @L894
+N rl:frisken_2006 | Frisken, Perry 2006: Designing with Distance Fields | p | @L910
+N rl:karakoc_2024 | Karakoç 2024: SDF toolpath generator for additive manufacturing | p | @L924
+N rl:hasegawa_2018 | Hasegawa, Rosso, Tsuzuki 2018: Interactive CNC simulation using distance fields | p | @L938
+N rl:kabaldin_2020 | Kabaldin, Shatagin 2020: AI and cyberphysical machining systems | p | @L970
+N rl:balint_2019 | Bálint, Valasek, Gergó 2019: Operations on Signed Distance Functions | p | @L995
+N rl:barbier_2025 | Barbier et al. 2025: Lipschitz Pruning of primitive-based SDFs | p | @L1011
+N rl:keeter_2018 | Keeter 2018: Implicit kernels for solid modeling (libfive talk slides) | p | @L1044
+N rl:ju_2002 | Ju et al. 2002: Dual Contouring of Hermite Data | p | @L1066
+N rl:kobbelt_2001 | Kobbelt et al. 2001: Feature Sensitive Surface Extraction from Volume Data | p | @L1083
+N rl:hart_1996 | Hart 1996: Sphere Tracing | p | @L1095
+N rl:dekkers_2004 | Dekkers et al. 2004: CSG with soft blending using Lipschitz-based implicit surfaces (not retrieved) | p | @L1124
+N rl:saye_2015 | Saye 2015: High-Order Quadrature for Implicitly Defined Surfaces and Volumes | p | @L1133
+N rl:farjana_2018 | Farjana, Han 2018: Persistent Identification of Topological Entities in CAD (not retrieved) | p | @L1147
+N rl:baerentzen_2005 | Bærentzen, Aanæs 2005: Signed Distance Computation Using the Angle Weighted Pseudonormal | p | @L1168
+N rl:bao_2025 | Bao, Shen, Wang 2025: Point Containment Queries on Trimmed Surfaces | p | @L1193
+N rl:pujol_2023 | Pujol, Chica 2023: Triangle Influence Supersets | p | @L1216
+N rl:koch_2019 | Koch et al. 2019: ABC, a big CAD model dataset | p | @L1232
+N rl:johnson_2005 | Johnson, Cohen 2005: Distance Extrema for Spline Models Using Tangent Cones | p | @L1247
+N rl:krishnamurthy_2009 | Krishnamurthy et al. 2009: NURBS modeling operations on the GPU | p | @L1261
+N rl:jacobson_2013 | Jacobson, Kavan, Sorkine-Hornung 2013: Generalized Winding Numbers | p | @L1274
+N rl:spainhour_2025 | Spainhour, Weiss 2025: Containment Queries over Trimmed NURBS via Generalized Winding Numbers | p | @L1286
+N rl:karras_2012 | Karras 2012: Maximizing Parallelism in the Construction of BVHs | p | @L1300
+N rl:barill_2018 | Barill et al. 2018: Fast Winding Numbers for Soups and Clouds | p | @L1319
+
+G ref X rl rl: rl:rules rl:sign_warning rl:second_pass rl:priority_a rl:priority_b rl:expected_local rl:added_by_claude rl:added_second_pass rl:added_after rl:claim_by_claim
+G ref X rl rl:priority_a rl:sullivan_2012 rl:keeter_2020 rl:schnoes_2021 rl:pei_2026 rl:wang_2024 rl:sellan_2021 rl:behandish_2018
+G ref X rl rl:priority_b rl:wang_2025 rl:vondziegielewski_2010 rl:peternell_2005 rl:abdelmalek_2006 rl:snyder_1992 rl:galin_2020 rl:museth_2021 rl:sifakis_2026 rl:kurfess_2018 rl:kurfess_deck rl:miers_2021 rl:harabin_2022 rl:behandish_2019 rl:harabin_2024 rl:jacso_2019 rl:ibaraki_2004 rl:dutta_2025 rl:qu_2025 rl:shen_2025 rl:liu_2020 rl:bank_2026 rl:chen_2026 rl:vanhook_1986 rl:shapiro_2007 rl:zhang_2025 rl:spainhour_2026
+G ref X rl rl:expected_local rl:frisken_2000 rl:frisken_2006 rl:karakoc_2024 rl:hasegawa_2018 rl:kabaldin_2020
+G ref X rl rl:added_by_claude rl:balint_2019 rl:barbier_2025 rl:keeter_2018 rl:ju_2002 rl:kobbelt_2001 rl:hart_1996 rl:dekkers_2004 rl:saye_2015 rl:farjana_2018
+G ref X rl rl:added_second_pass rl:baerentzen_2005 rl:bao_2025 rl:pujol_2023 rl:koch_2019 rl:johnson_2005 rl:krishnamurthy_2009 rl:jacobson_2013 rl:spainhour_2025 rl:karras_2012
+E rl:added_after ref rl:barill_2018 X rl
+E rl:rules ref br:no_copying_papers I95 rl
+E rl:sign_warning ref br:sign_convention X rl
+E rl:second_pass ref br:reference_documents X rl
+E rl:second_pass ref ar:reading_changes X rl
+E rl:claim_by_claim ref br:literature_context X rl
+E rl:libfive_weak ref oq:d3 I95 rl
+E rl:libfive_weak ref br:differentiator I85 rl
+E rl:keeter_2018 ref rl:libfive_weak X rl
+E rl:schnoes_2021 ref rl:gpu_speedup_context X rl
+E rl:schnoes_2021 ref rl:equal_accuracy X rl
+E rl:equal_accuracy rel de:u11 I85 rl
+E rl:gpu_speedup_context rel en:old_gpu_caution I85 rl
+E rl:gpu_speedup_context ref cp:step4 I85 rl
+
+# Where the brief names the papers
+G cite X br br:literature_context rl:sullivan_2012 rl:hasegawa_2018 rl:schnoes_2021 rl:kurfess_2018 rl:keeter_2020 rl:pei_2026 rl:zhang_2025 rl:spainhour_2026 rl:shapiro_2007 rl:ibaraki_2004 rl:jacso_2019 rl:dutta_2025 rl:behandish_2018 rl:harabin_2022
+G cite X br br:reference_documents rl:kurfess_deck rl:vanhook_1986 rl:barbier_2025 rl:hart_1996 rl:dekkers_2004 rl:saye_2015 rl:farjana_2018 rl:kabaldin_2020 rl:snyder_1992 rl:galin_2020 rl:balint_2019 rl:sifakis_2026 rl:museth_2021 rl:ju_2002 rl:kobbelt_2001
+E br:m6 cite rl:behandish_2018 X br
+E br:differentiator cite rl:schnoes_2021 X br
+E cp:step4 cite rl:schnoes_2021 X cp
+
+# Where the architecture uses each paper (section 15 and the sections named)
+G cite X ar ar:reading_changes rl:baerentzen_2005 rl:spainhour_2026 rl:spainhour_2025 rl:jacobson_2013 rl:bao_2025 rl:barbier_2025 rl:hart_1996 rl:pujol_2023 rl:snyder_1992 rl:shapiro_2007 rl:hasegawa_2018 rl:sullivan_2012 rl:keeter_2020 rl:pei_2026 rl:balint_2019 rl:galin_2020 rl:wang_2024 rl:sellan_2021 rl:vondziegielewski_2010 rl:schnoes_2021 rl:kurfess_2018 rl:miers_2021 rl:sifakis_2026 rl:bank_2026 rl:ju_2002 rl:kobbelt_2001
+E ar:sign_rule cite rl:baerentzen_2005 X ar @L372
+E ar:sign_fallback cite rl:jacobson_2013 X ar @L397
+E ar:sign_fallback cite rl:spainhour_2025 X ar @L398
+E ar:sign_fallback cite rl:spainhour_2026 X ar @L399
+E ar:in_trim_test cite rl:bao_2025 X ar @L361
+E ar:per_cell_face_list cite rl:pujol_2023 X ar @L481
+E ar:freeform_faces cite rl:snyder_1992 X ar @L514
+E ar:freeform_faces cite rl:johnson_2005 X ar @L518
+E ar:minrange cite rl:sullivan_2012 X ar @L592
+E ar:leaf_tape cite rl:keeter_2020 X ar @L580
+E ar:witness_check cite rl:pei_2026 X ar @L656
+E ar:certify_exact cite rl:snyder_1992 X ar @L682
+E ar:ranges cite rl:galin_2020 X ar @L697
+E ar:ranges cite rl:barbier_2025 X ar @L697
+E ar:spatial_cache cite rl:sifakis_2026 X ar @L754
+E ar:pruning_rule cite rl:keeter_2020 X ar @L765
+E ar:pruning_rule cite rl:barbier_2025 X ar @L765
+E ar:no_constant_far_field cite rl:barbier_2025 X ar @L775
+E ar:subdivision cite rl:sullivan_2012 X ar @L783
+E ar:subdivision cite rl:keeter_2020 X ar @L784
+E ar:inverted_trajectory cite rl:sullivan_2012 X ar @L843
+E ar:inverted_trajectory cite rl:wang_2025 X ar @L843
+E ar:sweep_methods cite rl:wang_2024 X ar @L848
+E ar:sweep_methods cite rl:sellan_2021 X ar @L848
+E ar:sweeps cite rl:hasegawa_2018 X ar @L854
+E ar:reimport_naming cite rl:farjana_2018 X ar @L887
+E ar:queries cite rl:hart_1996 X ar @L932
+E ar:queries cite rl:bank_2026 X ar @L938
+E ar:composition_rules cite rl:hart_1996 X ar @L201
+E ar:composition_rules cite rl:balint_2019 X ar @L206
+E ar:mass_properties cite rl:saye_2015 X ar @L1303
+E ar:mesh_extraction cite rl:ju_2002 X ar @L1306
+E ar:brep_to_csg_rejected cite rl:shapiro_2007 X ar @L1390
+E de:n10 cite rl:baerentzen_2005 X de
+E de:n14 cite rl:barbier_2025 X de
+E sc:height_search cite rl:sullivan_2012 X sc
+
+# What the reading list says each paper means for the design
+E rl:sullivan_2012 rel sc:cusp_test X rl
+E rl:sullivan_2012 rel ar:per_cell_face_list I85 rl
+E rl:keeter_2020 rel en:gpu_backend_plan X rl
+E rl:keeter_2020 rel br:interval_arithmetic X rl
+E rl:schnoes_2021 rel br:gate_g1 X rl
+E rl:pei_2026 rel ar:status_promises X rl
+E rl:wang_2024 rel ar:composition_rules X rl
+E rl:sellan_2021 rel ar:stock_provenance X rl
+E rl:behandish_2018 rel br:m6 X rl
+G rel X rl br:m4 rl:wang_2025 rl:vondziegielewski_2010 rl:peternell_2005 rl:abdelmalek_2006 rl:wang_2024 rl:sellan_2021
+E rl:snyder_1992 rel br:interval_arithmetic X rl
+E rl:snyder_1992 rel sc:height_search X rl
+E rl:galin_2020 rel ar:distance_classes X rl
+E rl:museth_2021 rel de:nanovdb X rl
+E rl:sifakis_2026 rel de:nanovdb X rl
+E rl:sifakis_2026 sim rl:museth_2021 I75 rl
+E rl:kurfess_2018 rel br:gate_g1 X rl
+E rl:kurfess_2018 rel br:m6 X rl
+E rl:kurfess_deck rel br:gate_g1 X rl
+E rl:miers_2021 rel br:c3 X rl
+G rel X rl br:m6 rl:harabin_2022 rl:behandish_2019 rl:harabin_2024 rl:chen_2026
+E rl:harabin_2022 sim rl:behandish_2018 I85 rl
+G rel X rl br:m5 rl:jacso_2019 rl:ibaraki_2004 rl:dutta_2025 rl:qu_2025 rl:shen_2025
+E rl:jacso_2019 sim rl:ibaraki_2004 I85 rl
+E rl:dutta_2025 rel br:literature_context X rl
+E rl:qu_2025 rel ar:stock_provenance X rl
+E rl:shen_2025 rel sc:height_search X rl
+E rl:liu_2020 rel br:q5 X rl
+E rl:liu_2020 rel ar:cmm I85 rl
+E rl:bank_2026 rel br:c3 X rl
+E rl:shapiro_2007 rel br:m7 X rl
+E rl:shapiro_2007 rel ar:composition_rules X rl
+E rl:zhang_2025 rel br:p2 X rl
+E rl:zhang_2025 sim br:patch_id I75 rl
+E rl:spainhour_2026 rel br:p2 X rl
+E rl:spainhour_2026 rel s1:untrusted_input I85 rl
+E rl:spainhour_2026 rel ar:import_checks X rl
+E rl:frisken_2000 rel br:adf_brick_cache X rl
+E rl:frisken_2000 rel br:p3 X rl
+E rl:frisken_2006 rel br:m7 X rl
+E rl:frisken_2006 rel br:differentiator X rl
+E rl:hasegawa_2018 rel br:c3 X rl
+E rl:hasegawa_2018 rel br:gate_g1 X rl
+E rl:hasegawa_2018 sim rl:sullivan_2012 I75 rl
+E rl:balint_2019 rel ar:offset_validation I85 rl
+E rl:barbier_2025 rel br:p3 X rl
+E rl:barbier_2025 rel br:c2 X rl
+E rl:keeter_2018 rel br:m7 X rl
+E rl:ju_2002 rel br:p4 X rl
+E rl:kobbelt_2001 rel ar:mesh_extraction X rl
+E rl:kobbelt_2001 sim rl:ju_2002 I85 rl
+E rl:hart_1996 rel ar:distance_classes X rl
+E rl:dekkers_2004 rel br:m7 X rl
+E rl:farjana_2018 rel br:q1 X rl
+E rl:farjana_2018 rel de:u12 I85 rl
+E rl:koch_2019 rel br:p6 X rl
+E rl:koch_2019 rel br:sample_licence_rule I85 rl
+E rl:krishnamurthy_2009 rel br:p5 X rl
+E rl:karras_2012 rel br:p3 X rl
+E rl:karras_2012 rel ar:face_hierarchy I85 rl
+E rl:barill_2018 rel ar:sign_fallback I65 rl
+E rl:barill_2018 sim rl:spainhour_2026 I75 rl
+E rl:jacobson_2013 sim rl:spainhour_2025 I85 rl
+E rl:spainhour_2025 rel rl:spainhour_2026 X rl
+E rl:bao_2025 rel ar:delta_argument X rl
+E rl:pei_2026 sim de:n9 I55 rl
+E rl:karakoc_2024 rel rl:shen_2025 I55 rl
+E rl:kabaldin_2020 rel br:out_of_scope I75 rl
+
+# ---- MISSING.md
+N ms:still_missing | Four reference documents are still missing on 2026-12-04; none blocks a Phase 1 or Phase 2 decision | c | @L9
+N ms:resolved | Resolved since the first pass: Hasegawa, Kabaldin, Barbier, Hart, Saye | c | @L13
+N ms:browser_only | Three of the four are free to read and refuse only automated clients; Dekkers is paywalled | c | @L27
+N ms:krishnamurthy_2011 | A 2011 paper on GPU minimum distance and clearance queries (no open copy found) | p | @L40
+G ref X ms ms: ms:still_missing ms:resolved ms:browser_only ms:krishnamurthy_2011
+G ref X ms ms:still_missing rl:kurfess_deck rl:vanhook_1986 rl:dekkers_2004 rl:farjana_2018
+G ref X ms ms:resolved rl:hasegawa_2018 rl:kabaldin_2020 rl:barbier_2025 rl:hart_1996 rl:saye_2015
+E ms: ref br:download_rules X ms
+E ms:still_missing sim oq:d2 I95 ms
+E ms:krishnamurthy_2011 rel rl:krishnamurthy_2009 X ms
+E ms: ref rl:barill_2018 X ms
+E rl: ref ms: X rl
+
+# ---- research/references/README.md
+N rr:obtained | Obtained: 53 documents, sorted by first author, each title linked to where it can be read | c | @L16
+N rr:not_obtained | Not obtained yet: four documents | c | @L77
+N rr:pdfs_local | The PDF files stay on the project's computer and git ignores them | r | @L6
+G ref X rr rr: rr:obtained rr:not_obtained rr:pdfs_local rl: ms: tools_fetch_refs
+G ref X rr rr:obtained rl:abdelmalek_2006 rl:baerentzen_2005 rl:balint_2019 rl:bank_2026 rl:bao_2025 rl:barbier_2025 rl:barill_2018 rl:behandish_2018 rl:behandish_2019 rl:chen_2026 rl:dutta_2025 rl:frisken_2000 rl:frisken_2006 rl:galin_2020 rl:harabin_2022 rl:harabin_2024 rl:hart_1996 rl:hasegawa_2018 rl:ibaraki_2004 rl:jacobson_2013 rl:jacso_2019 rl:johnson_2005 rl:ju_2002 rl:kabaldin_2020 rl:karakoc_2024 rl:karras_2012 rl:keeter_2020 rl:keeter_2018 rl:kobbelt_2001 rl:koch_2019 rl:krishnamurthy_2009 rl:kurfess_2018 rl:liu_2020 rl:miers_2021 rl:museth_2021 rl:pei_2026 rl:peternell_2005 rl:pujol_2023 rl:qu_2025 rl:saye_2015 rl:schnoes_2021 rl:sellan_2021 rl:shapiro_2007 rl:shen_2025 rl:sifakis_2026 rl:snyder_1992 rl:spainhour_2025 rl:spainhour_2026 rl:sullivan_2012 rl:vondziegielewski_2010 rl:wang_2024 rl:wang_2025 rl:zhang_2025
+G ref X rr rr:not_obtained rl:dekkers_2004 rl:farjana_2018 rl:kurfess_deck rl:vanhook_1986
+E rr:pdfs_local ref br:no_copying_papers I85 rr
+E rr:pdfs_local ref br:download_rules I75 rr
+
+H rl:sign_and_containment | Sign and containment of an imported solid: pseudo-normals first, ray parity and winding numbers as checks | participate_in | X | rl:baerentzen_2005 rl:bao_2025 rl:jacobson_2013 rl:spainhour_2025 rl:spainhour_2026 ar:sign_rule
+H rl:voxel_baselines | The voxel and sampled-field baselines that gate G1 compares against | participate_in | X | rl:schnoes_2021 rl:kurfess_2018 rl:miers_2021 rl:hasegawa_2018 br:gate_g1
+H rl:parc_planning | Feature-free process planning (PARC), the baseline for M6 | participate_in | X | rl:behandish_2018 rl:behandish_2019 rl:harabin_2022 rl:harabin_2024 br:m6

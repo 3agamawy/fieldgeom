@@ -1,0 +1,36 @@
+---
+source_file: "tests/CMakeLists.txt"
+type: "concept"
+community: "Core Headers and Tests"
+location: "L34"
+tags:
+  - graphify/concept
+  - graphify/INFERRED
+  - community/Core_Headers_and_Tests
+---
+
+# The tests are told where samples/ and the test data live
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:34-40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:34)
+
+```cmake
+          FG_SAMPLES_DIR="${PROJECT_SOURCE_DIR}/samples"
+          FG_TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data")
+fg_set_compiler_flags(fg_tests)
+if(TARGET fg_bench_harness)
+  target_sources(fg_tests PRIVATE bench_harness_test.cpp)
+  target_link_libraries(fg_tests PRIVATE fg_bench_harness)
+endif()
+```
+<!-- context:end -->
+
+## Connections
+- [[P1 criterion 12 every real file under samples loads]] - `references` [INFERRED]
+- [[Rule 6 generated STEP files are committed; files from elsewhere stay in samples and their tests are skipped when absent]] - `references` [INFERRED]
+- [[real_files_test.cpp]] - `references` [INFERRED]
+- [[testsCMakeLists.txt]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/INFERRED #community/Core_Headers_and_Tests

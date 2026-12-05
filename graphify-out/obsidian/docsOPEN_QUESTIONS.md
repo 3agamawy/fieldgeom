@@ -1,0 +1,215 @@
+---
+source_file: "docs/OPEN_QUESTIONS.md"
+type: "document"
+community: "Open Questions and Later Items"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Open_Questions_and_Later_Items
+---
+
+# docs/OPEN_QUESTIONS.md
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 162 lines
+
+Recent commits:
+
+- 2026-12-04 · `ade89c4` · docs: two references retrieved in a third try; four still missing
+- 2026-12-04 · `a3f2621` · docs: the user's first two STEP files read at GATE S1; they are private
+- 2026-12-03 · `5cf8622` · docs: P1 report, step 1 done, stopped at GATE S1
+- 2026-12-03 · `9f2e69c` · P1.0: verify format sources, add checked entity table
+- 2026-12-03 · `1d56650` · Update tasks, decisions and open questions for GATE 0
+- 2026-12-03 · `453721d` · Record M0 outcome and update the task list
+- 2026-12-03 · `9d6c16e` · Add decisions and open questions
+
+### Full text
+
+#### Open questions
+
+What I need from you. Each question says what is being decided, my recommendation, and what
+changes with your answer, so "agreed" is a sufficient reply. Questions that the brief (version 2,
+section 10) answered have been removed. The decisions are recorded in `DECISIONS.md`.
+
+##### A. Affecting Phase 1 results now
+
+**A1. One more real STEP file: a part with freeform surfaces.** Three files were asked for in
+`samples/step/`. Two of yours arrived on 2026-12-04, and both were read without an error.
+
+- Still wanted: a part with freeform surfaces. Without one, P5 (freeform faces) is tested on
+  public files only.
+- What real files are for: the test files I generate prove the reader agrees with my reading of the
+  format. Only files from real CAD systems prove it agrees with them.
+- Your files are private and secret (`DECISIONS.md`, U16). They stay on this computer only:
+  `samples/` is ignored by git, and nothing about the parts is written into this repository.
+
+**A2. Which CAD systems and STEP exporters do your customers use?** Systems differ in how they
+write seams, units, assemblies and tolerances, and in which STEP flavour they export (AP203, AP214
+or AP242).
+
+- What your answer changes: which variants get tested first, and which public sample sets I look
+  for.
+- The sample files answer most of it. Each STEP file names the system that wrote it, and
+  `fg inspect` prints that. A list from you covers the systems you have no file from yet.
+- Your first two files (2026-12-04) name one system. It is not recorded here, because the files
+  are private (`DECISIONS.md`, U16). A list from you is what answers this question in the repo.
+
+**A3. Should B-spline edge curves be handled before P5?** The brief puts all B-spline geometry in
+P5. Until then a face with a B-spline edge is "bound-only" (architecture section 4.6), even when
+its surface is a plain cylinder. A hole drilled across a cylinder is the usual example.
+
+- Yes, pull edge curves forward (into P2 or P3): parts made of analytic surfaces become fully
+  exact before the viewer exists. It is a one-dimensional problem and much smaller than B-spline
+  surfaces.
+- No, keep the brief's order: less work before the viewer, and such parts show "unknown" regions
+  in P4 until P5.
+- The numbers, measured on the 37 public files on 2026-12-03 (`reports/P1.md`): 9.2% of the edges
+  are B-splines and 22 of the 37 files have some. 1,478 of 7,987 faces (18.5%) are not exact yet.
+  Only 228 of those lie on a B-spline surface: the other 1,250 (15.7% of all faces) are planes,
+  cylinders and the like that merely have a B-spline edge.
+- Recommendation now: yes. Edge curves alone would make about five in six of the not-exact faces
+  exact, and the reader already reads their data (for drawing). It is your decision at GATE S1,
+  because it adds work to step 2 or 3. I have not estimated that work yet.
+
+**A4. What your "approved" covers.** You wrote "approved" while the GATE 0 documents were being
+finished. I read it as approval of `ARCHITECTURE.md` and of the pass criteria in `specs/P1.md` and
+`specs/P2.md`, and I started P1. It does not cover anything the brief reserves for a separate ask
+(B1, B2 below, and the Phase 4 roadmap). If you meant less, tell me and I stop.
+
+**A5. An independent check against Open CASCADE, in tests only?** Raised again at GATE S1, as
+`COST_PLAN.md` asks. Today nothing but my own generator and my own eyes checks the reader: the
+generated files prove it agrees with my reading of the format, and the views of the real files look
+right, but no second program has confirmed a number in them (`reports/P1.md`).
+
+- What it would be: a test-only tool that reads the same files with Open CASCADE and compares
+  bounding boxes, volumes, face counts and, in step 2, distances at sample points. It never ships
+  and the product never links it.
+- Yes: errors of mine that look plausible get caught. Estimated at $90 to $155, mostly in step 2.
+  It changes the brief's rule "do not use OpenCascade", so it needs your explicit yes, and it means
+  installing it (LGPL with an exception, used here as a separate test tool only).
+- No: the brief stays as it is. Real files remain checked by eye and by the files you add (A1).
+- Recommendation: yes, for tests only. A reader that only its author has checked is the largest
+  risk left in P1.
+
+##### B. Needed before a later item can start
+
+**B1. CUDA Toolkit, before P3.** The brief says to ask again when P3 is next. Asking now only so
+that you can answer early.
+
+- What: CUDA 12.6 Update 1 or 2, which fits the installed driver, installed to D: or E:. A
+  multi-gigabyte download from NVIDIA. Details in `ENVIRONMENT.md`.
+- Yes: I install it when P2 is done and go straight on to P3.
+- No answer: I stop after P2 and ask again.
+
+**B2. Node.js with npm, before P4.** Needed to build and test the browser UI. Not needed to run the
+engine. Its licence has not been checked yet and will be before I ask you to approve the install.
+
+- Yes: installed when P3 is done. No answer: I stop after P3 and ask.
+
+**B3. Python packages for P2.** nanobind, NumPy and pytest go into the project's own `.venv`, as
+`ENVIRONMENT.md` has said since the first gate. Nothing system-wide. I will do this at the start of
+the bindings work unless you object.
+
+**B4. Pass criteria for P3 to P6.** The brief says both "confirm pass criteria with me before each
+item starts" and "do P1 to P6 in order without waiting for me between items".
+
+- Proposal: before each item I write its spec with criteria in plain language and commit it. I go
+  on without waiting if the criteria stay within the outline in `specs/TEST_PLAN.md`. I stop if
+  they have to depart from it. You can change any criterion at any time.
+- If you prefer to confirm each one: say so, and I stop before every item with its spec.
+
+##### C. Product questions that do not block Phase 1
+
+**C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
+
+| Option | Customer needs | Their CAD files | Cost in outline | Main drawback |
+|---|---|---|---|---|
+| A. On the customer's workstation | a supported NVIDIA card, an installer | never leave the machine | none for us to run. Support for many hardware combinations | NVIDIA only until another backend exists |
+| B. Hosted on our GPU servers | a browser | uploaded to us, stored per customer, technically visible to whoever runs the servers | GPU time, paid by us | confidentiality terms that many machining customers work under. Needs a security programme and contracts |
+| C. On a server at the customer's site | one GPU server for several seats | stay on their network | the customer buys the server. Installation and support effort for us | slower to sell and update |
+| D. In the browser's own GPU (WebGPU) | a recent browser | never leave the machine | none to run, no installer | a second GPU backend. Single precision only and no rounding control, so wider error margins |
+
+- Hosting prices, as an indication only: about $0.53 per hour for an AWS instance with one T4
+  card, about $0.80 with one L4, about $1.01 with one A10G (Linux, on demand, US East). These are
+  from third-party trackers of AWS's price list, checked in late 2026, not from AWS's own page:
+  [cloud-credits.org](https://cloud-credits.org/prices/ec2),
+  [cloudprice.net](https://cloudprice.net/aws/ec2/instances/g4dn.xlarge),
+  [opslyft.com](https://www.opslyft.com/blog/aws-gpu-pricing).
+- Not known: how many customers one GPU serves, because no job has been timed. P3 and P4 give the
+  timings that turn an hourly price into a cost per customer.
+- What your answer changes: A and C need an installer and a hardware support list. B needs
+  accounts, storage per customer and security work. D needs a second backend. A, B and C run the
+  same software.
+- Recommendation: keep all four possible, build nothing specific to any in Phase 1, decide after
+  GATE 1 with measurements.
+
+**C2. No STEP export in the product.** The brief rules out STEP export and a B-rep kernel. A design
+made in the Phase 4 CAD application can therefore leave it only as a mesh, a drawing or a toolpath.
+Local edits of imported geometry (move a face, remove a fillet) are also unavailable. Both follow
+from decisions already made. Recorded here so they are a choice and not a surprise. No action
+needed now.
+
+**C3. NanoVDB licence (the brief asked for a report before anything is built on it).** The OpenVDB
+repository, which contains NanoVDB, carries the Apache License 2.0, read from the repository on
+2026-12-03. That is permissive. Nothing is built on it. Gate G1 compares it with a hash grid, and
+the choice is yours then.
+
+**C4. The Mazak machine (for Q3, later).** Which control options the VARIAXIS 630-5X with the M640M
+has, and two or three programs that run on it today, will be needed when the post-processor is
+planned. Nothing is needed now.
+
+**C5. Matching faces between two exports of the same part.** When a customer revises a part and
+exports again, entity ids change. Whether faces can be matched by names in the file depends on the
+exporting system (question A2). I will report what your files contain after P6.
+
+##### D. What I needed and could not get
+
+**D1. The text of the ISO STEP standards.** Paywalled and not used. What was obtained instead is in
+`DECISIONS.md`, P6 to P9. What could not be obtained or verified:
+
+- The published text of the exchange-file format. A committee draft of the third edition is public
+  and its grammar is used. If the published text differs, real files would show it.
+- A recommended practice for units. None is listed at the implementor forum. Units are read as the
+  schemas define them.
+- Terms of use for the forum's test-round files found in the STEPcode repository. None are stated.
+  They are used for local reading tests only and are not redistributed.
+- Which CAD system wrote each NIST file. NIST removed that information from the files.
+- The rule for the knots of B-spline curves that are written without them (uniform, quasi-uniform
+  and Bezier forms). The public schema files name the forms and do not contain the rule. The reader
+  follows my understanding of it. 31 such curves occur in the public samples, all in one file,
+  and its view looks right.
+
+**D2. Four reference papers are still missing** (Dekkers 2004, Farjana 2018, Van Hook 1986, the
+Kurfess slide deck). Saye 2015 was found on 2026-12-04, in a third try. Farjana, Van Hook and the
+Kurfess deck are free to read but refuse automated download, so saving them from a browser is all
+that is needed. Dekkers is paywalled. **None blocks a decision in Phase 1 or Phase 2.** Dekkers and
+Farjana matter for M7. `refs/MISSING.md` has the links and file names.
+
+**D3. Review of libfive and nTop.** Still owed before any external claim of a differentiator on the
+CAD side, at the latest before M7, as the brief says.
+<!-- context:end -->
+
+## Connections
+- [[A1 one more real STEP file is wanted, a part with freeform surfaces]] - `references` [EXTRACTED]
+- [[A2 which CAD systems and STEP exporters do the customers use]] - `references` [EXTRACTED]
+- [[A3 should B-spline edge curves be handled before P5 Recommendation yes]] - `references` [EXTRACTED]
+- [[A4 what the user's approved covers]] - `references` [EXTRACTED]
+- [[A5 an independent check against Open CASCADE, in tests only Recommendation yes]] - `references` [EXTRACTED]
+- [[B1 CUDA Toolkit install, before P3]] - `references` [EXTRACTED]
+- [[B2 Node.js with npm install, before P4]] - `references` [EXTRACTED]
+- [[B3 Python packages for P2 go into the project's own .venv]] - `references` [EXTRACTED]
+- [[B4 pass criteria for P3 to P6 go on without waiting while they stay within the test plan]] - `references` [EXTRACTED]
+- [[C1 where does the GPU run for customers Four options workstation, hosted, on-site server, WebGPU]] - `references` [EXTRACTED]
+- [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - `references` [EXTRACTED]
+- [[C3 the NanoVDB licence is Apache 2.0; nothing is built on it]] - `references` [EXTRACTED]
+- [[C4 the Mazak machine control options and sample programs are needed for Q3]] - `references` [EXTRACTED]
+- [[C5 matching faces between two exports of the same part]] - `references` [EXTRACTED]
+- [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - `references` [EXTRACTED]
+- [[D2 four reference papers are still missing; none blocks a decision in Phase 1 or 2]] - `references` [EXTRACTED]
+- [[D3 the review of libfive and nTop is still owed before M7]] - `references` [EXTRACTED]
+- [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
+- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Open_Questions_and_Later_Items

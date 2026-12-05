@@ -1,0 +1,60 @@
+---
+source_file: "docs/interactives/README.md"
+type: "document"
+community: "Explainer Pages"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Explainer_Pages
+---
+
+# interactives/README.md
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [docs/interactives/README.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/interactives/README.md) · 27 lines
+
+Recent commits:
+
+- 2026-12-04 · `b0815fe` · docs: interactive explainers in the README
+
+### Full text
+
+#### Interactive explainers
+
+Eleven small interactive pages that explain why fieldgeom models with distance fields and why it
+runs them on the GPU. `index.html` shows them all on one page. Each `w*.html` is one interactive
+and needs only `shim.js` beside it.
+
+They are illustrations of the planned design, drawn with simple shapes. They do not run
+fieldgeom's code. Every timing in them is modelled from published peak specifications, and the
+values in the whole-stack comparison are typical examples. Nothing in them is a measurement.
+
+| Page | Shows |
+|---|---|
+| `w01-stack.html` | a B-rep kernel and fieldgeom, layer by layer |
+| `w02-plate-2d.html` | a plate with a hole as a B-rep and as a field, in 2D |
+| `w03-face-set.html` | how a face-set leaf answers one query |
+| `w04-bvh.html` | how a bounding volume hierarchy skips faces |
+| `w05-plate-3d.html` | the plate in 3D, with the shells of the field |
+| `w06-cpu-gpu-fields.html` | a CPU and a GPU rendering the same field |
+| `w07-brep-pipeline.html` | B-rep Booleans, tessellation and drawing, three ways |
+| `w08-brep-vs-field.html` | B-rep on the CPU against a field on the GPU, four jobs |
+| `w09-gpu-generations.html` | field jobs on five chips, on one chart |
+| `w10-two-chip-race.html` | a race between any two of those chips |
+| `w11-whole-stack.html` | one field through design, viewing, machining and inspection |
+
+The pages are served as a website from the `docs/` folder of the `main` branch (GitHub Pages),
+which is why `docs/.nojekyll` exists. The pictures in `img/` are what the top-level README shows.
+They were taken from these pages in a headless browser at their default settings.
+<!-- context:end -->
+
+## Connections
+- [[Eleven explainer pages, one line each on what it shows]] - `references` [EXTRACTED]
+- [[Repository layout]] - `references` [EXTRACTED]
+- [[Served by GitHub Pages from docs on main (docs.nojekyll)]] - `references` [EXTRACTED]
+- [[The pages are modelled illustrations, not measurements]] - `references` [EXTRACTED]
+- [[The pictures in img are what the top README shows, taken from the pages in a headless browser]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

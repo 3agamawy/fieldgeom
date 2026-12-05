@@ -1,0 +1,351 @@
+---
+source_file: "tests/core_test.cpp"
+type: "code"
+community: "fg Tool Build"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/fg_Tool_Build
+---
+
+# core_test.cpp
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [tests/core_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp) · 298 lines
+
+Recent commits:
+
+- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
+
+Opening comment:
+
+```cpp
+// Tests for the core types added in P1: vectors, frames, diagnostics, the job context, and the
+// byte sources of the io module.
+```
+
+> [!abstract]- Full source (298 lines)
+> ```cpp
+> // Tests for the core types added in P1: vectors, frames, diagnostics, the job context, and the
+> // byte sources of the io module.
+> #include <gtest/gtest.h>
+>
+> #include <cmath>
+> #include <cstdio>
+> #include <limits>
+> #include <random>
+> #include <string>
+>
+> #include "fieldgeom/brep/model.h"
+> #include "fieldgeom/core/diagnostic.h"
+> #include "fieldgeom/core/job.h"
+> #include "fieldgeom/core/vec.h"
+> #include "fieldgeom/io/source.h"
+>
+> namespace {
+>
+> using fg::Frame3;
+> using fg::Vec3;
+>
+> double uniform(std::mt19937_64& rng, double lo, double hi) {
+>   // 53 random bits: the same sequence on every compiler, unlike the standard distributions.
+>   const double u = static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
+>   return lo + (hi - lo) * u;
+> }
+>
+> Vec3 random_vec(std::mt19937_64& rng, double extent) {
+>   return {uniform(rng, -extent, extent), uniform(rng, -extent, extent),
+>           uniform(rng, -extent, extent)};
+> }
+>
+> TEST(Vec3, Arithmetic) {
+>   const Vec3 a{1.0, 2.0, 3.0};
+>   const Vec3 b{-4.0, 5.0, 0.5};
+>   EXPECT_EQ(a + b, (Vec3{-3.0, 7.0, 3.5}));
+>   EXPECT_EQ(a - b, (Vec3{5.0, -3.0, 2.5}));
+>   EXPECT_EQ(-a, (Vec3{-1.0, -2.0, -3.0}));
+>   EXPECT_EQ(2.0 * a, (Vec3{2.0, 4.0, 6.0}));
+>   EXPECT_EQ(a * 2.0, 2.0 * a);
+>   EXPECT_EQ(a / 2.0, (Vec3{0.5, 1.0, 1.5}));
+>   EXPECT_EQ(fg::dot(a, b), -4.0 + 10.0 + 1.5);
+>   EXPECT_EQ(fg::norm(Vec3{3.0, 4.0, 12.0}), 13.0);
+> }
+>
+> TEST(Vec3, CrossIsRightHanded) {
+>   EXPECT_EQ(fg::cross(Vec3{1, 0, 0}, Vec3{0, 1, 0}), (Vec3{0, 0, 1}));
+>   EXPECT_EQ(fg::cross(Vec3{0, 1, 0}, Vec3{0, 0, 1}), (Vec3{1, 0, 0}));
+>   EXPECT_EQ(fg::cross(Vec3{0, 0, 1}, Vec3{1, 0, 0}), (Vec3{0, 1, 0}));
+> }
+>
+> TEST(Vec3, IsFinite) {
+>   EXPECT_TRUE(fg::is_finite(Vec3{1, 2, 3}));
+>   EXPECT_FALSE(fg::is_finite(Vec3{1, std::numeric_limits<double>::infinity(), 3}));
+>   EXPECT_FALSE(fg::is_finite(Vec3{1, 2, std::numeric_limits<double>::quiet_NaN()}));
+> }
+>
+> TEST(Frame3, DefaultIsIdentity) {
+>   const Frame3 f;
+>   const Vec3 p{1.5, -2.0, 7.0};
+>   EXPECT_EQ(fg::to_world(f, p), p);
+>   EXPECT_EQ(fg::to_local(f, p), p);
+>   EXPECT_EQ(fg::orthonormality_error(f), 0.0);
+> }
+>
+> TEST(Frame3, MakeFrameIsOrthonormalAndKeepsTheAxis) {
+>   std::mt19937_64 rng(20261203);
+>   double worst = 0.0;
+>   for (int i = 0; i < 2000; ++i) {
+>     const Vec3 axis = random_vec(rng, 10.0);
+>     const Vec3 ref = random_vec(rng, 10.0);
+>     const Vec3 origin = random_vec(rng, 100.0);
+>     Frame3 f;
+>     double skew = -1.0;
+>     if (!fg::make_frame(origin, axis, ref, f, skew)) continue;
+>     worst = std::max(worst, fg::orthonormality_error(f));
+>     EXPECT_EQ(f.origin, origin);
+>     // z is the axis, normalized.
+>     EXPECT_NEAR(fg::norm(fg::cross(f.z, axis)), 0.0, 1e-13 * fg::norm(axis));
+>     EXPECT_GT(fg::dot(f.z, axis), 0.0);
+>     // x leans towards ref, y completes a right-handed frame.
+>     EXPECT_GT(fg::dot(f.x, ref), 0.0);
+>     EXPECT_NEAR(fg::norm(fg::cross(f.x, f.y) - f.z), 0.0, 1e-14);
+>     EXPECT_NEAR(skew, std::fabs(fg::dot(axis, ref)) / (fg::norm(axis) * fg::norm(ref)), 1e-14);
+>   }
+>   EXPECT_LT(worst, 1e-14);
+> }
+>
+> TEST(Frame3, MakeFrameKeepsAnExactlyPerpendicularReference) {
+>   Frame3 f;
+>   double skew = -1.0;
+>   ASSERT_TRUE(fg::make_frame({1, 2, 3}, {0, 0, 2}, {0, 5, 0}, f, skew));
+>   EXPECT_EQ(f.z, (Vec3{0, 0, 1}));
+>   EXPECT_EQ(f.x, (Vec3{0, 1, 0}));
+>   EXPECT_EQ(f.y, (Vec3{-1, 0, 0}));
+>   EXPECT_EQ(skew, 0.0);
+> }
+>
+> TEST(Frame3, MakeFrameRejectsBadInput) {
+>   Frame3 f;
+>   double skew = 0.0;
+>   const double inf = std::numeric_limits<double>::infinity();
+>   const double nan = std::numeric_limits<double>::quiet_NaN();
+>   EXPECT_FALSE(fg::make_frame({}, {0, 0, 0}, {1, 0, 0}, f, skew));
+>   EXPECT_FALSE(fg::make_frame({}, {0, 0, 1}, {0, 0, 0}, f, skew));
+>   EXPECT_FALSE(fg::make_frame({}, {0, 0, 1}, {0, 0, 3}, f, skew));   // parallel
+>   EXPECT_FALSE(fg::make_frame({}, {0, 0, 1}, {0, 0, -3}, f, skew));  // anti-parallel
+>   EXPECT_FALSE(fg::make_frame({}, {0, 0, inf}, {1, 0, 0}, f, skew));
+>   EXPECT_FALSE(fg::make_frame({}, {0, 0, 1}, {nan, 0, 0}, f, skew));
+>   EXPECT_FALSE(fg::make_frame({nan, 0, 0}, {0, 0, 1}, {1, 0, 0}, f, skew));
+>   EXPECT_FALSE(fg::make_frame({}, {1e200, 1e200, 1e200}, {1, 0, 0}, f, skew));  // norm overflows
+> }
+>
+> TEST(Frame3, ComposeAndInverse) {
+>   std::mt19937_64 rng(7);
+>   for (int i = 0; i < 500; ++i) {
+>     Frame3 a;
+>     Frame3 b;
+>     double skew = 0.0;
+>     if (!fg::make_frame(random_vec(rng, 50), random_vec(rng, 1), random_vec(rng, 1), a, skew)) {
+>       continue;
+>     }
+>     if (!fg::make_frame(random_vec(rng, 50), random_vec(rng, 1), random_vec(rng, 1), b, skew)) {
+>       continue;
+>     }
+>     const Vec3 p = random_vec(rng, 20);
+>     // compose(a, b) applies b first.
+>     const Vec3 direct = fg::to_world(a, fg::to_world(b, p));
+>     const Vec3 composed = fg::to_world(fg::compose(a, b), p);
+>     EXPECT_NEAR(fg::norm(direct - composed), 0.0, 1e-12);
+>     // The inverse undoes the transform, and to_local is the inverse applied.
+>     const Vec3 back = fg::to_world(fg::inverse(a), fg::to_world(a, p));
+>     EXPECT_NEAR(fg::norm(back - p), 0.0, 1e-12);
+>     EXPECT_NEAR(fg::norm(fg::to_local(a, fg::to_world(a, p)) - p), 0.0, 1e-12);
+>     EXPECT_NEAR(fg::norm(fg::to_world(fg::inverse(a), p) - fg::to_local(a, p)), 0.0, 1e-12);
+>     EXPECT_LT(fg::orthonormality_error(fg::compose(a, b)), 1e-14);
+>     EXPECT_LT(fg::orthonormality_error(fg::inverse(a)), 1e-14);
+>   }
+> }
+>
+> TEST(Frame3, AnyPerpendicular) {
+>   std::mt19937_64 rng(11);
+>   for (int i = 0; i < 2000; ++i) {
+>     Vec3 d = random_vec(rng, 1.0);
+>     const double n = fg::norm(d);
+>     if (n < 1e-3) continue;
+>     d = d / n;
+>     const Vec3 p = fg::any_perpendicular(d);
+>     EXPECT_NEAR(fg::norm(p), 1.0, 1e-15);
+>     EXPECT_NEAR(fg::dot(p, d), 0.0, 1e-15);
+>     EXPECT_EQ(p, fg::any_perpendicular(d));
+>   }
+>   for (const Vec3 axis : {Vec3{1, 0, 0}, Vec3{0, 1, 0}, Vec3{0, 0, 1}, Vec3{-1, 0, 0}}) {
+>     const Vec3 p = fg::any_perpendicular(axis);
+>     EXPECT_EQ(fg::norm(p), 1.0);
+>     EXPECT_EQ(fg::dot(p, axis), 0.0);
+>   }
+> }
+>
+> TEST(Diagnostics, KeepsOrderCountsAndCaps) {
+>   fg::Diagnostics d(2);
+>   d.add(fg::Severity::Warning, "b.code", {12, "PLANE"}, 7, "first", "effect one");
+>   d.add(fg::Severity::Error, "a.code", {}, 0, "second");
+>   d.add(fg::Severity::Warning, "b.code", {13, "PLANE"}, 8, "third");
+>   d.add(fg::Severity::Warning, "b.code", {14, "PLANE"}, 9, "fourth: over the cap");
+>   d.add(fg::Severity::Info, "c.code", {}, 0, "fifth");
+>
+>   ASSERT_EQ(d.items().size(), 4u);
+>   EXPECT_EQ(d.items()[0].message, "first");
+>   EXPECT_EQ(d.items()[0].entity_id, 12u);
+>   EXPECT_EQ(d.items()[0].entity_type, "PLANE");
+>   EXPECT_EQ(d.items()[0].line, 7u);
+>   EXPECT_EQ(d.items()[0].effect, "effect one");
+>   EXPECT_EQ(d.items()[1].message, "second");
+>   EXPECT_EQ(d.items()[2].message, "third");
+>   EXPECT_EQ(d.items()[3].message, "fifth");
+>
+>   EXPECT_EQ(d.total(fg::Severity::Warning), 3u);
+>   EXPECT_EQ(d.total(fg::Severity::Error), 1u);
+>   EXPECT_EQ(d.total(fg::Severity::Info), 1u);
+>   EXPECT_TRUE(d.has_errors());
+>   EXPECT_EQ(d.count("b.code"), 3u);
+>   EXPECT_EQ(d.count("none"), 0u);
+>
+>   const auto by_code = d.by_code();
+>   ASSERT_EQ(by_code.size(), 3u);
+>   EXPECT_EQ(by_code[0].code, "a.code");
+>   EXPECT_EQ(by_code[1].code, "b.code");
+>   EXPECT_EQ(by_code[1].total, 3u);
+>   EXPECT_EQ(by_code[1].kept, 2u);
+>   EXPECT_EQ(by_code[2].code, "c.code");
+> }
+>
+> TEST(Diagnostics, SeverityNames) {
+>   EXPECT_STREQ(fg::to_string(fg::Severity::Info), "info");
+>   EXPECT_STREQ(fg::to_string(fg::Severity::Warning), "warning");
+>   EXPECT_STREQ(fg::to_string(fg::Severity::Error), "error");
+> }
+>
+> TEST(JobContext, NullContextNeverCancels) {
+>   fg::JobContext& job = fg::null_job_context();
+>   job.report("anything", 0.5);
+>   EXPECT_FALSE(job.cancelled());
+> }
+>
+> TEST(ByteSource, MemorySource) {
+>   fg::io::MemorySource src("label", "0123456789");
+>   EXPECT_EQ(src.name(), "label");
+>   EXPECT_EQ(src.size(), 10u);
+>   char buf[4] = {};
+>   EXPECT_EQ(src.read_at(8, buf), 2u);
+>   EXPECT_EQ(std::string(buf, 2), "89");
+>   EXPECT_EQ(src.read_at(10, buf), 0u);
+>   EXPECT_EQ(src.read_at(1000, buf), 0u);
+>   std::string all;
+>   EXPECT_TRUE(fg::io::read_all(src, 10, all));
+>   EXPECT_EQ(all, "0123456789");
+>   EXPECT_FALSE(fg::io::read_all(src, 9, all));  // over the limit
+>   EXPECT_TRUE(all.empty());
+> }
+>
+> TEST(ByteSource, FileSource) {
+>   const std::string path = testing::TempDir() + "fg_core_test_source.bin";
+>   std::string content;
+>   for (int i = 0; i < 100000; ++i) content.push_back(static_cast<char>(i * 31 + 7));
+>   {
+>     std::FILE* f = nullptr;
+> #ifdef _WIN32
+>     ASSERT_EQ(fopen_s(&f, path.c_str(), "wb"), 0);
+> #else
+>     f = std::fopen(path.c_str(), "wb");
+>     ASSERT_NE(f, nullptr);
+> #endif
+>     ASSERT_EQ(std::fwrite(content.data(), 1, content.size(), f), content.size());
+>     std::fclose(f);
+>   }
+>   {
+>     fg::io::FileSource src(path);
+>     ASSERT_TRUE(src.ok());
+>     EXPECT_EQ(src.size(), content.size());
+>     std::string all;
+>     ASSERT_TRUE(fg::io::read_all(src, 1u << 20, all));
+>     EXPECT_EQ(all, content);
+>     char buf[3] = {};
+>     EXPECT_EQ(src.read_at(99999, buf), 1u);
+>     EXPECT_EQ(buf[0], content[99999]);
+>   }
+>   std::remove(path.c_str());
+>
+>   fg::io::FileSource missing(path + ".does-not-exist");
+>   EXPECT_FALSE(missing.ok());
+>   EXPECT_EQ(missing.size(), 0u);
+>   std::string all;
+>   EXPECT_TRUE(fg::io::read_all(missing, 10, all));  // zero bytes: nothing to read
+>   EXPECT_TRUE(all.empty());
+> }
+>
+> TEST(ByteSource, BaseName) {
+>   EXPECT_EQ(fg::io::base_name("C:\\parts\\bracket.stp"), "bracket.stp");
+>   EXPECT_EQ(fg::io::base_name("/home/x/bracket.stp"), "bracket.stp");
+>   EXPECT_EQ(fg::io::base_name("bracket.stp"), "bracket.stp");
+>   EXPECT_EQ(fg::io::base_name("dir/"), "");
+> }
+>
+> TEST(BrepModel, KindNamesAndExactness) {
+>   using fg::brep::CurveKind;
+>   using fg::brep::SurfaceKind;
+>   EXPECT_STREQ(fg::brep::to_string(SurfaceKind::Torus), "torus");
+>   EXPECT_STREQ(fg::brep::to_string(CurveKind::Ellipse), "ellipse");
+>   EXPECT_TRUE(fg::brep::is_exact(SurfaceKind::Plane));
+>   EXPECT_TRUE(fg::brep::is_exact(SurfaceKind::Torus));
+>   EXPECT_FALSE(fg::brep::is_exact(SurfaceKind::BSpline));
+>   EXPECT_FALSE(fg::brep::is_exact(SurfaceKind::Unsupported));
+>   EXPECT_TRUE(fg::brep::is_exact(CurveKind::Ellipse));
+>   EXPECT_FALSE(fg::brep::is_exact(CurveKind::BSpline));
+>
+>   fg::brep::Model m;
+>   m.surfaces.push_back({SurfaceKind::Plane, {}, {}, {}});
+>   m.surfaces.push_back({SurfaceKind::BSpline, {}, {}, {}});
+>   m.curves.push_back({CurveKind::Line, {}, {}, fg::brep::kNoIndex, {}});
+>   m.curves.push_back({CurveKind::BSpline, {}, {}, fg::brep::kNoIndex, {}});
+>   m.edges.push_back({0, 0, 1, 0.0, 1.0, true, {}});
+>   m.edges.push_back({1, 0, 1, 0.0, 0.0, true, {}});
+>   fg::brep::Face f;
+>   f.surface = 0;
+>   f.loops.push_back({{{0, false}}, fg::brep::kNoIndex});
+>   EXPECT_TRUE(fg::brep::is_exact(m, f));
+>   f.loops[0].coedges.push_back({1, true});  // an edge on a B-spline curve
+>   EXPECT_FALSE(fg::brep::is_exact(m, f));
+>   f.loops[0].coedges.pop_back();
+>   f.surface = 1;
+>   EXPECT_FALSE(fg::brep::is_exact(m, f));
+>   f.surface = 0;
+>   f.complete = false;
+>   EXPECT_FALSE(fg::brep::is_exact(m, f));
+> }
+>
+> }  // namespace
+> ```
+<!-- context:end -->
+
+## Connections
+- [[TEST()_6]] - `contains` [EXTRACTED]
+- [[cmath]] - `imports` [EXTRACTED]
+- [[cstdio]] - `imports` [EXTRACTED]
+- [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests]] - `references` [EXTRACTED]
+- [[gtest]] - `imports` [EXTRACTED]
+- [[job.h]] - `imports` [EXTRACTED]
+- [[limits]] - `imports` [EXTRACTED]
+- [[model.h]] - `imports` [EXTRACTED]
+- [[random]] - `imports` [EXTRACTED]
+- [[random_vec()]] - `contains` [EXTRACTED]
+- [[source.h]] - `imports` [EXTRACTED]
+- [[string_29]] - `imports` [EXTRACTED]
+- [[uniform()_1]] - `contains` [EXTRACTED]
+- [[vec.h]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/fg_Tool_Build

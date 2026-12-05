@@ -1,0 +1,37 @@
+---
+source_file: "src/step/part21.cpp"
+type: "code"
+community: "Exchange-File Parser"
+location: "L176"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Exchange-File_Parser
+---
+
+# .lenient()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[part21.cpp]] · [src/step/part21.cpp:176](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:176)
+
+```cpp
+  void lenient(std::string_view what, std::string message) {
+    diags_.add_once(Severity::Info, "step.lenient." + std::string(what), {}, line_,
+                    std::move(message), "read as if it were written in the standard form");
+  }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-parse_enum()]] - `calls` [EXTRACTED]
+- [[dot-parse_number()]] - `calls` [EXTRACTED]
+- [[dot-parse_string()]] - `calls` [EXTRACTED]
+- [[dot-read_keyword()]] - `calls` [EXTRACTED]
+- [[dot-run()]] - `calls` [EXTRACTED]
+- [[Parser]] - `method` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Parser

@@ -1,0 +1,27 @@
+---
+source_file: "include/fieldgeom/io/importer.h"
+type: "code"
+community: "Importer Interface"
+location: "L136"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Importer_Interface
+---
+
+# recognized
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[importer.h]] · [include/fieldgeom/io/importer.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:136)
+
+```cpp
+  bool recognized = false;
+```
+<!-- context:end -->
+
+## Connections
+- [[Probe]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Importer_Interface

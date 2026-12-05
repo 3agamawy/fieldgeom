@@ -1,0 +1,37 @@
+---
+source_file: ""
+type: "concept"
+community: "Core Headers and Tests"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Core_Headers_and_Tests
+---
+
+# cstdint
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`<cstdint>`, a header or library from outside this repository, included by the files in the connections below.
+<!-- context:end -->
+
+## Connections
+- [[check.h]] - `imports` [EXTRACTED]
+- [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[engine.h]] - `imports` [EXTRACTED]
+- [[harness.h]] - `imports` [EXTRACTED]
+- [[importer.h]] - `imports` [EXTRACTED]
+- [[json.h]] - `imports` [EXTRACTED]
+- [[model.h]] - `imports` [EXTRACTED]
+- [[part21.h]] - `imports` [EXTRACTED]
+- [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
+- [[reader_impl.h]] - `imports` [EXTRACTED]
+- [[reader_test.cpp]] - `imports` [EXTRACTED]
+- [[report.h]] - `imports` [EXTRACTED]
+- [[schema.h]] - `imports` [EXTRACTED]
+- [[source.h]] - `imports` [EXTRACTED]
+- [[spline_test.cpp]] - `imports` [EXTRACTED]
+- [[view.h]] - `imports` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests

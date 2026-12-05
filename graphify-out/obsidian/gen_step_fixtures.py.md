@@ -1,0 +1,1578 @@
+---
+source_file: "tools/gen_step_fixtures.py"
+type: "code"
+community: "Fixture Generator Geometry"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Fixture_Generator_Geometry
+---
+
+# gen_step_fixtures.py
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [tools/gen_step_fixtures.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py) · 1,465 lines
+
+Recent commits:
+
+- 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `120dcd9` · P1: reader test against the generated STEP files
+- 2026-12-03 · `2bbdd73` · P1 (in progress): test-file generator and generated STEP test files
+
+Opening comment:
+
+```python
+"""Writes the STEP test files of tests/data/step/ and the values the C++ tests expect.
+
+A test fixture, not a product feature (docs/specs/P1.md, section 4). It is written independently
+of the C++ reader. Each model is described here explicitly (vertices, curves, surfaces, edges,
+loops), checked here against an exact description of the same solid as a Boolean expression of
+primitives, and only then written out. Run it again after any change and commit what it writes:
+
+    python -I tools/gen_step_fixtures.py tests/data/step
+
+Sign convention: NEGATIVE inside (union = min). Models are described in millimetres. Each file is
+written in the unit it declares, and the expected values are what a reader must hold after
+converting that file to millimetres.
+"""
+```
+
+> [!abstract]- Full source (1,465 lines)
+> ```python
+> #!/usr/bin/env python3
+> """Writes the STEP test files of tests/data/step/ and the values the C++ tests expect.
+>
+> A test fixture, not a product feature (docs/specs/P1.md, section 4). It is written independently
+> of the C++ reader. Each model is described here explicitly (vertices, curves, surfaces, edges,
+> loops), checked here against an exact description of the same solid as a Boolean expression of
+> primitives, and only then written out. Run it again after any change and commit what it writes:
+>
+>     python -I tools/gen_step_fixtures.py tests/data/step
+>
+> Sign convention: NEGATIVE inside (union = min). Models are described in millimetres. Each file is
+> written in the unit it declares, and the expected values are what a reader must hold after
+> converting that file to millimetres.
+> """
+> import math
+> import os
+> import sys
+>
+> X = (1.0, 0.0, 0.0)
+> Y = (0.0, 1.0, 0.0)
+> Z = (0.0, 0.0, 1.0)
+> PI = math.pi
+>
+>
+> # ------------------------------------------------------------------------------- vectors, frames
+> def add(a, b):
+>     return (a[0] + b[0], a[1] + b[1], a[2] + b[2])
+>
+>
+> def sub(a, b):
+>     return (a[0] - b[0], a[1] - b[1], a[2] - b[2])
+>
+>
+> def mul(a, s):
+>     return (a[0] * s, a[1] * s, a[2] * s)
+>
+>
+> def div(a, s):
+>     return (a[0] / s, a[1] / s, a[2] / s)
+>
+>
+> def neg(a):
+>     return (-a[0], -a[1], -a[2])
+>
+>
+> def dot(a, b):
+>     return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
+>
+>
+> def cross(a, b):
+>     return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
+>
+>
+> def norm(a):
+>     return math.sqrt(dot(a, a))
+>
+>
+> def unit(a):
+>     return div(a, norm(a))
+>
+>
+> def make_frame(o, axis, ref):
+>     """The same arithmetic, in the same order, as fg::make_frame: (origin, x, y, z)."""
+>     z = div(axis, norm(axis))
+>     r = div(ref, norm(ref))
+>     c = dot(z, r)
+>     xr = sub(r, mul(z, c))
+>     x = div(xr, norm(xr))
+>     return (o, x, cross(z, x), z)
+>
+>
+> IDENT = ((0.0, 0.0, 0.0), X, Y, Z)
+>
+>
+> def to_world(f, p):
+>     o, x, y, z = f
+>     return tuple(o[i] + p[0] * x[i] + p[1] * y[i] + p[2] * z[i] for i in range(3))
+>
+>
+> def rotate(f, v):
+>     _, x, y, z = f
+>     return tuple(v[0] * x[i] + v[1] * y[i] + v[2] * z[i] for i in range(3))
+>
+>
+> def compose(a, b):
+>     """The transform "first b, then a"."""
+>     return (to_world(a, b[0]), rotate(a, b[1]), rotate(a, b[2]), rotate(a, b[3]))
+>
+>
+> def inverse(f):
+>     o, x, y, z = f
+>     return ((-dot(o, x), -dot(o, y), -dot(o, z)), (x[0], y[0], z[0]), (x[1], y[1], z[1]),
+>             (x[2], y[2], z[2]))
+>
+>
+> # ------------------------------------------------------------------------------------- geometry
+> class Geo:
+>     """A curve or a surface in millimetres: kind, placement and parameters.
+>
+>     `kind` is what the solid really is. `written` says how the file states it when that differs
+>     (a plane written as a B-spline surface, say), and `omit` which placement directions the file
+>     leaves out.
+>     """
+>
+>     def __init__(self, kind, o, axis, ref, params=()):
+>         self.kind, self.o, self.axis, self.ref = kind, o, axis, ref
+>         self.params = tuple(float(p) for p in params)
+>         self.written = None
+>         self.omit = ''
+>         if kind == 'line':
+>             self.frame = (o, unit(axis), None, None)
+>         else:
+>             self.frame = make_frame(o, axis, ref)
+>
+>
+> def curve_point(c, t):
+>     o, x, y, _ = c.frame
+>     if c.kind == 'line':
+>         return add(o, mul(x, t))
+>     a = c.params[0]
+>     b = c.params[1] if c.kind == 'ellipse' else a
+>     return add(o, add(mul(x, a * math.cos(t)), mul(y, b * math.sin(t))))
+>
+>
+> def curve_tangent(c, t):
+>     o, x, y, _ = c.frame
+>     if c.kind == 'line':
+>         return x
+>     a = c.params[0]
+>     b = c.params[1] if c.kind == 'ellipse' else a
+>     return unit(add(mul(x, -a * math.sin(t)), mul(y, b * math.cos(t))))
+>
+>
+> def curve_param(c, p):
+>     """The parameter of the curve point nearest to p, by the conventions of brep/model.h."""
+>     o, x, y, _ = c.frame
+>     d = sub(p, o)
+>     if c.kind == 'line':
+>         return dot(d, x)
+>     a = c.params[0]
+>     b = c.params[1] if c.kind == 'ellipse' else a
+>     return math.atan2(dot(d, y) / b, dot(d, x) / a)
+>
+>
+> def edge_range(c, p0, p1, same, closed):
+>     t0 = curve_param(c, p0)
+>     if c.kind == 'line':
+>         return t0, curve_param(c, p1)
+>     if closed:
+>         return t0, t0 + (2 * PI if same else -2 * PI)
+>     t1 = curve_param(c, p1)
+>     if same:
+>         while t1 <= t0:
+>             t1 += 2 * PI
+>     else:
+>         while t1 >= t0:
+>             t1 -= 2 * PI
+>     return t0, t1
+>
+>
+> def surf_project(s, p):
+>     """The surface point nearest to p and the surface normal there (away from the axis)."""
+>     o, x, y, z = s.frame
+>     d = sub(p, o)
+>     h = dot(d, z)
+>     if s.kind == 'plane':
+>         return sub(p, mul(z, h)), z
+>     if s.kind == 'sphere':
+>         u = unit(d)
+>         return add(o, mul(u, s.params[0])), u
+>     radial = sub(d, mul(z, h))
+>     rho = norm(radial)
+>     u = div(radial, rho)
+>     if s.kind == 'cylinder':
+>         return add(o, add(mul(z, h), mul(u, s.params[0]))), u
+>     if s.kind == 'cone':
+>         r, a = s.params
+>         t = (rho - r) * math.sin(a) + h * math.cos(a)
+>         q = add(o, add(mul(z, t * math.cos(a)), mul(u, r + t * math.sin(a))))
+>         return q, sub(mul(u, math.cos(a)), mul(z, math.sin(a)))
+>     if s.kind == 'torus':
+>         cc = add(o, mul(u, s.params[0]))
+>         w = unit(sub(p, cc))
+>         return add(cc, mul(w, s.params[1])), w
+>     raise ValueError(s.kind)
+>
+>
+> # ------------------------------------------------- the same solid as a Boolean expression ("twin")
+> def tw(t, p):
+>     """An implicit function of the solid: negative inside. Not a distance."""
+>     k = t[0]
+>     if k == 'box':
+>         return max(max(t[1][i] - p[i], p[i] - t[2][i]) for i in range(3))
+>     if k == 'half':
+>         return dot(sub(p, t[1]), t[2])
+>     if k == 'sphere':
+>         return norm(sub(p, t[1])) - t[2]
+>     if k in ('cyl', 'cone', 'torus'):
+>         d = sub(p, t[1])
+>         h = dot(d, t[2])
+>         rho = norm(sub(d, mul(t[2], h)))
+>         if k == 'cyl':
+>             return max(rho - t[3], t[4] - h, h - t[5])
+>         if k == 'cone':
+>             return max(rho - (t[3] + h * t[4]), t[5] - h, h - t[6])
+>         return math.sqrt((rho - t[3]) ** 2 + h * h) - t[4]
+>     if k == 'u':
+>         return min(tw(c, p) for c in t[1:])
+>     if k == 'i':
+>         return max(tw(c, p) for c in t[1:])
+>     if k == 'd':
+>         return max(tw(t[1], p), -tw(t[2], p))
+>     raise ValueError(k)
+>
+>
+> # ---------------------------------------------------------------------------------------- solids
+> class Solid:
+>     def __init__(self, name, twin):
+>         self.name, self.twin = name, twin
+>         self.verts, self.curves, self.surfs = [], [], []
+>         self.edges = []   # [curve, v0, v1, same_sense]
+>         self.faces = []   # [surface, same_sense, loops]; a loop: [(edge, forward)...] or ('v', vertex)
+>         self.shells = []  # (faces, is_void). Empty: one outer shell with every face
+>         self.wrap = {}    # edge -> how its curve is wrapped in the file
+>         self.bound_reversed = set()  # (face, loop): written the other way round with orientation .F.
+>         self.dangling_face = None    # this face's surface reference is written as #99999
+>
+>     def v(self, p):
+>         self.verts.append(tuple(float(c) for c in p))
+>         return len(self.verts) - 1
+>
+>     def _c(self, g):
+>         self.curves.append(g)
+>         return len(self.curves) - 1
+>
+>     def _s(self, g):
+>         self.surfs.append(g)
+>         return len(self.surfs) - 1
+>
+>     def line(self, p, d):
+>         return self._c(Geo('line', p, d, None))
+>
+>     def circle(self, c, axis, ref, r):
+>         return self._c(Geo('circle', c, axis, ref, (r,)))
+>
+>     def ellipse(self, c, axis, ref, a, b):
+>         return self._c(Geo('ellipse', c, axis, ref, (a, b)))
+>
+>     def plane(self, o, n, ref):
+>         return self._s(Geo('plane', o, n, ref))
+>
+>     def cyl(self, o, axis, ref, r):
+>         return self._s(Geo('cylinder', o, axis, ref, (r,)))
+>
+>     def cone(self, o, axis, ref, r, a):
+>         return self._s(Geo('cone', o, axis, ref, (r, a)))
+>
+>     def sphere(self, c, axis, ref, r):
+>         return self._s(Geo('sphere', c, axis, ref, (r,)))
+>
+>     def torus(self, c, axis, ref, big, small):
+>         return self._s(Geo('torus', c, axis, ref, (big, small)))
+>
+>     def e(self, curve, v0, v1, same=True):
+>         self.edges.append([curve, v0, v1, same])
+>         return len(self.edges) - 1
+>
+>     def seg(self, v0, v1):
+>         """A straight edge from v0 to v1."""
+>         return self.e(self.line(self.verts[v0], unit(sub(self.verts[v1], self.verts[v0]))), v0, v1)
+>
+>     def f(self, surf, same, loops):
+>         self.faces.append([surf, same, [list(l) if l[0] != 'v' else l for l in loops]])
+>         return len(self.faces) - 1
+>
+>     def all_shells(self):
+>         return self.shells if self.shells else [(list(range(len(self.faces))), False)]
+>
+>     def ends(self, coedge):
+>         """Start and end vertex of one use of an edge."""
+>         e, fwd = coedge
+>         _, v0, v1, _ = self.edges[e]
+>         return (v0, v1) if fwd else (v1, v0)
+>
+>
+> def reversed_loop(loop):
+>     if loop[0] == 'v':
+>         return loop
+>     return [(e, not fwd) for (e, fwd) in reversed(loop)]
+>
+>
+> def shell_stats(s, faces):
+>     """Counts and defects of one shell, found here without reference to the C++ reader."""
+>     uses = {}
+>     verts, loops, open_loops = set(), 0, 0
+>     parent = {f: f for f in faces}
+>
+>     def find(a):
+>         while parent[a] != a:
+>             a = parent[a]
+>         return a
+>
+>     first_face = {}
+>     for f in faces:
+>         for loop in s.faces[f][2]:
+>             loops += 1
+>             if loop[0] == 'v':
+>                 verts.add(loop[1])
+>                 continue
+>             for ce in loop:
+>                 uses.setdefault(ce[0], []).append(ce[1])
+>                 a, b = s.ends(ce)
+>                 verts.update((a, b))
+>                 if ce[0] in first_face:
+>                     parent[find(f)] = find(first_face[ce[0]])
+>                 else:
+>                     first_face[ce[0]] = f
+>             if any(s.ends(loop[k])[1] != s.ends(loop[(k + 1) % len(loop)])[0]
+>                    for k in range(len(loop))):
+>                 open_loops += 1
+>     boundary = sum(1 for u in uses.values() if len(u) == 1)
+>     nonmanifold = sum(1 for u in uses.values() if len(u) > 2)
+>     misoriented = sum(1 for u in uses.values() if len(u) == 2 and u[0] == u[1])
+>     comps = len({find(f) for f in faces})
+>     closed = not (open_loops or boundary or nonmanifold or misoriented)
+>     chi = len(verts) - len(uses) + 2 * len(faces) - loops
+>     genus = -1
+>     if closed and (2 * comps - chi) % 2 == 0 and 2 * comps - chi >= 0:
+>         genus = (2 * comps - chi) // 2
+>     return dict(v=len(verts), e=len(uses), f=len(faces), l=loops, open_loops=open_loops,
+>                 boundary=boundary, nonmanifold=nonmanifold, misoriented=misoriented,
+>                 closed=closed, genus=genus)
+>
+>
+> def check_solid(s, genus):
+>     """Asserts that the model is a valid, outward-oriented boundary of its twin."""
+>     tol = 1e-9
+>     for (c, v0, v1, same) in s.edges:
+>         g = s.curves[c]
+>         t0, t1 = edge_range(g, s.verts[v0], s.verts[v1], same, v0 == v1)
+>         assert norm(sub(curve_point(g, t0), s.verts[v0])) < tol, (s.name, 'edge start')
+>         assert norm(sub(curve_point(g, t1), s.verts[v1])) < tol, (s.name, 'edge end')
+>     face_of = {}
+>     for fi, (_, _, loops) in enumerate(s.faces):
+>         for loop in loops:
+>             if loop[0] != 'v':
+>                 for ce in loop:
+>                     face_of.setdefault(ce[0], []).append(fi)
+>     total_genus = 0
+>     for faces, _ in s.all_shells():
+>         st = shell_stats(s, faces)
+>         assert st['closed'], (s.name, st)
+>         total_genus += st['genus']
+>     assert total_genus == genus, (s.name, total_genus)
+>     step, eps = 0.05, 0.02
+>     for fi, (si, fsame, loops) in enumerate(s.faces):
+>         surf = s.surfs[si]
+>         for loop in loops:
+>             if loop[0] == 'v':
+>                 q, n = surf_project(surf, s.verts[loop[1]])
+>                 assert norm(sub(q, s.verts[loop[1]])) < tol, (s.name, 'vertex loop')
+>                 continue
+>             for (e, fwd) in loop:
+>                 c, v0, v1, same = s.edges[e]
+>                 g = s.curves[c]
+>                 t0, t1 = edge_range(g, s.verts[v0], s.verts[v1], same, v0 == v1)
+>                 for k in range(5):
+>                     p = curve_point(g, t0 + (t1 - t0) * k / 4.0)
+>                     q, _ = surf_project(surf, p)
+>                     assert norm(sub(q, p)) < tol, (s.name, 'edge off surface', fi, e)
+>                 for k in (1, 2, 3):
+>                     t = t0 + (t1 - t0) * k / 4.0
+>                     p = curve_point(g, t)
+>                     d = curve_tangent(g, t)
+>                     if (t1 < t0) != (not fwd):
+>                         d = neg(d)
+>                     _, n = surf_project(surf, p)
+>                     if not fsame:
+>                         n = neg(n)
+>                     left = unit(cross(n, d))
+>                     q, nq = surf_project(surf, add(p, mul(left, step)))
+>                     if not fsame:
+>                         nq = neg(nq)
+>                     where = (s.name, 'face', fi, 'edge', e)
+>                     assert abs(tw(s.twin, q)) < tol, where + ('the face is not on the left',)
+>                     assert tw(s.twin, add(q, mul(nq, eps))) > 1e-7, where + ('normal points in',)
+>                     assert tw(s.twin, sub(q, mul(nq, eps))) < -1e-7, where + ('no material',)
+>                     others = [o for o in face_of[e] if o != fi]
+>                     if others and s.faces[others[0]][0] != si:
+>                         q2, _ = surf_project(surf, sub(p, mul(left, step)))
+>                         assert abs(tw(s.twin, q2)) > 1e-7, where + ('face on both sides',)
+>
+>
+> # -------------------------------------------------------------------------------------- models
+> def box_solid(name, lo, hi):
+>     s = Solid(name, ('box', lo, hi))
+>     ax = [X, Y, Z]
+>     vid = {}
+>     for i in (0, 1):
+>         for j in (0, 1):
+>             for k in (0, 1):
+>                 vid[(i, j, k)] = s.v((hi[0] if i else lo[0], hi[1] if j else lo[1],
+>                                       hi[2] if k else lo[2]))
+>     eid = {}
+>     for a in range(3):
+>         b, c = (a + 1) % 3, (a + 2) % 3
+>         for sb in (0, 1):
+>             for sc in (0, 1):
+>                 b0 = [0, 0, 0]
+>                 b0[b], b0[c] = sb, sc
+>                 b1 = list(b0)
+>                 b1[a] = 1
+>                 v0, v1 = vid[tuple(b0)], vid[tuple(b1)]
+>                 eid[(v0, v1)] = s.e(s.line(s.verts[v0], ax[a]), v0, v1)
+>     for a in range(3):
+>         b, c = (a + 1) % 3, (a + 2) % 3
+>         for side in (0, 1):
+>             seq = [(0, 0), (1, 0), (1, 1), (0, 1)]
+>             if side == 0:
+>                 seq.reverse()
+>             vs = []
+>             for (sb, sc) in seq:
+>                 bits = [0, 0, 0]
+>                 bits[a], bits[b], bits[c] = side, sb, sc
+>                 vs.append(vid[tuple(bits)])
+>             loop = []
+>             for n in range(4):
+>                 u, w = vs[n], vs[(n + 1) % 4]
+>                 loop.append((eid[(u, w)], True) if (u, w) in eid else (eid[(w, u)], False))
+>             nrm = tuple((1.0 if side else -1.0) if q == a else 0.0 for q in range(3))
+>             s.f(s.plane(s.verts[vs[0]], nrm, ax[b]), True, [loop])
+>     return s
+>
+>
+> def cylinder_solid(name, c0, r, h, seam=True):
+>     top = add(c0, mul(Z, h))
+>     s = Solid(name, ('cyl', c0, Z, r, 0.0, h))
+>     vb, vt = s.v(add(c0, mul(X, r))), s.v(add(top, mul(X, r)))
+>     eb = s.e(s.circle(c0, Z, X, r), vb, vb)
+>     et = s.e(s.circle(top, Z, X, r), vt, vt)
+>     # The bottom is written as a plane that looks up, used the other way round.
+>     s.f(s.plane(c0, Z, X), False, [[(eb, False)]])
+>     side = s.cyl(c0, Z, X, r)
+>     if seam:
+>         es = s.seg(vb, vt)
+>         s.f(side, True, [[(eb, True), (es, True), (et, False), (es, False)]])
+>     else:
+>         s.f(side, True, [[(eb, True)], [(et, False)]])
+>     s.f(s.plane(top, Z, X), True, [[(et, True)]])
+>     return s
+>
+>
+> def frustum_solid(name, c0, r0, r1, h):
+>     top = add(c0, mul(Z, h))
+>     tan_a = (r1 - r0) / h
+>     s = Solid(name, ('cone', c0, Z, r0, tan_a, 0.0, h))
+>     vb, vt = s.v(add(c0, mul(X, r0))), s.v(add(top, mul(X, r1)))
+>     eb = s.e(s.circle(c0, Z, X, r0), vb, vb)
+>     et = s.e(s.circle(top, Z, X, r1), vt, vt)
+>     es = s.seg(vb, vt)
+>     s.f(s.plane(c0, neg(Z), X), True, [[(eb, False)]])
+>     s.f(s.cone(c0, Z, X, r0, math.atan(tan_a)), True,
+>         [[(eb, True), (es, True), (et, False), (es, False)]])
+>     s.f(s.plane(top, Z, X), True, [[(et, True)]])
+>     return s
+>
+>
+> def cone_apex_solid(name, c0, r0, h):
+>     apex = add(c0, mul(Z, h))
+>     tan_a = r0 / h
+>     # Seen along its own axis, which points down, the cone widens.
+>     s = Solid(name, ('cone', c0, neg(Z), r0, tan_a, -h, 0.0))
+>     vb, va = s.v(add(c0, mul(X, r0))), s.v(apex)
+>     eb = s.e(s.circle(c0, Z, X, r0), vb, vb)
+>     es = s.seg(vb, va)
+>     s.f(s.plane(c0, neg(Z), X), True, [[(eb, False)]])
+>     s.f(s.cone(c0, neg(Z), X, r0, math.atan(tan_a)), True, [[(eb, True), (es, True), (es, False)]])
+>     return s
+>
+>
+> def sphere_solid(name, c, r, vertex_loop=False):
+>     s = Solid(name, ('sphere', c, r))
+>     vn = s.v(add(c, mul(Z, r)))
+>     if vertex_loop:
+>         f = s.f(s.sphere(c, Z, X, r), True, [('v', vn)])
+>         s.surfs[s.faces[f][0]].omit = 'both'
+>         return s
+>     vs = s.v(sub(c, mul(Z, r)))
+>     es = s.e(s.circle(c, neg(Y), X, r), vs, vn)  # the meridian in the xz plane, south to north
+>     s.f(s.sphere(c, Z, X, r), True, [[(es, True), (es, False)]])
+>     return s
+>
+>
+> def torus_solid(name, c, big, small):
+>     s = Solid(name, ('torus', c, Z, big, small))
+>     v = s.v(add(c, mul(X, big + small)))
+>     ea = s.e(s.circle(c, Z, X, big + small), v, v)
+>     eb = s.e(s.circle(add(c, mul(X, big)), neg(Y), X, small), v, v)
+>     s.f(s.torus(c, Z, X, big, small), True, [[(ea, True), (eb, True), (ea, False), (eb, False)]])
+>     return s
+>
+>
+> def cut_cylinder_solid(name, c0, r, h, phi):
+>     pc = add(c0, mul(Z, h))
+>     n = (math.sin(phi), 0.0, math.cos(phi))
+>     major = (math.cos(phi), 0.0, -math.sin(phi))
+>     s = Solid(name, ('i', ('cyl', c0, Z, r, 0.0, 10.0 * h), ('half', pc, n)))
+>     vb = s.v(add(c0, mul(X, r)))
+>     vt = s.v(add(c0, (r, 0.0, h - r * math.tan(phi))))
+>     eb = s.e(s.circle(c0, Z, X, r), vb, vb)
+>     ee = s.e(s.ellipse(pc, n, major, r / math.cos(phi), r), vt, vt)
+>     es = s.seg(vb, vt)
+>     s.f(s.plane(c0, neg(Z), X), True, [[(eb, False)]])
+>     s.f(s.cyl(c0, Z, X, r), True, [[(eb, True), (es, True), (ee, False), (es, False)]])
+>     # The file gives this plane a reference direction that is not perpendicular to its normal.
+>     s.f(s.plane(pc, n, X), True, [[(ee, True)]])
+>     return s
+>
+>
+> def rounded_cylinder_solid(name, rc, h, rho):
+>     mid, top = (0.0, 0.0, h - rho), (0.0, 0.0, h)
+>     o = (0.0, 0.0, 0.0)
+>     s = Solid(name, ('u', ('cyl', o, Z, rc, 0.0, h - rho), ('cyl', o, Z, rc - rho, 0.0, h),
+>                      ('torus', mid, Z, rc - rho, rho)))
+>     v0, v1, v2 = s.v((rc, 0.0, 0.0)), s.v((rc, 0.0, h - rho)), s.v((rc - rho, 0.0, h))
+>     eb = s.e(s.circle(o, Z, X, rc), v0, v0)
+>     em = s.e(s.circle(mid, Z, X, rc), v1, v1)
+>     et = s.e(s.circle(top, Z, X, rc - rho), v2, v2)
+>     s1 = s.seg(v0, v1)
+>     s2 = s.e(s.circle((rc - rho, 0.0, h - rho), neg(Y), X, rho), v1, v2)  # a quarter circle
+>     s.f(s.plane(o, neg(Z), X), True, [[(eb, False)]])
+>     s.f(s.cyl(o, Z, X, rc), True, [[(eb, True), (s1, True), (em, False), (s1, False)]])
+>     s.f(s.torus(mid, Z, X, rc - rho, rho), True,
+>         [[(em, True), (s2, True), (et, False), (s2, False)]])
+>     s.f(s.plane(top, Z, X), True, [[(et, True)]])
+>     return s
+>
+>
+> def bracket_solid(name):
+>     """A bent plate: two legs joined by a bend, one hole through each leg. Genus 2."""
+>     t, rf, w, l1, l2 = 4.0, 3.0, 24.0, 40.0, 32.0
+>     c = t + rf
+>     big = 1000.0
+>     hx, hy, rh1 = 26.0, 12.0, 4.0   # hole through the horizontal leg, along z
+>     hz, hy2, rh2 = 21.0, 12.0, 3.5  # hole through the vertical leg, along x
+>     axis_o = (c, 0.0, c)
+>     profile = ('i', ('u', ('box', (0.0, 0.0, 0.0), (l1, w, t)), ('box', (0.0, 0.0, 0.0), (t, w, l2)),
+>                      ('d', ('box', (0.0, 0.0, 0.0), (c, w, c)), ('cyl', axis_o, Y, rf, -big, big))),
+>                ('u', ('half', (c, 0.0, 0.0), neg(X)), ('half', (0.0, 0.0, c), neg(Z)),
+>                 ('cyl', axis_o, Y, c, -big, big)))
+>     twin = ('d', ('d', profile, ('cyl', (hx, hy, 0.0), Z, rh1, -big, big)),
+>             ('cyl', (0.0, hy2, hz), X, rh2, -big, big))
+>     s = Solid(name, twin)
+>     pts = [(c, 0.0), (l1, 0.0), (l1, t), (c, t), (t, c), (t, l2), (0.0, l2), (0.0, c)]
+>     arcs = {3: (rf, False), 7: (c, True)}  # profile edge -> (radius, runs with its circle)
+>     va = [s.v((x, 0.0, z)) for (x, z) in pts]
+>     vb = [s.v((x, w, z)) for (x, z) in pts]
+>     ea, eb = [], []
+>     for k in range(8):
+>         n = (k + 1) % 8
+>         for (vs, ys, out) in ((va, 0.0, ea), (vb, w, eb)):
+>             if k in arcs:
+>                 r, same = arcs[k]
+>                 out.append(s.e(s.circle((c, ys, c), neg(Y), X, r), vs[k], vs[n], same))
+>             else:
+>                 out.append(s.seg(vs[k], vs[n]))
+>     ey = [s.seg(va[k], vb[k]) for k in range(8)]
+>     lateral = []
+>     for k in range(8):
+>         n = (k + 1) % 8
+>         loop = [(ey[k], True), (eb[k], True), (ey[n], False), (ea[k], False)]
+>         if k in arcs:
+>             r, convex = arcs[k]
+>             lateral.append(s.f(s.cyl(axis_o, Y, X, r), convex, [loop]))
+>         else:
+>             d = unit(sub(s.verts[va[n]], s.verts[va[k]]))
+>             lateral.append(s.f(s.plane(s.verts[va[k]], cross(Y, d), Y), True, [loop]))
+>     s.f(s.plane((0.0, 0.0, 0.0), neg(Y), X), True, [[(ea[k], True) for k in range(8)]])
+>     s.f(s.plane((0.0, w, 0.0), Y, X), True, [[(eb[k], False) for k in reversed(range(8))]])
+>     # Hole 1: one cylindrical face with a seam.
+>     h1b, h1t = s.v((hx + rh1, hy, 0.0)), s.v((hx + rh1, hy, t))
+>     c1b = s.e(s.circle((hx, hy, 0.0), Z, X, rh1), h1b, h1b)
+>     c1t = s.e(s.circle((hx, hy, t), Z, X, rh1), h1t, h1t)
+>     seam = s.seg(h1b, h1t)
+>     s.f(s.cyl((hx, hy, 0.0), Z, X, rh1), False,
+>         [[(seam, True), (c1t, True), (seam, False), (c1b, False)]])
+>     s.faces[lateral[0]][2].append([(c1b, True)])   # bottom of the horizontal leg, normal -z
+>     s.faces[lateral[2]][2].append([(c1t, False)])  # its top, normal +z
+>     s.bound_reversed.add((lateral[0], 1))
+>     # Hole 2: two half cylinders.
+>     a0, a1 = s.v((0.0, hy2 + rh2, hz)), s.v((0.0, hy2 - rh2, hz))
+>     b0, b1 = s.v((t, hy2 + rh2, hz)), s.v((t, hy2 - rh2, hz))
+>     ca = s.circle((0.0, hy2, hz), X, Y, rh2)
+>     cb = s.circle((t, hy2, hz), X, Y, rh2)
+>     a_up, a_dn = s.e(ca, a0, a1), s.e(ca, a1, a0)
+>     b_up, b_dn = s.e(cb, b0, b1), s.e(cb, b1, b0)
+>     q0, q1 = s.seg(a0, b0), s.seg(a1, b1)
+>     hole2 = s.cyl((0.0, hy2, hz), X, Y, rh2)
+>     s.f(hole2, False, [[(q0, True), (b_up, True), (q1, False), (a_up, False)]])
+>     s.f(hole2, False, [[(q1, True), (b_dn, True), (q0, False), (a_dn, False)]])
+>     s.faces[lateral[6]][2].append([(a_up, True), (a_dn, True)])    # outer side, normal -x
+>     s.faces[lateral[4]][2].append([(b_dn, False), (b_up, False)])  # inner side, normal +x
+>     return s
+>
+>
+> def box_void_solid(name):
+>     lo, hi, c, r = (0.0, 0.0, 0.0), (30.0, 30.0, 30.0), (15.0, 15.0, 15.0), 8.0
+>     s = box_solid(name, lo, hi)
+>     s.twin = ('d', ('box', lo, hi), ('sphere', c, r))
+>     vs, vn = s.v(sub(c, mul(Z, r))), s.v(add(c, mul(Z, r)))
+>     es = s.e(s.circle(c, neg(Y), X, r), vs, vn)
+>     f = s.f(s.sphere(c, Z, X, r), False, [[(es, True), (es, False)]])
+>     s.shells = [(list(range(6)), False), ([f], True)]
+>     return s
+>
+>
+> # -------------------------------------------------------------------------------- STEP writing
+> def real(x):
+>     """A number as the exchange format writes a REAL: digits, a full stop, optional exponent."""
+>     if x == 0.0:
+>         return '0.'
+>     r = repr(float(x))
+>     if 'e' in r:
+>         m, e = r.split('e')
+>         return (m if '.' in m else m + '.') + 'E' + e
+>     return r[:-1] if r.endswith('.0') else r
+>
+>
+> def flag(b):
+>     return '.T.' if b else '.F.'
+>
+>
+> SCHEMAS = {
+>     'AP203': ('CONFIG_CONTROL_DESIGN',
+>               'configuration controlled 3D designs of mechanical parts and assemblies',
+>               "'international standard','config_control_design',1994"),
+>     'AP214': ('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }',
+>               'core data for automotive mechanical design processes',
+>               "'international standard','automotive_design',2000"),
+>     'AP242': ('AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF { 1 0 10303 442 1 1 4 }',
+>               'managed model based 3d engineering',
+>               "'international standard','ap242_managed_model_based_3d_engineering',2011"),
+> }
+>
+>
+> class Units:
+>     def __init__(self, length='mm', angle='rad'):
+>         self.length, self.angle = length, angle
+>         self.len = {'mm': 1.0, 'inch': 25.4, 'm': 1000.0}[length]
+>         self.ang = {'rad': 1.0, 'deg': 0.017453292519943295}[angle]
+>
+>
+> class Writer:
+>     """Collects the instances of one file. One instance per line, so lines are known."""
+>
+>     def __init__(self, title, ap='AP214'):
+>         self.title, self.ap = title, ap
+>         self.items = []
+>         self.next = 10
+>         self.head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('fieldgeom test model: %s'),'2;1');\n"
+>                      "FILE_NAME('%s','2026-12-03T00:00:00',('fieldgeom'),('fieldgeom'),"
+>                      "'gen_step_fixtures.py 1','fieldgeom test generator','');\n"
+>                      "FILE_SCHEMA(('%s'));\nENDSEC;\nDATA;\n" % (title, title, SCHEMAS[ap][0]))
+>         app = self.add("APPLICATION_CONTEXT('%s')" % SCHEMAS[ap][1])
+>         self.add("APPLICATION_PROTOCOL_DEFINITION(%s,#%d)" % (SCHEMAS[ap][2], app))
+>         if ap == 'AP203':
+>             self.pctx = self.add("MECHANICAL_CONTEXT('',#%d,'mechanical')" % app)
+>             self.dctx = self.add("DESIGN_CONTEXT('',#%d,'design')" % app)
+>         else:
+>             self.pctx = self.add("PRODUCT_CONTEXT('',#%d,'mechanical')" % app)
+>             self.dctx = self.add("PRODUCT_DEFINITION_CONTEXT('part definition',#%d,'design')" % app)
+>
+>     def add(self, text):
+>         self.items.append([self.next, text])
+>         self.next += 1
+>         return self.next - 1
+>
+>     def reserve(self):
+>         return self.add(None)
+>
+>     def set(self, i, text):
+>         for item in self.items:
+>             if item[0] == i:
+>                 item[1] = text
+>                 return
+>         raise KeyError(i)
+>
+>     def line_of(self, i):
+>         first = self.head.count('\n') + 1
+>         for k, item in enumerate(self.items):
+>             if item[0] == i:
+>                 return first + k
+>         raise KeyError(i)
+>
+>     def data_lines(self):
+>         return ['#%d=%s;' % (i, t) for (i, t) in self.items]
+>
+>     def text(self):
+>         return self.head + '\n'.join(self.data_lines()) + '\nENDSEC;\nEND-ISO-10303-21;\n'
+>
+>     # -- small entities
+>     def point(self, p, scale=1.0):
+>         return self.add("CARTESIAN_POINT('',(%s,%s,%s))" % tuple(real(c / scale) for c in p))
+>
+>     def direction(self, d):
+>         return self.add("DIRECTION('',(%s,%s,%s))" % tuple(real(c) for c in d))
+>
+>     def placement(self, o, axis, ref, scale=1.0, omit=''):
+>         p = self.point(o, scale)
+>         a = '$' if omit == 'both' else '#%d' % self.direction(axis)
+>         r = '$' if omit in ('both', 'ref') else '#%d' % self.direction(ref)
+>         return self.add("AXIS2_PLACEMENT_3D('',#%d,%s,%s)" % (p, a, r))
+>
+>     def context(self, u, uncertainty=1e-6):
+>         mm = "(LENGTH_UNIT()NAMED_UNIT(*)SI_UNIT(.MILLI.,.METRE.))"
+>         if u.length == 'mm':
+>             lu = self.add(mm)
+>         elif u.length == 'm':
+>             lu = self.add("(LENGTH_UNIT()NAMED_UNIT(*)SI_UNIT($,.METRE.))")
+>         else:
+>             base = self.add(mm)
+>             dim = self.add("DIMENSIONAL_EXPONENTS(1.,0.,0.,0.,0.,0.,0.)")
+>             m = self.add("LENGTH_MEASURE_WITH_UNIT(LENGTH_MEASURE(25.4),#%d)" % base)
+>             lu = self.add("(CONVERSION_BASED_UNIT('INCH',#%d)LENGTH_UNIT()NAMED_UNIT(#%d))" % (m, dim))
+>         rad = "(NAMED_UNIT(*)PLANE_ANGLE_UNIT()SI_UNIT($,.RADIAN.))"
+>         if u.angle == 'rad':
+>             au = self.add(rad)
+>         else:
+>             base = self.add(rad)
+>             dim = self.add("DIMENSIONAL_EXPONENTS(0.,0.,0.,0.,0.,0.,0.)")
+>             m = self.add("PLANE_ANGLE_MEASURE_WITH_UNIT(PLANE_ANGLE_MEASURE(%s),#%d)" %
+>                          (real(u.ang), base))
+>             au = self.add("(CONVERSION_BASED_UNIT('DEGREE',#%d)NAMED_UNIT(#%d)PLANE_ANGLE_UNIT())" %
+>                           (m, dim))
+>         sa = self.add("(NAMED_UNIT(*)SI_UNIT($,.STERADIAN.)SOLID_ANGLE_UNIT())")
+>         unc = self.add("UNCERTAINTY_MEASURE_WITH_UNIT(LENGTH_MEASURE(%s),#%d,"
+>                        "'distance_accuracy_value','confusion accuracy')" % (real(uncertainty), lu))
+>         return self.add(
+>             "(GEOMETRIC_REPRESENTATION_CONTEXT(3)GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT((#%d))"
+>             "GLOBAL_UNIT_ASSIGNED_CONTEXT((#%d,#%d,#%d))"
+>             "REPRESENTATION_CONTEXT('Context #1','3D Context with UNIT and UNCERTAINTY'))" %
+>             (unc, lu, au, sa))
+>
+>     def product(self, name):
+>         """PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape)."""
+>         prod = self.add("PRODUCT('%s','%s','',(#%d))" % (name, name, self.pctx))
+>         if self.ap == 'AP203':
+>             form = self.add("PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE('','',#%d,"
+>                             ".NOT_KNOWN.)" % prod)
+>         else:
+>             form = self.add("PRODUCT_DEFINITION_FORMATION('','',#%d)" % prod)
+>         pd = self.add("PRODUCT_DEFINITION('design','',#%d,#%d)" % (form, self.dctx))
+>         pds = self.add("PRODUCT_DEFINITION_SHAPE('','',#%d)" % pd)
+>         self.add("PRODUCT_RELATED_PRODUCT_CATEGORY('part',$,(#%d))" % prod)
+>         return pd, pds
+>
+>
+> def scaled(v, k):
+>     """What a reader holds after converting a written value: (v / k) * k."""
+>     return (v / k) * k
+>
+>
+> def emit_solid(w, s, u):
+>     """Writes one solid. Returns (its instance, what the tests expect of it)."""
+>     k = u.len
+>     conv = lambda p: tuple(scaled(c, k) for c in p)
+>     xp = dict(vertices=[], curves=[], surfaces=[], edges=[], faces=[], shells=[])
+>     # How far the solid reaches: the box of its vertices and of its edge curves, sampled finely
+>     # (short of the true box by less than 3e-7 of the largest radius). None when a curve is
+>     # written as something else, whose shape this script does not know.
+>     inf = float('inf')
+>     box = None if any(g.written for g in s.curves) else [[inf] * 3, [-inf] * 3]
+>     xp['box'] = box
+>
+>     def grow(b, p):
+>         for i in range(3):
+>             b[0][i] = min(b[0][i], p[i])
+>             b[1][i] = max(b[1][i], p[i])
+>
+>     def frame_of(g):
+>         axis = Z if g.omit == 'both' else g.axis
+>         ref = X if g.omit in ('both', 'ref') else g.ref
+>         return make_frame(conv(g.o), axis, ref)
+>
+>     def lengths(g):
+>         if g.kind == 'cone':
+>             return (scaled(g.params[0], k), scaled(g.params[1], u.ang))
+>         return tuple(scaled(p, k) for p in g.params)
+>
+>     surf_ids = []
+>     for g in s.surfs:
+>         if g.written:
+>             sid, kind = g.written(w, k)
+>             xp['surfaces'].append((sid, kind, IDENT, (0.0, 0.0)))
+>             surf_ids.append(sid)
+>             continue
+>         a2p = w.placement(g.o, g.axis, g.ref, k, g.omit)
+>         if g.kind == 'plane':
+>             sid = w.add("PLANE('',#%d)" % a2p)
+>         elif g.kind == 'cylinder':
+>             sid = w.add("CYLINDRICAL_SURFACE('',#%d,%s)" % (a2p, real(g.params[0] / k)))
+>         elif g.kind == 'cone':
+>             sid = w.add("CONICAL_SURFACE('',#%d,%s,%s)" %
+>                         (a2p, real(g.params[0] / k), real(g.params[1] / u.ang)))
+>         elif g.kind == 'sphere':
+>             sid = w.add("SPHERICAL_SURFACE('',#%d,%s)" % (a2p, real(g.params[0] / k)))
+>         else:
+>             sid = w.add("TOROIDAL_SURFACE('',#%d,%s,%s)" %
+>                         (a2p, real(g.params[0] / k), real(g.params[1] / k)))
+>         xp['surfaces'].append((sid, g.kind, frame_of(g), (lengths(g) + (0.0, 0.0))[:2]))
+>         surf_ids.append(sid)
+>
+>     curve_ids = []
+>     for g in s.curves:
+>         if g.written:
+>             cid, kind = g.written(w, k)
+>             xp['curves'].append((cid, kind, IDENT, (0.0, 0.0)))
+>         elif g.kind == 'line':
+>             p = w.point(g.o, k)
+>             vec = w.add("VECTOR('',#%d,1.)" % w.direction(g.axis))
+>             cid = w.add("LINE('',#%d,#%d)" % (p, vec))
+>             x = div(g.axis, norm(g.axis))
+>             xp['curves'].append((cid, 'line', (conv(g.o), x, (0.0,) * 3, (0.0,) * 3), (0.0, 0.0)))
+>         else:
+>             a2p = w.placement(g.o, g.axis, g.ref, k, g.omit)
+>             if g.kind == 'circle':
+>                 cid = w.add("CIRCLE('',#%d,%s)" % (a2p, real(g.params[0] / k)))
+>             else:
+>                 cid = w.add("ELLIPSE('',#%d,%s,%s)" %
+>                             (a2p, real(g.params[0] / k), real(g.params[1] / k)))
+>             xp['curves'].append((cid, g.kind, frame_of(g), (lengths(g) + (0.0, 0.0))[:2]))
+>         curve_ids.append(cid)
+>
+>     vert_ids = []
+>     for p in s.verts:
+>         vid = w.add("VERTEX_POINT('',#%d)" % w.point(p, k))
+>         xp['vertices'].append((vid, conv(p)))
+>         vert_ids.append(vid)
+>
+>     faces_of_edge = {}
+>     for fi, (si, _, loops) in enumerate(s.faces):
+>         for loop in loops:
+>             if loop[0] != 'v':
+>                 for (e, _) in loop:
+>                     faces_of_edge.setdefault(e, []).append(surf_ids[si])
+>
+>     def pcurve(surface):
+>         ctx = w.add("(GEOMETRIC_REPRESENTATION_CONTEXT(2)PARAMETRIC_REPRESENTATION_CONTEXT()"
+>                     "REPRESENTATION_CONTEXT('2D SPACE',''))")
+>         p2 = w.add("CARTESIAN_POINT('',(0.,0.))")
+>         v2 = w.add("VECTOR('',#%d,1.)" % w.add("DIRECTION('',(1.,0.))"))
+>         ln = w.add("LINE('',#%d,#%d)" % (p2, v2))
+>         rep = w.add("DEFINITIONAL_REPRESENTATION('',(#%d),#%d)" % (ln, ctx))
+>         return w.add("PCURVE('',#%d,#%d)" % (surface, rep))
+>
+>     edge_ids = []
+>     for ei, (c, v0, v1, same) in enumerate(s.edges):
+>         geom = curve_ids[c]
+>         how = s.wrap.get(ei)
+>         on = faces_of_edge.get(ei, surf_ids[:1])
+>         if how == 'surface_curve':
+>             geom = w.add("SURFACE_CURVE('',#%d,(#%d),.CURVE_3D.)" % (geom, pcurve(on[0])))
+>         elif how == 'seam_curve':
+>             geom = w.add("SEAM_CURVE('',#%d,(#%d,#%d),.CURVE_3D.)" %
+>                          (geom, pcurve(on[0]), pcurve(on[0])))
+>         elif how == 'intersection_curve':
+>             geom = w.add("INTERSECTION_CURVE('',#%d,(#%d,#%d),.CURVE_3D.)" %
+>                          (geom, on[0], on[-1]))
+>         elif how == 'trimmed_curve':
+>             geom = w.add("TRIMMED_CURVE('',#%d,(PARAMETER_VALUE(0.)),(PARAMETER_VALUE(1.)),.T.,"
+>                          ".PARAMETER.)" % geom)
+>         eid = w.add("EDGE_CURVE('',#%d,#%d,#%d,%s)" % (vert_ids[v0], vert_ids[v1], geom, flag(same)))
+>         g = s.curves[c]
+>         if g.written:
+>             # A curve the reader holds as data only: the hook says where the edge runs on it.
+>             t0, t1 = getattr(g.written, 'edge_range', (0.0, 0.0))
+>         else:
+>             # The range a reader finds from the converted data, by the model's conventions.
+>             gc = Geo(g.kind, conv(g.o), g.axis, g.ref, lengths(g))
+>             if g.kind != 'line':
+>                 gc.frame = frame_of(g)
+>             t0, t1 = edge_range(gc, conv(s.verts[v0]), conv(s.verts[v1]), same, v0 == v1)
+>             if box:
+>                 steps = 1 if g.kind == 'line' else 4096
+>                 for q in range(steps + 1):
+>                     grow(box, curve_point(gc, t0 + (t1 - t0) * q / float(steps)))
+>         if box:
+>             grow(box, conv(s.verts[v0]))
+>             grow(box, conv(s.verts[v1]))
+>         xp['edges'].append((eid, curve_ids[c], vert_ids[v0], vert_ids[v1], t0, t1, same))
+>         edge_ids.append(eid)
+>
+>     void_faces = set()
+>     for faces, is_void in s.all_shells():
+>         if is_void:
+>             void_faces.update(faces)
+>     face_ids = {}
+>     for fi, (si, same, loops) in enumerate(s.faces):
+>         in_void = fi in void_faces
+>         bounds = []
+>         for li, loop in enumerate(loops):
+>             # A void's shell is written as the boundary of the solid that would fill the void.
+>             other_way = ((fi, li) in s.bound_reversed) != in_void
+>             written = reversed_loop(loop) if other_way else loop
+>             if loop[0] == 'v':
+>                 lp = w.add("VERTEX_LOOP('',#%d)" % vert_ids[loop[1]])
+>             else:
+>                 oes = [w.add("ORIENTED_EDGE('',*,*,#%d,%s)" % (edge_ids[e], flag(fwd)))
+>                        for (e, fwd) in written]
+>                 lp = w.add("EDGE_LOOP('',(%s))" % ','.join('#%d' % o for o in oes))
+>             kind = 'FACE_OUTER_BOUND' if li == 0 else 'FACE_BOUND'
+>             bounds.append(w.add("%s('',#%d,%s)" % (kind, lp, flag((fi, li) not in s.bound_reversed))))
+>         surface = 99999 if s.dangling_face == fi else surf_ids[si]
+>         fid = w.add("ADVANCED_FACE('',(%s),#%d,%s)" %
+>                     (','.join('#%d' % b for b in bounds), surface, flag(same != in_void)))
+>         face_ids[fi] = fid
+>         xloops = [(vert_ids[l[1]], []) if l[0] == 'v' else
+>                   (0, [(edge_ids[e], not fwd) for (e, fwd) in l]) for l in loops]
+>         if box:
+>             for l in loops:
+>                 if l[0] == 'v':
+>                     grow(box, conv(s.verts[l[1]]))
+>         xp['faces'].append((fid, surf_ids[si], same, xloops))
+>
+>     shell_ids = []
+>     for faces, is_void in s.all_shells():
+>         cs = w.add("CLOSED_SHELL('',(%s))" % ','.join('#%d' % face_ids[f] for f in faces))
+>         ref = w.add("ORIENTED_CLOSED_SHELL('',*,#%d,.F.)" % cs) if is_void else cs
+>         shell_ids.append(ref)
+>         xp['shells'].append((cs, is_void, shell_stats(s, faces), [face_ids[f] for f in faces]))
+>     if len(shell_ids) == 1:
+>         solid = w.add("MANIFOLD_SOLID_BREP('%s',#%d)" % (s.name, shell_ids[0]))
+>     else:
+>         solid = w.add("BREP_WITH_VOIDS('%s',#%d,(%s))" %
+>                       (s.name, shell_ids[0], ','.join('#%d' % i for i in shell_ids[1:])))
+>     xp['id'], xp['name'] = solid, s.name
+>     xp['ids'] = dict(vertex=vert_ids, edge=edge_ids, face=face_ids, surface=surf_ids,
+>                      curve=curve_ids, shell=[sh[0] for sh in xp['shells']])
+>     return solid, xp
+>
+>
+> class Shape:
+>     """A product with a shape: its representation and what is placed in it."""
+>
+>     def __init__(self, w, name, u, solids=(), indirect=False, uncertainty=1e-6):
+>         self.w, self.name, self.u = w, name, u
+>         self.pd, self.pds = w.product(name)
+>         self.ctx = w.context(u, uncertainty)
+>         self.origin = w.placement((0.0, 0.0, 0.0), Z, X)
+>         self.items = [self.origin]
+>         self.rep = w.reserve()
+>         w.add("SHAPE_DEFINITION_REPRESENTATION(#%d,#%d)" % (self.pds, self.rep))
+>         self.solids = []
+>         self.extra_absr_items = []
+>         self.absr = None
+>         self.indirect = indirect
+>         self.stated = uncertainty * u.len
+>         for s in solids:
+>             self.solids.append(emit_solid(w, s, u))
+>         if solids and indirect:
+>             self.absr = w.reserve()
+>             w.add("SHAPE_REPRESENTATION_RELATIONSHIP('','',#%d,#%d)" % (self.rep, self.absr))
+>
+>     def close(self):
+>         w = self.w
+>         solid_refs = [sid for (sid, _) in self.solids] + self.extra_absr_items
+>         refs = lambda ids: ','.join('#%d' % i for i in ids)
+>         if self.absr is not None:
+>             w.set(self.rep, "SHAPE_REPRESENTATION('',(%s),#%d)" % (refs(self.items), self.ctx))
+>             w.set(self.absr, "ADVANCED_BREP_SHAPE_REPRESENTATION('',(%s),#%d)" %
+>                   (refs(solid_refs), self.ctx))
+>         elif self.solids:
+>             w.set(self.rep, "ADVANCED_BREP_SHAPE_REPRESENTATION('',(%s),#%d)" %
+>                   (refs(self.items + solid_refs), self.ctx))
+>         else:
+>             w.set(self.rep, "SHAPE_REPRESENTATION('',(%s),#%d)" % (refs(self.items), self.ctx))
+>
+>     def expected_part(self, measured=-1.0):
+>         return dict(name=self.name, length=self.u.len, angle=self.u.ang, stated=self.stated,
+>                     measured=measured, solids=[xp for (_, xp) in self.solids])
+>
+>
+> # ---------------------------------------------------------------------------- expected values
+> def hx(v):
+>     return float(v).hex()
+>
+>
+> def cstr(s):
+>     return '"' + s.replace('\\', '\\\\').replace('"', '\\"') + '"'
+>
+>
+> def vec3(v):
+>     return '{%s, %s, %s}' % tuple(hx(c) for c in v)
+>
+>
+> def frame12(f):
+>     return '{%s}' % ', '.join(hx(c) for part in f for c in part)
+>
+>
+> def dump_geo(g):
+>     gid, kind, f, params = g
+>     return '{%d, "%s", %s, %s, %s, %s, {%s, %s}}' % (
+>         gid, kind, vec3(f[0]), vec3(f[1]), vec3(f[2]), vec3(f[3]), hx(params[0]), hx(params[1]))
+>
+>
+> def dump_part(p):
+>     out = ['    {%s, %s, %s, %s, %s,' % (cstr(p['name']), hx(p['length']), hx(p['angle']),
+>                                          hx(p['stated']), hx(p['measured']))]
+>     solids = p['solids']
+>     out.append('     {%s},' % ', '.join('{%d, %s}' % (i, vec3(v))
+>                                         for xp in solids for (i, v) in xp['vertices']))
+>     out.append('     {%s},' % ',\n      '.join(dump_geo(g) for xp in solids for g in xp['curves']))
+>     out.append('     {%s},' % ',\n      '.join(dump_geo(g) for xp in solids for g in xp['surfaces']))
+>     out.append('     {%s},' % ', '.join(
+>         '{%d, %d, %d, %d, %s, %s, %s}' % (e[0], e[1], e[2], e[3], hx(e[4]), hx(e[5]),
+>                                           'true' if e[6] else 'false')
+>         for xp in solids for e in xp['edges']))
+>     faces = []
+>     for xp in solids:
+>         for (fid, sid, same, loops) in xp['faces']:
+>             ls = ', '.join('{%d, {%s}}' % (v, ', '.join(
+>                 '{%d, %s}' % (e, 'true' if r else 'false') for (e, r) in ces)) for (v, ces) in loops)
+>             faces.append('{%d, %d, %s, {%s}}' % (fid, sid, 'true' if same else 'false', ls))
+>     out.append('     {%s},' % ',\n      '.join(faces))
+>     sol = []
+>     for xp in solids:
+>         shells = []
+>         for (cid, is_void, st, face_ids) in xp['shells']:
+>             shells.append('{%d, %s, %s, %d, %d, %d, %d, %d, %d, %d, %d, %d, {%s}}' % (
+>                 cid, 'true' if is_void else 'false', 'true' if st['closed'] else 'false',
+>                 st['genus'], st['v'], st['e'], st['f'], st['l'], st['open_loops'], st['boundary'],
+>                 st['nonmanifold'], st['misoriented'], ', '.join(str(i) for i in face_ids)))
+>         box = xp['box'] or [(0.0,) * 3, (0.0,) * 3]
+>         sol.append('{%d, %s, %s, %s, %s, {%s}}' % (
+>             xp['id'], cstr(xp['name']), 'true' if xp['box'] else 'false', vec3(box[0]),
+>             vec3(box[1]), ', '.join(shells)))
+>     out.append('     {%s}},' % ', '.join(sol))
+>     return '\n'.join(out)
+>
+>
+> class Out:
+>     def __init__(self, directory):
+>         self.directory = directory
+>         self.blocks = []
+>         self.count = 0
+>
+>     def file(self, name, group, text, instances, parts=(), occurrences=(), diags=(),
+>              exact_codes=True):
+>         with open(os.path.join(self.directory, name), 'w', newline='\n', encoding='ascii') as f:
+>             f.write(text)
+>         b = ['  {%s, %s, %s, %d,' % (cstr(name), cstr(group), 'true' if exact_codes else 'false',
+>                                      instances)]
+>         b.append('   {')
+>         b.extend(dump_part(p) for p in parts)
+>         b.append('   },')
+>         b.append('   {%s},' % ',\n    '.join('{%s, %s, %s}' % (cstr(path), cstr(part), frame12(f))
+>                                              for (path, part, f) in occurrences))
+>         b.append('   {%s}},' % ', '.join('{%s, %d, %d, %d}' % (cstr(c), i, ln, n)
+>                                          for (c, i, ln, n) in diags))
+>         self.blocks.append('\n'.join(b))
+>         self.count += 1
+>
+>     def finish(self):
+>         with open(os.path.join(self.directory, 'expected_models.inc'), 'w', newline='\n',
+>                   encoding='ascii') as f:
+>             f.write('// Written by tools/gen_step_fixtures.py. Do not edit: change the generator '
+>                     'and run it again.\n// One entry per test file: what a correct reader holds '
+>                     'after reading it. Numbers are\n// hexadecimal so that nothing is lost in '
+>                     'writing them.\n')
+>             f.write('\n'.join(self.blocks))
+>             f.write('\n')
+>
+>
+> # ----------------------------------------------------------------------------- single-part files
+> def single(out, fname, group, solids, u=None, ap='AP214', indirect=False, genus=0, check=True,
+>            diags=(), measured=-1.0, exact_codes=True, extra=None, text_edit=None, parts=True,
+>            uncertainty=1e-6, expected=None):
+>     u = u or Units()
+>     if check:
+>         for s, g in zip(solids, genus if isinstance(genus, (list, tuple)) else [genus]):
+>             check_solid(s, g)
+>     w = Writer(fname[:-4], ap)
+>     shape = Shape(w, fname[:-4], u, solids, indirect, uncertainty)
+>     more = extra(w, shape) if extra else None
+>     shape.close()
+>     text = w.text()
+>     instances = len(w.items)
+>     if text_edit:
+>         text, instances = text_edit(w, text)
+>     d = diags(w, shape, more) if callable(diags) else list(diags)
+>     xparts = [shape.expected_part(measured)] if parts else []
+>     if expected:
+>         xparts = expected(w, shape, more)
+>     out.file(fname, group, text, instances, xparts, [], d, exact_codes)
+>     return w, shape
+>
+>
+> def point_line_distance(p, a, d):
+>     v = sub(p, a)
+>     return norm(sub(v, mul(d, dot(v, d))))
+>
+>
+> def write_parts(out):
+>     box = lambda name='box': box_solid(name, (0.0, 0.0, 0.0), (40.0, 30.5, 12.7))
+>     single(out, 'box.stp', 'valid', [box()])
+>     single(out, 'box_inch.stp', 'units', [box()], Units('inch', 'deg'))
+>     single(out, 'box_metre.stp', 'units', [box()], Units('m'))
+>
+>     s = box()
+>     for e, how in ((0, 'surface_curve'), (1, 'seam_curve'), (2, 'intersection_curve'),
+>                    (3, 'trimmed_curve')):
+>         s.wrap[e] = how
+>     single(out, 'box_wrapped_curves.stp', 'valid', [s], indirect=True)
+>
+>     s = cylinder_solid('cylinder', (5.0, -3.0, 2.0), 7.5, 22.0, seam=True)
+>     s.wrap[0], s.wrap[2] = 'surface_curve', 'seam_curve'
+>     single(out, 'cylinder_seam.stp', 'valid', [s], ap='AP203', indirect=True)
+>     single(out, 'cylinder_seamless.stp', 'valid',
+>            [cylinder_solid('cylinder', (5.0, -3.0, 2.0), 7.5, 22.0, seam=False)])
+>     single(out, 'cylinder_inch.stp', 'units',
+>            [cylinder_solid('cylinder', (5.0, -3.0, 2.0), 7.5, 22.0, seam=True)], Units('inch'))
+>     single(out, 'sphere_seam.stp', 'valid', [sphere_solid('sphere', (1.0, 2.0, 3.0), 12.5)],
+>            ap='AP242')
+>     single(out, 'sphere_vertex_loop.stp', 'valid',
+>            [sphere_solid('sphere', (1.0, 2.0, 3.0), 12.5, vertex_loop=True)])
+>     single(out, 'torus.stp', 'valid', [torus_solid('torus', (0.0, 0.0, 5.0), 20.0, 6.0)], genus=1)
+>     frustum = lambda: frustum_solid('frustum', (0.0, 0.0, 0.0), 6.0, 11.0, 15.0)
+>     single(out, 'cone_frustum.stp', 'valid', [frustum()])
+>     single(out, 'cone_frustum_inch_deg.stp', 'units', [frustum()], Units('inch', 'deg'))
+>     single(out, 'cone_apex.stp', 'valid', [cone_apex_solid('cone', (2.0, 3.0, 0.0), 9.0, 14.0)])
+>     single(out, 'cylinder_cut.stp', 'valid',
+>            [cut_cylinder_solid('cut cylinder', (0.0, 0.0, 0.0), 8.0, 20.0, math.radians(25.0))])
+>     single(out, 'cylinder_rounded.stp', 'valid',
+>            [rounded_cylinder_solid('rounded cylinder', 10.0, 16.0, 3.0)])
+>     single(out, 'bracket.stp', 'valid', [bracket_solid('bracket')], genus=2, indirect=True)
+>     single(out, 'bracket_inch.stp', 'units', [bracket_solid('bracket')], Units('inch', 'deg'),
+>            genus=2)
+>     single(out, 'box_void.stp', 'valid', [box_void_solid('box with void')])
+>
+>     # --- damaged copies of the box --------------------------------------------------------------
+>     s = box()
+>     s.shells = [([0, 1, 2, 3, 4], False)]
+>     s.faces = s.faces[:5]
+>     single(out, 'box_missing_face.stp', 'damaged', [s], check=False,
+>            diags=lambda w, sh, m: [('brep.boundary_edge', 0, 0, 4),
+>                                    ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
+>
+>     s = box()
+>     e, fwd = s.faces[2][2][0][1]
+>     s.faces[2][2][0][1] = (e, not fwd)
+>     single(out, 'box_reversed_edge.stp', 'damaged', [s], check=False,
+>            diags=lambda w, sh, m: [
+>                ('brep.open_loop', sh.solids[0][1]['ids']['face'][2], 0, 1),
+>                ('brep.misoriented_edge', sh.solids[0][1]['ids']['edge'][e], 0, 1),
+>                ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
+>
+>     s = box()
+>     shared = s.faces[5][2][0][0][0]  # an edge of the top face gets a third face: a fin
+>     _, v0, v1, _ = s.edges[shared]
+>     p0, p1 = s.verts[v0], s.verts[v1]
+>     w0, w1 = s.v(add(p0, (0.0, 0.0, 5.0))), s.v(add(p1, (0.0, 0.0, 5.0)))
+>     f1, f2, f3 = s.seg(v1, w1), s.seg(w1, w0), s.seg(w0, v0)
+>     side = unit(cross(sub(p1, p0), Z))
+>     s.f(s.plane(p0, side, unit(sub(p1, p0))), True,
+>         [[(shared, True), (f1, True), (f2, True), (f3, True)]])
+>     single(out, 'box_fin.stp', 'damaged', [s], check=False,
+>            diags=lambda w, sh, m: [
+>                ('brep.nonmanifold_edge', sh.solids[0][1]['ids']['edge'][shared], 0, 1),
+>                ('brep.boundary_edge', 0, 0, 3),
+>                ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
+>
+>     s = box()
+>     gone = s.faces[3][2][0].pop(1)[0]
+>     single(out, 'box_open_loop.stp', 'damaged', [s], check=False,
+>            diags=lambda w, sh, m: [
+>                ('brep.open_loop', sh.solids[0][1]['ids']['face'][3], 0, 1),
+>                ('brep.boundary_edge', sh.solids[0][1]['ids']['edge'][gone], 0, 1),
+>                ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
+>
+>     s = box()
+>     s.dangling_face = 4
+>     single(out, 'box_dangling_reference.stp', 'damaged', [s], check=False,
+>            diags=lambda w, sh, m: [
+>                ('step.undefined_references', 0, 0, 1),
+>                ('step.dangling_reference', sh.solids[0][1]['ids']['face'][4],
+>                 w.line_of(sh.solids[0][1]['ids']['face'][4]), 1)])
+>
+>     def truncate(w, text):
+>         lines = text.split('\n')
+>         keep = w.head.count('\n') + (len(w.items) * 3) // 5
+>         cut = '\n'.join(lines[:keep]) + '\n' + lines[keep][:len(lines[keep]) // 2]
+>         truncate.line = keep + 1
+>         return cut, 0
+>     single(out, 'box_truncated.stp', 'damaged', [box()], text_edit=truncate, parts=False,
+>            exact_codes=False, diags=lambda w, sh, m: [('step.truncated', 0, truncate.line, 1)])
+>
+>     def unbalance(w, text):
+>         # The point of the first vertex loses the bracket that closes its parameter list.
+>         vid = unbalance.shape[0].solids[0][1]['ids']['vertex'][0]
+>         pid = vid - 1
+>         old = [l for l in text.split('\n') if l.startswith('#%d=' % pid)][0]
+>         assert old.startswith('#%d=CARTESIAN_POINT(' % pid) and old.endswith('));')
+>         unbalance.ids = (pid, vid)
+>         return text.replace(old, old[:-2] + ';'), 0
+>     unbalance.shape = []
+>
+>     def unbalanced_diags(w, sh, m):
+>         unbalance.shape.append(sh)
+>         pid = sh.solids[0][1]['ids']['vertex'][0] - 1
+>         vid = pid + 1
+>         return [('step.syntax', pid, w.line_of(pid), 1), ('step.undefined_references', 0, 0, 1),
+>                 ('step.dangling_reference', vid, w.line_of(vid), 1), ('step.unusable', 0, 0, 3),
+>                 ('step.incomplete_face', 0, 0, 3),
+>                 ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)]
+>
+>     # diags are computed before the text edit runs, so the edit can use the shape they recorded
+>     def single_unbalanced():
+>         u = Units()
+>         w = Writer('box_unbalanced', 'AP214')
+>         shape = Shape(w, 'box_unbalanced', u, [box()])
+>         shape.close()
+>         d = unbalanced_diags(w, shape, None)
+>         text, _ = unbalance(w, w.text())
+>         out.file('box_unbalanced.stp', 'damaged', text, 0, [], [], d, True)
+>     single_unbalanced()
+>
+>     # --- content the reader recognizes and cannot evaluate yet -----------------------------------
+>     s = box()
+>     top = s.surfs[s.faces[5][0]]
+>
+>     def bspline_surface(w, k, g=top):
+>         o, x, y, _ = g.frame
+>         pts = [[w.point(add(o, add(mul(x, a), mul(y, b))), k) for b in (-50.0, 50.0)]
+>                for a in (-50.0, 50.0)]
+>         return w.add("B_SPLINE_SURFACE_WITH_KNOTS('',1,1,((#%d,#%d),(#%d,#%d)),.PLANE_SURF.,.F.,"
+>                      ".F.,.F.,(2,2),(2,2),(0.,1.),(0.,1.),.UNSPECIFIED.)" %
+>                      (pts[0][0], pts[0][1], pts[1][0], pts[1][1])), 'b_spline'
+>     top.written = bspline_surface
+>     edge0 = s.edges[0]
+>     line0 = s.curves[edge0[0]]
+>
+>     def bspline_curve(w, k, a=s.verts[edge0[1]], b=s.verts[edge0[2]]):
+>         return w.add("B_SPLINE_CURVE_WITH_KNOTS('',1,(#%d,#%d),.POLYLINE_FORM.,.F.,.F.,(2,2),"
+>                      "(0.,1.),.UNSPECIFIED.)" % (w.point(a, k), w.point(b, k))), 'b_spline'
+>     bspline_curve.edge_range = (0.0, 1.0)
+>     line0.written = bspline_curve
+>     edge3 = s.edges[3]
+>
+>     def rational_curve(w, k, a=s.verts[edge3[1]], b=s.verts[edge3[2]]):
+>         # A quarter circle from a to b that leaves the box sideways: control points a, m, b with
+>         # the weights 1, cos(45 degrees), 1. The reader draws it and does not evaluate it.
+>         half = 0.5 * (b[0] - a[0])
+>         m = (a[0] + half, a[1] + half, a[2])
+>         return w.add("(BOUNDED_CURVE()B_SPLINE_CURVE(2,(#%d,#%d,#%d),.CIRCULAR_ARC.,.F.,.F.)"
+>                      "B_SPLINE_CURVE_WITH_KNOTS((3,3),(0.,1.),.UNSPECIFIED.)CURVE()"
+>                      "GEOMETRIC_REPRESENTATION_ITEM()RATIONAL_B_SPLINE_CURVE((1.,%s,1.))"
+>                      "REPRESENTATION_ITEM(''))" %
+>                      (w.point(a, k), w.point(m, k), w.point(b, k), real(math.sqrt(0.5)))), 'b_spline'
+>     rational_curve.edge_range = (0.0, 1.0)
+>     s.curves[edge3[0]].written = rational_curve
+>     single(out, 'box_bspline.stp', 'unsupported', [s], check=False,
+>            diags=lambda w, sh, m: [
+>                ('step.deferred_surface', sh.solids[0][1]['ids']['surface'][s.faces[5][0]],
+>                 w.line_of(sh.solids[0][1]['ids']['surface'][s.faces[5][0]]), 1),
+>                ('step.deferred_curve', sh.solids[0][1]['ids']['curve'][edge0[0]],
+>                 w.line_of(sh.solids[0][1]['ids']['curve'][edge0[0]]), 1),
+>                ('step.deferred_curve', sh.solids[0][1]['ids']['curve'][edge3[0]],
+>                 w.line_of(sh.solids[0][1]['ids']['curve'][edge3[0]]), 1)])
+>
+>     s1 = cylinder_solid('revolved', (0.0, 0.0, 0.0), 6.0, 10.0)
+>     s2 = cylinder_solid('extruded', (30.0, 0.0, 0.0), 6.0, 10.0)
+>
+>     def revolution(w, k):
+>         ln = w.add("LINE('',#%d,#%d)" % (w.point((6.0, 0.0, 0.0), k),
+>                                         w.add("VECTOR('',#%d,1.)" % w.direction(Z))))
+>         ax = w.add("AXIS1_PLACEMENT('',#%d,#%d)" % (w.point((0.0, 0.0, 0.0), k), w.direction(Z)))
+>         return w.add("SURFACE_OF_REVOLUTION('',#%d,#%d)" % (ln, ax)), 'revolution'
+>
+>     def extrusion(w, k):
+>         circ = w.add("CIRCLE('',#%d,%s)" % (w.placement((30.0, 0.0, 0.0), Z, X, k), real(6.0 / k)))
+>         vec = w.add("VECTOR('',#%d,1.)" % w.direction(Z))
+>         return w.add("SURFACE_OF_LINEAR_EXTRUSION('',#%d,#%d)" % (circ, vec)), 'extrusion'
+>     s1.surfs[s1.faces[1][0]].written = revolution
+>     s2.surfs[s2.faces[1][0]].written = extrusion
+>     single(out, 'cylinder_swept.stp', 'unsupported', [s1, s2], check=False,
+>            diags=[('step.deferred_surface', 0, 0, 2)])
+>
+>     def open_shell(w, shape):
+>         # Five faces of a second box as a surface model, tied to the same product.
+>         _, xp = emit_solid(w, box_solid('open', (50.0, 0.0, 0.0), (60.0, 10.0, 10.0)), shape.u)
+>         del w.items[-2:]  # its closed shell and its solid: only the faces are wanted here
+>         faces = [xp['ids']['face'][f] for f in range(5)]
+>         sh = w.add("OPEN_SHELL('',(%s))" % ','.join('#%d' % f for f in faces))
+>         model = w.add("SHELL_BASED_SURFACE_MODEL('',(#%d))" % sh)
+>         rep = w.add("MANIFOLD_SURFACE_SHAPE_REPRESENTATION('',(#%d),#%d)" % (model, shape.ctx))
+>         w.add("SHAPE_REPRESENTATION_RELATIONSHIP('','',#%d,#%d)" % (shape.rep, rep))
+>         return rep
+>     single(out, 'box_open_shell.stp', 'unsupported', [box()], extra=open_shell,
+>            diags=lambda w, sh, rep: [('step.unsupported_content', rep, w.line_of(rep), 1)])
+>
+>     def unknown(w, shape):
+>         w.add("FLUX_CAPACITOR('x',#%d)" % shape.solids[0][0])
+>         inside = w.add("QUANTUM_FOAM_SOLID('y')")
+>         shape.extra_absr_items.append(inside)
+>         return inside
+>     single(out, 'box_unknown_type.stp', 'unsupported', [box()], extra=unknown,
+>            diags=[('step.unknown_type', 0, 0, 2)])
+>
+>     # --- saved views: a part that a view shows is not a part placed in an assembly ---------------
+>     def saved_views(w, shape):
+>         # As CAD systems write them beside dimensions and notes: a draughting model whose items
+>         # are a camera and a mapped item that shows the part's shape. In the first view the map
+>         # starts at the camera, in the second at a placement. Neither is a placement of a part.
+>         origin = w.placement((0.0, 0.0, 0.0), Z, X)
+>         frame = w.add("PLANAR_BOX('view',100.,100.,#%d)" % origin)
+>         volume = w.add("VIEW_VOLUME(.PARALLEL.,#%d,500.,0.,.F.,0.,.F.,.F.,#%d)"
+>                        % (w.point((0.0, 0.0, 0.0)), frame))
+>         for k, from_camera in enumerate((True, False)):
+>             camera = w.add("CAMERA_MODEL_D3('view %d',#%d,#%d)" % (k + 1, origin, volume))
+>             start = camera if from_camera else w.placement((5.0, 6.0, 7.0), X, Y)
+>             source = w.add("REPRESENTATION_MAP(#%d,#%d)" % (start, shape.rep))
+>             item = w.add("MAPPED_ITEM('',#%d,#%d)" % (source, w.placement((1.0, 2.0, 3.0), Z, X)))
+>             w.add("(CHARACTERIZED_OBJECT(*,*)CHARACTERIZED_REPRESENTATION()DRAUGHTING_MODEL()"
+>                   "REPRESENTATION('view %d',(#%d,#%d),#%d))" % (k + 1, camera, item, shape.ctx))
+>     single(out, 'box_saved_view.stp', 'valid', [box()], ap='AP242', extra=saved_views)
+>
+>     # --- a solid that no representation lists, and a shape without units -------------------------
+>     def no_part(xp, name=''):
+>         return dict(name=name, length=1.0, angle=1.0, stated=-1.0, measured=-1.0, solids=[xp])
+>     single(out, 'box_loose_solid.stp', 'damaged', [],
+>            extra=lambda w, shape: emit_solid(w, box(), shape.u),
+>            expected=lambda w, sh, more: [no_part(more[1])],
+>            diags=lambda w, sh, more: [
+>                ('step.solid_without_representation', more[0], w.line_of(more[0]), 1)])
+>
+>     def drop_context(w, text):
+>         old = [l for l in text.split('\n') if 'ADVANCED_BREP_SHAPE_REPRESENTATION(' in l][0]
+>         return text.replace(old, old[:old.rindex(',')] + ',$);'), len(w.items)
+>     single(out, 'box_no_units.stp', 'damaged', [box()], text_edit=drop_context,
+>            expected=lambda w, sh, more: [no_part(sh.solids[0][1], sh.name)],
+>            diags=lambda w, sh, more: [('step.no_units', sh.rep, w.line_of(sh.rep), 1)])
+>
+>     # --- a vertex moved off its curves by a known amount ----------------------------------------
+>     for fname, u, delta in (('box_displaced_vertex.stp', Units(), (0.0, 0.006, 0.008)),
+>                             ('box_inch_displaced_vertex.stp', Units('inch'),
+>                              (0.0, 0.0006 * 25.4, 0.0008 * 25.4))):
+>         s = box()
+>         moved = 7
+>         s.verts[moved] = add(s.verts[moved], delta)
+>         k = u.len
+>         conv = lambda p: tuple(scaled(c, k) for c in p)
+>         gap = 0.0
+>         for (c, v0, v1, _) in s.edges:
+>             if moved in (v0, v1):
+>                 g = s.curves[c]
+>                 gap = max(gap, point_line_distance(conv(s.verts[moved]), conv(g.o), g.frame[1]))
+>         single(out, fname, 'tolerance', [s], u, check=False, measured=gap,
+>                diags=lambda w, sh, m: [('brep.gap', sh.solids[0][0], 0, 1)])
+>
+>
+> # ------------------------------------------------------------------------------------ assemblies
+> def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
+>     w = Writer(fname[:-4])
+>     mm, inch = Units(), Units('inch', 'deg')
+>     plate_s = box_solid('plate', (0.0, 0.0, 0.0), (80.0, 60.0, 8.0))
+>     bolt_s = cylinder_solid('bolt', (0.0, 0.0, 0.0), 4.0, 20.0)
+>     pin_s = frustum_solid('pin', (0.0, 0.0, 0.0), 1.5, 2.5, 12.0)
+>     for s in (plate_s, bolt_s, pin_s):
+>         check_solid(s, 0)
+>     plate = Shape(w, 'plate', mm, [plate_s], indirect=True)
+>     bolt = Shape(w, 'bolt', inch, [bolt_s], indirect=False)
+>     pin = Shape(w, 'pin', mm, [pin_s], indirect=True)
+>     pin_set = Shape(w, 'pin_set', mm)
+>     root = Shape(w, 'plate_assembly', mm)
+>     tree = {}
+>     count = [0]
+>
+>     def place(parent, child, name, o, axis, ref, child_frame=None, geometric_only=False):
+>         """One occurrence: `child` in `parent`, its frame `child_frame` put onto (o, axis, ref)."""
+>         count[0] += 1
+>         if child_frame:
+>             item_c = w.placement(child_frame[0], child_frame[1], child_frame[2], child.u.len)
+>             child.items.append(item_c)
+>             fc = make_frame(tuple(scaled(c, child.u.len) for c in child_frame[0]), child_frame[1],
+>                             child_frame[2])
+>         else:
+>             item_c, fc = child.origin, IDENT
+>         item_p = w.placement(o, axis, ref, parent.u.len)
+>         fp = make_frame(tuple(scaled(c, parent.u.len) for c in o), axis, ref)
+>         # An occurrence is named by its usage where there is one, else by its mapped item.
+>         named = name + '_usage' if mechanism == 'mapped' and not geometric_only else name
+>         if parent is not child:
+>             tree.setdefault(parent.name, []).append((named, child, compose(fp, inverse(fc))))
+>         if mechanism == 'nauo':
+>             parent.items.append(item_p)
+>             nauo = w.add("NEXT_ASSEMBLY_USAGE_OCCURRENCE('%d','%s','',#%d,#%d,$)" %
+>                          (count[0], name, parent.pd, child.pd))
+>             pds = w.add("PRODUCT_DEFINITION_SHAPE('Placement','Placement of an item',#%d)" % nauo)
+>             first, second = (item_c, child.rep), (item_p, parent.rep)
+>             if swapped and name == 'bolt_2':
+>                 first, second = second, first
+>             idt = w.add("ITEM_DEFINED_TRANSFORMATION('','',#%d,#%d)" % (first[0], second[0]))
+>             rr = w.add("(REPRESENTATION_RELATIONSHIP('','',#%d,#%d)"
+>                        "REPRESENTATION_RELATIONSHIP_WITH_TRANSFORMATION(#%d)"
+>                        "SHAPE_REPRESENTATION_RELATIONSHIP())" % (first[1], second[1], idt))
+>             w.add("CONTEXT_DEPENDENT_SHAPE_REPRESENTATION(#%d,#%d)" % (rr, pds))
+>         else:
+>             # The bolt's solid is mapped directly, the other shapes through their representation.
+>             mapped = child.rep
+>             rmap = w.add("REPRESENTATION_MAP(#%d,#%d)" % (item_c, mapped))
+>             mi = w.add("MAPPED_ITEM('%s',#%d,#%d)" % (name, rmap, item_p))
+>             parent.items.append(mi)
+>             if not geometric_only:
+>                 nauo = w.add("NEXT_ASSEMBLY_USAGE_OCCURRENCE('%d','%s','',#%d,#%d,$)" %
+>                              (count[0], name + '_usage', parent.pd, child.pd))
+>                 pds = w.add("PRODUCT_DEFINITION_SHAPE('Placement','Placement of an item',#%d)" %
+>                             nauo)
+>                 sr = w.add("SHAPE_REPRESENTATION('',(#%d),#%d)" % (mi, parent.ctx))
+>                 w.add("SHAPE_DEFINITION_REPRESENTATION(#%d,#%d)" % (pds, sr))
+>
+>     c30, s30 = math.cos(math.radians(30.0)), math.sin(math.radians(30.0))
+>     place(root, plate, 'plate_1', (0.0, 0.0, 0.0), Z, X)
+>     place(root, bolt, 'bolt_1', (10.0, 10.0, 8.0), Z, X)
+>     place(root, bolt, 'bolt_2', (70.0, 10.0, 8.0), Z, X, child_frame=((0.0, 0.0, 2.54), Z, Y))
+>     place(root, bolt, 'bolt_3', (70.0, 50.0, 0.0), neg(Z), X)
+>     place(root, bolt, 'bolt_4', (10.0, 50.0, 8.0), Z, (c30, s30, 0.0))
+>     place(root, pin_set, 'pinset_1', (40.0, 30.0, 8.0), Z, Y)
+>     place(root, pin_set, 'pinset_2', (40.0, 30.0, 0.0), neg(Z), X)
+>     place(pin_set, pin, 'pin_1', (-5.0, 0.0, 0.0), Z, X, geometric_only=True)
+>     place(pin_set, pin, 'pin_2', (5.0, 0.0, 0.0), X, Z, geometric_only=True)
+>     if cycle:
+>         place(pin_set, pin_set, 'pinset_in_itself', (0.0, 0.0, 30.0), Z, X)
+>     for sh in (plate, bolt, pin, pin_set, root):
+>         sh.close()
+>
+>     occurrences = []
+>
+>     def expand(shape, path, to_root):
+>         occurrences.append((path, shape.name if shape.solids else '', to_root))
+>         for (name, child, t) in tree.get(shape.name, []):
+>             expand(child, path + '/' + name, compose(to_root, t))
+>     expand(root, root.name, IDENT)
+>     parts = [sh.expected_part() for sh in (plate, bolt, pin)]
+>     diags = [('step.placement_order', 0, 0, 1)] if swapped else []
+>     if cycle:
+>         diags.append(('step.assembly_cycle', 0, 0, 1))
+>     out.file(fname, 'assembly', w.text(), len(w.items), parts, occurrences, diags)
+>
+>
+> def main(argv):
+>     if len(argv) != 2:
+>         sys.exit('usage: gen_step_fixtures.py <output directory>')
+>     os.makedirs(argv[1], exist_ok=True)
+>     out = Out(argv[1])
+>     write_parts(out)
+>     write_assembly(out, 'assembly_nauo.stp', 'nauo')
+>     write_assembly(out, 'assembly_mapped.stp', 'mapped')
+>     write_assembly(out, 'assembly_swapped.stp', 'nauo', swapped=True)
+>     write_assembly(out, 'assembly_cycle.stp', 'nauo', cycle=True)
+>     out.finish()
+>     print('%d files written to %s' % (out.count, argv[1]))
+>
+>
+> if __name__ == '__main__':
+>     main(sys.argv)
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Geo]] - `contains` [EXTRACTED]
+- [[Out]] - `contains` [EXTRACTED]
+- [[P1.4 test-file generator and the 38 generated models]] - `implements` [INFERRED]
+- [[Shape]] - `contains` [EXTRACTED]
+- [[Solid_1]] - `contains` [EXTRACTED]
+- [[T10 test STEP files are generated by our own Python script and committed under testsdatastep]] - `rationale_for` [INFERRED]
+- [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - `references` [INFERRED]
+- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - `references` [INFERRED]
+- [[Units_1]] - `contains` [EXTRACTED]
+- [[Writer]] - `contains` [EXTRACTED]
+- [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - `rationale_for` [EXTRACTED]
+- [[add()]] - `contains` [EXTRACTED]
+- [[box_solid()]] - `contains` [EXTRACTED]
+- [[box_void_solid()]] - `contains` [EXTRACTED]
+- [[bracket_solid()]] - `contains` [EXTRACTED]
+- [[check_solid()]] - `contains` [EXTRACTED]
+- [[compose()_1]] - `contains` [EXTRACTED]
+- [[cone_apex_solid()]] - `contains` [EXTRACTED]
+- [[cross()]] - `contains` [EXTRACTED]
+- [[cstr()]] - `contains` [EXTRACTED]
+- [[curve_param()]] - `contains` [EXTRACTED]
+- [[curve_point()]] - `contains` [EXTRACTED]
+- [[curve_tangent()]] - `contains` [EXTRACTED]
+- [[cut_cylinder_solid()]] - `contains` [EXTRACTED]
+- [[cylinder_solid()]] - `contains` [EXTRACTED]
+- [[div()]] - `contains` [EXTRACTED]
+- [[dot()]] - `contains` [EXTRACTED]
+- [[dump_geo()]] - `contains` [EXTRACTED]
+- [[dump_part()]] - `contains` [EXTRACTED]
+- [[edge_range()]] - `contains` [EXTRACTED]
+- [[emit_solid()]] - `contains` [EXTRACTED]
+- [[flag()]] - `contains` [EXTRACTED]
+- [[frame12()]] - `contains` [EXTRACTED]
+- [[frustum_solid()]] - `contains` [EXTRACTED]
+- [[hx()]] - `contains` [EXTRACTED]
+- [[inverse()]] - `contains` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
+- [[make_frame()]] - `contains` [EXTRACTED]
+- [[math]] - `imports` [EXTRACTED]
+- [[mul()]] - `contains` [EXTRACTED]
+- [[neg()]] - `contains` [EXTRACTED]
+- [[norm()]] - `contains` [EXTRACTED]
+- [[os]] - `imports` [EXTRACTED]
+- [[point_line_distance()]] - `contains` [EXTRACTED]
+- [[real()]] - `contains` [EXTRACTED]
+- [[reversed_loop()]] - `contains` [EXTRACTED]
+- [[rotate()_1]] - `contains` [EXTRACTED]
+- [[rounded_cylinder_solid()]] - `contains` [EXTRACTED]
+- [[scaled()]] - `contains` [EXTRACTED]
+- [[shell_stats()]] - `contains` [EXTRACTED]
+- [[single()]] - `contains` [EXTRACTED]
+- [[sphere_solid()]] - `contains` [EXTRACTED]
+- [[sub()]] - `contains` [EXTRACTED]
+- [[surf_project()]] - `contains` [EXTRACTED]
+- [[sys]] - `imports` [EXTRACTED]
+- [[to_world()_1]] - `contains` [EXTRACTED]
+- [[torus_solid()]] - `contains` [EXTRACTED]
+- [[tw()]] - `contains` [EXTRACTED]
+- [[unit()]] - `contains` [EXTRACTED]
+- [[vec3()]] - `contains` [EXTRACTED]
+- [[write_assembly()_1]] - `contains` [EXTRACTED]
+- [[write_parts()_1]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry

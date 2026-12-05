@@ -1,0 +1,31 @@
+---
+source_file: "tools/gen_step_fixtures.py"
+type: "code"
+community: "Fixture Solid Builders"
+location: "L246"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Fixture_Solid_Builders
+---
+
+# .ellipse()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:246](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:246)
+
+```python
+    def ellipse(self, c, axis, ref, a, b):
+        return self._c(Geo('ellipse', c, axis, ref, (a, b)))
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-_c()]] - `calls` [EXTRACTED]
+- [[Geo]] - `calls` [EXTRACTED]
+- [[Solid_1]] - `method` [EXTRACTED]
+- [[cut_cylinder_solid()]] - `calls` [INFERRED]
+
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

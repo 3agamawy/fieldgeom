@@ -1,0 +1,114 @@
+---
+source_file: "include/fieldgeom/core/json.h"
+type: "code"
+community: "JSON Writer"
+location: "L16"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/JSON_Writer
+---
+
+# JsonWriter
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::JsonWriter` · in [[json.h]] · [include/fieldgeom/core/json.h:16](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:16)
+
+```cpp
+class JsonWriter {
+ public:
+  // A container that is opened `on_one_line` stays on one line with everything inside it.
+  JsonWriter& begin_object(bool on_one_line = false);
+  JsonWriter& end_object();
+  JsonWriter& begin_array(bool on_one_line = false);
+  JsonWriter& end_array();
+  // Inside an object: the name of the value that follows.
+  JsonWriter& key(std::string_view name);
+
+  JsonWriter& text(std::string_view value);
+  JsonWriter& number(double value);  // null when it is not finite
+  // A number of which only the precision of a 32-bit float is kept: for data that is drawn.
+  JsonWriter& single(double value);
+  JsonWriter& integer(std::int64_t value);
+  JsonWriter& count(std::uint64_t value);
+  JsonWriter& flag(bool value);
+  JsonWriter& null();
+
+  // What was written, with a newline at its end. The writer is empty afterwards.
+  std::string take();
+
+ private:
+  struct Level {
+    bool one_line = false;
+    bool empty = true;
+  };
+  void before_value();
+  void separate();
+  void close(char bracket);
+
+  std::string out_;
+  std::vector<Level> levels_;
+  bool after_key_ = false;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-before_value()]] - `method` [EXTRACTED]
+- [[dot-begin_array()]] - `method` [EXTRACTED]
+- [[dot-begin_object()]] - `method` [EXTRACTED]
+- [[dot-close()]] - `method` [EXTRACTED]
+- [[dot-count()_1]] - `method` [EXTRACTED]
+- [[dot-end_array()]] - `method` [EXTRACTED]
+- [[dot-end_object()]] - `method` [EXTRACTED]
+- [[dot-flag()]] - `method` [EXTRACTED]
+- [[dot-integer()]] - `method` [EXTRACTED]
+- [[dot-key()]] - `method` [EXTRACTED]
+- [[dot-null()]] - `method` [EXTRACTED]
+- [[dot-number()]] - `method` [EXTRACTED]
+- [[dot-separate()]] - `method` [EXTRACTED]
+- [[dot-single()]] - `method` [EXTRACTED]
+- [[dot-take()]] - `method` [EXTRACTED]
+- [[dot-text()]] - `method` [EXTRACTED]
+- [[JsonWriterbefore_value()]] - `method` [EXTRACTED]
+- [[JsonWriterbegin_array()]] - `method` [EXTRACTED]
+- [[JsonWriterbegin_object()]] - `method` [EXTRACTED]
+- [[JsonWriterclose()]] - `method` [EXTRACTED]
+- [[JsonWritercount()]] - `method` [EXTRACTED]
+- [[JsonWriterend_array()]] - `method` [EXTRACTED]
+- [[JsonWriterend_object()]] - `method` [EXTRACTED]
+- [[JsonWriterflag()]] - `method` [EXTRACTED]
+- [[JsonWriterinteger()]] - `method` [EXTRACTED]
+- [[JsonWriterkey()]] - `method` [EXTRACTED]
+- [[JsonWriternull()]] - `method` [EXTRACTED]
+- [[JsonWriternumber()]] - `method` [EXTRACTED]
+- [[JsonWriterseparate()]] - `method` [EXTRACTED]
+- [[JsonWritersingle()]] - `method` [EXTRACTED]
+- [[JsonWritertake()]] - `method` [EXTRACTED]
+- [[JsonWritertext()]] - `method` [EXTRACTED]
+- [[Level]] - `contains` [EXTRACTED]
+- [[after_key_]] - `defines` [EXTRACTED]
+- [[box()]] - `references` [EXTRACTED]
+- [[edges_by_kind()]] - `references` [EXTRACTED]
+- [[faces_by_kind()]] - `references` [EXTRACTED]
+- [[json.h]] - `contains` [EXTRACTED]
+- [[levels_]] - `defines` [EXTRACTED]
+- [[matrix()]] - `references` [EXTRACTED]
+- [[out_]] - `defines` [EXTRACTED]
+- [[report_json()]] - `references` [INFERRED]
+- [[source()]] - `references` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
+- [[vec()]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
+- [[view_model_json()]] - `references` [INFERRED]
+- [[write_assembly()]] - `references` [EXTRACTED]
+- [[write_census()]] - `references` [EXTRACTED]
+- [[write_diagnostics()]] - `references` [EXTRACTED]
+- [[write_file()]] - `references` [EXTRACTED]
+- [[write_parts()]] - `references` [EXTRACTED]
+- [[write_shell()]] - `references` [EXTRACTED]
+- [[write_summary()]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

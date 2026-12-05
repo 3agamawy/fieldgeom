@@ -1,0 +1,105 @@
+---
+source_file: "include/fieldgeom/core/json.h"
+type: "code"
+community: "Core Headers and Tests"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Core_Headers_and_Tests
+---
+
+# json.h
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [include/fieldgeom/core/json.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h) · 55 lines
+
+Recent commits:
+
+- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+
+Opening comment:
+
+```cpp
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// A writer for JSON with a fixed form, so that the same data always give the same bytes: keys
+// in the order they are written, two spaces per level, numbers in the shortest form that reads
+// back exactly. Text that is not valid UTF-8 is written with replacement characters, and '<' is
+// escaped so that a report can stand inside a web page.
+```
+
+> [!abstract]- Full source (55 lines)
+> ```cpp
+> // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+> //
+> // A writer for JSON with a fixed form, so that the same data always give the same bytes: keys
+> // in the order they are written, two spaces per level, numbers in the shortest form that reads
+> // back exactly. Text that is not valid UTF-8 is written with replacement characters, and '<' is
+> // escaped so that a report can stand inside a web page.
+> #pragma once
+>
+> #include <cstdint>
+> #include <string>
+> #include <string_view>
+> #include <vector>
+>
+> namespace fg {
+>
+> class JsonWriter {
+>  public:
+>   // A container that is opened `on_one_line` stays on one line with everything inside it.
+>   JsonWriter& begin_object(bool on_one_line = false);
+>   JsonWriter& end_object();
+>   JsonWriter& begin_array(bool on_one_line = false);
+>   JsonWriter& end_array();
+>   // Inside an object: the name of the value that follows.
+>   JsonWriter& key(std::string_view name);
+>
+>   JsonWriter& text(std::string_view value);
+>   JsonWriter& number(double value);  // null when it is not finite
+>   // A number of which only the precision of a 32-bit float is kept: for data that is drawn.
+>   JsonWriter& single(double value);
+>   JsonWriter& integer(std::int64_t value);
+>   JsonWriter& count(std::uint64_t value);
+>   JsonWriter& flag(bool value);
+>   JsonWriter& null();
+>
+>   // What was written, with a newline at its end. The writer is empty afterwards.
+>   std::string take();
+>
+>  private:
+>   struct Level {
+>     bool one_line = false;
+>     bool empty = true;
+>   };
+>   void before_value();
+>   void separate();
+>   void close(char bracket);
+>
+>   std::string out_;
+>   std::vector<Level> levels_;
+>   bool after_key_ = false;
+> };
+>
+> // `value` as a JSON string, quotes included.
+> std::string json_string(std::string_view value);
+>
+> }  // namespace fg
+> ```
+<!-- context:end -->
+
+## Connections
+- [[JsonWriter]] - `contains` [EXTRACTED]
+- [[cstdint]] - `imports` [EXTRACTED]
+- [[json.cpp]] - `imports` [EXTRACTED]
+- [[report.cpp]] - `imports` [EXTRACTED]
+- [[report_test.cpp]] - `imports` [EXTRACTED]
+- [[string_29]] - `imports` [EXTRACTED]
+- [[string_view_18]] - `imports` [EXTRACTED]
+- [[vector_27]] - `imports` [EXTRACTED]
+- [[view.cpp]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

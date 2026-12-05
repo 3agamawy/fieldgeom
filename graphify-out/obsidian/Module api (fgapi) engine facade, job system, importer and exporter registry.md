@@ -1,0 +1,36 @@
+---
+source_file: "docs/ARCHITECTURE.md"
+type: "concept"
+community: "Modules and Layering"
+location: "L101"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Modules_and_Layering
+---
+
+# Module api (fg::api): engine facade, job system, importer and exporter registry
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
+> | Layer | Module | Namespace | Contents | Depends on |
+> |---|---|---|---|---|
+> | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry | all of the above |
+
+Open in VS Code: [docs/ARCHITECTURE.md:101](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:101)
+<!-- context:end -->
+
+## Connections
+- [[Client bindings (Python fieldgeom, P2) nanobind wrappers over the facade]] - `references` [EXTRACTED]
+- [[Client cli (fg executable, P1)]] - `references` [EXTRACTED]
+- [[Client service (fg_service executable, P4) HTTP and event stream over the facade]] - `references` [EXTRACTED]
+- [[Engine API (section 12) what product-ready from day one means in code]] - `references` [INFERRED]
+- [[Layers and modules (kernel, import, product, client) and their dependency order]] - `references` [EXTRACTED]
+- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - `references` [EXTRACTED]
+- [[Module project (fgproject) project model, commands, revisions, stored resources]] - `references` [EXTRACTED]
+- [[Module query (fgquery) probe, closest point, casts, slices, clearance, deviation, mass properties]] - `references` [EXTRACTED]
+- [[engine.h]] - `implements` [INFERRED]
+
+#graphify/concept #graphify/EXTRACTED #community/Modules_and_Layering

@@ -1,0 +1,44 @@
+---
+source_file: ""
+type: "concept"
+community: "Core Headers and Tests"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Core_Headers_and_Tests
+---
+
+# vector
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`std::vector` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+<!-- context:end -->
+
+## Connections
+- [[bench_harness_test.cpp]] - `imports` [EXTRACTED]
+- [[check.h]] - `imports` [EXTRACTED]
+- [[cli.h]] - `imports` [EXTRACTED]
+- [[cli_test.cpp]] - `imports` [EXTRACTED]
+- [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[engine.h]] - `imports` [EXTRACTED]
+- [[fgmain.cpp]] - `imports` [EXTRACTED]
+- [[harness.h]] - `imports` [EXTRACTED]
+- [[importer.h]] - `imports` [EXTRACTED]
+- [[json.h]] - `imports` [EXTRACTED]
+- [[model.h]] - `imports` [EXTRACTED]
+- [[part21.h]] - `imports` [EXTRACTED]
+- [[part21_test.cpp]] - `imports` [EXTRACTED]
+- [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
+- [[reader_impl.h]] - `imports` [EXTRACTED]
+- [[reader_test.cpp]] - `imports` [EXTRACTED]
+- [[real_files_test.cpp]] - `imports` [EXTRACTED]
+- [[report.h]] - `imports` [EXTRACTED]
+- [[report_test.cpp]] - `imports` [EXTRACTED]
+- [[schema.h]] - `imports` [EXTRACTED]
+- [[spline_test.cpp]] - `imports` [EXTRACTED]
+- [[tessellate.h]] - `imports` [EXTRACTED]
+- [[view.cpp]] - `imports` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests

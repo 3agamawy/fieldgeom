@@ -1,0 +1,25 @@
+---
+source_file: ""
+type: "concept"
+community: "Core Headers and Tests"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Core_Headers_and_Tests
+---
+
+# cstddef
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`<cstddef>`, a header or library from outside this repository, included by the files in the connections below.
+<!-- context:end -->
+
+## Connections
+- [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[importer.h]] - `imports` [EXTRACTED]
+- [[part21.h]] - `imports` [EXTRACTED]
+- [[source.h]] - `imports` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests

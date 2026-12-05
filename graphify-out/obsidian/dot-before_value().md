@@ -1,0 +1,36 @@
+---
+source_file: "include/fieldgeom/core/json.h"
+type: "code"
+community: "JSON Writer"
+location: "L43"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/JSON_Writer
+---
+
+# .before_value()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::JsonWriter::before_value` · in [[json.h]] · [include/fieldgeom/core/json.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:43)
+
+```cpp
+  void before_value();
+```
+<!-- context:end -->
+
+## Connections
+- [[JsonWriter]] - `method` [EXTRACTED]
+- [[JsonWriterbegin_array()]] - `calls` [EXTRACTED]
+- [[JsonWriterbegin_object()]] - `calls` [EXTRACTED]
+- [[JsonWritercount()]] - `calls` [EXTRACTED]
+- [[JsonWriterflag()]] - `calls` [EXTRACTED]
+- [[JsonWriterinteger()]] - `calls` [EXTRACTED]
+- [[JsonWriternull()]] - `calls` [EXTRACTED]
+- [[JsonWriternumber()]] - `calls` [EXTRACTED]
+- [[JsonWritersingle()]] - `calls` [EXTRACTED]
+- [[JsonWritertext()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

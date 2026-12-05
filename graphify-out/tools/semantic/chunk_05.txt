@@ -1,0 +1,200 @@
+# Chunk 5: the explainer pages (docs/interactives) and the nine pictures of them
+F iwrd docs/interactives/README.md 27
+F iwix docs/interactives/index.html 70
+F iw01 docs/interactives/w01-stack.html 34
+F iw02 docs/interactives/w02-plate-2d.html 109
+F iw03 docs/interactives/w03-face-set.html 80
+F iw04 docs/interactives/w04-bvh.html 56
+F iw05 docs/interactives/w05-plate-3d.html 137
+F iw06 docs/interactives/w06-cpu-gpu-fields.html 97
+F iw07 docs/interactives/w07-brep-pipeline.html 81
+F iw08 docs/interactives/w08-brep-vs-field.html 104
+F iw09 docs/interactives/w09-gpu-generations.html 83
+F iw10 docs/interactives/w10-two-chip-race.html 105
+F iw11 docs/interactives/w11-whole-stack.html 90
+F im_plate2d docs/interactives/img/plate-2d.png 0
+F im_plate3d docs/interactives/img/plate-3d.png 0
+F im_cpugpu docs/interactives/img/cpu-gpu.png 0
+F im_twochip docs/interactives/img/two-chip-race.png 0
+F im_pipeline docs/interactives/img/brep-pipeline.png 0
+F im_brepfield docs/interactives/img/brep-vs-field.png 0
+F im_stack docs/interactives/img/whole-stack.png 0
+F im_faceset docs/interactives/img/face-set.png 0
+F im_bvh docs/interactives/img/bvh.png 0
+
+N iwrd:eleven_pages | Eleven explainer pages, one line each on what it shows | c
+N iwrd:pages_site | Served by GitHub Pages from docs/ on main (docs/.nojekyll) | c
+N iwrd:readme_pictures | The pictures in img/ are what the top README shows, taken from the pages in a headless browser | c
+N iwrd:not_measurements | The pages are modelled illustrations, not measurements | r | Only a test or benchmark that was run may state a number
+
+N iwix:part_one | Part one: B-rep versus field (w01 to w05) | c
+N iwix:part_two | Part two: CPU versus GPU (w06 to w10) | c
+N iwix:part_three | Part three: fields through the whole stack (w11) | c
+N iwix:gpu_spec_sources | GPU figures from AMD (RX 9070 XT), TechPowerUp (RTX 5090) and the NVIDIA H200 datasheet; all illustrative until step 4 measures them | r
+N iwix:iframe_resize | Each page sits in an iframe whose height follows a message (fgH) posted through shim.js | c
+
+N iw01:brep_column | B-rep kernel column (Open CASCADE, Parasolid): editable B-rep, topology and NURBS, case-by-case surface intersection, Booleans rebuild topology, mostly serial CPU with healing, tessellate then render | c
+N iw01:field_column | fieldgeom column: STEP read-only and STL, faces become field leaves, an analytic field graph, batch f(p) with distance, face id and bound, Booleans are min and max, a GPU brick cache with a certified bound, queries on the field itself | c
+
+N iw02:field_one_function | The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number | c | @L50
+N iw02:brep_topology_changes | The B-rep side changes topology as the hole moves: a second loop inside, or split edge, trimmed arc and six vertices when it crosses the edge | c | @L57
+N iw02:probe_circle | Hover probe: the distance, which leaf decided it, and a circle of that radius that holds no surface | c | @L96
+
+N iw03:nearest_face | The probe measures its distance to all five faces (four planes, one cylinder) and the smallest wins | c | @L55
+N iw03:sign_from_normal | The outward normal at the closest point decides inside or outside; at a corner the two faces' normals are added | c | @L63
+N iw03:face_from_step | Every answer names the STEP face that produced it | c | @L69
+
+N iw04:nested_boxes | Faces grouped into nested boxes, split at the median along the longer side, at most four faces per box | c | @L30
+N iw04:skip_rule | A box farther away than the closest face found so far is skipped, and the answer equals measuring every face | r | @L38 | Nothing that could win is ever dropped
+
+N iw05:brep_3d_topology | B-rep in 3D: 6 faces and 12 edges, 7 and 14 with the hole inside, 8 and 18 when it breaks through | c | @L102
+N iw05:offset_shells | Field in 3D: see-through shells at d = 0.12, 0.24 and 0.36, ray-marched in WebGL | c | @L42
+N iw05:probe_sphere | A 3D probe sphere of radius d touches the part exactly at the closest point | c | @L109
+
+N iw06:model | Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs | c | @L40
+N iw06:warp_divergence | Warps of 32 points move in lockstep, so lanes wait for the slowest ray | c | @L83
+N iw06:launch_overhead | GPU launch and copy overhead decides small jobs | c | @L63
+N iw06:float64_rate | float64 runs at 1/32 of the float32 rate on the GTX 1080 | c | @L88
+
+N iw07:three_lanes | Three timelines for drilling holes, tessellating and drawing: all on CPU, the usual split, and the kernel pushed onto the GPU | c | @L50
+N iw07:serial_booleans | Each hole cuts the result of the one before, so B-rep Booleans run one after another | r | @L67
+N iw07:gpu_does_not_shorten | Moving a B-rep kernel onto the GPU does not shorten the chain of Booleans and adds copies | r | @L43 | The chain is serial, so more parallel hardware does not help it
+
+N iw08:four_jobs | Four jobs raced, B-rep kernel on CPU against field on GPU: build the part, edit every hole, measure 1M scan points, redraw one frame | c | @L28
+N iw08:boolean_is_max | In a field a Boolean is one more max() and an edit changes one number; there is no topology to rebuild | r | @L93
+N iw08:inspection_batch | Every scan point is an independent query, the kind of work a GPU is built for | r | @L93
+N iw08:redraw_caveat | For a plain redraw, cached triangles beat re-evaluating the field; fieldgeom plans a brick cache and meshing for this | r | @L93
+
+N iw09:devices | Five devices compared: i7-8700K, GTX 1080, RX 9070 XT (HIP, not CUDA), RTX 5090, H200; peak specs at 40% GPU and 50% CPU efficiency | c | @L40
+N iw09:three_jobs | Jobs: a 1080p frame, inspecting 1M points, building a 256^3 brick cache; certified bounds double the work | c | @L49
+N iw09:float64_h200 | Consumer cards run float64 at 1/32 to 1/64 speed; the H200 runs it at half speed and could run the float64 reference directly | r | @L75
+N iw09:pcie_share | For 1M points the copy over PCIe is a large share of GPU time, so keeping data on the GPU matters as much as the chip | r | @L76
+
+N iw10:pick_two | Race any two of five chips on the same field, with precision, resolution and face count | c | @L40
+N iw10:idle_chip | Too little work leaves most warp slots of a big chip idle | c | @L84
+
+N iw11:translated_stack | Translated stack: design B-rep, display triangles, CAM mesh, inspection mesh; three conversions, ids lost, errors add up | c | @L48
+N iw11:field_stack | Field throughout: view, machining and inspection all query the one field graph, which keeps face ids and the error bound | c | @L56
+N iw11:edit_flow | An edit passes three converters on the translated side and none on the field side | r | @L79
+N iw11:defect_trace | A defect traces straight to the design face, its STEP entity and instance, with its own error bound | r | @L84
+
+# the README of the folder and the index
+G ref X iwrd iwrd: iwrd:eleven_pages iwrd:pages_site iwrd:readme_pictures iwrd:not_measurements
+G ref X iwrd iwrd:eleven_pages iw01: iw02: iw03: iw04: iw05: iw06: iw07: iw08: iw09: iw10: iw11:
+E iwrd:pages_site ref iwix: X iwrd
+E iwrd:readme_pictures ref rd:interactives X iwrd
+G ref I95 iwrd iwrd:readme_pictures im_plate2d: im_plate3d: im_cpugpu: im_twochip: im_pipeline: im_brepfield: im_stack: im_faceset: im_bvh:
+E br:measured_only why iwrd:not_measurements I85 iwrd
+E iwrd:not_measurements sim tp:rule_measured I85 iwrd
+G ref X iwix iwix: iwix:part_one iwix:part_two iwix:part_three iwix:gpu_spec_sources iwix:iframe_resize
+G ref X iwix iwix:part_one iw01: iw02: iw03: iw04: iw05:
+G ref X iwix iwix:part_two iw06: iw07: iw08: iw09: iw10:
+E iwix:part_three ref iw11: X iwix
+E iwix:gpu_spec_sources ref cp:step4 X iwix
+E iwix:iframe_resize ref docs_interactives_shim I85 iwix
+
+# every page loads shim.js
+E iw01: ref docs_interactives_shim X iw01
+E iw02: ref docs_interactives_shim X iw02
+E iw03: ref docs_interactives_shim X iw03
+E iw04: ref docs_interactives_shim X iw04
+E iw05: ref docs_interactives_shim X iw05
+E iw06: ref docs_interactives_shim X iw06
+E iw07: ref docs_interactives_shim X iw07
+E iw08: ref docs_interactives_shim X iw08
+E iw09: ref docs_interactives_shim X iw09
+E iw10: ref docs_interactives_shim X iw10
+E iw11: ref docs_interactives_shim X iw11
+
+# each page to its own ideas
+G ref X iw01 iw01: iw01:brep_column iw01:field_column
+G ref X iw02 iw02: iw02:field_one_function iw02:brep_topology_changes iw02:probe_circle
+G ref X iw03 iw03: iw03:nearest_face iw03:sign_from_normal iw03:face_from_step
+G ref X iw04 iw04: iw04:nested_boxes iw04:skip_rule
+G ref X iw05 iw05: iw05:brep_3d_topology iw05:offset_shells iw05:probe_sphere
+G ref X iw06 iw06: iw06:model iw06:warp_divergence iw06:launch_overhead iw06:float64_rate
+G ref X iw07 iw07: iw07:three_lanes iw07:serial_booleans iw07:gpu_does_not_shorten
+G ref X iw08 iw08: iw08:four_jobs iw08:boolean_is_max iw08:inspection_batch iw08:redraw_caveat
+G ref X iw09 iw09: iw09:devices iw09:three_jobs iw09:float64_h200 iw09:pcie_share
+G ref X iw10 iw10: iw10:pick_two iw10:idle_chip
+G ref X iw11 iw11: iw11:translated_stack iw11:field_stack iw11:edit_flow iw11:defect_trace
+
+# the ideas to the brief, the architecture and the decisions
+G ref I85 iw01 iw01:field_column br:analytic_composite_fields br:adf_brick_cache br:own_step_reader br:error_bound br:patch_id
+E iw01:brep_column rel br:no_brep_kernel I75 iw01
+E iw01:brep_column sim iw02:brep_topology_changes I75 iw01
+E iw02:field_one_function ref br:sign_convention I85 iw02
+E iw02:field_one_function rel br:field_graph_design_model I75 iw02
+E iw02:brep_topology_changes sim iw05:brep_3d_topology I85 iw02
+E iw02:probe_circle sim iw05:probe_sphere I85 iw02
+E iw02:probe_circle rel cp:fg_probe I65 iw02
+E iw03:nearest_face sim ar:face_set_leaf I95 iw03
+E iw03:nearest_face ref br:face_set_leaf I95 iw03
+E iw03:nearest_face sim de:n9 I85 iw03
+E iw03:sign_from_normal sim ar:sign_rule I95 iw03
+E iw03:sign_from_normal sim de:n10 I95 iw03
+E iw03:face_from_step ref br:patch_id I85 iw03
+E iw03:face_from_step ref ar:identity I85 iw03
+E iw04:nested_boxes sim ar:face_hierarchy I95 iw04
+E iw04:skip_rule sim ar:pruning_rule I95 iw04
+E iw04:skip_rule sim de:n7 I85 iw04
+E iw04:skip_rule rel ar:per_cell_face_list I75 iw04
+E iw05:offset_shells sim iw02:field_one_function I85 iw05
+E iw06:model ref en:machine I85 iw06
+E iw06:float64_rate rel br:local_brick_frames I85 iw06
+E iw06:float64_rate rel br:cpu_reference I75 iw06
+E iw06:warp_divergence rel ar:gpu_bricks I65 iw06
+E iw06:launch_overhead sim iw09:pcie_share I75 iw06
+E iw07:serial_booleans why iw07:gpu_does_not_shorten X iw07
+E iw07:gpu_does_not_shorten rel iw08:boolean_is_max I85 iw07
+E iw07:three_lanes sim iw08:four_jobs I75 iw07
+E iw08:boolean_is_max ref br:field_graph_nodes I75 iw08
+E iw08:boolean_is_max rel ar:node_kinds I75 iw08
+E iw08:inspection_batch sim ar:batch_first I85 iw08
+E iw08:inspection_batch rel ar:cmm I65 iw08
+E iw08:redraw_caveat ref br:adf_brick_cache I85 iw08
+E iw08:redraw_caveat ref ar:mesh_extraction I85 iw08
+E iw08:four_jobs ref iw06:model I75 iw08
+E iw09:devices ref iwix:gpu_spec_sources X iw09
+E iw09:devices rel en:old_gpu_caution I85 iw09
+E iw09:three_jobs rel cp:step4 I75 iw09
+E iw09:three_jobs rel br:gate_g1 I75 iw09
+E iw09:float64_h200 rel br:cpu_reference I85 iw09
+E iw09:float64_h200 rel ar:gpu_location I75 iw09
+E iw09:float64_h200 rel oq:c1 I75 iw09
+E iw09:pcie_share rel ar:batch_first I65 iw09
+E iw10:pick_two sim iw06:model I85 iw10
+E iw10:pick_two ref iw09:devices I85 iw10
+E iw10:idle_chip rel iw06:launch_overhead I75 iw10
+E iw11:field_stack sim br:one_kernel I95 iw11
+E iw11:field_stack ref br:patch_id I85 iw11
+E iw11:field_stack ref br:error_bound I85 iw11
+E iw11:edit_flow rel br:field_graph_design_model I85 iw11
+E iw11:defect_trace ref ar:source_ref I85 iw11
+E iw11:defect_trace rel ar:cmm I75 iw11
+E iw11:defect_trace rel br:q5 I75 iw11
+E iw11:translated_stack rel iw11:field_stack X iw11
+
+# each picture shows one page
+E im_plate2d: ref iw02: X im_plate2d
+E im_plate2d: ref iw02:field_one_function X im_plate2d
+E im_plate3d: ref iw05: X im_plate3d
+E im_plate3d: ref iw05:offset_shells X im_plate3d
+E im_cpugpu: ref iw06: X im_cpugpu
+E im_cpugpu: ref iw06:warp_divergence X im_cpugpu
+E im_twochip: ref iw10: X im_twochip
+E im_twochip: ref iw10:idle_chip X im_twochip
+E im_pipeline: ref iw07: X im_pipeline
+E im_pipeline: ref iw07:three_lanes X im_pipeline
+E im_brepfield: ref iw08: X im_brepfield
+E im_brepfield: ref iw08:boolean_is_max X im_brepfield
+E im_stack: ref iw11: X im_stack
+E im_stack: ref iw11:field_stack X im_stack
+E im_faceset: ref iw03: X im_faceset
+E im_faceset: ref iw03:sign_from_normal X im_faceset
+E im_bvh: ref iw04: X im_bvh
+E im_bvh: ref iw04:skip_rule X im_bvh
+
+H iwix:brep_vs_field_story | Part one tells B-rep versus field with one plate with a hole: the two stacks, 2D, the face set, the box hierarchy, 3D | participate_in | X | iw01: iw02: iw03: iw04: iw05:
+H iwix:cpu_vs_gpu_story | Part two models CPU versus GPU from peak specs: one race, the B-rep pipeline, head to head, generations, two chips | participate_in | X | iw06: iw07: iw08: iw09: iw10:
+H iw03:imported_solid_answer | How an imported solid answers a probe: the nearest face, the sign from its normal, boxes skipped, the face named | form | I85 | iw03:nearest_face iw03:sign_from_normal iw04:skip_rule iw03:face_from_step

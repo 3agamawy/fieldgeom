@@ -1,0 +1,32 @@
+---
+source_file: "docs/ARCHITECTURE.md"
+type: "concept"
+community: "Modules and Layering"
+location: "L93"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Modules_and_Layering
+---
+
+# Module eval (fg::eval): evaluator interface, CPU reference backend, certificates
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
+> | Layer | Module | Namespace | Contents | Depends on |
+> |---|---|---|---|---|
+> | kernel | eval | `fg::eval` | evaluator interface, CPU reference backend, certificates | compile |
+
+Open in VS Code: [docs/ARCHITECTURE.md:93](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:93)
+<!-- context:end -->
+
+## Connections
+- [[Evaluation API (section 6) Sample with value, error_bound, gradient, PatchId and Status]] - `references` [INFERRED]
+- [[Layers and modules (kernel, import, product, client) and their dependency order]] - `references` [EXTRACTED]
+- [[Module cache (fgcache) spatial index interface and implementations]] - `references` [EXTRACTED]
+- [[Module compile (fgcompile) lowering a graph to a program (tape)]] - `references` [EXTRACTED]
+- [[Module gpu (fggpu, P3) CUDA backend]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Modules_and_Layering

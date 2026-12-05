@@ -1,0 +1,244 @@
+# Chunk 3: the specs, the test plan and the P1 report
+F s1 docs/specs/P1.md 177
+F s2 docs/specs/P2.md 173
+F sc docs/specs/C1.md 129
+F m0 docs/specs/M0.md 68
+F tp docs/specs/TEST_PLAN.md 126
+F rp docs/reports/P1.md 64
+
+# ---- specs/P1.md
+N s1:goal | P1 goal: read a STEP file into neutral B-rep data, check it, and say exactly what is in it | c | @L8
+N s1:layer1 | Layer 1: the exchange file (ISO 10303-21) read into a table of instances | c | @L29
+N s1:untrusted_input | The file is untrusted input: diagnostics, never a crash, a hang or unbounded memory | r | @L44 | After a syntax error the reader skips to the end of that instance, reports it and continues
+N s1:layer2 | Layer 2: what the entities mean, a table of entity types and attribute orders | c | @L49
+N s1:entity_groups | Entity groups and their treatment: read, recognized for P5, unsupported, ignored by design | c | @L55
+N s1:layer3 | Layer 3: building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree) | c | @L67
+N s1:inspect_tool | The inspection tool: fg inspect <file> [--json] | c | @L81
+N s1:format_sources | Sources for the format: public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files | c | @L95
+N s1:test_files | Test files from our own Python script: box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies | c | @L110
+N s1:honest_limit | An honest limit: generated files prove agreement with my reading of the format, not with real CAD systems | r | @L133
+N s1:not_in_p1 | Not in P1: distance, sign, B-spline evaluation, display, face matching, writing STEP | c | @L137
+N s1:criteria | P1 pass criteria (twelve checks) | c | @L152
+N s1:c01 | P1 criterion 1: exchange-file parsing | c | @L161
+N s1:c02 | P1 criterion 2: damaged input (10,000 randomly corrupted copies, no crash and no hang) | c | @L162
+N s1:c03 | P1 criterion 3: geometry within one unit in the last place | c | @L163
+N s1:c04 | P1 criterion 4: units (the mm, inch and metre models agree) | c | @L164
+N s1:c05 | P1 criterion 5: topology checks (closed, oriented, genus; damaged models report their defect) | c | @L165
+N s1:c06 | P1 criterion 6: assemblies (tree and transforms, both mechanisms) | c | @L166
+N s1:c07 | P1 criterion 7: nothing skipped silently (instances = used + ignored + reported) | c | @L167
+N s1:c08 | P1 criterion 8: the measured tolerance equals the constructed displacement | c | @L168
+N s1:c09 | P1 criterion 9: fg inspect --json equals the stored report | c | @L169
+N s1:c10 | P1 criterion 10: determinism across runs, thread counts and compilers | c | @L170
+N s1:c11 | P1 criterion 11: a clean build on MSVC and clang-cl | c | @L171
+N s1:c12 | P1 criterion 12: every real file under samples/ loads | c | @L172
+G ref X s1 s1: s1:goal s1:layer1 s1:layer2 s1:layer3 s1:inspect_tool s1:format_sources s1:test_files s1:not_in_p1 s1:criteria br:p1 de:u15
+G ref X s1 s1:criteria s1:c01 s1:c02 s1:c03 s1:c04 s1:c05 s1:c06 s1:c07 s1:c08 s1:c09 s1:c10 s1:c11 s1:c12
+E s1:goal ref ar:brep_data X s1
+E s1:layer1 ref s1:untrusted_input X s1
+E src_step_part21_parser impl s1:layer1 I95 s1
+E include_fieldgeom_step_part21_exchangefile impl s1:layer1 I95 s1
+E src_step_part21_parser_resync impl s1:untrusted_input I95 s1
+E s1:untrusted_input sim de:r9 I75 s1
+E s1:layer2 ref s1:entity_groups X s1
+E src_step_entity_table impl s1:layer2 I95 s1
+E src_step_schema_schema impl s1:layer2 I95 s1
+E s1:layer2 ref de:p6 I95 s1
+E s1:entity_groups ref br:p5 X s1
+E s1:entity_groups ref ar:bound_only_faces I95 s1
+E src_step_reader_impl_reader impl s1:layer3 I95 s1
+E src_brep_check_check impl s1:layer3 I95 s1
+E s1:layer3 ref ar:file_tolerance I85 s1
+E apps_fg_cli_inspect impl s1:inspect_tool X s1
+E src_io_report_report_json impl s1:inspect_tool I95 s1
+E src_io_report_report_text impl s1:inspect_tool I95 s1
+E s1:format_sources ref tools_express_attrs X s1
+G ref I95 s1 s1:format_sources de:p6 de:p7 de:p8 de:p9 br:iso_paywall
+E s1:format_sources ref oq: X s1
+E s1:test_files ref tools_gen_step_fixtures I95 s1
+E s1:test_files sim de:t10 I95 s1
+E s1:test_files ref s1:honest_limit X s1
+E s1:honest_limit rel oq:a1 I95 s1
+E s1:honest_limit rel oq:a5 I85 s1
+E tests_part21_test impl s1:c01 I95 s1
+E tests_reader_fuzz_test impl s1:c02 I95 s1
+E tests_part21_test impl s1:c02 I85 s1
+G impl I85 s1 tests_reader_test s1:c03 s1:c04 s1:c05 s1:c06 s1:c07 s1:c08
+E tests_report_test impl s1:c09 I95 s1
+E tests_cli_test impl s1:c09 I85 s1
+E tests_report_test impl s1:c10 I85 s1
+E tools_build impl s1:c11 I85 s1
+E tests_real_files_test impl s1:c12 I95 s1
+E s1:c07 sim de:s8 I95 s1
+E s1:c07 ref br:never_fail_silently I95 s1
+E s1:c08 ref de:n11 I85 s1
+E s1:c12 ref de:p9 I85 s1
+
+# ---- specs/P2.md
+N s2:goal | P2 goal: turn the B-rep data into a signed distance field on the CPU in float64, with a rigorous error bound, identity and status | c | @L8
+N s2:foundation | P2 foundation: Interval, primitives, graph, compile, the CPU evaluator with the witness check, probe and closest point | c | @L20
+N s2:witness_moves_in | The witness check moves into P2 | r | @L33 | An assembly is a union, and a union can only report certified through the witness check
+N s2:profile_moves_out | The revolved 2D profile moves out of P2 and is built with C1 or P5, whichever comes first | r | @L35
+N s2:build_order | The face-set leaf is built in ten steps, each with its tests first | c | @L38
+N s2:around | Around it: the facade grows to import, compile, evaluate; Python bindings; fg probe | c | @L57
+N s2:error_bound_parts | The error bound of a face-set result: rounding + in-trim + file tolerance (2 x tau) | c | @L65
+N s2:references | Five independent references: Boolean twin, closed forms, brute force, slow in-trim, ray parity | r | @L83 | A test never compares the code with itself
+N s2:test_models | P2 test models: the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts | c | @L95
+N s2:not_in_p2 | Not in P2: spatial cache, GPU, display, B-spline evaluation, sweeps | c | @L108
+N s2:choices | Decisions inside the P2 spec that the user may change: sign method, B-spline edge curves, inside-out shells, contacts | c | @L114
+N s2:criteria | P2 pass criteria (22 checks) | c | @L123
+N s2:c01_06 | P2 criteria 1 to 6 (foundation): intervals enclose, kernels, lower bound, declared classes, Booleans and offsets, witness check | c | @L134
+N s2:c07 | P2 criterion 7: the sign equals the Boolean twin's at 100,000 points per model | c | @L147
+N s2:c08_09 | P2 criteria 8 and 9: distance against closed forms and against brute force | c | @L148
+N s2:c10 | P2 criterion 10: the largest error bound on the test models is at most 1 nm (a target until measured) | c | @L150
+N s2:c11 | P2 criterion 11: the in-trim test against the slow method | c | @L151
+N s2:c12 | P2 criterion 12: face and instance identity equals the brute-force nearest face | c | @L152
+N s2:c13_14 | P2 criteria 13 and 14: special positions, and the fallback | c | @L153
+N s2:c15 | P2 criterion 15: file tolerance, the bound holds on perturbed models | c | @L155
+N s2:c16 | P2 criterion 16: bound-only faces never give a confident wrong answer | c | @L156
+N s2:c17 | P2 criterion 17: the hierarchy changes nothing, bit for bit | c | @L157
+N s2:c18 | P2 criterion 18: assemblies, with contacts reported as bound-only | c | @L158
+N s2:c19 | P2 criterion 19: Python equals C++ bit for bit | c | @L164
+N s2:c20_21 | P2 criteria 20 and 21: determinism, and a clean build on both compilers | c | @L165
+N s2:c22 | P2 criterion 22: on real files the normal rule agrees with ray parity | c | @L167
+G ref X s2 s2: s2:goal s2:foundation s2:build_order s2:around s2:error_bound_parts s2:references s2:test_models s2:not_in_p2 s2:choices s2:criteria br:p2 de:u15 ar:face_set_leaf
+G ref X s2 s2:criteria s2:c01_06 s2:c07 s2:c08_09 s2:c10 s2:c11 s2:c12 s2:c13_14 s2:c15 s2:c16 s2:c17 s2:c18 s2:c19 s2:c20_21 s2:c22
+E s2:goal ref br:cpu_reference I95 s2
+G ref X s2 s2:foundation s2:witness_moves_in s2:profile_moves_out sc:
+E s2:witness_moves_in ref ar:witness_check I95 s2
+G ref X s2 s2:profile_moves_out br:c1 br:p5
+G ref I95 s2 s2:build_order ar:edge_closest_point ar:foot_points ar:in_trim_test ar:sign_rule ar:sign_fallback ar:face_hierarchy ar:bound_only_faces ar:assemblies ar:import_checks
+E s2:around ref cp:fg_probe I95 s2
+E s2:around ref de:nanobind I95 s2
+E s2:around ref oq:b3 I85 s2
+E s2:error_bound_parts ref ar:file_tolerance I95 s2
+E ar:file_tolerance ref s2:error_bound_parts X ar
+E s2:error_bound_parts ref ar:delta_argument I95 s2
+E s2:error_bound_parts sim de:n11 I95 s2
+E s2:error_bound_parts ref s2:c15 X s2
+E s2:references ref tp:rule_independent I95 s2
+E s2:references ref ar:sign_fallback I85 s2
+E s2:test_models ref s1:test_files X s2
+G ref I95 s2 s2:choices oq:a3 de:n10 de:u6
+G ref I95 s2 s2:c01_06 de:n3 ar:witness_check ar:composition_rules
+E s2:c07 ref s2:references X s2
+E s2:c11 ref ar:in_trim_test I95 s2
+E s2:c12 ref br:patch_id I95 s2
+E s2:c15 ref de:n11 I95 s2
+E s2:c16 ref ar:bound_only_faces I95 s2
+E s2:c17 ref ar:face_hierarchy I95 s2
+E s2:c18 ref ar:assemblies I95 s2
+E s2:c19 ref de:nanobind I85 s2
+G ref X cp cp:slimmed_p2 s2:criteria s2:c19 s2:c20_21
+E ar:face_set_tests ref s2: X ar
+
+# ---- specs/C1.md
+N sc:status | C1 status: a proposal, not approved and not due until Phase 2; the old M1 spec kept as written | c | @L3
+N sc:cusp_test | The cusp test: a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart | c | @L29
+N sc:expected_height | Expected cusp height: R - sqrt(R^2 - (s/2)^2) = 0.000625097686779504 mm | c | @L39
+N sc:height_search | Measured by a certified branch-and-bound height search over ranges, not by sampling | r | @L41 | Stricter than Sullivan 2012, where the height was read off a rendered depth buffer
+N sc:built | What C1 builds: tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark | c | @L59
+N sc:property_tests | Property tests on random scenes of two to eight primitives | c | @L81
+N sc:brute_force | Brute-force reference: surface samples are kept only where the composite field changes sign | c | @L87
+N sc:criteria | C1 proposed pass criteria: the enclosure contains the closed form, half-width 50 nm (1 nm target on the CPU), zero violations, determinism | c | @L111
+G ref X sc sc: sc:status sc:cusp_test sc:built sc:property_tests sc:criteria br:c1
+E sc:status ref s2: X sc
+E sc:status ref de:u14 I95 sc
+G ref X sc sc:cusp_test sc:expected_height sc:height_search ar:stock_class
+E sc:expected_height sim br:cusp_height I95 sc
+E sc:built ref ar:sweep_methods I95 sc
+E sc:property_tests ref sc:brute_force X sc
+E sc:property_tests ref tp: X sc
+E sc:criteria ref de:u14 I95 sc
+E sc:criteria ref de:n5 I85 sc
+
+# ---- specs/M0.md
+N m0:scope | M0 scope: CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, tools/build.ps1 | c | @L5
+N m0:compiler_settings | Compiler settings: C++20, warnings as errors (/W4 /WX /permissive-), /fp:precise, no fast-math | c | @L30
+N m0:bench_contract | Benchmark harness contract: every result records time and accuracy fields, in one JSON document | r | @L37 | The brief requires comparisons at equal accuracy
+N m0:criteria | M0 pass criteria: a clean build and passing tests on both presets, an empty benchmark document, the format check | c | @L48
+N m0:outcome | M0 measured outcome (2026-12-03, commit 4cb9d66): 6 of 6 tests on MSVC and on clang-cl, no warnings | c | @L57
+G ref X m0 m0: m0:scope m0:compiler_settings m0:bench_contract m0:criteria m0:outcome
+E m0: ref br:p0 I95 m0
+E m0:scope ref tools_build X m0
+E m0:scope ref de:googletest I95 m0
+E bench_harness_run_benchmarks impl m0:bench_contract I95 m0
+E bench_harness_accuracy impl m0:bench_contract I95 m0
+E m0:bench_contract sim de:t5 I95 m0
+E m0:compiler_settings ref de:n6 I85 m0
+E m0:compiler_settings ref de:t2 I85 m0
+E tests_bench_harness_test impl m0:criteria I85 m0
+E tests_smoke_test impl m0:criteria I85 m0
+E m0:outcome ref en: X m0
+
+# ---- specs/TEST_PLAN.md
+N tp:rules | Test rules (seven) | c | @L10
+N tp:rule_tests_first | Rule 1: tests before implementation | r | @L12
+N tp:rule_derived_tolerance | Rule 2: every tolerance is derived, not chosen | r | @L14
+N tp:rule_independent | Rule 3: references are independent, never the same code path | r | @L16
+N tp:rule_seeded | Rule 4: everything random is seeded | r | @L18
+N tp:rule_measured | Rule 5: a number in a document comes from a test or benchmark that was run | r | @L20
+N tp:rule_test_data | Rule 6: generated STEP files are committed; files from elsewhere stay in samples/ and their tests are skipped when absent | r | @L22
+N tp:rule_untrusted | Rule 7: every reader is tested with damaged and randomly corrupted input | r | @L25
+N tp:tiers | Test tiers: unit, property quick, property full, samples, Python, benchmark | c | @L28
+N tp:p1_tests | P1 tests by module | c | @L48
+N tp:p2_tests | P2 tests by module | c | @L67
+N tp:brute_force_sizes | Brute-force reference sizes: spacing 0.02 mm, 100 scenes of 200 points, 100,000 points per imported model | c | @L87
+N tp:report_contents | What an item's report contains | c | @L95
+N tp:p3_p6_outline | Outline of the checks for P3 to P6 (not criteria yet) | c | @L101
+N tp:c1_tests | C1 tests kept from the first plan | c | @L112
+G ref X tp tp: tp:rules tp:tiers tp:p1_tests tp:p2_tests tp:brute_force_sizes tp:report_contents tp:p3_p6_outline tp:c1_tests
+G ref X tp tp:rules tp:rule_tests_first tp:rule_derived_tolerance tp:rule_independent tp:rule_seeded tp:rule_measured tp:rule_test_data tp:rule_untrusted
+E tp:rule_tests_first sim br:tests_first I95 tp
+E tp:rule_measured sim br:measured_only I95 tp
+E tp:rule_seeded ref br:determinism I85 tp
+E tp:rule_test_data sim de:p4 I85 tp
+E tp:rule_test_data ref de:t10 I95 tp
+E tp:rule_untrusted sim s1:untrusted_input I85 tp
+E tests_reader_fuzz_test impl tp:rule_untrusted I95 tp
+E tp:p1_tests ref s1:criteria X tp
+E tp:p2_tests ref s2:criteria X tp
+E tests_part21_test impl tp:p1_tests I85 tp
+E tests_reader_test impl tp:p1_tests I85 tp
+E tests_api_test impl tp:p1_tests I85 tp
+E tests_cli_test impl tp:p1_tests I85 tp
+E tests_report_test impl tp:p1_tests I85 tp
+G ref X tp tp:p3_p6_outline br:p3 br:p4 br:p5 br:p6
+E oq:b4 ref tp:p3_p6_outline X oq
+G ref X tp tp:c1_tests sc: br:c2
+E tp:brute_force_sizes ref sc:brute_force I85 tp
+E tp:report_contents ref de:p5 I85 tp
+E tp:report_contents ref en: X tp
+E tp:tiers ref de:t4 I75 tp
+
+# ---- reports/P1.md
+N rp:what_exists | What exists after P1: the reader, fg inspect, fg view, the engine facade | c | @L6
+N rp:criteria_results | P1 pass criteria results: all twelve pass (184 of 184 tests on each compiler) | c | @L15
+N rp:fuzz_result | 10,000 corrupted copies: no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s | c | @L20
+N rp:largest_file | Largest file (5.83 MB): fg inspect --json takes 129 ms and 24.1 MB of peak memory | c | @L32
+N rp:public_files | The public files (33 NIST, 4 STEPcode): 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn | c | @L35
+N rp:kind_shares | Faces: 46.8% cylinder, 30.3% plane, 11.6% cone, 4.6% torus, 3.9% sphere, 2.9% B-spline. Edges: 50.9% line, 38.7% circle, 9.2% B-spline | c | @L38
+N rp:not_exact_faces | 1,478 faces (18.5%) are not exact yet: on a B-spline surface or bounded by a B-spline edge | c | @L40
+N rp:view_statuses | Views of the public files: 6 loaded fully, 30 partly, 1 has no solid (tessellated geometry only) | c | @L43
+N rp:reader_fault_fixed | One reader fault was found on the real files and fixed: a saved view was read as an assembly placement | c | @L48
+N rp:not_verified | Not verified, and known limits: no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only | c | @L51
+G ref X rp rp: rp:what_exists rp:criteria_results rp:largest_file rp:public_files rp:not_verified s1:
+E rp: ref br:p1 I95 rp
+E rp:criteria_results ref s1:criteria X rp
+E rp:criteria_results ref rp:fuzz_result X rp
+E rp:fuzz_result ref s1:c02 I95 rp
+E rp:fuzz_result ref tests_reader_fuzz_test I95 rp
+G ref X rp rp:public_files rp:kind_shares rp:not_exact_faces rp:view_statuses rp:reader_fault_fixed
+E rp:public_files ref de:p9 I95 rp
+E rp:not_exact_faces sim oq:edge_numbers I95 rp
+E oq:a3 ref rp: X oq
+E rp:view_statuses ref de:u17 I95 rp
+E rp:reader_fault_fixed sim de:r3 I95 rp
+E rp:not_verified rel oq:a5 I95 rp
+E rp:not_verified ref oq:knot_rule I95 rp
+E rp:not_verified ref de:r5 I95 rp
+G ref I95 rp rp:what_exists apps_fg_cli_inspect apps_fg_cli_view include_fieldgeom_api_engine_engine src_step_reader
+E ta:current_state ref rp: X ta
+
+H s1:reader_layers | The three layers of the STEP reader: exchange file, entity meaning, B-rep building and checking | form | X | s1:layer1 s1:layer2 s1:layer3
+H s2:independent_checks | P2 results are checked against independent references, never against the same code | participate_in | X | s2:references s2:c07 s2:c08_09 s2:c11 s2:c13_14
+H tp:evidence_chain | The evidence chain: a spec with criteria, tests first, independent references, a report with measured numbers | participate_in | I85 | de:p5 tp:rule_tests_first tp:rule_independent tp:rule_measured tp:report_contents

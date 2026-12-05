@@ -1,0 +1,65 @@
+---
+source_file: "apps/CMakeLists.txt"
+type: "document"
+community: "fg Tool Build"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/fg_Tool_Build
+---
+
+# apps/CMakeLists.txt
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [apps/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/apps/CMakeLists.txt) · 25 lines
+
+Recent commits:
+
+- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+
+Opening comment:
+
+```cmake
+# The command-line tool `fg`. Its commands are a library so that the tests can run them
+# (tests/cli_test.cpp). Both are clients of the engine facade.
+```
+
+> [!abstract]- Full source (25 lines)
+> ```cmake
+> # The command-line tool `fg`. Its commands are a library so that the tests can run them
+> # (tests/cli_test.cpp). Both are clients of the engine facade.
+>
+> # The page of `fg view`, carried inside the tool as bytes.
+> set(FG_VIEW_PAGE ${CMAKE_CURRENT_SOURCE_DIR}/fg/view_page.html)
+> set(FG_VIEW_INC ${CMAKE_CURRENT_BINARY_DIR}/generated/view_page.inc)
+> add_custom_command(
+>   OUTPUT ${FG_VIEW_INC}
+>   COMMAND ${CMAKE_COMMAND} -DINPUT=${FG_VIEW_PAGE} -DOUTPUT=${FG_VIEW_INC} -P
+>           ${PROJECT_SOURCE_DIR}/tools/embed_file.cmake
+>   DEPENDS ${FG_VIEW_PAGE} ${PROJECT_SOURCE_DIR}/tools/embed_file.cmake
+>   COMMENT "Embedding the page of fg view"
+>   VERBATIM)
+>
+> add_library(fg_cli STATIC fg/cli.cpp fg/view.cpp ${FG_VIEW_INC})
+> target_include_directories(
+>   fg_cli
+>   PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/fg
+>   PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/generated)
+> target_link_libraries(fg_cli PUBLIC fieldgeom::fieldgeom)
+> fg_set_compiler_flags(fg_cli)
+>
+> add_executable(fg fg/main.cpp)
+> target_link_libraries(fg PRIVATE fg_cli)
+> fg_set_compiler_flags(fg)
+> ```
+<!-- context:end -->
+
+## Connections
+- [[CMakeLists.txt]] - `references` [EXTRACTED]
+- [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
+- [[The executable fg, from main.cpp, linked to the command library]] - `references` [EXTRACTED]
+- [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/fg_Tool_Build

@@ -3,3 +3,4 @@
 *.cmd text eol=crlf
 *.pdf binary
 *.png binary
+graphify-out/** linguist-generated=true

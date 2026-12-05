@@ -1,0 +1,611 @@
+# Chunk 1: the brief, the cost plan, tasks, decisions, open questions, roadmap, environment
+F cl CLAUDE.md 109
+F br docs/PROJECT_BRIEF.md 135
+F cp docs/COST_PLAN.md 99
+F ta docs/TASKS.md 102
+F de docs/DECISIONS.md 134
+F oq docs/OPEN_QUESTIONS.md 162
+F pr docs/PRODUCT_ROADMAP.md 157
+F en docs/ENVIRONMENT.md 110
+
+# ---- PROJECT_BRIEF.md
+N br:end_goal | End goal: a CAD/CAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code) | c | @L13
+N br:first_deliverable | First deliverable: upload a STEP model, convert it to a signed-distance model on the GPU, see and probe it | c | @L14
+N br:one_kernel | One kernel serves CAD, CAM, CNC and CMM through the same field graph | r | @L12
+N br:decisions_made | Decisions already made (brief section 2) | c | @L16
+N br:analytic_composite_fields | Source of truth: analytic composite fields | r | @L17 | ADF and bricks are only a derived cache, so accuracy never depends on a grid
+N br:adf_brick_cache | ADF / brick cache (sparse adaptive structure, derived) | c | @L17
+N br:native_3d | 3D-native, no 2D slicing | r | @L18
+N br:own_step_reader | STEP reading is our own and read-only: parse STEP and convert it to fields | r | @L19
+N br:no_brep_kernel | No B-rep modeling kernel and no OpenCascade; ask before using any external reader | r | @L19
+N br:field_graph_design_model | The field graph is the design model: parametric, editable, serializable, diffable | r | @L20
+N br:product_ready | Product-ready from day one: the engine and the app are separate | r | @L21
+N br:versioned_api | Stable, versioned engine API (C++, Python, service interface) | c | @L21
+N br:cancellable_jobs | Long-running work runs as cancellable jobs with progress | c | @L21
+N br:commands_undo | Edits are commands on the field graph (undo, redo, history) | c | @L21
+N br:plugins | Importers and exporters are plugins behind interfaces | c | @L21
+N br:project_model | Project model: Project, Parts and assemblies, Stock, Setups, Tools, Operations, Toolpaths, Post-processors | c | @L21
+N br:error_bound | Every result carries an error bound | r | @L22
+N br:interval_arithmetic | Interval arithmetic for bounds and culling, not sampled culling | r | @L22
+N br:patch_id | Persistent identity (patch_id): each surface patch maps back to its face and assembly instance | r | @L23
+N br:cpu_reference | CPU float64 reference first; the GPU must match it within the stated bound | r | @L24
+N br:local_brick_frames | Local coordinate frame per brick for FP32 precision on the GPU | r | @L25
+N br:sign_convention | Sign convention: negative inside (union = min) | r | @L26 | Several reference papers use positive inside, so it is stated at the top of every API file
+N br:units_mm | Units: millimetres internally, STEP units converted on import | r | @L27
+N br:determinism | Deterministic, seeded, no hidden global state | r | @L27
+N br:web_platform | Platform: a web application; the service runs locally in Phase 1 | r | @L28
+N br:gpu_location_open | Where the GPU runs for customers is not decided | c | @L28
+N br:technical_requirements | Technical requirements (brief section 3) | c | @L30
+N br:field_graph_nodes | Field graph nodes: primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets | c | @L31
+N br:distance_classes | Distance classes per side: EXACT, LOWER BOUND, UNKNOWN | c | @L32 | Min/max composition gives an exact zero surface but only bounds elsewhere
+N br:evaluation_api | Evaluation API: value, gradient, error_bound, patch_id and status (certified, bound-only, unknown) | c | @L33
+N br:face_set_leaf | Imported geometry: B-rep face-set leaf with a face BVH and exact closest point on trimmed analytic faces | c | @L34
+N br:sign_strategy | Robust sign strategy for imported solids (pseudo-normals, winding numbers, or both) | c | @L34
+N br:never_fail_silently | Never fail silently: unsupported or malformed STEP entities are reported in the API and UI | r | @L34
+N br:spatial_cache | Spatial cache behind an interface (uniform octree or hash grid first) | c | @L35
+N br:tool_sweeps | Tool sweeps behind an interface: stock = base shape minus the union of swept tools | c | @L36
+N br:queries | Queries: closest point, ray and sphere cast, engagement volume, collision, clearance | c | @L37
+N br:literature_context | Literature context, as verified against the papers (brief section 4) | c | @L42
+N br:differentiator | Differentiator: analytic fields + certified bounds + provenance, not GPU alone | r | @L45 | GPU voxel machining simulation already exists
+N br:phase1 | Phase 1: STEP in, SDF engine, see it | c | @L57
+N br:p0 | P0: repo, build, test runner, benchmark harness (was M0) | c | @L58
+N br:p1 | P1: STEP reader (own, read-only) | c | @L59
+N br:p2 | P2: B-rep to field, CPU float64 reference | c | @L60
+N br:p3 | P3: GPU evaluation | c | @L61
+N br:p4 | P4: upload and viewer, the first client of the engine API | c | @L62
+N br:p5 | P5: freeform faces (trimmed B-spline surfaces with certified lower bounds) | c | @L63
+N br:p6 | P6: hardening on real files | c | @L64
+N br:gate1 | GATE 1: stop after P6 for the review of Phase 1 | c | @L65
+N br:phase2 | Phase 2: cuts (only after Phase 1 is approved) | c | @L67
+N br:c1 | C1: cusp test and sweep tests | c | @L68
+N br:cusp_height | Expected cusp height 0.6251 um for R = 2 mm and s = 100 um | c | @L68
+N br:c2 | C2: guaranteed interval culling for tool sweeps (500,000 cutter locations) | c | @L69
+N br:c3 | C3: cut playback, 3-axis and 3+2 | c | @L70
+N br:c4 | C4: simple toolpath generators on the field | c | @L71
+N br:gate_g1 | GATE G1: thesis check, the GPU engine about 10x the CPU reference at equal error | c | @L72
+N br:phase3 | Phase 3: deeper engine | c | @L74
+N br:m4 | M4: continuous 5-axis swept volumes | c | @L75
+N br:m5 | M5: curve tracing and 3D constant engagement (research risk) | c | @L76
+N br:m6 | M6: accessibility and sequencing against the PARC baseline | c | @L77
+N br:m7 | M7: CAD modeling layer | c | @L78
+N br:phase4 | Phase 4: the CAD/CAM product, built last | c | @L80
+N br:q1 | Q1: CAD application | c | @L81
+N br:q2 | Q2: CAM application | c | @L82
+N br:q3 | Q3: output, post-processors and G-code for our own controllers | c | @L83
+N br:mazak_target | First post-processor target: Mazak ISO on a VARIAXIS 630-5X with an M640M | c | @L83
+N br:q4 | Q4: drawings and 2D import | c | @L84
+N br:q5 | Q5: CMM inspection | c | @L85
+N br:out_of_scope | Not planned at all: STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware | c | @L89
+N br:legal_section | Legal and licensing rules (brief section 7) | c | @L91
+N br:legal_rule | Legal and patent concerns do not steer design and stay out of the repo | r | @L92
+N br:licence_rule | Ask before copying third-party code or adopting a constraining licence; prefer permissive ones | r | @L92
+N br:iso_paywall | The ISO STEP standards are paywalled: do not copy their text | r | @L92
+N br:sample_licence_rule | Verify the licence of sample STEP files and keep them out of git | r | @L92
+N br:working_agreements | Working agreements (brief section 8) | c | @L94
+N br:plan_first | Plan first; ask about forks that are expensive to undo | r | @L95
+N br:tests_first | Tests before implementation; every claim comes from a test or benchmark that was run | r | @L96
+N br:measured_only | Never state a number you did not measure; say what could not be verified | r | @L97
+N br:keep_docs_current | Keep DECISIONS, OPEN_QUESTIONS and TASKS current | r | @L98
+N br:small_commits | Small commits, one concern each | r | @L99
+N br:plain_language_confirm | Explain in plain language before asking for a confirmation | r | @L100
+N br:gate0 | GATE 0: stop after the section 9 documents; ARCHITECTURE is not approved until the user says so | c | @L108
+N br:reference_documents | Reference documents and reading rules (brief section 11) | c | @L129
+N br:download_rules | Download rules: open sources only, no paywall bypass, no shadow libraries | r | @L130
+N br:no_copying_papers | Never copy text or figures from a paper into code or docs | r | @L135
+
+G ref X br br: br:end_goal br:first_deliverable br:one_kernel br:decisions_made br:technical_requirements br:literature_context br:phase1 br:phase2 br:phase3 br:phase4 br:out_of_scope br:legal_section br:working_agreements br:gate0 br:reference_documents
+G ref X br br:decisions_made br:analytic_composite_fields br:native_3d br:own_step_reader br:field_graph_design_model br:product_ready br:error_bound br:patch_id br:cpu_reference br:local_brick_frames br:sign_convention br:units_mm br:determinism br:web_platform
+G ref X br br:technical_requirements br:field_graph_nodes br:distance_classes br:evaluation_api br:face_set_leaf br:spatial_cache br:tool_sweeps br:queries
+G ref X br br:phase1 br:p0 br:p1 br:p2 br:p3 br:p4 br:p5 br:p6 br:gate1
+G ref X br br:phase2 br:c1 br:c2 br:c3 br:c4 br:gate_g1
+G ref X br br:phase3 br:m4 br:m5 br:m6 br:m7
+G ref X br br:phase4 br:q1 br:q2 br:q3 br:q4 br:q5
+G ref X br br:legal_section br:legal_rule br:licence_rule br:iso_paywall br:sample_licence_rule
+G ref X br br:working_agreements br:plan_first br:tests_first br:measured_only br:keep_docs_current br:small_commits br:plain_language_confirm
+G ref X br br:reference_documents br:download_rules br:no_copying_papers
+G ref X br br:product_ready br:versioned_api br:cancellable_jobs br:commands_undo br:plugins br:project_model br:patch_id
+E br:end_goal rel br:phase4 X br
+E br:first_deliverable rel br:phase1 X br
+E br:one_kernel ref br:field_graph_design_model I85 br
+E br:analytic_composite_fields ref br:adf_brick_cache X br
+E br:own_step_reader ref br:no_brep_kernel X br
+E br:own_step_reader why br:p1 I95 br
+E br:error_bound ref br:interval_arithmetic X br
+E br:cpu_reference rel br:p2 X br
+E br:cpu_reference rel br:p3 X br
+E br:local_brick_frames rel br:p3 X br
+E br:web_platform ref br:gpu_location_open X br
+E br:web_platform rel br:p4 I85 br
+E br:field_graph_nodes ref br:face_set_leaf X br
+E br:evaluation_api ref br:error_bound X br
+E br:evaluation_api ref br:patch_id X br
+E br:evaluation_api ref br:distance_classes I85 br
+E br:face_set_leaf ref br:sign_strategy X br
+E br:face_set_leaf ref br:never_fail_silently X br
+E br:spatial_cache ref br:interval_arithmetic X br
+E br:spatial_cache rel br:adf_brick_cache I85 br
+E br:p1 ref br:units_mm X br
+E br:p1 ref br:never_fail_silently I85 br
+E br:p2 ref br:face_set_leaf X br
+E br:p2 ref br:sign_strategy X br
+E br:p2 ref br:interval_arithmetic X br
+E br:p2 ref br:evaluation_api X br
+E br:p3 ref br:spatial_cache I85 br
+E br:p4 ref br:versioned_api X br
+E br:p4 ref br:cancellable_jobs X br
+E br:p4 ref br:patch_id X br
+E br:p4 ref br:project_model X br
+E br:p5 rel br:distance_classes X br
+E br:c1 ref br:cusp_height X br
+E br:c2 ref br:interval_arithmetic X br
+E br:c2 ref br:tool_sweeps X br
+E br:c3 ref br:tool_sweeps X br
+E br:c4 ref br:c3 X br
+E br:gate_g1 ref br:cpu_reference X br
+E br:gate_g1 ref br:c2 X br
+E br:gate_g1 rel br:differentiator I75 br
+E br:q3 ref br:mazak_target X br
+E br:out_of_scope rel br:no_brep_kernel X br
+E br:literature_context ref br:differentiator X br
+E br:gate0 ref br:p1 X br
+E br:differentiator ref br:error_bound X br
+E br:differentiator ref br:patch_id I85 br
+
+# ---- CLAUDE.md
+G ref X cl cl: br: br:decisions_made br:working_agreements br:gate0 br:sign_convention br:no_brep_kernel br:legal_rule br:download_rules ta: en: tools_build de:u15 de:u16
+
+# ---- COST_PLAN.md
+N cp:order_wins | The cost plan decides the order of work where it conflicts with the brief | r | @L5 | Phase 1 as planned was estimated at 28 to 52 hours, about $730 to $1,350: too much to commit to in one go
+N cp:estimates | Estimated total of the four steps: 14.5 to 26 hours, about $377 to $676 (estimates, not measurements) | c | @L25
+N cp:step1 | Step 1: finish P1, with the edge view (fg inspect and fg view) | c | @L19
+N cp:gate_s1 | GATE S1 (hard): step 2 starts only when the user explicitly says so | c | @L60 | The user checks the views and samples/step before more is spent
+N cp:step2 | Step 2: P2 slimmed, with slices (fg probe) | c | @L21
+N cp:step3 | Step 3: finish the view | c | @L22
+N cp:step4 | Step 4: GPU speed check at equal error bound | c | @L23
+N cp:the_view | The view (fg view): one self-contained offline HTML page per model under out/view | c | @L27
+N cp:fg_probe | fg probe (planned): distance, sign, face and instance id, bound and status at a point | c | @L21
+N cp:occt_check | An independent check against Open CASCADE in tests only: discussed and deferred | c | @L44
+N cp:slimmed_p2 | Slimmed P2: criteria 1 to 18 and 22, no Python bindings | c | @L48
+N cp:deferred | Deferred until the user says go: P4, P5, P6 and the Python bindings | c | @L57
+N cp:stop_reports | A stop report of at most 12 lines after each step | c | @L80
+N cp:cost_habits | Cost habits: short specs and reports, short build output, warn before an overrun | r | @L94
+G ref X cp cp: cp:order_wins cp:estimates cp:step1 cp:gate_s1 cp:step2 cp:step3 cp:step4 cp:deferred cp:stop_reports cp:cost_habits
+E cp:order_wins ref br: X cp
+E cp:step1 ref br:p1 X cp
+E cp:step1 ref cp:the_view X cp
+E cp:gate_s1 ref cp:step1 X cp
+E cp:gate_s1 ref cp:step2 X cp
+E cp:step2 ref br:p2 X cp
+E cp:step2 ref cp:fg_probe X cp
+E cp:step2 ref cp:slimmed_p2 X cp
+E cp:step3 ref cp:the_view X cp
+E cp:step4 ref br:p3 I85 cp
+E cp:step4 ref br:cpu_reference I85 cp
+E cp:the_view rel br:p4 X cp
+E cp:the_view ref include_fieldgeom_api_engine_engine I85 cp
+E apps_fg_cli_view impl cp:the_view I95 cp
+E apps_fg_view_view_page impl cp:the_view I95 cp
+E apps_fg_cli_inspect impl cp:step1 I95 cp
+E cp:occt_check rel br:no_brep_kernel X cp
+E cp:occt_check ref cp:gate_s1 X cp
+G ref X cp cp:deferred br:p4 br:p5 br:p6
+E cp:gate_s1 rel br:gate1 I65 cp
+
+# ---- TASKS.md
+N ta:current_state | Current state: step 1 is done, stopped at GATE S1 | c | @L6
+N ta:waiting_on_user | Waiting on the user: GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js | c | @L25
+N ta:p1_0 | P1.0: verify the public format sources and sample terms (entity table: 135 entities, no mismatch) | c | @L59
+N ta:p1_1 | P1.1: core additions, B-rep data model, byte sources | c | @L61
+N ta:p1_2 | P1.2: exchange-file parser, tests first | c | @L63
+N ta:p1_3 | P1.3: damaged-input and random-corruption tests | c | @L64
+N ta:p1_4 | P1.4: test-file generator and the 38 generated models | c | @L65
+N ta:p1_5 | P1.5: units and contexts | c | @L66
+N ta:p1_6 | P1.6: geometry and topology into brep::Model | c | @L67
+N ta:p1_7 | P1.7: validation and measured tolerance | c | @L69
+N ta:p1_8 | P1.8: assemblies | c | @L70
+N ta:p1_9 | P1.9: census, accounting, diagnostics | c | @L71
+N ta:p1_10 | P1.10: engine facade, importer registry, import as a job | c | @L72
+N ta:p1_11 | P1.11: fg inspect and its stored reports, with bounding boxes in mm | c | @L73
+N ta:p1_12 | P1.12: real files (37 public files and two of the user's) | c | @L74
+N ta:p1_13 | P1.13: fg view, a 3D edge outline beside the inspect report | c | @L75
+G ref X ta ta: ta:current_state ta:waiting_on_user br: cp: br:phase1 br:phase2 br:phase3 br:phase4
+G ref X ta br:p1 ta:p1_0 ta:p1_1 ta:p1_2 ta:p1_3 ta:p1_4 ta:p1_5 ta:p1_6 ta:p1_7 ta:p1_8 ta:p1_9 ta:p1_10 ta:p1_11 ta:p1_12 ta:p1_13
+G ref X ta ta:current_state cp:gate_s1 de:u16 de:u17 cp:step1
+G ref X ta ta:waiting_on_user cp:gate_s1 oq:a1 oq:a2 oq:a3 oq:a5 oq:b1 oq:b2
+E ta:p1_13 ref cp:the_view X ta
+E tools_express_attrs impl ta:p1_0 I95 ta
+E include_fieldgeom_core_vec impl ta:p1_1 I85 ta
+E include_fieldgeom_brep_model_model impl ta:p1_1 I95 ta
+E include_fieldgeom_io_source_bytesource impl ta:p1_1 I95 ta
+E src_step_part21_parser impl ta:p1_2 I95 ta
+E tests_part21_test ref ta:p1_2 I85 ta
+E tests_reader_fuzz_test impl ta:p1_3 I95 ta
+E tools_gen_step_fixtures impl ta:p1_4 I95 ta
+E src_step_reader_units impl ta:p1_5 I95 ta
+E src_step_reader_geometry impl ta:p1_6 I95 ta
+E src_step_reader_topology impl ta:p1_6 I95 ta
+E src_brep_check_check impl ta:p1_7 I95 ta
+E src_step_reader_assembly impl ta:p1_8 I95 ta
+E include_fieldgeom_io_importer_censusentry impl ta:p1_9 I95 ta
+E include_fieldgeom_io_importer_accounting impl ta:p1_9 I95 ta
+E include_fieldgeom_core_diagnostic_diagnostics impl ta:p1_9 I85 ta
+E include_fieldgeom_api_engine_engine impl ta:p1_10 I95 ta
+E include_fieldgeom_api_engine_importerregistry impl ta:p1_10 I95 ta
+E include_fieldgeom_api_engine_importjob impl ta:p1_10 I95 ta
+E apps_fg_cli_inspect impl ta:p1_11 I95 ta
+E src_io_report_report_json impl ta:p1_11 I85 ta
+E tests_report_test_storedreport ref ta:p1_11 I85 ta
+E tests_real_files_test impl ta:p1_12 I95 ta
+E apps_fg_cli_view impl ta:p1_13 I95 ta
+
+# ---- DECISIONS.md
+N de:decided_by_user | Decisions made by the user (U1 to U17) | c | @L6
+N de:tooling | Tooling decisions (T1 to T12) | c | @L30
+N de:third_party | Third-party components in use and planned, with their licences | c | @L47
+N de:structure | Structure decisions (S1 to S9) | c | @L75
+N de:numerics | Numerics decisions (N1 to N14) | c | @L89
+N de:process | Process decisions (P1 to P9) | c | @L108
+N de:reader_report_view | Reader, report and view decisions as built in P1 (R1 to R9) | c | @L122
+N de:u1 | U1: the CAD user model is API-first first; feature history comes later as a view over the same graph | r | @L12
+N de:u2 | U2: the names fieldgeom and fg are kept | r | @L13
+N de:u3 | U3: GoogleTest and nanobind are acceptable | r | @L14
+N de:u4 | U4: "identical" for culling means value, gradient, patch id and status, bit for bit | r | @L15
+N de:u5 | U5: the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM | r | @L16
+N de:u6 | U6: ties on coincident and tangent surfaces are broken by index and reported as bound-only | r | @L17
+N de:u7 | U7: a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2 | r | @L18
+N de:u8 | U8: named parameters only; expressions in M7; angles in radians | r | @L19
+N de:u9 | U9: the platform is a web application | r | @L20
+N de:u10 | U10: CUDA is not installed until it is approved when P3 is next (12.x on D: or E:) | r | @L21
+N de:u11 | U11: the three thesis-check definitions are settled before gate G1 | r | @L22
+N de:u12 | U12: naming of faces that an edit splits or merges is done in M7 | r | @L23
+N de:u13 | U13: the project's own code has no licence yet | r | @L24
+N de:u14 | U14: the C1 pass criteria are explained and confirmed before C1 starts | r | @L25
+N de:u15 | U15: GATE 0 passed on 2026-12-03; "approved" covers ARCHITECTURE and the P1 and P2 pass criteria | r | @L26 | It does not cover CUDA, Node.js or the Phase 4 roadmap
+N de:u16 | U16: the user's own STEP files are private and secret and stay on this computer only | r | @L27 | Nothing about the parts is written into the repository
+N de:u17 | U17: the view index calls a file without a solid "no solid", not "failed" | r | @L28 | The "partly" and "failed" rows were not failed tests
+N de:t1 | T1: CMake 3.24 or later, Ninja, CMake presets | r | @L34 | Already installed; presets make each compiler build one command
+N de:t2 | T2: MSVC is the primary compiler, clang-cl the second | r | @L35 | Two front ends catch non-portable code early
+N de:t3 | T3: unit tests with GoogleTest, pinned by SHA-256 and downloaded at configure time | r | @L36 | Typed and parameterized suites run one test body for double and Interval, later for both backends
+N de:t4 | T4: property tests use a small in-house seeded generator | r | @L37 | The properties need domain-specific generators and failure output
+N de:t5 | T5: benchmarks use an in-house harness with JSON output | r | @L38 | A result record needs error, bound and memory fields that general harnesses do not carry
+N de:t6 | T6: Python bindings with nanobind | r | @L39 | Smaller and faster to compile than pybind11, and it exchanges arrays without copies
+N de:t7 | T7: clang-format 16 with a committed .clang-format | r | @L40
+N de:t8 | T8: tools/build.ps1 is the entry point on Windows | r | @L41 | The compiler, CMake and Ninja are installed but not on PATH
+N de:t9 | T9: dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in | r | @L42
+N de:t10 | T10: test STEP files are generated by our own Python script and committed under tests/data/step | r | @L43 | Unit variants and damaged copies are exact and repeatable; the script is independent of the C++ reader
+N de:t11 | T11: web stack for P4: a C++ service with cpp-httplib and nlohmann/json, server-sent events, TypeScript with React, three.js and Vite | r | @L44 | One executable that also serves the UI, permissive licences throughout
+N de:t12 | T12: a licence report of the whole dependency tree before any npm package is adopted | r | @L45
+N de:googletest | GoogleTest 1.18.0 (BSD-3-Clause, tests only) | c | @L51
+N de:pypdf | pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs) | c | @L52
+N de:nanobind | nanobind (BSD-3-Clause, planned for the Python bindings in P2) | c | @L59
+N de:cpp_httplib | cpp-httplib (MIT, planned for the service in P4) | c | @L62
+N de:nlohmann_json | nlohmann/json (MIT, planned for the service and the project file) | c | @L63
+N de:browser_ui_stack | TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4) | c | @L64
+N de:nanovdb | OpenVDB with NanoVDB (Apache-2.0, a candidate compared with a hash grid at gate G1) | c | @L70
+N de:mongoose_excluded | Mongoose was checked and excluded (GPL version 2 or commercial) | c | @L72
+N de:s1 | S1: the project lives in its own folder fieldgeom with namespace fg | r | @L79
+N de:s2 | S2: modules and dependency order as in ARCHITECTURE section 2 | r | @L80 | Keeps the graph free of evaluation code and the cache, sweep method and backend replaceable
+N de:s3 | S3: the graph is an immutable value; an edit returns a new version | r | @L81 | No hidden state, safe across threads, old versions stay valid for diff and undo
+N de:s4 | S4: line endings are LF, enforced by .gitattributes | r | @L82
+N de:s5 | S5: one facade fg::api with three faces (C++, Python, HTTP service); clients contain no geometry code | r | @L83
+N de:s6 | S6: every change to a project is a command that produces a new immutable revision | r | @L84 | No inverse operations to write; the history is also a script and a recovery journal
+N de:s7 | S7: the STEP reader produces neutral B-rep data (fg::brep) and knows nothing about fields | r | @L85 | A second CAD format is a second importer; the reader can be tested without the kernel
+N de:s8 | S8: an importer cannot skip an entity silently: used + ignored + reported must add up | r | @L86 | The brief's never fail silently, enforced by a test instead of by care
+N de:s9 | S9: imported data is stored beside the project by content hash, not inside the graph | r | @L87
+N de:n1 | N1: the distance class is tracked per side (outside, inside), with a Lipschitz bound | r | @L93 | The material side of stock is exact, which one class per node would hide
+N de:n2 | N2: tape instructions are whole primitives, not arithmetic operations | r | @L94 | Identity, closest point, class and tight ranges are properties of primitives
+N de:n3 | N3: intervals round outward with nextafter; the rounding mode is never changed | r | @L95 | No hidden global state, safe with threads and optimizers
+N de:n4 | N4: the CPU reference evaluates points as degenerate intervals | r | @L96 | The reported error bound is then rigorous
+N de:n5 | N5: kernels use only correctly rounded operations | r | @L97 | Reproducible across compilers, with simple interval enclosures
+N de:n6 | N6: no fast-math and no fused multiply-add contraction, checked by a test | r | @L98
+N de:n7 | N7: culling is value-preserving: a primitive is dropped only when ranges prove it cannot win | r | @L99 | Makes identical with and without culling true by construction
+N de:n8 | N8: the GPU backend is CUDA 12.x behind the backend interface | r | @L100 | The only GPU is a GTX 1080; CUDA offers directed rounding; CUDA 13 dropped this card
+N de:n9 | N9: an imported solid is one leaf whose value is the exact distance to its trimmed faces | r | @L101 | Exact on both sides and every value keeps its face; no tessellation and no Boolean expression
+N de:n10 | N10: the sign of an imported solid comes from the nearest face, edge or vertex; ray parity is the fallback | r | @L102 | Local, exact for a valid shell, and uses the topology STEP states; winding numbers are global, approximate and slow
+N de:n11 | N11: the tolerance of a file is measured at import and 2 x tau is part of every error bound | r | @L103 | A STEP file defines its solid only up to the exporter's tolerance
+N de:n12 | N12: a face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume | r | @L104 | Real files load and are exact where they can be; nothing is dropped or guessed
+N de:n13 | N13: the in-trim test is three-valued (inside, outside, undecided), computed on intervals | r | @L105
+N de:n14 | N14: on the GPU, ranges may come from the value at the cell centre and the rate bound alone | r | @L106 | Cheaper than interval kernels with about the same pruning; decided again with measurements in P3
+N de:p1 | Process P1: reference papers only from the brief's links and legitimate open copies | r | @L112 | A suggestion to use a shadow library was not followed
+N de:p2 | Process P2: the git author identity is set for this repository only | r | @L113
+N de:p3 | Process P3: legal and patent observations are reported in chat only | r | @L114
+N de:p4 | Process P4: sample CAD files from outside our generator stay in samples/, which git ignores | r | @L115
+N de:p5 | Process P5: each plan item gets a spec with pass criteria before it starts and a report with measured numbers when it ends | r | @L116
+N de:p6 | Process P6: entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242) | r | @L117 | The ISO text is paywalled; a table that a script can check does not depend on memory
+N de:p7 | Process P7: the exchange-file syntax follows a publicly hosted committee draft of the format's third edition | r | @L118 | Line breaks are not significant anywhere, and print-control directives may sit inside strings
+N de:p8 | Process P8: assembly placement follows the PDM Schema Usage Guide, release 4.3 | r | @L119 | The reader also checks which representation each placement belongs to
+N de:p9 | Process P9: the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds | r | @L120
+N de:r1 | R1: a fault is reported at the instance where it is found; what depends on it reports step.unusable | r | @L126 | One fault gives one message at the place to look
+N de:r2 | R2: a part is one group of representations that describe the same shape | r | @L127 | Both assembly mechanisms give the same tree
+N de:r3 | R3: a saved view (draughting model) places nothing | r | @L128 | Two public NIST files read with phantom components before
+N de:r4 | R4: B-spline curves of edges are read as data, for drawing and measuring only | r | @L129
+N de:r5 | R5: bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed | r | @L130
+N de:r6 | R6: the JSON report has a fixed layout and is compared byte for byte with a stored copy | r | @L131 | Any change in what the reader makes of a file shows as a diff
+N de:r7 | R7: an import job runs on its own thread, polls for cancel and publishes its result only on success | r | @L132
+N de:r8 | R8: fg view holds its data as JSON in inert script blocks and builds all text with textContent | r | @L133 | A name inside an uploaded file must not be able to run as script
+N de:r9 | R9: the reader stops after a fixed amount of work per file and says so | r | @L134 | A small hostile file can otherwise ask for unbounded work
+G ref X de de: de:decided_by_user de:tooling de:third_party de:structure de:numerics de:process de:reader_report_view
+G ref X de de:decided_by_user de:u1 de:u2 de:u3 de:u4 de:u5 de:u6 de:u7 de:u8 de:u9 de:u10 de:u11 de:u12 de:u13 de:u14 de:u15 de:u16 de:u17
+G ref X de de:tooling de:t1 de:t2 de:t3 de:t4 de:t5 de:t6 de:t7 de:t8 de:t9 de:t10 de:t11 de:t12
+G ref X de de:third_party de:googletest de:pypdf de:nanobind de:cpp_httplib de:nlohmann_json de:browser_ui_stack de:nanovdb de:mongoose_excluded
+G ref X de de:structure de:s1 de:s2 de:s3 de:s4 de:s5 de:s6 de:s7 de:s8 de:s9
+G ref X de de:numerics de:n1 de:n2 de:n3 de:n4 de:n5 de:n6 de:n7 de:n8 de:n9 de:n10 de:n11 de:n12 de:n13 de:n14
+G ref X de de:process de:p1 de:p2 de:p3 de:p4 de:p5 de:p6 de:p7 de:p8 de:p9
+G ref X de de:reader_report_view de:r1 de:r2 de:r3 de:r4 de:r5 de:r6 de:r7 de:r8 de:r9
+E de:u1 ref br:m7 X de
+E de:u3 ref de:googletest X de
+E de:u3 ref de:nanobind X de
+E de:u4 ref br:c2 X de
+E de:u5 ref br:c2 X de
+E de:u6 ref br:p6 X de
+E de:u7 ref br:p1 X de
+E apps_fg_cli_inspect impl de:u7 I95 de
+E de:u9 ref br:web_platform I95 de
+E de:u10 ref br:p3 X de
+E de:u11 ref br:gate_g1 X de
+E de:u12 ref br:m7 X de
+E de:u14 ref br:c1 X de
+E de:u15 ref br:gate0 X de
+E de:u15 ref oq:a4 X de
+E de:u16 rel de:p4 I85 de
+E de:u17 why apps_fg_cli_index_page I95 de
+E de:t3 ref de:googletest X de
+E de:t5 why bench_harness_run_benchmarks I95 de
+E de:t6 ref de:nanobind X de
+E de:t8 why tools_build X de
+E de:t9 ref br:licence_rule I85 de
+E de:t10 why tools_gen_step_fixtures I95 de
+E de:t11 ref br:p4 X de
+E de:t11 ref de:cpp_httplib X de
+E de:t11 ref de:nlohmann_json X de
+E de:t11 ref de:browser_ui_stack X de
+E de:t11 rel de:mongoose_excluded I75 de
+E de:t12 ref de:browser_ui_stack I75 de
+E de:t12 ref br:licence_rule I85 de
+E de:s3 rel br:commands_undo I85 de
+E de:s5 why include_fieldgeom_api_engine_engine I95 de
+E de:s5 ref br:product_ready I95 de
+E de:s6 ref br:commands_undo I95 de
+E de:s7 why include_fieldgeom_brep_model_model I95 de
+E de:s7 why src_step_reader_impl_reader I85 de
+E de:s8 ref br:never_fail_silently X de
+E de:s8 why include_fieldgeom_io_importer_accounting I95 de
+E de:n1 ref br:distance_classes I95 de
+E de:n3 ref br:interval_arithmetic I95 de
+E de:n3 ref br:determinism I85 de
+E de:n4 ref br:cpu_reference I95 de
+E de:n4 ref br:error_bound X de
+E de:n6 ref de:n3 X de
+E de:n6 ref de:n5 X de
+E de:n7 ref de:u4 I85 de
+E de:n7 ref br:c2 I85 de
+E de:n8 ref br:p3 X de
+E de:n8 ref de:u10 I95 de
+E de:n9 ref br:face_set_leaf I95 de
+E de:n10 ref br:sign_strategy I95 de
+E de:n11 ref br:error_bound X de
+E include_fieldgeom_brep_check_solidcheck impl de:n11 I85 de
+E de:n12 ref br:distance_classes I85 de
+E de:n12 rel oq:a3 I85 de
+E de:n13 ref br:interval_arithmetic X de
+E de:n14 ref br:p3 X de
+E de:p1 ref br:download_rules X de
+E de:p3 ref br:legal_rule X de
+E de:p4 ref br:sample_licence_rule X de
+E de:p5 ref br:tests_first I75 de
+E de:p6 why tools_express_attrs X de
+E de:p6 why src_step_entity_table X de
+E de:p6 ref br:iso_paywall X de
+E de:p7 why src_step_part21_parser I95 de
+E de:p8 why src_step_reader_assembly I95 de
+E de:p9 ref tests_real_files_test I85 de
+E de:r1 why include_fieldgeom_core_diagnostic_diagnostics I85 de
+E de:r2 why src_step_reader_assembly I95 de
+E de:r3 why src_step_reader_impl_reader I85 de
+E de:r4 why include_fieldgeom_brep_model_bsplinecurve I95 de
+E de:r5 why src_brep_tessellate_extent_of I95 de
+E de:r6 why src_io_report_report_json I95 de
+E de:r6 ref tests_report_test_storedreport I95 de
+E de:r7 why include_fieldgeom_api_engine_importjob I95 de
+E de:r8 why apps_fg_view_view_page I95 de
+E de:r9 why include_fieldgeom_io_importer_importoptions I85 de
+E de:nanovdb ref br:gate_g1 X de
+
+# ---- OPEN_QUESTIONS.md
+N oq:a1 | A1: one more real STEP file is wanted, a part with freeform surfaces | c | @L9
+N oq:a2 | A2: which CAD systems and STEP exporters do the customers use? | c | @L19
+N oq:a3 | A3: should B-spline edge curves be handled before P5? Recommendation: yes | c | @L30 | Edge curves alone would make about five in six of the not-exact faces exact
+N oq:edge_numbers | Measured on the 37 public files: 9.2% of the edges are B-splines and 1,478 of 7,987 faces (18.5%) are not exact yet | c | @L39
+N oq:a4 | A4: what the user's "approved" covers | c | @L47
+N oq:a5 | A5: an independent check against Open CASCADE, in tests only? Recommendation: yes | c | @L52 | A reader that only its author has checked is the largest risk left in P1
+N oq:b1 | B1: CUDA Toolkit install, before P3 | c | @L69
+N oq:b2 | B2: Node.js with npm install, before P4 | c | @L77
+N oq:b3 | B3: Python packages for P2 go into the project's own .venv | c | @L82
+N oq:b4 | B4: pass criteria for P3 to P6: go on without waiting while they stay within the test plan | c | @L86
+N oq:c1 | C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU | c | @L96 | Recommendation: keep all four possible and decide after GATE 1 with measurements
+N oq:c2 | C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath | c | @L119
+N oq:c3 | C3: the NanoVDB licence is Apache 2.0; nothing is built on it | c | @L125
+N oq:c4 | C4: the Mazak machine: control options and sample programs are needed for Q3 | c | @L130
+N oq:c5 | C5: matching faces between two exports of the same part | c | @L134
+N oq:d1 | D1: the text of the ISO STEP standards was not obtained; what could not be verified | c | @L140
+N oq:knot_rule | Unverified: the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves | c | @L150
+N oq:d2 | D2: four reference papers are still missing; none blocks a decision in Phase 1 or 2 | c | @L155
+N oq:d3 | D3: the review of libfive and nTop is still owed before M7 | c | @L161
+G ref X oq oq: oq:a1 oq:a2 oq:a3 oq:a4 oq:a5 oq:b1 oq:b2 oq:b3 oq:b4 oq:c1 oq:c2 oq:c3 oq:c4 oq:c5 oq:d1 oq:d2 oq:d3
+E oq:a1 ref br:p5 X oq
+E oq:a1 ref de:u16 X oq
+E oq:a2 rel oq:c5 X oq
+E oq:a2 ref de:u16 X oq
+E oq:a3 ref br:p5 X oq
+E oq:a3 ref oq:edge_numbers X oq
+E oq:a3 ref cp:gate_s1 X oq
+E oq:a3 rel de:r4 I85 oq
+E oq:a4 ref de:u15 I95 oq
+E oq:a4 ref br:gate0 X oq
+E oq:a5 ref cp:occt_check X oq
+E oq:a5 rel br:no_brep_kernel X oq
+E oq:a5 ref cp:gate_s1 X oq
+E oq:b1 ref br:p3 X oq
+E oq:b1 ref en:cuda_12x X oq
+E oq:b1 ref de:u10 I95 oq
+E oq:b2 ref br:p4 X oq
+E oq:b2 ref en:node_missing I85 oq
+E oq:b3 ref de:nanobind X oq
+E oq:b3 ref en:venv X oq
+E oq:c1 ref br:gpu_location_open I95 oq
+E oq:c1 ref br:gate1 X oq
+E oq:c2 ref br:out_of_scope X oq
+E oq:c2 ref br:q1 I85 oq
+E oq:c3 ref de:nanovdb I95 oq
+E oq:c3 ref br:gate_g1 X oq
+E oq:c4 ref br:mazak_target X oq
+E oq:c4 ref br:q3 X oq
+E oq:c5 ref br:p6 X oq
+G ref X oq oq:d1 de:p6 de:p7 de:p8 de:p9 oq:knot_rule
+E oq:d1 ref br:iso_paywall I95 oq
+E oq:knot_rule ref include_fieldgeom_brep_model_bsplinecurve I75 oq
+E oq:d2 ref br:m7 X oq
+E oq:d3 ref br:m7 X oq
+
+# ---- PRODUCT_ROADMAP.md
+N pr:status | Roadmap status: a proposal, plan only; nothing in Phase 4 is built before approval | c | @L3
+N pr:fixed_properties | What stays fixed from Phase 1 to Phase 4: seven properties of the engine | c | @L10
+N pr:q1_1 | Q1.1 Feature tree | c | @L34
+N pr:q1_2 | Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1) | c | @L35
+N pr:q1_3 | Q1.3 Features: extrude, revolve, hole, pattern, shell, blends | c | @L36
+N pr:q1_4 | Q1.4 Assemblies: parts placed by transforms, then by mates | c | @L37
+N pr:q1_5 | Q1.5 Imported parts as a base feature | c | @L38
+N pr:no_step_export | A design made in Q1 cannot be exported as STEP | c | @L42
+N pr:no_local_edits | Local edits of imported geometry are not available | c | @L45
+N pr:q2_1 | Q2.1 Setups (the stock may be the result of the previous setup) | c | @L53
+N pr:q2_2 | Q2.2 Tool library | c | @L54
+N pr:q2_3 | Q2.3 Operations: roughing, finishing, 3+2 and continuous 5-axis | c | @L55
+N pr:q2_4 | Q2.4 Simulation view | c | @L56
+N pr:q2_5 | Q2.5 Machine models: kinematics, travel limits, collision | c | @L57
+N pr:q3_1 | Q3.1 Post-processor framework | c | @L63
+N pr:q3_2 | Q3.2 Mazak ISO post | c | @L64
+N pr:q3_3 | Q3.3 Verifying the emitted G-code | c | @L65
+N pr:q3_4 | Q3.4 Posts for our own controllers | c | @L66
+N pr:q4_1 | Q4.1 Views and sections | c | @L72
+N pr:q4_2 | Q4.2 Dimensions and annotations | c | @L73
+N pr:q4_3 | Q4.3 Drawing output (DXF and PDF) | c | @L74
+N pr:q4_4 | Q4.4 DXF, DWG and PDF import | c | @L75
+N pr:q5_1 | Q5.1 Inspection plan | c | @L81
+N pr:q5_2 | Q5.2 Probe paths | c | @L82
+N pr:q5_3 | Q5.3 Deviation reports | c | @L83
+N pr:q5_4 | Q5.4 Output for measuring machines | c | @L84
+N pr:order | Order of Q1 to Q5: a machining-first order would reach G-code sooner; the user chooses | c | @L86
+N pr:hooks | Hooks: what each earlier item must leave in place so that Phase 4 is cheap | r | @L93 | Each hook is cheap when its item is built and expensive to add afterwards
+N pr:hook_p1 | Hook P1: the importer returns diagnostics, census, units, the assembly tree and the source entity of every face | c | @L100
+N pr:hook_p1_p2 | Hook P1 and P2: engine facade, job context and command log exist from the first import; the project file has a schema version | c | @L101
+N pr:hook_p2_patchid | Hook P2: every result carries a PatchId; a face table with a geometric signature; a canonical text form of the graph | c | @L102
+N pr:hook_p2_selections | Hook P2: selections are stored as lists of PatchId, not as screen state | c | @L103
+N pr:hook_p3 | Hook P3: nothing above the backend interface knows the GPU technology; cache builds are cancellable jobs | c | @L104
+N pr:hook_p4 | Hook P4: a versioned service protocol; picking returns PatchId and FeatureRef; the UI keeps no model state | c | @L105
+N pr:hook_p5 | Hook P5: B-spline faces become evaluated faces | c | @L106
+N pr:hook_p6 | Hook P6: the census of real files and the data to match faces between two exports | c | @L107
+N pr:hook_c1_c2 | Hook C1 and C2: a sweep is a leaf with the move index as its instance; cells record the first move that cut them | c | @L108
+N pr:hook_c3 | Hook C3: the toolpath format keeps arcs and the tool axis; stock is a field node; a setup has a frame | c | @L109
+N pr:hook_c4 | Hook C4: a strategy is a function registered by name that returns a toolpath | c | @L110
+N pr:hook_m4 | Hook M4: motion is expressed as tool poses over time, independent of any machine | c | @L111
+N pr:hook_m5 | Hook M5: curves traced on fields are a reusable result type with identity | c | @L112
+N pr:hook_m6 | Hook M6: accessibility is a query with a bound, not a voxel map | c | @L113
+N pr:hook_m7 | Hook M7: feature history as a view, sketch profiles, blends, mass properties, meshing, names for split faces | c | @L114
+N pr:data_model | Data-model sketches of later records: Selection, Sketch, Feature, Stock, Setup, Tool, Operation, Toolpath, Post, Machine, Drawing, InspectionPlan | c | @L116
+N pr:refer_by_id | Every record refers to geometry by node id or PatchId, never by a copy | r | @L147 | That lets a toolpath, a dimension or an inspection item say that its input changed after an edit
+N pr:not_decided | Not decided and not needed before Phase 4: constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing | c | @L150
+G ref X pr pr: pr:status pr:fixed_properties pr:order pr:hooks pr:data_model pr:not_decided br:phase4
+G ref X pr pr:fixed_properties br:field_graph_design_model br:error_bound br:patch_id br:commands_undo br:cancellable_jobs br:plugins
+E pr:fixed_properties ref de:s5 I85 pr
+G ref X pr br:q1 pr:q1_1 pr:q1_2 pr:q1_3 pr:q1_4 pr:q1_5 pr:no_step_export pr:no_local_edits
+G ref X pr br:q2 pr:q2_1 pr:q2_2 pr:q2_3 pr:q2_4 pr:q2_5
+G ref X pr br:q3 pr:q3_1 pr:q3_2 pr:q3_3 pr:q3_4
+G ref X pr br:q4 pr:q4_1 pr:q4_2 pr:q4_3 pr:q4_4
+G ref X pr br:q5 pr:q5_1 pr:q5_2 pr:q5_3 pr:q5_4
+E pr:q1_1 ref br:m7 X pr
+E pr:q1_3 ref br:m7 X pr
+E pr:q1_3 ref br:patch_id X pr
+E pr:q1_4 ref br:p1 X pr
+E pr:q1_5 ref br:face_set_leaf X pr
+E pr:q1_5 ref br:p2 X pr
+E pr:no_step_export ref br:out_of_scope X pr
+E pr:no_step_export sim oq:c2 I95 pr
+E pr:no_local_edits rel br:no_brep_kernel X pr
+E pr:q2_1 ref br:c2 X pr
+E pr:q2_1 ref br:project_model X pr
+E pr:q2_2 ref br:c3 X pr
+G ref X pr pr:q2_3 br:c4 br:m5 br:m6
+E pr:q2_4 ref br:c3 X pr
+E pr:q2_5 ref br:queries I85 pr
+E pr:q3_1 ref br:c3 X pr
+E pr:q3_2 ref br:mazak_target X pr
+E pr:q3_2 ref oq:c4 I95 pr
+E pr:q3_2 ref pr:q2_5 X pr
+E pr:q3_3 ref br:c3 X pr
+G ref X pr pr:q4_1 br:m5 br:m7
+G ref X pr pr:q4_2 br:patch_id br:m7
+E pr:q4_4 ref br:licence_rule I85 pr
+E pr:q4_4 ref br:plugins X pr
+E pr:q5_1 ref br:patch_id X pr
+E pr:q5_2 ref br:m6 X pr
+E pr:q5_2 ref br:queries X pr
+E pr:q5_3 ref br:p4 X pr
+E pr:order ref br:phase3 X pr
+G ref X pr pr:hooks pr:hook_p1 pr:hook_p1_p2 pr:hook_p2_patchid pr:hook_p2_selections pr:hook_p3 pr:hook_p4 pr:hook_p5 pr:hook_p6 pr:hook_c1_c2 pr:hook_c3 pr:hook_c4 pr:hook_m4 pr:hook_m5 pr:hook_m6 pr:hook_m7
+E pr:hook_p1 ref br:p1 X pr
+E include_fieldgeom_io_importer_importresult impl pr:hook_p1 I95 pr
+G ref X pr pr:hook_p1_p2 br:p1 br:p2
+E include_fieldgeom_api_engine_engine impl pr:hook_p1_p2 I85 pr
+E include_fieldgeom_core_job_jobcontext impl pr:hook_p1_p2 I85 pr
+G ref X pr pr:hook_p2_patchid br:p2 br:patch_id
+E pr:hook_p2_selections ref br:p2 X pr
+E pr:hook_p3 ref br:p3 X pr
+E pr:hook_p3 rel br:gpu_location_open X pr
+E pr:hook_p4 ref br:p4 X pr
+E pr:hook_p4 ref br:versioned_api I95 pr
+E pr:hook_p5 ref br:p5 X pr
+E pr:hook_p6 ref br:p6 X pr
+E pr:hook_p6 rel oq:c5 I95 pr
+G ref X pr pr:hook_c1_c2 br:c1 br:c2
+E pr:hook_c3 ref br:c3 X pr
+E pr:hook_c4 ref br:c4 X pr
+E pr:hook_m4 ref br:m4 X pr
+E pr:hook_m5 ref br:m5 X pr
+E pr:hook_m6 ref br:m6 X pr
+E pr:hook_m7 ref br:m7 X pr
+E pr:data_model ref br:project_model I85 pr
+E pr:data_model ref pr:refer_by_id X pr
+E pr:refer_by_id ref br:patch_id X pr
+G ref X pr pr:not_decided pr:q1_2 pr:no_step_export br:mazak_target pr:order
+
+# ---- ENVIRONMENT.md
+N en:machine | Development machine: Windows 10, i7-8700K (6 cores), 16 GB RAM, GTX 1080 with 8 GB | c | @L8
+N en:toolchain | Toolchain from VS Build Tools 2022: MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH | c | @L20
+N en:python | Python 3.12.0 (py launcher), 3.10, and Miniconda 3.11.4 first on PATH | c | @L27
+N en:cuda_missing | The CUDA Toolkit is not installed; it needs approval, asked when P3 is next | c | @L48
+N en:node_missing | Node.js and npm are not installed; needed for P4 | c | @L49
+N en:venv | A project-local .venv holding pypdf, ignored by git | c | @L53
+N en:cuda_12x | CUDA must be a 12.x release: 12.6 Update 1 or 2 fits the installed driver 560.94 | r | @L61 | CUDA 13 removed support for Pascal cards (compute capability 6.1) such as the GTX 1080
+N en:old_gpu_caution | Caution: any measured speedup is a GTX 1080 number, a generation NVIDIA no longer develops for | c | @L71
+N en:gpu_backend_plan | GPU backend plan: CUDA 12.x behind the compute-backend interface; Vulkan compute and SYCL are later candidates | r | @L80 | CUDA exposes operations with an explicit rounding direction, which interval arithmetic on the GPU needs
+N en:how_to_build | How to build: tools/build.ps1 (default and clang-cl presets, -Bench, -Format, -Clean) | c | @L93
+G ref X en en: en:machine en:toolchain en:python en:cuda_missing en:node_missing en:venv en:cuda_12x en:old_gpu_caution en:gpu_backend_plan en:how_to_build
+G ref I95 en en:toolchain de:t1 de:t2 de:t7
+E en:how_to_build ref tools_build X en
+E en:how_to_build ref de:t8 I95 en
+E en:cuda_missing ref br:p3 X en
+E en:cuda_missing ref de:u10 I95 en
+E en:cuda_12x ref de:n8 I95 en
+E en:cuda_12x ref en:machine X en
+E en:node_missing ref br:p4 X en
+E en:venv ref de:pypdf I95 en
+E en:venv ref tools_extract_ref_text I85 en
+E en:old_gpu_caution ref br:gate_g1 X en
+E en:gpu_backend_plan ref br:interval_arithmetic X en
+E en:gpu_backend_plan ref de:n8 I95 en
+E en:gpu_backend_plan ref br:cpu_reference X en
+E en:machine ref br:gate_g1 I85 en
+
+H br:phase1_pipeline | Phase 1 pipeline: STEP reader, B-rep to field, GPU evaluation, viewer | form | X | br:p1 br:p2 br:p3 br:p4
+H cp:stepwise_order | The cost plan's four steps and the hard gate between the first two | form | X | cp:step1 cp:gate_s1 cp:step2 cp:step3 cp:step4
+H de:no_silent_loss | Nothing is dropped or guessed: S8, N12 and R1 keep every fault and every unevaluated face visible | participate_in | I85 | de:s8 de:n12 de:r1 br:never_fail_silently

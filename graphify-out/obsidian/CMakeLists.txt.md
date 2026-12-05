@@ -1,0 +1,97 @@
+---
+source_file: "CMakeLists.txt"
+type: "document"
+community: "Benchmark Build and Tests"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Benchmark_Build_and_Tests
+---
+
+# CMakeLists.txt
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 56 lines
+
+Recent commits:
+
+- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-03 · `a617feb` · P1.2: exchange-file parser
+- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
+
+> [!abstract]- Full source (56 lines)
+> ```cmake
+> cmake_minimum_required(VERSION 3.24)
+>
+> project(fieldgeom VERSION 0.0.1 DESCRIPTION "Field-based geometry engine" LANGUAGES CXX)
+>
+> set(CMAKE_CXX_STANDARD 20)
+> set(CMAKE_CXX_STANDARD_REQUIRED ON)
+> set(CMAKE_CXX_EXTENSIONS OFF)
+> set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+>
+> option(FG_BUILD_TESTS "Build the unit and property tests" ON)
+> option(FG_BUILD_BENCH "Build the benchmark harness" ON)
+>
+> include(cmake/FgCompilerFlags.cmake)
+>
+> # One library, sources grouped by module. Which module may include which is checked by the
+> # "layering" test (tools/check_layering.cmake), not by separate targets.
+> add_library(
+>   fieldgeom STATIC
+>   src/version.cpp
+>   src/core/vec.cpp
+>   src/core/diagnostic.cpp
+>   src/core/job.cpp
+>   src/core/json.cpp
+>   src/brep/model.cpp
+>   src/brep/check.cpp
+>   src/brep/tessellate.cpp
+>   src/io/source.cpp
+>   src/io/importer.cpp
+>   src/io/report.cpp
+>   src/step/part21.cpp
+>   src/step/schema.cpp
+>   src/step/reader.cpp
+>   src/step/reader_units.cpp
+>   src/step/reader_geometry.cpp
+>   src/step/reader_topology.cpp
+>   src/step/reader_assembly.cpp
+>   src/api/engine.cpp)
+> add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
+> target_include_directories(fieldgeom PUBLIC include)
+> target_compile_definitions(
+>   fieldgeom
+>   PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
+>           FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
+> fg_set_compiler_flags(fieldgeom)
+>
+> add_subdirectory(apps)
+>
+> if(FG_BUILD_TESTS OR FG_BUILD_BENCH)
+>   enable_testing()
+> endif()
+> if(FG_BUILD_BENCH)
+>   add_subdirectory(bench) # before tests: the harness has unit tests of its own
+> endif()
+> if(FG_BUILD_TESTS)
+>   add_subdirectory(tests)
+> endif()
+> ```
+<!-- context:end -->
+
+## Connections
+- [[C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH]] - `references` [EXTRACTED]
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
+- [[Project version 0.0.1, passed to the library as definitions]] - `references` [EXTRACTED]
+- [[The bench folder comes before the tests, because the harness has unit tests of its own]] - `references` [EXTRACTED]
+- [[appsCMakeLists.txt]] - `references` [EXTRACTED]
+- [[benchCMakeLists.txt]] - `references` [EXTRACTED]
+- [[testsCMakeLists.txt]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Benchmark_Build_and_Tests

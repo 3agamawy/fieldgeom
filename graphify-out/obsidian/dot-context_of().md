@@ -1,0 +1,31 @@
+---
+source_file: "src/step/reader_impl.h"
+type: "code"
+community: "Assembly Reader"
+location: "L148"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Assembly_Reader
+---
+
+# .context_of()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::step::Reader::context_of` · in [[reader_impl.h]] · [src/step/reader_impl.h:148](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:148)
+
+```cpp
+  // --- units (reader_units.cpp) ----------------------------------------------------------------
+  const Context& context_of(Inst representation);
+```
+<!-- context:end -->
+
+## Connections
+- [[Reader]] - `method` [EXTRACTED]
+- [[Readerbuild_part()]] - `calls` [EXTRACTED]
+- [[Readerplacement_from_mapped_item()]] - `calls` [EXTRACTED]
+- [[Readerplacement_from_relationship()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

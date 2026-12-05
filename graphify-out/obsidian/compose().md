@@ -1,0 +1,37 @@
+---
+source_file: "include/fieldgeom/core/vec.h"
+type: "code"
+community: "Vectors and Frames"
+location: "L55"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Vectors_and_Frames
+---
+
+# compose()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[vec.h]] · [include/fieldgeom/core/vec.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:55)
+
+```cpp
+// The transform "first b, then a".
+constexpr Frame3 compose(const Frame3& a, const Frame3& b) {
+  return {to_world(a, b.origin), rotate(a, b.x), rotate(a, b.y), rotate(a, b.z)};
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[Frame3]] - `references` [EXTRACTED]
+- [[Readerplacement_from_mapped_item()]] - `calls` [INFERRED]
+- [[Readerplacement_from_relationship()]] - `calls` [INFERRED]
+- [[extent_of()]] - `calls` [INFERRED]
+- [[rotate()]] - `calls` [EXTRACTED]
+- [[to_world()]] - `calls` [EXTRACTED]
+- [[vec.h]] - `contains` [EXTRACTED]
+- [[visit()]] - `calls` [INFERRED]
+
+#graphify/code #graphify/EXTRACTED #community/Vectors_and_Frames

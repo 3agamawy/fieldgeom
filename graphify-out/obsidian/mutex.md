@@ -1,0 +1,22 @@
+---
+source_file: ""
+type: "code"
+community: "Import Job Internals"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Import_Job_Internals
+---
+
+# mutex
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`std::mutex` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+<!-- context:end -->
+
+## Connections
+- [[ImportJobImpl]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals

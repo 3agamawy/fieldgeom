@@ -1,0 +1,301 @@
+---
+source_file: "README.md"
+type: "document"
+community: "Cost Plan and README"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Cost_Plan_and_README
+---
+
+# README.md
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 257 lines
+
+Recent commits:
+
+- 2026-12-04 · `f0e0731` · fg view: a file without a solid is called "no solid", not "failed"
+- 2026-12-04 · `0b0d626` · docs: research/references lists the reference papers with links
+- 2026-12-04 · `975a510` · docs: README shows interactives 7 and 8 under the GPU comparison
+- 2026-12-04 · `b0815fe` · docs: interactive explainers in the README
+- 2026-12-04 · `2e07f66` · docs: README brought up to date after step 1
+- 2026-12-03 · `c203fbe` · docs: add README with project description and phase plan
+
+### Full text
+
+#### fieldgeom
+
+A GPU-native, field-based geometry engine, and in the long run a CAD/CAM product built on it.
+
+Geometry is represented as analytic signed distance fields: for any point in space, the engine
+gives the distance to the part's surface, whether the point is inside or outside, which face of
+the original model is nearest, and a certified bound on the error of that answer. A sparse,
+adaptive grid is kept only as a cache derived from the analytic fields.
+
+The aim is one kernel for design, machining and inspection: the same field graph that defines a
+part is what gets machined, simulated and measured.
+
+**Status:** early development. The first step of Phase 1 is done: the STEP reader (P1) and a
+command-line tool, `fg`, that inspects a STEP file and writes a 3D outline view of it. The
+conversion to distance fields (P2) has not started, so the engine does not produce a field yet.
+
+##### Why fields, and why on the GPU
+
+Seven interactives explain the idea. Click a picture to open the live version. They show the
+planned design with simple shapes, not fieldgeom's code, and every timing in them is modelled from
+published peak specifications, not measured. Step 4 of the plan below is the speed check that will
+measure them.
+
+###### 1. B-rep against field, in 2D
+
+[[imgplate-2d.png|![A plate with a hole as a B-rep and as a distance field, in 2D]]](https://3agamawy.github.io/fieldgeom/interactives/#plate-2d)
+
+A B-rep kernel such as Parasolid or Open CASCADE holds the plate as a graph of faces, edges and
+vertices. Slide the hole across the plate's edge and that graph has to be cut and sewn again. As a
+field the same plate is one function, `max(box, -hole)`, and moving the hole changes one number.
+
+###### 2. The same plate in 3D
+
+[[imgplate-3d.png|![The plate in 3D: faces and edges on the left, shells of the field on the right]]](https://3agamawy.github.io/fieldgeom/interactives/#plate-3d)
+
+The field fills all of space. Each shell is the set of points at one distance from the part, and
+the probe sphere touches the part exactly at its closest point.
+
+###### 3. CPU against GPU
+
+[[imgcpu-gpu.png|![A 6-core CPU and a GTX 1080 rendering the same field]]](https://3agamawy.github.io/fieldgeom/interactives/#cpu-gpu)
+
+An i7-8700K and a GTX 1080 render the same field. Large jobs in single precision belong on the
+GPU. Small jobs and double precision favour the CPU. Modelled, not measured.
+
+###### 4. GPU against a more powerful GPU
+
+[[imgtwo-chip-race.png|![A GTX 1080 and an RTX 5090 rendering the same field]]](https://3agamawy.github.io/fieldgeom/interactives/#two-chips)
+
+The same race between any two chips, from the GTX 1080 of 2016 to an RTX 5090 and an H200. A
+bigger GPU needs a bigger batch of points before its advantage shows. Modelled, not measured.
+[All five chips on one chart](https://3agamawy.github.io/fieldgeom/interactives/#generations).
+
+###### 5. Why a GPU cannot shorten B-rep Booleans
+
+[[imgbrep-pipeline.png|![Drilling holes into a plate with a B-rep kernel, timed three ways]]](https://3agamawy.github.io/fieldgeom/interactives/#brep-race)
+
+A B-rep kernel drills the holes one after another. Each hole cuts the result of the one before, so
+the Booleans form a chain that cannot be spread over many processors. Tessellating and drawing can
+be, which is why the usual split keeps the kernel on the CPU and gives the GPU only the triangles.
+Pushing the kernel itself onto the GPU does not help in this model: every hole still waits for the
+one before, and each small step pays for launching GPU work and copying its data across.
+Illustrative model, not measured.
+
+###### 6. How a field avoids that chain
+
+[[imgbrep-vs-field.png|![A B-rep kernel on the CPU and a field on the GPU doing the same job on a plate with holes]]](https://3agamawy.github.io/fieldgeom/interactives/#head-to-head)
+
+In a field each hole is one more `max()`, and there is no topology to rebuild. The interactive runs
+four jobs both ways. In its model, building or editing the plate is about even at twelve holes and
+tips towards the field as holes are added. Measuring a million scan points is far faster as a
+field on the GPU. Redrawing an unchanged part is faster from the B-rep's cached triangles, which
+is the case fieldgeom's brick cache and meshing are planned for. Illustrative model, not measured.
+
+###### 7. Why fields through the whole stack
+
+[[imgwhole-stack.png|![A translated CAD, CAM and inspection stack beside one where every stage asks the same field]]](https://3agamawy.github.io/fieldgeom/interactives/#stack)
+
+Today a design is translated at every stage: tessellated for display, exported as a mesh to CAM,
+exported again for inspection. Each copy adds error and loses the identity of the faces. With a
+field, every stage asks the same function, so there is one copy of the geometry and nothing to
+translate. That is why fieldgeom uses fields from design to inspection. The values shown are
+typical examples, not measurements.
+
+All eleven interactives, with their explanations, are on one page:
+[fieldgeom explained](https://3agamawy.github.io/fieldgeom/interactives/).
+
+##### Step 1, done: reading and viewing STEP
+
+- **`fg inspect model.stp`** reads a STEP file (AP203, AP214 or AP242) and reports its units, its
+  parts and assembly tree, its faces and edges by kind, whether each solid is a closed shell,
+  bounding boxes in millimetres, the tolerance the file states beside the gaps actually measured,
+  and every entity that was not converted. `--json` gives the same report in a fixed layout.
+- **`fg view model.stp`** writes a self-contained HTML page: a 3D outline of the model's edges
+  beside that report, with picking and colouring by face, instance or curve kind. The page needs no
+  server and loads nothing from the network.
+- **The engine API** (`fg::api::Engine`) runs an import as a cancellable job with progress. `fg` is
+  a client of it, as every later UI will be.
+
+What it does not do yet: there is no distance field, faces on B-spline surfaces are counted and
+reported but not converted, and no independent reader has cross-checked the results.
+
+Measured in December 2026, with details in [[reportsP1|`docs/reports/P1.md`]]: 184 tests
+pass with MSVC and with clang-cl. The reader loads 37 public sample files (NIST and STEPcode test
+files, which are not part of this repository) with 0 errors and 2,606 warnings: 42 solids, all
+closed, 7,987 faces and 19,265 edges, the slowest file in 0.12 s. One of the files holds only
+tessellated geometry, which is reported and not converted. 18.5% of the faces are not exact yet,
+because they lie on a B-spline surface or have a B-spline edge.
+
+###### Where the imported solid goes next: the face-set leaf and its BVH
+
+Step 1 reads a solid as exact faces. Step 2 turns that solid into one building block of the field,
+the face-set leaf, and searches its faces through a bounding volume hierarchy (BVH). The two
+interactives show that design. Neither is built yet.
+
+[[imgface-set.png|![A probe point measured against the five faces of a plate with a hole]]](https://3agamawy.github.io/fieldgeom/interactives/#face-set)
+
+**The face-set leaf.** To answer one query the leaf measures the distance to every face, keeps the
+closest, and reads inside or outside from the normal at the closest point. The answer names the
+face it came from.
+
+[[imgbvh.png|![Nested boxes around the faces, with the boxes a query skips]]](https://3agamawy.github.io/fieldgeom/interactives/#bvh)
+
+**The BVH.** The faces are grouped into nested boxes. A query skips every box that is farther away
+than the closest face found so far, so it measures a handful of faces and still returns exactly
+the same answer.
+
+##### Design principles
+
+- **Analytic fields are the source of truth.** Grids and bricks are caches.
+- **Every result carries an error bound.** Bounds and culling use interval arithmetic, not
+  sampling.
+- **CPU reference first.** A float64 CPU implementation comes first. The GPU must match it within
+  the stated bound.
+- **Our own STEP reader, read-only.** STEP files are parsed and converted to fields. There is no
+  B-rep modelling kernel.
+- **Persistent identity.** Every surface patch maps back to the face and assembly instance it came
+  from, and that identity survives edits.
+- **Engine and app are separate.** The engine exposes a versioned API (C++, Python and a service
+  interface). Every UI, including the first viewer, is a client of it. Long work runs as
+  cancellable jobs with progress.
+- **Conventions:** distances are negative inside (union = min). Lengths are in millimetres
+  internally. Results are deterministic.
+
+##### Phase 1 build plan (current order)
+
+Phase 1 delivers this: load a STEP model, convert it to the engine's distance-field
+representation, and see, probe and check the result. To show real results early and allow a stop
+at each step, it is being built in this order (details in
+[[docsCOST_PLAN|`docs/COST_PLAN.md`]]):
+
+| Step | What it delivers | Status |
+|---|---|---|
+| **1. Finish P1, with a first view** | `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report | done |
+| **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | the project is here |
+| **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices coloured by distance and by face, then an error-bound heat map | not started |
+| **3. Finish the view** | Legend, layout, and speed on the largest file | |
+| **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | |
+
+Deferred until these steps have been reviewed: the full web viewer (P4), freeform faces (P5),
+hardening on real files (P6), and the Python bindings.
+
+##### All phases
+
+###### Phase 1: STEP in, distance-field engine, see it
+
+| Item | Content | Status |
+|---|---|---|
+| P0 | Repository, build, test runner, benchmark harness | done |
+| P1 | STEP reader: ISO 10303-21 parsing; AP203, AP214 and AP242 geometry and topology; units; assemblies; topology validation and measured tolerance | done ([[reportsP1\|report]]) |
+| P2 | B-rep to field: the CPU float64 reference with error bounds | |
+| P3 | GPU evaluation: face hierarchy with lower-bound culling, brick cache, GPU matching the CPU within the bound | |
+| P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | |
+| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | |
+| P6 | Hardening on real files and larger assemblies | |
+| Gate 1 | Review of Phase 1 | |
+
+###### Phase 2: cuts (after Phase 1 is approved)
+
+| Item | Content |
+|---|---|
+| C1 | Cusp test and the tool-sweep tests |
+| C2 | Guaranteed interval culling for tool sweeps, with a workload of 500,000 cutter locations |
+| C3 | Cut playback for 3-axis and 3+2: tools, stock, toolpaths, G-code reading, deviation and gouge display |
+| C4 | Simple toolpath generators: raster finishing and Z-level roughing |
+| Gate G1 | Thesis check: the GPU against an optimized CPU reference at equal error |
+
+###### Phase 3: deeper engine
+
+| Item | Content |
+|---|---|
+| M4 | Continuous 5-axis swept volumes |
+| M5 | Curve tracing as field intersection, and 3D constant engagement |
+| M6 | Accessibility and sequencing |
+| M7 | CAD modelling layer: parametric editing, sketches, blends, shells, patterns, mass properties, meshing |
+
+###### Phase 4: the CAD/CAM product (planned only, built last)
+
+| Item | Content |
+|---|---|
+| Q1 | CAD application: sketcher, feature tree, parametric editing, assemblies |
+| Q2 | CAM application: setups, stock, tool library, operations, simulation, machine models and collision |
+| Q3 | Post-processors and G-code output, with simulation of the emitted program |
+| Q4 | Drawings (views, sections, dimensions) and 2D import |
+| Q5 | Inspection (CMM): planning, probe paths, deviation reports |
+
+The breakdown is proposed in [[docsPRODUCT_ROADMAP|`docs/PRODUCT_ROADMAP.md`]]. Nothing built in
+Phases 1 to 3 should need to be thrown away or redesigned for Phase 4.
+
+##### Building
+
+Windows with Visual Studio Build Tools 2022 (MSVC, with CMake, Ninja and clang-cl). The script
+loads the compiler environment itself:
+
+```powershell
+./tools/build.ps1                    # configure, build and run the tests
+./tools/build.ps1 -Preset clang-cl   # the second compiler
+./tools/build.ps1 -Bench -Format     # also the benchmark harness and the format check
+```
+
+The first configure downloads GoogleTest, so it needs network access. See
+[[docsENVIRONMENT|`docs/ENVIRONMENT.md`]] for the toolchain.
+
+##### Trying it
+
+After a build, on one of the generated test models:
+
+```powershell
+./build/default/apps/fg.exe inspect tests/data/step/bracket.stp   # the report, as text
+./build/default/apps/fg.exe view tests/data/step/bracket.stp      # writes out/view/bracket.stp.html
+```
+
+Open the written page in a browser. `fg view` takes several files at once and then also writes an
+index page. `fg inspect` ends with exit code 0 when the model was read, 2 when it was read and has
+errors, and 1 when it could not be read at all.
+
+##### Repository layout
+
+| Path | Contents |
+|---|---|
+| `include/fieldgeom/`, `src/` | the C++20 library: core types, B-rep data model and checks, importers, STEP reader, inspection report, engine API |
+| `apps/fg/` | the `fg` command-line tool and the page that `fg view` writes |
+| `tests/` | unit tests, and generated STEP test files in `tests/data/step/` |
+| `bench/` | benchmark harness |
+| `tools/` | build script and helper scripts, including the STEP test-file generator |
+| `docs/` | architecture, specifications, reports, decisions, open questions, task list |
+| `docs/interactives/` | the interactive explainer pages shown above, and their pictures |
+| `research/references/` | the list of the papers the design draws on, each with a link to where it can be read; the PDF files themselves are not in the repository |
+
+##### Documents
+
+- [[docsARCHITECTURE|`docs/ARCHITECTURE.md`]]: how the engine is built
+- `docs/specs/` (`docs/specs`): specifications and pass criteria per plan item
+- `docs/reports/` (`docs/reports`): what each finished plan item measured, starting with P1
+- [[docsTASKS|`docs/TASKS.md`]]: current status
+- [[docsCOST_PLAN|`docs/COST_PLAN.md`]]: the current order of Phase 1
+- [[docsDECISIONS|`docs/DECISIONS.md`]] and [[docsOPEN_QUESTIONS|`docs/OPEN_QUESTIONS.md`]]
+<!-- context:end -->
+
+## Connections
+- [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - `references` [EXTRACTED]
+- [[Building on Windows with toolsbuild.ps1]] - `references` [EXTRACTED]
+- [[Design principles]] - `references` [EXTRACTED]
+- [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - `references` [EXTRACTED]
+- [[Repository layout]] - `references` [EXTRACTED]
+- [[Status early development; P1 and fg are done; the engine does not produce a field yet]] - `references` [EXTRACTED]
+- [[Step 1 done fg inspect, fg view and the engine API]] - `references` [EXTRACTED]
+- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - `references` [EXTRACTED]
+- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - `references` [EXTRACTED]
+- [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
+- [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - `references` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Cost_Plan_and_README

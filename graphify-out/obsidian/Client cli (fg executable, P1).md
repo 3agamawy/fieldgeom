@@ -1,0 +1,32 @@
+---
+source_file: "docs/ARCHITECTURE.md"
+type: "concept"
+community: "Modules and Layering"
+location: "L104"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Modules_and_Layering
+---
+
+# Client cli (fg executable, P1)
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
+> | Layer | Module | Namespace | Contents | Depends on |
+> |---|---|---|---|---|
+> | client | cli (P1) | `fg` executable | inspect a STEP file, run test cases and benchmarks | api |
+
+Open in VS Code: [docs/ARCHITECTURE.md:104](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:104)
+<!-- context:end -->
+
+## Connections
+- [[Layers and modules (kernel, import, product, client) and their dependency order]] - `references` [EXTRACTED]
+- [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - `references` [EXTRACTED]
+- [[P1 STEP reader (own, read-only)]] - `references` [EXTRACTED]
+- [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [INFERRED]
+- [[fgmain.cpp]] - `implements` [INFERRED]
+
+#graphify/concept #graphify/EXTRACTED #community/Modules_and_Layering

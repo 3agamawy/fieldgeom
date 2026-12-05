@@ -1,0 +1,28 @@
+---
+source_file: "src/step/reader_impl.h"
+type: "code"
+community: "Reader Core"
+location: "L183"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Reader_Core
+---
+
+# .resolve_mapped()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::step::Reader::resolve_mapped` · in [[reader_impl.h]] · [src/step/reader_impl.h:183](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:183)
+
+```cpp
+  void resolve_mapped(Inst item, const RepInfo& rep);
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-read_structure()]] - `calls` [EXTRACTED]
+- [[Reader]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Reader_Core
