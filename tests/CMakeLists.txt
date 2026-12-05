@@ -16,6 +16,7 @@ add_executable(
   smoke_test.cpp
   core_test.cpp
   interval_test.cpp
+  prim_test.cpp
   part21_test.cpp
   reader_test.cpp
   reader_fuzz_test.cpp

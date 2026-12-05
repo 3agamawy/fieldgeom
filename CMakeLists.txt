@@ -21,6 +21,7 @@ add_library(
   src/core/diagnostic.cpp
   src/core/job.cpp
   src/core/json.cpp
+  src/prim/primitive.cpp
   src/brep/model.cpp
   src/brep/check.cpp
   src/brep/tessellate.cpp
