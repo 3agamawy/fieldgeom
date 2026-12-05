@@ -1,0 +1,95 @@
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// One imported solid, prepared for distance queries (docs/ARCHITECTURE.md, section 4). The solid
+// is read as the file states it: every face is its surface, trimmed by its own edge curves.
+// Nothing is repaired. What cannot be evaluated exactly is kept as a box, and a query near such a
+// box says that it does not know.
+//
+// A FaceSet never changes after it is built, and any number of threads may query it at once.
+#pragma once
+
+#include <cstdint>
+#include <memory>
+
+#include "fieldgeom/brep/kernel.h"
+#include "fieldgeom/brep/model.h"
+#include "fieldgeom/core/diagnostic.h"
+#include "fieldgeom/core/interval.h"
+#include "fieldgeom/core/ivec.h"
+#include "fieldgeom/core/vec.h"
+
+namespace fg::brep {
+
+struct FaceSetInfo {
+  std::uint32_t faces = 0;       // faces of the solid
+  std::uint32_t exact = 0;       // evaluated exactly
+  std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
+  std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
+  bool closed = false;           // every shell is closed, so inside and outside exist
+  bool inside_out = false;       // the faces point into the material: read the other way round
+  double tolerance = 0.0;        // the largest gap measured in the solid, in mm
+  Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
+};
+
+// How the sign of a result was found.
+enum class SignBy : std::uint8_t {
+  None,      // not found: the value spans both signs
+  Surface,   // the point is on the surface within the bound, so no sign is needed
+  Features,  // from the nearest face, edge or vertex
+  Rays       // by counting crossings along a ray, because the nearest feature could not tell
+};
+
+struct FaceSetSample {
+  // With d the true signed distance to the solid: d >= value.lo() when lower_ok, and
+  // d <= value.hi() when upper_ok. Both are set unless a face that is not evaluated may be the
+  // nearest one, or the solid is not closed.
+  Interval value;
+  bool lower_ok = false;
+  bool upper_ok = false;
+  // A box that contains a point of the surface, a nearest one up to the width of `value`.
+  bool has_closest = false;
+  IVec3 closest;
+  Vec3 gradient;                  // unit vector: the direction in which the distance grows
+  std::uint32_t face = kNoIndex;  // the nearest face: an index into Model::faces
+  SignBy sign_by = SignBy::None;
+};
+
+struct FaceSetQuery {
+  bool hierarchy = true;  // false: test every face, for checking the hierarchy against
+  bool rays_only =
+      false;  // true: take the sign from rays alone, for checking the other rule against
+};
+
+class FaceSet {
+ public:
+  // Prepares solid number `solid` of the model. `tolerance` is the largest gap measured in it
+  // (brep::check), in mm. Reports what it cannot evaluate:
+  //   face_set.bound_only (warning): a face is kept as a box
+  //   face_set.unbounded (error): a face has no box either
+  //   face_set.open (error): the solid is not closed, so it has no inside
+  //   face_set.inside_out (warning): the solid is read the other way round
+  // Never returns null.
+  static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
+                                              double tolerance, Diagnostics& diagnostics);
+  ~FaceSet();
+  FaceSet(const FaceSet&) = delete;
+  FaceSet& operator=(const FaceSet&) = delete;
+
+  const FaceSetInfo& info() const;
+  FaceSetSample eval(const Vec3& p, const FaceSetQuery& query = {}) const;
+
+  // Is the surface point nearest to q inside the face? `face` is an index into Model::faces.
+  // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
+  Tri in_trim(std::uint32_t face, const Vec3& q) const;
+  // Is p inside the solid, by counting crossings along rays alone? This does not use any face
+  // normal. Maybe: no ray gave an answer.
+  Tri inside_by_rays(const Vec3& p) const;
+
+  struct Data;
+
+ private:
+  FaceSet();
+  std::unique_ptr<Data> data_;
+};
+
+}  // namespace fg::brep

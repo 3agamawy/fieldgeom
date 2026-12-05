@@ -21,6 +21,7 @@ add_executable(
   compile_test.cpp
   eval_test.cpp
   kernel_test.cpp
+  face_set_test.cpp
   part21_test.cpp
   reader_test.cpp
   reader_fuzz_test.cpp

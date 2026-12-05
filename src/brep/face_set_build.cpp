@@ -1,0 +1,640 @@
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// Preparing a solid: everything a query needs that does not depend on the query point.
+#include <algorithm>
+#include <cmath>
+#include <string>
+
+#include "face_set_data.h"
+
+namespace fg::brep {
+namespace {
+
+constexpr double kPi = 3.141592653589793;
+
+std::string ref(const SourceRef& s) { return "#" + std::to_string(s.entity_id); }
+
+// The stretch of its curve that an edge covers, from the vertex where the parameter is lowest.
+// False when the edge has no exact curve or its numbers describe no stretch.
+bool make_stretch(const Model& m, const Edge& e, Stretch& st) {
+  if (e.curve >= m.curves.size() || e.v0 >= m.vertices.size() || e.v1 >= m.vertices.size()) {
+    return false;
+  }
+  const Curve& c = m.curves[e.curve];
+  if (!is_exact(c.kind)) {
+    return false;
+  }
+  st.kind = c.kind;
+  st.frame = c.frame;
+  const Vec3 from = to_local(c.frame, m.vertices[e.same_sense ? e.v0 : e.v1].point);
+  const Vec3 to = to_local(c.frame, m.vertices[e.same_sense ? e.v1 : e.v0].point);
+  if (c.kind == CurveKind::Line) {
+    st.t0 = from.x;
+    st.t1 = to.x;
+    return std::isfinite(st.t0) && std::isfinite(st.t1) && st.t0 < st.t1;
+  }
+  st.a = c.params[0];
+  st.b = c.kind == CurveKind::Circle ? c.params[0] : c.params[1];
+  if (!(st.a > 0.0 && st.b > 0.0 && std::isfinite(st.a) && std::isfinite(st.b))) {
+    return false;
+  }
+  st.d0 = {from.x / st.a, from.y / st.b};
+  st.d1 = {to.x / st.a, to.y / st.b};
+  const auto usable = [](const Dir2& d) {
+    const double len = std::hypot(d.c, d.s);
+    return std::isfinite(len) && len > 1e-6;
+  };
+  if (!usable(st.d0) || !usable(st.d1)) {
+    return false;
+  }
+  if (e.v0 == e.v1) {
+    st.sweep = Sweep::Full;
+    st.d1 = st.d0;
+    return true;
+  }
+  // Less or more than half a turn: the sign of the cross product, taken on intervals because
+  // on_stretch reads the two directions as exact numbers.
+  const Interval turn =
+      Interval(st.d0.c) * Interval(st.d1.s) - Interval(st.d0.s) * Interval(st.d1.c);
+  if (turn.lo() > 0.0) {
+    st.sweep = Sweep::Minor;
+  } else if (turn.hi() < 0.0) {
+    st.sweep = Sweep::Major;
+  } else if (st.d0.c * st.d1.c + st.d0.s * st.d1.s < 0.0) {
+    st.sweep = Sweep::Half;
+  } else if (std::fabs(e.t1 - e.t0) > kPi) {
+    st.sweep = Sweep::Full;
+    st.d1 = st.d0;
+  } else {
+    return false;  // two vertices in one place
+  }
+  return true;
+}
+
+// The part of a turn from one direction to another, the way the angle grows.
+bool arc_between(const Dir2& from, const Dir2& to, Stretch& out) {
+  out.kind = CurveKind::Circle;
+  out.d0 = from;
+  out.d1 = to;
+  const Interval turn = Interval(from.c) * Interval(to.s) - Interval(from.s) * Interval(to.c);
+  if (turn.lo() > 0.0) {
+    out.sweep = Sweep::Minor;
+  } else if (turn.hi() < 0.0) {
+    out.sweep = Sweep::Major;
+  } else if (from.c * to.c + from.s * to.s < 0.0) {
+    out.sweep = Sweep::Half;
+  } else {
+    return false;
+  }
+  return true;
+}
+
+Box3 grown(const Box3& b, double by) { return inflate(IVec3(b), by).box(); }
+
+// A box around one edge, whatever its curve. False when nothing bounds it.
+bool edge_box(const Model& m, const Edge& e, Box3& out) {
+  if (e.curve >= m.curves.size() || e.v0 >= m.vertices.size() || e.v1 >= m.vertices.size()) {
+    return false;
+  }
+  const Curve& c = m.curves[e.curve];
+  const Vec3 a = m.vertices[e.v0].point;
+  const Vec3 b = m.vertices[e.v1].point;
+  switch (c.kind) {
+    case CurveKind::Line:
+      out = hull(IVec3(a), IVec3(b)).box();
+      return is_finite(a) && is_finite(b);
+    case CurveKind::Circle:
+    case CurveKind::Ellipse: {
+      Stretch whole;
+      whole.kind = c.kind;
+      whole.frame = c.frame;
+      whole.a = c.params[0];
+      whole.b = c.kind == CurveKind::Circle ? c.params[0] : c.params[1];
+      if (!(whole.a > 0.0 && whole.b > 0.0 && std::isfinite(whole.a) && std::isfinite(whole.b))) {
+        return false;
+      }
+      out = box_of(whole);
+      return out.is_finite();
+    }
+    case CurveKind::BSpline: {
+      // A B-spline curve stays inside the hull of its control points.
+      if (c.spline >= m.splines.size() || m.splines[c.spline].points.empty()) {
+        return false;
+      }
+      bool first = true;
+      for (const Vec3& p : m.splines[c.spline].points) {
+        if (!is_finite(p)) {
+          return false;
+        }
+        out = first ? Box3{p, p} : hull(out, Box3{p, p});
+        first = false;
+      }
+      return true;
+    }
+    default:
+      return false;
+  }
+}
+
+// A box that certainly contains the face. `geom`: the surface is one of the five kinds.
+bool face_box(const Model& m, const Face& face, bool geom, const SurfaceGeom& g, Box3& out) {
+  if (geom && (g.kind == SurfaceKind::Sphere || g.kind == SurfaceKind::Torus)) {
+    out = box_of(g, 0.0, 0.0);
+    return out.is_finite();
+  }
+  if (!geom || !face.complete) {
+    return false;
+  }
+  bool any = false;
+  Box3 edges{};
+  const auto add = [&](const Box3& b) {
+    edges = any ? hull(edges, b) : b;
+    any = true;
+  };
+  for (const Loop& loop : face.loops) {
+    for (const CoEdge& ce : loop.coedges) {
+      Box3 b;
+      if (ce.edge >= m.edges.size() || !edge_box(m, m.edges[ce.edge], b)) {
+        return false;
+      }
+      add(b);
+    }
+    if (loop.coedges.empty() && loop.vertex < m.vertices.size()) {
+      const Vec3 p = m.vertices[loop.vertex].point;
+      add(Box3{p, p});
+    }
+  }
+  if (!any || !edges.is_finite()) {
+    return false;
+  }
+  if (g.kind == SurfaceKind::Plane) {
+    out = edges;  // a bounded piece of a plane lies inside the hull of its boundary
+    return true;
+  }
+  // Cylinder, cone: the band of the surface between the lowest and the highest boundary point.
+  double z0 = kInf;
+  double z1 = -kInf;
+  for (int corner = 0; corner < 8; ++corner) {
+    const Vec3 p{(corner & 1) != 0 ? edges.hi.x : edges.lo.x,
+                 (corner & 2) != 0 ? edges.hi.y : edges.lo.y,
+                 (corner & 4) != 0 ? edges.hi.z : edges.lo.z};
+    const Interval h = dot(IVec3(p) - IVec3(g.frame.origin), IVec3(g.frame.z));
+    z0 = std::min(z0, h.lo());
+    z1 = std::max(z1, h.hi());
+  }
+  out = box_of(g, z0, z1);
+  return out.is_finite();
+}
+
+// The way the loop travels along an edge at one of the edge's two ends, as a unit vector.
+Vec3 travel(const Stretch& st, bool at_end, bool along) {
+  Vec3 t = st.frame.x;
+  if (st.kind != CurveKind::Line) {
+    const Dir2 d = at_end ? st.d1 : st.d0;
+    const double len = std::hypot(d.c, d.s);
+    t = (-st.a * d.s / len) * st.frame.x + (st.b * d.c / len) * st.frame.y;
+    t = t / norm(t);
+  }
+  return along ? t : -t;
+}
+
+// Sphere: finds directions from the centre whose side of the face is certain. For a point of
+// the sphere, the piece of the sphere nearer to it than the nearest boundary point is free of
+// boundary and touches the boundary there, so the point is on the same side of that edge as its
+// neighbourhood: inside when that is the edge's left. (My own argument.)
+bool prepare_sphere(const FaceSet::Data& d, PFace& f) {
+  for (const TrimUse& use : f.trim) {
+    if (d.edges[use.edge].st.kind != CurveKind::Circle) {
+      return false;
+    }
+  }
+  const Frame3& frame = f.g.frame;
+  std::vector<Nearest> near(f.trim.size());
+  for (int code = 0; code < 27; ++code) {
+    const Vec3 way{static_cast<double>(code % 3 - 1), static_cast<double>(code / 3 % 3 - 1),
+                   static_cast<double>(code / 9 - 1)};
+    const double len = norm(way);
+    if (!(len > 0.0)) {
+      continue;
+    }
+    const Vec3 c = to_world(frame, (f.g.r / len) * way);
+    double lo = kInf;
+    double hi = kInf;
+    for (std::size_t i = 0; i < f.trim.size(); ++i) {
+      near[i] = nearest_on(d.edges[f.trim[i].edge].st, c);
+      lo = std::min(lo, near[i].distance.lo());
+      hi = std::min(hi, near[i].distance.hi());
+    }
+    if (!(lo >= 1e-3 * f.g.r)) {
+      continue;
+    }
+    int side = 0;
+    bool ok = true;
+    for (std::size_t i = 0; i < f.trim.size() && ok; ++i) {
+      if (near[i].distance.lo() > hi) {
+        continue;
+      }
+      const Stretch& st = d.edges[f.trim[i].edge].st;
+      const IVec3& x = near[i].point;
+      IVec3 n;
+      if (near[i].where != kInside || !normal_at(f.g, x, n)) {
+        ok = false;
+        break;
+      }
+      const IVec3 grows = cross(IVec3(st.frame.z), x - IVec3(st.frame.origin));
+      const IVec3 left =
+          cross(Interval(f.sense) * n, Interval(f.trim[i].along ? 1.0 : -1.0) * grows);
+      const Interval s = dot(IVec3(c) - x, left);
+      const int now = s.lo() > 0.0 ? 1 : (s.hi() < 0.0 ? -1 : 0);
+      ok = now != 0 && (side == 0 || side == now);
+      side = now;
+    }
+    if (ok && side != 0) {
+      f.known.push_back({c, side > 0});
+    }
+  }
+  return !f.known.empty();
+}
+
+// Torus: reads the face as a rectangle in the two angles. Its edges must then be circles about
+// the axis, which bound the turn about the tube, and circles about the tube's centre line, which
+// bound the turn about the axis. Which side of an edge the face is on follows from the rule that
+// a loop keeps its face on the left.
+bool prepare_torus(const FaceSet::Data& d, PFace& f) {
+  const Frame3& frame = f.g.frame;
+  const double big = f.g.big;
+  const double small = f.g.r;
+  const double slop = std::max(4.0 * d.info.tolerance, 1e-9 * (big + small));
+  int starts[2] = {0, 0};  // [0]: the turn about the axis. [1]: the turn about the tube
+  int ends[2] = {0, 0};
+  int whole[2] = {0, 0};  // edges that are whole circles, by what they bound
+  int parts[2] = {0, 0};
+  Dir2 from[2];
+  Dir2 to[2];
+  for (const TrimUse& use : f.trim) {
+    const Stretch& st = d.edges[use.edge].st;
+    if (st.kind != CurveKind::Circle) {
+      return false;
+    }
+    const Vec3 c = to_local(frame, st.frame.origin);
+    const double tilt = dot(st.frame.z, frame.z);
+    const double off = std::hypot(c.x, c.y);
+    const double go = use.along ? 1.0 : -1.0;
+    int which = 0;
+    bool start = false;
+    Dir2 at;
+    if (std::fabs(std::fabs(tilt) - 1.0) <= 1e-9 && off <= slop) {
+      which = 1;
+      at = {st.a - big, c.z};
+      if (std::fabs(std::hypot(at.c, at.s) - small) > slop) {
+        return false;
+      }
+      // Seen from outside, with the turn about the axis to the right, the tube's angle grows
+      // upwards: a face on that side of the edge starts here.
+      start = f.sense * (tilt > 0.0 ? 1.0 : -1.0) * go > 0.0;
+    } else if (std::fabs(tilt) <= 1e-9 && std::fabs(off - big) <= slop && std::fabs(c.z) <= slop &&
+               std::fabs(st.a - small) <= slop) {
+      which = 0;
+      at = {c.x, c.y};
+      const Vec3 about = rotate(frame, Vec3{-c.y / off, c.x / off, 0.0});
+      // Turning the way the circle's own axis says moves down the outside of the tube when
+      // that axis points along the turn about the torus's axis.
+      const double up = (dot(st.frame.z, about) > 0.0 ? -1.0 : 1.0) * go;
+      start = f.sense * up < 0.0;
+    } else {
+      return false;
+    }
+    (start ? from : to)[which] = at;
+    ++(start ? starts : ends)[which];
+    ++(st.sweep == Sweep::Full ? whole : parts)[which];
+  }
+  Stretch* arcs[2] = {&f.around, &f.tube};
+  for (int k = 0; k < 2; ++k) {
+    arcs[k]->sweep = Sweep::Full;
+    if (starts[k] == 0 && ends[k] == 0) {
+      continue;
+    }
+    if (starts[k] != 1 || ends[k] != 1 || !arc_between(from[k], to[k], *arcs[k])) {
+      return false;
+    }
+  }
+  // Cut in one angle only: bounded by whole circles. Cut in both: by four arcs.
+  const bool cut_around = f.around.sweep != Sweep::Full;
+  const bool cut_tube = f.tube.sweep != Sweep::Full;
+  if (cut_around && cut_tube) {
+    return whole[0] == 0 && whole[1] == 0;
+  }
+  return parts[0] == 0 && parts[1] == 0;
+}
+
+struct Builder {
+  const Model& m;
+  FaceSet::Data& d;
+  Diagnostics& diags;
+  std::vector<std::uint32_t> edge_of;  // Model::edges index -> d.edges index
+  std::vector<char> edge_ok;           // by d.edges index: it has a stretch
+  std::vector<char> vertex_bad;        // by vertex: a face around it gives no normal
+
+  // The prepared edge for a model edge, made on first use.
+  std::uint32_t edge(std::uint32_t model_edge) {
+    if (edge_of[model_edge] != kNoIndex) {
+      return edge_of[model_edge];
+    }
+    const Edge& e = m.edges[model_edge];
+    PEdge pe;
+    const bool ok = make_stretch(m, e, pe.st);
+    if (ok) {
+      pe.v0 = e.same_sense ? e.v0 : e.v1;
+      pe.v1 = e.same_sense ? e.v1 : e.v0;
+    }
+    d.edges.push_back(pe);
+    edge_ok.push_back(ok ? 1 : 0);
+    edge_of[model_edge] = static_cast<std::uint32_t>(d.edges.size() - 1);
+    return edge_of[model_edge];
+  }
+
+  // Reads the loops of one face. False when they cannot bound an exact face.
+  bool read_loops(const Face& face, std::uint32_t index, std::vector<TrimUse>& uses) {
+    bool ok = face.complete;
+    for (const Loop& loop : face.loops) {
+      const std::size_t n = loop.coedges.size();
+      for (std::size_t i = 0; i < n; ++i) {
+        const CoEdge& ce = loop.coedges[i];
+        if (ce.edge >= m.edges.size()) {
+          return false;
+        }
+        const Edge& e = m.edges[ce.edge];
+        const std::uint32_t pe = edge(ce.edge);
+        PEdge& prepared = d.edges[pe];
+        if (prepared.uses < 2) {
+          prepared.face[prepared.uses] = index;
+        }
+        ++prepared.uses;
+        ok = ok && edge_ok[pe] != 0;
+        uses.push_back({pe, e.same_sense != ce.reversed});
+        // The loop must be a closed chain: this edge ends where the next one starts.
+        const CoEdge& next = loop.coedges[(i + 1) % n];
+        if (next.edge >= m.edges.size()) {
+          return false;
+        }
+        const Edge& en = m.edges[next.edge];
+        ok = ok && (ce.reversed ? e.v0 : e.v1) == (next.reversed ? en.v1 : en.v0);
+      }
+    }
+    return ok;
+  }
+
+  void bound_only(const Face& face, const char* why) {
+    diags.add(Severity::Warning, "face_set.bound_only", face.source, 0,
+              "face " + ref(face.source) + " cannot be evaluated: " + why,
+              "near this face no distance is given. Away from it results are unaffected");
+  }
+
+  // Adds the corners of one face to the normals of its vertices.
+  void corners(const PFace& f, const Face& face, std::vector<Vec3>& sum,
+               std::vector<double>& angle) {
+    for (const Loop& loop : face.loops) {
+      const std::size_t n = loop.coedges.size();
+      for (std::size_t i = 0; i < n; ++i) {
+        const CoEdge& in = loop.coedges[i];
+        const CoEdge& out = loop.coedges[(i + 1) % n];
+        const Edge& e_in = m.edges[in.edge];
+        const std::uint32_t v = in.reversed ? e_in.v0 : e_in.v1;
+        if (!f.exact) {
+          vertex_bad[v] = 1;
+          continue;
+        }
+        const PEdge& pin = d.edges[edge_of[in.edge]];
+        const PEdge& pout = d.edges[edge_of[out.edge]];
+        const bool along_in = e_in.same_sense != in.reversed;
+        const bool along_out = m.edges[out.edge].same_sense != out.reversed;
+        // Travelling along its stretch an edge arrives at the stretch's end and leaves from
+        // its start. Against it, the other way round.
+        const Vec3 arrive = travel(pin.st, along_in, along_in);
+        const Vec3 leave = travel(pout.st, !along_out, along_out);
+        IVec3 box;
+        if (!normal_at(f.g, IVec3(m.vertices[v].point), box)) {
+          vertex_bad[v] = 1;  // the apex of a cone, a point of an axis
+          continue;
+        }
+        const Vec3 normal = f.sense * box.mid();
+        const double turn = std::atan2(dot(normal, cross(arrive, leave)), dot(arrive, leave));
+        if (std::fabs(std::fabs(turn) - kPi) < 1e-6) {
+          vertex_bad[v] = 1;  // the boundary turns back on itself: no angle to speak of
+          continue;
+        }
+        sum[v] = sum[v] + (kPi - turn) * normal;
+        angle[v] += kPi - turn;
+      }
+    }
+  }
+
+  std::uint32_t grow(std::uint32_t first, std::uint32_t count) {
+    Node node;
+    node.box = d.faces[d.order[first]].box;
+    for (std::uint32_t i = 1; i < count; ++i) {
+      node.box = hull(node.box, d.faces[d.order[first + i]].box);
+    }
+    const auto index = static_cast<std::uint32_t>(d.nodes.size());
+    d.nodes.push_back(node);
+    if (count <= 2) {
+      d.nodes[index].first = first;
+      d.nodes[index].count = count;
+      return index;
+    }
+    const Vec3 size = node.box.hi - node.box.lo;
+    const int axis = size.x >= size.y && size.x >= size.z ? 0 : (size.y >= size.z ? 1 : 2);
+    const auto middle = [&](std::uint32_t face) {
+      const Box3& b = d.faces[face].box;
+      return axis == 0 ? b.lo.x + b.hi.x : (axis == 1 ? b.lo.y + b.hi.y : b.lo.z + b.hi.z);
+    };
+    std::sort(d.order.begin() + first, d.order.begin() + first + count,
+              [&](std::uint32_t a, std::uint32_t b) {
+                const double ma = middle(a);
+                const double mb = middle(b);
+                return ma != mb ? ma < mb : a < b;
+              });
+    const std::uint32_t half = count / 2;
+    const std::uint32_t left = grow(first, half);
+    const std::uint32_t right = grow(first + half, count - half);
+    d.nodes[index].child[0] = left;
+    d.nodes[index].child[1] = right;
+    return index;
+  }
+
+  void run(std::uint32_t solid_index) {
+    if (solid_index >= m.solids.size()) {
+      d.info.bounds = Box3::everything();
+      d.info.unbounded = 1;
+      diags.add(Severity::Error, "face_set.unbounded", SourceRef{}, 0,
+                "the model has no solid number " + std::to_string(solid_index),
+                "nothing can be evaluated");
+      return;
+    }
+    const Solid& solid = m.solids[solid_index];
+    edge_of.assign(m.edges.size(), kNoIndex);
+    vertex_bad.assign(m.vertices.size(), 0);
+    d.of_model.assign(m.faces.size(), kNoIndex);
+    d.vertices.resize(m.vertices.size());
+    for (std::size_t i = 0; i < m.vertices.size(); ++i) {
+      d.vertices[i].point = m.vertices[i].point;
+    }
+    d.info.closed = !solid.shells.empty();
+    std::vector<std::vector<TrimUse>> uses;
+    std::vector<char> loops_ok;
+    for (const Shell& shell : solid.shells) {
+      d.info.closed = d.info.closed && shell.closed;
+      for (const std::uint32_t fi : shell.faces) {
+        if (fi >= m.faces.size() || d.of_model[fi] != kNoIndex) {
+          continue;
+        }
+        const Face& face = m.faces[fi];
+        PFace f;
+        f.model_face = fi;
+        f.sense = face.same_sense ? 1.0 : -1.0;
+        const auto index = static_cast<std::uint32_t>(d.faces.size());
+        d.of_model[fi] = index;
+        uses.emplace_back();
+        loops_ok.push_back(read_loops(face, index, uses.back()) ? 1 : 0);
+        d.faces.push_back(f);
+      }
+    }
+    for (PEdge& e : d.edges) {
+      e.seam = e.uses == 2 && e.face[0] == e.face[1];
+    }
+    d.info.faces = static_cast<std::uint32_t>(d.faces.size());
+
+    // What is exact, and a box for every face.
+    const double pad0 = d.info.tolerance;
+    bool any_box = false;
+    for (std::uint32_t index = 0; index < d.faces.size(); ++index) {
+      PFace& f = d.faces[index];
+      const Face& face = m.faces[f.model_face];
+      const bool geom = face.surface < m.surfaces.size() && prepare(m.surfaces[face.surface], f.g);
+      const char* why = nullptr;
+      if (!geom) {
+        why = "its surface is not a plane, cylinder, cone, sphere or torus";
+      } else if (loops_ok[index] == 0) {
+        why = "an edge of it has no line, circle or ellipse, or its boundary is not closed";
+      } else {
+        for (const TrimUse& use : uses[index]) {
+          if (!d.edges[use.edge].seam) {
+            f.trim.push_back(use);
+          }
+        }
+        if (f.g.kind == SurfaceKind::Sphere) {
+          if (!f.trim.empty() && !prepare_sphere(d, f)) {
+            why = "no point of its sphere could be placed inside or outside its boundary";
+          }
+        } else if (f.g.kind == SurfaceKind::Torus) {
+          if (!f.trim.empty() && !prepare_torus(d, f)) {
+            why = "it is not bounded by the torus's own circles";
+          }
+        } else if (f.trim.empty()) {
+          why = "it has no boundary, so it has no end";
+        }
+      }
+      f.exact = why == nullptr;
+      if (!f.exact) {
+        f.trim.clear();
+        f.known.clear();
+      }
+      f.boxed = face_box(m, face, geom, f.g, f.box);
+      if (f.boxed) {
+        const Vec3 far{std::max(std::fabs(f.box.lo.x), std::fabs(f.box.hi.x)),
+                       std::max(std::fabs(f.box.lo.y), std::fabs(f.box.hi.y)),
+                       std::max(std::fabs(f.box.lo.z), std::fabs(f.box.hi.z))};
+        d.reach = std::max({d.reach, far.x, far.y, far.z});
+        f.box = grown(f.box, pad0 + 1e-9 * (1.0 + std::max({far.x, far.y, far.z})));
+        d.info.bounds = any_box ? hull(d.info.bounds, f.box) : f.box;
+        any_box = true;
+      }
+      if (f.exact && !f.boxed) {
+        f.exact = false;
+        why = "no box could be put around it";
+      }
+      if (f.exact) {
+        ++d.info.exact;
+        d.exact.push_back(index);
+      } else if (f.boxed) {
+        ++d.info.bound_only;
+        d.boxes.push_back(index);
+        bound_only(face, why);
+      } else {
+        ++d.info.unbounded;
+        diags.add(Severity::Error, "face_set.unbounded", face.source, 0,
+                  "face " + ref(face.source) + " cannot be evaluated (" + why +
+                      ") and nothing says how far it reaches",
+                  "no distance to this solid is given anywhere");
+      }
+    }
+    if (d.info.unbounded != 0 || !any_box) {
+      d.info.bounds = Box3::everything();
+    }
+    // Twice the measured gap (docs/specs/P2.md, section 3), and the rounding of frames that
+    // are orthonormal only to the last bit.
+    d.slack = 2.0 * d.info.tolerance + 64.0 * 2.3e-16 * (1.0 + d.reach);
+
+    // The normals of the vertices.
+    std::vector<Vec3> sum(m.vertices.size());
+    std::vector<double> angle(m.vertices.size(), 0.0);
+    for (const PFace& f : d.faces) {
+      corners(f, m.faces[f.model_face], sum, angle);
+    }
+    for (std::size_t v = 0; v < d.vertices.size(); ++v) {
+      const double len = norm(sum[v]);
+      d.vertices[v].decided = vertex_bad[v] == 0 && angle[v] > 0.0 && len > 1e-6 * angle[v];
+      d.vertices[v].normal = inflate(IVec3(sum[v]), 1e-9 * angle[v]);
+    }
+
+    if (!d.exact.empty()) {
+      d.order = d.exact;
+      grow(0, static_cast<std::uint32_t>(d.order.size()));
+    }
+    if (!d.info.closed) {
+      diags.add(Severity::Error, "face_set.open", solid.source, 0,
+                "solid " + ref(solid.source) + " is not closed",
+                "it has no inside: distances to its faces are given without a sign and are "
+                "not certified");
+    }
+  }
+};
+
+}  // namespace
+
+std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t solid,
+                                              double tolerance, Diagnostics& diagnostics) {
+  std::shared_ptr<FaceSet> set(new FaceSet());
+  set->data_ = std::make_unique<Data>();
+  Data& d = *set->data_;
+  d.info.tolerance = std::isfinite(tolerance) && tolerance > 0.0 ? tolerance : 0.0;
+  Builder builder{model, d, diagnostics, {}, {}, {}};
+  builder.run(solid);
+
+  // Which way round is the solid? A point outside the box of a solid is outside the solid. If
+  // the faces say it is inside, they point into the material, and every sign is turned.
+  if (d.info.closed && d.info.unbounded == 0 && !d.exact.empty() && d.info.bounds.is_finite()) {
+    const Vec3 centre = 0.5 * (d.info.bounds.lo + d.info.bounds.hi);
+    const double size = norm(d.info.bounds.hi - d.info.bounds.lo) + 1.0;
+    const Vec3 ways[4] = {
+        {0.36, 0.48, 0.8}, {-0.8, 0.36, 0.48}, {0.48, -0.8, -0.36}, {-0.6, 0.0, -0.8}};
+    for (const Vec3& way : ways) {
+      const FaceSetSample s = set->eval(centre + size * way);
+      if (s.sign_by != SignBy::Features || !s.lower_ok || !s.upper_ok) {
+        continue;
+      }
+      if (s.value.hi() < 0.0) {
+        d.flip = -1.0;
+        d.info.inside_out = true;
+        const Solid& source = model.solids[solid];
+        diagnostics.add(Severity::Warning, "face_set.inside_out", source.source, 0,
+                        "the faces of solid " + ref(source.source) + " point into its material",
+                        "it is read the other way round, as the bounded solid");
+      }
+      break;
+    }
+  }
+  return set;
+}
+
+}  // namespace fg::brep
