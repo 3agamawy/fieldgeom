@@ -128,6 +128,29 @@ files: what the reader reported, and the status of the field at 200 seeded point
   (64), B-spline edge curves and nothing else 14.0% (104). All files together: 81.8% certified,
   18.0% unknown, 0.2% bound-only.
 
+**A9. Loose bounds on the mid-plane of a model with B-spline edges. Found 2026-12-06, after part
+2d; not fixed.** On `cylinder_cross_hole.stp` (a cylinder of radius 8 with a cross hole of radius 3
+along x) the answers are correct and certified, but along the plane z = 0 the bound is far wider
+than elsewhere. Measured on an 80 by 80 grid, x and y from -10 to 10:
+
+| Plane | Certified | Bound above 0.001 mm | Widest bound |
+|---|---|---|---|
+| z = 0 | 6,400 of 6,400 | 2,196 (34.3%) | 2.5 mm |
+| z = 0.37 | 6,400 of 6,400 | 0 | 3.08e-5 mm |
+| z = 2.5 | 6,400 of 6,400 | 0 | 3.08e-5 mm |
+
+At (0, 5, 0) the answer is -2.5 give or take 0.5, the true distance is -2. The randomly placed
+points of the part 2d tests never lay on that plane, so they did not see it.
+
+- **Cause: not traced.** My suspicion, unverified: the in-trim path of the hole's wall ends exactly
+  at a seam vertex of a B-spline edge when the foot point lies in the plane through the axis and
+  that vertex, and it then cannot decide. The distance is then only known to lie between the
+  distance to the face's surface and the distance to the next certified face.
+- **Why it matters:** an axis-aligned slice through a hole is the most natural one to look at, and
+  the goal is submicron.
+- **Plan (the user's word, 2026-12-06):** first run the outside check (A5) and the BenchCAD score,
+  see what else turns up, and then decide the fixes together.
+
 ## B. Needed before a later item can start
 
 **B1. CUDA Toolkit, before P3.** The brief says to ask again when P3 is next. Asking now only so

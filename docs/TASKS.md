@@ -63,6 +63,8 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 - [!] Open CASCADE in tests only? (A5). Due now: part 2d is done. With it: the score on the
   BenchCAD edit set, which you asked on 2026-12-06 to be reminded of at this point. It needs
   CadQuery installed, which waits for your yes
+- [~] Loose bounds on the mid-plane of the cross-hole model, up to 2.5 mm (A9). To be fixed
+  together with what the outside check and the BenchCAD score find
 - [!] A closed shell whose faces cross is still answered as certified (A7): build the small check?
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
