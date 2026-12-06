@@ -214,6 +214,16 @@ TEST(Spline, ParameterOfFindsTheNearestPointAndTheEndsExactly) {
   // On a closed curve the point where it starts and ends is its first parameter.
   const BSplineCurve whole = circle({0, 0, 0}, {1, 0, 0}, {0, 1, 0}, 10.0, 0);
   EXPECT_EQ(fg::brep::parameter_of(whole, {10.0, 0.0, 0.0}), 0.0);
+  // A point of a closed curve just before that place is near the curve's start and nearest
+  // just before its end. (A file with a vertex there had both its edges read as the whole curve.)
+  for (const double back : {1e-3, 1e-5, 1e-8}) {
+    const double before = high(whole) - back;
+    EXPECT_NEAR(fg::brep::parameter_of(whole, fg::brep::point_at(whole, before)), before, 1e-9)
+        << back;
+    EXPECT_NEAR(fg::brep::parameter_of(whole, fg::brep::point_at(whole, low(whole) + back)),
+                low(whole) + back, 1e-9)
+        << back;
+  }
 }
 
 TEST(Spline, ClosedMeansThatTheCurveEndsWhereItStarts) {
