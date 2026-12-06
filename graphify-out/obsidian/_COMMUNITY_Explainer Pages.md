@@ -1,11 +1,11 @@
 ---
 type: community
-members: 64
+members: 67
 ---
 
 # Explainer Pages
 
-**Members:** 64 nodes
+**Members:** 67 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -13,19 +13,19 @@ members: 64
 Where its members come from:
 
 - [[interactivesindex.html|docs/interactives/index.html]]: 6
-- [[interactivesREADME|docs/interactives/README.md]]: 4
+- [[interactivesREADME|docs/interactives/README.md]]: 5
 - [[interactivesw02-plate-2d.html|docs/interactives/w02-plate-2d.html]]: 4
 - [[interactivesw05-plate-3d.html|docs/interactives/w05-plate-3d.html]]: 4
 - [[interactivesw06-cpu-gpu-fields.html|docs/interactives/w06-cpu-gpu-fields.html]]: 4
 - [[interactivesw07-brep-pipeline.html|docs/interactives/w07-brep-pipeline.html]]: 4
 - [[interactivesw08-brep-vs-field.html|docs/interactives/w08-brep-vs-field.html]]: 4
 - [[interactivesw11-whole-stack.html|docs/interactives/w11-whole-stack.html]]: 4
+- [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]: 3
 - [[shim.js|docs/interactives/shim.js]]: 3
 - [[interactivesw09-gpu-generations.html|docs/interactives/w09-gpu-generations.html]]: 3
 - [[interactivesw10-two-chip-race.html|docs/interactives/w10-two-chip-race.html]]: 3
 - [[README|README.md]]: 2
 - [[docsARCHITECTURE|docs/ARCHITECTURE.md]]: 2
-- [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]: 2
 - [[interactivesw01-stack.html|docs/interactives/w01-stack.html]]: 2
 - [[interactivesw03-face-set.html|docs/interactives/w03-face-set.html]]: 2
 - [[interactivesw04-bvh.html|docs/interactives/w04-bvh.html]]: 2
@@ -38,6 +38,7 @@ Where its members come from:
 - [[imgplate-3d.png|docs/interactives/img/plate-3d.png]]: 1
 - [[imgtwo-chip-race.png|docs/interactives/img/two-chip-race.png]]: 1
 - [[imgwhole-stack.png|docs/interactives/img/whole-stack.png]]: 1
+- [[specsTEST_PLAN|docs/specs/TEST_PLAN.md]]: 1
 <!-- context:end -->
 
 ## Members
@@ -62,17 +63,20 @@ Where its members come from:
 - [[In a field a Boolean is one more max() and an edit changes one number; there is no topology to rebuild]] - rationale - docs/interactives/w08-brep-vs-field.html
 - [[Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs]] - concept - docs/interactives/w06-cpu-gpu-fields.html
 - [[Moving a B-rep kernel onto the GPU does not shorten the chain of Booleans and adds copies]] - rationale - docs/interactives/w07-brep-pipeline.html
+- [[Never state a number you did not measure; say what could not be verified]] - rationale - docs/PROJECT_BRIEF.md
 - [[Node kinds primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep]] - concept - docs/ARCHITECTURE.md
 - [[One kernel serves CAD, CAM, CNC and CMM through the same field graph]] - rationale - docs/PROJECT_BRIEF.md
 - [[Part one B-rep versus field (w01 to w05)]] - concept - docs/interactives/index.html
 - [[Part three fields through the whole stack (w11)]] - concept - docs/interactives/index.html
 - [[Part two CPU versus GPU (w06 to w10)]] - concept - docs/interactives/index.html
 - [[Race any two of five chips on the same field, with precision, resolution and face count]] - concept - docs/interactives/w10-two-chip-race.html
+- [[Rule 5 a number in a document comes from a test or benchmark that was run]] - rationale - docs/specs/TEST_PLAN.md
 - [[Served by GitHub Pages from docs on main (docs.nojekyll)]] - concept - docs/interactives/README.md
 - [[The API is batch-first arrays in, arrays out]] - rationale - docs/ARCHITECTURE.md
 - [[The B-rep side changes topology as the hole moves a second loop inside, or split edge, trimmed arc and six vertices when it crosses the edge]] - concept - docs/interactives/w02-plate-2d.html
 - [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - concept - docs/interactives/w02-plate-2d.html
 - [[The outward normal at the closest point decides inside or outside; at a corner the two faces' normals are added]] - concept - docs/interactives/w03-face-set.html
+- [[The pages are modelled illustrations, not measurements]] - rationale - docs/interactives/README.md
 - [[The pictures in img are what the top README shows, taken from the pages in a headless browser]] - concept - docs/interactives/README.md
 - [[Three timelines for drilling holes, tessellating and drawing all on CPU, the usual split, and the kernel pushed onto the GPU]] - concept - docs/interactives/w07-brep-pipeline.html
 - [[Too little work leaves most warp slots of a big chip idle]] - concept - docs/interactives/w10-two-chip-race.html
@@ -114,20 +118,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
-- 8 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
+- 10 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
 - 6 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 4 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
+- 5 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 4 edges to [[_COMMUNITY_Community 10]]
 - 2 edges to [[_COMMUNITY_CAM, CMM and Queries]]
-- 2 edges to [[_COMMUNITY_Build Script and M0]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Reading List Papers]]
+- 2 edges to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Reference Rules and Papers]]
 
 ## Top bridge nodes
+- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 3 communities
 - [[interactivesw03-face-set.html]] - degree 8, connects to 2 communities
-- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 2 communities
 - [[interactivesw09-gpu-generations.html]] - degree 7, connects to 2 communities
 - [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - degree 6, connects to 2 communities
 - [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - degree 5, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Fixture Solid Builders"
+community: "Community 155"
 location: "L280"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_155
 ---
 
 # Start and end vertex of one use of an edge.
@@ -27,4 +27,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[dot-ends()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/rationale #graphify/EXTRACTED #community/Community_155

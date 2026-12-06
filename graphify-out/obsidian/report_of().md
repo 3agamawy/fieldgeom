@@ -25,8 +25,8 @@ std::string report_of(const fg::io::ImportResult& r) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[TEST()_14]] - `calls` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/API_Tests

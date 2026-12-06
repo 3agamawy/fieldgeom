@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 36"
-location: "L75"
+community: "Community 56"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_56
 ---
 
 # .eval()
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::Evaluator::eval` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:75)
+`fg::brep::FaceSet::eval` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:79)
 
 ```cpp
-  virtual void eval(std::span<const Vec3> points, const EvalOptions& options,
-                    std::span<Sample> out) const = 0;
+  FaceSetSample eval(const Vec3& p, const FaceSetQuery& query = {}) const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Evaluator]] - `method` [EXTRACTED]
+- [[FaceSet_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_56

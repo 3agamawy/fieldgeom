@@ -33,6 +33,6 @@ std::string describe(const Node& n) {
 - [[check_node()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `calls` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 74"
+community: "Community 90"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_90
 ---
 
 # abs()
@@ -33,4 +33,4 @@ constexpr Interval abs(const Interval& a) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_90

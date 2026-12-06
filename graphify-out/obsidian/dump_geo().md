@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Model Dump Functions"
-location: "L1000"
+location: "L1039"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1000](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1000)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1039](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1039)
 
 ```python
 def dump_geo(g):

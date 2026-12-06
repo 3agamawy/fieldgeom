@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "CLI Tests"
+community: "Engine Import Jobs"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Engine_Import_Jobs
 ---
 
 # string
@@ -17,10 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Ran]] - `references` [EXTRACTED]
-- [[data()]] - `references` [EXTRACTED]
-- [[fresh_folder()]] - `references` [EXTRACTED]
-- [[read_file()]] - `references` [EXTRACTED]
-- [[run()_1]] - `references` [EXTRACTED]
+- [[Engineimport_file()]] - `references` [EXTRACTED]
+- [[ImportJobImpl]] - `references` [EXTRACTED]
+- [[ImportJobfailure()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Engine_Import_Jobs

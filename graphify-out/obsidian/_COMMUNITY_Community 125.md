@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_4]] - code - include/fieldgeom/prim/primitive.h
-- [[Capsule_2]] - code - include/fieldgeom/prim/primitive.h
-- [[Cone_2]] - code - include/fieldgeom/prim/primitive.h
-- [[Cylinder_2]] - code - include/fieldgeom/prim/primitive.h
-- [[Plane_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Box_3]] - code - include/fieldgeom/prim/primitive.h
+- [[Capsule_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Cone_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Cylinder_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Plane_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Shape]] - code - include/fieldgeom/prim/primitive.h
-- [[Sphere_2]] - code - include/fieldgeom/prim/primitive.h
-- [[Torus_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Sphere_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Torus_1]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
 - [[Shape]] - degree 8, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
 community: "Community 95"
-location: "L104"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::IAffine` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:104)
+`fg::IAffine` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:107)
 
 ```cpp
 // The affine map p -> m p + c, known up to the widths of its entries.
@@ -46,9 +46,9 @@ struct IAffine {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Placement]] - `references` [EXTRACTED]
-- [[c_1]] - `defines` [EXTRACTED]
+- [[c_2]] - `defines` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[m]] - `defines` [EXTRACTED]
+- [[m_1]] - `defines` [EXTRACTED]
 - [[then()]] - `references` [EXTRACTED]
 - [[then_divide()]] - `references` [EXTRACTED]
 - [[world_to_frame()]] - `references` [EXTRACTED]

@@ -24,6 +24,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[Interval]] - `method` [EXTRACTED]
 - [[evaluate_with()]] - `calls` [EXTRACTED]
 - [[field_range()]] - `calls` [EXTRACTED]

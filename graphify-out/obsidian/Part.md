@@ -38,11 +38,11 @@ struct Part {
 - [[check]] - `defines` [EXTRACTED]
 - [[expect_part()]] - `references` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[model_2]] - `defines` [EXTRACTED]
+- [[model_3]] - `defines` [EXTRACTED]
 - [[name_20]] - `defines` [EXTRACTED]
 - [[source_10]] - `defines` [EXTRACTED]
 - [[stated_tolerance]] - `defines` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 - [[units_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Part_Record

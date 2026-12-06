@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Model Extent"
+community: "Community 45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Extent
+  - community/Community_45
 ---
 
 # vector
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `references` [EXTRACTED]
+- [[EntityInfo]] - `references` [EXTRACTED]
+- [[Schema]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Extent
+#graphify/code #graphify/EXTRACTED #community/Community_45

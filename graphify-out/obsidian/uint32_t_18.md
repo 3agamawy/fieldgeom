@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Python Tools and Fixtures"
+community: "Exchange-File Records"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Python_Tools_and_Fixtures
+  - community/Exchange-File_Records
 ---
 
 # uint32_t
@@ -17,6 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[walk()]] - `references` [EXTRACTED]
+- [[ExchangeFile]] - `references` [EXTRACTED]
+- [[Instance]] - `references` [EXTRACTED]
+- [[ParseLimits]] - `references` [EXTRACTED]
+- [[Record]] - `references` [EXTRACTED]
+- [[Value]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Python_Tools_and_Fixtures
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

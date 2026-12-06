@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 123"
+community: "Inspect Report Writer"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Inspect_Report_Writer
 ---
 
 # write_file()
@@ -43,4 +43,4 @@ void write_file(JsonWriter& j, const FileInfo& f) {
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

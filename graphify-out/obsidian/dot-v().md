@@ -32,7 +32,9 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:228](vscode://file/C:
 - [[cylinder_solid()]] - `calls` [INFERRED]
 - [[frustum_solid()]] - `calls` [INFERRED]
 - [[rounded_cylinder_solid()]] - `calls` [INFERRED]
+- [[sphere_cap_solid()]] - `calls` [INFERRED]
 - [[sphere_solid()]] - `calls` [INFERRED]
 - [[torus_solid()]] - `calls` [INFERRED]
+- [[wedge_solid()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders

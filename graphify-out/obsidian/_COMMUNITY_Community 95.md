@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 9
 ---
 
 # Community 95
 
-**Members:** 27 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,31 +16,13 @@ Where its members come from:
 ## Members
 - [[dot-IVec3()]] - code - include/fieldgeom/core/ivec.h
 - [[dot-apply()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-contains()_1]] - code - include/fieldgeom/core/ivec.h
-- [[dot-contains()_2]] - code - include/fieldgeom/core/interval.h
-- [[dot-is_valid()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-is_valid()_1]] - code - include/fieldgeom/core/interval.h
 - [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
 - [[IAffine]] - code - include/fieldgeom/core/ivec.h
-- [[IVec3]] - code - include/fieldgeom/core/ivec.h
-- [[c_1]] - code - include/fieldgeom/core/ivec.h
-- [[dot()_1]] - code - include/fieldgeom/core/ivec.h
-- [[hull()_1]] - code - include/fieldgeom/core/ivec.h
-- [[inflate()]] - code - include/fieldgeom/core/ivec.h
-- [[ivec.h]] - code - include/fieldgeom/core/ivec.h
-- [[m]] - code - include/fieldgeom/core/ivec.h
-- [[norm()_1]] - code - include/fieldgeom/core/ivec.h
-- [[operator+()]] - code - include/fieldgeom/core/ivec.h
-- [[rad()]] - code - include/fieldgeom/core/ivec.h
-- [[sqr_norm()]] - code - include/fieldgeom/core/ivec.h
+- [[c_2]] - code - include/fieldgeom/core/ivec.h
+- [[m_1]] - code - include/fieldgeom/core/ivec.h
 - [[then()]] - code - include/fieldgeom/core/ivec.h
 - [[then_divide()]] - code - include/fieldgeom/core/ivec.h
-- [[to_world()_2]] - code - src/compile/compile.cpp
 - [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
-- [[x_3]] - code - include/fieldgeom/core/ivec.h
-- [[y_3]] - code - include/fieldgeom/core/ivec.h
-- [[z_3]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,25 +32,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 35]]
-- 17 edges to [[_COMMUNITY_Community 74]]
-- 17 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 2 edges to [[_COMMUNITY_Community 111]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 103]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[IVec3]] - degree 44, connects to 7 communities
-- [[ivec.h]] - degree 23, connects to 6 communities
-- [[norm()_1]] - degree 10, connects to 5 communities
-- [[dot()_1]] - degree 6, connects to 4 communities
-- [[IAffine]] - degree 14, connects to 3 communities
+- [[IAffine]] - degree 14, connects to 6 communities
+- [[dot-IVec3()]] - degree 5, connects to 4 communities
+- [[world_to_frame()]] - degree 6, connects to 3 communities
+- [[dot-apply()]] - degree 4, connects to 2 communities
+- [[then()]] - degree 4, connects to 2 communities

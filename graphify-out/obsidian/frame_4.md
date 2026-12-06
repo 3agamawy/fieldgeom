@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Expected Geometry Data"
-location: "L93"
+community: "Community 34"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_34
 ---
 
 # frame
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:93)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:46)
 
 ```cpp
-  std::array<double, 12> frame;  // origin, x, y, z
+  struct Arc {  // an edge on a circle or an ellipse: frame.origin + a cos t x + b sin t y
+    Frame3 frame;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XOcc]] - `defines` [EXTRACTED]
+- [[Arc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_34

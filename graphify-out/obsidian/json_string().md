@@ -28,7 +28,7 @@ std::string json_string(std::string_view value) {
 ## Connections
 - [[append_string()_1]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[string_35]] - `references` [EXTRACTED]
+- [[string_view_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/JSON_Writer

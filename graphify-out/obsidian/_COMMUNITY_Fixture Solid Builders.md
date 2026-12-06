@@ -1,18 +1,18 @@
 ---
 type: community
-members: 33
+members: 35
 ---
 
 # Fixture Solid Builders
 
-**Members:** 33 nodes
+**Members:** 35 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 33
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 35
 <!-- context:end -->
 
 ## Members
@@ -25,7 +25,6 @@ Where its members come from:
 - [[dot-cyl()]] - code - tools/gen_step_fixtures.py
 - [[dot-e()]] - code - tools/gen_step_fixtures.py
 - [[dot-ellipse()]] - code - tools/gen_step_fixtures.py
-- [[dot-ends()]] - code - tools/gen_step_fixtures.py
 - [[dot-f()]] - code - tools/gen_step_fixtures.py
 - [[dot-line()]] - code - tools/gen_step_fixtures.py
 - [[dot-plane()]] - code - tools/gen_step_fixtures.py
@@ -38,7 +37,8 @@ Where its members come from:
 - [[A straight edge from v0 to v1.]] - rationale - tools/gen_step_fixtures.py
 - [[Geo]] - code - tools/gen_step_fixtures.py
 - [[Solid_1]] - code - tools/gen_step_fixtures.py
-- [[Start and end vertex of one use of an edge.]] - rationale - tools/gen_step_fixtures.py
+- [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
+- [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
 - [[box_solid()]] - code - tools/gen_step_fixtures.py
 - [[bracket_solid()]] - code - tools/gen_step_fixtures.py
 - [[cone_apex_solid()]] - code - tools/gen_step_fixtures.py
@@ -47,8 +47,10 @@ Where its members come from:
 - [[frustum_solid()]] - code - tools/gen_step_fixtures.py
 - [[neg()]] - code - tools/gen_step_fixtures.py
 - [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
+- [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
 - [[sphere_solid()]] - code - tools/gen_step_fixtures.py
 - [[torus_solid()]] - code - tools/gen_step_fixtures.py
+- [[wedge_solid()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,14 +60,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 13 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 43 edges to [[_COMMUNITY_Fixture Generator Geometry]]
+- 15 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
 - 2 edges to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 155]]
 
 ## Top bridge nodes
 - [[box_solid()]] - degree 11, connects to 3 communities
+- [[Solid_1]] - degree 29, connects to 2 communities
 - [[bracket_solid()]] - degree 15, connects to 2 communities
 - [[cut_cylinder_solid()]] - degree 15, connects to 2 communities
 - [[frustum_solid()]] - degree 15, connects to 2 communities
-- [[cone_apex_solid()]] - degree 14, connects to 2 communities

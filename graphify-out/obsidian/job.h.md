@@ -64,6 +64,7 @@ Opening comment:
 - [[JobContext]] - `contains` [EXTRACTED]
 - [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - `implements` [INFERRED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[brep_support.h]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]

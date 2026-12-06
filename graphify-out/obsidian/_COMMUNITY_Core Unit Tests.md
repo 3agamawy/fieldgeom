@@ -1,19 +1,19 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Core Unit Tests
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 15
-- [[core_test.cpp|tests/core_test.cpp]]: 1
+- names from outside the repository: 17
+- [[core_test.cpp|tests/core_test.cpp]]: 3
 <!-- context:end -->
 
 ## Members
@@ -22,6 +22,7 @@ Where its members come from:
 - [[BaseName]] - code
 - [[BrepModel]] - code
 - [[ComposeAndInverse]] - code
+- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - code
 - [[CrossIsRightHanded]] - code
 - [[DefaultIsIdentity]] - code
 - [[IsFinite]] - code
@@ -32,7 +33,10 @@ Where its members come from:
 - [[MakeFrameRejectsBadInput]] - code
 - [[NullContextNeverCancels]] - code
 - [[SeverityNames]] - code
-- [[TEST()_10]] - code - tests/core_test.cpp
+- [[TEST()_13]] - code - tests/core_test.cpp
+- [[mt19937_64_3]] - code
+- [[random_vec()]] - code - tests/core_test.cpp
+- [[uniform()_1]] - code - tests/core_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,13 +46,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Byte Sources]]
-- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Job Context]]
-- 1 edge to [[_COMMUNITY_Importer Interface]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[TEST()_10]] - degree 24, connects to 7 communities
+- [[TEST()_13]] - degree 27, connects to 8 communities
+- [[random_vec()]] - degree 5, connects to 2 communities
+- [[uniform()_1]] - degree 4, connects to 1 community

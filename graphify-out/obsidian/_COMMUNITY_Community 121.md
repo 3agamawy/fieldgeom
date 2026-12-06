@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 121
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,7 +16,6 @@ Where its members come from:
 ## Members
 - [[A design made in Q1 cannot be exported as STEP]] - concept - docs/PRODUCT_ROADMAP.md
 - [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - concept - docs/OPEN_QUESTIONS.md
-- [[Local edits of imported geometry are not available]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - concept - docs/PROJECT_BRIEF.md
 - [[Order of Q1 to Q5 a machining-first order would reach G-code sooner; the user chooses]] - concept - docs/PRODUCT_ROADMAP.md
@@ -43,12 +42,12 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Reference Rules and Papers]]
 - 2 edges to [[_COMMUNITY_CAM, CMM and Queries]]
 - 2 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Reading List Papers]]
 
 ## Top bridge nodes
+- [[Q1 CAD application]] - degree 10, connects to 3 communities
 - [[docsPRODUCT_ROADMAP]] - degree 9, connects to 3 communities
 - [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - degree 5, connects to 3 communities
-- [[Q1 CAD application]] - degree 10, connects to 2 communities
 - [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - degree 3, connects to 2 communities
 - [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Benchmark Harness API"
+community: "Community 11"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Benchmark_Harness_API
+  - community/Community_11
 ---
 
 # value
@@ -24,4 +24,4 @@ in [[harness.h]] · [bench/harness.h:22](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[Metric]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 34"
-location: "L49"
+community: "Community 111"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_111
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:49)
+in [[scene_support.h]] · [tests/scene_support.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:136)
 
 ```cpp
-  std::vector<Vec3> points;  // vertices, the ends of line edges, the polylines of B-spline edges
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Reach]] - `defines` [EXTRACTED]
+- [[SurfaceCloud]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_111

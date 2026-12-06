@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Importer Interface"
+community: "Community 40"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Interface
+  - community/Community_40
 ---
 
 # .~ByteSource()
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[ByteSource]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Interface
+#graphify/code #graphify/EXTRACTED #community/Community_40

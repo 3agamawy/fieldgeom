@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Hand]] - code - tests/prim_test.cpp
 - [[Shape_6]] - code
-- [[k_2]] - code - tests/prim_test.cpp
+- [[k_3]] - code - tests/prim_test.cpp
 - [[p]] - code - tests/prim_test.cpp
 - [[shape_7]] - code - tests/prim_test.cpp
 - [[value_5]] - code - tests/prim_test.cpp

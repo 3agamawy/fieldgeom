@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Step 1 Commands and Report"
+community: "Diagnostics Counts"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Step_1_Commands_and_Report
+  - community/Diagnostics_Counts
 ---
 
 # vector
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[index_page()]] - `references` [EXTRACTED]
-- [[inspect()]] - `references` [EXTRACTED]
-- [[run()_2]] - `references` [EXTRACTED]
-- [[view()]] - `references` [EXTRACTED]
+- [[Diagnosticsby_code()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Step_1_Commands_and_Report
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

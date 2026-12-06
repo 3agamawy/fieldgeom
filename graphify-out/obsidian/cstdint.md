@@ -17,16 +17,20 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check.h]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[distance_class.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
+- [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[harness.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
+- [[kernel.h]] - `imports` [EXTRACTED]
 - [[model.h]] - `imports` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Topology Reader"
+community: "Reader Core"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Reader
+  - community/Reader_Core
 ---
 
 # .surface()
@@ -26,4 +26,4 @@ tags:
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readerface()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Reader
+#graphify/code #graphify/EXTRACTED #community/Reader_Core

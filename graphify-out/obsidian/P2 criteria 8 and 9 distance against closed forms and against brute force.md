@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Community 51"
 location: "L148"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_51
 ---
 
 # P2 criteria 8 and 9: distance against closed forms and against brute force
@@ -40,4 +40,4 @@ Groups it belongs to:
 ## Connections
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/EXTRACTED #community/Community_51

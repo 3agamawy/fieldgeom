@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Inspect Report Writer"
-location: "L121"
+community: "Community 16"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Community_16
 ---
 
 # diagnostics
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:121)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:60)
 
 ```cpp
-  Diagnostics diagnostics;
+  fg::Diagnostics diagnostics;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ImportResult]] - `defines` [EXTRACTED]
+- [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_16

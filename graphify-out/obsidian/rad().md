@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 95"
-location: "L76"
+community: "Community 74"
+location: "L79"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_95
+  - community/Community_74
 ---
 
 # rad()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:76)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:79)
 
 ```cpp
 // A radius r such that every point of the box is within r of its mid().
@@ -30,8 +30,9 @@ inline double rad(const IVec3& a) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
+- [[expect_nearest()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_95
+#graphify/code #graphify/INFERRED #community/Community_74

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "JSON Writer"
+community: "File Header"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/File_Header
 ---
 
 # string
@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[JsonWritertake()]] - `references` [EXTRACTED]
-- [[append_string()_1]] - `references` [EXTRACTED]
-- [[json_string()]] - `references` [EXTRACTED]
+- [[ExchangeFile]] - `references` [EXTRACTED]
+- [[Header]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/File_Header

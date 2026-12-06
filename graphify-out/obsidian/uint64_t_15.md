@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "View Index Entries"
+community: "Report Totals"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Index_Entries
+  - community/Report_Totals
 ---
 
 # uint64_t
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Viewed]] - `references` [EXTRACTED]
+- [[Totals]] - `references` [EXTRACTED]
+- [[many()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Index_Entries
+#graphify/code #graphify/EXTRACTED #community/Report_Totals

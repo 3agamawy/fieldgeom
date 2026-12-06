@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 16"
+community: "Exchange-File Records"
 location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Exchange-File_Records
 ---
 
 # Reader::text()
@@ -29,6 +29,6 @@ std::string_view Reader::text(const Value* v) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_4]] - `references` [EXTRACTED]
+- [[string_view_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

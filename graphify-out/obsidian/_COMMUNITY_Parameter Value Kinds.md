@@ -22,10 +22,10 @@ Where its members come from:
 - [[Integer]] - code - include/fieldgeom/step/part21.h
 - [[List_1]] - code - include/fieldgeom/step/part21.h
 - [[Omitted]] - code - include/fieldgeom/step/part21.h
-- [[Other]] - code - include/fieldgeom/step/part21.h
+- [[Other_1]] - code - include/fieldgeom/step/part21.h
 - [[Real]] - code - include/fieldgeom/step/part21.h
 - [[Ref]] - code - include/fieldgeom/step/part21.h
-- [[String_35]] - code - include/fieldgeom/step/part21.h
+- [[String_38]] - code - include/fieldgeom/step/part21.h
 - [[Typed]] - code - include/fieldgeom/step/part21.h
 - [[ValueKind]] - code - include/fieldgeom/step/part21.h
 

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "CLI Tests"
+community: "Assembly Representation Mapping"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Assembly_Representation_Mapping
 ---
 
 # vector
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[run()_1]] - `references` [EXTRACTED]
+- [[Group]] - `references` [EXTRACTED]
+- [[Reader]] - `references` [EXTRACTED]
+- [[RepInfo]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

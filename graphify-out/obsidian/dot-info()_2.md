@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader.cpp"
+source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 16"
-location: "L603"
+community: "Importer Registry Tests"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Importer_Registry_Tests
 ---
 
 # .info()
@@ -14,18 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:603](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:603)
+in [[api_test.cpp]] · [tests/api_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:43)
 
 ```cpp
-  io::ImporterInfo info() const override { return {"STEP", {"stp", "step", "p21"}, "1"}; }
+  fg::io::ImporterInfo info() const override { return {"TEST", {"tst"}, "1"}; }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[ImporterInfo]] - `references` [EXTRACTED]
-- [[ReaderReader()]] - `calls` [EXTRACTED]
-- [[Readerlabel()]] - `calls` [EXTRACTED]
-- [[Readersrc()]] - `calls` [EXTRACTED]
-- [[StepImporter]] - `method` [EXTRACTED]
+- [[TestImporter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Importer_Registry_Tests

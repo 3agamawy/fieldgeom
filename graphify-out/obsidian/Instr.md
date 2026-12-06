@@ -35,6 +35,6 @@ struct Instr {
 - [[c]] - `defines` [EXTRACTED]
 - [[op_1]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

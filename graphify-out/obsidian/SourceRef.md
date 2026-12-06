@@ -44,9 +44,10 @@ struct SourceRef {
 - [[diagnostic.h]] - `contains` [EXTRACTED]
 - [[entity_id]] - `defines` [EXTRACTED]
 - [[entity_type]] - `defines` [EXTRACTED]
+- [[ref()_1]] - `references` [EXTRACTED]
 - [[ref()]] - `references` [EXTRACTED]
 - [[source()]] - `references` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[string_view_5]] - `references` [EXTRACTED]
+- [[uint64_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Format Sources and Process"
+community: "Community 147"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Format_Sources_and_Process
+  - community/Community_147
 ---
 
 # docs/DECISIONS.md
@@ -177,4 +177,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Format_Sources_and_Process
+#graphify/document #graphify/EXTRACTED #community/Community_147

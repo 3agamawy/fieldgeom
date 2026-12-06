@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 132"
+community: "Reader and CLI Tests"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Reader_and_CLI_Tests
 ---
 
 # io
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[fgmain.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_132
+#graphify/concept #graphify/EXTRACTED #community/Reader_and_CLI_Tests

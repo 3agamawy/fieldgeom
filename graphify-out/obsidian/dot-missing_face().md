@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Topology Reader"
+community: "Geometry Reader"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Reader
+  - community/Geometry_Reader
 ---
 
 # .missing_face()
@@ -26,4 +26,4 @@ tags:
 - [[Readerface()]] - `calls` [EXTRACTED]
 - [[Readershell()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Reader
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

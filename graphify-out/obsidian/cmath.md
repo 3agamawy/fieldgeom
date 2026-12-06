@@ -17,11 +17,15 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check.cpp]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
+- [[face_set.cpp]] - `imports` [EXTRACTED]
+- [[face_set_build.cpp]] - `imports` [EXTRACTED]
+- [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[graph.cpp]] - `imports` [EXTRACTED]
 - [[graph_test.cpp]] - `imports` [EXTRACTED]
 - [[harness.cpp]] - `imports` [EXTRACTED]
@@ -29,6 +33,8 @@ tags:
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[json.cpp]] - `imports` [EXTRACTED]
+- [[kernel.cpp]] - `imports` [EXTRACTED]
+- [[kernel_test.cpp]] - `imports` [EXTRACTED]
 - [[part21.cpp]] - `imports` [EXTRACTED]
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]

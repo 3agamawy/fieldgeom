@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Reader and CLI Tests"
+source_file: "tests/face_set_test.cpp"
+type: "code"
+community: "Community 16"
+location: "L59"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_and_CLI_Tests
+  - community/Community_16
 ---
 
 # set
@@ -13,11 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`<set>`, a header or library from outside this repository, included by the files in the connections below.
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:59)
+
+```cpp
+  std::shared_ptr<const FaceSet> set;
+```
 <!-- context:end -->
 
 ## Connections
-- [[cli.cpp]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
+- [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_and_CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_16

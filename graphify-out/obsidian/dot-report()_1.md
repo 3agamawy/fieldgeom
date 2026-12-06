@@ -26,6 +26,6 @@ in [[part21_test.cpp]] · [tests/part21_test.cpp:697](vscode://file/C:/Users/3ag
 
 ## Connections
 - [[RecordingJob]] - `method` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
+- [[string_view_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

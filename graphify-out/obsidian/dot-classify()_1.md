@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 16"
+community: "Community 45"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_45
 ---
 
 # .classify()
@@ -52,4 +52,4 @@ Role Schema::classify(std::string_view name, std::string_view* label) const {
 - [[schema.cpp]] - `contains` [EXTRACTED]
 - [[string_view_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_45

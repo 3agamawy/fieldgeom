@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Reader Test Helpers"
+community: "Diagnostics Counts"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Test_Helpers
+  - community/Diagnostics_Counts
 ---
 
 # uint64_t
@@ -17,10 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Box]] - `references` [EXTRACTED]
-- [[Fault]] - `references` [EXTRACTED]
-- [[Ring]] - `references` [EXTRACTED]
-- [[count_at()]] - `references` [EXTRACTED]
-- [[find_curve()]] - `references` [EXTRACTED]
+- [[dot-total()]] - `references` [EXTRACTED]
+- [[CodeCount]] - `references` [EXTRACTED]
+- [[Counts]] - `references` [EXTRACTED]
+- [[Diagnostic]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [EXTRACTED]
+- [[SourceRef]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

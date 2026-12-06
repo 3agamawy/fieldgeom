@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 74"
+community: "Community 90"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_90
 ---
 
 # Interval
@@ -70,41 +70,61 @@ class Interval {
 - [[dot-rad()]] - `method` [EXTRACTED]
 - [[Context_1]] - `references` [EXTRACTED]
 - [[Detail]] - `references` [EXTRACTED]
+- [[Ends]] - `references` [EXTRACTED]
+- [[FaceSetSample]] - `references` [EXTRACTED]
+- [[Foot]] - `references` [EXTRACTED]
 - [[IAffine]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Instr]] - `references` [EXTRACTED]
 - [[LeafRange]] - `references` [EXTRACTED]
 - [[LeafSample]] - `references` [EXTRACTED]
+- [[Nearest]] - `references` [EXTRACTED]
 - [[Placement]] - `references` [EXTRACTED]
+- [[Root]] - `references` [EXTRACTED]
 - [[Sample]] - `references` [EXTRACTED]
+- [[Scratch_2]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `references` [EXTRACTED]
+- [[TEST()_16]] - `references` [EXTRACTED]
+- [[above()]] - `references` [EXTRACTED]
 - [[abs()]] - `references` [EXTRACTED]
+- [[aim()]] - `references` [EXTRACTED]
 - [[certainly_less()]] - `references` [EXTRACTED]
 - [[clamp()]] - `references` [EXTRACTED]
 - [[dot()_1]] - `references` [EXTRACTED]
 - [[encloses()]] - `references` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
-- [[hull()]] - `references` [EXTRACTED]
+- [[half_width()]] - `references` [EXTRACTED]
+- [[horner()]] - `references` [EXTRACTED]
+- [[horner_slope()]] - `references` [EXTRACTED]
+- [[hull()_1]] - `references` [EXTRACTED]
+- [[intersect()]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
 - [[is()]] - `references` [EXTRACTED]
+- [[magnitude()]] - `references` [EXTRACTED]
 - [[max()]] - `references` [EXTRACTED]
 - [[min()]] - `references` [EXTRACTED]
-- [[norm()_1]] - `references` [EXTRACTED]
+- [[norm()]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[offset_of()]] - `references` [EXTRACTED]
+- [[on_stretch()]] - `references` [EXTRACTED]
 - [[one_step_wide()]] - `references` [EXTRACTED]
 - [[operator+()]] - `references` [EXTRACTED]
 - [[operator-()]] - `references` [EXTRACTED]
 - [[pick()]] - `references` [EXTRACTED]
+- [[point_at()_1]] - `references` [EXTRACTED]
+- [[positive()]] - `references` [EXTRACTED]
 - [[possibly_less()]] - `references` [EXTRACTED]
+- [[quadratic()]] - `references` [EXTRACTED]
 - [[random_interval()]] - `references` [EXTRACTED]
 - [[range()]] - `references` [EXTRACTED]
+- [[ray_hits()]] - `references` [EXTRACTED]
 - [[rho_of()]] - `references` [EXTRACTED]
+- [[roots()]] - `references` [EXTRACTED]
+- [[sign_of()]] - `references` [EXTRACTED]
 - [[sqr()]] - `references` [EXTRACTED]
 - [[sqr_norm()]] - `references` [EXTRACTED]
 - [[sqrt()]] - `references` [EXTRACTED]
 - [[width()]] - `references` [EXTRACTED]
 - [[with_sign_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_90

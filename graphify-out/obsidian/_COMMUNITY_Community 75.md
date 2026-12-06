@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 24
 ---
 
 # Community 75
 
-**Members:** 36 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,26 +15,15 @@ Where its members come from:
 
 ## Members
 - [[dot-entire()]] - code - include/fieldgeom/core/interval.h
-- [[dot-eval()_1]] - code - src/eval/reference.cpp
-- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
-- [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
-- [[Exact_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[None_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Sample_5]] - code
 - [[Scratch]] - code - src/eval/reference.cpp
 - [[Slot_1]] - code - src/eval/reference.cpp
-- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
 - [[at_point]] - code - src/eval/reference.cpp
-- [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
 - [[evaluate()]] - code - src/eval/reference.cpp
 - [[evaluate_with()]] - code - src/eval/reference.cpp
-- [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
-- [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
 - [[f_1]] - code - src/eval/reference.cpp
 - [[field_range()]] - code - src/eval/reference.cpp
 - [[flipped]] - code - src/eval/reference.cpp
-- [[gradient_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[lower_ok_2]] - code - src/eval/reference.cpp
+- [[lower_ok_3]] - code - src/eval/reference.cpp
 - [[max_of()]] - code - src/eval/reference.cpp
 - [[min_of()]] - code - src/eval/reference.cpp
 - [[neg_of()]] - code - src/eval/reference.cpp
@@ -43,11 +32,10 @@ Where its members come from:
 - [[reference.cpp]] - code - src/eval/reference.cpp
 - [[run()_3]] - code - src/eval/reference.cpp
 - [[samples]] - code - src/eval/reference.cpp
-- [[span_6]] - code
 - [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_17]] - code
-- [[upper_ok_2]] - code - src/eval/reference.cpp
-- [[vector_28]] - code
+- [[uint32_t_23]] - code
+- [[upper_ok_3]] - code - src/eval/reference.cpp
+- [[vector_33]] - code
 - [[winner]] - code - src/eval/reference.cpp
 - [[witness()]] - code - src/eval/reference.cpp
 
@@ -59,22 +47,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 36]]
-- 8 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 90]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Engine Import Jobs]]
 
 ## Top bridge nodes
-- [[evaluate_with()]] - degree 14, connects to 5 communities
-- [[reference.cpp]] - degree 19, connects to 4 communities
-- [[evaluate()]] - degree 7, connects to 4 communities
+- [[evaluate_with()]] - degree 14, connects to 7 communities
+- [[evaluate()]] - degree 7, connects to 5 communities
+- [[dot-entire()]] - degree 8, connects to 4 communities
+- [[reference.cpp]] - degree 19, connects to 3 communities
 - [[field_range()]] - degree 7, connects to 3 communities
-- [[EvalOptions]] - degree 10, connects to 2 communities

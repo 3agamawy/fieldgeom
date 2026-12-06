@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # Community 93
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Classifier()]] - code - src/graph/graph.cpp
 - [[dot-input()]] - code - src/graph/graph.cpp
 - [[dot-of()]] - code - src/graph/graph.cpp
 - [[dot-offset()_1]] - code - src/graph/graph.cpp
@@ -24,8 +23,7 @@ Where its members come from:
 - [[Classifier]] - code - src/graph/graph.cpp
 - [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
 - [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
-- [[Exact_2]] - code - include/fieldgeom/core/distance_class.h
-- [[Graphclassify()]] - code - src/graph/graph.cpp
+- [[Exact_5]] - code - include/fieldgeom/core/distance_class.h
 - [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
 - [[Unknown_3]] - code - include/fieldgeom/core/distance_class.h
 - [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
@@ -50,16 +48,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 101]]
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 2 edges to [[_COMMUNITY_Community 111]]
+- 7 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 71]]
 - 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
 - 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[Graphclassify()]] - degree 5, connects to 3 communities
+- [[DistanceClass]] - degree 16, connects to 2 communities
 - [[Classifier]] - degree 13, connects to 2 communities
-- [[dot-rule()]] - degree 10, connects to 2 communities
+- [[distance_class.h]] - degree 8, connects to 2 communities
 - [[dot-of()]] - degree 7, connects to 2 communities
-- [[DistanceClass]] - degree 16, connects to 1 community
+- [[DistanceKind]] - degree 10, connects to 1 community

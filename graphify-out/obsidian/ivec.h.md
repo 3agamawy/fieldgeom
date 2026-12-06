@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 95"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_60
 ---
 
 # ivec.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/core/ivec.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h) · 158 lines
+File [include/fieldgeom/core/ivec.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h) · 161 lines
 
 Recent commits:
 
+- 2026-12-05 · `0ab36f3` · core: cross product of interval vectors
 - 2026-12-05 · `f3657fa` · core: boxes, interval vectors and interval affine maps
 
 Opening comment:
@@ -30,7 +31,7 @@ Opening comment:
 // Everything computed from them contains the exact result (see interval.h).
 ```
 
-> [!abstract]- Full source (158 lines)
+> [!abstract]- Full source (161 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -96,6 +97,9 @@ Opening comment:
 > inline IVec3 operator*(const Interval& s, const IVec3& a) { return {s * a.x, s * a.y, s * a.z}; }
 > inline IVec3 operator*(const IVec3& a, const Interval& s) { return s * a; }
 > inline Interval dot(const IVec3& a, const IVec3& b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
+> inline IVec3 cross(const IVec3& a, const IVec3& b) {
+>   return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
+> }
 > inline Interval sqr_norm(const IVec3& a) { return sqr(a.x) + sqr(a.y) + sqr(a.z); }
 > inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 > constexpr IVec3 hull(const IVec3& a, const IVec3& b) {
@@ -200,14 +204,19 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[clamp()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
+- [[core_test.cpp]] - `imports` [EXTRACTED]
+- [[cross()_1]] - `contains` [EXTRACTED]
 - [[direction()]] - `contains` [EXTRACTED]
 - [[dot()_1]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
-- [[hull()_1]] - `contains` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
+- [[face_set_data.h]] - `imports` [EXTRACTED]
+- [[hull()]] - `contains` [EXTRACTED]
 - [[inflate()]] - `contains` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
+- [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
-- [[norm()_1]] - `contains` [EXTRACTED]
+- [[norm()]] - `contains` [EXTRACTED]
 - [[operator+()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
@@ -218,4 +227,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[world_to_frame()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_60

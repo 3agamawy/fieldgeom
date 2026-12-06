@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Topology Checks"
+community: "Community 30"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Checks
+  - community/Community_30
 ---
 
 # Model
@@ -32,10 +32,13 @@ struct Model {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
 - [[Curve]] - `references` [EXTRACTED]
 - [[Edge]] - `references` [EXTRACTED]
 - [[Face]] - `references` [EXTRACTED]
+- [[FaceSetbuild()]] - `references` [EXTRACTED]
 - [[Found]] - `references` [EXTRACTED]
+- [[Loaded]] - `references` [EXTRACTED]
 - [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - `implements` [EXTRACTED]
 - [[P1.1 core additions, B-rep data model, byte sources]] - `implements` [INFERRED]
 - [[Part]] - `references` [EXTRACTED]
@@ -46,22 +49,31 @@ struct Model {
 - [[check()_1]] - `references` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
 - [[curves]] - `defines` [EXTRACTED]
+- [[edge_box()]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `references` [EXTRACTED]
-- [[edges_2]] - `defines` [EXTRACTED]
+- [[edges_1]] - `defines` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
+- [[face_box()]] - `references` [EXTRACTED]
+- [[face_cloud()]] - `references` [EXTRACTED]
 - [[faces_2]] - `defines` [EXTRACTED]
 - [[is_exact()_1]] - `references` [EXTRACTED]
+- [[loop_points()]] - `references` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[one_edge()]] - `references` [EXTRACTED]
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[planar_area()]] - `references` [EXTRACTED]
 - [[reach_of()]] - `references` [EXTRACTED]
+- [[refit_edges()]] - `references` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
+- [[solid_points()]] - `references` [EXTRACTED]
 - [[solids_2]] - `defines` [EXTRACTED]
 - [[splines]] - `defines` [EXTRACTED]
 - [[surfaces]] - `defines` [EXTRACTED]
+- [[to_boundary()]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
 - [[vertices_1]] - `defines` [EXTRACTED]
+- [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_30

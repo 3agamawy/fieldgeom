@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 90"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_90
 ---
 
 # .offer()
@@ -30,8 +30,8 @@ in [[primitive.cpp]] · [src/prim/primitive.cpp:29](vscode://file/C:/Users/3agam
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Foot]] - `references` [EXTRACTED]
+- [[Foot_1]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[Nearest]] - `method` [EXTRACTED]
+- [[Nearest_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_90

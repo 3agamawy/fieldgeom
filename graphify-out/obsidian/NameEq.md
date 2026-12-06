@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 127"
+community: "Community 0"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_0
 ---
 
 # NameEq
@@ -29,4 +29,4 @@ struct NameEq {
 - [[Parser]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_0

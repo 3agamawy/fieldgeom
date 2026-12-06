@@ -69,6 +69,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:318](vscode://file/C:/Users/3agam
 - [[describe()_1]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]
 - [[shape_of()]] - `calls` [EXTRACTED]
-- [[to_world()_2]] - `calls` [EXTRACTED]
+- [[to_world()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

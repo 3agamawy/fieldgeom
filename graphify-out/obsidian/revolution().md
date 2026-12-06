@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Part Writers"
-location: "L1273"
+location: "L1316"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1273](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1273)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1316](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1316)
 
 ```python
     def revolution(w, k):

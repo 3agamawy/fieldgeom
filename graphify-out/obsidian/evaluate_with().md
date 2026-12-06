@@ -86,7 +86,7 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
 
 ## Connections
 - [[dot-entire()]] - `calls` [EXTRACTED]
-- [[dot-eval()_1]] - `calls` [EXTRACTED]
+- [[dot-eval()_2]] - `calls` [EXTRACTED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[Detail]] - `references` [EXTRACTED]
@@ -95,7 +95,7 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
 - [[Scratch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[evaluate()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()]] - `calls` [INFERRED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
 - [[run()_3]] - `calls` [EXTRACTED]
 - [[witness()]] - `calls` [EXTRACTED]

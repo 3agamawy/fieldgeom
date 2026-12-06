@@ -18,11 +18,13 @@ tags:
 
 ## Connections
 - [[core_test.cpp]] - `imports` [EXTRACTED]
+- [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[graph.cpp]] - `imports` [EXTRACTED]
 - [[graph_test.cpp]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
+- [[kernel.cpp]] - `imports` [EXTRACTED]
 - [[model.h]] - `imports` [EXTRACTED]
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]

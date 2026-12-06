@@ -30,11 +30,11 @@ void offer_cap(Nearest& best, double r, double z_cap, std::uint32_t face, const 
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[Nearest]] - `references` [EXTRACTED]
+- [[Nearest_1]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `calls` [EXTRACTED]
 - [[cylinder_foot()]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Build Script and M0"
+community: "Brief, Phases and Plan"
 location: "L41"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Build_Script_and_M0
+  - community/Brief_Phases_and_Plan
 ---
 
 # T8: tools/build.ps1 is the entry point on Windows
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:44](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 - [[build.ps1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Build_Script_and_M0
+#graphify/rationale #graphify/EXTRACTED #community/Brief_Phases_and_Plan

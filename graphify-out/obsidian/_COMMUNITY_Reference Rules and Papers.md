@@ -1,25 +1,27 @@
 ---
 type: community
-members: 40
+members: 39
 ---
 
 # Reference Rules and Papers
 
-**Members:** 40 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[refsREADING_LIST|docs/refs/READING_LIST.md]]: 18
-- [[docsARCHITECTURE|docs/ARCHITECTURE.md]]: 6
-- [[refsMISSING|docs/refs/MISSING.md]]: 5
+- [[refsREADING_LIST|docs/refs/READING_LIST.md]]: 17
+- [[docsARCHITECTURE|docs/ARCHITECTURE.md]]: 5
 - [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]: 4
+- [[refsMISSING|docs/refs/MISSING.md]]: 4
 - [[referencesREADME|research/references/README.md]]: 3
 - [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]]: 2
 - [[README|README.md]]: 1
 - [[docsDECISIONS|docs/DECISIONS.md]]: 1
+- [[archivePROJECT_BRIEF_v2_step_first_draft|docs/archive/PROJECT_BRIEF_v2_step_first_draft.md]]: 1
+- [[specsP2|docs/specs/P2.md]]: 1
 <!-- context:end -->
 
 ## Members
@@ -36,7 +38,6 @@ Where its members come from:
 - [[Download rules open sources only, no paywall bypass, no shadow libraries]] - rationale - docs/PROJECT_BRIEF.md
 - [[Farjana, Han 2018 Persistent Identification of Topological Entities in CAD (not retrieved)]] - paper - docs/refs/READING_LIST.md
 - [[Four reference documents are still missing on 2026-12-04; none blocks a Phase 1 or Phase 2 decision]] - concept - docs/refs/MISSING.md
-- [[Hart 1996 Sphere Tracing]] - paper - docs/refs/READING_LIST.md
 - [[Ju et al. 2002 Dual Contouring of Hermite Data]] - paper - docs/refs/READING_LIST.md
 - [[Keeter 2018 Implicit kernels for solid modeling (libfive talk slides)]] - paper - docs/refs/READING_LIST.md
 - [[Kobbelt et al. 2001 Feature Sensitive Surface Extraction from Volume Data]] - paper - docs/refs/READING_LIST.md
@@ -47,14 +48,14 @@ Where its members come from:
 - [[Never copy text or figures from a paper into code or docs]] - rationale - docs/PROJECT_BRIEF.md
 - [[Not given yet a stable face name across re-imports, and names for the pieces of a split face]] - concept - docs/ARCHITECTURE.md
 - [[Not obtained yet four documents]] - concept - research/references/README.md
+- [[P2 criteria 1 to 6 (foundation) intervals enclose, kernels, lower bound, declared classes, Booleans and offsets, witness check]] - concept - docs/specs/P2.md
+- [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
 - [[Reading-list rules own words only, the sign convention of each paper, read status, phase it matters for]] - rationale - docs/refs/READING_LIST.md
 - [[Reference documents and reading rules (brief section 11)]] - concept - docs/PROJECT_BRIEF.md
 - [[Repository layout]] - concept - README.md
-- [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - concept - docs/refs/MISSING.md
 - [[Saye 2015 High-Order Quadrature for Implicitly Defined Surfaces and Volumes]] - paper - docs/refs/READING_LIST.md
 - [[Second pass (brief version 2) what was asked and what was done]] - concept - docs/refs/READING_LIST.md
 - [[Sign convention warning several papers use positive inside]] - concept - docs/refs/READING_LIST.md
-- [[Stock = base minus the union of sweeps exact inside, lower bound outside]] - concept - docs/ARCHITECTURE.md
 - [[The PDF files stay on the project's computer and git ignores them]] - rationale - research/references/README.md
 - [[Three of the four are free to read and refuse only automated clients; Dekkers is paywalled]] - concept - docs/refs/MISSING.md
 - [[U12 naming of faces that an edit splits or merges is done in M7]] - rationale - docs/DECISIONS.md
@@ -72,23 +73,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Reading List Papers]]
-- 9 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 9 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
+- 33 edges to [[_COMMUNITY_Reading List Papers]]
+- 8 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 8 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
+- 8 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
 - 3 edges to [[_COMMUNITY_Community 121]]
-- 3 edges to [[_COMMUNITY_CAM, CMM and Queries]]
-- 2 edges to [[_COMMUNITY_Format Sources and Process]]
+- 2 edges to [[_COMMUNITY_CAM, CMM and Queries]]
+- 2 edges to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Build Script and M0]]
+- 1 edge to [[_COMMUNITY_Format Sources and Process]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
 - [[M7 CAD modeling layer]] - degree 19, connects to 6 communities
 - [[Repository layout]] - degree 6, connects to 5 communities
 - [[Reference documents and reading rules (brief section 11)]] - degree 20, connects to 3 communities
-- [[Hart 1996 Sphere Tracing]] - degree 8, connects to 3 communities
+- [[Composition rules for distance classes union, intersection, difference, offset, sweep]] - degree 8, connects to 3 communities
 - [[refsREADING_LIST]] - degree 14, connects to 2 communities

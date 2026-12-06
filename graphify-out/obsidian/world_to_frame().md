@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
 community: "Community 95"
-location: "L123"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:123)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:126](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:126)
 
 ```cpp
 // The map "world to the frame's own coordinates", exactly as the frame's numbers state it:

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 95"
+community: "Community 35"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_35
 ---
 
 # IVec3
@@ -48,40 +48,71 @@ struct IVec3 {
 - [[dot-mid()]] - `method` [EXTRACTED]
 - [[dot-transposed()]] - `references` [EXTRACTED]
 - [[Detail]] - `references` [EXTRACTED]
+- [[Ends]] - `references` [EXTRACTED]
+- [[FaceSetSample]] - `references` [EXTRACTED]
 - [[Foot]] - `references` [EXTRACTED]
+- [[Foot_1]] - `references` [EXTRACTED]
 - [[IAffine]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[LeafSample]] - `references` [EXTRACTED]
+- [[Nearest]] - `references` [EXTRACTED]
+- [[PVertex]] - `references` [EXTRACTED]
+- [[Path]] - `references` [EXTRACTED]
 - [[Sample]] - `references` [EXTRACTED]
+- [[TEST()_13]] - `references` [EXTRACTED]
+- [[aim()]] - `references` [EXTRACTED]
+- [[aim_radial()]] - `references` [EXTRACTED]
 - [[box_foot()]] - `references` [EXTRACTED]
 - [[capsule_foot()]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `references` [EXTRACTED]
+- [[cross()_1]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
 - [[direction()]] - `references` [EXTRACTED]
 - [[dot()_1]] - `references` [EXTRACTED]
+- [[edge_sign()]] - `references` [EXTRACTED]
+- [[end_of()]] - `references` [EXTRACTED]
+- [[ends_of()]] - `references` [EXTRACTED]
 - [[eval()]] - `references` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
 - [[foot()]] - `references` [EXTRACTED]
-- [[hull()_1]] - `references` [EXTRACTED]
+- [[from_frame()]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
+- [[in_plane()]] - `references` [EXTRACTED]
+- [[in_ruled()]] - `references` [EXTRACTED]
+- [[in_sphere()]] - `references` [EXTRACTED]
+- [[in_torus()]] - `references` [EXTRACTED]
+- [[in_trim()]] - `references` [EXTRACTED]
 - [[inflate()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `references` [EXTRACTED]
-- [[norm()_1]] - `references` [EXTRACTED]
+- [[local()]] - `references` [EXTRACTED]
+- [[nearest_on_circle()]] - `references` [EXTRACTED]
+- [[nearest_on_ellipse()]] - `references` [EXTRACTED]
+- [[nearest_on_line()]] - `references` [EXTRACTED]
+- [[norm()]] - `references` [EXTRACTED]
+- [[normal_at()]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
+- [[offer_ends()]] - `references` [EXTRACTED]
+- [[on_path()]] - `references` [EXTRACTED]
 - [[operator+()]] - `references` [EXTRACTED]
 - [[plane_foot()]] - `references` [EXTRACTED]
+- [[point_at()_1]] - `references` [EXTRACTED]
 - [[rad()]] - `references` [EXTRACTED]
 - [[radial()]] - `references` [EXTRACTED]
 - [[range()]] - `references` [EXTRACTED]
 - [[rho_of()]] - `references` [EXTRACTED]
 - [[sphere_foot()]] - `references` [EXTRACTED]
 - [[sqr_norm()]] - `references` [EXTRACTED]
+- [[start_of()]] - `references` [EXTRACTED]
+- [[to_frame()]] - `references` [EXTRACTED]
 - [[to_own()]] - `references` [EXTRACTED]
-- [[to_world()_2]] - `references` [EXTRACTED]
+- [[to_world()]] - `references` [EXTRACTED]
 - [[torus_foot()]] - `references` [EXTRACTED]
+- [[turn()]] - `references` [EXTRACTED]
+- [[turned()_1]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
-- [[x_3]] - `defines` [EXTRACTED]
-- [[y_3]] - `defines` [EXTRACTED]
-- [[z_3]] - `defines` [EXTRACTED]
+- [[x_1]] - `defines` [EXTRACTED]
+- [[y_1]] - `defines` [EXTRACTED]
+- [[z_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_35

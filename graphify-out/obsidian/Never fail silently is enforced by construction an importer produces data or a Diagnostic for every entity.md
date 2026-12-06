@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 18"
+community: "Community 141"
 location: "L1130"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_18
+  - community/Community_141
 ---
 
 # Never fail silently is enforced by construction: an importer produces data or a Diagnostic for every entity
@@ -51,4 +51,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1130](vscode://file/C:/Users/3agamawy/fie
 - [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - `references` [INFERRED]
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_18
+#graphify/rationale #graphify/INFERRED #community/Community_141

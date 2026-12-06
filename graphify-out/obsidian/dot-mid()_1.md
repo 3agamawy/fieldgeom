@@ -26,11 +26,15 @@ tags:
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [EXTRACTED]
 - [[Interval]] - `method` [EXTRACTED]
+- [[aim()]] - `calls` [INFERRED]
 - [[capsule_foot()]] - `calls` [INFERRED]
 - [[cone_foot()]] - `calls` [INFERRED]
 - [[cylinder_foot()]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]
 - [[evaluate_with()]] - `calls` [INFERRED]
+- [[expect_foot()]] - `calls` [INFERRED]
+- [[nearest_on_ellipse()]] - `calls` [INFERRED]
+- [[roots()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_35

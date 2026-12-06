@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 23
 ---
 
 # Engine Import Jobs
 
-**Members:** 16 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -13,8 +13,8 @@ members: 16
 Where its members come from:
 
 - [[engine.h|include/fieldgeom/api/engine.h]]: 9
-- [[engine.cpp|src/api/engine.cpp]]: 5
-- names from outside the repository: 2
+- [[engine.cpp|src/api/engine.cpp]]: 8
+- names from outside the repository: 6
 <!-- context:end -->
 
 ## Members
@@ -31,9 +31,16 @@ Where its members come from:
 - [[ImportJobcancel()]] - code - src/api/engine.cpp
 - [[ImportJobfailure()]] - code - src/api/engine.cpp
 - [[ImportJobresult()]] - code - src/api/engine.cpp
+- [[ImportJobwait()]] - code - src/api/engine.cpp
+- [[atomic_2]] - concept
 - [[cancel]] - code - src/api/engine.cpp
+- [[engine.cpp]] - code - src/api/engine.cpp
+- [[exception]] - concept
 - [[impl_]] - code - include/fieldgeom/api/engine.h
-- [[string_8]] - code
+- [[mutex_2]] - concept
+- [[progress]] - code - src/api/engine.cpp
+- [[string_12]] - code
+- [[thread_2]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,18 +50,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Engine Facade]]
-- 4 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Job Progress]]
-- 2 edges to [[_COMMUNITY_Import Job Internals]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
+- 11 edges to [[_COMMUNITY_Engine Facade]]
+- 4 edges to [[_COMMUNITY_Job Progress]]
+- 4 edges to [[_COMMUNITY_Import Job Internals]]
+- 4 edges to [[_COMMUNITY_Reader and CLI Tests]]
+- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Assembly Data Model]]
 - 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
 - 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Job Context]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
+- [[engine.cpp]] - degree 24, connects to 8 communities
 - [[ImportJob]] - degree 21, connects to 5 communities
-- [[ImportJobImportJob()]] - degree 4, connects to 2 communities
-- [[ImportJobresult()]] - degree 3, connects to 2 communities
-- [[string_8]] - degree 3, connects to 2 communities
-- [[ImportJobfailure()]] - degree 3, connects to 1 community
+- [[string_12]] - degree 3, connects to 2 communities
+- [[thread_2]] - degree 3, connects to 2 communities
+- [[ImportJobImportJob()]] - degree 4, connects to 1 community

@@ -26,7 +26,7 @@ bool is_boolean(Kind k) {
 ## Connections
 - [[dot-rule()]] - `calls` [EXTRACTED]
 - [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Kind]] - `references` [EXTRACTED]
+- [[Kind_1]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 43
+members: 46
 ---
 
 # Community 35
 
-**Members:** 43 nodes
+**Members:** 46 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,13 +18,13 @@ Where its members come from:
 - [[dot-mid()]] - code - include/fieldgeom/core/ivec.h
 - [[dot-mid()_1]] - code - include/fieldgeom/core/interval.h
 - [[dot-rad()]] - code - include/fieldgeom/core/interval.h
-- [[Foot]] - code - src/prim/primitive.cpp
-- [[Nearest]] - code - src/prim/primitive.cpp
+- [[Foot_1]] - code - src/prim/primitive.cpp
+- [[IVec3]] - code - include/fieldgeom/core/ivec.h
+- [[Nearest_1]] - code - src/prim/primitive.cpp
 - [[Params_3]] - code - include/fieldgeom/prim/primitive.h
-- [[Sample_4]] - code
+- [[Sample_5]] - code
 - [[Shape_9]] - code
 - [[any_]] - code - src/prim/primitive.cpp
-- [[bounds()]] - code - src/prim/primitive.cpp
 - [[box_foot()]] - code - src/prim/primitive.cpp
 - [[capsule_foot()]] - code - src/prim/primitive.cpp
 - [[check()]] - code - src/prim/primitive.cpp
@@ -33,30 +33,33 @@ Where its members come from:
 - [[cylinder_foot()]] - code - src/prim/primitive.cpp
 - [[direction()]] - code - include/fieldgeom/core/ivec.h
 - [[eval()]] - code - src/prim/primitive.cpp
-- [[face_4]] - code - src/prim/primitive.cpp
+- [[face_7]] - code - src/prim/primitive.cpp
 - [[face_count()]] - code - src/prim/primitive.cpp
 - [[face_name()]] - code - src/prim/primitive.cpp
 - [[first_error()]] - code - src/prim/primitive.cpp
 - [[foot()]] - code - src/prim/primitive.cpp
-- [[initializer_list_1]] - code
+- [[initializer_list]] - code
 - [[initializer_list_2]] - concept
 - [[key_]] - code - src/prim/primitive.cpp
 - [[name()]] - code - src/prim/primitive.cpp
-- [[normal]] - code - src/prim/primitive.cpp
+- [[normal_2]] - code - src/prim/primitive.cpp
 - [[number()_1]] - code - src/prim/primitive.cpp
 - [[offer_cap()]] - code - src/prim/primitive.cpp
 - [[param_count()]] - code - src/prim/primitive.cpp
 - [[plane_foot()]] - code - src/prim/primitive.cpp
-- [[point_1]] - code - src/prim/primitive.cpp
+- [[point_4]] - code - src/prim/primitive.cpp
 - [[primitive.cpp]] - code - src/prim/primitive.cpp
 - [[radial()]] - code - src/prim/primitive.cpp
 - [[rho_of()]] - code - src/prim/primitive.cpp
 - [[size_error()]] - code - src/prim/primitive.cpp
 - [[sphere_foot()]] - code - src/prim/primitive.cpp
-- [[string_13]] - code
-- [[string_view_8]] - code
+- [[string_17]] - code
+- [[string_view_7]] - code
 - [[torus_foot()]] - code - src/prim/primitive.cpp
-- [[uint32_t_11]] - code
+- [[uint32_t_15]] - code
+- [[x_1]] - code - include/fieldgeom/core/ivec.h
+- [[y_1]] - code - include/fieldgeom/core/ivec.h
+- [[z_1]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,22 +69,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 95]]
-- 19 edges to [[_COMMUNITY_Community 74]]
-- 6 edges to [[_COMMUNITY_Community 27]]
+- 20 edges to [[_COMMUNITY_Community 83]]
+- 16 edges to [[_COMMUNITY_Community 90]]
+- 14 edges to [[_COMMUNITY_Community 58]]
+- 13 edges to [[_COMMUNITY_Community 74]]
+- 7 edges to [[_COMMUNITY_Community 133]]
+- 7 edges to [[_COMMUNITY_Community 60]]
+- 6 edges to [[_COMMUNITY_Community 103]]
+- 6 edges to [[_COMMUNITY_Community 119]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Community 75]]
 - 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 102]]
 - 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Core Unit Tests]]
 - 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
+- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
 
 ## Top bridge nodes
-- [[Params_3]] - degree 20, connects to 7 communities
-- [[primitive.cpp]] - degree 30, connects to 3 communities
-- [[Foot]] - degree 18, connects to 3 communities
-- [[direction()]] - degree 12, connects to 3 communities
-- [[dot-mid()]] - degree 9, connects to 3 communities
+- [[IVec3]] - degree 75, connects to 19 communities
+- [[Params_3]] - degree 20, connects to 8 communities
+- [[direction()]] - degree 16, connects to 6 communities
+- [[dot-mid()]] - degree 14, connects to 5 communities
+- [[primitive.cpp]] - degree 30, connects to 4 communities

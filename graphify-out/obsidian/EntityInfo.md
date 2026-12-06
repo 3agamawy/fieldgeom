@@ -32,7 +32,7 @@ struct EntityInfo {
 <!-- context:end -->
 
 ## Connections
-- [[dot-info()_3]] - `references` [EXTRACTED]
+- [[dot-info()_4]] - `references` [EXTRACTED]
 - [[Ent]] - `references` [EXTRACTED]
 - [[Role]] - `references` [EXTRACTED]
 - [[Schema]] - `references` [EXTRACTED]
@@ -48,7 +48,7 @@ struct EntityInfo {
 - [[string_view_14]] - `references` [EXTRACTED]
 - [[supers]] - `defines` [EXTRACTED]
 - [[uint16_t_1]] - `references` [EXTRACTED]
-- [[uint64_t_8]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[uint64_t_10]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

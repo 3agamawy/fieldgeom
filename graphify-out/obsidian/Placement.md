@@ -40,7 +40,7 @@ struct Placement {
 - [[g]] - `defines` [EXTRACTED]
 - [[identity]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[stretch]] - `defines` [EXTRACTED]
+- [[stretch_1]] - `defines` [EXTRACTED]
 - [[to_local]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

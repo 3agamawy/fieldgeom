@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Core Headers and Tests"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Headers_and_Tests
+  - community/Community_60
 ---
 
 # check.h
@@ -110,10 +110,13 @@ Opening comment:
 - [[Module brep (fgbrep) neutral B-rep data, topology validation, the face-set kernel]] - `implements` [INFERRED]
 - [[ShellCheck]] - `contains` [EXTRACTED]
 - [[SolidCheck]] - `contains` [EXTRACTED]
+- [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
+- [[kernel_test.cpp]] - `imports` [EXTRACTED]
 - [[model.h]] - `imports` [EXTRACTED]
 - [[reader.cpp]] - `imports` [EXTRACTED]
 - [[reader_topology.cpp]] - `imports` [EXTRACTED]
@@ -121,6 +124,6 @@ Opening comment:
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[tessellate.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_36]] - `imports` [EXTRACTED]
+- [[vector_42]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_60

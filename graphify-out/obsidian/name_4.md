@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Benchmark Harness API"
-location: "L21"
+community: "Community 123"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Benchmark_Harness_API
+  - community/Community_123
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:21)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:95)
 
 ```cpp
-  std::string name;
+  std::string name;  // without directories
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Metric]] - `defines` [EXTRACTED]
+- [[FileInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API
+#graphify/code #graphify/EXTRACTED #community/Community_123

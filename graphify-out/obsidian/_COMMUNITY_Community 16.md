@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 60
 ---
 
 # Community 16
 
-**Members:** 31 nodes
+**Members:** 60 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,37 +14,66 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-account()]] - code - src/step/reader_impl.h
-- [[dot-classify()_1]] - code - src/step/schema.h
-- [[dot-for_each_ref()]] - code - src/step/reader_impl.h
-- [[dot-info()_2]] - code - src/step/reader.cpp
-- [[dot-read_header()]] - code - src/step/reader_impl.h
-- [[dot-records_of()]] - code - include/fieldgeom/step/part21.h
-- [[dot-role()]] - code - src/step/reader_impl.h
-- [[dot-run()_1]] - code - src/step/reader_impl.h
-- [[dot-target()_1]] - code - include/fieldgeom/step/part21.h
-- [[dot-type_text()]] - code - src/step/reader_impl.h
-- [[Deferred]] - code - src/step/schema.h
-- [[Ignored_1]] - code - src/step/schema.h
-- [[Known]] - code - src/step/schema.h
-- [[Readerdiag()]] - code - src/step/reader.cpp
-- [[Readerenum_text()]] - code - src/step/reader.cpp
-- [[Readeris_view()]] - code - src/step/reader.cpp
-- [[Readerlabel()]] - code - src/step/reader.cpp
-- [[Readerrole()]] - code - src/step/reader.cpp
-- [[Readersrc()]] - code - src/step/reader.cpp
-- [[Readertarget()]] - code - src/step/reader.cpp
-- [[Readertext()]] - code - src/step/reader.cpp
-- [[Readertype_text()]] - code - src/step/reader.cpp
-- [[Role]] - code - src/step/schema.h
-- [[Unknown_1]] - code - src/step/schema.h
-- [[Unsupported_1]] - code - src/step/schema.h
-- [[attrs()]] - code - src/step/reader.cpp
-- [[int64_t_2]] - code
-- [[read()]] - code - src/step/reader.cpp
-- [[reader.cpp]] - code - src/step/reader.cpp
-- [[string_7]] - code
-- [[string_view_4]] - code
+- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
+- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
+- [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
+- [[AnOpenShellIsNeverCertified]] - code
+- [[DistanceSignAndFaceAgreeWithTheReferences]] - code
+- [[EveryTestModelIsPreparedInFull]] - code
+- [[FaceCloud]] - code - tests/brep_support.h
+- [[FacePoint]] - code - tests/brep_support.h
+- [[FaceSet_5]] - code
+- [[InTrimAgreesWithTheSlowTest]] - code
+- [[Loaded]] - code - tests/face_set_test.cpp
+- [[NearestFace]] - code - tests/brep_support.h
+- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
+- [[SpecialPositionsKeepEveryPromise]] - code
+- [[Surface_4]] - code
+- [[TEST()_7]] - code - tests/face_set_test.cpp
+- [[TheFoldOfTheWedgeFallsBackToRays]] - code
+- [[TheHierarchyChangesNothing]] - code
+- [[Twin]] - code - tests/brep_support.h
+- [[at()_2]] - code - tests/face_set_test.cpp
+- [[box_5]] - code - tests/face_set_test.cpp
+- [[chart()]] - code - tests/brep_support.h
+- [[cloud_1]] - code - tests/face_set_test.cpp
+- [[cover_2]] - code - tests/brep_support.h
+- [[diagnostics_1]] - code - tests/face_set_test.cpp
+- [[distance_4]] - code - tests/brep_support.h
+- [[face_5]] - code - tests/brep_support.h
+- [[face_6]] - code - tests/brep_support.h
+- [[face_cloud()]] - code - tests/brep_support.h
+- [[file]] - code - tests/face_set_test.cpp
+- [[full_tier()]] - code - tests/brep_support.h
+- [[g_2]] - code - tests/brep_support.h
+- [[half_width()]] - code - tests/face_set_test.cpp
+- [[import_step()]] - code - tests/brep_support.h
+- [[loaded()]] - code - tests/face_set_test.cpp
+- [[loop_points()]] - code - tests/brep_support.h
+- [[magnitude()]] - code - tests/face_set_test.cpp
+- [[model_1]] - code - tests/face_set_test.cpp
+- [[mt19937_64_2]] - code
+- [[nearest_face()]] - code - tests/brep_support.h
+- [[normal_1]] - code - tests/brep_support.h
+- [[on_edge]] - code - tests/brep_support.h
+- [[on_twin_surface()]] - code - tests/brep_support.h
+- [[other]] - code - tests/brep_support.h
+- [[point_2]] - code - tests/brep_support.h
+- [[points_2]] - code - tests/brep_support.h
+- [[program_1]] - code - tests/face_set_test.cpp
+- [[refit_edges()]] - code - tests/face_set_test.cpp
+- [[result_1]] - code - tests/face_set_test.cpp
+- [[root_1]] - code - tests/brep_support.h
+- [[set]] - code - tests/face_set_test.cpp
+- [[shared_ptr_3]] - code
+- [[solid_points()]] - code - tests/brep_support.h
+- [[string_11]] - code
+- [[surface_point()]] - code - tests/brep_support.h
+- [[tolerance]] - code - tests/face_set_test.cpp
+- [[twin_1]] - code - tests/face_set_test.cpp
+- [[uint32_t_10]] - code
+- [[vector_13]] - code
+- [[winding()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,29 +83,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Exchange-File Records]]
-- 19 edges to [[_COMMUNITY_Geometry Reader]]
-- 18 edges to [[_COMMUNITY_Reader Core]]
-- 17 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 4 edges to [[_COMMUNITY_Importer Interface]]
-- 3 edges to [[_COMMUNITY_Topology Reader]]
-- 2 edges to [[_COMMUNITY_Job Context]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Reader and CLI Tests]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Assembly Data Model]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Step 1 Commands and Report]]
+- 21 edges to [[_COMMUNITY_Community 60]]
+- 8 edges to [[_COMMUNITY_Community 99]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 144]]
+- 4 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Assembly Data Model]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[reader.cpp]] - degree 38, connects to 11 communities
-- [[dot-role()]] - degree 10, connects to 4 communities
-- [[dot-for_each_ref()]] - degree 9, connects to 4 communities
-- [[Readerdiag()]] - degree 8, connects to 4 communities
-- [[read()]] - degree 6, connects to 4 communities
+- [[TEST()_7]] - degree 35, connects to 9 communities
+- [[Loaded]] - degree 23, connects to 6 communities
+- [[solid_points()]] - degree 10, connects to 6 communities
+- [[loop_points()]] - degree 9, connects to 4 communities
+- [[winding()]] - degree 8, connects to 4 communities

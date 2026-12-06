@@ -29,7 +29,7 @@ struct Vertex {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[point]] - `defines` [EXTRACTED]
+- [[point_3]] - `defines` [EXTRACTED]
 - [[source_9]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

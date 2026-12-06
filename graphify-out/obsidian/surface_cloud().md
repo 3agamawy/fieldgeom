@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 102"
+community: "Community 111"
 location: "L152"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_102
+  - community/Community_111
 ---
 
 # surface_cloud()
@@ -69,12 +69,12 @@ inline SurfaceCloud surface_cloud(const Graph& g, NodeId root, int n, double pla
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[SurfaceCloud]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
+- [[TEST()_4]] - `calls` [INFERRED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
-- [[cross()_1]] - `calls` [INFERRED]
+- [[cross()_2]] - `calls` [INFERRED]
 - [[dot()_1]] - `calls` [INFERRED]
 - [[has_kind()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()]] - `calls` [INFERRED]
 - [[patches()]] - `calls` [INFERRED]
 - [[placed_primitives()]] - `calls` [EXTRACTED]
 - [[plain_field()]] - `calls` [EXTRACTED]
@@ -82,6 +82,6 @@ inline SurfaceCloud surface_cloud(const Graph& g, NodeId root, int n, double pla
 - [[rect()]] - `calls` [INFERRED]
 - [[rotate()]] - `calls` [INFERRED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
-- [[to_world()_2]] - `calls` [INFERRED]
+- [[to_world()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_102
+#graphify/code #graphify/INFERRED #community/Community_111

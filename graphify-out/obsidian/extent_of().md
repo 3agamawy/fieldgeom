@@ -61,6 +61,6 @@ Extent extent_of(const Reach& r, const Transform& placement) {
 - [[grow()]] - `calls` [EXTRACTED]
 - [[reach_of()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[to_world()]] - `calls` [INFERRED]
+- [[to_world()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

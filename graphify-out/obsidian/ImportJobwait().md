@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Job Progress"
+community: "Engine Import Jobs"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Job_Progress
+  - community/Engine_Import_Jobs
 ---
 
 # ImportJob::wait()
@@ -30,4 +30,4 @@ JobState ImportJob::wait() {
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[progress]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Job_Progress
+#graphify/code #graphify/EXTRACTED #community/Engine_Import_Jobs

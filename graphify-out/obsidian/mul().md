@@ -35,6 +35,7 @@ def mul(a, s):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[make_frame()]] - `calls` [EXTRACTED]
 - [[point_line_distance()]] - `calls` [EXTRACTED]
+- [[sphere_cap_solid()]] - `calls` [EXTRACTED]
 - [[sphere_solid()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[torus_solid()]] - `calls` [EXTRACTED]

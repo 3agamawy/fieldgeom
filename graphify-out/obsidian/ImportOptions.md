@@ -26,12 +26,12 @@ struct ImportOptions {
 ## Connections
 - [[dot-import()_3]] - `references` [EXTRACTED]
 - [[dot-import()_2]] - `references` [EXTRACTED]
-- [[dot-run()_2]] - `references` [EXTRACTED]
+- [[dot-run()_3]] - `references` [EXTRACTED]
 - [[Engineimport()]] - `references` [EXTRACTED]
 - [[Engineimport_file()]] - `references` [EXTRACTED]
 - [[R9 the reader stops after a fixed amount of work per file and says so]] - `rationale_for` [INFERRED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[max_bytes]] - `defines` [EXTRACTED]
-- [[uint64_t_3]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Engine_Facade

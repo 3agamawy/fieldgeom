@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 45"
-location: "L65"
+community: "Exchange-File Records"
+location: "L603"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Exchange-File_Records
 ---
 
 # .info()
@@ -14,17 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Schema::info` · in [[schema.h]] · [src/step/schema.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:65)
+in [[reader.cpp]] · [src/step/reader.cpp:603](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:603)
 
 ```cpp
-  const EntityInfo& info(Ent e) const { return entities_[static_cast<std::size_t>(e)]; }
+  io::ImporterInfo info() const override { return {"STEP", {"stp", "step", "p21"}, "1"}; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-attr_name()]] - `calls` [EXTRACTED]
-- [[dot-is_a()]] - `calls` [EXTRACTED]
-- [[EntityInfo]] - `references` [EXTRACTED]
-- [[Schema]] - `method` [EXTRACTED]
+- [[ImporterInfo]] - `references` [EXTRACTED]
+- [[ReaderReader()]] - `calls` [EXTRACTED]
+- [[Readerlabel()]] - `calls` [EXTRACTED]
+- [[Readersrc()]] - `calls` [EXTRACTED]
+- [[StepImporter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

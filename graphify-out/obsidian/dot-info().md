@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Importer Interface"
-location: "L143"
+community: "Community 56"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Interface
+  - community/Community_56
 ---
 
 # .info()
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::Importer::info` · in [[importer.h]] · [include/fieldgeom/io/importer.h:143](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:143)
+`fg::brep::FaceSet::info` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:78)
 
 ```cpp
-  virtual ImporterInfo info() const = 0;
+  const FaceSetInfo& info() const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Importer]] - `method` [EXTRACTED]
+- [[FaceSet_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Interface
+#graphify/code #graphify/EXTRACTED #community/Community_56

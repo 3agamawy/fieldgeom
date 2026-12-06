@@ -24,9 +24,11 @@ tags:
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `imports` [EXTRACTED]
-- [[norm()]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [EXTRACTED]
+- [[sphere_cap_solid()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
+- [[wedge_solid()]] - `calls` [EXTRACTED]
 - [[write_assembly()_1]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Assembly Data Model"
+community: "Community 123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Data_Model
+  - community/Community_123
 ---
 
 # uint32_t
@@ -22,4 +22,4 @@ tags:
 - [[Occurrence]] - `references` [EXTRACTED]
 - [[Placed]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model
+#graphify/code #graphify/EXTRACTED #community/Community_123

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 27"
+community: "B-rep Topology Types"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/B-rep_Topology_Types
 ---
 
 # vector
@@ -17,9 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-Lowering()]] - `references` [EXTRACTED]
-- [[dot-instance_of()]] - `references` [EXTRACTED]
-- [[Context_1]] - `references` [EXTRACTED]
-- [[Lowering]] - `references` [EXTRACTED]
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[Face]] - `references` [EXTRACTED]
+- [[Loop]] - `references` [EXTRACTED]
+- [[Model]] - `references` [EXTRACTED]
+- [[Shell]] - `references` [EXTRACTED]
+- [[Solid]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

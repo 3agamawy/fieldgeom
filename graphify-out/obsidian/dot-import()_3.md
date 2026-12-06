@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Importer Interface"
+community: "Exchange-File Records"
 location: "L617"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Interface
+  - community/Exchange-File_Records
 ---
 
 # .import()
@@ -49,4 +49,4 @@ in [[reader.cpp]] · [src/step/reader.cpp:617](vscode://file/C:/Users/3agamawy/f
 - [[StepImporter]] - `method` [EXTRACTED]
 - [[read()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Interface
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

@@ -77,9 +77,9 @@ struct Ring {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curve_5]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
 - [[text_2]] - `defines` [EXTRACTED]
-- [[uint64_t_9]] - `references` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
 - [[vertex_2]] - `defines` [EXTRACTED]
 - [[was]] - `defines` [EXTRACTED]
 

@@ -42,7 +42,7 @@ Foot box_foot(const Params& k, const IVec3& p) {
 <!-- context:end -->
 
 ## Connections
-- [[Foot]] - `references` [EXTRACTED]
+- [[Foot_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Params_3]] - `references` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]

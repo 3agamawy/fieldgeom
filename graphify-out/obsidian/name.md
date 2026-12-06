@@ -1,8 +1,8 @@
 ---
-source_file: "src/graph/graph.cpp"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 101"
-location: "L13"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.cpp]] · [src/graph/graph.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:13)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:90)
 
 ```cpp
-  std::string_view name;
+  std::string name;  // optional, for people
 ```
 <!-- context:end -->
 
 ## Connections
-- [[KindInfo]] - `defines` [EXTRACTED]
+- [[Node]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

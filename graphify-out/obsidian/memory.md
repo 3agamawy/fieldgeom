@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 120"
+community: "Community 60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_60
 ---
 
 # memory
@@ -20,7 +20,9 @@ tags:
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
+- [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_120
+#graphify/concept #graphify/EXTRACTED #community/Community_60

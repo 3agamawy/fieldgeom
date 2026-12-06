@@ -22,11 +22,11 @@ std::string_view kind_name(Kind k) { return info(k).name; }
 <!-- context:end -->
 
 ## Connections
-- [[Kind]] - `references` [EXTRACTED]
+- [[Kind_1]] - `references` [EXTRACTED]
 - [[describe()]] - `calls` [EXTRACTED]
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `calls` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[string_view_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

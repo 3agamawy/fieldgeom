@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 120"
+community: "Reader and CLI Tests"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Reader_and_CLI_Tests
 ---
 
 # cctype
@@ -21,4 +21,4 @@ tags:
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_120
+#graphify/concept #graphify/EXTRACTED #community/Reader_and_CLI_Tests

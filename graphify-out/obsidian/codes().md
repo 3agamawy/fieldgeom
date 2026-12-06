@@ -33,9 +33,9 @@ std::vector<std::string> codes(const Graph& g, NodeId root) {
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[string_3]] - `references` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

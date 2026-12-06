@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bench_harness_test.cpp"
 type: "code"
-community: "Benchmark Build and Tests"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Benchmark_Build_and_Tests
+  - community/Community_60
 ---
 
 # bench_harness_test.cpp
@@ -120,12 +120,12 @@ Opening comment:
 
 ## Connections
 - [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - `implements` [INFERRED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_11]] - `contains` [EXTRACTED]
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[harness.h]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_36]] - `imports` [EXTRACTED]
-- [[vector_36]] - `imports` [EXTRACTED]
+- [[string_39]] - `imports` [EXTRACTED]
+- [[vector_42]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Benchmark_Build_and_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_60

@@ -28,13 +28,13 @@ struct KindInfo {
 <!-- context:end -->
 
 ## Connections
-- [[args]] - `defines` [EXTRACTED]
+- [[args_1]] - `defines` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `references` [EXTRACTED]
 - [[max_inputs]] - `defines` [EXTRACTED]
 - [[min_inputs]] - `defines` [EXTRACTED]
-- [[name]] - `defines` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[name_1]] - `defines` [EXTRACTED]
+- [[string_view_1]] - `references` [EXTRACTED]
 - [[supported]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

@@ -19,10 +19,10 @@ Where its members come from:
 ## Members
 - [[Totals]] - code - src/io/report.cpp
 - [[closed_solids]] - code - src/io/report.cpp
-- [[edges_3]] - code - src/io/report.cpp
+- [[edges_4]] - code - src/io/report.cpp
 - [[edges_by_kind_1]] - code - src/io/report.cpp
 - [[edges_not_measured_2]] - code - src/io/report.cpp
-- [[faces_3]] - code - src/io/report.cpp
+- [[faces_5]] - code - src/io/report.cpp
 - [[faces_beyond_edges_2]] - code - src/io/report.cpp
 - [[faces_by_kind_1]] - code - src/io/report.cpp
 - [[faces_not_exact]] - code - src/io/report.cpp
@@ -30,9 +30,9 @@ Where its members come from:
 - [[open_shells]] - code - src/io/report.cpp
 - [[shells_3]] - code - src/io/report.cpp
 - [[solids_3]] - code - src/io/report.cpp
-- [[uint64_t_14]] - code
+- [[uint64_t_15]] - code
 - [[unmeasured_1]] - code - src/io/report.cpp
-- [[vertices_2]] - code - src/io/report.cpp
+- [[vertices_3]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,4 +46,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Totals]] - degree 18, connects to 1 community
-- [[uint64_t_14]] - degree 2, connects to 1 community
+- [[uint64_t_15]] - degree 2, connects to 1 community

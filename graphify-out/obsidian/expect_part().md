@@ -110,7 +110,7 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
 - [[expect_vec()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `calls` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Checks

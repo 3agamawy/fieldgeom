@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture STEP Writer"
-location: "L656"
+community: "Fixture Part Writers"
+location: "L695"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_STEP_Writer
+  - community/Fixture_Part_Writers
 ---
 
 # .__init__()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:656](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:656)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:695](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:695)
 
 ```python
     def __init__(self, title, ap='AP214'):
@@ -40,4 +40,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:656](vscode://file/C:
 - [[dot-add()_4]] - `calls` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_STEP_Writer
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

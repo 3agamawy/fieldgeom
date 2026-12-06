@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 14
 ---
 
 # Community 126
 
-**Members:** 7 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CodeCount]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnosticsby_code()]] - code - src/core/diagnostic.cpp
-- [[code_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[kept]] - code - include/fieldgeom/core/diagnostic.h
-- [[string_5]] - code
-- [[total]] - code - include/fieldgeom/core/diagnostic.h
-- [[vector_8]] - code
+- [[dot-Reference()]] - code - src/eval/reference.cpp
+- [[dot-eval()_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-eval()_2]] - code - src/eval/reference.cpp
+- [[dot-range()]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
+- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
+- [[Reference]] - code - src/eval/reference.cpp
+- [[Sample_4]] - code
+- [[make_reference_evaluator()]] - code - src/eval/reference.cpp
+- [[program_]] - code - src/eval/reference.cpp
+- [[shared_ptr_1]] - code
+- [[span]] - code
+- [[threads_]] - code - src/eval/reference.cpp
+- [[unique_ptr]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[Diagnosticsby_code()]] - degree 4, connects to 2 communities
-- [[string_5]] - degree 3, connects to 2 communities
-- [[CodeCount]] - degree 7, connects to 1 community
+- [[Reference]] - degree 9, connects to 3 communities
+- [[dot-eval()_2]] - degree 6, connects to 3 communities
+- [[make_reference_evaluator()]] - degree 5, connects to 2 communities
+- [[Evaluator]] - degree 6, connects to 1 community
+- [[dot-Reference()]] - degree 3, connects to 1 community

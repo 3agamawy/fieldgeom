@@ -436,8 +436,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Foot]] - `contains` [EXTRACTED]
-- [[Nearest]] - `contains` [EXTRACTED]
+- [[Foot_1]] - `contains` [EXTRACTED]
+- [[Nearest_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[bounds()]] - `contains` [EXTRACTED]
 - [[box_foot()]] - `contains` [EXTRACTED]

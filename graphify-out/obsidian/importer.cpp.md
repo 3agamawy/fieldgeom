@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/importer.cpp"
 type: "code"
-community: "Model Extent"
+community: "Assembly Data Model"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Extent
+  - community/Assembly_Data_Model
 ---
 
 # importer.cpp
@@ -99,4 +99,4 @@ Recent commits:
 - [[to_string()_1]] - `contains` [EXTRACTED]
 - [[visit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Extent
+#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Topology Reader"
+community: "Geometry Reader"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Reader
+  - community/Geometry_Reader
 ---
 
 # Solid
@@ -19,4 +19,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[Readershell()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Reader
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

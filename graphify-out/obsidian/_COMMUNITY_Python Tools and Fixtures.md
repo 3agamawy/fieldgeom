@@ -26,7 +26,7 @@ Where its members come from:
 - [[NumbersAreShortAndReadBackExactly]] - code
 - [[Report]] - code
 - [[StringsAreEscaped]] - code
-- [[TEST()_12]] - code - tests/report_test.cpp
+- [[TEST()_15]] - code - tests/report_test.cpp
 - [[TEST_P()_1]] - code - tests/report_test.cpp
 - [[TextThatIsNotUtf8IsReplaced]] - code
 - [[TheLayoutIsFixed]] - code
@@ -35,15 +35,15 @@ Where its members come from:
 - [[max_2]] - code - tests/report_test.cpp
 - [[min_2]] - code - tests/report_test.cpp
 - [[model_names()]] - code - tests/report_test.cpp
-- [[path_5]] - code
+- [[path_6]] - code
 - [[placed_3]] - code - tests/report_test.cpp
 - [[read_file()_3]] - code - tests/report_test.cpp
 - [[read_model()]] - code - tests/report_test.cpp
-- [[string_30]] - code
-- [[uint32_t_18]] - code
+- [[string_33]] - code
+- [[uint32_t_24]] - code
 - [[uint64_t_19]] - code
 - [[update_wanted()]] - code - tests/report_test.cpp
-- [[vector_31]] - code
+- [[vector_36]] - code
 - [[walk()]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -55,9 +55,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Reader and CLI Tests]]
-- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 2 edges to [[_COMMUNITY_Assembly Data Model]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Inspect Report Contract]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Assembly Reader]]
@@ -65,6 +65,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[walk()]] - degree 8, connects to 3 communities
 - [[TEST_P()_1]] - degree 7, connects to 3 communities
-- [[TEST()_12]] - degree 16, connects to 2 communities
+- [[TEST()_15]] - degree 16, connects to 2 communities
 - [[Box_1]] - degree 7, connects to 2 communities
 - [[read_model()]] - degree 6, connects to 2 communities

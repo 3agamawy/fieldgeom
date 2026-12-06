@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
 community: "Community 95"
-location: "L108"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::IAffine::linear` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:108)
+`fg::IAffine::linear` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:111)
 
 ```cpp
   IVec3 linear(const IVec3& v) const {

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Geometry Checks"
+community: "Community 52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Community_52
 ---
 
 # uint32_t
@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[XDiag]] - `references` [EXTRACTED]
-- [[XShell]] - `references` [EXTRACTED]
-- [[by_entity()]] - `references` [EXTRACTED]
+- [[FaceSetInfo]] - `references` [EXTRACTED]
+- [[FaceSetSample]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -26,7 +26,7 @@ struct XCoEdge {
 
 ## Connections
 - [[XLoop]] - `references` [EXTRACTED]
-- [[edge_3]] - `defines` [EXTRACTED]
+- [[edge_4]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[reversed_1]] - `defines` [EXTRACTED]
 - [[uint64_t_20]] - `references` [EXTRACTED]

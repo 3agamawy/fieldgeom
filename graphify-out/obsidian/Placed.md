@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Assembly Data Model"
+community: "Community 123"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Data_Model
+  - community/Community_123
 ---
 
 # Placed
@@ -32,9 +32,9 @@ struct Placed {
 - [[Transform_1]] - `references` [EXTRACTED]
 - [[component_2]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[path_1]] - `defines` [EXTRACTED]
+- [[path_2]] - `defines` [EXTRACTED]
 - [[to_root]] - `defines` [EXTRACTED]
 - [[uint32_t_5]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model
+#graphify/code #graphify/EXTRACTED #community/Community_123

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 16"
+community: "Community 45"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_45
 ---
 
 # Known
@@ -24,4 +24,4 @@ in [[schema.h]] · [src/step/schema.h:35](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Role]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_45

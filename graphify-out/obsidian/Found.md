@@ -30,9 +30,9 @@ struct Found {
 - [[Edge]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[curve_3]] - `defines` [EXTRACTED]
-- [[edge_2]] - `defines` [EXTRACTED]
+- [[edge_3]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
-- [[model_1]] - `defines` [EXTRACTED]
+- [[model_2]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

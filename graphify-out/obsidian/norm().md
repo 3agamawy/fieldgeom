@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Fixture Generator Geometry"
-location: "L54"
+community: "Community 119"
+location: "L69"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - graphify/INFERRED
+  - community/Community_119
 ---
 
 # norm()
@@ -14,24 +14,41 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:54](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:54)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:69)
 
-```python
-def norm(a):
-    return math.sqrt(dot(a, a))
+```cpp
+inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[check_solid()]] - `calls` [EXTRACTED]
-- [[dot()]] - `calls` [EXTRACTED]
-- [[emit_solid()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()]] - `calls` [EXTRACTED]
-- [[math]] - `calls` [EXTRACTED]
-- [[point_line_distance()]] - `calls` [EXTRACTED]
-- [[surf_project()]] - `calls` [EXTRACTED]
-- [[tw()]] - `calls` [EXTRACTED]
-- [[unit()]] - `calls` [EXTRACTED]
+- [[dot-run()_2]] - `calls` [INFERRED]
+- [[FaceSetbuild()]] - `calls` [INFERRED]
+- [[FaceSeteval()]] - `calls` [INFERRED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_2]] - `calls` [INFERRED]
+- [[brute_nearest()]] - `calls` [INFERRED]
+- [[changes_sign_near()]] - `calls` [INFERRED]
+- [[direction()]] - `calls` [EXTRACTED]
+- [[ends_of()]] - `calls` [INFERRED]
+- [[evaluate_with()]] - `calls` [INFERRED]
+- [[expect_foot()]] - `calls` [INFERRED]
+- [[expect_nearest()]] - `calls` [INFERRED]
+- [[face_cloud()]] - `calls` [INFERRED]
+- [[foot()_1]] - `calls` [INFERRED]
+- [[implicit()]] - `calls` [INFERRED]
+- [[ivec.h]] - `contains` [EXTRACTED]
+- [[nearest_on_circle()]] - `calls` [INFERRED]
+- [[nearest_on_ellipse()]] - `calls` [INFERRED]
+- [[prepare_sphere()]] - `calls` [INFERRED]
+- [[random_direction()]] - `calls` [INFERRED]
+- [[sqr_norm()]] - `calls` [EXTRACTED]
+- [[sqrt()]] - `calls` [INFERRED]
+- [[surface_cloud()]] - `calls` [INFERRED]
+- [[to_boundary()]] - `calls` [INFERRED]
+- [[to_world()]] - `calls` [INFERRED]
+- [[travel()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/INFERRED #community/Community_119

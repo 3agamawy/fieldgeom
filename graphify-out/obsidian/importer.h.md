@@ -205,6 +205,7 @@ Opening comment:
 - [[Probe]] - `contains` [EXTRACTED]
 - [[Treatment]] - `contains` [EXTRACTED]
 - [[Units]] - `contains` [EXTRACTED]
+- [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check.h]] - `imports` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -221,10 +222,10 @@ Opening comment:
 - [[report.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_36]] - `imports` [EXTRACTED]
+- [[string_39]] - `imports` [EXTRACTED]
 - [[string_view_21]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_36]] - `imports` [EXTRACTED]
+- [[vector_42]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

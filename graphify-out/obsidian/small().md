@@ -28,6 +28,6 @@ std::string small(double v) {
 ## Connections
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

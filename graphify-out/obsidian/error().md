@@ -37,7 +37,7 @@ Diagnostic error(const Node& n, std::string_view code, std::string message, std:
 - [[check_node()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `calls` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
+- [[string_view_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

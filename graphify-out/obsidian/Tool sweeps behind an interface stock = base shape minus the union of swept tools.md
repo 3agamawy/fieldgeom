@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Community 51"
 location: "L36"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_51
 ---
 
 # Tool sweeps behind an interface: stock = base shape minus the union of swept tools
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:36](vscode://file/C:/Users/3agamawy/fiel
 - [[Sweeps (section 8, Phase 2) ToolProfile, Motion and SweepMethod behind an interface]] - `references` [INFERRED]
 - [[Technical requirements (brief section 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/EXTRACTED #community/Community_51

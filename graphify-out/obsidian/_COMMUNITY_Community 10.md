@@ -1,11 +1,11 @@
 ---
 type: community
-members: 43
+members: 52
 ---
 
 # Community 10
 
-**Members:** 43 nodes
+**Members:** 52 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,42 +21,51 @@ Where its members come from:
 - [[A5 an independent check against Open CASCADE, in tests only Recommendation yes]] - concept - docs/OPEN_QUESTIONS.md
 - [[An honest limit generated files prove agreement with my reading of the format, not with real CAD systems]] - rationale - docs/specs/P1.md
 - [[An independent check against Open CASCADE in tests only discussed and deferred]] - concept - docs/COST_PLAN.md
+- [[Around it the facade grows to import, compile, evaluate; Python bindings; fg probe]] - concept - docs/specs/P2.md
+- [[Ask the user for three real files prismatic, with fillets and chamfers, with freeform surfaces]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
 - [[Assemblies a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only]] - concept - docs/ARCHITECTURE.md
+- [[B2 Node.js with npm install, before P4]] - concept - docs/OPEN_QUESTIONS.md
 - [[B4 pass criteria for P3 to P6 go on without waiting while they stay within the test plan]] - concept - docs/OPEN_QUESTIONS.md
+- [[Building on Windows with toolsbuild.ps1]] - concept - README.md
 - [[C3 the NanoVDB licence is Apache 2.0; nothing is built on it]] - concept - docs/OPEN_QUESTIONS.md
 - [[C5 matching faces between two exports of the same part]] - concept - docs/OPEN_QUESTIONS.md
+- [[Closed-form foot points on plane, sphere, cylinder, cone and torus]] - concept - docs/ARCHITECTURE.md
+- [[Closest point on an edge curve line and circle in closed form, ellipse by an interval-isolated quartic]] - concept - docs/ARCHITECTURE.md
 - [[Cost habits short specs and reports, short build output, warn before an overrun]] - rationale - docs/COST_PLAN.md
+- [[Current state step 1 is done, stopped at GATE S1]] - concept - docs/TASKS.md
 - [[Decisions inside the P2 spec that the user may change sign method, B-spline edge curves, inside-out shells, contacts]] - concept - docs/specs/P2.md
 - [[Deliberately left open (section 16)]] - concept - docs/ARCHITECTURE.md
+- [[Distance to one trimmed face the interior term (foot points) and the boundary term (edges)]] - concept - docs/ARCHITECTURE.md
 - [[Entity groups and their treatment read, recognized for P5, unsupported, ignored by design]] - concept - docs/specs/P1.md
 - [[Estimated total of the four steps 14.5 to 26 hours, about $377 to $676 (estimates, not measurements)]] - concept - docs/COST_PLAN.md
 - [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - rationale - docs/ARCHITECTURE.md
-- [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - concept - docs/ARCHITECTURE.md
 - [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - concept - docs/COST_PLAN.md
 - [[Hook P6 the census of real files and the data to match faces between two exports]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Local edits of imported geometry are not available]] - concept - docs/PRODUCT_ROADMAP.md
 - [[MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves)]] - concept - docs/ARCHITECTURE.md
 - [[N12 a face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume]] - rationale - docs/DECISIONS.md
 - [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - rationale - docs/PROJECT_BRIEF.md
-- [[One interface for every leaf leaf_eval and leaf_range]] - rationale - docs/ARCHITECTURE.md
+- [[Node.js and npm are not installed; needed for P4]] - concept - docs/ENVIRONMENT.md
 - [[Outline of the checks for P3 to P6 (not criteria yet)]] - concept - docs/specs/TEST_PLAN.md
 - [[P2 criterion 18 assemblies, with contacts reported as bound-only]] - concept - docs/specs/P2.md
-- [[P2 test models the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts]] - concept - docs/specs/P2.md
 - [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - concept - docs/PROJECT_BRIEF.md
 - [[P6 hardening on real files]] - concept - docs/PROJECT_BRIEF.md
-- [[Process P4 sample CAD files from outside our generator stay in samples, which git ignores]] - rationale - docs/DECISIONS.md
-- [[Rule 6 generated STEP files are committed; files from elsewhere stay in samples and their tests are skipped when absent]] - rationale - docs/specs/TEST_PLAN.md
+- [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - concept - README.md
+- [[README]] - document - README.md
+- [[Status early development; P1 and fg are done; the engine does not produce a field yet]] - concept - README.md
+- [[Step 1 finish P1, with the edge view (fg inspect and fg view)]] - concept - docs/COST_PLAN.md
 - [[Step 2 P2 slimmed, with slices (fg probe)]] - concept - docs/COST_PLAN.md
-- [[T10 test STEP files are generated by our own Python script and committed under testsdatastep]] - rationale - docs/DECISIONS.md
-- [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - concept - docs/specs/P1.md
 - [[The cost plan decides the order of work where it conflicts with the brief]] - rationale - docs/COST_PLAN.md
+- [[The face-set leaf is built in ten steps, each with its tests first]] - concept - docs/specs/P2.md
 - [[Ties are broken by the lower leaf index, and inside a face set by the lower face index]] - rationale - docs/ARCHITECTURE.md
-- [[Transforms are folded into leaves, so evaluation never walks a transform stack]] - concept - docs/ARCHITECTURE.md
+- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - concept - README.md
 - [[U16 the user's own STEP files are private and secret and stay on this computer only]] - rationale - docs/DECISIONS.md
 - [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - rationale - docs/DECISIONS.md
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - concept - docs/TASKS.md
 - [[docsCOST_PLAN]] - document - docs/COST_PLAN.md
 - [[docsOPEN_QUESTIONS]] - document - docs/OPEN_QUESTIONS.md
 - [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - concept - docs/COST_PLAN.md
+- [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - concept - README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,30 +75,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
-- 12 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 9 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
-- 7 edges to [[_COMMUNITY_Step 1 Commands and Report]]
-- 7 edges to [[_COMMUNITY_Format Sources and Process]]
+- 20 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 19 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
+- 12 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
+- 9 edges to [[_COMMUNITY_Reading List Papers]]
+- 6 edges to [[_COMMUNITY_Reference Rules and Papers]]
 - 6 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 5 edges to [[_COMMUNITY_Reference Rules and Papers]]
-- 5 edges to [[_COMMUNITY_Reading List Papers]]
-- 4 edges to [[_COMMUNITY_Community 124]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Step 1 Commands and Report]]
+- 4 edges to [[_COMMUNITY_Explainer Pages]]
+- 4 edges to [[_COMMUNITY_Web Stack Licences]]
+- 4 edges to [[_COMMUNITY_Format Sources and Process]]
 - 3 edges to [[_COMMUNITY_CAM, CMM and Queries]]
-- 3 edges to [[_COMMUNITY_Community 51]]
 - 3 edges to [[_COMMUNITY_Community 121]]
 - 2 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 2 edges to [[_COMMUNITY_Web Stack Licences]]
-- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Assembly Data Model]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 
 ## Top bridge nodes
-- [[docsOPEN_QUESTIONS]] - degree 19, connects to 9 communities
+- [[docsOPEN_QUESTIONS]] - degree 19, connects to 7 communities
 - [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - degree 13, connects to 6 communities
-- [[P6 hardening on real files]] - degree 11, connects to 5 communities
 - [[docsCOST_PLAN]] - degree 12, connects to 4 communities
-- [[Deliberately left open (section 16)]] - degree 10, connects to 4 communities
+- [[P6 hardening on real files]] - degree 11, connects to 4 communities
+- [[README]] - degree 11, connects to 4 communities

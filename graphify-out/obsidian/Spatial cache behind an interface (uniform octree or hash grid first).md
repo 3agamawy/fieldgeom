@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Brief, Phases and Plan"
 location: "L35"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Brief_Phases_and_Plan
 ---
 
 # Spatial cache behind an interface (uniform octree or hash grid first)
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:35](vscode://file/C:/Users/3agamawy/fiel
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [INFERRED]
 - [[Technical requirements (brief section 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/INFERRED #community/Brief_Phases_and_Plan

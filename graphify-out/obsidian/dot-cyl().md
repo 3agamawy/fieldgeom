@@ -30,5 +30,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:252](vscode://file/C:
 - [[cut_cylinder_solid()]] - `calls` [INFERRED]
 - [[cylinder_solid()]] - `calls` [INFERRED]
 - [[rounded_cylinder_solid()]] - `calls` [INFERRED]
+- [[wedge_solid()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders

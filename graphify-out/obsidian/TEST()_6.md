@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "CLI Tests"
-location: "L57"
+community: "Community 145"
+location: "L454"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_145
 ---
 
 # TEST()
@@ -14,38 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:57)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:454](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Cli.SaysHowItIsUsed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:57)
-- [`Cli.WrongUsageIsAnErrorWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:70)
-- [`Cli.InspectSaysWhatIsInAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:87)
-- [`Cli.TheExitCodeSaysWhetherTheModelHasErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:99)
-- [`Cli.ViewWritesOnePagePerModelAndAnIndex`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:109)
-- [`Cli.ViewCallsAFileWithoutASolidNoSolidAndNotFailed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:146)
-- [`View.ThePageHoldsTheReportAndTheEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:174)
-- [`View.AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:205)
-- [`View.NamesFromAFileCannotBreakThePage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:224)
+- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:419)
+- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
+- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:505): A file may refer to the same face a hundred thousand times. The reader stops at a budget that an honest file of the same size cannot reach, and says so once.
+- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:528)
 <!-- context:end -->
 
 ## Connections
-- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - `references` [EXTRACTED]
-- [[Cli]] - `references` [EXTRACTED]
-- [[InspectSaysWhatIsInAFile]] - `references` [EXTRACTED]
-- [[NamesFromAFileCannotBreakThePage]] - `references` [EXTRACTED]
-- [[SaysHowItIsUsed]] - `references` [EXTRACTED]
-- [[TheExitCodeSaysWhetherTheModelHasErrors]] - `references` [EXTRACTED]
-- [[ThePageHoldsTheReportAndTheEdges]] - `references` [EXTRACTED]
-- [[View]] - `references` [EXTRACTED]
-- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - `references` [EXTRACTED]
-- [[ViewWritesOnePagePerModelAndAnIndex]] - `references` [EXTRACTED]
-- [[WrongUsageIsAnErrorWithAReason]] - `references` [EXTRACTED]
-- [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[count()]] - `calls` [EXTRACTED]
-- [[data()]] - `calls` [EXTRACTED]
-- [[fresh_folder()]] - `calls` [EXTRACTED]
+- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [INFERRED]
+- [[Reader]] - `references` [EXTRACTED]
+- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - `references` [EXTRACTED]
+- [[UnitVariantsAreTheSamePart]] - `references` [EXTRACTED]
+- [[expect_accounting()]] - `calls` [EXTRACTED]
+- [[import()]] - `calls` [EXTRACTED]
 - [[read_file()]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
+- [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_145

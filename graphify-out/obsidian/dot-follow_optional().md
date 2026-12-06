@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 45"
+community: "Reader Core"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Reader_Core
 ---
 
 # .follow_optional()
@@ -27,4 +27,4 @@ tags:
 - [[Readerfollow()]] - `calls` [EXTRACTED]
 - [[Readerframe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Reader_Core

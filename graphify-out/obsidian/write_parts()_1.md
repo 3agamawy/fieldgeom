@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Part Writers"
-location: "L1103"
+location: "L1142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1103](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1103)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1142](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1142)
 
 ```python
 def write_parts(out):
@@ -53,6 +53,10 @@ def write_parts(out):
     single(out, 'bracket_inch.stp', 'units', [bracket_solid('bracket')], Units('inch', 'deg'),
            genus=2)
     single(out, 'box_void.stp', 'valid', [box_void_solid('box with void')])
+    single(out, 'sphere_cap.stp', 'valid', [sphere_cap_solid('sphere cap')])
+    # Not checked here: the check steps 0.02 mm off every face, which is more than this solid is
+    # thick beside its fold. The C++ tests compare it with its twin instead.
+    single(out, 'wedge.stp', 'valid', [wedge_solid('wedge')], check=False)
 
     # --- damaged copies of the box --------------------------------------------------------------
     s = box()
@@ -93,12 +97,8 @@ def write_parts(out):
                ('brep.open_loop', sh.solids[0][1]['ids']['face'][3], 0, 1),
                ('brep.boundary_edge', sh.solids[0][1]['ids']['edge'][gone], 0, 1),
                ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
-
-    s = box()
-    s.dangling_face = 4
-    single(out, 'box_dangling_reference.stp', 'damaged', [s], check=False,
 ```
-*… 176 more lines: [tools/gen_step_fixtures.py:1103-1358](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1103)*
+*… 180 more lines: [tools/gen_step_fixtures.py:1142-1401](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1142)*
 <!-- context:end -->
 
 ## Connections
@@ -130,13 +130,15 @@ def write_parts(out):
 - [[scaled()]] - `calls` [EXTRACTED]
 - [[single()]] - `calls` [EXTRACTED]
 - [[single_unbalanced()]] - `contains` [EXTRACTED]
+- [[sphere_cap_solid()]] - `calls` [EXTRACTED]
 - [[sphere_solid()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 - [[torus_solid()]] - `calls` [EXTRACTED]
 - [[truncate()]] - `indirect_call` [INFERRED]
 - [[unbalance()]] - `contains` [EXTRACTED]
 - [[unbalanced_diags()]] - `contains` [EXTRACTED]
-- [[unit()]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 - [[unknown()]] - `indirect_call` [INFERRED]
+- [[wedge_solid()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

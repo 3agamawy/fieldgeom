@@ -38,6 +38,7 @@ struct Program {
 - [[InstanceInfo]] - `references` [EXTRACTED]
 - [[Instr]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
+- [[Loaded]] - `references` [EXTRACTED]
 - [[Lowering]] - `references` [EXTRACTED]
 - [[Reference]] - `references` [EXTRACTED]
 - [[bounds_1]] - `defines` [EXTRACTED]
@@ -46,7 +47,7 @@ struct Program {
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[face_sets]] - `defines` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
-- [[instances_2]] - `defines` [EXTRACTED]
+- [[instances_1]] - `defines` [EXTRACTED]
 - [[leaf_eval()]] - `references` [EXTRACTED]
 - [[leaf_range()]] - `references` [EXTRACTED]
 - [[leaves]] - `defines` [EXTRACTED]
@@ -55,9 +56,9 @@ struct Program {
 - [[program.h]] - `contains` [EXTRACTED]
 - [[root_class]] - `defines` [EXTRACTED]
 - [[run()_3]] - `references` [EXTRACTED]
-- [[shared_ptr_1]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
 - [[tape]] - `defines` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_36

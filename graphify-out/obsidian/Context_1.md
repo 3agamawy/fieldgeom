@@ -36,9 +36,9 @@ struct Context {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[identity_1]] - `defines` [EXTRACTED]
-- [[path_2]] - `defines` [EXTRACTED]
+- [[path_3]] - `defines` [EXTRACTED]
 - [[scale_2]] - `defines` [EXTRACTED]
 - [[to_local_1]] - `defines` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[vector_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

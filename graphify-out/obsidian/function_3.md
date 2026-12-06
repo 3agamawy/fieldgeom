@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Model Extent"
+community: "Assembly Data Model"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Extent
+  - community/Assembly_Data_Model
 ---
 
 # function
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[visit()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Extent
+#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model

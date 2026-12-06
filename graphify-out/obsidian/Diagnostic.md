@@ -50,8 +50,8 @@ struct Diagnostic {
 - [[line_3]] - `defines` [EXTRACTED]
 - [[message]] - `defines` [EXTRACTED]
 - [[severity_1]] - `defines` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
-- [[uint32_t_21]] - `references` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[string_22]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint64_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

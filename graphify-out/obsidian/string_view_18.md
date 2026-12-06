@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Import Job Internals"
+community: "Job Context"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Import_Job_Internals
+  - community/Job_Context
 ---
 
 # string_view
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()]] - `references` [EXTRACTED]
-- [[dot-report()_3]] - `references` [EXTRACTED]
+- [[lower()]] - `references` [EXTRACTED]
+- [[si_exponent()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals
+#graphify/code #graphify/EXTRACTED #community/Job_Context

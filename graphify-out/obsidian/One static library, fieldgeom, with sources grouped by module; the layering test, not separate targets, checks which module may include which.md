@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "rationale"
-community: "Topology Reader"
+community: "Job Context"
 location: "L15"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Topology_Reader
+  - community/Job_Context
 ---
 
 # One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which
@@ -33,6 +33,10 @@ add_library(
   src/brep/model.cpp
   src/brep/check.cpp
   src/brep/tessellate.cpp
+  src/brep/kernel.cpp
+  src/brep/trim.cpp
+  src/brep/face_set_build.cpp
+  src/brep/face_set.cpp
   src/compile/compile.cpp
   src/eval/reference.cpp
   src/io/source.cpp
@@ -40,10 +44,6 @@ add_library(
   src/io/report.cpp
   src/step/part21.cpp
   src/step/schema.cpp
-  src/step/reader.cpp
-  src/step/reader_units.cpp
-  src/step/reader_geometry.cpp
-  src/step/reader_topology.cpp
 ```
 
 Groups it belongs to:
@@ -76,4 +76,4 @@ Groups it belongs to:
 - [[vec.cpp]] - `references` [EXTRACTED]
 - [[version.cpp]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Topology_Reader
+#graphify/rationale #graphify/EXTRACTED #community/Job_Context

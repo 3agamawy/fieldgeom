@@ -17,10 +17,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[brep_support.h]] - `imports` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
+- [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
+- [[kernel_test.cpp]] - `imports` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[prim_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]

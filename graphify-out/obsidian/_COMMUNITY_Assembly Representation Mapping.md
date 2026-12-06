@@ -26,7 +26,7 @@ Where its members come from:
 - [[child_group]] - code - src/step/reader_impl.h
 - [[component_3]] - code - src/step/reader_impl.h
 - [[done]] - code - src/step/reader_impl.h
-- [[group_2]] - code - src/step/reader_impl.h
+- [[group_1]] - code - src/step/reader_impl.h
 - [[inst]] - code - src/step/reader_impl.h
 - [[int32_t_1]] - code
 - [[item]] - code - src/step/reader_impl.h
@@ -42,11 +42,11 @@ Where its members come from:
 - [[rep]] - code - src/step/reader_impl.h
 - [[reps]] - code - src/step/reader_impl.h
 - [[solids]] - code - src/step/reader_impl.h
-- [[uint32_t_6]] - code
+- [[uint32_t_11]] - code
 - [[usage_1]] - code - src/step/reader_impl.h
 - [[usage_only]] - code - src/step/reader_impl.h
 - [[valid]] - code - src/step/reader_impl.h
-- [[vector_11]] - code
+- [[vector_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,12 +57,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Reader Core]]
-- 6 edges to [[_COMMUNITY_Geometry Reader]]
-- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 7 edges to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
 
 ## Top bridge nodes
 - [[Mapped]] - degree 12, connects to 3 communities
-- [[RepInfo]] - degree 11, connects to 3 communities
+- [[RepInfo]] - degree 11, connects to 2 communities
 - [[Group]] - degree 10, connects to 2 communities
-- [[uint32_t_6]] - degree 7, connects to 2 communities
+- [[uint32_t_11]] - degree 7, connects to 2 communities
 - [[built_]] - degree 3, connects to 2 communities

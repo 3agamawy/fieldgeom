@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Reader and CLI Tests"
+community: "Face-Set Leaf and Numerics"
 location: "L168"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Reader_and_CLI_Tests
+  - community/Face-Set_Leaf_and_Numerics
 ---
 
 # P1 criterion 8: the measured tolerance equals the constructed displacement
@@ -27,4 +27,4 @@ Open in VS Code: [docs/specs/P1.md:168](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Reader_and_CLI_Tests
+#graphify/concept #graphify/INFERRED #community/Face-Set_Leaf_and_Numerics

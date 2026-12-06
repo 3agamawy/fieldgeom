@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Topology Reader"
+community: "Geometry Reader"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Reader
+  - community/Geometry_Reader
 ---
 
 # .vertex()
@@ -27,4 +27,4 @@ tags:
 - [[Readerbound()]] - `calls` [EXTRACTED]
 - [[Readeredge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Reader
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

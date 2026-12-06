@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 91"
-location: "L1450"
+location: "L1493"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1450](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1450)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1493](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1493)
 
 ```python
 def main(argv):

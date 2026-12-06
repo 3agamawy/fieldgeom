@@ -48,14 +48,14 @@ struct BSplineCurve {
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()]] - `references` [EXTRACTED]
 - [[point_at()]] - `references` [EXTRACTED]
-- [[points_2]] - `defines` [EXTRACTED]
+- [[points_4]] - `defines` [EXTRACTED]
 - [[quarter()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
 - [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
 - [[weights]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

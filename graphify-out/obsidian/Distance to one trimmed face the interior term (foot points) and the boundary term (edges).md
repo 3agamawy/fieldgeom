@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Community 10"
 location: "L281"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_10
 ---
 
 # Distance to one trimmed face: the interior term (foot points) and the boundary term (edges)
@@ -70,4 +70,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:281](vscode://file/C:/Users/3agamawy/fiel
 - [[In-trim test is a surface point inside the face Three-valued, decided along the surface's coordinate curves]] - `references` [EXTRACTED]
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/EXTRACTED #community/Community_10

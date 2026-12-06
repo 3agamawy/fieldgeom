@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Expected Edge Data"
-location: "L48"
+community: "Community 101"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_101
 ---
 
 # id
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:48)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:88)
 
 ```cpp
-  std::uint64_t id, curve, v0, v1;
+  NodeId id;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XEdge]] - `defines` [EXTRACTED]
+- [[Node]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_101

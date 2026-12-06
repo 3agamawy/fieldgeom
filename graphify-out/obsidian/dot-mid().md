@@ -22,11 +22,16 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-corners()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
+- [[FaceSeteval()]] - `calls` [INFERRED]
 - [[IVec3]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[by_rays()]] - `calls` [INFERRED]
 - [[capsule_foot()]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]
+- [[expect_foot()]] - `calls` [INFERRED]
+- [[expect_nearest()]] - `calls` [INFERRED]
 - [[leaf_eval()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]

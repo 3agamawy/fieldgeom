@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Build Script and M0"
+community: "Brief, Phases and Plan"
 location: "L93"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Build_Script_and_M0
+  - community/Brief_Phases_and_Plan
 ---
 
 # How to build: tools/build.ps1 (default and clang-cl presets, -Bench, -Format, -Clean)
@@ -42,4 +42,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:93](vscode://file/C:/Users/3agamawy/fieldg
 - [[build.ps1]] - `references` [EXTRACTED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Build_Script_and_M0
+#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan

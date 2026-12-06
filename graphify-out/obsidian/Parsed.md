@@ -27,8 +27,8 @@ struct Parsed {
 ## Connections
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
-- [[diags_1]] - `defines` [EXTRACTED]
-- [[file_1]] - `defines` [EXTRACTED]
+- [[diags]] - `defines` [EXTRACTED]
+- [[file_2]] - `defines` [EXTRACTED]
 - [[parse()]] - `references` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 

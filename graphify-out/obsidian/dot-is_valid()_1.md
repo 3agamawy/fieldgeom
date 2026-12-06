@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 95"
+community: "Community 119"
 location: "L39"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_95
+  - graphify/INFERRED
+  - community/Community_119
 ---
 
 # .is_valid()
@@ -24,5 +24,7 @@ tags:
 ## Connections
 - [[dot-is_valid()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
+- [[expect_foot()]] - `calls` [INFERRED]
+- [[expect_nearest()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/INFERRED #community/Community_119

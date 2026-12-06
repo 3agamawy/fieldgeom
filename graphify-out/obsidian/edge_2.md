@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 30"
-location: "L477"
+community: "B-rep Topology Types"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/B-rep_Topology_Types
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:477)
+in [[model.h]] · [include/fieldgeom/brep/model.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:110)
 
 ```cpp
-  const fg::brep::Edge* edge = nullptr;
+  std::uint32_t edge = kNoIndex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
+- [[CoEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -36,6 +36,6 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:438](vscode://file/C:/Users/3ag
 
 ## Connections
 - [[Box]] - `method` [EXTRACTED]
-- [[read_file()_1]] - `calls` [EXTRACTED]
+- [[read_file()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Reader_Test_Helpers

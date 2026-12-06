@@ -37,8 +37,8 @@ tags:
 - [[part_3]] - `defines` [EXTRACTED]
 - [[products]] - `defines` [EXTRACTED]
 - [[reps]] - `defines` [EXTRACTED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[uint32_t_11]] - `references` [EXTRACTED]
 - [[usage_only]] - `defines` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

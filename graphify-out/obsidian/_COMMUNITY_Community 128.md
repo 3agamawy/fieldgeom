@@ -30,7 +30,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Core Headers and Tests]]
-- 1 edge to [[_COMMUNITY_Face-Set Leaf and Numerics]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
 - 1 edge to [[_COMMUNITY_Engine Facade]]
 
 ## Top bridge nodes

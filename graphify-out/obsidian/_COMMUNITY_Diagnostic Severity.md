@@ -24,16 +24,16 @@ Where its members come from:
 - [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
 - [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
 - [[Error_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[Info]] - code - include/fieldgeom/core/diagnostic.h
+- [[Info_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[Severity]] - code - include/fieldgeom/core/diagnostic.h
 - [[Warning]] - code - include/fieldgeom/core/diagnostic.h
 - [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
 - [[size_t_5]] - code
-- [[string_24]] - code
+- [[string_26]] - code
 - [[string_view_15]] - code
 - [[to_string()_4]] - code - src/core/diagnostic.cpp
-- [[uint32_t_15]] - code
-- [[uint64_t_13]] - code
+- [[uint32_t_21]] - code
+- [[uint64_t_14]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,18 +43,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 6 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
 - 2 edges to [[_COMMUNITY_Diagnostic Record]]
 - 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Topology Reader]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Job Context]]
 
 ## Top bridge nodes
 - [[Severity]] - degree 10, connects to 4 communities
-- [[diagnostic.cpp]] - degree 9, connects to 4 communities
 - [[Diagnosticsadd()]] - degree 9, connects to 3 communities
+- [[diagnostic.cpp]] - degree 9, connects to 3 communities
 - [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
 - [[Diagnosticscount()]] - degree 4, connects to 1 community

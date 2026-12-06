@@ -26,14 +26,14 @@ struct ImporterInfo {
 <!-- context:end -->
 
 ## Connections
+- [[dot-info()_3]] - `references` [EXTRACTED]
 - [[dot-info()_2]] - `references` [EXTRACTED]
-- [[dot-info()_1]] - `references` [EXTRACTED]
 - [[ImporterRegistrylist()]] - `references` [EXTRACTED]
 - [[extensions]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[name_10]] - `defines` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[name_12]] - `defines` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 - [[version_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model

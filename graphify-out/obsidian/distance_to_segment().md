@@ -27,7 +27,7 @@ double distance_to_segment(Vec3 p, Vec3 a, Vec3 b) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_5]] - `calls` [EXTRACTED]
+- [[TEST()_9]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[distance_to_polyline()]] - `calls` [EXTRACTED]
 - [[dot()_2]] - `calls` [INFERRED]

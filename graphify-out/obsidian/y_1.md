@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Expected Geometry Checks"
-location: "L35"
+community: "Community 35"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Community_35
 ---
 
 # y
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:35)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:42)
 
 ```cpp
-  double x, y, z;
+  Interval y;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XV3]] - `defines` [EXTRACTED]
+- [[IVec3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_35

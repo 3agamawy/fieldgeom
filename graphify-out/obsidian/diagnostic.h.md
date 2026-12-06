@@ -126,6 +126,7 @@ Opening comment:
 - [[cstddef]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.cpp]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[map_4]] - `imports` [EXTRACTED]
@@ -135,8 +136,8 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[string_36]] - `imports` [EXTRACTED]
+- [[string_39]] - `imports` [EXTRACTED]
 - [[string_view_21]] - `imports` [EXTRACTED]
-- [[vector_36]] - `imports` [EXTRACTED]
+- [[vector_42]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

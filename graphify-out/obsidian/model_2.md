@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Part Record"
-location: "L37"
+community: "Community 30"
+location: "L475"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Part_Record
+  - community/Community_30
 ---
 
 # model
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:37)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:475](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:475)
 
 ```cpp
-  std::string name;   // the product's name. Empty when the file names none
-  brep::Model model;  // millimetres, in the part's own frame
+  const fg::brep::Model* model = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Part]] - `defines` [EXTRACTED]
+- [[Found]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Part_Record
+#graphify/code #graphify/EXTRACTED #community/Community_30

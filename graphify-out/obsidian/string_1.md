@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Benchmark Harness API"
+community: "Community 101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Benchmark_Harness_API
+  - community/Community_101
 ---
 
 # string
@@ -17,11 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_2]] - `references` [EXTRACTED]
-- [[ParseOutcome]] - `references` [EXTRACTED]
-- [[append_key()]] - `references` [EXTRACTED]
-- [[append_number()]] - `references` [EXTRACTED]
-- [[append_string()]] - `references` [EXTRACTED]
-- [[to_json()]] - `references` [EXTRACTED]
+- [[describe()]] - `references` [EXTRACTED]
+- [[error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API
+#graphify/code #graphify/EXTRACTED #community/Community_101

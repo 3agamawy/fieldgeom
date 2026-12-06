@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 112"
+community: "Community 0"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_0
 ---
 
 # .fail_eof()
@@ -39,6 +39,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:167](vscode://file/C:/Users/3agamawy/f
 - [[dot-parse_string()]] - `calls` [EXTRACTED]
 - [[dot-skip_comment()]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[string_view_3]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_0

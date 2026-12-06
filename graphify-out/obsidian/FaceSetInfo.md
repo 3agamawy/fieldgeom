@@ -1,0 +1,48 @@
+---
+source_file: "include/fieldgeom/brep/face_set.h"
+type: "code"
+community: "Community 52"
+location: "L23"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_52
+---
+
+# FaceSetInfo
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::brep::FaceSetInfo` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:23)
+
+```cpp
+struct FaceSetInfo {
+  std::uint32_t faces = 0;       // faces of the solid
+  std::uint32_t exact = 0;       // evaluated exactly
+  std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
+  std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
+  bool closed = false;           // every shell is closed, so inside and outside exist
+  bool inside_out = false;       // the faces point into the material: read the other way round
+  double tolerance = 0.0;        // the largest gap measured in the solid, in mm
+  Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[Box3]] - `references` [EXTRACTED]
+- [[FaceSetData]] - `references` [EXTRACTED]
+- [[FaceSetinfo()]] - `references` [EXTRACTED]
+- [[bound_only]] - `defines` [EXTRACTED]
+- [[bounds_2]] - `defines` [EXTRACTED]
+- [[closed_2]] - `defines` [EXTRACTED]
+- [[exact_2]] - `defines` [EXTRACTED]
+- [[face_set.h]] - `contains` [EXTRACTED]
+- [[faces_3]] - `defines` [EXTRACTED]
+- [[inside_out]] - `defines` [EXTRACTED]
+- [[tolerance_1]] - `defines` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[unbounded]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "View Page Builder"
+community: "Community 124"
 location: "L672"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_124
 ---
 
 # A link can open the page on one colouring and one picked edge
@@ -39,4 +39,4 @@ new URLSearchParams(location.hash.slice(1)).forEach((value, key) => {
 - [[Click an edge the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part]] - `conceptually_related_to` [EXTRACTED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/concept #graphify/EXTRACTED #community/Community_124

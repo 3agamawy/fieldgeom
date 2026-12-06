@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Part Writers"
-location: "L945"
+community: "Fixture Shell Emission"
+location: "L984"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Fixture_Shell_Emission
 ---
 
 # .__init__()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:945](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:945)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:984](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:984)
 
 ```python
     def __init__(self, w, name, u, solids=(), indirect=False, uncertainty=1e-6):
@@ -42,4 +42,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:945](vscode://file/C:
 - [[Shape_1]] - `method` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

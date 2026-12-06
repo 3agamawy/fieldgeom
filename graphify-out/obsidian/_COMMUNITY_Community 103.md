@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 30
 ---
 
 # Community 103
 
-**Members:** 22 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-fail()]] - code - src/step/part21.cpp
-- [[dot-intern()]] - code - src/step/part21.cpp
-- [[dot-lenient()]] - code - src/step/part21.cpp
-- [[dot-looking_at()]] - code - src/step/part21.cpp
-- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
-- [[dot-parse_binary()]] - code - src/step/part21.cpp
-- [[dot-parse_enum()]] - code - src/step/part21.cpp
-- [[dot-parse_number()]] - code - src/step/part21.cpp
-- [[dot-parse_param()]] - code - src/step/part21.cpp
-- [[dot-parse_string()]] - code - src/step/part21.cpp
-- [[dot-push()]] - code - src/step/part21.cpp
-- [[dot-read_keyword()]] - code - src/step/part21.cpp
-- [[dot-read_uint()]] - code - src/step/part21.cpp
-- [[cstring]] - concept
-- [[hex_value()]] - code - src/step/part21.cpp
-- [[is_digit()]] - code - src/step/part21.cpp
-- [[is_ignored()]] - code - src/step/part21.cpp
-- [[is_letter()]] - code - src/step/part21.cpp
-- [[is_lower()]] - code - src/step/part21.cpp
-- [[is_upper()]] - code - src/step/part21.cpp
-- [[part21.cpp]] - code - src/step/part21.cpp
-- [[to_upper()]] - code - src/step/part21.cpp
+- [[dot-bound_only()]] - code - src/brep/face_set_build.cpp
+- [[dot-contains()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-corners()]] - code - src/brep/face_set_build.cpp
+- [[dot-edge()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-everything()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-grow()]] - code - src/brep/face_set_build.cpp
+- [[dot-is_finite()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-read_loops()]] - code - src/brep/face_set_build.cpp
+- [[dot-run()_2]] - code - src/brep/face_set_build.cpp
+- [[Box3]] - code - include/fieldgeom/core/ivec.h
+- [[Builder]] - code - src/brep/face_set_build.cpp
+- [[FaceSet_2]] - code
+- [[FaceSetbuild()]] - code - src/brep/face_set_build.cpp
+- [[bounds()]] - code - src/prim/primitive.cpp
+- [[box_of()]] - code - src/brep/kernel.cpp
+- [[edge_box()]] - code - src/brep/face_set_build.cpp
+- [[edge_of]] - code - src/brep/face_set_build.cpp
+- [[edge_ok]] - code - src/brep/face_set_build.cpp
+- [[face_box()]] - code - src/brep/face_set_build.cpp
+- [[grown()]] - code - src/brep/face_set_build.cpp
+- [[hi]] - code - include/fieldgeom/core/ivec.h
+- [[hull()]] - code - include/fieldgeom/core/ivec.h
+- [[inflate()]] - code - include/fieldgeom/core/ivec.h
+- [[lo]] - code - include/fieldgeom/core/ivec.h
+- [[ref()]] - code - src/brep/face_set_build.cpp
+- [[shared_ptr]] - code
+- [[string_3]] - code
+- [[uint32_t_1]] - code
+- [[vector_4]] - code
+- [[vertex_bad]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,20 +53,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 64 edges to [[_COMMUNITY_Community 112]]
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Exchange-File Records]]
-- 5 edges to [[_COMMUNITY_Community 127]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
-- 1 edge to [[_COMMUNITY_Topology Reader]]
+- 9 edges to [[_COMMUNITY_Community 58]]
+- 9 edges to [[_COMMUNITY_Community 60]]
+- 7 edges to [[_COMMUNITY_Community 83]]
+- 6 edges to [[_COMMUNITY_Community 119]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 90]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 10 communities
-- [[dot-lenient()]] - degree 8, connects to 4 communities
-- [[dot-parse_string()]] - degree 12, connects to 3 communities
-- [[dot-fail()]] - degree 12, connects to 3 communities
-- [[dot-read_uint()]] - degree 9, connects to 3 communities
+- [[Box3]] - degree 28, connects to 12 communities
+- [[face_box()]] - degree 13, connects to 6 communities
+- [[dot-corners()]] - degree 11, connects to 6 communities
+- [[FaceSetbuild()]] - degree 10, connects to 6 communities
+- [[hull()]] - degree 13, connects to 5 communities

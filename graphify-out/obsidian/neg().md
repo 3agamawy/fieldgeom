@@ -31,8 +31,10 @@ def neg(a):
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[rounded_cylinder_solid()]] - `calls` [EXTRACTED]
+- [[sphere_cap_solid()]] - `calls` [EXTRACTED]
 - [[sphere_solid()]] - `calls` [EXTRACTED]
 - [[torus_solid()]] - `calls` [EXTRACTED]
+- [[wedge_solid()]] - `calls` [EXTRACTED]
 - [[write_assembly()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

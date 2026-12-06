@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 116"
-location: "L73"
+community: "Community 142"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_142
 ---
 
 # Revolve
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:73)
+in [[program.h]] · [include/fieldgeom/compile/program.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:36)
 
 ```cpp
   Revolve,
@@ -22,6 +22,6 @@ in [[graph.h]] · [include/fieldgeom/graph/graph.h:73](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[Kind]] - `case_of` [EXTRACTED]
+- [[LeafKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_142

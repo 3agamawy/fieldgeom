@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture STEP Writer"
-location: "L702"
+community: "Fixture Part Writers"
+location: "L741"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_STEP_Writer
+  - community/Fixture_Part_Writers
 ---
 
 # .point()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:702](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:702)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:741](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:741)
 
 ```python
     # -- small entities
@@ -29,4 +29,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:702](vscode://file/C:
 - [[Writer]] - `method` [EXTRACTED]
 - [[real()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_STEP_Writer
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

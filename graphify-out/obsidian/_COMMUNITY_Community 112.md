@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 112
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-at_end()]] - code - src/step/part21.cpp
-- [[dot-bump()]] - code - src/step/part21.cpp
-- [[dot-cur()]] - code - src/step/part21.cpp
-- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-fail_eof()]] - code - src/step/part21.cpp
-- [[dot-fail_expected()]] - code - src/step/part21.cpp
-- [[dot-parse_data_section()]] - code - src/step/part21.cpp
-- [[dot-parse_header()]] - code - src/step/part21.cpp
-- [[dot-parse_instance()]] - code - src/step/part21.cpp
-- [[dot-parse_list_body()]] - code - src/step/part21.cpp
-- [[dot-parse_record()]] - code - src/step/part21.cpp
-- [[dot-read_word()]] - code - src/step/part21.cpp
-- [[dot-report_failure()]] - code - src/step/part21.cpp
-- [[dot-resync()]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-settle()]] - code - src/step/part21.cpp
-- [[dot-shown()]] - code - src/step/part21.cpp
-- [[dot-skip_comment()]] - code - src/step/part21.cpp
-- [[dot-skip_section()]] - code - src/step/part21.cpp
-- [[dot-skip_signature()]] - code - src/step/part21.cpp
-- [[dot-skip_space()]] - code - src/step/part21.cpp
-- [[uint32_t]] - code
+- [[ADirectionIsOnAStretchOrNot]] - code
+- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - code
+- [[Brute]] - code - tests/kernel_test.cpp
+- [[FootPointsAtSpecialPositions]] - code
+- [[FootPointsOfTheFiveSurfaces]] - code
+- [[Kernel]] - code
+- [[NearestPointAtSpecialPositions]] - code
+- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - code
+- [[NormalsAtSurfacePoints]] - code
+- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
+- [[RootsOfAPolynomialAreAllEnclosed]] - code
+- [[Sweep_1]] - code
+- [[TEST()_2]] - code - tests/kernel_test.cpp
+- [[between()]] - code - tests/prim_support.h
+- [[distance]] - code - tests/kernel_test.cpp
+- [[kernel_test.cpp]] - code - tests/kernel_test.cpp
+- [[make_stretch()]] - code - tests/kernel_test.cpp
+- [[mt19937_64_1]] - code
+- [[poly()]] - code - tests/kernel_test.cpp
+- [[random_case()]] - code - tests/kernel_test.cpp
+- [[random_direction()]] - code - tests/kernel_test.cpp
+- [[random_frame()]] - code - tests/kernel_test.cpp
+- [[random_surface()]] - code - tests/kernel_test.cpp
+- [[sweep_of()]] - code - tests/kernel_test.cpp
+- [[t]] - code - tests/kernel_test.cpp
+- [[vector_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,15 +49,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 64 edges to [[_COMMUNITY_Community 103]]
-- 30 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 127]]
-- 4 edges to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 136]]
+- 17 edges to [[_COMMUNITY_Community 119]]
+- 7 edges to [[_COMMUNITY_Community 102]]
+- 7 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
 
 ## Top bridge nodes
-- [[dot-run()]] - degree 20, connects to 3 communities
-- [[dot-read_word()]] - degree 12, connects to 3 communities
-- [[dot-skip_section()]] - degree 11, connects to 3 communities
-- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities
-- [[dot-fail_eof()]] - degree 10, connects to 3 communities
+- [[TEST()_2]] - degree 28, connects to 5 communities
+- [[between()]] - degree 17, connects to 5 communities
+- [[kernel_test.cpp]] - degree 25, connects to 4 communities
+- [[random_frame()]] - degree 9, connects to 3 communities
+- [[make_stretch()]] - degree 7, connects to 3 communities

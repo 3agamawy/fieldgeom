@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 95"
-location: "L113"
+community: "Community 133"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_133
 ---
 
 # .transposed()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::IAffine::transposed` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:113](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:113)
+`fg::IAffine::transposed` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:116)
 
 ```cpp
   IVec3 transposed(const IVec3& v) const {
@@ -29,6 +29,6 @@ tags:
 - [[IAffine]] - `method` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [INFERRED]
-- [[to_world()_2]] - `calls` [INFERRED]
+- [[to_world()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_133

@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Community 94"
+community: "Community 143"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_143
 ---
 
 # CMakeLists.txt
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 60 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 64 lines
 
 Recent commits:
 
+- 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-05 · `1e17a5f` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
 - 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
 - 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
 - 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
@@ -25,10 +27,9 @@ Recent commits:
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
 - 2026-12-03 · `a617feb` · P1.2: exchange-file parser
-- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
-- 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- and 2 earlier
 
-> [!abstract]- Full source (60 lines)
+> [!abstract]- Full source (64 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -58,6 +59,10 @@ Recent commits:
 >   src/brep/model.cpp
 >   src/brep/check.cpp
 >   src/brep/tessellate.cpp
+>   src/brep/kernel.cpp
+>   src/brep/trim.cpp
+>   src/brep/face_set_build.cpp
+>   src/brep/face_set.cpp
 >   src/compile/compile.cpp
 >   src/eval/reference.cpp
 >   src/io/source.cpp
@@ -102,4 +107,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_94
+#graphify/document #graphify/EXTRACTED #community/Community_143

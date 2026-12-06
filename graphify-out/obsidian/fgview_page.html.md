@@ -1,11 +1,11 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "document"
-community: "View Page Builder"
+community: "Community 124"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_124
 ---
 
 # fg/view_page.html
@@ -738,4 +738,4 @@ Recent commits:
 - [[Two layers of edge pieces drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends]] - `references` [EXTRACTED]
 - [[WebGL 2 draws each piece as an instanced screen-space quad with dashes, in parallel projection]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/document #graphify/EXTRACTED #community/Community_124

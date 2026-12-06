@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Report Totals"
-location: "L16"
+community: "Community 52"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Report_Totals
+  - community/Community_52
 ---
 
 # faces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:16)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:24)
 
 ```cpp
-  std::uint64_t faces = 0, edges = 0, vertices = 0, faces_not_exact = 0;
+  std::uint32_t faces = 0;       // faces of the solid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Totals]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Report_Totals
+#graphify/code #graphify/EXTRACTED #community/Community_52

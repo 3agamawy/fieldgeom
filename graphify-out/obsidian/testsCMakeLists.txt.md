@@ -1,11 +1,11 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "document"
-community: "Community 94"
+community: "Reader and CLI Tests"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Reader_and_CLI_Tests
 ---
 
 # tests/CMakeLists.txt
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 68 lines
+File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 70 lines
 
 Recent commits:
 
+- 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-05 · `1e17a5f` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
 - 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
 - 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
 - 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `02b021f` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
-- 2026-12-03 · `120dcd9` · P1: reader test against the generated STEP files
-- 2026-12-03 · `1041823` · P1: exchange-file test on the real sample files
-- and 3 earlier
+- and 5 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 # repository. See docs/DECISIONS.md, T3 and T9.
 ```
 
-> [!abstract]- Full source (68 lines)
+> [!abstract]- Full source (70 lines)
 > ```cmake
 > # GoogleTest is fetched at configure time and pinned by archive hash. Nothing is copied into the
 > # repository. See docs/DECISIONS.md, T3 and T9.
@@ -60,6 +60,8 @@ Opening comment:
 >   graph_test.cpp
 >   compile_test.cpp
 >   eval_test.cpp
+>   kernel_test.cpp
+>   face_set_test.cpp
 >   part21_test.cpp
 >   reader_test.cpp
 >   reader_fuzz_test.cpp
@@ -118,4 +120,4 @@ Opening comment:
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_94
+#graphify/document #graphify/EXTRACTED #community/Reader_and_CLI_Tests

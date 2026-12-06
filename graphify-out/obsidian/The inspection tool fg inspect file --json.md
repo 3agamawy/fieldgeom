@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Inspect Report Contract"
+community: "Community 88"
 location: "L81"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Inspect_Report_Contract
+  - community/Community_88
 ---
 
 # The inspection tool: fg inspect <file> [--json]
@@ -40,4 +40,4 @@ Open in VS Code: [docs/specs/P1.md:81](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[report_text()]] - `implements` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Inspect_Report_Contract
+#graphify/concept #graphify/INFERRED #community/Community_88

@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Shell Emission"
-location: "L1288"
+location: "L1331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1288](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1288)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1331](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1331)
 
 ```python
     def open_shell(w, shape):

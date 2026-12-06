@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Face-Set Leaf and Numerics"
+community: "Product Readiness and Identity"
 location: "L971"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Product_Readiness_and_Identity
 ---
 
 # The facade: Engine and Project; one facade with three faces, no global state, versioned
@@ -50,4 +50,4 @@ Groups it belongs to:
 - [[Stable, versioned engine API (C++, Python, service interface)]] - `references` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity

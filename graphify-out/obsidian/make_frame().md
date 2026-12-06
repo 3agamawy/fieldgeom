@@ -37,7 +37,7 @@ def make_frame(o, axis, ref):
 - [[frame_of()_1]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[norm()]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [EXTRACTED]
 - [[place()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 

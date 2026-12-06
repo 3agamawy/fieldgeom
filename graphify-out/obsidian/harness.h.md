@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Benchmark Harness API"
+community: "Core Headers and Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Benchmark_Harness_API
+  - community/Core_Headers_and_Tests
 ---
 
 # harness.h
@@ -151,8 +151,8 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[harness.cpp]] - `imports` [EXTRACTED]
 - [[optional_1]] - `imports` [EXTRACTED]
-- [[string_36]] - `imports` [EXTRACTED]
+- [[string_39]] - `imports` [EXTRACTED]
 - [[string_view_21]] - `imports` [EXTRACTED]
-- [[vector_36]] - `imports` [EXTRACTED]
+- [[vector_42]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

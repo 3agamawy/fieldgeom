@@ -35,9 +35,9 @@ std::vector<fs::path> sample_files() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()]] - `calls` [EXTRACTED]
-- [[path]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[path_1]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[vector_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

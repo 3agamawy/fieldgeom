@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Topology Scratch State"
+community: "Community 56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Scratch_State
+  - community/Community_56
 ---
 
 # uint32_t
@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-find()_4]] - `references` [EXTRACTED]
-- [[Scratch_1]] - `references` [EXTRACTED]
+- [[FaceSetin_trim()]] - `references` [EXTRACTED]
+- [[Hit]] - `references` [EXTRACTED]
+- [[Scratch_2]] - `references` [EXTRACTED]
+- [[hit_face()]] - `references` [EXTRACTED]
+- [[vertex_sign()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State
+#graphify/code #graphify/EXTRACTED #community/Community_56

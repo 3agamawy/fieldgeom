@@ -39,7 +39,7 @@ std::unique_ptr<ImportJob> Engine::import_file(const std::string& path,
 - [[ImportJob]] - `references` [EXTRACTED]
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 - [[unique_ptr_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Engine_Facade

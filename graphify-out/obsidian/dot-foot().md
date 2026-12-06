@@ -22,7 +22,7 @@ in [[primitive.cpp]] · [src/prim/primitive.cpp:36](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[Foot]] - `references` [EXTRACTED]
-- [[Nearest]] - `method` [EXTRACTED]
+- [[Foot_1]] - `references` [EXTRACTED]
+- [[Nearest_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

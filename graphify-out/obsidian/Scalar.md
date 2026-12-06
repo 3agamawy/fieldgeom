@@ -26,8 +26,8 @@ using Scalar = std::variant<double, ParamId>;
 - [[Graphadd()]] - `references` [EXTRACTED]
 - [[Graphvalue()]] - `references` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [INFERRED]
-- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()_5]] - `calls` [INFERRED]
+- [[TEST()_3]] - `calls` [INFERRED]
 - [[graph.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_71

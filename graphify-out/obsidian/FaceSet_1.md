@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 100"
-location: "L37"
+community: "Community 56"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_56
 ---
 
 # FaceSet
@@ -14,14 +14,59 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:37)
+`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:63)
 
 ```cpp
-  FaceSet,
+class FaceSet {
+ public:
+  // Prepares solid number `solid` of the model. `tolerance` is the largest gap measured in it
+  // (brep::check), in mm. Reports what it cannot evaluate:
+  //   face_set.bound_only (warning): a face is kept as a box
+  //   face_set.unbounded (error): a face has no box either
+  //   face_set.open (error): the solid is not closed, so it has no inside
+  //   face_set.inside_out (warning): the solid is read the other way round
+  // Never returns null.
+  static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
+                                              double tolerance, Diagnostics& diagnostics);
+  ~FaceSet();
+  FaceSet(const FaceSet&) = delete;
+  FaceSet& operator=(const FaceSet&) = delete;
+
+  const FaceSetInfo& info() const;
+  FaceSetSample eval(const Vec3& p, const FaceSetQuery& query = {}) const;
+
+  // Is the surface point nearest to q inside the face? `face` is an index into Model::faces.
+  // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
+  Tri in_trim(std::uint32_t face, const Vec3& q) const;
+  // Is p inside the solid, by counting crossings along rays alone? This does not use any face
+  // normal. Maybe: no ray gave an answer.
+  Tri inside_by_rays(const Vec3& p) const;
+
+  struct Data;
+
+ private:
+  FaceSet();
+  std::unique_ptr<Data> data_;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafKind]] - `case_of` [EXTRACTED]
+- [[dot-FaceSet()]] - `method` [EXTRACTED]
+- [[dot-build()]] - `method` [EXTRACTED]
+- [[dot-eval()]] - `method` [EXTRACTED]
+- [[dot-in_trim()]] - `method` [EXTRACTED]
+- [[dot-info()]] - `method` [EXTRACTED]
+- [[dot-inside_by_rays()]] - `method` [EXTRACTED]
+- [[dot-operator=()_1]] - `method` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
+- [[FaceSetbuild()]] - `references` [INFERRED]
+- [[FaceSeteval()]] - `method` [EXTRACTED]
+- [[FaceSetin_trim()]] - `method` [EXTRACTED]
+- [[FaceSetinfo()]] - `method` [EXTRACTED]
+- [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
+- [[data_]] - `defines` [EXTRACTED]
+- [[face_set.h]] - `contains` [EXTRACTED]
+- [[unique_ptr]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_56

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Core Headers and Tests"
+community: "Reader and CLI Tests"
 location: "L172"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Core_Headers_and_Tests
+  - community/Reader_and_CLI_Tests
 ---
 
 # P1 criterion 12: every real file under samples/ loads
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/P1.md:172](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[The tests are told where samples and the test data live]] - `references` [INFERRED]
 - [[real_files_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Core_Headers_and_Tests
+#graphify/concept #graphify/INFERRED #community/Reader_and_CLI_Tests

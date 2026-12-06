@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/core_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp) · 298 lines
+File [tests/core_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp) · 327 lines
 
 Recent commits:
 
+- 2026-12-05 · `0ab36f3` · core: cross product of interval vectors
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
 
@@ -28,7 +29,7 @@ Opening comment:
 // byte sources of the io module.
 ```
 
-> [!abstract]- Full source (298 lines)
+> [!abstract]- Full source (327 lines)
 > ```cpp
 > // Tests for the core types added in P1: vectors, frames, diagnostics, the job context, and the
 > // byte sources of the io module.
@@ -42,6 +43,7 @@ Opening comment:
 >
 > #include "fieldgeom/brep/model.h"
 > #include "fieldgeom/core/diagnostic.h"
+> #include "fieldgeom/core/ivec.h"
 > #include "fieldgeom/core/job.h"
 > #include "fieldgeom/core/vec.h"
 > #include "fieldgeom/io/source.h"
@@ -79,6 +81,34 @@ Opening comment:
 >   EXPECT_EQ(fg::cross(Vec3{1, 0, 0}, Vec3{0, 1, 0}), (Vec3{0, 0, 1}));
 >   EXPECT_EQ(fg::cross(Vec3{0, 1, 0}, Vec3{0, 0, 1}), (Vec3{1, 0, 0}));
 >   EXPECT_EQ(fg::cross(Vec3{0, 0, 1}, Vec3{1, 0, 0}), (Vec3{0, 1, 0}));
+> }
+>
+> TEST(IVec3, CrossEnclosesTheCrossOfEveryPairOfPoints) {
+>   std::mt19937_64 rng(0x5eed'2c01);
+>   for (int i = 0; i < 2000; ++i) {
+>     const Vec3 a = random_vec(rng, 50.0);
+>     const Vec3 b = random_vec(rng, 50.0);
+>     const double wide = i % 4 == 0 ? 0.0 : uniform(rng, 0.0, 0.5);
+>     const fg::IVec3 ia = fg::inflate(fg::IVec3(a), wide);
+>     const fg::IVec3 ib = fg::inflate(fg::IVec3(b), wide);
+>     const fg::IVec3 c = fg::cross(ia, ib);
+>     for (int k = 0; k < 8; ++k) {
+>       // Points of the two boxes: the corners are among them.
+>       const Vec3 pa = a + Vec3{(k & 1) != 0 ? wide : -wide, (k & 2) != 0 ? wide : -wide,
+>                                (k & 4) != 0 ? wide : -wide};
+>       const Vec3 pb = b + random_vec(rng, wide);
+>       const Vec3 want = fg::cross(pa, pb);
+>       const double slack = 1e-12 * (1.0 + fg::norm(pa) * fg::norm(pb));
+>       EXPECT_TRUE(c.x.lo() <= want.x + slack && want.x - slack <= c.x.hi());
+>       EXPECT_TRUE(c.y.lo() <= want.y + slack && want.y - slack <= c.y.hi());
+>       EXPECT_TRUE(c.z.lo() <= want.z + slack && want.z - slack <= c.z.hi());
+>     }
+>     if (wide == 0.0) {
+>       // Of two points, it is their cross product within rounding.
+>       EXPECT_LE(fg::norm(c.mid() - fg::cross(a, b)), 1e-12 * (1.0 + fg::norm(a) * fg::norm(b)));
+>       EXPECT_LE(fg::rad(c), 1e-12 * (1.0 + fg::norm(a) * fg::norm(b)));
+>     }
+>   }
 > }
 >
 > TEST(Vec3, IsFinite) {
@@ -332,19 +362,20 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_10]] - `contains` [EXTRACTED]
+- [[TEST()_13]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests]] - `references` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
+- [[ivec.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
 - [[model.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[random_vec()]] - `contains` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_36]] - `imports` [EXTRACTED]
+- [[string_39]] - `imports` [EXTRACTED]
 - [[uniform()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 

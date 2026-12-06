@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Expected Shell Data"
-location: "L67"
+community: "Community 52"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_52
 ---
 
 # closed
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:67)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:28)
 
 ```cpp
-  bool is_void, closed;
+  std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
+  std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
+  bool closed = false;           // every shell is closed, so inside and outside exist
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XShell]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_52

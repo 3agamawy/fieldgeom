@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Inspect Report Writer"
+community: "Assembly Data Model"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Assembly_Data_Model
 ---
 
 # ImportResult
@@ -41,6 +41,7 @@ struct ImportResult {
 - [[ImportJobImpl]] - `references` [EXTRACTED]
 - [[ImportJobresult()]] - `references` [EXTRACTED]
 - [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - `implements` [EXTRACTED]
+- [[Loaded]] - `references` [EXTRACTED]
 - [[Part]] - `references` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
 - [[ReaderReader()]] - `references` [EXTRACTED]
@@ -50,24 +51,25 @@ struct ImportResult {
 - [[cancelled]] - `defines` [EXTRACTED]
 - [[census]] - `defines` [EXTRACTED]
 - [[count_at()]] - `references` [EXTRACTED]
-- [[diagnostics_1]] - `defines` [EXTRACTED]
+- [[diagnostics_2]] - `defines` [EXTRACTED]
 - [[expect_accounting()]] - `references` [EXTRACTED]
 - [[expect_assembly()]] - `references` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [EXTRACTED]
-- [[file]] - `defines` [EXTRACTED]
+- [[file_1]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
 - [[import()]] - `references` [EXTRACTED]
+- [[import_step()]] - `references` [EXTRACTED]
 - [[import_text()]] - `references` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[measure()]] - `references` [EXTRACTED]
-- [[parts_1]] - `defines` [EXTRACTED]
+- [[parts]] - `defines` [EXTRACTED]
 - [[read()]] - `references` [EXTRACTED]
 - [[read_model()]] - `references` [EXTRACTED]
 - [[report_json()]] - `references` [EXTRACTED]
 - [[report_of()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
 - [[walk()]] - `references` [EXTRACTED]
@@ -75,4 +77,4 @@ struct ImportResult {
 - [[write_parts()]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model

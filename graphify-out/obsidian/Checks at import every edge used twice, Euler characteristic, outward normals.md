@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Reading List Papers"
 location: "L402"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Reading_List_Papers
 ---
 
 # Checks at import: every edge used twice, Euler characteristic, outward normals
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:402](vscode://file/C:/Users/3agamawy/fiel
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
 - [[check()_1]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers

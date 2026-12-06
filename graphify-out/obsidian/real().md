@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture STEP Writer"
-location: "L618"
+community: "Fixture Part Writers"
+location: "L657"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_STEP_Writer
+  - community/Fixture_Part_Writers
 ---
 
 # real()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:618](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:618)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:657](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:657)
 
 ```python
 # -------------------------------------------------------------------------------- STEP writing
@@ -40,4 +40,4 @@ def real(x):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[rational_curve()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_STEP_Writer
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Build Script and M0"
+community: "Brief, Phases and Plan"
 location: "L171"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Build_Script_and_M0
+  - community/Brief_Phases_and_Plan
 ---
 
 # P1 criterion 11: a clean build on MSVC and clang-cl
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P1.md:171](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[build.ps1]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Build_Script_and_M0
+#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan

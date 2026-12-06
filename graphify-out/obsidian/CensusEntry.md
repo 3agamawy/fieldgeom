@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 18"
+community: "Community 127"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_127
 ---
 
 # CensusEntry
@@ -36,14 +36,14 @@ struct CensusEntry {
 - [[P1.9 census, accounting, diagnostics]] - `implements` [INFERRED]
 - [[Treatment]] - `references` [EXTRACTED]
 - [[count]] - `defines` [EXTRACTED]
-- [[ignored_3]] - `defines` [EXTRACTED]
+- [[ignored_1]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[kind_2]] - `defines` [EXTRACTED]
-- [[reported_2]] - `defines` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[kind_5]] - `defines` [EXTRACTED]
+- [[reported_1]] - `defines` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 - [[treatment_1]] - `defines` [EXTRACTED]
 - [[type]] - `defines` [EXTRACTED]
-- [[uint64_t_3]] - `references` [EXTRACTED]
-- [[used_2]] - `defines` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[used_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_127

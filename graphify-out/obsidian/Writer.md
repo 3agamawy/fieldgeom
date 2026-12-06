@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture STEP Writer"
-location: "L653"
+community: "Fixture Part Writers"
+location: "L692"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_STEP_Writer
+  - community/Fixture_Part_Writers
 ---
 
 # Writer
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:653](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:653)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:692](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:692)
 
 ```python
 class Writer:
@@ -98,7 +98,7 @@ class Writer:
             m = self.add("PLANE_ANGLE_MEASURE_WITH_UNIT(PLANE_ANGLE_MEASURE(%s),#%d)" %
                          (real(u.ang), base))
 ```
-*… 23 more lines: [tools/gen_step_fixtures.py:653-755](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:653)*
+*… 23 more lines: [tools/gen_step_fixtures.py:692-794](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:692)*
 <!-- context:end -->
 
 ## Connections
@@ -120,4 +120,4 @@ class Writer:
 - [[single_unbalanced()]] - `calls` [EXTRACTED]
 - [[write_assembly()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_STEP_Writer
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

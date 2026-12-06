@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Topology Checks"
+community: "Community 99"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Checks
+  - community/Community_99
 ---
 
 # valid()
@@ -29,4 +29,4 @@ bool valid(const Model& m, const CoEdge& ce) { return ce.edge < m.edges.size(); 
 - [[check_shell()]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_99

@@ -21,11 +21,11 @@ Where its members come from:
 - [[c]] - code - include/fieldgeom/compile/program.h
 - [[closest_1]] - code - include/fieldgeom/compile/program.h
 - [[face_2]] - code - include/fieldgeom/compile/program.h
-- [[gradient_1]] - code - include/fieldgeom/compile/program.h
+- [[gradient_2]] - code - include/fieldgeom/compile/program.h
 - [[has_closest_1]] - code - include/fieldgeom/compile/program.h
 - [[lower_ok]] - code - include/fieldgeom/compile/program.h
 - [[op_1]] - code - include/fieldgeom/compile/program.h
-- [[uint32_t_2]] - code
+- [[uint32_t_4]] - code
 - [[upper_ok]] - code - include/fieldgeom/compile/program.h
 - [[value_3]] - code - include/fieldgeom/compile/program.h
 
@@ -37,16 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
 - [[LeafSample]] - degree 14, connects to 6 communities
-- [[Instr]] - degree 9, connects to 3 communities
-- [[uint32_t_2]] - degree 3, connects to 1 community
+- [[Instr]] - degree 9, connects to 4 communities
+- [[uint32_t_4]] - degree 3, connects to 1 community

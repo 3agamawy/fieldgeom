@@ -1,12 +1,12 @@
 ---
 source_file: "src/version.cpp"
 type: "code"
-community: "Library Sources and Version"
+community: "Community 136"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Library_Sources_and_Version
+  - community/Community_136
 ---
 
 # version.cpp
@@ -41,4 +41,4 @@ Recent commits:
 - [[version.h]] - `imports` [EXTRACTED]
 - [[version_string()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Library_Sources_and_Version
+#graphify/code #graphify/EXTRACTED #community/Community_136

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 18"
+community: "Community 127"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_127
 ---
 
 # Treatment
@@ -23,12 +23,12 @@ enum class Treatment : std::uint8_t { Read, Ignored, Deferred, Unsupported, Unkn
 
 ## Connections
 - [[CensusEntry]] - `references` [EXTRACTED]
-- [[Deferred_1]] - `case_of` [EXTRACTED]
-- [[Ignored_4]] - `case_of` [EXTRACTED]
+- [[Deferred]] - `case_of` [EXTRACTED]
+- [[Ignored_2]] - `case_of` [EXTRACTED]
 - [[Read]] - `case_of` [EXTRACTED]
-- [[Unknown_2]] - `case_of` [EXTRACTED]
-- [[Unsupported_2]] - `case_of` [EXTRACTED]
+- [[Unknown_1]] - `case_of` [EXTRACTED]
+- [[Unsupported_1]] - `case_of` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[to_string()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_127

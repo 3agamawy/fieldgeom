@@ -53,6 +53,7 @@ double distance_to(const Surface& s, Vec3 p) noexcept {
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
 - [[dot()_2]] - `calls` [INFERRED]
+- [[expect_foot()]] - `calls` [INFERRED]
 - [[norm()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

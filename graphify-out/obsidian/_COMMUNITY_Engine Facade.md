@@ -14,9 +14,8 @@ Where its members come from:
 
 - [[engine.h|include/fieldgeom/api/engine.h]]: 12
 - [[engine.cpp|src/api/engine.cpp]]: 6
-- names from outside the repository: 4
+- names from outside the repository: 5
 - [[importer.h|include/fieldgeom/io/importer.h]]: 2
-- [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]]: 1
 - [[docsTASKS|docs/TASKS.md]]: 1
 <!-- context:end -->
 
@@ -34,7 +33,6 @@ Where its members come from:
 - [[Engineimport()]] - code - src/api/engine.cpp
 - [[Engineimport_file()]] - code - src/api/engine.cpp
 - [[EngineConfig]] - code - include/fieldgeom/api/engine.h
-- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - concept - docs/PRODUCT_ROADMAP.md
 - [[ImportOptions]] - code - include/fieldgeom/io/importer.h
 - [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
 - [[ImporterRegistryadd()]] - code - src/api/engine.cpp
@@ -43,10 +41,11 @@ Where its members come from:
 - [[importers_]] - code - include/fieldgeom/api/engine.h
 - [[max_bytes]] - code - include/fieldgeom/io/importer.h
 - [[thread_1]] - code - src/api/engine.cpp
+- [[uint64_t_8]] - code
 - [[unique_ptr_2]] - code
 - [[unique_ptr_3]] - code
-- [[vector_20]] - code
-- [[vector_21]] - code
+- [[vector_24]] - code
+- [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,25 +55,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Engine Import Jobs]]
-- 5 edges to [[_COMMUNITY_Importer Interface]]
+- 11 edges to [[_COMMUNITY_Engine Import Jobs]]
 - 5 edges to [[_COMMUNITY_Import Job Internals]]
-- 5 edges to [[_COMMUNITY_Community 120]]
 - 4 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Step 1 Commands and Report]]
-- 2 edges to [[_COMMUNITY_Job Context]]
-- 2 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 2 edges to [[_COMMUNITY_Step 1 Commands and Report]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 - 1 edge to [[_COMMUNITY_Assembly Data Model]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Job Context]]
 - 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_API Tests]]
 - 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
 - 1 edge to [[_COMMUNITY_CAM, CMM and Queries]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 19, connects to 6 communities
-- [[ImportOptions]] - degree 9, connects to 6 communities
-- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - degree 5, connects to 4 communities
-- [[ImporterRegistry]] - degree 16, connects to 3 communities
-- [[Engineimport_file()]] - degree 8, connects to 3 communities
+- [[Engine]] - degree 19, connects to 7 communities
+- [[ImportOptions]] - degree 9, connects to 5 communities
+- [[ImporterRegistry]] - degree 16, connects to 4 communities
+- [[uint64_t_8]] - degree 4, connects to 3 communities
+- [[Engineimport_file()]] - degree 8, connects to 2 communities

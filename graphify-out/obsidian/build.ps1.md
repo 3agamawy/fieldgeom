@@ -1,12 +1,12 @@
 ---
 source_file: "tools/build.ps1"
 type: "code"
-community: "Build Script and M0"
+community: "Brief, Phases and Plan"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Build_Script_and_M0
+  - community/Brief_Phases_and_Plan
 ---
 
 # build.ps1
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tools/build.ps1](vscode://file/C:/Users/3agamawy/fieldgeom/tools/build.ps1) · 116 lines
+File [tools/build.ps1](vscode://file/C:/Users/3agamawy/fieldgeom/tools/build.ps1) · 120 lines
 
 Recent commits:
 
+- 2026-12-05 · `c54d192` · tools: build.ps1 can run only the tests that match a pattern
 - 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
 - 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
-> [!abstract]- Full source (116 lines)
+> [!abstract]- Full source (120 lines)
 > ```powershell
 > <#
 > .SYNOPSIS
@@ -45,6 +46,9 @@ Recent commits:
 >
 > .PARAMETER Clean
 >   Delete this preset's build directory first.
+> .PARAMETER Only
+>   Run only the tests whose names match this pattern (a ctest -R pattern), for a quick look while
+>   developing. Without it every test runs.
 > #>
 > [CmdletBinding()]
 > param(
@@ -53,7 +57,8 @@ Recent commits:
 >   [switch]$Bench,
 >   [switch]$Format,
 >   [switch]$FixFormat,
->   [switch]$Clean
+>   [switch]$Clean,
+>   [string]$Only = ''
 > )
 >
 > $ErrorActionPreference = 'Stop'
@@ -113,7 +118,7 @@ Recent commits:
 >
 >   Invoke-Step 'configure' { cmake --preset $Preset }
 >   Invoke-Step 'build' { cmake --build --preset $Preset }
->   Invoke-Step 'test' { ctest --preset $Preset }
+>   Invoke-Step 'test' { if ($Only) { ctest --preset $Preset -R $Only } else { ctest --preset $Preset } }
 >
 >   if ($Format) {
 >     # Tracked files and new files that are not ignored.
@@ -152,4 +157,4 @@ Recent commits:
 - [[P1 criterion 11 a clean build on MSVC and clang-cl]] - `implements` [INFERRED]
 - [[T8 toolsbuild.ps1 is the entry point on Windows]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Build_Script_and_M0
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

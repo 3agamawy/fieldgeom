@@ -29,21 +29,27 @@ struct Face {
 <!-- context:end -->
 
 ## Connections
+- [[dot-bound_only()]] - `references` [EXTRACTED]
+- [[dot-corners()]] - `references` [EXTRACTED]
+- [[dot-read_loops()]] - `references` [EXTRACTED]
 - [[Loop]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[Readerbound()]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[complete_1]] - `defines` [EXTRACTED]
+- [[face_box()]] - `references` [EXTRACTED]
 - [[is_exact()_1]] - `references` [EXTRACTED]
 - [[loops]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[name_7]] - `defines` [EXTRACTED]
+- [[name_9]] - `defines` [EXTRACTED]
 - [[planar_area()]] - `references` [EXTRACTED]
 - [[same_sense]] - `defines` [EXTRACTED]
-- [[source_1]] - `defines` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
-- [[surface_1]] - `defines` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[source_2]] - `defines` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
+- [[surface_3]] - `defines` [EXTRACTED]
+- [[to_boundary()]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
+- [[winding()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

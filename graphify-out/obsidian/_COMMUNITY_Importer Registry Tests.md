@@ -18,7 +18,7 @@ Where its members come from:
 
 ## Members
 - [[dot-TestImporter()]] - code - tests/api_test.cpp
-- [[dot-info()_1]] - code - tests/api_test.cpp
+- [[dot-info()_2]] - code - tests/api_test.cpp
 - [[Seen]] - code - tests/api_test.cpp
 - [[TestImporter]] - code - tests/api_test.cpp
 - [[atomic]] - code
@@ -27,7 +27,7 @@ Where its members come from:
 - [[ioImporter]] - code
 - [[promise]] - code
 - [[seen_]] - code - tests/api_test.cpp
-- [[shared_ptr_3]] - code
+- [[shared_ptr_5]] - code
 - [[started]] - code - tests/api_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,12 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Reader and CLI Tests]]
 - 1 edge to [[_COMMUNITY_Assembly Data Model]]
-- 1 edge to [[_COMMUNITY_Importer Interface]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Job Context]]
 
 ## Top bridge nodes
 - [[TestImporter]] - degree 9, connects to 3 communities
 - [[Seen]] - degree 8, connects to 1 community
-- [[dot-info()_1]] - degree 2, connects to 1 community
+- [[dot-info()_2]] - degree 2, connects to 1 community

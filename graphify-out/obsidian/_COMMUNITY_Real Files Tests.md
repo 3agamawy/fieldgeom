@@ -19,11 +19,11 @@ Where its members come from:
 ## Members
 - [[ExchangeFileLayer]] - code
 - [[RealFiles]] - code
-- [[TEST()]] - code - tests/real_files_test.cpp
+- [[TEST()_1]] - code - tests/real_files_test.cpp
 - [[WholeImport]] - code
-- [[path]] - code
+- [[path_1]] - code
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[vector_3]] - code
+- [[vector_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,9 +33,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 2 edges to [[_COMMUNITY_Reader and CLI Tests]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[TEST()]] - degree 6, connects to 2 communities
+- [[TEST()_1]] - degree 6, connects to 2 communities
 - [[sample_files()]] - degree 4, connects to 1 community

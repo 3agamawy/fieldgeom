@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 36"
-location: "L120"
+community: "Assembly Data Model"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Assembly_Data_Model
 ---
 
 # diagnostics
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:120)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:121)
 
 ```cpp
-  std::shared_ptr<const Program> program;  // null when there are errors
-  std::vector<Diagnostic> diagnostics;
+  Diagnostics diagnostics;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Compiled]] - `defines` [EXTRACTED]
+- [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model

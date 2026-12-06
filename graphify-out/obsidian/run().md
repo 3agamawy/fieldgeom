@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Benchmark Harness API"
+community: "Community 136"
 location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Benchmark_Harness_API
+  - community/Community_136
 ---
 
 # run()
@@ -73,4 +73,4 @@ int run(const Registry& registry, int argc, char** argv) {
 - [[to_json()]] - `calls` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Benchmark_Harness_API
+#graphify/code #graphify/EXTRACTED #community/Community_136

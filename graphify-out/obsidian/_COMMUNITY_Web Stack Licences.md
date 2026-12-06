@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Web Stack Licences
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,13 +16,11 @@ Where its members come from:
 - [[docsARCHITECTURE|docs/ARCHITECTURE.md]]: 3
 - [[docsENVIRONMENT|docs/ENVIRONMENT.md]]: 1
 - [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]]: 1
-- [[specsP2|docs/specs/P2.md]]: 1
 <!-- context:end -->
 
 ## Members
 - [[A C++ service, not a Python one]] - rationale - docs/ARCHITECTURE.md
 - [[A project-local .venv holding pypdf, ignored by git]] - concept - docs/ENVIRONMENT.md
-- [[Around it the facade grows to import, compile, evaluate; Python bindings; fg probe]] - concept - docs/specs/P2.md
 - [[B3 Python packages for P2 go into the project's own .venv]] - concept - docs/OPEN_QUESTIONS.md
 - [[Mongoose was checked and excluded (GPL version 2 or commercial)]] - concept - docs/DECISIONS.md
 - [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - concept - docs/ARCHITECTURE.md
@@ -47,18 +45,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
+- 4 edges to [[_COMMUNITY_Community 10]]
 - 3 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Format Sources and Process]]
+- 1 edge to [[_COMMUNITY_Face-Set Leaf and Numerics]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
 - [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - degree 12, connects to 3 communities
 - [[Third-party components in use and planned, with their licences]] - degree 9, connects to 3 communities
-- [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - degree 7, connects to 2 communities
+- [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - degree 7, connects to 3 communities
 - [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - degree 7, connects to 2 communities
 - [[A project-local .venv holding pypdf, ignored by git]] - degree 4, connects to 2 communities

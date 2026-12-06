@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 18"
+community: "Community 141"
 location: "L529"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_18
+  - community/Community_141
 ---
 
 # Not converted: deferred, unsupported and unknown entity types, each with its count
@@ -38,4 +38,4 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:529-
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_18
+#graphify/concept #graphify/INFERRED #community/Community_141

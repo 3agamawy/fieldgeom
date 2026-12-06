@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Model Extent"
+community: "Assembly Data Model"
 location: "L364"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Extent
+  - community/Assembly_Data_Model
 ---
 
 # measure()
@@ -85,4 +85,4 @@ ModelExtent measure(const ImportResult& r, double chord_tolerance) {
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[visit()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Extent
+#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model

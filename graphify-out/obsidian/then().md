@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
 community: "Community 95"
-location: "L135"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:135](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:135)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:138)
 
 ```cpp
 // The map "first a, then b".

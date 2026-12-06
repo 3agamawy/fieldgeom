@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 99"
-location: "L136"
+community: "Edge Tessellation"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Edge_Tessellation
 ---
 
 # points
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:136)
+in [[model.h]] · [include/fieldgeom/brep/model.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:83)
 
 ```cpp
   std::vector<Vec3> points;
@@ -22,6 +22,6 @@ in [[scene_support.h]] · [tests/scene_support.h:136](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceCloud]] - `defines` [EXTRACTED]
+- [[BSplineCurve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Library Sources and Version"
+community: "Community 143"
 location: "L40"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Library_Sources_and_Version
+  - community/Community_143
 ---
 
 # Project version 0.0.1, passed to the library as definitions
@@ -14,9 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:40-48](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:40)
+From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:40-52](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:40)
 
 ```cmake
+  src/step/reader.cpp
+  src/step/reader_units.cpp
+  src/step/reader_geometry.cpp
+  src/step/reader_topology.cpp
   src/step/reader_assembly.cpp
   src/api/engine.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
@@ -34,4 +38,4 @@ fg_set_compiler_flags(fieldgeom)
 - [[version.cpp]] - `references` [INFERRED]
 - [[version.h]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Library_Sources_and_Version
+#graphify/concept #graphify/INFERRED #community/Community_143

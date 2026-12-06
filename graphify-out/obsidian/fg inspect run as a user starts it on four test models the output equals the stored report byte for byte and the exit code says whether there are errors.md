@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Inspect Report Contract"
+community: "Reader and CLI Tests"
 location: "L47"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Inspect_Report_Contract
+  - community/Reader_and_CLI_Tests
 ---
 
 # fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors
@@ -14,13 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:47-50](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:47)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:47)
 
 ```cmake
-# Module layering: which module may include which (docs/ARCHITECTURE.md, section 2).
-add_test(NAME layering COMMAND ${CMAKE_COMMAND} -DFG_ROOT=${PROJECT_SOURCE_DIR} -P
-                               ${PROJECT_SOURCE_DIR}/tools/check_layering.cmake)
-set_tests_properties(layering PROPERTIES LABELS unit)
+endif()
 ```
 
 Groups it belongs to:
@@ -35,4 +32,4 @@ Groups it belongs to:
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Inspect_Report_Contract
+#graphify/concept #graphify/INFERRED #community/Reader_and_CLI_Tests

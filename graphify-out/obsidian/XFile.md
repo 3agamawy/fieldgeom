@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 107"
+community: "Community 55"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_55
 ---
 
 # XFile
@@ -33,18 +33,18 @@ struct XFile {
 - [[XDiag]] - `references` [EXTRACTED]
 - [[XOcc]] - `references` [EXTRACTED]
 - [[XPart]] - `references` [EXTRACTED]
-- [[diags]] - `defines` [EXTRACTED]
+- [[diags_1]] - `defines` [EXTRACTED]
 - [[exact_codes]] - `defines` [EXTRACTED]
 - [[expect_assembly()]] - `references` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [EXTRACTED]
 - [[expected_files()]] - `references` [EXTRACTED]
-- [[group_1]] - `defines` [EXTRACTED]
-- [[instances]] - `defines` [EXTRACTED]
-- [[name_2]] - `defines` [EXTRACTED]
+- [[group_2]] - `defines` [EXTRACTED]
+- [[instances_4]] - `defines` [EXTRACTED]
+- [[name_16]] - `defines` [EXTRACTED]
 - [[occurrences]] - `defines` [EXTRACTED]
-- [[parts]] - `defines` [EXTRACTED]
+- [[parts_1]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_20]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_55

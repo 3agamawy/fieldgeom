@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Shell Emission"
-location: "L763"
+location: "L802"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:763](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:763)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:802](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:802)
 
 ```python
 def emit_solid(w, s, u):
@@ -98,7 +98,7 @@ def emit_solid(w, s, u):
     for fi, (si, _, loops) in enumerate(s.faces):
         for loop in loops:
 ```
-*… 97 more lines: [tools/gen_step_fixtures.py:763-939](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:763)*
+*… 97 more lines: [tools/gen_step_fixtures.py:802-978](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:802)*
 <!-- context:end -->
 
 ## Connections
@@ -113,7 +113,7 @@ def emit_solid(w, s, u):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[grow()_1]] - `contains` [EXTRACTED]
 - [[lengths()]] - `contains` [EXTRACTED]
-- [[norm()]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [EXTRACTED]
 - [[open_shell()]] - `calls` [EXTRACTED]
 - [[pcurve()]] - `contains` [EXTRACTED]
 - [[real()]] - `calls` [EXTRACTED]

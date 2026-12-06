@@ -18,11 +18,11 @@ Where its members come from:
 
 ## Members
 - [[Viewed]] - code - apps/fg/cli.cpp
-- [[edges_4]] - code - apps/fg/cli.cpp
+- [[edges_5]] - code - apps/fg/cli.cpp
 - [[errors]] - code - apps/fg/cli.cpp
-- [[faces_4]] - code - apps/fg/cli.cpp
+- [[faces_6]] - code - apps/fg/cli.cpp
 - [[faces_not_exact_1]] - code - apps/fg/cli.cpp
-- [[file_2]] - code - apps/fg/cli.cpp
+- [[file_3]] - code - apps/fg/cli.cpp
 - [[not_drawn]] - code - apps/fg/cli.cpp
 - [[note]] - code - apps/fg/cli.cpp
 - [[page]] - code - apps/fg/cli.cpp
@@ -30,7 +30,7 @@ Where its members come from:
 - [[solids_4]] - code - apps/fg/cli.cpp
 - [[spline_edges]] - code - apps/fg/cli.cpp
 - [[status_2]] - code - apps/fg/cli.cpp
-- [[uint64_t_15]] - code
+- [[uint64_t_16]] - code
 - [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)

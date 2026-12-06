@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Part Writers"
-location: "L1362"
+location: "L1405"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1362](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1362)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1405](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1405)
 
 ```python
 # ------------------------------------------------------------------------------------ assemblies
@@ -98,7 +98,7 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
         occurrences.append((path, shape.name if shape.solids else '', to_root))
         for (name, child, t) in tree.get(shape.name, []):
 ```
-*… 7 more lines: [tools/gen_step_fixtures.py:1361-1447](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1361)*
+*… 7 more lines: [tools/gen_step_fixtures.py:1404-1490](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1404)*
 <!-- context:end -->
 
 ## Connections

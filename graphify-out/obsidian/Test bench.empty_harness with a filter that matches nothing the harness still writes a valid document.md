@@ -1,12 +1,12 @@
 ---
 source_file: "bench/CMakeLists.txt"
 type: "concept"
-community: "Benchmark Build and Tests"
+community: "Community 57"
 location: "L15"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Benchmark_Build_and_Tests
+  - community/Community_57
 ---
 
 # Test bench.empty_harness: with a filter that matches nothing the harness still writes a valid document
@@ -34,4 +34,4 @@ set_tests_properties(bench.empty_harness PROPERTIES LABELS unit)
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[benchmain.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Benchmark_Build_and_Tests
+#graphify/concept #graphify/INFERRED #community/Community_57

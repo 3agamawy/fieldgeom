@@ -18,10 +18,10 @@ Where its members come from:
 ## Members
 - [[XShell]] - code - tests/reader_test.cpp
 - [[boundary]] - code - tests/reader_test.cpp
-- [[closed_2]] - code - tests/reader_test.cpp
+- [[closed_3]] - code - tests/reader_test.cpp
 - [[e]] - code - tests/reader_test.cpp
 - [[f]] - code - tests/reader_test.cpp
-- [[faces_6]] - code - tests/reader_test.cpp
+- [[faces_8]] - code - tests/reader_test.cpp
 - [[genus_1]] - code - tests/reader_test.cpp
 - [[id_7]] - code - tests/reader_test.cpp
 - [[is_void_1]] - code - tests/reader_test.cpp
@@ -39,12 +39,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
 - 1 edge to [[_COMMUNITY_Expected Solid Data]]
 - 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 
 ## Top bridge nodes
-- [[XShell]] - degree 18, connects to 4 communities
+- [[XShell]] - degree 18, connects to 5 communities
 - [[f]] - degree 2, connects to 1 community

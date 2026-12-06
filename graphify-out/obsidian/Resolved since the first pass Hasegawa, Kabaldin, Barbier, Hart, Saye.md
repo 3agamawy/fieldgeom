@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/MISSING.md"
 type: "concept"
-community: "Reference Rules and Papers"
+community: "Reading List Papers"
 location: "L13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reference_Rules_and_Papers
+  - community/Reading_List_Papers
 ---
 
 # Resolved since the first pass: Hasegawa, Kabaldin, Barbier, Hart, Saye
@@ -31,4 +31,4 @@ Open in VS Code: [docs/refs/MISSING.md:13](vscode://file/C:/Users/3agamawy/field
 - [[Saye 2015 High-Order Quadrature for Implicitly Defined Surfaces and Volumes]] - `references` [EXTRACTED]
 - [[refsMISSING]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reference_Rules_and_Papers
+#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers

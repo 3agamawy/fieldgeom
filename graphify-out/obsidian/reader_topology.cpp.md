@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Topology Reader"
+community: "Geometry Reader"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Reader
+  - community/Geometry_Reader
 ---
 
 # reader_topology.cpp
@@ -485,4 +485,4 @@ Opening comment:
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Reader
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

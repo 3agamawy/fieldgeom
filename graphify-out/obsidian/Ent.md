@@ -38,7 +38,7 @@ enum class Ent : std::uint16_t {
 - [[dot-principal()]] - `references` [EXTRACTED]
 - [[Attr]] - `references` [EXTRACTED]
 - [[EntityInfo]] - `references` [EXTRACTED]
-- [[None]] - `case_of` [EXTRACTED]
+- [[None_1]] - `case_of` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
 - [[Readeris()]] - `references` [EXTRACTED]
 - [[Schema]] - `references` [EXTRACTED]

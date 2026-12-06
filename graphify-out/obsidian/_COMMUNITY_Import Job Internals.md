@@ -22,15 +22,15 @@ Where its members come from:
 - [[dot-finish()]] - code - src/api/engine.cpp
 - [[dot-import()_1]] - code - include/fieldgeom/io/importer.h
 - [[dot-report()_3]] - code - src/api/engine.cpp
-- [[dot-run()_2]] - code - src/api/engine.cpp
+- [[dot-run()_3]] - code - src/api/engine.cpp
 - [[ImportJobImpl]] - code - src/api/engine.cpp
 - [[atomic_1]] - code
 - [[failure]] - code - src/api/engine.cpp
 - [[mutex]] - code
 - [[mutex_1]] - code - src/api/engine.cpp
-- [[result_1]] - code - src/api/engine.cpp
+- [[result_2]] - code - src/api/engine.cpp
 - [[source_11]] - code - src/api/engine.cpp
-- [[string_view_18]] - code
+- [[string_view_19]] - code
 - [[thread]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -42,15 +42,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Engine Facade]]
-- 4 edges to [[_COMMUNITY_Importer Interface]]
-- 3 edges to [[_COMMUNITY_Job Progress]]
-- 2 edges to [[_COMMUNITY_Engine Import Jobs]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
+- 4 edges to [[_COMMUNITY_Engine Import Jobs]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Job Progress]]
+- 1 edge to [[_COMMUNITY_Assembly Data Model]]
 - 1 edge to [[_COMMUNITY_Job Context]]
-- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
-- [[ImportJobImpl]] - degree 21, connects to 7 communities
-- [[dot-run()_2]] - degree 8, connects to 2 communities
+- [[ImportJobImpl]] - degree 21, connects to 6 communities
+- [[dot-run()_3]] - degree 8, connects to 2 communities
 - [[dot-finish()]] - degree 5, connects to 2 communities
 - [[dot-import()_1]] - degree 2, connects to 1 community

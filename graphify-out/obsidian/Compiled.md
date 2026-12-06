@@ -29,10 +29,10 @@ struct Compiled {
 - [[Program]] - `references` [EXTRACTED]
 - [[codes()_1]] - `references` [EXTRACTED]
 - [[compile()]] - `references` [EXTRACTED]
-- [[diagnostics_2]] - `defines` [EXTRACTED]
-- [[program_1]] - `defines` [EXTRACTED]
+- [[diagnostics_3]] - `defines` [EXTRACTED]
+- [[program_2]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_1]] - `references` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_36

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Benchmark Harness API"
+community: "Core Headers and Tests"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Benchmark_Harness_API
+  - community/Core_Headers_and_Tests
 ---
 
 # optional
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[harness.h]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Benchmark_Harness_API
+#graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests

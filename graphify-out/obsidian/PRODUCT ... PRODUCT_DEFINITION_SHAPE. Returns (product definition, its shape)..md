@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Fixture STEP Writer"
-location: "L745"
+community: "Fixture Part Writers"
+location: "L784"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Fixture_STEP_Writer
+  - community/Fixture_Part_Writers
 ---
 
 # PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:745-755](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:745)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:784-794](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:784)
 
 ```python
         """PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape)."""
@@ -34,4 +34,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[dot-product()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Fixture_STEP_Writer
+#graphify/rationale #graphify/EXTRACTED #community/Fixture_Part_Writers

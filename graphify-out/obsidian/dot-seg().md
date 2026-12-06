@@ -5,7 +5,7 @@ community: "Fixture Solid Builders"
 location: "L268"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Fixture_Solid_Builders
 ---
 
@@ -35,6 +35,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:268](vscode://file/C:
 - [[frustum_solid()]] - `calls` [INFERRED]
 - [[rounded_cylinder_solid()]] - `calls` [INFERRED]
 - [[sub()]] - `calls` [EXTRACTED]
-- [[unit()]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
+- [[wedge_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders

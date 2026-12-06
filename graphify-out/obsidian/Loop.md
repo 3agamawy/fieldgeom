@@ -30,10 +30,11 @@ struct Loop {
 - [[CoEdge]] - `references` [EXTRACTED]
 - [[Face]] - `references` [EXTRACTED]
 - [[coedges]] - `defines` [EXTRACTED]
+- [[loop_points()]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
 - [[vertex_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

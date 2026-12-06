@@ -34,9 +34,12 @@ enum class CurveKind : std::uint8_t {
 - [[Ellipse]] - `case_of` [EXTRACTED]
 - [[Line_2]] - `case_of` [EXTRACTED]
 - [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
+- [[Stretch]] - `references` [EXTRACTED]
 - [[Unsupported_3]] - `case_of` [EXTRACTED]
 - [[is_exact()]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
+- [[random_case()]] - `references` [EXTRACTED]
 - [[to_string()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

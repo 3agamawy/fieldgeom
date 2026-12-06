@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "View Page Builder"
-location: "L22"
+community: "Exchange-File Records"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Exchange-File_Records
 ---
 
 # instances
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:22)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:92)
 
 ```cpp
-  std::uint64_t edges_not_drawn = 0;  // listed in the page and shown as a chord between ends
-  std::uint64_t segments = 0;         // straight pieces, of all parts, each part counted once
-  std::uint64_t instances = 0;        // how often a part is placed
+  std::vector<Record> header_records;  // every entity of the header section, as written
+  std::vector<Instance> instances;     // in file order
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ViewStats]] - `defines` [EXTRACTED]
+- [[ExchangeFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

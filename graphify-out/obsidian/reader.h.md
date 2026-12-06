@@ -90,6 +90,7 @@ Opening comment:
 
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]

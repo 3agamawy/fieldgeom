@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "Step 1 Commands and Report"
+community: "Community 10"
 location: "L6"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Step_1_Commands_and_Report
+  - community/Community_10
 ---
 
 # Current state: step 1 is done, stopped at GATE S1
@@ -31,4 +31,4 @@ Open in VS Code: [docs/TASKS.md:6](vscode://file/C:/Users/3agamawy/fieldgeom/doc
 - [[docsTASKS]] - `references` [EXTRACTED]
 - [[reportsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Step_1_Commands_and_Report
+#graphify/concept #graphify/EXTRACTED #community/Community_10

@@ -1,23 +1,22 @@
 ---
 type: community
-members: 34
+members: 36
 ---
 
 # CAM, CMM and Queries
 
-**Members:** 34 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]]: 19
+- [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]]: 22
 - [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]: 7
 - [[docsARCHITECTURE|docs/ARCHITECTURE.md]]: 5
 - [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]]: 1
 - [[interactivesw11-whole-stack.html|docs/interactives/w11-whole-stack.html]]: 1
-- [[refsREADING_LIST|docs/refs/READING_LIST.md]]: 1
 <!-- context:end -->
 
 ## Members
@@ -33,12 +32,12 @@ Where its members come from:
 - [[Hook M5 curves traced on fields are a reusable result type with identity]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Hook M6 accessibility is a query with a bound, not a voxel map]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Hook M7 feature history as a view, sketch profiles, blends, mass properties, meshing, names for split faces]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Hook P1 the importer returns diagnostics, census, units, the assembly tree and the source entity of every face]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Hook P2 selections are stored as lists of PatchId, not as screen state]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Hook P5 B-spline faces become evaluated faces]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - rationale - docs/PRODUCT_ROADMAP.md
 - [[Inspection (CMM) probe contact is a sphere cast followed by the certified distance at the contact]] - concept - docs/ARCHITECTURE.md
-- [[Liu et al. 2020 Optimal Path Planning for Automated Dimensional Inspection]] - paper - docs/refs/READING_LIST.md
 - [[Machine models a chain of axes with solids that are fields; collision is queryclearance]] - concept - docs/ARCHITECTURE.md
 - [[Post-processors one per target controller behind one interface; the G-code reader is the inverse]] - concept - docs/ARCHITECTURE.md
 - [[Q2.2 Tool library]] - concept - docs/PRODUCT_ROADMAP.md
@@ -50,7 +49,9 @@ Where its members come from:
 - [[Q3.3 Verifying the emitted G-code]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q3.4 Posts for our own controllers]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q3 output, post-processors and G-code for our own controllers]] - concept - docs/PROJECT_BRIEF.md
+- [[Q5.1 Inspection plan]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q5.2 Probe paths]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q5.3 Deviation reports]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q5.4 Output for measuring machines]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q5 CMM inspection]] - concept - docs/PROJECT_BRIEF.md
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - concept - docs/ARCHITECTURE.md
@@ -64,24 +65,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Reading List Papers]]
+- 14 edges to [[_COMMUNITY_Reading List Papers]]
 - 10 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 6 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 7 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 5 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
 - 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Reference Rules and Papers]]
 - 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 18]]
 - 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Reference Rules and Papers]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Assembly Data Model]]
+- 1 edge to [[_COMMUNITY_Job Context]]
 - 1 edge to [[_COMMUNITY_Engine Facade]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - degree 14, connects to 7 communities
-- [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - degree 16, connects to 6 communities
+- [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - degree 16, connects to 5 communities
+- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - degree 5, connects to 4 communities
 - [[C3 cut playback, 3-axis and 3+2]] - degree 15, connects to 3 communities
-- [[Q2 CAM application]] - degree 6, connects to 3 communities
-- [[Q5 CMM inspection]] - degree 9, connects to 2 communities
+- [[Inspection (CMM) probe contact is a sphere cast followed by the certified distance at the contact]] - degree 6, connects to 3 communities

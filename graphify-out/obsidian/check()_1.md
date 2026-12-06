@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Topology Checks"
+community: "Community 99"
 location: "L310"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Checks
+  - community/Community_99
 ---
 
 # check()
@@ -116,8 +116,8 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
 - [[norm()_2]] - `calls` [INFERRED]
 - [[number()_2]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
-- [[ref()]] - `calls` [EXTRACTED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
+- [[ref()_1]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_99

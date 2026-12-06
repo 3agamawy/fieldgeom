@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
 community: "Community 35"
-location: "L82"
+location: "L85"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:82)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:85)
 
 ```cpp
 // The interval with both ends moved into [lo, hi]. Exact.
@@ -29,7 +29,9 @@ constexpr Interval clamp(const Interval& a, double lo, double hi) {
 - [[box_foot()]] - `calls` [INFERRED]
 - [[capsule_foot()]] - `calls` [INFERRED]
 - [[cone_foot()]] - `calls` [INFERRED]
+- [[cross_edge()]] - `calls` [INFERRED]
 - [[cylinder_foot()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
+- [[nearest_on_line()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_35

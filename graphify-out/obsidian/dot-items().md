@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Diagnostics Test Helpers"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Diagnostics_Counts
+  - community/Diagnostics_Test_Helpers
 ---
 
 # .items()
@@ -25,7 +25,7 @@ tags:
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
-- [[TEST()_4]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [INFERRED]
 - [[all_diagnostics()]] - `calls` [INFERRED]
 - [[all_messages()]] - `calls` [INFERRED]
 - [[codes()_2]] - `calls` [INFERRED]
@@ -33,7 +33,7 @@ tags:
 - [[expect_diagnostics()]] - `calls` [INFERRED]
 - [[first()]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Diagnostics_Counts
+#graphify/code #graphify/INFERRED #community/Diagnostics_Test_Helpers

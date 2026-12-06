@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Inspect Report Contract"
+community: "Community 88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Contract
+  - community/Community_88
 ---
 
 # TestWithParam<std::string>
@@ -19,4 +19,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[StoredReport]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Contract
+#graphify/code #graphify/EXTRACTED #community/Community_88

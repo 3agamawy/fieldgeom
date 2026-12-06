@@ -1,12 +1,12 @@
 ---
 source_file: "bench/CMakeLists.txt"
 type: "concept"
-community: "Benchmark Build and Tests"
+community: "Community 143"
 location: "L5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Benchmark_Build_and_Tests
+  - community/Community_143
 ---
 
 # The harness records the compiler and the build type with every run
@@ -28,4 +28,4 @@ target_compile_definitions(
 - [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - `references` [INFERRED]
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Benchmark_Build_and_Tests
+#graphify/concept #graphify/EXTRACTED #community/Community_143

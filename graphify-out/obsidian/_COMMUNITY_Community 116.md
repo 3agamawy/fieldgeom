@@ -14,23 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_3]] - code - include/fieldgeom/graph/graph.h
-- [[Capsule_1]] - code - include/fieldgeom/graph/graph.h
+- [[Box_2]] - code - include/fieldgeom/graph/graph.h
+- [[Capsule]] - code - include/fieldgeom/graph/graph.h
 - [[Complement]] - code - include/fieldgeom/graph/graph.h
-- [[Cone_1]] - code - include/fieldgeom/graph/graph.h
-- [[Cylinder_1]] - code - include/fieldgeom/graph/graph.h
+- [[Cone]] - code - include/fieldgeom/graph/graph.h
+- [[Cylinder]] - code - include/fieldgeom/graph/graph.h
 - [[Difference]] - code - include/fieldgeom/graph/graph.h
-- [[FaceSet_2]] - code - include/fieldgeom/graph/graph.h
+- [[FaceSet_3]] - code - include/fieldgeom/graph/graph.h
 - [[Intersection]] - code - include/fieldgeom/graph/graph.h
-- [[Kind]] - code - include/fieldgeom/graph/graph.h
+- [[Kind_1]] - code - include/fieldgeom/graph/graph.h
 - [[Offset]] - code - include/fieldgeom/graph/graph.h
-- [[Plane_1]] - code - include/fieldgeom/graph/graph.h
+- [[Plane]] - code - include/fieldgeom/graph/graph.h
 - [[Profile2D]] - code - include/fieldgeom/graph/graph.h
-- [[Revolve_1]] - code - include/fieldgeom/graph/graph.h
+- [[Revolve]] - code - include/fieldgeom/graph/graph.h
 - [[Scale_1]] - code - include/fieldgeom/graph/graph.h
-- [[Sphere_1]] - code - include/fieldgeom/graph/graph.h
-- [[Sweep_1]] - code - include/fieldgeom/graph/graph.h
-- [[Torus_1]] - code - include/fieldgeom/graph/graph.h
+- [[Sphere]] - code - include/fieldgeom/graph/graph.h
+- [[Sweep_2]] - code - include/fieldgeom/graph/graph.h
+- [[Torus]] - code - include/fieldgeom/graph/graph.h
 - [[Transform]] - code - include/fieldgeom/graph/graph.h
 - [[Union]] - code - include/fieldgeom/graph/graph.h
 
@@ -45,8 +45,8 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 101]]
 - 2 edges to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Core Headers and Tests]]
 
 ## Top bridge nodes
-- [[Kind]] - degree 26, connects to 5 communities
+- [[Kind_1]] - degree 26, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/main.cpp"
 type: "code"
-community: "Community 132"
+community: "Reader and CLI Tests"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Reader_and_CLI_Tests
 ---
 
 # main()
@@ -37,4 +37,4 @@ int main(int argc, char** argv) {
 ## Connections
 - [[fgmain.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Reader_and_CLI_Tests

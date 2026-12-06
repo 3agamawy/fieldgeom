@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
 community: "Community 35"
-location: "L88"
+location: "L91"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:88)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:91)
 
 ```cpp
 // The unit vector along v, for every v in the box: v / |v|. Returns false, leaving `out` alone,
@@ -41,11 +41,15 @@ inline bool direction(const IVec3& v, IVec3& out) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
+- [[aim()]] - `calls` [INFERRED]
 - [[capsule_foot()]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]
+- [[in_ruled()]] - `calls` [INFERRED]
+- [[in_sphere()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
+- [[normal_at()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
 - [[radial()]] - `calls` [INFERRED]
 - [[sphere_foot()]] - `calls` [INFERRED]

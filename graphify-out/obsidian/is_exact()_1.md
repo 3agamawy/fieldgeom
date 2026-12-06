@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Topology Checks"
+community: "Community 99"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Checks
+  - community/Community_99
 ---
 
 # is_exact()
@@ -40,4 +40,4 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 - [[model.cpp]] - `contains` [EXTRACTED]
 - [[planar_area()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_99

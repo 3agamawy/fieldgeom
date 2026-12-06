@@ -30,7 +30,7 @@ struct Hand {
 - [[Params_3]] - `references` [EXTRACTED]
 - [[Shape_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[k_2]] - `defines` [EXTRACTED]
+- [[k_3]] - `defines` [EXTRACTED]
 - [[p]] - `defines` [EXTRACTED]
 - [[prim_test.cpp]] - `contains` [EXTRACTED]
 - [[shape_7]] - `defines` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 35"
-location: "L17"
+community: "Community 149"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_149
 ---
 
 # Foot
@@ -14,38 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:17)
+`fg::brep::Foot` · in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:86)
 
 ```cpp
-// A point of one face, as the formula for that face gives it. Each formula below is written so
-// that its exact result is on the surface for ANY input: only how near it is depends on choosing
-// the right face. Evaluated on intervals, `point` therefore always contains a surface point.
 struct Foot {
-  IVec3 point;
-  Vec3 normal;  // outward unit normal of the face there
-  std::uint32_t face = 0;
+  Interval distance;  // contains the distance from p to the whole, untrimmed surface
+  IVec3 point;        // contains a point of the surface no farther from p than distance.hi()
+  Interval side;      // > 0: p lies on the side the surface normal points to. < 0: the other side
+  IVec3 normal;       // the surface normal at the point (model.h says which way it points)
+  bool apex = false;  // the point is the apex of a cone. There the normal is minus the axis
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-foot()]] - `references` [EXTRACTED]
-- [[dot-offer()]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Nearest]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[box_foot()]] - `references` [EXTRACTED]
-- [[capsule_foot()]] - `references` [EXTRACTED]
-- [[cone_foot()]] - `references` [EXTRACTED]
-- [[cylinder_foot()]] - `references` [EXTRACTED]
-- [[face_4]] - `defines` [EXTRACTED]
-- [[foot()]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[apex]] - `defines` [EXTRACTED]
+- [[distance_2]] - `defines` [EXTRACTED]
+- [[kernel.h]] - `contains` [EXTRACTED]
 - [[normal]] - `defines` [EXTRACTED]
-- [[plane_foot()]] - `references` [EXTRACTED]
-- [[point_1]] - `defines` [EXTRACTED]
-- [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[sphere_foot()]] - `references` [EXTRACTED]
-- [[torus_foot()]] - `references` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[point]] - `defines` [EXTRACTED]
+- [[side]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_149

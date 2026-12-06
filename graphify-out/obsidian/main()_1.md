@@ -1,12 +1,12 @@
 ---
 source_file: "bench/main.cpp"
 type: "code"
-community: "Benchmark Build and Tests"
+community: "Community 57"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Benchmark_Build_and_Tests
+  - community/Community_57
 ---
 
 # main()
@@ -28,4 +28,4 @@ int main(int argc, char** argv) {
 ## Connections
 - [[benchmain.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Benchmark_Build_and_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_57

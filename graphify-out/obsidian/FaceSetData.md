@@ -1,0 +1,59 @@
+---
+source_file: "src/brep/face_set_data.h"
+type: "code"
+community: "Community 52"
+location: "L94"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_52
+---
+
+# FaceSet::Data
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::brep::FaceSet::Data` · in [[face_set_data.h]] · [src/brep/face_set_data.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:94)
+
+```cpp
+struct FaceSet::Data {
+  FaceSetInfo info;
+  std::vector<PVertex> vertices;
+  std::vector<PEdge> edges;
+  std::vector<PFace> faces;             // in the order of the solid's shells
+  std::vector<std::uint32_t> of_model;  // Model::faces index -> faces index, or kNoIndex
+  std::vector<std::uint32_t> exact;     // the faces that are evaluated
+  std::vector<std::uint32_t> boxes;     // the faces that are not, with a box
+  std::vector<Node> nodes;              // the hierarchy over `exact`. nodes[0] is the root
+  std::vector<std::uint32_t> order;
+  double flip = 1.0;   // -1: the solid is written inside out
+  double slack = 0.0;  // added to both ends of every distance: tolerance and frame rounding
+  double reach = 0.0;  // the largest coordinate of the solid, for that rounding
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[FaceSetInfo]] - `references` [EXTRACTED]
+- [[Node_1]] - `references` [EXTRACTED]
+- [[PEdge]] - `references` [EXTRACTED]
+- [[PFace]] - `references` [EXTRACTED]
+- [[PVertex]] - `references` [EXTRACTED]
+- [[boxes]] - `defines` [EXTRACTED]
+- [[edges_3]] - `defines` [EXTRACTED]
+- [[exact_3]] - `defines` [EXTRACTED]
+- [[face_set_data.h]] - `contains` [EXTRACTED]
+- [[faces_4]] - `defines` [EXTRACTED]
+- [[flip]] - `defines` [EXTRACTED]
+- [[info]] - `defines` [EXTRACTED]
+- [[nodes]] - `defines` [EXTRACTED]
+- [[of_model]] - `defines` [EXTRACTED]
+- [[order]] - `defines` [EXTRACTED]
+- [[reach_1]] - `defines` [EXTRACTED]
+- [[slack]] - `defines` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[vector_30]] - `references` [EXTRACTED]
+- [[vertices_2]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_52

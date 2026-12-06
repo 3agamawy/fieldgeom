@@ -28,9 +28,9 @@ struct XOcc {
 ## Connections
 - [[XFile]] - `references` [EXTRACTED]
 - [[array_3]] - `references` [EXTRACTED]
-- [[frame_4]] - `defines` [EXTRACTED]
+- [[frame_5]] - `defines` [EXTRACTED]
 - [[part_4]] - `defines` [EXTRACTED]
-- [[path_6]] - `defines` [EXTRACTED]
+- [[path_7]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

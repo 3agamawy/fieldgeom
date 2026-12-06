@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Importer Interface"
+community: "Exchange-File Records"
 location: "L601"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Interface
+  - community/Exchange-File_Records
 ---
 
 # StepImporter
@@ -57,10 +57,10 @@ class StepImporter final : public io::Importer {
 
 ## Connections
 - [[dot-import()_3]] - `method` [EXTRACTED]
-- [[dot-info()_2]] - `method` [EXTRACTED]
+- [[dot-info()_3]] - `method` [EXTRACTED]
 - [[dot-probe()_2]] - `method` [EXTRACTED]
 - [[Importer]] - `inherits` [EXTRACTED]
 - [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - `implements` [INFERRED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Interface
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

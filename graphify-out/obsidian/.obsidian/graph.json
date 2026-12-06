@@ -64,13 +64,6 @@
       }
     },
     {
-      "query": "tag:#community/Benchmark_Harness_API",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
       "query": "tag:#community/Brief_Phases_and_Plan",
       "color": {
         "a": 1,
@@ -218,13 +211,6 @@
       }
     },
     {
-      "query": "tag:#community/Importer_Interface",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
-      }
-    },
-    {
       "query": "tag:#community/Engine_Facade",
       "color": {
         "a": 1,
@@ -281,20 +267,6 @@
       }
     },
     {
-      "query": "tag:#community/Benchmark_Build_and_Tests",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
-      }
-    },
-    {
-      "query": "tag:#community/Topology_Reader",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
-      }
-    },
-    {
       "query": "tag:#community/Surface_and_Curve_Kinds",
       "color": {
         "a": 1,
@@ -306,27 +278,6 @@
       "color": {
         "a": 1,
         "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/Fixture_STEP_Writer",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
-      "query": "tag:#community/Library_Sources_and_Version",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/Topology_Checks",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
       }
     },
     {
@@ -463,13 +414,6 @@
       }
     },
     {
-      "query": "tag:#community/Build_Script_and_M0",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
       "query": "tag:#community/Parameter_Value_Kinds",
       "color": {
         "a": 1,
@@ -491,24 +435,10 @@
       }
     },
     {
-      "query": "tag:#community/Inspect_Report_Contract",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
       "query": "tag:#community/Web_Stack_Licences",
       "color": {
         "a": 1,
         "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/Units_Reader",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
       }
     },
     {

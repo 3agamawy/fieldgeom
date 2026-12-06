@@ -211,7 +211,7 @@ Opening comment:
 
 ## Connections
 - [[Graph]] - `contains` [EXTRACTED]
-- [[Kind]] - `contains` [EXTRACTED]
+- [[Kind_1]] - `contains` [EXTRACTED]
 - [[Node]] - `contains` [EXTRACTED]
 - [[NodeId]] - `contains` [EXTRACTED]
 - [[Param]] - `contains` [EXTRACTED]
@@ -228,10 +228,10 @@ Opening comment:
 - [[initializer_list_2]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[span_7]] - `imports` [EXTRACTED]
-- [[string_36]] - `imports` [EXTRACTED]
+- [[span_9]] - `imports` [EXTRACTED]
+- [[string_39]] - `imports` [EXTRACTED]
 - [[string_view_21]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_36]] - `imports` [EXTRACTED]
+- [[vector_42]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

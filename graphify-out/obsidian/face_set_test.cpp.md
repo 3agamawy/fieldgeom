@@ -1,0 +1,835 @@
+---
+source_file: "tests/face_set_test.cpp"
+type: "code"
+community: "Community 60"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_60
+---
+
+# face_set_test.cpp
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 775 lines
+
+Recent commits:
+
+- 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+
+Opening comment:
+
+```cpp
+// Tests for imported solids (P2 criteria 7 to 17, docs/specs/P2.md). A test never compares the
+// code with itself: the references are the Boolean twin of each model, a brute-force search over
+// sampled faces, a slow in-trim test by winding numbers, and counting crossings along rays.
+```
+
+> [!abstract]- Full source (775 lines)
+> ```cpp
+> // Tests for imported solids (P2 criteria 7 to 17, docs/specs/P2.md). A test never compares the
+> // code with itself: the references are the Boolean twin of each model, a brute-force search over
+> // sampled faces, a slow in-trim test by winding numbers, and counting crossings along rays.
+> #include <gtest/gtest.h>
+>
+> #include <algorithm>
+> #include <cmath>
+> #include <cstring>
+> #include <iostream>
+> #include <map>
+> #include <memory>
+> #include <random>
+> #include <string>
+> #include <vector>
+>
+> #include "brep_support.h"
+> #include "fieldgeom/brep/check.h"
+> #include "fieldgeom/brep/face_set.h"
+> #include "fieldgeom/compile/program.h"
+> #include "fieldgeom/eval/evaluator.h"
+>
+> namespace {
+>
+> using fg::Box3;
+> using fg::Interval;
+> using fg::IVec3;
+> using fg::Vec3;
+> using fg::brep::FaceSet;
+> using fg::brep::FaceSetInfo;
+> using fg::brep::FaceSetQuery;
+> using fg::brep::FaceSetSample;
+> using fg::brep::SignBy;
+> using fg::brep::Tri;
+> using namespace fg::test;
+>
+> constexpr std::uint64_t kSeed = 0x5eed'2b07;
+>
+> const char* const kModels[] = {"box.stp",
+>                                "cylinder_seam.stp",
+>                                "cylinder_seamless.stp",
+>                                "sphere_seam.stp",
+>                                "sphere_vertex_loop.stp",
+>                                "torus.stp",
+>                                "cone_frustum.stp",
+>                                "cone_apex.stp",
+>                                "cylinder_cut.stp",
+>                                "cylinder_rounded.stp",
+>                                "bracket.stp",
+>                                "box_void.stp",
+>                                "sphere_cap.stp",
+>                                "wedge.stp"};
+>
+> // One test model with everything the tests compare it against. Built once.
+> struct Loaded {
+>   std::string file;
+>   fg::io::ImportResult result;
+>   const fg::brep::Model* model = nullptr;
+>   double tolerance = 0.0;
+>   std::shared_ptr<const FaceSet> set;
+>   fg::Diagnostics diagnostics;
+>   Twin twin;
+>   std::shared_ptr<const fg::compile::Program> program;  // the twin, compiled
+>   FaceCloud cloud;
+>   Box3 box;
+> };
+>
+> const Loaded& loaded(const std::string& file) {
+>   static std::map<std::string, std::unique_ptr<Loaded>> cache;
+>   auto it = cache.find(file);
+>   if (it != cache.end()) {
+>     return *it->second;
+>   }
+>   auto l = std::make_unique<Loaded>();
+>   l->file = file;
+>   l->result = import_step(file);
+>   EXPECT_EQ(l->result.parts.size(), 1U) << file;
+>   if (l->result.parts.empty()) {
+>     return *(cache[file] = std::move(l));
+>   }
+>   const fg::io::Part& part = l->result.parts[0];
+>   l->model = &part.model;
+>   l->tolerance = part.check.solids.at(0).measured_tolerance;
+>   l->set = FaceSet::build(part.model, 0, l->tolerance, l->diagnostics);
+>   l->twin = twin_of(file);
+>   EXPECT_NE(l->twin.root.v, 0U) << file << " has no twin";
+>   l->program = fg::compile::compile(l->twin.g, l->twin.root).program;
+>   l->cloud = face_cloud(part.model, 0, l->twin, 36);
+>   l->box = l->set->info().bounds;
+>   return *(cache[file] = std::move(l));
+> }
+>
+> double half_width(const Interval& v) { return 0.5 * (v.hi() - v.lo()); }
+> // The band abs(d) lies in when d lies in v.
+> Interval magnitude(const Interval& v) { return fg::abs(v); }
+>
+> std::string at(const Loaded& l, Vec3 p) {
+>   char text[160];
+>   std::snprintf(text, sizeof text, " %s at (%.17g, %.17g, %.17g)", l.file.c_str(), p.x, p.y, p.z);
+>   return text;
+> }
+>
+> // ------------------------------------------------------------------------- preparation
+> TEST(FaceSet, EveryTestModelIsPreparedInFull) {
+>   for (const char* file : kModels) {
+>     const Loaded& l = loaded(file);
+>     ASSERT_NE(l.set, nullptr) << file;
+>     const FaceSetInfo& info = l.set->info();
+>     std::uint32_t faces = 0;
+>     for (const fg::brep::Shell& shell : l.model->solids[0].shells) {
+>       faces += static_cast<std::uint32_t>(shell.faces.size());
+>     }
+>     EXPECT_EQ(info.faces, faces) << file;
+>     EXPECT_EQ(info.exact, faces) << file;
+>     EXPECT_EQ(info.bound_only, 0U) << file;
+>     EXPECT_EQ(info.unbounded, 0U) << file;
+>     EXPECT_TRUE(info.closed) << file;
+>     EXPECT_FALSE(info.inside_out) << file;
+>     EXPECT_TRUE(info.bounds.is_finite()) << file;
+>     for (const fg::Diagnostic& d : l.diagnostics.items()) {
+>       ADD_FAILURE() << file << ": " << d.code << ": " << d.message;
+>     }
+>     // The test models are exact: nothing in them is farther apart than rounding.
+>     EXPECT_LE(l.tolerance, 1e-12) << file;
+>   }
+> }
+>
+> // ---------------------------------------------------- criteria 7, 8, 9, 10 and 12, in one sweep
+> TEST(FaceSet, DistanceSignAndFaceAgreeWithTheReferences) {
+>   const int count = full_tier() ? 100000 : 3000;
+>   double worst_bound = 0.0;
+>   std::string worst_at;
+>   for (const char* file : kModels) {
+>     const Loaded& l = loaded(file);
+>     ASSERT_NE(l.program, nullptr) << file;
+>     std::mt19937_64 rng(kSeed);
+>     const std::vector<Vec3> points = solid_points(*l.model, l.cloud, l.box, rng, count);
+>     const fg::DistanceClass cls = l.twin.g.classify(l.twin.root);
+>     const bool closed_form =
+>         cls.inside == fg::DistanceKind::Exact && cls.outside == fg::DistanceKind::Exact;
+>     int by_features = 0;
+>     int by_rays = 0;
+>     int on_surface = 0;
+>     int certified = 0;
+>     int same_face = 0;
+>     int failures = 0;
+>     for (const Vec3& p : points) {
+>       const FaceSetSample s = l.set->eval(p);
+>       const std::string where = at(l, p);
+>       const auto fail = [&](const std::string& what) {
+>         if (++failures <= 5) {
+>           ADD_FAILURE() << what << where << ": value [" << s.value.lo() << ", " << s.value.hi()
+>                         << "]";
+>         }
+>       };
+>       if (!s.value.is_valid() || !s.lower_ok || !s.upper_ok || !s.has_closest) {
+>         fail("no full answer");
+>         continue;
+>       }
+>       by_features += s.sign_by == SignBy::Features ? 1 : 0;
+>       by_rays += s.sign_by == SignBy::Rays ? 1 : 0;
+>       on_surface += s.sign_by == SignBy::Surface ? 1 : 0;
+>       if (s.sign_by == SignBy::None) {
+>         fail("the sign was not found");
+>         continue;
+>       }
+>       const double bound = half_width(s.value);
+>       if (bound > worst_bound) {
+>         worst_bound = bound;
+>         worst_at = where;
+>       }
+>       // Criterion 7: the sign is the twin's. The twin's numbers are the file's only up to
+>       // rounding, so a point within a millionth of a micron of the surface is not asked.
+>       const double twin = plain_field(l.twin.g, l.twin.root, p);
+>       if (std::fabs(twin) > 1e-9) {
+>         if ((s.value.lo() > 0.0 && twin < 0.0) || (s.value.hi() < 0.0 && twin > 0.0)) {
+>           fail("wrong sign");
+>         }
+>       }
+>       // Criterion 8: where the twin is one primitive, its value is the distance in closed form.
+>       if (closed_form) {
+>         const double slack = 1e-11 * (1.0 + std::fabs(twin));
+>         if (twin < s.value.lo() - slack || twin > s.value.hi() + slack) {
+>           fail("not the closed-form distance " + std::to_string(twin));
+>         }
+>       } else {
+>         // Elsewhere the twin's own evaluation gives the distance wherever it certifies it.
+>         const fg::eval::Detail t = fg::eval::evaluate(*l.program, p);
+>         if (t.sample.status == fg::eval::Status::Certified) {
+>           ++certified;
+>           if (t.distance.hi() < s.value.lo() - 1e-11 || t.distance.lo() > s.value.hi() + 1e-11) {
+>             fail("not the twin's certified distance " + std::to_string(t.sample.value));
+>           }
+>         }
+>       }
+>       // Criterion 9: never above the brute-force distance, and within the sampling of it.
+>       const NearestFace brute = nearest_face(l.cloud, p);
+>       const Interval size = magnitude(s.value);
+>       if (size.lo() > brute.distance + 1e-9) {
+>         fail("farther than a sampled surface point at " + std::to_string(brute.distance));
+>       }
+>       if (size.hi() < brute.distance - l.cloud.cover - 1e-9) {
+>         fail("nearer than any sampled surface point: " + std::to_string(brute.distance));
+>       }
+>       // Criterion 12: the face is the nearest face, where the next one is clearly farther.
+>       if (brute.other - brute.distance > 2.0 * l.cloud.cover + 1e-6) {
+>         if (s.face != brute.face) {
+>           fail("face " + std::to_string(s.face) + ", but the nearest is " +
+>                std::to_string(brute.face));
+>         } else {
+>           ++same_face;
+>         }
+>       }
+>       // The closest point is on the surface, at the distance reported.
+>       const Vec3 q = s.closest.mid();
+>       if (std::fabs(plain_field(l.twin.g, l.twin.root, q)) > 1e-7) {
+>         fail("the closest point is off the surface");
+>       }
+>       if (norm(p - q) > size.hi() + fg::rad(s.closest) + 1e-12 ||
+>           norm(p - q) < size.lo() - fg::rad(s.closest) - 1e-12) {
+>         fail("the closest point is not at the distance reported");
+>       }
+>       if (std::fabs(norm(s.gradient) - 1.0) > 1e-9) {
+>         fail("the gradient is not a unit vector");
+>       }
+>     }
+>     EXPECT_EQ(failures, 0) << file;
+>     std::cout << "[   info   ] " << file << ": " << points.size() << " points, sign from features "
+>               << by_features << ", from rays " << by_rays << ", on the surface " << on_surface
+>               << "; twin certified " << certified << "; face checked " << same_face << "\n";
+>   }
+>   // Criterion 10: the largest error bound on models with exact geometry. 1e-6 mm is one nanometre.
+>   std::cout << "[   info   ] largest error bound " << worst_bound << " mm," << worst_at << "\n";
+>   EXPECT_LE(worst_bound, 1e-6);
+> }
+>
+> // ----------------------------------------------------------------------------- criterion 11
+> TEST(FaceSet, InTrimAgreesWithTheSlowTest) {
+>   const int n = full_tier() ? 60 : 24;
+>   for (const char* file : kModels) {
+>     const Loaded& l = loaded(file);
+>     const fg::brep::Model& m = *l.model;
+>     std::mt19937_64 rng(kSeed + 11);
+>     int inside = 0;
+>     int outside = 0;
+>     int skipped = 0;
+>     int failures = 0;
+>     for (const fg::brep::Shell& shell : m.solids[0].shells) {
+>       for (const std::uint32_t fi : shell.faces) {
+>         const fg::brep::Face& face = m.faces[fi];
+>         const fg::brep::Surface& s = m.surfaces[face.surface];
+>         const bool flat = s.kind == fg::brep::SurfaceKind::Plane;
+>         const bool round =
+>             s.kind == fg::brep::SurfaceKind::Sphere || s.kind == fg::brep::SurfaceKind::Torus;
+>         // Where to look: around the face's own loops, and well beyond them.
+>         double lo_v = -40.0;
+>         double hi_v = 40.0;
+>         if (!flat && !round) {
+>           lo_v = 1e300;
+>           hi_v = -1e300;
+>           for (const fg::brep::Loop& loop : face.loops) {
+>             for (const Vec3& p : loop_points(m, loop, 16)) {
+>               const double z = to_local(s.frame, p).z;
+>               lo_v = std::min(lo_v, z - 3.0);
+>               hi_v = std::max(hi_v, z + 3.0);
+>             }
+>           }
+>           if (s.kind == fg::brep::SurfaceKind::Cone) {
+>             lo_v = std::max(lo_v, -s.params[0] / std::tan(s.params[1]));  // not below the apex
+>           }
+>         }
+>         const bool whole = std::all_of(face.loops.begin(), face.loops.end(), [&](const auto& loop) {
+>           // A loop that only runs out along a seam and back bounds nothing.
+>           for (const auto& ce : loop.coedges) {
+>             int uses = 0;
+>             for (const auto& other : loop.coedges) {
+>               uses += other.edge == ce.edge ? 1 : 0;
+>             }
+>             if (uses != 2) {
+>               return false;
+>             }
+>           }
+>           return true;
+>         });
+>         for (int i = 0; i < n * n; ++i) {
+>           const double u = flat ? between(rng, -45.0, 45.0) : between(rng, 0.0, 2 * kPi);
+>           const double v = round ? between(rng, -kPi, kPi) : between(rng, lo_v, hi_v);
+>           const FacePoint fp = surface_point(s, u, v);
+>           const Vec3 q = fp.point;
+>           // The slow test is made of sampled loops, so it says nothing next to the boundary.
+>           if (!whole && to_boundary(m, face, q, 200) < 0.02) {
+>             ++skipped;
+>             continue;
+>           }
+>           const bool want =
+>               whole || (round ? on_twin_surface(l.twin, q, fp.normal) : winding(m, face, q) != 0);
+>           const Tri got = l.set->in_trim(fi, q);
+>           inside += want ? 1 : 0;
+>           outside += want ? 0 : 1;
+>           if (got != (want ? Tri::Yes : Tri::No) && ++failures <= 5) {
+>             ADD_FAILURE() << "face " << fi << at(l, q) << ": the slow test says "
+>                           << (want ? "inside" : "outside") << ", got "
+>                           << (got == Tri::Yes  ? "inside"
+>                               : got == Tri::No ? "outside"
+>                                                : "undecided");
+>           }
+>         }
+>       }
+>     }
+>     EXPECT_EQ(failures, 0) << file;
+>     EXPECT_GT(inside, 0) << file;
+>     std::cout << "[   info   ] " << file << ": " << inside << " inside, " << outside << " outside, "
+>               << skipped << " too close to a boundary for the slow test\n";
+>   }
+> }
+>
+> // ----------------------------------------------------------------------------- criterion 13
+> // Points where a formula could divide by zero or a rule could fail to choose: every vertex, the
+> // middle of every edge, points of every face, and the centres, axes and apexes of the surfaces
+> // and curves.
+> TEST(FaceSet, SpecialPositionsKeepEveryPromise) {
+>   for (const char* file : kModels) {
+>     const Loaded& l = loaded(file);
+>     const fg::brep::Model& m = *l.model;
+>     struct Special {
+>       Vec3 p;
+>       bool on_surface;
+>     };
+>     std::vector<Special> points;
+>     for (const fg::brep::Vertex& v : m.vertices) {
+>       points.push_back({v.point, true});
+>     }
+>     for (const fg::brep::Edge& e : m.edges) {
+>       const fg::brep::Curve& c = m.curves[e.curve];
+>       points.push_back({fg::brep::point_at(c, 0.5 * (e.t0 + e.t1)), true});
+>       points.push_back({fg::brep::point_at(c, e.t0 + 0.25 * (e.t1 - e.t0)), true});
+>       if (c.kind != fg::brep::CurveKind::Line) {
+>         points.push_back({c.frame.origin, false});
+>         points.push_back({c.frame.origin + 2.5 * c.frame.z, false});
+>       }
+>     }
+>     for (std::size_t i = 0; i < l.cloud.points.size(); i += 97) {
+>       if (!l.cloud.points[i].on_edge) {
+>         points.push_back({l.cloud.points[i].point, true});
+>       }
+>     }
+>     for (const fg::brep::Surface& s : m.surfaces) {
+>       if (s.kind == fg::brep::SurfaceKind::Plane) {
+>         continue;
+>       }
+>       for (const double h : {0.0, 1.0, -3.5, 7.25, 100.0}) {
+>         points.push_back({s.frame.origin + h * s.frame.z, false});
+>       }
+>       if (s.kind == fg::brep::SurfaceKind::Cone) {
+>         const double apex = -s.params[0] / std::tan(s.params[1]);
+>         for (const double h : {0.0, -1.0, 1e-9, 0.5}) {
+>           points.push_back({s.frame.origin + (apex + h) * s.frame.z, false});
+>         }
+>       }
+>       if (s.kind == fg::brep::SurfaceKind::Torus) {
+>         for (const double a : {0.0, 1.0, 2.5, 4.0}) {
+>           points.push_back(
+>               {s.frame.origin + s.params[0] * (std::cos(a) * s.frame.x + std::sin(a) * s.frame.y),
+>                false});
+>         }
+>       }
+>     }
+>     int failures = 0;
+>     for (const Special& sp : points) {
+>       for (const bool hierarchy : {true, false}) {
+>         FaceSetQuery query;
+>         query.hierarchy = hierarchy;
+>         const FaceSetSample s = l.set->eval(sp.p, query);
+>         const std::string where = at(l, sp.p);
+>         const auto fail = [&](const std::string& what) {
+>           if (++failures <= 5) {
+>             ADD_FAILURE() << what << where << ": value [" << s.value.lo() << ", " << s.value.hi()
+>                           << "]";
+>           }
+>         };
+>         if (!s.value.is_valid() || !s.lower_ok || !s.upper_ok || !s.has_closest ||
+>             !fg::is_finite(s.gradient) || !s.closest.is_valid()) {
+>           fail("no full answer");
+>           continue;
+>         }
+>         const double twin = plain_field(l.twin.g, l.twin.root, sp.p);
+>         if (sp.on_surface) {
+>           // On the surface: the value must say so, to within a millionth of a micron.
+>           if (!s.value.contains(0.0) || half_width(s.value) > 1e-9) {
+>             fail("a point of the surface is not at distance zero");
+>           }
+>           continue;
+>         }
+>         if (std::fabs(twin) > 1e-9 &&
+>             ((s.value.lo() > 0.0 && twin < 0.0) || (s.value.hi() < 0.0 && twin > 0.0))) {
+>           fail("wrong sign");
+>         }
+>         if (s.sign_by == SignBy::None) {
+>           fail("the sign was not found");
+>         }
+>         const NearestFace brute = nearest_face(l.cloud, sp.p);
+>         const Interval size = magnitude(s.value);
+>         if (size.lo() > brute.distance + 1e-9 ||
+>             size.hi() < brute.distance - l.cloud.cover - 1e-9) {
+>           fail("not the brute-force distance " + std::to_string(brute.distance));
+>         }
+>         if (half_width(s.value) > 1e-6) {
+>           fail("the bound is wide");
+>         }
+>       }
+>     }
+>     EXPECT_EQ(failures, 0) << file;
+>     EXPECT_GT(points.size(), 10U) << file;
+>   }
+> }
+>
+> // ----------------------------------------------------------------------------- criterion 14
+> TEST(FaceSet, RaysAgreeWithTheNearestFeatureAndWithTheTwin) {
+>   const int count = full_tier() ? 20000 : 1500;
+>   for (const char* file : kModels) {
+>     const Loaded& l = loaded(file);
+>     std::mt19937_64 rng(kSeed + 14);
+>     const std::vector<Vec3> points = solid_points(*l.model, l.cloud, l.box, rng, count);
+>     int compared = 0;
+>     int undecided = 0;
+>     int failures = 0;
+>     for (const Vec3& p : points) {
+>       const double twin = plain_field(l.twin.g, l.twin.root, p);
+>       if (std::fabs(twin) < 1e-9) {
+>         continue;
+>       }
+>       const Tri rays = l.set->inside_by_rays(p);
+>       if (rays == Tri::Maybe) {
+>         ++undecided;
+>         continue;
+>       }
+>       ++compared;
+>       if ((rays == Tri::Yes) != (twin < 0.0) && ++failures <= 5) {
+>         ADD_FAILURE() << "rays say " << (rays == Tri::Yes ? "inside" : "outside") << at(l, p)
+>                       << ", the twin says " << twin;
+>       }
+>       // The two rules against each other, where both give a sign.
+>       const FaceSetSample s = l.set->eval(p);
+>       if (s.sign_by == SignBy::Features && (s.value.hi() < 0.0) != (rays == Tri::Yes) &&
+>           ++failures <= 5) {
+>         ADD_FAILURE() << "rays and the nearest feature disagree" << at(l, p);
+>       }
+>     }
+>     EXPECT_EQ(failures, 0) << file;
+>     // A ray that gives no answer is allowed, but it must stay the exception.
+>     EXPECT_LE(undecided * 100, static_cast<int>(points.size())) << file;
+>     std::cout << "[   info   ] " << file << ": rays compared at " << compared << " points, "
+>               << undecided << " without an answer\n";
+>   }
+> }
+>
+> // Where two faces fold onto each other the nearest edge has no side of its own. The wedge has
+> // such an edge along the y axis, and the points here are the ones nearest to it.
+> TEST(FaceSet, TheFoldOfTheWedgeFallsBackToRays) {
+>   const Loaded& l = loaded("wedge.stp");
+>   std::mt19937_64 rng(kSeed + 15);
+>   const int count = full_tier() ? 100000 : 4000;
+>   int by_rays = 0;
+>   int failures = 0;
+>   for (int i = 0; i < count; ++i) {
+>     // Around the fold, on the side away from the solid, where the edge is the nearest feature,
+>     // and all around it at every scale down to a millionth of a millimetre.
+>     const double size = std::pow(10.0, between(rng, -6.0, 0.7));
+>     const Vec3 p{size * between(rng, -1.0, 0.3), between(rng, -3.0, 23.0),
+>                  size * between(rng, -1.0, 1.0)};
+>     const FaceSetSample s = l.set->eval(p);
+>     const double twin = plain_field(l.twin.g, l.twin.root, p);
+>     by_rays += s.sign_by == SignBy::Rays ? 1 : 0;
+>     if (!s.lower_ok || !s.upper_ok || s.sign_by == SignBy::None) {
+>       if (++failures <= 5) {
+>         ADD_FAILURE() << "no sign" << at(l, p);
+>       }
+>       continue;
+>     }
+>     if (std::fabs(twin) > 1e-9 &&
+>         ((s.value.lo() > 0.0 && twin < 0.0) || (s.value.hi() < 0.0 && twin > 0.0)) &&
+>         ++failures <= 5) {
+>       ADD_FAILURE() << "wrong sign" << at(l, p) << ": value [" << s.value.lo() << ", "
+>                     << s.value.hi() << "], twin " << twin;
+>     }
+>   }
+>   EXPECT_EQ(failures, 0);
+>   EXPECT_GT(by_rays, count / 20) << "the fold was not met";
+>   std::cout << "[   info   ] wedge: " << count << " points at the fold, " << by_rays
+>             << " signed by rays\n";
+> }
+>
+> // ----------------------------------------------------------------------------- criterion 15
+> // Sets every edge's parameters again from its vertices, as the reader does after reading.
+> void refit_edges(fg::brep::Model& m) {
+>   for (fg::brep::Edge& e : m.edges) {
+>     const fg::brep::Curve& c = m.curves[e.curve];
+>     e.t0 = fg::brep::parameter_of(c, m.vertices[e.v0].point);
+>     e.t1 = fg::brep::parameter_of(c, m.vertices[e.v1].point);
+>     if (c.kind == fg::brep::CurveKind::Line) {
+>       continue;
+>     }
+>     if (e.v0 == e.v1) {
+>       e.t1 = e.t0 + (e.same_sense ? 2 * kPi : -2 * kPi);
+>     } else if (e.same_sense && e.t1 <= e.t0) {
+>       e.t1 += 2 * kPi;
+>     } else if (!e.same_sense && e.t1 >= e.t0) {
+>       e.t1 -= 2 * kPi;
+>     }
+>   }
+> }
+>
+> // Every edge curve is moved 3 microns off its place. The surfaces and the vertices stay. The
+> // solid the file then states is each surface trimmed by its own, displaced, curves.
+> TEST(FaceSet, AFileWithGapsGetsAWiderBoundThatHolds) {
+>   const double delta = 0.003;
+>   const Vec3 shift = delta * Vec3{0.6, 0.0, 0.8};
+>   const int count = full_tier() ? 100000 : 3000;
+>   for (const char* file : {"box.stp", "cylinder_seam.stp", "bracket.stp"}) {
+>     fg::brep::Model m = *loaded(file).model;
+>     for (fg::brep::Curve& c : m.curves) {
+>       c.frame.origin = c.frame.origin + shift;
+>     }
+>     refit_edges(m);
+>     fg::Diagnostics found;
+>     const fg::brep::ModelCheck check = fg::brep::check(m, -1.0, found);
+>     const double measured = check.solids.at(0).measured_tolerance;
+>     // The check measures the gap between a vertex and the end of its edge's curve, which is
+>     // the whole displacement where the displacement is square to the curve.
+>     EXPECT_NEAR(measured, delta, 1e-12) << file;
+>     fg::Diagnostics diagnostics;
+>     const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, measured, diagnostics);
+>     EXPECT_EQ(set->info().exact, set->info().faces) << file;
+>     EXPECT_FALSE(set->info().inside_out) << file;
+>
+>     const Twin twin = twin_of(file);
+>     const FaceCloud cloud = face_cloud(m, 0, twin, 36);
+>     std::mt19937_64 rng(kSeed + 15);
+>     const std::vector<Vec3> points = solid_points(m, cloud, set->info().bounds, rng, count);
+>     int failures = 0;
+>     double widest = 0.0;
+>     for (const Vec3& p : points) {
+>       const FaceSetSample s = set->eval(p);
+>       const auto fail = [&](const std::string& what) {
+>         if (++failures <= 5) {
+>           ADD_FAILURE() << what << " " << file << " at (" << p.x << ", " << p.y << ", " << p.z
+>                         << "): value [" << s.value.lo() << ", " << s.value.hi() << "]";
+>         }
+>       };
+>       if (!s.value.is_valid() || !s.lower_ok || !s.upper_ok) {
+>         fail("no full answer");
+>         continue;
+>       }
+>       // Against a brute-force search of the same, displaced, model.
+>       const NearestFace brute = nearest_face(cloud, p);
+>       const Interval size = magnitude(s.value);
+>       if (size.lo() > brute.distance + 1e-9 || size.hi() < brute.distance - cloud.cover - 1e-9) {
+>         fail("not the brute-force distance " + std::to_string(brute.distance));
+>       }
+>       // The surfaces did not move, so away from them the twin still gives the sign.
+>       const double was = plain_field(twin.g, twin.root, p);
+>       if (std::fabs(was) > 4.0 * delta &&
+>           ((s.value.lo() > 0.0 && was < 0.0) || (s.value.hi() < 0.0 && was > 0.0))) {
+>         fail("wrong sign");
+>       }
+>       if (std::fabs(was) > 4.0 * delta && s.sign_by == SignBy::None) {
+>         fail("the sign was not found");
+>       }
+>       // The bound says what the gaps can hide: twice the measured gap, and not more.
+>       if (half_width(s.value) < 2.0 * measured) {
+>         fail("the bound ignores the gaps");
+>       }
+>       // (A point within the bound of the surface has a value that spans both signs. Its
+>       // half width is then its distance as well, so it is left out here.)
+>       if (s.sign_by == SignBy::Features || s.sign_by == SignBy::Rays) {
+>         widest = std::max(widest, half_width(s.value));
+>       }
+>     }
+>     EXPECT_EQ(failures, 0) << file;
+>     EXPECT_LE(widest, 3.0 * measured) << file;
+>     std::cout << "[   info   ] " << file << ": curves moved " << delta << " mm, measured gap "
+>               << measured << " mm, widest bound " << widest << " mm\n";
+>   }
+> }
+>
+> // ----------------------------------------------------------------------------- criterion 16
+> // The bracket with one straight edge given a curve the kernel does not evaluate. The two faces
+> // that use the edge are then known only as boxes.
+> TEST(FaceSet, AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer) {
+>   const Loaded& full = loaded("bracket.stp");
+>   fg::brep::Model m = *full.model;
+>   // A straight edge between two flat faces, so that the boxes of those faces are known here
+>   // from their vertices alone.
+>   const auto between_flat_faces = [&](std::uint32_t edge) {
+>     for (const fg::brep::Face& face : m.faces) {
+>       for (const fg::brep::Loop& loop : face.loops) {
+>         for (const fg::brep::CoEdge& ce : loop.coedges) {
+>           if (ce.edge == edge && m.surfaces[face.surface].kind != fg::brep::SurfaceKind::Plane) {
+>             return false;
+>           }
+>         }
+>       }
+>     }
+>     return true;
+>   };
+>   std::uint32_t changed = fg::brep::kNoIndex;
+>   for (std::uint32_t i = 0; i < m.edges.size() && changed == fg::brep::kNoIndex; ++i) {
+>     if (m.curves[m.edges[i].curve].kind == fg::brep::CurveKind::Line && between_flat_faces(i)) {
+>       changed = i;
+>     }
+>   }
+>   ASSERT_NE(changed, fg::brep::kNoIndex);
+>   fg::brep::BSplineCurve spline;
+>   spline.degree = 1;
+>   spline.points = {m.vertices[m.edges[changed].v0].point, m.vertices[m.edges[changed].v1].point};
+>   spline.knots = {0.0, 0.0, 1.0, 1.0};
+>   m.splines.push_back(spline);
+>   fg::brep::Curve curve;
+>   curve.kind = fg::brep::CurveKind::BSpline;
+>   curve.spline = static_cast<std::uint32_t>(m.splines.size() - 1);
+>   m.curves.push_back(curve);
+>   m.edges[changed].curve = static_cast<std::uint32_t>(m.curves.size() - 1);
+>
+>   fg::Diagnostics diagnostics;
+>   const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, full.tolerance, diagnostics);
+>   EXPECT_EQ(set->info().bound_only, 2U);
+>   EXPECT_EQ(set->info().unbounded, 0U);
+>   EXPECT_EQ(set->info().exact + 2U, set->info().faces);
+>   EXPECT_EQ(diagnostics.count("face_set.bound_only"), 2U);
+>
+>   // The boxes of the two faces, found here from their vertices (both are flat).
+>   std::vector<Box3> boxes;
+>   for (std::uint32_t fi = 0; fi < m.faces.size(); ++fi) {
+>     bool uses = false;
+>     Box3 box{};
+>     bool first = true;
+>     for (const fg::brep::Loop& loop : m.faces[fi].loops) {
+>       for (const fg::brep::CoEdge& ce : loop.coedges) {
+>         uses = uses || ce.edge == changed;
+>         for (const std::uint32_t v : {m.edges[ce.edge].v0, m.edges[ce.edge].v1}) {
+>           const Vec3 q = m.vertices[v].point;
+>           box = first ? Box3{q, q} : hull(box, Box3{q, q});
+>           first = false;
+>         }
+>       }
+>     }
+>     if (uses) {
+>       boxes.push_back(box);
+>     }
+>   }
+>   ASSERT_EQ(boxes.size(), 2U);
+>   const auto to_boxes = [&](Vec3 p) {
+>     double best = 1e300;
+>     for (const Box3& b : boxes) {
+>       const Vec3 d{std::max({b.lo.x - p.x, p.x - b.hi.x, 0.0}),
+>                    std::max({b.lo.y - p.y, p.y - b.hi.y, 0.0}),
+>                    std::max({b.lo.z - p.z, p.z - b.hi.z, 0.0})};
+>       best = std::min(best, norm(d));
+>     }
+>     return best;
+>   };
+>
+>   std::mt19937_64 rng(kSeed + 16);
+>   const int count = full_tier() ? 100000 : 5000;
+>   const std::vector<Vec3> points = solid_points(m, full.cloud, full.box, rng, count);
+>   int certified = 0;
+>   int unknown = 0;
+>   int failures = 0;
+>   for (const Vec3& p : points) {
+>     const FaceSetSample whole = full.set->eval(p);
+>     const FaceSetSample part = set->eval(p);
+>     const double distance = magnitude(whole.value).hi();
+>     const double reach = to_boxes(p);
+>     const bool sure = part.lower_ok && part.upper_ok;
+>     certified += sure ? 1 : 0;
+>     unknown += sure ? 0 : 1;
+>     const auto fail = [&](const char* what) {
+>       if (++failures <= 5) {
+>         ADD_FAILURE() << what << " at (" << p.x << ", " << p.y << ", " << p.z << ")";
+>       }
+>     };
+>     if (sure) {
+>       // No certified result differs from the full model beyond its bound.
+>       if (part.value.hi() < whole.value.lo() || part.value.lo() > whole.value.hi()) {
+>         fail("a certified result differs from the full model");
+>       }
+>       if (!part.has_closest) {
+>         fail("a certified result has no closest point");
+>       }
+>     }
+>     // Far from the two faces: certified, and the same numbers as the full model.
+>     if (reach > distance + 1e-6) {
+>       if (!sure) {
+>         fail("unknown far from the faces that are not evaluated");
+>       } else if (!(part.value == whole.value)) {
+>         fail("far from the faces that are not evaluated the value changed");
+>       }
+>     }
+>     // Where one of them is the nearest face: nothing is promised.
+>     if (reach < magnitude(whole.value).lo() - 1e-6 && sure) {
+>       fail("certified where a face that is not evaluated is nearer");
+>     }
+>   }
+>   EXPECT_EQ(failures, 0);
+>   EXPECT_GT(certified, count / 10);
+>   EXPECT_GT(unknown, count / 100);
+>   std::cout << "[   info   ] bracket with two faces as boxes: " << certified << " certified, "
+>             << unknown << " unknown\n";
+> }
+>
+> // A face whose surface is of a kind that gives no box leaves nothing to say about the solid.
+> TEST(FaceSet, AFaceWithoutABoxMakesTheWholeSolidUnknown) {
+>   const Loaded& full = loaded("bracket.stp");
+>   fg::brep::Model m = *full.model;
+>   m.surfaces[m.faces[m.solids[0].shells[0].faces[2]].surface].kind =
+>       fg::brep::SurfaceKind::Unsupported;
+>   fg::Diagnostics diagnostics;
+>   const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, full.tolerance, diagnostics);
+>   EXPECT_EQ(set->info().unbounded, 1U);
+>   EXPECT_FALSE(set->info().bounds.is_finite());
+>   EXPECT_EQ(diagnostics.count("face_set.unbounded"), 1U);
+>   EXPECT_TRUE(diagnostics.has_errors());
+>   std::mt19937_64 rng(kSeed + 18);
+>   for (int i = 0; i < 200; ++i) {
+>     const FaceSetSample s = set->eval(random_point(rng, 60.0));
+>     EXPECT_FALSE(s.lower_ok);
+>     EXPECT_FALSE(s.upper_ok);
+>     EXPECT_FALSE(s.has_closest);
+>   }
+> }
+>
+> // An open shell has no inside: distances are given without a promise.
+> TEST(FaceSet, AnOpenShellIsNeverCertified) {
+>   const fg::io::ImportResult r = import_step("box_missing_face.stp");
+>   ASSERT_EQ(r.parts.size(), 1U);
+>   fg::Diagnostics diagnostics;
+>   const std::shared_ptr<const FaceSet> set = FaceSet::build(
+>       r.parts[0].model, 0, r.parts[0].check.solids.at(0).measured_tolerance, diagnostics);
+>   EXPECT_FALSE(set->info().closed);
+>   EXPECT_EQ(diagnostics.count("face_set.open"), 1U);
+>   std::mt19937_64 rng(kSeed + 19);
+>   for (int i = 0; i < 200; ++i) {
+>     const FaceSetSample s = set->eval(random_point(rng, 60.0));
+>     EXPECT_FALSE(s.lower_ok);
+>     EXPECT_FALSE(s.upper_ok);
+>     EXPECT_EQ(s.sign_by == SignBy::Features || s.sign_by == SignBy::Rays, false);
+>   }
+> }
+>
+> // ----------------------------------------------------------------------------- criterion 17
+> TEST(FaceSet, TheHierarchyChangesNothing) {
+>   const int count = full_tier() ? 20000 : 2000;
+>   for (const char* file : kModels) {
+>     const Loaded& l = loaded(file);
+>     std::mt19937_64 rng(kSeed + 17);
+>     const std::vector<Vec3> points = solid_points(*l.model, l.cloud, l.box, rng, count);
+>     int failures = 0;
+>     for (const Vec3& p : points) {
+>       FaceSetQuery all;
+>       all.hierarchy = false;
+>       const FaceSetSample a = l.set->eval(p);
+>       const FaceSetSample b = l.set->eval(p, all);
+>       const bool same = a.value == b.value && a.lower_ok == b.lower_ok &&
+>                         a.upper_ok == b.upper_ok && a.has_closest == b.has_closest &&
+>                         a.closest.x == b.closest.x && a.closest.y == b.closest.y &&
+>                         a.closest.z == b.closest.z && a.gradient == b.gradient &&
+>                         a.face == b.face && a.sign_by == b.sign_by;
+>       if (!same && ++failures <= 5) {
+>         ADD_FAILURE() << "the hierarchy changed the answer" << at(l, p);
+>       }
+>     }
+>     EXPECT_EQ(failures, 0) << file;
+>   }
+> }
+>
+> }  // namespace
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Loaded]] - `contains` [EXTRACTED]
+- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[algorithm]] - `imports` [EXTRACTED]
+- [[at()_2]] - `contains` [EXTRACTED]
+- [[brep_support.h]] - `imports` [EXTRACTED]
+- [[check.h]] - `imports` [EXTRACTED]
+- [[cmath]] - `imports` [EXTRACTED]
+- [[cstring]] - `imports` [EXTRACTED]
+- [[evaluator.h]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
+- [[gtest]] - `imports` [EXTRACTED]
+- [[half_width()]] - `contains` [EXTRACTED]
+- [[iostream]] - `imports` [EXTRACTED]
+- [[loaded()]] - `contains` [EXTRACTED]
+- [[magnitude()]] - `contains` [EXTRACTED]
+- [[map_4]] - `imports` [EXTRACTED]
+- [[memory]] - `imports` [EXTRACTED]
+- [[program.h]] - `imports` [EXTRACTED]
+- [[random]] - `imports` [EXTRACTED]
+- [[refit_edges()]] - `contains` [EXTRACTED]
+- [[string_39]] - `imports` [EXTRACTED]
+- [[vector_42]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_60

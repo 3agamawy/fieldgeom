@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 124"
+community: "Brief, Phases and Plan"
 location: "L28"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_124
+  - community/Brief_Phases_and_Plan
 ---
 
 # Platform: a web application; the service runs locally in Phase 1
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:28](vscode://file/C:/Users/3agamawy/fiel
 - [[U9 the platform is a web application]] - `references` [INFERRED]
 - [[Where the GPU runs for customers is not decided]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_124
+#graphify/rationale #graphify/INFERRED #community/Brief_Phases_and_Plan

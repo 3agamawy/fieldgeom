@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/check.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Topology Scratch State"
-location: "L28"
+community: "Community 139"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Scratch_State
+  - community/Community_139
 ---
 
 # uses
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.cpp]] · [src/brep/check.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:28)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:55)
 
 ```cpp
-  std::vector<std::uint32_t> uses;        // per edge
+  std::uint32_t v1 = kNoIndex;                   // and where it ends
+  std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
+  std::uint8_t uses = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scratch_1]] - `defines` [EXTRACTED]
+- [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State
+#graphify/code #graphify/EXTRACTED #community/Community_139

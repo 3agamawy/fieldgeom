@@ -1,8 +1,8 @@
 ---
-source_file: "src/graph/graph.cpp"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 101"
-location: "L16"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.cpp]] · [src/graph/graph.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:16)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:92)
 
 ```cpp
-  int max_inputs;  // -1: any number
-  int args;        // -1: Transform, which takes 3 or 12
+  std::vector<Scalar> args;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[KindInfo]] - `defines` [EXTRACTED]
+- [[Node]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

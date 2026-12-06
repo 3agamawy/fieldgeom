@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 13
 ---
 
 # Community 132
 
-**Members:** 4 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[fcntl]] - concept
-- [[fgmain.cpp]] - code - apps/fg/main.cpp
-- [[io]] - concept
-- [[main()]] - code - apps/fg/main.cpp
+- [[dot-add()_2]] - code - bench/harness.h
+- [[dot-metric()]] - code - bench/harness.h
+- [[dot-no_accuracy()]] - code - bench/harness.h
+- [[append_key()]] - code - bench/harness.cpp
+- [[append_number()]] - code - bench/harness.cpp
+- [[append_string()]] - code - bench/harness.cpp
+- [[function_1]] - code
+- [[int64_t_1]] - code
+- [[peak_memory_bytes()]] - code - bench/harness.cpp
+- [[string_6]] - code
+- [[string_view_2]] - code
+- [[to_json()]] - code - bench/harness.cpp
+- [[uint64_t_2]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +36,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Inspect Report Contract]]
-- 1 edge to [[_COMMUNITY_Build Script and M0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 8 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 
 ## Top bridge nodes
-- [[fgmain.cpp]] - degree 11, connects to 7 communities
+- [[to_json()]] - degree 12, connects to 6 communities
+- [[dot-add()_2]] - degree 4, connects to 2 communities
+- [[dot-metric()]] - degree 3, connects to 2 communities
+- [[dot-no_accuracy()]] - degree 3, connects to 2 communities
+- [[peak_memory_bytes()]] - degree 3, connects to 2 communities

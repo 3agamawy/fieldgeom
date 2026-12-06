@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 6
 ---
 
 # Community 107
 
-**Members:** 13 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,18 +15,11 @@ Where its members come from:
 
 ## Members
 - [[XDiag]] - code - tests/reader_test.cpp
-- [[XFile]] - code - tests/reader_test.cpp
 - [[code]] - code - tests/reader_test.cpp
-- [[diags]] - code - tests/reader_test.cpp
-- [[exact_codes]] - code - tests/reader_test.cpp
-- [[group_1]] - code - tests/reader_test.cpp
-- [[id_2]] - code - tests/reader_test.cpp
-- [[instances]] - code - tests/reader_test.cpp
+- [[id_3]] - code - tests/reader_test.cpp
 - [[line]] - code - tests/reader_test.cpp
 - [[n]] - code - tests/reader_test.cpp
-- [[name_2]] - code - tests/reader_test.cpp
-- [[occurrences]] - code - tests/reader_test.cpp
-- [[parts]] - code - tests/reader_test.cpp
+- [[uint32_t_2]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,14 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Expected Face Loops]]
-- 2 edges to [[_COMMUNITY_Reader and CLI Tests]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
 - 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[XFile]] - degree 16, connects to 6 communities
 - [[XDiag]] - degree 8, connects to 3 communities
+- [[uint32_t_2]] - degree 3, connects to 2 communities
