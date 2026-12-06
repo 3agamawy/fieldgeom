@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 68"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_60
 ---
 
 # view_slices.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp) · 225 lines
+File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp) · 237 lines
 
 Recent commits:
 
+- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // The slices of `fg view`: where the planes are, their evaluation as one job, and their JSON.
 ```
 
-> [!abstract]- Full source (225 lines)
+> [!abstract]- Full source (237 lines)
 > ```cpp
 > // The slices of `fg view`: where the planes are, their evaluation as one job, and their JSON.
 > #include <algorithm>
@@ -38,6 +39,7 @@ Opening comment:
 >
 > #include "fieldgeom/brep/model.h"
 > #include "fieldgeom/core/json.h"
+> #include "fieldgeom/graph/graph.h"
 > #include "view.h"
 >
 > namespace fg::cli {
@@ -229,7 +231,18 @@ Opening comment:
 >   for (const eval::PatchId& p : patches) {
 >     const api::PatchInfo info = api::describe(scene, p);
 >     if (!info.known) {
->       j.null();
+>       // Not an imported solid: a primitive of the graph, named by its node.
+>       const graph::Node* node = scene.graph.find(graph::NodeId{p.node});
+>       if (node == nullptr) {
+>         j.null();
+>         continue;
+>       }
+>       j.begin_object(true);
+>       j.key("node").count(node->id.v);
+>       j.key("kind").text(graph::kind_name(node->kind));
+>       j.key("name").text(node->name);
+>       j.key("face").count(p.face);
+>       j.end_object();
 >       continue;
 >     }
 >     const io::Part& part = scene.import.parts[info.part];
@@ -262,6 +275,7 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[evaluate_slices()]] - `contains` [EXTRACTED]
+- [[graph.h]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
 - [[map_3]] - `imports` [EXTRACTED]
@@ -275,4 +289,4 @@ Opening comment:
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_slices_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_60

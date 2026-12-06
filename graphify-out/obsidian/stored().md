@@ -2,7 +2,7 @@
 source_file: "tests/shape_test.cpp"
 type: "code"
 community: "Community 50"
-location: "L223"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`tests/shape_test.cpp` is not tracked by git, so nothing is copied from it.
+in [[shape_test.cpp]] · [tests/shape_test.cpp:225](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:225)
+
+```cpp
+std::string stored(const std::string& name) {
+  std::ifstream in(std::string(FG_TEST_DATA_DIR) + "/shape/" + name, std::ios::binary);
+  std::stringstream text;
+  text << in.rdbuf();
+  return text.str();
+}
+```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_12]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 - [[string_32]] - `references` [EXTRACTED]
 

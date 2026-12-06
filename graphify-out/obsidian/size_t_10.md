@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 77"
+community: "B-spline Forms"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/B-spline_Forms
 ---
 
 # size_t
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Truth]] - `references` [EXTRACTED]
+- [[basis()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Inspect Report Writer"
-location: "L29"
+community: "JSON Writer"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/JSON_Writer
 ---
 
 # .single()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::JsonWriter::single` · in [[json.h]] · [include/fieldgeom/core/json.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:29)
+`fg::JsonWriter::single` · in [[json.h]] · [include/fieldgeom/core/json.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:31)
 
 ```cpp
   // A number of which only the precision of a 32-bit float is kept: for data that is drawn.
@@ -25,4 +25,4 @@ tags:
 ## Connections
 - [[JsonWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

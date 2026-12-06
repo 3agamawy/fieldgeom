@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 17"
+type: "code"
+community: "JSON Writer"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/JSON_Writer
 ---
 
 # string_view
@@ -17,22 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[face_set_build.cpp]] - `imports` [EXTRACTED]
-- [[graph.h]] - `imports` [EXTRACTED]
-- [[harness.h]] - `imports` [EXTRACTED]
-- [[importer.h]] - `imports` [EXTRACTED]
-- [[job.h]] - `imports` [EXTRACTED]
-- [[json.h]] - `imports` [EXTRACTED]
-- [[json_value.h]] - `imports` [EXTRACTED]
-- [[part21.h]] - `imports` [EXTRACTED]
-- [[part21_test.cpp]] - `imports` [EXTRACTED]
-- [[primitive.h]] - `imports` [EXTRACTED]
-- [[probe.cpp]] - `imports` [EXTRACTED]
-- [[reader.h]] - `imports` [EXTRACTED]
-- [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[schema.h]] - `imports` [EXTRACTED]
-- [[shape.h]] - `imports` [EXTRACTED]
-- [[source.h]] - `imports` [EXTRACTED]
+- [[append_string()_1]] - `references` [EXTRACTED]
+- [[json_string()]] - `references` [EXTRACTED]
+- [[utf8_length()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

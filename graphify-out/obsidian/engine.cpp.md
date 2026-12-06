@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 307 lines
+File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 321 lines
 
 Recent commits:
 
+- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (307 lines)
+> [!abstract]- Full source (321 lines)
 > ```cpp
 > #include "fieldgeom/api/engine.h"
 >
@@ -34,6 +35,7 @@ Recent commits:
 > #include <utility>
 >
 > #include "fieldgeom/core/job.h"
+> #include "fieldgeom/graph/shape.h"
 > #include "fieldgeom/step/reader.h"
 >
 > namespace fg::api {
@@ -291,6 +293,19 @@ Recent commits:
 >   job->source = std::move(source);
 >   const ImporterRegistry* importers = &importers_;
 >   job->start("load", [job, importers, options] {
+>     // A shape file is the engine's own format, not an import: it is read here.
+>     if (io::ByteSource* from = job->source.get(); from != nullptr) {
+>       char head[64] = {};
+>       const std::size_t n = from->read_at(0, head);
+>       if (graph::looks_like_shape(std::string_view(head, n))) {
+>         std::string text(static_cast<std::size_t>(from->size()), '\0');
+>         text.resize(from->read_at(0, text));
+>         std::shared_ptr<const Scene> scene = shape_scene(text, from->name(), *job);
+>         if (scene == nullptr || job->cancelled()) return JobState::Cancelled;
+>         job->scene = std::move(scene);
+>         return JobState::Succeeded;
+>       }
+>     }
 >     // Reading is the smaller share of the work, preparing the solids the larger.
 >     Share reading(*job, 0.0, 0.4);
 >     io::ImportResult result;
@@ -368,6 +383,7 @@ Recent commits:
 - [[job.h]] - `imports` [EXTRACTED]
 - [[mutex_2]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
+- [[shape.h]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
 - [[to_string()_2]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]

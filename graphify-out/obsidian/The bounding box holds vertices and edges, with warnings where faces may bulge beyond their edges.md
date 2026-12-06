@@ -17,6 +17,19 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:481-505](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:481)
 
 ```html
+}`;
+const SLICE_FS = `#version 300 es
+precision mediump float;
+uniform sampler2D tex;
+in vec2 uv;
+out vec4 colour;
+void main() { colour = vec4(texture(tex, uv).rgb, 0.94); }`;
+const slicesOf = (axis) => sliceData.list.filter((s) => s.axis === axis);
+function swatch(box, rgb, text) {
+  const d = el('div'), s = el('span', null, 'sw');
+  s.style.background = 'rgb(' + rgb.map(Math.round).join(',') + ')';
+  d.appendChild(s);
+  d.appendChild(el('span', text));
   box.appendChild(d);
 }
 function buildSliceLegend() {
@@ -29,19 +42,6 @@ function buildSliceLegend() {
   if (sliceView.layer === 'distance') {
     swatch(box, INSIDE[1], 'inside (negative), darker with depth');
     swatch(box, OUTSIDE[1], 'outside, darker with distance');
-    swatch(box, [255, 255, 255], 'the surface (distance 0)');
-    box.appendChild(el('div', 'A line every ' + fmt(sliceStep) + ' mm. Between samples the picture is interpolated.', 'dim'));
-  } else if (sliceView.layer === 'bound') {
-    [1e-16, 1e-13, 1e-10, 1e-6, 1e-3].forEach((b, k) => swatch(box, boundColour(b), b.toExponential(0) + ' mm' + (k === 4 ? ' and more' : '')));
-    swatch(box, [96, 98, 106], 'chequered: no bound, the value is not certified');
-  } else if (sliceView.layer === 'status') {
-    const n = [0, 0, 0];
-    for (const st of s.status) n[Math.min(2, st)] += 1;
-    STATUS.forEach((name, k) => swatch(box, STATUS_COLOUR[k], name + ':  ' + n[k]));
-  } else {
-    box.appendChild(el('div', 'One colour per nearest face and placement: ' + new Set(s.patch).size + ' in this slice.', 'dim'));
-  }
-}
 ```
 <!-- context:end -->
 

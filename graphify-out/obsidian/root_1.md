@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/shape.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 111"
-location: "L43"
+community: "Community 16"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_16
 ---
 
 # root
@@ -14,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`include/fieldgeom/graph/shape.h` is not tracked by git, so nothing is copied from it.
+in [[brep_support.h]] · [tests/brep_support.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:50)
+
+```cpp
+  NodeId root;
+```
 <!-- context:end -->
 
 ## Connections
-- [[Shape]] - `defines` [EXTRACTED]
+- [[Twin]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_16

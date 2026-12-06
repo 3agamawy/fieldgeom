@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/report.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 101"
-location: "L35"
+community: "B-rep Topology Types"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/B-rep_Topology_Types
 ---
 
 # complete
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.h]] · [include/fieldgeom/io/report.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:35)
+in [[model.h]] · [include/fieldgeom/brep/model.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:131)
 
 ```cpp
-  bool complete = true;  // false: the assembly has more nodes than were visited
+  bool complete = true;  // false: part of its boundary could not be read
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `defines` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

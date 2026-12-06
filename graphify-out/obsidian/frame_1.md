@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 150"
-location: "L78"
+community: "Community 111"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_111
 ---
 
 # frame
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:78)
+in [[scene_support.h]] · [tests/scene_support.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:100)
 
 ```cpp
   Frame3 frame;
@@ -22,6 +22,6 @@ in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:78](vscode://file/C:/Users/3
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceGeom]] - `defines` [EXTRACTED]
+- [[Placed_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_111

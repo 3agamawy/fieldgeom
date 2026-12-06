@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 127"
+community: "Inspect Report Writer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Inspect_Report_Writer
 ---
 
 # uint64_t
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Accounting]] - `references` [EXTRACTED]
-- [[CensusEntry]] - `references` [EXTRACTED]
-- [[FileInfo]] - `references` [EXTRACTED]
-- [[ImportOptions]] - `references` [EXTRACTED]
+- [[visit()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

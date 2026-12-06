@@ -1,8 +1,8 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Community 68"
-location: "L44"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:44)
+in [[cli.cpp]] · [apps/fg/cli.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:87)
 
 ```cpp
-  std::string note;  // when there are none: why
+  std::string note;    // what was left out, or why it failed
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slices]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

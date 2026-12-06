@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
 community: "JSON Writer"
-location: "L45"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::JsonWriter::close` · in [[json.h]] · [include/fieldgeom/core/json.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:45)
+`fg::JsonWriter::close` · in [[json.h]] · [include/fieldgeom/core/json.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:47)
 
 ```cpp
   void close(char bracket);

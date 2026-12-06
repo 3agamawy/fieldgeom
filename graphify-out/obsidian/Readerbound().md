@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Geometry Reader"
+community: "Community 31"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_31
 ---
 
 # Reader::bound()
@@ -120,4 +120,4 @@ bool Reader::bound(Inst b, Inst face_inst, bool flip, brep::Face& face, std::uin
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_31

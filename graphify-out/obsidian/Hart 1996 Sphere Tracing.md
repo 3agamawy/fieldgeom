@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 5"
+community: "Community 7"
 location: "L1095"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_7
 ---
 
 # Hart 1996: Sphere Tracing
@@ -58,4 +58,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1095](vscode://file/C:/Users/3agamaw
 - [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_5
+#graphify/paper #graphify/EXTRACTED #community/Community_7

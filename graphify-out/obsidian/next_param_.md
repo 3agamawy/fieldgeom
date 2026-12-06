@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 71"
-location: "L147"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:147)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:156)
 
 ```cpp
   std::uint64_t next_param_ = 1;

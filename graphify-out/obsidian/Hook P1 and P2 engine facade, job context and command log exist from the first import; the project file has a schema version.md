@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Job Context"
+community: "Community 33"
 location: "L101"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Job_Context
+  - community/Community_33
 ---
 
 # Hook P1 and P2: engine facade, job context and command log exist from the first import; the project file has a schema version
@@ -29,4 +29,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:101](vscode://file/C:/Users/3agamawy/f
 - [[P1 STEP reader (own, read-only)]] - `references` [EXTRACTED]
 - [[P2 B-rep to field, CPU float64 reference]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Job_Context
+#graphify/concept #graphify/EXTRACTED #community/Community_33

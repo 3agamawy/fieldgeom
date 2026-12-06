@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 19"
-location: "L101"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:101)
+in [[scene.cpp]] · [src/api/scene.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:103)
 
 ```cpp
   const io::Component* at(std::uint32_t c) const {
@@ -30,6 +30,6 @@ in [[scene.cpp]] · [src/api/scene.cpp:101](vscode://file/C:/Users/3agamawy/fiel
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[Component]] - `references` [EXTRACTED]
 - [[extent_of()]] - `calls` [INFERRED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

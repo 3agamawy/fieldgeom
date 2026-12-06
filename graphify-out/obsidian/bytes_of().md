@@ -26,9 +26,9 @@ std::span<const std::uint8_t> bytes_of(const std::string& s) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[TEST()_13]] - `calls` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
 - [[string_34]] - `references` [EXTRACTED]
 - [[uint8_t_5]] - `references` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 55"
-location: "L454"
+community: "Core Unit Tests"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Core_Unit_Tests
 ---
 
 # TEST()
@@ -14,34 +14,62 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:454](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454)
+in [[core_test.cpp]] · [tests/core_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:419)
-- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
-- [`Reader.ABSplineSurfaceKeepsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:525)
-- [`Reader.ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:580)
-- [`Reader.ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:597): Whatever keeps the box from being known is said, and then there is no box: a face without one leaves nothing to say about its solid, which is better than a box that might not hold it.
-- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:632)
-- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:655)
+- [`Vec3.Arithmetic`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
+- [`Vec3.CrossIsRightHanded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:49)
+- [`IVec3.CrossEnclosesTheCrossOfEveryPairOfPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:55)
+- [`Vec3.IsFinite`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:83)
+- [`Frame3.DefaultIsIdentity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:89)
+- [`Frame3.MakeFrameIsOrthonormalAndKeepsTheAxis`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:97)
+- [`Frame3.MakeFrameKeepsAnExactlyPerpendicularReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:120)
+- [`Frame3.MakeFrameRejectsBadInput`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:130)
+- [`Frame3.ComposeAndInverse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:145)
+- [`Frame3.AnyPerpendicular`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:172)
+- [`Diagnostics.KeepsOrderCountsAndCaps`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:191)
+- [`Diagnostics.SeverityNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:225)
+- [`JobContext.NullContextNeverCancels`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:231)
+- [`ByteSource.MemorySource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:237)
+- [`ByteSource.FileSource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:253)
+- [`ByteSource.BaseName`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:289)
+- [`BrepModel.KindNamesAndExactness`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:296)
+- [`Sha256.StandardExamples`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:335)
+- [`Sha256.EveryLengthAroundABlockAndEveryWayOfFeedingIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:347)
 <!-- context:end -->
 
 ## Connections
-- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
-- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - `references` [EXTRACTED]
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - `references` [EXTRACTED]
-- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [INFERRED]
-- [[Reader]] - `references` [EXTRACTED]
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - `references` [EXTRACTED]
-- [[UnitVariantsAreTheSamePart]] - `references` [EXTRACTED]
-- [[expect_accounting()]] - `calls` [EXTRACTED]
-- [[import()]] - `calls` [EXTRACTED]
-- [[near]] - `calls` [INFERRED]
-- [[read_file()_2]] - `calls` [EXTRACTED]
-- [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[spline_surface()]] - `calls` [EXTRACTED]
-- [[with_spline_surface()]] - `calls` [EXTRACTED]
+- [[AnyPerpendicular]] - `references` [EXTRACTED]
+- [[Arithmetic]] - `references` [EXTRACTED]
+- [[BaseName]] - `references` [EXTRACTED]
+- [[BrepModel]] - `references` [EXTRACTED]
+- [[ByteSource]] - `references` [EXTRACTED]
+- [[ComposeAndInverse]] - `references` [EXTRACTED]
+- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - `references` [EXTRACTED]
+- [[CrossIsRightHanded]] - `references` [EXTRACTED]
+- [[DefaultIsIdentity]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [EXTRACTED]
+- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - `references` [EXTRACTED]
+- [[FileSource]] - `references` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[IsFinite]] - `references` [EXTRACTED]
+- [[JobContext]] - `references` [EXTRACTED]
+- [[KeepsOrderCountsAndCaps]] - `references` [EXTRACTED]
+- [[KindNamesAndExactness]] - `references` [EXTRACTED]
+- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - `references` [EXTRACTED]
+- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - `references` [EXTRACTED]
+- [[MakeFrameRejectsBadInput]] - `references` [EXTRACTED]
+- [[MemorySource]] - `references` [EXTRACTED]
+- [[NullContextNeverCancels]] - `references` [EXTRACTED]
+- [[SeverityNames]] - `references` [EXTRACTED]
+- [[Sha256]] - `references` [EXTRACTED]
+- [[StandardExamples]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[bytes_of()]] - `calls` [EXTRACTED]
+- [[core_test.cpp]] - `contains` [EXTRACTED]
+- [[random_vec()]] - `calls` [EXTRACTED]
+- [[uniform()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Core_Unit_Tests

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 146
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[LeafRange]] - code - include/fieldgeom/compile/program.h
-- [[lower_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[value_5]] - code - include/fieldgeom/compile/program.h
+- [[Truth]] - code - tests/assembly_test.cpp
+- [[margin]] - code - tests/assembly_test.cpp
+- [[nearest_2]] - code - tests/assembly_test.cpp
+- [[second]] - code - tests/assembly_test.cpp
+- [[size_t_3]] - code
+- [[value_4]] - code - tests/assembly_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[LeafRange]] - degree 6, connects to 3 communities
+- [[Truth]] - degree 7, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Assembly Reader"
+community: "Community 35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_35
 ---
 
 # string
@@ -17,7 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readeradd_occurrence()]] - `references` [EXTRACTED]
-- [[Readerproduct_name()]] - `references` [EXTRACTED]
+- [[check()_1]] - `references` [EXTRACTED]
+- [[first_error()]] - `references` [EXTRACTED]
+- [[number()_3]] - `references` [EXTRACTED]
+- [[size_error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_35

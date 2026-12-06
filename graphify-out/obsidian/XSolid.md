@@ -37,7 +37,7 @@ struct XSolid {
 - [[box_min]] - `defines` [EXTRACTED]
 - [[has_box]] - `defines` [EXTRACTED]
 - [[id_10]] - `defines` [EXTRACTED]
-- [[name_20]] - `defines` [EXTRACTED]
+- [[name_19]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[shells_3]] - `defines` [EXTRACTED]
 - [[uint64_t_27]] - `references` [EXTRACTED]

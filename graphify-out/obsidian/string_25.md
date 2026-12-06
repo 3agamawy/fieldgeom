@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "View Page Builder"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/View_Page_Builder
 ---
 
 # string
@@ -17,11 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[RecordingJob]] - `references` [EXTRACTED]
-- [[all_messages()]] - `references` [EXTRACTED]
-- [[codes()_2]] - `references` [EXTRACTED]
-- [[dump()]] - `references` [EXTRACTED]
-- [[many_instances()]] - `references` [EXTRACTED]
-- [[wrap()]] - `references` [EXTRACTED]
+- [[html_text()]] - `references` [EXTRACTED]
+- [[view_model_json()]] - `references` [EXTRACTED]
+- [[view_page()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

@@ -28,7 +28,7 @@ Vec3 at(const Stretch& st, double t) {
 
 ## Connections
 - [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brute_nearest()]] - `calls` [EXTRACTED]
 - [[expect_nearest()]] - `calls` [EXTRACTED]

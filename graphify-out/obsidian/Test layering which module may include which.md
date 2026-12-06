@@ -17,7 +17,7 @@ tags:
 From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:42)
 
 ```cmake
-          FG_EXPECTED_VERSION_PATCH=${PROJECT_VERSION_PATCH}
+          FG_EXPECTED_VERSION_MINOR=${PROJECT_VERSION_MINOR}
 ```
 
 Groups it belongs to:

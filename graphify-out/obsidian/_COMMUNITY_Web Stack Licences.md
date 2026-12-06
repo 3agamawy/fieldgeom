@@ -1,24 +1,24 @@
 ---
 type: community
-members: 31
+members: 32
 ---
 
 # Web Stack Licences
 
-**Members:** 31 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[docsDECISIONS|docs/DECISIONS.md]]: 18
+- [[docsDECISIONS|docs/DECISIONS.md]]: 19
 - [[docsARCHITECTURE|docs/ARCHITECTURE.md]]: 3
-- [[docsCOST_PLAN|docs/COST_PLAN.md]]: 2
 - [[docsENVIRONMENT|docs/ENVIRONMENT.md]]: 2
+- [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]: 2
 - [[CMakeLists.txt|CMakeLists.txt]]: 1
 - [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]]: 1
-- [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]: 1
+- [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]]: 1
 - [[specsM0|docs/specs/M0.md]]: 1
 - [[specsP2|docs/specs/P2.md]]: 1
 - [[testsCMakeLists.txt|tests/CMakeLists.txt]]: 1
@@ -34,10 +34,11 @@ Where its members come from:
 - [[Compiler settings C++20, warnings as errors (W4 WX permissive-), fpprecise, no fast-math]] - concept - docs/specs/M0.md
 - [[GoogleTest 1.18.0 (BSD-3-Clause, tests only)]] - concept - docs/DECISIONS.md
 - [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]] - rationale - tests/CMakeLists.txt
+- [[Importers and exporters are plugins behind interfaces]] - concept - docs/PROJECT_BRIEF.md
 - [[Mongoose was checked and excluded (GPL version 2 or commercial)]] - concept - docs/DECISIONS.md
 - [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - concept - docs/ARCHITECTURE.md
+- [[Q4.4 DXF, DWG and PDF import]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Server-sent events, not WebSockets]] - rationale - docs/ARCHITECTURE.md
-- [[Step 2 P2 slimmed, with slices (fg probe)]] - concept - docs/COST_PLAN.md
 - [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - rationale - docs/DECISIONS.md
 - [[T12 a licence report of the whole dependency tree before any npm package is adopted]] - rationale - docs/DECISIONS.md
 - [[T1 CMake 3.24 or later, Ninja, CMake presets]] - rationale - docs/DECISIONS.md
@@ -52,7 +53,7 @@ Where its members come from:
 - [[TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4)]] - concept - docs/DECISIONS.md
 - [[U3 GoogleTest and nanobind are acceptable]] - rationale - docs/DECISIONS.md
 - [[cpp-httplib (MIT, planned for the service in P4)]] - concept - docs/DECISIONS.md
-- [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - concept - docs/COST_PLAN.md
+- [[docsDECISIONS]] - document - docs/DECISIONS.md
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - concept - docs/DECISIONS.md
 - [[nlohmannjson (MIT, planned for the service and the project file)]] - concept - docs/DECISIONS.md
 - [[pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs)]] - concept - docs/DECISIONS.md
@@ -65,21 +66,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 8 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 33]]
 - 4 edges to [[_COMMUNITY_Community 2]]
 - 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
+- [[docsDECISIONS]] - degree 7, connects to 5 communities
 - [[Tooling decisions (T1 to T12)]] - degree 13, connects to 4 communities
-- [[Step 2 P2 slimmed, with slices (fg probe)]] - degree 5, connects to 4 communities
-- [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - degree 12, connects to 2 communities
-- [[Third-party components in use and planned, with their licences]] - degree 9, connects to 2 communities
+- [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - degree 12, connects to 3 communities
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - degree 7, connects to 2 communities
+- [[A project-local .venv holding pypdf, ignored by git]] - degree 4, connects to 2 communities

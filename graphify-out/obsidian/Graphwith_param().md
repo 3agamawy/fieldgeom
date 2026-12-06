@@ -2,7 +2,7 @@
 source_file: "src/graph/graph.cpp"
 type: "code"
 community: "Community 71"
-location: "L246"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::with_param` · in [[graph.cpp]] · [src/graph/graph.cpp:246](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:246)
+`fg::graph::Graph::with_param` · in [[graph.cpp]] · [src/graph/graph.cpp:277](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:277)
 
 ```cpp
 Graph Graph::with_param(ParamId id, double value) const {

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/graph/graph.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h) · 150 lines
+File [include/fieldgeom/graph/graph.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h) · 159 lines
 
 Recent commits:
 
+- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
 
 Opening comment:
@@ -54,7 +55,7 @@ Opening comment:
 // Profile2D, Revolve and Sweep are reserved and not accepted yet.
 ```
 
-> [!abstract]- Full source (150 lines)
+> [!abstract]- Full source (159 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -179,6 +180,15 @@ Opening comment:
 >   Graph with_param(ParamId id, double value) const;
 >   Graph with_node(const Node& node) const;  // replaces the node that has node.id
 >
+>   // A graph from stored nodes and parameters, with the ids they were stored with
+>   // (graph/shape.h). False, with `out` untouched, unless the ids are above 0 and increasing and
+>   // the two next ids are above every id in use.
+>   static bool restore(std::vector<Node> nodes, std::vector<Param> params, std::uint64_t next_node,
+>                       std::uint64_t next_param, Graph& out);
+>   // The ids the next node and the next parameter will get.
+>   std::uint64_t next_node_id() const { return next_node_; }
+>   std::uint64_t next_param_id() const { return next_param_; }
+>
 >   const Node* find(NodeId id) const;  // null when there is no such node
 >   const Param* find_param(ParamId id) const;
 >   std::span<const Node> nodes() const { return nodes_; }     // in id order
@@ -232,8 +242,9 @@ Opening comment:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[span_12]] - `imports` [EXTRACTED]
 - [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_25]] - `imports` [EXTRACTED]
+- [[string_view_26]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
 - [[vector_56]] - `imports` [EXTRACTED]
+- [[view_slices.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

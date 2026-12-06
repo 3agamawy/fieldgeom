@@ -59,7 +59,7 @@ void append_string(std::string& out, std::string_view value) {
 - [[json.cpp]] - `contains` [EXTRACTED]
 - [[json_string()]] - `calls` [EXTRACTED]
 - [[string_49]] - `references` [EXTRACTED]
-- [[string_view_24]] - `references` [EXTRACTED]
+- [[string_view_25]] - `references` [EXTRACTED]
 - [[utf8_length()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/JSON_Writer

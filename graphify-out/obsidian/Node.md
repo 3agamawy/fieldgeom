@@ -33,29 +33,21 @@ struct Node {
 <!-- context:end -->
 
 ## Connections
-- [[dot-input()]] - `references` [EXTRACTED]
 - [[dot-nodes()]] - `references` [EXTRACTED]
-- [[dot-rule()]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
-- [[Graphactive_inputs()]] - `references` [EXTRACTED]
-- [[Graphfind()]] - `references` [EXTRACTED]
-- [[Graphwith_node()]] - `references` [EXTRACTED]
 - [[Kind_1]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
-- [[args]] - `defines` [EXTRACTED]
-- [[check_node()]] - `references` [EXTRACTED]
-- [[describe()_3]] - `references` [EXTRACTED]
-- [[error()]] - `references` [EXTRACTED]
+- [[args_1]] - `defines` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[id_5]] - `defines` [EXTRACTED]
 - [[inputs]] - `defines` [EXTRACTED]
-- [[kind_9]] - `defines` [EXTRACTED]
+- [[kind_10]] - `defines` [EXTRACTED]
 - [[name_15]] - `defines` [EXTRACTED]
 - [[resources_1]] - `defines` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[string_41]] - `references` [EXTRACTED]
 - [[suppressed]] - `defines` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_71

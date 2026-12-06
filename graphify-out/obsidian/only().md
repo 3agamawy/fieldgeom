@@ -28,7 +28,7 @@ fg::compile::Resources only(const std::shared_ptr<const FaceSet>& set) {
 ## Connections
 - [[FaceSet_7]] - `references` [EXTRACTED]
 - [[Resources]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_15]] - `calls` [EXTRACTED]
 - [[both()_1]] - `calls` [EXTRACTED]
 - [[shared_ptr_11]] - `references` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]

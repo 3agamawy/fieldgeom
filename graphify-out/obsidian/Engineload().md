@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 23"
-location: "L262"
+community: "Community 157"
+location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_157
 ---
 
 # Engine::load()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::load` · in [[engine.cpp]] · [src/api/engine.cpp:262](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:262)
+`fg::api::Engine::load` · in [[engine.cpp]] · [src/api/engine.cpp:263](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:263)
 
 ```cpp
 std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
@@ -24,6 +24,19 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
   job->source = std::move(source);
   const ImporterRegistry* importers = &importers_;
   job->start("load", [job, importers, options] {
+    // A shape file is the engine's own format, not an import: it is read here.
+    if (io::ByteSource* from = job->source.get(); from != nullptr) {
+      char head[64] = {};
+      const std::size_t n = from->read_at(0, head);
+      if (graph::looks_like_shape(std::string_view(head, n))) {
+        std::string text(static_cast<std::size_t>(from->size()), '\0');
+        text.resize(from->read_at(0, text));
+        std::shared_ptr<const Scene> scene = shape_scene(text, from->name(), *job);
+        if (scene == nullptr || job->cancelled()) return JobState::Cancelled;
+        job->scene = std::move(scene);
+        return JobState::Succeeded;
+      }
+    }
     // Reading is the smaller share of the work, preparing the solids the larger.
     Share reading(*job, 0.0, 0.4);
     io::ImportResult result;
@@ -41,12 +54,16 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
 <!-- context:end -->
 
 ## Connections
+- [[dot-name()]] - `calls` [INFERRED]
+- [[dot-read_at()]] - `calls` [INFERRED]
+- [[dot-size()]] - `calls` [INFERRED]
 - [[ByteSource]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[LoadJob]] - `references` [EXTRACTED]
 - [[build_scene()]] - `calls` [INFERRED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
+- [[shape_scene()]] - `calls` [INFERRED]
 - [[unique_ptr_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_157

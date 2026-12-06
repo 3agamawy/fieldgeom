@@ -280,7 +280,7 @@ The schema files are not part of this repository (see docs/refs/express/ and doc
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 - [[cmd_check()]] - `contains` [EXTRACTED]
 - [[cmd_show()]] - `contains` [EXTRACTED]
-- [[describe()_1]] - `contains` [EXTRACTED]
+- [[describe()]] - `contains` [EXTRACTED]
 - [[full_order()]] - `contains` [EXTRACTED]
 - [[main()_2]] - `contains` [EXTRACTED]
 - [[parse_schema()]] - `contains` [EXTRACTED]

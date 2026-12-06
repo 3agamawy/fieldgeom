@@ -17,6 +17,19 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:500-524](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:500)
 
 ```html
+  if (!s) return;
+  box.appendChild(el('div', 'Slice ' + s.axis + ' = ' + fmt(s.at) + ' mm: ' + s.nx + ' x ' + s.ny +
+                            ' samples, ' + fmt(s.width / (s.nx - 1)) + ' mm apart', 'dim'));
+  if (sliceView.layer === 'distance') {
+    swatch(box, INSIDE[1], 'inside (negative), darker with depth');
+    swatch(box, OUTSIDE[1], 'outside, darker with distance');
+    swatch(box, [255, 255, 255], 'the surface (distance 0)');
+    box.appendChild(el('div', 'A line every ' + fmt(sliceStep) + ' mm. Between samples the picture is interpolated.', 'dim'));
+  } else if (sliceView.layer === 'bound') {
+    [1e-16, 1e-13, 1e-10, 1e-6, 1e-3].forEach((b, k) => swatch(box, boundColour(b), b.toExponential(0) + ' mm' + (k === 4 ? ' and more' : '')));
+    swatch(box, [96, 98, 106], 'chequered: no bound, the value is not certified');
+  } else if (sliceView.layer === 'status') {
+    const n = [0, 0, 0];
     for (const st of s.status) n[Math.min(2, st)] += 1;
     STATUS.forEach((name, k) => swatch(box, STATUS_COLOUR[k], name + ':  ' + n[k]));
   } else {
@@ -29,19 +42,6 @@ function showSlice() {  // after a change of axis, position or layer
   const s = sliceView.shown = list[sliceView.index] || null;
   const slider = $('slice-at');
   slider.max = String(Math.max(0, list.length - 1));
-  slider.value = String(sliceView.index);
-  slider.disabled = list.length < 2;
-  $('slice-pos').textContent = s ? s.axis + ' = ' + fmt(s.at) + ' mm' : '';
-  if (s && gl && sliceProgram) {
-    const img = paintSlice(s, sliceView.layer);
-    if (!sliceView.tex) sliceView.tex = gl.createTexture();
-    gl.bindTexture(gl.TEXTURE_2D, sliceView.tex);
-    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
-    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, img.w, img.h, 0, gl.RGBA, gl.UNSIGNED_BYTE, img.data);
-    const filter = img.smooth ? gl.LINEAR : gl.NEAREST;
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, filter);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, filter);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
 ```
 <!-- context:end -->
 

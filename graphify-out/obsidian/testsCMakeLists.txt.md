@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 73 lines
+File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 74 lines
 
 Recent commits:
 
+- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-05 · `1d98107` · tests: the field is the same bits on every run, thread count and compiler
 - 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
 - 2026-12-05 · `50a34c5` · compile: an imported solid is a leaf of a program
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
 - 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
 - 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
-- 2026-12-05 · `e33642b` · core: Interval with outward rounding (P2 criterion 1)
-- and 8 earlier
+- and 9 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 # repository. See docs/DECISIONS.md, T3 and T9.
 ```
 
-> [!abstract]- Full source (73 lines)
+> [!abstract]- Full source (74 lines)
 > ```cmake
 > # GoogleTest is fetched at configure time and pinned by archive hash. Nothing is copied into the
 > # repository. See docs/DECISIONS.md, T3 and T9.
@@ -72,6 +72,7 @@ Opening comment:
 >   api_test.cpp
 >   determinism_test.cpp
 >   report_test.cpp
+>   shape_test.cpp
 >   cli_test.cpp)
 > target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)
 > target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 19"
-location: "L46"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Scene` · in [[scene.h]] · [include/fieldgeom/api/scene.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:46)
+`fg::api::Scene` · in [[scene.h]] · [include/fieldgeom/api/scene.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:47)
 
 ```cpp
 struct Scene {
@@ -44,13 +44,13 @@ struct Scene {
 - [[SceneSolid]] - `references` [EXTRACTED]
 - [[components_1]] - `defines` [EXTRACTED]
 - [[diagnostics_2]] - `defines` [EXTRACTED]
-- [[graph_3]] - `defines` [EXTRACTED]
+- [[graph_1]] - `defines` [EXTRACTED]
 - [[import]] - `defines` [EXTRACTED]
 - [[occurrences_1]] - `defines` [EXTRACTED]
-- [[program_2]] - `defines` [EXTRACTED]
-- [[root_5]] - `defines` [EXTRACTED]
+- [[program_3]] - `defines` [EXTRACTED]
+- [[root_3]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_5]] - `references` [EXTRACTED]
+- [[shared_ptr_6]] - `references` [EXTRACTED]
 - [[solids_2]] - `defines` [EXTRACTED]
 - [[vector_22]] - `references` [EXTRACTED]
 

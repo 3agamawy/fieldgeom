@@ -36,8 +36,8 @@ struct Shell {
 - [[faces_2]] - `defines` [EXTRACTED]
 - [[is_void]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[source_8]] - `defines` [EXTRACTED]
+- [[uint32_t_11]] - `references` [EXTRACTED]
 - [[vector_16]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 

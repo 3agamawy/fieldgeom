@@ -27,10 +27,10 @@ struct CoEdge {
 
 ## Connections
 - [[Loop]] - `references` [EXTRACTED]
-- [[edge_2]] - `defines` [EXTRACTED]
+- [[edge_3]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[reversed]] - `defines` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_11]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

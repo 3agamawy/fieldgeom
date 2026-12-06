@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Inspect Report Writer"
+community: "JSON Writer"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/JSON_Writer
 ---
 
 # .key()
@@ -25,4 +25,4 @@ tags:
 ## Connections
 - [[JsonWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

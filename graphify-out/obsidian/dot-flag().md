@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Inspect Report Writer"
-location: "L32"
+community: "JSON Writer"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/JSON_Writer
 ---
 
 # .flag()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::JsonWriter::flag` · in [[json.h]] · [include/fieldgeom/core/json.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:32)
+`fg::JsonWriter::flag` · in [[json.h]] · [include/fieldgeom/core/json.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:34)
 
 ```cpp
   JsonWriter& flag(bool value);
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[JsonWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

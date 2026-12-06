@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_test.cpp"
+source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 50"
-location: "L164"
+community: "Community 86"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_86
 ---
 
 # block_with_hole()
@@ -14,15 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`tests/shape_test.cpp` is not tracked by git, so nothing is copied from it.
+in [[eval_test.cpp]] · [tests/eval_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:57)
+
+```cpp
+Block block_with_hole() {
+  Block b;
+  b.block = b.g.add(Kind::Box, {}, {40.0, 30.0, 12.0}, "block");
+  b.hole = b.g.add(Kind::Cylinder, {}, {10.0, 20.0}, "hole");
+  b.part = b.g.add(Kind::Difference, {b.block, b.hole}, {});
+  return b;
+}
+```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [INFERRED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[Shape_12]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [EXTRACTED]
-- [[edited()]] - `calls` [EXTRACTED]
-- [[shape_test.cpp]] - `contains` [EXTRACTED]
+- [[Block]] - `references` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[eval_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_86

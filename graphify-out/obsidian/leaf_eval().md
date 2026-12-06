@@ -82,6 +82,6 @@ LeafSample leaf_eval(const Program& program, std::uint32_t index, const Vec3& p)
 - [[shape_of()]] - `calls` [EXTRACTED]
 - [[to_own()]] - `calls` [EXTRACTED]
 - [[to_world()]] - `calls` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_133

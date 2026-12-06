@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 18"
+community: "Exchange-File Records"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Exchange-File_Records
 ---
 
 # attrs()
@@ -27,4 +27,4 @@ const Attrs& attrs() {
 ## Connections
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

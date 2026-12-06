@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 123"
-location: "L140"
+location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:140)
+in [[probe.cpp]] · [apps/fg/probe.cpp:150](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:150)
 
 ```cpp
 void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
@@ -44,6 +44,14 @@ void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
     w.key("name").text(n.face->name);
     w.end_object();
   }
+  if (n.node != nullptr) {
+    w.key("node").begin_object(true);
+    w.key("id").count(n.node->id.v);
+    w.key("kind").text(graph::kind_name(n.node->kind));
+    w.key("name").text(n.node->name);
+    w.key("face").count(s.patch.face);
+    w.end_object();
+  }
   if (closest && closest->found) {
     w.key("closest");
     vector(w, closest->point);
@@ -56,7 +64,7 @@ void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 ## Connections
 - [[Closest]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
-- [[Sample_4]] - `references` [EXTRACTED]
+- [[Sample_5]] - `references` [EXTRACTED]
 - [[Scene_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[name()]] - `calls` [EXTRACTED]

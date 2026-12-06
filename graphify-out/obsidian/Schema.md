@@ -64,8 +64,8 @@ class Schema {
 - [[by_name_]] - `defines` [EXTRACTED]
 - [[entities_]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
-- [[string_view_17]] - `references` [EXTRACTED]
+- [[string_view_20]] - `references` [EXTRACTED]
 - [[unordered_map_1]] - `references` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

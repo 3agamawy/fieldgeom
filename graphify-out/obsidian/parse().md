@@ -27,8 +27,8 @@ Parsed parse(std::string_view text) {
 
 ## Connections
 - [[Parsed]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_view_5]] - `references` [EXTRACTED]
+- [[string_view_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_165

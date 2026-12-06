@@ -29,6 +29,6 @@ inline IVec3 cross(const IVec3& a, const IVec3& b) {
 - [[in_sphere()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[on_path()]] - `calls` [INFERRED]
-- [[random_frame()]] - `calls` [INFERRED]
+- [[random_frame()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_58

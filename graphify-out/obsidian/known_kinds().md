@@ -14,7 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/graph/shape.cpp` is not tracked by git, so nothing is copied from it.
+in [[shape.cpp]] · [src/graph/shape.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:65)
+
+```cpp
+std::string known_kinds() {
+  std::string out;
+  for (int i = 0; i < kKindCount; ++i) {
+    out += (i == 0 ? "" : ", ");
+    out += kind_name(static_cast<Kind>(i));
+  }
+  return out;
+}
+```
 <!-- context:end -->
 
 ## Connections

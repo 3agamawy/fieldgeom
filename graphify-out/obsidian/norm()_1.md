@@ -24,7 +24,7 @@ inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_6]] - `calls` [INFERRED]
 - [[brute_nearest()]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [EXTRACTED]
 - [[ends_of()]] - `calls` [INFERRED]

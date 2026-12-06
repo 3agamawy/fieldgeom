@@ -1,12 +1,12 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "rationale"
-community: "Community 13"
+community: "Community 141"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_141
 ---
 
 # The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade
@@ -36,4 +36,4 @@ Groups it belongs to:
 - [[cli_test.cpp]] - `references` [EXTRACTED]
 - [[view.cpp]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_13
+#graphify/rationale #graphify/EXTRACTED #community/Community_141

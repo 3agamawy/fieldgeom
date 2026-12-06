@@ -40,7 +40,7 @@ Where its members come from:
 - [[SeveralDataSectionsAndTheParameterForm]] - code
 - [[SignatureSections]] - code
 - [[Strings]] - code
-- [[TEST()_9]] - code - tests/part21_test.cpp
+- [[TEST()_8]] - code - tests/part21_test.cpp
 - [[TextFormIsAFixedPoint]] - code
 - [[TheEffectNamesTheLinesThatWereSkipped]] - code
 - [[TruncatedFiles]] - code
@@ -55,9 +55,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 165]]
+- 3 edges to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[TEST()_9]] - degree 36, connects to 4 communities
+- [[TEST()_8]] - degree 36, connects to 4 communities

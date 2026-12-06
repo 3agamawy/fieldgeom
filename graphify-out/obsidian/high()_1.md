@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/tessellate.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Edge Tessellation"
-location: "L21"
+community: "Community 85"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_85
 ---
 
 # high()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:21)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:80)
 
 ```cpp
 double high(const BSplineCurve& c) { return c.knots[c.points.size()]; }
@@ -23,11 +23,8 @@ double high(const BSplineCurve& c) { return c.knots[c.points.size()]; }
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[is_closed()]] - `calls` [EXTRACTED]
-- [[parameter_of()]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
-- [[spline_polyline()]] - `calls` [EXTRACTED]
-- [[stretch()]] - `calls` [EXTRACTED]
-- [[tessellate.cpp]] - `contains` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[by_definition()]] - `calls` [EXTRACTED]
+- [[spline_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_85

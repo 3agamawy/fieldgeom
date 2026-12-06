@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "CLI Tests"
+community: "Community 36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_36
 ---
 
 # string
@@ -17,12 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Ran]] - `references` [EXTRACTED]
-- [[data()]] - `references` [EXTRACTED]
-- [[fresh_folder()]] - `references` [EXTRACTED]
-- [[json_number()]] - `references` [EXTRACTED]
-- [[load()]] - `references` [EXTRACTED]
-- [[read_file()_1]] - `references` [EXTRACTED]
-- [[run()_1]] - `references` [EXTRACTED]
+- [[codes()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_36

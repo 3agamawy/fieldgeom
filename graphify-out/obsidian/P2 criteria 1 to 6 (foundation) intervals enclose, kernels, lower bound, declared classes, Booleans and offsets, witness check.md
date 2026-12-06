@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 5"
+community: "Community 33"
 location: "L134"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_5
+  - community/Community_33
 ---
 
 # P2 criteria 1 to 6 (foundation): intervals enclose, kernels, lower bound, declared classes, Booleans and offsets, witness check
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:134](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_5
+#graphify/concept #graphify/INFERRED #community/Community_33

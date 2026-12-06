@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Spline and Edge Tests"
+community: "Community 85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Spline_and_Edge_Tests
+  - community/Community_85
 ---
 
 # IncludesASplineEdgeThatLeavesTheBox
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_10]] - `references` [EXTRACTED]
+- [[TEST()_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_85

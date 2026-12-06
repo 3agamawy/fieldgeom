@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 35"
+community: "Inspect Report Writer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Inspect_Report_Writer
 ---
 
 # string_view
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[face_name()]] - `references` [EXTRACTED]
-- [[name()_1]] - `references` [EXTRACTED]
-- [[size_error()]] - `references` [EXTRACTED]
+- [[base_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

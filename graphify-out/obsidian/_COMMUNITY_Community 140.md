@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 8
 ---
 
 # Community 140
 
-**Members:** 15 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AMovedSphereAnswersInWorldCoordinates]] - code
-- [[AScaleAboveAnOffsetScalesItsDistance]] - code
-- [[Compile]] - code
-- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
-- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
-- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
-- [[RefusesAFrameThatIsNotRigid]] - code
-- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
-- [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
-- [[TEST()_5]] - code - tests/compile_test.cpp
-- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
-- [[codes()_1]] - code - tests/compile_test.cpp
-- [[ops()]] - code - tests/compile_test.cpp
-- [[string_12]] - code
-- [[vector_14]] - code
+- [[Result]] - code - bench/harness.h
+- [[accuracy_1]] - code - bench/harness.h
+- [[metrics]] - code - bench/harness.h
+- [[name_7]] - code - bench/harness.h
+- [[no_accuracy_reason]] - code - bench/harness.h
+- [[repetitions_1]] - code - bench/harness.h
+- [[seconds_median]] - code - bench/harness.h
+- [[seconds_min]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[TEST()_5]] - degree 19, connects to 4 communities
-- [[ops()]] - degree 5, connects to 3 communities
-- [[codes()_1]] - degree 5, connects to 2 communities
+- [[Result]] - degree 15, connects to 5 communities

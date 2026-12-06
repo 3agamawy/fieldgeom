@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 68"
-location: "L17"
+community: "Community 30"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_30
 ---
 
 # base64()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:17)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:18](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:18)
 
 ```cpp
 // Bytes as base64 text.
@@ -37,9 +37,9 @@ std::string base64(const std::vector<unsigned char>& bytes) {
 <!-- context:end -->
 
 ## Connections
-- [[string_40]] - `references` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -30,7 +30,7 @@ Where its members come from:
 - [[open_shells]] - code - src/io/report.cpp
 - [[shells_2]] - code - src/io/report.cpp
 - [[solids_5]] - code - src/io/report.cpp
-- [[uint64_t_23]] - code
+- [[uint64_t_21]] - code
 - [[unmeasured_1]] - code - src/io/report.cpp
 - [[vertices_3]] - code - src/io/report.cpp
 
@@ -46,4 +46,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Totals]] - degree 18, connects to 1 community
-- [[uint64_t_23]] - degree 2, connects to 1 community
+- [[uint64_t_21]] - degree 2, connects to 1 community

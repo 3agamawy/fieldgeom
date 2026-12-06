@@ -48,7 +48,7 @@ Box3 bounds(Shape s, const Params& k) {
 - [[dot-everything()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Params_2]] - `references` [EXTRACTED]
-- [[Shape_10]] - `references` [EXTRACTED]
+- [[Shape_8]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

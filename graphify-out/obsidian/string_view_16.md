@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 45"
+community: "Exchange-File Records"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Exchange-File_Records
 ---
 
 # string_view
@@ -17,12 +17,14 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-attr()]] - `references` [EXTRACTED]
-- [[dot-classify()_1]] - `references` [EXTRACTED]
-- [[dot-find()_3]] - `references` [EXTRACTED]
-- [[RawClass]] - `references` [EXTRACTED]
-- [[matches()]] - `references` [EXTRACTED]
-- [[table_error()]] - `references` [EXTRACTED]
-- [[words()]] - `references` [EXTRACTED]
+- [[Readerdiag()]] - `references` [EXTRACTED]
+- [[Readerenum_text()]] - `references` [EXTRACTED]
+- [[Readerfollow()]] - `references` [EXTRACTED]
+- [[Readerfollow_item()]] - `references` [EXTRACTED]
+- [[Readerfollow_optional()]] - `references` [EXTRACTED]
+- [[Readerrole()]] - `references` [EXTRACTED]
+- [[Readertext()]] - `references` [EXTRACTED]
+- [[Readerunusable()]] - `references` [EXTRACTED]
+- [[read()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

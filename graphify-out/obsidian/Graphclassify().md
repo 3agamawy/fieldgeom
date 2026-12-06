@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 71"
-location: "L297"
+community: "Community 93"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_93
 ---
 
 # Graph::classify()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::classify` · in [[graph.cpp]] · [src/graph/graph.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:297)
+`fg::graph::Graph::classify` · in [[graph.cpp]] · [src/graph/graph.cpp:328](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:328)
 
 ```cpp
 DistanceClass Graph::classify(NodeId id) const { return Classifier(*this).of(id); }
@@ -28,4 +28,4 @@ DistanceClass Graph::classify(NodeId id) const { return Classifier(*this).of(id)
 - [[NodeId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_93

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 130"
-location: "L34"
+community: "Expected Part Data"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Expected_Part_Data
 ---
 
 # p
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_test.cpp]] · [tests/prim_test.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:34)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:39)
 
 ```cpp
-  Vec3 p;
+  XV3 p;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hand]] - `defines` [EXTRACTED]
+- [[XVertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

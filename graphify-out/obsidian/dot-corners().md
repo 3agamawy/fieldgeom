@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 154"
+community: "Community 121"
 location: "L403"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_121
 ---
 
 # .corners()
@@ -67,6 +67,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:403](vscode://file/C:/
 - [[Vec3]] - `references` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_121

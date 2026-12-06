@@ -13,16 +13,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html) · 985 lines
+File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html) · 1,000 lines
 
 Recent commits:
 
+- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `165530e` · fg view: the file's header line reads "File exported by"
 - 2026-12-03 · `903588c` · fg view: keep words whole in the report panel
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (985 lines)
+> [!abstract]- Full source (1,000 lines)
 > ```html
 > <!doctype html>
 > <html lang="en">
@@ -237,6 +238,19 @@ Recent commits:
 >           const v = layer.geo[k * 8 + e * 3 + c];
 >           if (v < lo[c]) lo[c] = v;
 >           if (v > hi[c]) hi[c] = v;
+>         }
+>       }
+>     }
+>   }
+>   if (lo[0] > hi[0]) {  // nothing is drawn (a shape file has no edges): the slices give the size
+>     for (const s of sliceData.list) {
+>       for (const a of [-0.5, 0.5]) {
+>         for (const b of [-0.5, 0.5]) {
+>           for (let c = 0; c < 3; ++c) {
+>             const v = s.origin[c] + a * s.width * s.u[c] + b * s.height * s.v[c];
+>             if (v < lo[c]) lo[c] = v;
+>             if (v > hi[c]) hi[c] = v;
+>           }
 >         }
 >       }
 >     }
@@ -610,7 +624,9 @@ Recent commits:
 >   row('Distance', String(v) + ' mm' + (v > b ? ', outside' : v < -b ? ', inside' : Number.isFinite(b) ? ', on the surface within the bound' : ''), 'mono');
 >   row('Error bound', Number.isFinite(b) ? b.toExponential(2) + ' mm' : 'none');
 >   row('Status', STATUS[st], st === 0 ? 'good' : st === 1 ? 'warn' : 'dim');
->   if (patch) {
+>   if (patch && patch.kind) {  // a primitive of the graph, not an imported solid
+>     row('Nearest surface', patch.kind + (patch.name ? ' "' + patch.name + '"' : '') + ' (node ' + patch.node + ', face ' + patch.face + ')');
+>   } else if (patch) {
 >     row('Part', (patch.part || '(unnamed)') + (patch.path ? ',  placed by ' + patch.path : ''));
 >     if (patch.id !== undefined) row('Nearest face', 'face ' + patch.face + ' (#' + patch.id + ' ' + patch.type + ', ' + patch.surface + ')');
 >   }

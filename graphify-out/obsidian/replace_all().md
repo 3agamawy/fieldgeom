@@ -29,6 +29,6 @@ void replace_all(std::string& text, const std::string& what, const std::string& 
 ## Connections
 - [[dot-with()]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

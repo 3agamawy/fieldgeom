@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 71"
-location: "L299"
+community: "Community 18"
+location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_18
 ---
 
 # Graph::validate()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::validate` · in [[graph.cpp]] · [src/graph/graph.cpp:299](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:299)
+`fg::graph::Graph::validate` · in [[graph.cpp]] · [src/graph/graph.cpp:330](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:330)
 
 ```cpp
 std::vector<Diagnostic> Graph::validate(NodeId root) const {
@@ -98,7 +98,7 @@ std::vector<Diagnostic> Graph::validate(NodeId root) const {
           out.push_back(error(n, "graph.incomplete_input",
                               describe(n) + ": part of the surface of its input " +
 ```
-*… 19 more lines: [src/graph/graph.cpp:299-397](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:299)*
+*… 19 more lines: [src/graph/graph.cpp:330-428](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:330)*
 <!-- context:end -->
 
 ## Connections
@@ -109,10 +109,11 @@ std::vector<Diagnostic> Graph::validate(NodeId root) const {
 - [[Graph]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[check_node()]] - `calls` [EXTRACTED]
-- [[describe()_3]] - `calls` [EXTRACTED]
+- [[describe()_1]] - `calls` [EXTRACTED]
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[is_boolean()]] - `calls` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[to_string()_2]] - `calls` [INFERRED]
+- [[vector_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_18

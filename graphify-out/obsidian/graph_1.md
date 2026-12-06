@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/shape.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 111"
-location: "L42"
+community: "Community 19"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_19
 ---
 
 # graph
@@ -14,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`include/fieldgeom/graph/shape.h` is not tracked by git, so nothing is copied from it.
+in [[scene.h]] · [include/fieldgeom/api/scene.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:49)
+
+```cpp
+  graph::Graph graph;
+```
 <!-- context:end -->
 
 ## Connections
-- [[Shape]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_19

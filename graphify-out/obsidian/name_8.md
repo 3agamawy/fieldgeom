@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 136"
-location: "L44"
+community: "B-rep Topology Types"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/B-rep_Topology_Types
 ---
 
 # name
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:44)
+in [[model.h]] · [include/fieldgeom/brep/model.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:132)
 
 ```cpp
-  std::string_view name;
+  bool complete = true;  // false: part of its boundary could not be read
+  std::string name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Size]] - `defines` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

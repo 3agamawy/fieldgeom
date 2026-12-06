@@ -1,12 +1,12 @@
 ---
 source_file: "tests/smoke_test.cpp"
 type: "code"
-community: "Community 13"
+community: "Community 145"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_145
 ---
 
 # smoke_test.cpp
@@ -47,10 +47,10 @@ Opening comment:
 
 ## Connections
 - [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - `implements` [INFERRED]
-- [[TEST()_4]] - `contains` [EXTRACTED]
+- [[TEST()_5]] - `contains` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests]] - `references` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[string_53]] - `imports` [EXTRACTED]
 - [[version.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_145

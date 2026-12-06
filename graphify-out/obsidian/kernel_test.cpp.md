@@ -674,7 +674,7 @@ Opening comment:
 ## Connections
 - [[Brute]] - `contains` [EXTRACTED]
 - [[Case_1]] - `contains` [EXTRACTED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_6]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[at()_1]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `contains` [EXTRACTED]
@@ -693,7 +693,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[random_case()]] - `contains` [EXTRACTED]
 - [[random_direction()]] - `contains` [EXTRACTED]
-- [[random_frame()]] - `contains` [EXTRACTED]
+- [[random_frame()_1]] - `contains` [EXTRACTED]
 - [[random_surface()]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `contains` [EXTRACTED]
 - [[vector_56]] - `imports` [EXTRACTED]

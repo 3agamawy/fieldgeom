@@ -29,9 +29,9 @@ tags:
 ## Connections
 - [[Reader]] - `contains` [EXTRACTED]
 - [[child_2]] - `defines` [EXTRACTED]
-- [[parent_1]] - `defines` [EXTRACTED]
-- [[placed_3]] - `defines` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[parent_2]] - `defines` [EXTRACTED]
+- [[placed_2]] - `defines` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
 - [[valid]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

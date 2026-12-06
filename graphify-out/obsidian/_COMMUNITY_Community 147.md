@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 147
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Range]] - code - include/fieldgeom/eval/evaluator.h
-- [[hi_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[lo_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Failed]] - code - src/step/reader_impl.h
+- [[Ok]] - code - src/step/reader_impl.h
+- [[Placement_1]] - code - src/step/reader_impl.h
+- [[Unsupported_1]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Reader Core]]
 
 ## Top bridge nodes
-- [[Range]] - degree 4, connects to 2 communities
+- [[Placement_1]] - degree 4, connects to 1 community

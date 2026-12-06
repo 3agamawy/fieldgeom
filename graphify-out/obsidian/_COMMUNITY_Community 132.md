@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Community 132
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-error()]] - code - src/compile/compile.cpp
-- [[dot-primitive()]] - code - src/compile/compile.cpp
-- [[dot-sizes()]] - code - src/compile/compile.cpp
-- [[dot-transform_of()]] - code - src/compile/compile.cpp
-- [[Node_5]] - code
-- [[describe()]] - code - src/compile/compile.cpp
-- [[number()_2]] - code - src/compile/compile.cpp
-- [[string_10]] - code
+- [[Options]] - code - bench/harness.h
+- [[ParseOutcome]] - code - bench/harness.cpp
+- [[commit]] - code - bench/harness.h
+- [[error]] - code - bench/harness.cpp
+- [[filter]] - code - bench/harness.h
+- [[help]] - code - bench/harness.cpp
+- [[list]] - code - bench/harness.h
+- [[options_2]] - code - bench/harness.cpp
+- [[out_path]] - code - bench/harness.h
+- [[parse_arguments()]] - code - bench/harness.cpp
+- [[repetitions]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,17 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[dot-primitive()]] - degree 13, connects to 3 communities
-- [[dot-transform_of()]] - degree 9, connects to 3 communities
-- [[dot-sizes()]] - degree 8, connects to 3 communities
-- [[dot-error()]] - degree 8, connects to 2 communities
-- [[describe()]] - degree 7, connects to 2 communities
+- [[Options]] - degree 11, connects to 4 communities
+- [[parse_arguments()]] - degree 3, connects to 2 communities
+- [[ParseOutcome]] - degree 7, connects to 1 community

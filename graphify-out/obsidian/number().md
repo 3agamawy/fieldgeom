@@ -28,6 +28,6 @@ std::string number(double v) {
 ## Connections
 - [[check()]] - `calls` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

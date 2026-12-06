@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Community 68"
-location: "L82"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:82)
+in [[cli.cpp]] · [apps/fg/cli.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:84)
 
 ```cpp
   std::string file;    // as given

@@ -31,6 +31,6 @@ inline std::string label(const Case& c) {
 - [[Case]] - `references` [EXTRACTED]
 - [[TEST()]] - `calls` [INFERRED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_102

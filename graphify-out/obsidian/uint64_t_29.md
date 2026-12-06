@@ -18,5 +18,6 @@ tags:
 
 ## Connections
 - [[Classifier]] - `references` [EXTRACTED]
+- [[Graphrestore()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_93

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Byte Sources"
+community: "Reader Core"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Reader_Core
 ---
 
 # uint64_t
@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_1]] - `references` [EXTRACTED]
-- [[dot-size()_2]] - `references` [EXTRACTED]
-- [[FileSource]] - `references` [EXTRACTED]
+- [[dot-id()_1]] - `references` [EXTRACTED]
+- [[Reader]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Reader_Core

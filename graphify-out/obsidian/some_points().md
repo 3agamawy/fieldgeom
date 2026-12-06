@@ -31,10 +31,10 @@ std::vector<fg::Vec3> some_points(int count, std::uint64_t seed) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_16]] - `calls` [EXTRACTED]
+- [[TEST()_14]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_24]] - `references` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/API_Tests

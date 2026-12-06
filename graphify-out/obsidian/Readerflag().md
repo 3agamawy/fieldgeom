@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Reader Core"
+community: "Exchange-File Records"
 location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Exchange-File_Records
 ---
 
 # Reader::flag()
@@ -38,4 +38,4 @@ bool Reader::flag(const Value* v, bool& out) const {
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Core
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

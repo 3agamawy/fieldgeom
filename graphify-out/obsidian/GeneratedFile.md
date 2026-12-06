@@ -22,7 +22,7 @@ class GeneratedFile : public ::testing::TestWithParam<std::size_t> {};
 <!-- context:end -->
 
 ## Connections
-- [[TEST_P()_1]] - `references` [EXTRACTED]
+- [[TEST_P()]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[testingTestWithParamstdsize_t]] - `inherits` [EXTRACTED]
 

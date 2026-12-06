@@ -14,7 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/graph/shape.cpp` is not tracked by git, so nothing is copied from it.
+in [[shape.cpp]] · [src/graph/shape.cpp:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:18)
+
+```cpp
+std::string hex_of(const ResourceId& id) {
+  std::string out;
+  for (const std::uint8_t byte : id.hash) {
+    out += kHex[byte >> 4];
+    out += kHex[byte & 15];
+  }
+  return out;
+}
+```
 <!-- context:end -->
 
 ## Connections

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P1.md"
 type: "concept"
-community: "Community 124"
+community: "Community 153"
 location: "L51"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_124
+  - community/Community_153
 ---
 
 # Not verified, and known limits: no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only
@@ -39,4 +39,4 @@ Open in VS Code: [docs/reports/P1.md:51](vscode://file/C:/Users/3agamawy/fieldge
 - [[Unverified the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves]] - `references` [INFERRED]
 - [[reportsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_124
+#graphify/concept #graphify/INFERRED #community/Community_153

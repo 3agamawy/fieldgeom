@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 94"
+community: "Community 141"
 location: "L14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_141
 ---
 
 # fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:14-35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:14)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:14-36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:14)
 
 ```cmake
 add_executable(
@@ -38,6 +38,7 @@ add_executable(
   api_test.cpp
   determinism_test.cpp
   report_test.cpp
+  shape_test.cpp
   cli_test.cpp)
 ```
 <!-- context:end -->
@@ -55,4 +56,4 @@ add_executable(
 - [[spline_test.cpp]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_94
+#graphify/concept #graphify/EXTRACTED #community/Community_141

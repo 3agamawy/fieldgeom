@@ -41,7 +41,7 @@ struct Reach {
 - [[edges_not_measured_1]] - `defines` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[faces_beyond_edges_1]] - `defines` [EXTRACTED]
-- [[points_3]] - `defines` [EXTRACTED]
+- [[points_4]] - `defines` [EXTRACTED]
 - [[reach_of()]] - `references` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
 - [[uint32_t_18]] - `references` [EXTRACTED]

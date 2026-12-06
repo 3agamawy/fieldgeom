@@ -22,9 +22,9 @@ Where its members come from:
 - [[degree_1]] - code - tests/spline_test.cpp
 - [[knots_1]] - code - tests/spline_test.cpp
 - [[name_13]] - code - tests/spline_test.cpp
-- [[points_5]] - code - tests/spline_test.cpp
+- [[points_6]] - code - tests/spline_test.cpp
 - [[same_sense_2]] - code - tests/spline_test.cpp
-- [[size_t_9]] - code
+- [[size_t_10]] - code
 - [[t0_4]] - code - tests/spline_test.cpp
 - [[t1_3]] - code - tests/spline_test.cpp
 - [[uint32_t_29]] - code
@@ -40,8 +40,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Spline and Edge Tests]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
 - [[basis()]] - degree 7, connects to 3 communities

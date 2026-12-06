@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "B-rep Topology Types"
-location: "L154"
+community: "Community 139"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_139
 ---
 
 # vertices
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:154](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:154)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:96)
 
 ```cpp
-  std::vector<Vertex> vertices;
+  std::vector<PVertex> vertices;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_139

@@ -1,0 +1,61 @@
+---
+source_file: "src/graph/graph.cpp"
+type: "code"
+community: "Community 18"
+location: "L246"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_18
+---
+
+# Graph::restore()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::graph::Graph::restore` · in [[graph.cpp]] · [src/graph/graph.cpp:246](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:246)
+
+```cpp
+bool Graph::restore(std::vector<Node> nodes, std::vector<Param> params, std::uint64_t next_node,
+                    std::uint64_t next_param, Graph& out) {
+  std::uint64_t last = 0;
+  for (const Node& n : nodes) {
+    if (n.id.v <= last) {
+      return false;
+    }
+    last = n.id.v;
+  }
+  if (next_node <= last) {
+    return false;
+  }
+  last = 0;
+  for (const Param& p : params) {
+    if (p.id.v <= last) {
+      return false;
+    }
+    last = p.id.v;
+  }
+  if (next_param <= last) {
+    return false;
+  }
+  Graph g;
+  g.nodes_ = std::move(nodes);
+  g.params_ = std::move(params);
+  g.next_node_ = next_node;
+  g.next_param_ = next_param;
+  out = std::move(g);
+  return true;
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[Graph]] - `method` [EXTRACTED]
+- [[Node_6]] - `references` [EXTRACTED]
+- [[Param]] - `references` [EXTRACTED]
+- [[graph.cpp]] - `contains` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_18

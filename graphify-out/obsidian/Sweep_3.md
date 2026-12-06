@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_150
 ---
 
 # Sweep
@@ -19,4 +19,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[sweep_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_150

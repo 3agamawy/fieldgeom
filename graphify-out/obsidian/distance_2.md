@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 150"
-location: "L82"
+community: "Community 151"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_151
 ---
 
 # distance
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:82)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:68)
 
 ```cpp
-  double distance = 0.0;
+  Interval distance;       // contains the distance from p to the stretch
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Brute]] - `defines` [EXTRACTED]
+- [[Nearest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_151

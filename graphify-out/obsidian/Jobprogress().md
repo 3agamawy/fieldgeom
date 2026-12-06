@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 62"
-location: "L126"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::progress` · in [[engine.cpp]] · [src/api/engine.cpp:126](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:126)
+`fg::api::Job::progress` · in [[engine.cpp]] · [src/api/engine.cpp:127](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:127)
 
 ```cpp
 JobProgress Job::progress() const {

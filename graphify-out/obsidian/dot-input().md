@@ -29,7 +29,7 @@ in [[graph.cpp]] · [src/graph/graph.cpp:174](vscode://file/C:/Users/3agamawy/fi
 - [[dot-rule()]] - `calls` [EXTRACTED]
 - [[Classifier]] - `method` [EXTRACTED]
 - [[DistanceClass]] - `references` [EXTRACTED]
-- [[Node]] - `references` [EXTRACTED]
+- [[Node_6]] - `references` [EXTRACTED]
 - [[no_promise()]] - `calls` [EXTRACTED]
 - [[size_t_12]] - `references` [EXTRACTED]
 

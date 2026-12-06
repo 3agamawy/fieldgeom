@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_fuzz_test.cpp"
 type: "code"
-community: "Community 94"
+community: "Fuzz Test"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Fuzz_Test
 ---
 
 # reader_fuzz_test.cpp
@@ -186,4 +186,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_56]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Fuzz_Test

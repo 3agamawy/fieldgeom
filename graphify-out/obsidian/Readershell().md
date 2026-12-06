@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Geometry Reader"
+community: "Community 31"
 location: "L364"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_31
 ---
 
 # Reader::shell()
@@ -81,7 +81,7 @@ bool Reader::shell(Inst s, bool is_void, brep::Solid& solid) {
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[Solid_7]] - `references` [EXTRACTED]
+- [[Solid_6]] - `references` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_31

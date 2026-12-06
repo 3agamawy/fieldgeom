@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
 community: "Community 67"
-location: "L86"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:86)
+in [[query.h]] · [include/fieldgeom/query/query.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:32)
 
 ```cpp
-  Interval field;  // contains the value of the min/max expression at the point
-  Interval
-      distance;  // contains the true signed distance; an end is infinite where nothing is known
+  Vec3 point;                // within point_error of a nearest point of the surface
+  double point_error = 0.0;  // mm
+  double distance = 0.0;     // from p to the surface, mm, never negative
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Detail]] - `defines` [EXTRACTED]
+- [[Closest]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

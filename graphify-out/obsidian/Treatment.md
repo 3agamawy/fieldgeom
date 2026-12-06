@@ -27,7 +27,7 @@ enum class Treatment : std::uint8_t { Read, Ignored, Deferred, Unsupported, Unkn
 - [[Ignored_3]] - `case_of` [EXTRACTED]
 - [[Read]] - `case_of` [EXTRACTED]
 - [[Unknown]] - `case_of` [EXTRACTED]
-- [[Unsupported_1]] - `case_of` [EXTRACTED]
+- [[Unsupported]] - `case_of` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[to_string()]] - `references` [EXTRACTED]
 

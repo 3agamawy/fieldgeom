@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "CAM, CMM and Queries"
+community: "Community 26"
 location: "L83"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CAM_CMM_and_Queries
+  - community/Community_26
 ---
 
 # Q3: output, post-processors and G-code for our own controllers
@@ -36,4 +36,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:83](vscode://file/C:/Users/3agamawy/fiel
 - [[Q3.3 Verifying the emitted G-code]] - `references` [EXTRACTED]
 - [[Q3.4 Posts for our own controllers]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries
+#graphify/concept #graphify/EXTRACTED #community/Community_26

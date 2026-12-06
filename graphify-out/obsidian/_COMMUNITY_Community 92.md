@@ -50,13 +50,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 17]]
+- 8 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
 - [[interval_test.cpp]] - degree 20, connects to 3 communities
-- [[TEST()_20]] - degree 24, connects to 1 community
+- [[TEST()_20]] - degree 24, connects to 2 communities
 - [[pick()]] - degree 5, connects to 1 community
 - [[random_interval()]] - degree 5, connects to 1 community
 - [[encloses()]] - degree 4, connects to 1 community

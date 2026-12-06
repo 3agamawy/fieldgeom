@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 68"
-location: "L109"
+community: "Community 30"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_30
 ---
 
 # evaluate_slices()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:109](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:109)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:110)
 
 ```cpp
 bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene>& scene,
@@ -46,11 +46,11 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
 
 ## Connections
 - [[Engine]] - `references` [EXTRACTED]
-- [[Scene_9]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
-- [[string_40]] - `references` [EXTRACTED]
+- [[shared_ptr_7]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_30

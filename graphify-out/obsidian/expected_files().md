@@ -27,7 +27,7 @@ const std::vector<XFile>& expected_files() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[TEST_P()]] - `calls` [EXTRACTED]
 - [[XFile]] - `references` [EXTRACTED]
 - [[file_label()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]

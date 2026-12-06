@@ -112,7 +112,7 @@ std::string to_json(const BuildInfo& build, const Options& options,
 - [[int64_t_1]] - `references` [EXTRACTED]
 - [[run()]] - `calls` [EXTRACTED]
 - [[string_4]] - `references` [EXTRACTED]
-- [[uint64_t_4]] - `references` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
+- [[uint64_t_3]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

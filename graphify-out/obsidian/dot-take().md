@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Inspect Report Writer"
-location: "L36"
+community: "JSON Writer"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/JSON_Writer
 ---
 
 # .take()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::JsonWriter::take` · in [[json.h]] · [include/fieldgeom/core/json.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:36)
+`fg::JsonWriter::take` · in [[json.h]] · [include/fieldgeom/core/json.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:38)
 
 ```cpp
   // What was written, with a newline at its end. The writer is empty afterwards.
@@ -25,4 +25,4 @@ tags:
 ## Connections
 - [[JsonWriter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

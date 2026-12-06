@@ -54,7 +54,7 @@ Extent extent_of(const Reach& r, const Transform& placement) {
 - [[Model]] - `references` [EXTRACTED]
 - [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - `rationale_for` [INFERRED]
 - [[Reach]] - `references` [EXTRACTED]
-- [[Solid_6]] - `references` [EXTRACTED]
+- [[Solid_7]] - `references` [EXTRACTED]
 - [[Transform_3]] - `references` [EXTRACTED]
 - [[compose()_1]] - `calls` [INFERRED]
 - [[extent_of()]] - `calls` [EXTRACTED]

@@ -32,7 +32,7 @@ tags:
 > | Shapiro 2007 | R-function blends for M7 |
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1471](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1471)
+Open in VS Code: [docs/ARCHITECTURE.md:1477](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1477)
 <!-- context:end -->
 
 ## Connections

@@ -19,17 +19,17 @@ Where its members come from:
 ## Members
 - [[XGeo]] - code - tests/reader_test.cpp
 - [[XOcc]] - code - tests/reader_test.cpp
-- [[array_4]] - code
-- [[frame_5]] - code - tests/reader_test.cpp
+- [[array_3]] - code
+- [[frame_4]] - code - tests/reader_test.cpp
 - [[id_8]] - code - tests/reader_test.cpp
-- [[kind_10]] - code - tests/reader_test.cpp
+- [[kind_11]] - code - tests/reader_test.cpp
 - [[o_1]] - code - tests/reader_test.cpp
 - [[params_3]] - code - tests/reader_test.cpp
-- [[part_8]] - code - tests/reader_test.cpp
+- [[part_7]] - code - tests/reader_test.cpp
 - [[path_9]] - code - tests/reader_test.cpp
-- [[x_1]] - code - tests/reader_test.cpp
-- [[y_1]] - code - tests/reader_test.cpp
-- [[z_1]] - code - tests/reader_test.cpp
+- [[x_2]] - code - tests/reader_test.cpp
+- [[y_2]] - code - tests/reader_test.cpp
+- [[z_2]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

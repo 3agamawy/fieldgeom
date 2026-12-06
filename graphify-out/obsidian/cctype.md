@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 94"
+community: "Community 8"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_8
 ---
 
 # cctype
@@ -21,4 +21,4 @@ tags:
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_94
+#graphify/concept #graphify/EXTRACTED #community/Community_8

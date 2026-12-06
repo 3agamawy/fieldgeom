@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 123"
-location: "L176"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:176](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:176)
+in [[probe.cpp]] · [apps/fg/probe.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:194)
 
 ```cpp
 int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -98,7 +98,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     w.key("file").text(scene->import.file.name);
     w.key("units").text("mm");
 ```
-*… 15 more lines: [apps/fg/probe.cpp:176-270](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:176)*
+*… 15 more lines: [apps/fg/probe.cpp:194-288](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:194)*
 <!-- context:end -->
 
 ## Connections
@@ -109,9 +109,9 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [INFERRED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[to_string()_2]] - `calls` [INFERRED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[vector_13]] - `references` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 

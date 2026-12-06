@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 16"
-location: "L51"
+community: "Community 110"
+location: "L475"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_110
 ---
 
 # model
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:51)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:475](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:475)
 
 ```cpp
   const fg::brep::Model* model = nullptr;
@@ -22,6 +22,6 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:51](vscode://file/C:/Users/
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[Found]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_110

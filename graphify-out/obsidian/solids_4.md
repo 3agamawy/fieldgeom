@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Community 28"
-location: "L56"
+community: "View Page Builder"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/View_Page_Builder
 ---
 
 # solids
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.h]] · [include/fieldgeom/brep/check.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:56)
+in [[report.h]] · [include/fieldgeom/io/report.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:27)
 
 ```cpp
-  std::vector<SolidCheck> solids;  // in the order of Model::solids
+  std::vector<std::vector<brep::Extent>> solids;  // [part][solid], in the part's own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ModelCheck]] - `defines` [EXTRACTED]
+- [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

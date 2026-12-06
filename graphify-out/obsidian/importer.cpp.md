@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/importer.cpp"
 type: "code"
-community: "Community 101"
+community: "Inspect Report Writer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Inspect_Report_Writer
 ---
 
 # importer.cpp
@@ -99,4 +99,4 @@ Recent commits:
 - [[to_string()]] - `contains` [EXTRACTED]
 - [[visit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

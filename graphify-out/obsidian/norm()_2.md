@@ -23,7 +23,7 @@ inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
 
 ## Connections
 - [[Readerset_range()]] - `calls` [INFERRED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_18]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[check()]] - `calls` [INFERRED]

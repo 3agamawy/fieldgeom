@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 132"
+community: "Community 27"
 location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_27
 ---
 
 # .primitive()
@@ -51,10 +51,10 @@ in [[compile.cpp]] · [src/compile/compile.cpp:319](vscode://file/C:/Users/3agam
 - [[dot-world_box()]] - `calls` [EXTRACTED]
 - [[Context_1]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_5]] - `references` [EXTRACTED]
+- [[Node_9]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
-- [[describe()]] - `calls` [EXTRACTED]
+- [[describe()_3]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]
 - [[shape_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_27

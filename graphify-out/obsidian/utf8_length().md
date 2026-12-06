@@ -56,6 +56,6 @@ std::size_t utf8_length(std::string_view s, std::size_t i) {
 - [[append_string()_1]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 - [[size_t_11]] - `references` [EXTRACTED]
-- [[string_view_24]] - `references` [EXTRACTED]
+- [[string_view_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/JSON_Writer

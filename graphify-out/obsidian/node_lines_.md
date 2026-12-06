@@ -14,7 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/graph/shape.cpp` is not tracked by git, so nothing is copied from it.
+in [[shape.cpp]] · [src/graph/shape.cpp:375](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:375)
+
+```cpp
+  std::vector<std::uint32_t> node_lines_;  // of each node kept, in the same order
+```
 <!-- context:end -->
 
 ## Connections

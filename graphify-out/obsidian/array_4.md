@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Geometry Data"
+community: "Community 99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_99
 ---
 
 # array
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[XGeo]] - `references` [EXTRACTED]
-- [[XOcc]] - `references` [EXTRACTED]
+- [[Curve]] - `references` [EXTRACTED]
+- [[Surface]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_99

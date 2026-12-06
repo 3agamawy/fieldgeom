@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Community 68"
-location: "L122"
+location: "L124"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:122)
+in [[cli.cpp]] · [apps/fg/cli.cpp:124](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:124)
 
 ```cpp
 int view(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -71,6 +71,22 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     }
     const std::shared_ptr<const api::Scene> scene = job->scene();
     const io::ImportResult& r = scene->import;
+    // A shape file is the graph itself: nothing is imported, so there is no edge to draw and
+    // no solid to count. What it has is its field, and one that cannot be read has nothing.
+    const bool shape = r.file.format == "fieldgeom shape";
+    if (shape && scene->program == nullptr) {
+      v.status = "failed";
+      for (const Diagnostic& d : scene->diagnostics.items()) {
+        if (d.severity != Severity::Error) continue;
+        v.note = d.code + ": " + d.message;
+        break;
+      }
+      if (v.note.empty()) v.note = "the shape has no field";
+      out += file + ": failed: " + v.note + "\n";
+      rows.push_back(v);
+      code = 1;
+      continue;
+    }
     const io::ModelExtent extent = io::measure(r);
     Slices slices = plan_slices(*scene, per_axis, 81);
     std::string why;
@@ -81,27 +97,12 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     ViewStats stats;
     const std::string page = view_page(r, extent, stats, view_slices_json(*scene, slices));
 
-    // The page is named after the file. Two files of one name get a number.
-    const std::string base = std::filesystem::path(file).filename().string();
-    std::string name = base + ".html";
-    for (int n = 2; !used_names.insert(name).second; ++n) {
-      name = base + "-" + std::to_string(n) + ".html";
-    }
-    const std::filesystem::path target = std::filesystem::path(dir) / name;
-    std::ofstream stream(target, std::ios::binary);
-    stream.write(page.data(), static_cast<std::streamsize>(page.size()));
-    stream.close();
-    if (!stream) {
-      v.status = "failed";
-      v.note = "cannot write \"" + target.generic_string() + "\"";
-      out += file + ": failed: " + v.note + "\n";
-      rows.push_back(v);
-      code = 1;
 ```
-*… 67 more lines: [apps/fg/cli.cpp:122-268](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:122)*
+*… 84 more lines: [apps/fg/cli.cpp:124-287](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:124)*
 <!-- context:end -->
 
 ## Connections
+- [[dot-items()]] - `calls` [INFERRED]
 - [[dot-total()]] - `calls` [INFERRED]
 - [[P1.13 fg view, a 3D edge outline beside the inspect report]] - `implements` [INFERRED]
 - [[Step 1 done fg inspect, fg view and the engine API]] - `references` [EXTRACTED]
@@ -113,7 +114,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[plan_slices()]] - `calls` [INFERRED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[string_38]] - `references` [EXTRACTED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 

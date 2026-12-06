@@ -27,17 +27,17 @@ Where its members come from:
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - rationale - docs/DECISIONS.md
 - [[Treatment]] - code - include/fieldgeom/io/importer.h
 - [[Unknown]] - code - include/fieldgeom/io/importer.h
-- [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
+- [[Unsupported]] - code - include/fieldgeom/io/importer.h
 - [[count]] - code - include/fieldgeom/io/importer.h
 - [[ignored_1]] - code - include/fieldgeom/io/importer.h
 - [[ignored_2]] - code - include/fieldgeom/io/importer.h
 - [[instances]] - code - include/fieldgeom/io/importer.h
-- [[kind_3]] - code - include/fieldgeom/io/importer.h
+- [[kind_4]] - code - include/fieldgeom/io/importer.h
 - [[reported_1]] - code - include/fieldgeom/io/importer.h
 - [[reported_2]] - code - include/fieldgeom/io/importer.h
 - [[treatment_1]] - code - include/fieldgeom/io/importer.h
 - [[type_1]] - code - include/fieldgeom/io/importer.h
-- [[uint64_t_7]] - code
+- [[uint64_t_4]] - code
 - [[used_1]] - code - include/fieldgeom/io/importer.h
 - [[used_2]] - code - include/fieldgeom/io/importer.h
 
@@ -49,15 +49,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_View Page Builder]]
-- 2 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 3 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 79]]
 - 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
 - 1 edge to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 33]]
 
@@ -66,4 +67,4 @@ SORT file.name ASC
 - [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - degree 7, connects to 3 communities
 - [[Accounting]] - degree 9, connects to 2 communities
 - [[Treatment]] - degree 8, connects to 2 communities
-- [[uint64_t_7]] - degree 4, connects to 2 communities
+- [[uint64_t_4]] - degree 4, connects to 2 communities

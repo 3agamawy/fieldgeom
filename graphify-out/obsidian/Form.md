@@ -35,7 +35,7 @@ struct Form {
 - [[degree_1]] - `defines` [EXTRACTED]
 - [[knots_1]] - `defines` [EXTRACTED]
 - [[name_13]] - `defines` [EXTRACTED]
-- [[points_5]] - `defines` [EXTRACTED]
+- [[points_6]] - `defines` [EXTRACTED]
 - [[same_sense_2]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[t0_4]] - `defines` [EXTRACTED]

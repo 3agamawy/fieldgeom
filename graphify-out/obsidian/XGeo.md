@@ -29,16 +29,16 @@ struct XGeo {
 ## Connections
 - [[XPart]] - `references` [EXTRACTED]
 - [[XV3]] - `references` [EXTRACTED]
-- [[array_4]] - `references` [EXTRACTED]
+- [[array_3]] - `references` [EXTRACTED]
 - [[expect_geometry()]] - `references` [EXTRACTED]
 - [[id_8]] - `defines` [EXTRACTED]
-- [[kind_10]] - `defines` [EXTRACTED]
+- [[kind_11]] - `defines` [EXTRACTED]
 - [[o_1]] - `defines` [EXTRACTED]
 - [[params_3]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_27]] - `references` [EXTRACTED]
-- [[x_1]] - `defines` [EXTRACTED]
-- [[y_1]] - `defines` [EXTRACTED]
-- [[z_1]] - `defines` [EXTRACTED]
+- [[x_2]] - `defines` [EXTRACTED]
+- [[y_2]] - `defines` [EXTRACTED]
+- [[z_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

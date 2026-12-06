@@ -14,7 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/core/json_value.cpp` is not tracked by git, so nothing is copied from it.
+in [[json_value.cpp]] · [src/core/json_value.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json_value.cpp:60)
+
+```cpp
+  void skip_space() {
+    while (more()) {
+      const char c = peek();
+      if (c == '\n') {
+        ++line_;
+        line_start_ = at_ + 1;
+      } else if (c != ' ' && c != '\t' && c != '\r') {
+        return;
+      }
+      ++at_;
+    }
+  }
+```
 <!-- context:end -->
 
 ## Connections

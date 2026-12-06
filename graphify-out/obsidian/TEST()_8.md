@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 16"
-location: "L97"
+community: "Parser Tests"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Parser_Tests
 ---
 
 # TEST()
@@ -14,66 +14,74 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:97)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`FaceSet.EveryTestModelIsPreparedInFull`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:97): ------------------------------------------------------------------------- preparation
-- [`FaceSet.DistanceSignAndFaceAgreeWithTheReferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:122): ---------------------------------------------------- criteria 7, 8, 9, 10 and 12, in one sweep
-- [`FaceSet.InTrimAgreesWithTheSlowTest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:231): ----------------------------------------------------------------------------- criterion 11
-- [`FaceSet.SpecialPositionsKeepEveryPromise`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:314): ----------------------------------------------------------------------------- criterion 13 Points where a formula could divide by zero or a rule could fail to choose: every vertex, the middle of every edge, points of every face, and the centres, axes and apexes of the surfaces and curves.
-- [`FaceSet.RaysAgreeWithTheNearestFeatureAndWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:411): ----------------------------------------------------------------------------- criterion 14
-- [`FaceSet.TheFoldOfTheWedgeFallsBackToRays`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:452): Where two faces fold onto each other the nearest edge has no side of its own. The wedge has such an edge along the y axis, and the points here are the ones nearest to it.
-- [`FaceSet.AFileWithGapsGetsAWiderBoundThatHolds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:508): Every edge curve is moved 3 microns off its place. The surfaces and the vertices stay. The solid the file then states is each surface trimmed by its own, displaced, curves.
-- [`FaceSet.ARayNeverSlipsThroughTheStepBetweenTwoFaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:582): Every plane of the box is moved 0.3 mm along its own normal. The edges and the vertices stay, so each face now ends in a step of that height. A ray can pass through such a step and meet neither of the two faces, or both: it must be given up, never counted.
-- [`FaceSet.AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:707): The bracket with one straight edge given a curve the kernel does not evaluate. The two faces that use the edge are then known only as boxes.
-- [`FaceSet.ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:776): The same from a file: the bracket with the end face of one leg on a B-spline surface. The reader keeps the box of the surface's control points, which the test knows from the fixture (tools/gen_step_fixtures.py).
-- [`FaceSet.BSplineEdgesAndSurfacesAllGetBoxes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:798): The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational: every face still has a box, so the solid can be asked.
-- [`FaceSet.AFaceWithoutABoxMakesTheWholeSolidUnknown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:820): A face whose surface is of a kind that gives no box leaves nothing to say about the solid.
-- [`FaceSet.AnOpenShellIsNeverCertified`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:849): An open shell has no inside: distances are given without a promise.
-- [`FaceSet.TheHierarchyChangesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:867): ----------------------------------------------------------------------------- criterion 17
-- [`FaceSet.TheContentIdNamesTheSolidAndNothingElse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:895): ------------------------------------------------------------------------- the content id The id names what the answers depend on: the solid's geometry, its face numbers and the tolerance. Where the file kept its entities does not matter.
+- [`Part21.MinimalFileAndHeader`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
+- [`Part21.EveryParameterKind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:117)
+- [`Part21.Strings`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:162)
+- [`Part21.ComplexInstances`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:210)
+- [`Part21.ReferencesForwardBackwardAndUndefined`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:234)
+- [`Part21.CommentsAnywhereBetweenTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:252)
+- [`Part21.LineBreaksAreNotSignificantEvenInsideTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:265)
+- [`Part21.LineNumbersWithEveryLineEnding`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:278)
+- [`Part21.SeveralDataSectionsAndTheParameterForm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:298)
+- [`Part21.SectionsOfTheThirdEditionAreSkippedAndReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:307)
+- [`Part21.SignatureSections`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:327)
+- [`Part21.UserDefinedKeyword`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:358)
+- [`Part21.NonStandardFormsAreAcceptedAndCounted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:364)
+- [`Part21.ByteOrderMark`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:378)
+- [`Part21.Numbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:385)
+- [`Part21.TextFormIsAFixedPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:430)
+- [`Part21.DamagedInstancesAreReportedAndTheRestIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:456)
+- [`Part21.TheEffectNamesTheLinesThatWereSkipped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:515)
+- [`Part21.TruncatedFiles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:522)
+- [`Part21.NotAStepFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:554)
+- [`Part21.DuplicateInstanceNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:566)
+- [`Part21.NestingIsLimited`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:582)
+- [`Part21.DamagedStructure`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:615)
+- [`Part21.ManyErrorsAreCountedAndCapped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:681)
+- [`Part21.ProgressIsReportedAndCancellationStopsTheWork`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:720)
+- [`Part21.LargeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:747)
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_3]] - `calls` [INFERRED]
-- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
-- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - `references` [EXTRACTED]
-- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - `references` [EXTRACTED]
-- [[AFileWithGapsGetsAWiderBoundThatHolds]] - `references` [EXTRACTED]
-- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - `references` [EXTRACTED]
-- [[AnOpenShellIsNeverCertified]] - `references` [EXTRACTED]
-- [[BSplineEdgesAndSurfacesAllGetBoxes]] - `references` [EXTRACTED]
-- [[DistanceSignAndFaceAgreeWithTheReferences]] - `references` [EXTRACTED]
-- [[EveryTestModelIsPreparedInFull]] - `references` [EXTRACTED]
-- [[FaceSet_4]] - `references` [EXTRACTED]
-- [[InTrimAgreesWithTheSlowTest]] - `references` [EXTRACTED]
-- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - `references` [EXTRACTED]
-- [[SpecialPositionsKeepEveryPromise]] - `references` [EXTRACTED]
-- [[TheContentIdNamesTheSolidAndNothingElse]] - `references` [EXTRACTED]
-- [[TheFoldOfTheWedgeFallsBackToRays]] - `references` [EXTRACTED]
-- [[TheHierarchyChangesNothing]] - `references` [EXTRACTED]
-- [[at()_2]] - `calls` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[expect_honest()]] - `calls` [EXTRACTED]
-- [[face_cloud()]] - `calls` [INFERRED]
-- [[face_set_test.cpp]] - `contains` [EXTRACTED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[half_width()]] - `calls` [EXTRACTED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[loaded()]] - `calls` [EXTRACTED]
-- [[loop_points()]] - `calls` [INFERRED]
-- [[magnitude()]] - `calls` [EXTRACTED]
-- [[nearest_face()]] - `calls` [INFERRED]
-- [[on_twin_surface()]] - `calls` [INFERRED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[refit_edges()]] - `calls` [EXTRACTED]
-- [[solid_points()]] - `calls` [INFERRED]
-- [[surface_point()]] - `calls` [INFERRED]
-- [[to_boundary()]] - `calls` [INFERRED]
-- [[to_string()_2]] - `calls` [INFERRED]
-- [[twin_of()]] - `calls` [INFERRED]
-- [[winding()]] - `calls` [INFERRED]
+- [[dot-items()]] - `calls` [INFERRED]
+- [[ByteOrderMark]] - `references` [EXTRACTED]
+- [[CommentsAnywhereBetweenTokens]] - `references` [EXTRACTED]
+- [[ComplexInstances]] - `references` [EXTRACTED]
+- [[DamagedInstancesAreReportedAndTheRestIsRead]] - `references` [EXTRACTED]
+- [[DamagedStructure]] - `references` [EXTRACTED]
+- [[DuplicateInstanceNames]] - `references` [EXTRACTED]
+- [[EveryParameterKind]] - `references` [EXTRACTED]
+- [[LargeFile]] - `references` [EXTRACTED]
+- [[LineBreaksAreNotSignificantEvenInsideTokens]] - `references` [EXTRACTED]
+- [[LineNumbersWithEveryLineEnding]] - `references` [EXTRACTED]
+- [[ManyErrorsAreCountedAndCapped]] - `references` [EXTRACTED]
+- [[MinimalFileAndHeader]] - `references` [EXTRACTED]
+- [[NestingIsLimited]] - `references` [EXTRACTED]
+- [[NonStandardFormsAreAcceptedAndCounted]] - `references` [EXTRACTED]
+- [[NotAStepFile]] - `references` [EXTRACTED]
+- [[Numbers]] - `references` [EXTRACTED]
+- [[Part21]] - `references` [EXTRACTED]
+- [[ProgressIsReportedAndCancellationStopsTheWork]] - `references` [EXTRACTED]
+- [[ReferencesForwardBackwardAndUndefined]] - `references` [EXTRACTED]
+- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - `references` [EXTRACTED]
+- [[SeveralDataSectionsAndTheParameterForm]] - `references` [EXTRACTED]
+- [[SignatureSections]] - `references` [EXTRACTED]
+- [[Strings]] - `references` [EXTRACTED]
+- [[TextFormIsAFixedPoint]] - `references` [EXTRACTED]
+- [[TheEffectNamesTheLinesThatWereSkipped]] - `references` [EXTRACTED]
+- [[TruncatedFiles]] - `references` [EXTRACTED]
+- [[UserDefinedKeyword]] - `references` [EXTRACTED]
+- [[all_messages()]] - `calls` [EXTRACTED]
+- [[codes()_2]] - `calls` [EXTRACTED]
+- [[dump()]] - `calls` [EXTRACTED]
+- [[first()]] - `calls` [EXTRACTED]
+- [[many_instances()]] - `calls` [EXTRACTED]
+- [[parse()]] - `calls` [EXTRACTED]
+- [[part21_test.cpp]] - `contains` [EXTRACTED]
+- [[wrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

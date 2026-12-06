@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 150"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_150
 ---
 
 # sweep_of()
@@ -31,4 +31,4 @@ Sweep sweep_of(double span) {
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[make_stretch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_150

@@ -38,6 +38,6 @@ struct Damage {
 - [[remain]] - `defines` [EXTRACTED]
 - [[uint32_t_35]] - `references` [EXTRACTED]
 - [[uint64_t_30]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Damage_Records

@@ -32,7 +32,7 @@ enum class SignBy : std::uint8_t {
 - [[Features]] - `case_of` [EXTRACTED]
 - [[None_2]] - `case_of` [EXTRACTED]
 - [[Rays]] - `case_of` [EXTRACTED]
-- [[Surface_7]] - `case_of` [EXTRACTED]
+- [[Surface_6]] - `case_of` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

@@ -18,6 +18,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[fresh_folder()]] - `references` [EXTRACTED]
-- [[read_file()_1]] - `references` [EXTRACTED]
+- [[read_file()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CLI_Tests

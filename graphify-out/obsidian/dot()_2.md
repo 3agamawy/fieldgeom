@@ -30,7 +30,7 @@ constexpr double dot(Vec3 a, Vec3 b) { return a.x * b.x + a.y * b.y + a.z * b.z;
 - [[make_frame()_1]] - `calls` [INFERRED]
 - [[norm()_2]] - `calls` [EXTRACTED]
 - [[orthonormality_error()]] - `calls` [INFERRED]
-- [[parameter_of()_1]] - `calls` [INFERRED]
+- [[parameter_of()]] - `calls` [INFERRED]
 - [[planar_area()]] - `calls` [INFERRED]
 - [[to_local()]] - `calls` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]

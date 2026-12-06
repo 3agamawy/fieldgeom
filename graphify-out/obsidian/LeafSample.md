@@ -41,14 +41,14 @@ struct LeafSample {
 - [[Scratch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[closest_1]] - `defines` [EXTRACTED]
-- [[face_2]] - `defines` [EXTRACTED]
+- [[face_1]] - `defines` [EXTRACTED]
 - [[gradient_1]] - `defines` [EXTRACTED]
 - [[has_closest]] - `defines` [EXTRACTED]
 - [[leaf_eval()]] - `references` [EXTRACTED]
 - [[lower_ok]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 - [[upper_ok]] - `defines` [EXTRACTED]
-- [[value_2]] - `defines` [EXTRACTED]
+- [[value_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

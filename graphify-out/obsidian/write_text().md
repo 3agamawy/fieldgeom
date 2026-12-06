@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 123"
-location: "L113"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:113)
+in [[probe.cpp]] · [apps/fg/probe.cpp:117](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:117)
 
 ```cpp
 void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
@@ -37,6 +37,12 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
     out += "\n";
   }
   if (!n.occurrence.empty()) out += "  occurrence   " + n.occurrence + "\n";
+  if (n.node != nullptr) {
+    out += "  node         #" + std::to_string(n.node->id.v) + " " +
+           std::string(graph::kind_name(n.node->kind));
+    if (!n.node->name.empty()) out += " \"" + n.node->name + "\"";
+    out += ", face " + std::to_string(s.patch.face) + "\n";
+  }
   if (closest && closest->found) out += "  closest      " + text_of(closest->point) + "\n";
 }
 ```
@@ -44,7 +50,7 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 
 ## Connections
 - [[Closest]] - `references` [EXTRACTED]
-- [[Sample_4]] - `references` [EXTRACTED]
+- [[Sample_5]] - `references` [EXTRACTED]
 - [[Scene_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[name()]] - `calls` [EXTRACTED]
@@ -52,7 +58,7 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 - [[probe()]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[side_of()]] - `calls` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[text_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_123

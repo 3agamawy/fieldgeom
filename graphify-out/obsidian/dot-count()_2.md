@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 19"
-location: "L141"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:141)
+in [[scene.cpp]] · [src/api/scene.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:143)
 
 ```cpp
   // How many placed solids the field would have. A file can make the expanded tree far larger

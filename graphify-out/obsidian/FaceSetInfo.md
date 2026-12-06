@@ -40,7 +40,7 @@ struct FaceSetInfo {
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[FaceSetinfo()]] - `references` [EXTRACTED]
 - [[bound_only]] - `defines` [EXTRACTED]
-- [[bounds_1]] - `defines` [EXTRACTED]
+- [[bounds_2]] - `defines` [EXTRACTED]
 - [[closed_2]] - `defines` [EXTRACTED]
 - [[exact_3]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]

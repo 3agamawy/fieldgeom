@@ -28,7 +28,7 @@ struct ResourceId {
 ## Connections
 - [[Graphadd_face_set()]] - `references` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
-- [[array_2]] - `references` [EXTRACTED]
+- [[array_1]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[hash]] - `defines` [EXTRACTED]
 - [[hex_of()]] - `references` [EXTRACTED]

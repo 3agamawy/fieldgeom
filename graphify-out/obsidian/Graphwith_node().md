@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 71"
-location: "L256"
+community: "Community 18"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_18
 ---
 
 # Graph::with_node()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::with_node` · in [[graph.cpp]] · [src/graph/graph.cpp:256](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:256)
+`fg::graph::Graph::with_node` · in [[graph.cpp]] · [src/graph/graph.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:287)
 
 ```cpp
 Graph Graph::with_node(const Node& node) const {
@@ -31,7 +31,7 @@ Graph Graph::with_node(const Node& node) const {
 
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
-- [[Node]] - `references` [EXTRACTED]
+- [[Node_6]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_18

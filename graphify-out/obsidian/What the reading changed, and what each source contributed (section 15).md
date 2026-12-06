@@ -15,13 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> **Sketch profiles, blends, shell, patterns.** A 2D profile is a field in two dimensions built from
-> the same node kinds. Extruding or revolving an exact 2D distance gives an exact 3D distance. Each
-> blend, shell and pattern is a node kind whose distance class is known in advance (section 3.2).
-> Where a feature needs a true distance from a composite that only has a bound, the `Redistance` node
-> supplies it.
+> **Inspection (CMM).** Probe contact is a sphere cast followed by the certified distance at the
+> contact. A deviation report is the certified distance from measured points to the design, grouped
+> by face through `PatchId`.
+>
 
-Open in VS Code: [docs/ARCHITECTURE.md:1377](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1377)
+Open in VS Code: [docs/ARCHITECTURE.md:1443](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1443)
 <!-- context:end -->
 
 ## Connections

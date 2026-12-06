@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Inspect Report Writer"
+community: "Diagnostics Counts"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Diagnostics_Counts
 ---
 
 # .total()
@@ -27,8 +27,8 @@ tags:
 - [[Diagnostics]] - `method` [EXTRACTED]
 - [[Severity]] - `references` [EXTRACTED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[uint64_t_15]] - `references` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[write_summary()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

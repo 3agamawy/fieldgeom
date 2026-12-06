@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 8
 ---
 
 # Community 40
 
-**Members:** 19 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-find()]] - code - include/fieldgeom/api/engine.h
 - [[dot-import()_1]] - code - include/fieldgeom/io/importer.h
-- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
 - [[dot-info()_1]] - code - include/fieldgeom/io/importer.h
-- [[dot-list()]] - code - include/fieldgeom/api/engine.h
-- [[dot-name()]] - code - include/fieldgeom/io/source.h
 - [[dot-probe()]] - code - include/fieldgeom/io/importer.h
-- [[dot-read()_1]] - code - src/api/engine.cpp
 - [[dot-~Importer()]] - code - include/fieldgeom/io/importer.h
 - [[Importer]] - code - include/fieldgeom/io/importer.h
-- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
 - [[ImporterRegistryadd()]] - code - src/api/engine.cpp
-- [[ImporterRegistryfind()]] - code - src/api/engine.cpp
-- [[importers_]] - code - include/fieldgeom/api/engine.h
 - [[make_importer()]] - code - src/step/reader.cpp
-- [[unique_ptr_3]] - code
 - [[unique_ptr_4]] - code
-- [[vector_33]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,21 +31,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 18]]
 - 3 edges to [[_COMMUNITY_Community 157]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Job Context]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
 
 ## Top bridge nodes
-- [[dot-read()_1]] - degree 10, connects to 5 communities
-- [[ImporterRegistry]] - degree 16, connects to 3 communities
-- [[Importer]] - degree 11, connects to 3 communities
-- [[ImporterRegistryfind()]] - degree 5, connects to 2 communities
-- [[dot-name()]] - degree 4, connects to 2 communities
+- [[Importer]] - degree 11, connects to 4 communities
+- [[ImporterRegistryadd()]] - degree 4, connects to 2 communities
+- [[make_importer()]] - degree 3, connects to 1 community
+- [[dot-import()_1]] - degree 2, connects to 1 community

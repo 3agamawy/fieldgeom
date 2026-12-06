@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Leaf_1]] - code - include/fieldgeom/compile/program.h
-- [[Max_1]] - code - include/fieldgeom/compile/program.h
-- [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_1]] - code - include/fieldgeom/compile/program.h
-- [[MinRange]] - code - include/fieldgeom/compile/program.h
-- [[Neg]] - code - include/fieldgeom/compile/program.h
-- [[Offset_1]] - code - include/fieldgeom/compile/program.h
-- [[Op]] - code - include/fieldgeom/compile/program.h
+- [[Named]] - code - apps/fg/probe.cpp
+- [[Node_4]] - code
+- [[face_3]] - code - apps/fg/probe.cpp
+- [[info]] - code - apps/fg/probe.cpp
+- [[node_5]] - code - apps/fg/probe.cpp
+- [[occurrence_1]] - code - apps/fg/probe.cpp
+- [[part_3]] - code - apps/fg/probe.cpp
+- [[surface_1]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 
 ## Top bridge nodes
-- [[Op]] - degree 11, connects to 4 communities
+- [[Named]] - degree 13, connects to 5 communities

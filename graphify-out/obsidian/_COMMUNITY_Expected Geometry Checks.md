@@ -25,11 +25,11 @@ Where its members come from:
 - [[is_zero()]] - code - tests/reader_test.cpp
 - [[map_1]] - code
 - [[scale_of()]] - code - tests/reader_test.cpp
-- [[uint32_t_32]] - code
+- [[uint32_t_33]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x]] - code - tests/reader_test.cpp
-- [[y]] - code - tests/reader_test.cpp
-- [[z]] - code - tests/reader_test.cpp
+- [[x_1]] - code - tests/reader_test.cpp
+- [[y_1]] - code - tests/reader_test.cpp
+- [[z_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

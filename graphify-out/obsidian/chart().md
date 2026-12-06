@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 99"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_99
 ---
 
 # chart()
@@ -47,9 +47,9 @@ inline bool chart(const brep::Surface& s, Vec3 p, double& u, double& v) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_3]] - `references` [EXTRACTED]
+- [[Surface_9]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_99

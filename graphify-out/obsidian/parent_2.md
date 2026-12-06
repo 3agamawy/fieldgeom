@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/check.cpp"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Topology Scratch State"
-location: "L34"
+community: "Assembly Representation Mapping"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Scratch_State
+  - community/Assembly_Representation_Mapping
 ---
 
 # parent
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.cpp]] · [src/brep/check.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:34)
+in [[reader_impl.h]] · [src/step/reader_impl.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:104)
 
 ```cpp
-  std::vector<std::uint32_t> parent;  // union-find over the faces of the shell
+    std::uint32_t parent = 0;  // components
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scratch_1]] - `defines` [EXTRACTED]
+- [[Usage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State
+#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 68"
-location: "L134"
+community: "Community 30"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_30
 ---
 
 # view_slices_json()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:134)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:135)
 
 ```cpp
 std::string view_slices_json(const api::Scene& scene, const Slices& slices) {
@@ -85,35 +85,36 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices) {
   for (const eval::PatchId& p : patches) {
     const api::PatchInfo info = api::describe(scene, p);
     if (!info.known) {
-      j.null();
-      continue;
-    }
-    const io::Part& part = scene.import.parts[info.part];
-    j.begin_object(true);
-    j.key("part").text(part.name);
-    j.key("path").text(api::path_text(scene, info));
-    if (info.has_face) {
-      const brep::Face& face = part.model.faces[info.face];
-      j.key("face").count(info.face);
-      j.key("id").count(face.source.entity_id);
-      j.key("type").text(face.source.entity_type);
+      // Not an imported solid: a primitive of the graph, named by its node.
+      const graph::Node* node = scene.graph.find(graph::NodeId{p.node});
+      if (node == nullptr) {
+        j.null();
+        continue;
+      }
+      j.begin_object(true);
+      j.key("node").count(node->id.v);
+      j.key("kind").text(graph::kind_name(node->kind));
+      j.key("name").text(node->name);
+      j.key("face").count(p.face);
+      j.end_object();
 ```
-*… 10 more lines: [apps/fg/view_slices.cpp:134-223](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:134)*
+*… 21 more lines: [apps/fg/view_slices.cpp:135-235](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:135)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
+- [[Graph]] - `references` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
-- [[Scene_9]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
 - [[base64()]] - `calls` [EXTRACTED]
 - [[put()_1]] - `calls` [EXTRACTED]
 - [[put_f32_up()]] - `calls` [EXTRACTED]
 - [[put_f64()]] - `calls` [EXTRACTED]
-- [[string_40]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
 - [[to_string()_2]] - `calls` [INFERRED]
 - [[vector()_1]] - `calls` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_30

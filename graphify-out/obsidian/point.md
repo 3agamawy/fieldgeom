@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/query/query.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 118"
-location: "L30"
+community: "Community 139"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_139
 ---
 
 # point
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:30)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:42)
 
 ```cpp
-  Vec3 point;                // within point_error of a nearest point of the surface
+  Vec3 point;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Closest]] - `defines` [EXTRACTED]
+- [[PVertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_139

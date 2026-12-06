@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-union_of()]] - `references` [EXTRACTED]
-- [[Graphactive_inputs()]] - `references` [EXTRACTED]
-- [[Graphvalidate()]] - `references` [EXTRACTED]
-- [[check_node()]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[Node]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_71

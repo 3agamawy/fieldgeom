@@ -14,7 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`include/fieldgeom/core/json_value.h` is not tracked by git, so nothing is copied from it.
+`fg::JsonLimits` · in [[json_value.h]] · [include/fieldgeom/core/json_value.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:40)
+
+```cpp
+struct JsonLimits {
+  std::size_t max_bytes = std::size_t{64} << 20;
+  std::uint32_t max_depth = 64;  // arrays and objects inside each other
+};
+```
 <!-- context:end -->
 
 ## Connections
@@ -24,7 +31,7 @@ tags:
 - [[max_bytes_1]] - `defines` [EXTRACTED]
 - [[max_depth]] - `defines` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[size_t_5]] - `references` [EXTRACTED]
+- [[size_t_6]] - `references` [EXTRACTED]
 - [[uint32_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

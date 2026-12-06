@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Inspect Report Writer"
-location: "L49"
+community: "JSON Writer"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/JSON_Writer
 ---
 
 # after_key_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json.h]] · [include/fieldgeom/core/json.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:49)
+in [[json.h]] · [include/fieldgeom/core/json.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:51)
 
 ```cpp
   bool after_key_ = false;
@@ -24,4 +24,4 @@ in [[json.h]] · [include/fieldgeom/core/json.h:49](vscode://file/C:/Users/3agam
 ## Connections
 - [[JsonWriter]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

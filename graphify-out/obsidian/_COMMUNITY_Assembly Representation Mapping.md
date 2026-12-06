@@ -34,15 +34,15 @@ Where its members come from:
 - [[mapped_1]] - code - src/step/reader_impl.h
 - [[mapped_rep]] - code - src/step/reader_impl.h
 - [[origin]] - code - src/step/reader_impl.h
-- [[parent_1]] - code - src/step/reader_impl.h
+- [[parent_2]] - code - src/step/reader_impl.h
 - [[parent_group]] - code - src/step/reader_impl.h
 - [[part_6]] - code - src/step/reader_impl.h
-- [[placed_3]] - code - src/step/reader_impl.h
+- [[placed_2]] - code - src/step/reader_impl.h
 - [[products]] - code - src/step/reader_impl.h
 - [[rep]] - code - src/step/reader_impl.h
 - [[reps]] - code - src/step/reader_impl.h
 - [[solids_3]] - code - src/step/reader_impl.h
-- [[uint32_t_15]] - code
+- [[uint32_t_16]] - code
 - [[usage_1]] - code - src/step/reader_impl.h
 - [[usage_only]] - code - src/step/reader_impl.h
 - [[valid]] - code - src/step/reader_impl.h
@@ -64,5 +64,5 @@ SORT file.name ASC
 - [[Mapped]] - degree 12, connects to 3 communities
 - [[RepInfo]] - degree 11, connects to 3 communities
 - [[Group]] - degree 10, connects to 2 communities
-- [[uint32_t_15]] - degree 7, connects to 2 communities
+- [[uint32_t_16]] - degree 7, connects to 2 communities
 - [[built_]] - degree 3, connects to 2 communities

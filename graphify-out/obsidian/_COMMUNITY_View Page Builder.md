@@ -12,36 +12,36 @@ members: 24
 
 Where its members come from:
 
-- [[importer.h|include/fieldgeom/io/importer.h]]: 8
 - [[view.h|apps/fg/view.h]]: 7
-- names from outside the repository: 4
+- [[report.h|include/fieldgeom/io/report.h]]: 7
+- names from outside the repository: 5
 - [[view.cpp|apps/fg/view.cpp]]: 4
 - [[fgview_page.html|apps/fg/view_page.html]]: 1
 <!-- context:end -->
 
 ## Members
-- [[ImportResult]] - code - include/fieldgeom/io/importer.h
+- [[ModelExtent]] - code - include/fieldgeom/io/report.h
 - [[Placeholders for the title, the report and the model that fg view fills in]] - concept - apps/fg/view_page.html
-- [[Transform_4]] - code
 - [[ViewStats]] - code - apps/fg/view.h
-- [[accounting_1]] - code - include/fieldgeom/io/importer.h
-- [[assembly_1]] - code - include/fieldgeom/io/importer.h
-- [[cancelled]] - code - include/fieldgeom/io/importer.h
-- [[census]] - code - include/fieldgeom/io/importer.h
-- [[chord_tolerance_1]] - code - apps/fg/view.h
-- [[diagnostics_4]] - code - include/fieldgeom/io/importer.h
+- [[chord_tolerance]] - code - apps/fg/view.h
+- [[chord_tolerance_1]] - code - include/fieldgeom/io/report.h
+- [[complete_2]] - code - include/fieldgeom/io/report.h
 - [[edges_3]] - code - apps/fg/view.h
 - [[edges_not_drawn]] - code - apps/fg/view.h
-- [[file_2]] - code - include/fieldgeom/io/importer.h
 - [[html_text()]] - code - apps/fg/view.cpp
 - [[instances_3]] - code - apps/fg/view.h
 - [[instances_complete]] - code - apps/fg/view.h
 - [[matrix()]] - code - apps/fg/view.cpp
-- [[parts_1]] - code - include/fieldgeom/io/importer.h
+- [[placed_parts]] - code - include/fieldgeom/io/report.h
 - [[segments]] - code - apps/fg/view.h
-- [[string_26]] - code
-- [[string_view_12]] - code
-- [[uint64_t_13]] - code
+- [[solids_4]] - code - include/fieldgeom/io/report.h
+- [[string_25]] - code
+- [[string_view_14]] - code
+- [[tight]] - code - include/fieldgeom/io/report.h
+- [[total]] - code - include/fieldgeom/io/report.h
+- [[uint64_t_9]] - code
+- [[uint64_t_10]] - code
+- [[vector_35]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
 
@@ -54,38 +54,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 141]]
 - 3 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_API Tests]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Job Context]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_JSON Writer]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
 
 ## Top bridge nodes
-- [[ImportResult]] - degree 53, connects to 25 communities
-- [[view_page()]] - degree 11, connects to 5 communities
+- [[view_page()]] - degree 11, connects to 4 communities
+- [[ModelExtent]] - degree 18, connects to 3 communities
 - [[view_model_json()]] - degree 9, connects to 3 communities
+- [[matrix()]] - degree 4, connects to 3 communities
 - [[ViewStats]] - degree 11, connects to 2 communities
-- [[matrix()]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 10"
+community: "Community 94"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_10
+  - community/Community_94
 ---
 
 # Process P9: the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:123](vscode://file/C:/Users/3agamawy/fieldge
 - [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - `references` [INFERRED]
 - [[real_files_test.cpp]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_10
+#graphify/rationale #graphify/INFERRED #community/Community_94

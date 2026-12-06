@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 163"
-location: "L110"
+community: "B-rep Topology Types"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/B-rep_Topology_Types
 ---
 
 # same_sense
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:110)
+in [[model.h]] · [include/fieldgeom/brep/model.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:129)
 
 ```cpp
   bool same_sense = true;
@@ -22,6 +22,6 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:110](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[Edge]] - `defines` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

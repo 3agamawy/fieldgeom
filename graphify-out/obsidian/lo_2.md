@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 56"
-location: "L35"
+community: "Community 90"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_90
 ---
 
 # lo
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:35)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:58)
 
 ```cpp
-  std::uint32_t face = 0;  // index into Data::faces
-  double reach = 0.0;      // a lower bound of the distance to the face's box
-  double lo = kInf;        // the distance to the face lies in [lo, hi]
+  double lo = 0.0;  // lo <= f(x) <= hi for every x in the box
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[Range]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_90

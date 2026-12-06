@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 62"
-location: "L52"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::Core` · in [[engine.cpp]] · [src/api/engine.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:52)
+`fg::api::Job::Core` · in [[engine.cpp]] · [src/api/engine.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:53)
 
 ```cpp
 // What every job has: its progress, its cancel flag, its failure and its thread.
@@ -103,7 +103,7 @@ struct Job::Core : JobContext {
 - [[mutex_1]] - `defines` [EXTRACTED]
 - [[mutex]] - `references` [EXTRACTED]
 - [[progress]] - `defines` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 - [[thread_1]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
 

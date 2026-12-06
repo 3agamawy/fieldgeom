@@ -443,7 +443,7 @@ Recent commits:
 - [[distance_to()]] - `contains` [EXTRACTED]
 - [[number()]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
-- [[parameter_of()_1]] - `contains` [EXTRACTED]
+- [[parameter_of()]] - `contains` [EXTRACTED]
 - [[planar_area()]] - `contains` [EXTRACTED]
 - [[point_at()]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]

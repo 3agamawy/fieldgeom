@@ -54,7 +54,7 @@ struct ShellCheck {
 - [[nonmanifold_edges]] - `defines` [EXTRACTED]
 - [[open_loops]] - `defines` [EXTRACTED]
 - [[pieces]] - `defines` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 - [[vertices_2]] - `defines` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "B-rep Topology Types"
-location: "L132"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:132)
+in [[model.h]] · [include/fieldgeom/brep/model.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:145)
 
 ```cpp
-  bool complete = true;  // false: part of its boundary could not be read
+  std::vector<Shell> shells;  // the outer shell first
   std::string name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Face]] - `defines` [EXTRACTED]
+- [[Solid]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

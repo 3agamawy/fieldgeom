@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/core/json.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json.cpp) · 212 lines
+File [src/core/json.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json.cpp) · 221 lines
 
 Recent commits:
 
+- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (212 lines)
+> [!abstract]- Full source (221 lines)
 > ```cpp
 > #include "fieldgeom/core/json.h"
 >
@@ -186,6 +187,15 @@ Recent commits:
 >   return *this;
 > }
 >
+> JsonWriter& JsonWriter::exact(double value) {
+>   if (value == 0.0 && std::signbit(value)) {
+>     before_value();
+>     out_ += "-0";
+>     return *this;
+>   }
+>   return number(value);
+> }
+>
 > JsonWriter& JsonWriter::single(double value) {
 >   before_value();
 >   float narrow = static_cast<float>(value);
@@ -245,6 +255,7 @@ Recent commits:
 - [[JsonWritercount()]] - `contains` [EXTRACTED]
 - [[JsonWriterend_array()]] - `contains` [EXTRACTED]
 - [[JsonWriterend_object()]] - `contains` [EXTRACTED]
+- [[JsonWriterexact()]] - `contains` [EXTRACTED]
 - [[JsonWriterflag()]] - `contains` [EXTRACTED]
 - [[JsonWriterinteger()]] - `contains` [EXTRACTED]
 - [[JsonWriterkey()]] - `contains` [EXTRACTED]

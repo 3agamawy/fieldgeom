@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 68"
-location: "L60"
+community: "Community 30"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_30
 ---
 
 # plan_slices()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:60)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:61)
 
 ```cpp
 Slices plan_slices(const api::Scene& scene, unsigned per_axis, unsigned points) {
@@ -69,9 +69,9 @@ Slices plan_slices(const api::Scene& scene, unsigned per_axis, unsigned points) 
 <!-- context:end -->
 
 ## Connections
-- [[Scene_9]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_30

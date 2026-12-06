@@ -34,7 +34,7 @@ struct Placed {
 - [[Params_2]] - `references` [EXTRACTED]
 - [[Shape_5]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
-- [[frame]] - `defines` [EXTRACTED]
+- [[frame_1]] - `defines` [EXTRACTED]
 - [[k_1]] - `defines` [EXTRACTED]
 - [[node_3]] - `defines` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]

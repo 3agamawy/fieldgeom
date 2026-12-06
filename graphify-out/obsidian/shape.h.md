@@ -14,17 +14,117 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`include/fieldgeom/graph/shape.h` is not tracked by git, so nothing is copied from it.
+File [include/fieldgeom/graph/shape.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h) · 58 lines
+
+Recent commits:
+
+- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
+
+Opening comment:
+
+```cpp
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// A shape file: one field graph and the node that is the shape, as JSON in one fixed form. The
+// same shape always gives the same bytes, so two files can be compared as text. This is the
+// graph's own format (docs/ARCHITECTURE.md, "Serialization"): there is no second one.
+//
+//   {
+//     "fieldgeom_shape": 1,                  the version of this layout
+//     "units": "mm",
+//     "root": 4,                             the id of the node that is the shape
+//     "params": [
+//       {"id": 1, "name": "hole", "value": 10}
+//     ],
+//     "nodes": [                             by increasing id; kinds and numbers as in graph.h
+//       {"id": 1, "kind": "box", "name": "block", "args": [40, 30, 12]},
+//       {"id": 2, "kind": "cylinder", "args": [{"param": 1}, 20]},
+//       {"id": 3, "kind": "transform", "inputs": [2], "args": [20, 15, 6]},
+//       {"id": 4, "kind": "difference", "inputs": [1, 3]}
+//     ]
+//   }
+//
+// A node may also have "resources" (imported solids, each the 64 hexadecimal digits of its
+// content id) and "suppressed": true. "next_ids": [node, parameter] is written only when an id
+// was given out and is no longer in the graph, so that it is never given out again.
+//
+// Writing leaves out what is empty. Reading accepts the members of an object in any order, and
+// refuses everything it does not know: a file is never half understood.
+```
+
+> [!abstract]- Full source (58 lines)
+> ```cpp
+> // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+> //
+> // A shape file: one field graph and the node that is the shape, as JSON in one fixed form. The
+> // same shape always gives the same bytes, so two files can be compared as text. This is the
+> // graph's own format (docs/ARCHITECTURE.md, "Serialization"): there is no second one.
+> //
+> //   {
+> //     "fieldgeom_shape": 1,                  the version of this layout
+> //     "units": "mm",
+> //     "root": 4,                             the id of the node that is the shape
+> //     "params": [
+> //       {"id": 1, "name": "hole", "value": 10}
+> //     ],
+> //     "nodes": [                             by increasing id; kinds and numbers as in graph.h
+> //       {"id": 1, "kind": "box", "name": "block", "args": [40, 30, 12]},
+> //       {"id": 2, "kind": "cylinder", "args": [{"param": 1}, 20]},
+> //       {"id": 3, "kind": "transform", "inputs": [2], "args": [20, 15, 6]},
+> //       {"id": 4, "kind": "difference", "inputs": [1, 3]}
+> //     ]
+> //   }
+> //
+> // A node may also have "resources" (imported solids, each the 64 hexadecimal digits of its
+> // content id) and "suppressed": true. "next_ids": [node, parameter] is written only when an id
+> // was given out and is no longer in the graph, so that it is never given out again.
+> //
+> // Writing leaves out what is empty. Reading accepts the members of an object in any order, and
+> // refuses everything it does not know: a file is never half understood.
+> #pragma once
+>
+> #include <cstdint>
+> #include <string>
+> #include <string_view>
+>
+> #include "fieldgeom/core/diagnostic.h"
+> #include "fieldgeom/graph/graph.h"
+>
+> namespace fg::graph {
+>
+> inline constexpr std::uint32_t kShapeVersion = 1;
+>
+> struct Shape {
+>   Graph graph;
+>   NodeId root;
+>   friend bool operator==(const Shape&, const Shape&) = default;
+> };
+>
+> // The shape in its one form. A number that is not finite is written as null, which no reader
+> // accepts: a graph that holds one is not a shape.
+> std::string to_json(const Shape& shape);
+>
+> // Reads a shape. False: `out` is untouched, and `found` says what is wrong and on which line
+> // (codes "shape.*", and "graph.*" for a graph that reads but cannot be built).
+> bool from_json(std::string_view text, Shape& out, Diagnostics& found);
+>
+> // Is this the text of a JSON object, as a shape file is? (A STEP file never is.)
+> bool looks_like_shape(std::string_view text);
+>
+> }  // namespace fg::graph
+> ```
 <!-- context:end -->
 
 ## Connections
 - [[Shape]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[engine.cpp]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
+- [[scene.cpp]] - `imports` [EXTRACTED]
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_25]] - `imports` [EXTRACTED]
+- [[string_view_26]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 19"
-location: "L24"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:24)
+in [[scene.cpp]] · [src/api/scene.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:26)
 
 ```cpp
   // False: the job was cancelled.

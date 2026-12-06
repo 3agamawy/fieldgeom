@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 28"
+community: "Community 112"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_112
 ---
 
 # faces_by_kind
@@ -25,4 +25,4 @@ in [[check.h]] · [include/fieldgeom/brep/check.h:51](vscode://file/C:/Users/3ag
 ## Connections
 - [[SolidCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_112

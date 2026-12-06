@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 71"
+community: "Community 18"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_18
 ---
 
 # kind_name()
@@ -23,13 +23,13 @@ std::string_view kind_name(Kind k) { return info(k).name; }
 
 ## Connections
 - [[dot-node()]] - `calls` [INFERRED]
-- [[Kind_1]] - `references` [EXTRACTED]
-- [[describe()_3]] - `calls` [EXTRACTED]
+- [[Kind_8]] - `references` [EXTRACTED]
+- [[describe()_1]] - `calls` [EXTRACTED]
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `calls` [EXTRACTED]
 - [[known_kinds()]] - `calls` [INFERRED]
-- [[string_view_21]] - `references` [EXTRACTED]
+- [[string_view_8]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "rationale"
-community: "Community 79"
+community: "Community 10"
 location: "L94"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_10
 ---
 
 # Cost habits: short specs and reports, short build output, warn before an overrun
@@ -23,4 +23,4 @@ Open in VS Code: [docs/COST_PLAN.md:114](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_79
+#graphify/rationale #graphify/EXTRACTED #community/Community_10

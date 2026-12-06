@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 13"
+community: "Community 144"
 location: "L52"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_144
 ---
 
 # The bench folder comes before the tests, because the harness has unit tests of its own
@@ -14,13 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:52-55](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:52)
+From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:52](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:52)
 
 ```cmake
-  fieldgeom
-  PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
-          FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
-fg_set_compiler_flags(fieldgeom)
+target_include_directories(fieldgeom PUBLIC include)
 ```
 <!-- context:end -->
 
@@ -28,4 +25,4 @@ fg_set_compiler_flags(fieldgeom)
 - [[CMakeLists.txt]] - `references` [EXTRACTED]
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_13
+#graphify/concept #graphify/EXTRACTED #community/Community_144

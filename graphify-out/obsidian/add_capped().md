@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 19"
-location: "L17"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:17)
+in [[scene.cpp]] · [src/api/scene.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:19)
 
 ```cpp
 std::uint64_t add_capped(std::uint64_t a, std::uint64_t b) { return std::min(kCountLimit, a + b); }
@@ -24,6 +24,6 @@ std::uint64_t add_capped(std::uint64_t a, std::uint64_t b) { return std::min(kCo
 ## Connections
 - [[dot-count()_2]] - `calls` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_11]] - `references` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

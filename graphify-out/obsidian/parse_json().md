@@ -14,7 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/core/json_value.cpp` is not tracked by git, so nothing is copied from it.
+in [[json_value.cpp]] · [src/core/json_value.cpp:426](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json_value.cpp:426)
+
+```cpp
+bool parse_json(std::string_view text, JsonValue& out, JsonError& error, const JsonLimits& limits) {
+  error = JsonError{};
+  Parser parser(text, limits, error);
+  if (parser.document(out)) {
+    return true;
+  }
+  out = JsonValue{};
+  return false;
+}
+```
 <!-- context:end -->
 
 ## Connections
@@ -24,6 +36,6 @@ tags:
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[from_json()]] - `calls` [INFERRED]
 - [[json_value.cpp]] - `contains` [EXTRACTED]
-- [[string_view_14]] - `references` [EXTRACTED]
+- [[string_view_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

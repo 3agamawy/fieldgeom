@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "CAM, CMM and Queries"
+community: "Community 76"
 location: "L599"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CAM_CMM_and_Queries
+  - community/Community_76
 ---
 
 # Evaluation API (section 6): Sample with value, error_bound, gradient, PatchId and Status
@@ -66,4 +66,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:599](vscode://file/C:/Users/3agamawy/fiel
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries
+#graphify/concept #graphify/EXTRACTED #community/Community_76

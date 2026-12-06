@@ -31,10 +31,10 @@ struct Sample {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[closest_2]] - `defines` [EXTRACTED]
-- [[face_4]] - `defines` [EXTRACTED]
+- [[face_2]] - `defines` [EXTRACTED]
 - [[gradient_2]] - `defines` [EXTRACTED]
 - [[primitive.h]] - `contains` [EXTRACTED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
-- [[value_3]] - `defines` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[value_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_129

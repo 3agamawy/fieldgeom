@@ -31,7 +31,7 @@ void Registry::add(std::string name, std::function<void(Context&)> body) {
 
 ## Connections
 - [[Registry]] - `method` [EXTRACTED]
-- [[function_2]] - `references` [EXTRACTED]
+- [[function_1]] - `references` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[main()]] - `calls` [INFERRED]
 - [[string_4]] - `references` [EXTRACTED]

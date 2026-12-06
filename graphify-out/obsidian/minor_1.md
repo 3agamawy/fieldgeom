@@ -1,28 +1,28 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 41"
-location: "L29"
+community: "Community 83"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_83
 ---
 
-# minor
+# Minor
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:29)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:33)
 
 ```cpp
-  std::uint16_t major = 0;  // a change here may break clients. 0: nothing is promised yet
-  std::uint16_t minor = 2;
+// How much of a closed curve a stretch covers.
+enum class Sweep : std::uint8_t { Minor, Half, Major, Full };  // less than half, half, more, all
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ApiVersion]] - `defines` [EXTRACTED]
+- [[Sweep]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_83

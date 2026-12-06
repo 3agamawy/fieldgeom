@@ -14,7 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/core/json_value.cpp` is not tracked by git, so nothing is copied from it.
+in [[json_value.cpp]] · [src/core/json_value.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json_value.cpp:26)
+
+```cpp
+  bool document(JsonValue& out) {
+    if (text_.size() > limits_.max_bytes) {
+      return fail("the text is longer than " + std::to_string(limits_.max_bytes) + " bytes");
+    }
+    if (text_.substr(0, 3) == "\xEF\xBB\xBF") {
+      at_ = 3;
+    }
+    skip_space();
+    if (at_ == text_.size()) {
+      return fail("the text is empty");
+    }
+    if (!value(out, 0)) {
+      return false;
+    }
+    skip_space();
+    if (at_ != text_.size()) {
+      return fail("something follows the end of the document");
+    }
+    return true;
+  }
+```
 <!-- context:end -->
 
 ## Connections

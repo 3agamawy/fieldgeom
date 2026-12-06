@@ -19,7 +19,7 @@ tags:
 > probe` answers at a point, `fg view` shows slices through the field, and assemblies are placed.
 > Criteria 1 to 18 and 20 to 22 pass. The Python bindings (19) are not built, as `COST_PLAN.md` says.
 > The check against real files found two defects, both fixed with a test (`DECISIONS.md`, F5 and
-> F6). Part 2b is next.
+> F6).
 
 Open in VS Code: [docs/TASKS.md:25](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md:25)
 <!-- context:end -->

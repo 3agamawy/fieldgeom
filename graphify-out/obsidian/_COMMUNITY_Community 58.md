@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 42
 ---
 
 # Community 58
 
-**Members:** 41 nodes
+**Members:** 42 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -28,14 +28,14 @@ Where its members come from:
 - [[a_2]] - code - src/brep/trim.cpp
 - [[around]] - code - src/brep/face_set_data.h
 - [[both()]] - code - src/brep/face_set_data.h
-- [[box_9]] - code - src/brep/face_set_data.h
-- [[boxed_1]] - code - src/brep/face_set_data.h
+- [[box_8]] - code - src/brep/face_set_data.h
+- [[boxed]] - code - src/brep/face_set_data.h
 - [[cross()_1]] - code - include/fieldgeom/core/ivec.h
 - [[cross_edge()]] - code - src/brep/trim.cpp
 - [[d]] - code - src/brep/trim.cpp
 - [[dot()_1]] - code - include/fieldgeom/core/ivec.h
 - [[exact_4]] - code - src/brep/face_set_data.h
-- [[g_2]] - code - src/brep/face_set_data.h
+- [[g_1]] - code - src/brep/face_set_data.h
 - [[in_plane()]] - code - src/brep/trim.cpp
 - [[in_ruled()]] - code - src/brep/trim.cpp
 - [[in_sphere()]] - code - src/brep/trim.cpp
@@ -48,6 +48,7 @@ Where its members come from:
 - [[odd()]] - code - src/brep/trim.cpp
 - [[on_path()]] - code - src/brep/trim.cpp
 - [[on_stretch()]] - code - src/brep/kernel.cpp
+- [[prepare_torus()]] - code - src/brep/face_set_build.cpp
 - [[q]] - code - src/brep/trim.cpp
 - [[sense]] - code - src/brep/face_set_data.h
 - [[to_frame()]] - code - src/brep/face_set_data.h
@@ -64,22 +65,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 83]]
-- 19 edges to [[_COMMUNITY_Community 90]]
+- 17 edges to [[_COMMUNITY_Community 90]]
+- 13 edges to [[_COMMUNITY_Community 35]]
+- 10 edges to [[_COMMUNITY_Community 83]]
 - 9 edges to [[_COMMUNITY_Community 56]]
-- 7 edges to [[_COMMUNITY_Community 17]]
+- 8 edges to [[_COMMUNITY_Community 60]]
 - 5 edges to [[_COMMUNITY_Community 139]]
-- 4 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 150]]
+- 3 edges to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 121]]
 - 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 117]]
 
 ## Top bridge nodes
 - [[PFace]] - degree 28, connects to 8 communities
-- [[cross_edge()]] - degree 18, connects to 4 communities
+- [[cross_edge()]] - degree 18, connects to 5 communities
 - [[Data]] - degree 15, connects to 4 communities
-- [[Tri]] - degree 18, connects to 3 communities
-- [[on_stretch()]] - degree 11, connects to 3 communities
+- [[dot()_1]] - degree 8, connects to 4 communities
+- [[prepare_torus()]] - degree 6, connects to 4 communities

@@ -2,7 +2,7 @@
 source_file: "tests/shape_test.cpp"
 type: "code"
 community: "Community 50"
-location: "L293"
+location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`tests/shape_test.cpp` is not tracked by git, so nothing is copied from it.
+in [[shape_test.cpp]] · [tests/shape_test.cpp:316](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:316)
+
+```cpp
+// The text of the block, with one thing in it replaced.
+std::string edited(const std::string& from, const std::string& to) {
+  std::string text = fg::graph::to_json(block_with_hole());
+  const std::size_t at = text.find(from);
+  EXPECT_NE(at, std::string::npos) << "the test looks for " << from << " in:\n" << text;
+  if (at != std::string::npos) {
+    text.replace(at, from.size(), to);
+  }
+  return text;
+}
+```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_12]] - `calls` [EXTRACTED]
-- [[block_with_hole()_1]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
+- [[block_with_hole()]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 - [[string_32]] - `references` [EXTRACTED]
 

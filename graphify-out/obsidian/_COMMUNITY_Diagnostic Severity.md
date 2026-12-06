@@ -28,12 +28,12 @@ Where its members come from:
 - [[Severity]] - code - include/fieldgeom/core/diagnostic.h
 - [[Warning]] - code - include/fieldgeom/core/diagnostic.h
 - [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
-- [[size_t_8]] - code
+- [[size_t_9]] - code
 - [[string_36]] - code
-- [[string_view_19]] - code
+- [[string_view_22]] - code
 - [[to_string()_3]] - code - src/core/diagnostic.cpp
 - [[uint32_t_28]] - code
-- [[uint64_t_22]] - code
+- [[uint64_t_20]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,13 +43,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 6 edges to [[_COMMUNITY_Diagnostics Counts]]
 - 3 edges to [[_COMMUNITY_Community 17]]
 - 2 edges to [[_COMMUNITY_Diagnostic Record]]
 - 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
 - [[Severity]] - degree 10, connects to 4 communities

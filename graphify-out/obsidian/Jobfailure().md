@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 74"
-location: "L138"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::failure` · in [[engine.cpp]] · [src/api/engine.cpp:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:138)
+`fg::api::Job::failure` · in [[engine.cpp]] · [src/api/engine.cpp:139](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:139)
 
 ```cpp
 const std::string& Job::failure() const { return core_->failure; }
@@ -24,6 +24,6 @@ const std::string& Job::failure() const { return core_->failure; }
 ## Connections
 - [[Job]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

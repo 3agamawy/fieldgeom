@@ -14,11 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/graph/shape.cpp` is not tracked by git, so nothing is copied from it.
+in [[shape.cpp]] · [src/graph/shape.cpp:461](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:461)
+
+```cpp
+bool looks_like_shape(std::string_view text) {
+  if (text.substr(0, 3) == "\xEF\xBB\xBF") {
+    text.remove_prefix(3);
+  }
+  for (const char c : text) {
+    if (c != ' ' && c != '\t' && c != '\r' && c != '\n') {
+      return c == '{';
+    }
+  }
+  return false;
+}
+```
 <!-- context:end -->
 
 ## Connections
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[string_view_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

@@ -29,7 +29,7 @@ bool usable(const BSplineCurve& c) {
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[is_closed()]] - `calls` [EXTRACTED]
-- [[parameter_of()]] - `calls` [EXTRACTED]
+- [[parameter_of()_1]] - `calls` [EXTRACTED]
 - [[point_at()_1]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 

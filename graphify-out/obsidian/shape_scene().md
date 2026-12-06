@@ -1,0 +1,54 @@
+---
+source_file: "src/api/scene.cpp"
+type: "code"
+community: "Community 157"
+location: "L226"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_157
+---
+
+# shape_scene()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[scene.cpp]] · [src/api/scene.cpp:226](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:226)
+
+```cpp
+std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job) {
+  auto scene = std::make_shared<Scene>();
+  scene->import.file.name = std::move(name);
+  scene->import.file.format = "fieldgeom shape";
+  scene->import.file.bytes = text.size();
+  job.report("reading the shape", 0.0);
+  graph::Shape shape;
+  if (!graph::from_json(text, shape, scene->diagnostics)) {
+    return scene;  // no field, and the diagnostics say why
+  }
+  scene->import.file.complete = true;
+  scene->graph = std::move(shape.graph);
+  scene->root = shape.root;
+  if (job.cancelled()) return nullptr;
+  job.report("compiling the field", 0.5);
+  compile::Compiled compiled = compile::compile(scene->graph, scene->root);
+  for (Diagnostic& d : compiled.diagnostics) scene->diagnostics.add(std::move(d));
+  scene->program = std::move(compiled.program);
+  return scene;
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-cancelled()]] - `calls` [INFERRED]
+- [[dot-report()]] - `calls` [INFERRED]
+- [[Engineload()]] - `calls` [INFERRED]
+- [[JobContext]] - `references` [EXTRACTED]
+- [[Scene_6]] - `references` [EXTRACTED]
+- [[scene.cpp]] - `contains` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
+- [[string_view_6]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_157

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 136
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_4]] - code
-- [[Size]] - code - src/compile/compile.cpp
-- [[name_8]] - code - src/compile/compile.cpp
-- [[sizes_of()]] - code - src/compile/compile.cpp
-- [[string_view_3]] - code
-- [[zero_ok]] - code - src/compile/compile.cpp
+- [[FileInfo]] - code - include/fieldgeom/io/importer.h
+- [[application_protocol]] - code - include/fieldgeom/io/importer.h
+- [[bytes]] - code - include/fieldgeom/io/importer.h
+- [[complete]] - code - include/fieldgeom/io/importer.h
+- [[format]] - code - include/fieldgeom/io/importer.h
+- [[lines]] - code - include/fieldgeom/io/importer.h
+- [[name_6]] - code - include/fieldgeom/io/importer.h
+- [[originating_system]] - code - include/fieldgeom/io/importer.h
+- [[preprocessor]] - code - include/fieldgeom/io/importer.h
+- [[schemas]] - code - include/fieldgeom/io/importer.h
+- [[time_stamp]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 
 ## Top bridge nodes
-- [[sizes_of()]] - degree 5, connects to 3 communities
-- [[Size]] - degree 5, connects to 1 community
-- [[string_view_3]] - degree 2, connects to 1 community
+- [[FileInfo]] - degree 17, connects to 6 communities

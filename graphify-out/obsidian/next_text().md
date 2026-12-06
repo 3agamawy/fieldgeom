@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "CLI Tests"
-location: "L324"
+location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:324](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:324)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:401](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:401)
 
 ```cpp
 // The text of the next `"key": "..."` at or after `from`, which moves past it.
@@ -31,9 +31,9 @@ std::string_view next_text(std::string_view json, std::string_view key, std::siz
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[TEST()_9]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_3]] - `references` [EXTRACTED]
-- [[string_view_8]] - `references` [EXTRACTED]
+- [[size_t_4]] - `references` [EXTRACTED]
+- [[string_view_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CLI_Tests

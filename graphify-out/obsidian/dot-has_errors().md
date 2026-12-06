@@ -25,8 +25,8 @@ tags:
 - [[dot-total()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
 - [[TEST()_21]] - `calls` [INFERRED]
-- [[TEST()_12]] - `calls` [INFERRED]
-- [[TEST_P()]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST_P()_1]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [INFERRED]
 - [[probe()]] - `calls` [INFERRED]
 

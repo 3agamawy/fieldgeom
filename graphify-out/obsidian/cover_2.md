@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 99"
-location: "L137"
+community: "Community 16"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_16
 ---
 
 # cover
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:137)
+in [[brep_support.h]] · [tests/brep_support.h:253](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:253)
 
 ```cpp
-  double cover = 0.0;
+  double cover = 0.0;  // every point of the solid's surface has a sample within this distance
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceCloud]] - `defines` [EXTRACTED]
+- [[FaceCloud]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_16

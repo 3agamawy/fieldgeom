@@ -14,7 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`include/fieldgeom/core/json_value.h` is not tracked by git, so nothing is copied from it.
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:36)
+
+```cpp
+  std::uint32_t line = 0;    // from 1
+  std::uint32_t column = 0;  // in bytes, from 1
+```
 <!-- context:end -->
 
 ## Connections

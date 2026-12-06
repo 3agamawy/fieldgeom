@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
 community: "JSON Writer"
-location: "L43"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::JsonWriter::before_value` · in [[json.h]] · [include/fieldgeom/core/json.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:43)
+`fg::JsonWriter::before_value` · in [[json.h]] · [include/fieldgeom/core/json.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:45)
 
 ```cpp
   void before_value();
@@ -26,6 +26,7 @@ tags:
 - [[JsonWriterbegin_array()]] - `calls` [EXTRACTED]
 - [[JsonWriterbegin_object()]] - `calls` [EXTRACTED]
 - [[JsonWritercount()]] - `calls` [EXTRACTED]
+- [[JsonWriterexact()]] - `calls` [EXTRACTED]
 - [[JsonWriterflag()]] - `calls` [EXTRACTED]
 - [[JsonWriterinteger()]] - `calls` [EXTRACTED]
 - [[JsonWriternull()]] - `calls` [EXTRACTED]

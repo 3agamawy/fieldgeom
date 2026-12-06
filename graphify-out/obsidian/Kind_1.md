@@ -48,7 +48,6 @@ enum class Kind : std::uint8_t {
 - [[Cylinder]] - `case_of` [EXTRACTED]
 - [[Difference]] - `case_of` [EXTRACTED]
 - [[FaceSet_2]] - `case_of` [EXTRACTED]
-- [[Graphadd()]] - `references` [EXTRACTED]
 - [[Intersection]] - `case_of` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
 - [[Offset]] - `case_of` [EXTRACTED]
@@ -62,7 +61,5 @@ enum class Kind : std::uint8_t {
 - [[Transform]] - `case_of` [EXTRACTED]
 - [[Union]] - `case_of` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
-- [[is_boolean()]] - `references` [EXTRACTED]
-- [[kind_name()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

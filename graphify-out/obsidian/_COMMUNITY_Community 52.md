@@ -21,13 +21,13 @@ Where its members come from:
 - [[None_2]] - code - include/fieldgeom/brep/face_set.h
 - [[Rays]] - code - include/fieldgeom/brep/face_set.h
 - [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_7]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_6]] - code - include/fieldgeom/brep/face_set.h
 - [[bound_only]] - code - include/fieldgeom/brep/face_set.h
-- [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
+- [[bounds_2]] - code - include/fieldgeom/brep/face_set.h
 - [[closed_2]] - code - include/fieldgeom/brep/face_set.h
 - [[closest_3]] - code - include/fieldgeom/brep/face_set.h
 - [[exact_3]] - code - include/fieldgeom/brep/face_set.h
-- [[face_10]] - code - include/fieldgeom/brep/face_set.h
+- [[face_9]] - code - include/fieldgeom/brep/face_set.h
 - [[faces_4]] - code - include/fieldgeom/brep/face_set.h
 - [[gradient_3]] - code - include/fieldgeom/brep/face_set.h
 - [[has_closest_1]] - code - include/fieldgeom/brep/face_set.h
@@ -39,7 +39,7 @@ Where its members come from:
 - [[uint32_t_26]] - code
 - [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 - [[upper_ok_2]] - code - include/fieldgeom/brep/face_set.h
-- [[value_6]] - code - include/fieldgeom/brep/face_set.h
+- [[value_5]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,13 +49,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 60]]
 - 3 edges to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 103]]
 - 1 edge to [[_COMMUNITY_Community 139]]
 - 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes

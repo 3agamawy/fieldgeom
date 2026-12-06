@@ -20,5 +20,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[Readeradd_occurrence()]] - `references` [EXTRACTED]
 - [[Readerplacement_from_mapped_item()]] - `references` [EXTRACTED]
 - [[Readerplacement_from_relationship()]] - `references` [EXTRACTED]
+- [[matrix()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Reader

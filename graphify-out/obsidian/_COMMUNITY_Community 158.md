@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 158
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,11 +21,12 @@ Where its members come from:
 - [[ny]] - code - include/fieldgeom/query/query.h
 - [[plane_3]] - code - include/fieldgeom/query/query.h
 - [[probe()_1]] - code - src/query/query.cpp
+- [[query.cpp]] - code - src/query/query.cpp
 - [[slice()]] - code - src/query/query.cpp
 - [[slice_points()]] - code - src/query/query.cpp
-- [[span_2]] - code
-- [[uint32_t_11]] - code
-- [[vector_19]] - code
+- [[span_3]] - code
+- [[uint32_t_12]] - code
+- [[vector_18]] - code
 - [[width]] - code - include/fieldgeom/query/query.h
 
 ## Live Query (requires Dataview plugin)
@@ -36,14 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 60]]
 - 3 edges to [[_COMMUNITY_Community 99]]
 - 2 edges to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[probe()_1]] - degree 6, connects to 4 communities
 - [[SliceRequest]] - degree 11, connects to 3 communities
-- [[slice()]] - degree 7, connects to 2 communities
-- [[slice_points()]] - degree 5, connects to 2 communities
+- [[query.cpp]] - degree 7, connects to 3 communities
+- [[probe()_1]] - degree 6, connects to 3 communities
+- [[slice()]] - degree 7, connects to 1 community
+- [[slice_points()]] - degree 5, connects to 1 community

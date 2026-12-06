@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 19"
-location: "L19"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:19)
+in [[scene.cpp]] · [src/api/scene.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:21)
 
 ```cpp
 class Builder {
@@ -98,7 +98,7 @@ class Builder {
     return s_.graph.add(Kind::Union, std::span<const NodeId>(inputs),
                         std::span<const graph::Scalar>(), name);
 ```
-*… 114 more lines: [src/api/scene.cpp:19-212](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:19)*
+*… 114 more lines: [src/api/scene.cpp:21-214](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:21)*
 <!-- context:end -->
 
 ## Connections
@@ -119,8 +119,8 @@ class Builder {
 - [[placed_]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
-- [[uint64_t_11]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
 - [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

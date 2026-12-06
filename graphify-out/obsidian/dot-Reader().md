@@ -14,7 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/graph/shape.cpp` is not tracked by git, so nothing is copied from it.
+in [[shape.cpp]] · [src/graph/shape.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:77)
+
+```cpp
+  explicit Reader(Diagnostics& found) : found_(found) {}
+```
 <!-- context:end -->
 
 ## Connections

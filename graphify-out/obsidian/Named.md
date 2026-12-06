@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 123"
+community: "Community 138"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_138
 ---
 
 # Named
@@ -24,21 +24,24 @@ struct Named {
   const brep::Face* face = nullptr;
   const char* surface = "";
   std::string occurrence;
+  const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
 };
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Face]] - `references` [EXTRACTED]
+- [[Node_4]] - `references` [EXTRACTED]
 - [[Part]] - `references` [EXTRACTED]
 - [[PatchInfo]] - `references` [EXTRACTED]
 - [[face_3]] - `defines` [EXTRACTED]
 - [[info]] - `defines` [EXTRACTED]
 - [[name()]] - `references` [EXTRACTED]
+- [[node_5]] - `defines` [EXTRACTED]
 - [[occurrence_1]] - `defines` [EXTRACTED]
 - [[part_3]] - `defines` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[surface_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_138

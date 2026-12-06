@@ -43,8 +43,8 @@ std::string with_spline_surface(const std::string& points, const std::string& we
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_13]] - `calls` [EXTRACTED]
-- [[read_file()_2]] - `calls` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[read_file()_1]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[string_33]] - `references` [EXTRACTED]
 

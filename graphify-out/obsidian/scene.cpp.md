@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 284 lines
+File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 307 lines
 
 Recent commits:
 
+- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
 
-> [!abstract]- Full source (284 lines)
+> [!abstract]- Full source (307 lines)
 > ```cpp
 > #include "fieldgeom/api/scene.h"
 >
@@ -28,6 +29,8 @@ Recent commits:
 > #include <map>
 > #include <span>
 > #include <utility>
+>
+> #include "fieldgeom/graph/shape.h"
 >
 > namespace fg::api {
 >
@@ -245,6 +248,27 @@ Recent commits:
 >   return scene;
 > }
 >
+> std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job) {
+>   auto scene = std::make_shared<Scene>();
+>   scene->import.file.name = std::move(name);
+>   scene->import.file.format = "fieldgeom shape";
+>   scene->import.file.bytes = text.size();
+>   job.report("reading the shape", 0.0);
+>   graph::Shape shape;
+>   if (!graph::from_json(text, shape, scene->diagnostics)) {
+>     return scene;  // no field, and the diagnostics say why
+>   }
+>   scene->import.file.complete = true;
+>   scene->graph = std::move(shape.graph);
+>   scene->root = shape.root;
+>   if (job.cancelled()) return nullptr;
+>   job.report("compiling the field", 0.5);
+>   compile::Compiled compiled = compile::compile(scene->graph, scene->root);
+>   for (Diagnostic& d : compiled.diagnostics) scene->diagnostics.add(std::move(d));
+>   scene->program = std::move(compiled.program);
+>   return scene;
+> }
+>
 > compile::Resources resources(const Scene& scene) {
 >   auto sets = std::make_shared<std::map<Digest, std::shared_ptr<const brep::FaceSet>>>();
 >   for (const SceneSolid& solid : scene.solids) sets->emplace(solid.set->info().id, solid.set);
@@ -320,6 +344,8 @@ Recent commits:
 - [[path_text()]] - `contains` [EXTRACTED]
 - [[resources()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
+- [[shape.h]] - `imports` [EXTRACTED]
+- [[shape_scene()]] - `contains` [EXTRACTED]
 - [[span_12]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 

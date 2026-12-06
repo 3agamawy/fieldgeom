@@ -29,7 +29,7 @@ Where its members come from:
 - [[misoriented]] - code - tests/reader_test.cpp
 - [[nonmanifold]] - code - tests/reader_test.cpp
 - [[open_loops_1]] - code - tests/reader_test.cpp
-- [[v_2]] - code - tests/reader_test.cpp
+- [[v_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

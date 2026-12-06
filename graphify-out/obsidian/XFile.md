@@ -40,7 +40,7 @@ struct XFile {
 - [[expected_files()]] - `references` [EXTRACTED]
 - [[group_1]] - `defines` [EXTRACTED]
 - [[instances_1]] - `defines` [EXTRACTED]
-- [[name_7]] - `defines` [EXTRACTED]
+- [[name_4]] - `defines` [EXTRACTED]
 - [[occurrences]] - `defines` [EXTRACTED]
 - [[parts]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]

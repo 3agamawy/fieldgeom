@@ -43,7 +43,7 @@ struct Totals {
 - [[shells_2]] - `defines` [EXTRACTED]
 - [[solids_5]] - `defines` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 - [[unmeasured_1]] - `defines` [EXTRACTED]
 - [[vertices_3]] - `defines` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]

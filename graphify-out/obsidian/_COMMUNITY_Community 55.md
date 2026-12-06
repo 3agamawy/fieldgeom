@@ -18,13 +18,13 @@ Where its members come from:
 - [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
 - [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
 - [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
-- [[Surface_8]] - code
-- [[TEST()_13]] - code - tests/reader_test.cpp
+- [[Surface_7]] - code
+- [[TEST()_11]] - code - tests/reader_test.cpp
 - [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
 - [[UnitVariantsAreTheSamePart]] - code
 - [[import()]] - code - tests/reader_test.cpp
 - [[near]] - code - src/brep/face_set.cpp
-- [[read_file()_2]] - code - tests/reader_test.cpp
+- [[read_file()_1]] - code - tests/reader_test.cpp
 - [[spline_surface()]] - code - tests/reader_test.cpp
 - [[string_33]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
@@ -39,15 +39,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 94]]
 - 3 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
 - 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
 - 1 edge to [[_COMMUNITY_Reader Core]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 15, connects to 4 communities
+- [[TEST()_11]] - degree 15, connects to 4 communities
 - [[import()]] - degree 6, connects to 3 communities
 - [[string_33]] - degree 6, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
-- [[read_file()_2]] - degree 5, connects to 1 community
+- [[read_file()_1]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 10"
+community: "Community 33"
 location: "L587"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_33
 ---
 
 # Transforms are folded into leaves, so evaluation never walks a transform stack
@@ -58,4 +58,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:588](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_33

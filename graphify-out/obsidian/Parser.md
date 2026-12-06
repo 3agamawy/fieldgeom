@@ -14,7 +14,91 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/core/json_value.cpp` is not tracked by git, so nothing is copied from it.
+in [[json_value.cpp]] · [src/core/json_value.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json_value.cpp:21)
+
+```cpp
+class Parser {
+ public:
+  Parser(std::string_view text, const JsonLimits& limits, JsonError& error)
+      : text_(text), limits_(limits), error_(error) {}
+
+  bool document(JsonValue& out) {
+    if (text_.size() > limits_.max_bytes) {
+      return fail("the text is longer than " + std::to_string(limits_.max_bytes) + " bytes");
+    }
+    if (text_.substr(0, 3) == "\xEF\xBB\xBF") {
+      at_ = 3;
+    }
+    skip_space();
+    if (at_ == text_.size()) {
+      return fail("the text is empty");
+    }
+    if (!value(out, 0)) {
+      return false;
+    }
+    skip_space();
+    if (at_ != text_.size()) {
+      return fail("something follows the end of the document");
+    }
+    return true;
+  }
+
+ private:
+  bool fail(std::string message) {
+    if (error_.message.empty()) {
+      error_.line = line_;
+      error_.column = static_cast<std::uint32_t>(at_ - line_start_) + 1;
+      error_.message = std::move(message);
+    }
+    return false;
+  }
+
+  bool more() const { return at_ < text_.size(); }
+  char peek() const { return text_[at_]; }
+
+  void skip_space() {
+    while (more()) {
+      const char c = peek();
+      if (c == '\n') {
+        ++line_;
+        line_start_ = at_ + 1;
+      } else if (c != ' ' && c != '\t' && c != '\r') {
+        return;
+      }
+      ++at_;
+    }
+  }
+
+  bool word(std::string_view expected) {
+    if (text_.substr(at_, expected.size()) != expected) {
+      return fail("this is not a JSON value");
+    }
+    at_ += expected.size();
+    return true;
+  }
+
+  bool value(JsonValue& out, std::uint32_t depth) {
+    out = JsonValue{};
+    out.line = line_;
+    if (!more()) {
+      return fail("the text ends where a value is expected");
+    }
+    const char c = peek();
+    if (c == '{') {
+      return object(out, depth);
+    }
+    if (c == '[') {
+      return array(out, depth);
+    }
+    if (c == '"') {
+      out.type = JsonValue::Type::String;
+      return string(out.text);
+    }
+    if (c == 't') {
+      out.type = JsonValue::Type::Bool;
+      out.flag = true;
+```
+*… 320 more lines: [src/core/json_value.cpp:21-420](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json_value.cpp:21)*
 <!-- context:end -->
 
 ## Connections
@@ -39,8 +123,8 @@ tags:
 - [[json_value.cpp]] - `contains` [EXTRACTED]
 - [[line__1]] - `defines` [EXTRACTED]
 - [[line_start__1]] - `defines` [EXTRACTED]
-- [[size_t_6]] - `references` [EXTRACTED]
-- [[string_view_14]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
+- [[string_view_17]] - `references` [EXTRACTED]
 - [[text_]] - `defines` [EXTRACTED]
 - [[uint32_t_24]] - `references` [EXTRACTED]
 

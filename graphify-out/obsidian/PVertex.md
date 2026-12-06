@@ -35,6 +35,6 @@ struct PVertex {
 - [[decided]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[normal]] - `defines` [EXTRACTED]
-- [[point_1]] - `defines` [EXTRACTED]
+- [[point]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_139

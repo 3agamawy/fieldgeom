@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Community 126
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_1]] - code - tests/report_test.cpp
+- [[Occurrence]] - code - include/fieldgeom/io/importer.h
+- [[Placed]] - code - include/fieldgeom/io/importer.h
 - [[Transform_1]] - code - include/fieldgeom/core/vec.h
-- [[max]] - code - tests/report_test.cpp
-- [[min]] - code - tests/report_test.cpp
-- [[placed_2]] - code - tests/report_test.cpp
-- [[uint32_t_5]] - code
-- [[uint64_t_6]] - code
-- [[walk()]] - code - tests/report_test.cpp
+- [[component_1]] - code - include/fieldgeom/io/importer.h
+- [[component_2]] - code - include/fieldgeom/io/importer.h
+- [[name_3]] - code - include/fieldgeom/io/importer.h
+- [[path_2]] - code - include/fieldgeom/io/importer.h
+- [[source_4]] - code - include/fieldgeom/io/importer.h
+- [[to_parent]] - code - include/fieldgeom/io/importer.h
+- [[to_root]] - code - include/fieldgeom/io/importer.h
+- [[uint32_t_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +34,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Python Tools and Fixtures]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[walk()]] - degree 8, connects to 3 communities
-- [[Box_1]] - degree 7, connects to 2 communities
+- [[Occurrence]] - degree 14, connects to 7 communities
+- [[Placed]] - degree 8, connects to 2 communities
+- [[uint32_t_6]] - degree 4, connects to 2 communities
 - [[Transform_1]] - degree 4, connects to 2 communities

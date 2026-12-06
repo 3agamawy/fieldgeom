@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 110"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_110
 ---
 
 # Model
@@ -54,12 +54,12 @@ struct Model {
 - [[curves]] - `defines` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `references` [EXTRACTED]
-- [[edges_1]] - `defines` [EXTRACTED]
+- [[edges]] - `defines` [EXTRACTED]
 - [[expect_honest()]] - `references` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
-- [[faces_1]] - `defines` [EXTRACTED]
+- [[faces]] - `defines` [EXTRACTED]
 - [[holds_apex()]] - `references` [EXTRACTED]
 - [[is_exact()]] - `references` [EXTRACTED]
 - [[loop_points()]] - `references` [EXTRACTED]
@@ -72,13 +72,13 @@ struct Model {
 - [[refit_edges()]] - `references` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
-- [[solids_1]] - `defines` [EXTRACTED]
+- [[solids]] - `defines` [EXTRACTED]
 - [[splines]] - `defines` [EXTRACTED]
 - [[surfaces]] - `defines` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
 - [[vector_16]] - `references` [EXTRACTED]
-- [[vertices_1]] - `defines` [EXTRACTED]
+- [[vertices]] - `defines` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_110

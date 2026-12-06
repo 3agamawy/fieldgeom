@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 71"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_18
 ---
 
 # graph.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/graph/graph.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp) · 399 lines
+File [src/graph/graph.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp) · 430 lines
 
 Recent commits:
 
+- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (399 lines)
+> [!abstract]- Full source (430 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/graph/graph.h"
@@ -273,6 +274,37 @@ Opening comment:
 >   return params_.back().id;
 > }
 >
+> bool Graph::restore(std::vector<Node> nodes, std::vector<Param> params, std::uint64_t next_node,
+>                     std::uint64_t next_param, Graph& out) {
+>   std::uint64_t last = 0;
+>   for (const Node& n : nodes) {
+>     if (n.id.v <= last) {
+>       return false;
+>     }
+>     last = n.id.v;
+>   }
+>   if (next_node <= last) {
+>     return false;
+>   }
+>   last = 0;
+>   for (const Param& p : params) {
+>     if (p.id.v <= last) {
+>       return false;
+>     }
+>     last = p.id.v;
+>   }
+>   if (next_param <= last) {
+>     return false;
+>   }
+>   Graph g;
+>   g.nodes_ = std::move(nodes);
+>   g.params_ = std::move(params);
+>   g.next_node_ = next_node;
+>   g.next_param_ = next_param;
+>   out = std::move(g);
+>   return true;
+> }
+>
 > Graph Graph::with_param(ParamId id, double value) const {
 >   Graph out = *this;
 >   for (Param& p : out.params_) {
@@ -439,6 +471,7 @@ Opening comment:
 - [[Graphclassify()]] - `contains` [EXTRACTED]
 - [[Graphfind()]] - `contains` [EXTRACTED]
 - [[Graphfind_param()]] - `contains` [EXTRACTED]
+- [[Graphrestore()]] - `contains` [EXTRACTED]
 - [[Graphvalidate()]] - `contains` [EXTRACTED]
 - [[Graphvalue()]] - `contains` [EXTRACTED]
 - [[Graphwith_node()]] - `contains` [EXTRACTED]
@@ -447,7 +480,7 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[check_node()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[describe()_3]] - `contains` [EXTRACTED]
+- [[describe()_1]] - `contains` [EXTRACTED]
 - [[error()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[info()]] - `contains` [EXTRACTED]
@@ -457,4 +490,4 @@ Opening comment:
 - [[map_3]] - `imports` [EXTRACTED]
 - [[no_promise()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_18

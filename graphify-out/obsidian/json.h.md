@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Community 60"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_17
 ---
 
 # json.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/core/json.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h) · 55 lines
+File [include/fieldgeom/core/json.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h) · 57 lines
 
 Recent commits:
 
+- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
@@ -31,7 +32,7 @@ Opening comment:
 // escaped so that a report can stand inside a web page.
 ```
 
-> [!abstract]- Full source (55 lines)
+> [!abstract]- Full source (57 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -60,6 +61,8 @@ Opening comment:
 >
 >   JsonWriter& text(std::string_view value);
 >   JsonWriter& number(double value);  // null when it is not finite
+>   // Like number, and minus zero keeps its sign ("-0"): for data that must read back bit for bit.
+>   JsonWriter& exact(double value);
 >   // A number of which only the precision of a 32-bit float is kept: for data that is drawn.
 >   JsonWriter& single(double value);
 >   JsonWriter& integer(std::int64_t value);
@@ -102,9 +105,9 @@ Opening comment:
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_25]] - `imports` [EXTRACTED]
+- [[string_view_26]] - `imports` [EXTRACTED]
 - [[vector_56]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_17

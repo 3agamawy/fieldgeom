@@ -29,13 +29,6 @@
       }
     },
     {
-      "query": "tag:#community/Python_Tools_and_Fixtures",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
       "query": "tag:#community/JSON_Writer",
       "color": {
         "a": 1,
@@ -99,24 +92,10 @@
       }
     },
     {
-      "query": "tag:#community/CAM_CMM_and_Queries",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
       "query": "tag:#community/Assembly_Reader",
       "color": {
         "a": 1,
         "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/Spline_and_Edge_Tests",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
       }
     },
     {
@@ -246,13 +225,6 @@
       }
     },
     {
-      "query": "tag:#community/Job_Context",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
       "query": "tag:#community/File_Header",
       "color": {
         "a": 1,
@@ -285,13 +257,6 @@
       "color": {
         "a": 1,
         "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/Topology_Scratch_State",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
       }
     },
     {

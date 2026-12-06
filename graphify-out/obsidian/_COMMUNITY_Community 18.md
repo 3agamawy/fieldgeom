@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 30
 ---
 
 # Community 18
 
-**Members:** 20 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-account()]] - code - src/step/reader_impl.h
-- [[dot-follow_optional()]] - code - src/step/reader_impl.h
-- [[dot-import()_3]] - code - src/step/reader.cpp
-- [[dot-info()_3]] - code - src/step/reader.cpp
-- [[dot-read_header()]] - code - src/step/reader_impl.h
-- [[dot-run()_1]] - code - src/step/reader_impl.h
-- [[dot-type_text()]] - code - src/step/reader_impl.h
-- [[ReaderReader()]] - code - src/step/reader.cpp
-- [[Readerdiag()]] - code - src/step/reader.cpp
-- [[Readerfollow()]] - code - src/step/reader.cpp
-- [[Readerlabel()]] - code - src/step/reader.cpp
-- [[Readersrc()]] - code - src/step/reader.cpp
-- [[Readertype_text()]] - code - src/step/reader.cpp
-- [[Readerunusable()]] - code - src/step/reader.cpp
-- [[StepImporter]] - code - src/step/reader.cpp
-- [[attrs()]] - code - src/step/reader.cpp
-- [[read()]] - code - src/step/reader.cpp
-- [[reader.cpp]] - code - src/step/reader.cpp
-- [[string_17]] - code
-- [[string_view_6]] - code
+- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
+- [[dot-find()_1]] - code - include/fieldgeom/graph/graph.h
+- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
+- [[Graphadd()]] - code - src/graph/graph.cpp
+- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
+- [[Graphadd_param()]] - code - src/graph/graph.cpp
+- [[Graphfind()]] - code - src/graph/graph.cpp
+- [[Graphrestore()]] - code - src/graph/graph.cpp
+- [[Graphvalidate()]] - code - src/graph/graph.cpp
+- [[Graphwith_node()]] - code - src/graph/graph.cpp
+- [[Kind_8]] - code
+- [[KindInfo]] - code - src/graph/graph.cpp
+- [[Node_6]] - code
+- [[args]] - code - src/graph/graph.cpp
+- [[check_node()]] - code - src/graph/graph.cpp
+- [[describe()_1]] - code - src/graph/graph.cpp
+- [[error()]] - code - src/graph/graph.cpp
+- [[graph.cpp]] - code - src/graph/graph.cpp
+- [[info()]] - code - src/graph/graph.cpp
+- [[initializer_list]] - code
+- [[is_boolean()]] - code - src/graph/graph.cpp
+- [[kind_name()]] - code - src/graph/graph.cpp
+- [[max_inputs]] - code - src/graph/graph.cpp
+- [[min_inputs]] - code - src/graph/graph.cpp
+- [[name_10]] - code - src/graph/graph.cpp
+- [[span_4]] - code
+- [[string_13]] - code
+- [[string_view_8]] - code
+- [[supported]] - code - src/graph/graph.cpp
+- [[vector_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,30 +53,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Geometry Reader]]
-- 14 edges to [[_COMMUNITY_Exchange-File Records]]
-- 13 edges to [[_COMMUNITY_Reader Core]]
-- 11 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Job Context]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_View Page Builder]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 157]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 19 edges to [[_COMMUNITY_Community 71]]
+- 9 edges to [[_COMMUNITY_Community 93]]
+- 5 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Diagnostic Record]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[reader.cpp]] - degree 38, connects to 11 communities
-- [[dot-import()_3]] - degree 9, connects to 6 communities
-- [[dot-account()]] - degree 9, connects to 4 communities
-- [[Readerdiag()]] - degree 8, connects to 4 communities
-- [[ReaderReader()]] - degree 7, connects to 4 communities
+- [[graph.cpp]] - degree 26, connects to 5 communities
+- [[Graphvalidate()]] - degree 13, connects to 4 communities
+- [[check_node()]] - degree 10, connects to 3 communities
+- [[Graphadd_face_set()]] - degree 6, connects to 3 communities
+- [[Graphadd()]] - degree 9, connects to 2 communities

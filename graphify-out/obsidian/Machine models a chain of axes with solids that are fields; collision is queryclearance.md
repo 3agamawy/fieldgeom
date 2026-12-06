@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "CAM, CMM and Queries"
+community: "Community 26"
 location: "L1350"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CAM_CMM_and_Queries
+  - community/Community_26
 ---
 
 # Machine models: a chain of axes with solids that are fields; collision is query::clearance
@@ -19,7 +19,7 @@ tags:
 > The solids are fields, so machine, fixture and holder collision is `query::clearance`, which needs
 > only outside lower bounds and is certified when it reports a positive clearance.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1423](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1423)
+Open in VS Code: [docs/ARCHITECTURE.md:1429](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1429)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1423](vscode://file/C:/Users/3agamawy/fie
 - [[Q2.5 Machine models kinematics, travel limits, collision]] - `references` [INFERRED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries
+#graphify/concept #graphify/EXTRACTED #community/Community_26

@@ -33,7 +33,7 @@ struct Loop {
 - [[loop_points()]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_11]] - `references` [EXTRACTED]
 - [[vector_16]] - `references` [EXTRACTED]
 - [[vertex_1]] - `defines` [EXTRACTED]
 

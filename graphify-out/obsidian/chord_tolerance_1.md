@@ -1,8 +1,8 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "include/fieldgeom/io/report.h"
 type: "code"
 community: "View Page Builder"
-location: "L24"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:24)
+in [[report.h]] · [include/fieldgeom/io/report.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:26)
 
 ```cpp
-  double chord_tolerance = 0.0;       // mm: curved edges are drawn within this of the curve
+  double chord_tolerance = kBoxTolerance;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ViewStats]] - `defines` [EXTRACTED]
+- [[ModelExtent]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/View_Page_Builder

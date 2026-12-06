@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Inspect Report Writer"
+community: "JSON Writer"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/JSON_Writer
 ---
 
 # JsonWriter
@@ -29,6 +29,8 @@ class JsonWriter {
 
   JsonWriter& text(std::string_view value);
   JsonWriter& number(double value);  // null when it is not finite
+  // Like number, and minus zero keeps its sign ("-0"): for data that must read back bit for bit.
+  JsonWriter& exact(double value);
   // A number of which only the precision of a 32-bit float is kept: for data that is drawn.
   JsonWriter& single(double value);
   JsonWriter& integer(std::int64_t value);
@@ -63,6 +65,7 @@ class JsonWriter {
 - [[dot-count()_1]] - `method` [EXTRACTED]
 - [[dot-end_array()]] - `method` [EXTRACTED]
 - [[dot-end_object()]] - `method` [EXTRACTED]
+- [[dot-exact()]] - `method` [EXTRACTED]
 - [[dot-flag()]] - `method` [EXTRACTED]
 - [[dot-integer()]] - `method` [EXTRACTED]
 - [[dot-key()]] - `method` [EXTRACTED]
@@ -79,6 +82,7 @@ class JsonWriter {
 - [[JsonWritercount()]] - `method` [EXTRACTED]
 - [[JsonWriterend_array()]] - `method` [EXTRACTED]
 - [[JsonWriterend_object()]] - `method` [EXTRACTED]
+- [[JsonWriterexact()]] - `method` [EXTRACTED]
 - [[JsonWriterflag()]] - `method` [EXTRACTED]
 - [[JsonWriterinteger()]] - `method` [EXTRACTED]
 - [[JsonWriterkey()]] - `method` [EXTRACTED]
@@ -101,10 +105,10 @@ class JsonWriter {
 - [[probe()]] - `references` [INFERRED]
 - [[report_json()]] - `references` [INFERRED]
 - [[source()]] - `references` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `references` [INFERRED]
 - [[vec()]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
 - [[vector()]] - `references` [EXTRACTED]
 - [[vector()_1]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [INFERRED]
@@ -118,4 +122,4 @@ class JsonWriter {
 - [[write_shell()]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

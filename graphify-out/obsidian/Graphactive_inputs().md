@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 71"
-location: "L286"
+community: "Community 18"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_18
 ---
 
 # Graph::active_inputs()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::active_inputs` · in [[graph.cpp]] · [src/graph/graph.cpp:286](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:286)
+`fg::graph::Graph::active_inputs` · in [[graph.cpp]] · [src/graph/graph.cpp:317](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:317)
 
 ```cpp
 std::vector<NodeId> Graph::active_inputs(const Node& node) const {
@@ -33,9 +33,9 @@ std::vector<NodeId> Graph::active_inputs(const Node& node) const {
 ## Connections
 - [[dot-find()_1]] - `calls` [EXTRACTED]
 - [[Graph]] - `method` [EXTRACTED]
-- [[Node]] - `references` [EXTRACTED]
+- [[Node_6]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Community 13"
+community: "Community 144"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_144
 ---
 
 # CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 67 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 69 lines
 
 Recent commits:
 
+- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
 - 2026-12-05 · `ebc8d37` · core: SHA-256, the content hash that names stored blobs
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
 - 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
 - 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
-- and 5 earlier
+- and 6 earlier
 
-> [!abstract]- Full source (67 lines)
+> [!abstract]- Full source (69 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -54,8 +54,10 @@ Recent commits:
 >   src/core/diagnostic.cpp
 >   src/core/job.cpp
 >   src/core/json.cpp
+>   src/core/json_value.cpp
 >   src/core/sha256.cpp
 >   src/graph/graph.cpp
+>   src/graph/shape.cpp
 >   src/prim/primitive.cpp
 >   src/brep/model.cpp
 >   src/brep/check.cpp
@@ -110,4 +112,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_13
+#graphify/document #graphify/EXTRACTED #community/Community_144

@@ -17,6 +17,19 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:529-553](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:529)
 
 ```html
+    const img = paintSlice(s, sliceView.layer);
+    if (!sliceView.tex) sliceView.tex = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, sliceView.tex);
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, img.w, img.h, 0, gl.RGBA, gl.UNSIGNED_BYTE, img.data);
+    const filter = img.smooth ? gl.LINEAR : gl.NEAREST;
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, filter);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, filter);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    sliceView.texel = [1 / img.w, 1 / img.h];
+  }
+  buildSliceLegend();
   showProbe(null);
   document.body.dataset.fgSlice = s ? s.axis + ' ' + sliceView.index + ' ' + sliceView.layer : 'off';
   draw();
@@ -29,19 +42,6 @@ function drawSlice(m) {  // called by draw() before the edges
   gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
   gl.bindVertexArray(sliceVao);
   gl.activeTexture(gl.TEXTURE0);
-  gl.bindTexture(gl.TEXTURE_2D, sliceView.tex);
-  gl.uniform1i(sliceUniforms.tex, 0);
-  gl.uniformMatrix4fv(sliceUniforms.view, false, m);
-  gl.uniform3fv(sliceUniforms.origin, s.origin);
-  gl.uniform3fv(sliceUniforms.su, s.u.map((c) => c * s.width));
-  gl.uniform3fv(sliceUniforms.sv, s.v.map((c) => c * s.height));
-  gl.uniform2fv(sliceUniforms.texel, sliceView.texel);
-  gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-  gl.disable(gl.BLEND);
-  gl.bindVertexArray(null);
-}
-// The sample of the shown slice that lies under a point of the screen, or null.
-function sliceAt(px, py) {
 ```
 <!-- context:end -->
 

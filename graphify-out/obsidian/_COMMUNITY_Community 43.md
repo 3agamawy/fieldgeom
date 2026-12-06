@@ -44,17 +44,17 @@ Where its members come from:
 - [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
 - [[JsonValue]] - code - include/fieldgeom/core/json_value.h
 - [[JsonValueget()]] - code - src/core/json_value.cpp
-- [[Node_8]] - code
+- [[Node_10]] - code
 - [[Null]] - code - include/fieldgeom/core/json_value.h
 - [[Number_1]] - code - include/fieldgeom/core/json_value.h
 - [[Object]] - code - include/fieldgeom/core/json_value.h
 - [[Parser]] - code - src/core/json_value.cpp
 - [[Reader_1]] - code - src/graph/shape.cpp
 - [[ResourceId]] - code - include/fieldgeom/graph/graph.h
-- [[Shape_11]] - code
+- [[Shape_9]] - code
 - [[String_51]] - code - include/fieldgeom/core/json_value.h
 - [[Type]] - code - include/fieldgeom/core/json_value.h
-- [[array_2]] - code
+- [[array_1]] - code
 - [[at_]] - code - src/core/json_value.cpp
 - [[column]] - code - include/fieldgeom/core/json_value.h
 - [[count_3]] - code - include/fieldgeom/core/json_value.h
@@ -63,7 +63,7 @@ Where its members come from:
 - [[hash]] - code - include/fieldgeom/graph/graph.h
 - [[hex_of()]] - code - src/graph/shape.cpp
 - [[hex_to()]] - code - src/graph/shape.cpp
-- [[initializer_list_1]] - code
+- [[initializer_list_2]] - code
 - [[is_count]] - code - include/fieldgeom/core/json_value.h
 - [[items]] - code - include/fieldgeom/core/json_value.h
 - [[known_kinds()]] - code - src/graph/shape.cpp
@@ -81,13 +81,13 @@ Where its members come from:
 - [[ok_]] - code - src/graph/shape.cpp
 - [[parse_json()]] - code - src/core/json_value.cpp
 - [[shape.cpp]] - code - src/graph/shape.cpp
-- [[size_t_5]] - code
 - [[size_t_6]] - code
+- [[size_t_7]] - code
 - [[string_28]] - code
 - [[string_29]] - code
 - [[string_30]] - code
-- [[string_view_14]] - code
-- [[string_view_15]] - code
+- [[string_view_17]] - code
+- [[string_view_18]] - code
 - [[text_1]] - code - include/fieldgeom/core/json_value.h
 - [[text_]] - code - src/core/json_value.cpp
 - [[to_json()_1]] - code - src/graph/shape.cpp
@@ -95,10 +95,10 @@ Where its members come from:
 - [[uint32_t_23]] - code
 - [[uint32_t_24]] - code
 - [[uint32_t_25]] - code
-- [[uint64_t_16]] - code
-- [[uint64_t_17]] - code
-- [[vector_36]] - code
-- [[vector_37]] - code
+- [[uint64_t_13]] - code
+- [[uint64_t_14]] - code
+- [[vector_38]] - code
+- [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -108,18 +108,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 71]]
-- 8 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 141]]
+- 9 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 141]]
 - 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 121]]
 
 ## Top bridge nodes
-- [[ResourceId]] - degree 8, connects to 3 communities
+- [[ResourceId]] - degree 8, connects to 4 communities
+- [[to_json()_1]] - degree 9, connects to 3 communities
 - [[JsonValue]] - degree 29, connects to 2 communities
 - [[shape.cpp]] - degree 14, connects to 2 communities
-- [[to_json()_1]] - degree 9, connects to 2 communities
 - [[Parser]] - degree 25, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 141"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_141
 ---
 
 # probe.cpp
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp) · 272 lines
+File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp) · 290 lines
 
 Recent commits:
 
+- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `bd4f6be` · fg probe: the signed distance to a model at a point, or at a file of points
 
-> [!abstract]- Full source (272 lines)
+> [!abstract]- Full source (290 lines)
 > ```cpp
 > #include "probe.h"
 >
@@ -118,11 +119,15 @@ Recent commits:
 >   const brep::Face* face = nullptr;
 >   const char* surface = "";
 >   std::string occurrence;
+>   const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
 > };
 > Named name(const api::Scene& scene, const eval::Sample& s) {
 >   Named out;
 >   out.info = api::describe(scene, s.patch);
->   if (!out.info.known) return out;
+>   if (!out.info.known) {
+>     out.node = scene.graph.find(graph::NodeId{s.patch.node});
+>     return out;
+>   }
 >   out.part = &scene.import.parts[out.info.part];
 >   out.occurrence = api::path_text(scene, out.info);
 >   if (out.info.has_face) {
@@ -154,6 +159,12 @@ Recent commits:
 >     out += "\n";
 >   }
 >   if (!n.occurrence.empty()) out += "  occurrence   " + n.occurrence + "\n";
+>   if (n.node != nullptr) {
+>     out += "  node         #" + std::to_string(n.node->id.v) + " " +
+>            std::string(graph::kind_name(n.node->kind));
+>     if (!n.node->name.empty()) out += " \"" + n.node->name + "\"";
+>     out += ", face " + std::to_string(s.patch.face) + "\n";
+>   }
 >   if (closest && closest->found) out += "  closest      " + text_of(closest->point) + "\n";
 > }
 >
@@ -186,6 +197,14 @@ Recent commits:
 >     w.key("type").text(n.face->source.entity_type);
 >     w.key("surface").text(n.surface);
 >     w.key("name").text(n.face->name);
+>     w.end_object();
+>   }
+>   if (n.node != nullptr) {
+>     w.key("node").begin_object(true);
+>     w.key("id").count(n.node->id.v);
+>     w.key("kind").text(graph::kind_name(n.node->kind));
+>     w.key("name").text(n.node->name);
+>     w.key("face").count(s.patch.face);
 >     w.end_object();
 >   }
 >   if (closest && closest->found) {
@@ -314,10 +333,10 @@ Recent commits:
 - [[read_points()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[side_of()]] - `contains` [EXTRACTED]
-- [[string_view_25]] - `imports` [EXTRACTED]
+- [[string_view_26]] - `imports` [EXTRACTED]
 - [[text_of()]] - `contains` [EXTRACTED]
 - [[vector()]] - `contains` [EXTRACTED]
 - [[write_json()]] - `contains` [EXTRACTED]
 - [[write_text()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_141

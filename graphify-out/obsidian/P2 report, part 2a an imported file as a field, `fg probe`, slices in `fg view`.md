@@ -23,8 +23,8 @@ tags:
 > under `samples/` (33 NIST, 58 SolidCraft, 4 STEPcode, 1 of our own). Your own files were run as
 > well, and nothing about them is written here (`DECISIONS.md`, U16).
 >
-> Parts 2b (the shape file, criteria 23 and 24) and 2c (the feature layer, 25 to 29) follow and are
-> added to this report when they are done.
+> Part 2b (the shape file, criteria 23 and 24) is at the end of this report. Part 2c (the feature
+> layer, 25 to 29) follows and is added when it is done.
 >
 > **What exists**
 >
@@ -76,7 +76,7 @@ tags:
 > |---|---|---|---|---|---|---|---|---|
 > | nist | 33 | 32 (32, 11) | 44,956 | 0 | 71.8% | 0.0% | 28.2% | 0.0425 mm |
 >
-> *… 57 more lines in the source.*
+> *… 58 more lines in the source.*
 
 Open in VS Code: [docs/reports/P2.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:1)
 <!-- context:end -->

@@ -33,7 +33,7 @@ Where its members come from:
 - [[run()_3]] - code - src/eval/reference.cpp
 - [[samples_2]] - code - src/eval/reference.cpp
 - [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_30]] - code
+- [[uint32_t_31]] - code
 - [[upper_ok_3]] - code - src/eval/reference.cpp
 - [[vector_49]] - code
 - [[winner]] - code - src/eval/reference.cpp
@@ -49,23 +49,21 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 90]]
 - 5 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 106]]
+- 4 edges to [[_COMMUNITY_Community 35]]
 - 4 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 118]]
 - 2 edges to [[_COMMUNITY_Community 67]]
 - 2 edges to [[_COMMUNITY_Community 99]]
 - 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[evaluate_with()]] - degree 14, connects to 7 communities
+- [[evaluate_with()]] - degree 14, connects to 6 communities
 - [[evaluate()]] - degree 7, connects to 5 communities
-- [[reference.cpp]] - degree 19, connects to 4 communities
+- [[reference.cpp]] - degree 19, connects to 3 communities
 - [[dot-entire()]] - degree 8, connects to 3 communities
 - [[field_range()]] - degree 7, connects to 3 communities

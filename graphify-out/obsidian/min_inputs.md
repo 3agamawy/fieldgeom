@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 71"
+community: "Community 18"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_18
 ---
 
 # min_inputs
@@ -24,4 +24,4 @@ in [[graph.cpp]] · [src/graph/graph.cpp:14](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[KindInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_18

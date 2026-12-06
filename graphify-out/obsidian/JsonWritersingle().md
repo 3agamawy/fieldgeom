@@ -2,7 +2,7 @@
 source_file: "src/core/json.cpp"
 type: "code"
 community: "JSON Writer"
-location: "L165"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::JsonWriter::single` · in [[json.cpp]] · [src/core/json.cpp:165](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json.cpp:165)
+`fg::JsonWriter::single` · in [[json.cpp]] · [src/core/json.cpp:174](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json.cpp:174)
 
 ```cpp
 JsonWriter& JsonWriter::single(double value) {

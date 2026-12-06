@@ -14,7 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/graph/shape.cpp` is not tracked by git, so nothing is copied from it.
+in [[shape.cpp]] · [src/graph/shape.cpp:211](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:211)
+
+```cpp
+  // Refuses every member whose name is not in `names`.
+  void known(const JsonValue& object, const std::string& who,
+             std::initializer_list<std::string_view> names) {
+    for (const auto& m : object.members) {
+      bool found = false;
+      for (const std::string_view name : names) {
+        found = found || m.first == name;
+      }
+      if (!found) {
+        fail("shape.unknown_member", m.second.line,
+             who + " has a member \"" + m.first + "\", which this program does not know");
+      }
+    }
+  }
+```
 <!-- context:end -->
 
 ## Connections
@@ -24,8 +41,8 @@ tags:
 - [[dot-read()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
-- [[initializer_list_1]] - `references` [EXTRACTED]
+- [[initializer_list_2]] - `references` [EXTRACTED]
 - [[string_30]] - `references` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[string_view_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

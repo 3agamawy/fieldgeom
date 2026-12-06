@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 118"
+community: "Community 67"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_67
 ---
 
 # point_error
@@ -25,4 +25,4 @@ in [[query.h]] · [include/fieldgeom/query/query.h:31](vscode://file/C:/Users/3a
 ## Connections
 - [[Closest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_67

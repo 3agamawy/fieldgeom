@@ -35,7 +35,7 @@ def full_order(entities, name, seen=None):
 ## Connections
 - [[Attributes in exchange-file order supertypes first, each once, then the…]] - `rationale_for` [EXTRACTED]
 - [[cmd_check()]] - `calls` [EXTRACTED]
-- [[describe()_1]] - `calls` [EXTRACTED]
+- [[describe()]] - `calls` [EXTRACTED]
 - [[express_attrs.py]] - `contains` [EXTRACTED]
 - [[full_order()]] - `calls` [EXTRACTED]
 

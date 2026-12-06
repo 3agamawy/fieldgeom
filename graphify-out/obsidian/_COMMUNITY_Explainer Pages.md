@@ -1,11 +1,11 @@
 ---
 type: community
-members: 67
+members: 66
 ---
 
 # Explainer Pages
 
-**Members:** 67 nodes
+**Members:** 66 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,12 +20,12 @@ Where its members come from:
 - [[interactivesw07-brep-pipeline.html|docs/interactives/w07-brep-pipeline.html]]: 4
 - [[interactivesw08-brep-vs-field.html|docs/interactives/w08-brep-vs-field.html]]: 4
 - [[interactivesw11-whole-stack.html|docs/interactives/w11-whole-stack.html]]: 4
-- [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]: 3
 - [[shim.js|docs/interactives/shim.js]]: 3
 - [[interactivesw09-gpu-generations.html|docs/interactives/w09-gpu-generations.html]]: 3
 - [[interactivesw10-two-chip-race.html|docs/interactives/w10-two-chip-race.html]]: 3
 - [[README|README.md]]: 2
 - [[docsARCHITECTURE|docs/ARCHITECTURE.md]]: 2
+- [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]: 2
 - [[interactivesw01-stack.html|docs/interactives/w01-stack.html]]: 2
 - [[interactivesw03-face-set.html|docs/interactives/w03-face-set.html]]: 2
 - [[interactivesw04-bvh.html|docs/interactives/w04-bvh.html]]: 2
@@ -65,7 +65,6 @@ Where its members come from:
 - [[Moving a B-rep kernel onto the GPU does not shorten the chain of Booleans and adds copies]] - rationale - docs/interactives/w07-brep-pipeline.html
 - [[Never state a number you did not measure; say what could not be verified]] - rationale - docs/PROJECT_BRIEF.md
 - [[Node kinds primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep]] - concept - docs/ARCHITECTURE.md
-- [[One kernel serves CAD, CAM, CNC and CMM through the same field graph]] - rationale - docs/PROJECT_BRIEF.md
 - [[Part one B-rep versus field (w01 to w05)]] - concept - docs/interactives/index.html
 - [[Part three fields through the whole stack (w11)]] - concept - docs/interactives/index.html
 - [[Part two CPU versus GPU (w06 to w10)]] - concept - docs/interactives/index.html
@@ -118,19 +117,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 33]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 5 edges to [[_COMMUNITY_CAM, CMM and Queries]]
+- 8 edges to [[_COMMUNITY_Community 33]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 76]]
+- 4 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 4 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
+- [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - degree 6, connects to 3 communities
 - [[interactivesw03-face-set.html]] - degree 8, connects to 2 communities
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 2 communities
-- [[interactivesw09-gpu-generations.html]] - degree 7, connects to 2 communities
-- [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - degree 6, connects to 2 communities
 - [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - degree 5, connects to 2 communities
+- [[Field graph nodes primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets]] - degree 4, connects to 2 communities

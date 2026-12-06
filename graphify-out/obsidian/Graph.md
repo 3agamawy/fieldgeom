@@ -34,6 +34,15 @@ class Graph {
   Graph with_param(ParamId id, double value) const;
   Graph with_node(const Node& node) const;  // replaces the node that has node.id
 
+  // A graph from stored nodes and parameters, with the ids they were stored with
+  // (graph/shape.h). False, with `out` untouched, unless the ids are above 0 and increasing and
+  // the two next ids are above every id in use.
+  static bool restore(std::vector<Node> nodes, std::vector<Param> params, std::uint64_t next_node,
+                      std::uint64_t next_param, Graph& out);
+  // The ids the next node and the next parameter will get.
+  std::uint64_t next_node_id() const { return next_node_; }
+  std::uint64_t next_param_id() const { return next_param_; }
+
   const Node* find(NodeId id) const;  // null when there is no such node
   const Param* find_param(ParamId id) const;
   std::span<const Node> nodes() const { return nodes_; }     // in id order
@@ -72,9 +81,12 @@ class Graph {
 - [[dot-classify()]] - `method` [EXTRACTED]
 - [[dot-find()_1]] - `method` [EXTRACTED]
 - [[dot-find_param()]] - `method` [EXTRACTED]
+- [[dot-next_node_id()]] - `method` [EXTRACTED]
+- [[dot-next_param_id()]] - `method` [EXTRACTED]
 - [[dot-nodes()]] - `method` [EXTRACTED]
 - [[dot-params()]] - `method` [EXTRACTED]
 - [[dot-read()]] - `references` [EXTRACTED]
+- [[dot-restore()]] - `method` [EXTRACTED]
 - [[dot-validate()]] - `method` [EXTRACTED]
 - [[dot-value()]] - `method` [EXTRACTED]
 - [[dot-with_node()]] - `method` [EXTRACTED]
@@ -88,6 +100,7 @@ class Graph {
 - [[Graphclassify()]] - `method` [EXTRACTED]
 - [[Graphfind()]] - `method` [EXTRACTED]
 - [[Graphfind_param()]] - `method` [EXTRACTED]
+- [[Graphrestore()]] - `method` [EXTRACTED]
 - [[Graphvalidate()]] - `method` [EXTRACTED]
 - [[Graphvalue()]] - `method` [EXTRACTED]
 - [[Graphwith_node()]] - `method` [EXTRACTED]
@@ -98,9 +111,9 @@ class Graph {
 - [[Scene]] - `references` [EXTRACTED]
 - [[Scene_1]] - `references` [EXTRACTED]
 - [[Shape]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `references` [EXTRACTED]
 - [[Twin]] - `references` [EXTRACTED]
-- [[block_with_hole()_1]] - `references` [INFERRED]
+- [[block_with_hole()]] - `references` [INFERRED]
 - [[box()]] - `references` [EXTRACTED]
 - [[box_between()]] - `references` [EXTRACTED]
 - [[build()]] - `references` [EXTRACTED]
@@ -116,6 +129,7 @@ class Graph {
 - [[has_kind()]] - `references` [EXTRACTED]
 - [[kernel_sizes()]] - `references` [EXTRACTED]
 - [[moved()]] - `references` [EXTRACTED]
+- [[name()]] - `references` [INFERRED]
 - [[next_node_]] - `defines` [EXTRACTED]
 - [[next_param_]] - `defines` [EXTRACTED]
 - [[one_of_everything()]] - `references` [INFERRED]
@@ -129,7 +143,8 @@ class Graph {
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `references` [INFERRED]
-- [[uint64_t_26]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
+- [[view_slices_json()]] - `references` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_71

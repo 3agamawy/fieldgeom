@@ -14,7 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`src/graph/shape.cpp` is not tracked by git, so nothing is copied from it.
+in [[shape.cpp]] · [src/graph/shape.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:47)
+
+```cpp
+const char* type_name(Type t) {
+  switch (t) {
+    case Type::Null:
+      return "null";
+    case Type::Bool:
+      return "true or false";
+    case Type::Number:
+      return "a number";
+    case Type::String:
+      return "text";
+    case Type::Array:
+      return "a list";
+    case Type::Object:
+      return "an object";
+  }
+  return "?";
+}
+```
 <!-- context:end -->
 
 ## Connections

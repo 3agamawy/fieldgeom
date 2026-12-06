@@ -23,5 +23,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[describe()_2]] - `references` [EXTRACTED]
 - [[path_text()]] - `references` [EXTRACTED]
 - [[resources()]] - `references` [EXTRACTED]
+- [[shape_scene()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

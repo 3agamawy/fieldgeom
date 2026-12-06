@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 60"
+community: "Community 141"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_141
 ---
 
 # scene.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 89 lines
+File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 95 lines
 
 Recent commits:
 
+- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
 
 Opening comment:
@@ -37,7 +38,7 @@ Opening comment:
 // in the field with the status its face set gives it, and the diagnostics say why.
 ```
 
-> [!abstract]- Full source (89 lines)
+> [!abstract]- Full source (95 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -57,6 +58,7 @@ Opening comment:
 > #include <limits>
 > #include <memory>
 > #include <string>
+> #include <string_view>
 > #include <vector>
 >
 > #include "fieldgeom/brep/face_set.h"
@@ -107,6 +109,11 @@ Opening comment:
 > // Builds the field of an import. Null only when the job was cancelled.
 > std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job);
 >
+> // The field of a shape file (fieldgeom/graph/shape.h): the graph as the file holds it, with
+> // nothing imported. A file that cannot be read gives a scene without a program, and the scene's
+> // diagnostics say why. Null only when the job was cancelled.
+> std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job);
+>
 > // Where the scene's imported solids are found by the compiler.
 > compile::Resources resources(const Scene& scene);
 >
@@ -155,7 +162,8 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
 - [[string_53]] - `imports` [EXTRACTED]
+- [[string_view_26]] - `imports` [EXTRACTED]
 - [[vector_56]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_141

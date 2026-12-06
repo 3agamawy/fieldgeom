@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 19"
-location: "L61"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:61)
+in [[scene.cpp]] · [src/api/scene.cpp:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:63)
 
 ```cpp
   // One FaceSet node per solid, and one node per part.

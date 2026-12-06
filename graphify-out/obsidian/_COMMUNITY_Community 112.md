@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 112
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[IsWhatInspectPrints]] - code
-- [[TEST_P()]] - code - tests/report_test.cpp
-- [[model_names()]] - code - tests/report_test.cpp
-- [[path_3]] - code
-- [[read_file()]] - code - tests/report_test.cpp
-- [[read_model()]] - code - tests/report_test.cpp
-- [[string_7]] - code
-- [[update_wanted()]] - code - tests/report_test.cpp
-- [[vector_8]] - code
+- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
+- [[SolidCheck]] - code - include/fieldgeom/brep/check.h
+- [[edges_by_kind]] - code - include/fieldgeom/brep/check.h
+- [[extent_max]] - code - include/fieldgeom/brep/check.h
+- [[extent_min]] - code - include/fieldgeom/brep/check.h
+- [[faces_by_kind]] - code - include/fieldgeom/brep/check.h
+- [[has_extent]] - code - include/fieldgeom/brep/check.h
+- [[measured_tolerance]] - code - include/fieldgeom/brep/check.h
+- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
+- [[shells]] - code - include/fieldgeom/brep/check.h
+- [[solids_1]] - code - include/fieldgeom/brep/check.h
+- [[uint32_t_2]] - code
+- [[unmeasured]] - code - include/fieldgeom/brep/check.h
+- [[vector_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Python Tools and Fixtures]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Fuzz Test]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[TEST_P()]] - degree 7, connects to 3 communities
-- [[read_model()]] - degree 6, connects to 3 communities
-- [[model_names()]] - degree 4, connects to 2 communities
-- [[read_file()]] - degree 5, connects to 1 community
-- [[update_wanted()]] - degree 2, connects to 1 community
+- [[SolidCheck]] - degree 12, connects to 4 communities
+- [[ModelCheck]] - degree 11, connects to 4 communities
+- [[uint32_t_2]] - degree 2, connects to 1 community

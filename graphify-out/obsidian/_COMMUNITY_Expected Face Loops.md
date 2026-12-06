@@ -29,11 +29,11 @@ Where its members come from:
 - [[id_9]] - code - tests/reader_test.cpp
 - [[id_10]] - code - tests/reader_test.cpp
 - [[loops_2]] - code - tests/reader_test.cpp
-- [[name_20]] - code - tests/reader_test.cpp
+- [[name_19]] - code - tests/reader_test.cpp
 - [[reversed_1]] - code - tests/reader_test.cpp
 - [[same_1]] - code - tests/reader_test.cpp
 - [[shells_3]] - code - tests/reader_test.cpp
-- [[surface_9]] - code - tests/reader_test.cpp
+- [[surface_8]] - code - tests/reader_test.cpp
 - [[uint64_t_27]] - code
 - [[vector_52]] - code
 - [[vertex_2]] - code - tests/reader_test.cpp

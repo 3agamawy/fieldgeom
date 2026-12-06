@@ -24,6 +24,6 @@ tags:
 ## Connections
 - [[dot-contains()_1]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
-- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Real_Files_Tests

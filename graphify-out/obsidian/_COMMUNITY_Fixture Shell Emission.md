@@ -59,12 +59,11 @@ SORT file.name ASC
 - 11 edges to [[_COMMUNITY_Community 61]]
 - 5 edges to [[_COMMUNITY_Community 91]]
 - 3 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 2 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[gen_step_fixtures.py]] - degree 65, connects to 8 communities
+- [[gen_step_fixtures.py]] - degree 65, connects to 7 communities
 - [[emit_solid()]] - degree 19, connects to 4 communities
 - [[place()]] - degree 5, connects to 2 communities
 - [[open_shell()]] - degree 3, connects to 2 communities

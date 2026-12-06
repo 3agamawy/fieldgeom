@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Community 87
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Leaf]] - code - include/fieldgeom/compile/program.h
-- [[Placement]] - code - include/fieldgeom/compile/program.h
-- [[back]] - code - include/fieldgeom/compile/program.h
-- [[bounds_2]] - code - include/fieldgeom/compile/program.h
-- [[g_3]] - code - include/fieldgeom/compile/program.h
-- [[identity_1]] - code - include/fieldgeom/compile/program.h
-- [[instance_2]] - code - include/fieldgeom/compile/program.h
-- [[kind_12]] - code - include/fieldgeom/compile/program.h
-- [[params_4]] - code - include/fieldgeom/compile/program.h
-- [[place]] - code - include/fieldgeom/compile/program.h
-- [[resource]] - code - include/fieldgeom/compile/program.h
-- [[source_12]] - code - include/fieldgeom/compile/program.h
-- [[stretch_1]] - code - include/fieldgeom/compile/program.h
-- [[to_local_1]] - code - include/fieldgeom/compile/program.h
+- [[dot-accuracy()]] - code - bench/harness.h
+- [[dot-no_accuracy_reason()]] - code - bench/harness.h
+- [[dot-reported_accuracy()]] - code - bench/harness.h
+- [[Accuracy]] - code - bench/harness.h
+- [[BuildInfo]] - code - bench/harness.h
+- [[Context]] - code - bench/harness.h
+- [[Metric]] - code - bench/harness.h
+- [[bound_mm]] - code - bench/harness.h
+- [[build_type]] - code - bench/harness.h
+- [[compiler]] - code - bench/harness.h
+- [[error_mm]] - code - bench/harness.h
+- [[library_version]] - code - bench/harness.h
+- [[name_21]] - code - bench/harness.h
+- [[string_47]] - code
+- [[unit]] - code - bench/harness.h
+- [[value_8]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 6 edges to [[_COMMUNITY_Community 118]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 132]]
 
 ## Top bridge nodes
-- [[Leaf]] - degree 15, connects to 7 communities
-- [[Placement]] - degree 9, connects to 3 communities
+- [[Context]] - degree 12, connects to 4 communities
+- [[Metric]] - degree 8, connects to 3 communities
+- [[Accuracy]] - degree 7, connects to 3 communities
+- [[string_47]] - degree 7, connects to 3 communities
+- [[BuildInfo]] - degree 6, connects to 2 communities

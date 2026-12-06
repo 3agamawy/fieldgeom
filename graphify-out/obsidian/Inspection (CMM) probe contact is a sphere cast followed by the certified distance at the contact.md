@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "CAM, CMM and Queries"
+community: "Community 26"
 location: "L1373"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/CAM_CMM_and_Queries
+  - community/Community_26
 ---
 
 # Inspection (CMM): probe contact is a sphere cast followed by the certified distance at the contact
@@ -15,13 +15,14 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> **Sketch profiles, blends, shell, patterns.** A 2D profile is a field in two dimensions built from
-> the same node kinds. Extruding or revolving an exact 2D distance gives an exact 3D distance. Each
-> blend, shell and pattern is a node kind whose distance class is known in advance (section 3.2).
-> Where a feature needs a true distance from a composite that only has a bound, the `Redistance` node
-> supplies it.
+> **Mesh extraction.** Dual contouring (Ju 2002) over the cache's boundary cells. The inputs it needs
+> are surface crossings on cell edges and normals there, which `eval` returns with bounds. Because
+> each crossing carries a `PatchId`, sharp edges are found exactly as changes of patch across a cell
+> and feature vertices can be placed on the intersection of the named faces. The mesh error bound is
+> checked with the certified distance tier and not with the raw field value. Every triangle carries
+> its patch id into display and STL groups. P4 needs a first version for the viewer. M7 completes it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1374](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1374)
+Open in VS Code: [docs/ARCHITECTURE.md:1373](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1373)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +33,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1374](vscode://file/C:/Users/3agamawy/fie
 - [[Q5 CMM inspection]] - `references` [INFERRED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/CAM_CMM_and_Queries
+#graphify/concept #graphify/INFERRED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 33"
+community: "Community 76"
 location: "L128"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_33
+  - community/Community_76
 ---
 
 # Design principles
@@ -46,4 +46,4 @@ Open in VS Code: [README.md:128](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[Sign convention negative inside (union = min)]] - `references` [INFERRED]
 - [[Source of truth analytic composite fields]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_33
+#graphify/concept #graphify/INFERRED #community/Community_76

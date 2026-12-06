@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "rationale"
-community: "Community 88"
+community: "Community 31"
 location: "L15"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_31
 ---
 
 # One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which
@@ -28,8 +28,10 @@ add_library(
   src/core/diagnostic.cpp
   src/core/job.cpp
   src/core/json.cpp
+  src/core/json_value.cpp
   src/core/sha256.cpp
   src/graph/graph.cpp
+  src/graph/shape.cpp
   src/prim/primitive.cpp
   src/brep/model.cpp
   src/brep/check.cpp
@@ -42,8 +44,6 @@ add_library(
   src/eval/reference.cpp
   src/query/query.cpp
   src/io/source.cpp
-  src/io/importer.cpp
-  src/io/report.cpp
 ```
 
 Groups it belongs to:
@@ -76,4 +76,4 @@ Groups it belongs to:
 - [[vec.cpp]] - `references` [EXTRACTED]
 - [[version.cpp]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_88
+#graphify/rationale #graphify/EXTRACTED #community/Community_31
