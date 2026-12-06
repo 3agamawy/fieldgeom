@@ -218,7 +218,14 @@ TEST(RealFiles, TheSignAgreesWithRaysAndTheStatusesAreMeasured) {
     std::uint64_t compared = 0, disagree = 0, rays_undecided = 0, by_rays = 0;
     std::uint64_t certified = 0, bound_only = 0, unknown = 0, no_field = 0;
     double widest = 0.0;
+    // The widest bound among the certified points whose side is known too. A point can be
+    // certified with the side open: then only "no farther than this from the surface" is known,
+    // and the bound is that distance.
+    double widest_sided = 0.0;
     double seconds = 0.0;
+    // Why faces are not evaluated, in the face set's own words, and how many faces each reason
+    // holds back.
+    std::map<std::string, std::uint64_t> reasons;
   };
   std::map<std::string, Folder> folders;
   fg::api::EngineConfig config;
@@ -236,6 +243,33 @@ TEST(RealFiles, TheSignAgreesWithRaysAndTheStatusesAreMeasured) {
     ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
     const std::shared_ptr<const fg::api::Scene> scene = job->scene();
     ASSERT_NE(scene, nullptr);
+
+    // Criterion 33: which reasons keep faces from being evaluated. The scene keeps the words of
+    // 50 faces a file, so each solid is prepared once more here, with room for every face.
+    for (const fg::api::SceneSolid& solid : scene->solids) {
+      const fg::io::Part& part = scene->import.parts[solid.part];
+      const double tolerance = solid.solid < part.check.solids.size()
+                                   ? part.check.solids[solid.solid].measured_tolerance
+                                   : part.check.measured_tolerance;
+      fg::Diagnostics all(std::size_t{1} << 24);
+      const auto again = fg::brep::FaceSet::build(part.model, solid.solid, tolerance, all);
+      EXPECT_EQ(again->info().bound_only, solid.set->info().bound_only);
+      EXPECT_EQ(again->info().unbounded, solid.set->info().unbounded);
+      std::uint64_t told = 0;
+      for (const fg::Diagnostic& d : all.items()) {
+        if (d.code != "face_set.bound_only" && d.code != "face_set.unbounded") continue;
+        ++told;
+        // "face #12 cannot be evaluated: why" and "face #12 cannot be evaluated (why) and ...".
+        std::string why = d.message;
+        const std::size_t start = why.find("cannot be evaluated");
+        if (start != std::string::npos) why = why.substr(start + 19);
+        if (why.rfind(": ", 0) == 0) why = why.substr(2);
+        if (why.rfind(" (", 0) == 0) why = why.substr(2, why.find(") and nothing") - 2);
+        ++f.reasons[why];
+      }
+      // Never fail silently: every face that is not evaluated has its reason in words.
+      EXPECT_EQ(told, again->info().bound_only + again->info().unbounded);
+    }
 
     // Each solid by itself: the two ways of finding the sign.
     const std::uint64_t disagree_before = f.disagree;
@@ -302,6 +336,9 @@ TEST(RealFiles, TheSignAgreesWithRaysAndTheStatusesAreMeasured) {
         if (s.status == fg::eval::Status::Certified) {
           ++f.certified;
           f.widest = std::max(f.widest, s.error_bound);
+          if (std::abs(s.value) > s.error_bound) {
+            f.widest_sided = std::max(f.widest_sided, s.error_bound);
+          }
           EXPECT_TRUE(std::isfinite(s.error_bound));
         } else if (s.status == fg::eval::Status::BoundOnly) {
           ++f.bound_only;
@@ -320,14 +357,22 @@ TEST(RealFiles, TheSignAgreesWithRaysAndTheStatusesAreMeasured) {
         "[ measured ] folder %s: %llu files, %llu solids (%llu answerable, %llu of them exact); "
         "sign: %llu points compared, %llu disagree, %llu rays undecided, %llu signed by rays; "
         "field: %.1f%% certified, %.1f%% bound-only, %.1f%% unknown of %.0f points, widest "
-        "certified bound %.3g mm, %llu files without a field box; %.1f s\n",
+        "certified bound %.3g mm (%.3g mm where the side is known too), %llu files without a "
+        "field box; %.1f s\n",
         name.c_str(), static_cast<unsigned long long>(f.files),
         static_cast<unsigned long long>(f.solids), static_cast<unsigned long long>(f.answerable),
         static_cast<unsigned long long>(f.exact), static_cast<unsigned long long>(f.compared),
         static_cast<unsigned long long>(f.disagree),
         static_cast<unsigned long long>(f.rays_undecided),
         static_cast<unsigned long long>(f.by_rays), share(f.certified), share(f.bound_only),
-        share(f.unknown), total, f.widest, static_cast<unsigned long long>(f.no_field), f.seconds);
+        share(f.unknown), total, f.widest, f.widest_sided,
+        static_cast<unsigned long long>(f.no_field), f.seconds);
+    std::string why;
+    for (const auto& [reason, faces] : f.reasons) {
+      why += (why.empty() ? "" : "; ") + std::to_string(faces) + " " + reason;
+    }
+    std::printf("[ measured ] folder %s: faces not evaluated, by reason: %s\n", name.c_str(),
+                why.empty() ? "none" : why.c_str());
   }
   if (!full) {
     std::printf("[ measured ] quick tier: at most %zu files of each folder\n", kQuickFiles);
