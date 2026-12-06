@@ -6,6 +6,7 @@
 #include <algorithm>
 #include <cmath>
 #include <cstring>
+#include <functional>
 #include <iostream>
 #include <map>
 #include <memory>
@@ -17,6 +18,7 @@
 #include "fieldgeom/brep/check.h"
 #include "fieldgeom/brep/face_set.h"
 #include "fieldgeom/compile/program.h"
+#include "fieldgeom/core/sha256.h"
 #include "fieldgeom/eval/evaluator.h"
 
 namespace {
@@ -830,6 +832,107 @@ TEST(FaceSet, TheHierarchyChangesNothing) {
       }
     }
     EXPECT_EQ(failures, 0) << file;
+  }
+}
+
+// ------------------------------------------------------------------------- the content id
+// The id names what the answers depend on: the solid's geometry, its face numbers and the
+// tolerance. Where the file kept its entities does not matter.
+TEST(FaceSet, TheContentIdNamesTheSolidAndNothingElse) {
+  std::map<std::string, std::string> seen;
+  for (const char* file : kModels) {
+    const Loaded& l = loaded(file);
+    const std::string id = fg::to_hex(l.set->info().id);
+    EXPECT_EQ(id.size(), 64U);
+    for (const auto& [other, other_id] : seen) {
+      EXPECT_NE(id, other_id) << file << " and " << other;
+    }
+    seen[file] = id;
+    // Read again, it is the same solid.
+    const fg::io::ImportResult again = import_step(file);
+    fg::Diagnostics diagnostics;
+    EXPECT_EQ(FaceSet::build(again.parts[0].model, 0, l.tolerance, diagnostics)->info().id,
+              l.set->info().id)
+        << file;
+  }
+  // The two cylinders differ in how the side is cut into faces, and so do their ids. The two
+  // spheres differ in a loop that is a single vertex.
+  EXPECT_NE(seen["cylinder_seam.stp"], seen["cylinder_seamless.stp"]);
+  EXPECT_NE(seen["sphere_seam.stp"], seen["sphere_vertex_loop.stp"]);
+
+  const Loaded& l = loaded("bracket.stp");
+  const auto id_of = [&](const fg::brep::Model& m, double tolerance) {
+    fg::Diagnostics diagnostics;
+    return FaceSet::build(m, 0, tolerance, diagnostics)->info().id;
+  };
+  const fg::Digest base = l.set->info().id;
+  EXPECT_EQ(id_of(*l.model, l.tolerance), base);
+  // What does not matter: where the entities were in the file, and names.
+  {
+    fg::brep::Model m = *l.model;
+    for (fg::brep::Face& f : m.faces) {
+      f.source.entity_id += 1000;
+      f.name = "renamed";
+    }
+    for (fg::brep::Edge& e : m.edges) {
+      e.source.entity_id += 1000;
+    }
+    m.solids[0].name = "another name";
+    EXPECT_EQ(id_of(m, l.tolerance), base);
+  }
+  // What matters: every number and every flag the answers depend on.
+  const auto changed = [&](const char* what, const std::function<void(fg::brep::Model&)>& edit) {
+    fg::brep::Model m = *l.model;
+    edit(m);
+    EXPECT_NE(id_of(m, l.tolerance), base) << what;
+  };
+  EXPECT_NE(id_of(*l.model, l.tolerance + 1e-9), base) << "the tolerance";
+  changed("a vertex", [](fg::brep::Model& m) { m.vertices[3].point.y += 1e-9; });
+  changed("a surface radius", [](fg::brep::Model& m) {
+    for (fg::brep::Surface& s : m.surfaces) {
+      if (s.kind == fg::brep::SurfaceKind::Cylinder) {
+        s.params[0] = std::nextafter(s.params[0], 1e9);
+        return;
+      }
+    }
+  });
+  changed("a surface frame", [](fg::brep::Model& m) { m.surfaces[0].frame.origin.z += 1e-9; });
+  changed("a curve frame", [](fg::brep::Model& m) { m.curves[0].frame.origin.x += 1e-9; });
+  changed("the sense of a face",
+          [](fg::brep::Model& m) { m.faces[4].same_sense = !m.faces[4].same_sense; });
+  changed("the sense of an edge",
+          [](fg::brep::Model& m) { m.edges[2].same_sense = !m.edges[2].same_sense; });
+  changed("the direction of an edge in a loop", [](fg::brep::Model& m) {
+    m.faces[0].loops[0].coedges[0].reversed = !m.faces[0].loops[0].coedges[0].reversed;
+  });
+  changed("an edge's range", [](fg::brep::Model& m) { m.edges[5].t1 += 1e-9; });
+  changed("the order of the faces", [](fg::brep::Model& m) {
+    std::swap(m.solids[0].shells[0].faces[0], m.solids[0].shells[0].faces[1]);
+  });
+  changed("a face that is not complete", [](fg::brep::Model& m) { m.faces[1].complete = false; });
+  changed("the box of a surface that is not evaluated", [](fg::brep::Model& m) {
+    m.surfaces[0].kind = fg::brep::SurfaceKind::BSpline;
+    m.surfaces[0].boxed = true;
+    m.surfaces[0].box = Box3{{0.0, 0.0, 0.0}, {1.0, 1.0, 1.0}};
+  });
+  // Another solid of the same part is another id, even with the same geometry.
+  {
+    fg::brep::Model m = *l.model;
+    const std::uint32_t first = static_cast<std::uint32_t>(m.faces.size());
+    for (std::uint32_t i = 0; i < first; ++i) {
+      m.faces.push_back(m.faces[i]);
+    }
+    fg::brep::Solid copy = m.solids[0];
+    for (fg::brep::Shell& shell : copy.shells) {
+      for (std::uint32_t& f : shell.faces) {
+        f += first;
+      }
+    }
+    m.solids.push_back(copy);
+    fg::Diagnostics diagnostics;
+    EXPECT_EQ(FaceSet::build(m, 0, l.tolerance, diagnostics)->info().id, base);
+    EXPECT_NE(FaceSet::build(m, 1, l.tolerance, diagnostics)->info().id, base)
+        << "its faces carry other numbers";
   }
 }
 

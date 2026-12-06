@@ -16,6 +16,7 @@
 #include "fieldgeom/core/diagnostic.h"
 #include "fieldgeom/core/interval.h"
 #include "fieldgeom/core/ivec.h"
+#include "fieldgeom/core/sha256.h"
 #include "fieldgeom/core/vec.h"
 
 namespace fg::brep {
@@ -29,6 +30,10 @@ struct FaceSetInfo {
   bool inside_out = false;       // the faces point into the material: read the other way round
   double tolerance = 0.0;        // the largest gap measured in the solid, in mm
   Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
+  // The content hash of everything the answers depend on: the geometry of the solid, the
+  // numbers of its faces and the tolerance. Not the names or where a file kept its entities.
+  // A FaceSet node of a graph names its solid by this.
+  Digest id{};
 };
 
 // How the sign of a result was found.
