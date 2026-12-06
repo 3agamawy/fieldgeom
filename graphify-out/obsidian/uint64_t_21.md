@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 59"
+community: "Diagnostic Severity"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Diagnostic_Severity
 ---
 
 # uint64_t
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[some_points()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

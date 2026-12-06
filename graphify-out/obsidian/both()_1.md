@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 36"
+community: "Diagnostics Counts"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Diagnostics_Counts
 ---
 
 # both()
@@ -38,10 +38,10 @@ Pair both(const Solid& s, const Wrap& wrap) {
 ## Connections
 - [[Pair]] - `references` [EXTRACTED]
 - [[Solid_1]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_15]] - `calls` [EXTRACTED]
 - [[Wrap]] - `references` [EXTRACTED]
 - [[only()]] - `calls` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

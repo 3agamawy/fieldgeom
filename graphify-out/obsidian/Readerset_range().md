@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 7"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::set_range()
@@ -65,14 +65,16 @@ void Reader::set_range(brep::Edge& e, Inst inst) {
     e.t1 = t1;
     return;
   }
-  if (!brep::is_exact(c.kind)) return;
+  if (!brep::is_conic(c.kind)) return;
   e.t0 = brep::parameter_of(c, p0);
-  if (c.kind == brep::CurveKind::Line) {
+  if (c.kind != brep::CurveKind::Circle && c.kind != brep::CurveKind::Ellipse) {
+    // A line, a hyperbola or a parabola: an open curve, on which two points have one order.
     e.t1 = brep::parameter_of(c, p1);
     if (e.t1 != e.t0 && (e.t1 > e.t0) != e.same_sense) {
       diag(Severity::Warning, "step.edge_direction", inst,
-           label(inst) + " says it runs " + (e.same_sense ? "along" : "against") +
-               " its line, and its vertices lie the other way round",
+           label(inst) + " says it runs " + (e.same_sense ? "along" : "against") + " its " +
+               (c.kind == brep::CurveKind::Line ? "line" : "curve") +
+               ", and its vertices lie the other way round",
            "the direction the vertices give is used");
       e.same_sense = e.t1 > e.t0;
     }
@@ -95,19 +97,16 @@ void Reader::set_range(brep::Edge& e, Inst inst) {
   if (e.same_sense) {
     if (t1 <= e.t0) t1 += kTwoPi;
   } else {
-    if (t1 >= e.t0) t1 -= kTwoPi;
-  }
 ```
-*… 2 more lines: [src/step/reader_topology.cpp:46-127](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:46)*
+*… 4 more lines: [src/step/reader_topology.cpp:46-129](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:46)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[Edge]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

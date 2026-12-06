@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 62"
-location: "L789"
+community: "Expected Part Data"
+location: "L801"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Expected_Part_Data
 ---
 
 # vertex
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:789](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:789)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:801](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:801)
 
 ```cpp
   Vec3 vertex;
@@ -24,4 +24,4 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:789](vscode://file/C:/Users/3ag
 ## Connections
 - [[Ring]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

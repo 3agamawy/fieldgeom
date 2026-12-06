@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "JSON Writer"
+community: "Byte Sources"
 location: "L756"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Byte_Sources
 ---
 
 # Bank, Bugdayci 2026: FusionCut, B-rep cutter-workpiece engagement
@@ -44,4 +44,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:756](vscode://file/C:/Users/3agamawy
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/JSON_Writer
+#graphify/paper #graphify/EXTRACTED #community/Byte_Sources

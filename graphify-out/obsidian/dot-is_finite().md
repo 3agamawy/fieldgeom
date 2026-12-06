@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 5"
+community: "JSON Writer"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_5
+  - community/JSON_Writer
 ---
 
 # .is_finite()
@@ -32,4 +32,4 @@ tags:
 - [[face_box()]] - `calls` [INFERRED]
 - [[probe_model()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_5
+#graphify/code #graphify/INFERRED #community/JSON_Writer

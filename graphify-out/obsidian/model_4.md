@@ -1,22 +1,27 @@
 ---
-source_file: ""
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 172"
+community: "Community 133"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_133
 ---
 
-# Model
+# model
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:51)
+
+```cpp
+  const fg::brep::Model* model = nullptr;
+```
 <!-- context:end -->
 
 ## Connections
-- [[load_model()]] - `references` [EXTRACTED]
+- [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_172
+#graphify/code #graphify/EXTRACTED #community/Community_133

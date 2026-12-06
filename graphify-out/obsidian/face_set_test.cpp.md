@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 55"
+community: "Community 86"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_86
 ---
 
 # face_set_test.cpp
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 993 lines
+File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 1,003 lines
 
 Recent commits:
 
+- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
+- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-05 · `f36c6c37` · brep: a ray is given up beside a face's edge as well as on it
 - 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `dd8be2a6` · brep: a face set carries the content id of its solid
@@ -32,7 +34,7 @@ Opening comment:
 // sampled faces, a slow in-trim test by winding numbers, and counting crossings along rays.
 ```
 
-> [!abstract]- Full source (993 lines)
+> [!abstract]- Full source (1,003 lines)
 > ```cpp
 > // Tests for imported solids (P2 criteria 7 to 17, docs/specs/P2.md). A test never compares the
 > // code with itself: the references are the Boolean twin of each model, a brute-force search over
@@ -738,8 +740,9 @@ Opening comment:
 >             << " unknown\n";
 > }
 >
-> // The bracket with one straight edge given a curve the kernel does not evaluate. The two faces
-> // that use the edge are then known only as boxes.
+> // The bracket with one straight edge given a curve the kernel does not evaluate: the same
+> // straight stretch as a B-spline curve of degree 17, one above the highest that is. The two
+> // faces that use the edge are then known only as boxes.
 > TEST(FaceSet, AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer) {
 >   const Loaded& full = loaded("bracket.stp");
 >   fg::brep::Model m = *full.model;
@@ -765,9 +768,14 @@ Opening comment:
 >   }
 >   ASSERT_NE(changed, fg::brep::kNoIndex);
 >   fg::brep::BSplineCurve spline;
->   spline.degree = 1;
->   spline.points = {m.vertices[m.edges[changed].v0].point, m.vertices[m.edges[changed].v1].point};
->   spline.knots = {0.0, 0.0, 1.0, 1.0};
+>   spline.degree = fg::brep::kMaxCurveDegree + 1;
+>   const Vec3 from = m.vertices[m.edges[changed].v0].point;
+>   const Vec3 to = m.vertices[m.edges[changed].v1].point;
+>   for (std::uint32_t i = 0; i <= spline.degree; ++i) {
+>     spline.points.push_back(from + (static_cast<double>(i) / spline.degree) * (to - from));
+>   }
+>   spline.knots.assign(spline.degree + 1, 0.0);
+>   spline.knots.insert(spline.knots.end(), spline.degree + 1, 1.0);
 >   m.splines.push_back(spline);
 >   fg::brep::Curve curve;
 >   curve.kind = fg::brep::CurveKind::BSpline;
@@ -830,23 +838,27 @@ Opening comment:
 > }
 >
 > // The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational:
-> // every face still has a box, so the solid can be asked.
+> // every face still has a box, so the solid can be asked. The rational curve is a quarter circle
+> // that leaves the box sideways, off both of its faces: that is measured as a gap of several
+> // millimetres, and the solid is known no better than that.
 > TEST(FaceSet, BSplineEdgesAndSurfacesAllGetBoxes) {
 >   const fg::io::ImportResult r = import_step("box_bspline.stp");
 >   ASSERT_EQ(r.parts.size(), 1U);
 >   fg::Diagnostics diagnostics;
->   const std::shared_ptr<const FaceSet> set = FaceSet::build(
->       r.parts[0].model, 0, r.parts[0].check.solids.at(0).measured_tolerance, diagnostics);
+>   const double gap = r.parts[0].check.solids.at(0).measured_tolerance;
+>   EXPECT_GT(gap, 5.0);
+>   EXPECT_LT(gap, 10.0);
+>   const std::shared_ptr<const FaceSet> set = FaceSet::build(r.parts[0].model, 0, gap, diagnostics);
 >   EXPECT_EQ(set->info().faces, 6U);
 >   EXPECT_EQ(set->info().unbounded, 0U);
->   EXPECT_GE(set->info().bound_only, 3U);
+>   EXPECT_GE(set->info().bound_only, 1U);
 >   EXPECT_EQ(set->info().exact + set->info().bound_only, 6U);
 >   EXPECT_TRUE(set->info().bounds.is_finite());
 >   EXPECT_FALSE(diagnostics.has_errors());
 >   // The top face is known as the 100 x 100 patch of its control points, at z = 12.7.
 >   EXPECT_LE(set->info().bounds.lo.x, -50.0);
 >   EXPECT_GE(set->info().bounds.hi.x, 50.0);
->   EXPECT_LE(set->info().bounds.hi.z, 12.7 + 1e-6);
+>   EXPECT_LE(set->info().bounds.hi.z, 12.7 + gap + 1e-6);
 >   // Beside the box, level with it, the patch is nearer than any face that is evaluated.
 >   const FaceSetSample s = set->eval({-30.0, 15.0, 6.0});
 >   EXPECT_FALSE(s.lower_ok && s.upper_ok);
@@ -1032,9 +1044,9 @@ Opening comment:
 
 ## Connections
 - [[Loaded]] - `contains` [EXTRACTED]
-- [[TEST()_18]] - `contains` [EXTRACTED]
+- [[TEST()_22]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[at()]] - `contains` [EXTRACTED]
+- [[at()_1]] - `contains` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -1044,7 +1056,7 @@ Opening comment:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
-- [[half_width()]] - `contains` [EXTRACTED]
+- [[half_width()_1]] - `contains` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
 - [[loaded()]] - `contains` [EXTRACTED]
 - [[magnitude()]] - `contains` [EXTRACTED]
@@ -1054,7 +1066,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[refit_edges()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_86

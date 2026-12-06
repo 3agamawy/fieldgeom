@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 94"
+community: "Community 56"
 location: "L23"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_94
+  - graphify/EXTRACTED
+  - community/Community_56
 ---
 
 # dot()
@@ -23,16 +23,11 @@ constexpr double dot(Vec3 a, Vec3 b) { return a.x * b.x + a.y * b.y + a.z * b.z;
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[check()_2]] - `calls` [INFERRED]
-- [[distance_to()]] - `calls` [INFERRED]
-- [[distance_to_segment()]] - `calls` [INFERRED]
 - [[inverse()_1]] - `calls` [EXTRACTED]
 - [[make_frame()_1]] - `calls` [INFERRED]
 - [[norm()_2]] - `calls` [EXTRACTED]
 - [[orthonormality_error()]] - `calls` [INFERRED]
-- [[parameter_of()_1]] - `calls` [INFERRED]
-- [[planar_area()]] - `calls` [INFERRED]
 - [[to_local()]] - `calls` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_56

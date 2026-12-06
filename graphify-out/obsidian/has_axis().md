@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 27"
+community: "Fixture Solid Builders"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Fixture_Solid_Builders
 ---
 
 # has_axis()
@@ -32,4 +32,4 @@ bool has_axis(compile::LeafKind k) {
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

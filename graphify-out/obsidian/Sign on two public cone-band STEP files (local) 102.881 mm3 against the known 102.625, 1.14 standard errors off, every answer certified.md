@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 123"
-location: "L285"
+community: "Community 31"
+location: "L286"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_31
 ---
 
 # Sign on two public cone-band STEP files (local): 102.881 mm3 against the known 102.625, 1.14 standard errors off, every answer certified
@@ -20,10 +20,10 @@ tags:
 >   102.625 mm3. With 200,000 seeded points through `fg probe`, both give 102.881 mm3, 1.14
 >   standard errors off, every answer certified: inside is inside.
 
-Open in VS Code: [docs/reports/P2.md:285](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:285)
+Open in VS Code: [docs/reports/P2.md:286](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:286)
 <!-- context:end -->
 
 ## Connections
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_123
+#graphify/concept #graphify/EXTRACTED #community/Community_31

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 126
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Case_1]] - code - tests/oracle_test.cpp
-- [[OutsideCheck]] - code
-- [[TEST()_2]] - code - tests/oracle_test.cpp
-- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
-- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
-- [[file_of()]] - code - tests/oracle_test.cpp
-- [[hi]] - code - tests/oracle_test.cpp
-- [[id_3]] - code - tests/oracle_test.cpp
-- [[lo]] - code - tests/oracle_test.cpp
-- [[path_1]] - code
-- [[read_file()_3]] - code - tests/oracle_test.cpp
-- [[string_14]] - code
-- [[volume]] - code - tests/oracle_test.cpp
+- [[XPart]] - code - tests/reader_test.cpp
+- [[XVertex]] - code - tests/reader_test.cpp
+- [[angle]] - code - tests/reader_test.cpp
+- [[curves]] - code - tests/reader_test.cpp
+- [[edges_2]] - code - tests/reader_test.cpp
+- [[faces_2]] - code - tests/reader_test.cpp
+- [[id_2]] - code - tests/reader_test.cpp
+- [[length]] - code - tests/reader_test.cpp
+- [[measured]] - code - tests/reader_test.cpp
+- [[name_7]] - code - tests/reader_test.cpp
+- [[p]] - code - tests/reader_test.cpp
+- [[solids_2]] - code - tests/reader_test.cpp
+- [[stated_1]] - code - tests/reader_test.cpp
+- [[surfaces]] - code - tests/reader_test.cpp
+- [[vertices_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 172]]
 
 ## Top bridge nodes
-- [[Case_1]] - degree 6, connects to 1 community
-- [[TEST()_2]] - degree 6, connects to 1 community
-- [[file_of()]] - degree 4, connects to 1 community
-- [[read_file()_3]] - degree 4, connects to 1 community
+- [[XPart]] - degree 20, connects to 7 communities
+- [[XVertex]] - degree 6, connects to 3 communities

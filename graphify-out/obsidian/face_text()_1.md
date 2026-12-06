@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 52"
+community: "Community 53"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_53
 ---
 
 # face_text()
@@ -28,7 +28,7 @@ std::string face_text(const graph::Graph& g, const graph::FaceOrigin& f) {
 - [[Graph]] - `references` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[node_text()_1]] - `calls` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_53

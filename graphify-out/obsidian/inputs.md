@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 85"
-location: "L77"
+community: "Community 124"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_124
 ---
 
 # inputs
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:77)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:91)
 
 ```cpp
-  std::vector<NodeId> makers;   // the nodes it owns: what makes its geometry
-  std::vector<FaceName> faces;  // its named faces
-  std::vector<FaceRef> inputs;  // the faces of other features it was placed on
+  std::string name;  // optional, for people
+  std::vector<NodeId> inputs;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Feature]] - `defines` [EXTRACTED]
+- [[Node]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_124

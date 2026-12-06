@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 100"
+community: "Fixture Part Writers"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Fixture_Part_Writers
 ---
 
 # Expect
@@ -28,8 +28,8 @@ enum class Expect : std::uint8_t { Some, Ring, None };
 
 ## Connections
 - [[FaceCheck]] - `references` [EXTRACTED]
-- [[None]] - `case_of` [EXTRACTED]
-- [[Ring_1]] - `case_of` [EXTRACTED]
+- [[None_3]] - `case_of` [EXTRACTED]
+- [[Ring_2]] - `case_of` [EXTRACTED]
 - [[RoleRule]] - `references` [EXTRACTED]
 - [[Some]] - `case_of` [EXTRACTED]
 - [[expect_key()]] - `references` [EXTRACTED]
@@ -37,4 +37,4 @@ enum class Expect : std::uint8_t { Some, Ring, None };
 - [[expect_of()]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

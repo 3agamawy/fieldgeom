@@ -1,9 +1,9 @@
 # Chunk 6: the page of fg view, the four CMake files, the two archived briefs
 F vp apps/fg/view_page.html 1015
-F cm CMakeLists.txt 72
+F cm CMakeLists.txt 73
 F cma apps/CMakeLists.txt 26
 F cmb bench/CMakeLists.txt 24
-F cmt tests/CMakeLists.txt 76
+F cmt tests/CMakeLists.txt 78
 F on tests/data/oracle/NOTICE.md 47
 F b1 docs/archive/PROJECT_BRIEF_v1.md 121
 F b2 docs/archive/PROJECT_BRIEF_v2_step_first_draft.md 154
@@ -23,8 +23,8 @@ N vp:check_hooks | The page writes its counts and status into data attributes of
 
 N cm:one_library | One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which | r | @L15 | One target keeps the build simple while the rule is still enforced
 N cm:options | C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH | c | @L5
-N cm:version_defs | Project version 0.0.1, passed to the library as definitions | c | @L43
-N cm:bench_before_tests | The bench folder comes before the tests, because the harness has unit tests of its own | c | @L55
+N cm:version_defs | Project version 0.0.1, passed to the library as definitions | c | @L44
+N cm:bench_before_tests | The bench folder comes before the tests, because the harness has unit tests of its own | c | @L56
 
 N cma:embed_page | The page of fg view is embedded in the tool as bytes at build time | c | @L4
 N cma:cli_library | The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade | r | @L1 | A command the user runs is the same code the tests run
@@ -36,10 +36,10 @@ N cmb:empty_harness_test | Test bench.empty_harness: with a filter that matches 
 
 N cmt:googletest_fetch | GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository | r | @L1
 N cmt:test_sources | fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, shape, feature and outside-check tests | c | @L14
-N cmt:samples_dir | The tests are told where samples/ and the test data live | c | @L34
-N cmt:layering_test | Test layering: which module may include which | c | @L44
-N cmt:inspect_tests | fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors | c | @L49
-N cmt:discovered | GoogleTest cases are discovered by CTest and labelled unit | c | @L64
+N cmt:samples_dir | The tests are told where samples/ and the test data live | c | @L36
+N cmt:layering_test | Test layering: which module may include which | c | @L46
+N cmt:inspect_tests | fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors | c | @L51
+N cmt:discovered | GoogleTest cases are discovered by CTest and labelled unit | c | @L66
 
 N b1:original_scope | Version 1: a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7 | c | @L10
 N b1:milestones | Milestones M0 to M7 | c | @L46

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 130
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-all()]] - code - bench/harness.h
-- [[Benchmark]] - code - bench/harness.h
-- [[Registry]] - code - bench/harness.h
-- [[benchmarks_]] - code - bench/harness.h
-- [[body]] - code - bench/harness.h
-- [[function_1]] - code
-- [[is_selected()]] - code - bench/harness.cpp
-- [[name_7]] - code - bench/harness.h
-- [[peak_memory_bytes()]] - code - bench/harness.cpp
-- [[run()]] - code - bench/harness.cpp
-- [[run_benchmarks()]] - code - bench/harness.cpp
-- [[uint64_t_9]] - code
+- [[Sample_4]] - code
+- [[Scene_2]] - code
+- [[name()]] - code - apps/fg/probe.cpp
+- [[number()]] - code - apps/fg/probe.cpp
+- [[probe()_1]] - code - apps/fg/probe.cpp
+- [[read_points()]] - code - apps/fg/probe.cpp
+- [[side_of()]] - code - apps/fg/probe.cpp
+- [[string_8]] - code
+- [[string_view_8]] - code
+- [[text_of()_1]] - code - apps/fg/probe.cpp
+- [[vector_14]] - code
+- [[vector()]] - code - apps/fg/probe.cpp
+- [[write_json()]] - code - apps/fg/probe.cpp
+- [[write_text()]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +37,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 5 edges to [[_COMMUNITY_Community 147]]
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 142]]
-- 3 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 122]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
-- [[run_benchmarks()]] - degree 13, connects to 6 communities
-- [[run()]] - degree 8, connects to 4 communities
-- [[Registry]] - degree 8, connects to 3 communities
-- [[Benchmark]] - degree 8, connects to 2 communities
-- [[is_selected()]] - degree 4, connects to 2 communities
+- [[probe()_1]] - degree 12, connects to 6 communities
+- [[write_json()]] - degree 11, connects to 5 communities
+- [[write_text()]] - degree 11, connects to 4 communities
+- [[name()]] - degree 8, connects to 4 communities
+- [[vector()]] - degree 4, connects to 3 communities

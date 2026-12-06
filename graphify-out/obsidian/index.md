@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 10"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_10
 ---
 
 # index
@@ -24,4 +24,4 @@ in [[schema.h]] · [src/step/schema.h:44](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Attr]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_10

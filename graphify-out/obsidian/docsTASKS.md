@@ -1,11 +1,11 @@
 ---
 source_file: "docs/TASKS.md"
 type: "document"
-community: "Community 6"
+community: "Community 24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_24
 ---
 
 # docs/TASKS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 137 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 146 lines
 
 Recent commits:
 
+- 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `32f17693` · docs: hyperbola and parabola edges join part 2d; meshes, sheets and wireframe wait
 - 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
 - 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
 - 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
-- 2026-12-03 · `5cf86227` · docs: P1 report, step 1 done, stopped at GATE S1
-- and 7 earlier
+- and 8 earlier
 
 ### Full text
 
@@ -71,12 +71,20 @@ from the field after every edit. Edits are commands with undo. `fg features` sho
 tries an edit by hand. Criteria 25 to 29 pass on both compilers. **Stopped here for your go on part
 2d**, the B-spline edge curves, which have their own gate (`DECISIONS.md`, U20).
 
+**2026-12-06: part 2d is done** (`reports/P2.md`, "Part 2d"; you started it that day,
+`DECISIONS.md`, U22). A face whose edges are B-spline curves, hyperbolas or parabolas is evaluated
+like any other, on all five surfaces. Criteria 30 to 35 pass on both compilers. On the 1,588
+public files the certified points went from 81.8% to 90.3%, and no file lost one. The public
+files found two defects, both fixed with a test (`DECISIONS.md`, E9 and E13). **Stopped here:
+step 3 needs your go, and before it your answer on Open CASCADE in tests (A5).**
+
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
 - [x] 2b. Fields without STEP (`reports/P2.md`, "Part 2b")
 - [x] 2c. Feature layer (`reports/P2.md`, "Part 2c")
-- [!] 2d. B-spline edge curves and, by your word of 2026-12-06, hyperbola and parabola edges (own
-  gate: needs your go), then raise A5 again
+- [x] Confirm pass criteria 30 to 35
+- [x] 2d. Edges on B-spline curves, hyperbolas and parabolas (`reports/P2.md`, "Part 2d")
+- [!] Step 3: needs your go
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
@@ -85,8 +93,9 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 ##### Waiting on you
 
 - [x] GATE S1: step 2 started on 2026-12-05
-- [!] Open CASCADE in tests only? (A5, to be raised after the B-spline edge-curve step). With it:
-  the score on the BenchCAD edit set, which you asked on 2026-12-06 to be reminded of then
+- [!] Open CASCADE in tests only? (A5). Due now: part 2d is done. With it: the score on the
+  BenchCAD edit set, which you asked on 2026-12-06 to be reminded of at this point. It needs
+  CadQuery installed, which waits for your yes
 - [!] A closed shell whose faces cross is still answered as certified (A7): build the small check?
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
@@ -181,4 +190,4 @@ Plan only, in `docs/PRODUCT_ROADMAP.md`, until you approve it after Phase 3.
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_6
+#graphify/document #graphify/EXTRACTED #community/Community_24

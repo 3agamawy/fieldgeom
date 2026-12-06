@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 177"
-location: "L99"
+community: "Community 151"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_151
 ---
 
 # points_around()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[determinism_test.cpp]] · [tests/determinism_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:99)
+in [[determinism_test.cpp]] · [tests/determinism_test.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:105)
 
 ```cpp
 // Points in the box and around it, from the generator's own integers: no library decides how
@@ -41,7 +41,7 @@ std::vector<fg::Vec3> points_around(const fg::Box3& box, int count, std::uint64_
 - [[Vec3]] - `references` [EXTRACTED]
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
 - [[digest_of()]] - `calls` [EXTRACTED]
-- [[uint64_t_14]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_151

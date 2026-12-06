@@ -1,27 +1,23 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: ""
 type: "code"
-community: "Fixture Shell Emission"
-location: "L83"
+community: "Community 35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_35
 ---
 
-# sample
+# Sample
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:83)
-
-```cpp
-  Sample sample;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Detail]] - `defines` [EXTRACTED]
+- [[EvalJobImpl]] - `references` [EXTRACTED]
+- [[EvalJobsamples()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_35

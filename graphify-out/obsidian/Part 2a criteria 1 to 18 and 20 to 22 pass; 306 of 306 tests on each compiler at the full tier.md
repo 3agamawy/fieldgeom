@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L26"
+community: "Community 26"
+location: "L27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_26
 ---
 
 # Part 2a: criteria 1 to 18 and 20 to 22 pass; 306 of 306 tests on each compiler at the full tier
@@ -43,10 +43,10 @@ tags:
 > | 22 | Real files | pass: 0 disagreements between the sign and the ray count. The table below |
 >
 
-Open in VS Code: [docs/reports/P2.md:26](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:26)
+Open in VS Code: [docs/reports/P2.md:27](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:27)
 <!-- context:end -->
 
 ## Connections
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_26

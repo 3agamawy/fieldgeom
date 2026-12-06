@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L76"
+community: "Community 52"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_52
 ---
 
 # RepInfo
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::RepInfo` · in [[reader_impl.h]] · [src/step/reader_impl.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:76)
+`fg::step::Reader::RepInfo` · in [[reader_impl.h]] · [src/step/reader_impl.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:77)
 
 ```cpp
   struct RepInfo {
@@ -28,16 +28,16 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[Readerresolve_mapped()]] - `references` [EXTRACTED]
 - [[Readerscan_items()]] - `references` [EXTRACTED]
-- [[group_1]] - `defines` [EXTRACTED]
-- [[inst_1]] - `defines` [EXTRACTED]
+- [[group_2]] - `defines` [EXTRACTED]
+- [[inst]] - `defines` [EXTRACTED]
 - [[mapped_1]] - `defines` [EXTRACTED]
 - [[solids_5]] - `defines` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 - [[usage_1]] - `defines` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_52

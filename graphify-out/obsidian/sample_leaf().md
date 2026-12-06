@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 27"
+community: "Fixture Solid Builders"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Fixture_Solid_Builders
 ---
 
 # sample_leaf()
@@ -98,11 +98,11 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
 - [[CheckOptions]] - `references` [EXTRACTED]
 - [[LeafTally]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[face_count()_1]] - `calls` [EXTRACTED]
+- [[face_count()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[finite()]] - `calls` [EXTRACTED]
 - [[has_axis()]] - `calls` [EXTRACTED]
-- [[is_primitive()]] - `calls` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[is_primitive()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

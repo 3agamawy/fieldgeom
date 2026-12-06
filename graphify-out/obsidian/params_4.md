@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 45"
-location: "L66"
+community: "Community 99"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_99
 ---
 
 # params
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:66)
+in [[program.h]] · [include/fieldgeom/compile/program.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:57)
 
 ```cpp
-  // Cylinder, sphere: {r}. Cone: {r, half angle}. Torus: {R, r}.
-  std::array<double, 4> params{};
+  prim::Params params{};       // primitives: the sizes, in the leaf's own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_99

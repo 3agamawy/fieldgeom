@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample]] - code - include/fieldgeom/prim/primitive.h
-- [[closest_2]] - code - include/fieldgeom/prim/primitive.h
-- [[face_8]] - code - include/fieldgeom/prim/primitive.h
-- [[gradient_3]] - code - include/fieldgeom/prim/primitive.h
-- [[uint32_t_17]] - code
-- [[value_5]] - code - include/fieldgeom/prim/primitive.h
+- [[Model_6]] - code
+- [[edited()]] - code - apps/fg/model.cpp
+- [[load_model()]] - code - apps/fg/model.cpp
+- [[string_22]] - code
+- [[text_of()_2]] - code - apps/fg/model.cpp
+- [[vector_28]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 
 ## Top bridge nodes
-- [[Sample]] - degree 9, connects to 4 communities
+- [[load_model()]] - degree 9, connects to 5 communities
+- [[edited()]] - degree 7, connects to 3 communities
+- [[text_of()_2]] - degree 3, connects to 1 community

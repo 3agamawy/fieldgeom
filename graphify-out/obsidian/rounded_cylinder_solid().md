@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L534"
+community: "Community 23"
+location: "L606"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # rounded_cylinder_solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:534](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:534)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:606](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:606)
 
 ```python
 def rounded_cylinder_solid(name, rc, h, rho):
@@ -49,6 +49,6 @@ def rounded_cylinder_solid(name, rc, h, rho):
 - [[Solid_2]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_32
+#graphify/code #graphify/INFERRED #community/Community_23

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 184"
+community: "Web Stack Licences"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Web_Stack_Licences
 ---
 
 # uint8_t
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Nearest]] - `references` [EXTRACTED]
+- [[Sha256block()]] - `references` [EXTRACTED]
+- [[Sha256update()]] - `references` [EXTRACTED]
+- [[sha256()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

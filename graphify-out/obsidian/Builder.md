@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 10"
-location: "L339"
+community: "JSON Writer"
+location: "L512"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/JSON_Writer
 ---
 
 # Builder
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:339](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:339)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:512](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:512)
 
 ```cpp
 struct Builder {
@@ -22,8 +22,10 @@ struct Builder {
   FaceSet::Data& d;
   Diagnostics& diags;
   std::vector<std::uint32_t> edge_of;  // Model::edges index -> d.edges index
-  std::vector<char> edge_ok;           // by d.edges index: it has a stretch
-  std::vector<char> vertex_bad;        // by vertex: a face around it gives no normal
+  // By d.edges index: why the edge cannot be evaluated, as words that finish the sentence "an
+  // edge of it ...". nullptr: it can.
+  std::vector<const char*> edge_why;
+  std::vector<char> vertex_bad;  // by vertex: a face around it gives no normal
 
   // The prepared edge for a model edge, made on first use.
   std::uint32_t edge(std::uint32_t model_edge) {
@@ -32,26 +34,49 @@ struct Builder {
     }
     const Edge& e = m.edges[model_edge];
     PEdge pe;
-    const bool ok = make_stretch(m, e, pe.st);
-    if (ok) {
+    const char* why = nullptr;
+    if (e.curve >= m.curves.size()) {
+      why = "has no curve";
+    } else if (e.v0 >= m.vertices.size() || e.v1 >= m.vertices.size()) {
+      why = "lacks a vertex";
+    } else if (is_exact(m.curves[e.curve].kind)) {
+      if (!make_stretch(m, e, pe.st)) {
+        why = "has no length on its curve, or the curve's numbers describe none";
+      }
+    } else {
+      PieceCurve curve;
+      why = pieces_of(m, e, curve);
+      if (why == nullptr) {
+        pe.pieces = static_cast<std::uint32_t>(d.curves.size());
+        d.curves.push_back(std::move(curve));
+      }
+    }
+    if (why == nullptr) {
       pe.v0 = e.same_sense ? e.v0 : e.v1;
       pe.v1 = e.same_sense ? e.v1 : e.v0;
     }
     d.edges.push_back(pe);
-    edge_ok.push_back(ok ? 1 : 0);
+    edge_why.push_back(why);
     edge_of[model_edge] = static_cast<std::uint32_t>(d.edges.size() - 1);
     return edge_of[model_edge];
   }
 
-  // Reads the loops of one face. False when they cannot bound an exact face.
-  bool read_loops(const Face& face, std::uint32_t index, std::vector<TrimUse>& uses) {
-    bool ok = face.complete;
+  // Reads the loops of one face. Returns why they cannot bound an exact face, or nothing.
+  std::string read_loops(const Face& face, std::uint32_t index, std::vector<TrimUse>& uses) {
+    std::string why = face.complete ? "" : "part of its boundary could not be read";
+    const auto fails = [&why](const std::string& reason) {
+      if (why.empty()) {
+        why = reason;
+      }
+    };
     for (const Loop& loop : face.loops) {
       const std::size_t n = loop.coedges.size();
       for (std::size_t i = 0; i < n; ++i) {
         const CoEdge& ce = loop.coedges[i];
-        if (ce.edge >= m.edges.size()) {
-          return false;
+        const CoEdge& next = loop.coedges[(i + 1) % n];
+        if (ce.edge >= m.edges.size() || next.edge >= m.edges.size()) {
+          fails("its boundary names an edge that the model does not have");
+          return why;
         }
         const Edge& e = m.edges[ce.edge];
         const std::uint32_t pe = edge(ce.edge);
@@ -60,45 +85,20 @@ struct Builder {
           prepared.face[prepared.uses] = index;
         }
         ++prepared.uses;
-        ok = ok && edge_ok[pe] != 0;
+        if (edge_why[pe] != nullptr) {
+          fails(std::string("an edge of it ") + edge_why[pe]);
+        }
         uses.push_back({pe, e.same_sense != ce.reversed});
         // The loop must be a closed chain: this edge ends where the next one starts.
-        const CoEdge& next = loop.coedges[(i + 1) % n];
-        if (next.edge >= m.edges.size()) {
-          return false;
-        }
         const Edge& en = m.edges[next.edge];
-        ok = ok && (ce.reversed ? e.v0 : e.v1) == (next.reversed ? en.v1 : en.v0);
+        if ((ce.reversed ? e.v0 : e.v1) != (next.reversed ? en.v1 : en.v0)) {
+          fails("its boundary is not closed");
+        }
       }
     }
-    return ok;
-  }
-
-  void bound_only(const Face& face, const char* why) {
-    diags.add(Severity::Warning, "face_set.bound_only", face.source, 0,
-              "face " + ref(face.source) + " cannot be evaluated: " + why,
-              "near this face no distance is given. Away from it results are unaffected");
-  }
-
-  // Adds the corners of one face to the normals of its vertices.
-  void corners(const PFace& f, const Face& face, std::vector<Vec3>& sum,
-               std::vector<double>& angle) {
-    for (const Loop& loop : face.loops) {
-      const std::size_t n = loop.coedges.size();
-      for (std::size_t i = 0; i < n; ++i) {
-        const CoEdge& in = loop.coedges[i];
-        const CoEdge& out = loop.coedges[(i + 1) % n];
-        const Edge& e_in = m.edges[in.edge];
-        const std::uint32_t v = in.reversed ? e_in.v0 : e_in.v1;
-        if (!f.exact) {
-          vertex_bad[v] = 1;
-          continue;
-        }
-        const PEdge& pin = d.edges[edge_of[in.edge]];
-        const PEdge& pout = d.edges[edge_of[out.edge]];
-        const bool along_in = e_in.same_sense != in.reversed;
+    return why;
 ```
-*… 221 more lines: [src/brep/face_set_build.cpp:339-639](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:339)*
+*… 250 more lines: [src/brep/face_set_build.cpp:512-841](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:512)*
 <!-- context:end -->
 
 ## Connections
@@ -111,12 +111,12 @@ struct Builder {
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Model]] - `references` [EXTRACTED]
+- [[Model_5]] - `references` [EXTRACTED]
 - [[edge_of]] - `defines` [EXTRACTED]
-- [[edge_ok]] - `defines` [EXTRACTED]
+- [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

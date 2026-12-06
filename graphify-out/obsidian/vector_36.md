@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Community 30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_30
 ---
 
 # vector
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Cloud]] - `references` [EXTRACTED]
-- [[cases()]] - `references` [EXTRACTED]
-- [[patches()]] - `references` [EXTRACTED]
-- [[query_points()]] - `references` [EXTRACTED]
+- [[poly()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_30

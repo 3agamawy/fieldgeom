@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # Community 52
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,35 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-params()]] - code - include/fieldgeom/graph/graph.h
-- [[Features_6]] - code
-- [[L13 fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file]] - rationale - docs/DECISIONS.md
-- [[Report]] - code - apps/fg/features.cpp
-- [[Scene_8]] - code
-- [[Shape_14]] - code
-- [[Status_6]] - code
-- [[count_of()]] - code - apps/fg/features.cpp
-- [[counted]] - code - apps/fg/features.cpp
-- [[coverage_1]] - code - apps/fg/features.cpp
-- [[expect_key()]] - code - apps/fg/features.cpp
-- [[face_text()_1]] - code - apps/fg/features.cpp
-- [[feature_text()]] - code - apps/fg/features.cpp
-- [[features()]] - code - apps/fg/features.cpp
-- [[features.cpp]] - code - apps/fg/features.cpp
-- [[finding()]] - code - apps/fg/features.cpp
-- [[joined()]] - code - apps/fg/features.cpp
-- [[label()_1]] - code - apps/fg/features.cpp
-- [[node_text()_1]] - code - apps/fg/features.cpp
-- [[references]] - code - apps/fg/features.cpp
-- [[size_t_11]] - code
-- [[spaced()]] - code - apps/fg/features.cpp
-- [[states]] - code - apps/fg/features.cpp
-- [[string_42]] - code
-- [[string_view_29]] - code
-- [[text_of()_2]] - code - apps/fg/features.cpp
+- [[Group]] - code - src/step/reader_impl.h
+- [[Mapped]] - code - src/step/reader_impl.h
+- [[RepInfo]] - code - src/step/reader_impl.h
+- [[Usage]] - code - src/step/reader_impl.h
+- [[built_]] - code - src/step/reader_impl.h
+- [[child_2]] - code - src/step/reader_impl.h
+- [[child_group]] - code - src/step/reader_impl.h
+- [[component_3]] - code - src/step/reader_impl.h
+- [[done]] - code - src/step/reader_impl.h
+- [[group_2]] - code - src/step/reader_impl.h
+- [[inst]] - code - src/step/reader_impl.h
+- [[int32_t_1]] - code
+- [[item]] - code - src/step/reader_impl.h
+- [[map_4]] - code - src/step/reader_impl.h
+- [[mapped_1]] - code - src/step/reader_impl.h
+- [[mapped_rep]] - code - src/step/reader_impl.h
+- [[origin_1]] - code - src/step/reader_impl.h
+- [[parent_1]] - code - src/step/reader_impl.h
+- [[parent_group]] - code - src/step/reader_impl.h
+- [[part_8]] - code - src/step/reader_impl.h
+- [[placed_3]] - code - src/step/reader_impl.h
+- [[products]] - code - src/step/reader_impl.h
+- [[rep]] - code - src/step/reader_impl.h
+- [[reps]] - code - src/step/reader_impl.h
+- [[solids_5]] - code - src/step/reader_impl.h
+- [[uint32_t_26]] - code
+- [[usage_1]] - code - src/step/reader_impl.h
+- [[usage_only]] - code - src/step/reader_impl.h
+- [[valid]] - code - src/step/reader_impl.h
 - [[vector_45]] - code
-- [[write_json()_1]] - code - apps/fg/features.cpp
-- [[write_text()_1]] - code - apps/fg/features.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,30 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 166]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[features.cpp]] - degree 28, connects to 5 communities
-- [[features()]] - degree 10, connects to 4 communities
-- [[dot-params()]] - degree 7, connects to 4 communities
-- [[write_text()_1]] - degree 15, connects to 2 communities
-- [[Report]] - degree 14, connects to 2 communities
+- [[Mapped]] - degree 12, connects to 3 communities
+- [[RepInfo]] - degree 11, connects to 3 communities
+- [[Group]] - degree 10, connects to 2 communities
+- [[uint32_t_26]] - degree 7, connects to 2 communities
+- [[built_]] - degree 3, connects to 2 communities

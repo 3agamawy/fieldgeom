@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 189"
+community: "Community 187"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/Community_187
 ---
 
 # BuildInfo
@@ -30,7 +30,7 @@ struct BuildInfo {
 - [[compiler]] - `defines` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
 - [[library_version]] - `defines` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
+- [[to_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_189
+#graphify/code #graphify/EXTRACTED #community/Community_187

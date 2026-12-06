@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 30"
-location: "L138"
+community: "Community 21"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_21
 ---
 
 # closed
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:138)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:157](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:157)
 
 ```cpp
   bool closed = false;   // set by the topology check
@@ -24,4 +24,4 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:138](vscode://file/C:/User
 ## Connections
 - [[Shell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_21

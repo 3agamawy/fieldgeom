@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "View Page Builder"
-location: "L588"
+community: "Exchange-File Records"
+location: "L591"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Exchange-File_Records
 ---
 
 # read()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:588](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:588)
+in [[reader.cpp]] · [src/step/reader.cpp:591](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:591)
 
 ```cpp
 io::ImportResult read(std::string_view bytes, std::string_view name, JobContext& job) {
@@ -40,6 +40,6 @@ io::ImportResult read(std::string_view bytes, std::string_view name, JobContext&
 - [[JobContext]] - `references` [EXTRACTED]
 - [[parse_exchange_file()]] - `calls` [INFERRED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Expected Geometry Data"
+community: "Community 75"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_75
 ---
 
 # scene_of()
@@ -25,9 +25,9 @@ ScenePtr scene_of(const std::string& file) {
 
 ## Connections
 - [[ScenePtr]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[string_53]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_75

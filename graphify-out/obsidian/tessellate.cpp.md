@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 84"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_72
 ---
 
 # tessellate.cpp
@@ -14,15 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/tessellate.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp) · 367 lines
+File [src/brep/tessellate.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp) · 440 lines
 
 Recent commits:
 
+- 2026-12-06 · `8802062b` · brep: find a vertex on a closed B-spline curve from every low point, not the first
+- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
 
-> [!abstract]- Full source (367 lines)
+> [!abstract]- Full source (440 lines)
 > ```cpp
 > #include "fieldgeom/brep/tessellate.h"
 >
@@ -64,22 +66,21 @@ Recent commits:
 >   e.max = {std::max(e.max.x, p.x), std::max(e.max.y, p.y), std::max(e.max.z, p.z)};
 > }
 >
-> // Cuts the stretch of the curve between two neighbouring knots, from s0 up to s1, into equal
-> // pieces and appends the parameters where they end. The pieces are made finer until the curve
-> // lies within three quarters of `tol` of each chord at a quarter, a half and three quarters of
-> // the piece. False when the curve has no finite points there.
-> bool cut(const BSplineCurve& c, double s0, double s1, double tol, std::vector<double>& ts) {
+> // Cuts a smooth stretch of a curve, from s0 up to s1, into equal pieces and appends the
+> // parameters where they end. `at` gives the curve's point at a parameter. The pieces are made
+> // finer until the curve lies within three quarters of `tol` of each chord at a quarter, a half
+> // and three quarters of the piece. False when the curve has no finite points there.
+> template <typename At>
+> bool cut(const At& at, bool straight, double s0, double s1, double tol, std::vector<double>& ts) {
 >   std::uint32_t pieces = 1;
->   // A curve of degree 1 is straight between its knots, with weights or without.
->   if (c.degree > 1) {
+>   if (!straight) {
 >     const double goal = 0.75 * tol;
 >     // A first guess from how much the curve bends: the chord of a piece of width w misses the
 >     // curve by about w * w / 8 times its second derivative.
 >     double bend = 0.0;
 >     const double h = (s1 - s0) / 4;
 >     for (int i = 1; i <= 3; ++i) {
->       const Vec3 d = point_at(c, s0 + (i - 1) * h) - 2.0 * point_at(c, s0 + i * h) +
->                      point_at(c, s0 + (i + 1) * h);
+>       const Vec3 d = at(s0 + (i - 1) * h) - 2.0 * at(s0 + i * h) + at(s0 + (i + 1) * h);
 >       bend = std::max(bend, norm(d));
 >     }
 >     if (!std::isfinite(bend)) return false;
@@ -87,12 +88,12 @@ Recent commits:
 >         std::clamp(std::ceil(std::sqrt(2.0 * bend / goal)), 1.0, double{kMaxPieces}));
 >     for (;;) {
 >       bool fine = true;
->       Vec3 a = point_at(c, s0);
+>       Vec3 a = at(s0);
 >       for (std::uint32_t i = 0; i < pieces && fine; ++i) {
 >         const double w = (s1 - s0) / pieces;
->         const Vec3 b = point_at(c, s0 + w * (i + 1));
+>         const Vec3 b = at(s0 + w * (i + 1));
 >         for (const double part : {0.25, 0.5, 0.75}) {
->           const double miss = distance_to_chord(point_at(c, s0 + w * (i + part)), a, b);
+>           const double miss = distance_to_chord(at(s0 + w * (i + part)), a, b);
 >           if (!std::isfinite(miss)) return false;
 >           fine = fine && miss <= goal;
 >         }
@@ -112,10 +113,13 @@ Recent commits:
 >   const double hi = std::min(std::max(a, b), high(c));
 >   if (!(hi > lo)) return true;
 >   std::vector<double> ts;
+>   const auto at = [&c](double t) { return point_at(c, t); };
+>   // A curve of degree 1 is straight between its knots, with weights or without.
+>   const bool straight = c.degree == 1;
 >   for (std::size_t k = c.degree; k < c.points.size(); ++k) {
 >     const double s0 = std::max(c.knots[k], lo);
 >     const double s1 = std::min(c.knots[k + 1], hi);
->     if (s1 > s0 && !cut(c, s0, s1, tol, ts)) return false;
+>     if (s1 > s0 && !cut(at, straight, s0, s1, tol, ts)) return false;
 >   }
 >   if (b >= a) {
 >     for (double t : ts) out.push_back(point_at(c, t));
@@ -145,7 +149,57 @@ Recent commits:
 >   return good;
 > }
 >
+> // A hyperbola or a parabola edge: one smooth stretch.
+> bool conic_polyline(const Curve& c, const Edge& e, double tol, std::vector<Vec3>& out) {
+>   const auto at = [&c](double t) { return point_at(c, t); };
+>   const double lo = std::min(e.t0, e.t1);
+>   const double hi = std::max(e.t0, e.t1);
+>   const std::size_t first = out.size();
+>   std::vector<double> ts;
+>   bool good = !(hi > lo) || cut(at, false, lo, hi, tol, ts);
+>   out.push_back(at(e.t0));
+>   if (e.t1 >= e.t0) {
+>     for (double t : ts) out.push_back(at(t));
+>   } else {
+>     for (std::size_t i = ts.size(); i-- > 1;) out.push_back(at(ts[i - 1]));
+>     out.push_back(at(lo));
+>   }
+>   if (out.size() == first + 1) out.push_back(out.back());  // an edge of no length
+>   for (std::size_t i = first; good && i < out.size(); ++i) good = is_finite(out[i]);
+>   if (!good) out.resize(first);
+>   return good;
+> }
+>
 > }  // namespace
+>
+> bool point_on(const Model& m, const Edge& e, double t, Vec3& out) noexcept {
+>   if (e.curve >= m.curves.size()) return false;
+>   const Curve& c = m.curves[e.curve];
+>   if (is_conic(c.kind)) {
+>     out = point_at(c, t);
+>     return true;
+>   }
+>   if (c.kind != CurveKind::BSpline || c.spline >= m.splines.size()) return false;
+>   const BSplineCurve& s = m.splines[c.spline];
+>   if (!usable(s)) return false;
+>   if (t > high(s)) {
+>     t -= high(s) - low(s);
+>   } else if (t < low(s)) {
+>     t += high(s) - low(s);
+>   }
+>   out = point_at(s, t);
+>   return true;
+> }
+>
+> int steps_along(const Model& m, const Edge& e) noexcept {
+>   if (e.curve >= m.curves.size()) return 0;
+>   const Curve& c = m.curves[e.curve];
+>   if (is_conic(c.kind)) return 16;
+>   if (c.kind != CurveKind::BSpline || c.spline >= m.splines.size()) return 0;
+>   const BSplineCurve& s = m.splines[c.spline];
+>   if (!usable(s)) return 0;
+>   return static_cast<int>(std::min<std::size_t>(16 * (s.points.size() - s.degree), 4096));
+> }
 >
 > Vec3 point_at(const BSplineCurve& c, double t) noexcept {
 >   if (!usable(c)) return {};
@@ -187,34 +241,52 @@ Recent commits:
 >     const Vec3 q = point_at(c, t) - p;
 >     return dot(q, q);
 >   };
->   // The nearest of evenly spread samples, eight or more to each stretch between knots.
+>   // Evenly spread samples, eight or more to each stretch between knots.
 >   const std::size_t spans = c.points.size() - c.degree;
 >   const std::size_t n = std::min<std::size_t>(65536, 8 * spans + 16);
 >   const double step = (hi - lo) / static_cast<double>(n);
->   std::size_t best = 0;
->   double best_d = INFINITY;
+>   std::vector<double> sampled(n + 1);
 >   for (std::size_t i = 0; i <= n; ++i) {
->     const double d = far(lo + step * static_cast<double>(i));
->     if (d < best_d) {
->       best_d = d;
->       best = i;
+>     sampled[i] = far(lo + step * static_cast<double>(i));
+>   }
+>   // Every sample that is no farther than its neighbours is narrowed between them, and the
+>   // nearest of the results is taken, the first one when two are as near. One sample is not
+>   // enough: where a closed curve starts and ends, the first and the last sample are the same
+>   // point, and a point just before that place is near both and nearest only before the end.
+>   std::vector<std::size_t> low_points;
+>   for (std::size_t i = 0; i <= n; ++i) {
+>     if (!(i > 0 && sampled[i - 1] < sampled[i]) && !(i < n && sampled[i + 1] < sampled[i])) {
+>       low_points.push_back(i);
 >     }
 >   }
->   // Narrowed between its two neighbours.
->   double a = std::max(lo, lo + step * (static_cast<double>(best) - 1.0));
->   double b = std::min(hi, lo + step * (static_cast<double>(best) + 1.0));
->   for (int i = 0; i < 64; ++i) {
->     const double m1 = a + (b - a) / 3;
->     const double m2 = b - (b - a) / 3;
->     if (far(m1) <= far(m2)) {
->       b = m2;
->     } else {
->       a = m1;
+>   // Seen from the centre of an arc every sample is as near as the next: the eight nearest do.
+>   if (low_points.size() > 8) {
+>     std::stable_sort(low_points.begin(), low_points.end(),
+>                      [&](std::size_t i, std::size_t j) { return sampled[i] < sampled[j]; });
+>     low_points.resize(8);
+>     std::sort(low_points.begin(), low_points.end());
+>   }
+>   double t = lo;
+>   double d = INFINITY;
+>   for (const std::size_t i : low_points) {
+>     double a = std::max(lo, lo + step * (static_cast<double>(i) - 1.0));
+>     double b = std::min(hi, lo + step * (static_cast<double>(i) + 1.0));
+>     for (int k = 0; k < 64; ++k) {
+>       const double m1 = a + (b - a) / 3;
+>       const double m2 = b - (b - a) / 3;
+>       if (far(m1) <= far(m2)) {
+>         b = m2;
+>       } else {
+>         a = m1;
+>       }
+>     }
+>     const double here = far(0.5 * (a + b));
+>     if (here < d) {
+>       d = here;
+>       t = 0.5 * (a + b);
 >     }
 >   }
 >   // An end of the curve wins when it is as near: a vertex at an end gets the end exactly.
->   double t = 0.5 * (a + b);
->   double d = far(t);
 >   if (far(lo) <= d) {
 >     t = lo;
 >     d = far(lo);
@@ -259,6 +331,9 @@ Recent commits:
 >     case CurveKind::BSpline:
 >       if (c.spline >= m.splines.size() || !usable(m.splines[c.spline])) return false;
 >       return spline_polyline(m.splines[c.spline], e, tol, out);
+>     case CurveKind::Hyperbola:
+>     case CurveKind::Parabola:
+>       return conic_polyline(c, e, tol, out);
 >     default:
 >       return false;
 >   }
@@ -395,26 +470,30 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
+- [[E9 the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)]] - `rationale_for` [INFERRED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
+- [[conic_polyline()]] - `contains` [EXTRACTED]
 - [[cut()]] - `contains` [EXTRACTED]
 - [[distance_to_chord()]] - `contains` [EXTRACTED]
 - [[edge_polyline()]] - `contains` [EXTRACTED]
 - [[extent_of()]] - `contains` [EXTRACTED]
-- [[grow()_1]] - `contains` [EXTRACTED]
+- [[grow()]] - `contains` [EXTRACTED]
 - [[high()_1]] - `contains` [EXTRACTED]
 - [[holds_apex()]] - `contains` [EXTRACTED]
 - [[is_closed()]] - `contains` [EXTRACTED]
 - [[low()_1]] - `contains` [EXTRACTED]
 - [[merge()]] - `contains` [EXTRACTED]
 - [[parameter_of()]] - `contains` [EXTRACTED]
-- [[point_at()_1]] - `contains` [EXTRACTED]
+- [[point_at()_2]] - `contains` [EXTRACTED]
+- [[point_on()]] - `contains` [EXTRACTED]
 - [[reach_of()]] - `contains` [EXTRACTED]
 - [[spline_polyline()]] - `contains` [EXTRACTED]
+- [[steps_along()]] - `contains` [EXTRACTED]
 - [[stretch()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[usable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_72

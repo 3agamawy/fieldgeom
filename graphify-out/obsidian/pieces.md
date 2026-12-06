@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 58"
-location: "L30"
+community: "Community 145"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_145
 ---
 
 # pieces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:30)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:108)
 
 ```cpp
-  std::uint32_t pieces = 0;             // groups of faces joined through shared edges
+  PieceCurve pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShellCheck]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_145

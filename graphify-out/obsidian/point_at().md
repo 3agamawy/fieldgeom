@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Brief, Phases and Plan"
 location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Brief_Phases_and_Plan
 ---
 
 # point_at()
@@ -29,7 +29,6 @@ IVec3 point_at(const Stretch& st, const Interval& t) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[box_of()_1]] - `calls` [EXTRACTED]
-- [[cross_edge()]] - `calls` [INFERRED]
 - [[end_of()]] - `calls` [EXTRACTED]
 - [[from_frame()]] - `calls` [EXTRACTED]
 - [[intersect()]] - `calls` [EXTRACTED]
@@ -39,4 +38,4 @@ IVec3 point_at(const Stretch& st, const Interval& t) {
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

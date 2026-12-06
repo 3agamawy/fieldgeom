@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Report]] - `references` [EXTRACTED]
-- [[features()]] - `references` [EXTRACTED]
+- [[Group]] - `references` [EXTRACTED]
+- [[Reader]] - `references` [EXTRACTED]
+- [[RepInfo]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

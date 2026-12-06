@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 13"
-location: "L112"
+community: "Community 10"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_10
 ---
 
 # .ent()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::ent` · in [[reader_impl.h]] · [src/step/reader_impl.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:112)
+`fg::step::Reader::ent` · in [[reader_impl.h]] · [src/step/reader_impl.h:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:113)
 
 ```cpp
   Ent ent(const Record& r) const { return name_ent_[r.type]; }
@@ -29,4 +29,4 @@ tags:
 - [[Readeris()]] - `calls` [EXTRACTED]
 - [[Record]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_10

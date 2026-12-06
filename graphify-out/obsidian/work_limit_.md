@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 11"
-location: "L255"
+community: "Community 8"
+location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # work_limit_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:255](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:255)
+in [[reader_impl.h]] · [src/step/reader_impl.h:256](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:256)
 
 ```cpp
   std::uint64_t work_limit_ = 0;
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:255](vscode://file/C:/Users/3aga
 ## Connections
 - [[Reader]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

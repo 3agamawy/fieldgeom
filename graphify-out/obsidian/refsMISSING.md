@@ -1,11 +1,11 @@
 ---
 source_file: "docs/refs/MISSING.md"
 type: "paper"
-community: "Community 18"
+community: "Community 16"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_16
 ---
 
 # refs/MISSING.md
@@ -75,4 +75,4 @@ has an entry in `READING_LIST.md`. The other is still open and is not in `READIN
 - [[referencesREADME]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_18
+#graphify/paper #graphify/EXTRACTED #community/Community_16

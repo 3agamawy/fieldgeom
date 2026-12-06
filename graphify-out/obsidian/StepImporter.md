@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
-location: "L605"
+community: "Community 68"
+location: "L608"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_68
 ---
 
 # StepImporter
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:605](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:605)
+in [[reader.cpp]] · [src/step/reader.cpp:608](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:608)
 
 ```cpp
 class StepImporter final : public io::Importer {
@@ -63,4 +63,4 @@ class StepImporter final : public io::Importer {
 - [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - `implements` [INFERRED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_68

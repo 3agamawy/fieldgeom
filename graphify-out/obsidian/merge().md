@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Expected Shell Data"
-location: "L358"
+community: "Community 55"
+location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_55
 ---
 
 # merge()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:358](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:358)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:431](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:431)
 
 ```cpp
 void merge(Extent& into, const Extent& other) {
@@ -30,7 +30,7 @@ void merge(Extent& into, const Extent& other) {
 
 ## Connections
 - [[Extent]] - `references` [EXTRACTED]
-- [[grow()_1]] - `calls` [EXTRACTED]
+- [[grow()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_55

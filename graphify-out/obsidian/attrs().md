@@ -2,7 +2,7 @@
 source_file: "src/step/reader.cpp"
 type: "code"
 community: "Exchange-File Records"
-location: "L104"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:104)
+in [[reader.cpp]] · [src/step/reader.cpp:107](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:107)
 
 ```cpp
 const Attrs& attrs() {

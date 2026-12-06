@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 50"
 location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_50
 ---
 
 # num()
@@ -30,9 +30,9 @@ std::string num(double v) {
 
 ## Connections
 - [[box_text()]] - `calls` [EXTRACTED]
-- [[point()]] - `calls` [EXTRACTED]
+- [[point()_1]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_50

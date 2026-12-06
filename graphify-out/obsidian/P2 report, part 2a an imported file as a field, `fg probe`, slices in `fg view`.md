@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 101"
+community: "Real Files Tests"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Real_Files_Tests
 ---
 
 # P2 report, part 2a: an imported file as a field, `fg probe`, slices in `fg view`
@@ -23,8 +23,9 @@ tags:
 > under `samples/` (33 NIST, 58 SolidCraft, 4 STEPcode, 1 of our own). Your own files were run as
 > well, and nothing about them is written here (`DECISIONS.md`, U16).
 >
-> Part 2b (the shape file, criteria 23 and 24) and part 2c (the feature layer, criteria 25 to 29)
-> follow at the end of this report.
+> Part 2b (the shape file, criteria 23 and 24), part 2c (the feature layer, criteria 25 to 29) and
+> part 2d (edges on B-spline curves, hyperbolas and parabolas, criteria 30 to 35) follow at the end
+> of this report.
 >
 > **What exists**
 >
@@ -74,9 +75,8 @@ tags:
 >
 > | Folder | Files | Solids (with an answer, all faces exact) | Sign compared | Disagree | Certified | Bound-only | Unknown | Widest certified bound |
 > |---|---|---|---|---|---|---|---|---|
-> | nist | 33 | 32 (32, 11) | 44,956 | 0 | 71.8% | 0.0% | 28.2% | 0.0425 mm |
 >
-> *… 58 more lines in the source.*
+> *… 59 more lines in the source.*
 
 Open in VS Code: [docs/reports/P2.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:1)
 <!-- context:end -->
@@ -90,4 +90,4 @@ Open in VS Code: [docs/reports/P2.md:1](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Where the tests are weaker than the spec asked, and what is not built]] - `contains` [EXTRACTED]
 - [[reportsP2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_101
+#graphify/document #graphify/EXTRACTED #community/Real_Files_Tests

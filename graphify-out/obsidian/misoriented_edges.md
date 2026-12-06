@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 58"
-location: "L34"
+community: "Community 61"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_61
 ---
 
 # misoriented_edges
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:34)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:37)
 
 ```cpp
   std::uint32_t boundary_edges = 0;     // used by one loop only: a hole in the shell
@@ -26,4 +26,4 @@ in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:34](vscode://file/C:/Users
 ## Connections
 - [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_61

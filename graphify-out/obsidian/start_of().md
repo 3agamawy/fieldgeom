@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Brief, Phases and Plan"
 location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Brief_Phases_and_Plan
 ---
 
 # start_of()
@@ -28,10 +28,9 @@ IVec3 start_of(const Stretch& st) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[box_of()_1]] - `calls` [EXTRACTED]
-- [[cross_edge()]] - `calls` [INFERRED]
 - [[ends_of()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[point_at()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 2"
-location: "L42"
+community: "Community 1"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # cone_radius
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:42)
+in [[reader_impl.h]] · [src/step/reader_impl.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:43)
 
 ```cpp
   Attr surface_position, cylinder_radius, cone_radius, cone_semi_angle, sphere_radius;
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:42](vscode://file/C:/Users/3agam
 ## Connections
 - [[Attrs]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_1

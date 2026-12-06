@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 34"
+community: "Community 36"
 location: "L14"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # U3: GoogleTest and nanobind are acceptable
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:14](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[GoogleTest 1.18.0 (BSD-3-Clause, tests only)]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

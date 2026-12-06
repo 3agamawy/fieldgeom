@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 7"
-location: "L652"
+community: "Community 5"
+location: "L681"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_7
+  - community/Community_5
 ---
 
 # The API is batch-first: arrays in, arrays out
@@ -53,7 +53,7 @@ tags:
 > }  // namespace fg::eval
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:652](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:652)
+Open in VS Code: [docs/ARCHITECTURE.md:681](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:681)
 <!-- context:end -->
 
 ## Connections
@@ -61,4 +61,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:652](vscode://file/C:/Users/3agamawy/fiel
 - [[Every scan point is an independent query, the kind of work a GPU is built for]] - `semantically_similar_to` [INFERRED]
 - [[For 1M points the copy over PCIe is a large share of GPU time, so keeping data on the GPU matters as much as the chip]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_7
+#graphify/rationale #graphify/INFERRED #community/Community_5

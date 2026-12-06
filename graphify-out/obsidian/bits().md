@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 58"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_58
 ---
 
 # bits()
@@ -22,9 +22,9 @@ std::uint64_t bits(double v) { return std::bit_cast<std::uint64_t>(v); }
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_15]] - `calls` [EXTRACTED]
-- [[same_bits()]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[same_bits()_1]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[uint64_t_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_58

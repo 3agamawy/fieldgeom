@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 193"
-location: "L71"
+community: "Community 8"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_8
 ---
 
 # stated
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:71)
+in [[reader_impl.h]] · [src/step/reader_impl.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:72)
 
 ```cpp
     double stated = -1.0;  // the stated uncertainty in millimetres. Negative: none
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:71](vscode://file/C:/Users/3agam
 ## Connections
 - [[Context_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 24"
+community: "Community 56"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_56
 ---
 
 # to_local()
@@ -31,4 +31,4 @@ constexpr Vec3 to_local(const Frame3& f, Vec3 world) {
 - [[dot()_2]] - `calls` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_56

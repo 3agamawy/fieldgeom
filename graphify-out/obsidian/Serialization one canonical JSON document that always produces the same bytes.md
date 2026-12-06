@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 143"
-location: "L1308"
+community: "Community 153"
+location: "L1337"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_153
 ---
 
 # Serialization: one canonical JSON document that always produces the same bytes
@@ -23,7 +23,7 @@ tags:
 > same bytes, so files can be compared as text and `diff` can report added, removed and changed nodes
 > by id. Imported data is referenced by hash and stored beside it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1368](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1368)
+Open in VS Code: [docs/ARCHITECTURE.md:1397](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1397)
 <!-- context:end -->
 
 ## Connections
@@ -34,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1368](vscode://file/C:/Users/3agamawy/fie
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[The field graph is the design model parametric, editable, serializable, diffable]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_143
+#graphify/concept #graphify/EXTRACTED #community/Community_153

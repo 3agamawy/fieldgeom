@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L25"
+community: "Community 7"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::point3()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::point3` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:25)
+`fg::step::Reader::point3` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:27)
 
 ```cpp
 bool Reader::point3(Inst p, const Context& c, Vec3& out) {
@@ -55,10 +55,10 @@ bool Reader::point3(Inst p, const Context& c, Vec3& out) {
 - [[dot-number()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Context_6]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Context_5]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

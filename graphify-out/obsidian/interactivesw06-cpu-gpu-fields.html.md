@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w06-cpu-gpu-fields.html"
 type: "document"
-community: "Community 7"
+community: "Community 5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_5
 ---
 
 # interactives/w06-cpu-gpu-fields.html
@@ -136,4 +136,4 @@ Groups it belongs to:
 - [[imgcpu-gpu.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_7
+#graphify/document #graphify/EXTRACTED #community/Community_5

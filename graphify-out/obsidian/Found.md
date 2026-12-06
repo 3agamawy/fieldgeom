@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 45"
-location: "L474"
+community: "Community 97"
+location: "L484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_97
 ---
 
 # Found
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:474](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:474)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:484](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:484)
 
 ```cpp
 struct Found {
@@ -28,11 +28,11 @@ struct Found {
 ## Connections
 - [[Curve]] - `references` [EXTRACTED]
 - [[Edge]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
-- [[curve_3]] - `defines` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
+- [[curve_5]] - `defines` [EXTRACTED]
 - [[edge_4]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
-- [[model_6]] - `defines` [EXTRACTED]
+- [[model_17]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_97

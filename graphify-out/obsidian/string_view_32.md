@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Diagnostics Counts"
+community: "Community 82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_82
 ---
 
 # string_view
@@ -40,4 +40,4 @@ tags:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/concept #graphify/EXTRACTED #community/Community_82

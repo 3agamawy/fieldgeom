@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # Community 109
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_2]] - code - bench/harness.h
-- [[dot-metric()]] - code - bench/harness.h
-- [[dot-no_accuracy()]] - code - bench/harness.h
-- [[Context_3]] - code
-- [[append_key()]] - code - bench/harness.cpp
-- [[append_number()]] - code - bench/harness.cpp
-- [[append_string()]] - code - bench/harness.cpp
-- [[function]] - code
-- [[int64_t_1]] - code
-- [[main()]] - code - bench/main.cpp
-- [[probe_model()]] - code - bench/main.cpp
-- [[string_7]] - code
-- [[string_view_5]] - code
-- [[to_json()_1]] - code - bench/harness.cpp
-- [[vector_7]] - code
+- [[FaceCloud]] - code - tests/brep_support.h
+- [[FacePoint]] - code - tests/brep_support.h
+- [[NearestFace]] - code - tests/brep_support.h
+- [[cover]] - code - tests/brep_support.h
+- [[distance]] - code - tests/brep_support.h
+- [[face_2]] - code - tests/brep_support.h
+- [[face_3]] - code - tests/brep_support.h
+- [[mt19937_64_3]] - code
+- [[nearest_face()]] - code - tests/brep_support.h
+- [[normal]] - code - tests/brep_support.h
+- [[on_edge]] - code - tests/brep_support.h
+- [[other]] - code - tests/brep_support.h
+- [[point]] - code - tests/brep_support.h
+- [[points]] - code - tests/brep_support.h
+- [[solid_points()]] - code - tests/brep_support.h
+- [[uint32_t_3]] - code
+- [[vector_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,17 +40,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 76]]
-- 4 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 189]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 132]]
+- 5 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[to_json()_1]] - degree 12, connects to 5 communities
-- [[probe_model()]] - degree 6, connects to 2 communities
-- [[dot-add()_2]] - degree 5, connects to 2 communities
-- [[dot-metric()]] - degree 4, connects to 2 communities
-- [[dot-no_accuracy()]] - degree 4, connects to 2 communities
+- [[solid_points()]] - degree 14, connects to 9 communities
+- [[FaceCloud]] - degree 11, connects to 5 communities
+- [[nearest_face()]] - degree 6, connects to 4 communities
+- [[FacePoint]] - degree 9, connects to 3 communities
+- [[NearestFace]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 72"
+community: "Expected Edge Data"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Expected_Edge_Data
 ---
 
 # face_set.h
@@ -149,6 +149,7 @@ Opening comment:
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[face_set.cpp]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
@@ -164,4 +165,4 @@ Opening comment:
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 84"
-location: "L209"
+community: "Community 72"
+location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_72
 ---
 
 # edge_polyline()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:209](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:209)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:279](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:279)
 
 ```cpp
 bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>& out) {
@@ -44,6 +44,9 @@ bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>&
     case CurveKind::BSpline:
       if (c.spline >= m.splines.size() || !usable(m.splines[c.spline])) return false;
       return spline_polyline(m.splines[c.spline], e, tol, out);
+    case CurveKind::Hyperbola:
+    case CurveKind::Parabola:
+      return conic_polyline(c, e, tol, out);
     default:
       return false;
   }
@@ -53,14 +56,15 @@ bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>&
 
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
+- [[Model_12]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[conic_polyline()]] - `calls` [EXTRACTED]
 - [[holds_apex()]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
 - [[reach_of()]] - `calls` [EXTRACTED]
 - [[spline_polyline()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_72

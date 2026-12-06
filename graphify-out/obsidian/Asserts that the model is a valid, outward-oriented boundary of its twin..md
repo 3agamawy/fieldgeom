@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 21"
-location: "L337"
+community: "Diagnostics Test Helpers"
+location: "L407"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Diagnostics_Test_Helpers
 ---
 
 # Asserts that the model is a valid, outward-oriented boundary of its twin.
@@ -14,16 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:337-361](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:337)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:407-431](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:407)
 
 ```python
     """Asserts that the model is a valid, outward-oriented boundary of its twin."""
     tol = 1e-9
-    for (c, v0, v1, same) in s.edges:
+    for ei, (c, v0, v1, same) in enumerate(s.edges):
         g = s.curves[c]
-        t0, t1 = edge_range(g, s.verts[v0], s.verts[v1], same, v0 == v1)
-        assert norm(sub(curve_point(g, t0), s.verts[v0])) < tol, (s.name, 'edge start')
-        assert norm(sub(curve_point(g, t1), s.verts[v1])) < tol, (s.name, 'edge end')
+        t0, t1 = s.range_of(ei)
+        assert norm(sub(curve_point(g, t0), s.verts[v0])) < tol, (s.name, 'edge start', ei)
+        assert norm(sub(curve_point(g, t1), s.verts[v1])) < tol, (s.name, 'edge end', ei)
+        if g.kind in ('hyperbola', 'parabola', 'b_spline'):
+            assert (t1 > t0) == same, (s.name, 'edge direction', ei)
     face_of = {}
     for fi, (_, _, loops) in enumerate(s.faces):
         for loop in loops:
@@ -40,12 +42,10 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
     for fi, (si, fsame, loops) in enumerate(s.faces):
         surf = s.surfs[si]
         for loop in loops:
-            if loop[0] == 'v':
-                q, n = surf_project(surf, s.verts[loop[1]])
 ```
 <!-- context:end -->
 
 ## Connections
 - [[check_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_21
+#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

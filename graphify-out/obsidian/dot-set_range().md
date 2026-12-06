@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 28"
-location: "L170"
+community: "Community 8"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_8
 ---
 
 # .set_range()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::set_range` · in [[reader_impl.h]] · [src/step/reader_impl.h:170](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:170)
+`fg::step::Reader::set_range` · in [[reader_impl.h]] · [src/step/reader_impl.h:171](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:171)
 
 ```cpp
   // --- topology (reader_topology.cpp) ----------------------------------------------------------
@@ -28,4 +28,4 @@ tags:
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readeredge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_8

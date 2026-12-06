@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
-- [[face_7]] - code - include/fieldgeom/eval/evaluator.h
-- [[instance_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[node_5]] - code - include/fieldgeom/eval/evaluator.h
-- [[uint32_t_16]] - code
-- [[uint64_t_13]] - code
+- [[AcceptsAStatedReasonForHavingNoAccuracy]] - code
+- [[BenchHarness]] - code
+- [[DocumentIsDeterministicAndEscapesText]] - code
+- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - code
+- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - code
+- [[TEST()_11]] - code - tests/bench_harness_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[PatchId]] - degree 10, connects to 5 communities
-- [[uint32_t_16]] - degree 2, connects to 1 community
+- [[TEST()_11]] - degree 6, connects to 1 community

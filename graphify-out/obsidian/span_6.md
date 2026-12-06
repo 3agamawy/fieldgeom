@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_33
 ---
 
 # span
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[horner()]] - `references` [EXTRACTED]
-- [[horner_slope()]] - `references` [EXTRACTED]
-- [[roots()]] - `references` [EXTRACTED]
-- [[sizes_of()]] - `references` [EXTRACTED]
+- [[Graphadd()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_33

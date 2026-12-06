@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 111"
+community: "Community 6"
 location: "L81"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_111
+  - graphify/INFERRED
+  - community/Community_6
 ---
 
 # .undo()
@@ -23,5 +23,7 @@ tags:
 
 ## Connections
 - [[History]] - `method` [EXTRACTED]
+- [[add_spline()]] - `calls` [INFERRED]
+- [[pieces_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/INFERRED #community/Community_6

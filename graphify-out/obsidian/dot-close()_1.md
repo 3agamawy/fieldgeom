@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 74"
-location: "L1020"
+community: "Community 32"
+location: "L1307"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_74
+  - community/Community_32
 ---
 
 # .close()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1020](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1020)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1307](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1307)
 
 ```python
     def close(self):
@@ -38,4 +38,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1020](vscode://file/C
 - [[single()]] - `calls` [INFERRED]
 - [[single_unbalanced()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_74
+#graphify/code #graphify/INFERRED #community/Community_32

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 62"
-location: "L433"
+community: "Expected Part Data"
+location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Expected_Part_Data
 ---
 
 # Box
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:433](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:433)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:443](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:443)
 
 ```cpp
 // The generated box whose first edge, from (0, 0, 0) to (40, 0, 0), lies on a B-spline curve of
@@ -65,12 +65,12 @@ struct Box {
 ## Connections
 - [[dot-Box()]] - `method` [EXTRACTED]
 - [[dot-with()]] - `method` [EXTRACTED]
-- [[a_2]] - `defines` [EXTRACTED]
-- [[b_1]] - `defines` [EXTRACTED]
-- [[curve_4]] - `defines` [EXTRACTED]
+- [[a_3]] - `defines` [EXTRACTED]
+- [[b_2]] - `defines` [EXTRACTED]
+- [[curve_2]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[string_46]] - `references` [EXTRACTED]
 - [[text_2]] - `defines` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

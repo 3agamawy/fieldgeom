@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 106
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Totals]] - code - src/io/report.cpp
-- [[closed_solids]] - code - src/io/report.cpp
-- [[edges]] - code - src/io/report.cpp
-- [[edges_by_kind]] - code - src/io/report.cpp
-- [[edges_not_measured]] - code - src/io/report.cpp
-- [[faces]] - code - src/io/report.cpp
-- [[faces_beyond_edges]] - code - src/io/report.cpp
-- [[faces_by_kind]] - code - src/io/report.cpp
-- [[faces_not_exact]] - code - src/io/report.cpp
-- [[measured_tolerance]] - code - src/io/report.cpp
-- [[open_shells]] - code - src/io/report.cpp
-- [[shells]] - code - src/io/report.cpp
-- [[solids]] - code - src/io/report.cpp
-- [[uint64_t_4]] - code
-- [[unmeasured]] - code - src/io/report.cpp
-- [[vertices]] - code - src/io/report.cpp
+- [[Box_1]] - code - tests/report_test.cpp
+- [[Occurrence]] - code - include/fieldgeom/io/importer.h
+- [[Placed]] - code - include/fieldgeom/io/importer.h
+- [[Transform_1]] - code - include/fieldgeom/core/vec.h
+- [[component_1]] - code - include/fieldgeom/io/importer.h
+- [[component_2]] - code - include/fieldgeom/io/importer.h
+- [[max]] - code - tests/report_test.cpp
+- [[min]] - code - tests/report_test.cpp
+- [[name_4]] - code - include/fieldgeom/io/importer.h
+- [[path_2]] - code - include/fieldgeom/io/importer.h
+- [[placed_2]] - code - tests/report_test.cpp
+- [[source]] - code - include/fieldgeom/io/importer.h
+- [[to_parent]] - code - include/fieldgeom/io/importer.h
+- [[to_root]] - code - include/fieldgeom/io/importer.h
+- [[uint32_t_2]] - code
+- [[uint64_t_3]] - code
+- [[walk()]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,8 +40,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
 
 ## Top bridge nodes
-- [[Totals]] - degree 18, connects to 1 community
-- [[uint64_t_4]] - degree 2, connects to 1 community
+- [[Occurrence]] - degree 14, connects to 7 communities
+- [[walk()]] - degree 8, connects to 3 communities
+- [[Placed]] - degree 8, connects to 2 communities
+- [[Box_1]] - degree 7, connects to 2 communities
+- [[Transform_1]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 180"
+community: "Diagnostics Counts"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/Diagnostics_Counts
 ---
 
 # Tally
@@ -31,9 +31,9 @@ struct Tally {
 - [[certified_1]] - `defines` [EXTRACTED]
 - [[compare()]] - `references` [EXTRACTED]
 - [[failures]] - `defines` [EXTRACTED]
-- [[points_1]] - `defines` [EXTRACTED]
+- [[points_4]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 - [[twin_certified]] - `defines` [EXTRACTED]
 - [[widest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 8"
-location: "L85"
+community: "Explainer Pages"
+location: "L86"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_8
+  - community/Explainer_Pages
 ---
 
 # S7: the STEP reader produces neutral B-rep data (fg::brep) and knows nothing about fields
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | S6 | **Every change to a project is a command that produces a new immutable revision. Undo and redo move between revisions** | No inverse operations to write and get wrong. The history is also a script and a recovery journal | Expensive once commands exist |
 
-Open in VS Code: [docs/DECISIONS.md:88](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:88)
+Open in VS Code: [docs/DECISIONS.md:89](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:89)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:88](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Reader]] - `rationale_for` [INFERRED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_8
+#graphify/rationale #graphify/INFERRED #community/Explainer_Pages

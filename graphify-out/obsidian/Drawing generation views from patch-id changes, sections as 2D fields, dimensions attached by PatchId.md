@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Representation Mapping"
-location: "L1385"
+community: "Explainer Pages"
+location: "L1414"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Explainer_Pages
 ---
 
 # Drawing generation: views from patch-id changes, sections as 2D fields, dimensions attached by PatchId
@@ -21,7 +21,7 @@ tags:
 > face numbers. Manufacturing provenance is the sweep node plus the move index. Both are the same
 > mechanism.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1385](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1385)
+Open in VS Code: [docs/ARCHITECTURE.md:1414](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1414)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1385](vscode://file/C:/Users/3agamawy/fie
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[Q4 drawings and 2D import]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

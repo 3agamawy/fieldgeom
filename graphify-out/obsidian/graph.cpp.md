@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Byte Sources"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Community_33
 ---
 
 # graph.cpp
@@ -501,4 +501,4 @@ Opening comment:
 - [[map_5]] - `imports` [EXTRACTED]
 - [[no_promise()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Community_33

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 13"
+community: "Community 10"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_10
 ---
 
 # .offset()
@@ -40,4 +40,4 @@ int Schema::offset(Ent type, Ent owner) const {
 - [[Schema]] - `method` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_10

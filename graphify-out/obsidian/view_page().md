@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.cpp"
 type: "code"
-community: "Community 71"
+community: "Community 76"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_76
 ---
 
 # view_page()
@@ -54,4 +54,4 @@ std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, 
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_76

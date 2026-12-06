@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L237"
+community: "Community 23"
+location: "L291"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # ._s()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:237](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:237)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:291](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:291)
 
 ```python
     def _s(self, g):
@@ -31,4 +31,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:237](vscode://file/C:
 - [[dot-torus()]] - `calls` [EXTRACTED]
 - [[Solid_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_23

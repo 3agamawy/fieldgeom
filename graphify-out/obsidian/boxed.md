@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 26"
-location: "L74"
+community: "JSON Writer"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/JSON_Writer
 ---
 
 # boxed
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:74)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:79)
 
 ```cpp
   bool exact = false;  // evaluated. Otherwise only the box counts
@@ -25,4 +25,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:74](vscode://file/C:/Users/3
 ## Connections
 - [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

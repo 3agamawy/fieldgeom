@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
-location: "L189"
+community: "Diagnostics Test Helpers"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Diagnostics_Test_Helpers
 ---
 
 # tw()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:189](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:189)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:241](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:241)
 
 ```python
 # ------------------------------------------------- the same solid as a Boolean expression ("twin")
@@ -57,4 +57,4 @@ def tw(t, p):
 - [[sub()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

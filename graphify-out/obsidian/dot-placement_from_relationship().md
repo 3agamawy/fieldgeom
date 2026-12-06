@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 11"
-location: "L191"
+community: "Community 8"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # .placement_from_relationship()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::placement_from_relationship` · in [[reader_impl.h]] · [src/step/reader_impl.h:191](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:191)
+`fg::step::Reader::placement_from_relationship` · in [[reader_impl.h]] · [src/step/reader_impl.h:192](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:192)
 
 ```cpp
   bool placement_from_relationship(Inst rr, std::uint32_t child_group, std::uint32_t parent_group,
@@ -26,4 +26,4 @@ tags:
 - [[dot-read_structure()]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

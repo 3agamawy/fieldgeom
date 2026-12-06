@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 93"
-location: "L27"
+community: "Census State"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Census_State
 ---
 
 # random_direction()
@@ -14,13 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:27)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:85)
 
 ```cpp
-// A direction, evenly spread over the sphere.
 Vec3 random_direction(std::mt19937_64& rng) {
   for (;;) {
-    const Vec3 v{between(rng, -1.0, 1.0), between(rng, -1.0, 1.0), between(rng, -1.0, 1.0)};
+    const Vec3 v = random_point(rng, 1.0);
     const double len = norm(v);
     if (len > 0.1 && len <= 1.0) {
       return v / len;
@@ -31,12 +30,12 @@ Vec3 random_direction(std::mt19937_64& rng) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_5]] - `references` [EXTRACTED]
-- [[norm()]] - `calls` [INFERRED]
+- [[bezier_test.cpp]] - `contains` [EXTRACTED]
+- [[mt19937_64_2]] - `references` [EXTRACTED]
+- [[query_point()]] - `calls` [EXTRACTED]
 - [[random_frame()]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Census_State

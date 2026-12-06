@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 88"
-location: "L151"
+community: "Community 57"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_57
 ---
 
 # feature
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:151](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:151)
+in [[history.h]] · [include/fieldgeom/graph/history.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:51)
 
 ```cpp
-  FeatureId feature;
+struct SetFeature {  // "feature.set": replaces the feature that has feature.id
+  Feature feature;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Owner]] - `defines` [EXTRACTED]
+- [[SetFeature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_57

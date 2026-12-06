@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 107
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Form]] - code - tests/spline_test.cpp
-- [[basis()]] - code - tests/spline_test.cpp
-- [[degree]] - code - tests/spline_test.cpp
-- [[distance_to_polyline()]] - code - tests/spline_test.cpp
-- [[knots]] - code - tests/spline_test.cpp
-- [[length_of()]] - code - tests/spline_test.cpp
-- [[name]] - code - tests/spline_test.cpp
-- [[points]] - code - tests/spline_test.cpp
-- [[same_sense]] - code - tests/spline_test.cpp
-- [[size_t_6]] - code
-- [[t0]] - code - tests/spline_test.cpp
-- [[t1]] - code - tests/spline_test.cpp
-- [[uint32_t_7]] - code
-- [[vector_6]] - code
-- [[weights]] - code - tests/spline_test.cpp
-- [[written]] - code - tests/spline_test.cpp
+- [[RefPart]] - code - tests/assembly_test.cpp
+- [[Truth]] - code - tests/assembly_test.cpp
+- [[assembly_points()]] - code - tests/assembly_test.cpp
+- [[box_of()]] - code - tests/assembly_test.cpp
+- [[margin]] - code - tests/assembly_test.cpp
+- [[mt19937_64]] - code
+- [[nearest_2]] - code - tests/assembly_test.cpp
+- [[part_2]] - code - tests/assembly_test.cpp
+- [[path_3]] - code - tests/assembly_test.cpp
+- [[program_1]] - code - tests/assembly_test.cpp
+- [[reference()]] - code - tests/assembly_test.cpp
+- [[second]] - code - tests/assembly_test.cpp
+- [[shared_ptr]] - code
+- [[size_t_2]] - code
+- [[truth()]] - code - tests/assembly_test.cpp
+- [[value_1]] - code - tests/assembly_test.cpp
+- [[vector_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,13 +40,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 94]]
+- 6 edges to [[_COMMUNITY_Community 86]]
+- 5 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[distance_to_polyline()]] - degree 5, connects to 4 communities
-- [[length_of()]] - degree 5, connects to 4 communities
-- [[Form]] - degree 13, connects to 2 communities
-- [[basis()]] - degree 7, connects to 2 communities
+- [[RefPart]] - degree 13, connects to 4 communities
+- [[assembly_points()]] - degree 8, connects to 4 communities
+- [[reference()]] - degree 6, connects to 4 communities
+- [[truth()]] - degree 6, connects to 3 communities
+- [[box_of()]] - degree 5, connects to 2 communities

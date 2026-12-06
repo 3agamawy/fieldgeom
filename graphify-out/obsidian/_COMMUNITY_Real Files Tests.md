@@ -1,38 +1,40 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Real Files Tests
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[importer.h|include/fieldgeom/io/importer.h]]: 16
-- names from outside the repository: 1
+- [[diagnostic.cpp|src/core/diagnostic.cpp]]: 6
+- names from outside the repository: 5
+- [[diagnostic.h|include/fieldgeom/core/diagnostic.h]]: 5
 <!-- context:end -->
 
 ## Members
-- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
-- [[DiagnosticsDiagnostics()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
-- [[Error]] - code - include/fieldgeom/core/diagnostic.h
-- [[Info]] - code - include/fieldgeom/core/diagnostic.h
-- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
-- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
-- [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
-- [[size_t_5]] - code
-- [[string_6]] - code
-- [[string_view_4]] - code
-- [[to_string()]] - code - src/core/diagnostic.cpp
-- [[uint32_t_6]] - code
-- [[uint64_t_3]] - code
+- [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - document - docs/reports/P2.md
+- [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - concept - docs/TASKS.md
+- [[Part 2b fields without STEP, the shape file]] - document - docs/reports/P2.md
+- [[Pass criteria]] - document - docs/reports/P2.md
+- [[Pass criteria_1]] - document - docs/reports/P2.md
+- [[Real files (criterion 22)]] - document - docs/reports/P2.md
+- [[Reported without a gate]] - document - docs/reports/P2.md
+- [[Reported without a gate_1]] - document - docs/reports/P2.md
+- [[Seeds]] - document - docs/reports/P2.md
+- [[Seeds_1]] - document - docs/reports/P2.md
+- [[Weaker than asked, and not built]] - document - docs/reports/P2.md
+- [[What exists]] - document - docs/reports/P2.md
+- [[What exists_1]] - document - docs/reports/P2.md
+- [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - concept - docs/reports/P2.md
+- [[Where the tests are weaker than the spec asked, and what is not built]] - document - docs/reports/P2.md
+- [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - concept - docs/reports/P2.md
+- [[reportsP2]] - document - docs/reports/P2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,17 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_File Header]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 155]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[Severity]] - degree 10, connects to 4 communities
-- [[Diagnosticsadd()]] - degree 9, connects to 3 communities
-- [[diagnostic.cpp]] - degree 9, connects to 3 communities
-- [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
-- [[Diagnosticscount()]] - degree 4, connects to 1 community
+- [[reportsP2]] - degree 6, connects to 1 community

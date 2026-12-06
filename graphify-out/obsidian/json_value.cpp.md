@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 76"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_40
 ---
 
 # json_value.cpp
@@ -476,4 +476,4 @@ Opening comment:
 - [[parse_json()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 56"
-location: "L49"
+community: "Community 167"
+location: "L51"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_56
+  - community/Community_167
 ---
 
 # fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:49)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:51)
 
 ```cmake
 fg_set_compiler_flags(fg_tests)
@@ -32,4 +32,4 @@ Groups it belongs to:
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_56
+#graphify/concept #graphify/INFERRED #community/Community_167

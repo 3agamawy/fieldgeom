@@ -2,7 +2,7 @@
 source_file: "src/step/reader.cpp"
 type: "code"
 community: "Exchange-File Records"
-location: "L207"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::enum_text` · in [[reader.cpp]] · [src/step/reader.cpp:207](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:207)
+`fg::step::Reader::enum_text` · in [[reader.cpp]] · [src/step/reader.cpp:210](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:210)
 
 ```cpp
 std::string_view Reader::enum_text(const Value* v) const {
@@ -29,6 +29,6 @@ std::string_view Reader::enum_text(const Value* v) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

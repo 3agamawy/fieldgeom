@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Damage Records"
-location: "L108"
+community: "Community 190"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_190
 ---
 
 # diags
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:108)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:27)
 
 ```cpp
-  std::vector<XDiag> diags;
+  fg::Diagnostics diags;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFile]] - `defines` [EXTRACTED]
+- [[Parsed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_190

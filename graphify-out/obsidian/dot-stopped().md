@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L146"
+community: "Community 7"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # .stopped()
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::stopped` · in [[reader_impl.h]] · [src/step/reader_impl.h:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:146)
+`fg::step::Reader::stopped` · in [[reader_impl.h]] · [src/step/reader_impl.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:147)
 
 ```cpp
   bool stopped();
 ```
 
-Defined at [src/step/reader.cpp:353](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:353):
+Defined at [src/step/reader.cpp:356](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:356):
 
 ```cpp
 bool Reader::stopped() {
@@ -51,4 +51,4 @@ bool Reader::stopped() {
 - [[Readersurface_box()]] - `calls` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

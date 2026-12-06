@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 10"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_10
 ---
 
 # .attr_name()
@@ -29,6 +29,6 @@ tags:
 - [[Readerfollow_optional()]] - `calls` [INFERRED]
 - [[Readerunusable()]] - `calls` [INFERRED]
 - [[Schema]] - `method` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
+- [[string_view_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_10

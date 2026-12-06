@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "View Page Builder"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/View_Page_Builder
 ---
 
 # operator+()
@@ -26,4 +26,4 @@ inline IVec3 operator+(const IVec3& a, const IVec3& b) { return {a.x + b.x, a.y 
 - [[Interval]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

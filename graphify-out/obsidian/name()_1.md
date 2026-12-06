@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 22"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_22
 ---
 
 # name()
@@ -40,8 +40,8 @@ std::string_view name(Shape s) {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_9]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[string_view_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_22

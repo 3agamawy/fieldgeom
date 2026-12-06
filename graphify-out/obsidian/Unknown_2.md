@@ -1,27 +1,27 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 157"
-location: "L65"
+community: "Community 142"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_142
 ---
 
-# unknown
+# Unknown
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:65)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:80)
 
 ```cpp
-  std::uint32_t unknown = 0;
+enum class Treatment : std::uint8_t { Read, Ignored, Deferred, Unsupported, Unknown };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally]] - `defines` [EXTRACTED]
+- [[Treatment]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_142

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostic Severity"
+community: "Expected Part Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Expected_Part_Data
 ---
 
 # uint64_t
@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[bits()]] - `references` [EXTRACTED]
-- [[points()]] - `references` [EXTRACTED]
+- [[Box]] - `references` [EXTRACTED]
+- [[Fault]] - `references` [EXTRACTED]
+- [[Ring]] - `references` [EXTRACTED]
+- [[count_at()]] - `references` [EXTRACTED]
+- [[find_curve()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

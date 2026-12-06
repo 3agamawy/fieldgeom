@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 102"
+community: "Community 107"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_107
 ---
 
 # truth()
@@ -46,10 +46,10 @@ Truth truth(const std::vector<RefPart>& parts, Vec3 p) {
 
 ## Connections
 - [[RefPart]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
 - [[Truth]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_107

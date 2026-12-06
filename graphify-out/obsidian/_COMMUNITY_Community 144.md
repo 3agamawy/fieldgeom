@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 144
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
-- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
-- [[bound_only]] - code - include/fieldgeom/brep/face_set.h
-- [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
-- [[closed_1]] - code - include/fieldgeom/brep/face_set.h
-- [[exact_3]] - code - include/fieldgeom/brep/face_set.h
-- [[faces_5]] - code - include/fieldgeom/brep/face_set.h
-- [[id_5]] - code - include/fieldgeom/brep/face_set.h
-- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
-- [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
-- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-TestImporter()]] - code - tests/api_test.cpp
+- [[dot-info()_2]] - code - tests/api_test.cpp
+- [[Seen]] - code - tests/api_test.cpp
+- [[TestImporter]] - code - tests/api_test.cpp
+- [[atomic]] - code
+- [[cancelled]] - code - tests/api_test.cpp
+- [[finished]] - code - tests/api_test.cpp
+- [[ioImporter]] - code
+- [[promise]] - code
+- [[seen_]] - code - tests/api_test.cpp
+- [[shared_ptr_4]] - code
+- [[started]] - code - tests/api_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[FaceSetInfo]] - degree 15, connects to 5 communities
-- [[FaceSetinfo()]] - degree 3, connects to 1 community
+- [[TestImporter]] - degree 9, connects to 2 communities
+- [[Seen]] - degree 8, connects to 1 community
+- [[dot-info()_2]] - degree 2, connects to 1 community

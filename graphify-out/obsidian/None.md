@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 100"
-location: "L119"
+community: "Community 10"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_10
 ---
 
 # None
@@ -14,19 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:119)
+in [[schema.h]] · [src/step/schema.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:29)
 
 ```cpp
-// ------------------------------------------------------------------------------- the catalogue
-// How a named face must show on the finished part for the feature to be what it says it is:
-//   Some  somewhere                 a floor, a flat wall, a chamfer
-//   Ring  all the way round its axis  the wall of a hole, a turned shoulder
-//   None  nowhere                   the two ends of the tool of a through hole: openings
-enum class Expect : std::uint8_t { Some, Ring, None };
+  None = 0xFFFF
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Expect]] - `case_of` [EXTRACTED]
+- [[Ent]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,13 +1,6 @@
 {
   "colorGroups": [
     {
-      "query": "tag:#community/STEP_Attribute_Names",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
       "query": "tag:#community/Explainer_Pages",
       "color": {
         "a": 1,
@@ -36,13 +29,6 @@
       }
     },
     {
-      "query": "tag:#community/Product_Readiness_and_Identity",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
       "query": "tag:#community/B-rep_Topology_Types",
       "color": {
         "a": 1,
@@ -54,13 +40,6 @@
       "color": {
         "a": 1,
         "rgb": 5142951
-      }
-    },
-    {
-      "query": "tag:#community/Assembly_Representation_Mapping",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
       }
     },
     {
@@ -134,13 +113,6 @@
       }
     },
     {
-      "query": "tag:#community/API_Tests",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
       "query": "tag:#community/Expected_Part_Data",
       "color": {
         "a": 1,
@@ -166,13 +138,6 @@
       "color": {
         "a": 1,
         "rgb": 15896107
-      }
-    },
-    {
-      "query": "tag:#community/Expected_Face_Loops",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
       }
     },
     {

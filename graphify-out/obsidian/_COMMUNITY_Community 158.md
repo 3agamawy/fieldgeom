@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 158
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Damage]] - code - tests/part21_test.cpp
-- [[code_2]] - code - tests/part21_test.cpp
-- [[data]] - code - tests/part21_test.cpp
-- [[id_6]] - code - tests/part21_test.cpp
-- [[line_3]] - code - tests/part21_test.cpp
-- [[name_9]] - code - tests/part21_test.cpp
-- [[remain]] - code - tests/part21_test.cpp
-- [[uint32_t_14]] - code
-- [[uint64_t_11]] - code
+- [[SceneOptions]] - code - tests/scene_support.h
+- [[complements]] - code - tests/scene_support.h
+- [[mt19937_64_5]] - code
+- [[offsets]] - code - tests/scene_support.h
+- [[planes]] - code - tests/scene_support.h
+- [[random_frame()_1]] - code - tests/scene_support.h
+- [[random_part()]] - code - tests/scene_support.h
+- [[random_scene()]] - code - tests/scene_support.h
+- [[random_tree()]] - code - tests/scene_support.h
+- [[scales]] - code - tests/scene_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 86]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 
 ## Top bridge nodes
-- [[Damage]] - degree 10, connects to 2 communities
+- [[random_part()]] - degree 10, connects to 4 communities
+- [[random_tree()]] - degree 10, connects to 3 communities
+- [[random_frame()_1]] - degree 6, connects to 3 communities
+- [[random_scene()]] - degree 5, connects to 3 communities
+- [[SceneOptions]] - degree 7, connects to 1 community

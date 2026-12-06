@@ -60,7 +60,7 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
         if (margin > 0.0) {
           const Vec3 at = x.mid();
           for (const TrimUse& use : f.trim) {
-            if (nearest_on(d.edges[use.edge].st, at).distance.lo() <= margin) {
+            if (nearest_on(d, d.edges[use.edge], at).distance.lo() <= margin) {
               ok = false;
               break;
             }
@@ -95,7 +95,7 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[foot_3]] - `calls` [EXTRACTED]
-- [[nearest_on()]] - `calls` [INFERRED]
+- [[in_trim()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[ray_may_meet()]] - `calls` [EXTRACTED]
 

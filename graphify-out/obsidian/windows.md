@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 76"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_40
 ---
 
 # windows
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[harness.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_76
+#graphify/concept #graphify/EXTRACTED #community/Community_40

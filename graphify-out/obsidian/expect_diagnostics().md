@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Damage Records"
-location: "L374"
+community: "Community 102"
+location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_102
 ---
 
 # expect_diagnostics()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:374](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:374)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:387](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:387)
 
 ```cpp
 // What was reported. Each expected entry names a code and how often it must occur: at one
@@ -51,8 +51,8 @@ void expect_diagnostics(const fg::io::ImportResult& r, const XFile& x) {
 - [[dot-items()]] - `calls` [INFERRED]
 - [[Diagnostics]] - `references` [INFERRED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[TEST_P()]] - `calls` [EXTRACTED]
 - [[XFile]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_102

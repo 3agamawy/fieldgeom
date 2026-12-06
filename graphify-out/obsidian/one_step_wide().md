@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Community 61"
+community: "B-spline Forms"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/B-spline_Forms
 ---
 
 # one_step_wide()
@@ -28,7 +28,7 @@ bool one_step_wide(const Interval& r, double rounded) {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

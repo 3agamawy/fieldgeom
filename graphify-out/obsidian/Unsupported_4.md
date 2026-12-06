@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 99"
-location: "L44"
+community: "Community 94"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_94
 ---
 
 # Unsupported
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:44)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:48)
 
 ```cpp
   Extrusion,   // recognized, read in P5
@@ -26,4 +26,4 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:44](vscode://file/C:/Users
 ## Connections
 - [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_94

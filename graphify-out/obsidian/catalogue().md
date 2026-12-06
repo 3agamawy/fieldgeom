@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 100"
+community: "Community 131"
 location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_131
 ---
 
 # catalogue()
@@ -24,6 +24,6 @@ std::span<const KindRule> catalogue() { return kCatalogue; }
 ## Connections
 - [[KindRule]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[span_1]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_131

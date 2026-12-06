@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 34"
+community: "Community 36"
 location: "L132"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # B3: Python packages for P2 go into the project's own .venv
@@ -30,4 +30,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:145](vscode://file/C:/Users/3agamawy/fi
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_34
+#graphify/concept #graphify/EXTRACTED #community/Community_36

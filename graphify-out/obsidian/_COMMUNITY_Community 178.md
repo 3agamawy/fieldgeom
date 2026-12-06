@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Hand]] - code - tests/prim_test.cpp
-- [[Shape_7]] - code
-- [[k]] - code - tests/prim_test.cpp
-- [[p_1]] - code - tests/prim_test.cpp
-- [[shape_8]] - code - tests/prim_test.cpp
-- [[value_6]] - code - tests/prim_test.cpp
+- [[Arc_1]] - code - src/brep/trim.cpp
+- [[Kind]] - code - src/brep/trim.cpp
+- [[Ray_1]] - code - src/brep/trim.cpp
+- [[Rim]] - code - src/brep/trim.cpp
+- [[Ruling]] - code - src/brep/trim.cpp
+- [[Tube]] - code - src/brep/trim.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[Hand]] - degree 8, connects to 3 communities
+- [[Kind]] - degree 6, connects to 1 community

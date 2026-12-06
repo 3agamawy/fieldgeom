@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 19"
-location: "L1271"
+community: "Community 46"
+location: "L1300"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_46
 ---
 
 # Where the GPU runs for customers (not decided): workstation, hosted, customer server, WebGPU
@@ -25,7 +25,7 @@ tags:
 >   protocol. The alternative, a Python service on the nanobind bindings, is faster to write and
 >   heavier to ship. Changing later costs a rewrite of a thin layer, not of the protocol.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1272](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1272)
+Open in VS Code: [docs/ARCHITECTURE.md:1301](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1301)
 <!-- context:end -->
 
 ## Connections
@@ -38,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1272](vscode://file/C:/Users/3agamawy/fie
 - [[Where customer CAD files are stored in Phase 1 nothing leaves the machine; loopback only, with a random token]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers is not decided]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_19
+#graphify/concept #graphify/EXTRACTED #community/Community_46

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Representation Mapping"
-location: "L1290"
+community: "Explainer Pages"
+location: "L1319"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Explainer_Pages
 ---
 
 # Product readiness (section 14): how each part of the Phase 4 product fits the core without redesign
@@ -20,7 +20,7 @@ tags:
 > here is built before its phase. The breakdown of Phase 4 and the hooks each earlier phase must
 > leave are in `docs/PRODUCT_ROADMAP.md`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1352](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1352)
+Open in VS Code: [docs/ARCHITECTURE.md:1381](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1381)
 <!-- context:end -->
 
 ## Connections
@@ -38,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1352](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

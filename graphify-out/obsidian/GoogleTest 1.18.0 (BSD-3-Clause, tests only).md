@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 34"
-location: "L51"
+community: "Community 36"
+location: "L52"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # GoogleTest 1.18.0 (BSD-3-Clause, tests only)
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | T2 | **MSVC is the primary compiler, clang-cl the second** | Both are installed. Two front ends catch non-portable code and differing warnings early. No GCC is installed (see `ENVIRONMENT.md`) | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:39](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:39)
+Open in VS Code: [docs/DECISIONS.md:40](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:40)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:39](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[U3 GoogleTest and nanobind are acceptable]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_34
+#graphify/concept #graphify/EXTRACTED #community/Community_36

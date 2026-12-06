@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 84"
-location: "L247"
+community: "Community 55"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_55
 ---
 
 # holds_apex()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:247](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:247)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:320](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:320)
 
 ```cpp
 // Does a cone face have its apex in it? Seen along the axis the face is a region of the plane
@@ -47,11 +47,11 @@ bool holds_apex(const Model& m, const Face& face, const Surface& s, double chord
 
 ## Connections
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Face]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
-- [[Surface_8]] - `references` [EXTRACTED]
+- [[Face_14]] - `references` [EXTRACTED]
+- [[Model_12]] - `references` [EXTRACTED]
+- [[Surface_9]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[reach_of()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_55

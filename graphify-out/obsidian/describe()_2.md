@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 5"
-location: "L34"
+community: "Geometry Reader"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Geometry_Reader
 ---
 
 # describe()
@@ -14,26 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:34)
+in [[express_attrs.py]] · [tools/express_attrs.py:111](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:111)
 
-```cpp
-std::string describe(const Node& n) {
-  std::string s = std::string(graph::kind_name(n.kind)) + " #" + std::to_string(n.id.v);
-  if (!n.name.empty()) {
-    s += " \"" + n.name + "\"";
-  }
-  return s;
-}
+```python
+def describe(entities, name):
+    ent = entities.get(name)
+    if ent is None:
+        return None
+    return {
+        'supertypes': list(ent.supertypes),
+        'own': [a + ('?' if opt else '') for a, opt, _ in ent.own],
+        'types': [t for _, _, t in ent.own],
+        'full': [a for _, a in full_order(entities, name)],
+        'derived': sorted(set(ent.derived)),
+    }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-face_set()]] - `calls` [EXTRACTED]
-- [[dot-primitive()]] - `calls` [EXTRACTED]
-- [[dot-sizes()]] - `calls` [EXTRACTED]
-- [[dot-transform_of()]] - `calls` [EXTRACTED]
-- [[Node_9]] - `references` [EXTRACTED]
-- [[compile.cpp]] - `contains` [EXTRACTED]
-- [[string_41]] - `references` [EXTRACTED]
+- [[cmd_show()]] - `calls` [EXTRACTED]
+- [[express_attrs.py]] - `contains` [EXTRACTED]
+- [[full_order()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

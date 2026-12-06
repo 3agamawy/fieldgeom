@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 22"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_22
 ---
 
 # .foot()
@@ -25,4 +25,4 @@ in [[primitive.cpp]] · [src/prim/primitive.cpp:36](vscode://file/C:/Users/3agam
 - [[Foot_1]] - `references` [EXTRACTED]
 - [[Nearest_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_22

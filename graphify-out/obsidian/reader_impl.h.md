@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_82
 ---
 
 # reader_impl.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/step/reader_impl.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h) · 285 lines
+File [src/step/reader_impl.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h) · 286 lines
 
 Recent commits:
 
+- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
@@ -39,7 +40,7 @@ Opening comment:
 // part of its boundary reports "step.incomplete_face". Nothing is dropped without one of these.
 ```
 
-> [!abstract]- Full source (285 lines)
+> [!abstract]- Full source (286 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -79,6 +80,7 @@ Opening comment:
 > struct Attrs {
 >   Attr item_name, coordinates, direction_ratios, vector_orientation, location, axis, ref_direction;
 >   Attr line_pnt, line_dir, conic_position, circle_radius, semi_axis_1, semi_axis_2;
+>   Attr semi_axis, semi_imag_axis, focal_dist;
 >   Attr basis_curve, curve_3d;
 >   Attr spline_degree, control_points_list, knot_multiplicities, spline_knots, weights_data;
 >   Attr surface_u_degree, surface_v_degree, surface_points, surface_weights;
@@ -332,7 +334,7 @@ Opening comment:
 ## Connections
 - [[dot-for_each_ref()]] - `contains` [EXTRACTED]
 - [[Attrs]] - `contains` [EXTRACTED]
-- [[Inst]] - `contains` [EXTRACTED]
+- [[Inst_1]] - `contains` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -347,11 +349,11 @@ Opening comment:
 - [[reader_units.cpp]] - `imports` [EXTRACTED]
 - [[schema.h]] - `imports` [EXTRACTED]
 - [[span_15]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 - [[unordered_map_3]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_82

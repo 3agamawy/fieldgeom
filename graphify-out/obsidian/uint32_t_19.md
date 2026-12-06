@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_34
 ---
 
 # uint32_t
@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Foot_1]] - `references` [EXTRACTED]
-- [[face_name()]] - `references` [EXTRACTED]
-- [[offer_cap()]] - `references` [EXTRACTED]
+- [[Refused]] - `references` [EXTRACTED]
+- [[faces_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_34

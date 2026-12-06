@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 22"
 location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_22
 ---
 
 # param_count()
@@ -37,7 +37,7 @@ int param_count(Shape s) {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_9]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_22

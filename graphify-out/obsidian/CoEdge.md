@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 30"
-location: "L115"
+community: "Community 21"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_21
 ---
 
 # CoEdge
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::CoEdge` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:115](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:115)
+`fg::brep::CoEdge` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:134](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:134)
 
 ```cpp
 // One use of an edge by a loop.
@@ -28,9 +28,9 @@ struct CoEdge {
 ## Connections
 - [[Loop]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[edge_3]] - `defines` [EXTRACTED]
+- [[edge_2]] - `defines` [EXTRACTED]
 - [[reversed_1]] - `defines` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_21

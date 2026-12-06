@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Community 149
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Closest]] - code - include/fieldgeom/query/query.h
-- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
-- [[closest_point()]] - code - src/query/query.cpp
-- [[distance_1]] - code - include/fieldgeom/query/query.h
-- [[error_bound_1]] - code - include/fieldgeom/query/query.h
-- [[found_2]] - code - include/fieldgeom/query/query.h
-- [[patch_2]] - code - include/fieldgeom/query/query.h
-- [[point]] - code - include/fieldgeom/query/query.h
-- [[point_error]] - code - include/fieldgeom/query/query.h
-- [[status_4]] - code - include/fieldgeom/query/query.h
+- [[Scene_3]] - code
+- [[base64()]] - code - apps/fg/view_slices.cpp
+- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
+- [[put()]] - code - apps/fg/view_slices.cpp
+- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
+- [[put_f64()]] - code - apps/fg/view_slices.cpp
+- [[shared_ptr_5]] - code
+- [[string_14]] - code
+- [[vector_21]] - code
+- [[vector()_1]] - code - apps/fg/view_slices.cpp
+- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +34,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 174]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 7 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 162]]
 
 ## Top bridge nodes
-- [[Closest]] - degree 14, connects to 5 communities
-- [[closest_point()]] - degree 6, connects to 4 communities
+- [[view_slices_json()]] - degree 14, connects to 7 communities
+- [[evaluate_slices()]] - degree 7, connects to 4 communities
+- [[vector()_1]] - degree 4, connects to 3 communities
+- [[put()]] - degree 5, connects to 1 community
+- [[base64()]] - degree 4, connects to 1 community

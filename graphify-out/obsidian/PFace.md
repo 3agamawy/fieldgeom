@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 26"
-location: "L71"
+community: "JSON Writer"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/JSON_Writer
 ---
 
 # PFace
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PFace` · in [[face_set_data.h]] · [src/brep/face_set_data.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:71)
+`fg::brep::PFace` · in [[face_set_data.h]] · [src/brep/face_set_data.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:76)
 
 ```cpp
 struct PFace {
@@ -25,8 +25,10 @@ struct PFace {
   double sense = 1.0;  // +1: the face's normal is its surface's normal. -1: the opposite
   // The edges that bound the face, seams left out. Empty: the face is the whole surface.
   std::vector<TrimUse> trim;
-  std::vector<KnownPoint> known;  // sphere: where the arcs of the trim test end
-  // Torus: the face is a rectangle in the two angles. `around` is its part of the turn about
+  // Sphere: where the arcs of the trim test end. Torus: the same, for a face that is no
+  // rectangle in the two angles. Empty on a torus: the face is that rectangle.
+  std::vector<KnownPoint> known;
+  // Torus: the face as a rectangle in the two angles. `around` is its part of the turn about
   // the axis, `tube` its part of the turn about the tube's centre circle.
   Stretch around;
   Stretch tube;
@@ -44,25 +46,30 @@ struct PFace {
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
 - [[around]] - `defines` [EXTRACTED]
-- [[box_6]] - `defines` [EXTRACTED]
+- [[box_11]] - `defines` [EXTRACTED]
 - [[boxed]] - `defines` [EXTRACTED]
-- [[exact_4]] - `defines` [EXTRACTED]
+- [[exact_5]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[g_1]] - `defines` [EXTRACTED]
+- [[g_3]] - `defines` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `references` [EXTRACTED]
 - [[in_torus()]] - `references` [EXTRACTED]
 - [[in_trim()]] - `references` [EXTRACTED]
-- [[known_1]] - `defines` [EXTRACTED]
+- [[known_2]] - `defines` [EXTRACTED]
 - [[model_face]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
 - [[prepare_torus()]] - `references` [EXTRACTED]
+- [[prepare_torus_rings()]] - `references` [EXTRACTED]
+- [[round_edges()]] - `references` [EXTRACTED]
 - [[sense]] - `defines` [EXTRACTED]
+- [[side_by_nearest()]] - `references` [EXTRACTED]
+- [[torus_along_ring()]] - `references` [EXTRACTED]
+- [[torus_to_ring()]] - `references` [EXTRACTED]
 - [[trim]] - `defines` [EXTRACTED]
-- [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_13]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[tube_1]] - `defines` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

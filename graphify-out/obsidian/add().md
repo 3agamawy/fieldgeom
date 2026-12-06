@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
+community: "Diagnostics Test Helpers"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Diagnostics_Test_Helpers
 ---
 
 # add()
@@ -27,18 +27,23 @@ def add(a, b):
 - [[box_void_solid()]] - `calls` [EXTRACTED]
 - [[bspline_surface()]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
+- [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[curve_tangent()]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
 - [[cylinder_solid()]] - `calls` [EXTRACTED]
+- [[fitted_closed_spline()]] - `calls` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[sphere_bands_solid()]] - `calls` [EXTRACTED]
 - [[sphere_cap_solid()]] - `calls` [EXTRACTED]
 - [[sphere_solid()]] - `calls` [EXTRACTED]
+- [[spline_point()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
+- [[torus_piece_solid()]] - `calls` [EXTRACTED]
 - [[torus_solid()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

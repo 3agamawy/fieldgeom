@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 10"
-location: "L27"
+community: "Community 66"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_66
 ---
 
 # Scratch
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:27)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:28)
 
 ```cpp
 // Working arrays shared by the shells of one model, reset after each shell through the lists of
@@ -45,13 +45,13 @@ struct Scratch {
 - [[check_shell()]] - `references` [EXTRACTED]
 - [[first_face]] - `defines` [EXTRACTED]
 - [[forward]] - `defines` [EXTRACTED]
-- [[parent]] - `defines` [EXTRACTED]
+- [[parent_2]] - `defines` [EXTRACTED]
 - [[touched_edges]] - `defines` [EXTRACTED]
 - [[touched_vertices]] - `defines` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
-- [[uint8_t_1]] - `references` [EXTRACTED]
-- [[uses]] - `defines` [EXTRACTED]
-- [[vector_4]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
+- [[uint8_t_4]] - `references` [EXTRACTED]
+- [[uses_1]] - `defines` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 - [[vertex_seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_66

@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 22"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_22
 ---
 
 # Nearest
@@ -49,4 +49,4 @@ class Nearest {
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_22

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 101"
+community: "Real Files Tests"
 location: "L165"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Real_Files_Tests
 ---
 
 # Weaker than asked, and not built
@@ -24,10 +24,10 @@ tags:
 > - **`diff` of two shapes is not built.** Two files can be compared as text.
 >
 
-Open in VS Code: [docs/reports/P2.md:165](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:165)
+Open in VS Code: [docs/reports/P2.md:166](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:166)
 <!-- context:end -->
 
 ## Connections
 - [[Part 2b fields without STEP, the shape file]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_101
+#graphify/document #graphify/EXTRACTED #community/Real_Files_Tests

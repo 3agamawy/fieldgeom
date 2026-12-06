@@ -12,42 +12,41 @@ members: 30
 
 Where its members come from:
 
-- [[compile.cpp|src/compile/compile.cpp]]: 24
+- [[reader_impl.h|src/step/reader_impl.h]]: 27
 - names from outside the repository: 3
-- [[program.h|include/fieldgeom/compile/program.h]]: 1
 <!-- context:end -->
 
 ## Members
-- [[Group]] - code - src/step/reader_impl.h
-- [[Mapped]] - code - src/step/reader_impl.h
-- [[RepInfo]] - code - src/step/reader_impl.h
-- [[Usage]] - code - src/step/reader_impl.h
-- [[built_]] - code - src/step/reader_impl.h
-- [[child_2]] - code - src/step/reader_impl.h
-- [[child_group]] - code - src/step/reader_impl.h
-- [[component_3]] - code - src/step/reader_impl.h
-- [[done]] - code - src/step/reader_impl.h
-- [[group_1]] - code - src/step/reader_impl.h
-- [[inst_1]] - code - src/step/reader_impl.h
-- [[int32_t_2]] - code
-- [[item]] - code - src/step/reader_impl.h
-- [[map_4]] - code - src/step/reader_impl.h
-- [[mapped_1]] - code - src/step/reader_impl.h
-- [[mapped_rep]] - code - src/step/reader_impl.h
-- [[origin_1]] - code - src/step/reader_impl.h
-- [[parent_2]] - code - src/step/reader_impl.h
-- [[parent_group]] - code - src/step/reader_impl.h
-- [[part_7]] - code - src/step/reader_impl.h
-- [[placed_3]] - code - src/step/reader_impl.h
-- [[products]] - code - src/step/reader_impl.h
-- [[rep]] - code - src/step/reader_impl.h
-- [[reps]] - code - src/step/reader_impl.h
-- [[solids_5]] - code - src/step/reader_impl.h
-- [[uint32_t_29]] - code
-- [[usage_1]] - code - src/step/reader_impl.h
-- [[usage_only]] - code - src/step/reader_impl.h
-- [[valid]] - code - src/step/reader_impl.h
-- [[vector_42]] - code
+- [[Axis_2]] - code - include/fieldgeom/graph/feature.h
+- [[DatumKind]] - code - include/fieldgeom/graph/feature.h
+- [[Expect]] - code - include/fieldgeom/graph/feature.h
+- [[Features_7]] - code
+- [[Found_2]] - code
+- [[Frame_4]] - code - include/fieldgeom/graph/feature.h
+- [[None_3]] - code - include/fieldgeom/graph/feature.h
+- [[Plane_3]] - code - include/fieldgeom/graph/feature.h
+- [[Point_7]] - code - include/fieldgeom/graph/feature.h
+- [[Ring_2]] - code - include/fieldgeom/graph/feature.h
+- [[Some]] - code - include/fieldgeom/graph/feature.h
+- [[count_references()]] - code - src/graph/feature.cpp
+- [[datum_arg_count()]] - code - src/graph/feature.cpp
+- [[datum_name()]] - code - src/graph/feature.cpp
+- [[error()_1]] - code - src/graph/feature.cpp
+- [[expect_name()]] - code - src/graph/feature.cpp
+- [[expect_of()]] - code - src/graph/feature.cpp
+- [[feature.cpp]] - code - src/graph/feature.cpp
+- [[found_name()]] - code - src/graph/feature.cpp
+- [[kind_rule()]] - code - src/graph/feature.cpp
+- [[owner_of()]] - code - src/graph/feature.cpp
+- [[reaches()]] - code - src/graph/feature.cpp
+- [[relation_name()]] - code - src/graph/feature.cpp
+- [[resolve()]] - code - src/graph/feature.cpp
+- [[string_38]] - code
+- [[string_view_24]] - code
+- [[to_json()_1]] - code - src/graph/shape.cpp
+- [[uint64_t_19]] - code
+- [[validate()]] - code - src/graph/feature.cpp
+- [[vector_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,13 +56,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 131]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 160]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[Mapped]] - degree 12, connects to 3 communities
-- [[RepInfo]] - degree 11, connects to 3 communities
-- [[Group]] - degree 10, connects to 2 communities
-- [[uint32_t_29]] - degree 7, connects to 2 communities
-- [[built_]] - degree 3, connects to 2 communities
+- [[feature.cpp]] - degree 24, connects to 9 communities
+- [[to_json()_1]] - degree 13, connects to 7 communities
+- [[validate()]] - degree 13, connects to 5 communities
+- [[Expect]] - degree 9, connects to 4 communities
+- [[resolve()]] - degree 7, connects to 3 communities

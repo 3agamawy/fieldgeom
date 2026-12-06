@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Diagnostics Counts"
-location: "L939"
+community: "Community 87"
+location: "L968"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_87
 ---
 
 # Features as built in step 2c: Feature, FaceName, FaceRef, Datum and a catalogue of 27 kinds in fg::graph, stored in the shape file; owner_of and resolve by name only; not built: recognition, datums from faces, names for split faces, the feature tree in the view
@@ -24,11 +24,11 @@ tags:
 > named face. Not built: recognising features in an import, datums taken from faces, names for the
 > pieces of a face that is cut in two, and the tree of features in the view page.
 
-Open in VS Code: [docs/ARCHITECTURE.md:939](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:939)
+Open in VS Code: [docs/ARCHITECTURE.md:968](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:968)
 <!-- context:end -->
 
 ## Connections
 - [[L1 features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1]] - `references` [EXTRACTED]
 - [[feature.h]] - `rationale_for` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/concept #graphify/EXTRACTED #community/Community_87

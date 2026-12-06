@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 84"
-location: "L103"
+community: "Community 72"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_72
 ---
 
 # spline_polyline()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:103)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:105)
 
 ```cpp
 bool spline_polyline(const BSplineCurve& s, const Edge& e, double tol, std::vector<Vec3>& out) {
@@ -45,9 +45,9 @@ bool spline_polyline(const BSplineCurve& s, const Edge& e, double tol, std::vect
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[high()_1]] - `calls` [EXTRACTED]
 - [[low()_1]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_72

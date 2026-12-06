@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 125
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Header]] - code - include/fieldgeom/step/part21.h
-- [[author]] - code - include/fieldgeom/step/part21.h
-- [[authorization]] - code - include/fieldgeom/step/part21.h
-- [[description]] - code - include/fieldgeom/step/part21.h
-- [[implementation_level]] - code - include/fieldgeom/step/part21.h
-- [[name_4]] - code - include/fieldgeom/step/part21.h
-- [[organization]] - code - include/fieldgeom/step/part21.h
-- [[originating_system]] - code - include/fieldgeom/step/part21.h
-- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
-- [[schemas]] - code - include/fieldgeom/step/part21.h
-- [[string_13]] - code
-- [[time_stamp]] - code - include/fieldgeom/step/part21.h
-- [[vector_14]] - code
+- [[Model_2]] - code
+- [[XCoEdge]] - code - tests/reader_test.cpp
+- [[XFace]] - code - tests/reader_test.cpp
+- [[XLoop]] - code - tests/reader_test.cpp
+- [[coedges]] - code - tests/reader_test.cpp
+- [[edge_1]] - code - tests/reader_test.cpp
+- [[id_1]] - code - tests/reader_test.cpp
+- [[loops]] - code - tests/reader_test.cpp
+- [[reversed]] - code - tests/reader_test.cpp
+- [[same]] - code - tests/reader_test.cpp
+- [[same_cycle()]] - code - tests/reader_test.cpp
+- [[surface_2]] - code - tests/reader_test.cpp
+- [[uint64_t_8]] - code
+- [[vector_9]] - code
+- [[vertex_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +38,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 4 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 4 edges to [[_COMMUNITY_Community 138]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 139]]
 
 ## Top bridge nodes
-- [[Header]] - degree 14, connects to 2 communities
-- [[string_13]] - degree 2, connects to 1 community
-- [[vector_14]] - degree 2, connects to 1 community
+- [[uint64_t_8]] - degree 11, connects to 8 communities
+- [[vector_9]] - degree 9, connects to 5 communities
+- [[same_cycle()]] - degree 5, connects to 3 communities
+- [[XFace]] - degree 9, connects to 2 communities
+- [[XLoop]] - degree 8, connects to 1 community

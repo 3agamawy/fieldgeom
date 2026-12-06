@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 8"
+community: "Community 60"
 location: "L62"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_60
 ---
 
 # P4: upload and viewer, the first client of the engine API
@@ -57,4 +57,4 @@ Groups it belongs to:
 - [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - `references` [EXTRACTED]
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Community_60

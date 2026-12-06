@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 52"
+community: "Community 53"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_53
 ---
 
 # write_text()
@@ -106,10 +106,10 @@ void write_text(const Report& r, std::string& out) {
 - [[features()]] - `calls` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[finding()]] - `calls` [EXTRACTED]
-- [[label()_1]] - `calls` [EXTRACTED]
+- [[label()]] - `calls` [EXTRACTED]
 - [[node_text()_1]] - `calls` [EXTRACTED]
 - [[spaced()]] - `calls` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
-- [[text_of()_2]] - `calls` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
+- [[text_of()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_53

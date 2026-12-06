@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 152"
-location: "L133"
+community: "Community 138"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_138
 ---
 
 # within_ulp()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:133](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:133)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:139](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:139)
 
 ```cpp
 // Criterion 3: within one unit in the last place. `scale` is the size of the quantity the
@@ -33,4 +33,4 @@ bool within_ulp(double got, double want, double scale) {
 - [[expect_vec()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_138

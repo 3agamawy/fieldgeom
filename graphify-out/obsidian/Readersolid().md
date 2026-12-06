@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Community 28"
-location: "L407"
+community: "Community 7"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_7
 ---
 
 # Reader::solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::solid` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:407](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:407)
+`fg::step::Reader::solid` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:409](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:409)
 
 ```cpp
 void Reader::solid(Inst s) {
@@ -58,8 +58,8 @@ void Reader::solid(Inst s) {
 - [[dot-text()_1]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_7

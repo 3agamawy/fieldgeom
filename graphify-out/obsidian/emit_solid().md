@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
-location: "L816"
+community: "Expected Geometry Data"
+location: "L1094"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Expected_Geometry_Data
 ---
 
 # emit_solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:816](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:816)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1094](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1094)
 
 ```python
 def emit_solid(w, s, u):
@@ -26,7 +26,9 @@ def emit_solid(w, s, u):
     # (short of the true box by less than 3e-7 of the largest radius). None when a curve is
     # written as something else, whose shape this script does not know.
     inf = float('inf')
-    box = None if any(g.written for g in s.curves) else [[inf] * 3, [-inf] * 3]
+    drawn = ('b_spline', 'hyperbola', 'parabola')  # a reader's box of these is a measurement
+    unknown = any(g.written or g.kind in drawn for g in s.curves)
+    box = None if unknown else [[inf] * 3, [-inf] * 3]
     xp['box'] = box
 
     def grow(b, p):
@@ -78,40 +80,38 @@ def emit_solid(w, s, u):
             cid = w.add("LINE('',#%d,#%d)" % (p, vec))
             x = div(g.axis, norm(g.axis))
             xp['curves'].append((cid, 'line', (conv(g.o), x, (0.0,) * 3, (0.0,) * 3), (0.0, 0.0)))
+        elif g.kind == 'b_spline':
+            cid = write_spline(w, g.data, k)
+            xp['curves'].append((cid, 'b_spline', IDENT, (0.0, 0.0)))
         else:
             a2p = w.placement(g.o, g.axis, g.ref, k, g.omit)
             if g.kind == 'circle':
                 cid = w.add("CIRCLE('',#%d,%s)" % (a2p, real(g.params[0] / k)))
+            elif g.kind == 'parabola':
+                cid = w.add("PARABOLA('',#%d,%s)" % (a2p, real(g.params[0] / k)))
             else:
-                cid = w.add("ELLIPSE('',#%d,%s,%s)" %
-                            (a2p, real(g.params[0] / k), real(g.params[1] / k)))
+                cid = w.add("%s('',#%d,%s,%s)" % (g.kind.upper(), a2p, real(g.params[0] / k),
+                                                 real(g.params[1] / k)))
             xp['curves'].append((cid, g.kind, frame_of(g), (lengths(g) + (0.0, 0.0))[:2]))
         curve_ids.append(cid)
 
     vert_ids = []
     for p in s.verts:
-        vid = w.add("VERTEX_POINT('',#%d)" % w.point(p, k))
-        xp['vertices'].append((vid, conv(p)))
-        vert_ids.append(vid)
-
-    faces_of_edge = {}
-    for fi, (si, _, loops) in enumerate(s.faces):
-        for loop in loops:
 ```
-*… 100 more lines: [tools/gen_step_fixtures.py:816-995](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:816)*
+*… 109 more lines: [tools/gen_step_fixtures.py:1094-1282](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1094)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_5]] - `calls` [EXTRACTED]
+- [[dot-__init__()_6]] - `calls` [EXTRACTED]
 - [[Geo]] - `calls` [EXTRACTED]
 - [[Writes one solid. Returns (its instance, what the tests expect of it).]] - `rationale_for` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[edge_range()]] - `indirect_call` [INFERRED]
 - [[flag()]] - `calls` [EXTRACTED]
-- [[frame_of()]] - `contains` [EXTRACTED]
+- [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[grow()]] - `contains` [EXTRACTED]
+- [[grow()_1]] - `contains` [EXTRACTED]
 - [[lengths()]] - `contains` [EXTRACTED]
 - [[norm()_1]] - `calls` [EXTRACTED]
 - [[open_shell()]] - `calls` [EXTRACTED]
@@ -120,6 +120,7 @@ def emit_solid(w, s, u):
 - [[reversed_loop()]] - `calls` [EXTRACTED]
 - [[scaled()]] - `calls` [EXTRACTED]
 - [[shell_stats()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
+- [[write_spline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

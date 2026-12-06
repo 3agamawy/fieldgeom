@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 8"
-location: "L1057"
+community: "Explainer Pages"
+location: "L1086"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Explainer_Pages
 ---
 
 # Commands, revisions, undo and redo: every change is a command that produces a new immutable revision
@@ -48,7 +48,7 @@ tags:
 > }  // namespace fg::api
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:1057](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1057)
+Open in VS Code: [docs/ARCHITECTURE.md:1086](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1086)
 
 Groups it belongs to:
 
@@ -63,4 +63,4 @@ Groups it belongs to:
 - [[S6 every change to a project is a command that produces a new immutable revision]] - `semantically_similar_to` [INFERRED]
 - [[The Graph is a value an edit returns a new version and old versions stay valid]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_8
+#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages

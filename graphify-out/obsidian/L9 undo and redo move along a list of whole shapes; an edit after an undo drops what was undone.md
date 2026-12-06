@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 115"
-location: "L190"
+community: "Community 13"
+location: "L191"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_115
+  - community/Community_13
 ---
 
 # L9: undo and redo move along a list of whole shapes; an edit after an undo drops what was undone
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | L9 | **Undo and redo move along a list of whole shapes. An edit after an undo drops what was undone** | A shape is a value, so there is no inverse operation to get wrong. The architecture's branches are not needed before there is a UI that shows them | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:190](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:190)
+Open in VS Code: [docs/DECISIONS.md:191](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:191)
 <!-- context:end -->
 
 ## Connections
 - [[history.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_115
+#graphify/rationale #graphify/INFERRED #community/Community_13

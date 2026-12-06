@@ -2,7 +2,7 @@
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
 community: "Explainer Pages"
-location: "L706"
+location: "L735"
 tags:
   - graphify/concept
   - graphify/INFERRED
@@ -21,7 +21,7 @@ tags:
 > surface point, and the status is certified. If the check fails, nothing is claimed and the status
 > stays bound-only.
 
-Open in VS Code: [docs/ARCHITECTURE.md:707](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:707)
+Open in VS Code: [docs/ARCHITECTURE.md:736](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:736)
 
 Groups it belongs to:
 

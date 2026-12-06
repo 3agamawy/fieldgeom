@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L32"
+community: "Community 117"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_117
 ---
 
 # size
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:32)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:114](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:114)
 
 ```cpp
-  double size;  // roughly how far the surface reaches from the origin
+  std::vector<std::size_t> first;  // where the samples of each smooth part start, and the end
+  double size = 1.0;               // roughly how far the stretch reaches
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_117

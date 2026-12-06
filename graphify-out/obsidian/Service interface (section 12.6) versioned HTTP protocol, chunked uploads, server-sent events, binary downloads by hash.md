@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 8"
-location: "L1157"
+community: "Community 60"
+location: "L1186"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_60
 ---
 
 # Service interface (section 12.6): versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash
@@ -30,7 +30,7 @@ tags:
 >   Post         id, target controller, options
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:1157](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1157)
+Open in VS Code: [docs/ARCHITECTURE.md:1186](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1186)
 <!-- context:end -->
 
 ## Connections
@@ -39,4 +39,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1157](vscode://file/C:/Users/3agamawy/fie
 - [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - `references` [EXTRACTED]
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Community_60

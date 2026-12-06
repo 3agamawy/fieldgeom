@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 8"
-location: "L83"
+community: "Explainer Pages"
+location: "L84"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_8
+  - community/Explainer_Pages
 ---
 
 # S5: one facade fg::api with three faces (C++, Python, HTTP service); clients contain no geometry code
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | S4 | **Line endings are LF in the repository, enforced by `.gitattributes`** | Byte-identical files across machines, which deterministic serialization will rely on | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:86](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:86)
+Open in VS Code: [docs/DECISIONS.md:87](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:87)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/DECISIONS.md:86](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - `semantically_similar_to` [INFERRED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_8
+#graphify/rationale #graphify/INFERRED #community/Explainer_Pages

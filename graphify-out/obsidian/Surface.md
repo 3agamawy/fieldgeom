@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 45"
-location: "L62"
+community: "Community 97"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_97
 ---
 
 # Surface
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Surface` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:62)
+`fg::brep::Surface` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:78)
 
 ```cpp
 struct Surface {
@@ -39,13 +39,12 @@ struct Surface {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[array_4]] - `references` [EXTRACTED]
-- [[box_7]] - `defines` [EXTRACTED]
+- [[box_12]] - `defines` [EXTRACTED]
 - [[boxed_1]] - `defines` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[distance_to()]] - `references` [EXTRACTED]
-- [[frame_3]] - `defines` [EXTRACTED]
-- [[kind_9]] - `defines` [EXTRACTED]
-- [[params_4]] - `defines` [EXTRACTED]
-- [[source_9]] - `defines` [EXTRACTED]
+- [[frame_7]] - `defines` [EXTRACTED]
+- [[kind_17]] - `defines` [EXTRACTED]
+- [[params_3]] - `defines` [EXTRACTED]
+- [[source_11]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_97

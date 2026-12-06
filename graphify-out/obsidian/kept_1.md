@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "File Header"
-location: "L72"
+community: "Community 84"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Community_84
 ---
 
 # kept
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:72)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:62)
 
 ```cpp
-    std::uint64_t kept = 0;
+    std::uint64_t total = 0;  // added
+    std::uint64_t kept = 0;   // present in items()
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Counts]] - `defines` [EXTRACTED]
+- [[CodeCount]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Community_84

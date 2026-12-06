@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 27
 ---
 
 # Community 67
 
-**Members:** 25 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Builder()]] - code - src/api/scene.cpp
-- [[dot-at()]] - code - src/api/scene.cpp
-- [[dot-component()]] - code - src/api/scene.cpp
-- [[dot-count()_2]] - code - src/api/scene.cpp
-- [[dot-order()]] - code - src/api/scene.cpp
-- [[dot-run()_3]] - code - src/api/scene.cpp
-- [[dot-solids()]] - code - src/api/scene.cpp
-- [[dot-unite()]] - code - src/api/scene.cpp
-- [[dot-usable()]] - code - src/api/scene.cpp
-- [[Builder_1]] - code - src/api/scene.cpp
-- [[F8 what an assembly gets wrong is reported, not dropped in silence]] - rationale - docs/DECISIONS.md
-- [[Scene_9]] - code
-- [[add_capped()]] - code - src/api/scene.cpp
-- [[describe()_3]] - code - src/api/scene.cpp
-- [[occurrence()]] - code - src/api/scene.cpp
-- [[part_nodes_]] - code - src/api/scene.cpp
-- [[part_used_]] - code - src/api/scene.cpp
-- [[path_text()]] - code - src/api/scene.cpp
-- [[placed_]] - code - src/api/scene.cpp
-- [[rank_]] - code - src/api/scene.cpp
-- [[resources()]] - code - src/api/scene.cpp
-- [[string_49]] - code
-- [[uint32_t_32]] - code
-- [[uint64_t_25]] - code
-- [[vector_51]] - code
+- [[BoundOnly]] - code - include/fieldgeom/eval/evaluator.h
+- [[Certified_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[Closest]] - code - include/fieldgeom/query/query.h
+- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
+- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sample_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Status_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Unknown_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[closest_point()]] - code - src/query/query.cpp
+- [[distance_6]] - code - include/fieldgeom/query/query.h
+- [[error_bound]] - code - include/fieldgeom/eval/evaluator.h
+- [[error_bound_1]] - code - include/fieldgeom/query/query.h
+- [[face_16]] - code - include/fieldgeom/eval/evaluator.h
+- [[found_3]] - code - include/fieldgeom/query/query.h
+- [[gradient_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[instance_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[node_17]] - code - include/fieldgeom/eval/evaluator.h
+- [[patch_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[patch_2]] - code - include/fieldgeom/query/query.h
+- [[point_8]] - code - include/fieldgeom/query/query.h
+- [[point_error]] - code - include/fieldgeom/query/query.h
+- [[status_7]] - code - include/fieldgeom/eval/evaluator.h
+- [[status_8]] - code - include/fieldgeom/query/query.h
+- [[to_string()_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[uint32_t_33]] - code
+- [[uint64_t_22]] - code
+- [[value_8]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,18 +50,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 5 edges to [[_COMMUNITY_View Page Builder]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 174]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
 
 ## Top bridge nodes
-- [[Builder_1]] - degree 21, connects to 3 communities
-- [[describe()_3]] - degree 4, connects to 3 communities
-- [[dot-at()]] - degree 6, connects to 2 communities
-- [[path_text()]] - degree 5, connects to 2 communities
-- [[dot-unite()]] - degree 7, connects to 1 community
+- [[closest_point()]] - degree 6, connects to 4 communities
+- [[Closest]] - degree 14, connects to 3 communities
+- [[Sample_1]] - degree 10, connects to 3 communities
+- [[PatchId]] - degree 10, connects to 3 communities
+- [[Status_1]] - degree 7, connects to 1 community

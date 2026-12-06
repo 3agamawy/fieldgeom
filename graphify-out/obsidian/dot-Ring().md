@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 62"
-location: "L791"
+community: "Expected Part Data"
+location: "L803"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Expected_Part_Data
 ---
 
 # .Ring()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:791](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:791)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:803](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:803)
 
 ```cpp
   explicit Ring(double gap) {
@@ -65,8 +65,7 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:791](vscode://file/C:/Users/3ag
 ## Connections
 - [[Ring]] - `method` [EXTRACTED]
 - [[circle()]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [INFERRED]
 - [[import_text()]] - `calls` [EXTRACTED]
-- [[read_file()_5]] - `calls` [EXTRACTED]
+- [[read_file()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

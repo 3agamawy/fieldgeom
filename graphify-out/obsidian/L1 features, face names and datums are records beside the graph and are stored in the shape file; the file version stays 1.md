@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Diagnostics Counts"
-location: "L182"
+community: "Community 87"
+location: "L183"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_87
 ---
 
 # L1: features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | L1 | **Features, face names and datums are records beside the graph** (`fg::graph`, `graph/feature.h`) **and are stored in the shape file** (members `datums` and `features`). The file version stays 1: a file without them reads as before | One model and one file. The records add no evaluation code, so no result of the field can change because of them | Medium: files will hold them |
 
-Open in VS Code: [docs/DECISIONS.md:182](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:182)
+Open in VS Code: [docs/DECISIONS.md:183](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:183)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:182](vscode://file/C:/Users/3agamawy/fieldge
 - [[U19 step 2 also gets fields without STEP and a feature layer]] - `references` [EXTRACTED]
 - [[feature.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/rationale #graphify/EXTRACTED #community/Community_87

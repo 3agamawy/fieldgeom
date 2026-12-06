@@ -1,0 +1,31 @@
+---
+source_file: "tests/reader_test.cpp"
+type: "code"
+community: "Community 94"
+location: "L162"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_94
+---
+
+# has_frame()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[reader_test.cpp]] · [tests/reader_test.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:162)
+
+```cpp
+// The kinds whose placement and numbers the reader holds.
+bool has_frame(fg::brep::SurfaceKind k) { return fg::brep::is_exact(k); }
+```
+<!-- context:end -->
+
+## Connections
+- [[CurveKind]] - `references` [EXTRACTED]
+- [[SurfaceKind]] - `references` [EXTRACTED]
+- [[expect_geometry()]] - `calls` [EXTRACTED]
+- [[reader_test.cpp]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_94

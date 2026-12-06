@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 24"
-location: "L55"
+community: "Expected Geometry Data"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Expected_Geometry_Data
 ---
 
 # compose()
@@ -14,24 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:55)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:85](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:85)
 
-```cpp
-// The transform "first b, then a".
-constexpr Frame3 compose(const Frame3& a, const Frame3& b) {
-  return {to_world(a, b.origin), rotate(a, b.x), rotate(a, b.y), rotate(a, b.z)};
-}
+```python
+def compose(a, b):
+    """The transform "first b, then a"."""
+    return (to_world(a, b[0]), rotate(a, b[1]), rotate(a, b[2]), rotate(a, b[3]))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Readerplacement_from_mapped_item()]] - `calls` [INFERRED]
-- [[Readerplacement_from_relationship()]] - `calls` [INFERRED]
-- [[extent_of()]] - `calls` [INFERRED]
+- [[The transform first b, then a.]] - `rationale_for` [EXTRACTED]
+- [[expand()]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
 - [[rotate()_1]] - `calls` [EXTRACTED]
-- [[to_world()_1]] - `calls` [EXTRACTED]
-- [[vec.h]] - `contains` [EXTRACTED]
-- [[visit()]] - `calls` [INFERRED]
+- [[to_world()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

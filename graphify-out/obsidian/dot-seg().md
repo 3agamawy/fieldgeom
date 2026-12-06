@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L269"
+community: "Community 23"
+location: "L339"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # .seg()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:269](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:269)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:339](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:339)
 
 ```python
     def seg(self, v0, v1):
@@ -30,12 +30,15 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:269](vscode://file/C:
 - [[Solid_2]] - `method` [EXTRACTED]
 - [[bracket_solid()]] - `calls` [INFERRED]
 - [[cone_apex_solid()]] - `calls` [INFERRED]
+- [[cross_hole_solid()]] - `calls` [INFERRED]
+- [[cut_cone_solid()]] - `calls` [INFERRED]
 - [[cut_cylinder_solid()]] - `calls` [INFERRED]
 - [[cylinder_solid()]] - `calls` [INFERRED]
 - [[frustum_solid()]] - `calls` [INFERRED]
 - [[rounded_cylinder_solid()]] - `calls` [INFERRED]
 - [[sub()]] - `calls` [EXTRACTED]
-- [[unit()]] - `calls` [EXTRACTED]
+- [[torus_piece_solid()]] - `calls` [INFERRED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 - [[wedge_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_32
+#graphify/code #graphify/INFERRED #community/Community_23

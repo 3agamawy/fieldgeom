@@ -1,40 +1,40 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Expected Edge Data
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[importer.h|include/fieldgeom/io/importer.h]]: 9
-- [[report_test.cpp|tests/report_test.cpp]]: 5
-- names from outside the repository: 2
-- [[vec.h|include/fieldgeom/core/vec.h]]: 1
+- names from outside the repository: 5
+- [[reader_fuzz_test.cpp|tests/reader_fuzz_test.cpp]]: 4
+- [[diagnostic.h|include/fieldgeom/core/diagnostic.h]]: 1
 <!-- context:end -->
 
 ## Members
-- [[dot-has_errors()]] - code - include/fieldgeom/core/diagnostic.h
-- [[10,000 corrupted copies no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s]] - concept - docs/reports/P1.md
-- [[Measured in December 2026 184 tests pass on both compilers; 37 public files load with 0 errors and 2,606 warnings]] - concept - README.md
-- [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - concept - docs/specs/P1.md
-- [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - concept - docs/reports/P1.md
-- [[ReaderFuzz]] - code
-- [[TEST()]] - code - tests/reader_fuzz_test.cpp
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
-- [[below()]] - code - tests/reader_fuzz_test.cpp
-- [[corrupt()]] - code - tests/reader_fuzz_test.cpp
-- [[cstdlib]] - concept
-- [[mt19937_64_1]] - code
-- [[read_file()]] - code - tests/reader_fuzz_test.cpp
-- [[reader_fuzz_test.cpp]] - code - tests/reader_fuzz_test.cpp
-- [[size_t_4]] - code
-- [[string_5]] - code
+- [[F3 a solid names itself by a content id, the SHA-256 of a canonical dump of everything its answers depend on]] - rationale - docs/DECISIONS.md
+- [[array_6]] - concept
+- [[bezier.h]] - code - include/fieldgeom/brep/bezier.h
+- [[brepmodel.h]] - code - include/fieldgeom/brep/model.h
+- [[core_test.cpp]] - code - tests/core_test.cpp
+- [[face_set.h]] - code - include/fieldgeom/brep/face_set.h
+- [[face_set_data.h]] - code - src/brep/face_set_data.h
+- [[interval.h]] - code - include/fieldgeom/core/interval.h
+- [[ivec.h]] - code - include/fieldgeom/core/ivec.h
+- [[kernel.h]] - code - include/fieldgeom/brep/kernel.h
+- [[limits]] - concept
+- [[primitive.h]] - code - include/fieldgeom/prim/primitive.h
+- [[query.cpp]] - code - src/query/query.cpp
+- [[sha256.h]] - code - include/fieldgeom/core/sha256.h
+- [[tessellate.h]] - code - include/fieldgeom/brep/tessellate.h
+- [[vec.h]] - code - include/fieldgeom/core/vec.h
+- [[view.cpp]] - code - apps/fg/view.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,24 +44,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 33 edges to [[_COMMUNITY_Community 86]]
+- 25 edges to [[_COMMUNITY_Community 82]]
+- 17 edges to [[_COMMUNITY_Community 40]]
+- 12 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 12 edges to [[_COMMUNITY_Community 56]]
+- 11 edges to [[_COMMUNITY_View Page Builder]]
+- 8 edges to [[_COMMUNITY_Community 21]]
+- 8 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 7 edges to [[_COMMUNITY_Assembly Reader]]
+- 7 edges to [[_COMMUNITY_JSON Writer]]
+- 7 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 123]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 76]]
+- 4 edges to [[_COMMUNITY_Community 116]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Web Stack Licences]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 2 edges to [[_COMMUNITY_B-spline Forms]]
+- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[reader_fuzz_test.cpp]] - degree 23, connects to 7 communities
-- [[dot-has_errors()]] - degree 8, connects to 7 communities
-- [[cstdlib]] - degree 9, connects to 5 communities
-- [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - degree 4, connects to 2 communities
-- [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - degree 4, connects to 1 community
+- [[brepmodel.h]] - degree 39, connects to 13 communities
+- [[kernel.h]] - degree 20, connects to 11 communities
+- [[limits]] - degree 16, connects to 10 communities
+- [[vec.h]] - degree 36, connects to 9 communities
+- [[ivec.h]] - degree 31, connects to 9 communities

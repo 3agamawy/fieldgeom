@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Brief, Phases and Plan"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Brief_Phases_and_Plan
 ---
 
 # ends_of()
@@ -39,4 +39,4 @@ Ends ends_of(const Stretch& st, const IVec3& p) {
 - [[norm()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

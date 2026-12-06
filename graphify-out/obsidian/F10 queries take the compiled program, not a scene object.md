@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 110"
-location: "L153"
+community: "Community 119"
+location: "L154"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_110
+  - community/Community_119
 ---
 
 # F10: queries take the compiled program, not a scene object
@@ -19,11 +19,11 @@ tags:
 > |---|---|---|---|
 > | F10 | **Queries take the compiled program, not a scene object** | There is no spatial index before P3, so a scene would only wrap the program. `ARCHITECTURE.md`, section 10, says where it returns | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:153](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:153)
+Open in VS Code: [docs/DECISIONS.md:154](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:154)
 <!-- context:end -->
 
 ## Connections
 - [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - `references` [INFERRED]
 - [[probe()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_110
+#graphify/rationale #graphify/INFERRED #community/Community_119

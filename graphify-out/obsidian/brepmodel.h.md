@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 72"
+community: "Expected Edge Data"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Expected_Edge_Data
 ---
 
 # brep/model.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h) · 164 lines
+File [include/fieldgeom/brep/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h) · 183 lines
 
 Recent commits:
 
+- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
 - 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
@@ -38,6 +39,10 @@ Opening comment:
 //   Loops run with the face on their left when seen from the side the face normal points to.
 //   Curves. Line: origin + t * x, t in mm. Circle: origin + r (cos t * x + sin t * y).
 //   Ellipse: origin + a cos t * x + b sin t * y.
+//   Hyperbola: origin + a cosh(u) * x + b sinh(u) * y, the branch on the side of +x. Its
+//   parameter here is t = tanh(u / 2), between -1 and 1: the point is
+//   origin + (a (1 + t^2) * x + 2 b t * y) / (1 - t^2), which needs no hyperbolic function.
+//   Parabola: origin + f t^2 * x + 2 f t * y, with f the distance from the vertex to the focus.
 //   Surfaces, with (c, s) the cosine and sine of the angle around frame z:
 //     Cylinder  origin + r (c x + s y) + v z
 //     Cone      origin + (r + v tan(a)) (c x + s y) + v z      r >= 0, 0 < a < pi/2
@@ -45,7 +50,7 @@ Opening comment:
 //     Torus     origin + (R + r cos(v)) (c x + s y) + r sin(v) z   R > r > 0
 ```
 
-> [!abstract]- Full source (164 lines)
+> [!abstract]- Full source (183 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -60,6 +65,10 @@ Opening comment:
 > //   Loops run with the face on their left when seen from the side the face normal points to.
 > //   Curves. Line: origin + t * x, t in mm. Circle: origin + r (cos t * x + sin t * y).
 > //   Ellipse: origin + a cos t * x + b sin t * y.
+> //   Hyperbola: origin + a cosh(u) * x + b sinh(u) * y, the branch on the side of +x. Its
+> //   parameter here is t = tanh(u / 2), between -1 and 1: the point is
+> //   origin + (a (1 + t^2) * x + 2 b t * y) / (1 - t^2), which needs no hyperbolic function.
+> //   Parabola: origin + f t^2 * x + 2 f t * y, with f the distance from the vertex to the focus.
 > //   Surfaces, with (c, s) the cosine and sine of the angle around frame z:
 > //     Cylinder  origin + r (c x + s y) + v z
 > //     Cone      origin + (r + v tan(a)) (c x + s y) + v z      r >= 0, 0 < a < pi/2
@@ -94,19 +103,31 @@ Opening comment:
 > };
 > inline constexpr int kSurfaceKindCount = 9;
 >
+> // The numbers are part of a solid's content id, so a new kind is added at the end.
 > enum class CurveKind : std::uint8_t {
->   Line,
->   Circle,
->   Ellipse,  // exact
->   BSpline,  // recognized, read in P5
->   Unsupported
+>   Line = 0,
+>   Circle = 1,
+>   Ellipse = 2,      // these three have a closed form
+>   BSpline = 3,      // evaluated as pieces (brep/bezier.h) when its numbers could be read
+>   Unsupported = 4,  // anything else, or one of the others with invalid values
+>   Hyperbola = 5,    // these two are evaluated as one piece each
+>   Parabola = 6
 > };
-> inline constexpr int kCurveKindCount = 5;
+> inline constexpr int kCurveKindCount = 7;
+> // The order in which reports list the kinds.
+> inline constexpr CurveKind kCurveKindOrder[kCurveKindCount] = {
+>     CurveKind::Line,     CurveKind::Circle,  CurveKind::Ellipse,    CurveKind::Hyperbola,
+>     CurveKind::Parabola, CurveKind::BSpline, CurveKind::Unsupported};
 >
 > const char* to_string(SurfaceKind k) noexcept;
 > const char* to_string(CurveKind k) noexcept;
 > constexpr bool is_exact(SurfaceKind k) noexcept { return k <= SurfaceKind::Torus; }
+> // Line, circle or ellipse: a curve with a closed form.
 > constexpr bool is_exact(CurveKind k) noexcept { return k <= CurveKind::Ellipse; }
+> // A curve whose frame and numbers say where it runs: the three above, hyperbola and parabola.
+> constexpr bool is_conic(CurveKind k) noexcept {
+>   return k <= CurveKind::Ellipse || k == CurveKind::Hyperbola || k == CurveKind::Parabola;
+> }
 >
 > struct Surface {
 >   SurfaceKind kind = SurfaceKind::Unsupported;
@@ -124,7 +145,7 @@ Opening comment:
 > struct Curve {
 >   CurveKind kind = CurveKind::Unsupported;
 >   Frame3 frame;
->   // Circle: {r}. Ellipse: {a, b}.
+>   // Circle: {r}. Ellipse: {a, b}. Hyperbola: {a, b}. Parabola: {f}.
 >   std::array<double, 2> params{};
 >   // BSpline: index into Model::splines, or kNoIndex when its data could not be read.
 >   std::uint32_t spline = kNoIndex;
@@ -139,6 +160,8 @@ Opening comment:
 >   std::vector<double> weights;
 >   std::vector<double> knots;
 > };
+> // The highest degree a B-spline curve may have for its edges to be evaluated.
+> inline constexpr std::uint32_t kMaxCurveDegree = 16;
 >
 > struct Vertex {
 >   Vec3 point;
@@ -149,7 +172,8 @@ Opening comment:
 > // `same_sense` is true and downwards otherwise. A closed edge has v0 == v1 and covers one whole
 > // period. On a B-spline curve with data, t0 and t1 are the parameters nearest to the two
 > // vertices, and an edge that passes the point where a closed curve starts has t1 on the far side
-> // of t0. For other curves that are not exact, t0 and t1 are 0.
+> // of t0. On a hyperbola and a parabola t0 < t1 exactly when `same_sense` is true. For other
+> // curves, t0 and t1 are 0.
 > struct Edge {
 >   std::uint32_t curve = kNoIndex;
 >   std::uint32_t v0 = kNoIndex;
@@ -207,7 +231,7 @@ Opening comment:
 > };
 >
 > // True when the face can be evaluated exactly today: an exact surface, a complete boundary, and
-> // exact curves on every edge.
+> // on every edge a line, a conic or a B-spline curve with its data and a degree up to 16.
 > bool is_exact(const Model& m, const Face& f) noexcept;
 >
 > }  // namespace fg::brep
@@ -230,6 +254,7 @@ Opening comment:
 - [[SurfaceKind]] - `contains` [EXTRACTED]
 - [[Vertex]] - `contains` [EXTRACTED]
 - [[array_6]] - `imports` [EXTRACTED]
+- [[bezier.h]] - `imports` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brepmodel.cpp]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -239,6 +264,7 @@ Opening comment:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
+- [[is_conic()]] - `contains` [EXTRACTED]
 - [[is_exact()_1]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
@@ -247,10 +273,10 @@ Opening comment:
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

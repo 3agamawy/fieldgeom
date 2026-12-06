@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 121"
-location: "L454"
+community: "Community 117"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_117
 ---
 
 # TEST()
@@ -14,34 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:454](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:419)
-- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
-- [`Reader.ABSplineSurfaceKeepsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:525)
-- [`Reader.ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:580)
-- [`Reader.ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:597): Whatever keeps the box from being known is said, and then there is no box: a face without one leaves nothing to say about its solid, which is better than a box that might not hold it.
-- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:632)
-- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:655)
+- [`Bezier.ThePiecesAreTheCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326): --------------------------------------------------------------------------------- the pieces
+- [`Bezier.TheDistanceIntervalContainsTheSlowSearch`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:384): --------------------------------------------------------------- criterion 30, nearest point
+- [`Bezier.CrossingsOfAPlaneAreTheSignChanges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:443): ------------------------------------------------------------ criterion 30, crossing a plane
+- [`Bezier.PointsWhereEveryPlaceIsAsNear`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:586)
+- [`Bezier.PointsOnTheCurveAtItsEndsAndAtACorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:620)
+- [`Bezier.CurvesThatCannotBeReadAreRefusedWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:681): --------------------------------------------------------------------------- what is refused
 <!-- context:end -->
 
 ## Connections
-- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
-- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - `references` [EXTRACTED]
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - `references` [EXTRACTED]
-- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [INFERRED]
-- [[Reader]] - `references` [EXTRACTED]
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - `references` [EXTRACTED]
-- [[UnitVariantsAreTheSamePart]] - `references` [EXTRACTED]
-- [[expect_accounting()]] - `calls` [EXTRACTED]
-- [[import()]] - `calls` [EXTRACTED]
-- [[near]] - `calls` [INFERRED]
-- [[read_file()_2]] - `calls` [EXTRACTED]
-- [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[spline_surface()]] - `calls` [EXTRACTED]
-- [[with_spline_surface()]] - `calls` [EXTRACTED]
+- [[Bezier]] - `references` [EXTRACTED]
+- [[CrossingsOfAPlaneAreTheSignChanges]] - `references` [EXTRACTED]
+- [[CurvesThatCannotBeReadAreRefusedWithAReason]] - `references` [EXTRACTED]
+- [[PointsOnTheCurveAtItsEndsAndAtACorner]] - `references` [EXTRACTED]
+- [[PointsWhereEveryPlaceIsAsNear]] - `references` [EXTRACTED]
+- [[TheDistanceIntervalContainsTheSlowSearch]] - `references` [EXTRACTED]
+- [[ThePiecesAreTheCurve]] - `references` [EXTRACTED]
+- [[bezier_test.cpp]] - `contains` [EXTRACTED]
+- [[brute_nearest()]] - `calls` [EXTRACTED]
+- [[circle_spline()]] - `calls` [EXTRACTED]
+- [[crossings()]] - `calls` [INFERRED]
+- [[curve()]] - `calls` [EXTRACTED]
+- [[end_of()_1]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[g_1]] - `calls` [INFERRED]
+- [[inflate()]] - `calls` [INFERRED]
+- [[query_point()]] - `calls` [EXTRACTED]
+- [[random_direction()]] - `calls` [EXTRACTED]
+- [[random_frame()]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_spline()]] - `calls` [EXTRACTED]
+- [[size_1]] - `calls` [EXTRACTED]
+- [[start_of()_1]] - `calls` [INFERRED]
+- [[travel_at()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_117

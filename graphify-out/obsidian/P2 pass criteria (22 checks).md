@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 26"
 location: "L123"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_26
 ---
 
 # P2 pass criteria (22 checks)
@@ -44,4 +44,4 @@ Open in VS Code: [docs/specs/P2.md:3](vscode://file/C:/Users/3agamawy/fieldgeom/
 - [[reportsP2]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_26

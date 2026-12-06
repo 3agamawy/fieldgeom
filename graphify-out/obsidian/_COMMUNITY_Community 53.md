@@ -14,35 +14,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Reference()]] - code - src/eval/reference.cpp
-- [[dot-range()]] - code - include/fieldgeom/eval/evaluator.h
-- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
-- [[Compiled]] - code - include/fieldgeom/compile/program.h
-- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
-- [[FaceSet]] - code - include/fieldgeom/compile/program.h
-- [[InstanceInfo]] - code - include/fieldgeom/compile/program.h
-- [[Program]] - code - include/fieldgeom/compile/program.h
-- [[Reference]] - code - src/eval/reference.cpp
-- [[bounds_2]] - code - include/fieldgeom/compile/program.h
-- [[codes()_1]] - code - tests/compile_test.cpp
-- [[diagnostics_5]] - code - include/fieldgeom/compile/program.h
-- [[face_sets]] - code - include/fieldgeom/compile/program.h
-- [[instances_1]] - code - include/fieldgeom/compile/program.h
-- [[leaves]] - code - include/fieldgeom/compile/program.h
-- [[make_reference_evaluator()]] - code - src/eval/reference.cpp
-- [[ops()]] - code - tests/compile_test.cpp
-- [[path_10]] - code - include/fieldgeom/compile/program.h
-- [[program_4]] - code - include/fieldgeom/compile/program.h
-- [[program__1]] - code - src/eval/reference.cpp
-- [[root_class]] - code - include/fieldgeom/compile/program.h
-- [[shared_ptr_11]] - code
-- [[shared_ptr_12]] - code
-- [[string_43]] - code
-- [[tape]] - code - include/fieldgeom/compile/program.h
-- [[threads_]] - code - src/eval/reference.cpp
-- [[unique_ptr_4]] - code
+- [[dot-params()]] - code - include/fieldgeom/graph/graph.h
+- [[Features_8]] - code
+- [[L13 fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file]] - rationale - docs/DECISIONS.md
+- [[Report]] - code - apps/fg/features.cpp
+- [[Scene_11]] - code
+- [[Shape_14]] - code
+- [[Status_6]] - code
+- [[count_of()]] - code - apps/fg/features.cpp
+- [[counted]] - code - apps/fg/features.cpp
+- [[coverage_1]] - code - apps/fg/features.cpp
+- [[expect_key()]] - code - apps/fg/features.cpp
+- [[face_text()_1]] - code - apps/fg/features.cpp
+- [[feature_text()]] - code - apps/fg/features.cpp
+- [[features()]] - code - apps/fg/features.cpp
+- [[features.cpp]] - code - apps/fg/features.cpp
+- [[finding()]] - code - apps/fg/features.cpp
+- [[joined()]] - code - apps/fg/features.cpp
+- [[label()]] - code - apps/fg/features.cpp
+- [[node_text()_1]] - code - apps/fg/features.cpp
+- [[references]] - code - apps/fg/features.cpp
+- [[size_t_12]] - code
+- [[spaced()]] - code - apps/fg/features.cpp
+- [[states]] - code - apps/fg/features.cpp
+- [[string_40]] - code
+- [[string_view_26]] - code
+- [[text_of()_3]] - code - apps/fg/features.cpp
 - [[vector_46]] - code
-- [[vector_47]] - code
+- [[write_json()_1]] - code - apps/fg/features.cpp
+- [[write_text()_1]] - code - apps/fg/features.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,32 +52,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 7 edges to [[_COMMUNITY_Community 55]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 170]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 175]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 155]]
 - 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[Program]] - degree 44, connects to 15 communities
-- [[Compiled]] - degree 9, connects to 3 communities
-- [[Reference]] - degree 9, connects to 3 communities
-- [[ops()]] - degree 5, connects to 3 communities
-- [[Evaluator]] - degree 6, connects to 2 communities
+- [[features.cpp]] - degree 28, connects to 5 communities
+- [[dot-params()]] - degree 7, connects to 5 communities
+- [[features()]] - degree 10, connects to 4 communities
+- [[write_text()_1]] - degree 15, connects to 2 communities
+- [[Report]] - degree 14, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 155"
+community: "Community 160"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_160
 ---
 
 # Diagnostic
@@ -48,12 +48,12 @@ struct Diagnostic {
 - [[error()_1]] - `references` [EXTRACTED]
 - [[error()]] - `references` [EXTRACTED]
 - [[first()]] - `references` [EXTRACTED]
-- [[line_2]] - `defines` [EXTRACTED]
-- [[message_1]] - `defines` [EXTRACTED]
+- [[line]] - `defines` [EXTRACTED]
+- [[message]] - `defines` [EXTRACTED]
 - [[severity_1]] - `defines` [EXTRACTED]
-- [[string_52]] - `references` [EXTRACTED]
-- [[uint32_t_12]] - `references` [EXTRACTED]
-- [[uint64_t_31]] - `references` [EXTRACTED]
+- [[string_55]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint64_t_30]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_160

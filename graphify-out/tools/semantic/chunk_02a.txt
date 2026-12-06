@@ -1,5 +1,5 @@
 # Chunk 2, part a: ARCHITECTURE.md sections 1 to 4.7 (lines 1 to 480)
-F ar docs/ARCHITECTURE.md 1502
+F ar docs/ARCHITECTURE.md 1531
 
 N ar:design_one_page | The design in one page: every solid is a field, and the graph of fields is the model | r | @L19 | Everything else is derived from the graph and can be thrown away and rebuilt
 N ar:pipeline | Pipeline: importers, project, graph, compile to a program (flat tape), evaluator, spatial cache, queries | c | @L26
@@ -16,8 +16,8 @@ N ar:mod_eval | Module eval (fg::eval): evaluator interface, CPU reference backe
 N ar:mod_cache | Module cache (fg::cache): spatial index interface and implementations | c | @L94
 N ar:mod_query | Module query (fg::query): probe, closest point, casts, slices, clearance, deviation, mass properties | c | @L95
 N ar:mod_feature | Module feature (fg::feature, new in step 2c): the state of every feature and the coverage of the surfaces, worked out from the field; the feature records themselves are in graph | c | @L96
-N ar:features_built | Features as built in step 2c: Feature, FaceName, FaceRef, Datum and a catalogue of 27 kinds in fg::graph, stored in the shape file; owner_of and resolve by name only; not built: recognition, datums from faces, names for split faces, the feature tree in the view | c | @L939
-N ar:commands_built | Commands as built in step 2c: eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4) | c | @L1143
+N ar:features_built | Features as built in step 2c: Feature, FaceName, FaceRef, Datum and a catalogue of 27 kinds in fg::graph, stored in the shape file; owner_of and resolve by name only; not built: recognition, datums from faces, names for split faces, the feature tree in the view | c | @L968
+N ar:commands_built | Commands as built in step 2c: eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4) | c | @L1172
 N ar:mod_mesh | Module mesh (fg::mesh, first version in P4): feature-preserving extraction | c | @L97
 N ar:mod_gpu | Module gpu (fg::gpu, P3): CUDA backend | c | @L98
 N ar:mod_io | Module io (fg::io, P1): importer and exporter interfaces, byte sources, import results, entity census | c | @L99
@@ -42,15 +42,17 @@ N ar:source_ref | Every item keeps the id and type of its STEP entity (SourceRef
 N ar:face_distance | Distance to one trimmed face: the interior term (foot points) and the boundary term (edges) | c | @L282
 N ar:foot_points | Closed-form foot points on plane, sphere, cylinder, cone and torus | c | @L295
 N ar:edge_closest_point | Closest point on an edge curve: line and circle in closed form, ellipse by an interval-isolated quartic | c | @L313
-N ar:in_trim_test | In-trim test: is a surface point inside the face? Three-valued, decided along the surface's coordinate curves | c | @L327
-N ar:delta_argument | Why small errors in the in-trim test are harmless: delta is added to the error bound | r | @L354
-N ar:sign_rule | Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals) | c | @L370 | STEP states which faces share each edge and vertex, so nothing has to be searched for or inferred
-N ar:sign_fallback | Fallback and independent check: ray crossing parity; the generalized winding number is the replacement | c | @L394
-N ar:import_checks | Checks at import: every edge used twice, Euler characteristic, outward normals | c | @L403
-N ar:file_tolerance | The tolerance of the file is measured on import and 2 x tau is part of every error bound | r | @L409 | A STEP file describes each boundary curve three times, and the three agree only to the exporter's tolerance
-N ar:bound_only_faces | Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume | r | @L432 | A model with a few unsupported faces loads and says unknown only near them
-N ar:face_hierarchy | Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box | c | @L459
-N ar:per_cell_face_list | Per-cell face lists: a face is dropped only when it can never be the nearest one in the cell | c | @L473
+N ar:in_trim_test | In-trim test: is a surface point inside the face? Three-valued, decided along the surface's coordinate curves | c | @L328
+N ar:delta_argument | Why small errors in the in-trim test are harmless: delta is added to the error bound | r | @L355
+N ar:sign_rule | Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals) | c | @L371 | STEP states which faces share each edge and vertex, so nothing has to be searched for or inferred
+N ar:sign_fallback | Fallback and independent check: ray crossing parity; the generalized winding number is the replacement | c | @L415
+N ar:import_checks | Checks at import: every edge used twice, Euler characteristic, outward normals | c | @L424
+N ar:file_tolerance | The tolerance of the file is measured on import and 2 x tau is part of every error bound | r | @L430 | A STEP file describes each boundary curve three times, and the three agree only to the exporter's tolerance
+N ar:bound_only_faces | Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume | r | @L453 | A model with a few unsupported faces loads and says unknown only near them
+N ar:curve_edges_built | As built in part 2d: edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three rings test a torus face of any outline | c | @L381
+N ar:refused_curves_built | As built in part 2d: a face is bound-only for an edge only when its curve is refused; a refused curve without sound numbers leaves a plane, cylinder or cone face unbounded and its solid unanswered | c | @L505
+N ar:face_hierarchy | Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box | c | @L480
+N ar:per_cell_face_list | Per-cell face lists: a face is dropped only when it can never be the nearest one in the cell | c | @L494
 
 G ref X ar ar:design_one_page ar:pipeline ar:positions
 G ref X ar ar:layers_modules ar:module_rules ar:mod_core ar:mod_graph ar:mod_prim ar:mod_brep ar:mod_sweep ar:mod_compile ar:mod_eval ar:mod_cache ar:mod_query ar:mod_mesh ar:mod_gpu ar:mod_io ar:mod_step ar:mod_project ar:mod_api ar:mod_service ar:mod_bindings ar:mod_cli ar:mod_web
@@ -138,6 +140,13 @@ E ar:file_tolerance sim de:n11 I95 ar
 E ar:file_tolerance ref br:error_bound X ar
 E ar:bound_only_faces sim de:n12 I95 ar
 E ar:bound_only_faces ref br:p5 X ar
+E ar:curve_edges_built ref de:e4 X ar
+E ar:curve_edges_built ref de:e5 X ar
+E ar:curve_edges_built ref de:e6 X ar
+E ar:curve_edges_built ref ar:in_trim_test X ar
+E ar:curve_edges_built why include_fieldgeom_brep_bezier I95 ar
+E ar:refused_curves_built ref de:e7 X ar
+E ar:refused_curves_built ref ar:bound_only_faces X ar
 E oq:a3 ref ar:bound_only_faces X oq
 E ar:face_hierarchy ref ar:per_cell_face_list X ar
 E ar:per_cell_face_list sim de:n7 I85 ar

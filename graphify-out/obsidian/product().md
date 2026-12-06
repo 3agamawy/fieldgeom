@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Brief, Phases and Plan"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Brief_Phases_and_Plan
 ---
 
 # product()
@@ -26,4 +26,4 @@ inline double product(double x, double y) { return (x == 0.0 || y == 0.0) ? 0.0 
 - [[interval.h]] - `contains` [EXTRACTED]
 - [[operator-()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

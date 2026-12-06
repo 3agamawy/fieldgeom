@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 18"
+community: "Community 2"
 location: "L910"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_2
 ---
 
 # Frisken, Perry 2006: Designing with Distance Fields
@@ -39,4 +39,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:910](vscode://file/C:/Users/3agamawy
 - [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - `references` [EXTRACTED]
 - [[Papers the brief expected to be local already]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_18
+#graphify/paper #graphify/EXTRACTED #community/Community_2

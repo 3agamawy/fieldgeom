@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L115"
+community: "Community 7"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # .get()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::get` · in [[reader_impl.h]] · [src/step/reader_impl.h:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:115)
+`fg::step::Reader::get` · in [[reader_impl.h]] · [src/step/reader_impl.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:116)
 
 ```cpp
   const Value* get(Inst i, Attr a) const;
@@ -42,4 +42,4 @@ tags:
 - [[Readersurface_box()]] - `calls` [EXTRACTED]
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

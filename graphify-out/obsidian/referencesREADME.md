@@ -1,11 +1,11 @@
 ---
 source_file: "research/references/README.md"
 type: "document"
-community: "Community 18"
+community: "Community 16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_16
 ---
 
 # references/README.md
@@ -116,4 +116,4 @@ Sorted by first author. Row 6 has two files: the paper and the slides of its tal
 - [[refsMISSING]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_18
+#graphify/document #graphify/EXTRACTED #community/Community_16

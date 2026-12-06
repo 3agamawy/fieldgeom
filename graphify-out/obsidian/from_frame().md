@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Brief, Phases and Plan"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Brief_Phases_and_Plan
 ---
 
 # from_frame()
@@ -31,4 +31,4 @@ IVec3 from_frame(const Frame3& f, const IVec3& l) { return IVec3(f.origin) + tur
 - [[point_at()]] - `calls` [EXTRACTED]
 - [[turned()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

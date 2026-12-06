@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 34"
-location: "L45"
+community: "Community 36"
+location: "L46"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # T12: a licence report of the whole dependency tree before any npm package is adopted
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | T11 | **Web stack, adopted when P4 starts: a C++ service with cpp-httplib and nlohmann/json, server-sent events for progress, and a browser UI in TypeScript with React, three.js and Vite** | One executable that also serves the UI, no Python runtime at a customer, permissive licences throughout. Reasons and alternatives are in `ARCHITECTURE.md` section 13.1 | Moderate. The protocol is the contrac …
 
-Open in VS Code: [docs/DECISIONS.md:48](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:48)
+Open in VS Code: [docs/DECISIONS.md:49](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:49)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:48](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 - [[TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_34
+#graphify/rationale #graphify/INFERRED #community/Community_36

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Assembly Reader"
+community: "Community 28"
 location: "L163"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_28
 ---
 
 # Schnös et al. 2021: GPU accelerated voxel-based machining simulation
@@ -80,4 +80,4 @@ Groups it belongs to:
 - [[Step 4 GPU speed check at equal error bound]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/paper #graphify/EXTRACTED #community/Community_28

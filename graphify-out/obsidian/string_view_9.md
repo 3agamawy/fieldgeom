@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_131
 ---
 
 # string_view
@@ -17,14 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerdiag()]] - `references` [EXTRACTED]
-- [[Readerenum_text()]] - `references` [EXTRACTED]
-- [[Readerfollow()]] - `references` [EXTRACTED]
-- [[Readerfollow_item()]] - `references` [EXTRACTED]
-- [[Readerfollow_optional()]] - `references` [EXTRACTED]
-- [[Readerrole()]] - `references` [EXTRACTED]
-- [[Readertext()]] - `references` [EXTRACTED]
-- [[Readerunusable()]] - `references` [EXTRACTED]
-- [[read()]] - `references` [EXTRACTED]
+- [[KindRule]] - `references` [EXTRACTED]
+- [[RoleRule]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_131

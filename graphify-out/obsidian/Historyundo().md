@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/history.cpp"
 type: "code"
-community: "Community 115"
+community: "Community 13"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_13
 ---
 
 # History::undo()
@@ -31,4 +31,4 @@ bool History::undo() {
 - [[History]] - `method` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_13

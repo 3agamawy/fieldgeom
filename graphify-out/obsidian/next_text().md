@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 136"
+community: "B-rep Topology Types"
 location: "L499"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/B-rep_Topology_Types
 ---
 
 # next_text()
@@ -31,9 +31,9 @@ std::string_view next_text(std::string_view json, std::string_view key, std::siz
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
-- [[string_view_14]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
+- [[string_view_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

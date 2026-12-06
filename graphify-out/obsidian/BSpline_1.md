@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 99"
-location: "L41"
+community: "Community 94"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_94
 ---
 
 # BSpline
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:41)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:45)
 
 ```cpp
   Torus,  // these five are exact
@@ -25,4 +25,4 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:41](vscode://file/C:/Users
 ## Connections
 - [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_94

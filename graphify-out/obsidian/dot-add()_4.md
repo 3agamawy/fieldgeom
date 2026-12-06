@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 103"
-location: "L726"
+community: "Community 32"
+location: "L978"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_32
 ---
 
 # .add()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:726](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:726)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:978](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:978)
 
 ```python
     def add(self, text):
@@ -25,7 +25,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:726](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()]] - `calls` [EXTRACTED]
+- [[dot-__init__()_2]] - `calls` [EXTRACTED]
 - [[dot-context()]] - `calls` [EXTRACTED]
 - [[dot-direction()]] - `calls` [EXTRACTED]
 - [[dot-placement()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:726](vscode://file/C:
 - [[dot-reserve()]] - `calls` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_32

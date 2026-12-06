@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 51"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_51
 ---
 
 # witness()
@@ -75,4 +75,4 @@ bool witness(const Program& program, Scratch& scratch, const IVec3& q) {
 - [[reference.cpp]] - `contains` [EXTRACTED]
 - [[run()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_51

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "View Page Builder"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/View_Page_Builder
 ---
 
 # Interval
@@ -67,9 +67,12 @@ class Interval {
 - [[dot-lo()]] - `method` [EXTRACTED]
 - [[dot-mid()_1]] - `method` [EXTRACTED]
 - [[dot-offer()]] - `references` [EXTRACTED]
+- [[dot-one_root()]] - `references` [EXTRACTED]
 - [[dot-rad()]] - `method` [EXTRACTED]
+- [[dot-solve()]] - `references` [EXTRACTED]
 - [[Context_1]] - `references` [EXTRACTED]
 - [[Detail]] - `references` [EXTRACTED]
+- [[Ends_1]] - `references` [EXTRACTED]
 - [[Ends]] - `references` [EXTRACTED]
 - [[FaceSetSample]] - `references` [EXTRACTED]
 - [[Foot]] - `references` [EXTRACTED]
@@ -79,30 +82,37 @@ class Interval {
 - [[LeafRange]] - `references` [EXTRACTED]
 - [[LeafSample]] - `references` [EXTRACTED]
 - [[Nearest]] - `references` [EXTRACTED]
+- [[PieceCurve]] - `references` [EXTRACTED]
 - [[Placement]] - `references` [EXTRACTED]
 - [[Root]] - `references` [EXTRACTED]
 - [[Sample]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `references` [EXTRACTED]
+- [[TEST()_20]] - `references` [EXTRACTED]
 - [[above()]] - `references` [EXTRACTED]
 - [[abs()]] - `references` [EXTRACTED]
+- [[add_conic()]] - `references` [EXTRACTED]
 - [[aim()]] - `references` [EXTRACTED]
 - [[certainly_less()]] - `references` [EXTRACTED]
 - [[clamp()]] - `references` [EXTRACTED]
+- [[divide()]] - `references` [EXTRACTED]
 - [[dot()_1]] - `references` [EXTRACTED]
 - [[encloses()]] - `references` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
 - [[half_width()]] - `references` [EXTRACTED]
+- [[half_width()_1]] - `references` [EXTRACTED]
 - [[horner()]] - `references` [EXTRACTED]
 - [[horner_slope()]] - `references` [EXTRACTED]
 - [[hull()_1]] - `references` [EXTRACTED]
+- [[hull_of()]] - `references` [EXTRACTED]
 - [[intersect()]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
 - [[is()]] - `references` [EXTRACTED]
+- [[isolate()]] - `references` [EXTRACTED]
 - [[magnitude()]] - `references` [EXTRACTED]
 - [[max()]] - `references` [EXTRACTED]
 - [[min()]] - `references` [EXTRACTED]
+- [[multiply()]] - `references` [EXTRACTED]
 - [[norm()]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[offset_of()]] - `references` [EXTRACTED]
@@ -112,6 +122,7 @@ class Interval {
 - [[operator-()]] - `references` [EXTRACTED]
 - [[pick()]] - `references` [EXTRACTED]
 - [[point_at()]] - `references` [EXTRACTED]
+- [[point_at()_1]] - `references` [EXTRACTED]
 - [[positive()]] - `references` [EXTRACTED]
 - [[possibly_less()]] - `references` [EXTRACTED]
 - [[quadratic()]] - `references` [EXTRACTED]
@@ -120,11 +131,15 @@ class Interval {
 - [[ray_hits()]] - `references` [EXTRACTED]
 - [[rho_of()]] - `references` [EXTRACTED]
 - [[roots()]] - `references` [EXTRACTED]
+- [[sign_of()_1]] - `references` [EXTRACTED]
 - [[sign_of()]] - `references` [EXTRACTED]
+- [[split()]] - `references` [EXTRACTED]
 - [[sqr()]] - `references` [EXTRACTED]
 - [[sqr_norm()]] - `references` [EXTRACTED]
 - [[sqrt()]] - `references` [EXTRACTED]
+- [[stationary()]] - `references` [EXTRACTED]
+- [[value()]] - `references` [EXTRACTED]
 - [[width()]] - `references` [EXTRACTED]
 - [[with_sign_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

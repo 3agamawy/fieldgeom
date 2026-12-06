@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 50"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_50
 ---
 
 # report.cpp
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/io/report.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp) · 589 lines
+File [src/io/report.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp) · 600 lines
 
 Recent commits:
 
+- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (589 lines)
+> [!abstract]- Full source (600 lines)
 > ```cpp
 > #include "fieldgeom/io/report.h"
 >
@@ -112,8 +113,8 @@ Recent commits:
 > template <typename Count>
 > void edges_by_kind(JsonWriter& j, const Count* counts) {
 >   j.begin_object(true);
->   for (int k = 0; k < brep::kCurveKindCount; ++k) {
->     j.key(brep::to_string(static_cast<brep::CurveKind>(k))).count(counts[k]);
+>   for (const brep::CurveKind kind : brep::kCurveKindOrder) {
+>     j.key(brep::to_string(kind)).count(counts[static_cast<int>(kind)]);
 >   }
 >   j.end_object();
 > }
@@ -381,7 +382,18 @@ Recent commits:
 > }
 >
 > const char* surface_name(int k) { return brep::to_string(static_cast<brep::SurfaceKind>(k)); }
-> const char* curve_name(int k) { return brep::to_string(static_cast<brep::CurveKind>(k)); }
+>
+> template <typename Count>
+> std::string curve_kinds(const Count* counts) {
+>   std::string out;
+>   for (const brep::CurveKind kind : brep::kCurveKindOrder) {
+>     const Count n = counts[static_cast<int>(kind)];
+>     if (n == 0) continue;
+>     if (!out.empty()) out += ", ";
+>     out += std::to_string(n) + " " + brep::to_string(kind);
+>   }
+>   return out.empty() ? "none" : out;
+> }
 >
 > }  // namespace
 >
@@ -484,7 +496,7 @@ Recent commits:
 >        many(t.faces, "face", "faces") + ", " + many(t.edges, "edge", "edges") + ", " +
 >        many(t.vertices, "vertex", "vertices"));
 >   line("  faces: " + kinds(t.faces_by_kind, brep::kSurfaceKindCount, surface_name));
->   line("  edges: " + kinds(t.edges_by_kind, brep::kCurveKindCount, curve_name));
+>   line("  edges: " + curve_kinds(t.edges_by_kind));
 >   if (t.faces_not_exact != 0) {
 >     line("  " + many(t.faces_not_exact, "face is", "faces are") +
 >          " not evaluated exactly yet (a surface or an edge curve that is read later)");
@@ -618,11 +630,11 @@ Recent commits:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[Totals]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[box()]] - `contains` [EXTRACTED]
+- [[box()_1]] - `contains` [EXTRACTED]
 - [[box_text()]] - `contains` [EXTRACTED]
 - [[closed()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
-- [[curve_name()]] - `contains` [EXTRACTED]
+- [[curve_kinds()]] - `contains` [EXTRACTED]
 - [[edges_by_kind()]] - `contains` [EXTRACTED]
 - [[faces_by_kind()]] - `contains` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
@@ -630,7 +642,7 @@ Recent commits:
 - [[many()]] - `contains` [EXTRACTED]
 - [[measure()]] - `contains` [EXTRACTED]
 - [[num()]] - `contains` [EXTRACTED]
-- [[point()]] - `contains` [EXTRACTED]
+- [[point()_1]] - `contains` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[report_json()]] - `contains` [EXTRACTED]
 - [[report_text()]] - `contains` [EXTRACTED]
@@ -639,12 +651,12 @@ Recent commits:
 - [[surface_name()]] - `contains` [EXTRACTED]
 - [[totals_of()]] - `contains` [EXTRACTED]
 - [[vec()]] - `contains` [EXTRACTED]
-- [[write_assembly()]] - `contains` [EXTRACTED]
+- [[write_assembly()_1]] - `contains` [EXTRACTED]
 - [[write_census()]] - `contains` [EXTRACTED]
 - [[write_diagnostics()]] - `contains` [EXTRACTED]
 - [[write_file()]] - `contains` [EXTRACTED]
-- [[write_parts()]] - `contains` [EXTRACTED]
+- [[write_parts()_1]] - `contains` [EXTRACTED]
 - [[write_shell()]] - `contains` [EXTRACTED]
 - [[write_summary()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_50

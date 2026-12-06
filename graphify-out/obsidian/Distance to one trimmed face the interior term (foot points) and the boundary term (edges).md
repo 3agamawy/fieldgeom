@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 2"
 location: "L282"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_2
 ---
 
 # Distance to one trimmed face: the interior term (foot points) and the boundary term (edges)
@@ -53,7 +53,8 @@ tags:
 > | Line segment | closed form |
 > | Circular arc | closed form: the nearest point of the full circle if it lies on the arc, otherwise the nearer end. Exact, because the distance grows steadily with the angle away from the nearest point |
 > | Elliptical arc | the stationary points are the roots of a quartic. They are isolated with interval arithmetic inside the arc's range, and the width of each isolating interval is added to the error bound |
-> | B-spline and other curves | P5. Until then the face is bound-only (section 4.6) |
+> | B-spline curve, hyperbola, parabola (part 2d) | the stretch of the edge is cut into Bezier pieces with boxes for control points (`brep/bezier.h`). The stationary points of the distance on a piece are roots of a polynomial, enclosed with interval arithmetic by subdivision. The width of each enclosure is added to the error bound |
+> | Other curves | the face is bound-only (section 4.6) |
 >
 > Both terms use points that are really on the face, so the result is never below the true distance.
 > The true closest point is always among the candidates, so it is never above it either, apart from
@@ -70,4 +71,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:282](vscode://file/C:/Users/3agamawy/fiel
 - [[In-trim test is a surface point inside the face Three-valued, decided along the surface's coordinate curves]] - `references` [EXTRACTED]
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_2

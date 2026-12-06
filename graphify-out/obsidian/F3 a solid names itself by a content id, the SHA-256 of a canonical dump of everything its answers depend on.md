@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 72"
-location: "L146"
+community: "Expected Edge Data"
+location: "L147"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_72
+  - community/Expected_Edge_Data
 ---
 
 # F3: a solid names itself by a content id, the SHA-256 of a canonical dump of everything its answers depend on
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | F3 | **A solid names itself by a content id: the SHA-256 of a canonical dump of everything its answers depend on, the measured tolerance included.** The `FaceSet` node refers to the solid by it | S9. The same solid is the same resource wherever it comes from, and a change of the geometry is a change of the id | Moderate: saved projects will hold these ids |
 
-Open in VS Code: [docs/DECISIONS.md:146](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:146)
+Open in VS Code: [docs/DECISIONS.md:147](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:147)
 <!-- context:end -->
 
 ## Connections
 - [[face_set.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_72
+#graphify/rationale #graphify/INFERRED #community/Expected_Edge_Data

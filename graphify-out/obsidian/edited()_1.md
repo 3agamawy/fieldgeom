@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 58"
 location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_58
 ---
 
 # edited()
@@ -31,9 +31,9 @@ std::string edited(const std::string& from, const std::string& to) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_15]] - `calls` [EXTRACTED]
-- [[block_with_hole()_1]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[block_with_hole()_2]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_58

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Diagnostics Counts"
+community: "Community 87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_87
 ---
 
 # variant
@@ -20,4 +20,4 @@ tags:
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/concept #graphify/EXTRACTED #community/Community_87

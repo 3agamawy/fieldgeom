@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 113"
+community: "Community 126"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/Community_126
 ---
 
 # XVertex
@@ -27,9 +27,9 @@ struct XVertex {
 ## Connections
 - [[XPart]] - `references` [EXTRACTED]
 - [[XV3]] - `references` [EXTRACTED]
-- [[id_1]] - `defines` [EXTRACTED]
+- [[id_2]] - `defines` [EXTRACTED]
 - [[p]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_113
+#graphify/code #graphify/EXTRACTED #community/Community_126

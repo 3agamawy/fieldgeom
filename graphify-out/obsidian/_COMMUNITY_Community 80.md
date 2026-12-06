@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 25
 ---
 
 # Community 80
 
-**Members:** 22 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Instr]] - code - include/fieldgeom/compile/program.h
-- [[Leaf_3]] - code - include/fieldgeom/compile/program.h
-- [[LeafSample]] - code - include/fieldgeom/compile/program.h
-- [[Max_2]] - code - include/fieldgeom/compile/program.h
-- [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_2]] - code - include/fieldgeom/compile/program.h
-- [[MinRange]] - code - include/fieldgeom/compile/program.h
-- [[Neg]] - code - include/fieldgeom/compile/program.h
-- [[Offset]] - code - include/fieldgeom/compile/program.h
-- [[Op]] - code - include/fieldgeom/compile/program.h
-- [[a_4]] - code - include/fieldgeom/compile/program.h
-- [[b_3]] - code - include/fieldgeom/compile/program.h
-- [[c_2]] - code - include/fieldgeom/compile/program.h
-- [[closest_4]] - code - include/fieldgeom/compile/program.h
-- [[face_13]] - code - include/fieldgeom/compile/program.h
-- [[gradient_4]] - code - include/fieldgeom/compile/program.h
-- [[has_closest_2]] - code - include/fieldgeom/compile/program.h
-- [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[op_1]] - code - include/fieldgeom/compile/program.h
-- [[uint32_t_35]] - code
-- [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[value_9]] - code - include/fieldgeom/compile/program.h
+- [[dot-empty()]] - code - include/fieldgeom/graph/feature.h
+- [[dot-find()_1]] - code - include/fieldgeom/graph/feature.h
+- [[dot-find_datum()]] - code - include/fieldgeom/graph/feature.h
+- [[ByName]] - code - include/fieldgeom/graph/feature.h
+- [[Datum]] - code - include/fieldgeom/graph/feature.h
+- [[DatumId]] - code - include/fieldgeom/graph/feature.h
+- [[Features]] - code - include/fieldgeom/graph/feature.h
+- [[Featuresfind_datum()]] - code - src/graph/feature.cpp
+- [[Found_1]] - code - include/fieldgeom/graph/feature.h
+- [[Missing_1]] - code - include/fieldgeom/graph/feature.h
+- [[NotFound]] - code - include/fieldgeom/graph/feature.h
+- [[Resolved]] - code - include/fieldgeom/graph/feature.h
+- [[Waiting_1]] - code - include/fieldgeom/graph/feature.h
+- [[args_2]] - code - include/fieldgeom/graph/feature.h
+- [[datums]] - code - include/fieldgeom/graph/feature.h
+- [[faces_11]] - code - include/fieldgeom/graph/feature.h
+- [[how]] - code - include/fieldgeom/graph/feature.h
+- [[id_17]] - code - include/fieldgeom/graph/feature.h
+- [[kind_15]] - code - include/fieldgeom/graph/feature.h
+- [[list_3]] - code - include/fieldgeom/graph/feature.h
+- [[name_24]] - code - include/fieldgeom/graph/feature.h
+- [[next_datum]] - code - include/fieldgeom/graph/feature.h
+- [[next_feature]] - code - include/fieldgeom/graph/feature.h
+- [[v_4]] - code - include/fieldgeom/graph/feature.h
+- [[vector_63]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,17 +48,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 5 edges to [[_COMMUNITY_Community 45]]
+- 5 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[LeafSample]] - degree 14, connects to 6 communities
-- [[Op]] - degree 11, connects to 3 communities
-- [[Instr]] - degree 9, connects to 3 communities
-- [[uint32_t_35]] - degree 3, connects to 1 community
+- [[Features]] - degree 18, connects to 6 communities
+- [[Datum]] - degree 14, connects to 6 communities
+- [[Resolved]] - degree 7, connects to 3 communities
+- [[DatumId]] - degree 6, connects to 3 communities
+- [[Found_1]] - degree 6, connects to 1 community

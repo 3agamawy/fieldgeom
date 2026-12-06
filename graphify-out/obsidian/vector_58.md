@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "File Header"
+community: "Expected Shell Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Expected_Shell_Data
 ---
 
 # vector
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Diagnosticsby_code()]] - `references` [EXTRACTED]
+- [[codes()_1]] - `references` [EXTRACTED]
+- [[ops()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

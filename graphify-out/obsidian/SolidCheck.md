@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 58"
-location: "L44"
+community: "Community 61"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_61
 ---
 
 # SolidCheck
@@ -14,16 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::SolidCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:44)
+`fg::brep::SolidCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:47)
 
 ```cpp
 struct SolidCheck {
   std::vector<ShellCheck> shells;  // in the order of Solid::shells
   // The largest gap found, in millimetres: between a vertex and the end of an edge's curve, and
   // between an edge's curve and the surfaces of the faces that use it. The second is sampled at
-  // 17 points along each edge, so it is a lower bound of the true gap.
+  // 17 points along each edge, and on a B-spline curve at 16 more for each further stretch
+  // between two knots, so it is a lower bound of the true gap.
   double measured_tolerance = 0.0;
-  std::uint32_t unmeasured = 0;  // uses of an edge whose curve or surface is not an exact kind
+  // Uses of an edge that could not be measured: its surface is not an exact kind, or its curve
+  // is neither a conic nor a B-spline curve with its data.
+  std::uint32_t unmeasured = 0;
   std::uint32_t faces_by_kind[kSurfaceKindCount] = {};
   std::uint32_t edges_by_kind[kCurveKindCount] = {};
 };
@@ -40,8 +43,8 @@ struct SolidCheck {
 - [[faces_by_kind_1]] - `defines` [EXTRACTED]
 - [[measured_tolerance_2]] - `defines` [EXTRACTED]
 - [[shells_3]] - `defines` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 - [[unmeasured_1]] - `defines` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_61

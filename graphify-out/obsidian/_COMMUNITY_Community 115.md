@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 115
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Apply]] - code - src/graph/history.cpp
-- [[Command]] - code - include/fieldgeom/graph/history.h
-- [[HistoryHistory()]] - code - src/graph/history.cpp
-- [[Historyapply()]] - code - src/graph/history.cpp
-- [[Historyredo()]] - code - src/graph/history.cpp
-- [[Historyundo()]] - code - src/graph/history.cpp
-- [[L10 a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state missing, not a file error]] - rationale - docs/DECISIONS.md
-- [[L9 undo and redo move along a list of whole shapes; an edit after an undo drops what was undone]] - rationale - docs/DECISIONS.md
-- [[Shape_5]] - code
-- [[apply()]] - code - src/graph/history.cpp
-- [[history.cpp]] - code - src/graph/history.cpp
-- [[span_3]] - code
-- [[string_view_8]] - code
-- [[type_of()]] - code - src/graph/history.cpp
+- [[Viewed]] - code - apps/fg/cli.cpp
+- [[edges_1]] - code - apps/fg/cli.cpp
+- [[errors]] - code - apps/fg/cli.cpp
+- [[faces_1]] - code - apps/fg/cli.cpp
+- [[faces_not_exact_1]] - code - apps/fg/cli.cpp
+- [[file]] - code - apps/fg/cli.cpp
+- [[not_drawn]] - code - apps/fg/cli.cpp
+- [[note]] - code - apps/fg/cli.cpp
+- [[page]] - code - apps/fg/cli.cpp
+- [[parts_1]] - code - apps/fg/cli.cpp
+- [[solids_1]] - code - apps/fg/cli.cpp
+- [[spline_edges]] - code - apps/fg/cli.cpp
+- [[status_2]] - code - apps/fg/cli.cpp
+- [[uint64_t_6]] - code
+- [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[history.cpp]] - degree 15, connects to 4 communities
-- [[apply()]] - degree 9, connects to 3 communities
-- [[Historyapply()]] - degree 9, connects to 2 communities
-- [[Command]] - degree 5, connects to 2 communities
-- [[Apply]] - degree 3, connects to 1 community
+- [[Viewed]] - degree 17, connects to 2 communities

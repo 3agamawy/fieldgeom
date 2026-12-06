@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L232"
+community: "Community 7"
+location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # .remember()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::remember` · in [[reader_impl.h]] · [src/step/reader_impl.h:232](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:232)
+`fg::step::Reader::remember` · in [[reader_impl.h]] · [src/step/reader_impl.h:233](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:233)
 
 ```cpp
   void remember(Inst i, char as, std::uint32_t index) {
@@ -26,12 +26,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readercurve()]] - `calls` [EXTRACTED]
 - [[Readeredge()]] - `calls` [EXTRACTED]
 - [[Readersurface()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

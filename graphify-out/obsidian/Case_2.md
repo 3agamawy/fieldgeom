@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Product Readiness and Identity"
-location: "L122"
+community: "Community 137"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_137
 ---
 
 # Case
@@ -14,24 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:122)
+in [[oracle_test.cpp]] · [tests/oracle_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:55)
 
 ```cpp
 struct Case {
-  Stretch st;
-  double t0 = 0.0;
-  double span = 0.0;
+  const char* id;           // SolidCraft's name of the case
+  double volume;            // their volume_mm3
+  double lo[3], hi[3];      // their bbox
+  NodeId (*build)(Graph&);  // the part, built here; a tool that cuts through reaches 1 mm beyond
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stretch]] - `references` [EXTRACTED]
-- [[expect_nearest()]] - `references` [EXTRACTED]
-- [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[random_case()]] - `references` [EXTRACTED]
-- [[span_14]] - `defines` [EXTRACTED]
-- [[st]] - `defines` [EXTRACTED]
-- [[t0_2]] - `defines` [EXTRACTED]
+- [[file_of()]] - `references` [EXTRACTED]
+- [[hi]] - `defines` [EXTRACTED]
+- [[id_4]] - `defines` [EXTRACTED]
+- [[lo]] - `defines` [EXTRACTED]
+- [[oracle_test.cpp]] - `contains` [EXTRACTED]
+- [[volume]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_137

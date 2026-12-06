@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 34"
-location: "L64"
+community: "Community 36"
+location: "L65"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4)
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | NumPy | BSD-style licence text. GitHub does not classify the file because it also lists bundled components | arrays in the Python API, P2 | As a dependency of the Python module |
 
-Open in VS Code: [docs/DECISIONS.md:64](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:64)
+Open in VS Code: [docs/DECISIONS.md:65](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:65)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:64](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[T12 a licence report of the whole dependency tree before any npm package is adopted]] - `references` [INFERRED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_34
+#graphify/concept #graphify/EXTRACTED #community/Community_36

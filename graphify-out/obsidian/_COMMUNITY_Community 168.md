@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-report()_2]] - code - tests/part21_test.cpp
-- [[Parsed]] - code - tests/part21_test.cpp
-- [[diags]] - code - tests/part21_test.cpp
-- [[file_2]] - code - tests/part21_test.cpp
-- [[first()]] - code - tests/part21_test.cpp
-- [[parse()]] - code - tests/part21_test.cpp
-- [[string_view_17]] - code
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - rationale - CMakeLists.txt
+- [[P1.5 units and contexts]] - concept - docs/TASKS.md
+- [[lower()]] - code - src/step/reader_units.cpp
+- [[reader_units.cpp]] - code - src/step/reader_units.cpp
+- [[si_exponent()]] - code - src/step/reader_units.cpp
+- [[string_21]] - code
+- [[string_view_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +30,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_File Header]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 57]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
 
 ## Top bridge nodes
-- [[first()]] - degree 6, connects to 4 communities
-- [[Parsed]] - degree 6, connects to 3 communities
-- [[parse()]] - degree 4, connects to 2 communities
-- [[string_view_17]] - degree 4, connects to 1 community
-- [[dot-report()_2]] - degree 2, connects to 1 community
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 23 communities
+- [[reader_units.cpp]] - degree 8, connects to 3 communities
+- [[lower()]] - degree 4, connects to 1 community
+- [[si_exponent()]] - degree 3, connects to 1 community
+- [[string_21]] - degree 2, connects to 1 community

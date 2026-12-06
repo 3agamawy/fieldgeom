@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 101"
+community: "Real Files Tests"
 location: "L135"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Real_Files_Tests
 ---
 
 # Pass criteria
@@ -36,10 +36,10 @@ tags:
 > shape with every kind. The STEP models of part 2a are still checked by the same test.
 >
 
-Open in VS Code: [docs/reports/P2.md:135](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:135)
+Open in VS Code: [docs/reports/P2.md:136](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:136)
 <!-- context:end -->
 
 ## Connections
 - [[Part 2b fields without STEP, the shape file]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_101
+#graphify/document #graphify/EXTRACTED #community/Real_Files_Tests

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 110
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - concept - docs/ARCHITECTURE.md
-- [[F10 queries take the compiled program, not a scene object]] - rationale - docs/DECISIONS.md
-- [[Sample_2]] - code
-- [[SliceRequest]] - code - include/fieldgeom/query/query.h
-- [[height]] - code - include/fieldgeom/query/query.h
-- [[nx]] - code - include/fieldgeom/query/query.h
-- [[ny]] - code - include/fieldgeom/query/query.h
-- [[plane]] - code - include/fieldgeom/query/query.h
-- [[probe()]] - code - src/query/query.cpp
-- [[slice()]] - code - src/query/query.cpp
-- [[slice_points()]] - code - src/query/query.cpp
-- [[span_2]] - code
-- [[uint32_t_8]] - code
-- [[vector_8]] - code
-- [[width]] - code - include/fieldgeom/query/query.h
+- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
+- [[dot-find()]] - code - include/fieldgeom/api/engine.h
+- [[dot-import()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
+- [[dot-info()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-list()]] - code - include/fieldgeom/api/engine.h
+- [[dot-probe()]] - code - include/fieldgeom/io/importer.h
+- [[dot-~Importer()]] - code - include/fieldgeom/io/importer.h
+- [[Importer]] - code - include/fieldgeom/io/importer.h
+- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
+- [[ImporterRegistryadd()]] - code - src/api/engine.cpp
+- [[importers_]] - code - include/fieldgeom/api/engine.h
+- [[make_importer()]] - code - src/step/reader.cpp
+- [[unique_ptr]] - code
+- [[unique_ptr_1]] - code
+- [[vector_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,15 +39,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
 
 ## Top bridge nodes
-- [[probe()]] - degree 8, connects to 4 communities
-- [[SliceRequest]] - degree 11, connects to 3 communities
-- [[slice()]] - degree 7, connects to 2 communities
-- [[slice_points()]] - degree 5, connects to 2 communities
+- [[ImporterRegistry]] - degree 16, connects to 5 communities
+- [[Importer]] - degree 11, connects to 3 communities
+- [[ImporterRegistryadd()]] - degree 4, connects to 1 community
+- [[make_importer()]] - degree 3, connects to 1 community
+- [[dot-import()_1]] - degree 2, connects to 1 community

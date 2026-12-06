@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 100
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Expect]] - code - include/fieldgeom/graph/feature.h
-- [[KindRule]] - code - include/fieldgeom/graph/feature.h
-- [[None]] - code - include/fieldgeom/graph/feature.h
-- [[Ring_1]] - code - include/fieldgeom/graph/feature.h
-- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
-- [[Some]] - code - include/fieldgeom/graph/feature.h
-- [[catalogue()]] - code - src/graph/feature.cpp
-- [[expect_1]] - code - include/fieldgeom/graph/feature.h
-- [[kind_2]] - code - include/fieldgeom/graph/feature.h
-- [[meaning]] - code - include/fieldgeom/graph/feature.h
-- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
-- [[needs_source]] - code - include/fieldgeom/graph/feature.h
-- [[required]] - code - include/fieldgeom/graph/feature.h
-- [[role_1]] - code - include/fieldgeom/graph/feature.h
-- [[roles]] - code - include/fieldgeom/graph/feature.h
-- [[span]] - code
-- [[span_1]] - code
-- [[string_view_3]] - code
+- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
+- [[FaceCheck]] - code - include/fieldgeom/feature/check.h
+- [[bound_only]] - code - include/fieldgeom/feature/check.h
+- [[checked]] - code - include/fieldgeom/feature/check.h
+- [[covered]] - code - include/fieldgeom/feature/check.h
+- [[expect_1]] - code - include/fieldgeom/feature/check.h
+- [[imported_samples]] - code - include/fieldgeom/feature/check.h
+- [[name_2]] - code - include/fieldgeom/feature/check.h
+- [[resolved_1]] - code - include/fieldgeom/feature/check.h
+- [[samples]] - code - include/fieldgeom/feature/check.h
+- [[samples_1]] - code - include/fieldgeom/feature/check.h
+- [[sectors]] - code - include/fieldgeom/feature/check.h
+- [[sectors_1]] - code - include/fieldgeom/feature/check.h
+- [[sectors_shown]] - code - include/fieldgeom/feature/check.h
+- [[seed]] - code - include/fieldgeom/feature/check.h
+- [[shown]] - code - include/fieldgeom/feature/check.h
+- [[uint32_t_1]] - code
+- [[uint64_t_2]] - code
+- [[unknown_1]] - code - include/fieldgeom/feature/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,13 +42,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 5 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[Expect]] - degree 9, connects to 4 communities
-- [[KindRule]] - degree 10, connects to 2 communities
-- [[RoleRule]] - degree 8, connects to 1 community
-- [[catalogue()]] - degree 3, connects to 1 community
+- [[FaceCheck]] - degree 18, connects to 6 communities
+- [[CheckOptions]] - degree 11, connects to 2 communities

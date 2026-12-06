@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 72"
+community: "Expected Edge Data"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Expected_Edge_Data
 ---
 
 # core_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/core_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp) · 371 lines
+File [tests/core_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp) · 387 lines
 
 Recent commits:
 
+- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
 - 2026-12-05 · `ebc8d379` · core: SHA-256, the content hash that names stored blobs
 - 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-05 · `0ab36f31` · core: cross product of interval vectors
@@ -31,7 +32,7 @@ Opening comment:
 // byte sources of the io module.
 ```
 
-> [!abstract]- Full source (371 lines)
+> [!abstract]- Full source (387 lines)
 > ```cpp
 > // Tests for the core types added in P1: vectors, frames, diagnostics, the job context, and the
 > // byte sources of the io module.
@@ -351,8 +352,24 @@ Opening comment:
 >   f.surface = 0;
 >   f.loops.push_back({{{0, false}}, fg::brep::kNoIndex});
 >   EXPECT_TRUE(fg::brep::is_exact(m, f));
->   f.loops[0].coedges.push_back({1, true});  // an edge on a B-spline curve
+>   f.loops[0].coedges.push_back({1, true});  // an edge on a B-spline curve without its numbers
 >   EXPECT_FALSE(fg::brep::is_exact(m, f));
+>   m.splines.push_back({3, {}, {}, {}});  // with them
+>   m.curves[1].spline = 0;
+>   EXPECT_TRUE(fg::brep::is_exact(m, f));
+>   m.splines[0].degree = fg::brep::kMaxCurveDegree + 1;  // of a degree that is not evaluated
+>   EXPECT_FALSE(fg::brep::is_exact(m, f));
+>   m.curves[1].kind = CurveKind::Hyperbola;
+>   EXPECT_TRUE(fg::brep::is_exact(m, f));
+>   m.curves[1].kind = CurveKind::Parabola;
+>   EXPECT_TRUE(fg::brep::is_exact(m, f));
+>   m.curves[1].kind = CurveKind::Unsupported;
+>   EXPECT_FALSE(fg::brep::is_exact(m, f));
+>   EXPECT_STREQ(fg::brep::to_string(CurveKind::Hyperbola), "hyperbola");
+>   EXPECT_STREQ(fg::brep::to_string(CurveKind::Parabola), "parabola");
+>   EXPECT_TRUE(fg::brep::is_conic(CurveKind::Parabola));
+>   EXPECT_FALSE(fg::brep::is_conic(CurveKind::BSpline));
+>   EXPECT_FALSE(fg::brep::is_exact(CurveKind::Hyperbola));
 >   f.loops[0].coedges.pop_back();
 >   f.surface = 1;
 >   EXPECT_FALSE(fg::brep::is_exact(m, f));
@@ -408,7 +425,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_16]] - `contains` [EXTRACTED]
+- [[TEST()_21]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bytes_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -424,8 +441,8 @@ Opening comment:
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[span_15]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
 - [[uniform()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

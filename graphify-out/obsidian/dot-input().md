@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 69"
+community: "Community 79"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_79
 ---
 
 # .input()
@@ -31,6 +31,6 @@ in [[graph.cpp]] · [src/graph/graph.cpp:174](vscode://file/C:/Users/3agamawy/fi
 - [[DistanceClass]] - `references` [EXTRACTED]
 - [[Node_8]] - `references` [EXTRACTED]
 - [[no_promise()]] - `calls` [EXTRACTED]
-- [[size_t_12]] - `references` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_79

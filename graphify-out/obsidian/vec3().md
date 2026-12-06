@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 170"
-location: "L1048"
+community: "Community 173"
+location: "L1335"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_173
 ---
 
 # vec3()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1048](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1048)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1335](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1335)
 
 ```python
 def vec3(v):
@@ -28,4 +28,4 @@ def vec3(v):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[hx()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_173

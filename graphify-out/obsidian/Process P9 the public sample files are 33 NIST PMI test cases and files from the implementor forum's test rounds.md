@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 40"
-location: "L120"
+community: "Geometry Reader"
+location: "L121"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_40
+  - community/Geometry_Reader
 ---
 
 # Process P9: the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|
 > | P8 | **Assembly placement follows the PDM Schema Usage Guide, release 4.3 (public at the implementor forum's site): `rep_1` and `transform_item_1` belong to the component, `rep_2` and `transform_item_2` to the assembly, and the transform takes item 1 onto item 2.** The reader also checks which representation each placement is a member of, and reports files that have them the other way round | Th …
 
-Open in VS Code: [docs/DECISIONS.md:123](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:123)
+Open in VS Code: [docs/DECISIONS.md:124](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:124)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:123](vscode://file/C:/Users/3agamawy/fieldge
 - [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - `references` [INFERRED]
 - [[real_files_test.cpp]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_40
+#graphify/rationale #graphify/INFERRED #community/Geometry_Reader

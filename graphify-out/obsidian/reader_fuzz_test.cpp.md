@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_fuzz_test.cpp"
 type: "code"
-community: "Expected Edge Data"
+community: "Fixture Shell Emission"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Fixture_Shell_Emission
 ---
 
 # reader_fuzz_test.cpp
@@ -166,7 +166,7 @@ Opening comment:
 - [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - `implements` [INFERRED]
 - [[P1.3 damaged-input and random-corruption tests]] - `implements` [INFERRED]
 - [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - `implements` [INFERRED]
-- [[TEST()]] - `contains` [EXTRACTED]
+- [[TEST()_10]] - `contains` [EXTRACTED]
 - [[below()]] - `contains` [EXTRACTED]
 - [[corrupt()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -178,12 +178,12 @@ Opening comment:
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[read_file()]] - `contains` [EXTRACTED]
+- [[read_file()_3]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

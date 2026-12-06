@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Expected Shell Data"
-location: "L52"
+community: "Community 55"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_55
 ---
 
 # arcs
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:52)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:61)
 
 ```cpp
   std::vector<Arc> arcs;
@@ -24,4 +24,4 @@ in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:52](vscode://file/C:
 ## Connections
 - [[Reach]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_55

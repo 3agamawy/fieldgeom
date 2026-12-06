@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 34"
+community: "Community 36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 196 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 217 lines
 
 Recent commits:
 
+- 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
+- 2026-12-05 · `acdc5849` · docs: part 2d, what it builds and its pass criteria 30 to 35 (U22)
 - 2026-12-05 · `7a096ca0` · fg view: a slice shows a distance only where the engine certified one
 - 2026-12-05 · `2a15449e` · tests: real files in two tiers, and one failure for each file where the signs disagree
 - 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
 - 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
-- 2026-12-03 · `5cf86227` · docs: P1 report, step 1 done, stopped at GATE S1
-- 2026-12-03 · `9f2e69ce` · P1.0: verify format sources, add checked entity table
-- and 3 earlier
+- and 5 earlier
 
 ### Full text
 
@@ -63,6 +63,7 @@ From brief version 2, section 10, unless another source is named.
 | U19 | **Step 2 also gets fields without STEP and a feature layer, 2026-12-05** (`specs/P2.md`, sections 9 and 10). This pulls part of M7 and Phase 4 forward: the records only, not design commands, recognition or new node kinds. With it: datums, face names by role, a status for every feature, features that overlap and never just touch, one saved format. Tolerances and material come later. About a dozen SolidCraft reference parts and their expected numbers may be used in tests, with their licence notice |
 | U20 | **B-spline edge curves are their own step right after step 2, behind its own gate and before step 3, 2026-12-05** (was question A3) |
 | U21 | **Pass criteria 23 to 29 confirmed, 2026-12-05.** You answered "yes" to the table of the seven criteria for the shape file and the feature layer (`specs/P2.md`, section 10) |
+| U22 | **Part 2d started and its pass criteria 30 to 35 confirmed, 2026-12-06** (`specs/P2.md`, sections 11 and 12). Hyperbola and parabola edges are read in it together with the B-spline edge curves. Meshes, sheets and wireframe wait until a part of yours needs one (`OPEN_QUESTIONS.md`, A8). You also allowed me to read, from the view pages of your two own files, the shares of slice samples by status, and nothing else, to report what 2d changes for them |
 
 ##### Tooling
 
@@ -227,6 +228,26 @@ commercial licence.
 | L13 | **`fg features` lists features, states, datums, unrecognised surfaces and reference counts. `--set name=value` on `features` and `probe` changes a parameter by a command before the field is built, and never writes the file.** Exit code 2 when a feature is changed, broken or missing | The edit path can be tried by hand without a UI | Cheap |
 | L14 | **The outside check uses thirteen reference parts of SolidCraft under the MIT licence**, with the notice in `tests/data/oracle/NOTICE.md`. Each is built here from our own primitives; where a tool cuts through, it reaches 1 mm beyond. 100,000 points in the quick run, 1,000,000 with `FG_TEST_TIER=full` | U21 (criterion 29), and your yes to reusing these cases with their notice. A volume that is not ours is the only check so far that does not compare the engine with itself | Cheap |
 | L15 | **A new module, `feature`** (`fg::feature`), above `eval` and beside `query` in the layering | Working out a state needs the compiled field. The records themselves stay in `graph`, which knows nothing about evaluation | Cheap |
+
+##### Edges on B-spline curves, hyperbolas and parabolas, as built in part 2d
+
+| # | Decision | Why | Cost to change |
+|---|---|---|---|
+| E1 | **Such an edge is held as Bezier pieces whose control points are small boxes round the exact ones** (`brep/bezier.h`). Nothing is fitted and nothing is replaced by a polyline | The pieces say exactly what the file's numbers say, so the edge adds no error of its own. The nearest point and the crossings with a plane are roots of a polynomial, and those are enclosed with certainty | Medium |
+| E2 | **A hyperbola is one rational piece of degree 2 in s = tanh(u / 2), a parabola one polynomial piece of degree 2.** Only add, subtract, multiply, divide and square root are used | The kernel's rule (N5): the same bits on every platform (criterion 35). No hyperbolic function is ever called | Cheap |
+| E3 | **A B-spline curve is evaluated up to degree 16** (`kMaxCurveDegree`). Above it, and when a weight is not positive, a knot decreases or the data is missing, the edge is refused with its own reason | The intervals widen with the degree, and the kernel is tested up to degree 11 (criterion 30). A curve that is refused is said, never guessed | Cheap: one constant, and the test's range with it |
+| E4 | **A crossing of a path with such an edge counts only when it is certain**: one simple root, strictly inside a piece. Places that are not certain are settled by the ends of the stretch (the parity of all crossings is the parity the two ends give), or the path answers "cannot tell" and another path is tried | The in-trim test counts crossings. A crossing counted wrongly is a confident wrong answer, and criterion 31 allows none | Costly to weaken |
+| E5 | **On a sphere or a torus, a face with such edges gets its known point from the boundary point nearest to a probe** (`side_by_nearest`): the probe is on the edge's left or right there. On a torus this is used only below 0.9 of the smaller of the tube's radius and the hole's | The older way needed a circle of the surface that the boundary certainly does not reach. The limit on a torus is the distance below which a ball touches it in one place only (my own argument, written at the function) | Cheap |
+| E6 | **A torus face that is no rectangle in its two angles is tested with three rings** (circles round the axis at fixed tube angles). A point is carried along its tube circle to a ring, then along the ring to a known point, and the side changes with every crossing on the way. The rectangle reading is tried first | A cross hole or a cut gives torus faces whose boundary does not follow the torus's own circles. Three rings, so that a boundary that touches one still leaves another | Cheap |
+| E7 | **A refused curve whose numbers are sound is boxed by its control points, whatever its degree, and its faces answer bound-only.** One whose numbers are not sound has no box: on a sphere or torus the surface itself bounds the face, on a plane, cylinder or cone nothing does, and the whole solid is left unanswered (`face_set.unbounded`) | A bound-only face is only true inside a box that certainly holds it. A curve with a negative weight can run anywhere, and an unbounded surface with such a boundary has no box (criterion 34) | Medium: a box from the face's other edges would keep the rest of the solid |
+| E8 | **An edge keeps its own reason, and its face says "an edge of it ..." with it.** The test on real files adds up the faces not evaluated by reason | Never fail silently, and the next thing to build is read off the tally | Cheap |
+| E9 | **The parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first one** (`parameter_of`) | Found by a public regression file: a vertex just before the seam was read as the start, both edges of a rim became the whole curve, and 31 points of one file had the wrong side. Our own fixture `sphere_bands_split_at_seam.stp` holds the case | Cheap |
+| E10 | **`brep.gap` says between which two entities the widest gap is** | A solid's tolerance is its widest gap. In real files that is often one fitted curve that misses its surface, and the file's line numbers show which | Cheap |
+| E11 | **The tolerance of a solid stays one number.** Every answer within about four times that of the surface is a band round zero, everywhere on the solid | Kept as built in 2a. Measured on public files: one fitted edge that misses its surface by 0.05 mm widens the bound of the whole solid to about 0.1 mm. A tolerance for each edge would keep it local. Not built | Medium |
+| E12 | **The test on real files reports two widest bounds: of all certified points, and of those whose side is known too** | A point can be certified with its side open: a surface point is certainly that near, so the value is zero give or take that distance. Those bounds are distances to the part, not errors, and hid the number that matters | Cheap |
+| E13 | **On a torus the probes are twelve fixed places and, besides, a short step to either side of the middle of every edge of the face** | Found by four public NIST files: a small patch of a rounded edge lay where from every fixed place the nearest boundary point was a corner, which says nothing, and 10 such faces stayed unevaluated. Our own fixture `torus_piece.stp` holds the case | Cheap |
+| E14 | **The table of what the test files must read as is one statement for each file** (`tests/data/step/expected_models.inc`, each entry the argument of a macro) | As one initializer it ran MSVC out of heap space (C1060) when the 51st file was added | Cheap |
+| E15 | **The test on real files counts why every face is not evaluated, by preparing each solid once more with room for all the words.** A scene keeps the words of 50 faces a file | Criterion 33 asks that no face is left out only because of an edge of these kinds. With 6,372 reasons not kept that could not be said | Cheap |
 <!-- context:end -->
 
 ## Connections
@@ -238,4 +259,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_34
+#graphify/document #graphify/EXTRACTED #community/Community_36

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "JSON Writer"
+community: "Community 2"
 location: "L1247"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_2
 ---
 
 # Johnson, Cohen 2005: Distance Extrema for Spline Models Using Tangent Cones
@@ -38,4 +38,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1247](vscode://file/C:/Users/3agamaw
 - [[Freeform faces (P5) certified branch-and-bound over the parameter domain, after Snyder 1992]] - `cites` [EXTRACTED]
 - [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/JSON_Writer
+#graphify/paper #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 68"
+community: "Fixture Part Writers"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Fixture_Part_Writers
 ---
 
 # validate()
@@ -114,6 +114,6 @@ std::vector<Diagnostic> validate(const Features& features, const Graph& graph) {
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[kind_rule()]] - `calls` [EXTRACTED]
 - [[relation_name()]] - `calls` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[vector_43]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

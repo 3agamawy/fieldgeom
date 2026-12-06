@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 121"
-location: "L508"
+community: "Community 128"
+location: "L521"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_128
 ---
 
 # spline_surface()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:508](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:508)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:521](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:521)
 
 ```cpp
 // A file may refer to the same face a hundred thousand times. The reader stops at a budget
@@ -43,8 +43,8 @@ const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[Surface_2]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[Surface_3]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_128

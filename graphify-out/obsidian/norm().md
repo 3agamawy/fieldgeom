@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Brief, Phases and Plan"
 location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Product_Readiness_and_Identity
+  - community/Brief_Phases_and_Plan
 ---
 
 # norm()
@@ -24,8 +24,8 @@ inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [INFERRED]
-- [[brute_nearest()]] - `calls` [INFERRED]
+- [[TEST()_12]] - `calls` [INFERRED]
+- [[brute_nearest()_1]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [EXTRACTED]
 - [[ends_of()]] - `calls` [INFERRED]
 - [[evaluate_with()]] - `calls` [INFERRED]
@@ -36,8 +36,8 @@ inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
-- [[random_direction()]] - `calls` [INFERRED]
+- [[random_direction()_1]] - `calls` [INFERRED]
 - [[sqr_norm()]] - `calls` [EXTRACTED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

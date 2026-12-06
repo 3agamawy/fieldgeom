@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/entity_table.inc"
 type: "code"
-community: "Community 40"
+community: "Geometry Reader"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Geometry_Reader
 ---
 
 # entity_table.inc
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/step/entity_table.inc](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/entity_table.inc) · 293 lines
+File [src/step/entity_table.inc](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/entity_table.inc) · 297 lines
 
 Recent commits:
 
+- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-03 · `9f2e69ce` · P1.0: verify format sources, add checked entity table
 
 Opening comment:
@@ -43,7 +44,7 @@ Opening comment:
 //     Ignored      not geometry: presentation, annotation, administration, property values
 ```
 
-> [!abstract]- Full source (293 lines)
+> [!abstract]- Full source (297 lines)
 > ```cpp
 > // The STEP entity types the reader understands. Included by src/step/schema.cpp.
 > //
@@ -230,11 +231,17 @@ Opening comment:
 >           "representation_relation represented_product_relation")
 >
 > // --- what happens to instances that nothing refers to -------------------------------------
+> // B-spline curves are read. Each is named here, before the patterns below would catch it.
+> FG_CLASS("B_SPLINE_CURVE", Known, "")
+> FG_CLASS("B_SPLINE_CURVE_WITH_KNOTS", Known, "")
+> FG_CLASS("RATIONAL_B_SPLINE_CURVE", Known, "")
+> FG_CLASS("BEZIER_CURVE", Known, "")
+> FG_CLASS("UNIFORM_CURVE", Known, "")
+> FG_CLASS("QUASI_UNIFORM_CURVE", Known, "")
 > // Geometry that P5 will read.
 > FG_CLASS("B_SPLINE_*", Deferred, "B-spline geometry, read in P5")
 > FG_CLASS("RATIONAL_B_SPLINE_*", Deferred, "B-spline geometry, read in P5")
 > FG_CLASS("BEZIER_*", Deferred, "B-spline geometry, read in P5")
-> FG_CLASS("UNIFORM_CURVE", Deferred, "B-spline geometry, read in P5")
 > FG_CLASS("UNIFORM_SURFACE", Deferred, "B-spline geometry, read in P5")
 > FG_CLASS("QUASI_UNIFORM_*", Deferred, "B-spline geometry, read in P5")
 > FG_CLASS("SURFACE_OF_REVOLUTION", Deferred, "surface of revolution, read in P5")
@@ -242,8 +249,6 @@ Opening comment:
 > // Geometry that is not read.
 > FG_CLASS("DEGENERATE_TOROIDAL_SURFACE", Unsupported, "self-intersecting torus")
 > FG_CLASS("OFFSET_*", Unsupported, "offset curve or surface")
-> FG_CLASS("PARABOLA", Unsupported, "parabola")
-> FG_CLASS("HYPERBOLA", Unsupported, "hyperbola")
 > FG_CLASS("POLYLINE", Unsupported, "polyline")
 > FG_CLASS("COMPOSITE_CURVE*", Unsupported, "composite curve")
 > FG_CLASS("RECTANGULAR_TRIMMED_SURFACE", Unsupported, "trimmed surface")
@@ -346,4 +351,4 @@ Opening comment:
 - [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - `rationale_for` [EXTRACTED]
 - [[schema.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

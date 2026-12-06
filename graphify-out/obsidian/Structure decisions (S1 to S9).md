@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 8"
-location: "L75"
+community: "Explainer Pages"
+location: "L76"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Explainer_Pages
 ---
 
 # Structure decisions (S1 to S9)
@@ -18,7 +18,7 @@ tags:
 > Checked and excluded: Mongoose (an embedded web server), licensed under GPL version 2 or a
 > commercial licence.
 
-Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:76)
+Open in VS Code: [docs/DECISIONS.md:77](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:77)
 <!-- context:end -->
 
 ## Connections
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[S9 imported data is stored beside the project by content hash, not inside the graph]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

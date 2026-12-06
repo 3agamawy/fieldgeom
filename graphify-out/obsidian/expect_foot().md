@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 51"
+community: "Community 30"
 location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_30
 ---
 
 # expect_foot()
@@ -61,9 +61,9 @@ void expect_foot(const Surface& s, const SurfaceGeom& g, const Vec3& p, double t
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[Surface_9]] - `references` [EXTRACTED]
+- [[Surface_8]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[TEST()_12]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cone_distance()]] - `calls` [EXTRACTED]
 - [[distance_to()]] - `calls` [INFERRED]
@@ -71,4 +71,4 @@ void expect_foot(const Surface& s, const SurfaceGeom& g, const Vec3& p, double t
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[norm()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_30

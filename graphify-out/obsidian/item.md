@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L94"
+community: "Community 52"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_52
 ---
 
 # item
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:94)
+in [[reader_impl.h]] · [src/step/reader_impl.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:95)
 
 ```cpp
     Inst item = kNoInst;
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:94](vscode://file/C:/Users/3agam
 ## Connections
 - [[Mapped]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_52

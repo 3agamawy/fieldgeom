@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 19
 ---
 
 # Community 102
 
-**Members:** 17 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[RefPart]] - code - tests/assembly_test.cpp
-- [[Truth]] - code - tests/assembly_test.cpp
-- [[assembly_points()]] - code - tests/assembly_test.cpp
-- [[box_of()]] - code - tests/assembly_test.cpp
-- [[margin]] - code - tests/assembly_test.cpp
-- [[mt19937_64]] - code
-- [[nearest_2]] - code - tests/assembly_test.cpp
-- [[part_1]] - code - tests/assembly_test.cpp
-- [[path_2]] - code - tests/assembly_test.cpp
-- [[program_1]] - code - tests/assembly_test.cpp
-- [[reference()]] - code - tests/assembly_test.cpp
-- [[second]] - code - tests/assembly_test.cpp
-- [[shared_ptr_1]] - code
-- [[size_t_3]] - code
-- [[truth()]] - code - tests/assembly_test.cpp
-- [[value_1]] - code - tests/assembly_test.cpp
-- [[vector_5]] - code
+- [[GeneratedFile]] - code - tests/reader_test.cpp
+- [[ReadsAsWritten]] - code
+- [[TEST_P()]] - code - tests/reader_test.cpp
+- [[TestParamInfo]] - code
+- [[XFile]] - code - tests/reader_test.cpp
+- [[diags]] - code - tests/reader_test.cpp
+- [[exact_codes]] - code - tests/reader_test.cpp
+- [[expect_accounting()]] - code - tests/reader_test.cpp
+- [[expect_assembly()]] - code - tests/reader_test.cpp
+- [[expect_diagnostics()]] - code - tests/reader_test.cpp
+- [[expected_files()]] - code - tests/reader_test.cpp
+- [[file_label()]] - code - tests/reader_test.cpp
+- [[group_1]] - code - tests/reader_test.cpp
+- [[instances]] - code - tests/reader_test.cpp
+- [[name_3]] - code - tests/reader_test.cpp
+- [[occurrences]] - code - tests/reader_test.cpp
+- [[parts]] - code - tests/reader_test.cpp
+- [[size_t_1]] - code
+- [[testingTestWithParamstdsize_t]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,19 +42,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 5 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 8 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 
 ## Top bridge nodes
-- [[RefPart]] - degree 13, connects to 4 communities
-- [[assembly_points()]] - degree 8, connects to 4 communities
-- [[reference()]] - degree 6, connects to 4 communities
-- [[truth()]] - degree 6, connects to 3 communities
-- [[box_of()]] - degree 5, connects to 2 communities
+- [[XFile]] - degree 16, connects to 5 communities
+- [[TEST_P()]] - degree 9, connects to 3 communities
+- [[expect_diagnostics()]] - degree 6, connects to 3 communities
+- [[expect_accounting()]] - degree 4, connects to 3 communities
+- [[expected_files()]] - degree 5, connects to 2 communities

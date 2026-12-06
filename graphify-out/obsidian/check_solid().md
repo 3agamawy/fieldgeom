@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
-location: "L336"
+community: "Diagnostics Test Helpers"
+location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Diagnostics_Test_Helpers
 ---
 
 # check_solid()
@@ -14,17 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:336](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:336)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:406](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:406)
 
 ```python
 def check_solid(s, genus):
     """Asserts that the model is a valid, outward-oriented boundary of its twin."""
     tol = 1e-9
-    for (c, v0, v1, same) in s.edges:
+    for ei, (c, v0, v1, same) in enumerate(s.edges):
         g = s.curves[c]
-        t0, t1 = edge_range(g, s.verts[v0], s.verts[v1], same, v0 == v1)
-        assert norm(sub(curve_point(g, t0), s.verts[v0])) < tol, (s.name, 'edge start')
-        assert norm(sub(curve_point(g, t1), s.verts[v1])) < tol, (s.name, 'edge end')
+        t0, t1 = s.range_of(ei)
+        assert norm(sub(curve_point(g, t0), s.verts[v0])) < tol, (s.name, 'edge start', ei)
+        assert norm(sub(curve_point(g, t1), s.verts[v1])) < tol, (s.name, 'edge end', ei)
+        if g.kind in ('hyperbola', 'parabola', 'b_spline'):
+            assert (t1 > t0) == same, (s.name, 'edge direction', ei)
     face_of = {}
     for fi, (_, _, loops) in enumerate(s.faces):
         for loop in loops:
@@ -48,11 +50,11 @@ def check_solid(s, genus):
             for (e, fwd) in loop:
                 c, v0, v1, same = s.edges[e]
                 g = s.curves[c]
-                t0, t1 = edge_range(g, s.verts[v0], s.verts[v1], same, v0 == v1)
-                for k in range(5):
-                    p = curve_point(g, t0 + (t1 - t0) * k / 4.0)
+                t0, t1 = s.range_of(e)
+                for k in range(65):
+                    p = curve_point(g, t0 + (t1 - t0) * k / 64.0)
                     q, _ = surf_project(surf, p)
-                    assert norm(sub(q, p)) < tol, (s.name, 'edge off surface', fi, e)
+                    assert norm(sub(q, p)) < s.gap, (s.name, 'edge off surface', fi, e)
                 for k in (1, 2, 3):
                     t = t0 + (t1 - t0) * k / 4.0
                     p = curve_point(g, t)
@@ -80,10 +82,9 @@ def check_solid(s, genus):
 ## Connections
 - [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - `rationale_for` [EXTRACTED]
 - [[add()]] - `calls` [EXTRACTED]
-- [[cross()]] - `calls` [EXTRACTED]
+- [[cross()_1]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[curve_tangent()]] - `calls` [EXTRACTED]
-- [[edge_range()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
@@ -93,7 +94,7 @@ def check_solid(s, genus):
 - [[sub()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
-- [[unit()]] - `calls` [EXTRACTED]
-- [[write_assembly()_1]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

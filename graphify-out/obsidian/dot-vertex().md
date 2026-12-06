@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 28"
-location: "L168"
+community: "Community 7"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_7
 ---
 
 # .vertex()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::vertex` · in [[reader_impl.h]] · [src/step/reader_impl.h:168](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:168)
+`fg::step::Reader::vertex` · in [[reader_impl.h]] · [src/step/reader_impl.h:169](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:169)
 
 ```cpp
   // --- topology (reader_topology.cpp) ----------------------------------------------------------
@@ -27,4 +27,4 @@ tags:
 - [[Readerbound()]] - `calls` [EXTRACTED]
 - [[Readeredge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 51"
-location: "L54"
+community: "JSON Writer"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/JSON_Writer
 ---
 
 # make_stretch()
@@ -14,39 +14,76 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:54)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:21)
 
 ```cpp
-// A stretch from parameter t0 over `span`, on a line, a circle or an ellipse.
-Stretch make_stretch(CurveKind kind, const Frame3& f, double a, double b, double t0, double span) {
-  Stretch st;
-  st.kind = kind;
-  st.frame = f;
-  st.a = a;
-  st.b = kind == CurveKind::Circle ? a : b;
-  if (kind == CurveKind::Line) {
-    st.t0 = t0;
-    st.t1 = t0 + span;
-    return st;
+// The stretch of its curve that an edge covers, from the vertex where the parameter is lowest.
+// False when the edge has no exact curve or its numbers describe no stretch.
+bool make_stretch(const Model& m, const Edge& e, Stretch& st) {
+  if (e.curve >= m.curves.size() || e.v0 >= m.vertices.size() || e.v1 >= m.vertices.size()) {
+    return false;
   }
-  st.d0 = {std::cos(t0), std::sin(t0)};
-  st.d1 = {std::cos(t0 + span), std::sin(t0 + span)};
-  st.sweep = sweep_of(span);
-  if (st.sweep == Sweep::Full) {
+  const Curve& c = m.curves[e.curve];
+  if (!is_exact(c.kind)) {
+    return false;
+  }
+  st.kind = c.kind;
+  st.frame = c.frame;
+  const Vec3 from = to_local(c.frame, m.vertices[e.same_sense ? e.v0 : e.v1].point);
+  const Vec3 to = to_local(c.frame, m.vertices[e.same_sense ? e.v1 : e.v0].point);
+  if (c.kind == CurveKind::Line) {
+    st.t0 = from.x;
+    st.t1 = to.x;
+    return std::isfinite(st.t0) && std::isfinite(st.t1) && st.t0 < st.t1;
+  }
+  st.a = c.params[0];
+  st.b = c.kind == CurveKind::Circle ? c.params[0] : c.params[1];
+  if (!(st.a > 0.0 && st.b > 0.0 && std::isfinite(st.a) && std::isfinite(st.b))) {
+    return false;
+  }
+  st.d0 = {from.x / st.a, from.y / st.b};
+  st.d1 = {to.x / st.a, to.y / st.b};
+  const auto usable = [](const Dir2& d) {
+    const double len = std::hypot(d.c, d.s);
+    return std::isfinite(len) && len > 1e-6;
+  };
+  if (!usable(st.d0) || !usable(st.d1)) {
+    return false;
+  }
+  if (e.v0 == e.v1) {
+    st.sweep = Sweep::Full;
     st.d1 = st.d0;
+    return true;
   }
-  return st;
+  // Less or more than half a turn: the sign of the cross product, taken on intervals because
+  // on_stretch reads the two directions as exact numbers.
+  const Interval turn =
+      Interval(st.d0.c) * Interval(st.d1.s) - Interval(st.d0.s) * Interval(st.d1.c);
+  if (turn.lo() > 0.0) {
+    st.sweep = Sweep::Minor;
+  } else if (turn.hi() < 0.0) {
+    st.sweep = Sweep::Major;
+  } else if (st.d0.c * st.d1.c + st.d0.s * st.d1.s < 0.0) {
+    st.sweep = Sweep::Half;
+  } else if (std::fabs(e.t1 - e.t0) > kPi) {
+    st.sweep = Sweep::Full;
+    st.d1 = st.d0;
+  } else {
+    return false;  // two vertices in one place
+  }
+  return true;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveKind]] - `references` [EXTRACTED]
-- [[Frame3]] - `references` [EXTRACTED]
+- [[dot-edge()_1]] - `calls` [EXTRACTED]
+- [[dot-hi()]] - `calls` [INFERRED]
+- [[dot-lo()]] - `calls` [INFERRED]
+- [[Edge]] - `references` [EXTRACTED]
+- [[Model_5]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
-- [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[random_case()]] - `calls` [EXTRACTED]
-- [[sweep_of()]] - `calls` [EXTRACTED]
+- [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[is_exact()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

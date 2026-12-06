@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 118"
-location: "L94"
+community: "Assembly Reader"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Assembly_Reader
 ---
 
 # FaceSet::Data
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::Data` · in [[face_set_data.h]] · [src/brep/face_set_data.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:94)
+`fg::brep::FaceSet::Data` · in [[face_set_data.h]] · [src/brep/face_set_data.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:101)
 
 ```cpp
 struct FaceSet::Data {
   FaceSetInfo info;
   std::vector<PVertex> vertices;
   std::vector<PEdge> edges;
+  std::vector<PieceCurve> curves;       // the edges that are no line, circle or ellipse
   std::vector<PFace> faces;             // in the order of the solid's shells
   std::vector<std::uint32_t> of_model;  // Model::faces index -> faces index, or kNoIndex
   std::vector<std::uint32_t> exact;     // the faces that are evaluated
@@ -40,20 +41,22 @@ struct FaceSet::Data {
 - [[PEdge]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[PVertex]] - `references` [EXTRACTED]
+- [[PieceCurve]] - `references` [EXTRACTED]
 - [[boxes]] - `defines` [EXTRACTED]
-- [[edges_3]] - `defines` [EXTRACTED]
-- [[exact_1]] - `defines` [EXTRACTED]
+- [[curves_2]] - `defines` [EXTRACTED]
+- [[edges_4]] - `defines` [EXTRACTED]
+- [[exact_3]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[faces_3]] - `defines` [EXTRACTED]
+- [[faces_8]] - `defines` [EXTRACTED]
 - [[flip]] - `defines` [EXTRACTED]
-- [[info_1]] - `defines` [EXTRACTED]
+- [[info_2]] - `defines` [EXTRACTED]
 - [[nodes]] - `defines` [EXTRACTED]
 - [[of_model]] - `defines` [EXTRACTED]
 - [[order]] - `defines` [EXTRACTED]
-- [[reach_1]] - `defines` [EXTRACTED]
+- [[reach_2]] - `defines` [EXTRACTED]
 - [[slack]] - `defines` [EXTRACTED]
-- [[uint32_t_13]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
-- [[vertices_2]] - `defines` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
+- [[vertices_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

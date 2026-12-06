@@ -1,12 +1,11 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: ""
 type: "code"
-community: "Community 97"
-location: "L75"
+community: "Community 76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_76
 ---
 
 # Transform
@@ -14,14 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:75)
-
-```cpp
-  Transform,
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[matrix()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_76

@@ -2,7 +2,7 @@
 source_file: "docs/DECISIONS.md"
 type: "rationale"
 community: "Explainer Pages"
-location: "L98"
+location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | N5 | **Kernels use only correctly rounded operations (add, subtract, multiply, divide, square root)** | Makes results reproducible across compilers and makes interval enclosures simple to prove. Trigonometry is confined to building transforms | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:101](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:101)
+Open in VS Code: [docs/DECISIONS.md:102](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:102)
 <!-- context:end -->
 
 ## Connections

@@ -12,42 +12,43 @@ members: 30
 
 Where its members come from:
 
-- [[express_attrs.py|tools/express_attrs.py]]: 13
-- names from outside the repository: 1
-- [[entity_table.inc|src/step/entity_table.inc]]: 1
+- [[reference.cpp|src/eval/reference.cpp]]: 21
+- [[evaluator.h|include/fieldgeom/eval/evaluator.h]]: 6
+- names from outside the repository: 2
+- [[interval.h|include/fieldgeom/core/interval.h]]: 1
 <!-- context:end -->
 
 ## Members
-- [[dot-entire()]] - code - include/fieldgeom/core/interval.h
-- [[Detail]] - code - include/fieldgeom/eval/evaluator.h
-- [[Scratch]] - code - src/eval/reference.cpp
-- [[Slot_1]] - code - src/eval/reference.cpp
-- [[at_point]] - code - src/eval/reference.cpp
-- [[closest_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[distance_4]] - code - include/fieldgeom/eval/evaluator.h
-- [[evaluate()]] - code - src/eval/reference.cpp
-- [[evaluate_with()]] - code - src/eval/reference.cpp
-- [[f_1]] - code - src/eval/reference.cpp
-- [[field]] - code - include/fieldgeom/eval/evaluator.h
-- [[field_range()]] - code - src/eval/reference.cpp
-- [[flipped]] - code - src/eval/reference.cpp
-- [[has_closest_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[lower_ok_2]] - code - src/eval/reference.cpp
-- [[max_of()]] - code - src/eval/reference.cpp
-- [[min_of()]] - code - src/eval/reference.cpp
-- [[neg_of()]] - code - src/eval/reference.cpp
-- [[offset_of()]] - code - src/eval/reference.cpp
-- [[over_box]] - code - src/eval/reference.cpp
-- [[reference.cpp]] - code - src/eval/reference.cpp
-- [[run()_3]] - code - src/eval/reference.cpp
-- [[sample_8]] - code - include/fieldgeom/eval/evaluator.h
-- [[samples_2]] - code - src/eval/reference.cpp
-- [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_28]] - code
-- [[upper_ok_2]] - code - src/eval/reference.cpp
-- [[vector_41]] - code
-- [[winner]] - code - src/eval/reference.cpp
-- [[witness()]] - code - src/eval/reference.cpp
+- [[10,000 corrupted copies no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s]] - concept - docs/reports/P1.md
+- [[Measured in December 2026 184 tests pass on both compilers; 37 public files load with 0 errors and 2,606 warnings]] - concept - README.md
+- [[P1 criterion 10 determinism across runs, thread counts and compilers]] - concept - docs/specs/P1.md
+- [[P1 criterion 1 exchange-file parsing]] - concept - docs/specs/P1.md
+- [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - concept - docs/specs/P1.md
+- [[P1 criterion 3 geometry within one unit in the last place]] - concept - docs/specs/P1.md
+- [[P1 criterion 4 units (the mm, inch and metre models agree)]] - concept - docs/specs/P1.md
+- [[P1 criterion 5 topology checks (closed, oriented, genus; damaged models report their defect)]] - concept - docs/specs/P1.md
+- [[P1 criterion 6 assemblies (tree and transforms, both mechanisms)]] - concept - docs/specs/P1.md
+- [[P1 criterion 8 the measured tolerance equals the constructed displacement]] - concept - docs/specs/P1.md
+- [[P1 criterion 9 fg inspect --json equals the stored report]] - concept - docs/specs/P1.md
+- [[P1 pass criteria (twelve checks)]] - concept - docs/specs/P1.md
+- [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - concept - docs/reports/P1.md
+- [[P1 tests by module]] - concept - docs/specs/TEST_PLAN.md
+- [[Smoke]] - code
+- [[TEST()_16]] - code - tests/smoke_test.cpp
+- [[Version]] - code - include/fieldgeom/version.h
+- [[VersionMatchesBuild]] - code
+- [[cctype]] - concept
+- [[cstdlib]] - concept
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - concept - tests/CMakeLists.txt
+- [[major_version]] - code - include/fieldgeom/version.h
+- [[minor_version]] - code - include/fieldgeom/version.h
+- [[patch_version]] - code - include/fieldgeom/version.h
+- [[reader_fuzz_test.cpp]] - code - tests/reader_fuzz_test.cpp
+- [[reader_test.cpp]] - code - tests/reader_test.cpp
+- [[report_test.cpp]] - code - tests/report_test.cpp
+- [[set_5]] - concept
+- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
+- [[version.h]] - code - include/fieldgeom/version.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,25 +58,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 5 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 18 edges to [[_COMMUNITY_Community 40]]
+- 16 edges to [[_COMMUNITY_Community 82]]
+- 16 edges to [[_COMMUNITY_Community 86]]
+- 8 edges to [[_COMMUNITY_Community 102]]
+- 8 edges to [[_COMMUNITY_Community 138]]
+- 8 edges to [[_COMMUNITY_Expected Edge Data]]
+- 8 edges to [[_COMMUNITY_Community 87]]
+- 6 edges to [[_COMMUNITY_Community 92]]
+- 5 edges to [[_COMMUNITY_Community 128]]
+- 4 edges to [[_COMMUNITY_Community 125]]
+- 4 edges to [[_COMMUNITY_Community 157]]
+- 3 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 167]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
 
 ## Top bridge nodes
-- [[reference.cpp]] - degree 19, connects to 5 communities
-- [[evaluate_with()]] - degree 14, connects to 5 communities
-- [[Detail]] - degree 11, connects to 4 communities
-- [[evaluate()]] - degree 7, connects to 4 communities
-- [[dot-entire()]] - degree 8, connects to 3 communities
+- [[reader_test.cpp]] - degree 61, connects to 19 communities
+- [[report_test.cpp]] - degree 30, connects to 9 communities
+- [[reader_fuzz_test.cpp]] - degree 23, connects to 8 communities
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - degree 13, connects to 7 communities
+- [[cstdlib]] - degree 9, connects to 6 communities

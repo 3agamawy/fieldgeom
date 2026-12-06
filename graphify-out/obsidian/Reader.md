@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 11"
-location: "L61"
+community: "Community 8"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # Reader
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader` · in [[reader_impl.h]] · [src/step/reader_impl.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:61)
+`fg::step::Reader` · in [[reader_impl.h]] · [src/step/reader_impl.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:62)
 
 ```cpp
 class Reader {
@@ -98,7 +98,7 @@ class Reader {
   Inst follow_optional(Inst from, Attr a, std::string_view effect);
   // The same for one element of a list attribute.
 ```
-*… 118 more lines: [src/step/reader_impl.h:61-258](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:61)*
+*… 118 more lines: [src/step/reader_impl.h:62-259](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:62)*
 <!-- context:end -->
 
 ## Connections
@@ -174,7 +174,7 @@ class Reader {
 - [[ExchangeFile]] - `references` [EXTRACTED]
 - [[Group]] - `contains` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - `implements` [INFERRED]
 - [[Mapped]] - `defines` [EXTRACTED]
@@ -238,7 +238,6 @@ class Reader {
 - [[S7 the STEP reader produces neutral B-rep data (fgbrep) and knows nothing about fields]] - `rationale_for` [INFERRED]
 - [[Schema]] - `references` [EXTRACTED]
 - [[State_1]] - `defines` [EXTRACTED]
-- [[TEST()_1]] - `references` [EXTRACTED]
 - [[Usage]] - `contains` [EXTRACTED]
 - [[built_]] - `method` [EXTRACTED]
 - [[built_as_]] - `defines` [EXTRACTED]
@@ -262,15 +261,15 @@ class Reader {
 - [[reps_]] - `defines` [EXTRACTED]
 - [[solids_read_]] - `defines` [EXTRACTED]
 - [[stamp_]] - `defines` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
-- [[unordered_map_1]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[unordered_map_2]] - `references` [EXTRACTED]
 - [[unordered_set]] - `references` [EXTRACTED]
 - [[usage_of_mapped_]] - `defines` [EXTRACTED]
 - [[usages_]] - `defines` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 - [[without_context_]] - `defines` [EXTRACTED]
 - [[work_]] - `defines` [EXTRACTED]
 - [[work_limit_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

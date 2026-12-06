@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L173"
+community: "Community 7"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # .missing_face()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::missing_face` · in [[reader_impl.h]] · [src/step/reader_impl.h:173](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:173)
+`fg::step::Reader::missing_face` · in [[reader_impl.h]] · [src/step/reader_impl.h:174](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:174)
 
 ```cpp
   void missing_face(brep::Shell& shell);
@@ -26,4 +26,4 @@ tags:
 - [[Readerface()]] - `calls` [EXTRACTED]
 - [[Readershell()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

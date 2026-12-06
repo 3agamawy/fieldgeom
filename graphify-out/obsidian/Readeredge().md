@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Community 28"
-location: "L129"
+community: "Community 7"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_7
 ---
 
 # Reader::edge()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::edge` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:129)
+`fg::step::Reader::edge` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:131)
 
 ```cpp
 std::uint32_t Reader::edge(Inst e) {
@@ -71,9 +71,9 @@ std::uint32_t Reader::edge(Inst e) {
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[dot-vertex()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_7

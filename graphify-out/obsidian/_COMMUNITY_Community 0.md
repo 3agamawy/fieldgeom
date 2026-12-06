@@ -1,11 +1,11 @@
 ---
 type: community
-members: 92
+members: 88
 ---
 
 # Community 0
 
-**Members:** 92 nodes
+**Members:** 88 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,98 +14,94 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()]] - code - src/core/json_value.cpp
-- [[dot-Reader()]] - code - src/graph/shape.cpp
-- [[dot-append_utf8()]] - code - src/core/json_value.cpp
-- [[dot-array()]] - code - src/core/json_value.cpp
-- [[dot-datum()]] - code - src/graph/shape.cpp
-- [[dot-document()]] - code - src/core/json_value.cpp
-- [[dot-fail()_1]] - code - src/graph/shape.cpp
-- [[dot-fail()_2]] - code - src/core/json_value.cpp
-- [[dot-feature()]] - code - src/graph/shape.cpp
-- [[dot-get()]] - code - include/fieldgeom/core/json_value.h
-- [[dot-hex4()]] - code - src/core/json_value.cpp
-- [[dot-id()]] - code - src/graph/shape.cpp
-- [[dot-known()]] - code - src/graph/shape.cpp
-- [[dot-member()]] - code - src/graph/shape.cpp
-- [[dot-more()]] - code - src/core/json_value.cpp
-- [[dot-node()]] - code - src/graph/shape.cpp
-- [[dot-number()_2]] - code - src/core/json_value.cpp
-- [[dot-object()]] - code - src/core/json_value.cpp
-- [[dot-param()]] - code - src/graph/shape.cpp
-- [[dot-peek()_1]] - code - src/core/json_value.cpp
-- [[dot-read()]] - code - src/graph/shape.cpp
-- [[dot-scalars()]] - code - src/graph/shape.cpp
-- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
-- [[dot-small()]] - code - src/graph/shape.cpp
-- [[dot-string()]] - code - src/core/json_value.cpp
-- [[dot-utf8()]] - code - src/core/json_value.cpp
-- [[dot-value()_1]] - code - src/core/json_value.cpp
-- [[dot-word()]] - code - src/core/json_value.cpp
-- [[Array_5]] - code - include/fieldgeom/core/json_value.h
-- [[Bool]] - code - include/fieldgeom/core/json_value.h
-- [[H3 the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used]] - rationale - docs/DECISIONS.md
-- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
-- [[JsonError]] - code - include/fieldgeom/core/json_value.h
-- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValue]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValueget()]] - code - src/core/json_value.cpp
-- [[Node_2]] - code
-- [[Null]] - code - include/fieldgeom/core/json_value.h
-- [[Number_1]] - code - include/fieldgeom/core/json_value.h
-- [[Object]] - code - include/fieldgeom/core/json_value.h
-- [[Parser]] - code - src/core/json_value.cpp
-- [[Reader_1]] - code - src/graph/shape.cpp
-- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
-- [[Shape_3]] - code
-- [[String_62]] - code - include/fieldgeom/core/json_value.h
-- [[Type]] - code - include/fieldgeom/core/json_value.h
-- [[array]] - code
-- [[at_]] - code - src/core/json_value.cpp
-- [[column]] - code - include/fieldgeom/core/json_value.h
-- [[count]] - code - include/fieldgeom/core/json_value.h
-- [[flag]] - code - include/fieldgeom/core/json_value.h
-- [[from_json()]] - code - src/graph/shape.cpp
-- [[hash]] - code - include/fieldgeom/graph/graph.h
-- [[hex_of()]] - code - src/graph/shape.cpp
-- [[hex_to()]] - code - src/graph/shape.cpp
-- [[initializer_list]] - code
-- [[is_count]] - code - include/fieldgeom/core/json_value.h
-- [[items]] - code - include/fieldgeom/core/json_value.h
-- [[known_kinds()]] - code - src/graph/shape.cpp
-- [[line]] - code - include/fieldgeom/core/json_value.h
-- [[line_1]] - code - include/fieldgeom/core/json_value.h
-- [[line_]] - code - src/core/json_value.cpp
-- [[line_start_]] - code - src/core/json_value.cpp
-- [[looks_like_shape()]] - code - src/graph/shape.cpp
-- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
-- [[max_depth]] - code - include/fieldgeom/core/json_value.h
-- [[members]] - code - include/fieldgeom/core/json_value.h
-- [[message]] - code - include/fieldgeom/core/json_value.h
-- [[node_lines_]] - code - src/graph/shape.cpp
-- [[number]] - code - include/fieldgeom/core/json_value.h
-- [[ok_]] - code - src/graph/shape.cpp
-- [[parse_json()]] - code - src/core/json_value.cpp
-- [[shape.cpp]] - code - src/graph/shape.cpp
+- [[dot-Parser()_1]] - code - src/step/part21.cpp
+- [[dot-at_end()]] - code - src/step/part21.cpp
+- [[dot-bump()]] - code - src/step/part21.cpp
+- [[dot-cur()]] - code - src/step/part21.cpp
+- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
+- [[dot-fail()]] - code - src/step/part21.cpp
+- [[dot-fail_eof()]] - code - src/step/part21.cpp
+- [[dot-fail_expected()]] - code - src/step/part21.cpp
+- [[dot-intern()]] - code - src/step/part21.cpp
+- [[dot-interpret_header()]] - code - src/step/part21.cpp
+- [[dot-lenient()]] - code - src/step/part21.cpp
+- [[dot-link()]] - code - src/step/part21.cpp
+- [[dot-list_param()]] - code - src/step/part21.cpp
+- [[dot-looking_at()]] - code - src/step/part21.cpp
+- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
+- [[dot-operator()()_2]] - code - src/step/part21.cpp
+- [[dot-operator()()_3]] - code - src/step/part21.cpp
+- [[dot-parse_binary()]] - code - src/step/part21.cpp
+- [[dot-parse_data_section()]] - code - src/step/part21.cpp
+- [[dot-parse_enum()]] - code - src/step/part21.cpp
+- [[dot-parse_header()]] - code - src/step/part21.cpp
+- [[dot-parse_instance()]] - code - src/step/part21.cpp
+- [[dot-parse_list_body()]] - code - src/step/part21.cpp
+- [[dot-parse_number()]] - code - src/step/part21.cpp
+- [[dot-parse_param()]] - code - src/step/part21.cpp
+- [[dot-parse_record()]] - code - src/step/part21.cpp
+- [[dot-parse_string()]] - code - src/step/part21.cpp
+- [[dot-peek()]] - code - src/step/part21.cpp
+- [[dot-push()]] - code - src/step/part21.cpp
+- [[dot-read_keyword()]] - code - src/step/part21.cpp
+- [[dot-read_uint()]] - code - src/step/part21.cpp
+- [[dot-read_word()]] - code - src/step/part21.cpp
+- [[dot-report_failure()]] - code - src/step/part21.cpp
+- [[dot-resync()]] - code - src/step/part21.cpp
+- [[dot-rollback()]] - code - src/step/part21.cpp
+- [[dot-run()]] - code - src/step/part21.cpp
+- [[dot-settle()]] - code - src/step/part21.cpp
+- [[dot-shown()]] - code - src/step/part21.cpp
+- [[dot-skip_comment()]] - code - src/step/part21.cpp
+- [[dot-skip_section()]] - code - src/step/part21.cpp
+- [[dot-skip_signature()]] - code - src/step/part21.cpp
+- [[dot-skip_space()]] - code - src/step/part21.cpp
+- [[dot-string_param()]] - code - src/step/part21.cpp
+- [[ExchangeFilefind()]] - code - src/step/part21.cpp
+- [[Header_1]] - code - src/step/part21.cpp
+- [[Mode]] - code - src/step/part21.cpp
+- [[NameEq]] - code - src/step/part21.cpp
+- [[NameHash]] - code - src/step/part21.cpp
+- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
+- [[Parser_1]] - code - src/step/part21.cpp
+- [[append_real()]] - code - src/step/part21.cpp
+- [[append_utf8()]] - code - src/step/part21.cpp
+- [[begin_]] - code - src/step/part21.cpp
+- [[end_]] - code - src/step/part21.cpp
+- [[eof_]] - code - src/step/part21.cpp
+- [[error_]] - code - src/step/part21.cpp
+- [[error_line_]] - code - src/step/part21.cpp
+- [[failed_]] - code - src/step/part21.cpp
+- [[hex_value()]] - code - src/step/part21.cpp
+- [[int64_t]] - code
+- [[is_digit()]] - code - src/step/part21.cpp
+- [[is_ignored()]] - code - src/step/part21.cpp
+- [[is_letter()]] - code - src/step/part21.cpp
+- [[is_lower()]] - code - src/step/part21.cpp
+- [[is_upper()]] - code - src/step/part21.cpp
+- [[limits_]] - code - src/step/part21.cpp
+- [[line_]] - code - src/step/part21.cpp
+- [[line_start_]] - code - src/step/part21.cpp
+- [[max_nesting]] - code - include/fieldgeom/step/part21.h
+- [[name_index_]] - code - src/step/part21.cpp
+- [[p_]] - code - src/step/part21.cpp
+- [[parse_exchange_file()]] - code - src/step/part21.cpp
+- [[part21.cpp]] - code - src/step/part21.cpp
+- [[pending_line_]] - code - src/step/part21.cpp
+- [[pending_word_]] - code - src/step/part21.cpp
+- [[prev_line_]] - code - src/step/part21.cpp
 - [[size_t]] - code
-- [[size_t_1]] - code
+- [[stack_]] - code - src/step/part21.cpp
 - [[string]] - code
-- [[string_1]] - code
-- [[string_2]] - code
 - [[string_view]] - code
-- [[string_view_1]] - code
-- [[text]] - code - include/fieldgeom/core/json_value.h
-- [[text_]] - code - src/core/json_value.cpp
-- [[to_json()]] - code - src/graph/shape.cpp
-- [[type_name()]] - code - src/graph/shape.cpp
+- [[to_upper()]] - code - src/step/part21.cpp
+- [[token_]] - code - src/step/part21.cpp
+- [[truncation_reported_]] - code - src/step/part21.cpp
 - [[uint32_t]] - code
-- [[uint32_t_1]] - code
-- [[uint32_t_2]] - code
 - [[uint64_t]] - code
-- [[uint64_t_1]] - code
-- [[uint8_t]] - code
+- [[unordered_map]] - code
+- [[utf8_sequence()]] - code - src/step/part21.cpp
 - [[vector]] - code
-- [[vector_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -115,26 +111,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 5 edges to [[_COMMUNITY_Byte Sources]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_File Header]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 15 edges to [[_COMMUNITY_Exchange-File Records]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[to_json()]] - degree 13, connects to 7 communities
-- [[dot-read()]] - degree 13, connects to 3 communities
-- [[ResourceId]] - degree 8, connects to 3 communities
-- [[JsonValue]] - degree 33, connects to 2 communities
-- [[Reader_1]] - degree 20, connects to 2 communities
+- [[Parser_1]] - degree 74, connects to 6 communities
+- [[part21.cpp]] - degree 52, connects to 6 communities
+- [[parse_exchange_file()]] - degree 8, connects to 3 communities
+- [[dot-Parser()_1]] - degree 6, connects to 3 communities
+- [[ParseLimits]] - degree 6, connects to 2 communities

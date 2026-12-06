@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Web Stack Licences"
+community: "File Header"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/File_Header
 ---
 
 # vector
@@ -17,9 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Datum]] - `references` [EXTRACTED]
-- [[Feature]] - `references` [EXTRACTED]
-- [[Features]] - `references` [EXTRACTED]
-- [[Resolved]] - `references` [EXTRACTED]
+- [[Compiled]] - `references` [EXTRACTED]
+- [[InstanceInfo]] - `references` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/File_Header

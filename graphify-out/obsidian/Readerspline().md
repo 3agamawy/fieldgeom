@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L257"
+community: "Community 7"
+location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::spline()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::spline` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:257](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:257)
+`fg::step::Reader::spline` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:290](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:290)
 
 ```cpp
 std::uint32_t Reader::spline(Inst c) {
@@ -98,7 +98,7 @@ std::uint32_t Reader::spline(Inst c) {
     if ((n - 1) % out.degree != 0) {
       return wrong("has " + size_text + ": that is not a whole number of Bezier pieces");
 ```
-*… 58 more lines: [src/step/reader_geometry.cpp:257-394](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:257)*
+*… 58 more lines: [src/step/reader_geometry.cpp:290-427](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:290)*
 <!-- context:end -->
 
 ## Connections
@@ -111,9 +111,9 @@ std::uint32_t Reader::spline(Inst c) {
 - [[dot-point3()]] - `calls` [EXTRACTED]
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

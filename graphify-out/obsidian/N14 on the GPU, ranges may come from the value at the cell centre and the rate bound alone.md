@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 18"
-location: "L106"
+community: "Community 28"
+location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_28
 ---
 
 # N14: on the GPU, ranges may come from the value at the cell centre and the rate bound alone
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N13 | **The in-trim test is three-valued (inside, outside, undecided), computed on intervals** | No decision near a face boundary is ever forced, and the cost of an undecided one is a known, tiny addition to the error bound | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:109)
+Open in VS Code: [docs/DECISIONS.md:110](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:110)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:109](vscode://file/C:/Users/3agamawy/fieldge
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 - [[P3 GPU evaluation]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_18
+#graphify/rationale #graphify/EXTRACTED #community/Community_28

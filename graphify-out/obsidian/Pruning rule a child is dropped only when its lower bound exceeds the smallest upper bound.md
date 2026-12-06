@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Assembly Reader"
-location: "L760"
+community: "Community 28"
+location: "L789"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_28
 ---
 
 # Pruning rule: a child is dropped only when its lower bound exceeds the smallest upper bound
@@ -80,7 +80,7 @@ tags:
 >
 > *… 30 more lines in the source.*
 
-Open in VS Code: [docs/ARCHITECTURE.md:761](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:761)
+Open in VS Code: [docs/ARCHITECTURE.md:790](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:790)
 
 Groups it belongs to:
 
@@ -100,4 +100,4 @@ Groups it belongs to:
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/rationale #graphify/EXTRACTED #community/Community_28

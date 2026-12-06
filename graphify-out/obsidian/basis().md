@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 107"
+community: "Community 127"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_127
 ---
 
 # basis()
@@ -33,9 +33,9 @@ double basis(const std::vector<double>& u, std::size_t i, std::uint32_t p, doubl
 ## Connections
 - [[basis()]] - `calls` [EXTRACTED]
 - [[by_definition()]] - `calls` [EXTRACTED]
-- [[size_t_6]] - `references` [EXTRACTED]
+- [[size_t_4]] - `references` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_7]] - `references` [EXTRACTED]
-- [[vector_6]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_127

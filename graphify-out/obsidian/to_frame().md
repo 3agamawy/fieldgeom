@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 26"
-location: "L23"
+community: "Community 25"
+location: "L24"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_26
+  - graphify/INFERRED
+  - community/Community_25
 ---
 
 # to_frame()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:23)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:24)
 
 ```cpp
 // A point in the frame's own coordinates, and back. The frame is taken to be orthonormal, which
@@ -29,9 +29,10 @@ inline IVec3 to_frame(const Frame3& f, const IVec3& p) {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[in_ruled()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]
+- [[torus_along_ring()]] - `calls` [INFERRED]
+- [[torus_to_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/INFERRED #community/Community_25

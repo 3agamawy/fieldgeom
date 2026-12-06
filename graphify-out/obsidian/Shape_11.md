@@ -1,27 +1,26 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: ""
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L30"
+community: "Fixture Solid Builders"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Fixture_Solid_Builders
 ---
 
-# shape
+# Shape
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:30)
-
-```cpp
-  Shape shape;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Case]] - `defines` [EXTRACTED]
+- [[dot-Checker()]] - `references` [EXTRACTED]
+- [[Checker]] - `references` [EXTRACTED]
+- [[check()]] - `references` [EXTRACTED]
+- [[coverage()]] - `references` [EXTRACTED]
+- [[shape_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

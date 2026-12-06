@@ -1,12 +1,12 @@
 ---
 source_file: "tools/build.ps1"
 type: "code"
-community: "Community 6"
+community: "Community 24"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_24
 ---
 
 # Invoke-Step()
@@ -28,4 +28,4 @@ function Invoke-Step([string]$Name, [scriptblock]$Body) {
 ## Connections
 - [[build.ps1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,28 +1,29 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 145"
-location: "L38"
+community: "Brief, Phases and Plan"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Brief_Phases_and_Plan
 ---
 
-# Sweep
+# sweep
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:38)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:46)
 
 ```cpp
-  Sweep
-};
+  Dir2 d0;                           // circle, ellipse: where the stretch starts
+  Dir2 d1;                           // circle, ellipse: where it ends
+  Sweep sweep = Sweep::Full;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafKind]] - `case_of` [EXTRACTED]
+- [[Stretch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

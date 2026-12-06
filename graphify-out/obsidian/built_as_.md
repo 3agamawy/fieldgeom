@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 11"
-location: "L226"
+community: "Community 8"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # built_as_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:226](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:226)
+in [[reader_impl.h]] · [src/step/reader_impl.h:227](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:227)
 
 ```cpp
   // What the entry was built as: 'v'ertex, 'e'dge, 'c'urve or 's'urface. A damaged file can use
@@ -26,4 +26,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:226](vscode://file/C:/Users/3aga
 ## Connections
 - [[Reader]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

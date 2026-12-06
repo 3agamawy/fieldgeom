@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L108"
+community: "Community 148"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_148
 ---
 
 # at
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:108)
+in [[view.h]] · [apps/fg/view.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:39)
 
 ```cpp
-  std::function<Vec3(double, double)> at;
+  char axis = 'x';                    // the model axis the plane is at right angles to
+  double at = 0.0;                    // where it cuts that axis, mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Patch]] - `defines` [EXTRACTED]
-- [[query_points()]] - `calls` [EXTRACTED]
-- [[sample_surface()]] - `calls` [EXTRACTED]
+- [[Slice]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_148

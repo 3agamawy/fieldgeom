@@ -1,12 +1,12 @@
 ---
-source_file: "tests/feature_test.cpp"
+source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Expected Face Loops"
-location: "L115"
+community: "Community 58"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_58
 ---
 
 # stored()
@@ -14,21 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature_test.cpp]] · [tests/feature_test.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:115)
+in [[shape_test.cpp]] · [tests/shape_test.cpp:225](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:225)
 
 ```cpp
 std::string stored(const std::string& name) {
-  std::ifstream in(std::filesystem::path(FG_TEST_DATA_DIR) / "shape" / name, std::ios::binary);
-  std::ostringstream all;
-  all << in.rdbuf();
-  return all.str();
+  std::ifstream in(std::string(FG_TEST_DATA_DIR) + "/shape/" + name, std::ios::binary);
+  std::stringstream text;
+  text << in.rdbuf();
+  return text.str();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_21]] - `calls` [EXTRACTED]
-- [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[shape_test.cpp]] - `contains` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_58

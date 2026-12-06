@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 60"
-location: "L1097"
+community: "Community 64"
+location: "L1384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_64
 ---
 
 # Out
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1097](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1097)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1384](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1384)
 
 ```python
 class Out:
@@ -45,17 +45,19 @@ class Out:
             f.write('// Written by tools/gen_step_fixtures.py. Do not edit: change the generator '
                     'and run it again.\n// One entry per test file: what a correct reader holds '
                     'after reading it. Numbers are\n// hexadecimal so that nothing is lost in '
-                    'writing them.\n')
-            f.write('\n'.join(self.blocks))
-            f.write('\n')
+                    'writing them. Each entry is the argument of a\n// macro, so that the reader '
+                    'of this file can make one statement of each: as a single\n// initializer '
+                    'the table is more than MSVC compiles.\n')
+            for block in self.blocks:
+                f.write('FG_EXPECTED_FILE(\n%s\n)\n' % block.rstrip(','))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `method` [EXTRACTED]
+- [[dot-__init__()_5]] - `method` [EXTRACTED]
 - [[dot-file()]] - `method` [EXTRACTED]
 - [[dot-finish()_3]] - `method` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_5]] - `calls` [EXTRACTED]
+- [[main()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_64

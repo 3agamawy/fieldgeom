@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 123"
-location: "L221"
+community: "Community 31"
+location: "L222"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_31
 ---
 
 # Criterion 26 passes: the 35 mm hole reports changed (open on 24 of 72 sides) with where and remedy; 60 mm reports broken
@@ -22,7 +22,7 @@ tags:
 > nothing of the block is left and the state is **broken**. A drill shortened so that it ends inside
 > the block reports changed as well: its two ends are declared openings and are closed.
 
-Open in VS Code: [docs/reports/P2.md:221](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:221)
+Open in VS Code: [docs/reports/P2.md:222](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:222)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/reports/P2.md:221](vscode://file/C:/Users/3agamawy/fieldg
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 - [[feature_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_123
+#graphify/concept #graphify/EXTRACTED #community/Community_31

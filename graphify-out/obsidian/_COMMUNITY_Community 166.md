@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
-- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
-- [[by_name]] - code - include/fieldgeom/graph/feature.h
-- [[missing]] - code - include/fieldgeom/graph/feature.h
-- [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_12]] - code
-- [[waiting]] - code - include/fieldgeom/graph/feature.h
+- [[Model_1]] - code - apps/fg/model.h
+- [[Scene_6]] - code
+- [[edits]] - code - apps/fg/model.h
+- [[scene_7]] - code - apps/fg/model.h
+- [[shared_ptr_7]] - code
+- [[string_20]] - code
+- [[vector_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[ReferenceCount]] - degree 9, connects to 3 communities
-- [[uint64_t_12]] - degree 5, connects to 2 communities
-- [[dot-total()_1]] - degree 3, connects to 1 community
+- [[Model_1]] - degree 7, connects to 1 community

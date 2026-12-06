@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 94"
-location: "L47"
+community: "Community 66"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_66
 ---
 
 # check_shell()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:47)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:48)
 
 ```cpp
 ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
@@ -98,18 +98,18 @@ ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
     } else if (n > 2) {
       ++out.nonmanifold_edges;
 ```
-*… 61 more lines: [src/brep/check.cpp:47-187](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:47)*
+*… 61 more lines: [src/brep/check.cpp:48-188](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:48)*
 <!-- context:end -->
 
 ## Connections
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
+- [[Model_14]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Shell]] - `references` [EXTRACTED]
 - [[ShellCheck]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()_2]] - `calls` [EXTRACTED]
-- [[ref()_1]] - `calls` [EXTRACTED]
+- [[ref()]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_66

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 79"
-location: "L249"
+community: "Community 109"
+location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_109
 ---
 
 # on_edge
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:249](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:249)
+in [[brep_support.h]] · [tests/brep_support.h:293](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:293)
 
 ```cpp
   Vec3 normal;         // of the surface there
@@ -26,4 +26,4 @@ in [[brep_support.h]] · [tests/brep_support.h:249](vscode://file/C:/Users/3agam
 ## Connections
 - [[FacePoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_109

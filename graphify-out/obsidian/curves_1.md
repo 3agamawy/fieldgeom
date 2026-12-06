@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 45"
-location: "L152"
+community: "Community 21"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_21
 ---
 
 # curves
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:152](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:152)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:171](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:171)
 
 ```cpp
   std::vector<Curve> curves;
@@ -24,4 +24,4 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:152](vscode://file/C:/User
 ## Connections
 - [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_21

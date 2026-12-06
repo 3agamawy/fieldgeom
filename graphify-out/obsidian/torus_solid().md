@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L508"
+community: "Community 23"
+location: "L580"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # torus_solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:508](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:508)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:580](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:580)
 
 ```python
 def torus_solid(name, c, big, small):
@@ -38,6 +38,6 @@ def torus_solid(name, c, big, small):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_23

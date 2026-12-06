@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 152"
-location: "L157"
+community: "Community 138"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_138
 ---
 
 # expect_geometry()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:157](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:157)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:167](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:167)
 
 ```cpp
 // `lenient`: an expected item the reader never reached is not a fault (damaged files).
@@ -31,7 +31,7 @@ void expect_geometry(const std::vector<Item>& items, const std::vector<XGeo>& wa
     }
     const Item& g = items[it->second];
     EXPECT_STREQ(fg::brep::to_string(g.kind), x.kind) << tag;
-    if (!fg::brep::is_exact(g.kind)) continue;
+    if (!has_frame(g.kind)) continue;
     expect_vec(g.frame.origin, x.o, tag + " origin");
     if (!is_zero(x.x)) expect_vec(g.frame.x, x.x, tag + " x");
     if (!is_zero(x.y)) expect_vec(g.frame.y, x.y, tag + " y");
@@ -50,9 +50,10 @@ void expect_geometry(const std::vector<Item>& items, const std::vector<XGeo>& wa
 - [[by_entity()]] - `calls` [EXTRACTED]
 - [[expect_part()]] - `calls` [EXTRACTED]
 - [[expect_vec()]] - `calls` [EXTRACTED]
+- [[has_frame()]] - `calls` [EXTRACTED]
 - [[is_zero()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_138

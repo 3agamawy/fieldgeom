@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 19"
-location: "L115"
+community: "Geometry Reader"
+location: "L116"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Geometry_Reader
 ---
 
 # Process P4: sample CAD files from outside our generator stay in samples/, which git ignores
@@ -27,7 +27,7 @@ tags:
 > | P8 | **Assembly placement follows the PDM Schema Usage Guide, release 4.3 (public at the implementor forum's site): `rep_1` and `transform_item_1` belong to the component, `rep_2` and `transform_item_2` to the assembly, and the transform takes item 1 onto item 2.** The reader also checks which representation each placement is a member of, and reports files that have them the other way round | Th …
 > | P9 | **Public sample files in use, all in `samples/` and none committed: 33 files of the NIST PMI test cases (the NIST page states they "can be used without any restrictions"), and 4 single files plus one multi-file assembly from the implementor forum's test rounds as found in the STEPcode repository (no terms stated for them: used for local reading tests only)** | Real exporter output from at l …
 
-Open in VS Code: [docs/DECISIONS.md:115](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:115)
+Open in VS Code: [docs/DECISIONS.md:116](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:116)
 <!-- context:end -->
 
 ## Connections
@@ -36,4 +36,4 @@ Open in VS Code: [docs/DECISIONS.md:115](vscode://file/C:/Users/3agamawy/fieldge
 - [[U16 the user's own STEP files are private and secret and stay on this computer only]] - `conceptually_related_to` [INFERRED]
 - [[Verify the licence of sample STEP files and keep them out of git]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/Geometry_Reader

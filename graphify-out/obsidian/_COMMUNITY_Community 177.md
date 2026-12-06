@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[digest_of()]] - code - tests/determinism_test.cpp
-- [[points_around()]] - code - tests/determinism_test.cpp
-- [[put()_1]] - code - tests/determinism_test.cpp
-- [[string_25]] - code
-- [[uint64_t_14]] - code
-- [[vector_29]] - code
+- [[Sample]] - code - include/fieldgeom/prim/primitive.h
+- [[closest_2]] - code - include/fieldgeom/prim/primitive.h
+- [[face_9]] - code - include/fieldgeom/prim/primitive.h
+- [[gradient_2]] - code - include/fieldgeom/prim/primitive.h
+- [[uint32_t_12]] - code
+- [[value_3]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 174]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
 
 ## Top bridge nodes
-- [[put()_1]] - degree 9, connects to 5 communities
-- [[digest_of()]] - degree 7, connects to 3 communities
-- [[points_around()]] - degree 6, connects to 3 communities
+- [[Sample]] - degree 9, connects to 4 communities

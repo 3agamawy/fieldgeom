@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 56"
-location: "L128"
+community: "Community 169"
+location: "L129"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_56
+  - community/Community_169
 ---
 
 # R3: a saved view (draughting model) places nothing
@@ -29,7 +29,7 @@ tags:
 > | R8 | **`fg view` writes one page that holds its data as JSON in inert script blocks, with every "<" escaped, and builds all text with `textContent`** | A name inside an uploaded file must not be able to run as script in the page. Tested with a hostile name | Cheap |
 > | R9 | **The reader stops after a fixed amount of work per file and says so** | A small hostile file can otherwise ask for unbounded work (one face repeated a million times) | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:128](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:128)
+Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:129)
 <!-- context:end -->
 
 ## Connections
@@ -37,4 +37,4 @@ Open in VS Code: [docs/DECISIONS.md:128](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader]] - `rationale_for` [INFERRED]
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_56
+#graphify/rationale #graphify/INFERRED #community/Community_169

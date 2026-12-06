@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Features_3]] - code - include/fieldgeom/brep/face_set.h
-- [[None_3]] - code - include/fieldgeom/brep/face_set.h
-- [[Rays]] - code - include/fieldgeom/brep/face_set.h
-- [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_4]] - code - include/fieldgeom/brep/face_set.h
+- [[Full]] - code - include/fieldgeom/brep/kernel.h
+- [[Half]] - code - include/fieldgeom/brep/kernel.h
+- [[Major]] - code - include/fieldgeom/brep/kernel.h
+- [[Minor]] - code - include/fieldgeom/brep/kernel.h
+- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
 
 ## Top bridge nodes
-- [[SignBy]] - degree 6, connects to 2 communities
+- [[Sweep]] - degree 6, connects to 2 communities

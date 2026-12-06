@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 26"
-location: "L199"
+community: "Community 25"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_25
 ---
 
 # odd()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:199](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:199)
+in [[trim.cpp]] · [src/brep/trim.cpp:286](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:286)
 
 ```cpp
 // Does the path cross the face's boundary an odd number of times?
@@ -39,6 +39,8 @@ Tri odd(const FaceSet::Data& d, const PFace& f, const Path& path) {
 - [[in_plane()]] - `calls` [EXTRACTED]
 - [[in_ruled()]] - `calls` [EXTRACTED]
 - [[in_sphere()]] - `calls` [EXTRACTED]
+- [[torus_along_ring()]] - `calls` [EXTRACTED]
+- [[torus_to_ring()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_25

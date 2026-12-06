@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 35"
-location: "L147"
+community: "Community 44"
+location: "L148"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_35
+  - community/Community_44
 ---
 
 # F4: PatchId.face of an imported solid is the index of the face in the part's model
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | F4 | **`PatchId.face` of an imported solid is the index of the face in the part's model** | One number for every solid and every use of the part, and it leads straight to the STEP entity | Moderate: selections will hold it |
 
-Open in VS Code: [docs/DECISIONS.md:147](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:147)
+Open in VS Code: [docs/DECISIONS.md:148](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:148)
 <!-- context:end -->
 
 ## Connections
 - [[PatchInfo]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_35
+#graphify/rationale #graphify/INFERRED #community/Community_44

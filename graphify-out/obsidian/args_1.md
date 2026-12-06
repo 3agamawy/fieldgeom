@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Web Stack Licences"
-location: "L97"
+community: "Community 33"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_33
 ---
 
 # args
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:97)
+in [[graph.cpp]] · [src/graph/graph.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:16)
 
 ```cpp
-  std::vector<Scalar> args;
+  int max_inputs;  // -1: any number
+  int args;        // -1: Transform, which takes 3 or 12
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Datum]] - `defines` [EXTRACTED]
+- [[KindInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_33

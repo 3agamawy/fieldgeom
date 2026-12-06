@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L843"
+community: "Community 2"
+location: "L872"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_2
 ---
 
 # Inverted trajectory: the swept field is the smallest tool distance over the motion
@@ -23,7 +23,7 @@ tags:
 > form whose large constant part was cancelled in float64. Each brick carries an error budget,
 > computed in float64 when the brick is built, which the GPU adds to every `error_bound` it returns.
 
-Open in VS Code: [docs/ARCHITECTURE.md:843](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:843)
+Open in VS Code: [docs/ARCHITECTURE.md:872](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:872)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:843](vscode://file/C:/Users/3agamawy/fiel
 - [[Sweeps (section 8, Phase 2) ToolProfile, Motion and SweepMethod behind an interface]] - `references` [EXTRACTED]
 - [[Wang et al. 2025 Swept Volume Computation with Enhanced Geometric Detail Preservation]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_2

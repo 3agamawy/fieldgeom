@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 45"
-location: "L72"
+community: "Community 34"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_34
 ---
 
 # box
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:72)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:122)
 
 ```cpp
   Box3 box;
@@ -22,6 +22,6 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:72](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_34

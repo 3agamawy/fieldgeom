@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 56"
-location: "L122"
+community: "Community 36"
+location: "L123"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_36
 ---
 
 # Reader, report and view decisions as built in P1 (R1 to R9)
@@ -28,7 +28,7 @@ tags:
 > | P9 | **Public sample files in use, all in `samples/` and none committed: 33 files of the NIST PMI test cases (the NIST page states they "can be used without any restrictions"), and 4 single files plus one multi-file assembly from the implementor forum's test rounds as found in the STEPcode repository (no terms stated for them: used for local reading tests only)** | Real exporter output from at l …
 >
 
-Open in VS Code: [docs/DECISIONS.md:125](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:125)
+Open in VS Code: [docs/DECISIONS.md:126](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:126)
 <!-- context:end -->
 
 ## Connections
@@ -43,4 +43,4 @@ Open in VS Code: [docs/DECISIONS.md:125](vscode://file/C:/Users/3agamawy/fieldge
 - [[R9 the reader stops after a fixed amount of work per file and says so]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_56
+#graphify/concept #graphify/EXTRACTED #community/Community_36

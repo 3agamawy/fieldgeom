@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
-location: "L299"
+community: "Expected Geometry Data"
+location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Expected_Geometry_Data
 ---
 
 # find()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:299](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:299)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:369](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:369)
 
 ```python
     def find(a):
@@ -27,4 +27,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:299](vscode://file/C:
 ## Connections
 - [[shell_stats()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

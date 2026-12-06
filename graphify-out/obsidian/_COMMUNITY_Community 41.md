@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 37
 ---
 
 # Community 41
 
-**Members:** 33 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,39 +14,43 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Engine()]] - code - include/fieldgeom/api/engine.h
-- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-create()]] - code - include/fieldgeom/api/engine.h
-- [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
-- [[dot-find()]] - code - include/fieldgeom/api/engine.h
-- [[dot-import()]] - code - include/fieldgeom/api/engine.h
-- [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
-- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
-- [[dot-list()]] - code - include/fieldgeom/api/engine.h
-- [[dot-load()]] - code - include/fieldgeom/api/engine.h
-- [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
-- [[dot-result()]] - code - include/fieldgeom/api/engine.h
-- [[dot-version()]] - code - include/fieldgeom/api/engine.h
-- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
-- [[Engine]] - code - include/fieldgeom/api/engine.h
-- [[Enginecreate()]] - code - src/api/engine.cpp
-- [[Engineimport_file()]] - code - src/api/engine.cpp
-- [[Engineload_file()]] - code - src/api/engine.cpp
-- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
-- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - concept - docs/PRODUCT_ROADMAP.md
-- [[ImportJob]] - code - include/fieldgeom/api/engine.h
-- [[ImportJobresult()]] - code - src/api/engine.cpp
-- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
-- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
-- [[config_]] - code - include/fieldgeom/api/engine.h
-- [[importers_]] - code - include/fieldgeom/api/engine.h
-- [[major_1]] - code - include/fieldgeom/api/engine.h
-- [[minor_1]] - code - include/fieldgeom/api/engine.h
-- [[patch_3]] - code - include/fieldgeom/api/engine.h
-- [[threads]] - code - include/fieldgeom/api/engine.h
-- [[uint16_t_1]] - code
-- [[unique_ptr_3]] - code
-- [[vector_37]] - code
+- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - code
+- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - code
+- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - code
+- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - code
+- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - code
+- [[ALineEdgeIsItsTwoEnds]] - code
+- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - code
+- [[ASplineEdgeStaysWithinTheChordTolerance]] - code
+- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - code
+- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - code
+- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - code
+- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
+- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - code
+- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - code
+- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
+- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
+- [[IncludesASplineEdgeThatLeavesTheBox]] - code
+- [[Model_10]] - code
+- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
+- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
+- [[Polyline]] - code
+- [[Spline]] - code
+- [[SplineReader]] - code
+- [[TEST()_14]] - code - tests/spline_test.cpp
+- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
+- [[by_definition()]] - code - tests/spline_test.cpp
+- [[cubic()]] - code - tests/spline_test.cpp
+- [[degree_1]] - code - include/fieldgeom/brep/model.h
+- [[high()]] - code - tests/spline_test.cpp
+- [[knots_1]] - code - include/fieldgeom/brep/model.h
+- [[low()]] - code - tests/spline_test.cpp
+- [[one_edge()]] - code - tests/spline_test.cpp
+- [[one_spline_edge()]] - code - tests/spline_test.cpp
+- [[points_3]] - code - include/fieldgeom/brep/model.h
+- [[quarter()]] - code - tests/spline_test.cpp
+- [[uniform()]] - code - tests/spline_test.cpp
+- [[weights_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,27 +60,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_View Page Builder]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 9 edges to [[_COMMUNITY_Community 82]]
+- 8 edges to [[_COMMUNITY_Community 72]]
+- 7 edges to [[_COMMUNITY_Expected Part Data]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Census State]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 127]]
 - 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_API Tests]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 30, connects to 9 communities
-- [[ImportJob]] - degree 9, connects to 5 communities
-- [[Engineload_file()]] - degree 8, connects to 5 communities
-- [[ImporterRegistry]] - degree 16, connects to 4 communities
-- [[Engineimport_file()]] - degree 8, connects to 4 communities
+- [[BSplineCurve]] - degree 34, connects to 9 communities
+- [[TEST()_14]] - degree 41, connects to 5 communities
+- [[by_definition()]] - degree 7, connects to 3 communities
+- [[one_edge()]] - degree 5, connects to 2 communities
+- [[quarter()]] - degree 4, connects to 2 communities

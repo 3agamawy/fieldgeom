@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "JSON Writer"
+community: "Byte Sources"
 location: "L736"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Byte_Sources
 ---
 
 # Liu et al. 2020: Optimal Path Planning for Automated Dimensional Inspection
@@ -43,4 +43,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:736](vscode://file/C:/Users/3agamawy
 - [[Priority B papers]] - `references` [EXTRACTED]
 - [[Q5 CMM inspection]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/JSON_Writer
+#graphify/paper #graphify/EXTRACTED #community/Byte_Sources

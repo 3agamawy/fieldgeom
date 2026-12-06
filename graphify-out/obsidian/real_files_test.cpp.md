@@ -1,12 +1,12 @@
 ---
 source_file: "tests/real_files_test.cpp"
 type: "code"
-community: "Community 72"
+community: "Community 155"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_155
 ---
 
 # real_files_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/real_files_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp) · 338 lines
+File [tests/real_files_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp) · 383 lines
 
 Recent commits:
 
+- 2026-12-06 · `321c07f8` · tests: real files report why faces are not evaluated and a second widest bound
 - 2026-12-05 · `2a15449e` · tests: real files in two tiers, and one failure for each file where the signs disagree
 - 2026-12-05 · `002511fa` · tests: real files, the sign against rays and the statuses measured
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
@@ -33,7 +34,7 @@ Opening comment:
 // names, so that a large set of files does not slow every run. FG_TEST_TIER=full reads them all.
 ```
 
-> [!abstract]- Full source (338 lines)
+> [!abstract]- Full source (383 lines)
 > ```cpp
 > // Real STEP files. Everything under samples/ is read, whatever it is. The folder is never
 > // committed (docs/DECISIONS.md, P9), so these tests skip themselves when it holds no STEP file.
@@ -255,7 +256,14 @@ Opening comment:
 >     std::uint64_t compared = 0, disagree = 0, rays_undecided = 0, by_rays = 0;
 >     std::uint64_t certified = 0, bound_only = 0, unknown = 0, no_field = 0;
 >     double widest = 0.0;
+>     // The widest bound among the certified points whose side is known too. A point can be
+>     // certified with the side open: then only "no farther than this from the surface" is known,
+>     // and the bound is that distance.
+>     double widest_sided = 0.0;
 >     double seconds = 0.0;
+>     // Why faces are not evaluated, in the face set's own words, and how many faces each reason
+>     // holds back.
+>     std::map<std::string, std::uint64_t> reasons;
 >   };
 >   std::map<std::string, Folder> folders;
 >   fg::api::EngineConfig config;
@@ -273,6 +281,33 @@ Opening comment:
 >     ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
 >     const std::shared_ptr<const fg::api::Scene> scene = job->scene();
 >     ASSERT_NE(scene, nullptr);
+>
+>     // Criterion 33: which reasons keep faces from being evaluated. The scene keeps the words of
+>     // 50 faces a file, so each solid is prepared once more here, with room for every face.
+>     for (const fg::api::SceneSolid& solid : scene->solids) {
+>       const fg::io::Part& part = scene->import.parts[solid.part];
+>       const double tolerance = solid.solid < part.check.solids.size()
+>                                    ? part.check.solids[solid.solid].measured_tolerance
+>                                    : part.check.measured_tolerance;
+>       fg::Diagnostics all(std::size_t{1} << 24);
+>       const auto again = fg::brep::FaceSet::build(part.model, solid.solid, tolerance, all);
+>       EXPECT_EQ(again->info().bound_only, solid.set->info().bound_only);
+>       EXPECT_EQ(again->info().unbounded, solid.set->info().unbounded);
+>       std::uint64_t told = 0;
+>       for (const fg::Diagnostic& d : all.items()) {
+>         if (d.code != "face_set.bound_only" && d.code != "face_set.unbounded") continue;
+>         ++told;
+>         // "face #12 cannot be evaluated: why" and "face #12 cannot be evaluated (why) and ...".
+>         std::string why = d.message;
+>         const std::size_t start = why.find("cannot be evaluated");
+>         if (start != std::string::npos) why = why.substr(start + 19);
+>         if (why.rfind(": ", 0) == 0) why = why.substr(2);
+>         if (why.rfind(" (", 0) == 0) why = why.substr(2, why.find(") and nothing") - 2);
+>         ++f.reasons[why];
+>       }
+>       // Never fail silently: every face that is not evaluated has its reason in words.
+>       EXPECT_EQ(told, again->info().bound_only + again->info().unbounded);
+>     }
 >
 >     // Each solid by itself: the two ways of finding the sign.
 >     const std::uint64_t disagree_before = f.disagree;
@@ -339,6 +374,9 @@ Opening comment:
 >         if (s.status == fg::eval::Status::Certified) {
 >           ++f.certified;
 >           f.widest = std::max(f.widest, s.error_bound);
+>           if (std::abs(s.value) > s.error_bound) {
+>             f.widest_sided = std::max(f.widest_sided, s.error_bound);
+>           }
 >           EXPECT_TRUE(std::isfinite(s.error_bound));
 >         } else if (s.status == fg::eval::Status::BoundOnly) {
 >           ++f.bound_only;
@@ -357,14 +395,22 @@ Opening comment:
 >         "[ measured ] folder %s: %llu files, %llu solids (%llu answerable, %llu of them exact); "
 >         "sign: %llu points compared, %llu disagree, %llu rays undecided, %llu signed by rays; "
 >         "field: %.1f%% certified, %.1f%% bound-only, %.1f%% unknown of %.0f points, widest "
->         "certified bound %.3g mm, %llu files without a field box; %.1f s\n",
+>         "certified bound %.3g mm (%.3g mm where the side is known too), %llu files without a "
+>         "field box; %.1f s\n",
 >         name.c_str(), static_cast<unsigned long long>(f.files),
 >         static_cast<unsigned long long>(f.solids), static_cast<unsigned long long>(f.answerable),
 >         static_cast<unsigned long long>(f.exact), static_cast<unsigned long long>(f.compared),
 >         static_cast<unsigned long long>(f.disagree),
 >         static_cast<unsigned long long>(f.rays_undecided),
 >         static_cast<unsigned long long>(f.by_rays), share(f.certified), share(f.bound_only),
->         share(f.unknown), total, f.widest, static_cast<unsigned long long>(f.no_field), f.seconds);
+>         share(f.unknown), total, f.widest, f.widest_sided,
+>         static_cast<unsigned long long>(f.no_field), f.seconds);
+>     std::string why;
+>     for (const auto& [reason, faces] : f.reasons) {
+>       why += (why.empty() ? "" : "; ") + std::to_string(faces) + " " + reason;
+>     }
+>     std::printf("[ measured ] folder %s: faces not evaluated, by reason: %s\n", name.c_str(),
+>                 why.empty() ? "none" : why.c_str());
 >   }
 >   if (!full) {
 >     std::printf("[ measured ] quick tier: at most %zu files of each folder\n", kQuickFiles);
@@ -378,16 +424,21 @@ Opening comment:
 
 ## Connections
 - [[A7 a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified a known gap, found in three files of the BenchCAD edit set]] - `conceptually_related_to` [INFERRED]
+- [[Criterion 33 passes 0 disagreements at 3,158,380 points; certified points on the 1,588 public files from 81.8% to 90.3%, fully certified files from 1,248 to 1,399, none lost]] - `references` [INFERRED]
+- [[E12 the test on real files reports two widest bounds of all certified points, and of those whose side is known too]] - `rationale_for` [INFERRED]
+- [[E15 the test on real files counts why every face is not evaluated by preparing each solid once more with room for all the words]] - `rationale_for` [INFERRED]
 - [[F15 the test on real files prints one line per folder under samples, never a line per file]] - `rationale_for` [INFERRED]
 - [[F17 the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count]] - `rationale_for` [INFERRED]
 - [[P1 criterion 12 every real file under samples loads]] - `implements` [INFERRED]
 - [[P1.12 real files (37 public files and two of the user's)]] - `implements` [INFERRED]
 - [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - `references` [INFERRED]
 - [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - `references` [INFERRED]
-- [[TEST()_5]] - `contains` [EXTRACTED]
+- [[TEST()_9]] - `contains` [EXTRACTED]
 - [[The tests are told where samples and the test data live]] - `references` [INFERRED]
+- [[Why the remaining faces are not evaluated 8,312 for their surface kind, 49 for an open boundary, 6 for a hyperbola that is all but two lines, 2 for an edge without a curve; none only for a B-_707224ab]] - `references` [INFERRED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[brep_support.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
@@ -407,10 +458,12 @@ Opening comment:
 - [[sample_files()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
+- [[sstream]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[top_folder()]] - `contains` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_155

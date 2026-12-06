@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 11"
-location: "L160"
+community: "Community 8"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # .spline()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::spline` · in [[reader_impl.h]] · [src/step/reader_impl.h:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:160)
+`fg::step::Reader::spline` · in [[reader_impl.h]] · [src/step/reader_impl.h:161](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:161)
 
 ```cpp
   // The data of a B-spline curve: an index into model.splines, or brep::kNoIndex after
@@ -27,4 +27,4 @@ tags:
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readercurve()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

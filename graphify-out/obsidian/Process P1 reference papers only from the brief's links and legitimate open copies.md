@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 40"
-location: "L112"
+community: "Community 16"
+location: "L113"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_16
 ---
 
 # Process P1: reference papers only from the brief's links and legitimate open copies
@@ -32,11 +32,11 @@ tags:
 > | P9 | **Public sample files in use, all in `samples/` and none committed: 33 files of the NIST PMI test cases (the NIST page states they "can be used without any restrictions"), and 4 single files plus one multi-file assembly from the implementor forum's test rounds as found in the STEPcode repository (no terms stated for them: used for local reading tests only)** | Real exporter output from at l …
 >
 
-Open in VS Code: [docs/DECISIONS.md:112](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:112)
+Open in VS Code: [docs/DECISIONS.md:113](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:113)
 <!-- context:end -->
 
 ## Connections
 - [[Download rules open sources only, no paywall bypass, no shadow libraries]] - `references` [EXTRACTED]
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_40
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

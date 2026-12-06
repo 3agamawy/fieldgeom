@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 0"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_0
 ---
 
 # Parser
@@ -161,8 +161,8 @@ class Parser {
 - [[error_line_]] - `defines` [EXTRACTED]
 - [[failed_]] - `defines` [EXTRACTED]
 - [[limits_]] - `defines` [EXTRACTED]
-- [[line__1]] - `defines` [EXTRACTED]
-- [[line_start__1]] - `defines` [EXTRACTED]
+- [[line_]] - `defines` [EXTRACTED]
+- [[line_start_]] - `defines` [EXTRACTED]
 - [[name_index_]] - `defines` [EXTRACTED]
 - [[p_]] - `defines` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
@@ -170,11 +170,11 @@ class Parser {
 - [[pending_word_]] - `defines` [EXTRACTED]
 - [[prev_line_]] - `defines` [EXTRACTED]
 - [[stack_]] - `defines` [EXTRACTED]
-- [[string_3]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
 - [[token_]] - `defines` [EXTRACTED]
 - [[truncation_reported_]] - `defines` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t]] - `references` [EXTRACTED]
 - [[unordered_map]] - `references` [EXTRACTED]
-- [[vector_2]] - `references` [EXTRACTED]
+- [[vector]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_0

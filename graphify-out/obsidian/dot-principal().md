@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 13"
-location: "L113"
+community: "Community 10"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_10
 ---
 
 # .principal()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::principal` · in [[reader_impl.h]] · [src/step/reader_impl.h:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:113)
+`fg::step::Reader::principal` · in [[reader_impl.h]] · [src/step/reader_impl.h:114](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:114)
 
 ```cpp
   Ent principal(Inst i) const { return principal_[i]; }
@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[Ent]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Byte Sources"
+community: "Community 33"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Community_33
 ---
 
 # is_boolean()
@@ -26,7 +26,7 @@ bool is_boolean(Kind k) {
 ## Connections
 - [[dot-rule()]] - `calls` [EXTRACTED]
 - [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Kind_10]] - `references` [EXTRACTED]
+- [[Kind_11]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Community_33

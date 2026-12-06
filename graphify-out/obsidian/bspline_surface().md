@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 74"
-location: "L1293"
+community: "Diagnostics Test Helpers"
+location: "L1582"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Diagnostics_Test_Helpers
 ---
 
 # bspline_surface()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1293](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1293)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1582](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1582)
 
 ```python
     def bspline_surface(w, k, g=top):
@@ -30,6 +30,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1293](vscode://file/C
 ## Connections
 - [[add()]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `indirect_call` [INFERRED]
+- [[write_parts()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

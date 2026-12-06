@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 11"
-location: "L178"
+community: "Community 8"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # .read_structure()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::read_structure` · in [[reader_impl.h]] · [src/step/reader_impl.h:178](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:178)
+`fg::step::Reader::read_structure` · in [[reader_impl.h]] · [src/step/reader_impl.h:179](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:179)
 
 ```cpp
   // --- products, representations, assemblies (reader_assembly.cpp) -----------------------------
@@ -135,4 +135,4 @@ void Reader::read_structure() {
 - [[pair_key()]] - `calls` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

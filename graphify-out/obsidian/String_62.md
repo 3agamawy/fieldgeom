@@ -1,27 +1,28 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: ""
 type: "code"
-community: "Community 0"
-location: "L19"
+community: "Community 93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_93
 ---
 
-# String
+# string
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:19)
-
-```cpp
-  enum class Type : std::uint8_t { Null, Bool, Number, String, Array, Object };
-```
+`std::string` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[Type]] - `case_of` [EXTRACTED]
+- [[dot-no_accuracy_reason()]] - `references` [EXTRACTED]
+- [[Benchmark]] - `references` [EXTRACTED]
+- [[BuildInfo]] - `references` [EXTRACTED]
+- [[Context]] - `references` [EXTRACTED]
+- [[Metric]] - `references` [EXTRACTED]
+- [[Options]] - `references` [EXTRACTED]
+- [[Result]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_93

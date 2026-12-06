@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 119
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Loaded]] - code - tests/face_set_test.cpp
-- [[at()]] - code - tests/face_set_test.cpp
-- [[box_2]] - code - tests/face_set_test.cpp
-- [[cloud_1]] - code - tests/face_set_test.cpp
-- [[diagnostics_1]] - code - tests/face_set_test.cpp
-- [[file_1]] - code - tests/face_set_test.cpp
-- [[model_2]] - code - tests/face_set_test.cpp
-- [[program_2]] - code - tests/face_set_test.cpp
-- [[result_1]] - code - tests/face_set_test.cpp
-- [[set_1]] - code - tests/face_set_test.cpp
-- [[shared_ptr_3]] - code
-- [[string_11]] - code
-- [[tolerance]] - code - tests/face_set_test.cpp
-- [[twin_1]] - code - tests/face_set_test.cpp
+- [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - concept - docs/ARCHITECTURE.md
+- [[F10 queries take the compiled program, not a scene object]] - rationale - docs/DECISIONS.md
+- [[Sample_2]] - code
+- [[SliceRequest]] - code - include/fieldgeom/query/query.h
+- [[height]] - code - include/fieldgeom/query/query.h
+- [[nx]] - code - include/fieldgeom/query/query.h
+- [[ny]] - code - include/fieldgeom/query/query.h
+- [[plane_1]] - code - include/fieldgeom/query/query.h
+- [[probe()]] - code - src/query/query.cpp
+- [[slice()]] - code - src/query/query.cpp
+- [[slice_points()]] - code - src/query/query.cpp
+- [[span]] - code
+- [[uint32_t_5]] - code
+- [[vector_7]] - code
+- [[width]] - code - include/fieldgeom/query/query.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +38,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Expected Edge Data]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Loaded]] - degree 24, connects to 9 communities
-- [[at()]] - degree 5, connects to 3 communities
+- [[probe()]] - degree 8, connects to 4 communities
+- [[SliceRequest]] - degree 11, connects to 3 communities
+- [[slice()]] - degree 7, connects to 2 communities
+- [[slice_points()]] - degree 5, connects to 2 communities

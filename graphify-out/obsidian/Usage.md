@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L103"
+community: "Community 52"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_52
 ---
 
 # Usage
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::Usage` · in [[reader_impl.h]] · [src/step/reader_impl.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:103)
+`fg::step::Reader::Usage` · in [[reader_impl.h]] · [src/step/reader_impl.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:104)
 
 ```cpp
   struct Usage {
@@ -29,9 +29,9 @@ tags:
 ## Connections
 - [[Reader]] - `contains` [EXTRACTED]
 - [[child_2]] - `defines` [EXTRACTED]
-- [[parent_2]] - `defines` [EXTRACTED]
+- [[parent_1]] - `defines` [EXTRACTED]
 - [[placed_3]] - `defines` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 - [[valid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_52

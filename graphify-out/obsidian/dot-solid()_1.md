@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 10"
-location: "L688"
+community: "Community 91"
+location: "L890"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_91
 ---
 
 # .solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:688](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:688)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:890](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:890)
 
 ```cpp
   void solid(const Solid& s) {
@@ -57,6 +57,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:688](vscode://file/C:/
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 - [[FaceSetbuild()]] - `calls` [EXTRACTED]
-- [[Solid_3]] - `references` [EXTRACTED]
+- [[Solid_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_91

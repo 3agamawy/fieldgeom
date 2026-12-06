@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 136"
+community: "B-rep Topology Types"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/B-rep_Topology_Types
 ---
 
 # out
@@ -24,4 +24,4 @@ in [[cli_test.cpp]] · [tests/cli_test.cpp:60](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Ran]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

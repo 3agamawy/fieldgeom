@@ -12,43 +12,43 @@ members: 31
 
 Where its members come from:
 
-- [[features.cpp|apps/fg/features.cpp]]: 19
-- names from outside the repository: 8
-- [[graph.h|include/fieldgeom/graph/graph.h]]: 1
+- [[graph.cpp|src/graph/graph.cpp]]: 21
+- names from outside the repository: 7
+- [[graph.h|include/fieldgeom/graph/graph.h]]: 2
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
-- [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
-- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
-- [[Graphadd()]] - code - src/graph/graph.cpp
-- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
-- [[Graphadd_param()]] - code - src/graph/graph.cpp
-- [[Graphfind()]] - code - src/graph/graph.cpp
-- [[Graphrestore()]] - code - src/graph/graph.cpp
-- [[Graphvalidate()]] - code - src/graph/graph.cpp
-- [[Graphwith_node()]] - code - src/graph/graph.cpp
-- [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
-- [[Kind_10]] - code
-- [[KindInfo]] - code - src/graph/graph.cpp
-- [[Node_8]] - code
-- [[args]] - code - src/graph/graph.cpp
-- [[check_node()]] - code - src/graph/graph.cpp
-- [[describe()_1]] - code - src/graph/graph.cpp
-- [[error()]] - code - src/graph/graph.cpp
-- [[graph.cpp]] - code - src/graph/graph.cpp
-- [[info()]] - code - src/graph/graph.cpp
-- [[initializer_list_2]] - code
-- [[is_boolean()]] - code - src/graph/graph.cpp
-- [[kind_name()]] - code - src/graph/graph.cpp
-- [[max_inputs]] - code - src/graph/graph.cpp
-- [[min_inputs]] - code - src/graph/graph.cpp
-- [[name_17]] - code - src/graph/graph.cpp
-- [[span_9]] - code
-- [[string_40]] - code
-- [[string_view_27]] - code
-- [[supported]] - code - src/graph/graph.cpp
-- [[vector_40]] - code
+- [[A defect traces straight to the design face, its STEP entity and instance, with its own error bound]] - rationale - docs/interactives/w11-whole-stack.html
+- [[Bank, Bugdayci 2026 FusionCut, B-rep cutter-workpiece engagement]] - paper - docs/refs/READING_LIST.md
+- [[C3 cut playback, 3-axis and 3+2]] - concept - docs/PROJECT_BRIEF.md
+- [[C4 simple toolpath generators on the field]] - concept - docs/PROJECT_BRIEF.md
+- [[C4 the Mazak machine control options and sample programs are needed for Q3]] - concept - docs/OPEN_QUESTIONS.md
+- [[Controller-neutral toolpath format moves with the tool axis as a direction; arcs stay arcs]] - concept - docs/ARCHITECTURE.md
+- [[First post-processor target Mazak ISO on a VARIAXIS 630-5X with an M640M]] - concept - docs/PROJECT_BRIEF.md
+- [[Hook C3 the toolpath format keeps arcs and the tool axis; stock is a field node; a setup has a frame]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook C4 a strategy is a function registered by name that returns a toolpath]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Inspection (CMM) probe contact is a sphere cast followed by the certified distance at the contact]] - concept - docs/ARCHITECTURE.md
+- [[Liu et al. 2020 Optimal Path Planning for Automated Dimensional Inspection]] - paper - docs/refs/READING_LIST.md
+- [[Machine models a chain of axes with solids that are fields; collision is queryclearance]] - concept - docs/ARCHITECTURE.md
+- [[Miers et al. 2021 Voxel-Based Modeling of Transient Material Removal]] - paper - docs/refs/READING_LIST.md
+- [[Post-processors one per target controller behind one interface; the G-code reader is the inverse]] - concept - docs/ARCHITECTURE.md
+- [[Q2.1 Setups (the stock may be the result of the previous setup)]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q2.2 Tool library]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q2.3 Operations roughing, finishing, 3+2 and continuous 5-axis]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q2.4 Simulation view]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q2.5 Machine models kinematics, travel limits, collision]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q2 CAM application]] - concept - docs/PROJECT_BRIEF.md
+- [[Q3.1 Post-processor framework]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q3.2 Mazak ISO post]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q3.3 Verifying the emitted G-code]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q3.4 Posts for our own controllers]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q3 output, post-processors and G-code for our own controllers]] - concept - docs/PROJECT_BRIEF.md
+- [[Q5.2 Probe paths]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q5.3 Deviation reports]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q5.4 Output for measuring machines]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q5 CMM inspection]] - concept - docs/PROJECT_BRIEF.md
+- [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - concept - docs/ARCHITECTURE.md
+- [[Queries closest point, ray and sphere cast, engagement volume, collision, clearance]] - concept - docs/PROJECT_BRIEF.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,19 +58,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 31]]
-- 8 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 155]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 14 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Explainer Pages]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
 
 ## Top bridge nodes
-- [[graph.cpp]] - degree 27, connects to 6 communities
-- [[Graphrestore()]] - degree 8, connects to 4 communities
-- [[check_node()]] - degree 10, connects to 3 communities
-- [[Graphvalidate()]] - degree 12, connects to 2 communities
-- [[Graphadd()]] - degree 9, connects to 2 communities
+- [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - degree 14, connects to 5 communities
+- [[C3 cut playback, 3-axis and 3+2]] - degree 15, connects to 2 communities
+- [[Q5 CMM inspection]] - degree 9, connects to 2 communities
+- [[Inspection (CMM) probe contact is a sphere cast followed by the certified distance at the contact]] - degree 6, connects to 2 communities
+- [[A defect traces straight to the design face, its STEP entity and instance, with its own error bound]] - degree 4, connects to 2 communities

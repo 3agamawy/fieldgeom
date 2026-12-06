@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Byte Sources"
+community: "View Page Builder"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/View_Page_Builder
 ---
 
 # vector
@@ -17,10 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-union_of()]] - `references` [EXTRACTED]
-- [[Graphactive_inputs()]] - `references` [EXTRACTED]
-- [[Graphrestore()]] - `references` [EXTRACTED]
-- [[Graphvalidate()]] - `references` [EXTRACTED]
-- [[check_node()]] - `references` [EXTRACTED]
+- [[quadratic()]] - `references` [EXTRACTED]
+- [[ray_hits()]] - `references` [EXTRACTED]
+- [[roots()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

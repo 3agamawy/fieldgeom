@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_22
 ---
 
 # primitive.cpp
@@ -442,13 +442,13 @@ Opening comment:
 - [[bounds()]] - `contains` [EXTRACTED]
 - [[box_foot()]] - `contains` [EXTRACTED]
 - [[capsule_foot()]] - `contains` [EXTRACTED]
-- [[check()]] - `contains` [EXTRACTED]
+- [[check()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cone_foot()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cylinder_foot()]] - `contains` [EXTRACTED]
 - [[eval()]] - `contains` [EXTRACTED]
-- [[face_count()]] - `contains` [EXTRACTED]
+- [[face_count()_1]] - `contains` [EXTRACTED]
 - [[face_name()]] - `contains` [EXTRACTED]
 - [[first_error()]] - `contains` [EXTRACTED]
 - [[foot()_1]] - `contains` [EXTRACTED]
@@ -467,4 +467,4 @@ Opening comment:
 - [[sphere_foot()]] - `contains` [EXTRACTED]
 - [[torus_foot()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_22

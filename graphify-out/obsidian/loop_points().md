@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 24"
-location: "L152"
+community: "Community 132"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_132
 ---
 
 # loop_points()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:152](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:152)
+in [[brep_support.h]] · [tests/brep_support.h:181](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:181)
 
 ```cpp
 // ------------------------------------------------------------------- the slow in-trim test
@@ -23,11 +23,13 @@ inline std::vector<Vec3> loop_points(const brep::Model& m, const brep::Loop& loo
   std::vector<Vec3> out;
   for (const brep::CoEdge& ce : loop.coedges) {
     const brep::Edge& e = m.edges[ce.edge];
-    const brep::Curve& c = m.curves[e.curve];
     for (int i = 0; i < per_edge; ++i) {
       const double u = (i + 0.0) / per_edge;
       const double t = ce.reversed ? e.t1 + (e.t0 - e.t1) * u : e.t0 + (e.t1 - e.t0) * u;
-      out.push_back(brep::point_at(c, t));
+      Vec3 p;
+      if (brep::point_on(m, e, t, p)) {
+        out.push_back(p);
+      }
     }
   }
   return out;
@@ -37,13 +39,12 @@ inline std::vector<Vec3> loop_points(const brep::Model& m, const brep::Loop& loo
 
 ## Connections
 - [[Loop]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[Model_3]] - `references` [EXTRACTED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `calls` [EXTRACTED]
-- [[to_boundary()]] - `calls` [EXTRACTED]
-- [[vector_59]] - `references` [EXTRACTED]
-- [[winding()]] - `calls` [EXTRACTED]
+- [[face_loops()]] - `calls` [EXTRACTED]
+- [[vector_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_132

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Product Readiness and Identity"
-location: "L403"
+community: "JSON Writer"
+location: "L601"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/JSON_Writer
 ---
 
 # .corners()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:403](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:403)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:601](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:601)
 
 ```cpp
   // Adds the corners of one face to the normals of its vertices.
@@ -37,11 +37,15 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:403](vscode://file/C:/
         const bool along_out = m.edges[out.edge].same_sense != out.reversed;
         // Travelling along its stretch an edge arrives at the stretch's end and leaves from
         // its start. Against it, the other way round.
-        const Vec3 arrive = travel(pin.st, along_in, along_in);
-        const Vec3 leave = travel(pout.st, !along_out, along_out);
+        const Vec3 arrive = travel(d, pin, along_in, along_in);
+        const Vec3 leave = travel(d, pout, !along_out, along_out);
         IVec3 box;
         if (!normal_at(f.g, IVec3(m.vertices[v].point), box)) {
           vertex_bad[v] = 1;  // the apex of a cone, a point of an axis
+          continue;
+        }
+        if (!(norm(arrive) > 0.0) || !(norm(leave) > 0.0)) {
+          vertex_bad[v] = 1;  // a curve that has no direction at its end
           continue;
         }
         const Vec3 normal = f.sense * box.mid();
@@ -62,11 +66,11 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:403](vscode://file/C:/
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[Face]] - `references` [EXTRACTED]
+- [[Face_19]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

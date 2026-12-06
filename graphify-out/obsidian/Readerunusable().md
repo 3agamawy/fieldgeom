@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L345"
+community: "Community 10"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_10
 ---
 
 # Reader::unusable()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::unusable` · in [[reader.cpp]] · [src/step/reader.cpp:345](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:345)
+`fg::step::Reader::unusable` · in [[reader.cpp]] · [src/step/reader.cpp:348](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:348)
 
 ```cpp
 void Reader::unusable(Inst i, Attr a, Inst because, std::string_view effect) {
@@ -33,9 +33,9 @@ void Reader::unusable(Inst i, Attr a, Inst because, std::string_view effect) {
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[Attr]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_10

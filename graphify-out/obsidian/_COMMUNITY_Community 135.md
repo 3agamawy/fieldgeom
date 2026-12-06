@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 135
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-TestImporter()]] - code - tests/api_test.cpp
-- [[dot-info()_2]] - code - tests/api_test.cpp
-- [[Seen]] - code - tests/api_test.cpp
-- [[TestImporter]] - code - tests/api_test.cpp
-- [[atomic]] - code
-- [[cancelled]] - code - tests/api_test.cpp
-- [[finished]] - code - tests/api_test.cpp
-- [[ioImporter]] - code
-- [[promise]] - code
-- [[seen_]] - code - tests/api_test.cpp
-- [[shared_ptr_4]] - code
-- [[started]] - code - tests/api_test.cpp
+- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - rationale - docs/specs/M0.md
+- [[C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH]] - concept - CMakeLists.txt
+- [[CMakeLists.txt]] - document - CMakeLists.txt
+- [[Compiler settings C++20, warnings as errors (W4 WX permissive-), fpprecise, no fast-math]] - concept - docs/specs/M0.md
+- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
+- [[T5 benchmarks use an in-house harness with JSON output]] - rationale - docs/DECISIONS.md
+- [[The bench folder comes before the tests, because the harness has unit tests of its own]] - concept - CMakeLists.txt
+- [[The benchmark harness is a library so that it can be unit tested]] - rationale - bench/CMakeLists.txt
+- [[The harness records the compiler and the build type with every run]] - concept - bench/CMakeLists.txt
+- [[benchCMakeLists.txt]] - document - bench/CMakeLists.txt
+- [[version()]] - code - src/version.cpp
+- [[version.cpp]] - code - src/version.cpp
+- [[version_string()]] - code - src/version.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +36,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 140]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Community 168]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[TestImporter]] - degree 9, connects to 2 communities
-- [[Seen]] - degree 8, connects to 1 community
-- [[dot-info()_2]] - degree 2, connects to 1 community
+- [[CMakeLists.txt]] - degree 7, connects to 3 communities
+- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 3 communities
+- [[Compiler settings C++20, warnings as errors (W4 WX permissive-), fpprecise, no fast-math]] - degree 4, connects to 3 communities
+- [[version.cpp]] - degree 5, connects to 2 communities
+- [[T5 benchmarks use an in-house harness with JSON output]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 34"
-location: "L39"
+community: "Community 36"
+location: "L40"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # T6: Python bindings with nanobind
@@ -21,11 +21,11 @@ tags:
 > |---|---|---|---|
 > | T5 | **Benchmarks: in-house harness, JSON output** | The brief requires accuracy to be reported with speed and comparisons at equal accuracy. A result record therefore needs error and bound fields, and memory, which general harnesses do not carry | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:42](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:42)
+Open in VS Code: [docs/DECISIONS.md:43](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:43)
 <!-- context:end -->
 
 ## Connections
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

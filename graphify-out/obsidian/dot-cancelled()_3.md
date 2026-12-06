@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/job.cpp"
 type: "code"
-community: "Community 176"
+community: "Community 179"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_179
 ---
 
 # .cancelled()
@@ -24,4 +24,4 @@ in [[job.cpp]] · [src/core/job.cpp:9](vscode://file/C:/Users/3agamawy/fieldgeom
 ## Connections
 - [[NullJobContext]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_179

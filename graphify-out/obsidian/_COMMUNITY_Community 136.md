@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 136
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Ran]] - code - tests/cli_test.cpp
-- [[code]] - code - tests/cli_test.cpp
-- [[count()]] - code - tests/cli_test.cpp
-- [[err]] - code - tests/cli_test.cpp
-- [[next_text()]] - code - tests/cli_test.cpp
-- [[number_at()]] - code - tests/cli_test.cpp
-- [[out_1]] - code - tests/cli_test.cpp
-- [[run()_1]] - code - tests/cli_test.cpp
-- [[size_t_9]] - code
-- [[string_view_14]] - code
-- [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_18]] - code
+- [[Header]] - code - include/fieldgeom/step/part21.h
+- [[author]] - code - include/fieldgeom/step/part21.h
+- [[authorization]] - code - include/fieldgeom/step/part21.h
+- [[description]] - code - include/fieldgeom/step/part21.h
+- [[implementation_level]] - code - include/fieldgeom/step/part21.h
+- [[name_9]] - code - include/fieldgeom/step/part21.h
+- [[organization]] - code - include/fieldgeom/step/part21.h
+- [[originating_system]] - code - include/fieldgeom/step/part21.h
+- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
+- [[schemas]] - code - include/fieldgeom/step/part21.h
+- [[string_10]] - code
+- [[time_stamp]] - code - include/fieldgeom/step/part21.h
+- [[vector_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,14 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Expected Part Data]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 3 edges to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[count()]] - degree 5, connects to 3 communities
-- [[run()_1]] - degree 5, connects to 3 communities
-- [[Ran]] - degree 6, connects to 2 communities
-- [[next_text()]] - degree 4, connects to 2 communities
-- [[number_at()]] - degree 4, connects to 2 communities
+- [[Header]] - degree 14, connects to 2 communities
+- [[string_10]] - degree 2, connects to 1 community
+- [[vector_15]] - degree 2, connects to 1 community

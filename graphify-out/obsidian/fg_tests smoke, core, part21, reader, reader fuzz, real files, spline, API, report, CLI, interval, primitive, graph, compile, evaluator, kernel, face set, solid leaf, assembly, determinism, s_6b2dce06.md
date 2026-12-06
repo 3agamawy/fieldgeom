@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 43"
+community: "Fixture Shell Emission"
 location: "L14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Fixture_Shell_Emission
 ---
 
 # fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, shape, feature and outside-check tests
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:14-38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:14)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:14-40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:14)
 
 ```cmake
 add_executable(
@@ -27,7 +27,9 @@ add_executable(
   compile_test.cpp
   eval_test.cpp
   kernel_test.cpp
+  bezier_test.cpp
   face_set_test.cpp
+  curve_edges_test.cpp
   solid_leaf_test.cpp
   assembly_test.cpp
   part21_test.cpp
@@ -60,4 +62,4 @@ add_executable(
 - [[spline_test.cpp]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_43
+#graphify/concept #graphify/EXTRACTED #community/Fixture_Shell_Emission

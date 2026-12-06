@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 72"
+community: "Expected Edge Data"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Expected_Edge_Data
 ---
 
 # limits
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[bezier.cpp]] - `imports` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
@@ -33,4 +34,4 @@ tags:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_72
+#graphify/concept #graphify/EXTRACTED #community/Expected_Edge_Data

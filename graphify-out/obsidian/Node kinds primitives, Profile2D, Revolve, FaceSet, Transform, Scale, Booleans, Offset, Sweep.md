@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 7"
+community: "Community 5"
 location: "L129"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_7
+  - community/Community_5
 ---
 
 # Node kinds: primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep
@@ -69,4 +69,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:129](vscode://file/C:/Users/3agamawy/fiel
 - [[Field graph nodes primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets]] - `references` [INFERRED]
 - [[In a field a Boolean is one more max() and an edit changes one number; there is no topology to rebuild]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_7
+#graphify/concept #graphify/INFERRED #community/Community_5

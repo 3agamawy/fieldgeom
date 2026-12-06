@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "View Page Builder"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/View_Page_Builder
 ---
 
 # quadratic()
@@ -55,6 +55,6 @@ bool quadratic(const Interval& A, const Interval& B, const Interval& C, std::vec
 - [[ray_hits()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

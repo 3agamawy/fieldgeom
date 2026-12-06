@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 26"
-location: "L306"
+community: "Community 25"
+location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_25
 ---
 
 # in_trim()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:306](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:306)
+in [[trim.cpp]] · [src/brep/trim.cpp:496](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:496)
 
 ```cpp
 Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
@@ -37,7 +37,7 @@ Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
     case SurfaceKind::Sphere:
       return in_sphere(d, f, q);
     default:
-      return in_torus(f, q);
+      return in_torus(d, f, q);
   }
 }
 ```
@@ -46,14 +46,17 @@ Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
+- [[dot-run()_2]] - `calls` [INFERRED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
+- [[by_rays()]] - `calls` [INFERRED]
+- [[hit_face()]] - `calls` [INFERRED]
 - [[in_plane()]] - `calls` [EXTRACTED]
 - [[in_ruled()]] - `calls` [EXTRACTED]
 - [[in_sphere()]] - `calls` [EXTRACTED]
 - [[in_torus()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_25

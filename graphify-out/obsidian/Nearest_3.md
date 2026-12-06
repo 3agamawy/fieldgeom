@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Product Readiness and Identity"
+community: "Brief, Phases and Plan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Brief_Phases_and_Plan
 ---
 
 # Nearest
@@ -22,4 +22,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[nearest_on_ellipse()]] - `references` [EXTRACTED]
 - [[nearest_on_line()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

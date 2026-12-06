@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Representation Mapping"
-location: "L892"
+community: "Byte Sources"
+location: "L921"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Byte_Sources
 ---
 
 # Queries (section 10): closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties
@@ -18,7 +18,7 @@ tags:
 > A tool is a revolved profile. The distance to a surface of revolution is attained in the plane
 > through the point and the axis, so an exact 2D profile distance gives an exact 3D tool distance.
 
-Open in VS Code: [docs/ARCHITECTURE.md:892](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:892)
+Open in VS Code: [docs/ARCHITECTURE.md:921](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:921)
 <!-- context:end -->
 
 ## Connections
@@ -37,4 +37,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:892](vscode://file/C:/Users/3agamawy/fiel
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Byte_Sources

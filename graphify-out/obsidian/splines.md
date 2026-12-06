@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 45"
-location: "L153"
+community: "Community 21"
+location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_21
 ---
 
 # splines
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:153](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:153)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:172](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:172)
 
 ```cpp
   std::vector<BSplineCurve> splines;
@@ -24,4 +24,4 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:153](vscode://file/C:/User
 ## Connections
 - [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_21

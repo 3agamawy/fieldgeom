@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 144"
-location: "L26"
+community: "Assembly Reader"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Assembly_Reader
 ---
 
 # exact
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:26)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:108)
 
 ```cpp
-  std::uint32_t faces = 0;       // faces of the solid
-  std::uint32_t exact = 0;       // evaluated exactly
+  std::vector<PFace> faces;             // in the order of the solid's shells
+  std::vector<std::uint32_t> of_model;  // Model::faces index -> faces index, or kNoIndex
+  std::vector<std::uint32_t> exact;     // the faces that are evaluated
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetInfo]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

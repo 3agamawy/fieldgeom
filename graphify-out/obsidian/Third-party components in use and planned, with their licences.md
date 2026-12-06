@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 34"
-location: "L47"
+community: "Community 36"
+location: "L48"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # Third-party components in use and planned, with their licences
@@ -32,7 +32,7 @@ tags:
 >
 > Third-party components in use:
 
-Open in VS Code: [docs/DECISIONS.md:50](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:50)
+Open in VS Code: [docs/DECISIONS.md:51](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:51)
 <!-- context:end -->
 
 ## Connections
@@ -46,4 +46,4 @@ Open in VS Code: [docs/DECISIONS.md:50](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[nlohmannjson (MIT, planned for the service and the project file)]] - `references` [EXTRACTED]
 - [[pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_34
+#graphify/concept #graphify/EXTRACTED #community/Community_36

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 103"
-location: "L706"
+community: "Community 32"
+location: "L958"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_32
 ---
 
 # Writer
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:706](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:706)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:958](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:958)
 
 ```python
 class Writer:
@@ -98,11 +98,11 @@ class Writer:
             m = self.add("PLANE_ANGLE_MEASURE_WITH_UNIT(PLANE_ANGLE_MEASURE(%s),#%d)" %
                          (real(u.ang), base))
 ```
-*… 23 more lines: [tools/gen_step_fixtures.py:706-808](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:706)*
+*… 23 more lines: [tools/gen_step_fixtures.py:958-1060](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:958)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()]] - `method` [EXTRACTED]
+- [[dot-__init__()_2]] - `method` [EXTRACTED]
 - [[dot-add()_4]] - `method` [EXTRACTED]
 - [[dot-context()]] - `method` [EXTRACTED]
 - [[dot-data_lines()]] - `method` [EXTRACTED]
@@ -118,6 +118,6 @@ class Writer:
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[single()]] - `calls` [EXTRACTED]
 - [[single_unbalanced()]] - `calls` [EXTRACTED]
-- [[write_assembly()_1]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_32

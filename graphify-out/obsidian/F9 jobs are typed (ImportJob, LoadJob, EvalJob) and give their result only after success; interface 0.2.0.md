@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 83"
-location: "L152"
+community: "Community 35"
+location: "L153"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_83
+  - community/Community_35
 ---
 
 # F9: jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | F9 | **Jobs are typed: `ImportJob`, `LoadJob` and `EvalJob` each give their own result, and only after success. The facade is interface 0.2.0.** A batch is evaluated in pieces of 1,024 points per worker and cancelled between pieces | A caller cannot read a result of the wrong kind or of a job that did not succeed. The samples do not depend on the number of threads (tested) | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:152](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:152)
+Open in VS Code: [docs/DECISIONS.md:153](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:153)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:152](vscode://file/C:/Users/3agamawy/fieldge
 - [[EvalJob]] - `rationale_for` [INFERRED]
 - [[LoadJob]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_83
+#graphify/rationale #graphify/INFERRED #community/Community_35

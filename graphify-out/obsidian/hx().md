@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 170"
-location: "L1040"
+community: "Community 173"
+location: "L1327"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_173
 ---
 
 # hx()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1040](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1040)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1327](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1327)
 
 ```python
 # ---------------------------------------------------------------------------- expected values
@@ -30,4 +30,4 @@ def hx(v):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[vec3()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_173

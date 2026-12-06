@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 21"
-location: "L162"
+community: "Diagnostics Test Helpers"
+location: "L214"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Diagnostics_Test_Helpers
 ---
 
 # The surface point nearest to p and the surface normal there (away from the…
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:162-185](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:162)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:214-237](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:214)
 
 ```python
     """The surface point nearest to p and the surface normal there (away from the axis)."""
@@ -47,4 +47,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[surf_project()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_21
+#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Community 151
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
-- [[closest_1]] - code - include/fieldgeom/brep/face_set.h
-- [[face_4]] - code - include/fieldgeom/brep/face_set.h
-- [[gradient_2]] - code - include/fieldgeom/brep/face_set.h
-- [[has_closest]] - code - include/fieldgeom/brep/face_set.h
-- [[lower_ok]] - code - include/fieldgeom/brep/face_set.h
-- [[sign_by]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_11]] - code
-- [[upper_ok]] - code - include/fieldgeom/brep/face_set.h
-- [[value_4]] - code - include/fieldgeom/brep/face_set.h
+- [[Determinism]] - code
+- [[Status_4]] - code
+- [[TEST()_8]] - code - tests/determinism_test.cpp
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
+- [[digest_of()]] - code - tests/determinism_test.cpp
+- [[points_around()]] - code - tests/determinism_test.cpp
+- [[put()_1]] - code - tests/determinism_test.cpp
+- [[string_16]] - code
+- [[uint64_t_11]] - code
+- [[update_wanted()]] - code - tests/determinism_test.cpp
+- [[vector_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Web Stack Licences]]
+- 2 edges to [[_COMMUNITY_JSON Writer]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[FaceSetSample]] - degree 15, connects to 6 communities
-- [[uint32_t_11]] - degree 2, connects to 1 community
+- [[put()_1]] - degree 9, connects to 4 communities
+- [[digest_of()]] - degree 7, connects to 3 communities
+- [[points_around()]] - degree 6, connects to 3 communities
+- [[TEST()_8]] - degree 5, connects to 1 community
+- [[update_wanted()]] - degree 2, connects to 1 community

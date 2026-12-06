@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 24"
-location: "L228"
+community: "Community 132"
+location: "L270"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_132
 ---
 
 # to_boundary()
@@ -14,15 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:228](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:228)
+in [[brep_support.h]] · [tests/brep_support.h:270](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:270)
 
 ```cpp
 // The distance from q to the face's own loops, taken as chains of straight pieces.
-inline double to_boundary(const brep::Model& m, const brep::Face& face, Vec3 q,
-                          int per_edge = 400) {
+inline double to_boundary(const LoopPoints& loops, Vec3 q) {
   double best = std::numeric_limits<double>::infinity();
-  for (const brep::Loop& loop : face.loops) {
-    const std::vector<Vec3> pts = loop_points(m, loop, per_edge);
+  for (const std::vector<Vec3>& pts : loops) {
     for (std::size_t i = 0; i < pts.size(); ++i) {
       const Vec3 a = pts[i];
       const Vec3 ab = pts[(i + 1) % pts.size()] - a;
@@ -37,11 +35,14 @@ inline double to_boundary(const brep::Model& m, const brep::Face& face, Vec3 q,
 <!-- context:end -->
 
 ## Connections
-- [[Face]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[Face_5]] - `references` [EXTRACTED]
+- [[LoopPoints]] - `references` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
+- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[loop_points()]] - `calls` [EXTRACTED]
+- [[face_loops()]] - `calls` [EXTRACTED]
+- [[to_boundary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_132

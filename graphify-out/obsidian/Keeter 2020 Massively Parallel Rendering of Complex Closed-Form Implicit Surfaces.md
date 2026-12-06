@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "JSON Writer"
+community: "Community 2"
 location: "L109"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_2
 ---
 
 # Keeter 2020: Massively Parallel Rendering of Complex Closed-Form Implicit Surfaces
@@ -84,4 +84,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:109](vscode://file/C:/Users/3agamawy
 - [[Subdivision a cell is split when its pruned program has too many leaves; the hierarchy is wide and shallow]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/JSON_Writer
+#graphify/paper #graphify/EXTRACTED #community/Community_2

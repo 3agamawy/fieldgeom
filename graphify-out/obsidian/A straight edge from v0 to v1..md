@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 32"
-location: "L270"
+community: "Community 23"
+location: "L340"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # A straight edge from v0 to v1.
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:270-271](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:270)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:340-341](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:340)
 
 ```python
         """A straight edge from v0 to v1."""
@@ -25,4 +25,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[dot-seg()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

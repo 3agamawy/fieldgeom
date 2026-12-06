@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Reader"
-location: "L473"
+community: "Community 28"
+location: "L494"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_28
 ---
 
 # Per-cell face lists: a face is dropped only when it can never be the nearest one in the cell
@@ -34,7 +34,7 @@ tags:
 >   carries its weighted normal. A cell's list therefore has what section 4.4 needs even when a
 >   neighbouring face was dropped.
 
-Open in VS Code: [docs/ARCHITECTURE.md:500](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:500)
+Open in VS Code: [docs/ARCHITECTURE.md:529](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:529)
 
 Groups it belongs to:
 
@@ -50,4 +50,4 @@ Groups it belongs to:
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `conceptually_related_to` [INFERRED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_28

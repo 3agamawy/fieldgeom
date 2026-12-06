@@ -29,7 +29,7 @@ tags:
 - [[Record]] - `references` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[append_value()]] - `calls` [INFERRED]
-- [[string_view_24]] - `references` [EXTRACTED]
+- [[string_view_21]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Exchange-File_Records

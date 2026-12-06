@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "B-spline Forms"
+community: "Community 11"
 location: "L543"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/B-spline_Forms
+  - community/Community_11
 ---
 
 # Not converted: deferred, unsupported and unknown entity types, each with its count
@@ -51,4 +51,4 @@ function drawSlice(m) {  // called by draw() before the edges
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/B-spline_Forms
+#graphify/concept #graphify/INFERRED #community/Community_11

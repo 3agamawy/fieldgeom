@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 29
 ---
 
 # Community 57
 
-**Members:** 28 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ByteOrderMark]] - code
-- [[CommentsAnywhereBetweenTokens]] - code
-- [[ComplexInstances]] - code
-- [[DamagedInstancesAreReportedAndTheRestIsRead]] - code
-- [[DamagedStructure]] - code
-- [[DuplicateInstanceNames]] - code
-- [[EveryParameterKind]] - code
-- [[LargeFile]] - code
-- [[LineBreaksAreNotSignificantEvenInsideTokens]] - code
-- [[LineNumbersWithEveryLineEnding]] - code
-- [[ManyErrorsAreCountedAndCapped]] - code
-- [[MinimalFileAndHeader]] - code
-- [[NestingIsLimited]] - code
-- [[NonStandardFormsAreAcceptedAndCounted]] - code
-- [[NotAStepFile]] - code
-- [[Numbers]] - code
-- [[Part21]] - code
-- [[ProgressIsReportedAndCancellationStopsTheWork]] - code
-- [[ReferencesForwardBackwardAndUndefined]] - code
-- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - code
-- [[SeveralDataSectionsAndTheParameterForm]] - code
-- [[SignatureSections]] - code
-- [[Strings]] - code
-- [[TEST()_12]] - code - tests/part21_test.cpp
-- [[TextFormIsAFixedPoint]] - code
-- [[TheEffectNamesTheLinesThatWereSkipped]] - code
-- [[TruncatedFiles]] - code
-- [[UserDefinedKeyword]] - code
+- [[dot-operator()()]] - code - src/graph/history.cpp
+- [[dot-operator()()_1]] - code - src/graph/history.cpp
+- [[AddDatum]] - code - include/fieldgeom/graph/history.h
+- [[AddNode]] - code - include/fieldgeom/graph/history.h
+- [[DeclareFeature]] - code - include/fieldgeom/graph/history.h
+- [[Node_13]] - code
+- [[RemoveDatum]] - code - include/fieldgeom/graph/history.h
+- [[RemoveFeature]] - code - include/fieldgeom/graph/history.h
+- [[RemoveNode]] - code - include/fieldgeom/graph/history.h
+- [[SetFeature]] - code - include/fieldgeom/graph/history.h
+- [[SetNode]] - code - include/fieldgeom/graph/history.h
+- [[SetParam]] - code - include/fieldgeom/graph/history.h
+- [[SetRoot]] - code - include/fieldgeom/graph/history.h
+- [[SetSuppressed]] - code - include/fieldgeom/graph/history.h
+- [[TypeOf]] - code - src/graph/history.cpp
+- [[datum_1]] - code - include/fieldgeom/graph/history.h
+- [[feature_4]] - code - include/fieldgeom/graph/history.h
+- [[feature_5]] - code - include/fieldgeom/graph/history.h
+- [[id_14]] - code - include/fieldgeom/graph/history.h
+- [[id_15]] - code - include/fieldgeom/graph/history.h
+- [[id_16]] - code - include/fieldgeom/graph/history.h
+- [[node_12]] - code - include/fieldgeom/graph/history.h
+- [[node_14]] - code - include/fieldgeom/graph/history.h
+- [[node_15]] - code - include/fieldgeom/graph/history.h
+- [[node_16]] - code - include/fieldgeom/graph/history.h
+- [[root_6]] - code - include/fieldgeom/graph/history.h
+- [[string_41]] - code
+- [[suppressed_2]] - code - include/fieldgeom/graph/history.h
+- [[value_7]] - code - include/fieldgeom/graph/history.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,13 +52,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 11 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[TEST()_12]] - degree 36, connects to 4 communities
-- [[Numbers]] - degree 3, connects to 2 communities
+- [[SetParam]] - degree 6, connects to 2 communities
+- [[SetSuppressed]] - degree 6, connects to 2 communities
+- [[AddDatum]] - degree 5, connects to 2 communities
+- [[DeclareFeature]] - degree 5, connects to 2 communities
+- [[SetFeature]] - degree 5, connects to 2 communities

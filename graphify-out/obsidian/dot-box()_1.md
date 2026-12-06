@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "View Page Builder"
 location: "L52"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - graphify/INFERRED
+  - community/View_Page_Builder
 ---
 
 # .box()
@@ -26,5 +26,6 @@ tags:
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[IVec3]] - `method` [EXTRACTED]
+- [[add_box()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/INFERRED #community/View_Page_Builder

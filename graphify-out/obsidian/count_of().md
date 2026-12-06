@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 52"
+community: "Community 53"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_53
 ---
 
 # count_of()
@@ -25,8 +25,8 @@ std::string count_of(std::size_t n, const char* one) {
 
 ## Connections
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
+- [[size_t_12]] - `references` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_53

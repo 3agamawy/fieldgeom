@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L80"
+community: "Community 52"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_52
 ---
 
 # solids
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:80)
+in [[reader_impl.h]] · [src/step/reader_impl.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:81)
 
 ```cpp
     Inst usage = kNoInst;  // the usage of a product whose placement this representation carries
@@ -25,4 +25,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:80](vscode://file/C:/Users/3agam
 ## Connections
 - [[RepInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_52

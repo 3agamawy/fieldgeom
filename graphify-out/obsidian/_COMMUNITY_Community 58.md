@@ -14,34 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
-- [[ShellCheck]] - code - include/fieldgeom/brep/check.h
-- [[SolidCheck]] - code - include/fieldgeom/brep/check.h
-- [[boundary_edges]] - code - include/fieldgeom/brep/check.h
-- [[closed_3]] - code - include/fieldgeom/brep/check.h
-- [[edges_5]] - code - include/fieldgeom/brep/check.h
-- [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
-- [[extent_max]] - code - include/fieldgeom/brep/check.h
-- [[extent_min]] - code - include/fieldgeom/brep/check.h
-- [[faces_9]] - code - include/fieldgeom/brep/check.h
-- [[faces_by_kind_1]] - code - include/fieldgeom/brep/check.h
-- [[genus_1]] - code - include/fieldgeom/brep/check.h
-- [[has_extent]] - code - include/fieldgeom/brep/check.h
-- [[incomplete_faces]] - code - include/fieldgeom/brep/check.h
-- [[int32_t_3]] - code
-- [[loops_2]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance_2]] - code - include/fieldgeom/brep/check.h
-- [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
-- [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
-- [[open_loops_1]] - code - include/fieldgeom/brep/check.h
-- [[pieces]] - code - include/fieldgeom/brep/check.h
-- [[shells_3]] - code - include/fieldgeom/brep/check.h
-- [[solids_6]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_31]] - code
-- [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
+- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
+- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - code
+- [[ANumberReadsBackToTheSameBits]] - code
+- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - code
+- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - code
+- [[Graphvalue()]] - code - src/graph/graph.cpp
+- [[JsonReader]] - code
+- [[ReadsEveryKindOfValue]] - code
+- [[Sample_10]] - code
+- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
+- [[Scalar]] - code - include/fieldgeom/graph/graph.h
+- [[Shape_15]] - code
+- [[TEST()_17]] - code - tests/shape_test.cpp
+- [[TextReadsBackAsItWasWritten]] - code
+- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
+- [[TheStoredFilesAreTheShapesBuiltInCode]] - code
+- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
+- [[WhatIsNotJsonIsRefusedWithThePlace]] - code
+- [[bits()]] - code - tests/shape_test.cpp
+- [[block_with_hole()_2]] - code - tests/shape_test.cpp
+- [[edited()_1]] - code - tests/shape_test.cpp
+- [[one_of_everything()]] - code - tests/shape_test.cpp
+- [[points()]] - code - tests/shape_test.cpp
+- [[same_bits()_1]] - code - tests/shape_test.cpp
+- [[stored()_1]] - code - tests/shape_test.cpp
+- [[string_42]] - code
+- [[uint64_t_20]] - code
 - [[vector_48]] - code
-- [[vertices_4]] - code - include/fieldgeom/brep/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,14 +51,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 94]]
+- 8 edges to [[_COMMUNITY_Community 116]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[ModelCheck]] - degree 11, connects to 4 communities
-- [[ShellCheck]] - degree 18, connects to 3 communities
-- [[SolidCheck]] - degree 12, connects to 3 communities
+- [[Scalar]] - degree 12, connects to 8 communities
+- [[TEST()_17]] - degree 22, connects to 2 communities
+- [[block_with_hole()_2]] - degree 6, connects to 2 communities
+- [[one_of_everything()]] - degree 5, connects to 2 communities
+- [[points()]] - degree 5, connects to 2 communities

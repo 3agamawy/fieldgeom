@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 103"
-location: "L767"
+community: "Community 32"
+location: "L1019"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_32
 ---
 
 # .context()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:767](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:767)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1019](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1019)
 
 ```python
     def context(self, u, uncertainty=1e-6):
@@ -54,4 +54,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:767](vscode://file/C:
 - [[Writer]] - `method` [EXTRACTED]
 - [[real()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_32

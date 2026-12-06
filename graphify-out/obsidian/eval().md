@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 22"
 location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_22
 ---
 
 # eval()
@@ -41,11 +41,11 @@ Sample eval(Shape s, const Params& k, const IVec3& p) {
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Params_2]] - `references` [EXTRACTED]
-- [[Sample_6]] - `references` [EXTRACTED]
-- [[Shape_9]] - `references` [EXTRACTED]
+- [[Params_1]] - `references` [EXTRACTED]
+- [[Sample_7]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
 - [[direction()]] - `calls` [INFERRED]
 - [[foot()_1]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_22

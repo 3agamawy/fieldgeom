@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
-location: "L287"
+community: "Expected Geometry Data"
+location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Expected_Geometry_Data
 ---
 
 # reversed_loop()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:287](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:287)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:357](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:357)
 
 ```python
 def reversed_loop(loop):
@@ -28,4 +28,4 @@ def reversed_loop(loop):
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 75"
-location: "L28"
+community: "Community 74"
+location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_75
+  - community/Community_74
 ---
 
 # full_tier()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:28)
+in [[brep_support.h]] · [tests/brep_support.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:29)
 
 ```cpp
 // The tests run a quick version by default. FG_TEST_TIER=full runs the counts the pass criteria
@@ -34,10 +34,12 @@ inline bool full_tier() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_20]] - `calls` [INFERRED]
-- [[TEST()_18]] - `calls` [INFERRED]
-- [[TEST()_8]] - `calls` [INFERRED]
+- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[expect_honest()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_75
+#graphify/code #graphify/INFERRED #community/Community_74

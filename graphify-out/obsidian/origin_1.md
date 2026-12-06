@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L98"
+community: "Community 52"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_52
 ---
 
 # origin
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:98)
+in [[reader_impl.h]] · [src/step/reader_impl.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:99)
 
 ```cpp
     Inst map = kNoInst;         // its REPRESENTATION_MAP
@@ -26,4 +26,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:98](vscode://file/C:/Users/3agam
 ## Connections
 - [[Mapped]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_52

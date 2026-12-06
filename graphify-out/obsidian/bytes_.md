@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "include/fieldgeom/core/sha256.h"
 type: "code"
-community: "Community 10"
-location: "L806"
+community: "Web Stack Licences"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Web_Stack_Licences
 ---
 
 # bytes_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:806](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:806)
+in [[sha256.h]] · [include/fieldgeom/core/sha256.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/sha256.h:28)
 
 ```cpp
-  std::vector<std::uint8_t> bytes_;
+  std::uint64_t bytes_ = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Dump]] - `defines` [EXTRACTED]
+- [[Sha256]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

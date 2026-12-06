@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 10"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_10
 ---
 
 # Attrs::Attrs()
@@ -32,6 +32,9 @@ Attrs::Attrs() {
   circle_radius = s.attr(Ent::CIRCLE, "radius");
   semi_axis_1 = s.attr(Ent::ELLIPSE, "semi_axis_1");
   semi_axis_2 = s.attr(Ent::ELLIPSE, "semi_axis_2");
+  semi_axis = s.attr(Ent::HYPERBOLA, "semi_axis");
+  semi_imag_axis = s.attr(Ent::HYPERBOLA, "semi_imag_axis");
+  focal_dist = s.attr(Ent::PARABOLA, "focal_dist");
   basis_curve = s.attr(Ent::TRIMMED_CURVE, "basis_curve");
   curve_3d = s.attr(Ent::SURFACE_CURVE, "curve_3d");
   spline_degree = s.attr(Ent::B_SPLINE_CURVE, "degree");
@@ -94,11 +97,8 @@ Attrs::Attrs() {
   product_id = s.attr(Ent::PRODUCT, "id");
   product_name = s.attr(Ent::PRODUCT, "name");
   of_product = s.attr(Ent::PRODUCT_DEFINITION_FORMATION, "of_product");
-  formation = s.attr(Ent::PRODUCT_DEFINITION, "formation");
-  property_definition = s.attr(Ent::PROPERTY_DEFINITION, "definition");
-  representation_definition = s.attr(Ent::PROPERTY_DEFINITION_REPRESENTATION, "definition");
 ```
-*… 10 more lines: [src/step/reader.cpp:13-102](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:13)*
+*… 13 more lines: [src/step/reader.cpp:13-105](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:13)*
 <!-- context:end -->
 
 ## Connections
@@ -106,4 +106,4 @@ Attrs::Attrs() {
 - [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_10

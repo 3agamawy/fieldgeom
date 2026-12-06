@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L297"
+community: "Community 7"
+location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::face()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::face` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:297)
+`fg::step::Reader::face` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:299](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:299)
 
 ```cpp
 void Reader::face(Inst f, bool flip, brep::Shell& shell) {
@@ -100,9 +100,9 @@ void Reader::face(Inst f, bool flip, brep::Shell& shell) {
 - [[dot-surface()]] - `calls` [EXTRACTED]
 - [[dot-text()_1]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Shell]] - `references` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

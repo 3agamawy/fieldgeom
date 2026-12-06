@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 83"
-location: "L1110"
+community: "Community 35"
+location: "L1139"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_83
+  - community/Community_35
 ---
 
 # As built in step 2: the facade is interface 0.2.0 and there is no Project yet
@@ -23,10 +23,10 @@ tags:
 > batch is evaluated in pieces by `EngineConfig::threads` workers, cancelled between pieces, and the
 > samples are the same bits for any number of threads (tested with 1, 2, 4 and 5).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1110](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1110)
+Open in VS Code: [docs/ARCHITECTURE.md:1139](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1139)
 <!-- context:end -->
 
 ## Connections
 - [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_83
+#graphify/concept #graphify/INFERRED #community/Community_35

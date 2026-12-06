@@ -1,22 +1,27 @@
 ---
-source_file: ""
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 193"
+community: "Community 8"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_8
 ---
 
-# Units
+# units
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[reader_impl.h]] · [src/step/reader_impl.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:71)
+
+```cpp
+    io::Units units;
+```
 <!-- context:end -->
 
 ## Connections
-- [[Context_2]] - `references` [EXTRACTED]
+- [[Context_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_8

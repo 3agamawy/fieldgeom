@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 10"
-location: "L144"
+community: "Community 152"
+location: "L145"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_10
+  - community/Community_152
 ---
 
 # F1: a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | F1 | **A bound-only face is kept as one box. For a B-spline surface it is the box of its control points, and the surface's numbers are not validated before P5** | A lower bound that holds today. P5 replaces the box by the evaluated face | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:144](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:144)
+Open in VS Code: [docs/DECISIONS.md:145](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:145)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:144](vscode://file/C:/Users/3agamawy/fieldge
 - [[As built in step 2 the volume of a bound-only face is one box]] - `references` [INFERRED]
 - [[F2 a face on a surface of revolution or extrusion gets no box; its solid has no answer and face_set.unbounded says so]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_10
+#graphify/rationale #graphify/INFERRED #community/Community_152

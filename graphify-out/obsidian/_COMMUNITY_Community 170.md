@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-file()]] - code - tools/gen_step_fixtures.py
-- [[cstr()]] - code - tools/gen_step_fixtures.py
-- [[dump_geo()]] - code - tools/gen_step_fixtures.py
-- [[dump_part()]] - code - tools/gen_step_fixtures.py
-- [[frame12()]] - code - tools/gen_step_fixtures.py
-- [[hx()]] - code - tools/gen_step_fixtures.py
-- [[vec3()]] - code - tools/gen_step_fixtures.py
+- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
+- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
+- [[by_name]] - code - include/fieldgeom/graph/feature.h
+- [[missing]] - code - include/fieldgeom/graph/feature.h
+- [[not_found]] - code - include/fieldgeom/graph/feature.h
+- [[uint64_t_14]] - code
+- [[waiting]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[dump_part()]] - degree 6, connects to 1 community
-- [[hx()]] - degree 5, connects to 1 community
-- [[dump_geo()]] - degree 4, connects to 1 community
-- [[dot-file()]] - degree 4, connects to 1 community
-- [[vec3()]] - degree 4, connects to 1 community
+- [[ReferenceCount]] - degree 9, connects to 3 communities
+- [[uint64_t_14]] - degree 5, connects to 2 communities
+- [[dot-total()_1]] - degree 3, connects to 1 community

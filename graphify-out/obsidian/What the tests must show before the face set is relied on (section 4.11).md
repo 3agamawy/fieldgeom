@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L524"
+community: "Community 26"
+location: "L553"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_26
 ---
 
 # What the tests must show before the face set is relied on (section 4.11)
@@ -42,7 +42,7 @@ tags:
 >   (`scene.too_many_placements`), and an import without a solid has no field (`scene.empty`).
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:525](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:525)
+Open in VS Code: [docs/ARCHITECTURE.md:554](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:554)
 <!-- context:end -->
 
 ## Connections
@@ -50,4 +50,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:525](vscode://file/C:/Users/3agamawy/fiel
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_26

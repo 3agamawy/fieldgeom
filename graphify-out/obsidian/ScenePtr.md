@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Expected Geometry Data"
+community: "Community 75"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_75
 ---
 
 # ScenePtr
@@ -25,4 +25,4 @@ using ScenePtr = std::shared_ptr<const fg::api::Scene>;
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[scene_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_75

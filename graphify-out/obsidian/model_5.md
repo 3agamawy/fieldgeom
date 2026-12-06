@@ -1,27 +1,28 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: ""
 type: "code"
-community: "Community 36"
-location: "L42"
+community: "Community 171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_171
 ---
 
-# model
+# Model
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:42)
-
-```cpp
-  const fg::brep::Model* model = nullptr;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `defines` [EXTRACTED]
+- [[dot-Dump()]] - `references` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
+- [[Dump]] - `references` [EXTRACTED]
+- [[FaceSetbuild()]] - `references` [EXTRACTED]
+- [[edge_box()]] - `references` [EXTRACTED]
+- [[face_box()]] - `references` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_171

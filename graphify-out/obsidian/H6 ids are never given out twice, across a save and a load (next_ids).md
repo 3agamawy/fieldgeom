@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Byte Sources"
-location: "L172"
+community: "Community 33"
+location: "L173"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Byte_Sources
+  - community/Community_33
 ---
 
 # H6: ids are never given out twice, across a save and a load (next_ids)
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | H6 | **Ids are never given out twice, across a save and a load.** The file holds `next_ids` when an id was used and its node or parameter is gone | Persistent identity: a feature or a pick that names node 7 must never find another node under that number | Medium |
 
-Open in VS Code: [docs/DECISIONS.md:172](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:172)
+Open in VS Code: [docs/DECISIONS.md:173](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:173)
 <!-- context:end -->
 
 ## Connections
 - [[Graphrestore()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Byte_Sources
+#graphify/rationale #graphify/INFERRED #community/Community_33

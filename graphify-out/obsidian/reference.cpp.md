@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 51"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_51
 ---
 
 # reference.cpp
@@ -378,7 +378,7 @@ Opening comment:
 - [[offset_of()]] - `contains` [EXTRACTED]
 - [[run()_3]] - `contains` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 - [[witness()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_51

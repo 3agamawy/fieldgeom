@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 13"
-location: "L137"
+community: "Community 10"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_10
 ---
 
 # Reader::is()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::is` · in [[reader.cpp]] · [src/step/reader.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:137)
+`fg::step::Reader::is` · in [[reader.cpp]] · [src/step/reader.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:140)
 
 ```cpp
 bool Reader::is(Inst i, Ent e) const {
@@ -32,8 +32,8 @@ bool Reader::is(Inst i, Ent e) const {
 - [[dot-is_a()]] - `calls` [INFERRED]
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[Ent]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_10

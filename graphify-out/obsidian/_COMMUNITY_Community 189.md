@@ -14,10 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BuildInfo]] - code - bench/harness.h
-- [[build_type]] - code - bench/harness.h
-- [[compiler]] - code - bench/harness.h
-- [[library_version]] - code - bench/harness.h
+- [[Failed]] - code - src/step/reader_impl.h
+- [[Ok]] - code - src/step/reader_impl.h
+- [[Placement_1]] - code - src/step/reader_impl.h
+- [[Unsupported_2]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[BuildInfo]] - degree 6, connects to 3 communities
+- [[Placement_1]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 26"
-location: "L34"
+community: "Community 25"
+location: "L35"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_26
+  - graphify/INFERRED
+  - community/Community_25
 ---
 
 # both()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:34)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:35)
 
 ```cpp
 inline Tri both(Tri a, Tri b) {
@@ -30,6 +30,7 @@ inline Tri both(Tri a, Tri b) {
 - [[Tri]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[in_torus()]] - `calls` [INFERRED]
+- [[on_arc()]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/INFERRED #community/Community_25

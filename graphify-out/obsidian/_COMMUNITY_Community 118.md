@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 118
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetData]] - code - src/brep/face_set_data.h
-- [[boxes]] - code - src/brep/face_set_data.h
-- [[edges_3]] - code - src/brep/face_set_data.h
-- [[exact_1]] - code - src/brep/face_set_data.h
-- [[faces_3]] - code - src/brep/face_set_data.h
-- [[flip]] - code - src/brep/face_set_data.h
-- [[info_1]] - code - src/brep/face_set_data.h
-- [[nodes]] - code - src/brep/face_set_data.h
-- [[of_model]] - code - src/brep/face_set_data.h
-- [[order]] - code - src/brep/face_set_data.h
-- [[reach_1]] - code - src/brep/face_set_data.h
-- [[slack]] - code - src/brep/face_set_data.h
-- [[vector_12]] - code
-- [[vertices_2]] - code - src/brep/face_set_data.h
+- [[BoundsContainTheSurface]] - code
+- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
+- [[ConeTipAgainstBruteForce]] - code
+- [[FaceNumbers]] - code
+- [[GradientMatchesCentralDifferences]] - code
+- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
+- [[HandComputedValues]] - code
+- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
+- [[Prim]] - code
+- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
+- [[SignAgreesWithTheDefinitionOfEachShape]] - code
+- [[SizesAreChecked]] - code
+- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
+- [[TEST()_2]] - code - tests/prim_test.cpp
+- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,13 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
 
 ## Top bridge nodes
-- [[FaceSetData]] - degree 20, connects to 6 communities
-- [[vector_12]] - degree 2, connects to 1 community
+- [[TEST()_2]] - degree 25, connects to 6 communities

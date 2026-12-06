@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_test.cpp"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
-location: "L35"
+community: "Diagnostics Counts"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Diagnostics_Counts
 ---
 
 # TEST()
@@ -14,45 +14,44 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
-- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
-- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
-- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
-- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
-- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
-- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
-- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
-- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
-- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
-- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
+- [`SolidLeaf.AloneItAnswersAsItsFaceSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160): ------------------------------------------------------------------------------- alone A graph that is one imported solid gives the face set's own answer, with its status.
+- [`SolidLeaf.PlacedAndScaledItAnswersLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:204): ------------------------------------------------------------------------------ placed Turned, moved and scaled, the solid answers in world coordinates like its twin.
+- [`SolidLeaf.AShearedPlacementIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:268): A placement that is not a rotation with a uniform scale is refused, as for a primitive.
+- [`SolidLeaf.InsideBooleansItBehavesLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:283): ------------------------------------------------------------------------- in Booleans The imported box with a hole drilled by a primitive cylinder and a primitive ball added at a corner: the solid takes part in min, max and the witness check like any other leaf.
+- [`SolidLeaf.ASolidUsedTwiceIsSharedAndKeepsItsPlacements`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:330): One solid used twice is one resource, two leaves and two placements.
+- [`SolidLeaf.CompileSaysWhatIsWrongWithAResource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:357): ------------------------------------------------------------------- what is refused
+- [`SolidLeaf.ASolidThatIsNotExactMustSaySo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:383): A node may not claim more than its solid can give: "exact" needs every face evaluated and a closed shell. Stated as not exact, the same solid compiles and never certifies a wrong answer.
+- [`SolidLeaf.AnOpenOrUnboundedSolidPromisesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:438): An open shell and a solid with a face that has no box compile when they say what they are, and then promise nothing anywhere.
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
-- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
-- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
-- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
-- [[JsonReader]] - `references` [EXTRACTED]
-- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
-- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
-- [[Shape_15]] - `references` [EXTRACTED]
-- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
-- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
-- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
-- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
-- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
-- [[bits()]] - `calls` [EXTRACTED]
-- [[block_with_hole()_1]] - `calls` [EXTRACTED]
-- [[edited()_1]] - `calls` [EXTRACTED]
-- [[one_of_everything()]] - `calls` [EXTRACTED]
-- [[points()]] - `calls` [EXTRACTED]
-- [[same_bits()]] - `calls` [EXTRACTED]
-- [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[stored()]] - `calls` [EXTRACTED]
+- [[dot-fail()_3]] - `calls` [INFERRED]
+- [[AShearedPlacementIsRefused]] - `references` [EXTRACTED]
+- [[ASolidThatIsNotExactMustSaySo]] - `references` [EXTRACTED]
+- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - `references` [EXTRACTED]
+- [[AloneItAnswersAsItsFaceSet]] - `references` [EXTRACTED]
+- [[AnOpenOrUnboundedSolidPromisesNothing]] - `references` [EXTRACTED]
+- [[CompileSaysWhatIsWrongWithAResource]] - `references` [EXTRACTED]
+- [[InsideBooleansItBehavesLikeItsTwin]] - `references` [EXTRACTED]
+- [[PlacedAndScaledItAnswersLikeItsTwin]] - `references` [EXTRACTED]
+- [[SolidLeaf]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[both()_1]] - `calls` [EXTRACTED]
+- [[compare()]] - `calls` [EXTRACTED]
+- [[cylinder_at()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[load()_1]] - `calls` [EXTRACTED]
+- [[moved()]] - `calls` [INFERRED]
+- [[only()]] - `calls` [EXTRACTED]
+- [[place()]] - `calls` [EXTRACTED]
+- [[placed()]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[solid_points()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

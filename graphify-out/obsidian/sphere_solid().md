@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L495"
+community: "Community 23"
+location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # sphere_solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:495](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:495)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:567](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:567)
 
 ```python
 def sphere_solid(name, c, r, vertex_loop=False):
@@ -43,6 +43,6 @@ def sphere_solid(name, c, r, vertex_loop=False):
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_23

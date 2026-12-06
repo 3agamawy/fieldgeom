@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 21"
-location: "L294"
+community: "Expected Geometry Data"
+location: "L364"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Expected_Geometry_Data
 ---
 
 # Counts and defects of one shell, found here without reference to the C++ reader.
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:294-297](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:294)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:364-367](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:364)
 
 ```python
     """Counts and defects of one shell, found here without reference to the C++ reader."""
@@ -27,4 +27,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[shell_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_21
+#graphify/rationale #graphify/EXTRACTED #community/Expected_Geometry_Data

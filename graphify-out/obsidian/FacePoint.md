@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 79"
-location: "L245"
+community: "Community 109"
+location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_109
 ---
 
 # FacePoint
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::test::FacePoint` · in [[brep_support.h]] · [tests/brep_support.h:245](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:245)
+`fg::test::FacePoint` · in [[brep_support.h]] · [tests/brep_support.h:289](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:289)
 
 ```cpp
 // ---------------------------------------------------------------------- the faces as clouds
@@ -31,11 +31,11 @@ struct FacePoint {
 - [[FaceCloud]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[face_11]] - `defines` [EXTRACTED]
-- [[normal_3]] - `defines` [EXTRACTED]
+- [[face_2]] - `defines` [EXTRACTED]
+- [[normal]] - `defines` [EXTRACTED]
 - [[on_edge]] - `defines` [EXTRACTED]
-- [[point_8]] - `defines` [EXTRACTED]
+- [[point]] - `defines` [EXTRACTED]
 - [[surface_point()]] - `references` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_109

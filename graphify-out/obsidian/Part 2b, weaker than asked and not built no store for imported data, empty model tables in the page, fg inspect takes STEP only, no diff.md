@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 8"
-location: "L165"
+community: "Explainer Pages"
+location: "L166"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Explainer_Pages
 ---
 
 # Part 2b, weaker than asked and not built: no store for imported data, empty model tables in the page, fg inspect takes STEP only, no diff
@@ -24,10 +24,10 @@ tags:
 > - **`diff` of two shapes is not built.** Two files can be compared as text.
 >
 
-Open in VS Code: [docs/reports/P2.md:165](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:165)
+Open in VS Code: [docs/reports/P2.md:166](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:166)
 <!-- context:end -->
 
 ## Connections
 - [[H7 an imported solid is named in a shape file by its content id, and its data is not stored yet]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

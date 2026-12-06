@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 10"
-location: "L36"
+community: "Community 66"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_66
 ---
 
 # .find()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:36)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:37)
 
 ```cpp
   std::uint32_t find(std::uint32_t a) {
@@ -29,6 +29,6 @@ in [[brepcheck.cpp]] · [src/brep/check.cpp:36](vscode://file/C:/Users/3agamawy/
 
 ## Connections
 - [[Scratch_1]] - `method` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_66

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L722"
+community: "Community 28"
+location: "L751"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_28
 ---
 
 # Spatial cache (section 7): the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU
@@ -19,7 +19,7 @@ tags:
 > cache (Snyder 1992 is the template), which either returns a certified distance within the requested
 > tolerance or stops at its budget and returns the best bound.
 
-Open in VS Code: [docs/ARCHITECTURE.md:722](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:722)
+Open in VS Code: [docs/ARCHITECTURE.md:751](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:751)
 <!-- context:end -->
 
 ## Connections
@@ -35,4 +35,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:722](vscode://file/C:/Users/3agamawy/fiel
 - [[Subdivision a cell is split when its pruned program has too many leaves; the hierarchy is wide and shallow]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_28

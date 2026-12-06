@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 59"
-location: "L79"
+community: "Community 34"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_34
 ---
 
 # TEST()
@@ -14,57 +14,43 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:180](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Engine.HasAVersionAndReadsStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
-- [`Engine.AnImportGivesWhatTheReaderGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:88)
-- [`Engine.ReadsFromMemoryAsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:108)
-- [`Engine.AFileThatIsNotThereFailsWithAMessage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:120)
-- [`Engine.ContentThatNoImporterKnowsFails`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:129)
-- [`Engine.ADamagedFileIsReadAndSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:141)
-- [`Engine.AJobReportsProgressAndCanBeCancelled`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:152)
-- [`Engine.DestroyingAJobCancelsItAndWaits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:173)
-- [`Engine.AnImporterThatThrowsFailsItsJobOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:184)
-- [`Engine.JobsRunSideBySide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:197)
-- [`Engine.LoadingGivesTheFieldOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:221)
-- [`Engine.ALoadThatFailsOrIsCancelledPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:241)
-- [`Engine.ADamagedFileLoadsAsASceneWithoutAField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:263)
-- [`Engine.AShapeFileLoadsAsTheFieldOfItsGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:284): A shape file is the engine's own format: it loads through the same call as a STEP file, with no importer, and its field is the field of the graph it holds.
-- [`Engine.ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:334): A shape file that cannot be read is a scene without a field whose diagnostics say why, as for a damaged STEP file. No part of it is used.
-- [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:350)
-- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:384)
-- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:404): ----------------------------------------------------------------------------- queries
-- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:435)
+- [`CurveEdges.EveryFaceWithSuchEdgesIsEvaluated`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180): ------------------------------------------------------------------------- preparation
+- [`CurveEdges.InTrimAgreesWithTheSlowTestOrCannotTell`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:204): ----------------------------------------------------------------------------- criterion 31
+- [`CurveEdges.SideAndDistanceAgreeWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:305): ----------------------------------------------------------------------------- criterion 32
+- [`CurveEdges.ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:461)
+- [`CurveEdges.QueryTimeWithSuchEdgesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:579): --------------------------------------------------------------- reported, without a gate What a query costs on a model whose edges are B-spline curves, against the same model with its lines and circles.
 <!-- context:end -->
 
 ## Connections
-- [[dot-import()_2]] - `calls` [EXTRACTED]
-- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - `references` [EXTRACTED]
-- [[ADamagedFileIsReadAndSaysSo]] - `references` [EXTRACTED]
-- [[ADamagedFileLoadsAsASceneWithoutAField]] - `references` [EXTRACTED]
-- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - `references` [EXTRACTED]
-- [[AFileThatIsNotThereFailsWithAMessage]] - `references` [EXTRACTED]
-- [[AJobReportsProgressAndCanBeCancelled]] - `references` [EXTRACTED]
-- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - `references` [EXTRACTED]
-- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - `references` [EXTRACTED]
-- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - `references` [EXTRACTED]
-- [[AnImportGivesWhatTheReaderGives]] - `references` [EXTRACTED]
-- [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
-- [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
-- [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
-- [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
-- [[JobsRunSideBySide]] - `references` [EXTRACTED]
-- [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
-- [[Query]] - `references` [EXTRACTED]
-- [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
-- [[StatesHaveNames]] - `references` [EXTRACTED]
-- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
-- [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[data()_1]] - `calls` [EXTRACTED]
-- [[report_of()]] - `calls` [EXTRACTED]
-- [[some_points()]] - `calls` [EXTRACTED]
+- [[ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy]] - `references` [EXTRACTED]
+- [[CurveEdges]] - `references` [EXTRACTED]
+- [[EveryFaceWithSuchEdgesIsEvaluated]] - `references` [EXTRACTED]
+- [[InTrimAgreesWithTheSlowTestOrCannotTell]] - `references` [EXTRACTED]
+- [[QueryTimeWithSuchEdgesIsReported]] - `references` [EXTRACTED]
+- [[SideAndDistanceAgreeWithTheTwin]] - `references` [EXTRACTED]
+- [[as_splines()]] - `calls` [EXTRACTED]
+- [[ask_refused()]] - `calls` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[cases()]] - `calls` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
+- [[face_loops()]] - `calls` [INFERRED]
+- [[faces_of()]] - `calls` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[half_width()]] - `calls` [EXTRACTED]
+- [[has()]] - `calls` [EXTRACTED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[nearest_face()]] - `calls` [INFERRED]
+- [[on_twin_surface()]] - `calls` [INFERRED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[solid_points()]] - `calls` [INFERRED]
+- [[surface_point()]] - `calls` [INFERRED]
+- [[to_boundary()]] - `calls` [INFERRED]
+- [[twin_of()]] - `calls` [INFERRED]
+- [[winding()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_34

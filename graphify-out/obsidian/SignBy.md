@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 183"
+community: "Community 122"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_122
 ---
 
 # SignBy
@@ -29,10 +29,10 @@ enum class SignBy : std::uint8_t {
 
 ## Connections
 - [[FaceSetSample]] - `references` [EXTRACTED]
-- [[Features_3]] - `case_of` [EXTRACTED]
-- [[None_3]] - `case_of` [EXTRACTED]
+- [[Features_1]] - `case_of` [EXTRACTED]
+- [[None_1]] - `case_of` [EXTRACTED]
 - [[Rays]] - `case_of` [EXTRACTED]
-- [[Surface_4]] - `case_of` [EXTRACTED]
+- [[Surface_1]] - `case_of` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_122

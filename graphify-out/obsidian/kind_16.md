@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Web Stack Licences"
-location: "L96"
+community: "Community 97"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_97
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:96)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:92)
 
 ```cpp
-  DatumKind kind = DatumKind::Point;
+  CurveKind kind = CurveKind::Unsupported;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Datum]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_97

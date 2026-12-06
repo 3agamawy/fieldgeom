@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Community 95
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
-- [[FaceCheck]] - code - include/fieldgeom/feature/check.h
-- [[bound_only_2]] - code - include/fieldgeom/feature/check.h
-- [[checked]] - code - include/fieldgeom/feature/check.h
-- [[covered_1]] - code - include/fieldgeom/feature/check.h
-- [[expect_2]] - code - include/fieldgeom/feature/check.h
-- [[imported_samples]] - code - include/fieldgeom/feature/check.h
-- [[name_24]] - code - include/fieldgeom/feature/check.h
-- [[resolved_1]] - code - include/fieldgeom/feature/check.h
-- [[samples_4]] - code - include/fieldgeom/feature/check.h
-- [[samples_5]] - code - include/fieldgeom/feature/check.h
-- [[sectors]] - code - include/fieldgeom/feature/check.h
-- [[sectors_1]] - code - include/fieldgeom/feature/check.h
-- [[sectors_shown]] - code - include/fieldgeom/feature/check.h
-- [[seed]] - code - include/fieldgeom/feature/check.h
-- [[shown_1]] - code - include/fieldgeom/feature/check.h
-- [[uint32_t_38]] - code
-- [[uint64_t_34]] - code
-- [[unknown_5]] - code - include/fieldgeom/feature/check.h
+- [[ACycleIsFoundAndNotFollowedForever]] - code
+- [[ASharedInputIsCheckedOnce]] - code
+- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - code
+- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - code
+- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - code
+- [[ClassesFollowTheTable]] - code
+- [[IdsGoUpAndAreNeverReused]] - code
+- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
+- [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
+- [[TEST()_25]] - code - tests/graph_test.cpp
+- [[ValidateNamesWhatCannotBeBuilt]] - code
+- [[box()_2]] - code - tests/graph_test.cpp
+- [[codes()_2]] - code - tests/graph_test.cpp
+- [[has()_1]] - code - tests/graph_test.cpp
+- [[kinds()_1]] - code - tests/graph_test.cpp
+- [[pair_3]] - code
+- [[sides()]] - code - tests/graph_test.cpp
+- [[sphere()]] - code - tests/graph_test.cpp
+- [[string_63]] - code
+- [[vector_69]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,13 +43,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 9 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[FaceCheck]] - degree 18, connects to 6 communities
-- [[CheckOptions]] - degree 11, connects to 2 communities
+- [[TEST()_25]] - degree 19, connects to 3 communities
+- [[sides()]] - degree 6, connects to 3 communities
+- [[codes()_2]] - degree 6, connects to 2 communities
+- [[box()_2]] - degree 4, connects to 2 communities
+- [[kinds()_1]] - degree 4, connects to 2 communities

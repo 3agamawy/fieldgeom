@@ -1,35 +1,35 @@
 # Chunk 2, part c: ARCHITECTURE.md sections 12 to 16 (lines 961 to 1416)
-N ar:engine_api | Engine API (section 12): what product-ready from day one means in code | c | @L975
-N ar:facade | The facade: Engine and Project; one facade with three faces, no global state, versioned | r | @L981 | A feature that exists in one face exists in all three, because there is one implementation
-N ar:jobs | Jobs: anything longer than a frame runs as a cancellable job with progress; JobContext lives in core | c | @L1023 | The engine never blocks its caller, and a cancelled job publishes nothing
-N ar:job_determinism | Results of a job do not depend on scheduling or on the number of threads | r | @L1051
-N ar:commands | Commands, revisions, undo and redo: every change is a command that produces a new immutable revision | r | @L1057 | Undo is moving the head back one revision, so there are no inverse operations to get wrong
-N ar:project_model | Project model (section 12.4): Project, Part, Assembly, Resources, Graph now; Stock, Setup, Tool, Operation, Toolpath, Post later | c | @L1082
-N ar:project_file | A project is saved as canonical JSON plus resources named by content hash | c | @L1101
-N ar:importers | Importers, exporters and diagnostics (section 12.5): Importer, Diagnostic, ImportResult | c | @L1109
-N ar:stl_importer | STL is the second importer (P4): a triangle mesh is a face set of planar faces | c | @L1138
-N ar:never_silent | Never fail silently is enforced by construction: an importer produces data or a Diagnostic for every entity | r | @L1140
-N ar:service_interface | Service interface (section 12.6): versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash | c | @L1157
-N ar:web_app | The web application (section 13) | c | @L1175
-N ar:web_stack | Proposed web stack and licences: cpp-httplib, nlohmann/json, TypeScript, Vite, React, three.js; nothing copyleft | c | @L1177
-N ar:cpp_service_choice | A C++ service, not a Python one | r | @L1211 | One executable that also serves the UI, with no Python runtime to install at a customer
-N ar:sse_choice | Server-sent events, not WebSockets | r | @L1220 | Progress flows one way, so there is one fewer protocol to secure and to proxy
-N ar:browser_draws | The browser draws and does not compute geometry: picking and probing are ray casts in the engine | r | @L1227 | What the user reads off is the engine's certified answer, at any zoom
-N ar:large_models | Large models: one mesh per part, coarse first and refined as jobs, binary transfer by content hash | c | @L1242
-N ar:file_privacy | Where customer CAD files are stored: in Phase 1 nothing leaves the machine; loopback only, with a random token | c | @L1256
-N ar:gpu_location | Where the GPU runs for customers (not decided): workstation, hosted, customer server, WebGPU | c | @L1271
-N ar:product_readiness | Product readiness (section 14): how each part of the Phase 4 product fits the core without redesign | c | @L1290
-N ar:serialization | Serialization: one canonical JSON document that always produces the same bytes | c | @L1308
-N ar:mass_properties | Mass properties as enclosures computed from ranges | c | @L1320
-N ar:mesh_extraction | Mesh extraction: dual contouring over boundary cells, with a patch id on every triangle | c | @L1325
-N ar:toolpath_format | Controller-neutral toolpath format: moves with the tool axis as a direction; arcs stay arcs | c | @L1338
-N ar:post_processors | Post-processors: one per target controller behind one interface; the G-code reader is the inverse | c | @L1353
-N ar:machine_models | Machine models: a chain of axes with solids that are fields; collision is query::clearance | c | @L1369
-N ar:drawing_generation | Drawing generation: views from patch-id changes, sections as 2D fields, dimensions attached by PatchId | c | @L1385
-N ar:cmm | Inspection (CMM): probe contact is a sphere cast followed by the certified distance at the contact | c | @L1392
-N ar:reading_changes | What the reading changed, and what each source contributed (section 15) | c | @L1396
-N ar:brep_to_csg_rejected | Considered and not taken: converting a B-rep to a Boolean expression | r | @L1409 | It needs extra separating surfaces and loses the exact distance
-N ar:left_open | Deliberately left open (section 16) | c | @L1430
+N ar:engine_api | Engine API (section 12): what product-ready from day one means in code | c | @L1004
+N ar:facade | The facade: Engine and Project; one facade with three faces, no global state, versioned | r | @L1010 | A feature that exists in one face exists in all three, because there is one implementation
+N ar:jobs | Jobs: anything longer than a frame runs as a cancellable job with progress; JobContext lives in core | c | @L1052 | The engine never blocks its caller, and a cancelled job publishes nothing
+N ar:job_determinism | Results of a job do not depend on scheduling or on the number of threads | r | @L1080
+N ar:commands | Commands, revisions, undo and redo: every change is a command that produces a new immutable revision | r | @L1086 | Undo is moving the head back one revision, so there are no inverse operations to get wrong
+N ar:project_model | Project model (section 12.4): Project, Part, Assembly, Resources, Graph now; Stock, Setup, Tool, Operation, Toolpath, Post later | c | @L1111
+N ar:project_file | A project is saved as canonical JSON plus resources named by content hash | c | @L1130
+N ar:importers | Importers, exporters and diagnostics (section 12.5): Importer, Diagnostic, ImportResult | c | @L1138
+N ar:stl_importer | STL is the second importer (P4): a triangle mesh is a face set of planar faces | c | @L1167
+N ar:never_silent | Never fail silently is enforced by construction: an importer produces data or a Diagnostic for every entity | r | @L1169
+N ar:service_interface | Service interface (section 12.6): versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash | c | @L1186
+N ar:web_app | The web application (section 13) | c | @L1204
+N ar:web_stack | Proposed web stack and licences: cpp-httplib, nlohmann/json, TypeScript, Vite, React, three.js; nothing copyleft | c | @L1206
+N ar:cpp_service_choice | A C++ service, not a Python one | r | @L1240 | One executable that also serves the UI, with no Python runtime to install at a customer
+N ar:sse_choice | Server-sent events, not WebSockets | r | @L1249 | Progress flows one way, so there is one fewer protocol to secure and to proxy
+N ar:browser_draws | The browser draws and does not compute geometry: picking and probing are ray casts in the engine | r | @L1256 | What the user reads off is the engine's certified answer, at any zoom
+N ar:large_models | Large models: one mesh per part, coarse first and refined as jobs, binary transfer by content hash | c | @L1271
+N ar:file_privacy | Where customer CAD files are stored: in Phase 1 nothing leaves the machine; loopback only, with a random token | c | @L1285
+N ar:gpu_location | Where the GPU runs for customers (not decided): workstation, hosted, customer server, WebGPU | c | @L1300
+N ar:product_readiness | Product readiness (section 14): how each part of the Phase 4 product fits the core without redesign | c | @L1319
+N ar:serialization | Serialization: one canonical JSON document that always produces the same bytes | c | @L1337
+N ar:mass_properties | Mass properties as enclosures computed from ranges | c | @L1349
+N ar:mesh_extraction | Mesh extraction: dual contouring over boundary cells, with a patch id on every triangle | c | @L1354
+N ar:toolpath_format | Controller-neutral toolpath format: moves with the tool axis as a direction; arcs stay arcs | c | @L1367
+N ar:post_processors | Post-processors: one per target controller behind one interface; the G-code reader is the inverse | c | @L1382
+N ar:machine_models | Machine models: a chain of axes with solids that are fields; collision is query::clearance | c | @L1398
+N ar:drawing_generation | Drawing generation: views from patch-id changes, sections as 2D fields, dimensions attached by PatchId | c | @L1414
+N ar:cmm | Inspection (CMM): probe contact is a sphere cast followed by the certified distance at the contact | c | @L1421
+N ar:reading_changes | What the reading changed, and what each source contributed (section 15) | c | @L1425
+N ar:brep_to_csg_rejected | Considered and not taken: converting a B-rep to a Boolean expression | r | @L1438 | It needs extra separating surfaces and loses the exact distance
+N ar:left_open | Deliberately left open (section 16) | c | @L1459
 
 G ref X ar ar: ar:design_one_page ar:layers_modules ar:field_graph ar:face_set_leaf ar:program ar:evaluation_api ar:spatial_cache ar:sweeps ar:identity ar:queries ar:backends ar:engine_api ar:web_app ar:product_readiness ar:reading_changes ar:left_open
 G ref X ar ar:positions ar:distance_classes ar:witness_check ar:leaf_tape ar:pruning_rule ar:floating_point ar:identity ar:backends ar:face_set_leaf ar:sign_rule ar:file_tolerance ar:bound_only_faces ar:facade ar:web_stack ar:gpu_location
@@ -108,11 +108,11 @@ G ref I85 ar ar:left_open de:u6 de:u11 de:u12
 H ar:certified_distance_chain | How a certified distance is produced: exact leaves, the witness check, the tolerance term and outward-rounded intervals | participate_in | I85 | ar:face_set_leaf ar:witness_check ar:file_tolerance ar:floating_point ar:status_promises
 H ar:value_preserving_culling | The same value-preserving pruning rule at three levels: leaves, faces of a face set, moves of a stock | participate_in | X | ar:pruning_rule ar:per_cell_face_list ar:stock_provenance
 H ar:product_ready_mechanisms | Product-ready mechanisms: facade, jobs, commands, project model, importers | form | X | ar:facade ar:jobs ar:commands ar:project_model ar:importers
-N ar:built_bound_only_box | As built in step 2: the volume of a bound-only face is one box | c | @L477
-N ar:built_scene | As built in step 2: an import becomes one field, api::Scene | c | @L539
-N ar:built_queries | As built in step 2: probe, closest_point, slice_points and slice, all taking the compiled program | c | @L953
-N ar:built_facade | As built in step 2: the facade is interface 0.2.0 and there is no Project yet | c | @L1110
-N ar:built_shape_file | As built in step 2b: the canonical JSON document is the shape file; diff and the store for imported data are not built yet | c | @L1375
+N ar:built_bound_only_box | As built in step 2: the volume of a bound-only face is one box | c | @L498
+N ar:built_scene | As built in step 2: an import becomes one field, api::Scene | c | @L568
+N ar:built_queries | As built in step 2: probe, closest_point, slice_points and slice, all taking the compiled program | c | @L982
+N ar:built_facade | As built in step 2: the facade is interface 0.2.0 and there is no Project yet | c | @L1139
+N ar:built_shape_file | As built in step 2b: the canonical JSON document is the shape file; diff and the store for imported data are not built yet | c | @L1404
 E ar:built_bound_only_box ref de:f1 I95 ar
 E ar:built_scene ref de:f7 I95 ar
 E ar:built_scene impl include_fieldgeom_api_scene_scene I95 ar

@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Shape_6]] - code
-- [[block_with_hole()]] - code - tests/feature_test.cpp
-- [[compiled()]] - code - tests/feature_test.cpp
-- [[must()]] - code - tests/feature_test.cpp
-- [[plate_with_two_holes()]] - code - tests/feature_test.cpp
-- [[shared_ptr_7]] - code
-- [[vector_26]] - code
+- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - concept - docs/TASKS.md
+- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - rationale - docs/DECISIONS.md
+- [[Side panel from the inspect report status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census]] - concept - apps/fg/view_page.html
+- [[StoredReport]] - code - tests/report_test.cpp
+- [[TestWithParamstdstring]] - code
+- [[The inspection tool fg inspect file --json]] - concept - docs/specs/P1.md
+- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - concept - tests/CMakeLists.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +30,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Expected Face Loops]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[must()]] - degree 8, connects to 4 communities
-- [[block_with_hole()]] - degree 7, connects to 4 communities
-- [[compiled()]] - degree 5, connects to 3 communities
-- [[plate_with_two_holes()]] - degree 5, connects to 2 communities
+- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - degree 6, connects to 3 communities
+- [[The inspection tool fg inspect file --json]] - degree 5, connects to 3 communities
+- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - degree 5, connects to 3 communities
+- [[StoredReport]] - degree 5, connects to 2 communities
+- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - degree 5, connects to 2 communities

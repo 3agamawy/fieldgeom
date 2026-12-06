@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
-location: "L169"
+community: "Community 32"
+location: "L1448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_32
 ---
 
 # write_parts()
@@ -14,81 +14,139 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:169](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:169)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1448](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1448)
 
-```cpp
-void write_parts(JsonWriter& j, const ImportResult& r, const ModelExtent& x) {
-  j.key("parts").begin_array();
-  for (std::size_t p = 0; p < r.parts.size(); ++p) {
-    const Part& part = r.parts[p];
-    j.begin_object();
-    j.key("name").text(part.name);
-    source(j, part.source);
-    j.key("units").begin_object(true);
-    j.key("length").text(part.units.length_name);
-    j.key("length_to_mm").number(part.units.length_to_mm);
-    j.key("angle").text(part.units.angle_name);
-    j.key("angle_to_rad").number(part.units.angle_to_rad);
-    j.key("stated").flag(part.units.stated);
-    j.end_object();
-    j.key("stated_tolerance_mm");
-    if (part.stated_tolerance < 0.0) {
-      j.null();
-    } else {
-      j.number(part.stated_tolerance);
-    }
-    j.key("measured_tolerance_mm").number(part.check.measured_tolerance);
-    j.key("faces").count(part.model.faces.size());
-    j.key("edges").count(part.model.edges.size());
-    j.key("vertices").count(part.model.vertices.size());
-    j.key("solids").begin_array();
-    for (std::size_t s = 0; s < part.model.solids.size(); ++s) {
-      const brep::Solid& solid = part.model.solids[s];
-      static const brep::SolidCheck kNoCheck;
-      const brep::SolidCheck& c = s < part.check.solids.size() ? part.check.solids[s] : kNoCheck;
-      static const brep::Extent kNoExtent;
-      const brep::Extent& e =
-          p < x.solids.size() && s < x.solids[p].size() ? x.solids[p][s] : kNoExtent;
-      j.begin_object();
-      j.key("name").text(solid.name);
-      source(j, solid.source);
-      j.key("closed").flag(closed(c));
-      j.key("box_mm");
-      box(j, e);
-      j.key("faces_beyond_edges").count(e.faces_beyond_edges);
-      j.key("edges_not_measured").count(e.edges_not_measured);
-      j.key("measured_tolerance_mm").number(c.measured_tolerance);
-      j.key("edge_uses_not_measured_for_tolerance").count(c.unmeasured);
-      j.key("faces_by_kind");
-      faces_by_kind(j, c.faces_by_kind);
-      j.key("edges_by_kind");
-      edges_by_kind(j, c.edges_by_kind);
-      j.key("shells").begin_array();
-      for (std::size_t k = 0; k < solid.shells.size() && k < c.shells.size(); ++k) {
-        write_shell(j, solid.shells[k], c.shells[k]);
-      }
-      j.end_array();
-      j.end_object();
-    }
-    j.end_array();
-    j.end_object();
-  }
-  j.end_array();
-}
+```python
+def write_parts(out):
+    box = lambda name='box': box_solid(name, (0.0, 0.0, 0.0), (40.0, 30.5, 12.7))
+    single(out, 'box.stp', 'valid', [box()])
+    single(out, 'box_inch.stp', 'units', [box()], Units('inch', 'deg'))
+    single(out, 'box_metre.stp', 'units', [box()], Units('m'))
+
+    s = box()
+    for e, how in ((0, 'surface_curve'), (1, 'seam_curve'), (2, 'intersection_curve'),
+                   (3, 'trimmed_curve')):
+        s.wrap[e] = how
+    single(out, 'box_wrapped_curves.stp', 'valid', [s], indirect=True)
+
+    s = cylinder_solid('cylinder', (5.0, -3.0, 2.0), 7.5, 22.0, seam=True)
+    s.wrap[0], s.wrap[2] = 'surface_curve', 'seam_curve'
+    single(out, 'cylinder_seam.stp', 'valid', [s], ap='AP203', indirect=True)
+    single(out, 'cylinder_seamless.stp', 'valid',
+           [cylinder_solid('cylinder', (5.0, -3.0, 2.0), 7.5, 22.0, seam=False)])
+    single(out, 'cylinder_inch.stp', 'units',
+           [cylinder_solid('cylinder', (5.0, -3.0, 2.0), 7.5, 22.0, seam=True)], Units('inch'))
+    single(out, 'sphere_seam.stp', 'valid', [sphere_solid('sphere', (1.0, 2.0, 3.0), 12.5)],
+           ap='AP242')
+    single(out, 'sphere_vertex_loop.stp', 'valid',
+           [sphere_solid('sphere', (1.0, 2.0, 3.0), 12.5, vertex_loop=True)])
+    single(out, 'torus.stp', 'valid', [torus_solid('torus', (0.0, 0.0, 5.0), 20.0, 6.0)], genus=1)
+    frustum = lambda: frustum_solid('frustum', (0.0, 0.0, 0.0), 6.0, 11.0, 15.0)
+    single(out, 'cone_frustum.stp', 'valid', [frustum()])
+    single(out, 'cone_frustum_inch_deg.stp', 'units', [frustum()], Units('inch', 'deg'))
+    single(out, 'cone_apex.stp', 'valid', [cone_apex_solid('cone', (2.0, 3.0, 0.0), 9.0, 14.0)])
+    single(out, 'cone_bare_apex.stp', 'valid',
+           [cone_bare_apex_solid('cone', (2.0, 3.0, 0.0), 9.0, 14.0)])
+    single(out, 'cylinder_cut.stp', 'valid',
+           [cut_cylinder_solid('cut cylinder', (0.0, 0.0, 0.0), 8.0, 20.0, math.radians(25.0))])
+    single(out, 'cylinder_rounded.stp', 'valid',
+           [rounded_cylinder_solid('rounded cylinder', 10.0, 16.0, 3.0)])
+    single(out, 'bracket.stp', 'valid', [bracket_solid('bracket')], genus=2, indirect=True)
+    single(out, 'bracket_inch.stp', 'units', [bracket_solid('bracket')], Units('inch', 'deg'),
+           genus=2)
+    single(out, 'box_void.stp', 'valid', [box_void_solid('box with void')])
+    single(out, 'sphere_cap.stp', 'valid', [sphere_cap_solid('sphere cap')])
+    # Not checked here: the check steps 0.02 mm off every face, which is more than this solid is
+    # thick beside its fold. The C++ tests compare it with its twin instead.
+    single(out, 'wedge.stp', 'valid', [wedge_solid('wedge')], check=False)
+
+    # --- damaged copies of the box --------------------------------------------------------------
+    s = box()
+    s.shells = [([0, 1, 2, 3, 4], False)]
+    s.faces = s.faces[:5]
+    single(out, 'box_missing_face.stp', 'damaged', [s], check=False,
+           diags=lambda w, sh, m: [('brep.boundary_edge', 0, 0, 4),
+                                   ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
+
+    s = box()
+    e, fwd = s.faces[2][2][0][1]
+    s.faces[2][2][0][1] = (e, not fwd)
+    single(out, 'box_reversed_edge.stp', 'damaged', [s], check=False,
+           diags=lambda w, sh, m: [
+               ('brep.open_loop', sh.solids[0][1]['ids']['face'][2], 0, 1),
+               ('brep.misoriented_edge', sh.solids[0][1]['ids']['edge'][e], 0, 1),
+               ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
+
+    s = box()
+    shared = s.faces[5][2][0][0][0]  # an edge of the top face gets a third face: a fin
+    _, v0, v1, _ = s.edges[shared]
+    p0, p1 = s.verts[v0], s.verts[v1]
+    w0, w1 = s.v(add(p0, (0.0, 0.0, 5.0))), s.v(add(p1, (0.0, 0.0, 5.0)))
+    f1, f2, f3 = s.seg(v1, w1), s.seg(w1, w0), s.seg(w0, v0)
+    side = unit(cross(sub(p1, p0), Z))
+    s.f(s.plane(p0, side, unit(sub(p1, p0))), True,
+        [[(shared, True), (f1, True), (f2, True), (f3, True)]])
+    single(out, 'box_fin.stp', 'damaged', [s], check=False,
+           diags=lambda w, sh, m: [
+               ('brep.nonmanifold_edge', sh.solids[0][1]['ids']['edge'][shared], 0, 1),
+               ('brep.boundary_edge', 0, 0, 3),
+               ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
+
+    s = box()
+    gone = s.faces[3][2][0].pop(1)[0]
+    single(out, 'box_open_loop.stp', 'damaged', [s], check=False,
+           diags=lambda w, sh, m: [
+               ('brep.open_loop', sh.solids[0][1]['ids']['face'][3], 0, 1),
 ```
+*… 231 more lines: [tools/gen_step_fixtures.py:1448-1758](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1448)*
 <!-- context:end -->
 
 ## Connections
-- [[ImportResult]] - `references` [EXTRACTED]
-- [[JsonWriter]] - `references` [EXTRACTED]
-- [[ModelExtent]] - `references` [EXTRACTED]
-- [[box()]] - `calls` [EXTRACTED]
-- [[closed()]] - `calls` [EXTRACTED]
-- [[edges_by_kind()]] - `calls` [EXTRACTED]
-- [[faces_by_kind()]] - `calls` [EXTRACTED]
-- [[report.cpp]] - `contains` [EXTRACTED]
-- [[report_json()]] - `calls` [EXTRACTED]
-- [[source()]] - `calls` [EXTRACTED]
-- [[write_shell()]] - `calls` [EXTRACTED]
+- [[Units_1]] - `calls` [EXTRACTED]
+- [[add()]] - `calls` [EXTRACTED]
+- [[box_solid()]] - `calls` [EXTRACTED]
+- [[box_void_solid()]] - `calls` [EXTRACTED]
+- [[bracket_solid()]] - `calls` [EXTRACTED]
+- [[bspline_curve()]] - `indirect_call` [INFERRED]
+- [[bspline_surface()]] - `indirect_call` [INFERRED]
+- [[circle_as_spline()]] - `calls` [EXTRACTED]
+- [[cone_apex_solid()]] - `calls` [EXTRACTED]
+- [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
+- [[cross()_1]] - `calls` [EXTRACTED]
+- [[cross_hole_solid()]] - `calls` [EXTRACTED]
+- [[cut_cone_solid()]] - `calls` [EXTRACTED]
+- [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
+- [[cylinder_solid()]] - `calls` [EXTRACTED]
+- [[drop_context()]] - `indirect_call` [INFERRED]
+- [[emit_solid()]] - `calls` [EXTRACTED]
+- [[end_patch()]] - `indirect_call` [INFERRED]
+- [[extrusion()]] - `indirect_call` [INFERRED]
+- [[frustum_solid()]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[main()_4]] - `calls` [EXTRACTED]
+- [[math]] - `calls` [EXTRACTED]
+- [[no_part()]] - `contains` [EXTRACTED]
+- [[open_shell()]] - `indirect_call` [INFERRED]
+- [[point_line_distance()]] - `calls` [EXTRACTED]
+- [[rational_curve()]] - `indirect_call` [INFERRED]
+- [[revolution()]] - `indirect_call` [INFERRED]
+- [[rounded_cylinder_solid()]] - `calls` [EXTRACTED]
+- [[saved_views()]] - `indirect_call` [INFERRED]
+- [[scaled()]] - `calls` [EXTRACTED]
+- [[single()]] - `calls` [EXTRACTED]
+- [[single_unbalanced()]] - `contains` [EXTRACTED]
+- [[sphere_bands_solid()]] - `calls` [EXTRACTED]
+- [[sphere_cap_solid()]] - `calls` [EXTRACTED]
+- [[sphere_solid()]] - `calls` [EXTRACTED]
+- [[sub()]] - `calls` [EXTRACTED]
+- [[torus_piece_solid()]] - `calls` [EXTRACTED]
+- [[torus_solid()]] - `calls` [EXTRACTED]
+- [[truncate()]] - `indirect_call` [INFERRED]
+- [[unbalance()]] - `contains` [EXTRACTED]
+- [[unbalanced_diags()]] - `contains` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
+- [[unknown()]] - `indirect_call` [INFERRED]
+- [[wedge_solid()]] - `calls` [EXTRACTED]
+- [[write_spline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_32

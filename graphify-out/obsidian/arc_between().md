@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "JSON Writer"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/JSON_Writer
 ---
 
 # arc_between()
@@ -45,4 +45,4 @@ bool arc_between(const Dir2& from, const Dir2& to, Stretch& out) {
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

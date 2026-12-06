@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 24"
-location: "L170"
+community: "Community 132"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_132
 ---
 
 # chart()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:170](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:170)
+in [[brep_support.h]] · [tests/brep_support.h:201](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:201)
 
 ```cpp
 // A flat map of the face's surface in which the face is a bounded region: the plane's own
@@ -47,9 +47,9 @@ inline bool chart(const brep::Surface& s, Vec3 p, double& u, double& v) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_5]] - `references` [EXTRACTED]
+- [[Surface_4]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_132

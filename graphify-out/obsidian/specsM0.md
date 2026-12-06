@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/M0.md"
 type: "document"
-community: "Community 6"
+community: "Community 24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_24
 ---
 
 # specs/M0.md
@@ -100,4 +100,4 @@ harness. All five pass criteria are met. The first configure downloads the Googl
 - [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - `references` [EXTRACTED]
 - [[P0 repo, build, test runner, benchmark harness (was M0)]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_6
+#graphify/document #graphify/EXTRACTED #community/Community_24

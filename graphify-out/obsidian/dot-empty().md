@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 80"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_80
 ---
 
 # .empty()
@@ -25,4 +25,4 @@ tags:
 - [[dot-empty()]] - `calls` [EXTRACTED]
 - [[Features]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_80

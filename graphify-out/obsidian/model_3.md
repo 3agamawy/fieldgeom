@@ -1,28 +1,27 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: ""
 type: "code"
-community: "Community 124"
-location: "L37"
+community: "Community 132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_132
 ---
 
-# model
+# Model
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:37)
-
-```cpp
-  std::string name;   // the product's name. Empty when the file names none
-  brep::Model model;  // millimetres, in the part's own frame
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Part]] - `defines` [EXTRACTED]
+- [[face_cloud()]] - `references` [EXTRACTED]
+- [[face_loops()]] - `references` [EXTRACTED]
+- [[loop_points()]] - `references` [EXTRACTED]
+- [[solid_points()]] - `references` [EXTRACTED]
+- [[to_boundary()]] - `references` [EXTRACTED]
+- [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_132

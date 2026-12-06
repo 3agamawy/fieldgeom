@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 19
 ---
 
 # Community 101
 
-**Members:** 17 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - document - docs/reports/P2.md
-- [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - concept - docs/TASKS.md
-- [[Part 2b fields without STEP, the shape file]] - document - docs/reports/P2.md
-- [[Pass criteria]] - document - docs/reports/P2.md
-- [[Pass criteria_1]] - document - docs/reports/P2.md
-- [[Real files (criterion 22)]] - document - docs/reports/P2.md
-- [[Reported without a gate]] - document - docs/reports/P2.md
-- [[Reported without a gate_1]] - document - docs/reports/P2.md
-- [[Seeds]] - document - docs/reports/P2.md
-- [[Seeds_1]] - document - docs/reports/P2.md
-- [[Weaker than asked, and not built]] - document - docs/reports/P2.md
-- [[What exists]] - document - docs/reports/P2.md
-- [[What exists_1]] - document - docs/reports/P2.md
-- [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - concept - docs/reports/P2.md
-- [[Where the tests are weaker than the spec asked, and what is not built]] - document - docs/reports/P2.md
-- [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - concept - docs/reports/P2.md
-- [[reportsP2]] - document - docs/reports/P2.md
+- [[Box_2]] - code - include/fieldgeom/graph/graph.h
+- [[Capsule]] - code - include/fieldgeom/graph/graph.h
+- [[Complement]] - code - include/fieldgeom/graph/graph.h
+- [[Cone]] - code - include/fieldgeom/graph/graph.h
+- [[Cylinder]] - code - include/fieldgeom/graph/graph.h
+- [[Difference]] - code - include/fieldgeom/graph/graph.h
+- [[FaceSet_2]] - code - include/fieldgeom/graph/graph.h
+- [[Intersection]] - code - include/fieldgeom/graph/graph.h
+- [[Kind_1]] - code - include/fieldgeom/graph/graph.h
+- [[Offset]] - code - include/fieldgeom/graph/graph.h
+- [[Plane]] - code - include/fieldgeom/graph/graph.h
+- [[Profile2D]] - code - include/fieldgeom/graph/graph.h
+- [[Revolve]] - code - include/fieldgeom/graph/graph.h
+- [[Scale]] - code - include/fieldgeom/graph/graph.h
+- [[Sphere]] - code - include/fieldgeom/graph/graph.h
+- [[Sweep_1]] - code - include/fieldgeom/graph/graph.h
+- [[Torus]] - code - include/fieldgeom/graph/graph.h
+- [[Transform]] - code - include/fieldgeom/graph/graph.h
+- [[Union]] - code - include/fieldgeom/graph/graph.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +42,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[reportsP2]] - degree 6, connects to 1 community
+- [[Kind_1]] - degree 20, connects to 2 communities

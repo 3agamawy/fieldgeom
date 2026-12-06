@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 153
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - concept - docs/reports/P2.md
-- [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - rationale - docs/DECISIONS.md
-- [[NOTICE]] - document - tests/data/oracle/NOTICE.md
-- [[Not taken from SolidCraft its recipe format, its code and its other data; the shape files are written by fieldgeom from parts built again out of its own primitives]] - concept - tests/data/oracle/NOTICE.md
-- [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - concept - docs/specs/P2.md
-- [[SolidCraft is licensed MIT OR Apache-2.0 and is used here under the MIT licence; its name and artwork are not covered]] - concept - tests/data/oracle/NOTICE.md
-- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - concept - tests/data/oracle/NOTICE.md
-- [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - rationale - docs/DECISIONS.md
-- [[Where these reference parts come from]] - document - tests/data/oracle/NOTICE.md
+- [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - concept - docs/ARCHITECTURE.md
+- [[Features_3]] - code
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - rationale - docs/DECISIONS.md
+- [[Part 2b is done a shape can be written as a file without STEP; fg probe and fg view take a shape file]] - concept - docs/TASKS.md
+- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - concept - docs/specs/P2.md
+- [[Part 2b fields without STEP, the shape file; 321 of 321 tests pass on both compilers]] - concept - docs/reports/P2.md
+- [[Serialization one canonical JSON document that always produces the same bytes]] - concept - docs/ARCHITECTURE.md
+- [[Shape]] - code - include/fieldgeom/graph/shape.h
+- [[features_4]] - code - include/fieldgeom/graph/shape.h
+- [[graph_2]] - code - include/fieldgeom/graph/shape.h
+- [[root_3]] - code - include/fieldgeom/graph/shape.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +34,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 165]]
+- 3 edges to [[_COMMUNITY_Explainer Pages]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - degree 5, connects to 3 communities
-- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - degree 5, connects to 1 community
-- [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - degree 4, connects to 1 community
-- [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - degree 3, connects to 1 community
-- [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - degree 2, connects to 1 community
+- [[Shape]] - degree 9, connects to 2 communities
+- [[Serialization one canonical JSON document that always produces the same bytes]] - degree 6, connects to 1 community
+- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - degree 4, connects to 1 community
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 21"
+community: "Diagnostics Test Helpers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Diagnostics_Test_Helpers
 ---
 
 # math
@@ -17,20 +17,24 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
 - [[curve_param()]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[curve_tangent()]] - `calls` [EXTRACTED]
+- [[cut_cone_solid()]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `imports` [EXTRACTED]
 - [[norm()_1]] - `calls` [EXTRACTED]
+- [[sphere_bands_solid()]] - `calls` [EXTRACTED]
 - [[sphere_cap_solid()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
+- [[torus_piece_solid()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
 - [[wedge_solid()]] - `calls` [EXTRACTED]
-- [[write_assembly()_1]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_21
+#graphify/concept #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

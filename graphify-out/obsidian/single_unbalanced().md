@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 74"
-location: "L1279"
+community: "Community 32"
+location: "L1568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_32
 ---
 
 # single_unbalanced()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1279](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1279)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1568](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1568)
 
 ```python
     # diags are computed before the text edit runs, so the edit can use the shape they recorded
@@ -37,6 +37,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1279](vscode://file/C
 - [[Writer]] - `calls` [EXTRACTED]
 - [[unbalance()]] - `calls` [EXTRACTED]
 - [[unbalanced_diags()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `contains` [EXTRACTED]
+- [[write_parts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_32

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 52"
-location: "L194"
+community: "Community 53"
+location: "L195"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_52
+  - community/Community_53
 ---
 
 # L13: fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file
@@ -19,11 +19,11 @@ tags:
 > |---|---|---|---|
 > | L13 | **`fg features` lists features, states, datums, unrecognised surfaces and reference counts. `--set name=value` on `features` and `probe` changes a parameter by a command before the field is built, and never writes the file.** Exit code 2 when a feature is changed, broken or missing | The edit path can be tried by hand without a UI | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:194](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:194)
+Open in VS Code: [docs/DECISIONS.md:195](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:195)
 <!-- context:end -->
 
 ## Connections
 - [[features.cpp]] - `rationale_for` [INFERRED]
 - [[fgmodel.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_52
+#graphify/rationale #graphify/INFERRED #community/Community_53

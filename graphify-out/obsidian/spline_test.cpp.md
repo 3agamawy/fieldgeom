@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 72"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_82
 ---
 
 # spline_test.cpp
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/spline_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp) · 964 lines
+File [tests/spline_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp) · 976 lines
 
 Recent commits:
 
+- 2026-12-06 · `8802062b` · brep: find a vertex on a closed B-spline curve from every low point, not the first
+- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
 
 Opening comment:
@@ -30,7 +32,7 @@ Opening comment:
 // read for drawing and measuring only. Evaluating them exactly is P5.
 ```
 
-> [!abstract]- Full source (964 lines)
+> [!abstract]- Full source (976 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -248,6 +250,16 @@ Opening comment:
 >   // On a closed curve the point where it starts and ends is its first parameter.
 >   const BSplineCurve whole = circle({0, 0, 0}, {1, 0, 0}, {0, 1, 0}, 10.0, 0);
 >   EXPECT_EQ(fg::brep::parameter_of(whole, {10.0, 0.0, 0.0}), 0.0);
+>   // A point of a closed curve just before that place is near the curve's start and nearest
+>   // just before its end. (A file with a vertex there had both its edges read as the whole curve.)
+>   for (const double back : {1e-3, 1e-5, 1e-8}) {
+>     const double before = high(whole) - back;
+>     EXPECT_NEAR(fg::brep::parameter_of(whole, fg::brep::point_at(whole, before)), before, 1e-9)
+>         << back;
+>     EXPECT_NEAR(fg::brep::parameter_of(whole, fg::brep::point_at(whole, low(whole) + back)),
+>                 low(whole) + back, 1e-9)
+>         << back;
+>   }
 > }
 >
 > TEST(Spline, ClosedMeansThatTheCurveEndsWhereItStarts) {
@@ -671,9 +683,10 @@ Opening comment:
 >     const Found got = find_curve(r, box.curve);
 >     ASSERT_NE(got.curve, nullptr) << all_diagnostics(r);
 >     ASSERT_NE(got.edge, nullptr);
->     // Still a curve that is not evaluated exactly, and said to be one. Nothing else is wrong.
+>     // A curve that is read like any other: nothing is said about it, and nothing is wrong.
 >     EXPECT_EQ(got.curve->kind, fg::brep::CurveKind::BSpline);
->     EXPECT_EQ(count_at(r, "step.deferred_curve", box.curve), 1u);
+>     EXPECT_EQ(count_at(r, "step.deferred_curve", box.curve), 0u);
+>     EXPECT_EQ(count_at(r, "step.unsupported_curve", box.curve), 0u);
 >     EXPECT_EQ(r.diagnostics.total(fg::Severity::Error), 0u) << all_diagnostics(r);
 >     EXPECT_EQ(r.diagnostics.count("step.edge_direction"), 0u) << all_diagnostics(r);
 >     EXPECT_EQ(r.accounting.instances,
@@ -794,7 +807,8 @@ Opening comment:
 >     ASSERT_NE(got.edge, nullptr);
 >     EXPECT_EQ(got.curve->kind, fg::brep::CurveKind::BSpline);
 >     EXPECT_EQ(got.curve->spline, kNoIndex);
->     EXPECT_EQ(count_at(r, "step.deferred_curve", box.curve), 1u);
+>     // The one thing said about the curve is what is wrong with it.
+>     EXPECT_EQ(count_at(r, "step.deferred_curve", box.curve), 0u);
 >     EXPECT_EQ(count_at(r, f.code, f.at == 0 ? box.curve : f.at), 1u) << all_diagnostics(r);
 >     // When the fault lies in another instance, the curve says that it cannot use it.
 >     EXPECT_EQ(count_at(r, "step.unusable", box.curve), f.at == 0 ? 0u : 1u) << all_diagnostics(r);
@@ -1005,7 +1019,7 @@ Opening comment:
 - [[Form]] - `contains` [EXTRACTED]
 - [[Found]] - `contains` [EXTRACTED]
 - [[Ring]] - `contains` [EXTRACTED]
-- [[TEST()_10]] - `contains` [EXTRACTED]
+- [[TEST()_14]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[all_diagnostics()]] - `contains` [EXTRACTED]
 - [[basis()]] - `contains` [EXTRACTED]
@@ -1033,13 +1047,13 @@ Opening comment:
 - [[one_edge()]] - `contains` [EXTRACTED]
 - [[one_spline_edge()]] - `contains` [EXTRACTED]
 - [[quarter()]] - `contains` [EXTRACTED]
-- [[read_file()_5]] - `contains` [EXTRACTED]
+- [[read_file()_4]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[replace_all()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[uniform()]] - `contains` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_82

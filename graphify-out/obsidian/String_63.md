@@ -1,27 +1,23 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: ""
 type: "code"
-community: "Community 134"
-location: "L30"
+community: "Community 95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_95
 ---
 
-# String
+# string
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:30)
-
-```cpp
-  String,  // decoded to UTF-8
-```
+`std::string` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[ValueKind]] - `case_of` [EXTRACTED]
+- [[codes()_2]] - `references` [EXTRACTED]
+- [[has()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_95

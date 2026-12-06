@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Explainer Pages"
-location: "L101"
+community: "Community 2"
+location: "L102"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Community_2
 ---
 
 # N9: an imported solid is one leaf whose value is the exact distance to its trimmed faces
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N8 | **GPU backend: CUDA 12.x, behind the backend interface** (needs your approval to install, asked when P3 is next) | The only GPU here is an NVIDIA GTX 1080. CUDA offers arithmetic with a chosen rounding direction, which interval bounds on the GPU need. CUDA 13 dropped this card, so 12.x is the ceiling | Moderate, the interface isolates it |
 
-Open in VS Code: [docs/DECISIONS.md:104](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:104)
+Open in VS Code: [docs/DECISIONS.md:105](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:105)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/DECISIONS.md:104](vscode://file/C:/Users/3agamawy/fieldge
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `semantically_similar_to` [INFERRED]
 - [[The probe measures its distance to all five faces (four planes, one cylinder) and the smallest wins]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Explainer_Pages
+#graphify/rationale #graphify/INFERRED #community/Community_2

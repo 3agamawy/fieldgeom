@@ -14,17 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/step/reader.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp) · 645 lines
+File [src/step/reader.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp) · 648 lines
 
 Recent commits:
 
+- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `02b021ff` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
 - 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
-> [!abstract]- Full source (645 lines)
+> [!abstract]- Full source (648 lines)
 > ```cpp
 > #include "fieldgeom/step/reader.h"
 >
@@ -53,6 +54,9 @@ Recent commits:
 >   circle_radius = s.attr(Ent::CIRCLE, "radius");
 >   semi_axis_1 = s.attr(Ent::ELLIPSE, "semi_axis_1");
 >   semi_axis_2 = s.attr(Ent::ELLIPSE, "semi_axis_2");
+>   semi_axis = s.attr(Ent::HYPERBOLA, "semi_axis");
+>   semi_imag_axis = s.attr(Ent::HYPERBOLA, "semi_imag_axis");
+>   focal_dist = s.attr(Ent::PARABOLA, "focal_dist");
 >   basis_curve = s.attr(Ent::TRIMMED_CURVE, "basis_curve");
 >   curve_3d = s.attr(Ent::SURFACE_CURVE, "curve_3d");
 >   spline_degree = s.attr(Ent::B_SPLINE_CURVE, "degree");

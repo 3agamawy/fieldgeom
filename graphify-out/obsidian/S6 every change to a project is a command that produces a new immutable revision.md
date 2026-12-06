@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 8"
-location: "L84"
+community: "Explainer Pages"
+location: "L85"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_8
+  - community/Explainer_Pages
 ---
 
 # S6: every change to a project is a command that produces a new immutable revision
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | S2 | **Modules and dependency order as in `ARCHITECTURE.md` section 2** | Keeps the model (graph) free of evaluation code and keeps the cache, sweep method and backend replaceable, as the brief requires | Expensive once M2 exists |
 
-Open in VS Code: [docs/DECISIONS.md:84](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:84)
+Open in VS Code: [docs/DECISIONS.md:85](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:85)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:84](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Edits are commands on the field graph (undo, redo, history)]] - `references` [INFERRED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_8
+#graphify/rationale #graphify/INFERRED #community/Explainer_Pages

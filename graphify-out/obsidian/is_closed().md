@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 84"
-location: "L200"
+community: "Community 72"
+location: "L270"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_72
 ---
 
 # is_closed()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:200](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:200)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:270](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:270)
 
 ```cpp
 bool is_closed(const BSplineCurve& c) noexcept {
@@ -32,8 +32,8 @@ bool is_closed(const BSplineCurve& c) noexcept {
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[high()_1]] - `calls` [EXTRACTED]
 - [[low()_1]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Census State"
+community: "Community 115"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_115
 ---
 
 # Viewed
@@ -40,12 +40,12 @@ struct Viewed {
 - [[not_drawn]] - `defines` [EXTRACTED]
 - [[note]] - `defines` [EXTRACTED]
 - [[page]] - `defines` [EXTRACTED]
-- [[parts]] - `defines` [EXTRACTED]
+- [[parts_1]] - `defines` [EXTRACTED]
 - [[solids_1]] - `defines` [EXTRACTED]
 - [[spline_edges]] - `defines` [EXTRACTED]
 - [[status_2]] - `defines` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
-- [[uint64_t_5]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
 - [[warnings]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_115

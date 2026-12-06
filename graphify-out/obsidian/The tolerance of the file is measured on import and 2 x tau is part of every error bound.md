@@ -2,7 +2,7 @@
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
 community: "Explainer Pages"
-location: "L409"
+location: "L430"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

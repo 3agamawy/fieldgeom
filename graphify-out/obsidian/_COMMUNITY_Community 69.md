@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 27
 ---
 
 # Community 69
 
-**Members:** 25 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-input()]] - code - src/graph/graph.cpp
-- [[dot-of()]] - code - src/graph/graph.cpp
-- [[dot-offset()_1]] - code - src/graph/graph.cpp
-- [[dot-rule()]] - code - src/graph/graph.cpp
-- [[dot-swapped()]] - code - src/graph/graph.cpp
-- [[dot-union_of()]] - code - src/graph/graph.cpp
-- [[Classifier]] - code - src/graph/graph.cpp
-- [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
-- [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
-- [[Exact_5]] - code - include/fieldgeom/core/distance_class.h
-- [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
-- [[Unknown_4]] - code - include/fieldgeom/core/distance_class.h
-- [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
-- [[complete_3]] - code - include/fieldgeom/core/distance_class.h
-- [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
-- [[inside_1]] - code - include/fieldgeom/core/distance_class.h
-- [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
-- [[map_2]] - code
-- [[memo_]] - code - src/graph/graph.cpp
-- [[no_promise()]] - code - src/graph/graph.cpp
-- [[outside]] - code - include/fieldgeom/core/distance_class.h
-- [[size_t_12]] - code
-- [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
-- [[uint64_t_27]] - code
-- [[weaker()]] - code - include/fieldgeom/core/distance_class.h
+- [[Case]] - code - tests/prim_support.h
+- [[Cloud]] - code - tests/prim_support.h
+- [[Patch]] - code - tests/prim_support.h
+- [[Sample_11]] - code
+- [[Shape_17]] - code
+- [[at_4]] - code - tests/prim_support.h
+- [[at()_3]] - code - tests/prim_support.h
+- [[ball()]] - code - tests/prim_support.h
+- [[cases()_1]] - code - tests/prim_support.h
+- [[cover_2]] - code - tests/prim_support.h
+- [[function_3]] - code
+- [[inside()]] - code - tests/prim_support.h
+- [[k_3]] - code - tests/prim_support.h
+- [[label()_1]] - code - tests/prim_support.h
+- [[lu]] - code - tests/prim_support.h
+- [[lv]] - code - tests/prim_support.h
+- [[nearest()_1]] - code - tests/prim_support.h
+- [[patches()]] - code - tests/prim_support.h
+- [[points_8]] - code - tests/prim_support.h
+- [[rect()]] - code - tests/prim_support.h
+- [[sample_surface()]] - code - tests/prim_support.h
+- [[shape_16]] - code - tests/prim_support.h
+- [[size_2]] - code - tests/prim_support.h
+- [[string_45]] - code
+- [[surface_cloud()]] - code - tests/scene_support.h
+- [[turned()_1]] - code - tests/prim_support.h
+- [[vector_55]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,16 +50,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Byte Sources]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 14 edges to [[_COMMUNITY_Community 86]]
+- 9 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[DistanceClass]] - degree 16, connects to 2 communities
-- [[Classifier]] - degree 13, connects to 2 communities
-- [[distance_class.h]] - degree 8, connects to 2 communities
-- [[dot-of()]] - degree 7, connects to 2 communities
-- [[DistanceKind]] - degree 10, connects to 1 community
+- [[surface_cloud()]] - degree 14, connects to 5 communities
+- [[Case]] - degree 13, connects to 3 communities
+- [[inside()]] - degree 4, connects to 3 communities
+- [[Patch]] - degree 10, connects to 2 communities
+- [[Cloud]] - degree 7, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 55"
+community: "Community 86"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_86
 ---
 
 # scene_support.h
@@ -385,10 +385,10 @@ Opening comment:
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
-- [[frame_of()_1]] - `contains` [EXTRACTED]
+- [[frame_of()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[has_kind()]] - `contains` [EXTRACTED]
-- [[is_primitive()_2]] - `contains` [EXTRACTED]
+- [[is_primitive()]] - `contains` [EXTRACTED]
 - [[kernel_sizes()]] - `contains` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
 - [[nearest()]] - `contains` [EXTRACTED]
@@ -403,6 +403,6 @@ Opening comment:
 - [[random_tree()]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_86

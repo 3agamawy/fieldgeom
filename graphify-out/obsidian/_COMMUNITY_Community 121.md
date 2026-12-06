@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 121
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - code
-- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
-- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
-- [[Surface_2]] - code
-- [[TEST()_1]] - code - tests/reader_test.cpp
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
-- [[UnitVariantsAreTheSamePart]] - code
-- [[import()]] - code - tests/reader_test.cpp
-- [[read_file()_2]] - code - tests/reader_test.cpp
-- [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_12]] - code
-- [[with_spline_surface()]] - code - tests/reader_test.cpp
+- [[Accounting]] - code - include/fieldgeom/io/importer.h
+- [[CensusEntry]] - code - include/fieldgeom/io/importer.h
+- [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
+- [[count]] - code - include/fieldgeom/io/importer.h
+- [[ignored_1]] - code - include/fieldgeom/io/importer.h
+- [[ignored_2]] - code - include/fieldgeom/io/importer.h
+- [[instances_1]] - code - include/fieldgeom/io/importer.h
+- [[kind_3]] - code - include/fieldgeom/io/importer.h
+- [[reported]] - code - include/fieldgeom/io/importer.h
+- [[reported_1]] - code - include/fieldgeom/io/importer.h
+- [[treatment_1]] - code - include/fieldgeom/io/importer.h
+- [[type_1]] - code - include/fieldgeom/io/importer.h
+- [[uint64_t_7]] - code
+- [[used]] - code - include/fieldgeom/io/importer.h
+- [[used_1]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +38,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Damage Records]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[TEST()_1]] - degree 15, connects to 5 communities
-- [[import()]] - degree 6, connects to 3 communities
-- [[string_12]] - degree 6, connects to 2 communities
-- [[spline_surface()]] - degree 4, connects to 2 communities
-- [[read_file()_2]] - degree 5, connects to 1 community
+- [[CensusEntry]] - degree 14, connects to 5 communities
+- [[Accounting]] - degree 9, connects to 3 communities
+- [[uint64_t_7]] - degree 4, connects to 2 communities
+- [[P1.9 census, accounting, diagnostics]] - degree 4, connects to 2 communities

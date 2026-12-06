@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 138"
-location: "L96"
+community: "Community 109"
+location: "L292"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_109
 ---
 
 # face
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:96](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:96)
+in [[brep_support.h]] · [tests/brep_support.h:292](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:292)
 
 ```cpp
-  const brep::Face* face = nullptr;
+  Vec3 normal;         // of the surface there
+  std::uint32_t face;  // index into Model::faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[FacePoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_109

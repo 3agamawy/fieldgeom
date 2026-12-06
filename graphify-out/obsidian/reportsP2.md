@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 101"
+community: "Real Files Tests"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Real_Files_Tests
 ---
 
 # reports/P2.md
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/reports/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md) · 315 lines
+File [docs/reports/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md) · 463 lines
 
 Recent commits:
 
+- 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
 - 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
 - 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
@@ -32,8 +33,9 @@ says otherwise. Criteria are those of `specs/P2.md`. Real files were available: 
 under `samples/` (33 NIST, 58 SolidCraft, 4 STEPcode, 1 of our own). Your own files were run as
 well, and nothing about them is written here (`DECISIONS.md`, U16).
 
-Part 2b (the shape file, criteria 23 and 24) and part 2c (the feature layer, criteria 25 to 29)
-follow at the end of this report.
+Part 2b (the shape file, criteria 23 and 24), part 2c (the feature layer, criteria 25 to 29) and
+part 2d (edges on B-spline curves, hyperbolas and parabolas, criteria 30 to 35) follow at the end
+of this report.
 
 ##### What exists
 
@@ -339,6 +341,153 @@ without an answer, and none was so close to a surface that its side was in doubt
 
 Feature check `0x5eed2c25`, far points of the hole test `0x5eed2c19`, outside check `0x5eed2c29`
 plus the number of the part in the list.
+
+#### Part 2d: edges on B-spline curves, hyperbolas and parabolas
+
+Date: 2026-12-06. Measured on the same machine, MSVC and clang-cl. 364 of 364 tests pass on both
+compilers at the quick tier, without warnings, with the format check and the layering check. The
+tests of this part were also run at the full tier, the curve tests on both compilers. The
+decisions are `DECISIONS.md`, E1 to E15. 1,588 public files were available (1,493 of the BenchCAD
+edit set, 33 NIST, 58 SolidCraft, 4 STEPcode), all local and none in the repository. Your own
+files were run as well, and nothing about them is written here.
+
+##### What exists
+
+- **The curve kernel** (`include/fieldgeom/brep/bezier.h`): an edge on a B-spline curve, a
+  hyperbola or a parabola is held as Bezier pieces that say exactly what the file says. The
+  nearest point and the crossings with a plane are enclosed with certainty.
+- **The reader** takes hyperbolas and parabolas, and gives edges on B-spline curves their range.
+- **The face set** evaluates a face with such edges like any other, on all five surfaces: a
+  distance with its bound, a side, the nearest face.
+- **A torus face of any outline**, not only the rectangle in the two angles that a plain fillet
+  is.
+- **A reason for every face that is not evaluated**, in words, and where the widest gap of a
+  solid is (`brep.gap`).
+
+##### Pass criteria
+
+| # | Criterion | Result |
+|---|---|---|
+| 30 | The curve kernel | pass, on both compilers with the same numbers |
+| 31 | In-trim | pass: 269,621 points, no confident wrong answer, 0 "cannot tell" |
+| 32 | Twins | pass: 20 models, 100,000 points each |
+| 33 | Real files | pass: 0 disagreements at 3,158,380 points. The table below |
+| 34 | Refusals | pass, with one case that is stronger than asked (below) |
+| 35 | Same everywhere | pass: the digests MSVC stored are what clang-cl computes |
+
+**Criterion 30.** 1,000 seeded curves: B-spline curves of degree 1 to 11 with and without weights,
+and arcs of hyperbolas and parabolas. At 100,000 points the distance interval contained the
+distance of a slow dense search every time. The nearest point was strictly inside the curve
+78,212 times and certainly at an end 21,746 times. The widest interval was 1.24e-9 mm, on a
+rational curve of degree 11. With 100,000 planes: 104,072 crossings were called certain, each
+showed its sign change in the dense sampling, and the widest was placed within 4.25e-8 mm. On
+20,454 planes (20.45%) at least one place was left unsure, and there the parity of all crossings
+equalled the parity the two ends give.
+
+**Criterion 31.** The sixteen exact test models with every edge written once more as a B-spline
+curve, and four files written with such edges. On each face 3,600 seeded surface points, around
+its loops and well beyond them, are compared with a slow test: winding numbers on planes,
+cylinders and cones, the twin on spheres and tori, and the band's two heights on the ball in
+three bands. Points within 0.02 mm of a boundary are left out of the slow test, as in criterion
+11.
+
+**Criterion 32.** The two models the criterion names, and eighteen more:
+
+| Model | Sign from the features | On the surface | Widest bound | Gap the check measured |
+|---|---|---|---|---|
+| `cylinder_cross_hole.stp` (two fitted B-spline curves) | 85,136 | 14,864 | 6.16e-5 mm | 1.54e-5 mm |
+| `cone_two_cuts.stp` (a hyperbola and a parabola) | 100,000 | 0 | 1.87e-12 mm | 5.0e-15 mm |
+| `sphere_bands.stp`, `sphere_bands_split_at_seam.stp` | 100,000 each | 0 | 3.19e-12 mm | 1.14e-12 mm |
+| the sixteen exact models as B-spline curves | 100,000 each (wedge: 73,031, the rest from rays) | 0 | 3.15e-11 mm | at most 8.0e-15 mm |
+
+No side differs from the twin's wherever the point is farther from the surface than four times
+the measured gap, and every distance agrees with the twin's closed form or its certified
+interval. The cross hole shows what a fitted curve costs: its curves miss the true intersection
+by 0.015 micrometres, the bound is four times that, and the 14,864 points nearer to the surface
+than that get a band round zero and no side.
+
+**Criterion 33.** Per solid 2,000 seeded points for the sign and per file 4,000 for the shares,
+as in criterion 22. "Before" is the last full-tier run before part 2d.
+
+| Folder | Files | Solids with all faces exact, before to after | Sign compared | Disagree | Certified, before to after | Widest certified bound where the side is known |
+|---|---|---|---|---|---|---|
+| benchcad | 1,493 | 1,316 to 1,468 of 1,635 | 2,978,763 | 0 | 85.7% to 91.6% | 0.0199 mm |
+| nist | 33 | 11 to 20 of 32 | 63,200 | 0 | 71.8% to 99.3% | 0.101 mm |
+| solidcraft | 58 | 38 to 49 of 63 | 105,752 | 0 | 67.5% to 86.8% | 0.6 mm |
+| stepcode-data | 4 | 2 to 2 of 10 | 8,665 | 0 | 50.0% to 50.0% | 1.37e-10 mm |
+| our own cube | 1 | 1 to 1 | 2,000 | 0 | 100% to 100% | 5.32e-13 mm |
+
+- **Every file that was fully certified still is.** Each of the 1,588 files was probed at the same
+  200 seeded points before and after: fully certified files went from 1,248 to 1,399, certified
+  points from 81.8% to 90.3%, and no file has fewer certified points than before.
+- **Why the remaining faces are not evaluated**, counted for every face: 8,312 because the surface
+  is not a plane, cylinder, cone, sphere or torus (P5); 49 because the boundary is not closed, in
+  13 files whose loops the reader already reports as open; 6 because an edge reaches too far out
+  on its hyperbola; 2 because an edge has no curve, in a regression file made that way. **None is
+  left only because an edge is a B-spline curve or a parabola.**
+- **The 6 faces with a refused hyperbola edge** are in two files whose hyperbolas have half axes
+  of 0.00003 and 0.00005 mm: a cone cut so close to its tip that the curve is all but two straight
+  lines. The kernel refuses an arc that runs about a million times its half axis out, and says
+  so.
+
+**Criterion 34.** Four files, each the ball in three bands with its upper circle spoiled: a
+negative weight, decreasing knots, no control points, and degree 18. Each leaves the two faces at
+that circle bound-only with a diagnostic that names the reason, and none of the certified answers
+around them is wrong. The same curves put on a block show the stronger case: a curve whose numbers
+cannot be trusted has no box, a flat face bounded by it has none either, and then the whole solid
+is left unanswered (`face_set.unbounded`) and not only the two faces. A curve of degree 18 with
+sound numbers is boxed by its control points, and there only its two faces are bound-only.
+
+**Criterion 35.** The digests of 1,500 samples and 94 closest points of five new models (the
+cross hole, the cut cone, the two balls in bands and the ball of degree 18) were written by MSVC
+and are what clang-cl computes. The lines the full-tier curve tests print are the same on both.
+
+##### Two defects found by the public files, each fixed with a test
+
+1. **A vertex just before the seam of a closed B-spline curve was read as its start.** Both edges
+   of a rim became the whole curve, and 31 points of one SolidCraft regression file had the wrong
+   side. `DECISIONS.md`, E9; our own fixture `sphere_bands_split_at_seam.stp`.
+2. **Small torus patches stayed unevaluated**: 10 faces of rounded edges in four NIST files.
+   `DECISIONS.md`, E13; our own fixture `torus_piece.stp`.
+
+##### Reported without a gate
+
+- **Time of a query** (MSVC, one thread, nothing else running): on the box 10.2 microseconds with
+  lines and 44.4 with the same edges as B-spline curves (4.4 times); on the cut cylinder 26.4 and
+  102.0 (3.9 times); on the bracket 31.6 and 154.1 (4.9 times).
+- **The widest certified bound comes from the files' own gaps.** In one NIST file a fitted edge
+  curve misses its sphere by 0.0506 mm where the file states 0.005 mm. An independent
+  recomputation from the file's numbers gave 0.050624 mm. The whole solid then has a bound of
+  0.101 mm, because a solid has one tolerance (`DECISIONS.md`, E11). The SolidCraft folder holds
+  regression files built with gaps on purpose, one of them with a 0.3 mm step.
+- **"Certified" with the side open.** Over all certified points the widest bound is 89.8 mm
+  (benchcad) and 113 mm (solidcraft). The second was traced: a file of eight solids, one of them
+  with a face that is not evaluated, asked at a point far outside. Each solid alone answers
+  tightly there, the one solid has no certified answer, and the file as a whole then knows only
+  that a surface point is 106 mm away: the value is zero give or take that distance. The
+  evaluator that joins the solids was not changed in part 2d. The table gives the bound where the
+  side is known, and the test prints both (`DECISIONS.md`, E12). The 89.8 mm was not traced.
+
+##### Weaker than asked, and not built
+
+- **A refused curve can cost the whole solid**, as said under criterion 34.
+- **One tolerance for a solid.** One bad edge widens the bound everywhere on its solid. A
+  tolerance for each edge is not built.
+- **The gap of a fitted curve is measured at sample points**, not proven, as for every other
+  edge.
+- **The rule that places a point of a torus by its nearest boundary point is my own argument.**
+  It is tested against the twins and the slow test, and against the ray count on the public
+  files, and has no outside reference.
+- **On spheres and tori the slow in-trim reference is the twin**, not a winding number, as in
+  part 2a. On the ball in bands it is a closed form, because the twin is a whole sphere and
+  cannot tell its three faces apart.
+- **A hyperbola that is all but two lines is refused**, as said under criterion 33.
+- **Not verified:** nothing here was compared with another CAD system (question A5).
+
+##### Seeds
+
+Curve kernel `0x2dc0de`, faces with such edges `0x5eed2d31` (plus the criterion number), real
+files as before.
 <!-- context:end -->
 
 ## Connections
@@ -349,4 +498,4 @@ plus the number of the part in the list.
 - [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - `references` [EXTRACTED]
 - [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_101
+#graphify/document #graphify/EXTRACTED #community/Real_Files_Tests

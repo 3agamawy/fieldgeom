@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L127"
+community: "Community 7"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # .label()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::label` · in [[reader_impl.h]] · [src/step/reader_impl.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:127)
+`fg::step::Reader::label` · in [[reader_impl.h]] · [src/step/reader_impl.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:128)
 
 ```cpp
   std::string type_text(Inst i) const;  // "ADVANCED_FACE", or "A+B+C" for several type names
@@ -52,4 +52,4 @@ tags:
 - [[Readerunusable()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

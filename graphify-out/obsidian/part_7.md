@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L88"
+community: "Community 44"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_44
 ---
 
 # part
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:88)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:35)
 
 ```cpp
-    std::vector<std::uint32_t> reps;  // indices into reps_, in file order
-    std::vector<Inst> products;       // the product definitions whose shape this is
-    std::int32_t part = -1;
+  std::uint32_t part = 0;   // index into ImportResult::parts
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Group]] - `defines` [EXTRACTED]
+- [[SceneSolid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_44

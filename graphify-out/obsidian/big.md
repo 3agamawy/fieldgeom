@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 51"
-location: "L80"
+community: "Community 25"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_25
 ---
 
 # big
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:80)
+in [[trim.cpp]] · [src/brep/trim.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:31)
 
 ```cpp
-  double r = 0.0;  // sphere, cylinder: the radius. Cone: the radius at the origin. Torus: the tube
-  double big = 0.0;  // torus: the radius of the tube's centre circle
+  IVec3 u;           // Ruling: from the axis towards the path. The arcs: from the centre to the end
+  IVec3 s;           // Tube: from the torus's axis towards the path
+  double big = 0.0;  // Tube, Rim: the radius of the tube's centre circle
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceGeom]] - `defines` [EXTRACTED]
+- [[Path]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_25

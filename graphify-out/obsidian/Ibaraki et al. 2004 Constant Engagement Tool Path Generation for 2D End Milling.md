@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "JSON Writer"
+community: "Community 2"
 location: "L664"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_2
 ---
 
 # Ibaraki et al. 2004: Constant Engagement Tool Path Generation for 2D End Milling
@@ -40,4 +40,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:664](vscode://file/C:/Users/3agamawy
 - [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - `references` [EXTRACTED]
 - [[Priority B papers]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/JSON_Writer
+#graphify/paper #graphify/EXTRACTED #community/Community_2

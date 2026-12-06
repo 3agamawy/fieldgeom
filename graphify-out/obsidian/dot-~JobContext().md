@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/job.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 68"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_68
 ---
 
 # .~JobContext()
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[JobContext]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_68

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 79"
-location: "L387"
+community: "Community 109"
+location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_109
 ---
 
 # nearest_face()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:387](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:387)
+in [[brep_support.h]] · [tests/brep_support.h:431](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:431)
 
 ```cpp
 inline NearestFace nearest_face(const FaceCloud& cloud, Vec3 p) {
@@ -49,8 +49,9 @@ inline NearestFace nearest_face(const FaceCloud& cloud, Vec3 p) {
 ## Connections
 - [[FaceCloud]] - `references` [EXTRACTED]
 - [[NearestFace]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_109

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Community 16"
+community: "Community 19"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_19
 ---
 
 # JsonWriter
@@ -94,7 +94,7 @@ class JsonWriter {
 - [[JsonWritertext()]] - `method` [EXTRACTED]
 - [[Level]] - `contains` [EXTRACTED]
 - [[after_key_]] - `defines` [EXTRACTED]
-- [[box()]] - `references` [EXTRACTED]
+- [[box()_1]] - `references` [EXTRACTED]
 - [[edges_by_kind()]] - `references` [EXTRACTED]
 - [[faces_by_kind()]] - `references` [EXTRACTED]
 - [[json.h]] - `contains` [EXTRACTED]
@@ -105,22 +105,22 @@ class JsonWriter {
 - [[probe()_1]] - `references` [INFERRED]
 - [[report_json()]] - `references` [INFERRED]
 - [[source()]] - `references` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
-- [[to_json()]] - `references` [INFERRED]
+- [[string_24]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `references` [INFERRED]
 - [[vec()]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 - [[vector()]] - `references` [EXTRACTED]
 - [[vector()_1]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [INFERRED]
 - [[view_slices_json()]] - `references` [INFERRED]
-- [[write_assembly()]] - `references` [EXTRACTED]
+- [[write_assembly()_1]] - `references` [EXTRACTED]
 - [[write_census()]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `references` [EXTRACTED]
 - [[write_file()]] - `references` [EXTRACTED]
 - [[write_json()]] - `references` [EXTRACTED]
 - [[write_json()_1]] - `references` [INFERRED]
-- [[write_parts()]] - `references` [EXTRACTED]
+- [[write_parts()_1]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_19

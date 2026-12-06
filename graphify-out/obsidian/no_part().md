@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 74"
-location: "L1407"
+community: "Community 32"
+location: "L1694"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_32
 ---
 
 # no_part()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1407](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1407)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1694](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1694)
 
 ```python
     # --- a solid that no representation lists, and a shape without units -------------------------
@@ -24,6 +24,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1407](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[write_parts()_1]] - `contains` [EXTRACTED]
+- [[write_parts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_32

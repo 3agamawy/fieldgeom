@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Geometry Reader"
+community: "Community 24"
 location: "L94"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_24
 ---
 
 # Working agreements (brief section 8)
@@ -30,4 +30,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:94](vscode://file/C:/Users/3agamawy/fiel
 - [[Tests before implementation; every claim comes from a test or benchmark that was run]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_24

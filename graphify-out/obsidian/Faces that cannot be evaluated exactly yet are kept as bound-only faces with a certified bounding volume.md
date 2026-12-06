@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 19"
-location: "L432"
+community: "Community 11"
+location: "L453"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_11
 ---
 
 # Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume
@@ -24,11 +24,12 @@ tags:
 > analytic surface with a B-spline edge it comes from the surface's own extent and the edge's control
 > points.
 
-Open in VS Code: [docs/ARCHITECTURE.md:453](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:453)
+Open in VS Code: [docs/ARCHITECTURE.md:474](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:474)
 <!-- context:end -->
 
 ## Connections
 - [[A3 should B-spline edge curves be handled before P5 Recommendation yes]] - `references` [EXTRACTED]
+- [[As built in part 2d a face is bound-only for an edge only when its curve is refused; a refused curve without sound numbers leaves a plane, cylinder or cone face unbounded and its solid unanswered]] - `references` [EXTRACTED]
 - [[Entity groups and their treatment read, recognized for P5, unsupported, ignored by design]] - `references` [INFERRED]
 - [[N12 a face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume]] - `semantically_similar_to` [INFERRED]
 - [[P2 criterion 16 bound-only faces never give a confident wrong answer]] - `references` [INFERRED]
@@ -38,4 +39,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:453](vscode://file/C:/Users/3agamawy/fiel
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

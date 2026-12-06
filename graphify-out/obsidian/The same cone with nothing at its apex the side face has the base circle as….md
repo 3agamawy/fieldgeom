@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 32"
-location: "L483"
+community: "Community 23"
+location: "L555"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # The same cone with nothing at its apex: the side face has the base circle as…
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:483-492](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:483)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:555-564](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:555)
 
 ```python
     """The same cone with nothing at its apex: the side face has the base circle as its only
@@ -33,4 +33,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[cone_bare_apex_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

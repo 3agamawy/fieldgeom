@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 26"
-location: "L82"
+community: "JSON Writer"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/JSON_Writer
 ---
 
 # around
@@ -14,10 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:82)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:89)
 
 ```cpp
-  // Torus: the face is a rectangle in the two angles. `around` is its part of the turn about
+  // Torus: the face as a rectangle in the two angles. `around` is its part of the turn about
   // the axis, `tube` its part of the turn about the tube's centre circle.
   Stretch around;
 ```
@@ -26,4 +26,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:82](vscode://file/C:/Users/3
 ## Connections
 - [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

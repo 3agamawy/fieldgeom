@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 69"
+community: "Community 79"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_79
 ---
 
 # bound_at_best()
@@ -30,4 +30,4 @@ constexpr DistanceKind bound_at_best(DistanceKind a) {
 - [[DistanceKind]] - `references` [EXTRACTED]
 - [[distance_class.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_79

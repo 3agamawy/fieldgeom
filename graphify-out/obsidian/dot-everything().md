@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 5"
+community: "JSON Writer"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/JSON_Writer
 ---
 
 # .everything()
@@ -32,4 +32,4 @@ tags:
 - [[bounds()]] - `calls` [EXTRACTED]
 - [[box_of()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 55"
-location: "L168"
+community: "Community 116"
+location: "L169"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_55
+  - community/Community_116
 ---
 
 # H2: a number is written in the shortest form that reads back to the same float64, and minus zero as -0
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | H2 | **A number is written in the shortest form that reads back to the same float64, and minus zero as `-0`** | Saving and loading must not move a single bit of a result (P2 criterion 23). A number that is not finite cannot be written or read | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:168](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:168)
+Open in VS Code: [docs/DECISIONS.md:169](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:169)
 <!-- context:end -->
 
 ## Connections
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_55
+#graphify/rationale #graphify/INFERRED #community/Community_116

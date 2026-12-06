@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 68"
+community: "Fixture Part Writers"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Fixture_Part_Writers
 ---
 
 # Point
@@ -30,4 +30,4 @@ enum class DatumKind : std::uint8_t { Point, Axis, Plane, Frame };
 ## Connections
 - [[DatumKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "rationale"
-community: "Geometry Reader"
+community: "Community 5"
 location: "L20"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Geometry_Reader
+  - community/Community_5
 ---
 
 # Rule 5: a number in a document comes from a test or benchmark that was run
@@ -30,4 +30,4 @@ Groups it belongs to:
 - [[Test rules (seven)]] - `references` [EXTRACTED]
 - [[The pages are modelled illustrations, not measurements]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Geometry_Reader
+#graphify/rationale #graphify/INFERRED #community/Community_5

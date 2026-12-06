@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L114"
+community: "Community 7"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # .is()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::is` · in [[reader_impl.h]] · [src/step/reader_impl.h:114](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:114)
+`fg::step::Reader::is` · in [[reader_impl.h]] · [src/step/reader_impl.h:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:115)
 
 ```cpp
   bool is(Inst i, Ent e) const;
@@ -44,4 +44,4 @@ tags:
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

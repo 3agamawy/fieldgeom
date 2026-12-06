@@ -1,79 +1,84 @@
 ---
 type: community
-members: 54
+members: 58
 ---
 
 # Brief, Phases and Plan
 
-**Members:** 54 nodes
+**Members:** 58 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[schema.h|src/step/schema.h]]: 27
-- [[schema.cpp|src/step/schema.cpp]]: 14
-- names from outside the repository: 9
-- [[reader.cpp|src/step/reader.cpp]]: 1
-- [[reader_impl.h|src/step/reader_impl.h]]: 1
+- [[reader_impl.h|src/step/reader_impl.h]]: 14
+- [[reader_geometry.cpp|src/step/reader_geometry.cpp]]: 10
+- names from outside the repository: 8
+- [[reader_assembly.cpp|src/step/reader_assembly.cpp]]: 5
+- [[reader_topology.cpp|src/step/reader_topology.cpp]]: 2
+- [[reader_units.cpp|src/step/reader_units.cpp]]: 1
 <!-- context:end -->
 
 ## Members
-- [[dot-attr_name()]] - code - src/step/schema.h
-- [[dot-diag()]] - code - src/step/reader_impl.h
-- [[dot-flag()_1]] - code - src/step/reader_impl.h
-- [[dot-follow_item()]] - code - src/step/reader_impl.h
-- [[dot-frame()]] - code - src/step/reader_impl.h
-- [[dot-get()_1]] - code - src/step/reader_impl.h
-- [[dot-is()]] - code - src/step/reader_impl.h
-- [[dot-label()]] - code - src/step/reader_impl.h
-- [[dot-missing_face()]] - code - src/step/reader_impl.h
-- [[dot-number()_1]] - code - src/step/reader_impl.h
-- [[dot-remember()]] - code - src/step/reader_impl.h
-- [[dot-reported()]] - code - src/step/reader_impl.h
-- [[dot-role()]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-stopped()]] - code - src/step/reader_impl.h
-- [[dot-target()]] - code - src/step/reader_impl.h
-- [[Attr]] - code - src/step/schema.h
-- [[Context_4]] - code
-- [[Context_5]] - code
-- [[Inst]] - code - src/step/reader_impl.h
-- [[Placement_2]] - code
-- [[Readerbound()]] - code - src/step/reader_topology.cpp
-- [[Readercontext_of()]] - code - src/step/reader_units.cpp
-- [[Readercurve()]] - code - src/step/reader_geometry.cpp
-- [[Readerdirection3()]] - code - src/step/reader_geometry.cpp
-- [[Readerface()]] - code - src/step/reader_topology.cpp
-- [[Readerfollow()]] - code - src/step/reader.cpp
-- [[Readerfollow_item()]] - code - src/step/reader.cpp
-- [[Readerfollow_optional()]] - code - src/step/reader.cpp
-- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
-- [[Readernot_a_representation()]] - code - src/step/reader_assembly.cpp
-- [[Readerplaceholder_curve()]] - code - src/step/reader_geometry.cpp
-- [[Readerplaceholder_surface()]] - code - src/step/reader_geometry.cpp
-- [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
-- [[Readerpoint3()]] - code - src/step/reader_geometry.cpp
-- [[Readerrep_has_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_usage()]] - code - src/step/reader_assembly.cpp
-- [[Readerscan_items()]] - code - src/step/reader_assembly.cpp
-- [[Readerset_range()]] - code - src/step/reader_topology.cpp
-- [[Readershell()]] - code - src/step/reader_topology.cpp
-- [[Readerspline()]] - code - src/step/reader_geometry.cpp
-- [[Readersurface()]] - code - src/step/reader_geometry.cpp
-- [[Readersurface_box()]] - code - src/step/reader_geometry.cpp
-- [[Readerunusable()]] - code - src/step/reader.cpp
-- [[Solid_4]] - code
-- [[index]] - code - src/step/schema.h
-- [[int32_t]] - code
-- [[owner_1]] - code - src/step/schema.h
-- [[reader_geometry.cpp]] - code - src/step/reader_geometry.cpp
-- [[string_view_9]] - code
-- [[string_view_10]] - code
-- [[string_view_11]] - code
-- [[uint32_t_9]] - code
-- [[vector_13]] - code
+- [[dot-invalid()]] - code - include/fieldgeom/core/interval.h
+- [[Brute]] - code - tests/kernel_test.cpp
+- [[Ends]] - code - src/brep/kernel.cpp
+- [[Nearest_3]] - code
+- [[Stretch]] - code - include/fieldgeom/brep/kernel.h
+- [[a]] - code - include/fieldgeom/brep/kernel.h
+- [[aim_radial()]] - code - src/brep/kernel.cpp
+- [[at()]] - code - tests/kernel_test.cpp
+- [[b]] - code - include/fieldgeom/brep/kernel.h
+- [[box_of()_1]] - code - src/brep/kernel.cpp
+- [[box_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[brute_nearest()_1]] - code - tests/kernel_test.cpp
+- [[capsule_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[cone_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[cylinder_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[d0]] - code - include/fieldgeom/brep/kernel.h
+- [[d1]] - code - include/fieldgeom/brep/kernel.h
+- [[distance_2]] - code - tests/kernel_test.cpp
+- [[down()]] - code - include/fieldgeom/core/interval.h
+- [[e0]] - code - src/brep/kernel.cpp
+- [[e1]] - code - src/brep/kernel.cpp
+- [[end_of()]] - code - src/brep/kernel.cpp
+- [[ends_of()]] - code - src/brep/kernel.cpp
+- [[expect_nearest()]] - code - tests/kernel_test.cpp
+- [[extent()]] - code - src/brep/kernel.cpp
+- [[foot()]] - code - src/brep/kernel.cpp
+- [[frame]] - code - include/fieldgeom/brep/kernel.h
+- [[from_frame()]] - code - src/brep/kernel.cpp
+- [[hull()]] - code - include/fieldgeom/core/ivec.h
+- [[kernel.cpp]] - code - src/brep/kernel.cpp
+- [[kernels.h]] - code - include/fieldgeom/prim/kernels.h
+- [[kind_2]] - code - include/fieldgeom/brep/kernel.h
+- [[local()]] - code - src/brep/kernel.cpp
+- [[nearest_on()]] - code - src/brep/kernel.cpp
+- [[nearest_on_circle()]] - code - src/brep/kernel.cpp
+- [[nearest_on_ellipse()]] - code - src/brep/kernel.cpp
+- [[nearest_on_line()]] - code - src/brep/kernel.cpp
+- [[norm()]] - code - include/fieldgeom/core/ivec.h
+- [[normal_at()]] - code - src/brep/kernel.cpp
+- [[offer_ends()]] - code - src/brep/kernel.cpp
+- [[operator-()]] - code - include/fieldgeom/core/interval.h
+- [[p0]] - code - src/brep/kernel.cpp
+- [[p1]] - code - src/brep/kernel.cpp
+- [[plane_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[point_at()]] - code - src/brep/kernel.cpp
+- [[product()]] - code - include/fieldgeom/core/interval.h
+- [[range()]] - code - src/prim/primitive.cpp
+- [[sphere_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[sqr()]] - code - include/fieldgeom/core/interval.h
+- [[sqrt()]] - code - include/fieldgeom/core/interval.h
+- [[start_of()]] - code - src/brep/kernel.cpp
+- [[sweep_2]] - code - include/fieldgeom/brep/kernel.h
+- [[t_1]] - code - tests/kernel_test.cpp
+- [[t0]] - code - include/fieldgeom/brep/kernel.h
+- [[t1]] - code - include/fieldgeom/brep/kernel.h
+- [[torus_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[turned()]] - code - src/brep/kernel.cpp
+- [[up()]] - code - include/fieldgeom/core/interval.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -83,26 +88,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 85 edges to [[_COMMUNITY_Community 28]]
-- 55 edges to [[_COMMUNITY_Community 11]]
-- 21 edges to [[_COMMUNITY_Exchange-File Records]]
-- 12 edges to [[_COMMUNITY_Community 13]]
-- 11 edges to [[_COMMUNITY_Community 154]]
-- 6 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_View Page Builder]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 39 edges to [[_COMMUNITY_View Page Builder]]
+- 38 edges to [[_COMMUNITY_Community 22]]
+- 15 edges to [[_COMMUNITY_Community 30]]
+- 12 edges to [[_COMMUNITY_JSON Writer]]
+- 12 edges to [[_COMMUNITY_Expected Edge Data]]
+- 11 edges to [[_COMMUNITY_Community 25]]
+- 9 edges to [[_COMMUNITY_Community 56]]
+- 8 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
 
 ## Top bridge nodes
-- [[Inst]] - degree 52, connects to 7 communities
-- [[dot-stopped()]] - degree 10, connects to 5 communities
-- [[dot-diag()]] - degree 30, connects to 4 communities
-- [[dot-reported()]] - degree 26, connects to 4 communities
-- [[Readerface()]] - degree 19, connects to 4 communities
+- [[Stretch]] - degree 32, connects to 8 communities
+- [[sqr()]] - degree 37, connects to 7 communities
+- [[sqrt()]] - degree 31, connects to 7 communities
+- [[kernel.cpp]] - degree 31, connects to 6 communities
+- [[norm()]] - degree 17, connects to 6 communities

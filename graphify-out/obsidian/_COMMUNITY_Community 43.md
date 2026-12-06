@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 37
 ---
 
 # Community 43
 
-**Members:** 32 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,38 +14,43 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[IsWhatInspectPrints]] - code
-- [[P1 criterion 10 determinism across runs, thread counts and compilers]] - concept - docs/specs/P1.md
-- [[P1 criterion 1 exchange-file parsing]] - concept - docs/specs/P1.md
-- [[P1 criterion 3 geometry within one unit in the last place]] - concept - docs/specs/P1.md
-- [[P1 criterion 4 units (the mm, inch and metre models agree)]] - concept - docs/specs/P1.md
-- [[P1 criterion 5 topology checks (closed, oriented, genus; damaged models report their defect)]] - concept - docs/specs/P1.md
-- [[P1 criterion 6 assemblies (tree and transforms, both mechanisms)]] - concept - docs/specs/P1.md
-- [[P1 criterion 9 fg inspect --json equals the stored report]] - concept - docs/specs/P1.md
-- [[P1 pass criteria (twelve checks)]] - concept - docs/specs/P1.md
-- [[P1 tests by module]] - concept - docs/specs/TEST_PLAN.md
-- [[TEST_P()]] - code - tests/report_test.cpp
-- [[api_test.cpp]] - code - tests/api_test.cpp
-- [[atomic_2]] - concept
-- [[cctype]] - concept
-- [[engine.cpp]] - code - src/api/engine.cpp
-- [[exception]] - concept
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - concept - tests/CMakeLists.txt
-- [[future]] - concept
-- [[job.h]] - code - include/fieldgeom/core/job.h
-- [[model_names()]] - code - tests/report_test.cpp
-- [[mutex_2]] - concept
-- [[part21_test.cpp]] - code - tests/part21_test.cpp
-- [[path_8]] - code
-- [[read_file()_4]] - code - tests/report_test.cpp
-- [[read_model()]] - code - tests/report_test.cpp
-- [[reader.h]] - code - include/fieldgeom/step/reader.h
-- [[reader_test.cpp]] - code - tests/reader_test.cpp
-- [[report_test.cpp]] - code - tests/report_test.cpp
+- [[dot-Parser()]] - code - src/core/json_value.cpp
+- [[dot-append_utf8()]] - code - src/core/json_value.cpp
+- [[dot-array()]] - code - src/core/json_value.cpp
+- [[dot-document()]] - code - src/core/json_value.cpp
+- [[dot-fail()_2]] - code - src/core/json_value.cpp
+- [[dot-hex4()]] - code - src/core/json_value.cpp
+- [[dot-more()]] - code - src/core/json_value.cpp
+- [[dot-number()_2]] - code - src/core/json_value.cpp
+- [[dot-object()]] - code - src/core/json_value.cpp
+- [[dot-peek()_1]] - code - src/core/json_value.cpp
+- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
+- [[dot-string()]] - code - src/core/json_value.cpp
+- [[dot-utf8()]] - code - src/core/json_value.cpp
+- [[dot-value()_1]] - code - src/core/json_value.cpp
+- [[dot-word()]] - code - src/core/json_value.cpp
+- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
+- [[JsonError]] - code - include/fieldgeom/core/json_value.h
+- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValueget()]] - code - src/core/json_value.cpp
+- [[Parser]] - code - src/core/json_value.cpp
+- [[at_]] - code - src/core/json_value.cpp
+- [[column]] - code - include/fieldgeom/core/json_value.h
+- [[line_5]] - code - include/fieldgeom/core/json_value.h
+- [[line__1]] - code - src/core/json_value.cpp
+- [[line_start__1]] - code - src/core/json_value.cpp
+- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
+- [[max_depth]] - code - include/fieldgeom/core/json_value.h
+- [[message_1]] - code - include/fieldgeom/core/json_value.h
+- [[parse_json()]] - code - src/core/json_value.cpp
+- [[size_t_10]] - code
+- [[size_t_11]] - code
+- [[string_35]] - code
 - [[string_36]] - code
-- [[thread_2]] - concept
-- [[update_wanted()_1]] - code - tests/report_test.cpp
-- [[vector_38]] - code
+- [[string_view_23]] - code
+- [[text_]] - code - src/core/json_value.cpp
+- [[uint32_t_21]] - code
+- [[uint32_t_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,58 +60,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 33]]
-- 22 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 20 edges to [[_COMMUNITY_Community 55]]
-- 16 edges to [[_COMMUNITY_Community 72]]
-- 9 edges to [[_COMMUNITY_Community 77]]
-- 8 edges to [[_COMMUNITY_Damage Records]]
-- 8 edges to [[_COMMUNITY_Expected Edge Data]]
-- 7 edges to [[_COMMUNITY_Community 152]]
-- 5 edges to [[_COMMUNITY_View Page Builder]]
-- 5 edges to [[_COMMUNITY_Community 127]]
-- 5 edges to [[_COMMUNITY_Community 121]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 112]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 168]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_B-spline Forms]]
-- 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 163]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 176]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[reader_test.cpp]] - degree 59, connects to 17 communities
-- [[part21_test.cpp]] - degree 27, connects to 12 communities
-- [[engine.cpp]] - degree 38, connects to 11 communities
-- [[report_test.cpp]] - degree 30, connects to 9 communities
-- [[job.h]] - degree 18, connects to 7 communities
+- [[parse_json()]] - degree 8, connects to 2 communities
+- [[JsonValueget()]] - degree 3, connects to 2 communities
+- [[Parser]] - degree 25, connects to 1 community
+- [[dot-value()_1]] - degree 12, connects to 1 community
+- [[JsonError]] - degree 9, connects to 1 community

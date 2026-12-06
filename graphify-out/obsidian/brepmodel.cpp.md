@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 94"
+community: "JSON Writer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/JSON_Writer
 ---
 
 # brep/model.cpp
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/model.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp) · 58 lines
+File [src/brep/model.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp) · 68 lines
 
 Recent commits:
 
+- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
 - 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
 
-> [!abstract]- Full source (58 lines)
+> [!abstract]- Full source (68 lines)
 > ```cpp
 > #include "fieldgeom/brep/model.h"
 >
@@ -62,6 +63,10 @@ Recent commits:
 >       return "b_spline";
 >     case CurveKind::Unsupported:
 >       return "unsupported";
+>     case CurveKind::Hyperbola:
+>       return "hyperbola";
+>     case CurveKind::Parabola:
+>       return "parabola";
 >   }
 >   return "unknown";
 > }
@@ -73,7 +78,13 @@ Recent commits:
 >     for (const CoEdge& ce : loop.coedges) {
 >       if (ce.edge >= m.edges.size()) return false;
 >       const Edge& e = m.edges[ce.edge];
->       if (e.curve >= m.curves.size() || !is_exact(m.curves[e.curve].kind)) return false;
+>       if (e.curve >= m.curves.size()) return false;
+>       const Curve& c = m.curves[e.curve];
+>       if (is_conic(c.kind)) continue;
+>       // A B-spline curve is evaluated when its numbers were read and its degree is in range.
+>       if (c.kind != CurveKind::BSpline || c.spline >= m.splines.size()) return false;
+>       const std::uint32_t degree = m.splines[c.spline].degree;
+>       if (degree < 1 || degree > kMaxCurveDegree) return false;
 >     }
 >   }
 >   return true;
@@ -87,6 +98,6 @@ Recent commits:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[is_exact()]] - `contains` [EXTRACTED]
-- [[to_string()_5]] - `contains` [EXTRACTED]
+- [[to_string()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

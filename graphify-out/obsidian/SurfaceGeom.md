@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 51"
+community: "Community 30"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_30
 ---
 
 # SurfaceGeom
@@ -32,20 +32,21 @@ struct SurfaceGeom {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[big]] - `defines` [EXTRACTED]
+- [[big_1]] - `defines` [EXTRACTED]
 - [[box_of()_1]] - `references` [EXTRACTED]
 - [[cone_distance()]] - `references` [EXTRACTED]
 - [[expect_foot()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[foot()]] - `references` [EXTRACTED]
-- [[frame_4]] - `defines` [EXTRACTED]
+- [[frame_3]] - `defines` [EXTRACTED]
 - [[implicit()]] - `references` [EXTRACTED]
 - [[k_2]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_12]] - `defines` [EXTRACTED]
+- [[kind_10]] - `defines` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
 - [[prepare()]] - `references` [EXTRACTED]
 - [[r]] - `defines` [EXTRACTED]
 - [[ray_hits()]] - `references` [EXTRACTED]
+- [[ring_point()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_30

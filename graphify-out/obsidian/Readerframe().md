@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 28"
-location: "L76"
+community: "Community 7"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_7
 ---
 
 # Reader::frame()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::frame` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:76)
+`fg::step::Reader::frame` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:78)
 
 ```cpp
 // An AXIS2_PLACEMENT_3D as a frame. The axis defaults to z. The reference direction defaults to
@@ -75,11 +75,11 @@ bool Reader::frame(Inst placement, const Context& c, Frame3& out) {
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Context_6]] - `references` [EXTRACTED]
+- [[Context_5]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[make_frame()_1]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 187"
-location: "L67"
+community: "Community 185"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_185
 ---
 
 # Unseen
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:67)
+in [[reader_impl.h]] · [src/step/reader_impl.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:68)
 
 ```cpp
   enum class State : std::uint8_t { Unseen, Used, Reported, Ignored };
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:67](vscode://file/C:/Users/3agam
 ## Connections
 - [[State_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_185

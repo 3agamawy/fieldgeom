@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 41
 ---
 
 # Community 32
 
-**Members:** 38 nodes
+**Members:** 41 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,44 +14,47 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-__init__()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_2]] - code - tools/gen_step_fixtures.py
-- [[dot-_c()]] - code - tools/gen_step_fixtures.py
-- [[dot-_s()]] - code - tools/gen_step_fixtures.py
-- [[dot-all_shells()]] - code - tools/gen_step_fixtures.py
-- [[dot-circle()]] - code - tools/gen_step_fixtures.py
-- [[dot-cone()]] - code - tools/gen_step_fixtures.py
-- [[dot-cyl()]] - code - tools/gen_step_fixtures.py
-- [[dot-e()]] - code - tools/gen_step_fixtures.py
-- [[dot-ellipse()]] - code - tools/gen_step_fixtures.py
-- [[dot-f()]] - code - tools/gen_step_fixtures.py
-- [[dot-line()]] - code - tools/gen_step_fixtures.py
-- [[dot-plane()]] - code - tools/gen_step_fixtures.py
-- [[dot-seg()]] - code - tools/gen_step_fixtures.py
-- [[dot-sphere()]] - code - tools/gen_step_fixtures.py
-- [[dot-torus()]] - code - tools/gen_step_fixtures.py
-- [[dot-v()]] - code - tools/gen_step_fixtures.py
-- [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - rationale - tools/gen_step_fixtures.py
-- [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - rationale - tools/gen_step_fixtures.py
-- [[A straight edge from v0 to v1.]] - rationale - tools/gen_step_fixtures.py
-- [[Geo]] - code - tools/gen_step_fixtures.py
-- [[Solid_2]] - code - tools/gen_step_fixtures.py
-- [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
-- [[The same cone with nothing at its apex the side face has the base circle as…]] - rationale - tools/gen_step_fixtures.py
-- [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
-- [[add()]] - code - tools/gen_step_fixtures.py
-- [[box_solid()]] - code - tools/gen_step_fixtures.py
-- [[bracket_solid()]] - code - tools/gen_step_fixtures.py
-- [[cone_apex_solid()]] - code - tools/gen_step_fixtures.py
-- [[cone_bare_apex_solid()]] - code - tools/gen_step_fixtures.py
-- [[cut_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[frustum_solid()]] - code - tools/gen_step_fixtures.py
-- [[neg()]] - code - tools/gen_step_fixtures.py
-- [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_solid()]] - code - tools/gen_step_fixtures.py
-- [[torus_solid()]] - code - tools/gen_step_fixtures.py
-- [[wedge_solid()]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_4]] - code - tools/gen_step_fixtures.py
+- [[dot-close()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-context()]] - code - tools/gen_step_fixtures.py
+- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
+- [[dot-direction()]] - code - tools/gen_step_fixtures.py
+- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
+- [[dot-line_of()]] - code - tools/gen_step_fixtures.py
+- [[dot-placement()]] - code - tools/gen_step_fixtures.py
+- [[dot-point()]] - code - tools/gen_step_fixtures.py
+- [[dot-product()]] - code - tools/gen_step_fixtures.py
+- [[dot-reserve()]] - code - tools/gen_step_fixtures.py
+- [[dot-set()]] - code - tools/gen_step_fixtures.py
+- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
+- [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - rationale - tools/gen_step_fixtures.py
+- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
+- [[Collects the instances of one file. One instance per line, so lines are known.]] - rationale - tools/gen_step_fixtures.py
+- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - rationale - tools/gen_step_fixtures.py
+- [[Shape_2]] - code - tools/gen_step_fixtures.py
+- [[Units_1]] - code - tools/gen_step_fixtures.py
+- [[Writer]] - code - tools/gen_step_fixtures.py
+- [[Writes a B-spline curve. The keywords replace what the curve really has, for…]] - rationale - tools/gen_step_fixtures.py
+- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
+- [[drop_context()]] - code - tools/gen_step_fixtures.py
+- [[end_patch()]] - code - tools/gen_step_fixtures.py
+- [[extrusion()]] - code - tools/gen_step_fixtures.py
+- [[no_part()]] - code - tools/gen_step_fixtures.py
+- [[rational_curve()]] - code - tools/gen_step_fixtures.py
+- [[real()]] - code - tools/gen_step_fixtures.py
+- [[revolution()]] - code - tools/gen_step_fixtures.py
+- [[saved_views()]] - code - tools/gen_step_fixtures.py
+- [[single()]] - code - tools/gen_step_fixtures.py
+- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
+- [[truncate()]] - code - tools/gen_step_fixtures.py
+- [[unbalance()]] - code - tools/gen_step_fixtures.py
+- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
+- [[unknown()]] - code - tools/gen_step_fixtures.py
+- [[write_assembly()]] - code - tools/gen_step_fixtures.py
+- [[write_parts()]] - code - tools/gen_step_fixtures.py
+- [[write_spline()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,14 +64,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_Community 21]]
-- 18 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 197]]
+- 21 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 20 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[Solid_2]] - degree 30, connects to 2 communities
-- [[add()]] - degree 16, connects to 2 communities
-- [[bracket_solid()]] - degree 15, connects to 2 communities
-- [[cut_cylinder_solid()]] - degree 15, connects to 2 communities
-- [[frustum_solid()]] - degree 15, connects to 2 communities
+- [[write_parts()]] - degree 46, connects to 4 communities
+- [[write_assembly()]] - degree 14, connects to 4 communities
+- [[real()]] - degree 9, connects to 2 communities
+- [[Shape_2]] - degree 8, connects to 2 communities
+- [[write_spline()]] - degree 5, connects to 2 communities

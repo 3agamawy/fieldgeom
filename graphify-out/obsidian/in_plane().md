@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 26"
-location: "L215"
+community: "Community 25"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_25
 ---
 
 # in_plane()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:215](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:215)
+in [[trim.cpp]] · [src/brep/trim.cpp:302](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:302)
 
 ```cpp
 // A straight ray in the plane. The face is bounded, so far out the ray is outside it.
@@ -47,4 +47,4 @@ Tri in_plane(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 - [[odd()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_25

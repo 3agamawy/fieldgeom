@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 2"
-location: "L37"
+community: "Community 148"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_148
 ---
 
 # axis
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:37)
+in [[view.h]] · [apps/fg/view.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:38)
 
 ```cpp
-  Attr item_name, coordinates, direction_ratios, vector_orientation, location, axis, ref_direction;
+  char axis = 'x';                    // the model axis the plane is at right angles to
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Attrs]] - `defines` [EXTRACTED]
+- [[Slice]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_148

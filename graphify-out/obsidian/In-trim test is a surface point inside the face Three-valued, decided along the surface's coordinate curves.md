@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L327"
+community: "Community 2"
+location: "L328"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_2
 ---
 
 # In-trim test: is a surface point inside the face? Three-valued, decided along the surface's coordinate curves
@@ -68,11 +68,21 @@ tags:
 > around the axis an odd number of times. The check against real files found this case (fixture
 > `cone_bare_apex.stp`).
 >
+> **As built in part 2d: edges on B-spline curves, hyperbolas and parabolas** (`DECISIONS.md`, E1 to
+> E12). Where a path's plane cuts such an edge is again a root of a polynomial on each Bezier piece.
+> A crossing is counted only when it is certain: one simple root, strictly inside a piece. A place
+> that is not certain is settled by the two ends of the stretch, whose sides of the plane give the
+> parity of all crossings, or the path answers undecided and another path is tried. Two things
+> changed with these edges:
+>
+>
+> *… 13 more lines in the source.*
 
-Open in VS Code: [docs/ARCHITECTURE.md:327](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:327)
+Open in VS Code: [docs/ARCHITECTURE.md:328](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:328)
 <!-- context:end -->
 
 ## Connections
+- [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - `references` [EXTRACTED]
 - [[Bao, Shen, Wang 2025 Point Containment Queries on Trimmed Surfaces]] - `cites` [EXTRACTED]
 - [[Distance to one trimmed face the interior term (foot points) and the boundary term (edges)]] - `references` [EXTRACTED]
 - [[N13 the in-trim test is three-valued (inside, outside, undecided), computed on intervals]] - `semantically_similar_to` [INFERRED]
@@ -82,4 +92,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:327](vscode://file/C:/Users/3agamawy/fiel
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 - [[Why small errors in the in-trim test are harmless delta is added to the error bound]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_2

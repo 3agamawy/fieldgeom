@@ -2,7 +2,7 @@
 source_file: "docs/DECISIONS.md"
 type: "rationale"
 community: "Community 17"
-location: "L149"
+location: "L150"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | F6 | **Inside or outside by rays: six fixed directions, and a ray is given up when it crosses a face's surface within `4 x tau` of the face's edges, on the face or beside it** | In a file with gaps a ray that close to an edge may pass both faces or neither. Found by the check against real files. A known limit is in `OPEN_QUESTIONS.md`, A6 | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:149](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:149)
+Open in VS Code: [docs/DECISIONS.md:150](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:150)
 <!-- context:end -->
 
 ## Connections

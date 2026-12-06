@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Representation Mapping"
-location: "L1369"
+community: "Byte Sources"
+location: "L1398"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Byte_Sources
 ---
 
 # Machine models: a chain of axes with solids that are fields; collision is query::clearance
@@ -19,7 +19,7 @@ tags:
 > The solids are fields, so machine, fixture and holder collision is `query::clearance`, which needs
 > only outside lower bounds and is certified when it reports a positive clearance.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1448](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1448)
+Open in VS Code: [docs/ARCHITECTURE.md:1477](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1477)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1448](vscode://file/C:/Users/3agamawy/fie
 - [[Q2.5 Machine models kinematics, travel limits, collision]] - `references` [INFERRED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Byte_Sources

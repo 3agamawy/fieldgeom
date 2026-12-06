@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 10"
-location: "L396"
+community: "JSON Writer"
+location: "L594"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/JSON_Writer
 ---
 
 # .bound_only()
@@ -14,10 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:396](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:396)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:594](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:594)
 
 ```cpp
-  void bound_only(const Face& face, const char* why) {
+  void bound_only(const Face& face, const std::string& why) {
     diags.add(Severity::Warning, "face_set.bound_only", face.source, 0,
               "face " + ref(face.source) + " cannot be evaluated: " + why,
               "near this face no distance is given. Away from it results are unaffected");
@@ -29,7 +29,8 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:396](vscode://file/C:/
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - `rationale_for` [INFERRED]
-- [[Face]] - `references` [EXTRACTED]
-- [[ref()]] - `calls` [EXTRACTED]
+- [[Face_19]] - `references` [EXTRACTED]
+- [[ref()_1]] - `calls` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

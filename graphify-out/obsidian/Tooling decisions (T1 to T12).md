@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 34"
+community: "Community 36"
 location: "L30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # Tooling decisions (T1 to T12)
@@ -37,4 +37,4 @@ Open in VS Code: [docs/DECISIONS.md:30](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[T9 dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_34
+#graphify/concept #graphify/EXTRACTED #community/Community_36

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "B-spline Forms"
-location: "L86"
+community: "Community 11"
+location: "L87"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/B-spline_Forms
+  - community/Community_11
 ---
 
 # S8: an importer cannot skip an entity silently: used + ignored + reported must add up
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | S7 | **The STEP reader produces neutral B-rep data (`fg::brep`) and knows nothing about fields. The kernel knows nothing about STEP** | A second CAD format is a second importer. The reader can be tested without the kernel | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:89](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:89)
+Open in VS Code: [docs/DECISIONS.md:90](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:90)
 
 Groups it belongs to:
 
@@ -36,4 +36,4 @@ Groups it belongs to:
 - [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - `semantically_similar_to` [INFERRED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/B-spline_Forms
+#graphify/rationale #graphify/INFERRED #community/Community_11

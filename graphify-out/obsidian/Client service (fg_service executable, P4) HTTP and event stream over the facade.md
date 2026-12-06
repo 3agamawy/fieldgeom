@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 8"
+community: "Community 60"
 location: "L103"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_60
 ---
 
 # Client service (fg_service executable, P4): HTTP and event stream over the facade
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:103](vscode://file/C:/Users/3agamawy/fiel
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [EXTRACTED]
 - [[Service interface (section 12.6) versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Community_60

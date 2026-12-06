@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 133
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-eval()_2]] - code - src/eval/reference.cpp
-- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
-- [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
-- [[Exact_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[None_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[Sample_4]] - code
-- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
-- [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
-- [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
-- [[gradient]] - code - include/fieldgeom/eval/evaluator.h
-- [[span_5]] - code
+- [[Loaded]] - code - tests/face_set_test.cpp
+- [[at()_1]] - code - tests/face_set_test.cpp
+- [[box_3]] - code - tests/face_set_test.cpp
+- [[cloud_1]] - code - tests/face_set_test.cpp
+- [[diagnostics_1]] - code - tests/face_set_test.cpp
+- [[file_1]] - code - tests/face_set_test.cpp
+- [[model_4]] - code - tests/face_set_test.cpp
+- [[program_2]] - code - tests/face_set_test.cpp
+- [[result_1]] - code - tests/face_set_test.cpp
+- [[set_1]] - code - tests/face_set_test.cpp
+- [[shared_ptr_2]] - code
+- [[string_9]] - code
+- [[tolerance]] - code - tests/face_set_test.cpp
+- [[twin_1]] - code - tests/face_set_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 174]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[EvalOptions]] - degree 13, connects to 5 communities
-- [[dot-eval()_2]] - degree 6, connects to 3 communities
-- [[Certify]] - degree 5, connects to 1 community
-- [[span_5]] - degree 2, connects to 1 community
+- [[Loaded]] - degree 24, connects to 9 communities
+- [[at()_1]] - degree 5, connects to 3 communities

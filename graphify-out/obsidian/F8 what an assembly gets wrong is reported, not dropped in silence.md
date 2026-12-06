@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 67"
-location: "L151"
+community: "Community 77"
+location: "L152"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_67
+  - community/Community_77
 ---
 
 # F8: what an assembly gets wrong is reported, not dropped in silence
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | F8 | **What an assembly gets wrong is reported, not dropped in silence: a use that closes a cycle or names a missing component is left out, a part that nothing places is kept at the root, and more than 200,000 placed solids are refused** | A small hostile file can otherwise expand without end | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:151](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:151)
+Open in VS Code: [docs/DECISIONS.md:152](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:152)
 <!-- context:end -->
 
 ## Connections
 - [[Builder_1]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_67
+#graphify/rationale #graphify/INFERRED #community/Community_77

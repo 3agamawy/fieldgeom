@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 152"
-location: "L138"
+community: "Community 138"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_138
 ---
 
 # is_zero()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:138](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:138)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:144](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:144)
 
 ```cpp
 bool is_zero(const XV3& v) { return v.x == 0.0 && v.y == 0.0 && v.z == 0.0; }
@@ -26,4 +26,4 @@ bool is_zero(const XV3& v) { return v.x == 0.0 && v.y == 0.0 && v.z == 0.0; }
 - [[expect_geometry()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_138

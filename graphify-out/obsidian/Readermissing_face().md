@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Community 11"
-location: "L289"
+community: "Community 8"
+location: "L291"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # Reader::missing_face()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::missing_face` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:289](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:289)
+`fg::step::Reader::missing_face` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:291](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:291)
 
 ```cpp
 // Stands in for a face the shell refers to and that cannot be read, so that the shell is known
@@ -35,4 +35,4 @@ void Reader::missing_face(brep::Shell& shell) {
 - [[Shell]] - `references` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

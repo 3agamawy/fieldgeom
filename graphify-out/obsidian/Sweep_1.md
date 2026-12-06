@@ -1,29 +1,27 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Product Readiness and Identity"
-location: "L46"
+community: "Community 101"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_101
 ---
 
-# sweep
+# Sweep
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:46)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:82)
 
 ```cpp
-  Dir2 d0;                           // circle, ellipse: where the stretch starts
-  Dir2 d1;                           // circle, ellipse: where it ends
-  Sweep sweep = Sweep::Full;
+  Sweep,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stretch]] - `defines` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_101

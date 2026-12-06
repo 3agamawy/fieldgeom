@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Geometry Reader"
+community: "Community 26"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_26
 ---
 
 # U14: the C1 pass criteria are explained and confirmed before C1 starts
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:25](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[C1 cusp test and sweep tests]] - `references` [EXTRACTED]
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/rationale #graphify/EXTRACTED #community/Community_26

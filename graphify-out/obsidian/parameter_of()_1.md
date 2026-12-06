@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 94"
-location: "L246"
+community: "Community 97"
+location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_97
 ---
 
 # parameter_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:246](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:246)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:257](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:257)
 
 ```cpp
 double parameter_of(const Curve& c, Vec3 p) noexcept {
@@ -48,6 +48,13 @@ double parameter_of(const Curve& c, Vec3 p) noexcept {
       if (t <= -kTwoPi / 2) t += kTwoPi;
       return t;
     }
+    case CurveKind::Hyperbola: {
+      // With s = sinh(u) = y / b: tanh(u / 2) = s / (1 + cosh(u)).
+      const double s = dot(d, c.frame.y) / c.params[1];
+      return s / (1.0 + std::sqrt(1.0 + s * s));
+    }
+    case CurveKind::Parabola:
+      return dot(d, c.frame.y) / (2.0 * c.params[0]);
     default:
       return 0.0;
   }
@@ -59,6 +66,5 @@ double parameter_of(const Curve& c, Vec3 p) noexcept {
 - [[Curve]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_97

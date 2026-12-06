@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 59"
-location: "L32"
+community: "B-rep Topology Types"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/B-rep_Topology_Types
 ---
 
 # data()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:32)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:26)
 
 ```cpp
 std::string data(const std::string& name) {
@@ -24,8 +24,9 @@ std::string data(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_13]] - `calls` [EXTRACTED]
-- [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[string_45]] - `references` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[cli_test.cpp]] - `contains` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

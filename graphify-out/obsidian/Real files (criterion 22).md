@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 101"
+community: "Real Files Tests"
 location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Real_Files_Tests
 ---
 
 # Real files (criterion 22)
@@ -45,10 +45,10 @@ tags:
 >    `OPEN_QUESTIONS.md`, A6.
 >
 
-Open in VS Code: [docs/reports/P2.md:53](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:53)
+Open in VS Code: [docs/reports/P2.md:54](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:54)
 <!-- context:end -->
 
 ## Connections
 - [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_101
+#graphify/document #graphify/EXTRACTED #community/Real_Files_Tests

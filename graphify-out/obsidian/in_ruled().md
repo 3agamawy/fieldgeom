@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 26"
-location: "L235"
+community: "Community 25"
+location: "L322"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_25
 ---
 
 # in_ruled()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:235](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:235)
+in [[trim.cpp]] · [src/brep/trim.cpp:322](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:322)
 
 ```cpp
 // The straight line of a cylinder or a cone through the point. The face is bounded and the line
@@ -63,11 +63,10 @@ Tri in_ruled(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[cross()_2]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [EXTRACTED]
 - [[odd()]] - `calls` [EXTRACTED]
 - [[to_frame()]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_25

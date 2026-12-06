@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 6"
+community: "Community 24"
 location: "L150"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_24
 ---
 
 # Not decided and not needed before Phase 4: constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing
@@ -34,4 +34,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:150](vscode://file/C:/Users/3agamawy/f
 - [[Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1)]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_6
+#graphify/concept #graphify/EXTRACTED #community/Community_24

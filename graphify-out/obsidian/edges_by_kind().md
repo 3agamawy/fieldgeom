@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 50"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_50
 ---
 
 # edges_by_kind()
@@ -20,8 +20,8 @@ in [[report.cpp]] · [src/io/report.cpp:89](vscode://file/C:/Users/3agamawy/fiel
 template <typename Count>
 void edges_by_kind(JsonWriter& j, const Count* counts) {
   j.begin_object(true);
-  for (int k = 0; k < brep::kCurveKindCount; ++k) {
-    j.key(brep::to_string(static_cast<brep::CurveKind>(k))).count(counts[k]);
+  for (const brep::CurveKind kind : brep::kCurveKindOrder) {
+    j.key(brep::to_string(kind)).count(counts[static_cast<int>(kind)]);
   }
   j.end_object();
 }
@@ -31,7 +31,7 @@ void edges_by_kind(JsonWriter& j, const Count* counts) {
 ## Connections
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
-- [[write_parts()]] - `calls` [EXTRACTED]
+- [[write_parts()_1]] - `calls` [EXTRACTED]
 - [[write_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_50

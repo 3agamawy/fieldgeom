@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 19"
+community: "Community 11"
 location: "L63"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_11
 ---
 
 # P5: freeform faces (trimmed B-spline surfaces with certified lower bounds)
@@ -43,4 +43,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:63](vscode://file/C:/Users/3agamawy/fiel
 - [[Phase 1 STEP in, SDF engine, see it]] - `references` [EXTRACTED]
 - [[The revolved 2D profile moves out of P2 and is built with C1 or P5, whichever comes first]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_19
+#graphify/concept #graphify/EXTRACTED #community/Community_11

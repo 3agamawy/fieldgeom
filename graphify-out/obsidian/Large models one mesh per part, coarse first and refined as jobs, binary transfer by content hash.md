@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 19"
-location: "L1242"
+community: "Community 46"
+location: "L1271"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_46
 ---
 
 # Large models: one mesh per part, coarse first and refined as jobs, binary transfer by content hash
@@ -28,11 +28,11 @@ tags:
 > | Playwright (optional) | end-to-end tests in a real browser | Apache-2.0 | no |
 > | Node.js with npm | runs the build tools | not checked yet | no, build tool. Needs your approval to install, asked at P4 |
 
-Open in VS Code: [docs/ARCHITECTURE.md:1243](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1243)
+Open in VS Code: [docs/ARCHITECTURE.md:1272](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1272)
 <!-- context:end -->
 
 ## Connections
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[The web application (section 13)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_19
+#graphify/concept #graphify/EXTRACTED #community/Community_46

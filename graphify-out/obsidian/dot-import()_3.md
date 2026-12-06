@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "View Page Builder"
-location: "L621"
+community: "Community 68"
+location: "L624"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_68
 ---
 
 # .import()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:621](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:621)
+in [[reader.cpp]] · [src/step/reader.cpp:624](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:624)
 
 ```cpp
   io::ImportResult import(io::ByteSource& source, const io::ImportOptions& options,
@@ -49,4 +49,4 @@ in [[reader.cpp]] · [src/step/reader.cpp:621](vscode://file/C:/Users/3agamawy/f
 - [[StepImporter]] - `method` [EXTRACTED]
 - [[read()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_68

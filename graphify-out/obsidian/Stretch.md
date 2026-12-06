@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Brief, Phases and Plan"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Brief_Phases_and_Plan
 ---
 
 # Stretch
@@ -34,7 +34,7 @@ struct Stretch {
 <!-- context:end -->
 
 ## Connections
-- [[Case_2]] - `references` [EXTRACTED]
+- [[Case_3]] - `references` [EXTRACTED]
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[Dir2]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
@@ -43,19 +43,19 @@ struct Stretch {
 - [[Sweep]] - `references` [EXTRACTED]
 - [[a]] - `defines` [EXTRACTED]
 - [[arc_between()]] - `references` [EXTRACTED]
-- [[at()_1]] - `references` [EXTRACTED]
+- [[at()]] - `references` [EXTRACTED]
 - [[b]] - `defines` [EXTRACTED]
 - [[box_of()_1]] - `references` [EXTRACTED]
-- [[brute_nearest()]] - `references` [EXTRACTED]
+- [[brute_nearest()_1]] - `references` [EXTRACTED]
 - [[d0]] - `defines` [EXTRACTED]
 - [[d1]] - `defines` [EXTRACTED]
 - [[end_of()]] - `references` [EXTRACTED]
 - [[ends_of()]] - `references` [EXTRACTED]
-- [[frame_1]] - `defines` [EXTRACTED]
+- [[frame]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_5]] - `defines` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
+- [[kind_2]] - `defines` [EXTRACTED]
 - [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
 - [[nearest_on()]] - `references` [EXTRACTED]
 - [[nearest_on_circle()]] - `references` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `references` [EXTRACTED]
@@ -63,9 +63,8 @@ struct Stretch {
 - [[on_stretch()]] - `references` [EXTRACTED]
 - [[point_at()]] - `references` [EXTRACTED]
 - [[start_of()]] - `references` [EXTRACTED]
-- [[sweep_1]] - `defines` [EXTRACTED]
-- [[t0_1]] - `defines` [EXTRACTED]
-- [[t1_1]] - `defines` [EXTRACTED]
-- [[travel()]] - `references` [EXTRACTED]
+- [[sweep_2]] - `defines` [EXTRACTED]
+- [[t0]] - `defines` [EXTRACTED]
+- [[t1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

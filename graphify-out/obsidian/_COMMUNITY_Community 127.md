@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 127
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
-- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
-- [[RecordingJob]] - code - tests/part21_test.cpp
-- [[cancel_after_]] - code - tests/part21_test.cpp
-- [[codes()]] - code - tests/part21_test.cpp
-- [[dump()]] - code - tests/part21_test.cpp
-- [[fractions]] - code - tests/part21_test.cpp
-- [[many_instances()]] - code - tests/part21_test.cpp
-- [[polls_]] - code - tests/part21_test.cpp
-- [[stages]] - code - tests/part21_test.cpp
-- [[string_15]] - code
-- [[vector_15]] - code
-- [[wrap()]] - code - tests/part21_test.cpp
+- [[Form]] - code - tests/spline_test.cpp
+- [[basis()]] - code - tests/spline_test.cpp
+- [[degree]] - code - tests/spline_test.cpp
+- [[knots]] - code - tests/spline_test.cpp
+- [[length_of()]] - code - tests/spline_test.cpp
+- [[name_8]] - code - tests/spline_test.cpp
+- [[points_1]] - code - tests/spline_test.cpp
+- [[same_sense]] - code - tests/spline_test.cpp
+- [[size_t_4]] - code
+- [[t0_1]] - code - tests/spline_test.cpp
+- [[t1_1]] - code - tests/spline_test.cpp
+- [[uint32_t_7]] - code
+- [[vector_10]] - code
+- [[weights]] - code - tests/spline_test.cpp
+- [[written]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 158]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[RecordingJob]] - degree 11, connects to 3 communities
-- [[codes()]] - degree 6, connects to 3 communities
-- [[dump()]] - degree 4, connects to 3 communities
-- [[wrap()]] - degree 4, connects to 3 communities
-- [[many_instances()]] - degree 3, connects to 2 communities
+- [[length_of()]] - degree 4, connects to 3 communities
+- [[Form]] - degree 13, connects to 2 communities
+- [[basis()]] - degree 7, connects to 2 communities
+- [[vector_10]] - degree 4, connects to 1 community

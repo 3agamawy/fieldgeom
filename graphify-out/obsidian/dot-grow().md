@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 10"
-location: "L441"
+community: "JSON Writer"
+location: "L643"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/JSON_Writer
 ---
 
 # .grow()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:441](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:441)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:643](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:643)
 
 ```cpp
   std::uint32_t grow(std::uint32_t first, std::uint32_t count) {
@@ -56,6 +56,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:441](vscode://file/C:/
 - [[dot-grow()]] - `calls` [EXTRACTED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

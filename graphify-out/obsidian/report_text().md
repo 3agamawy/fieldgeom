@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 23"
-location: "L439"
+community: "Community 50"
+location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_50
 ---
 
 # report_text()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:439](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:439)
+in [[report.cpp]] · [src/io/report.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:450)
 
 ```cpp
 std::string report_text(const ImportResult& r, const ModelExtent& x) {
@@ -41,7 +41,7 @@ std::string report_text(const ImportResult& r, const ModelExtent& x) {
        many(t.faces, "face", "faces") + ", " + many(t.edges, "edge", "edges") + ", " +
        many(t.vertices, "vertex", "vertices"));
   line("  faces: " + kinds(t.faces_by_kind, brep::kSurfaceKindCount, surface_name));
-  line("  edges: " + kinds(t.edges_by_kind, brep::kCurveKindCount, curve_name));
+  line("  edges: " + curve_kinds(t.edges_by_kind));
   if (t.faces_not_exact != 0) {
     line("  " + many(t.faces_not_exact, "face is", "faces are") +
          " not evaluated exactly yet (a surface or an edge curve that is read later)");
@@ -98,7 +98,7 @@ std::string report_text(const ImportResult& r, const ModelExtent& x) {
         }
         text += ", " + many(faces, "face", "faces") + ", " + many(edges, "edge", "edges");
 ```
-*… 69 more lines: [src/io/report.cpp:439-587](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:439)*
+*… 69 more lines: [src/io/report.cpp:450-598](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:450)*
 <!-- context:end -->
 
 ## Connections
@@ -111,15 +111,16 @@ std::string report_text(const ImportResult& r, const ModelExtent& x) {
 - [[base_name()]] - `calls` [INFERRED]
 - [[box_text()]] - `calls` [EXTRACTED]
 - [[closed()]] - `calls` [EXTRACTED]
+- [[curve_kinds()]] - `calls` [EXTRACTED]
 - [[kinds()]] - `calls` [EXTRACTED]
 - [[many()]] - `calls` [EXTRACTED]
 - [[num()]] - `calls` [EXTRACTED]
-- [[point()]] - `calls` [EXTRACTED]
+- [[point()_1]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[small()]] - `calls` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 - [[to_string()_2]] - `calls` [INFERRED]
 - [[totals_of()]] - `calls` [EXTRACTED]
 - [[visit()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_50

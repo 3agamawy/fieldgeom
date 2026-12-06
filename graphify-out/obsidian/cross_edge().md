@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 26"
-location: "L63"
+community: "Community 25"
+location: "L198"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_26
+  - graphify/EXTRACTED
+  - community/Community_25
 ---
 
 # cross_edge()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:63)
+in [[trim.cpp]] · [src/brep/trim.cpp:198](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:198)
 
 ```cpp
 // Adds to `count` the crossings of one edge with the path. False: cannot tell.
@@ -25,32 +25,17 @@ in [[trim.cpp]] · [src/brep/trim.cpp:63](vscode://file/C:/Users/3agamawy/fieldg
 // not be told apart from an end, and counts only when all of those are on the same side of the
 // path's own ends.
 bool cross_edge(const FaceSet::Data& d, const PEdge& e, const Path& path, int& count) {
+  if (e.pieces != kNoIndex) {
+    return cross_pieces(d, e, path, count);
+  }
   const Stretch& st = e.st;
   const bool line = st.kind == CurveKind::Line;
   const bool closed = !line && st.sweep == Sweep::Full;
   IVec3 unsure[6];
   int unsure_count = 0;
-  int parity = 0;
-  IVec3 p0;
-  IVec3 p1;
-  Interval g0;
-  Interval g1;
+  Ends ends;
   if (!closed) {
-    p0 = IVec3(d.vertices[e.v0].point);
-    p1 = IVec3(d.vertices[e.v1].point);
-    g0 = dot(p0 - path.a, path.m);
-    g1 = dot(p1 - path.a, path.m);
-    bool unsure0 = false;
-    bool unsure1 = false;
-    const bool up0 = above(g0, unsure0);
-    const bool up1 = above(g1, unsure1);
-    parity = up0 != up1 ? 1 : 0;
-    if (unsure0) {
-      unsure[unsure_count++] = p0;
-    }
-    if (unsure1) {
-      unsure[unsure_count++] = p1;
-    }
+    unsure_count = read_ends(d, e, path, ends, unsure);
   }
   struct Spot {
     IVec3 at;
@@ -97,8 +82,23 @@ bool cross_edge(const FaceSet::Data& d, const PEdge& e, const Path& path, int& c
         const Interval ns = B / swing;
         for (const double side : {1.0, -1.0}) {
           const Interval c = -(k * nc) - Interval(side) * s * ns;
+          const Interval sn = -(k * ns) + Interval(side) * s * nc;
+          Tri on = on_stretch(st, c, sn);
+          if (on == Tri::No) {
+            continue;
+          }
+          if (touching) {
+            on = Tri::Maybe;
+          }
+          spot[spots++] = {point_at(st, c, sn), on};
+        }
+      }
+    }
+  }
+  int certain = 0;
+  for (int i = 0; i < spots; ++i) {
 ```
-*… 61 more lines: [src/brep/trim.cpp:56-196](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:56)*
+*… 13 more lines: [src/brep/trim.cpp:191-283](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:191)*
 <!-- context:end -->
 
 ## Connections
@@ -107,18 +107,17 @@ bool cross_edge(const FaceSet::Data& d, const PEdge& e, const Path& path, int& c
 - [[Data_1]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Path]] - `references` [EXTRACTED]
-- [[above()]] - `calls` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]
-- [[dot()_1]] - `calls` [INFERRED]
-- [[end_of()]] - `calls` [INFERRED]
-- [[hull()]] - `calls` [INFERRED]
+- [[cross_pieces()]] - `calls` [EXTRACTED]
+- [[end_of()_1]] - `calls` [INFERRED]
 - [[odd()]] - `calls` [EXTRACTED]
 - [[on_path()]] - `calls` [EXTRACTED]
 - [[on_stretch()]] - `calls` [INFERRED]
-- [[point_at()]] - `calls` [INFERRED]
+- [[read_ends()]] - `calls` [EXTRACTED]
+- [[settle()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[start_of()]] - `calls` [INFERRED]
+- [[start_of()_1]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_25

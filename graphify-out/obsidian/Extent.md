@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Expected Shell Data"
-location: "L32"
+community: "Community 55"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_55
 ---
 
 # Extent
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Extent` · in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:32)
+`fg::brep::Extent` · in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:41)
 
 ```cpp
 struct Extent {
@@ -31,19 +31,19 @@ struct Extent {
 
 ## Connections
 - [[ModelExtent]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `references` [EXTRACTED]
+- [[TEST()_14]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[box()]] - `references` [EXTRACTED]
+- [[box()_1]] - `references` [EXTRACTED]
 - [[box_text()]] - `references` [EXTRACTED]
 - [[edges_not_measured_1]] - `defines` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[faces_beyond_edges_1]] - `defines` [EXTRACTED]
-- [[grow()_1]] - `references` [EXTRACTED]
+- [[grow()]] - `references` [EXTRACTED]
 - [[max_1]] - `defines` [EXTRACTED]
 - [[merge()]] - `references` [EXTRACTED]
 - [[min_1]] - `defines` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 - [[valid_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_55

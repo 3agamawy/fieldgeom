@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 148"
+community: "Community 31"
 location: "L192"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_31
 ---
 
 # The feature catalogue: holes, pockets, slots, steps, bosses, ribs, chamfers, fillets, patterns, shells, drafts, threads and more
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:193](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[L2 the kinds of feature are a fixed catalogue of 27, each with a rule for how its named faces must show somewhere, all the way round, or nowhere]] - `references` [EXTRACTED]
 - [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_148
+#graphify/concept #graphify/EXTRACTED #community/Community_31

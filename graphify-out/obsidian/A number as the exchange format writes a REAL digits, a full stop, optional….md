@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 103"
-location: "L672"
+community: "Community 32"
+location: "L924"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_32
 ---
 
 # A number as the exchange format writes a REAL: digits, a full stop, optional…
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:672-679](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:672)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:924-931](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:924)
 
 ```python
     """A number as the exchange format writes a REAL: digits, a full stop, optional exponent."""
@@ -31,4 +31,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[real()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_103
+#graphify/rationale #graphify/EXTRACTED #community/Community_32

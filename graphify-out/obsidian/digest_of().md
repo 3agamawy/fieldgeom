@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 177"
-location: "L116"
+community: "Community 151"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_151
 ---
 
 # digest_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[determinism_test.cpp]] · [tests/determinism_test.cpp:116](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:116)
+in [[determinism_test.cpp]] · [tests/determinism_test.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:122)
 
 ```cpp
 // The digest of what the engine says about one file: which solids it holds, every sample of a
@@ -75,10 +75,10 @@ std::string digest_of(const std::string& file, unsigned threads) {
 ## Connections
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[Sha256]] - `references` [INFERRED]
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
 - [[points_around()]] - `calls` [EXTRACTED]
 - [[put()_1]] - `calls` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_151

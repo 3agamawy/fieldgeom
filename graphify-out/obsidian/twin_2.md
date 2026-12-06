@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 36"
-location: "L69"
+community: "Community 34"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_34
 ---
 
 # twin
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:69](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:69)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:119)
 
 ```cpp
-  std::shared_ptr<const Program> twin;
+  Twin twin;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Pair]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_34

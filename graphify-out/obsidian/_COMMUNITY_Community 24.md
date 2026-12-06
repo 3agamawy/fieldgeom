@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 47
 ---
 
 # Community 24
 
-**Members:** 42 nodes
+**Members:** 47 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,48 +14,53 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Frame3]] - code - include/fieldgeom/core/vec.h
-- [[KnownPoint]] - code - src/brep/face_set_data.h
-- [[Patch]] - code - tests/prim_support.h
-- [[Surface_5]] - code
-- [[SurfaceCloud]] - code - tests/scene_support.h
-- [[Vec3]] - code - include/fieldgeom/core/vec.h
-- [[any_perpendicular()]] - code - src/core/vec.cpp
-- [[ball()]] - code - tests/prim_support.h
-- [[chart()]] - code - tests/brep_support.h
-- [[compose()_1]] - code - include/fieldgeom/core/vec.h
-- [[cover]] - code - tests/scene_support.h
-- [[cross()_1]] - code - include/fieldgeom/core/vec.h
-- [[function_3]] - code
-- [[grown]] - code - tests/scene_support.h
-- [[inside]] - code - src/brep/face_set_data.h
-- [[is_finite()]] - code - include/fieldgeom/core/vec.h
-- [[loop_points()]] - code - tests/brep_support.h
-- [[lu]] - code - tests/prim_support.h
-- [[lv]] - code - tests/prim_support.h
-- [[make_frame()_1]] - code - src/core/vec.cpp
-- [[nearest()]] - code - tests/scene_support.h
-- [[operator+()_1]] - code - include/fieldgeom/core/vec.h
-- [[origin]] - code - include/fieldgeom/core/vec.h
-- [[patches()]] - code - tests/prim_support.h
-- [[point_5]] - code - src/brep/face_set_data.h
-- [[points_2]] - code - tests/scene_support.h
-- [[rect()]] - code - tests/prim_support.h
-- [[rotate()_1]] - code - include/fieldgeom/core/vec.h
-- [[surface_cloud()]] - code - tests/scene_support.h
-- [[to_boundary()]] - code - tests/brep_support.h
-- [[to_local()]] - code - include/fieldgeom/core/vec.h
-- [[to_world()_1]] - code - include/fieldgeom/core/vec.h
-- [[turn()]] - code - src/brep/face_set_data.h
-- [[turned()_1]] - code - tests/prim_support.h
-- [[vec.cpp]] - code - src/core/vec.cpp
-- [[winding()]] - code - tests/brep_support.h
-- [[x_4]] - code - include/fieldgeom/core/vec.h
-- [[x_5]] - code - include/fieldgeom/core/vec.h
-- [[y_3]] - code - include/fieldgeom/core/vec.h
-- [[y_4]] - code - include/fieldgeom/core/vec.h
-- [[z_3]] - code - include/fieldgeom/core/vec.h
-- [[z_4]] - code - include/fieldgeom/core/vec.h
+- [[A4 what the user's approved covers]] - concept - docs/OPEN_QUESTIONS.md
+- [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - concept - README.md
+- [[Building on Windows with toolsbuild.ps1]] - concept - README.md
+- [[CLAUDE]] - document - CLAUDE.md
+- [[End goal a CADCAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code)]] - concept - docs/PROJECT_BRIEF.md
+- [[Explain in plain language before asking for a confirmation]] - rationale - docs/PROJECT_BRIEF.md
+- [[First deliverable upload a STEP model, convert it to a signed-distance model on the GPU, see and probe it]] - concept - docs/PROJECT_BRIEF.md
+- [[GATE 0 stop after the section 9 documents; ARCHITECTURE is not approved until the user says so]] - concept - docs/PROJECT_BRIEF.md
+- [[How to build toolsbuild.ps1 (default and clang-cl presets, -Bench, -Format, -Clean)]] - concept - docs/ENVIRONMENT.md
+- [[Import-MsvcEnvironment()]] - code - tools/build.ps1
+- [[Invoke-Step()]] - code - tools/build.ps1
+- [[Keep DECISIONS, OPEN_QUESTIONS and TASKS current]] - rationale - docs/PROJECT_BRIEF.md
+- [[Kill criterion after M3 stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[M0 measured outcome (2026-12-03, commit 4cb9d66) 6 of 6 tests on MSVC and on clang-cl, no warnings]] - concept - docs/specs/M0.md
+- [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - concept - docs/specs/M0.md
+- [[Milestones M0 to M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Order of Q1 to Q5 a machining-first order would reach G-code sooner; the user chooses]] - concept - docs/PRODUCT_ROADMAP.md
+- [[P0 repo, build, test runner, benchmark harness (was M0)]] - concept - docs/PROJECT_BRIEF.md
+- [[P1 criterion 11 a clean build on MSVC and clang-cl]] - concept - docs/specs/P1.md
+- [[Phase 1 STEP in, SDF engine, see it]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 2 cuts (only after Phase 1 is approved)]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 3 deeper engine]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 4 the CADCAM product, built last]] - concept - docs/PROJECT_BRIEF.md
+- [[Plan first; ask about forks that are expensive to undo]] - rationale - docs/PROJECT_BRIEF.md
+- [[Plan Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5)]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1)]] - concept - docs/PRODUCT_ROADMAP.md
+- [[README]] - document - README.md
+- [[Reading list in priority A (read fully) and B (skim)]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Small commits, one concern each]] - rationale - docs/PROJECT_BRIEF.md
+- [[Status early development; P1 and fg are done; the engine does not produce a field yet]] - concept - README.md
+- [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[T8 toolsbuild.ps1 is the entry point on Windows]] - rationale - docs/DECISIONS.md
+- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - concept - README.md
+- [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - rationale - docs/DECISIONS.md
+- [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Working agreements (brief section 8)]] - concept - docs/PROJECT_BRIEF.md
+- [[archivePROJECT_BRIEF_v1]] - document - docs/archive/PROJECT_BRIEF_v1.md
+- [[archivePROJECT_BRIEF_v2_step_first_draft]] - document - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[build.ps1]] - code - tools/build.ps1
+- [[docsPRODUCT_ROADMAP]] - document - docs/PRODUCT_ROADMAP.md
+- [[docsPROJECT_BRIEF]] - document - docs/PROJECT_BRIEF.md
+- [[docsTASKS]] - document - docs/TASKS.md
+- [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - concept - README.md
+- [[specsM0]] - document - docs/specs/M0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,62 +70,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 55]]
-- 13 edges to [[_COMMUNITY_Community 94]]
-- 12 edges to [[_COMMUNITY_Community 92]]
-- 12 edges to [[_COMMUNITY_Community 72]]
-- 11 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 9 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 9 edges to [[_COMMUNITY_Community 17]]
-- 8 edges to [[_COMMUNITY_Community 79]]
-- 7 edges to [[_COMMUNITY_Community 84]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Expected Shell Data]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 93]]
-- 5 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 177]]
-- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 12 edges to [[_COMMUNITY_Community 16]]
+- 11 edges to [[_COMMUNITY_Explainer Pages]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Byte Sources]]
+- 5 edges to [[_COMMUNITY_Community 96]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Geometry Reader]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Vec3]] - degree 131, connects to 46 communities
-- [[Frame3]] - degree 37, connects to 16 communities
-- [[surface_cloud()]] - degree 14, connects to 5 communities
-- [[loop_points()]] - degree 9, connects to 5 communities
-- [[winding()]] - degree 8, connects to 5 communities
+- [[docsPROJECT_BRIEF]] - degree 18, connects to 6 communities
+- [[CLAUDE]] - degree 15, connects to 6 communities
+- [[Phase 1 STEP in, SDF engine, see it]] - degree 13, connects to 5 communities
+- [[README]] - degree 11, connects to 5 communities
+- [[Phase 2 cuts (only after Phase 1 is approved)]] - degree 10, connects to 4 communities

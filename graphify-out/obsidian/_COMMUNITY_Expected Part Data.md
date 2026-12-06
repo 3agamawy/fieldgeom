@@ -1,48 +1,49 @@
 ---
 type: community
-members: 24
+members: 27
 ---
 
 # Expected Part Data
 
-**Members:** 24 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[reader_assembly.cpp|src/step/reader_assembly.cpp]]: 11
-- [[reader_impl.h|src/step/reader_impl.h]]: 8
-- names from outside the repository: 4
-- [[vec.h|include/fieldgeom/core/vec.h]]: 1
+- names from outside the repository: 25
+- [[cli_test.cpp|tests/cli_test.cpp]]: 5
 <!-- context:end -->
 
 ## Members
-- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - code
-- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - code
-- [[Cli]] - code
-- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - code
-- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - code
-- [[FeaturesSaysWhatAnEditDidToAFeature]] - code
-- [[InspectSaysWhatIsInAFile]] - code
-- [[NamesFromAFileCannotBreakThePage]] - code
-- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - code
-- [[ProbeNamesTheOccurrenceAndWritesJson]] - code
-- [[ProbeReadsManyPointsFromAFile]] - code
-- [[ProbeRefusesWhatItCannotAnswer]] - code
-- [[ProbeSaysWhatTheFieldIsAtAPoint]] - code
-- [[SaysHowItIsUsed]] - code
-- [[TEST()_17]] - code - tests/cli_test.cpp
-- [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
-- [[ThePageHoldsTheReportAndTheEdges]] - code
-- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
-- [[View]] - code
-- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
-- [[ViewCutsAShapeFile]] - code
-- [[ViewTakesTheNumberOfSlices]] - code
-- [[ViewWritesOnePagePerModelAndAnIndex]] - code
-- [[WrongUsageIsAnErrorWithAReason]] - code
+- [[dot-Box()]] - code - tests/spline_test.cpp
+- [[dot-Ring()]] - code - tests/spline_test.cpp
+- [[dot-with()]] - code - tests/spline_test.cpp
+- [[Box]] - code - tests/spline_test.cpp
+- [[Fault]] - code - tests/spline_test.cpp
+- [[Ring]] - code - tests/spline_test.cpp
+- [[a_3]] - code - tests/spline_test.cpp
+- [[all_diagnostics()]] - code - tests/spline_test.cpp
+- [[at_5]] - code - tests/spline_test.cpp
+- [[b_2]] - code - tests/spline_test.cpp
+- [[circle()]] - code - tests/spline_test.cpp
+- [[code_4]] - code - tests/spline_test.cpp
+- [[count_at()]] - code - tests/spline_test.cpp
+- [[curve_2]] - code - tests/spline_test.cpp
+- [[curve_3]] - code - tests/spline_test.cpp
+- [[find_curve()]] - code - tests/spline_test.cpp
+- [[import_text()]] - code - tests/spline_test.cpp
+- [[name_23]] - code - tests/spline_test.cpp
+- [[read_file()_4]] - code - tests/spline_test.cpp
+- [[replace_all()]] - code - tests/spline_test.cpp
+- [[string_46]] - code
+- [[text_2]] - code - tests/spline_test.cpp
+- [[text_3]] - code - tests/spline_test.cpp
+- [[uint64_t_23]] - code
+- [[vertex_3]] - code - tests/spline_test.cpp
+- [[was]] - code - tests/spline_test.cpp
+- [[written_1]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,10 +53,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 117]]
-- 5 edges to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 10 edges to [[_COMMUNITY_Community 82]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[TEST()_17]] - degree 38, connects to 4 communities
+- [[count_at()]] - degree 6, connects to 4 communities
+- [[all_diagnostics()]] - degree 5, connects to 4 communities
+- [[find_curve()]] - degree 5, connects to 4 communities
+- [[Ring]] - degree 10, connects to 3 communities
+- [[circle()]] - degree 5, connects to 3 communities

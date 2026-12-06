@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 34"
-location: "L1220"
+community: "Community 36"
+location: "L1249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # Server-sent events, not WebSockets
@@ -33,10 +33,10 @@ tags:
 >   (feature tree, operation list, tool library, property panels) and the largest pool of people
 >   who know it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1280](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1280)
+Open in VS Code: [docs/ARCHITECTURE.md:1309](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1309)
 <!-- context:end -->
 
 ## Connections
 - [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

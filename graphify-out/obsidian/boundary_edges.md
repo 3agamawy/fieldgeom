@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 58"
-location: "L32"
+community: "Community 61"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_61
 ---
 
 # boundary_edges
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:32)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:35)
 
 ```cpp
   std::uint32_t pieces = 0;             // groups of faces joined through shared edges
@@ -26,4 +26,4 @@ in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:32](vscode://file/C:/Users
 ## Connections
 - [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_61

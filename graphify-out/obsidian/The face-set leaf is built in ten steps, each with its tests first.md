@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 2"
 location: "L38"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Community_2
 ---
 
 # The face-set leaf is built in ten steps, each with its tests first
@@ -35,4 +35,4 @@ Open in VS Code: [docs/specs/P2.md:38](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - `references` [INFERRED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Explainer_Pages
+#graphify/concept #graphify/INFERRED #community/Community_2

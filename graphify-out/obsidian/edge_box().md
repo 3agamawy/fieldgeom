@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 5"
-location: "L97"
+community: "JSON Writer"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/JSON_Writer
 ---
 
 # edge_box()
@@ -14,13 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:97)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:98)
 
 ```cpp
-// A box around one edge, whatever its curve. False when nothing bounds it.
-bool edge_box(const Model& m, const Edge& e, Box3& out) {
+// A box around one edge, whatever its curve. `pieces`: the edge's stretch of a B-spline curve,
+// a hyperbola or a parabola, when it has one. False when nothing bounds the edge.
+bool edge_box(const Model& m, const Edge& e, const PieceCurve* pieces, Box3& out) {
   if (e.curve >= m.curves.size() || e.v0 >= m.vertices.size() || e.v1 >= m.vertices.size()) {
     return false;
+  }
+  if (pieces != nullptr) {
+    out = pieces->box;
+    return out.is_finite();
   }
   const Curve& c = m.curves[e.curve];
   const Vec3 a = m.vertices[e.v0].point;
@@ -43,15 +48,13 @@ bool edge_box(const Model& m, const Edge& e, Box3& out) {
       return out.is_finite();
     }
     case CurveKind::BSpline: {
-      // A B-spline curve stays inside the hull of its control points.
-      if (c.spline >= m.splines.size() || m.splines[c.spline].points.empty()) {
+      // A B-spline curve that is not evaluated still stays inside the hull of its control
+      // points, as long as its numbers describe a curve at all.
+      if (c.spline >= m.splines.size() || !inside_its_points(m.splines[c.spline])) {
         return false;
       }
       bool first = true;
       for (const Vec3& p : m.splines[c.spline].points) {
-        if (!is_finite(p)) {
-          return false;
-        }
         out = first ? Box3{p, p} : hull(out, Box3{p, p});
         first = false;
       }
@@ -68,9 +71,11 @@ bool edge_box(const Model& m, const Edge& e, Box3& out) {
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Edge]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
+- [[Model_5]] - `references` [EXTRACTED]
+- [[PieceCurve]] - `references` [EXTRACTED]
 - [[box_of()_1]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[inside_its_points()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

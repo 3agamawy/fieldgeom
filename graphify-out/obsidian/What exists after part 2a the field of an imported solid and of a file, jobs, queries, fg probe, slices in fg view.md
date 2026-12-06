@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 101"
-location: "L12"
+community: "Real Files Tests"
+location: "L13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Real_Files_Tests
 ---
 
 # What exists after part 2a: the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view
@@ -30,10 +30,10 @@ tags:
 >   (distance with contour lines, nearest face, error bound, status) and a read-out under the pointer.
 >
 
-Open in VS Code: [docs/reports/P2.md:12](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:12)
+Open in VS Code: [docs/reports/P2.md:13](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:13)
 <!-- context:end -->
 
 ## Connections
 - [[reportsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_101
+#graphify/concept #graphify/EXTRACTED #community/Real_Files_Tests

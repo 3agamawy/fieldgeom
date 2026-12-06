@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Explainer Pages"
-location: "L159"
+community: "Community 26"
+location: "L160"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_26
 ---
 
 # F16: the Python bindings (P2 criterion 19) are not built in step 2
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | F16 | **The Python bindings (P2 criterion 19) are not built in step 2** | `COST_PLAN.md`, "Slimmed P2". They wait until you say go | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:159](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:159)
+Open in VS Code: [docs/DECISIONS.md:160](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:160)
 <!-- context:end -->
 
 ## Connections
 - [[Slimmed P2 criteria 1 to 18 and 22, no Python bindings]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/rationale #graphify/EXTRACTED #community/Community_26

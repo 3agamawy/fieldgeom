@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/tessellate.cpp"
+source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 84"
-location: "L124"
+community: "Community 6"
+location: "L611"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_6
 ---
 
 # point_at()
@@ -14,55 +14,59 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:124](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:124)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:611](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:611)
 
 ```cpp
-Vec3 point_at(const BSplineCurve& c, double t) noexcept {
-  if (!usable(c)) return {};
-  const std::uint32_t p = c.degree;
-  t = std::clamp(t, low(c), high(c));
-  // The stretch between two knots that holds t: the last k in [p, points - 1] with
-  // knots[k] <= t.
-  const auto from = c.knots.begin() + p;
-  const auto to = c.knots.begin() + static_cast<std::ptrdiff_t>(c.points.size());
-  std::size_t k = static_cast<std::size_t>(std::upper_bound(from, to, t) - c.knots.begin());
-  k = std::clamp<std::size_t>(k, p + 1, c.points.size()) - 1;
-  // At the curve's last parameter that stretch can be empty: the one before it ends there.
-  while (k > p && !(c.knots[k + 1] > c.knots[k])) --k;
-  // De Boor's scheme on the points times their weights, and on the weights.
-  Vec3 d[kMaxDegree + 1];
-  double w[kMaxDegree + 1];
-  for (std::uint32_t j = 0; j <= p; ++j) {
-    const std::size_t i = k - p + j;
-    w[j] = c.weights.empty() ? 1.0 : c.weights[i];
-    d[j] = w[j] * c.points[i];
-  }
-  for (std::uint32_t r = 1; r <= p; ++r) {
-    for (std::uint32_t j = p; j >= r; --j) {
-      const std::size_t i = k - p + j;
-      const double span = c.knots[i + p - r + 1] - c.knots[i];
-      const double a = span > 0.0 ? (t - c.knots[i]) / span : 0.0;
-      d[j] = (1.0 - a) * d[j - 1] + a * d[j];
-      w[j] = (1.0 - a) * w[j - 1] + a * w[j];
+IVec3 point_at(const PieceCurve& c, std::uint32_t index, const Interval& t) {
+  const Piece& piece = c.pieces[index];
+  const int n = static_cast<int>(piece.degree);
+  const double t0 = std::clamp(t.lo(), 0.0, 1.0);
+  const double t1 = std::clamp(t.hi(), 0.0, 1.0);
+  IVec3 part[kTop + 1];
+  Interval weight[kTop + 1];
+  if (t0 == t1) {
+    // One place: de Casteljau's steps.
+    const Interval at(t0);
+    const Interval rest = Interval(1.0) - at;
+    std::copy(&c.xyz[piece.first], &c.xyz[piece.first] + n + 1, part);
+    std::copy(&c.w[piece.first], &c.w[piece.first] + n + 1, weight);
+    for (int r = 1; r <= n; ++r) {
+      for (int i = 0; i + r <= n; ++i) {
+        part[i] = rest * part[i] + at * part[i + 1];
+        if (piece.rational) {
+          weight[i] = rest * weight[i] + at * weight[i + 1];
+        }
+      }
     }
+    return piece.rational ? divide(part[0], weight[0]) : part[0];
   }
-  return w[p] != 0.0 ? d[p] / w[p] : d[p];
+  // A stretch: it lies inside the hull of its own control points.
+  restricted(&c.xyz[piece.first], n, t0, t1, part);
+  if (!piece.rational) {
+    return hull_of(part, n);
+  }
+  restricted(&c.w[piece.first], n, t0, t1, weight);
+  IVec3 out = divide(part[0], weight[0]);
+  for (int i = 1; i <= n; ++i) {
+    out = hull(out, divide(part[i], weight[i]));
+  }
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[cut()]] - `calls` [EXTRACTED]
-- [[edge_polyline()]] - `calls` [EXTRACTED]
-- [[high()_1]] - `calls` [EXTRACTED]
-- [[is_closed()]] - `calls` [EXTRACTED]
-- [[low()_1]] - `calls` [EXTRACTED]
-- [[parameter_of()]] - `calls` [EXTRACTED]
-- [[spline_polyline()]] - `calls` [EXTRACTED]
-- [[stretch()]] - `calls` [EXTRACTED]
-- [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[usable()]] - `calls` [EXTRACTED]
+- [[dot-hi()]] - `calls` [INFERRED]
+- [[dot-lo()]] - `calls` [INFERRED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[PieceCurve]] - `references` [EXTRACTED]
+- [[bezier.cpp]] - `contains` [EXTRACTED]
+- [[crossings()]] - `calls` [EXTRACTED]
+- [[divide()]] - `calls` [EXTRACTED]
+- [[hull_of()]] - `calls` [EXTRACTED]
+- [[nearest_on()_2]] - `calls` [EXTRACTED]
+- [[restricted()]] - `calls` [EXTRACTED]
+- [[uint32_t_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_6

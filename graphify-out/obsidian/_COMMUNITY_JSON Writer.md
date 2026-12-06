@@ -14,67 +14,67 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A 2011 paper on GPU minimum distance and clearance queries (no open copy found)]] - paper - docs/refs/MISSING.md
-- [[Abdel-Malek, Blackmore, Joy 2006 Swept Volumes review]] - paper - docs/refs/READING_LIST.md
-- [[Added by Claude, second pass (nine papers for the STEP-first plan)]] - concept - docs/refs/READING_LIST.md
-- [[Bank, Bugdayci 2026 FusionCut, B-rep cutter-workpiece engagement]] - paper - docs/refs/READING_LIST.md
-- [[Barill et al. 2018 Fast Winding Numbers for Soups and Clouds]] - paper - docs/refs/READING_LIST.md
-- [[Behandish et al. 2019 Automated Process Planning for Turning]] - paper - docs/refs/READING_LIST.md
-- [[Behandish, Nelaturi, de Kleer 2018 Automated Process Planning for Hybrid Manufacturing]] - paper - docs/refs/READING_LIST.md
-- [[Chen, Zheng, Zhu 2026 review of machining process-route planning]] - paper - docs/refs/READING_LIST.md
-- [[Considered and not taken converting a B-rep to a Boolean expression]] - rationale - docs/ARCHITECTURE.md
-- [[Dutta et al. 2025 Implicit Neural Field-Based Process Planning for Multi-Axis Manufacturing]] - paper - docs/refs/READING_LIST.md
-- [[Fallback and independent check ray crossing parity; the generalized winding number is the replacement]] - concept - docs/ARCHITECTURE.md
-- [[Freeform faces (P5) certified branch-and-bound over the parameter domain, after Snyder 1992]] - concept - docs/ARCHITECTURE.md
-- [[Galin et al. 2020 Segment Tracing Using Local Lipschitz Bounds]] - paper - docs/refs/READING_LIST.md
-- [[Harabin et al. 2024 Deep Neural Implicit Representation of Accessibility]] - paper - docs/refs/READING_LIST.md
-- [[Harabin, Behandish 2022 Hybrid Manufacturing Process Planning for Arbitrary Part and Tool Shapes]] - paper - docs/refs/READING_LIST.md
-- [[Hasegawa, Rosso, Tsuzuki 2018 Interactive CNC simulation using distance fields]] - paper - docs/refs/READING_LIST.md
-- [[Ibaraki et al. 2004 Constant Engagement Tool Path Generation for 2D End Milling]] - paper - docs/refs/READING_LIST.md
-- [[Inverted trajectory the swept field is the smallest tool distance over the motion]] - concept - docs/ARCHITECTURE.md
-- [[Jacobson, Kavan, Sorkine-Hornung 2013 Generalized Winding Numbers]] - paper - docs/refs/READING_LIST.md
-- [[Jacso et al. 2019 The fast constant engagement offsetting method]] - paper - docs/refs/READING_LIST.md
-- [[Johnson, Cohen 2005 Distance Extrema for Spline Models Using Tangent Cones]] - paper - docs/refs/READING_LIST.md
-- [[Karakoç 2024 SDF toolpath generator for additive manufacturing]] - paper - docs/refs/READING_LIST.md
-- [[Keeter 2020 Massively Parallel Rendering of Complex Closed-Form Implicit Surfaces]] - paper - docs/refs/READING_LIST.md
-- [[Krishnamurthy et al. 2009 NURBS modeling operations on the GPU]] - paper - docs/refs/READING_LIST.md
-- [[Kurfess et al. 2018 Multi-Axis Voxel-Based CNC Machining of Centrifugal Compressor Assemblies]] - paper - docs/refs/READING_LIST.md
-- [[Literature context, as verified against the papers (brief section 4)]] - concept - docs/PROJECT_BRIEF.md
-- [[Liu et al. 2020 Optimal Path Planning for Automated Dimensional Inspection]] - paper - docs/refs/READING_LIST.md
-- [[M4 continuous 5-axis swept volumes]] - concept - docs/PROJECT_BRIEF.md
-- [[M5 curve tracing and 3D constant engagement (research risk)]] - concept - docs/PROJECT_BRIEF.md
-- [[M6 accessibility and sequencing against the PARC baseline]] - concept - docs/PROJECT_BRIEF.md
-- [[Measured by a certified branch-and-bound height search over ranges, not by sampling]] - rationale - docs/specs/C1.md
-- [[Miers et al. 2021 Voxel-Based Modeling of Transient Material Removal]] - paper - docs/refs/READING_LIST.md
-- [[Museth 2021 NanoVDB]] - paper - docs/refs/READING_LIST.md
-- [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - concept - research/references/README.md
-- [[OpenVDB with NanoVDB (Apache-2.0, a candidate compared with a hash grid at gate G1)]] - concept - docs/DECISIONS.md
-- [[Pei 2026 Witnessed Boolean Contracts (preprint)]] - paper - docs/refs/READING_LIST.md
-- [[Peternell et al. 2005 Swept Volumes]] - paper - docs/refs/READING_LIST.md
-- [[Priority A papers]] - concept - docs/refs/READING_LIST.md
-- [[Priority B papers]] - concept - docs/refs/READING_LIST.md
-- [[Pujol, Chica 2023 Triangle Influence Supersets]] - paper - docs/refs/READING_LIST.md
-- [[Q2.3 Operations roughing, finishing, 3+2 and continuous 5-axis]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Qu et al. 2025 INF-3DP, Implicit Neural Fields for Collision-Free Multi-Axis 3D Printing]] - paper - docs/refs/READING_LIST.md
-- [[Sellán, Aigerman, Jacobson 2021 Swept Volumes via Spacetime Numerical Continuation]] - paper - docs/refs/READING_LIST.md
-- [[Shapiro 2007 Semi-Analytic Geometry with R-Functions]] - paper - docs/refs/READING_LIST.md
-- [[Shen et al. 2025 Spiral Toolpaths by Scalar Field Optimization]] - paper - docs/refs/READING_LIST.md
-- [[Sifakis et al. 2026 Dynamic GPU Sparse Grids in NanoVDB]] - paper - docs/refs/READING_LIST.md
-- [[Snyder 1992 Interval Analysis for Computer Graphics]] - paper - docs/refs/READING_LIST.md
-- [[Spainhour, Weiss 2025 Containment Queries over Trimmed NURBS via Generalized Winding Numbers]] - paper - docs/refs/READING_LIST.md
-- [[Spainhour, Whitlock, Weiss 2026 Spatially Accelerated Winding Numbers for Curved Geometry]] - paper - docs/refs/READING_LIST.md
-- [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - concept - docs/ARCHITECTURE.md
-- [[Stock update and provenance (Phase 2) first_cut_move is recorded at insertion time]] - concept - docs/ARCHITECTURE.md
-- [[Subdivision a cell is split when its pruned program has too many leaves; the hierarchy is wide and shallow]] - concept - docs/ARCHITECTURE.md
-- [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - paper - docs/refs/READING_LIST.md
-- [[Sweep methods LinearMoveSweep (C1), InvertedTrajectorySweep (C3, M4), alternatives in M4]] - concept - docs/ARCHITECTURE.md
-- [[Sweeps (section 8, Phase 2) ToolProfile, Motion and SweepMethod behind an interface]] - concept - docs/ARCHITECTURE.md
-- [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - concept - docs/PROJECT_BRIEF.md
-- [[Wang et al. 2024 Implicit Swept Volume SDF]] - paper - docs/refs/READING_LIST.md
-- [[Wang et al. 2025 Swept Volume Computation with Enhanced Geometric Detail Preservation]] - paper - docs/refs/READING_LIST.md
-- [[What the reading changed, and what each source contributed (section 15)]] - concept - docs/ARCHITECTURE.md
-- [[Zhang et al. 2025 B-Rep Distance Functions (BR-DF)]] - paper - docs/refs/READING_LIST.md
-- [[von Dziegielewski, Erbes, Schömer 2010 Conservative Swept Volume Boundary Approximation]] - paper - docs/refs/READING_LIST.md
+- [[dot-bound_only()]] - code - src/brep/face_set_build.cpp
+- [[dot-contains()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-corners()]] - code - src/brep/face_set_build.cpp
+- [[dot-edge()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-everything()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-grow()]] - code - src/brep/face_set_build.cpp
+- [[dot-is_finite()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-read_loops()]] - code - src/brep/face_set_build.cpp
+- [[dot-run()_2]] - code - src/brep/face_set_build.cpp
+- [[Box3]] - code - include/fieldgeom/core/ivec.h
+- [[Builder]] - code - src/brep/face_set_build.cpp
+- [[Dir2]] - code - include/fieldgeom/brep/kernel.h
+- [[E8 an edge keeps its own reason and its face says an edge of it ...; the test on real files adds up the faces not evaluated by reason]] - rationale - docs/DECISIONS.md
+- [[Face_19]] - code
+- [[Face_20]] - code
+- [[Model_16]] - code
+- [[NearEdges]] - code - src/brep/face_set_build.cpp
+- [[Nearest_7]] - code
+- [[PFace]] - code - src/brep/face_set_data.h
+- [[PieceTangent]] - code - include/fieldgeom/brep/bezier.h
+- [[arc_between()]] - code - src/brep/face_set_build.cpp
+- [[around]] - code - src/brep/face_set_data.h
+- [[bounds()]] - code - src/prim/primitive.cpp
+- [[box_11]] - code - src/brep/face_set_data.h
+- [[boxed]] - code - src/brep/face_set_data.h
+- [[brepmodel.cpp]] - code - src/brep/model.cpp
+- [[c_3]] - code - include/fieldgeom/brep/kernel.h
+- [[edge_box()]] - code - src/brep/face_set_build.cpp
+- [[edge_of]] - code - src/brep/face_set_build.cpp
+- [[edge_why]] - code - src/brep/face_set_build.cpp
+- [[exact_5]] - code - src/brep/face_set_data.h
+- [[face_box()]] - code - src/brep/face_set_build.cpp
+- [[face_set_build.cpp]] - code - src/brep/face_set_build.cpp
+- [[g_3]] - code - src/brep/face_set_data.h
+- [[grown()]] - code - src/brep/face_set_build.cpp
+- [[hi_4]] - code - include/fieldgeom/core/ivec.h
+- [[inflate()]] - code - include/fieldgeom/core/ivec.h
+- [[is_exact()]] - code - src/brep/model.cpp
+- [[known_2]] - code - src/brep/face_set_data.h
+- [[lo_4]] - code - include/fieldgeom/core/ivec.h
+- [[make_stretch()_1]] - code - src/brep/face_set_build.cpp
+- [[middle_of()]] - code - src/brep/face_set_build.cpp
+- [[model_face]] - code - src/brep/face_set_data.h
+- [[near_1]] - code - src/brep/face_set_build.cpp
+- [[only]] - code - include/fieldgeom/brep/bezier.h
+- [[prepare_sphere()]] - code - src/brep/face_set_build.cpp
+- [[prepare_torus()]] - code - src/brep/face_set_build.cpp
+- [[prepare_torus_rings()]] - code - src/brep/face_set_build.cpp
+- [[ref()_1]] - code - src/brep/face_set_build.cpp
+- [[round_edges()]] - code - src/brep/face_set_build.cpp
+- [[s_1]] - code - include/fieldgeom/brep/kernel.h
+- [[sense]] - code - src/brep/face_set_data.h
+- [[side_by_nearest()]] - code - src/brep/face_set_build.cpp
+- [[string_59]] - code
+- [[travel()]] - code - src/brep/face_set_build.cpp
+- [[trim]] - code - src/brep/face_set_data.h
+- [[tube_1]] - code - src/brep/face_set_data.h
+- [[vector_66]] - code
+- [[vertex_bad]] - code - src/brep/face_set_build.cpp
+- [[way]] - code - include/fieldgeom/brep/bezier.h
+- [[ways]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -84,21 +84,51 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 18]]
-- 25 edges to [[_COMMUNITY_Explainer Pages]]
-- 19 edges to [[_COMMUNITY_Assembly Reader]]
-- 13 edges to [[_COMMUNITY_Assembly Representation Mapping]]
-- 10 edges to [[_COMMUNITY_API Tests]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Geometry Reader]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 21 edges to [[_COMMUNITY_Community 25]]
+- 12 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 10 edges to [[_COMMUNITY_View Page Builder]]
+- 9 edges to [[_COMMUNITY_Assembly Reader]]
+- 9 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 27]]
+- 9 edges to [[_COMMUNITY_Community 91]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Expected Edge Data]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 171]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 151]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 163]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 120]]
 
 ## Top bridge nodes
-- [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - degree 11, connects to 5 communities
-- [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - degree 54, connects to 4 communities
-- [[What the reading changed, and what each source contributed (section 15)]] - degree 34, connects to 4 communities
-- [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - degree 6, connects to 4 communities
-- [[Literature context, as verified against the papers (brief section 4)]] - degree 17, connects to 3 communities
+- [[Box3]] - degree 40, connects to 21 communities
+- [[face_set_build.cpp]] - degree 27, connects to 10 communities
+- [[face_box()]] - degree 14, connects to 6 communities
+- [[inflate()]] - degree 9, connects to 6 communities
+- [[PFace]] - degree 33, connects to 5 communities

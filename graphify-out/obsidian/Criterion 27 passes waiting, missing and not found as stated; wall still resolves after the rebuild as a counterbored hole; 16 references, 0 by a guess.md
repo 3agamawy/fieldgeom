@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 123"
-location: "L228"
+community: "Community 31"
+location: "L229"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_31
 ---
 
 # Criterion 27 passes: waiting, missing and not found as stated; "wall" still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess
@@ -24,7 +24,7 @@ tags:
 > Every reference was counted after every step: 16 resolved, 14 by name, 1 waiting, 1 missing, 0 not
 > found, **0 by a guess**. The resolver has no code that could guess.
 
-Open in VS Code: [docs/reports/P2.md:228](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:228)
+Open in VS Code: [docs/reports/P2.md:229](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:229)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +32,4 @@ Open in VS Code: [docs/reports/P2.md:228](vscode://file/C:/Users/3agamawy/fieldg
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 - [[feature_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_123
+#graphify/concept #graphify/EXTRACTED #community/Community_31

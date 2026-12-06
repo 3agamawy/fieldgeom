@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 56"
-location: "L131"
+community: "Community 167"
+location: "L132"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_56
+  - community/Community_167
 ---
 
 # R6: the JSON report has a fixed layout and is compared byte for byte with a stored copy
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | R5 | **Bounding boxes hold vertices and edges: exact along lines, circles and ellipses, within a stated chord tolerance along B-splines.** Faces that can bulge beyond their edges are counted, not guessed | An honest box today. The exact box of such faces comes with the field (P2, P5) | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:134](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:134)
+Open in VS Code: [docs/DECISIONS.md:135](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:135)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/DECISIONS.md:134](vscode://file/C:/Users/3agamawy/fieldge
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [INFERRED]
 - [[report_json()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_56
+#graphify/rationale #graphify/INFERRED #community/Community_167

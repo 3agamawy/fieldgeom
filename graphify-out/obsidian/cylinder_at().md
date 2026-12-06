@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 31"
-location: "L60"
+community: "Community 14"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_14
 ---
 
 # cylinder_at()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:60)
+in [[brep_support.h]] · [tests/brep_support.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:61)
 
 ```cpp
 // A cylinder about the line through `base` along the unit vector `axis`, between two heights.
@@ -32,11 +32,11 @@ inline NodeId cylinder_at(Graph& g, Vec3 base, Vec3 axis, double r, double h0, d
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [INFERRED]
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[part_twin()]] - `calls` [INFERRED]
 - [[twin_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_14

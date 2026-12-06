@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "JSON Writer"
+community: "Community 2"
 location: "L924"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_2
 ---
 
 # Karakoç 2024: SDF toolpath generator for additive manufacturing
@@ -38,4 +38,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:924](vscode://file/C:/Users/3agamawy
 - [[Papers the brief expected to be local already]] - `references` [EXTRACTED]
 - [[Shen et al. 2025 Spiral Toolpaths by Scalar Field Optimization]] - `conceptually_related_to` [INFERRED]
 
-#graphify/paper #graphify/EXTRACTED #community/JSON_Writer
+#graphify/paper #graphify/EXTRACTED #community/Community_2

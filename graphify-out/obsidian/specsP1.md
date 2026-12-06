@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "document"
-community: "Assembly Representation Mapping"
+community: "Geometry Reader"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Geometry_Reader
 ---
 
 # specs/P1.md
@@ -217,4 +217,4 @@ verified.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[reportsP1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/document #graphify/EXTRACTED #community/Geometry_Reader

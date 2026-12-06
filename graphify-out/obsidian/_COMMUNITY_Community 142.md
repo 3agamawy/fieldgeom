@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 142
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Options]] - code - bench/harness.h
-- [[ParseOutcome]] - code - bench/harness.cpp
-- [[commit]] - code - bench/harness.h
-- [[error_1]] - code - bench/harness.cpp
-- [[filter]] - code - bench/harness.h
-- [[help]] - code - bench/harness.cpp
-- [[list_2]] - code - bench/harness.h
-- [[options_1]] - code - bench/harness.cpp
-- [[out_path]] - code - bench/harness.h
-- [[parse_arguments()]] - code - bench/harness.cpp
-- [[repetitions_1]] - code - bench/harness.h
+- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
+- [[Ignored_3]] - code - include/fieldgeom/io/importer.h
+- [[Read]] - code - include/fieldgeom/io/importer.h
+- [[Treatment]] - code - include/fieldgeom/io/importer.h
+- [[Unknown_2]] - code - include/fieldgeom/io/importer.h
+- [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
+- [[function_1]] - code
+- [[importer.cpp]] - code - src/io/importer.cpp
+- [[measure()]] - code - src/io/report.cpp
+- [[to_string()_1]] - code - src/io/importer.cpp
+- [[uint64_t_10]] - code
+- [[visit()]] - code - src/io/importer.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[Options]] - degree 11, connects to 4 communities
-- [[ParseOutcome]] - degree 7, connects to 2 communities
-- [[parse_arguments()]] - degree 3, connects to 2 communities
+- [[visit()]] - degree 7, connects to 3 communities
+- [[measure()]] - degree 4, connects to 3 communities
+- [[Treatment]] - degree 8, connects to 2 communities
+- [[importer.cpp]] - degree 4, connects to 2 communities

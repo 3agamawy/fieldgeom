@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 134
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Binary]] - code - include/fieldgeom/step/part21.h
-- [[Derived]] - code - include/fieldgeom/step/part21.h
-- [[Enum]] - code - include/fieldgeom/step/part21.h
-- [[Integer]] - code - include/fieldgeom/step/part21.h
-- [[List]] - code - include/fieldgeom/step/part21.h
-- [[Omitted]] - code - include/fieldgeom/step/part21.h
-- [[Other]] - code - include/fieldgeom/step/part21.h
-- [[Real]] - code - include/fieldgeom/step/part21.h
-- [[Ref]] - code - include/fieldgeom/step/part21.h
-- [[String_63]] - code - include/fieldgeom/step/part21.h
-- [[Typed]] - code - include/fieldgeom/step/part21.h
-- [[ValueKind]] - code - include/fieldgeom/step/part21.h
+- [[XShell]] - code - tests/reader_test.cpp
+- [[boundary]] - code - tests/reader_test.cpp
+- [[closed]] - code - tests/reader_test.cpp
+- [[e]] - code - tests/reader_test.cpp
+- [[f]] - code - tests/reader_test.cpp
+- [[faces_3]] - code - tests/reader_test.cpp
+- [[genus]] - code - tests/reader_test.cpp
+- [[id_3]] - code - tests/reader_test.cpp
+- [[is_void]] - code - tests/reader_test.cpp
+- [[l]] - code - tests/reader_test.cpp
+- [[misoriented]] - code - tests/reader_test.cpp
+- [[nonmanifold]] - code - tests/reader_test.cpp
+- [[open_loops]] - code - tests/reader_test.cpp
+- [[v]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,8 +37,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 118]]
 
 ## Top bridge nodes
-- [[ValueKind]] - degree 13, connects to 2 communities
+- [[XShell]] - degree 18, connects to 4 communities
+- [[f]] - degree 2, connects to 1 community

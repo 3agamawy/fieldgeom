@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 40"
+community: "Geometry Reader"
 location: "L190"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Geometry_Reader
 ---
 
 # D1: the text of the ISO STEP standards was not obtained; what could not be verified
@@ -30,4 +30,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:204](vscode://file/C:/Users/3agamawy/fi
 - [[Unverified the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/concept #graphify/EXTRACTED #community/Geometry_Reader

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "B-rep Topology Types"
-location: "L31"
+community: "Community 25"
+location: "L32"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - graphify/INFERRED
+  - community/Community_25
 ---
 
 # positive()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:31)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:32)
 
 ```cpp
 inline Tri positive(const Interval& v) {
@@ -29,6 +29,7 @@ inline Tri positive(const Interval& v) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
+- [[on_arc()]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/INFERRED #community/Community_25

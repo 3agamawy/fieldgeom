@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Geometry Reader"
-location: "L116"
+community: "Community 26"
+location: "L117"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Geometry_Reader
+  - community/Community_26
 ---
 
 # Process P5: each plan item gets a spec with pass criteria before it starts and a report with measured numbers when it ends
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|
 > | P4 | **Sample CAD files from anywhere but our own generator stay in `samples/`, which git ignores, and their terms are checked before use** | Brief section 7. Customer files may be confidential |
 
-Open in VS Code: [docs/DECISIONS.md:119](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:119)
+Open in VS Code: [docs/DECISIONS.md:120](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:120)
 
 Groups it belongs to:
 
@@ -31,4 +31,4 @@ Groups it belongs to:
 - [[Tests before implementation; every claim comes from a test or benchmark that was run]] - `references` [INFERRED]
 - [[What an item's report contains]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Geometry_Reader
+#graphify/rationale #graphify/INFERRED #community/Community_26

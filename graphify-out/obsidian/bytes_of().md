@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 64"
-location: "L331"
+community: "Community 71"
+location: "L347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_71
 ---
 
 # bytes_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[core_test.cpp]] · [tests/core_test.cpp:331](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:331)
+in [[core_test.cpp]] · [tests/core_test.cpp:347](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:347)
 
 ```cpp
 // The content hash that names a blob kept outside the graph. The expected values are the
@@ -26,10 +26,10 @@ std::span<const std::uint8_t> bytes_of(const std::string& s) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_16]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[span_10]] - `references` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
-- [[uint8_t_7]] - `references` [EXTRACTED]
+- [[span_11]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
+- [[uint8_t_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_71

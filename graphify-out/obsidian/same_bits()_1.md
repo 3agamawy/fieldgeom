@@ -1,12 +1,12 @@
 ---
-source_file: "tests/feature_test.cpp"
+source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Expected Face Loops"
-location: "L122"
+community: "Community 58"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_58
 ---
 
 # same_bits()
@@ -14,21 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature_test.cpp]] · [tests/feature_test.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:122)
+in [[shape_test.cpp]] · [tests/shape_test.cpp:219](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:219)
 
 ```cpp
 bool same_bits(const fg::eval::Sample& a, const fg::eval::Sample& b) {
-  return std::memcmp(&a.value, &b.value, sizeof a.value) == 0 &&
-         std::memcmp(&a.error_bound, &b.error_bound, sizeof a.error_bound) == 0 &&
-         std::memcmp(&a.gradient, &b.gradient, sizeof a.gradient) == 0 && a.patch == b.patch &&
-         a.status == b.status;
+  return bits(a.value) == bits(b.value) && bits(a.error_bound) == bits(b.error_bound) &&
+         bits(a.gradient.x) == bits(b.gradient.x) && bits(a.gradient.y) == bits(b.gradient.y) &&
+         bits(a.gradient.z) == bits(b.gradient.z) && a.patch == b.patch && a.status == b.status;
 }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Sample_10]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
-- [[feature_test.cpp]] - `contains` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[bits()]] - `calls` [EXTRACTED]
+- [[shape_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_58

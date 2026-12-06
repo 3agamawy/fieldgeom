@@ -1,12 +1,12 @@
 ---
-source_file: "tests/oracle_test.cpp"
+source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 31"
-location: "L37"
+community: "Community 50"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_50
 ---
 
 # box()
@@ -14,21 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[oracle_test.cpp]] · [tests/oracle_test.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:37)
+in [[report.cpp]] · [src/io/report.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:64)
 
 ```cpp
-// A box between two corners, and a cylinder along z between two heights: the primitives of the
-// graph are centred on the origin, so each is moved to its place.
-NodeId box(Graph& g, double x0, double y0, double z0, double x1, double y1, double z1) {
-  const NodeId b = g.add(Kind::Box, {}, {x1 - x0, y1 - y0, z1 - z0});
-  return g.add(Kind::Transform, {b}, {(x0 + x1) / 2.0, (y0 + y1) / 2.0, (z0 + z1) / 2.0});
+void box(JsonWriter& j, const brep::Extent& e) {
+  if (!e.valid) {
+    j.null();
+    return;
+  }
+  j.begin_object(true);
+  j.key("min");
+  vec(j, e.min);
+  j.key("max");
+  vec(j, e.max);
+  j.key("size");
+  vec(j, e.max - e.min);
+  j.end_object();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[oracle_test.cpp]] - `contains` [EXTRACTED]
+- [[Extent]] - `references` [EXTRACTED]
+- [[JsonWriter]] - `references` [EXTRACTED]
+- [[report.cpp]] - `contains` [EXTRACTED]
+- [[vec()]] - `calls` [EXTRACTED]
+- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[write_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_50

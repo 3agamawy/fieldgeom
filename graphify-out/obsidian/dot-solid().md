@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L175"
+community: "Community 85"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_85
 ---
 
 # .solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::solid` · in [[reader_impl.h]] · [src/step/reader_impl.h:175](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:175)
+`fg::step::Reader::solid` · in [[reader_impl.h]] · [src/step/reader_impl.h:176](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:176)
 
 ```cpp
   void solid(Inst s);
@@ -26,4 +26,4 @@ tags:
 - [[Readerbuild_part()]] - `calls` [EXTRACTED]
 - [[Readerloose_solids()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_85

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 90
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
-- [[Graphfind_param()]] - code - src/graph/graph.cpp
-- [[Graphwith_param()]] - code - src/graph/graph.cpp
-- [[Node]] - code - include/fieldgeom/graph/graph.h
-- [[Param]] - code - include/fieldgeom/graph/graph.h
-- [[ParamId]] - code - include/fieldgeom/graph/graph.h
-- [[args_2]] - code - include/fieldgeom/graph/graph.h
-- [[id_16]] - code - include/fieldgeom/graph/graph.h
-- [[id_17]] - code - include/fieldgeom/graph/graph.h
-- [[inputs_1]] - code - include/fieldgeom/graph/graph.h
-- [[kind_17]] - code - include/fieldgeom/graph/graph.h
-- [[name_22]] - code - include/fieldgeom/graph/graph.h
-- [[name_23]] - code - include/fieldgeom/graph/graph.h
-- [[resources_1]] - code - include/fieldgeom/graph/graph.h
-- [[span_12]] - code
-- [[string_58]] - code
-- [[suppressed_2]] - code - include/fieldgeom/graph/graph.h
-- [[v_4]] - code - include/fieldgeom/graph/graph.h
-- [[value_10]] - code - include/fieldgeom/graph/graph.h
-- [[vector_63]] - code
+- [[Broken]] - code - include/fieldgeom/feature/check.h
+- [[Changed]] - code - include/fieldgeom/feature/check.h
+- [[Coverage]] - code - include/fieldgeom/feature/check.h
+- [[Face_1]] - code - include/fieldgeom/feature/check.h
+- [[Missing_2]] - code - include/fieldgeom/feature/check.h
+- [[NotChecked]] - code - include/fieldgeom/feature/check.h
+- [[Ok_1]] - code - include/fieldgeom/feature/check.h
+- [[State]] - code - include/fieldgeom/feature/check.h
+- [[Status]] - code - include/fieldgeom/feature/check.h
+- [[Waiting_2]] - code - include/fieldgeom/feature/check.h
+- [[face_21]] - code - include/fieldgeom/feature/check.h
+- [[faces_12]] - code - include/fieldgeom/feature/check.h
+- [[feature_6]] - code - include/fieldgeom/feature/check.h
+- [[in_features]] - code - include/fieldgeom/feature/check.h
+- [[owner_3]] - code - include/fieldgeom/feature/check.h
+- [[remedy]] - code - include/fieldgeom/feature/check.h
+- [[state_4]] - code - include/fieldgeom/feature/check.h
+- [[string_60]] - code
+- [[unrecognised]] - code - include/fieldgeom/feature/check.h
+- [[vector_67]] - code
+- [[what_1]] - code - include/fieldgeom/feature/check.h
+- [[where_1]] - code - include/fieldgeom/feature/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,18 +45,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Byte Sources]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[Node]] - degree 16, connects to 5 communities
-- [[Param]] - degree 11, connects to 5 communities
-- [[ParamId]] - degree 8, connects to 4 communities
-- [[Graphfind_param()]] - degree 4, connects to 2 communities
-- [[dot-nodes()]] - degree 4, connects to 2 communities
+- [[Status]] - degree 12, connects to 3 communities
+- [[Coverage]] - degree 6, connects to 2 communities
+- [[State]] - degree 8, connects to 1 community
+- [[Face_1]] - degree 5, connects to 1 community
+- [[state_4]] - degree 2, connects to 1 community

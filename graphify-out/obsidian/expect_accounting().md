@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Damage Records"
-location: "L400"
+community: "Community 102"
+location: "L413"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_102
 ---
 
 # expect_accounting()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:400](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:400)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:413](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:413)
 
 ```cpp
 // Criterion 7: every instance is used, ignored by a stated rule, or reported.
@@ -39,8 +39,8 @@ void expect_accounting(const fg::io::ImportResult& r) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
-- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[TEST_P()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_102

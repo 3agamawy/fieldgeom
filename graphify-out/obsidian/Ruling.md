@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 26"
-location: "L17"
+community: "Community 178"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_178
 ---
 
 # Ruling
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:17)
+in [[trim.cpp]] · [src/brep/trim.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:22)
 
 ```cpp
-  enum class Kind : std::uint8_t { Ray, Ruling, Arc };
+  // Arc: on a sphere. Tube and Rim: arcs on a torus, about the tube and about the axis.
+  enum class Kind : std::uint8_t { Ray, Ruling, Arc, Tube, Rim };
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Kind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_178

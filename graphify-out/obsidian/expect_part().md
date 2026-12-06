@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 152"
-location: "L199"
+community: "Community 138"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_138
 ---
 
 # expect_part()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:199](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:199)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:209](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:209)
 
 ```cpp
 void expect_part(const fg::io::Part& part, const XPart& x, const std::string& group) {
@@ -71,8 +71,11 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
     EXPECT_EQ(id_of_vertex(e.v0), xe.v0) << tag;
     EXPECT_EQ(id_of_vertex(e.v1), xe.v1) << tag;
     EXPECT_EQ(e.same_sense, xe.same) << tag;
-    // The range is computed, not stated: it agrees to rounding of a few operations.
-    const double tol = 1e-12 * std::max({1.0, std::fabs(xe.t0), std::fabs(xe.t1)});
+    // The range is computed, not stated: it agrees to rounding of a few operations. On a
+    // B-spline curve it is found by a search, to about 1e-9 of the curve's range.
+    const bool searched = m.curves[e.curve].kind == fg::brep::CurveKind::BSpline;
+    const double tol =
+        (searched ? 1e-7 : 1e-12) * std::max({1.0, std::fabs(xe.t0), std::fabs(xe.t1)});
     EXPECT_NEAR(e.t0, xe.t0, tol) << tag;
     EXPECT_NEAR(e.t1, xe.t1, tol) << tag;
   }
@@ -94,23 +97,20 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
     ASSERT_EQ(f.loops.size(), xf.loops.size()) << tag;
     for (std::size_t l = 0; l < f.loops.size(); ++l) {
       const auto& loop = f.loops[l];
-      const auto& xl = xf.loops[l];
-      if (xl.coedges.empty()) EXPECT_EQ(id_of_vertex(loop.vertex), xl.vertex) << tag;
-      EXPECT_TRUE(same_cycle(m, loop, xl)) << tag << " loop " << l << " is not the expected cycle";
 ```
-*… 60 more lines: [tests/reader_test.cpp:199-338](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:199)*
+*… 63 more lines: [tests/reader_test.cpp:209-351](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:209)*
 <!-- context:end -->
 
 ## Connections
 - [[Part]] - `references` [EXTRACTED]
-- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[TEST_P()]] - `calls` [EXTRACTED]
 - [[XPart]] - `references` [EXTRACTED]
 - [[by_entity()]] - `calls` [EXTRACTED]
 - [[expect_geometry()]] - `calls` [EXTRACTED]
 - [[expect_vec()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `calls` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[string_4]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_138

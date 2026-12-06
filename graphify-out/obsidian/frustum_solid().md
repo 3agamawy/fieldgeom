@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L454"
+community: "Community 23"
+location: "L526"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # frustum_solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:454](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:454)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:526](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:526)
 
 ```python
 def frustum_solid(name, c0, r0, r1, h):
@@ -47,7 +47,7 @@ def frustum_solid(name, c0, r0, r1, h):
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[write_assembly()_1]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_23

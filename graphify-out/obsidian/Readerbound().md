@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L168"
+community: "Community 7"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::bound()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::bound` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:168](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:168)
+`fg::step::Reader::bound` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:170](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:170)
 
 ```cpp
 // Reads one bound of a face into `face.loops`, in the direction that has the face on its left.
@@ -98,7 +98,7 @@ bool Reader::bound(Inst b, Inst face_inst, bool flip, brep::Face& face, std::uin
       ++lost_here;
       continue;
 ```
-*… 40 more lines: [src/step/reader_topology.cpp:166-285](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:166)*
+*… 40 more lines: [src/step/reader_topology.cpp:168-287](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:168)*
 <!-- context:end -->
 
 ## Connections
@@ -114,10 +114,10 @@ bool Reader::bound(Inst b, Inst face_inst, bool flip, brep::Face& face, std::uin
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[dot-vertex()]] - `calls` [EXTRACTED]
-- [[Face]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Face_17]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

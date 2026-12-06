@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 19"
-location: "L104"
+community: "Community 11"
+location: "L105"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_19
+  - community/Community_11
 ---
 
 # N12: a face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N11 | **The tolerance of a file is measured at import and `2 x tau` is part of every error bound** | A STEP file defines its solid only up to the exporter's tolerance. Reporting less would be a false claim | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:107](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:107)
+Open in VS Code: [docs/DECISIONS.md:108](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:108)
 
 Groups it belongs to:
 
@@ -34,4 +34,4 @@ Groups it belongs to:
 - [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - `semantically_similar_to` [INFERRED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_19
+#graphify/rationale #graphify/INFERRED #community/Community_11

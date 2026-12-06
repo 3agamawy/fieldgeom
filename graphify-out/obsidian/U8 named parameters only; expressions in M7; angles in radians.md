@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Assembly Reader"
+community: "Community 28"
 location: "L19"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_28
 ---
 
 # U8: named parameters only; expressions in M7; angles in radians
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:19](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/rationale #graphify/EXTRACTED #community/Community_28

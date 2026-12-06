@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 134"
-location: "L33"
+community: "Community 145"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_145
 ---
 
 # Ref
@@ -14,16 +14,51 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:33)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:102](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:102)
 
 ```cpp
-  Enum,    // .NAME.
-  Binary,  // "1F": the characters between the quotation marks
-  Ref,     // #123
+// One stretch of a curve: by its definition, and as the kernel's pieces.
+struct Ref {
+  std::string what;
+  std::function<Vec3(double)> at;                // the curve by its definition
+  std::vector<std::pair<double, double>> spans;  // its smooth parts, in the definition's parameter
+  // Where the kernel's piece i, at its own parameter 0 to 1, is in the definition's parameter.
+  std::function<double(std::size_t, double)> to_ref;
+  PieceCurve pieces;
+  // Dense samples, in order. Every smooth part has its own, from its start to its end, so the
+  // place where two parts meet is there twice.
+  std::vector<double> ts;
+  std::vector<Vec3> pts;
+  std::vector<std::size_t> first;  // where the samples of each smooth part start, and the end
+  double size = 1.0;               // roughly how far the stretch reaches
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ValueKind]] - `case_of` [EXTRACTED]
+- [[PieceCurve]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[at]] - `defines` [EXTRACTED]
+- [[bezier_test.cpp]] - `contains` [EXTRACTED]
+- [[brute_nearest()]] - `references` [EXTRACTED]
+- [[curve()]] - `references` [EXTRACTED]
+- [[first]] - `defines` [EXTRACTED]
+- [[function_3]] - `references` [EXTRACTED]
+- [[hyperbola_ref()]] - `references` [EXTRACTED]
+- [[pair_3]] - `references` [EXTRACTED]
+- [[parabola_ref()]] - `references` [EXTRACTED]
+- [[pieces]] - `defines` [EXTRACTED]
+- [[pts]] - `defines` [EXTRACTED]
+- [[query_point()]] - `references` [EXTRACTED]
+- [[sample()]] - `references` [EXTRACTED]
+- [[size_1]] - `defines` [EXTRACTED]
+- [[size_t_6]] - `references` [EXTRACTED]
+- [[spans]] - `defines` [EXTRACTED]
+- [[spline_ref()]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
+- [[to_ref]] - `defines` [EXTRACTED]
+- [[ts]] - `defines` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
+- [[what]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_145

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "JSON Writer"
+community: "Byte Sources"
 location: "L574"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Byte_Sources
 ---
 
 # Miers et al. 2021: Voxel-Based Modeling of Transient Material Removal
@@ -49,4 +49,4 @@ Groups it belongs to:
 - [[Priority B papers]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/JSON_Writer
+#graphify/paper #graphify/EXTRACTED #community/Byte_Sources

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 84"
-location: "L45"
+community: "Community 72"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_72
 ---
 
 # cut()
@@ -14,25 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:45)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:46)
 
 ```cpp
-// Cuts the stretch of the curve between two neighbouring knots, from s0 up to s1, into equal
-// pieces and appends the parameters where they end. The pieces are made finer until the curve
-// lies within three quarters of `tol` of each chord at a quarter, a half and three quarters of
-// the piece. False when the curve has no finite points there.
-bool cut(const BSplineCurve& c, double s0, double s1, double tol, std::vector<double>& ts) {
+// Cuts a smooth stretch of a curve, from s0 up to s1, into equal pieces and appends the
+// parameters where they end. `at` gives the curve's point at a parameter. The pieces are made
+// finer until the curve lies within three quarters of `tol` of each chord at a quarter, a half
+// and three quarters of the piece. False when the curve has no finite points there.
+template <typename At>
+bool cut(const At& at, bool straight, double s0, double s1, double tol, std::vector<double>& ts) {
   std::uint32_t pieces = 1;
-  // A curve of degree 1 is straight between its knots, with weights or without.
-  if (c.degree > 1) {
+  if (!straight) {
     const double goal = 0.75 * tol;
     // A first guess from how much the curve bends: the chord of a piece of width w misses the
     // curve by about w * w / 8 times its second derivative.
     double bend = 0.0;
     const double h = (s1 - s0) / 4;
     for (int i = 1; i <= 3; ++i) {
-      const Vec3 d = point_at(c, s0 + (i - 1) * h) - 2.0 * point_at(c, s0 + i * h) +
-                     point_at(c, s0 + (i + 1) * h);
+      const Vec3 d = at(s0 + (i - 1) * h) - 2.0 * at(s0 + i * h) + at(s0 + (i + 1) * h);
       bend = std::max(bend, norm(d));
     }
     if (!std::isfinite(bend)) return false;
@@ -40,12 +39,12 @@ bool cut(const BSplineCurve& c, double s0, double s1, double tol, std::vector<do
         std::clamp(std::ceil(std::sqrt(2.0 * bend / goal)), 1.0, double{kMaxPieces}));
     for (;;) {
       bool fine = true;
-      Vec3 a = point_at(c, s0);
+      Vec3 a = at(s0);
       for (std::uint32_t i = 0; i < pieces && fine; ++i) {
         const double w = (s1 - s0) / pieces;
-        const Vec3 b = point_at(c, s0 + w * (i + 1));
+        const Vec3 b = at(s0 + w * (i + 1));
         for (const double part : {0.25, 0.5, 0.75}) {
-          const double miss = distance_to_chord(point_at(c, s0 + w * (i + part)), a, b);
+          const double miss = distance_to_chord(at(s0 + w * (i + part)), a, b);
           if (!std::isfinite(miss)) return false;
           fine = fine && miss <= goal;
         }
@@ -62,11 +61,10 @@ bool cut(const BSplineCurve& c, double s0, double s1, double tol, std::vector<do
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[conic_polyline()]] - `calls` [EXTRACTED]
 - [[distance_to_chord()]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Reader"
-location: "L799"
+community: "Community 28"
+location: "L828"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_28
 ---
 
 # GPU bricks and local frames (P3): data is re-expressed relative to the brick origin in float64, then rounded to FP32
@@ -23,7 +23,7 @@ tags:
 > form whose large constant part was cancelled in float64. Each brick carries an error budget,
 > computed in float64 when the brick is built, which the GPU adds to every `error_bound` it returns.
 
-Open in VS Code: [docs/ARCHITECTURE.md:841](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:841)
+Open in VS Code: [docs/ARCHITECTURE.md:870](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:870)
 <!-- context:end -->
 
 ## Connections
@@ -33,4 +33,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:841](vscode://file/C:/Users/3agamawy/fiel
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [EXTRACTED]
 - [[Warps of 32 points move in lockstep, so lanes wait for the slowest ray]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_28

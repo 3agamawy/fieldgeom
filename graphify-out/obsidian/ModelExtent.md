@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Community 71"
-location: "L25"
+community: "Community 76"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_76
 ---
 
 # ModelExtent
@@ -14,11 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::ModelExtent` · in [[report.h]] · [include/fieldgeom/io/report.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:25)
+`fg::io::ModelExtent` · in [[report.h]] · [include/fieldgeom/io/report.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:27)
 
 ```cpp
 // How far a model reaches. The boxes hold vertices and edges. They are exact along lines,
-// circles and ellipses and within the chord tolerance along B-spline edges. A face on a sphere,
+// circles and ellipses and within the chord tolerance along the other edges. A face on a sphere,
 // a torus or a surface that is not exact can reach beyond its edges: the counts in each Extent
 // say how many such faces there are, and how many edges could not be measured at all.
 struct ModelExtent {
@@ -39,7 +39,7 @@ struct ModelExtent {
 ## Connections
 - [[Extent]] - `references` [EXTRACTED]
 - [[chord_tolerance_1]] - `defines` [EXTRACTED]
-- [[complete_4]] - `defines` [EXTRACTED]
+- [[complete_3]] - `defines` [EXTRACTED]
 - [[measure()]] - `references` [EXTRACTED]
 - [[placed_parts]] - `defines` [EXTRACTED]
 - [[report.h]] - `contains` [EXTRACTED]
@@ -49,11 +49,11 @@ struct ModelExtent {
 - [[tight]] - `defines` [EXTRACTED]
 - [[total]] - `defines` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[uint64_t_26]] - `references` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
-- [[write_parts()]] - `references` [EXTRACTED]
+- [[write_parts()_1]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_76

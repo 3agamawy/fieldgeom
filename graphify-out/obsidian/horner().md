@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "View Page Builder"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/View_Page_Builder
 ---
 
 # horner()
@@ -32,6 +32,6 @@ Interval horner(std::span<const Interval> c, const Interval& x) {
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

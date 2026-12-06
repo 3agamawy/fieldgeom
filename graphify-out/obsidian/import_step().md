@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Expected Geometry Data"
-location: "L40"
+community: "Community 75"
+location: "L41"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Expected_Geometry_Data
+  - community/Community_75
 ---
 
 # import_step()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:40)
+in [[brep_support.h]] · [tests/brep_support.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:41)
 
 ```cpp
 inline fg::io::ImportResult import_step(const std::string& name) {
@@ -28,14 +28,16 @@ inline fg::io::ImportResult import_step(const std::string& name) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
-- [[TEST()_18]] - `calls` [INFERRED]
-- [[TEST()_8]] - `calls` [INFERRED]
+- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[load()_1]] - `calls` [INFERRED]
 - [[loaded()]] - `calls` [INFERRED]
+- [[make_case()]] - `calls` [INFERRED]
 - [[scene_of()]] - `calls` [INFERRED]
-- [[string_54]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 - [[tower()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Expected_Geometry_Data
+#graphify/code #graphify/INFERRED #community/Community_75

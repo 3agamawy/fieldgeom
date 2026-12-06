@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 69"
+community: "Community 79"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_79
 ---
 
 # .rule()
@@ -79,4 +79,4 @@ in [[graph.cpp]] · [src/graph/graph.cpp:126](vscode://file/C:/Users/3agamawy/fi
 - [[is_boolean()]] - `calls` [EXTRACTED]
 - [[no_promise()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_79

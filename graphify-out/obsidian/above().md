@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "B-rep Topology Types"
-location: "L45"
+community: "View Page Builder"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/View_Page_Builder
 ---
 
 # above()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:45)
+in [[trim.cpp]] · [src/brep/trim.cpp:69](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:69)
 
 ```cpp
 // The side of the plane a vertex is on. A vertex too close to tell is put on the positive side,
@@ -37,7 +37,7 @@ bool above(const Interval& g, bool& unsure) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[cross_edge()]] - `calls` [EXTRACTED]
+- [[read_ends()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 80"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_80
 ---
 
 # Datum
@@ -35,12 +35,12 @@ struct Datum {
 - [[Features]] - `references` [EXTRACTED]
 - [[Featuresfind_datum()]] - `references` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
-- [[args_1]] - `defines` [EXTRACTED]
+- [[args_2]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[id_15]] - `defines` [EXTRACTED]
-- [[kind_16]] - `defines` [EXTRACTED]
-- [[name_21]] - `defines` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[id_17]] - `defines` [EXTRACTED]
+- [[kind_15]] - `defines` [EXTRACTED]
+- [[name_24]] - `defines` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
+- [[vector_63]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_80

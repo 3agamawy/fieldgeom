@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 27"
+community: "Fixture Solid Builders"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Fixture_Solid_Builders
 ---
 
 # shape_of()
@@ -23,8 +23,8 @@ prim::Shape shape_of(compile::LeafKind k) { return static_cast<prim::Shape>(k); 
 
 ## Connections
 - [[LeafKind]] - `references` [EXTRACTED]
-- [[Shape_10]] - `references` [EXTRACTED]
-- [[face_count()_1]] - `calls` [EXTRACTED]
+- [[Shape_11]] - `references` [EXTRACTED]
+- [[face_count()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

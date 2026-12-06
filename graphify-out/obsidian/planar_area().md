@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 94"
-location: "L191"
+community: "Community 66"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_66
 ---
 
 # planar_area()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:191)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:192](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:192)
 
 ```cpp
 // Twice the area enclosed by the loops of a planar face, seen from the side its normal points to.
@@ -29,11 +29,13 @@ bool planar_area(const Model& m, const Face& face, double& twice_area) {
     for (const CoEdge& ce : loop.coedges) {
       if (!valid(m, ce)) return false;
       const Edge& e = m.edges[ce.edge];
-      if (e.curve >= m.curves.size() || !is_exact(m.curves[e.curve].kind)) return false;
+      const int steps = steps_along(m, e);
+      if (steps == 0) return false;
       const double from = ce.reversed ? e.t1 : e.t0;
       const double to = ce.reversed ? e.t0 : e.t1;
-      for (int k = 0; k < kSamples; ++k) {
-        const Vec3 p = point_at(m.curves[e.curve], from + (to - from) * k / kSamples);
+      for (int k = 0; k < steps; ++k) {
+        Vec3 p;
+        if (!point_on(m, e, from + (to - from) * k / steps, p) || !is_finite(p)) return false;
         const Vec3 d = p - plane.frame.origin;
         const double u = dot(d, plane.frame.x);
         const double v = dot(d, plane.frame.y);
@@ -60,13 +62,12 @@ bool planar_area(const Model& m, const Face& face, double& twice_area) {
 <!-- context:end -->
 
 ## Connections
-- [[Face]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
+- [[Face_15]] - `references` [EXTRACTED]
+- [[Model_14]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()_2]] - `calls` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
-- [[is_exact()]] - `calls` [INFERRED]
-- [[point_at()_2]] - `calls` [EXTRACTED]
+- [[point_on()]] - `calls` [INFERRED]
+- [[steps_along()]] - `calls` [INFERRED]
 - [[valid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_66

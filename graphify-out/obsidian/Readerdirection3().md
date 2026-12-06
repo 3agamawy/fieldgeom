@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L53"
+community: "Community 7"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::direction3()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::direction3` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:53)
+`fg::step::Reader::direction3` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:55)
 
 ```cpp
 bool Reader::direction3(Inst d, Vec3& out) {
@@ -48,9 +48,9 @@ bool Reader::direction3(Inst d, Vec3& out) {
 - [[dot-number()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

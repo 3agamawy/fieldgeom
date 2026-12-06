@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 32"
-location: "L554"
+community: "Community 23"
+location: "L658"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # A bent plate: two legs joined by a bend, one hole through each leg. Genus 2.
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:554-578](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:554)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:658-682](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:658)
 
 ```python
     """A bent plate: two legs joined by a bend, one hole through each leg. Genus 2."""
@@ -48,4 +48,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[bracket_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

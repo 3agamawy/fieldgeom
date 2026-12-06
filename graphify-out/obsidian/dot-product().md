@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 103"
-location: "L797"
+community: "Community 32"
+location: "L1049"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_32
 ---
 
 # .product()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:797](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:797)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1049](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1049)
 
 ```python
     def product(self, name):
@@ -37,4 +37,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:797](vscode://file/C:
 - [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - `rationale_for` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_32

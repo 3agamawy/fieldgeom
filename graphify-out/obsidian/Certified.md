@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 146"
-location: "L26"
+community: "Community 34"
+location: "L403"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_34
 ---
 
-# Certified
+# certified
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:26)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:403](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:403)
 
 ```cpp
-enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
+  int certified = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Status_1]] - `case_of` [EXTRACTED]
+- [[Refused]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_34

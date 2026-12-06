@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L233"
+community: "Community 23"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # ._c()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:233](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:233)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:287](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:287)
 
 ```python
     def _c(self, g):
@@ -26,7 +26,10 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:233](vscode://file/C:
 ## Connections
 - [[dot-circle()]] - `calls` [EXTRACTED]
 - [[dot-ellipse()]] - `calls` [EXTRACTED]
+- [[dot-hyperbola()]] - `calls` [EXTRACTED]
 - [[dot-line()]] - `calls` [EXTRACTED]
+- [[dot-parabola()]] - `calls` [EXTRACTED]
+- [[dot-spline()_1]] - `calls` [EXTRACTED]
 - [[Solid_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_23

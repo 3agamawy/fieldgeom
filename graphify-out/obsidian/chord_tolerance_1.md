@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Community 71"
-location: "L26"
+community: "Community 76"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_76
 ---
 
 # chord_tolerance
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.h]] · [include/fieldgeom/io/report.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:26)
+in [[report.h]] · [include/fieldgeom/io/report.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:28)
 
 ```cpp
   double chord_tolerance = kBoxTolerance;
@@ -24,4 +24,4 @@ in [[report.h]] · [include/fieldgeom/io/report.h:26](vscode://file/C:/Users/3ag
 ## Connections
 - [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_76

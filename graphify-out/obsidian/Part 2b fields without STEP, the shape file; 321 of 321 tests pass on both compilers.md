@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 143"
-location: "L119"
+community: "Community 153"
+location: "L120"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_153
 ---
 
 # Part 2b: fields without STEP, the shape file; 321 of 321 tests pass on both compilers
@@ -74,11 +74,11 @@ tags:
 > Numbers `0x5eed2b23`, probe points `0x5eed2b24`, damaged copies `0x5eed2b25`.
 >
 
-Open in VS Code: [docs/reports/P2.md:119](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:119)
+Open in VS Code: [docs/reports/P2.md:120](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:120)
 <!-- context:end -->
 
 ## Connections
 - [[Part 2b is done a shape can be written as a file without STEP; fg probe and fg view take a shape file]] - `references` [EXTRACTED]
 - [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_143
+#graphify/concept #graphify/EXTRACTED #community/Community_153

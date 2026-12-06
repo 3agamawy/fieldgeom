@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 8"
+community: "Community 60"
 location: "L88"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_60
 ---
 
 # Module graph (fg::graph): nodes, parameters, editing, validation, distance classes, serialization, diff; from step 2c the feature records, the commands and their history
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:88](vscode://file/C:/Users/3agamawy/field
 - [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - `references` [EXTRACTED]
 - [[Module project (fgproject) project model, commands, revisions, stored resources]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Community_60

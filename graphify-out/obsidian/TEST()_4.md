@@ -1,12 +1,12 @@
 ---
-source_file: "tests/compile_test.cpp"
+source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 137"
-location: "L55"
+community: "Community 13"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_13
 ---
 
 # TEST()
@@ -14,40 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile_test.cpp]] · [tests/compile_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
+in [[feature_test.cpp]] · [tests/feature_test.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:130)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Compile.TheBlockWithAHoleBecomesTwoLeavesAndAShortTape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
-- [`Compile.RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:89)
-- [`Compile.RefusesAFrameThatIsNotRigid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:118)
-- [`Compile.AMovedSphereAnswersInWorldCoordinates`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:132)
-- [`Compile.LeavesUnderTheSameTransformsShareAnInstance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:150)
-- [`Compile.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:169)
-- [`Compile.AScaleAboveAnOffsetScalesItsDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:182)
-- [`Compile.PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:198): One randomly placed and scaled part per scene, so that leaf 0 is the whole shape.
-- [`Compile.LeafRangesContainEveryValueAndNarrowWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:235)
+- [`Features.TheCatalogueHasEveryStandardKindOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:130): ------------------------------------------------------------------------------ the catalogue
+- [`Features.SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:180): ---------------------------------------------------------------------------- the shape file
+- [`Features.RecordsThatAreNotInOrderAreRefusedWithTheirReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:222)
+- [`History.ARefusedCommandChangesNothingAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:260): ----------------------------------------------------------------------- commands and history
+- [`History.UndoAndRedoGiveEveryRevisionBackByteForByte`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:303)
+- [`FeatureLayer.TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:343): ------------------------------------------------------------------- criterion 25: the hole test
+- [`FeatureLayer.AHoleThatBreaksOutOfTheBlockIsNeverCalledOk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:468): --------------------------------------------------- criterion 26: the hole that is too wide
+- [`FeatureLayer.AReferenceIsFoundByItsNameOrReportedNeverGuessed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:552)
+- [`FeatureLayer.EverySurfaceIsInAFeatureOrListedAsUnrecognised`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:679)
+- [`FeatureLayer.AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:762): A feature declared by hand on faces of an imported solid: the names resolve, a flat face is looked at with the field, and what cannot be looked at is said, not passed.
 <!-- context:end -->
 
 ## Connections
-- [[AMovedSphereAnswersInWorldCoordinates]] - `references` [EXTRACTED]
-- [[AScaleAboveAnOffsetScalesItsDistance]] - `references` [EXTRACTED]
-- [[Compile]] - `references` [EXTRACTED]
-- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - `references` [EXTRACTED]
-- [[LeavesUnderTheSameTransformsShareAnInstance]] - `references` [EXTRACTED]
-- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
-- [[RefusesAFrameThatIsNotRigid]] - `references` [EXTRACTED]
-- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - `references` [EXTRACTED]
+- [[AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows]] - `references` [EXTRACTED]
+- [[AHoleThatBreaksOutOfTheBlockIsNeverCalledOk]] - `references` [EXTRACTED]
+- [[AReferenceIsFoundByItsNameOrReportedNeverGuessed]] - `references` [EXTRACTED]
+- [[ARefusedCommandChangesNothingAndSaysWhy]] - `references` [EXTRACTED]
+- [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - `references` [EXTRACTED]
+- [[FeatureLayer]] - `references` [EXTRACTED]
+- [[Features_2]] - `references` [EXTRACTED]
+- [[History]] - `references` [EXTRACTED]
+- [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - `references` [EXTRACTED]
+- [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - `references` [EXTRACTED]
 - [[Scalar]] - `calls` [INFERRED]
-- [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
-- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[codes()_1]] - `calls` [EXTRACTED]
-- [[compile()]] - `calls` [INFERRED]
-- [[compile_test.cpp]] - `contains` [EXTRACTED]
-- [[ops()]] - `calls` [EXTRACTED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[random_part()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
+- [[TheCatalogueHasEveryStandardKindOnce]] - `references` [EXTRACTED]
+- [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - `references` [EXTRACTED]
+- [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - `references` [EXTRACTED]
+- [[block_with_hole()_1]] - `calls` [EXTRACTED]
+- [[compiled()]] - `calls` [EXTRACTED]
+- [[count()]] - `calls` [INFERRED]
+- [[data()]] - `calls` [EXTRACTED]
+- [[feature_test.cpp]] - `contains` [EXTRACTED]
+- [[how]] - `calls` [INFERRED]
+- [[must()]] - `calls` [EXTRACTED]
+- [[plate_with_two_holes()]] - `calls` [EXTRACTED]
+- [[same_bits()]] - `calls` [EXTRACTED]
+- [[state_4]] - `calls` [INFERRED]
+- [[status_of()]] - `calls` [EXTRACTED]
+- [[stored()]] - `calls` [EXTRACTED]
+- [[text_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_13

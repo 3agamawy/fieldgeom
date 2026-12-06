@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Assembly Representation Mapping"
+community: "Explainer Pages"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Explainer_Pages
 ---
 
 # docs/ARCHITECTURE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,502 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,531 lines
 
 Recent commits:
 
+- 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
 - 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
 - 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
@@ -348,7 +349,8 @@ The boundary term needs the closest point on each edge curve:
 | Line segment | closed form |
 | Circular arc | closed form: the nearest point of the full circle if it lies on the arc, otherwise the nearer end. Exact, because the distance grows steadily with the angle away from the nearest point |
 | Elliptical arc | the stationary points are the roots of a quartic. They are isolated with interval arithmetic inside the arc's range, and the width of each isolating interval is added to the error bound |
-| B-spline and other curves | P5. Until then the face is bound-only (section 4.6) |
+| B-spline curve, hyperbola, parabola (part 2d) | the stretch of the edge is cut into Bezier pieces with boxes for control points (`brep/bezier.h`). The stationary points of the distance on a piece are roots of a polynomial, enclosed with interval arithmetic by subdivision. The width of each enclosure is added to the error bound |
+| Other curves | the face is bound-only (section 4.6) |
 
 Both terms use points that are really on the face, so the result is never below the true distance.
 The true closest point is always among the candidates, so it is never above it either, apart from
@@ -407,6 +409,26 @@ unless that test says for certain that the
 apex is outside, and the box that `fg inspect` reports adds the apex when the face's loops go
 around the axis an odd number of times. The check against real files found this case (fixture
 `cone_bare_apex.stp`).
+
+**As built in part 2d: edges on B-spline curves, hyperbolas and parabolas** (`DECISIONS.md`, E1 to
+E12). Where a path's plane cuts such an edge is again a root of a polynomial on each Bezier piece.
+A crossing is counted only when it is certain: one simple root, strictly inside a piece. A place
+that is not certain is settled by the two ends of the stretch, whose sides of the plane give the
+parity of all crossings, or the path answers undecided and another path is tried. Two things
+changed with these edges:
+
+- **Sphere and torus: the known places** come from the boundary point nearest to a probe. The
+  probe is on the left or the right of the edge there, and that says inside or outside. On a torus
+  this is used only closer to the boundary than 0.9 of the smaller of the tube's radius and the
+  hole's, where a ball touches the torus in one place only. (My own argument.) The probes on a
+  torus are twelve fixed places and a short step to either side of the middle of every edge, so
+  that a small patch is found wherever it lies.
+- **Torus: any boundary.** When the face is no rectangle in the two angles, three rings are used:
+  circles round the axis at three fixed tube angles. A point is carried along its tube circle to a
+  ring and along the ring to a known place, and its side changes with every crossing on the way.
+
+So what is supported now: on all five surfaces, any loops whose edges are lines, circles, ellipses,
+B-spline curves up to degree 16, hyperbolas and parabolas.
 
 ###### 4.4 Sign
 
@@ -511,6 +533,14 @@ revolution or of linear extrusion gets no box yet. Such a face is counted as unb
 solid then has no answer anywhere (status `unknown`), and the diagnostic `face_set.unbounded` says
 so. The other diagnostics of this kind are `face_set.bound_only`, `face_set.open` (a shell that is
 not closed: never certified) and `face_set.inside_out`.
+
+As built in part 2d: a face is no longer bound-only because of a B-spline, hyperbola or parabola
+edge. What remains is an edge whose curve is refused: a B-spline curve above degree 16, with a
+weight that is not positive, with knots that decrease, or without its data. The diagnostic names
+the reason ("an edge of it ..."). A refused curve whose numbers are sound is boxed by its control
+points and its face is bound-only. One whose numbers are not sound has no box: on a sphere or a
+torus the surface bounds the face, on a plane, cylinder or cone the face counts as unbounded and
+the whole solid has no answer (`DECISIONS.md`, E7).
 
 ###### 4.7 Ranges, the face hierarchy and per-cell face lists
 
@@ -1555,4 +1585,4 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BoundOnly]] - code - include/fieldgeom/eval/evaluator.h
-- [[Certified]] - code - include/fieldgeom/eval/evaluator.h
-- [[Sample_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Status_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Unknown_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[error_bound]] - code - include/fieldgeom/eval/evaluator.h
-- [[gradient_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[patch_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[status_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[to_string()_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[value_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[AMovedSphereAnswersInWorldCoordinates]] - code
+- [[AScaleAboveAnOffsetScalesItsDistance]] - code
+- [[Compile]] - code
+- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
+- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
+- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
+- [[RefusesAFrameThatIsNotRigid]] - code
+- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
+- [[SuppressedInputsOfABooleanAreLeftOut]] - code
+- [[TEST()_6]] - code - tests/compile_test.cpp
+- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,14 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 174]]
-- 1 edge to [[_COMMUNITY_Community 177]]
+- 2 edges to [[_COMMUNITY_Census State]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[Sample_1]] - degree 10, connects to 4 communities
-- [[Status_1]] - degree 8, connects to 3 communities
-- [[to_string()_1]] - degree 2, connects to 1 community
+- [[TEST()_6]] - degree 19, connects to 6 communities

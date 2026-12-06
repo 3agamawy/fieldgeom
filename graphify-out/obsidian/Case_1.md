@@ -1,12 +1,12 @@
 ---
-source_file: "tests/oracle_test.cpp"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 126"
-location: "L55"
+community: "Community 34"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_34
 ---
 
 # Case
@@ -14,24 +14,48 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[oracle_test.cpp]] · [tests/oracle_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:55)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:112](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:112)
 
 ```cpp
+// One model with everything the tests compare it against. Built once.
 struct Case {
-  const char* id;           // SolidCraft's name of the case
-  double volume;            // their volume_mm3
-  double lo[3], hi[3];      // their bbox
-  NodeId (*build)(Graph&);  // the part, built here; a tool that cuts through reaches 1 mm beyond
+  std::string name;
+  bool rewritten = false;
+  fg::brep::Model model;
+  double tolerance = 0.0;
+  std::shared_ptr<const FaceSet> set;
+  fg::Diagnostics diagnostics;
+  Twin twin;
+  std::shared_ptr<const fg::compile::Program> program;
+  FaceCloud cloud;
+  Box3 box;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[file_of()]] - `references` [EXTRACTED]
-- [[hi]] - `defines` [EXTRACTED]
-- [[id_3]] - `defines` [EXTRACTED]
-- [[lo]] - `defines` [EXTRACTED]
-- [[oracle_test.cpp]] - `contains` [EXTRACTED]
-- [[volume]] - `defines` [EXTRACTED]
+- [[Box3]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [EXTRACTED]
+- [[FaceCloud]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
+- [[Model_9]] - `references` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[Twin]] - `references` [EXTRACTED]
+- [[at()_2]] - `references` [EXTRACTED]
+- [[box_7]] - `defines` [EXTRACTED]
+- [[cases()]] - `references` [EXTRACTED]
+- [[cloud_2]] - `defines` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
+- [[diagnostics_2]] - `defines` [EXTRACTED]
+- [[make_case()]] - `references` [EXTRACTED]
+- [[model_8]] - `defines` [EXTRACTED]
+- [[name_19]] - `defines` [EXTRACTED]
+- [[program_3]] - `defines` [EXTRACTED]
+- [[rewritten]] - `defines` [EXTRACTED]
+- [[set_2]] - `defines` [EXTRACTED]
+- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[tolerance_2]] - `defines` [EXTRACTED]
+- [[twin_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_34

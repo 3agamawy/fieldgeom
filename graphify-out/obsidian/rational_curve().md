@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 103"
-location: "L1311"
+community: "Community 32"
+location: "L1600"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_32
 ---
 
 # rational_curve()
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1311](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1311)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1600](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1600)
 
 ```python
     def rational_curve(w, k, a=s.verts[edge3[1]], b=s.verts[edge3[2]]):
         # A quarter circle from a to b that leaves the box sideways: control points a, m, b with
-        # the weights 1, cos(45 degrees), 1. The reader draws it and does not evaluate it.
+        # the weights 1, cos(45 degrees), 1. It does not lie on the box's faces, which a reader
+        # measures as a gap of several millimetres.
         half = 0.5 * (b[0] - a[0])
         m = (a[0] + half, a[1] + half, a[2])
         return w.add("(BOUNDED_CURVE()B_SPLINE_CURVE(2,(#%d,#%d,#%d),.CIRCULAR_ARC.,.F.,.F.)"
@@ -32,6 +33,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1311](vscode://file/C
 
 ## Connections
 - [[real()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `indirect_call` [INFERRED]
+- [[write_parts()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_32

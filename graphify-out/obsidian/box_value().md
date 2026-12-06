@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Brief, Phases and Plan"
 location: "L50"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/B-rep_Topology_Types
+  - community/Brief_Phases_and_Plan
 ---
 
 # box_value()
@@ -35,4 +35,4 @@ S box_value(double hx, double hy, double hz, const S& x, const S& y, const S& z)
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/B-rep_Topology_Types
+#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

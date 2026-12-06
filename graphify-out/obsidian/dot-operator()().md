@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/history.cpp"
 type: "code"
-community: "Community 54"
+community: "Community 57"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_57
 ---
 
 # .operator()()
@@ -34,6 +34,6 @@ in [[history.cpp]] · [src/graph/history.cpp:115](vscode://file/C:/Users/3agamaw
 - [[SetRoot]] - `references` [EXTRACTED]
 - [[SetSuppressed]] - `references` [EXTRACTED]
 - [[TypeOf]] - `method` [EXTRACTED]
-- [[string_view_8]] - `references` [EXTRACTED]
+- [[string_view_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_57

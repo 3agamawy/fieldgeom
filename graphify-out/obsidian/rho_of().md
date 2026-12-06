@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 22"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_22
 ---
 
 # rho_of()
@@ -31,4 +31,4 @@ Interval rho_of(const IVec3& p) { return sqrt(sqr(p.x) + sqr(p.y)); }
 - [[sqrt()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_22

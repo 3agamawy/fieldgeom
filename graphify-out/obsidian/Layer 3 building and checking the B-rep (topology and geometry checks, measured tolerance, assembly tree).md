@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Geometry Reader"
 location: "L67"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Assembly_Representation_Mapping
+  - community/Geometry_Reader
 ---
 
 # Layer 3: building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)
@@ -43,4 +43,4 @@ Groups it belongs to:
 - [[check()_2]] - `implements` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/INFERRED #community/Geometry_Reader

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 43"
+community: "Fixture Shell Emission"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Fixture_Shell_Emission
 ---
 
 # reader_test.cpp
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/reader_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp) · 676 lines
+File [tests/reader_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp) · 689 lines
 
 Recent commits:
 
+- 2026-12-06 · `961259f5` · brep: a small torus face with such edges finds its starting points
+- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `120dcd90` · P1: reader test against the generated STEP files
@@ -36,7 +38,7 @@ Opening comment:
 // reader rightly never reaches, so only what the reader returns is compared.
 ```
 
-> [!abstract]- Full source (676 lines)
+> [!abstract]- Full source (689 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -148,10 +150,16 @@ Opening comment:
 >   std::vector<XDiag> diags;
 > };
 >
+> // One statement for each file. As one initializer the table ran MSVC out of heap space (C1060)
+> // when the 51st file was added.
 > const std::vector<XFile>& expected_files() {
->   static const std::vector<XFile> files = {
+>   static const std::vector<XFile> files = [] {
+>     std::vector<XFile> all;
+> #define FG_EXPECTED_FILE(...) all.push_back(XFile __VA_ARGS__);
 > #include "step/expected_models.inc"
->   };
+> #undef FG_EXPECTED_FILE
+>     return all;
+>   }();
 >   return files;
 > }
 >
@@ -192,6 +200,10 @@ Opening comment:
 >   return m;
 > }
 >
+> // The kinds whose placement and numbers the reader holds.
+> bool has_frame(fg::brep::SurfaceKind k) { return fg::brep::is_exact(k); }
+> bool has_frame(fg::brep::CurveKind k) { return fg::brep::is_conic(k); }
+>
 > // `lenient`: an expected item the reader never reached is not a fault (damaged files).
 > template <class Item>
 > void expect_geometry(const std::vector<Item>& items, const std::vector<XGeo>& want,
@@ -206,7 +218,7 @@ Opening comment:
 >     }
 >     const Item& g = items[it->second];
 >     EXPECT_STREQ(fg::brep::to_string(g.kind), x.kind) << tag;
->     if (!fg::brep::is_exact(g.kind)) continue;
+>     if (!has_frame(g.kind)) continue;
 >     expect_vec(g.frame.origin, x.o, tag + " origin");
 >     if (!is_zero(x.x)) expect_vec(g.frame.x, x.x, tag + " x");
 >     if (!is_zero(x.y)) expect_vec(g.frame.y, x.y, tag + " y");
@@ -290,8 +302,11 @@ Opening comment:
 >     EXPECT_EQ(id_of_vertex(e.v0), xe.v0) << tag;
 >     EXPECT_EQ(id_of_vertex(e.v1), xe.v1) << tag;
 >     EXPECT_EQ(e.same_sense, xe.same) << tag;
->     // The range is computed, not stated: it agrees to rounding of a few operations.
->     const double tol = 1e-12 * std::max({1.0, std::fabs(xe.t0), std::fabs(xe.t1)});
+>     // The range is computed, not stated: it agrees to rounding of a few operations. On a
+>     // B-spline curve it is found by a search, to about 1e-9 of the curve's range.
+>     const bool searched = m.curves[e.curve].kind == fg::brep::CurveKind::BSpline;
+>     const double tol =
+>         (searched ? 1e-7 : 1e-12) * std::max({1.0, std::fabs(xe.t0), std::fabs(xe.t1)});
 >     EXPECT_NEAR(e.t0, xe.t0, tol) << tag;
 >     EXPECT_NEAR(e.t1, xe.t1, tol) << tag;
 >   }
@@ -718,6 +733,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[E14 the table of what the test files must read as is one statement for each file; as one initializer it ran MSVC out of heap space (C1060) at the 51st file]] - `rationale_for` [INFERRED]
 - [[GeneratedFile]] - `contains` [EXTRACTED]
 - [[P1 criterion 3 geometry within one unit in the last place]] - `implements` [INFERRED]
 - [[P1 criterion 4 units (the mm, inch and metre models agree)]] - `implements` [INFERRED]
@@ -726,8 +742,8 @@ Opening comment:
 - [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - `implements` [INFERRED]
 - [[P1 criterion 8 the measured tolerance equals the constructed displacement]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
-- [[TEST()_1]] - `contains` [EXTRACTED]
-- [[TEST_P()_1]] - `contains` [EXTRACTED]
+- [[TEST()_3]] - `contains` [EXTRACTED]
+- [[TEST_P()]] - `contains` [EXTRACTED]
 - [[XCoEdge]] - `contains` [EXTRACTED]
 - [[XDiag]] - `contains` [EXTRACTED]
 - [[XEdge]] - `contains` [EXTRACTED]
@@ -759,23 +775,24 @@ Opening comment:
 - [[file_label()]] - `contains` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
+- [[has_frame()]] - `contains` [EXTRACTED]
 - [[import()]] - `contains` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[is_zero()]] - `contains` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
-- [[read_file()_2]] - `contains` [EXTRACTED]
+- [[read_file()]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[same_cycle()]] - `contains` [EXTRACTED]
 - [[scale_of()]] - `contains` [EXTRACTED]
-- [[set_4]] - `imports` [EXTRACTED]
+- [[set_5]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[spline_surface()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 - [[with_spline_surface()]] - `contains` [EXTRACTED]
 - [[within_ulp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

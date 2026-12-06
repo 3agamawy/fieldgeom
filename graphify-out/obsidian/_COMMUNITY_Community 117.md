@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 117
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_3]] - code
-- [[data()]] - code - tests/cli_test.cpp
-- [[engine_1]] - code - tests/cli_test.cpp
-- [[fresh_folder()]] - code - tests/cli_test.cpp
-- [[json_number()]] - code - tests/cli_test.cpp
-- [[load()]] - code - tests/cli_test.cpp
-- [[load_path()]] - code - tests/cli_test.cpp
-- [[path_3]] - code
-- [[read_file()_1]] - code - tests/cli_test.cpp
-- [[scene_4]] - code - tests/cli_test.cpp
-- [[shape()]] - code - tests/cli_test.cpp
-- [[shared_ptr_2]] - code
-- [[string_10]] - code
+- [[Bezier]] - code
+- [[Brute_1]] - code - tests/bezier_test.cpp
+- [[CrossingsOfAPlaneAreTheSignChanges]] - code
+- [[CurvesThatCannotBeReadAreRefusedWithAReason]] - code
+- [[PointsOnTheCurveAtItsEndsAndAtACorner]] - code
+- [[PointsWhereEveryPlaceIsAsNear]] - code
+- [[TEST()_1]] - code - tests/bezier_test.cpp
+- [[TheDistanceIntervalContainsTheSlowSearch]] - code
+- [[ThePiecesAreTheCurve]] - code
+- [[brute_nearest()]] - code - tests/bezier_test.cpp
+- [[circle_spline()]] - code - tests/bezier_test.cpp
+- [[distance_1]] - code - tests/bezier_test.cpp
+- [[g_1]] - code - tests/brep_support.h
+- [[size_1]] - code - tests/bezier_test.cpp
+- [[t]] - code - tests/bezier_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +38,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 33]]
-- 8 edges to [[_COMMUNITY_Expected Part Data]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 10 edges to [[_COMMUNITY_Census State]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 145]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
 
 ## Top bridge nodes
-- [[Loaded_1]] - degree 9, connects to 3 communities
-- [[json_number()]] - degree 4, connects to 3 communities
-- [[load()]] - degree 6, connects to 2 communities
-- [[load_path()]] - degree 6, connects to 2 communities
-- [[data()]] - degree 4, connects to 2 communities
+- [[TEST()_1]] - degree 24, connects to 4 communities
+- [[brute_nearest()]] - degree 5, connects to 3 communities
+- [[circle_spline()]] - degree 3, connects to 2 communities
+- [[Brute_1]] - degree 4, connects to 1 community
+- [[g_1]] - degree 2, connects to 1 community

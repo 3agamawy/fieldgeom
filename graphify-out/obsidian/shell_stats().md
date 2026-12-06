@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
-location: "L293"
+community: "Expected Geometry Data"
+location: "L363"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Expected_Geometry_Data
 ---
 
 # shell_stats()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:293](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:293)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:363](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:363)
 
 ```python
 def shell_stats(s, faces):
@@ -68,4 +68,4 @@ def shell_stats(s, faces):
 - [[find()]] - `contains` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

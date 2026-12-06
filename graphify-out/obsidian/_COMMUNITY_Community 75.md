@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 25
 ---
 
 # Community 75
 
-**Members:** 23 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - code
-- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
-- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
-- [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
-- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - code
-- [[AnOpenShellIsNeverCertified]] - code
-- [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
-- [[DistanceSignAndFaceAgreeWithTheReferences]] - code
-- [[EveryTestModelIsPreparedInFull]] - code
-- [[FaceSet_6]] - code
-- [[InTrimAgreesWithTheSlowTest]] - code
-- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
-- [[SpecialPositionsKeepEveryPromise]] - code
-- [[TEST()_18]] - code - tests/face_set_test.cpp
-- [[TheContentIdNamesTheSolidAndNothingElse]] - code
-- [[TheFoldOfTheWedgeFallsBackToRays]] - code
-- [[TheHierarchyChangesNothing]] - code
-- [[expect_honest()]] - code - tests/face_set_test.cpp
-- [[full_tier()]] - code - tests/brep_support.h
-- [[half_width()]] - code - tests/face_set_test.cpp
-- [[magnitude()]] - code - tests/face_set_test.cpp
-- [[uint64_t_30]] - code
-- [[vector_55]] - code
+- [[ACancelledJobBuildsNothing]] - code
+- [[APartAloneIsItsSolid]] - code
+- [[AnAssemblyThatBreaksItsPromisesIsReported]] - code
+- [[AnAssemblyThatExpandsBeyondTheLimitIsRefused]] - code
+- [[AnImportWithoutASolidHasNoProgram]] - code
+- [[BuildingTwiceGivesTheSameField]] - code
+- [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - code
+- [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - code
+- [[Scene_12]] - code
+- [[ScenePtr]] - code - tests/assembly_test.cpp
+- [[TEST()_23]] - code - tests/assembly_test.cpp
+- [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - code
+- [[WhatASolidCannotAnswerIsInTheDiagnostics]] - code
+- [[half_space()]] - code - tests/brep_support.h
+- [[import_step()]] - code - tests/brep_support.h
+- [[load()_1]] - code - tests/solid_leaf_test.cpp
+- [[loaded()]] - code - tests/face_set_test.cpp
+- [[names()]] - code - tests/assembly_test.cpp
+- [[scene_of()]] - code - tests/assembly_test.cpp
+- [[string_49]] - code
+- [[string_50]] - code
+- [[tower()]] - code - tests/assembly_test.cpp
+- [[twin_of()]] - code - tests/brep_support.h
+- [[uint32_t_37]] - code
+- [[unique_ptr_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,23 +48,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 119]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 10 edges to [[_COMMUNITY_Community 86]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 5 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 132]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[TEST()_18]] - degree 39, connects to 11 communities
-- [[expect_honest()]] - degree 11, connects to 5 communities
-- [[full_tier()]] - degree 5, connects to 3 communities
-- [[magnitude()]] - degree 4, connects to 2 communities
-- [[half_width()]] - degree 3, connects to 2 communities
+- [[TEST()_23]] - degree 27, connects to 9 communities
+- [[twin_of()]] - degree 14, connects to 6 communities
+- [[import_step()]] - degree 12, connects to 5 communities
+- [[loaded()]] - degree 6, connects to 4 communities
+- [[load()_1]] - degree 8, connects to 3 communities

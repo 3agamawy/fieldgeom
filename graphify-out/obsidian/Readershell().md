@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L364"
+community: "Community 7"
+location: "L366"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::shell()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::shell` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:364](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:364)
+`fg::step::Reader::shell` · in [[reader_topology.cpp]] · [src/step/reader_topology.cpp:366](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp:366)
 
 ```cpp
 // Reads a shell into `solid`. `s` is a closed shell, or an oriented one that refers to it. Returns
@@ -79,9 +79,9 @@ bool Reader::shell(Inst s, bool is_void, brep::Solid& solid) {
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[Solid_4]] - `references` [EXTRACTED]
+- [[Solid_7]] - `references` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

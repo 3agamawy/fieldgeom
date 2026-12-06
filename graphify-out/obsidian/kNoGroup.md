@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 11"
-location: "L74"
+community: "Community 8"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # kNoGroup
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:74)
+in [[reader_impl.h]] · [src/step/reader_impl.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:75)
 
 ```cpp
   static constexpr std::uint32_t kNoGroup = 0xFFFFFFFFu;
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:74](vscode://file/C:/Users/3agam
 ## Connections
 - [[Reader]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

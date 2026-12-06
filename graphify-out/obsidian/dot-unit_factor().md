@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 154"
-location: "L150"
+community: "Community 7"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_7
 ---
 
 # .unit_factor()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::unit_factor` · in [[reader_impl.h]] · [src/step/reader_impl.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:150)
+`fg::step::Reader::unit_factor` · in [[reader_impl.h]] · [src/step/reader_impl.h:151](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:151)
 
 ```cpp
   bool unit_factor(Inst unit, bool length, double& factor, std::string& name, int depth);
@@ -26,4 +26,4 @@ tags:
 - [[Readercontext_of()]] - `calls` [EXTRACTED]
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_7

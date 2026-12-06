@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Community 141"
+community: "Community 135"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_135
 ---
 
 # CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 72 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 73 lines
 
 Recent commits:
 
+- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
 - 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
 - 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-05 · `1e17a5f8` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
 - 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
 - 2026-12-05 · `f6b0b014` · compile: the graph becomes leaves and a tape
-- 2026-12-05 · `563f9c52` · graph: the field graph with distance classes and validation
-- and 7 earlier
+- and 8 earlier
 
-> [!abstract]- Full source (72 lines)
+> [!abstract]- Full source (73 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -65,6 +65,7 @@ Recent commits:
 >   src/brep/check.cpp
 >   src/brep/tessellate.cpp
 >   src/brep/kernel.cpp
+>   src/brep/bezier.cpp
 >   src/brep/trim.cpp
 >   src/brep/face_set_build.cpp
 >   src/brep/face_set.cpp
@@ -115,4 +116,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_141
+#graphify/document #graphify/EXTRACTED #community/Community_135

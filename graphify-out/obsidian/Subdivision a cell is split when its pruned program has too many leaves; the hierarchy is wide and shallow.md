@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L780"
+community: "Community 2"
+location: "L809"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_2
 ---
 
 # Subdivision: a cell is split when its pruned program has too many leaves; the hierarchy is wide and shallow
@@ -42,7 +42,7 @@ tags:
 > }  // namespace fg::cache
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:780](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:780)
+Open in VS Code: [docs/ARCHITECTURE.md:809](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:809)
 <!-- context:end -->
 
 ## Connections
@@ -50,4 +50,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:780](vscode://file/C:/Users/3agamawy/fiel
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [EXTRACTED]
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_2

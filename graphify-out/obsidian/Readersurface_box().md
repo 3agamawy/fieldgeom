@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L399"
+community: "Community 7"
+location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::surface_box()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::surface_box` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:399](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:399)
+`fg::step::Reader::surface_box` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:432](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:432)
 
 ```cpp
 // A B-spline surface is a weighted mean of its control points, with weights that are never
@@ -98,7 +98,7 @@ bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
                      std::to_string(columns) + " control point(s)");
       }
 ```
-*… 11 more lines: [src/step/reader_geometry.cpp:396-486](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:396)*
+*… 11 more lines: [src/step/reader_geometry.cpp:429-519](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:429)*
 <!-- context:end -->
 
 ## Connections
@@ -112,9 +112,9 @@ bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[string_view_11]] - `references` [EXTRACTED]
+- [[string_view_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

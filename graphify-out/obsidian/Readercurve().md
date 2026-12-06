@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L135"
+community: "Community 7"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::curve()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::curve` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:135)
+`fg::step::Reader::curve` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:137)
 
 ```cpp
 std::uint32_t Reader::curve(Inst edge) {
@@ -41,14 +41,29 @@ std::uint32_t Reader::curve(Inst edge) {
   std::string_view what;
   const Role r = role(c, &what);
   bool done = false;
-  if (r == Role::Deferred) {
+  const bool spline_curve = is(c, Ent::B_SPLINE_CURVE);
+  if (r == Role::Deferred || (r == Role::Known && spline_curve)) {
     out.kind = brep::CurveKind::BSpline;
-    diag(Severity::Warning, "step.deferred_curve", c,
-         label(c) + " (" + std::string(what) + ") is the curve of " + edge_text,
-         "the edge is kept and is not evaluated exactly: results near it are bounds only");
-    reported(c);
-    // Its data are read all the same, so that the edge can be drawn and measured.
-    if (is(c, Ent::B_SPLINE_CURVE)) out.spline = spline(c);
+    if (spline_curve) out.spline = spline(c);
+    if (r == Role::Deferred) {
+      // It carries a type that is not read yet. Its data were read all the same, where it has
+      // them, so that the edge can be drawn and measured.
+      diag(Severity::Warning, "step.deferred_curve", c,
+           label(c) + " (" + std::string(what) + ") is the curve of " + edge_text,
+           std::string(kBoundsOnly));
+      reported(c);
+    } else if (out.spline == brep::kNoIndex) {
+      reported(c);  // spline() said why
+    } else if (const std::uint32_t degree = part_->model.splines[out.spline].degree;
+               degree > brep::kMaxCurveDegree) {
+      diag(Severity::Warning, "step.unsupported_curve", c,
+           label(c) + " has degree " + std::to_string(degree) +
+               ": curves are evaluated up to degree " + std::to_string(brep::kMaxCurveDegree),
+           std::string(kBoundsOnly));
+      reported(c);
+    } else {
+      use(c);
+    }
     done = true;
   } else if (r != Role::Known || is(c, Ent::PCURVE) || !is(c, Ent::CURVE)) {
     const bool pcurve = r == Role::Known && is(c, Ent::PCURVE);
@@ -82,23 +97,8 @@ std::uint32_t Reader::curve(Inst edge) {
         unusable(c, a_.line_dir, v, kNoCurve);
       } else if (const double n = norm(d); !(n > 0.0) || !std::isfinite(n)) {
         diag(Severity::Error, "step.invalid_geometry", c,
-             label(c) + " has a direction of length zero", std::string(kNoCurve));
-        reported(c);
-      } else {
-        out.kind = brep::CurveKind::Line;
-        out.frame.origin = origin;
-        out.frame.x = d / n;
-        out.frame.y = any_perpendicular(out.frame.x);
-        out.frame.z = cross(out.frame.x, out.frame.y);
-        use(c);
-        use(v);
-      }
-    }
-    done = true;
-  }
-  if (!done) {
 ```
-*… 41 more lines: [src/step/reader_geometry.cpp:135-255](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:135)*
+*… 72 more lines: [src/step/reader_geometry.cpp:137-288](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:137)*
 <!-- context:end -->
 
 ## Connections
@@ -119,10 +119,10 @@ std::uint32_t Reader::curve(Inst edge) {
 - [[dot-src()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

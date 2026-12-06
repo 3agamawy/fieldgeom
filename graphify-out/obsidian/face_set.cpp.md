@@ -18,6 +18,7 @@ File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/
 
 Recent commits:
 
+- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `f36c6c37` · brep: a ray is given up beside a face's edge as well as on it
 - 2026-12-05 · `50a34c56` · compile: an imported solid is a leaf of a program
 - 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
@@ -108,7 +109,7 @@ Opening comment:
 >
 > const Nearest& near_of(const FaceSet::Data& d, Scratch& s, std::uint32_t edge, const Vec3& p) {
 >   if (s.near_stamp[edge] != s.stamp) {
->     s.near[edge] = nearest_on(d.edges[edge].st, p);
+>     s.near[edge] = nearest_on(d, d.edges[edge], p);
 >     s.near_stamp[edge] = s.stamp;
 >   }
 >   return s.near[edge];
@@ -241,7 +242,7 @@ Opening comment:
 >         if (margin > 0.0) {
 >           const Vec3 at = x.mid();
 >           for (const TrimUse& use : f.trim) {
->             if (nearest_on(d.edges[use.edge].st, at).distance.lo() <= margin) {
+>             if (nearest_on(d, d.edges[use.edge], at).distance.lo() <= margin) {
 >               ok = false;
 >               break;
 >             }
@@ -484,7 +485,7 @@ Opening comment:
 - [[ray_may_meet()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
 - [[sign_of()]] - `contains` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 123"
-location: "L177"
+community: "Community 31"
+location: "L178"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_31
 ---
 
 # Part 2c: the feature layer; 335 of 335 tests pass on both compilers at the quick tier
@@ -76,9 +76,9 @@ tags:
 > found, **0 by a guess**. The resolver has no code that could guess.
 >
 >
-> *… 79 more lines in the source.*
+> *… 80 more lines in the source.*
 
-Open in VS Code: [docs/reports/P2.md:177](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:177)
+Open in VS Code: [docs/reports/P2.md:178](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:178)
 <!-- context:end -->
 
 ## Connections
@@ -93,4 +93,4 @@ Open in VS Code: [docs/reports/P2.md:177](vscode://file/C:/Users/3agamawy/fieldg
 - [[Sign on two public cone-band STEP files (local) 102.881 mm3 against the known 102.625, 1.14 standard errors off, every answer certified]] - `references` [EXTRACTED]
 - [[What exists after part 2c features and datums in the shape file, eleven commands with undo, a state for every feature, coverage, fg features and --set]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_123
+#graphify/concept #graphify/EXTRACTED #community/Community_31

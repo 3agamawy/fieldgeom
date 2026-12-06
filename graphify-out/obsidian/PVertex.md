@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 191"
-location: "L41"
+community: "Assembly Reader"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_191
+  - community/Assembly_Reader
 ---
 
 # PVertex
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PVertex` · in [[face_set_data.h]] · [src/brep/face_set_data.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:41)
+`fg::brep::PVertex` · in [[face_set_data.h]] · [src/brep/face_set_data.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:42)
 
 ```cpp
 struct PVertex {
@@ -34,7 +34,7 @@ struct PVertex {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[decided]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[normal_1]] - `defines` [EXTRACTED]
-- [[point_3]] - `defines` [EXTRACTED]
+- [[normal_3]] - `defines` [EXTRACTED]
+- [[point_5]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_191
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

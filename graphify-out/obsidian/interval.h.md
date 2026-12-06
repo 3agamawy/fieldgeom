@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Expected Edge Data"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Expected_Edge_Data
 ---
 
 # interval.h
@@ -239,6 +239,7 @@ Opening comment:
 - [[Interval]] - `contains` [EXTRACTED]
 - [[abs()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[bezier.h]] - `imports` [EXTRACTED]
 - [[certainly_less()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[down()]] - `contains` [EXTRACTED]
@@ -263,4 +264,4 @@ Opening comment:
 - [[sqrt()]] - `contains` [EXTRACTED]
 - [[up()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

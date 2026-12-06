@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 34"
-location: "L1211"
+community: "Community 36"
+location: "L1240"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # A C++ service, not a Python one
@@ -40,4 +40,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:75](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_34
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

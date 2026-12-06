@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 26"
-location: "L72"
+community: "JSON Writer"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/JSON_Writer
 ---
 
 # model_face
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:72)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:77)
 
 ```cpp
   std::uint32_t model_face = kNoIndex;
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:72](vscode://file/C:/Users/3
 ## Connections
 - [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

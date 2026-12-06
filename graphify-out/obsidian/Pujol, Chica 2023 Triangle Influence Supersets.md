@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "JSON Writer"
+community: "Community 2"
 location: "L1216"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_2
 ---
 
 # Pujol, Chica 2023: Triangle Influence Supersets
@@ -41,4 +41,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1216](vscode://file/C:/Users/3agamaw
 - [[Per-cell face lists a face is dropped only when it can never be the nearest one in the cell]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/JSON_Writer
+#graphify/paper #graphify/EXTRACTED #community/Community_2

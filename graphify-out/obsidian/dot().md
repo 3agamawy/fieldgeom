@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
+community: "Diagnostics Test Helpers"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Diagnostics_Test_Helpers
 ---
 
 # dot()
@@ -24,6 +24,7 @@ def dot(a, b):
 
 ## Connections
 - [[curve_param()]] - `calls` [EXTRACTED]
+- [[cut_cone_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[inverse()]] - `calls` [EXTRACTED]
 - [[make_frame()]] - `calls` [EXTRACTED]
@@ -32,4 +33,4 @@ def dot(a, b):
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

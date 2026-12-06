@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 154
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-text()_1]] - code - src/step/reader_impl.h
-- [[dot-unit_factor()]] - code - src/step/reader_impl.h
-- [[P1.5 units and contexts]] - concept - docs/TASKS.md
-- [[Readerunit_factor()]] - code - src/step/reader_units.cpp
-- [[lower()]] - code - src/step/reader_units.cpp
-- [[reader_units.cpp]] - code - src/step/reader_units.cpp
-- [[si_exponent()]] - code - src/step/reader_units.cpp
-- [[string_20]] - code
-- [[string_view_15]] - code
+- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
+- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
+- [[bound_only_1]] - code - include/fieldgeom/brep/face_set.h
+- [[bounds]] - code - include/fieldgeom/brep/face_set.h
+- [[closed_1]] - code - include/fieldgeom/brep/face_set.h
+- [[exact_2]] - code - include/fieldgeom/brep/face_set.h
+- [[faces_4]] - code - include/fieldgeom/brep/face_set.h
+- [[id_6]] - code - include/fieldgeom/brep/face_set.h
+- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
+- [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
+- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
 
 ## Top bridge nodes
-- [[reader_units.cpp]] - degree 8, connects to 4 communities
-- [[Readerunit_factor()]] - degree 19, connects to 3 communities
-- [[dot-text()_1]] - degree 6, connects to 3 communities
-- [[dot-unit_factor()]] - degree 3, connects to 2 communities
-- [[P1.5 units and contexts]] - degree 2, connects to 1 community
+- [[FaceSetInfo]] - degree 15, connects to 5 communities
+- [[FaceSetinfo()]] - degree 3, connects to 1 community

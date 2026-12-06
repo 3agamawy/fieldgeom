@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 84"
-location: "L87"
+community: "Community 41"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_41
 ---
 
 # BSplineCurve
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::BSplineCurve` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:87)
+`fg::brep::BSplineCurve` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:103)
 
 ```cpp
 // A B-spline curve: `points.size() + degree + 1` knots, not decreasing. It runs over
@@ -33,29 +33,35 @@ struct BSplineCurve {
 - [[R4 B-spline curves of edges are read as data, for drawing and measuring only]] - `rationale_for` [INFERRED]
 - [[Unverified the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves]] - `references` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[add_spline()]] - `references` [EXTRACTED]
+- [[append()]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[by_definition()]] - `references` [EXTRACTED]
 - [[circle()]] - `references` [EXTRACTED]
+- [[circle_spline()]] - `references` [EXTRACTED]
 - [[cubic()]] - `references` [EXTRACTED]
-- [[cut()]] - `references` [EXTRACTED]
 - [[degree_1]] - `defines` [EXTRACTED]
 - [[high()_1]] - `references` [EXTRACTED]
 - [[high()]] - `references` [EXTRACTED]
+- [[inside_its_points()]] - `references` [EXTRACTED]
 - [[is_closed()]] - `references` [EXTRACTED]
 - [[knots_1]] - `defines` [EXTRACTED]
 - [[low()_1]] - `references` [EXTRACTED]
 - [[low()]] - `references` [EXTRACTED]
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()]] - `references` [EXTRACTED]
-- [[point_at()_1]] - `references` [EXTRACTED]
-- [[points_7]] - `defines` [EXTRACTED]
+- [[point_at()_2]] - `references` [EXTRACTED]
+- [[points_3]] - `defines` [EXTRACTED]
 - [[quarter()]] - `references` [EXTRACTED]
+- [[random_spline()]] - `references` [EXTRACTED]
+- [[refuse()]] - `references` [EXTRACTED]
+- [[spline_at()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 - [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 - [[weights_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_41

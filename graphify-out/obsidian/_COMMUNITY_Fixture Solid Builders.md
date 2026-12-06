@@ -1,71 +1,74 @@
 ---
 type: community
-members: 47
+members: 49
 ---
 
 # Fixture Solid Builders
 
-**Members:** 47 nodes
+**Members:** 49 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 14
-- [[kernel_test.cpp|tests/kernel_test.cpp]]: 12
-- [[vec.h|include/fieldgeom/core/vec.h]]: 9
-- [[face_set_data.h|src/brep/face_set_data.h]]: 1
+- [[primitive.cpp|src/prim/primitive.cpp]]: 29
+- [[ivec.h|include/fieldgeom/core/ivec.h]]: 8
+- names from outside the repository: 7
+- [[interval.h|include/fieldgeom/core/interval.h]]: 3
+- [[primitive.h|include/fieldgeom/prim/primitive.h]]: 1
 <!-- context:end -->
 
 ## Members
-- [[dot-foot()]] - code - src/prim/primitive.cpp
-- [[dot-mid()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-mid()_1]] - code - include/fieldgeom/core/interval.h
-- [[dot-rad()]] - code - include/fieldgeom/core/interval.h
-- [[Foot_1]] - code - src/prim/primitive.cpp
-- [[IVec3]] - code - include/fieldgeom/core/ivec.h
-- [[Nearest_1]] - code - src/prim/primitive.cpp
-- [[Params_2]] - code - include/fieldgeom/prim/primitive.h
-- [[Sample_6]] - code
-- [[Shape_9]] - code
-- [[any_]] - code - src/prim/primitive.cpp
-- [[bounds()]] - code - src/prim/primitive.cpp
-- [[box_foot()]] - code - src/prim/primitive.cpp
-- [[capsule_foot()]] - code - src/prim/primitive.cpp
-- [[check()]] - code - src/prim/primitive.cpp
-- [[clamp()]] - code - include/fieldgeom/core/ivec.h
-- [[cone_foot()]] - code - src/prim/primitive.cpp
-- [[cylinder_foot()]] - code - src/prim/primitive.cpp
-- [[direction()]] - code - include/fieldgeom/core/ivec.h
-- [[eval()]] - code - src/prim/primitive.cpp
-- [[face_9]] - code - src/prim/primitive.cpp
-- [[face_count()]] - code - src/prim/primitive.cpp
-- [[face_name()]] - code - src/prim/primitive.cpp
-- [[first_error()]] - code - src/prim/primitive.cpp
-- [[foot()_1]] - code - src/prim/primitive.cpp
-- [[initializer_list_1]] - code
-- [[initializer_list_3]] - concept
-- [[key_]] - code - src/prim/primitive.cpp
-- [[name()_1]] - code - src/prim/primitive.cpp
-- [[normal_2]] - code - src/prim/primitive.cpp
-- [[number()_1]] - code - src/prim/primitive.cpp
-- [[offer_cap()]] - code - src/prim/primitive.cpp
-- [[param_count()]] - code - src/prim/primitive.cpp
-- [[plane_foot()]] - code - src/prim/primitive.cpp
-- [[point_4]] - code - src/prim/primitive.cpp
-- [[primitive.cpp]] - code - src/prim/primitive.cpp
-- [[radial()]] - code - src/prim/primitive.cpp
-- [[rho_of()]] - code - src/prim/primitive.cpp
-- [[size_error()]] - code - src/prim/primitive.cpp
-- [[sphere_foot()]] - code - src/prim/primitive.cpp
-- [[string_27]] - code
-- [[string_view_19]] - code
-- [[torus_foot()]] - code - src/prim/primitive.cpp
-- [[uint32_t_19]] - code
-- [[x_3]] - code - include/fieldgeom/core/ivec.h
-- [[y_2]] - code - include/fieldgeom/core/ivec.h
-- [[z_2]] - code - include/fieldgeom/core/ivec.h
+- [[dot-Checker()]] - code - src/feature/check.cpp
+- [[dot-face()_1]] - code - src/feature/check.cpp
+- [[dot-of()_1]] - code - src/feature/check.cpp
+- [[dot-sampled_leaf()]] - code - src/feature/check.cpp
+- [[Checker]] - code - src/feature/check.cpp
+- [[L5 not checked is a state of its own and is never reported as ok]] - rationale - docs/DECISIONS.md
+- [[Leaf_1]] - code
+- [[LeafTally]] - code - src/feature/check.cpp
+- [[Shape_11]] - code
+- [[State_2]] - code
+- [[Status_5]] - code
+- [[Tally]] - code - src/feature/check.cpp
+- [[bound_only_2]] - code - src/feature/check.cpp
+- [[check()]] - code - src/feature/check.cpp
+- [[coverage()]] - code - src/feature/check.cpp
+- [[covered_1]] - code - src/feature/check.cpp
+- [[face_count()]] - code - src/feature/check.cpp
+- [[face_exists()]] - code - src/feature/check.cpp
+- [[face_text()]] - code - src/feature/check.cpp
+- [[faces_5]] - code - src/feature/check.cpp
+- [[featurecheck.cpp]] - code - src/feature/check.cpp
+- [[finite()]] - code - src/feature/check.cpp
+- [[has]] - code - src/feature/check.cpp
+- [[has_axis()]] - code - src/feature/check.cpp
+- [[is_primitive()_1]] - code - src/feature/check.cpp
+- [[leaves_]] - code - src/feature/check.cpp
+- [[map_1]] - code
+- [[node_text()]] - code - src/feature/check.cpp
+- [[nodes_under()]] - code - src/feature/check.cpp
+- [[note()]] - code - src/feature/check.cpp
+- [[options_]] - code - src/feature/check.cpp
+- [[program_]] - code - src/feature/check.cpp
+- [[rank()]] - code - src/feature/check.cpp
+- [[sample_leaf()]] - code - src/feature/check.cpp
+- [[sampled]] - code - src/feature/check.cpp
+- [[samples_3]] - code - src/feature/check.cpp
+- [[set]] - code
+- [[shape_of()]] - code - src/feature/check.cpp
+- [[shown_1]] - code - src/feature/check.cpp
+- [[shows]] - code - src/feature/check.cpp
+- [[state_name()]] - code - src/feature/check.cpp
+- [[string_26]] - code
+- [[string_view_16]] - code
+- [[tallies_]] - code - src/feature/check.cpp
+- [[uint32_t_14]] - code
+- [[uint64_t_17]] - code
+- [[uint8_t_2]] - code
+- [[unknown_3]] - code - src/feature/check.cpp
+- [[vector_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,35 +78,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 25 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 15 edges to [[_COMMUNITY_Community 5]]
-- 13 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 178]]
+- 6 edges to [[_COMMUNITY_File Header]]
+- 5 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Expected Edge Data]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[IVec3]] - degree 75, connects to 17 communities
-- [[Params_2]] - degree 20, connects to 7 communities
-- [[dot-mid()]] - degree 16, connects to 7 communities
-- [[direction()]] - degree 16, connects to 5 communities
-- [[primitive.cpp]] - degree 30, connects to 4 communities
+- [[featurecheck.cpp]] - degree 33, connects to 10 communities
+- [[sample_leaf()]] - degree 14, connects to 5 communities
+- [[Checker]] - degree 17, connects to 2 communities
+- [[check()]] - degree 7, connects to 2 communities
+- [[dot-Checker()]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 32"
-location: "L632"
+community: "Community 23"
+location: "L736"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # The part of a ball above a plane: a face of a sphere bounded by one circle,…
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:632-641](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:632)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:736-745](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:736)
 
 ```python
     """The part of a ball above a plane: a face of a sphere bounded by one circle, with no seam."""
@@ -33,4 +33,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[sphere_cap_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

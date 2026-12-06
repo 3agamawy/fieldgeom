@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 33"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_40
 ---
 
 # determinism_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/determinism_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp) · 216 lines
+File [tests/determinism_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp) · 222 lines
 
 Recent commits:
 
+- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `1d981074` · tests: the field is the same bits on every run, thread count and compiler
 
 Opening comment:
@@ -30,7 +31,7 @@ Opening comment:
 // difference before committing it.
 ```
 
-> [!abstract]- Full source (216 lines)
+> [!abstract]- Full source (222 lines)
 > ```cpp
 > // P2 criterion 20 (docs/specs/P2.md): the same input gives the same bits, on every run, with any
 > // number of threads, and from both compilers. One digest per test model is stored in
@@ -67,8 +68,14 @@ Opening comment:
 > constexpr std::uint64_t kSeed = 0x5eed'2d20;
 >
 > // Every kind of surface, a void, an inside edge, a fold, faces known only as boxes, gaps, inches,
-> // and assemblies placed both ways.
+> // assemblies placed both ways, and edges on B-spline curves, a hyperbola and a parabola, one of
+> // them refused (criterion 35).
 > const char* const kFiles[] = {
+>     "cylinder_cross_hole.stp",
+>     "cone_two_cuts.stp",
+>     "sphere_bands.stp",
+>     "sphere_bands_split_at_seam.stp",
+>     "sphere_bands_degree_18.stp",
 >     "box.stp",
 >     "cylinder_seam.stp",
 >     "cylinder_seamless.stp",
@@ -252,8 +259,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Criterion 35 passes the digests of five new models written by MSVC are what clang-cl computes]] - `references` [INFERRED]
 - [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - `rationale_for` [INFERRED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_8]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -272,8 +280,8 @@ Opening comment:
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[span_15]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
 - [[update_wanted()]] - `contains` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_40

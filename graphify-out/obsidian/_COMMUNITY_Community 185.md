@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Full]] - code - include/fieldgeom/brep/kernel.h
-- [[Half]] - code - include/fieldgeom/brep/kernel.h
-- [[Major]] - code - include/fieldgeom/brep/kernel.h
-- [[Minor]] - code - include/fieldgeom/brep/kernel.h
-- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
+- [[Ignored_4]] - code - src/step/reader_impl.h
+- [[Reported_2]] - code - src/step/reader_impl.h
+- [[State_1]] - code - src/step/reader_impl.h
+- [[Unseen]] - code - src/step/reader_impl.h
+- [[Used_2]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[Sweep]] - degree 6, connects to 2 communities
+- [[State_1]] - degree 5, connects to 1 community

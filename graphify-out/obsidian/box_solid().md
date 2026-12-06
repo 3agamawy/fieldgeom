@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L396"
+community: "Community 23"
+location: "L468"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # box_solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:396](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:396)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:468](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:468)
 
 ```python
 # -------------------------------------------------------------------------------------- models
@@ -69,7 +69,7 @@ def box_solid(name, lo, hi):
 - [[box_void_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[open_shell()]] - `calls` [EXTRACTED]
-- [[write_assembly()_1]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_23

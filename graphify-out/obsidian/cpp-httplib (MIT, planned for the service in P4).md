@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 34"
-location: "L62"
+community: "Community 36"
+location: "L63"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # cpp-httplib (MIT, planned for the service in P4)
@@ -30,7 +30,7 @@ tags:
 > | Node.js with npm | not checked yet | running the UI build tools, P4. Needs your approval to install | No |
 > | OpenVDB with NanoVDB | Apache-2.0 | a candidate only. Compared with a hash grid at gate G1 | Only if chosen |
 
-Open in VS Code: [docs/DECISIONS.md:62](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:62)
+Open in VS Code: [docs/DECISIONS.md:63](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:63)
 <!-- context:end -->
 
 ## Connections
@@ -38,4 +38,4 @@ Open in VS Code: [docs/DECISIONS.md:62](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - `references` [EXTRACTED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_34
+#graphify/concept #graphify/EXTRACTED #community/Community_36

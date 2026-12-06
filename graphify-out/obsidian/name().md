@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 114"
+community: "Community 130"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_130
 ---
 
 # name()
@@ -44,10 +44,10 @@ Named name(const api::Scene& scene, const eval::Sample& s) {
 - [[Features]] - `references` [INFERRED]
 - [[Graph]] - `references` [INFERRED]
 - [[Named]] - `references` [EXTRACTED]
-- [[Sample_3]] - `references` [EXTRACTED]
+- [[Sample_4]] - `references` [EXTRACTED]
 - [[Scene_2]] - `references` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_130

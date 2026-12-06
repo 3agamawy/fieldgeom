@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 26"
-location: "L78"
+community: "JSON Writer"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/JSON_Writer
 ---
 
 # trim
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:78)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:83)
 
 ```cpp
   // The edges that bound the face, seams left out. Empty: the face is the whole surface.
@@ -25,4 +25,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:78](vscode://file/C:/Users/3
 ## Connections
 - [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

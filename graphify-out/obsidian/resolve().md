@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 68"
+community: "Fixture Part Writers"
 location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Fixture_Part_Writers
 ---
 
 # resolve()
@@ -66,4 +66,4 @@ Resolved resolve(const Features& features, const Graph& graph, const FaceRef& re
 - [[count_references()]] - `calls` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

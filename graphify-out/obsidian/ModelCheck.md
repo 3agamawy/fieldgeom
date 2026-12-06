@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 58"
-location: "L55"
+community: "Community 61"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_61
 ---
 
 # ModelCheck
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::ModelCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:55)
+`fg::brep::ModelCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:61)
 
 ```cpp
 struct ModelCheck {
@@ -38,6 +38,6 @@ struct ModelCheck {
 - [[has_extent]] - `defines` [EXTRACTED]
 - [[measured_tolerance_1]] - `defines` [EXTRACTED]
 - [[solids_6]] - `defines` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_61

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 143"
-location: "L167"
+community: "Community 153"
+location: "L168"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_153
 ---
 
 # H1: a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes
@@ -19,12 +19,12 @@ tags:
 > |---|---|---|---|
 > | H1 | **A shape file is the graph's own JSON in one fixed form** (`include/fieldgeom/graph/shape.h`): version, units, root, parameters, then the nodes one per line by increasing id. Writing leaves out what is empty | The same shape always gives the same bytes, so two files compare as text and a change shows as changed lines. There is no second format | Medium: files exist once people save them. T …
 
-Open in VS Code: [docs/DECISIONS.md:167](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:167)
+Open in VS Code: [docs/DECISIONS.md:168](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:168)
 <!-- context:end -->
 
 ## Connections
 - [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - `references` [EXTRACTED]
 - [[Serialization one canonical JSON document that always produces the same bytes]] - `references` [EXTRACTED]
-- [[to_json()]] - `rationale_for` [INFERRED]
+- [[to_json()_1]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_143
+#graphify/rationale #graphify/EXTRACTED #community/Community_153

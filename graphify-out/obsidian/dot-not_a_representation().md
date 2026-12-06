@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 28"
-location: "L188"
+community: "Community 85"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_85
 ---
 
 # .not_a_representation()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::not_a_representation` · in [[reader_impl.h]] · [src/step/reader_impl.h:188](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:188)
+`fg::step::Reader::not_a_representation` · in [[reader_impl.h]] · [src/step/reader_impl.h:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:189)
 
 ```cpp
   void not_a_representation(Inst i, std::string_view effect);
@@ -26,4 +26,4 @@ tags:
 - [[Readerplacement_from_relationship()]] - `calls` [EXTRACTED]
 - [[Readerresolve_mapped()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_85

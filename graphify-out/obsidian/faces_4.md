@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 120"
-location: "L70"
+community: "Community 154"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_154
 ---
 
 # faces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:70](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:70)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:25)
 
 ```cpp
-  std::vector<std::uint64_t> faces;
+  std::uint32_t faces = 0;       // faces of the solid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XShell]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_154

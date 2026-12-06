@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 34"
-location: "L72"
+community: "Community 36"
+location: "L73"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # Mongoose was checked and excluded (GPL version 2 or commercial)
@@ -18,7 +18,7 @@ tags:
 > Checked and excluded: Mongoose (an embedded web server), licensed under GPL version 2 or a
 > commercial licence.
 
-Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:76)
+Open in VS Code: [docs/DECISIONS.md:77](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:77)
 <!-- context:end -->
 
 ## Connections
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - `conceptually_related_to` [INFERRED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_34
+#graphify/concept #graphify/INFERRED #community/Community_36

@@ -1,52 +1,68 @@
 ---
 type: community
-members: 33
+members: 39
 ---
 
 # View Page Builder
 
-**Members:** 33 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
+
+- [[importer.h|include/fieldgeom/io/importer.h]]: 7
+- [[source.h|include/fieldgeom/io/source.h]]: 5
+- [[job.h|include/fieldgeom/core/job.h]]: 4
+- [[engine.cpp|src/api/engine.cpp]]: 4
+- [[reader.cpp|src/step/reader.cpp]]: 4
+- names from outside the repository: 3
+- [[scene.cpp|src/api/scene.cpp]]: 2
+- [[api_test.cpp|tests/api_test.cpp]]: 2
+- [[source.cpp|src/io/source.cpp]]: 1
 <!-- context:end -->
 
 ## Members
-- [[dot-Share()]] - code - src/api/engine.cpp
-- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
-- [[dot-cancelled()_1]] - code - src/api/engine.cpp
-- [[dot-import()_2]] - code - tests/api_test.cpp
-- [[dot-import()_3]] - code - src/step/reader.cpp
-- [[dot-name()]] - code - include/fieldgeom/io/source.h
-- [[dot-probe()_1]] - code - tests/api_test.cpp
-- [[dot-probe()_2]] - code - src/step/reader.cpp
-- [[dot-read()_1]] - code - src/api/engine.cpp
-- [[dot-read_at()]] - code - include/fieldgeom/io/source.h
-- [[dot-report()]] - code - include/fieldgeom/core/job.h
-- [[dot-size()]] - code - include/fieldgeom/io/source.h
-- [[dot-~ByteSource()]] - code - include/fieldgeom/io/source.h
-- [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
-- [[ByteSource]] - code - include/fieldgeom/io/source.h
-- [[Engineimport()]] - code - src/api/engine.cpp
-- [[Engineload()]] - code - src/api/engine.cpp
-- [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - rationale - docs/DECISIONS.md
-- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
-- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
-- [[ImporterRegistryfind()]] - code - src/api/engine.cpp
-- [[JobContext]] - code - include/fieldgeom/core/job.h
-- [[P1.1 core additions, B-rep data model, byte sources]] - concept - docs/TASKS.md
-- [[Share]] - code - src/api/engine.cpp
-- [[build_scene()]] - code - src/api/scene.cpp
-- [[from_]] - code - src/api/engine.cpp
-- [[max_bytes_1]] - code - include/fieldgeom/io/importer.h
-- [[read()]] - code - src/step/reader.cpp
-- [[read_all()]] - code - src/io/source.cpp
-- [[shape_scene()]] - code - src/api/scene.cpp
-- [[shared_ptr_10]] - code
-- [[string_view_23]] - code
-- [[to_]] - code - src/api/engine.cpp
+- [[dot-Interval()]] - code - include/fieldgeom/core/interval.h
+- [[dot-box()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-contains()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-contains()_2]] - code - include/fieldgeom/core/interval.h
+- [[dot-hi()]] - code - include/fieldgeom/core/interval.h
+- [[dot-lo()]] - code - include/fieldgeom/core/interval.h
+- [[dot-offer()]] - code - src/prim/primitive.cpp
+- [[dot-one_root()]] - code - src/brep/bezier.cpp
+- [[dot-range()_1]] - code - src/eval/reference.cpp
+- [[dot-solve()]] - code - src/brep/bezier.cpp
+- [[Interval]] - code - include/fieldgeom/core/interval.h
+- [[Range]] - code - include/fieldgeom/eval/evaluator.h
+- [[Root]] - code - include/fieldgeom/brep/kernel.h
+- [[above()]] - code - src/brep/trim.cpp
+- [[abs()]] - code - include/fieldgeom/core/interval.h
+- [[certainly_less()]] - code - include/fieldgeom/core/interval.h
+- [[dot()_1]] - code - include/fieldgeom/core/ivec.h
+- [[hi_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[horner()]] - code - src/brep/kernel.cpp
+- [[horner_slope()]] - code - src/brep/kernel.cpp
+- [[hull()_1]] - code - include/fieldgeom/core/interval.h
+- [[intersect()]] - code - src/brep/kernel.cpp
+- [[is()]] - code - include/fieldgeom/core/interval.h
+- [[lo_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[max()]] - code - include/fieldgeom/core/interval.h
+- [[min()]] - code - include/fieldgeom/core/interval.h
+- [[operator+()]] - code - include/fieldgeom/core/ivec.h
+- [[possibly_less()]] - code - include/fieldgeom/core/interval.h
+- [[quadratic()]] - code - src/brep/kernel.cpp
+- [[ray_hits()]] - code - src/brep/kernel.cpp
+- [[roots()]] - code - src/brep/kernel.cpp
+- [[sign_of()_1]] - code - src/brep/bezier.cpp
+- [[simple]] - code - include/fieldgeom/brep/kernel.h
+- [[span_8]] - code
+- [[value()]] - code - src/brep/bezier.cpp
+- [[vector_40]] - code
+- [[width()]] - code - tests/prim_support.h
+- [[with_sign_of()]] - code - include/fieldgeom/prim/kernels.h
+- [[x_3]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,40 +72,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Exchange-File Records]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 4 edges to [[_COMMUNITY_STEP Attribute Names]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 176]]
-- 2 edges to [[_COMMUNITY_Community 160]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Community 192]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 39 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 22 edges to [[_COMMUNITY_Community 6]]
+- 21 edges to [[_COMMUNITY_Community 25]]
+- 17 edges to [[_COMMUNITY_Community 22]]
+- 11 edges to [[_COMMUNITY_Expected Edge Data]]
+- 10 edges to [[_COMMUNITY_JSON Writer]]
+- 10 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 7 edges to [[_COMMUNITY_B-spline Forms]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Expected Shell Data]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 188]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 27, connects to 12 communities
-- [[ByteSource]] - degree 20, connects to 4 communities
-- [[Engineload()]] - degree 12, connects to 4 communities
-- [[ImportOptions]] - degree 11, connects to 4 communities
-- [[dot-read()_1]] - degree 10, connects to 4 communities
+- [[Interval]] - degree 84, connects to 19 communities
+- [[dot-hi()]] - degree 48, connects to 11 communities
+- [[dot-lo()]] - degree 47, connects to 10 communities
+- [[ray_hits()]] - degree 15, connects to 5 communities
+- [[dot-range()_1]] - degree 7, connects to 4 communities

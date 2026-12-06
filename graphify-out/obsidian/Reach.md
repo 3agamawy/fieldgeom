@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Expected Shell Data"
-location: "L44"
+community: "Community 55"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_55
 ---
 
 # Reach
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Reach` · in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:44)
+`fg::brep::Reach` · in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:53)
 
 ```cpp
 // What decides how far a solid reaches, kept so that the solid can be measured again wherever
@@ -41,10 +41,10 @@ struct Reach {
 - [[edges_not_measured_2]] - `defines` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[faces_beyond_edges_2]] - `defines` [EXTRACTED]
-- [[points_4]] - `defines` [EXTRACTED]
+- [[points_5]] - `defines` [EXTRACTED]
 - [[reach_of()]] - `references` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_55

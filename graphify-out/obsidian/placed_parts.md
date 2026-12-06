@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Community 71"
-location: "L31"
+community: "Community 76"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_76
 ---
 
 # placed_parts
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.h]] · [include/fieldgeom/io/report.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:31)
+in [[report.h]] · [include/fieldgeom/io/report.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:33)
 
 ```cpp
   std::uint64_t placed_parts = 0;  // how often a part with solids is placed
@@ -24,4 +24,4 @@ in [[report.h]] · [include/fieldgeom/io/report.h:31](vscode://file/C:/Users/3ag
 ## Connections
 - [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_76

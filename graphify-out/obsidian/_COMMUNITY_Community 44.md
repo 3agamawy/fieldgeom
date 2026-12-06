@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 35
 ---
 
 # Community 44
 
-**Members:** 32 nodes
+**Members:** 35 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,38 +14,41 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-cancelled()_4]] - code - src/api/engine.cpp
-- [[dot-eval()_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[dot-fail()_3]] - code - src/api/engine.cpp
-- [[dot-finish()_2]] - code - src/api/engine.cpp
-- [[dot-report()_1]] - code - src/api/engine.cpp
-- [[dot-report()_4]] - code - src/api/engine.cpp
-- [[dot-run()_4]] - code - src/api/engine.cpp
-- [[dot-start()]] - code - src/api/engine.cpp
-- [[Cancelled_3]] - code - include/fieldgeom/api/engine.h
-- [[Failed_1]] - code - include/fieldgeom/api/engine.h
-- [[JobCore]] - code - src/api/engine.cpp
-- [[Jobfailure()]] - code - src/api/engine.cpp
-- [[Jobprogress()]] - code - src/api/engine.cpp
-- [[Jobwait()]] - code - src/api/engine.cpp
-- [[JobProgress]] - code - include/fieldgeom/api/engine.h
-- [[JobState]] - code - include/fieldgeom/api/engine.h
-- [[Queued]] - code - include/fieldgeom/api/engine.h
-- [[Running]] - code - include/fieldgeom/api/engine.h
-- [[Succeeded]] - code - include/fieldgeom/api/engine.h
-- [[atomic_1]] - code
-- [[failure]] - code - src/api/engine.cpp
-- [[fraction]] - code - include/fieldgeom/api/engine.h
-- [[mutex]] - code
-- [[mutex_1]] - code - src/api/engine.cpp
-- [[progress]] - code - src/api/engine.cpp
-- [[stage]] - code - include/fieldgeom/api/engine.h
-- [[state_3]] - code - include/fieldgeom/api/engine.h
-- [[string_37]] - code
-- [[string_38]] - code
-- [[string_view_25]] - code
-- [[thread]] - code
-- [[thread_1]] - code - src/api/engine.cpp
+- [[As built in step 2 an import becomes one field, apiScene]] - concept - docs/ARCHITECTURE.md
+- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
+- [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - rationale - docs/DECISIONS.md
+- [[FaceSet_6]] - code
+- [[Features_5]] - code
+- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
+- [[Scene]] - code - include/fieldgeom/api/scene.h
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child_1]] - code - include/fieldgeom/api/scene.h
+- [[components]] - code - include/fieldgeom/api/scene.h
+- [[diagnostics_4]] - code - include/fieldgeom/api/scene.h
+- [[face_12]] - code - include/fieldgeom/api/scene.h
+- [[features_6]] - code - include/fieldgeom/api/scene.h
+- [[graph_3]] - code - include/fieldgeom/api/scene.h
+- [[has_face]] - code - include/fieldgeom/api/scene.h
+- [[import]] - code - include/fieldgeom/api/scene.h
+- [[known_1]] - code - include/fieldgeom/api/scene.h
+- [[node_9]] - code - include/fieldgeom/api/scene.h
+- [[node_10]] - code - include/fieldgeom/api/scene.h
+- [[occurrences_1]] - code - include/fieldgeom/api/scene.h
+- [[parent]] - code - include/fieldgeom/api/scene.h
+- [[part_6]] - code - include/fieldgeom/api/scene.h
+- [[part_7]] - code - include/fieldgeom/api/scene.h
+- [[path_8]] - code - include/fieldgeom/api/scene.h
+- [[program_4]] - code - include/fieldgeom/api/scene.h
+- [[root_4]] - code - include/fieldgeom/api/scene.h
+- [[root_5]] - code - include/fieldgeom/api/scene.h
+- [[set_4]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_12]] - code
+- [[solid_4]] - code - include/fieldgeom/api/scene.h
+- [[solid_5]] - code - include/fieldgeom/api/scene.h
+- [[solids_4]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_23]] - code
+- [[vector_42]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,21 +58,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_View Page Builder]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[dot-fail()_3]] - degree 8, connects to 4 communities
-- [[JobCore]] - degree 18, connects to 3 communities
-- [[JobState]] - degree 12, connects to 3 communities
-- [[JobProgress]] - degree 9, connects to 2 communities
-- [[Jobwait()]] - degree 4, connects to 2 communities
+- [[Scene]] - degree 22, connects to 5 communities
+- [[PatchInfo]] - degree 14, connects to 3 communities
+- [[SceneSolid]] - degree 10, connects to 2 communities
+- [[SceneOccurrence]] - degree 7, connects to 2 communities

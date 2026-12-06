@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 34"
-location: "L35"
+community: "Community 36"
+location: "L36"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # T2: MSVC is the primary compiler, clang-cl the second
@@ -32,7 +32,7 @@ tags:
 > | T11 | **Web stack, adopted when P4 starts: a C++ service with cpp-httplib and nlohmann/json, server-sent events for progress, and a browser UI in TypeScript with React, three.js and Vite** | One executable that also serves the UI, no Python runtime at a customer, permissive licences throughout. Reasons and alternatives are in `ARCHITECTURE.md` section 13.1 | Moderate. The protocol is the contrac …
 > | T12 | **Before any npm package is adopted, a licence report of its whole dependency tree is produced. A copyleft or unidentified licence stops the adoption until you decide** | The product ships, and npm packages bring dependencies of their own | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:36](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:36)
+Open in VS Code: [docs/DECISIONS.md:37](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:37)
 <!-- context:end -->
 
 ## Connections
@@ -40,4 +40,4 @@ Open in VS Code: [docs/DECISIONS.md:36](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - `references` [INFERRED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_34
+#graphify/rationale #graphify/INFERRED #community/Community_36

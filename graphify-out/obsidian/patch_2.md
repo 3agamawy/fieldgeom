@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 149"
+community: "Community 67"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_67
 ---
 
 # patch
@@ -26,4 +26,4 @@ in [[query.h]] · [include/fieldgeom/query/query.h:34](vscode://file/C:/Users/3a
 ## Connections
 - [[Closest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_67

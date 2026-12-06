@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 10"
-location: "L343"
+community: "JSON Writer"
+location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/JSON_Writer
 ---
 
 # edge_of
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:343](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:343)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:516](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:516)
 
 ```cpp
   std::vector<std::uint32_t> edge_of;  // Model::edges index -> d.edges index
@@ -24,4 +24,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:343](vscode://file/C:/
 ## Connections
 - [[Builder]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

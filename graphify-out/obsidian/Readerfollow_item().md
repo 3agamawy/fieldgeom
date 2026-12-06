@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L328"
+community: "Community 7"
+location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::follow_item()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::follow_item` · in [[reader.cpp]] · [src/step/reader.cpp:328](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:328)
+`fg::step::Reader::follow_item` · in [[reader.cpp]] · [src/step/reader.cpp:331](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:331)
 
 ```cpp
 Inst Reader::follow_item(Inst from, Attr a, const Value& v, std::string_view effect) {
@@ -43,10 +43,10 @@ Inst Reader::follow_item(Inst from, Attr a, const Value& v, std::string_view eff
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-target()]] - `calls` [EXTRACTED]
 - [[Attr]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

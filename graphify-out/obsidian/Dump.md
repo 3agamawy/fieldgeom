@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 10"
-location: "L646"
+community: "Community 91"
+location: "L848"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_91
 ---
 
 # Dump
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:646](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:646)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:848](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:848)
 
 ```cpp
 // The bytes the content id is the hash of: every number and flag an answer depends on, in the
@@ -98,7 +98,7 @@ class Dump {
   bool known(bool there) {
     flag(there);
 ```
-*… 91 more lines: [src/brep/face_set_build.cpp:641-811](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:641)*
+*… 91 more lines: [src/brep/face_set_build.cpp:843-1013](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:843)*
 <!-- context:end -->
 
 ## Connections
@@ -117,17 +117,17 @@ class Dump {
 - [[dot-u8()]] - `method` [EXTRACTED]
 - [[dot-vec()]] - `method` [EXTRACTED]
 - [[dot-vertex()_1]] - `method` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
+- [[Model_5]] - `references` [EXTRACTED]
 - [[Sha256]] - `references` [EXTRACTED]
-- [[bytes_]] - `defines` [EXTRACTED]
+- [[bytes__1]] - `defines` [EXTRACTED]
 - [[edge_numbers_]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[hash_]] - `defines` [EXTRACTED]
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
-- [[uint8_t_1]] - `references` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[uint8_t_8]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_91

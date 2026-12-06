@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Byte Sources"
 location: "L37"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Byte_Sources
 ---
 
 # Queries: closest point, ray and sphere cast, engagement volume, collision, clearance
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:37](vscode://file/C:/Users/3agamawy/fiel
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [INFERRED]
 - [[Technical requirements (brief section 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Byte_Sources

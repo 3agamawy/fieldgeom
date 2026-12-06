@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Community 33"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_40
 ---
 
 # report.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/io/report.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h) · 43 lines
+File [include/fieldgeom/io/report.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h) · 45 lines
 
 Recent commits:
 
+- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
@@ -30,7 +31,7 @@ Opening comment:
 // every compiler. It names the file without its directories.
 ```
 
-> [!abstract]- Full source (43 lines)
+> [!abstract]- Full source (45 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -48,12 +49,14 @@ Opening comment:
 >
 > namespace fg::io {
 >
-> inline constexpr int kReportVersion = 1;
-> // The chord tolerance, in millimetres, at which B-spline edges are measured for the boxes.
+> // 2: the edges are counted for hyperbolas and parabolas too.
+> inline constexpr int kReportVersion = 2;
+> // The chord tolerance, in millimetres, at which B-spline, hyperbola and parabola edges are
+> // measured for the boxes.
 > inline constexpr double kBoxTolerance = 0.001;
 >
 > // How far a model reaches. The boxes hold vertices and edges. They are exact along lines,
-> // circles and ellipses and within the chord tolerance along B-spline edges. A face on a sphere,
+> // circles and ellipses and within the chord tolerance along the other edges. A face on a sphere,
 > // a torus or a surface that is not exact can reach beyond its edges: the counts in each Extent
 > // say how many such faces there are, and how many edges could not be measured at all.
 > struct ModelExtent {
@@ -88,9 +91,9 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[report.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_40

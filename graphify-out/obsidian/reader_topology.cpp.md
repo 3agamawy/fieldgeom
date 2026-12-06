@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_7
 ---
 
 # reader_topology.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/step/reader_topology.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp) · 435 lines
+File [src/step/reader_topology.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_topology.cpp) · 437 lines
 
 Recent commits:
 
+- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `02b021ff` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
 - 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
@@ -28,7 +29,7 @@ Opening comment:
 // Vertices, edges, loops, faces, shells and solids.
 ```
 
-> [!abstract]- Full source (435 lines)
+> [!abstract]- Full source (437 lines)
 > ```cpp
 > // Vertices, edges, loops, faces, shells and solids.
 > #include <algorithm>
@@ -123,14 +124,16 @@ Opening comment:
 >     e.t1 = t1;
 >     return;
 >   }
->   if (!brep::is_exact(c.kind)) return;
+>   if (!brep::is_conic(c.kind)) return;
 >   e.t0 = brep::parameter_of(c, p0);
->   if (c.kind == brep::CurveKind::Line) {
+>   if (c.kind != brep::CurveKind::Circle && c.kind != brep::CurveKind::Ellipse) {
+>     // A line, a hyperbola or a parabola: an open curve, on which two points have one order.
 >     e.t1 = brep::parameter_of(c, p1);
 >     if (e.t1 != e.t0 && (e.t1 > e.t0) != e.same_sense) {
 >       diag(Severity::Warning, "step.edge_direction", inst,
->            label(inst) + " says it runs " + (e.same_sense ? "along" : "against") +
->                " its line, and its vertices lie the other way round",
+>            label(inst) + " says it runs " + (e.same_sense ? "along" : "against") + " its " +
+>                (c.kind == brep::CurveKind::Line ? "line" : "curve") +
+>                ", and its vertices lie the other way round",
 >            "the direction the vertices give is used");
 >       e.same_sense = e.t1 > e.t0;
 >     }
@@ -485,4 +488,4 @@ Opening comment:
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_7

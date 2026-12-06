@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 158"
-location: "L452"
+community: "Community 154"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_154
 ---
 
 # id
@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:452](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:452)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:36)
 
 ```cpp
-  const char* code;                   // the diagnostic expected
-  std::uint32_t line;                 // its line
-  std::uint64_t id;                   // its instance, 0 for none
+  // The content hash of everything the answers depend on: the geometry of the solid, the
+  // numbers of its faces and the tolerance. Not the names or where a file kept its entities.
+  // A FaceSet node of a graph names its solid by this.
+  Digest id{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Damage]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_154

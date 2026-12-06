@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 123"
-location: "L183"
+community: "Community 31"
+location: "L184"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_31
 ---
 
 # What exists after part 2c: features and datums in the shape file, eleven commands with undo, a state for every feature, coverage, fg features and --set
@@ -33,11 +33,11 @@ tags:
 >   name of the nearest surface. `fg features` on the example takes 0.7 s.
 >
 
-Open in VS Code: [docs/reports/P2.md:183](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:183)
+Open in VS Code: [docs/reports/P2.md:184](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:184)
 <!-- context:end -->
 
 ## Connections
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 - [[features.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_123
+#graphify/concept #graphify/EXTRACTED #community/Community_31

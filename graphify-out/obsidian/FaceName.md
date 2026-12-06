@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 88"
+community: "Community 45"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_45
 ---
 
 # FaceName
@@ -37,9 +37,9 @@ struct FaceName {
 - [[face_text()]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[number_2]] - `defines` [EXTRACTED]
-- [[origin_2]] - `defines` [EXTRACTED]
+- [[origin]] - `defines` [EXTRACTED]
 - [[role_5]] - `defines` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_45

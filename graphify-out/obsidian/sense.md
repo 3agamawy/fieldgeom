@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 26"
-location: "L76"
+community: "JSON Writer"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/JSON_Writer
 ---
 
 # sense
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:76)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:81)
 
 ```cpp
   double sense = 1.0;  // +1: the face's normal is its surface's normal. -1: the opposite
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:76](vscode://file/C:/Users/3
 ## Connections
 - [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

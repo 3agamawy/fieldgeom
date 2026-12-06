@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 123"
+community: "Community 31"
 location: "L211"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_31
 ---
 
 # Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05
@@ -33,6 +33,7 @@ tags:
 > Reported without a gate: how often touching faces gave bound-only results in 25; and, on the local
 > SolidCraft STEP files, the true box where the box of edges is too small, and inside against outside
 > on the two cone-band parts of known volume.
+>
 
 Open in VS Code: [docs/specs/P2.md:211](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:211)
 <!-- context:end -->
@@ -47,4 +48,4 @@ Open in VS Code: [docs/specs/P2.md:211](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - `references` [EXTRACTED]
 - [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_123
+#graphify/concept #graphify/EXTRACTED #community/Community_31

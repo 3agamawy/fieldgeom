@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L403"
+community: "Community 2"
+location: "L424"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_2
 ---
 
 # Checks at import: every edge used twice, Euler characteristic, outward normals
@@ -24,7 +24,7 @@ tags:
 > approximate and slow: one accelerated example in Spainhour 2026 takes about two seconds for 125,000
 > points on 14 CPU threads.
 
-Open in VS Code: [docs/ARCHITECTURE.md:404](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:404)
+Open in VS Code: [docs/ARCHITECTURE.md:425](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:425)
 <!-- context:end -->
 
 ## Connections
@@ -33,4 +33,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:404](vscode://file/C:/Users/3agamawy/fiel
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
 - [[check()_2]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_2

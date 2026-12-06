@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Product Readiness and Identity"
-location: "L214"
+community: "JSON Writer"
+location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/JSON_Writer
 ---
 
 # prepare_sphere()
@@ -14,21 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:214](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:214)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:328](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:328)
 
 ```cpp
-// Sphere: finds directions from the centre whose side of the face is certain. For a point of
-// the sphere, the piece of the sphere nearer to it than the nearest boundary point is free of
-// boundary and touches the boundary there, so the point is on the same side of that edge as its
-// neighbourhood: inside when that is the edge's left. (My own argument.)
+// Sphere: finds directions from the centre whose side of the face is certain.
 bool prepare_sphere(const FaceSet::Data& d, PFace& f) {
-  for (const TrimUse& use : f.trim) {
-    if (d.edges[use.edge].st.kind != CurveKind::Circle) {
-      return false;
-    }
+  if (!round_edges(d, f)) {
+    return false;
   }
   const Frame3& frame = f.g.frame;
-  std::vector<Nearest> near(f.trim.size());
+  NearEdges work;
   for (int code = 0; code < 27; ++code) {
     const Vec3 way{static_cast<double>(code % 3 - 1), static_cast<double>(code / 3 % 3 - 1),
                    static_cast<double>(code / 9 - 1)};
@@ -37,39 +32,9 @@ bool prepare_sphere(const FaceSet::Data& d, PFace& f) {
       continue;
     }
     const Vec3 c = to_world(frame, (f.g.r / len) * way);
-    double lo = kInf;
-    double hi = kInf;
-    for (std::size_t i = 0; i < f.trim.size(); ++i) {
-      near[i] = nearest_on(d.edges[f.trim[i].edge].st, c);
-      lo = std::min(lo, near[i].distance.lo());
-      hi = std::min(hi, near[i].distance.hi());
-    }
-    if (!(lo >= 1e-3 * f.g.r)) {
-      continue;
-    }
-    int side = 0;
-    bool ok = true;
-    for (std::size_t i = 0; i < f.trim.size() && ok; ++i) {
-      if (near[i].distance.lo() > hi) {
-        continue;
-      }
-      const Stretch& st = d.edges[f.trim[i].edge].st;
-      const IVec3& x = near[i].point;
-      IVec3 n;
-      if (near[i].where != kInside || !normal_at(f.g, x, n)) {
-        ok = false;
-        break;
-      }
-      const IVec3 grows = cross(IVec3(st.frame.z), x - IVec3(st.frame.origin));
-      const IVec3 left =
-          cross(Interval(f.sense) * n, Interval(f.trim[i].along ? 1.0 : -1.0) * grows);
-      const Interval s = dot(IVec3(c) - x, left);
-      const int now = s.lo() > 0.0 ? 1 : (s.hi() < 0.0 ? -1 : 0);
-      ok = now != 0 && (side == 0 || side == now);
-      side = now;
-    }
-    if (ok && side != 0) {
-      f.known.push_back({c, side > 0});
+    const int side = side_by_nearest(d, f, c, 1e-3 * f.g.r, kInf, work);
+    if (side != 0) {
+      f.known.push_back({c, side > 0, 0});
     }
   }
   return !f.known.empty();
@@ -78,13 +43,11 @@ bool prepare_sphere(const FaceSet::Data& d, PFace& f) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[nearest_on()]] - `calls` [INFERRED]
-- [[normal_at()]] - `calls` [INFERRED]
+- [[round_edges()]] - `calls` [EXTRACTED]
+- [[side_by_nearest()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

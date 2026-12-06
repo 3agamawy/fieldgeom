@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
-location: "L1517"
+community: "Expected Geometry Data"
+location: "L1838"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Expected_Geometry_Data
 ---
 
 # expand()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1517](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1517)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1838](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1838)
 
 ```python
     def expand(shape, path, to_root):
@@ -25,8 +25,8 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1517](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[compose()]] - `calls` [EXTRACTED]
+- [[compose()_1]] - `calls` [EXTRACTED]
 - [[expand()]] - `calls` [EXTRACTED]
-- [[write_assembly()_1]] - `contains` [EXTRACTED]
+- [[write_assembly()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

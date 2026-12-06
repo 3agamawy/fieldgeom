@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Community 71"
-location: "L34"
+community: "Community 76"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_76
 ---
 
 # tight
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.h]] · [include/fieldgeom/io/report.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:34)
+in [[report.h]] · [include/fieldgeom/io/report.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:36)
 
 ```cpp
   // False: so much is placed that some solids were taken by the corners of their own box. The
@@ -26,4 +26,4 @@ in [[report.h]] · [include/fieldgeom/io/report.h:34](vscode://file/C:/Users/3ag
 ## Connections
 - [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_76

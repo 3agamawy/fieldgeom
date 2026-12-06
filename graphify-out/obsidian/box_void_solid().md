@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
-location: "L620"
+community: "Diagnostics Test Helpers"
+location: "L724"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Diagnostics_Test_Helpers
 ---
 
 # box_void_solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:620](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:620)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:724](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:724)
 
 ```python
 def box_void_solid(name):
@@ -36,6 +36,6 @@ def box_void_solid(name):
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

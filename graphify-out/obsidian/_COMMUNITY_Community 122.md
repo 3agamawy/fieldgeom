@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 122
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-reported_accuracy()]] - code - bench/harness.h
-- [[Accuracy]] - code - bench/harness.h
-- [[Result]] - code - bench/harness.h
-- [[accuracy_1]] - code - bench/harness.h
-- [[bound_mm]] - code - bench/harness.h
-- [[error_mm]] - code - bench/harness.h
-- [[metrics]] - code - bench/harness.h
-- [[name_2]] - code - bench/harness.h
-- [[no_accuracy_reason]] - code - bench/harness.h
-- [[optional]] - code
-- [[repetitions]] - code - bench/harness.h
-- [[seconds_median]] - code - bench/harness.h
-- [[seconds_min]] - code - bench/harness.h
+- [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
+- [[Features_1]] - code - include/fieldgeom/brep/face_set.h
+- [[None_1]] - code - include/fieldgeom/brep/face_set.h
+- [[Rays]] - code - include/fieldgeom/brep/face_set.h
+- [[SignBy]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_1]] - code - include/fieldgeom/brep/face_set.h
+- [[closest_1]] - code - include/fieldgeom/brep/face_set.h
+- [[face_4]] - code - include/fieldgeom/brep/face_set.h
+- [[gradient]] - code - include/fieldgeom/brep/face_set.h
+- [[has_closest]] - code - include/fieldgeom/brep/face_set.h
+- [[lower_ok]] - code - include/fieldgeom/brep/face_set.h
+- [[sign_by]] - code - include/fieldgeom/brep/face_set.h
+- [[uint32_t_6]] - code
+- [[upper_ok]] - code - include/fieldgeom/brep/face_set.h
+- [[value_2]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,15 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Result]] - degree 15, connects to 4 communities
-- [[Accuracy]] - degree 7, connects to 3 communities
-- [[optional]] - degree 5, connects to 2 communities
-- [[dot-reported_accuracy()]] - degree 4, connects to 2 communities
+- [[FaceSetSample]] - degree 15, connects to 5 communities
+- [[SignBy]] - degree 6, connects to 1 community
+- [[uint32_t_6]] - degree 2, connects to 1 community

@@ -19,7 +19,7 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:69](vscode://file/C:/Users/3agamaw
 ```cpp
 const Nearest& near_of(const FaceSet::Data& d, Scratch& s, std::uint32_t edge, const Vec3& p) {
   if (s.near_stamp[edge] != s.stamp) {
-    s.near[edge] = nearest_on(d.edges[edge].st, p);
+    s.near[edge] = nearest_on(d, d.edges[edge], p);
     s.near_stamp[edge] = s.stamp;
   }
   return s.near[edge];
@@ -32,6 +32,5 @@ const Nearest& near_of(const FaceSet::Data& d, Scratch& s, std::uint32_t edge, c
 - [[Nearest_4]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `calls` [EXTRACTED]
-- [[nearest_on()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

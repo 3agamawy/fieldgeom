@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Brief, Phases and Plan"
 location: "L76"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/B-rep_Topology_Types
+  - community/Brief_Phases_and_Plan
 ---
 
 # cone_value()
@@ -45,4 +45,4 @@ S cone_value(double r1, double r2, double h, const S& x, const S& y, const S& z)
 - [[sqrt()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/B-rep_Topology_Types
+#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

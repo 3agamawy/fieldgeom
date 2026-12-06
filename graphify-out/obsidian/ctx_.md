@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 11"
-location: "L221"
+community: "Community 8"
+location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # ctx_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:221](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:221)
+in [[reader_impl.h]] · [src/step/reader_impl.h:222](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:222)
 
 ```cpp
   const Context* ctx_ = nullptr;
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:221](vscode://file/C:/Users/3aga
 ## Connections
 - [[Reader]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

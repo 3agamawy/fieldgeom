@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 31"
-location: "L69"
+community: "Community 75"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_75
 ---
 
 # half_space()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:69)
+in [[brep_support.h]] · [tests/brep_support.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:70)
 
 ```cpp
 // The points with dot(p - at, normal) <= 0.
@@ -31,4 +31,4 @@ inline NodeId half_space(Graph& g, Vec3 at, Vec3 normal) {
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_75

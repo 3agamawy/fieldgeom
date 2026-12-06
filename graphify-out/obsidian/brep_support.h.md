@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 55"
+community: "Community 86"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_86
 ---
 
 # brep_support.h
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/brep_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h) · 445 lines
+File [tests/brep_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h) · 489 lines
 
 Recent commits:
 
+- 2026-12-06 · `961259f5` · brep: a small torus face with such edges finds its starting points
+- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
@@ -30,7 +32,7 @@ Opening comment:
 // clouds of points for brute-force searches.
 ```
 
-> [!abstract]- Full source (445 lines)
+> [!abstract]- Full source (489 lines)
 > ```cpp
 > // Test helpers for imported solids. Everything here is a reference the production code is
 > // compared against, and shares nothing with it: the test models once more as Booleans of
@@ -50,6 +52,7 @@ Opening comment:
 >
 > #include "fieldgeom/brep/check.h"
 > #include "fieldgeom/brep/model.h"
+> #include "fieldgeom/brep/tessellate.h"
 > #include "fieldgeom/core/job.h"
 > #include "fieldgeom/io/importer.h"
 > #include "fieldgeom/step/reader.h"
@@ -177,6 +180,34 @@ Opening comment:
 >                    {moved(g, g.add(Kind::Sphere, {}, {20.0}), {3.0, -2.0, 1.0}),
 >                     half_space(g, {3.0, -2.0, 7.0}, -Z)},
 >                    {});
+>   } else if (file == "cylinder_cross_hole.stp") {
+>     t.root = g.add(Kind::Difference,
+>                    {cylinder_at(g, {0, 0, 0}, Z, 8.0, -10.0, 10.0),
+>                     cylinder_at(g, {0, 0, 0}, X, 3.0, -1000.0, 1000.0)},
+>                    {});
+>   } else if (file == "cone_two_cuts.stp") {
+>     // A cone cut by a plane along its axis (a hyperbola) and by a plane along one of its
+>     // straight lines (a parabola): see tools/gen_step_fixtures.py, cut_cone_solid.
+>     const double len = std::sqrt(369.0);
+>     t.root = g.add(Kind::Intersection,
+>                    {moved(g, g.add(Kind::Cone, {}, {24.0, 0.0, 15.0}), {0.0, 0.0, 7.5}),
+>                     half_space(g, {5.0, 0.0, 0.0}, X),
+>                     half_space(g, {0.0, 0.0, 9.0}, {-15.0 / len, 0.0, 12.0 / len})},
+>                    {});
+>   } else if (file.rfind("sphere_bands", 0) == 0) {
+>     t.root = moved(g, g.add(Kind::Sphere, {}, {24.0}), {1.0, -2.0, 3.0});
+>   } else if (file == "torus_piece.stp") {
+>     // A quarter of a ring's tube between two planes through its axis: see
+>     // tools/gen_step_fixtures.py, torus_piece_solid.
+>     const Vec3 c{2.0, -1.0, 4.0};
+>     const double a0 = 0.3;
+>     const double a1 = 0.85;
+>     t.root = g.add(Kind::Intersection,
+>                    {moved(g, g.add(Kind::Torus, {}, {28.0, 8.0}), c), half_space(g, c, Z),
+>                     cylinder_at(g, c, Z, 14.0, -40.0, 40.0),
+>                     half_space(g, c, {std::sin(a0), -std::cos(a0), 0.0}),
+>                     half_space(g, c, {-std::sin(a1), std::cos(a1), 0.0})},
+>                    {});
 >   }
 >   return t;
 > }
@@ -187,11 +218,13 @@ Opening comment:
 >   std::vector<Vec3> out;
 >   for (const brep::CoEdge& ce : loop.coedges) {
 >     const brep::Edge& e = m.edges[ce.edge];
->     const brep::Curve& c = m.curves[e.curve];
 >     for (int i = 0; i < per_edge; ++i) {
 >       const double u = (i + 0.0) / per_edge;
 >       const double t = ce.reversed ? e.t1 + (e.t0 - e.t1) * u : e.t0 + (e.t1 - e.t0) * u;
->       out.push_back(brep::point_at(c, t));
+>       Vec3 p;
+>       if (brep::point_on(m, e, t, p)) {
+>         out.push_back(p);
+>       }
 >     }
 >   }
 >   return out;
@@ -224,15 +257,23 @@ Opening comment:
 >   }
 > }
 >
+> // Every loop of a face as points, for the two slow tests below when they are asked many times.
+> using LoopPoints = std::vector<std::vector<Vec3>>;
+> inline LoopPoints face_loops(const brep::Model& m, const brep::Face& face, int per_edge) {
+>   LoopPoints out;
+>   for (const brep::Loop& loop : face.loops) {
+>     out.push_back(loop_points(m, loop, per_edge));
+>   }
+>   return out;
+> }
+>
 > // How many times the face's loops go around the point, in the chart. Not 0: inside.
-> inline int winding(const brep::Model& m, const brep::Face& face, Vec3 q, int per_edge = 400) {
->   const brep::Surface& s = m.surfaces[face.surface];
+> inline int winding(const brep::Surface& s, const LoopPoints& loops, Vec3 q) {
 >   double qu = 0;
 >   double qv = 0;
 >   chart(s, q, qu, qv);
 >   double total = 0.0;
->   for (const brep::Loop& loop : face.loops) {
->     const std::vector<Vec3> pts = loop_points(m, loop, per_edge);
+>   for (const std::vector<Vec3>& pts : loops) {
 >     for (std::size_t i = 0; i < pts.size(); ++i) {
 >       double au = 0;
 >       double av = 0;
@@ -249,6 +290,9 @@ Opening comment:
 >   }
 >   return static_cast<int>(std::lround(total / (2 * kPi)));
 > }
+> inline int winding(const brep::Model& m, const brep::Face& face, Vec3 q, int per_edge = 400) {
+>   return winding(m.surfaces[face.surface], face_loops(m, face, per_edge), q);
+> }
 >
 > // Is the plain field of the twin on both sides of zero next to q? Then q is on the solid's
 > // surface. This is the slow test for sphere and torus faces.
@@ -259,11 +303,9 @@ Opening comment:
 > }
 >
 > // The distance from q to the face's own loops, taken as chains of straight pieces.
-> inline double to_boundary(const brep::Model& m, const brep::Face& face, Vec3 q,
->                           int per_edge = 400) {
+> inline double to_boundary(const LoopPoints& loops, Vec3 q) {
 >   double best = std::numeric_limits<double>::infinity();
->   for (const brep::Loop& loop : face.loops) {
->     const std::vector<Vec3> pts = loop_points(m, loop, per_edge);
+>   for (const std::vector<Vec3>& pts : loops) {
 >     for (std::size_t i = 0; i < pts.size(); ++i) {
 >       const Vec3 a = pts[i];
 >       const Vec3 ab = pts[(i + 1) % pts.size()] - a;
@@ -273,6 +315,10 @@ Opening comment:
 >     }
 >   }
 >   return best;
+> }
+> inline double to_boundary(const brep::Model& m, const brep::Face& face, Vec3 q,
+>                           int per_edge = 400) {
+>   return to_boundary(face_loops(m, face, per_edge), q);
 > }
 >
 > // ---------------------------------------------------------------------- the faces as clouds
@@ -483,10 +529,12 @@ Opening comment:
 ## Connections
 - [[FaceCloud]] - `contains` [EXTRACTED]
 - [[FacePoint]] - `contains` [EXTRACTED]
+- [[LoopPoints]] - `contains` [EXTRACTED]
 - [[NearestFace]] - `contains` [EXTRACTED]
 - [[Twin]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
+- [[bezier_test.cpp]] - `imports` [EXTRACTED]
 - [[box_between()]] - `contains` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
@@ -494,8 +542,10 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
 - [[cylinder_at()]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `contains` [EXTRACTED]
+- [[face_loops()]] - `contains` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[full_tier()]] - `contains` [EXTRACTED]
@@ -510,15 +560,17 @@ Opening comment:
 - [[oracle_test.cpp]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
+- [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_points()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_64]] - `imports` [EXTRACTED]
+- [[string_67]] - `imports` [EXTRACTED]
 - [[surface_point()]] - `contains` [EXTRACTED]
+- [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_boundary()]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `contains` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 - [[winding()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_86

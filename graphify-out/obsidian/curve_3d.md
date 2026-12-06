@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 2"
-location: "L39"
+community: "Community 1"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # curve_3d
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:39)
+in [[reader_impl.h]] · [src/step/reader_impl.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:40)
 
 ```cpp
   Attr basis_curve, curve_3d;
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:39](vscode://file/C:/Users/3agam
 ## Connections
 - [[Attrs]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_1

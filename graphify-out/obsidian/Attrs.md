@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 2"
+community: "Community 1"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # Attrs
@@ -21,6 +21,7 @@ tags:
 struct Attrs {
   Attr item_name, coordinates, direction_ratios, vector_orientation, location, axis, ref_direction;
   Attr line_pnt, line_dir, conic_position, circle_radius, semi_axis_1, semi_axis_2;
+  Attr semi_axis, semi_imag_axis, focal_dist;
   Attr basis_curve, curve_3d;
   Attr spline_degree, control_points_list, knot_multiplicities, spline_knots, weights_data;
   Attr surface_u_degree, surface_v_degree, surface_points, surface_weights;
@@ -47,7 +48,7 @@ struct Attrs {
 ## Connections
 - [[Attr]] - `references` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
-- [[axis_1]] - `defines` [EXTRACTED]
+- [[axis]] - `defines` [EXTRACTED]
 - [[basis_curve]] - `defines` [EXTRACTED]
 - [[bound]] - `defines` [EXTRACTED]
 - [[bound_orientation]] - `defines` [EXTRACTED]
@@ -75,6 +76,7 @@ struct Attrs {
 - [[face_bounds]] - `defines` [EXTRACTED]
 - [[face_geometry]] - `defines` [EXTRACTED]
 - [[face_same_sense]] - `defines` [EXTRACTED]
+- [[focal_dist]] - `defines` [EXTRACTED]
 - [[formation]] - `defines` [EXTRACTED]
 - [[item_name]] - `defines` [EXTRACTED]
 - [[knot_multiplicities]] - `defines` [EXTRACTED]
@@ -104,8 +106,10 @@ struct Attrs {
 - [[representation_definition]] - `defines` [EXTRACTED]
 - [[representation_relation]] - `defines` [EXTRACTED]
 - [[represented_product_relation]] - `defines` [EXTRACTED]
+- [[semi_axis]] - `defines` [EXTRACTED]
 - [[semi_axis_1]] - `defines` [EXTRACTED]
 - [[semi_axis_2]] - `defines` [EXTRACTED]
+- [[semi_imag_axis]] - `defines` [EXTRACTED]
 - [[shell_orientation]] - `defines` [EXTRACTED]
 - [[si_name]] - `defines` [EXTRACTED]
 - [[si_prefix]] - `defines` [EXTRACTED]
@@ -123,7 +127,7 @@ struct Attrs {
 - [[uncertainty]] - `defines` [EXTRACTED]
 - [[unit_component]] - `defines` [EXTRACTED]
 - [[unit_name]] - `defines` [EXTRACTED]
-- [[units_5]] - `defines` [EXTRACTED]
+- [[units_2]] - `defines` [EXTRACTED]
 - [[usage_id]] - `defines` [EXTRACTED]
 - [[usage_name]] - `defines` [EXTRACTED]
 - [[used_representation]] - `defines` [EXTRACTED]
@@ -133,4 +137,4 @@ struct Attrs {
 - [[voids]] - `defines` [EXTRACTED]
 - [[weights_data]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_1

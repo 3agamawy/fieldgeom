@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Representation Mapping"
-location: "L485"
+community: "Explainer Pages"
+location: "L514"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Explainer_Pages
 ---
 
 # What a result from a face set promises: certified, with rounding, in-trim and tolerance terms
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.7 Ranges, the face hierarchy and per-cell face lists
 > This is how culling works for a face set. It uses the rule the architecture already had.
 
-Open in VS Code: [docs/ARCHITECTURE.md:486](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:486)
+Open in VS Code: [docs/ARCHITECTURE.md:515](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:515)
 <!-- context:end -->
 
 ## Connections
@@ -25,4 +25,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:486](vscode://file/C:/Users/3agamawy/fiel
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

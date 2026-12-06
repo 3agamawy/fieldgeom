@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 72"
+community: "Expected Edge Data"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Expected_Edge_Data
 ---
 
 # kernel.h
@@ -168,6 +168,7 @@ Opening comment:
 - [[SurfaceGeom]] - `contains` [EXTRACTED]
 - [[Sweep]] - `contains` [EXTRACTED]
 - [[Tri]] - `contains` [EXTRACTED]
+- [[bezier.h]] - `imports` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
@@ -178,6 +179,6 @@ Opening comment:
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
 - [[span_15]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_66]] - `imports` [EXTRACTED]
+- [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

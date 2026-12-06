@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 23"
-location: "L364"
+community: "Community 142"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_142
 ---
 
 # measure()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:364](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:364)
+in [[report.cpp]] · [src/io/report.cpp:375](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:375)
 
 ```cpp
 ModelExtent measure(const ImportResult& r, double chord_tolerance) {
@@ -85,4 +85,4 @@ ModelExtent measure(const ImportResult& r, double chord_tolerance) {
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[visit()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_142

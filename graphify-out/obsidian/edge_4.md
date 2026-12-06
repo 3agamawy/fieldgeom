@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 45"
-location: "L477"
+community: "Community 97"
+location: "L487"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_97
 ---
 
 # edge
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:477)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:487](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:487)
 
 ```cpp
   const fg::brep::Edge* edge = nullptr;
@@ -24,4 +24,4 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:477](vscode://file/C:/Users/3ag
 ## Connections
 - [[Found]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_97

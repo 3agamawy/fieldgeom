@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Expected Shell Data"
-location: "L39"
+community: "Community 55"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_55
 ---
 
 # edges_not_measured
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:39)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:48)
 
 ```cpp
   std::uint32_t edges_not_measured = 0;  // their curve cannot be evaluated: vertices only
@@ -24,4 +24,4 @@ in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:39](vscode://file/C:
 ## Connections
 - [[Extent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_55

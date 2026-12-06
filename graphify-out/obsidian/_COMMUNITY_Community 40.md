@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 38
 ---
 
 # Community 40
 
-**Members:** 33 nodes
+**Members:** 38 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,39 +14,44 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_3]] - code - tools/express_attrs.py
-- [[1,478 faces (18.5%) are not exact yet on a B-spline surface or bounded by a B-spline edge]] - concept - docs/reports/P1.md
-- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
-- [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - concept - docs/OPEN_QUESTIONS.md
-- [[Entity]] - code - tools/express_attrs.py
-- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
-- [[Faces 46.8% cylinder, 30.3% plane, 11.6% cone, 4.6% torus, 3.9% sphere, 2.9% B-spline. Edges 50.9% line, 38.7% circle, 9.2% B-spline]] - concept - docs/reports/P1.md
-- [[Layer 2 what the entities mean, a table of entity types and attribute orders]] - concept - docs/specs/P1.md
-- [[Legal and licensing rules (brief section 7)]] - concept - docs/PROJECT_BRIEF.md
-- [[Legal and patent concerns do not steer design and stay out of the repo]] - rationale - docs/PROJECT_BRIEF.md
-- [[Measured on the 37 public files 9.2% of the edges are B-splines and 1,478 of 7,987 faces (18.5%) are not exact yet]] - concept - docs/OPEN_QUESTIONS.md
-- [[Process P1 reference papers only from the brief's links and legitimate open copies]] - rationale - docs/DECISIONS.md
-- [[Process P2 the git author identity is set for this repository only]] - rationale - docs/DECISIONS.md
-- [[Process P3 legal and patent observations are reported in chat only]] - rationale - docs/DECISIONS.md
-- [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - rationale - docs/DECISIONS.md
-- [[Process P7 the exchange-file syntax follows a publicly hosted committee draft of the format's third edition]] - rationale - docs/DECISIONS.md
-- [[Process P8 assembly placement follows the PDM Schema Usage Guide, release 4.3]] - rationale - docs/DECISIONS.md
-- [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - rationale - docs/DECISIONS.md
-- [[Process decisions (P1 to P9)]] - concept - docs/DECISIONS.md
-- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - concept - docs/specs/P1.md
-- [[The ISO STEP standards are paywalled do not copy their text]] - rationale - docs/PROJECT_BRIEF.md
-- [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - concept - docs/reports/P1.md
-- [[cmd_check()]] - code - tools/express_attrs.py
-- [[cmd_show()]] - code - tools/express_attrs.py
-- [[describe()]] - code - tools/express_attrs.py
-- [[entity_table.inc]] - code - src/step/entity_table.inc
-- [[express_attrs.py]] - code - tools/express_attrs.py
-- [[full_order()]] - code - tools/express_attrs.py
-- [[main()_2]] - code - tools/express_attrs.py
-- [[parse_schema()]] - code - tools/express_attrs.py
-- [[re]] - concept
-- [[strip_comments()]] - code - tools/express_attrs.py
-- [[table_full()]] - code - tools/express_attrs.py
+- [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - rationale - docs/DECISIONS.md
+- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
+- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
+- [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - rationale - apps/CMakeLists.txt
+- [[api_test.cpp]] - code - tests/api_test.cpp
+- [[benchmain.cpp]] - code - bench/main.cpp
+- [[bench_harness_test.cpp]] - code - tests/bench_harness_test.cpp
+- [[charconv]] - concept
+- [[chrono]] - concept
+- [[cli.cpp]] - code - apps/fg/cli.cpp
+- [[cli_test.cpp]] - code - tests/cli_test.cpp
+- [[determinism_test.cpp]] - code - tests/determinism_test.cpp
+- [[engine.h]] - code - include/fieldgeom/api/engine.h
+- [[evaluator.h]] - code - include/fieldgeom/eval/evaluator.h
+- [[fgmodel.cpp]] - code - apps/fg/model.cpp
+- [[fgmodel.h]] - code - apps/fg/model.h
+- [[filesystem]] - concept
+- [[fstream]] - concept
+- [[future]] - concept
+- [[harness.cpp]] - code - bench/harness.cpp
+- [[harness.h]] - code - bench/harness.h
+- [[json_value.cpp]] - code - src/core/json_value.cpp
+- [[memory]] - concept
+- [[optional_1]] - concept
+- [[probe.cpp]] - code - apps/fg/probe.cpp
+- [[probe.h]] - code - apps/fg/probe.h
+- [[psapi]] - concept
+- [[query.h]] - code - include/fieldgeom/query/query.h
+- [[report.h]] - code - include/fieldgeom/io/report.h
+- [[resource_1]] - concept
+- [[scene.h]] - code - include/fieldgeom/api/scene.h
+- [[span_15]] - concept
+- [[sstream]] - concept
+- [[stdexcept]] - concept
+- [[system_error]] - concept
+- [[thread_2]] - concept
+- [[view.h]] - code - apps/fg/view.h
+- [[windows]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,24 +61,61 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Assembly Representation Mapping]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 57 edges to [[_COMMUNITY_Community 86]]
+- 34 edges to [[_COMMUNITY_Community 82]]
+- 29 edges to [[_COMMUNITY_Community 87]]
+- 18 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 17 edges to [[_COMMUNITY_Expected Edge Data]]
+- 15 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 12 edges to [[_COMMUNITY_Community 116]]
+- 9 edges to [[_COMMUNITY_Community 130]]
+- 9 edges to [[_COMMUNITY_Community 155]]
+- 6 edges to [[_COMMUNITY_Community 53]]
+- 5 edges to [[_COMMUNITY_Community 93]]
+- 5 edges to [[_COMMUNITY_Community 140]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 163]]
+- 5 edges to [[_COMMUNITY_Community 129]]
+- 5 edges to [[_COMMUNITY_Community 151]]
+- 5 edges to [[_COMMUNITY_Community 159]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 150]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 175]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
 
 ## Top bridge nodes
-- [[Process decisions (P1 to P9)]] - degree 10, connects to 3 communities
-- [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - degree 7, connects to 3 communities
-- [[Legal and licensing rules (brief section 7)]] - degree 5, connects to 3 communities
-- [[Layer 2 what the entities mean, a table of entity types and attribute orders]] - degree 5, connects to 3 communities
-- [[express_attrs.py]] - degree 14, connects to 2 communities
+- [[engine.h]] - degree 34, connects to 12 communities
+- [[evaluator.h]] - degree 29, connects to 10 communities
+- [[harness.cpp]] - degree 30, connects to 9 communities
+- [[scene.h]] - degree 29, connects to 8 communities
+- [[probe.cpp]] - degree 24, connects to 8 communities

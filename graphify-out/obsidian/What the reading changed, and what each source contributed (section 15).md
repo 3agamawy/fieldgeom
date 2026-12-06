@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L1396"
+community: "Community 2"
+location: "L1425"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_2
 ---
 
 # What the reading changed, and what each source contributed (section 15)
@@ -20,7 +20,7 @@ tags:
 > by face through `PatchId`.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1462](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1462)
+Open in VS Code: [docs/ARCHITECTURE.md:1491](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1491)
 <!-- context:end -->
 
 ## Connections
@@ -59,4 +59,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1462](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[von Dziegielewski, Erbes, Schömer 2010 Conservative Swept Volume Boundary Approximation]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_2

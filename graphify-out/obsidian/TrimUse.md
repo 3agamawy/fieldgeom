@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 156"
-location: "L60"
+community: "Assembly Reader"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Assembly_Reader
 ---
 
 # TrimUse
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::TrimUse` · in [[face_set_data.h]] · [src/brep/face_set_data.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:60)
+`fg::brep::TrimUse` · in [[face_set_data.h]] · [src/brep/face_set_data.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:64)
 
 ```cpp
 // One use of an edge by a loop of a face.
@@ -29,8 +29,8 @@ struct TrimUse {
 - [[dot-read_loops()]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[along]] - `defines` [EXTRACTED]
-- [[edge_2]] - `defines` [EXTRACTED]
+- [[edge_3]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[uint32_t_13]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

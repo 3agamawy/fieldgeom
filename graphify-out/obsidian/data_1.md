@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 25"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_25
 ---
 
 # Data
@@ -27,15 +27,28 @@ in [[part21.cpp]] · [src/step/part21.cpp:110](vscode://file/C:/Users/3agamawy/f
 - [[Mode]] - `case_of` [EXTRACTED]
 - [[by_rays()]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
+- [[cross_pieces()]] - `references` [EXTRACTED]
 - [[edge_sign()]] - `references` [EXTRACTED]
+- [[face_box()]] - `references` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `references` [EXTRACTED]
+- [[in_torus()]] - `references` [EXTRACTED]
 - [[in_trim()]] - `references` [EXTRACTED]
+- [[middle_of()]] - `references` [EXTRACTED]
+- [[nearest_on()_1]] - `references` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
 - [[prepare_torus()]] - `references` [EXTRACTED]
+- [[prepare_torus_rings()]] - `references` [EXTRACTED]
+- [[read_ends()]] - `references` [EXTRACTED]
+- [[round_edges()]] - `references` [EXTRACTED]
+- [[settle()]] - `references` [EXTRACTED]
+- [[side_by_nearest()]] - `references` [EXTRACTED]
+- [[torus_along_ring()]] - `references` [EXTRACTED]
+- [[torus_to_ring()]] - `references` [EXTRACTED]
+- [[travel()]] - `references` [EXTRACTED]
 - [[vertex_sign()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_25

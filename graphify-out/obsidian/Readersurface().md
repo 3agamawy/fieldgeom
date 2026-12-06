@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L488"
+community: "Community 7"
+location: "L521"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::surface()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::surface` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:488](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:488)
+`fg::step::Reader::surface` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:521](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:521)
 
 ```cpp
 std::uint32_t Reader::surface(Inst face) {
@@ -98,7 +98,7 @@ std::uint32_t Reader::surface(Inst face) {
         p0 *= k;
         p1 *= k;
 ```
-*… 29 more lines: [src/step/reader_geometry.cpp:488-596](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:488)*
+*… 29 more lines: [src/step/reader_geometry.cpp:521-629](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:521)*
 <!-- context:end -->
 
 ## Connections
@@ -117,9 +117,9 @@ std::uint32_t Reader::surface(Inst face) {
 - [[dot-surface_box()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

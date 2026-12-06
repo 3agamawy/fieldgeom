@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L553"
+community: "Community 23"
+location: "L657"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # bracket_solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:553](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:553)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:657](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:657)
 
 ```python
 def bracket_solid(name):
@@ -95,11 +95,11 @@ def bracket_solid(name):
 - [[dot-v()]] - `calls` [INFERRED]
 - [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - `rationale_for` [EXTRACTED]
 - [[Solid_2]] - `calls` [EXTRACTED]
-- [[cross()]] - `calls` [EXTRACTED]
+- [[cross()_1]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
-- [[unit()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
+- [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_23

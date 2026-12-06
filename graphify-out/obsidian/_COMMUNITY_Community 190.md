@@ -14,10 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[LeafRange]] - code - include/fieldgeom/compile/program.h
-- [[lower_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[value_7]] - code - include/fieldgeom/compile/program.h
+- [[Parsed]] - code - tests/part21_test.cpp
+- [[diags_1]] - code - tests/part21_test.cpp
+- [[file_2]] - code - tests/part21_test.cpp
+- [[parse()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
-- [[LeafRange]] - degree 6, connects to 3 communities
+- [[Parsed]] - degree 6, connects to 3 communities
+- [[parse()]] - degree 4, connects to 3 communities

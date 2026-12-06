@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "rationale"
-community: "Community 18"
+community: "Community 16"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_16
 ---
 
 # Reading-list rules: own words only, the sign convention of each paper, read status, phase it matters for
@@ -87,4 +87,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1](vscode://file/C:/Users/3agamawy/f
 - [[Never copy text or figures from a paper into code or docs]] - `references` [INFERRED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_18
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

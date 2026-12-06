@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 22"
 location: "L51"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Solid_Builders
+  - community/Community_22
 ---
 
 # .mid()
@@ -36,7 +36,8 @@ tags:
 - [[leaf_eval()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
+- [[prepare_torus_rings()]] - `calls` [INFERRED]
 - [[sample_leaf()]] - `calls` [INFERRED]
 - [[sphere_foot()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders
+#graphify/code #graphify/INFERRED #community/Community_22

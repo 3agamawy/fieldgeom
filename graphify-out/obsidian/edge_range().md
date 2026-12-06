@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
-location: "L145"
+community: "Expected Geometry Data"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Expected_Geometry_Data
 ---
 
 # edge_range()
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:145](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:145)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:197](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:197)
 
 ```python
 def edge_range(c, p0, p1, same, closed):
     t0 = curve_param(c, p0)
-    if c.kind == 'line':
+    if c.kind in ('line', 'hyperbola', 'parabola'):
         return t0, curve_param(c, p1)
     if closed:
         return t0, t0 + (2 * PI if same else -2 * PI)
@@ -35,9 +35,9 @@ def edge_range(c, p0, p1, same, closed):
 <!-- context:end -->
 
 ## Connections
-- [[check_solid()]] - `calls` [EXTRACTED]
+- [[dot-range_of()]] - `calls` [EXTRACTED]
 - [[curve_param()]] - `calls` [EXTRACTED]
 - [[emit_solid()]] - `indirect_call` [INFERRED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 34"
-location: "L1177"
+community: "Community 36"
+location: "L1206"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_34
+  - community/Community_36
 ---
 
 # Proposed web stack and licences: cpp-httplib, nlohmann/json, TypeScript, Vite, React, three.js; nothing copyleft
@@ -23,7 +23,7 @@ tags:
 > - The later blocks are sketched in `docs/PRODUCT_ROADMAP.md`. Nothing of them is built before its
 >   phase.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1177](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1177)
+Open in VS Code: [docs/ARCHITECTURE.md:1206](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1206)
 <!-- context:end -->
 
 ## Connections
@@ -40,4 +40,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1177](vscode://file/C:/Users/3agamawy/fie
 - [[cpp-httplib (MIT, planned for the service in P4)]] - `references` [INFERRED]
 - [[nlohmannjson (MIT, planned for the service and the project file)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_34
+#graphify/concept #graphify/INFERRED #community/Community_36

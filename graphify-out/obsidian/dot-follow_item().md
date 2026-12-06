@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L141"
+community: "Community 7"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # .follow_item()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::follow_item` · in [[reader_impl.h]] · [src/step/reader_impl.h:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:141)
+`fg::step::Reader::follow_item` · in [[reader_impl.h]] · [src/step/reader_impl.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:142)
 
 ```cpp
   // The same for one element of a list attribute.
@@ -32,4 +32,4 @@ tags:
 - [[Readerspline()]] - `calls` [EXTRACTED]
 - [[Readersurface_box()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

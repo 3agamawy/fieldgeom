@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Explainer Pages"
-location: "L584"
+community: "Community 46"
+location: "L613"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_46
 ---
 
 # One interface for every leaf: leaf_eval and leaf_range
@@ -54,11 +54,11 @@ tags:
 > }  // namespace fg::compile
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:584](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:584)
+Open in VS Code: [docs/ARCHITECTURE.md:613](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:613)
 <!-- context:end -->
 
 ## Connections
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 - [[Imported geometry B-rep face-set leaf with a face BVH and exact closest point on trimmed analytic faces]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/rationale #graphify/EXTRACTED #community/Community_46

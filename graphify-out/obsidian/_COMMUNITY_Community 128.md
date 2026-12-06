@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 128
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XGeo]] - code - tests/reader_test.cpp
-- [[XOcc]] - code - tests/reader_test.cpp
-- [[array_1]] - code
-- [[frame]] - code - tests/reader_test.cpp
-- [[id_4]] - code - tests/reader_test.cpp
-- [[kind_4]] - code - tests/reader_test.cpp
-- [[o]] - code - tests/reader_test.cpp
-- [[params_1]] - code - tests/reader_test.cpp
-- [[part_2]] - code - tests/reader_test.cpp
-- [[path_4]] - code - tests/reader_test.cpp
-- [[x]] - code - tests/reader_test.cpp
-- [[y]] - code - tests/reader_test.cpp
-- [[z]] - code - tests/reader_test.cpp
+- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - code
+- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
+- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
+- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
+- [[Reader_2]] - code
+- [[Surface_3]] - code
+- [[TEST()_3]] - code - tests/reader_test.cpp
+- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
+- [[UnitVariantsAreTheSamePart]] - code
+- [[import()]] - code - tests/reader_test.cpp
+- [[read_file()]] - code - tests/reader_test.cpp
+- [[spline_surface()]] - code - tests/reader_test.cpp
+- [[string_4]] - code
+- [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,12 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 112]]
+- 5 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[XGeo]] - degree 13, connects to 4 communities
-- [[XOcc]] - degree 6, connects to 2 communities
+- [[TEST()_3]] - degree 14, connects to 3 communities
+- [[import()]] - degree 6, connects to 3 communities
+- [[string_4]] - degree 6, connects to 2 communities
+- [[spline_surface()]] - degree 4, connects to 2 communities
+- [[read_file()]] - degree 5, connects to 1 community

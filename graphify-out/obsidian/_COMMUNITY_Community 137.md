@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 137
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AMovedSphereAnswersInWorldCoordinates]] - code
-- [[AScaleAboveAnOffsetScalesItsDistance]] - code
-- [[Compile]] - code
-- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
-- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
-- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
-- [[RefusesAFrameThatIsNotRigid]] - code
-- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
-- [[SuppressedInputsOfABooleanAreLeftOut]] - code
-- [[TEST()_4]] - code - tests/compile_test.cpp
-- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
+- [[Case_2]] - code - tests/oracle_test.cpp
+- [[OutsideCheck]] - code
+- [[TEST()_5]] - code - tests/oracle_test.cpp
+- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
+- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
+- [[file_of()]] - code - tests/oracle_test.cpp
+- [[hi]] - code - tests/oracle_test.cpp
+- [[id_4]] - code - tests/oracle_test.cpp
+- [[lo]] - code - tests/oracle_test.cpp
+- [[path_1]] - code
+- [[read_file()_1]] - code - tests/oracle_test.cpp
+- [[string_11]] - code
+- [[volume]] - code - tests/oracle_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[TEST()_4]] - degree 19, connects to 6 communities
+- [[Case_2]] - degree 6, connects to 1 community
+- [[TEST()_5]] - degree 6, connects to 1 community
+- [[file_of()]] - degree 4, connects to 1 community
+- [[read_file()_1]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 23"
-location: "L424"
+community: "Community 50"
+location: "L435"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_50
 ---
 
 # report_json()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:424](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:424)
+in [[report.cpp]] · [src/io/report.cpp:435](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:435)
 
 ```cpp
 std::string report_json(const ImportResult& r, const ModelExtent& x) {
@@ -42,13 +42,13 @@ std::string report_json(const ImportResult& r, const ModelExtent& x) {
 - [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - `rationale_for` [INFERRED]
 - [[The inspection tool fg inspect file --json]] - `implements` [INFERRED]
 - [[report.cpp]] - `contains` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 - [[totals_of()]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_assembly()_1]] - `calls` [EXTRACTED]
 - [[write_census()]] - `calls` [EXTRACTED]
 - [[write_diagnostics()]] - `calls` [EXTRACTED]
 - [[write_file()]] - `calls` [EXTRACTED]
-- [[write_parts()]] - `calls` [EXTRACTED]
+- [[write_parts()_1]] - `calls` [EXTRACTED]
 - [[write_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_50

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 31"
-location: "L74"
+community: "Community 75"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_75
 ---
 
 # twin_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:74)
+in [[brep_support.h]] · [tests/brep_support.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:75)
 
 ```cpp
 // The twin of a test file, with the sizes of tools/gen_step_fixtures.py. root.v == 0: none.
@@ -90,15 +90,21 @@ inline Twin twin_of(const std::string& file) {
                    {moved(g, g.add(Kind::Sphere, {}, {20.0}), {3.0, -2.0, 1.0}),
                     half_space(g, {3.0, -2.0, 7.0}, -Z)},
                    {});
-  }
-  return t;
-}
+  } else if (file == "cylinder_cross_hole.stp") {
+    t.root = g.add(Kind::Difference,
+                   {cylinder_at(g, {0, 0, 0}, Z, 8.0, -10.0, 10.0),
+                    cylinder_at(g, {0, 0, 0}, X, 3.0, -1000.0, 1000.0)},
+                   {});
+  } else if (file == "cone_two_cuts.stp") {
+    // A cone cut by a plane along its axis (a hyperbola) and by a plane along one of its
 ```
+*… 24 more lines: [tests/brep_support.h:74-177](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:74)*
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_20]] - `calls` [INFERRED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[both()_1]] - `calls` [INFERRED]
 - [[box_between()]] - `calls` [EXTRACTED]
@@ -107,7 +113,8 @@ inline Twin twin_of(const std::string& file) {
 - [[half_space()]] - `calls` [EXTRACTED]
 - [[load()_1]] - `calls` [INFERRED]
 - [[loaded()]] - `calls` [INFERRED]
+- [[make_case()]] - `calls` [INFERRED]
 - [[moved()]] - `calls` [EXTRACTED]
-- [[string_54]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_75

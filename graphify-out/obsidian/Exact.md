@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Community 61"
+community: "B-spline Forms"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/B-spline_Forms
 ---
 
 # Exact
@@ -36,4 +36,4 @@ struct Exact {
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 - [[rounded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

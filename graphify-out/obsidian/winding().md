@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 24"
-location: "L194"
+community: "Community 132"
+location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_132
 ---
 
 # winding()
@@ -14,18 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:194](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:194)
+in [[brep_support.h]] · [tests/brep_support.h:235](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:235)
 
 ```cpp
 // How many times the face's loops go around the point, in the chart. Not 0: inside.
-inline int winding(const brep::Model& m, const brep::Face& face, Vec3 q, int per_edge = 400) {
-  const brep::Surface& s = m.surfaces[face.surface];
+inline int winding(const brep::Surface& s, const LoopPoints& loops, Vec3 q) {
   double qu = 0;
   double qv = 0;
   chart(s, q, qu, qv);
   double total = 0.0;
-  for (const brep::Loop& loop : face.loops) {
-    const std::vector<Vec3> pts = loop_points(m, loop, per_edge);
+  for (const std::vector<Vec3>& pts : loops) {
     for (std::size_t i = 0; i < pts.size(); ++i) {
       double au = 0;
       double av = 0;
@@ -46,13 +44,17 @@ inline int winding(const brep::Model& m, const brep::Face& face, Vec3 q, int per
 <!-- context:end -->
 
 ## Connections
-- [[Face]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[Face_5]] - `references` [EXTRACTED]
+- [[LoopPoints]] - `references` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
+- [[Surface_4]] - `references` [EXTRACTED]
+- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[chart()]] - `calls` [EXTRACTED]
 - [[face_cloud()]] - `calls` [EXTRACTED]
-- [[loop_points()]] - `calls` [EXTRACTED]
+- [[face_loops()]] - `calls` [EXTRACTED]
+- [[winding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_132

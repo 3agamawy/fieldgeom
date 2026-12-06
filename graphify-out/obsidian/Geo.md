@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
+community: "Community 23"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # Geo
@@ -31,6 +31,7 @@ class Geo:
         self.params = tuple(float(p) for p in params)
         self.written = None
         self.omit = ''
+        self.data = None  # a B-spline curve: (degree, points, weights or None, knots)
         if kind == 'line':
             self.frame = (o, unit(axis), None, None)
         else:
@@ -39,17 +40,20 @@ class Geo:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_3]] - `method` [EXTRACTED]
 - [[dot-circle()]] - `calls` [EXTRACTED]
 - [[dot-cone()]] - `calls` [EXTRACTED]
 - [[dot-cyl()]] - `calls` [EXTRACTED]
 - [[dot-ellipse()]] - `calls` [EXTRACTED]
+- [[dot-hyperbola()]] - `calls` [EXTRACTED]
 - [[dot-line()]] - `calls` [EXTRACTED]
+- [[dot-parabola()]] - `calls` [EXTRACTED]
 - [[dot-plane()]] - `calls` [EXTRACTED]
 - [[dot-sphere()]] - `calls` [EXTRACTED]
 - [[dot-torus()]] - `calls` [EXTRACTED]
 - [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - `rationale_for` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[spline_geo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_23

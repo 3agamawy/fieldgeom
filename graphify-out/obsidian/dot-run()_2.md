@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 5"
-location: "L474"
+community: "JSON Writer"
+location: "L676"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/JSON_Writer
 ---
 
 # .run()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:474](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:474)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:676](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:676)
 
 ```cpp
   void run(std::uint32_t solid_index) {
@@ -36,7 +36,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:474](vscode://file/C:/
     }
     d.info.closed = !solid.shells.empty();
     std::vector<std::vector<TrimUse>> uses;
-    std::vector<char> loops_ok;
+    std::vector<std::string> loops_why;
     for (const Shell& shell : solid.shells) {
       d.info.closed = d.info.closed && shell.closed;
       for (const std::uint32_t fi : shell.faces) {
@@ -50,7 +50,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:474](vscode://file/C:/
         const auto index = static_cast<std::uint32_t>(d.faces.size());
         d.of_model[fi] = index;
         uses.emplace_back();
-        loops_ok.push_back(read_loops(face, index, uses.back()) ? 1 : 0);
+        loops_why.push_back(read_loops(face, index, uses.back()));
         d.faces.push_back(f);
       }
     }
@@ -67,11 +67,11 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:474](vscode://file/C:/
       PFace& f = d.faces[index];
       const Face& face = m.faces[f.model_face];
       const bool geom = face.surface < m.surfaces.size() && prepare(m.surfaces[face.surface], f.g);
-      const char* why = nullptr;
+      std::string why;
       if (!geom) {
         why = "its surface is not a plane, cylinder, cone, sphere or torus";
-      } else if (loops_ok[index] == 0) {
-        why = "an edge of it has no line, circle or ellipse, or its boundary is not closed";
+      } else if (!loops_why[index].empty()) {
+        why = loops_why[index];
       } else {
         for (const TrimUse& use : uses[index]) {
           if (!d.edges[use.edge].seam) {
@@ -83,22 +83,22 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:474](vscode://file/C:/
             why = "no point of its sphere could be placed inside or outside its boundary";
           }
         } else if (f.g.kind == SurfaceKind::Torus) {
-          if (!f.trim.empty() && !prepare_torus(d, f)) {
-            why = "it is not bounded by the torus's own circles";
+          if (!f.trim.empty() && !prepare_torus(d, f) && !prepare_torus_rings(d, f)) {
+            why = "no point of its torus could be placed inside or outside its boundary";
           }
         } else if (f.trim.empty()) {
           why = "it has no boundary, so it has no end";
         }
       }
-      f.exact = why == nullptr;
+      f.exact = why.empty();
       if (!f.exact) {
         f.trim.clear();
         f.known.clear();
       }
-      f.boxed = face_box(m, face, geom, f.g, f.box);
+      f.boxed = face_box(m, d, edge_of, face, geom, f.g, f.box);
       is_cone[index] = geom && f.g.kind == SurfaceKind::Cone ? 1 : 0;
 ```
-*… 85 more lines: [src/brep/face_set_build.cpp:474-638](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:474)*
+*… 85 more lines: [src/brep/face_set_build.cpp:676-840](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:676)*
 <!-- context:end -->
 
 ## Connections
@@ -110,11 +110,13 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:474](vscode://file/C:/
 - [[Builder]] - `method` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[grown()]] - `calls` [EXTRACTED]
+- [[in_trim()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[prepare()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
-- [[ref()]] - `calls` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[prepare_torus_rings()]] - `calls` [EXTRACTED]
+- [[ref()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

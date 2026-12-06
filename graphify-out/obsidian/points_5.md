@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 77"
-location: "L168"
+community: "Community 55"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_55
 ---
 
 # points
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:168](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:168)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:60)
 
 ```cpp
+  // Vertices, the ends of line edges, the polylines of B-spline edges, and the apex of a cone
+  // face that has it inside with no vertex there.
   std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalJobImpl]] - `defines` [EXTRACTED]
+- [[Reach]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_55

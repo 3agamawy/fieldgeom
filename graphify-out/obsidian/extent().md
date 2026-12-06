@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Brief, Phases and Plan"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Brief_Phases_and_Plan
 ---
 
 # extent()
@@ -29,4 +29,4 @@ double extent(double a, double b, double xi, double yi) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

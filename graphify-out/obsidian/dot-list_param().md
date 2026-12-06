@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 0"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_0
 ---
 
 # .list_param()
@@ -26,8 +26,8 @@ in [[part21.cpp]] · [src/step/part21.cpp:221](vscode://file/C:/Users/3agamawy/f
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[Record]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[size_t_2]] - `references` [EXTRACTED]
-- [[string_3]] - `references` [EXTRACTED]
-- [[vector_2]] - `references` [EXTRACTED]
+- [[size_t]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
+- [[vector]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_0

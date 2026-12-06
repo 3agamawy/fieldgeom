@@ -2,7 +2,7 @@
 source_file: "docs/DECISIONS.md"
 type: "rationale"
 community: "Explainer Pages"
-location: "L103"
+location: "L104"
 tags:
   - graphify/rationale
   - graphify/INFERRED
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N10 | **The sign of an imported solid comes from the nearest face, edge or vertex (Bærentzen and Aanæs 2005). Ray crossing parity is the fallback where that rule cannot decide, and the independent check in tests** | Local, exact for a valid shell, and uses the topology STEP states. Winding numbers are global, approximate and slow, and are kept as the replacement fallback if real files need them  …
 
-Open in VS Code: [docs/DECISIONS.md:106](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:106)
+Open in VS Code: [docs/DECISIONS.md:107](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:107)
 <!-- context:end -->
 
 ## Connections

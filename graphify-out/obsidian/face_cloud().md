@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 79"
-location: "L293"
+community: "Community 132"
+location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_132
 ---
 
 # face_cloud()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:293](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:293)
+in [[brep_support.h]] · [tests/brep_support.h:337](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:337)
 
 ```cpp
 // Samples every face of one solid on an n by n grid of its surface's parameters, keeping the
@@ -98,22 +98,23 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
           }
           if (keep) {
 ```
-*… 10 more lines: [tests/brep_support.h:291-380](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:291)*
+*… 10 more lines: [tests/brep_support.h:335-424](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:335)*
 <!-- context:end -->
 
 ## Connections
 - [[FaceCloud]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[Model_3]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[load()_1]] - `calls` [INFERRED]
 - [[loaded()]] - `calls` [INFERRED]
 - [[loop_points()]] - `calls` [EXTRACTED]
+- [[make_case()]] - `calls` [INFERRED]
 - [[on_twin_surface()]] - `calls` [EXTRACTED]
 - [[surface_point()]] - `calls` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_132

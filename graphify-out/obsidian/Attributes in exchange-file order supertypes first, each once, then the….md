@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "rationale"
-community: "Community 40"
+community: "Geometry Reader"
 location: "L98"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Geometry_Reader
 ---
 
 # Attributes in exchange-file order: supertypes first, each once, then the…
@@ -34,4 +34,4 @@ From [[express_attrs.py|tools/express_attrs.py]] · [tools/express_attrs.py:98-1
 ## Connections
 - [[full_order()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_40
+#graphify/rationale #graphify/EXTRACTED #community/Geometry_Reader

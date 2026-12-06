@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 80"
+community: "Expected Shell Data"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Expected_Shell_Data
 ---
 
 # has_closest
@@ -24,4 +24,4 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:102](vscode://file/C:/U
 ## Connections
 - [[LeafSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

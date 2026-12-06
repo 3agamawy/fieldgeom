@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "src/brep/check.cpp"
 type: "code"
-community: "Fixture Part Writers"
-location: "L104"
+community: "Community 66"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_66
 ---
 
 # parent
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:104)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:35)
 
 ```cpp
-    std::uint32_t parent = 0;  // components
+  std::vector<std::uint32_t> parent;  // union-find over the faces of the shell
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Usage]] - `defines` [EXTRACTED]
+- [[Scratch_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_66

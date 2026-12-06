@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 30"
-location: "L130"
+community: "Community 21"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_21
 ---
 
 # loops
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:130)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:149](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:149)
 
 ```cpp
   std::vector<Loop> loops;
@@ -24,4 +24,4 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:130](vscode://file/C:/User
 ## Connections
 - [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_21

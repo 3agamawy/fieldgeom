@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "View Page Builder"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/B-rep_Topology_Types
+  - community/View_Page_Builder
 ---
 
 # .hi()
@@ -25,15 +25,19 @@ tags:
 - [[dot-box()_1]] - `calls` [INFERRED]
 - [[dot-lower()]] - `calls` [INFERRED]
 - [[dot-offer()]] - `calls` [INFERRED]
+- [[dot-one_root()]] - `calls` [INFERRED]
 - [[dot-range()_1]] - `calls` [INFERRED]
+- [[dot-solve()]] - `calls` [INFERRED]
 - [[FaceSetbuild()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
-- [[TEST()_5]] - `calls` [INFERRED]
+- [[TEST()_9]] - `calls` [INFERRED]
 - [[above()]] - `calls` [INFERRED]
 - [[arc_between()]] - `calls` [INFERRED]
 - [[certainly_less()]] - `calls` [INFERRED]
 - [[cross_edge()]] - `calls` [INFERRED]
+- [[cross_pieces()]] - `calls` [INFERRED]
+- [[crossings()]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[expect_nearest()]] - `calls` [INFERRED]
@@ -45,21 +49,26 @@ tags:
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
-- [[make_stretch()]] - `calls` [INFERRED]
+- [[make_stretch()_1]] - `calls` [INFERRED]
+- [[nearest_on()_2]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
 - [[on_stretch()]] - `calls` [INFERRED]
+- [[point_at()_1]] - `calls` [INFERRED]
 - [[positive()]] - `calls` [INFERRED]
 - [[possibly_less()]] - `calls` [INFERRED]
-- [[prepare_sphere()]] - `calls` [INFERRED]
 - [[quadratic()]] - `calls` [INFERRED]
 - [[rad()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[roots()]] - `calls` [INFERRED]
 - [[sample_leaf()]] - `calls` [INFERRED]
+- [[side_by_nearest()]] - `calls` [INFERRED]
+- [[sign_of()_1]] - `calls` [INFERRED]
 - [[sign_of()]] - `calls` [INFERRED]
+- [[torus_along_ring()]] - `calls` [INFERRED]
+- [[torus_to_ring()]] - `calls` [INFERRED]
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/B-rep_Topology_Types
+#graphify/code #graphify/INFERRED #community/View_Page_Builder

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 172
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Model_4]] - code
-- [[edited()]] - code - apps/fg/model.cpp
-- [[load_model()]] - code - apps/fg/model.cpp
-- [[string_24]] - code
-- [[text_of()_1]] - code - apps/fg/model.cpp
-- [[vector_28]] - code
+- [[XSolid]] - code - tests/reader_test.cpp
+- [[box_max]] - code - tests/reader_test.cpp
+- [[box_min]] - code - tests/reader_test.cpp
+- [[has_box]] - code - tests/reader_test.cpp
+- [[id_9]] - code - tests/reader_test.cpp
+- [[name_12]] - code - tests/reader_test.cpp
+- [[shells_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
 
 ## Top bridge nodes
-- [[load_model()]] - degree 9, connects to 5 communities
-- [[edited()]] - degree 7, connects to 3 communities
-- [[text_of()_1]] - degree 3, connects to 1 community
+- [[XSolid]] - degree 12, connects to 5 communities

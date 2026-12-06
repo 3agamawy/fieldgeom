@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 72"
-location: "L53"
+community: "Community 155"
+location: "L54"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_155
 ---
 
 # Real files (criterion 22): 0 disagreements between the sign and the ray count
@@ -45,11 +45,11 @@ tags:
 >    `OPEN_QUESTIONS.md`, A6.
 >
 
-Open in VS Code: [docs/reports/P2.md:53](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:53)
+Open in VS Code: [docs/reports/P2.md:54](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:54)
 <!-- context:end -->
 
 ## Connections
 - [[P2 criterion 22 on real files the normal rule agrees with ray parity]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_72
+#graphify/concept #graphify/EXTRACTED #community/Community_155

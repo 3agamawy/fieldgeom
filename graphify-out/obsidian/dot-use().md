@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 28"
-location: "L130"
+community: "Community 7"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_7
 ---
 
 # .use()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::use` · in [[reader_impl.h]] · [src/step/reader_impl.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:130)
+`fg::step::Reader::use` · in [[reader_impl.h]] · [src/step/reader_impl.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:131)
 
 ```cpp
   void use(Inst i) {
@@ -25,7 +25,7 @@ tags:
 
 ## Connections
 - [[dot-read_structure()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readeradopt()]] - `calls` [EXTRACTED]
 - [[Readerbound()]] - `calls` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_7

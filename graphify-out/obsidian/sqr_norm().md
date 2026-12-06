@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 25"
 location: "L68"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - graphify/INFERRED
+  - community/Community_25
 ---
 
 # sqr_norm()
@@ -26,9 +26,12 @@ inline Interval sqr_norm(const IVec3& a) { return sqr(a.x) + sqr(a.y) + sqr(a.z)
 - [[Interval]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
+- [[nearest_on()_2]] - `calls` [INFERRED]
 - [[norm()]] - `calls` [EXTRACTED]
+- [[on_path()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
+- [[torus_along_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/INFERRED #community/Community_25

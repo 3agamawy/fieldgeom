@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 11"
-location: "L195"
+community: "Community 8"
+location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # .add_occurrence()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::add_occurrence` · in [[reader_impl.h]] · [src/step/reader_impl.h:195](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:195)
+`fg::step::Reader::add_occurrence` · in [[reader_impl.h]] · [src/step/reader_impl.h:196](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:196)
 
 ```cpp
   void add_occurrence(std::uint32_t parent, std::uint32_t child, const Transform& t,
@@ -26,4 +26,4 @@ tags:
 - [[dot-read_structure()]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

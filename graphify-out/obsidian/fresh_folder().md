@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 117"
+community: "B-rep Topology Types"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/B-rep_Topology_Types
 ---
 
 # fresh_folder()
@@ -27,9 +27,9 @@ fs::path fresh_folder(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[path_3]] - `references` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[path_5]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

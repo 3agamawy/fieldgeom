@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 191
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[PVertex]] - code - src/brep/face_set_data.h
-- [[decided]] - code - src/brep/face_set_data.h
-- [[normal_1]] - code - src/brep/face_set_data.h
-- [[point_3]] - code - src/brep/face_set_data.h
+- [[check_view.sh]] - code - tools/check_view.sh
+- [[check_view.sh script]] - code - tools/check_view.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +23,3 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_191
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-
-## Top bridge nodes
-- [[PVertex]] - degree 7, connects to 4 communities

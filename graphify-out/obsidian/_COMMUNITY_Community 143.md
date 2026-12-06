@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 143
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - concept - docs/ARCHITECTURE.md
-- [[Features_1]] - code
-- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - rationale - docs/DECISIONS.md
-- [[Part 2b is done a shape can be written as a file without STEP; fg probe and fg view take a shape file]] - concept - docs/TASKS.md
-- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - concept - docs/specs/P2.md
-- [[Part 2b fields without STEP, the shape file; 321 of 321 tests pass on both compilers]] - concept - docs/reports/P2.md
-- [[Serialization one canonical JSON document that always produces the same bytes]] - concept - docs/ARCHITECTURE.md
-- [[Shape]] - code - include/fieldgeom/graph/shape.h
-- [[features_2]] - code - include/fieldgeom/graph/shape.h
-- [[graph_1]] - code - include/fieldgeom/graph/shape.h
-- [[root_1]] - code - include/fieldgeom/graph/shape.h
+- [[Binary]] - code - include/fieldgeom/step/part21.h
+- [[Derived]] - code - include/fieldgeom/step/part21.h
+- [[Enum]] - code - include/fieldgeom/step/part21.h
+- [[Integer]] - code - include/fieldgeom/step/part21.h
+- [[List]] - code - include/fieldgeom/step/part21.h
+- [[Omitted]] - code - include/fieldgeom/step/part21.h
+- [[Other_1]] - code - include/fieldgeom/step/part21.h
+- [[Real]] - code - include/fieldgeom/step/part21.h
+- [[Ref_1]] - code - include/fieldgeom/step/part21.h
+- [[String_65]] - code - include/fieldgeom/step/part21.h
+- [[Typed]] - code - include/fieldgeom/step/part21.h
+- [[ValueKind]] - code - include/fieldgeom/step/part21.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +35,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
-- 1 edge to [[_COMMUNITY_Community 181]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[Shape]] - degree 9, connects to 2 communities
-- [[Serialization one canonical JSON document that always produces the same bytes]] - degree 6, connects to 2 communities
-- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - degree 4, connects to 1 community
-- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - degree 3, connects to 1 community
+- [[ValueKind]] - degree 13, connects to 2 communities

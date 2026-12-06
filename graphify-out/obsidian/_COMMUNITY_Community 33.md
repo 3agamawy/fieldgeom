@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 40
 ---
 
 # Community 33
 
-**Members:** 36 nodes
+**Members:** 40 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,42 +14,46 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Determinism]] - code
-- [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - rationale - docs/DECISIONS.md
-- [[TEST()_7]] - code - tests/determinism_test.cpp
-- [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - rationale - apps/CMakeLists.txt
-- [[The executable fg, from main.cpp, linked to the command library]] - concept - apps/CMakeLists.txt
-- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
-- [[appsCMakeLists.txt]] - document - apps/CMakeLists.txt
-- [[charconv]] - concept
-- [[cli.cpp]] - code - apps/fg/cli.cpp
-- [[cli.h]] - code - apps/fg/cli.h
-- [[cli_test.cpp]] - code - tests/cli_test.cpp
-- [[cstring]] - concept
-- [[determinism_test.cpp]] - code - tests/determinism_test.cpp
-- [[engine.h]] - code - include/fieldgeom/api/engine.h
-- [[fcntl]] - concept
-- [[feature_test.cpp]] - code - tests/feature_test.cpp
-- [[features.h]] - code - apps/fg/features.h
-- [[fgmain.cpp]] - code - apps/fg/main.cpp
-- [[fgmodel.cpp]] - code - apps/fg/model.cpp
-- [[fgmodel.h]] - code - apps/fg/model.h
-- [[filesystem]] - concept
-- [[fstream]] - concept
-- [[io]] - concept
-- [[json.h]] - code - include/fieldgeom/core/json.h
-- [[main()_1]] - code - apps/fg/main.cpp
-- [[oracle_test.cpp]] - code - tests/oracle_test.cpp
-- [[probe.cpp]] - code - apps/fg/probe.cpp
-- [[probe.h]] - code - apps/fg/probe.h
-- [[query.h]] - code - include/fieldgeom/query/query.h
-- [[report.h]] - code - include/fieldgeom/io/report.h
-- [[set_4]] - concept
-- [[sstream]] - concept
-- [[update_wanted()]] - code - tests/determinism_test.cpp
-- [[vector_66]] - concept
-- [[view.cpp]] - code - apps/fg/view.cpp
-- [[view.h]] - code - apps/fg/view.h
+- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
+- [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
+- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
+- [[Graphadd()]] - code - src/graph/graph.cpp
+- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
+- [[Graphadd_param()]] - code - src/graph/graph.cpp
+- [[Graphfind()]] - code - src/graph/graph.cpp
+- [[Graphfind_param()]] - code - src/graph/graph.cpp
+- [[Graphrestore()]] - code - src/graph/graph.cpp
+- [[Graphvalidate()]] - code - src/graph/graph.cpp
+- [[Graphwith_node()]] - code - src/graph/graph.cpp
+- [[Graphwith_param()]] - code - src/graph/graph.cpp
+- [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
+- [[Kind_11]] - code
+- [[KindInfo]] - code - src/graph/graph.cpp
+- [[Node_8]] - code
+- [[Param]] - code - include/fieldgeom/graph/graph.h
+- [[ParamId]] - code - include/fieldgeom/graph/graph.h
+- [[args_1]] - code - src/graph/graph.cpp
+- [[check_node()]] - code - src/graph/graph.cpp
+- [[describe()_1]] - code - src/graph/graph.cpp
+- [[error()]] - code - src/graph/graph.cpp
+- [[graph.cpp]] - code - src/graph/graph.cpp
+- [[id_11]] - code - include/fieldgeom/graph/graph.h
+- [[info()]] - code - src/graph/graph.cpp
+- [[initializer_list_2]] - code
+- [[is_boolean()]] - code - src/graph/graph.cpp
+- [[kind_name()]] - code - src/graph/graph.cpp
+- [[max_inputs]] - code - src/graph/graph.cpp
+- [[min_inputs]] - code - src/graph/graph.cpp
+- [[name_17]] - code - src/graph/graph.cpp
+- [[name_18]] - code - include/fieldgeom/graph/graph.h
+- [[span_6]] - code
+- [[string_30]] - code
+- [[string_31]] - code
+- [[string_view_20]] - code
+- [[supported]] - code - src/graph/graph.cpp
+- [[v_2]] - code - include/fieldgeom/graph/graph.h
+- [[value_6]] - code - include/fieldgeom/graph/graph.h
+- [[vector_37]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,57 +63,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 56 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 51 edges to [[_COMMUNITY_Community 55]]
-- 25 edges to [[_COMMUNITY_Community 72]]
-- 24 edges to [[_COMMUNITY_Community 43]]
-- 10 edges to [[_COMMUNITY_Community 76]]
-- 9 edges to [[_COMMUNITY_Community 114]]
-- 8 edges to [[_COMMUNITY_Community 117]]
-- 7 edges to [[_COMMUNITY_Community 52]]
-- 6 edges to [[_COMMUNITY_Community 71]]
-- 6 edges to [[_COMMUNITY_Community 136]]
-- 6 edges to [[_COMMUNITY_Expected Face Loops]]
-- 6 edges to [[_COMMUNITY_Expected Edge Data]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 126]]
-- 4 edges to [[_COMMUNITY_Community 167]]
-- 4 edges to [[_COMMUNITY_Community 177]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 172]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 3 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_STEP Attribute Names]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 164]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 192]]
-- 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 24 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 160]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[engine.h]] - degree 34, connects to 10 communities
-- [[vector_66]] - degree 57, connects to 9 communities
-- [[feature_test.cpp]] - degree 37, connects to 9 communities
-- [[oracle_test.cpp]] - degree 27, connects to 8 communities
-- [[json.h]] - degree 15, connects to 8 communities
+- [[graph.cpp]] - degree 27, connects to 7 communities
+- [[Param]] - degree 11, connects to 4 communities
+- [[check_node()]] - degree 10, connects to 3 communities
+- [[ParamId]] - degree 8, connects to 3 communities
+- [[Graphrestore()]] - degree 8, connects to 3 communities

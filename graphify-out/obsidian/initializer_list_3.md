@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Fixture Solid Builders"
+community: "Community 22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_22
 ---
 
 # initializer_list
@@ -20,4 +20,4 @@ tags:
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[primitive.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/concept #graphify/EXTRACTED #community/Community_22

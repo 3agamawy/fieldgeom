@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 11"
-location: "L179"
+community: "Community 8"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_8
 ---
 
 # .scan_items()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::scan_items` · in [[reader_impl.h]] · [src/step/reader_impl.h:179](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:179)
+`fg::step::Reader::scan_items` · in [[reader_impl.h]] · [src/step/reader_impl.h:180](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:180)
 
 ```cpp
   void scan_items(RepInfo& rep);
@@ -25,4 +25,4 @@ tags:
 - [[dot-read_structure()]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_8

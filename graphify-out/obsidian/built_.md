@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L222"
+community: "Community 52"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_52
 ---
 
 # built_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::built` · in [[reader_impl.h]] · [src/step/reader_impl.h:222](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:222)
+`fg::step::Reader::built` · in [[reader_impl.h]] · [src/step/reader_impl.h:223](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:223)
 
 ```cpp
   std::vector<std::uint32_t> built_;
@@ -22,8 +22,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_52

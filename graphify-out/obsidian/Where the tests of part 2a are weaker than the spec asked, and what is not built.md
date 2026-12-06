@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 101"
-location: "L98"
+community: "Real Files Tests"
+location: "L99"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Real_Files_Tests
 ---
 
 # Where the tests of part 2a are weaker than the spec asked, and what is not built
@@ -32,10 +32,10 @@ tags:
 > - **Not verified:** nothing here was compared with another CAD system (question A5 is still open).
 >
 
-Open in VS Code: [docs/reports/P2.md:98](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:98)
+Open in VS Code: [docs/reports/P2.md:99](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:99)
 <!-- context:end -->
 
 ## Connections
 - [[reportsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_101
+#graphify/concept #graphify/EXTRACTED #community/Real_Files_Tests

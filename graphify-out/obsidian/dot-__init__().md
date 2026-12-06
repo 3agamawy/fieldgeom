@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 103"
-location: "L709"
+community: "Community 23"
+location: "L270"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_23
 ---
 
 # .__init__()
@@ -14,30 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:709](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:709)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:270](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:270)
 
 ```python
-    def __init__(self, title, ap='AP214'):
-        self.title, self.ap = title, ap
-        self.items = []
-        self.next = 10
-        self.head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('fieldgeom test model: %s'),'2;1');\n"
-                     "FILE_NAME('%s','2026-12-03T00:00:00',('fieldgeom'),('fieldgeom'),"
-                     "'gen_step_fixtures.py 1','fieldgeom test generator','');\n"
-                     "FILE_SCHEMA(('%s'));\nENDSEC;\nDATA;\n" % (title, title, SCHEMAS[ap][0]))
-        app = self.add("APPLICATION_CONTEXT('%s')" % SCHEMAS[ap][1])
-        self.add("APPLICATION_PROTOCOL_DEFINITION(%s,#%d)" % (SCHEMAS[ap][2], app))
-        if ap == 'AP203':
-            self.pctx = self.add("MECHANICAL_CONTEXT('',#%d,'mechanical')" % app)
-            self.dctx = self.add("DESIGN_CONTEXT('',#%d,'design')" % app)
-        else:
-            self.pctx = self.add("PRODUCT_CONTEXT('',#%d,'mechanical')" % app)
-            self.dctx = self.add("PRODUCT_DEFINITION_CONTEXT('part definition',#%d,'design')" % app)
+    def __init__(self, name, twin):
+        self.name, self.twin = name, twin
+        self.verts, self.curves, self.surfs = [], [], []
+        self.edges = []   # [curve, v0, v1, same_sense]
+        self.faces = []   # [surface, same_sense, loops]; a loop: [(edge, forward)...] or ('v', vertex)
+        self.shells = []  # (faces, is_void). Empty: one outer shell with every face
+        self.wrap = {}    # edge -> how its curve is wrapped in the file
+        self.bound_reversed = set()  # (face, loop): written the other way round with orientation .F.
+        self.dangling_face = None    # this face's surface reference is written as #99999
+        self.tips = []    # points a face reaches with no vertex or edge there: they count for the box
+        self.ranges = {}  # edge -> (t0, t1) on a B-spline curve, where the model says it
+        self.gap = 1e-9   # how far an edge may lie from its faces: more for a fitted curve
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_4]] - `calls` [EXTRACTED]
-- [[Writer]] - `method` [EXTRACTED]
+- [[Solid_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_23

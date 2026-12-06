@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L100"
+community: "Community 52"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_52
 ---
 
 # child_group
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:100)
+in [[reader_impl.h]] · [src/step/reader_impl.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:101)
 
 ```cpp
     std::uint32_t child_group = kNoGroup;
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:100](vscode://file/C:/Users/3aga
 ## Connections
 - [[Mapped]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_52

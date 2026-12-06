@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L315"
+community: "Community 7"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # Reader::follow_optional()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::follow_optional` · in [[reader.cpp]] · [src/step/reader.cpp:315](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:315)
+`fg::step::Reader::follow_optional` · in [[reader.cpp]] · [src/step/reader.cpp:318](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:318)
 
 ```cpp
 // kNoInst: the attribute is left out. kFailed: it is there and leads nowhere (reported).
@@ -41,9 +41,9 @@ Inst Reader::follow_optional(Inst from, Attr a, std::string_view effect) {
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-target()]] - `calls` [EXTRACTED]
 - [[Attr]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 30"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_30
 ---
 
 # span
@@ -22,6 +22,6 @@ in [[kernel_test.cpp]] · [tests/kernel_test.cpp:125](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Case_2]] - `defines` [EXTRACTED]
+- [[Case_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_30

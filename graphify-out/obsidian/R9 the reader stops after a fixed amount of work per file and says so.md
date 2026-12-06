@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Assembly Representation Mapping"
-location: "L134"
+community: "Community 26"
+location: "L135"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Assembly_Representation_Mapping
+  - community/Community_26
 ---
 
 # R9: the reader stops after a fixed amount of work per file and says so
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | R8 | **`fg view` writes one page that holds its data as JSON in inert script blocks, with every "<" escaped, and builds all text with `textContent`** | A name inside an uploaded file must not be able to run as script in the page. Tested with a hostile name | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:137](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:137)
+Open in VS Code: [docs/DECISIONS.md:138](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:138)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:137](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 - [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Assembly_Representation_Mapping
+#graphify/rationale #graphify/INFERRED #community/Community_26

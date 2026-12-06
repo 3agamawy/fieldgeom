@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Representation Mapping"
-location: "L640"
+community: "Community 2"
+location: "L669"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_2
 ---
 
 # What each status promises: certified, bound-only, unknown
@@ -69,7 +69,7 @@ tags:
 > to NumPy and to a network request without copies or chatter.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:641](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:641)
+Open in VS Code: [docs/ARCHITECTURE.md:670](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:670)
 
 Groups it belongs to:
 
@@ -81,4 +81,4 @@ Groups it belongs to:
 - [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - `references` [EXTRACTED]
 - [[Pei 2026 Witnessed Boolean Contracts (preprint)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_2

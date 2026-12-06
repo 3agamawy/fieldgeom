@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 10"
-location: "L29"
+community: "Community 66"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_66
 ---
 
 # forward
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:29)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:30)
 
 ```cpp
   std::vector<std::uint32_t> uses;        // per edge
@@ -25,4 +25,4 @@ in [[brepcheck.cpp]] · [src/brep/check.cpp:29](vscode://file/C:/Users/3agamawy/
 ## Connections
 - [[Scratch_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_66

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 41
 ---
 
 # Community 30
 
-**Members:** 38 nodes
+**Members:** 41 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,44 +14,47 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CoEdge]] - code - include/fieldgeom/brep/model.h
-- [[Edge]] - code - include/fieldgeom/brep/model.h
-- [[Face]] - code - include/fieldgeom/brep/model.h
-- [[Loop]] - code - include/fieldgeom/brep/model.h
-- [[Shell]] - code - include/fieldgeom/brep/model.h
-- [[Solid]] - code - include/fieldgeom/brep/model.h
-- [[SourceRef]] - code - include/fieldgeom/core/diagnostic.h
-- [[closed_2]] - code - include/fieldgeom/brep/model.h
-- [[coedges_1]] - code - include/fieldgeom/brep/model.h
-- [[complete_1]] - code - include/fieldgeom/brep/model.h
-- [[curve_2]] - code - include/fieldgeom/brep/model.h
-- [[edge_3]] - code - include/fieldgeom/brep/model.h
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[faces_7]] - code - include/fieldgeom/brep/model.h
-- [[is_void_1]] - code - include/fieldgeom/brep/model.h
-- [[loops_1]] - code - include/fieldgeom/brep/model.h
-- [[name_15]] - code - include/fieldgeom/brep/model.h
-- [[name_16]] - code - include/fieldgeom/brep/model.h
-- [[reversed_1]] - code - include/fieldgeom/brep/model.h
-- [[same_cycle()]] - code - tests/reader_test.cpp
-- [[same_sense_1]] - code - include/fieldgeom/brep/model.h
-- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
-- [[shells_2]] - code - include/fieldgeom/brep/model.h
-- [[source_4]] - code - include/fieldgeom/brep/model.h
-- [[source_5]] - code - include/fieldgeom/brep/model.h
-- [[source_6]] - code - include/fieldgeom/brep/model.h
-- [[source_7]] - code - include/fieldgeom/brep/model.h
-- [[string_32]] - code
-- [[string_view_22]] - code
-- [[surface_6]] - code - include/fieldgeom/brep/model.h
-- [[t0_4]] - code - include/fieldgeom/brep/model.h
-- [[t1_3]] - code - include/fieldgeom/brep/model.h
-- [[uint32_t_25]] - code
-- [[v0_2]] - code - include/fieldgeom/brep/model.h
-- [[v1_2]] - code - include/fieldgeom/brep/model.h
-- [[vector_32]] - code
-- [[vertex_2]] - code - include/fieldgeom/brep/model.h
+- [[dot-is_valid()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-is_valid()_1]] - code - include/fieldgeom/core/interval.h
+- [[ADirectionIsOnAStretchOrNot]] - code
+- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - code
+- [[Case_3]] - code - tests/kernel_test.cpp
+- [[FootPointsAtSpecialPositions]] - code
+- [[FootPointsOfTheFiveSurfaces]] - code
+- [[Kernel]] - code
+- [[NearestPointAtSpecialPositions]] - code
+- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - code
+- [[NormalsAtSurfacePoints]] - code
+- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
+- [[RootsOfAPolynomialAreAllEnclosed]] - code
+- [[Surface_7]] - code
+- [[Surface_8]] - code
+- [[SurfaceGeom]] - code - include/fieldgeom/brep/kernel.h
+- [[Sweep_3]] - code
+- [[TEST()_12]] - code - tests/kernel_test.cpp
+- [[big_1]] - code - include/fieldgeom/brep/kernel.h
+- [[cone_distance()]] - code - tests/kernel_test.cpp
+- [[cross()]] - code - include/fieldgeom/core/ivec.h
+- [[expect_foot()]] - code - tests/kernel_test.cpp
+- [[frame_3]] - code - include/fieldgeom/brep/kernel.h
+- [[implicit()]] - code - tests/kernel_test.cpp
+- [[k_2]] - code - include/fieldgeom/brep/kernel.h
+- [[kind_10]] - code - include/fieldgeom/brep/kernel.h
+- [[make_stretch()]] - code - tests/kernel_test.cpp
+- [[mt19937_64_6]] - code
+- [[poly()]] - code - tests/kernel_test.cpp
+- [[prepare()]] - code - src/brep/kernel.cpp
+- [[r]] - code - include/fieldgeom/brep/kernel.h
+- [[random_case()]] - code - tests/kernel_test.cpp
+- [[random_direction()_1]] - code - tests/kernel_test.cpp
+- [[random_frame()_2]] - code - tests/kernel_test.cpp
+- [[random_surface()]] - code - tests/kernel_test.cpp
+- [[ring_point()]] - code - src/brep/trim.cpp
+- [[span_14]] - code - tests/kernel_test.cpp
+- [[st_1]] - code - tests/kernel_test.cpp
+- [[sweep_of()]] - code - tests/kernel_test.cpp
+- [[t0_3]] - code - tests/kernel_test.cpp
+- [[vector_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,32 +64,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 10]]
+- 15 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 12 edges to [[_COMMUNITY_Community 86]]
+- 9 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_View Page Builder]]
+- 6 edges to [[_COMMUNITY_Census State]]
+- 4 edges to [[_COMMUNITY_JSON Writer]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Expected Edge Data]]
 - 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[SourceRef]] - degree 22, connects to 11 communities
-- [[Face]] - degree 23, connects to 9 communities
-- [[Edge]] - degree 17, connects to 6 communities
-- [[Shell]] - degree 13, connects to 5 communities
-- [[same_cycle()]] - degree 5, connects to 4 communities
+- [[SurfaceGeom]] - degree 19, connects to 6 communities
+- [[expect_foot()]] - degree 14, connects to 6 communities
+- [[TEST()_12]] - degree 28, connects to 5 communities
+- [[make_stretch()]] - degree 7, connects to 4 communities
+- [[random_direction()_1]] - degree 7, connects to 4 communities

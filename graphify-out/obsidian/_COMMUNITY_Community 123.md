@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 123
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Criterion 24 passes 9,348 and 7,503 slice samples of the two example shapes equal their probes in every bit]] - concept - docs/reports/P2.md
-- [[Criterion 25 passes on the wall at most 2.6e-15 mm before and 5.3e-15 mm after the edit, 17,300 far points with 0 differing in any bit, undo gives the first file back byte for byte]] - concept - docs/reports/P2.md
-- [[Criterion 26 passes the 35 mm hole reports changed (open on 24 of 72 sides) with where and remedy; 60 mm reports broken]] - concept - docs/reports/P2.md
-- [[Criterion 27 passes waiting, missing and not found as stated; wall still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess]] - concept - docs/reports/P2.md
-- [[L6 a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face]] - rationale - docs/DECISIONS.md
-- [[P2 criterion 24 every sampled slice value equals the probe at the same point, bit for bit]] - concept - docs/specs/P2.md
-- [[P2 criterion 25, the hole test a 40 x 30 x 12 block minus a 10 mm through hole; the feature layer survives an edit]] - concept - docs/specs/P2.md
-- [[P2 criterion 26 a hole that is too wide is noticed]] - concept - docs/specs/P2.md
-- [[P2 criterion 27 names and status; a reference is never silently moved to something else]] - concept - docs/specs/P2.md
-- [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - concept - docs/reports/P2.md
-- [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - concept - docs/specs/P2.md
-- [[Sign on two public cone-band STEP files (local) 102.881 mm3 against the known 102.625, 1.14 standard errors off, every answer certified]] - concept - docs/reports/P2.md
-- [[What exists after part 2c features and datums in the shape file, eleven commands with undo, a state for every feature, coverage, fg features and --set]] - concept - docs/reports/P2.md
+- [[dot-IVec3()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
+- [[IAffine]] - code - include/fieldgeom/core/ivec.h
+- [[Placement]] - code - include/fieldgeom/compile/program.h
+- [[back]] - code - include/fieldgeom/compile/program.h
+- [[c]] - code - include/fieldgeom/core/ivec.h
+- [[g_2]] - code - include/fieldgeom/compile/program.h
+- [[identity]] - code - include/fieldgeom/compile/program.h
+- [[m]] - code - include/fieldgeom/core/ivec.h
+- [[stretch_1]] - code - include/fieldgeom/compile/program.h
+- [[then()]] - code - include/fieldgeom/core/ivec.h
+- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
+- [[to_local]] - code - include/fieldgeom/compile/program.h
+- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,18 +38,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 165]]
-- 3 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Expected Edge Data]]
+- 3 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
 
 ## Top bridge nodes
-- [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - degree 10, connects to 3 communities
-- [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - degree 8, connects to 3 communities
-- [[Criterion 25 passes on the wall at most 2.6e-15 mm before and 5.3e-15 mm after the edit, 17,300 far points with 0 differing in any bit, undo gives the first file back byte for byte]] - degree 3, connects to 1 community
-- [[Criterion 26 passes the 35 mm hole reports changed (open on 24 of 72 sides) with where and remedy; 60 mm reports broken]] - degree 3, connects to 1 community
-- [[Criterion 27 passes waiting, missing and not found as stated; wall still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess]] - degree 3, connects to 1 community
+- [[IAffine]] - degree 14, connects to 4 communities
+- [[dot-IVec3()]] - degree 5, connects to 4 communities
+- [[Placement]] - degree 9, connects to 3 communities
+- [[world_to_frame()]] - degree 6, connects to 3 communities
+- [[dot-apply()_1]] - degree 5, connects to 3 communities

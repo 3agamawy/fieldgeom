@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 28"
-location: "L137"
+community: "Community 7"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_7
 ---
 
 # .follow()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::follow` · in [[reader_impl.h]] · [src/step/reader_impl.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:137)
+`fg::step::Reader::follow` · in [[reader_impl.h]] · [src/step/reader_impl.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:138)
 
 ```cpp
   // Follows the reference in attribute `a` of `from`. When there is none it reports why and
@@ -41,4 +41,4 @@ tags:
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_7

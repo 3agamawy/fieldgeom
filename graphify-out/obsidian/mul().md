@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 21"
+community: "Diagnostics Test Helpers"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Diagnostics_Test_Helpers
 ---
 
 # mul()
@@ -26,6 +26,7 @@ def mul(a, s):
 - [[box_void_solid()]] - `calls` [EXTRACTED]
 - [[bspline_surface()]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
+- [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
@@ -36,10 +37,14 @@ def mul(a, s):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[make_frame()]] - `calls` [EXTRACTED]
 - [[point_line_distance()]] - `calls` [EXTRACTED]
+- [[slope()]] - `calls` [EXTRACTED]
+- [[sphere_bands_solid()]] - `calls` [EXTRACTED]
 - [[sphere_cap_solid()]] - `calls` [EXTRACTED]
 - [[sphere_solid()]] - `calls` [EXTRACTED]
+- [[spline_point()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
+- [[torus_piece_solid()]] - `calls` [EXTRACTED]
 - [[torus_solid()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

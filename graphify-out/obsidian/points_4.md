@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Expected Shell Data"
-location: "L51"
+community: "Diagnostics Counts"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Diagnostics_Counts
 ---
 
 # points
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:51)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:89)
 
 ```cpp
-  // Vertices, the ends of line edges, the polylines of B-spline edges, and the apex of a cone
-  // face that has it inside with no vertex there.
-  std::vector<Vec3> points;
+  int points = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Reach]] - `defines` [EXTRACTED]
+- [[Tally_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

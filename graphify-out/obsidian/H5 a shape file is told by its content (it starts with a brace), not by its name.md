@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "View Page Builder"
-location: "L171"
+community: "Community 68"
+location: "L172"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/View_Page_Builder
+  - community/Community_68
 ---
 
 # H5: a shape file is told by its content (it starts with a brace), not by its name
@@ -19,11 +19,11 @@ tags:
 > |---|---|---|---|
 > | H5 | **A shape file is told by its content** (its first character that is not white space is `{`), not by its name | An upload can have any name. A STEP file never starts that way | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:171](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:171)
+Open in VS Code: [docs/DECISIONS.md:172](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:172)
 <!-- context:end -->
 
 ## Connections
 - [[Engineload()]] - `rationale_for` [INFERRED]
 - [[looks_like_shape()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/View_Page_Builder
+#graphify/rationale #graphify/INFERRED #community/Community_68

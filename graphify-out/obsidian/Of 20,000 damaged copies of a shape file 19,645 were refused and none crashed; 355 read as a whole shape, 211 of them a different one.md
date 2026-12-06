@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 55"
-location: "L157"
+community: "Community 116"
+location: "L158"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_116
 ---
 
 # Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one
@@ -20,11 +20,11 @@ tags:
 >   shape, 211 of them as a different shape (a changed digit is another valid number). The file has
 >   no checksum, on purpose (`DECISIONS.md`, H8).
 
-Open in VS Code: [docs/reports/P2.md:157](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:157)
+Open in VS Code: [docs/reports/P2.md:158](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:158)
 <!-- context:end -->
 
 ## Connections
 - [[H8 the shape file has no checksum; a changed digit gives another valid shape]] - `references` [EXTRACTED]
 - [[shape_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_55
+#graphify/concept #graphify/EXTRACTED #community/Community_116

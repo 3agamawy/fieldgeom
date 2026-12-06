@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L247"
+community: "Community 23"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_23
 ---
 
 # .ellipse()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:247](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:247)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:301](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:301)
 
 ```python
     def ellipse(self, c, axis, ref, a, b):
@@ -28,4 +28,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:247](vscode://file/C:
 - [[Solid_2]] - `method` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_23
