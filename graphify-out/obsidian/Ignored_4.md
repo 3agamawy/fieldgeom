@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 45"
-location: "L38"
+community: "Community 72"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_72
 ---
 
 # Ignored
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.h]] · [src/step/schema.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:38)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:80)
 
 ```cpp
-  Deferred,     // geometry that is read in P5. Today its faces are bound-only
-  Unsupported,  // geometry that is not read
-  Ignored,      // not geometry: presentation, annotation, administration, property values
+enum class Treatment : std::uint8_t { Read, Ignored, Deferred, Unsupported, Unknown };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Role]] - `case_of` [EXTRACTED]
+- [[Treatment]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_72

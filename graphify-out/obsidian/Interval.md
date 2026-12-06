@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 90"
+community: "Fixture Generator Geometry"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Fixture_Generator_Geometry
 ---
 
 # Interval
@@ -84,13 +84,13 @@ class Interval {
 - [[Sample]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `references` [EXTRACTED]
+- [[TEST()_14]] - `references` [EXTRACTED]
 - [[above()]] - `references` [EXTRACTED]
 - [[abs()]] - `references` [EXTRACTED]
 - [[aim()]] - `references` [EXTRACTED]
 - [[certainly_less()]] - `references` [EXTRACTED]
 - [[clamp()]] - `references` [EXTRACTED]
-- [[dot()_1]] - `references` [EXTRACTED]
+- [[dot()]] - `references` [EXTRACTED]
 - [[encloses()]] - `references` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
 - [[half_width()]] - `references` [EXTRACTED]
@@ -103,15 +103,15 @@ class Interval {
 - [[magnitude()]] - `references` [EXTRACTED]
 - [[max()]] - `references` [EXTRACTED]
 - [[min()]] - `references` [EXTRACTED]
-- [[norm()_1]] - `references` [EXTRACTED]
+- [[norm()_2]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[offset_of()]] - `references` [EXTRACTED]
 - [[on_stretch()]] - `references` [EXTRACTED]
 - [[one_step_wide()]] - `references` [EXTRACTED]
-- [[operator+()]] - `references` [EXTRACTED]
+- [[operator+()_1]] - `references` [EXTRACTED]
 - [[operator-()]] - `references` [EXTRACTED]
 - [[pick()]] - `references` [EXTRACTED]
-- [[point_at()_2]] - `references` [EXTRACTED]
+- [[point_at()]] - `references` [EXTRACTED]
 - [[positive()]] - `references` [EXTRACTED]
 - [[possibly_less()]] - `references` [EXTRACTED]
 - [[quadratic()]] - `references` [EXTRACTED]
@@ -127,4 +127,4 @@ class Interval {
 - [[width()]] - `references` [EXTRACTED]
 - [[with_sign_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry

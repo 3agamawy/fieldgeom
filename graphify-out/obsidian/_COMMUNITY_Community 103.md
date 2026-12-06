@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 15
 ---
 
 # Community 103
 
-**Members:** 36 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,42 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-finish()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-update()]] - code - include/fieldgeom/core/sha256.h
-- [[Determinism]] - code
-- [[Digest]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256Sha256()]] - code - src/core/sha256.cpp
-- [[Sha256block()]] - code - src/core/sha256.cpp
-- [[Sha256finish()]] - code - src/core/sha256.cpp
-- [[Sha256update()]] - code - src/core/sha256.cpp
-- [[TEST()_1]] - code - tests/determinism_test.cpp
-- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
-- [[array]] - code
-- [[bit]] - concept
-- [[buffer_]] - code - include/fieldgeom/core/sha256.h
-- [[bytes_]] - code - include/fieldgeom/core/sha256.h
-- [[determinism_test.cpp]] - code - tests/determinism_test.cpp
-- [[digest_of()]] - code - tests/determinism_test.cpp
-- [[filled_]] - code - include/fieldgeom/core/sha256.h
-- [[points_around()]] - code - tests/determinism_test.cpp
-- [[put()]] - code - tests/determinism_test.cpp
-- [[sha256()]] - code - src/core/sha256.cpp
-- [[sha256.cpp]] - code - src/core/sha256.cpp
-- [[size_t_1]] - code
-- [[span]] - code
-- [[state_]] - code - include/fieldgeom/core/sha256.h
-- [[string_2]] - code
-- [[string_3]] - code
-- [[to_hex()]] - code - src/core/sha256.cpp
-- [[uint32_t_1]] - code
-- [[uint64_t_1]] - code
-- [[uint64_t_2]] - code
-- [[uint8_t]] - code
-- [[uint8_t_1]] - code
-- [[update_wanted()]] - code - tests/determinism_test.cpp
-- [[vector_3]] - code
+- [[FacePoint]] - code - tests/brep_support.h
+- [[Surface_1]] - code
+- [[Twin]] - code - tests/brep_support.h
+- [[chart()]] - code - tests/brep_support.h
+- [[face_1]] - code - tests/brep_support.h
+- [[face_cloud()]] - code - tests/brep_support.h
+- [[g]] - code - tests/brep_support.h
+- [[normal]] - code - tests/brep_support.h
+- [[on_edge]] - code - tests/brep_support.h
+- [[on_twin_surface()]] - code - tests/brep_support.h
+- [[point]] - code - tests/brep_support.h
+- [[root_1]] - code - tests/brep_support.h
+- [[surface_point()]] - code - tests/brep_support.h
+- [[uint32_t_2]] - code
+- [[winding()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,22 +38,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 141]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Core Unit Tests]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Fuzz Test]]
+- 7 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 127]]
+- 4 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Core Unit Tests]]
+- 2 edges to [[_COMMUNITY_Expected Shell Data]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_View Check Script]]
 
 ## Top bridge nodes
-- [[determinism_test.cpp]] - degree 22, connects to 5 communities
-- [[Sha256]] - degree 21, connects to 3 communities
-- [[Digest]] - degree 6, connects to 3 communities
-- [[put()]] - degree 9, connects to 2 communities
-- [[sha256.cpp]] - degree 9, connects to 2 communities
+- [[winding()]] - degree 8, connects to 6 communities
+- [[face_cloud()]] - degree 13, connects to 5 communities
+- [[Twin]] - degree 9, connects to 5 communities
+- [[on_twin_surface()]] - degree 6, connects to 4 communities
+- [[FacePoint]] - degree 9, connects to 3 communities

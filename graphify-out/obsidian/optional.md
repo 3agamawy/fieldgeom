@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 123"
+community: "Expected Models Include"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Expected_Models_Include
 ---
 
 # optional
@@ -23,4 +23,4 @@ tags:
 - [[write_json()]] - `references` [EXTRACTED]
 - [[write_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Expected_Models_Include

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 56"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_56
 ---
 
 # instances_complete
@@ -26,4 +26,4 @@ in [[view.h]] · [apps/fg/view.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/a
 ## Connections
 - [[ViewStats]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_56

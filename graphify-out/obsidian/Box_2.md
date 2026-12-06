@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 116"
-location: "L67"
+community: "View Check Script"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/View_Check_Script
 ---
 
-# Box
+# box
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:67)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:58)
 
 ```cpp
-  Box,
+  Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/View_Check_Script

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 93"
+community: "Surface and Curve Kinds"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Surface_and_Curve_Kinds
 ---
 
 # no_promise()
@@ -33,4 +33,4 @@ DistanceClass no_promise() {
 - [[DistanceClass]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

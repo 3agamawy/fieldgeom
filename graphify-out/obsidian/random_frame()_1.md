@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 150"
-location: "L37"
+community: "Community 28"
+location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_28
 ---
 
 # random_frame()
@@ -14,29 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:37)
+in [[scene_support.h]] · [tests/scene_support.h:234](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:234)
 
 ```cpp
-Frame3 random_frame(std::mt19937_64& rng, double reach) {
-  const Vec3 z = random_direction(rng);
-  const Vec3 x = any_perpendicular(z);
-  return {{between(rng, -reach, reach), between(rng, -reach, reach), between(rng, -reach, reach)},
-          x,
-          cross(z, x),
-          z};
+// A random rotation as a frame: unit axes from a random unit quaternion, at a random origin.
+inline Frame3 random_frame(std::mt19937_64& rng, double reach) {
+  double q[4];
+  double length = 0.0;
+  do {
+    for (double& c : q) {
+      c = between(rng, -1.0, 1.0);
+    }
+    length = std::sqrt(q[0] * q[0] + q[1] * q[1] + q[2] * q[2] + q[3] * q[3]);
+  } while (length < 0.1 || length > 1.0);
+  const double w = q[0] / length;
+  const double x = q[1] / length;
+  const double y = q[2] / length;
+  const double z = q[3] / length;
+  return {random_point(rng, reach),
+          {1 - 2 * (y * y + z * z), 2 * (x * y + w * z), 2 * (x * z - w * y)},
+          {2 * (x * y - w * z), 1 - 2 * (x * x + z * z), 2 * (y * z + w * x)},
+          {2 * (x * z + w * y), 2 * (y * z - w * x), 1 - 2 * (x * x + y * y)}};
 }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[any_perpendicular()]] - `calls` [INFERRED]
 - [[between()]] - `calls` [INFERRED]
-- [[cross()_1]] - `calls` [INFERRED]
-- [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_3]] - `references` [EXTRACTED]
-- [[random_case()]] - `calls` [EXTRACTED]
-- [[random_direction()]] - `calls` [EXTRACTED]
-- [[random_surface()]] - `calls` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[random_part()]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[scene_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_28

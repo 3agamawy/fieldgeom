@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/img/brep-vs-field.png"
 type: "image"
-community: "Explainer Pages"
+community: "Reader Core"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # img/brep-vs-field.png
@@ -26,4 +26,4 @@ Shown in: [[README|README.md]]
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 - [[interactivesw08-brep-vs-field.html]] - `references` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/image #graphify/EXTRACTED #community/Reader_Core

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 location: "L18"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # 3D-native, no 2D slicing
@@ -23,4 +23,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:18](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Decisions already made (brief section 2)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records

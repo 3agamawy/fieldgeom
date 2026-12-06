@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 28"
-location: "L41"
+community: "Community 114"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_114
 ---
 
 # genus
@@ -14,18 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.h]] · [include/fieldgeom/brep/check.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:41)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:68)
 
 ```cpp
-  // Number of handles (0 for a ball, 1 for a ring). -1: not defined, because the shell is not
-  // closed or its counts do not describe a closed surface. Each face is taken to be a patch
-  // without handles of its own, which holds whenever every closed surface carries a seam. The
-  // one exception that is recognized is a whole torus without edges.
-  std::int32_t genus = -1;
+  int genus;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShellCheck]] - `defines` [EXTRACTED]
+- [[XShell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_114

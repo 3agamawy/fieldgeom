@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/entity_table.inc"
 type: "code"
-community: "Community 153"
+community: "Community 124"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_124
 ---
 
 # entity_table.inc
@@ -346,4 +346,4 @@ Opening comment:
 - [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - `rationale_for` [EXTRACTED]
 - [[schema.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_124

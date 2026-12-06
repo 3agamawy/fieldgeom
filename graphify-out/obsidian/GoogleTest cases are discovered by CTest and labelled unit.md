@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 46"
+community: "Assembly Representation Mapping"
 location: "L62"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Assembly_Representation_Mapping
 ---
 
 # GoogleTest cases are discovered by CTest and labelled unit
@@ -25,4 +25,4 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:62](v
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_46
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping

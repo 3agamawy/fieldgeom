@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 location: "L47"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # A4: what the user's "approved" covers
@@ -29,4 +29,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:47](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

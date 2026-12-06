@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 24
 ---
 
 # Community 58
 
-**Members:** 42 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,48 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc_1]] - code - src/brep/trim.cpp
-- [[Data]] - code - src/step/part21.cpp
-- [[Kind]] - code - src/brep/trim.cpp
-- [[Maybe]] - code - include/fieldgeom/brep/kernel.h
-- [[No]] - code - include/fieldgeom/brep/kernel.h
-- [[PFace]] - code - src/brep/face_set_data.h
-- [[Path]] - code - src/brep/trim.cpp
-- [[Ray_1]] - code - src/brep/trim.cpp
-- [[Ruling]] - code - src/brep/trim.cpp
-- [[Tri]] - code - include/fieldgeom/brep/kernel.h
-- [[Yes]] - code - include/fieldgeom/brep/kernel.h
-- [[a_2]] - code - src/brep/trim.cpp
-- [[around]] - code - src/brep/face_set_data.h
-- [[both()]] - code - src/brep/face_set_data.h
-- [[box_8]] - code - src/brep/face_set_data.h
-- [[boxed]] - code - src/brep/face_set_data.h
-- [[cross()_1]] - code - include/fieldgeom/core/ivec.h
-- [[cross_edge()]] - code - src/brep/trim.cpp
-- [[d]] - code - src/brep/trim.cpp
-- [[dot()_1]] - code - include/fieldgeom/core/ivec.h
-- [[exact_4]] - code - src/brep/face_set_data.h
-- [[g_1]] - code - src/brep/face_set_data.h
-- [[in_plane()]] - code - src/brep/trim.cpp
-- [[in_ruled()]] - code - src/brep/trim.cpp
-- [[in_sphere()]] - code - src/brep/trim.cpp
-- [[in_torus()]] - code - src/brep/trim.cpp
-- [[in_trim()]] - code - src/brep/trim.cpp
-- [[known_2]] - code - src/brep/face_set_data.h
-- [[m]] - code - src/brep/trim.cpp
-- [[model_face]] - code - src/brep/face_set_data.h
-- [[o]] - code - src/brep/trim.cpp
-- [[odd()]] - code - src/brep/trim.cpp
-- [[on_path()]] - code - src/brep/trim.cpp
-- [[on_stretch()]] - code - src/brep/kernel.cpp
-- [[prepare_torus()]] - code - src/brep/face_set_build.cpp
-- [[q]] - code - src/brep/trim.cpp
-- [[sense]] - code - src/brep/face_set_data.h
-- [[to_frame()]] - code - src/brep/face_set_data.h
-- [[trim]] - code - src/brep/face_set_data.h
-- [[trim.cpp]] - code - src/brep/trim.cpp
-- [[tube]] - code - src/brep/face_set_data.h
-- [[u]] - code - src/brep/trim.cpp
+- [[dot-add_once()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-by_code()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-count()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-total()]] - code - include/fieldgeom/core/diagnostic.h
+- [[CodeCount]] - code - include/fieldgeom/core/diagnostic.h
+- [[Counts]] - code - include/fieldgeom/core/diagnostic.h
+- [[Diagnostics]] - code - include/fieldgeom/core/diagnostic.h
+- [[Diagnosticsby_code()]] - code - src/core/diagnostic.cpp
+- [[code_5]] - code - include/fieldgeom/core/diagnostic.h
+- [[expect_diagnostics()]] - code - tests/reader_test.cpp
+- [[kept]] - code - include/fieldgeom/core/diagnostic.h
+- [[kept_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[less]] - code
+- [[map]] - code
+- [[max_per_code_]] - code - include/fieldgeom/core/diagnostic.h
+- [[size_t_8]] - code
+- [[string_41]] - code
+- [[total_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[total_2]] - code - include/fieldgeom/core/diagnostic.h
+- [[totals_]] - code - include/fieldgeom/core/diagnostic.h
+- [[uint64_t_16]] - code
+- [[vector_43]] - code
+- [[vector_44]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,22 +47,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 90]]
-- 13 edges to [[_COMMUNITY_Community 35]]
-- 10 edges to [[_COMMUNITY_Community 83]]
-- 9 edges to [[_COMMUNITY_Community 56]]
-- 8 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 139]]
-- 4 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Community 150]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 121]]
+- 6 edges to [[_COMMUNITY_Community 93]]
+- 6 edges to [[_COMMUNITY_Edge Tessellation]]
+- 4 edges to [[_COMMUNITY_Community 151]]
+- 4 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 158]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Expected Shell Data]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_View Check Script]]
+- 1 edge to [[_COMMUNITY_Parameter Value Kinds]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Fuzz Test]]
+- 1 edge to [[_COMMUNITY_Census State]]
 - 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[PFace]] - degree 28, connects to 8 communities
-- [[cross_edge()]] - degree 18, connects to 5 communities
-- [[Data]] - degree 15, connects to 4 communities
-- [[dot()_1]] - degree 8, connects to 4 communities
-- [[prepare_torus()]] - degree 6, connects to 4 communities
+- [[Diagnostics]] - degree 54, connects to 25 communities
+- [[dot-items()]] - degree 15, connects to 9 communities
+- [[dot-total()]] - degree 7, connects to 4 communities
+- [[expect_diagnostics()]] - degree 6, connects to 3 communities
+- [[uint64_t_16]] - degree 6, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 60"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_87
 ---
 
 # kernel.h
@@ -180,4 +180,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_56]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_87

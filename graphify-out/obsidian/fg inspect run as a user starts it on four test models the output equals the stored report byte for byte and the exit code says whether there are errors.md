@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 124"
+community: "Community 166"
 location: "L47"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_124
+  - community/Community_166
 ---
 
 # fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors
@@ -22,7 +22,7 @@ fg_set_compiler_flags(fg_tests)
 
 Groups it belongs to:
 
-- How the build is wired: one library, the command library, the harness library, GoogleTest and the CMake-script tests: with [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]], [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]], [[The benchmark harness is a library so that it can be unit tested]], [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]], [[Test layering which module may include which]]
+- How the build is wired: one library, the command library, the harness library, GoogleTest and the CMake-script tests: with [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]], [[The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]], [[The benchmark harness is a library so that it can be unit tested]], [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]], [[Test layering which module may include which]]
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +32,4 @@ Groups it belongs to:
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_124
+#graphify/concept #graphify/INFERRED #community/Community_166

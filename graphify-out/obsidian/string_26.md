@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Exchange-File Records"
+community: "Parser Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Parser_Tests
 ---
 
 # string
@@ -17,8 +17,14 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerdiag()]] - `references` [EXTRACTED]
-- [[Readerlabel()]] - `references` [EXTRACTED]
-- [[Readertype_text()]] - `references` [EXTRACTED]
+- [[Ran]] - `references` [EXTRACTED]
+- [[data()]] - `references` [EXTRACTED]
+- [[fresh_folder()]] - `references` [EXTRACTED]
+- [[json_number()]] - `references` [EXTRACTED]
+- [[load()]] - `references` [EXTRACTED]
+- [[load_path()]] - `references` [EXTRACTED]
+- [[read_file()_2]] - `references` [EXTRACTED]
+- [[run()_2]] - `references` [EXTRACTED]
+- [[shape()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

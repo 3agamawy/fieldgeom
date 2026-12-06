@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Parser Tests"
+community: "Diagnostics Counts"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Parser_Tests
+  - community/Diagnostics_Counts
 ---
 
 # ByteOrderMark
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_8]] - `references` [EXTRACTED]
+- [[TEST()_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Parser_Tests
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

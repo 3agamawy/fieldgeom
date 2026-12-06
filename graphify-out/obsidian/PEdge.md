@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 139"
+community: "Community 157"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_157
 ---
 
 # PEdge
@@ -33,14 +33,14 @@ struct PEdge {
 - [[Stretch]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[edge_sign()]] - `references` [EXTRACTED]
-- [[face_4]] - `defines` [EXTRACTED]
+- [[face_8]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[seam]] - `defines` [EXTRACTED]
 - [[st]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
-- [[uint8_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[uint8_t]] - `references` [EXTRACTED]
 - [[uses_1]] - `defines` [EXTRACTED]
 - [[v0_1]] - `defines` [EXTRACTED]
 - [[v1_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_157

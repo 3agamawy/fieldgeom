@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 43"
+community: "Community 2"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_2
 ---
 
 # .hex4()
@@ -46,6 +46,6 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:214](vscode://file/C:/Users/3a
 - [[dot-fail()_2]] - `calls` [EXTRACTED]
 - [[dot-string()]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Geometry Checks"
+community: "Community 148"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Community_148
 ---
 
 # XV3
@@ -32,8 +32,8 @@ struct XV3 {
 - [[is_zero()]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[scale_of()]] - `references` [EXTRACTED]
-- [[x_1]] - `defines` [EXTRACTED]
-- [[y_1]] - `defines` [EXTRACTED]
-- [[z_1]] - `defines` [EXTRACTED]
+- [[x_2]] - `defines` [EXTRACTED]
+- [[y_2]] - `defines` [EXTRACTED]
+- [[z_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_148

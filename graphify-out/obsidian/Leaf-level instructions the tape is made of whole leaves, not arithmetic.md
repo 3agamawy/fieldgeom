@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 33"
+community: "JSON Writer"
 location: "L580"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/JSON_Writer
 ---
 
 # Leaf-level instructions: the tape is made of whole leaves, not arithmetic
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:619](vscode://file/C:/Users/3agamawy/fiel
 - [[N2 tape instructions are whole primitives, not arithmetic operations]] - `semantically_similar_to` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer

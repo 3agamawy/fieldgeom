@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 19"
+community: "Community 18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_18
 ---
 
 # uint64_t
@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Builder_1]] - `references` [EXTRACTED]
-- [[add_capped()]] - `references` [EXTRACTED]
+- [[dot-next_node_id()]] - `references` [EXTRACTED]
+- [[dot-next_param_id()]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
+- [[ParamId]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_18

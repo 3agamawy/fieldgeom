@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 19"
+community: "Community 92"
 location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_92
 ---
 
 # path_text()
@@ -31,9 +31,9 @@ std::string path_text(const Scene& scene, const PatchInfo& info) {
 
 ## Connections
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[Scene_6]] - `references` [EXTRACTED]
+- [[Scene_10]] - `references` [EXTRACTED]
 - [[occurrence()]] - `calls` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_92

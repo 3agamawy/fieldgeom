@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 56"
+community: "Brief, Phases and Plan"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Brief_Phases_and_Plan
 ---
 
 # near_of()
@@ -29,9 +29,9 @@ const Nearest& near_of(const FaceSet::Data& d, Scratch& s, std::uint32_t edge, c
 
 ## Connections
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
-- [[Nearest_3]] - `references` [EXTRACTED]
+- [[Nearest_2]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `calls` [EXTRACTED]
 - [[nearest_on()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 93"
+community: "Surface and Curve Kinds"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Surface_and_Curve_Kinds
 ---
 
 # weaker()
@@ -26,4 +26,4 @@ constexpr DistanceKind weaker(DistanceKind a, DistanceKind b) { return a < b ? b
 - [[DistanceKind]] - `references` [EXTRACTED]
 - [[distance_class.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

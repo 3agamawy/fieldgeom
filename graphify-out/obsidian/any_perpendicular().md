@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 79"
+community: "Importer Registry Tests"
 location: "L8"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_79
+  - community/Importer_Registry_Tests
 ---
 
 # any_perpendicular()
@@ -41,9 +41,9 @@ Vec3 any_perpendicular(Vec3 d) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cross()_2]] - `calls` [INFERRED]
 - [[cylinder_at()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[random_frame()_1]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
+- [[random_frame()]] - `calls` [INFERRED]
 - [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_79
+#graphify/code #graphify/INFERRED #community/Importer_Registry_Tests

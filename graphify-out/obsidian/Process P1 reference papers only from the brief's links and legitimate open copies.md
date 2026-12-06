@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 7"
+community: "Community 124"
 location: "L112"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_124
 ---
 
 # Process P1: reference papers only from the brief's links and legitimate open copies
@@ -39,4 +39,4 @@ Open in VS Code: [docs/DECISIONS.md:112](vscode://file/C:/Users/3agamawy/fieldge
 - [[Download rules open sources only, no paywall bypass, no shadow libraries]] - `references` [EXTRACTED]
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/Community_124

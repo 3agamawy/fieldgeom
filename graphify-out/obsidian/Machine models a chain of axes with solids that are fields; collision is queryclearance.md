@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 26"
+community: "Assembly Reader"
 location: "L1350"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Assembly_Reader
 ---
 
 # Machine models: a chain of axes with solids that are fields; collision is query::clearance
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1429](vscode://file/C:/Users/3agamawy/fie
 - [[Q2.5 Machine models kinematics, travel limits, collision]] - `references` [INFERRED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_26
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader

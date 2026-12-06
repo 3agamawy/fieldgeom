@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "CLI Tests"
+community: "Community 52"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_52
 ---
 
 # path
@@ -13,11 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[program.h]] · [include/fieldgeom/compile/program.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:78)
+
+```cpp
+  std::vector<graph::NodeId> path;
+```
 <!-- context:end -->
 
 ## Connections
-- [[fresh_folder()]] - `references` [EXTRACTED]
-- [[read_file()]] - `references` [EXTRACTED]
+- [[InstanceInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_52

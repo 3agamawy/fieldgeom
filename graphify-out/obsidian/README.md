@@ -1,11 +1,11 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # README.md
@@ -298,4 +298,4 @@ errors, and 1 when it could not be read at all.
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 - [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records

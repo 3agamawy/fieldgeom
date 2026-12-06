@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 68"
+community: "B-spline Forms"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/B-spline_Forms
 ---
 
 # vector
@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[index_page()]] - `references` [EXTRACTED]
-- [[inspect()]] - `references` [EXTRACTED]
-- [[run()_2]] - `references` [EXTRACTED]
-- [[view()]] - `references` [EXTRACTED]
+- [[FaceSetData]] - `references` [EXTRACTED]
+- [[PFace]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

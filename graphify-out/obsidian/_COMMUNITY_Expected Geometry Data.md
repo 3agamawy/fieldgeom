@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 19
 ---
 
 # Expected Geometry Data
 
-**Members:** 13 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,19 +17,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XGeo]] - code - tests/reader_test.cpp
-- [[XOcc]] - code - tests/reader_test.cpp
-- [[array_3]] - code
-- [[frame_4]] - code - tests/reader_test.cpp
-- [[id_8]] - code - tests/reader_test.cpp
-- [[kind_11]] - code - tests/reader_test.cpp
-- [[o_1]] - code - tests/reader_test.cpp
-- [[params_3]] - code - tests/reader_test.cpp
-- [[part_7]] - code - tests/reader_test.cpp
-- [[path_9]] - code - tests/reader_test.cpp
-- [[x_2]] - code - tests/reader_test.cpp
-- [[y_2]] - code - tests/reader_test.cpp
-- [[z_2]] - code - tests/reader_test.cpp
+- [[dot-at()]] - code - src/api/scene.cpp
+- [[dot-component()]] - code - src/api/scene.cpp
+- [[dot-count()_2]] - code - src/api/scene.cpp
+- [[dot-order()]] - code - src/api/scene.cpp
+- [[dot-run()_3]] - code - src/api/scene.cpp
+- [[dot-solids()]] - code - src/api/scene.cpp
+- [[dot-unite()]] - code - src/api/scene.cpp
+- [[dot-usable()]] - code - src/api/scene.cpp
+- [[Builder_1]] - code - src/api/scene.cpp
+- [[F8 what an assembly gets wrong is reported, not dropped in silence]] - rationale - docs/DECISIONS.md
+- [[add_capped()]] - code - src/api/scene.cpp
+- [[part_nodes_]] - code - src/api/scene.cpp
+- [[part_used_]] - code - src/api/scene.cpp
+- [[placed_]] - code - src/api/scene.cpp
+- [[rank_]] - code - src/api/scene.cpp
+- [[resources()]] - code - src/api/scene.cpp
+- [[uint32_t_34]] - code
+- [[uint64_t_26]] - code
+- [[vector_50]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,12 +45,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[XGeo]] - degree 13, connects to 4 communities
-- [[XOcc]] - degree 6, connects to 2 communities
+- [[Builder_1]] - degree 21, connects to 4 communities
+- [[dot-unite()]] - degree 7, connects to 2 communities
+- [[dot-at()]] - degree 6, connects to 2 communities
+- [[resources()]] - degree 3, connects to 2 communities
+- [[dot-usable()]] - degree 5, connects to 1 community

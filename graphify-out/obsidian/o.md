@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/trim.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 58"
-location: "L23"
+community: "Community 119"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_119
 ---
 
 # o
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:23)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:44)
 
 ```cpp
-  IVec3 q;  // where the path starts
-  IVec3 d;  // Ray, Ruling: the way it runs. Arc: from the centre to its start
-  IVec3 o;  // Ruling: a point of the axis. Arc: the centre
+  XV3 o, x, y, z;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Path]] - `defines` [EXTRACTED]
+- [[XGeo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_119

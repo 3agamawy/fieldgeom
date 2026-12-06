@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "View Page Builder"
+community: "Inspect Report Writer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Inspect_Report_Writer
 ---
 
 # string
@@ -17,8 +17,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[html_text()]] - `references` [EXTRACTED]
-- [[view_model_json()]] - `references` [EXTRACTED]
-- [[view_page()]] - `references` [EXTRACTED]
+- [[CensusEntry]] - `references` [EXTRACTED]
+- [[Component]] - `references` [EXTRACTED]
+- [[FileInfo]] - `references` [EXTRACTED]
+- [[ImporterInfo]] - `references` [EXTRACTED]
+- [[Occurrence]] - `references` [EXTRACTED]
+- [[Part]] - `references` [EXTRACTED]
+- [[Probe]] - `references` [EXTRACTED]
+- [[Units]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

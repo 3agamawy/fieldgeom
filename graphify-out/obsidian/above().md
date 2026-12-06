@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 90"
+community: "Fixture Generator Geometry"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Fixture_Generator_Geometry
 ---
 
 # above()
@@ -40,4 +40,4 @@ bool above(const Interval& g, bool& unsure) {
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Topology Types"
+community: "Product Readiness and Identity"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Product_Readiness_and_Identity
 ---
 
 # vector
@@ -17,11 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `references` [EXTRACTED]
-- [[Face]] - `references` [EXTRACTED]
-- [[Loop]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
-- [[Shell]] - `references` [EXTRACTED]
-- [[Solid]] - `references` [EXTRACTED]
+- [[Cloud]] - `references` [EXTRACTED]
+- [[cases()]] - `references` [EXTRACTED]
+- [[patches()]] - `references` [EXTRACTED]
+- [[query_points()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

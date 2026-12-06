@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_87
 ---
 
 # core_test.cpp
@@ -408,12 +408,12 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_13]] - `contains` [EXTRACTED]
+- [[TEST()_15]] - `contains` [EXTRACTED]
 - [[bytes_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
@@ -425,7 +425,7 @@ Opening comment:
 - [[source.h]] - `imports` [EXTRACTED]
 - [[span_12]] - `imports` [EXTRACTED]
 - [[string_53]] - `imports` [EXTRACTED]
-- [[uniform()]] - `contains` [EXTRACTED]
+- [[uniform()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_87

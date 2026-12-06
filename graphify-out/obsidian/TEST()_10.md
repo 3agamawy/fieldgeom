@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_test.cpp"
+source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 50"
-location: "L35"
+community: "Community 28"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_28
 ---
 
 # TEST()
@@ -14,45 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:179](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
-- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
-- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
-- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
-- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
-- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
-- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
-- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
-- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
-- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
-- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
+- [`Kernel.NearestPointOfASegmentAnArcAndAnEllipticalArc`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
+- [`Kernel.NearestPointAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:195)
+- [`Kernel.ADirectionIsOnAStretchOrNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:225)
+- [`Kernel.RootsOfAPolynomialAreAllEnclosed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:261)
+- [`Kernel.FootPointsOfTheFiveSurfaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:423)
+- [`Kernel.FootPointsAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:441)
+- [`Kernel.NormalsAtSurfacePoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:475)
+- [`Kernel.RaysCrossSurfacesWhereTheImplicitFunctionChangesSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:505)
+- [`Kernel.ARayMayStartOnASurfaceWhenTheCallerAsks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:569): A ray that starts on a surface is refused, unless the caller asks to be told: then the crossing at the start is reported and left out of the list, and what it means is the caller's to decide (the face set looks at the face there).
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
-- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
-- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
-- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
-- [[JsonReader]] - `references` [EXTRACTED]
-- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
-- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
-- [[Shape_10]] - `references` [EXTRACTED]
-- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
-- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
-- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
-- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
-- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
-- [[bits()]] - `calls` [EXTRACTED]
-- [[block_with_hole()]] - `calls` [EXTRACTED]
-- [[edited()]] - `calls` [EXTRACTED]
-- [[one_of_everything()]] - `calls` [EXTRACTED]
-- [[points()]] - `calls` [EXTRACTED]
-- [[same_bits()]] - `calls` [EXTRACTED]
-- [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[stored()]] - `calls` [EXTRACTED]
+- [[ADirectionIsOnAStretchOrNot]] - `references` [EXTRACTED]
+- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - `references` [EXTRACTED]
+- [[FootPointsAtSpecialPositions]] - `references` [EXTRACTED]
+- [[FootPointsOfTheFiveSurfaces]] - `references` [EXTRACTED]
+- [[Kernel]] - `references` [EXTRACTED]
+- [[NearestPointAtSpecialPositions]] - `references` [EXTRACTED]
+- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - `references` [EXTRACTED]
+- [[NormalsAtSurfacePoints]] - `references` [EXTRACTED]
+- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - `references` [EXTRACTED]
+- [[RootsOfAPolynomialAreAllEnclosed]] - `references` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[expect_foot()]] - `calls` [EXTRACTED]
+- [[expect_nearest()]] - `calls` [EXTRACTED]
+- [[implicit()]] - `calls` [EXTRACTED]
+- [[kernel_test.cpp]] - `contains` [EXTRACTED]
+- [[make_stretch()_1]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[normal_at()]] - `calls` [INFERRED]
+- [[on_stretch()]] - `calls` [INFERRED]
+- [[poly()]] - `calls` [EXTRACTED]
+- [[prepare()]] - `calls` [INFERRED]
+- [[random_case()]] - `calls` [EXTRACTED]
+- [[random_direction()]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_surface()]] - `calls` [EXTRACTED]
+- [[ray_hits()]] - `calls` [INFERRED]
+- [[roots()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_28

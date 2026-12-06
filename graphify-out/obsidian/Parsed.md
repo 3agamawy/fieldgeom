@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 165"
+community: "Community 158"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_165
+  - community/Community_158
 ---
 
 # Parsed
@@ -27,9 +27,9 @@ struct Parsed {
 ## Connections
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
-- [[diags_1]] - `defines` [EXTRACTED]
+- [[diags]] - `defines` [EXTRACTED]
 - [[file_1]] - `defines` [EXTRACTED]
 - [[parse()]] - `references` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_165
+#graphify/code #graphify/EXTRACTED #community/Community_158

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 56"
+community: "Brief, Phases and Plan"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Brief_Phases_and_Plan
 ---
 
 # sign_of()
@@ -30,4 +30,4 @@ int sign_of(const Interval& v) { return v.lo() > 0.0 ? 1 : (v.hi() < 0.0 ? -1 : 
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[vertex_sign()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

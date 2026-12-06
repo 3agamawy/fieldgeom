@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Fixture Generator Geometry"
-location: "L50"
+community: "Fixture Solid Builders"
+location: "L65"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - graphify/INFERRED
+  - community/Fixture_Solid_Builders
 ---
 
 # cross()
@@ -14,19 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:50](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:50)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:65)
 
-```python
-def cross(a, b):
-    return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
+```cpp
+inline IVec3 cross(const IVec3& a, const IVec3& b) {
+  return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[bracket_solid()]] - `calls` [EXTRACTED]
-- [[check_solid()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[in_ruled()]] - `calls` [INFERRED]
+- [[in_sphere()]] - `calls` [INFERRED]
+- [[ivec.h]] - `contains` [EXTRACTED]
+- [[on_path()]] - `calls` [INFERRED]
+- [[random_frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders

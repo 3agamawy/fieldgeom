@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Parser Tests"
 location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Parser_Tests
 ---
 
 # load_path()
@@ -32,10 +32,10 @@ Loaded load_path(const std::string& path, unsigned threads = 3) {
 
 ## Connections
 - [[Loaded_1]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[load()]] - `calls` [EXTRACTED]
-- [[scene_9]] - `calls` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[scene_5]] - `calls` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

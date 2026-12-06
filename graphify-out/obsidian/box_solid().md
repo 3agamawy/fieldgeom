@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 26"
 location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_26
 ---
 
 # box_solid()
@@ -72,4 +72,4 @@ def box_solid(name, lo, hi):
 - [[write_assembly()_1]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 90"
+community: "Fixture Generator Geometry"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_90
+  - community/Fixture_Generator_Geometry
 ---
 
 # .lo()
@@ -43,13 +43,13 @@ tags:
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
-- [[make_stretch()_1]] - `calls` [INFERRED]
+- [[make_stretch()]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
 - [[offset_of()]] - `calls` [INFERRED]
 - [[on_stretch()]] - `calls` [INFERRED]
-- [[point_at()_2]] - `calls` [INFERRED]
+- [[point_at()]] - `calls` [INFERRED]
 - [[positive()]] - `calls` [INFERRED]
 - [[possibly_less()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [INFERRED]
@@ -60,4 +60,4 @@ tags:
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_90
+#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Community 158
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample_6]] - code
-- [[SliceRequest]] - code - include/fieldgeom/query/query.h
-- [[height]] - code - include/fieldgeom/query/query.h
-- [[nx]] - code - include/fieldgeom/query/query.h
-- [[ny]] - code - include/fieldgeom/query/query.h
-- [[plane_3]] - code - include/fieldgeom/query/query.h
-- [[probe()_1]] - code - src/query/query.cpp
-- [[query.cpp]] - code - src/query/query.cpp
-- [[slice()]] - code - src/query/query.cpp
-- [[slice_points()]] - code - src/query/query.cpp
-- [[span_3]] - code
-- [[uint32_t_12]] - code
-- [[vector_18]] - code
-- [[width]] - code - include/fieldgeom/query/query.h
+- [[dot-report()_2]] - code - tests/part21_test.cpp
+- [[Parsed]] - code - tests/part21_test.cpp
+- [[diags]] - code - tests/part21_test.cpp
+- [[file_1]] - code - tests/part21_test.cpp
+- [[first()]] - code - tests/part21_test.cpp
+- [[parse()]] - code - tests/part21_test.cpp
+- [[string_view_8]] - code
+- [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[SliceRequest]] - degree 11, connects to 3 communities
-- [[query.cpp]] - degree 7, connects to 3 communities
-- [[probe()_1]] - degree 6, connects to 3 communities
-- [[slice()]] - degree 7, connects to 1 community
-- [[slice_points()]] - degree 5, connects to 1 community
+- [[first()]] - degree 6, connects to 4 communities
+- [[Parsed]] - degree 6, connects to 3 communities
+- [[wrap()]] - degree 4, connects to 3 communities
+- [[parse()]] - degree 4, connects to 2 communities
+- [[dot-report()_2]] - degree 2, connects to 1 community

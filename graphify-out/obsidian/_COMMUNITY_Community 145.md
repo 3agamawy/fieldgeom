@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Community 145
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
-- [[Smoke]] - code
-- [[TEST()_5]] - code - tests/smoke_test.cpp
-- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
-- [[VersionMatchesBuild]] - code
-- [[bench_harness_test.cpp]] - code - tests/bench_harness_test.cpp
-- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
+- [[dot-edge()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-grow()]] - code - src/brep/face_set_build.cpp
+- [[dot-read_loops()]] - code - src/brep/face_set_build.cpp
+- [[Builder]] - code - src/brep/face_set_build.cpp
+- [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - rationale - docs/DECISIONS.md
+- [[Two defects were found by the check on real files and fixed, each with a test of its own]] - concept - docs/reports/P2.md
+- [[edge_of]] - code - src/brep/face_set_build.cpp
+- [[edge_ok]] - code - src/brep/face_set_build.cpp
+- [[vector_19]] - code
+- [[vertex_bad]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +33,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 141]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Report Totals]]
+- 5 edges to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 
 ## Top bridge nodes
-- [[bench_harness_test.cpp]] - degree 8, connects to 5 communities
-- [[smoke_test.cpp]] - degree 6, connects to 4 communities
-- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - degree 3, connects to 2 communities
-- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - degree 4, connects to 1 community
+- [[Builder]] - degree 16, connects to 7 communities
+- [[dot-read_loops()]] - degree 7, connects to 4 communities
+- [[dot-grow()]] - degree 5, connects to 2 communities
+- [[vector_19]] - degree 5, connects to 2 communities
+- [[dot-edge()_1]] - degree 4, connects to 2 communities

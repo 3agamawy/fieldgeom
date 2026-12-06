@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 33"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_33
 ---
 
 # SourceRef
@@ -42,12 +42,12 @@ struct SourceRef {
 - [[Surface]] - `references` [EXTRACTED]
 - [[Vertex]] - `references` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
-- [[entity_id]] - `defines` [EXTRACTED]
-- [[entity_type]] - `defines` [EXTRACTED]
-- [[ref()]] - `references` [EXTRACTED]
+- [[entity_id_1]] - `defines` [EXTRACTED]
+- [[entity_type_1]] - `defines` [EXTRACTED]
 - [[ref()_1]] - `references` [EXTRACTED]
+- [[ref()]] - `references` [EXTRACTED]
 - [[source()]] - `references` [EXTRACTED]
-- [[string_view_5]] - `references` [EXTRACTED]
-- [[uint64_t_12]] - `references` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
+- [[uint64_t_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_33

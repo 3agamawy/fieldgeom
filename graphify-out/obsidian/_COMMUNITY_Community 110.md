@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 14
 ---
 
 # Community 110
 
-**Members:** 35 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,41 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve]] - code - include/fieldgeom/brep/model.h
-- [[Found]] - code - tests/spline_test.cpp
-- [[Model]] - code - include/fieldgeom/brep/model.h
-- [[P1.1 core additions, B-rep data model, byte sources]] - concept - docs/TASKS.md
-- [[P1.7 validation and measured tolerance]] - concept - docs/TASKS.md
-- [[check()]] - code - src/brep/check.cpp
-- [[check.cpp]] - code - src/brep/check.cpp
-- [[check_shell()]] - code - src/brep/check.cpp
-- [[curve_2]] - code - tests/spline_test.cpp
-- [[curves]] - code - include/fieldgeom/brep/model.h
-- [[edge_1]] - code - tests/spline_test.cpp
-- [[edges]] - code - include/fieldgeom/brep/model.h
-- [[faces]] - code - include/fieldgeom/brep/model.h
-- [[frame]] - code - include/fieldgeom/brep/model.h
-- [[is_exact()]] - code - src/brep/model.cpp
-- [[kind_2]] - code - include/fieldgeom/brep/model.h
-- [[model_1]] - code - tests/spline_test.cpp
-- [[number()]] - code - src/brep/check.cpp
-- [[numeric]] - concept
-- [[one_edge()]] - code - tests/spline_test.cpp
-- [[one_spline_edge()]] - code - tests/spline_test.cpp
-- [[parameter_of()]] - code - src/brep/check.cpp
-- [[params]] - code - include/fieldgeom/brep/model.h
-- [[planar_area()]] - code - src/brep/check.cpp
-- [[point_at()]] - code - src/brep/check.cpp
-- [[ref()]] - code - src/brep/check.cpp
-- [[refit_edges()]] - code - tests/face_set_test.cpp
-- [[solids]] - code - include/fieldgeom/brep/model.h
-- [[source_1]] - code - include/fieldgeom/brep/model.h
-- [[spline]] - code - include/fieldgeom/brep/model.h
-- [[splines]] - code - include/fieldgeom/brep/model.h
-- [[string_5]] - code
-- [[surfaces]] - code - include/fieldgeom/brep/model.h
-- [[valid()]] - code - src/brep/check.cpp
-- [[vertices]] - code - include/fieldgeom/brep/model.h
+- [[A design made in Q1 cannot be exported as STEP]] - concept - docs/PRODUCT_ROADMAP.md
+- [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - concept - docs/OPEN_QUESTIONS.md
+- [[Local edits of imported geometry are not available]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - concept - docs/PROJECT_BRIEF.md
+- [[Order of Q1 to Q5 a machining-first order would reach G-code sooner; the user chooses]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.1 Feature tree]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1)]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.4 Assemblies parts placed by transforms, then by mates]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.5 Imported parts as a base feature]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1 CAD application]] - concept - docs/PROJECT_BRIEF.md
+- [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - concept - docs/PRODUCT_ROADMAP.md
+- [[docsPRODUCT_ROADMAP]] - document - docs/PRODUCT_ROADMAP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,35 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 99]]
-- 14 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 7 edges to [[_COMMUNITY_Community 60]]
-- 6 edges to [[_COMMUNITY_Community 121]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Edge Tessellation]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 6 edges to [[_COMMUNITY_Exchange-File Records]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Explainer Pages]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_JSON Writer]]
 
 ## Top bridge nodes
-- [[Model]] - degree 49, connects to 13 communities
-- [[check.cpp]] - degree 17, connects to 6 communities
-- [[Curve]] - degree 17, connects to 5 communities
-- [[check()]] - degree 17, connects to 4 communities
-- [[check_shell()]] - degree 9, connects to 4 communities
+- [[docsPRODUCT_ROADMAP]] - degree 9, connects to 3 communities
+- [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - degree 5, connects to 3 communities
+- [[Q1 CAD application]] - degree 10, connects to 2 communities
+- [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - degree 3, connects to 2 communities
+- [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - degree 5, connects to 1 community

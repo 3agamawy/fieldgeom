@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/index.html"
 type: "document"
-community: "Explainer Pages"
+community: "Reader Core"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # interactives/index.html
@@ -103,4 +103,4 @@ Recent commits:
 - [[Served by GitHub Pages from docs on main (docs.nojekyll)]] - `references` [EXTRACTED]
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/document #graphify/EXTRACTED #community/Reader_Core

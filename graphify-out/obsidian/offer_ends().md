@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 83"
+community: "Community 19"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_19
 ---
 
 # offer_ends()
@@ -38,4 +38,4 @@ void offer_ends(const Ends& e, double& lo, double& hi, IVec3& point) {
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_19

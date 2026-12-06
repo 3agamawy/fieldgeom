@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 60"
+community: "Community 79"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_79
 ---
 
 # cmath
@@ -60,4 +60,4 @@ tags:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_60
+#graphify/concept #graphify/EXTRACTED #community/Community_79

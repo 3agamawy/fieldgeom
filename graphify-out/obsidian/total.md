@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 56"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_56
 ---
 
 # total
@@ -26,4 +26,4 @@ in [[report.h]] · [include/fieldgeom/io/report.h:30](vscode://file/C:/Users/3ag
 ## Connections
 - [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_56

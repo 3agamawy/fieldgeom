@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 43"
+community: "Community 2"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_2
 ---
 
 # .document()
@@ -48,4 +48,4 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:26](vscode://file/C:/Users/3ag
 - [[Parser]] - `method` [EXTRACTED]
 - [[parse_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_2

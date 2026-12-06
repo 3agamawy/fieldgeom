@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Fixture Generator Geometry"
+community: "Fixture Part Writers"
 location: "L135"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Fixture_Part_Writers
 ---
 
 # The parameter of the curve point nearest to p, by the conventions of…
@@ -31,4 +31,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[curve_param()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/rationale #graphify/EXTRACTED #community/Fixture_Part_Writers

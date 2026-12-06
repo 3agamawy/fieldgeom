@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 27"
-location: "L134"
+community: "Product Readiness and Identity"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Product_Readiness_and_Identity
 ---
 
 # at
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:134)
+in [[prim_support.h]] · [tests/prim_support.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:108)
 
 ```cpp
-  std::uint32_t at = 0;
+  std::function<Vec3(double, double)> at;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slot]] - `defines` [EXTRACTED]
+- [[Patch]] - `defines` [EXTRACTED]
+- [[query_points()]] - `calls` [EXTRACTED]
+- [[sample_surface()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

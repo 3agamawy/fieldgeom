@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "Community 101"
+community: "Fixture Generator Geometry"
 location: "L60"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_101
+  - community/Fixture_Generator_Geometry
 ---
 
 # cylinder_value()
@@ -33,4 +33,4 @@ S cylinder_value(double r, double h, const S& x, const S& y, const S& z) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_101
+#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry

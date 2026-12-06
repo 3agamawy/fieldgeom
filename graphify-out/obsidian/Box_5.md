@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 142"
-location: "L31"
+community: "Fixture Solid Builders"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Fixture_Solid_Builders
 ---
 
-# Box
+# box
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:31)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:84)
 
 ```cpp
-  Box,
+  Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafKind]] - `case_of` [EXTRACTED]
+- [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

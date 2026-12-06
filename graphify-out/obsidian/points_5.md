@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Edge Tessellation"
-location: "L89"
+community: "CLI Tests"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/CLI_Tests
 ---
 
 # points
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:89)
+in [[engine.cpp]] · [src/api/engine.cpp:168](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:168)
 
 ```cpp
   std::vector<Vec3> points;
@@ -22,6 +22,6 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:89](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `defines` [EXTRACTED]
+- [[EvalJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

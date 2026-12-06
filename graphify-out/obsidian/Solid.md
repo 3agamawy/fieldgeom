@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 33"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_33
 ---
 
 # Solid
@@ -30,10 +30,10 @@ struct Solid {
 - [[Shell]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[name_9]] - `defines` [EXTRACTED]
+- [[name_17]] - `defines` [EXTRACTED]
 - [[shells_1]] - `defines` [EXTRACTED]
 - [[source_9]] - `defines` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_33

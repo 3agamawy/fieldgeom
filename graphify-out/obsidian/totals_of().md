@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Inspect Report Writer"
+community: "Edge Tessellation"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Edge_Tessellation
 ---
 
 # totals_of()
@@ -58,4 +58,4 @@ Totals totals_of(const ImportResult& r, const ModelExtent& x) {
 - [[report_json()]] - `calls` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

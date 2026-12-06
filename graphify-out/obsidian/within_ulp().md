@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Geometry Checks"
+community: "Community 148"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Community_148
 ---
 
 # within_ulp()
@@ -33,4 +33,4 @@ bool within_ulp(double got, double want, double scale) {
 - [[expect_vec()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/code #graphify/EXTRACTED #community/Community_148

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 23"
+community: "Fixture Generator Geometry"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Fixture_Generator_Geometry
 ---
 
 # vector
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ImporterRegistry]] - `references` [EXTRACTED]
+- [[quadratic()]] - `references` [EXTRACTED]
+- [[ray_hits()]] - `references` [EXTRACTED]
+- [[roots()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry

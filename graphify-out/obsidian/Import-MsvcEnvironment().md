@@ -1,12 +1,12 @@
 ---
 source_file: "tools/build.ps1"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # Import-MsvcEnvironment()
@@ -44,4 +44,4 @@ function Import-MsvcEnvironment {
 ## Connections
 - [[build.ps1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

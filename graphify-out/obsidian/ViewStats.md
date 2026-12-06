@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 56"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_56
 ---
 
 # ViewStats
@@ -31,14 +31,14 @@ struct ViewStats {
 ## Connections
 - [[The page writes its counts and status into data attributes of the body for checks from outside]] - `conceptually_related_to` [INFERRED]
 - [[chord_tolerance]] - `defines` [EXTRACTED]
-- [[edges_3]] - `defines` [EXTRACTED]
+- [[edges_2]] - `defines` [EXTRACTED]
 - [[edges_not_drawn]] - `defines` [EXTRACTED]
-- [[instances_3]] - `defines` [EXTRACTED]
+- [[instances_2]] - `defines` [EXTRACTED]
 - [[instances_complete]] - `defines` [EXTRACTED]
 - [[segments]] - `defines` [EXTRACTED]
-- [[uint64_t_9]] - `references` [EXTRACTED]
+- [[uint64_t_14]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_56

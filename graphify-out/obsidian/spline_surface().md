@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 55"
+community: "Real Files Tests"
 location: "L508"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Real_Files_Tests
 ---
 
 # spline_surface()
@@ -43,8 +43,8 @@ const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[Surface_7]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[Surface_2]] - `references` [EXTRACTED]
+- [[TEST()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

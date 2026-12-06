@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 139"
+community: "B-spline Forms"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/B-spline_Forms
 ---
 
 # Node
@@ -29,11 +29,11 @@ struct Node {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
-- [[box_4]] - `defines` [EXTRACTED]
-- [[child]] - `defines` [EXTRACTED]
-- [[count_1]] - `defines` [EXTRACTED]
+- [[box_8]] - `defines` [EXTRACTED]
+- [[child_2]] - `defines` [EXTRACTED]
+- [[count_2]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[first]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
+- [[first_1]] - `defines` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

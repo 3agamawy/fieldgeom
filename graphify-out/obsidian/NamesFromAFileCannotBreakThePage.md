@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "CLI Tests"
+community: "Parser Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Parser_Tests
 ---
 
 # NamesFromAFileCannotBreakThePage
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_9]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

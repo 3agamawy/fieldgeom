@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 119
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - document - docs/reports/P2.md
-- [[Part 2b fields without STEP, the shape file]] - document - docs/reports/P2.md
-- [[Pass criteria]] - document - docs/reports/P2.md
-- [[Pass criteria_1]] - document - docs/reports/P2.md
-- [[Real files (criterion 22)]] - document - docs/reports/P2.md
-- [[Reported without a gate]] - document - docs/reports/P2.md
-- [[Reported without a gate_1]] - document - docs/reports/P2.md
-- [[Seeds]] - document - docs/reports/P2.md
-- [[Seeds_1]] - document - docs/reports/P2.md
-- [[Weaker than asked, and not built]] - document - docs/reports/P2.md
-- [[What exists]] - document - docs/reports/P2.md
-- [[What exists_1]] - document - docs/reports/P2.md
-- [[Where the tests are weaker than the spec asked, and what is not built]] - document - docs/reports/P2.md
-- [[reportsP2]] - document - docs/reports/P2.md
+- [[XGeo]] - code - tests/reader_test.cpp
+- [[XOcc]] - code - tests/reader_test.cpp
+- [[array_1]] - code
+- [[frame]] - code - tests/reader_test.cpp
+- [[id_2]] - code - tests/reader_test.cpp
+- [[kind_3]] - code - tests/reader_test.cpp
+- [[o]] - code - tests/reader_test.cpp
+- [[params_1]] - code - tests/reader_test.cpp
+- [[part_1]] - code - tests/reader_test.cpp
+- [[path_1]] - code - tests/reader_test.cpp
+- [[x]] - code - tests/reader_test.cpp
+- [[y]] - code - tests/reader_test.cpp
+- [[z]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,3 +34,14 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_119
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+
+## Top bridge nodes
+- [[XGeo]] - degree 13, connects to 4 communities
+- [[XOcc]] - degree 6, connects to 2 communities

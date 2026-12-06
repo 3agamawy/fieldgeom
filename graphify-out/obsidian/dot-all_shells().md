@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 26"
 location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_26
 ---
 
 # .all_shells()
@@ -25,4 +25,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:277](vscode://file/C:
 ## Connections
 - [[Solid_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_26

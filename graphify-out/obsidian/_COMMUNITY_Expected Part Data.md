@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 21
 ---
 
 # Expected Part Data
 
-**Members:** 15 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,21 +16,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XPart]] - code - tests/reader_test.cpp
-- [[XVertex]] - code - tests/reader_test.cpp
-- [[angle]] - code - tests/reader_test.cpp
-- [[curves_1]] - code - tests/reader_test.cpp
-- [[edges_6]] - code - tests/reader_test.cpp
-- [[faces_7]] - code - tests/reader_test.cpp
-- [[id_4]] - code - tests/reader_test.cpp
-- [[length]] - code - tests/reader_test.cpp
-- [[measured]] - code - tests/reader_test.cpp
-- [[name_14]] - code - tests/reader_test.cpp
-- [[p]] - code - tests/reader_test.cpp
-- [[solids_7]] - code - tests/reader_test.cpp
-- [[stated_1]] - code - tests/reader_test.cpp
-- [[surfaces_1]] - code - tests/reader_test.cpp
-- [[vertices_4]] - code - tests/reader_test.cpp
+- [[AModelWithoutSolidsHasNoBox]] - code
+- [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - code
+- [[IsWhatInspectPrints]] - code
+- [[NamesTheFileWithoutItsFolders]] - code
+- [[NothingInAStringCanEndAScriptBlock]] - code
+- [[NumbersAreShortAndReadBackExactly]] - code
+- [[Report]] - code
+- [[StringsAreEscaped]] - code
+- [[TEST()_18]] - code - tests/report_test.cpp
+- [[TEST_P()]] - code - tests/report_test.cpp
+- [[TextThatIsNotUtf8IsReplaced]] - code
+- [[TheLayoutIsFixed]] - code
+- [[TheTextFormSaysTheSame]] - code
+- [[TheTotalBoxHoldsEveryPlacedPart]] - code
+- [[model_names()]] - code - tests/report_test.cpp
+- [[path_7]] - code
+- [[read_file()_4]] - code - tests/report_test.cpp
+- [[read_model()]] - code - tests/report_test.cpp
+- [[string_43]] - code
+- [[update_wanted()_1]] - code - tests/report_test.cpp
+- [[vector_48]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,13 +46,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Expected Face Loops]]
-- 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[XPart]] - degree 20, connects to 6 communities
-- [[XVertex]] - degree 6, connects to 3 communities
+- [[TEST()_18]] - degree 16, connects to 3 communities
+- [[TEST_P()]] - degree 7, connects to 3 communities
+- [[read_model()]] - degree 6, connects to 2 communities
+- [[read_file()_4]] - degree 5, connects to 1 community
+- [[model_names()]] - degree 4, connects to 1 community

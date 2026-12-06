@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Explainer Pages"
 location: "L10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Explainer_Pages
 ---
 
 # What stays fixed from Phase 1 to Phase 4: seven properties of the engine
@@ -44,4 +44,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:10](vscode://file/C:/Users/3agamawy/fi
 - [[The field graph is the design model parametric, editable, serializable, diffable]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

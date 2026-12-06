@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 110"
+community: "Expected Shell Data"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Expected_Shell_Data
 ---
 
 # splines
@@ -24,4 +24,4 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:153](vscode://file/C:/Users/3a
 ## Connections
 - [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

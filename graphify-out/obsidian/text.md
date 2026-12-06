@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L96"
+community: "Community 2"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_2
 ---
 
 # text
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:96)
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:25)
 
 ```cpp
-  std::vector<std::string> names;  // every distinct keyword and enumeration value, upper case
-  std::string text;                // contents of strings and binaries
+  bool is_count = false;         // Number: written as plain digits that fit 64 bits, as an id is
+  std::uint64_t count = 0;       // the digits, when is_count
+  std::string text;              // String, as UTF-8
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `defines` [EXTRACTED]
+- [[JsonValue]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Fixture Part Writers"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Fixture_Part_Writers
 ---
 
 # curve_tangent()
@@ -33,6 +33,6 @@ def curve_tangent(c, t):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

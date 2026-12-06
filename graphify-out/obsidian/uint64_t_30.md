@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Damage]] - `references` [EXTRACTED]
+- [[Viewed]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Damage_Records

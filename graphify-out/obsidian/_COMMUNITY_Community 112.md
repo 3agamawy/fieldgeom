@@ -14,20 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
-- [[SolidCheck]] - code - include/fieldgeom/brep/check.h
-- [[edges_by_kind]] - code - include/fieldgeom/brep/check.h
-- [[extent_max]] - code - include/fieldgeom/brep/check.h
-- [[extent_min]] - code - include/fieldgeom/brep/check.h
-- [[faces_by_kind]] - code - include/fieldgeom/brep/check.h
-- [[has_extent]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
-- [[shells]] - code - include/fieldgeom/brep/check.h
-- [[solids_1]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_2]] - code
-- [[unmeasured]] - code - include/fieldgeom/brep/check.h
-- [[vector_6]] - code
+- [[Leaf]] - code - include/fieldgeom/compile/program.h
+- [[Placement]] - code - include/fieldgeom/compile/program.h
+- [[back]] - code - include/fieldgeom/compile/program.h
+- [[bounds]] - code - include/fieldgeom/compile/program.h
+- [[g_1]] - code - include/fieldgeom/compile/program.h
+- [[identity]] - code - include/fieldgeom/compile/program.h
+- [[instance_1]] - code - include/fieldgeom/compile/program.h
+- [[kind_2]] - code - include/fieldgeom/compile/program.h
+- [[params]] - code - include/fieldgeom/compile/program.h
+- [[place]] - code - include/fieldgeom/compile/program.h
+- [[resource]] - code - include/fieldgeom/compile/program.h
+- [[source]] - code - include/fieldgeom/compile/program.h
+- [[stretch_1]] - code - include/fieldgeom/compile/program.h
+- [[to_local]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,15 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[SolidCheck]] - degree 12, connects to 4 communities
-- [[ModelCheck]] - degree 11, connects to 4 communities
-- [[uint32_t_2]] - degree 2, connects to 1 community
+- [[Leaf]] - degree 15, connects to 7 communities
+- [[Placement]] - degree 9, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 134"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_134
 ---
 
 # put()
@@ -30,8 +30,8 @@ void put(std::vector<unsigned char>& out, Bits bits) {
 ## Connections
 - [[put_f32_up()]] - `calls` [EXTRACTED]
 - [[put_f64()]] - `calls` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_134

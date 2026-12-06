@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 16
 ---
 
 # Community 92
 
-**Members:** 27 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AWiderInputNeverGivesANarrowerResult]] - code
-- [[ComparisonsAreThreeValued]] - code
-- [[Exact]] - code - tests/interval_test.cpp
-- [[FloatingPoint]] - code
-- [[MinMaxAbsNegationAndHullAreExact]] - code
-- [[OperationsOnIntervalsEncloseEveryPointResult]] - code
-- [[OperationsThatAreExactByNatureAddNoWidth]] - code
-- [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
-- [[RoundsToNearestWithoutContractionOrReassociation]] - code
-- [[TEST()_20]] - code - tests/interval_test.cpp
-- [[ZeroAndInfinity]] - code
-- [[cfenv]] - concept
-- [[encloses()]] - code - tests/interval_test.cpp
-- [[err_sign]] - code - tests/interval_test.cpp
-- [[exact_product()]] - code - tests/interval_test.cpp
-- [[exact_quotient()]] - code - tests/interval_test.cpp
-- [[exact_sqrt()]] - code - tests/interval_test.cpp
-- [[exact_sum()]] - code - tests/interval_test.cpp
-- [[interval_test.cpp]] - code - tests/interval_test.cpp
-- [[mt19937_64_6]] - code
-- [[one_step_wide()]] - code - tests/interval_test.cpp
-- [[pick()]] - code - tests/interval_test.cpp
-- [[random_interval()]] - code - tests/interval_test.cpp
-- [[random_value()]] - code - tests/interval_test.cpp
-- [[rounded]] - code - tests/interval_test.cpp
-- [[sign()]] - code - tests/interval_test.cpp
-- [[unit()_2]] - code - tests/interval_test.cpp
+- [[dot-Builder()]] - code - src/api/scene.cpp
+- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
+- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
+- [[Scene_10]] - code
+- [[describe()_3]] - code - src/api/scene.cpp
+- [[face_11]] - code - include/fieldgeom/api/scene.h
+- [[has_face]] - code - include/fieldgeom/api/scene.h
+- [[known_2]] - code - include/fieldgeom/api/scene.h
+- [[occurrence()]] - code - src/api/scene.cpp
+- [[part_8]] - code - include/fieldgeom/api/scene.h
+- [[path_9]] - code - include/fieldgeom/api/scene.h
+- [[path_text()]] - code - src/api/scene.cpp
+- [[root_5]] - code - include/fieldgeom/api/scene.h
+- [[solid_8]] - code - include/fieldgeom/api/scene.h
+- [[string_49]] - code
+- [[vector_53]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,14 +39,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
-- [[interval_test.cpp]] - degree 20, connects to 3 communities
-- [[TEST()_20]] - degree 24, connects to 2 communities
-- [[pick()]] - degree 5, connects to 1 community
-- [[random_interval()]] - degree 5, connects to 1 community
-- [[encloses()]] - degree 4, connects to 1 community
+- [[PatchInfo]] - degree 14, connects to 3 communities
+- [[Scene_10]] - degree 7, connects to 2 communities
+- [[describe()_3]] - degree 4, connects to 2 communities
+- [[dot-Builder()]] - degree 3, connects to 2 communities
+- [[string_49]] - degree 3, connects to 2 communities

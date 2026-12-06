@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 83"
+community: "Community 19"
 location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_19
 ---
 
 # foot()
@@ -108,9 +108,9 @@ Foot foot(const SurfaceGeom& g, const Vec3& p) {
 - [[hull()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[local()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[turned()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_19

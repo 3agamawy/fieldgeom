@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 68"
+community: "Damage Records"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Damage_Records
 ---
 
 # warnings
@@ -24,4 +24,4 @@ in [[cli.cpp]] · [apps/fg/cli.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom
 ## Connections
 - [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

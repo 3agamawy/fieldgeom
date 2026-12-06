@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Assembly Representation Mapping"
+community: "Geometry Reader"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Geometry_Reader
 ---
 
 # Group
@@ -34,11 +34,11 @@ tags:
 - [[Reader]] - `contains` [EXTRACTED]
 - [[component_3]] - `defines` [EXTRACTED]
 - [[int32_t_1]] - `references` [EXTRACTED]
-- [[part_6]] - `defines` [EXTRACTED]
+- [[part_4]] - `defines` [EXTRACTED]
 - [[products]] - `defines` [EXTRACTED]
 - [[reps]] - `defines` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 - [[usage_only]] - `defines` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

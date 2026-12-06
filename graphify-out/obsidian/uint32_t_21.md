@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Geometry Reader"
+community: "Community 5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_5
 ---
 
 # uint32_t
@@ -17,8 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerbound()]] - `references` [EXTRACTED]
-- [[Readeredge()]] - `references` [EXTRACTED]
-- [[Readervertex()]] - `references` [EXTRACTED]
+- [[ExchangeFile]] - `references` [EXTRACTED]
+- [[Instance]] - `references` [EXTRACTED]
+- [[ParseLimits]] - `references` [EXTRACTED]
+- [[Record]] - `references` [EXTRACTED]
+- [[Value]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_5

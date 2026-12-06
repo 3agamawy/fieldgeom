@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Inspect Report Writer"
+community: "Edge Tessellation"
 location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Edge_Tessellation
 ---
 
 # report_json()
@@ -42,7 +42,7 @@ std::string report_json(const ImportResult& r, const ModelExtent& x) {
 - [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - `rationale_for` [INFERRED]
 - [[The inspection tool fg inspect file --json]] - `implements` [INFERRED]
 - [[report.cpp]] - `contains` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
 - [[totals_of()]] - `calls` [EXTRACTED]
 - [[write_assembly()]] - `calls` [EXTRACTED]
 - [[write_census()]] - `calls` [EXTRACTED]
@@ -51,4 +51,4 @@ std::string report_json(const ImportResult& r, const ModelExtent& x) {
 - [[write_parts()]] - `calls` [EXTRACTED]
 - [[write_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Parser Tests"
 location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Parser_Tests
 ---
 
 # Loaded
@@ -26,13 +26,13 @@ struct Loaded {
 
 ## Connections
 - [[Engine]] - `references` [EXTRACTED]
-- [[Scene_8]] - `references` [EXTRACTED]
+- [[Scene_4]] - `references` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[engine_1]] - `defines` [EXTRACTED]
 - [[load()]] - `references` [EXTRACTED]
 - [[load_path()]] - `references` [EXTRACTED]
-- [[scene_9]] - `defines` [EXTRACTED]
-- [[shared_ptr_8]] - `references` [EXTRACTED]
-- [[unique_ptr_3]] - `references` [EXTRACTED]
+- [[scene_5]] - `defines` [EXTRACTED]
+- [[shared_ptr_5]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

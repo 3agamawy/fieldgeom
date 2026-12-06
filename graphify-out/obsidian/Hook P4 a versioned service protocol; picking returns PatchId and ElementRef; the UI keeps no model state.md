@@ -1,15 +1,15 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Explainer Pages"
 location: "L105"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Explainer_Pages
 ---
 
-# Hook P4: a versioned service protocol; picking returns PatchId and FeatureRef; the UI keeps no model state
+# Hook P4: a versioned service protocol; picking returns PatchId and ElementRef; the UI keeps no model state
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:105](vscode://file/C:/Users/3agamawy/f
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [EXTRACTED]
 - [[Stable, versioned engine API (C++, Python, service interface)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

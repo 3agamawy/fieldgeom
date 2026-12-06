@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 150"
+community: "Community 28"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_28
 ---
 
 # poly()
@@ -28,8 +28,8 @@ double poly(const std::vector<double>& c, double x) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_28

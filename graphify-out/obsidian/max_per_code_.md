@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 58"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_58
 ---
 
 # max_per_code_
@@ -24,4 +24,4 @@ in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:74](vscode://file/C:
 ## Connections
 - [[Diagnostics]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_58

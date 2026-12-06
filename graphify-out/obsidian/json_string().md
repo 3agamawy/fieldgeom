@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 16"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_16
 ---
 
 # json_string()
@@ -28,7 +28,7 @@ std::string json_string(std::string_view value) {
 ## Connections
 - [[append_string()_1]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
-- [[string_49]] - `references` [EXTRACTED]
-- [[string_view_25]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_16

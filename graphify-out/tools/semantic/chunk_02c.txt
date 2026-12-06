@@ -108,3 +108,17 @@ G ref I85 ar ar:left_open de:u6 de:u11 de:u12
 H ar:certified_distance_chain | How a certified distance is produced: exact leaves, the witness check, the tolerance term and outward-rounded intervals | participate_in | I85 | ar:face_set_leaf ar:witness_check ar:file_tolerance ar:floating_point ar:status_promises
 H ar:value_preserving_culling | The same value-preserving pruning rule at three levels: leaves, faces of a face set, moves of a stock | participate_in | X | ar:pruning_rule ar:per_cell_face_list ar:stock_provenance
 H ar:product_ready_mechanisms | Product-ready mechanisms: facade, jobs, commands, project model, importers | form | X | ar:facade ar:jobs ar:commands ar:project_model ar:importers
+N ar:built_bound_only_box | As built in step 2: the volume of a bound-only face is one box | c | @L476
+N ar:built_scene | As built in step 2: an import becomes one field, api::Scene | c | @L538
+N ar:built_queries | As built in step 2: probe, closest_point, slice_points and slice, all taking the compiled program | c | @L943
+N ar:built_facade | As built in step 2: the facade is interface 0.2.0 and there is no Project yet | c | @L1100
+N ar:built_shape_file | As built in step 2b: the canonical JSON document is the shape file; diff and the store for imported data are not built yet | c | @L1356
+E ar:built_bound_only_box ref de:f1 I95 ar
+E ar:built_scene ref de:f7 I95 ar
+E ar:built_scene impl include_fieldgeom_api_scene_scene I95 ar
+E ar:built_queries ref de:f10 I95 ar
+E ar:built_queries impl src_query_query_probe I95 ar
+E ar:built_facade ref de:f9 I95 ar
+E ar:built_shape_file ref ar:serialization X ar
+E ar:built_shape_file ref de:h1 X ar
+E ar:built_shape_file impl include_fieldgeom_graph_shape_shape I95 ar

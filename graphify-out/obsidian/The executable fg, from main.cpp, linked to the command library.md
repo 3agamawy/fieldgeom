@@ -1,12 +1,12 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "concept"
-community: "Community 124"
+community: "Fuzz Test"
 location: "L23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Fuzz_Test
 ---
 
 # The executable fg, from main.cpp, linked to the command library
@@ -25,4 +25,4 @@ add_executable(fg fg/main.cpp)
 - [[appsCMakeLists.txt]] - `references` [EXTRACTED]
 - [[fgmain.cpp]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_124
+#graphify/concept #graphify/EXTRACTED #community/Fuzz_Test

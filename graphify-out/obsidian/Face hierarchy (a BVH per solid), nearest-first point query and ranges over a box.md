@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 33"
+community: "JSON Writer"
 location: "L458"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/JSON_Writer
 ---
 
 # Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:458](vscode://file/C:/Users/3agamawy/fiel
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

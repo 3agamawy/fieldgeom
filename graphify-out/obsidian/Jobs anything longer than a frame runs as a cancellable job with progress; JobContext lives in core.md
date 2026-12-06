@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Explainer Pages"
 location: "L1013"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Explainer_Pages
 ---
 
 # Jobs: anything longer than a frame runs as a cancellable job with progress; JobContext lives in core
@@ -38,4 +38,4 @@ Groups it belongs to:
 - [[Results of a job do not depend on scheduling or on the number of threads]] - `references` [EXTRACTED]
 - [[Service interface (section 12.6) versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

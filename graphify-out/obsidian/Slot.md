@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 27"
+community: "Community 43"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_43
 ---
 
 # Slot
@@ -33,9 +33,9 @@ struct Slot {
 - [[dot-primitive()]] - `references` [EXTRACTED]
 - [[dot-push()_1]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[at_1]] - `defines` [EXTRACTED]
-- [[box_7]] - `defines` [EXTRACTED]
+- [[at_2]] - `defines` [EXTRACTED]
+- [[box_6]] - `defines` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_43

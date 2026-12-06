@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 location: "L57"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # Phase 1: STEP in, SDF engine, see it
@@ -43,4 +43,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:57](vscode://file/C:/Users/3agamawy/fiel
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

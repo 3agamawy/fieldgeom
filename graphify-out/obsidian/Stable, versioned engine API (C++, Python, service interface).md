@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Explainer Pages"
 location: "L21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Explainer_Pages
 ---
 
 # Stable, versioned engine API (C++, Python, service interface)
@@ -21,9 +21,9 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:21](vscode://file/C:/Users/3agamawy/fiel
 <!-- context:end -->
 
 ## Connections
-- [[Hook P4 a versioned service protocol; picking returns PatchId and FeatureRef; the UI keeps no model state]] - `references` [INFERRED]
+- [[Hook P4 a versioned service protocol; picking returns PatchId and ElementRef; the UI keeps no model state]] - `references` [INFERRED]
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [EXTRACTED]
 - [[Product-ready from day one the engine and the app are separate]] - `references` [EXTRACTED]
 - [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

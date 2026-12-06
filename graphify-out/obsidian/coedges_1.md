@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Diagnostic Record"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Diagnostic_Record
 ---
 
 # coedges
@@ -24,4 +24,4 @@ in [[reader_test.cpp]] · [tests/reader_test.cpp:58](vscode://file/C:/Users/3aga
 ## Connections
 - [[XLoop]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Explainer Pages"
 location: "L21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Explainer_Pages
 ---
 
 # Long-running work runs as cancellable jobs with progress
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:21](vscode://file/C:/Users/3agamawy/fiel
 - [[Product-ready from day one the engine and the app are separate]] - `references` [EXTRACTED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

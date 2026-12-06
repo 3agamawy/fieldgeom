@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 35"
+community: "B-rep Topology Types"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/B-rep_Topology_Types
 ---
 
 # initializer_list
@@ -20,4 +20,4 @@ tags:
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[primitive.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_35
+#graphify/concept #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 43"
+community: "Community 2"
 location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_2
 ---
 
 # .node()
@@ -107,12 +107,12 @@ in [[shape.cpp]] · [src/graph/shape.cpp:284](vscode://file/C:/Users/3agamawy/fi
 - [[dot-member()]] - `calls` [EXTRACTED]
 - [[dot-read()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[Node_10]] - `references` [EXTRACTED]
+- [[Node_5]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[hex_to()]] - `calls` [EXTRACTED]
 - [[kind_name()]] - `calls` [INFERRED]
 - [[known_kinds()]] - `calls` [EXTRACTED]
 - [[type_name()]] - `calls` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_2

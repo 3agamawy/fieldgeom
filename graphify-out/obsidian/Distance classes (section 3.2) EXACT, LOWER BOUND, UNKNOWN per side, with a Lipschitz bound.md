@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 7"
+community: "Community 17"
 location: "L174"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_17
 ---
 
 # Distance classes (section 3.2): EXACT, LOWER BOUND, UNKNOWN per side, with a Lipschitz bound
@@ -90,4 +90,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:174](vscode://file/C:/Users/3agamawy/fiel
 - [[N1 the distance class is tracked per side (outside, inside), with a Lipschitz bound]] - `references` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_7
+#graphify/concept #graphify/EXTRACTED #community/Community_17

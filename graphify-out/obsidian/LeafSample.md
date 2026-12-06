@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 122"
+community: "Community 111"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_111
 ---
 
 # LeafSample
@@ -41,14 +41,14 @@ struct LeafSample {
 - [[Scratch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[closest_1]] - `defines` [EXTRACTED]
-- [[face_1]] - `defines` [EXTRACTED]
-- [[gradient_1]] - `defines` [EXTRACTED]
+- [[face_2]] - `defines` [EXTRACTED]
+- [[gradient]] - `defines` [EXTRACTED]
 - [[has_closest]] - `defines` [EXTRACTED]
 - [[leaf_eval()]] - `references` [EXTRACTED]
 - [[lower_ok]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 - [[upper_ok]] - `defines` [EXTRACTED]
 - [[value_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_111

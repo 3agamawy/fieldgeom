@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 30
 ---
 
 # Diagnostics Test Helpers
 
-**Members:** 13 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,19 +17,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
-- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
-- [[RecordingJob]] - code - tests/part21_test.cpp
-- [[all_messages()]] - code - tests/part21_test.cpp
-- [[cancel_after_]] - code - tests/part21_test.cpp
-- [[codes()_2]] - code - tests/part21_test.cpp
-- [[dump()]] - code - tests/part21_test.cpp
-- [[fractions]] - code - tests/part21_test.cpp
-- [[many_instances()]] - code - tests/part21_test.cpp
-- [[polls_]] - code - tests/part21_test.cpp
-- [[stages]] - code - tests/part21_test.cpp
-- [[string_24]] - code
+- [[dot-entire()]] - code - include/fieldgeom/core/interval.h
+- [[Detail]] - code - include/fieldgeom/eval/evaluator.h
+- [[Scratch]] - code - src/eval/reference.cpp
+- [[Slot_1]] - code - src/eval/reference.cpp
+- [[at_point]] - code - src/eval/reference.cpp
+- [[closest_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[distance_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[evaluate()]] - code - src/eval/reference.cpp
+- [[evaluate_with()]] - code - src/eval/reference.cpp
+- [[f_1]] - code - src/eval/reference.cpp
+- [[field]] - code - include/fieldgeom/eval/evaluator.h
+- [[field_range()]] - code - src/eval/reference.cpp
+- [[flipped]] - code - src/eval/reference.cpp
+- [[has_closest_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[lower_ok_2]] - code - src/eval/reference.cpp
+- [[max_of()]] - code - src/eval/reference.cpp
+- [[min_of()]] - code - src/eval/reference.cpp
+- [[neg_of()]] - code - src/eval/reference.cpp
+- [[offset_of()]] - code - src/eval/reference.cpp
+- [[over_box]] - code - src/eval/reference.cpp
+- [[reference.cpp]] - code - src/eval/reference.cpp
+- [[run()_3]] - code - src/eval/reference.cpp
+- [[sample_9]] - code - include/fieldgeom/eval/evaluator.h
+- [[samples_2]] - code - src/eval/reference.cpp
+- [[took_b]] - code - src/eval/reference.cpp
+- [[uint32_t_18]] - code
+- [[upper_ok_2]] - code - src/eval/reference.cpp
 - [[vector_33]] - code
+- [[winner]] - code - src/eval/reference.cpp
+- [[witness()]] - code - src/eval/reference.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,17 +56,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 4 edges to [[_COMMUNITY_Parser Tests]]
-- 2 edges to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
+- 8 edges to [[_COMMUNITY_Fixture Generator Geometry]]
+- 7 edges to [[_COMMUNITY_Community 52]]
+- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 3 edges to [[_COMMUNITY_Community 128]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[RecordingJob]] - degree 11, connects to 3 communities
-- [[codes()_2]] - degree 6, connects to 3 communities
-- [[all_messages()]] - degree 5, connects to 3 communities
-- [[dump()]] - degree 4, connects to 3 communities
-- [[many_instances()]] - degree 3, connects to 2 communities
+- [[reference.cpp]] - degree 19, connects to 5 communities
+- [[evaluate_with()]] - degree 14, connects to 5 communities
+- [[Detail]] - degree 11, connects to 4 communities
+- [[evaluate()]] - degree 7, connects to 4 communities
+- [[dot-entire()]] - degree 8, connects to 3 communities

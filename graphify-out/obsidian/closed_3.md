@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Expected Shell Data"
-location: "L67"
+community: "View Page Builder"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/View_Page_Builder
 ---
 
 # closed
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:67)
+in [[check.h]] · [include/fieldgeom/brep/check.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:36)
 
 ```cpp
-  bool is_void, closed;
+  std::uint32_t misoriented_edges = 0;  // used twice in the same direction
+  std::uint32_t incomplete_faces = 0;   // faces whose boundary could not be read in full
+  bool closed = false;                  // none of the defects above
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XShell]] - `defines` [EXTRACTED]
+- [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

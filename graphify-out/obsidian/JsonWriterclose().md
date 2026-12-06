@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 16"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_16
 ---
 
 # JsonWriter::close()
@@ -34,4 +34,4 @@ void JsonWriter::close(char bracket) {
 - [[JsonWriter]] - `method` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_16

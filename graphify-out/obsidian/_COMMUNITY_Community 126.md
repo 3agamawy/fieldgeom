@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 126
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Occurrence]] - code - include/fieldgeom/io/importer.h
-- [[Placed]] - code - include/fieldgeom/io/importer.h
-- [[Transform_1]] - code - include/fieldgeom/core/vec.h
-- [[component_1]] - code - include/fieldgeom/io/importer.h
-- [[component_2]] - code - include/fieldgeom/io/importer.h
-- [[name_3]] - code - include/fieldgeom/io/importer.h
-- [[path_2]] - code - include/fieldgeom/io/importer.h
-- [[source_4]] - code - include/fieldgeom/io/importer.h
-- [[to_parent]] - code - include/fieldgeom/io/importer.h
-- [[to_root]] - code - include/fieldgeom/io/importer.h
-- [[uint32_t_6]] - code
+- [[Leaf_1]] - code - include/fieldgeom/compile/program.h
+- [[Max]] - code - include/fieldgeom/compile/program.h
+- [[MaxRange]] - code - include/fieldgeom/compile/program.h
+- [[Min]] - code - include/fieldgeom/compile/program.h
+- [[MinRange]] - code - include/fieldgeom/compile/program.h
+- [[Neg]] - code - include/fieldgeom/compile/program.h
+- [[Offset]] - code - include/fieldgeom/compile/program.h
+- [[Op]] - code - include/fieldgeom/compile/program.h
+- [[codes()_1]] - code - tests/compile_test.cpp
+- [[ops()]] - code - tests/compile_test.cpp
+- [[string_9]] - code
+- [[vector_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,19 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Occurrence]] - degree 14, connects to 7 communities
-- [[Placed]] - degree 8, connects to 2 communities
-- [[uint32_t_6]] - degree 4, connects to 2 communities
-- [[Transform_1]] - degree 4, connects to 2 communities
+- [[Op]] - degree 11, connects to 3 communities
+- [[codes()_1]] - degree 5, connects to 3 communities
+- [[ops()]] - degree 5, connects to 3 communities

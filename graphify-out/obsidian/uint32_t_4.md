@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 121"
+community: "Brief, Phases and Plan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Brief_Phases_and_Plan
 ---
 
 # uint32_t
@@ -17,17 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_1]] - `references` [EXTRACTED]
-- [[dot-edge()_2]] - `references` [EXTRACTED]
-- [[dot-first()]] - `references` [EXTRACTED]
-- [[dot-grow()]] - `references` [EXTRACTED]
-- [[dot-read_loops()]] - `references` [EXTRACTED]
-- [[dot-run()_2]] - `references` [EXTRACTED]
-- [[dot-surface()_1]] - `references` [EXTRACTED]
-- [[dot-u32()]] - `references` [EXTRACTED]
-- [[dot-vertex()_1]] - `references` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
-- [[Dump]] - `references` [EXTRACTED]
-- [[FaceSetbuild()]] - `references` [EXTRACTED]
+- [[FaceSetin_trim()]] - `references` [EXTRACTED]
+- [[Hit]] - `references` [EXTRACTED]
+- [[Scratch_2]] - `references` [EXTRACTED]
+- [[hit_face()]] - `references` [EXTRACTED]
+- [[vertex_sign()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

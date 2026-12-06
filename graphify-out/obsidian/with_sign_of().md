@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "Community 90"
+community: "Fixture Generator Geometry"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Fixture_Generator_Geometry
 ---
 
 # with_sign_of()
@@ -30,4 +30,4 @@ inline double with_sign_of(double u, double m) { return m < 0.0 ? -u : u; }
 - [[cone_value()]] - `calls` [EXTRACTED]
 - [[kernels.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry

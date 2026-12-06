@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 110"
-location: "L156"
+community: "Expected Edge Data"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Expected_Edge_Data
 ---
 
 # faces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:156)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:87)
 
 ```cpp
-  std::vector<Face> faces;
+  std::vector<XFace> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model]] - `defines` [EXTRACTED]
+- [[XPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

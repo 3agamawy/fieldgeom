@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 19"
+community: "Community 2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_2
 ---
 
 # uint32_t
@@ -17,8 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `references` [EXTRACTED]
-- [[SceneOccurrence]] - `references` [EXTRACTED]
-- [[SceneSolid]] - `references` [EXTRACTED]
+- [[dot-append_utf8()]] - `references` [EXTRACTED]
+- [[dot-array()]] - `references` [EXTRACTED]
+- [[dot-hex4()]] - `references` [EXTRACTED]
+- [[dot-object()]] - `references` [EXTRACTED]
+- [[dot-value()_1]] - `references` [EXTRACTED]
+- [[Parser]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_2

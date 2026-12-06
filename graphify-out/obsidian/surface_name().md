@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Inspect Report Writer"
+community: "Edge Tessellation"
 location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Edge_Tessellation
 ---
 
 # surface_name()
@@ -24,4 +24,4 @@ const char* surface_name(int k) { return brep::to_string(static_cast<brep::Surfa
 ## Connections
 - [[report.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

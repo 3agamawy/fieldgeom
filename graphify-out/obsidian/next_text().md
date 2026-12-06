@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Community 132"
 location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_132
 ---
 
 # next_text()
@@ -31,9 +31,9 @@ std::string_view next_text(std::string_view json, std::string_view key, std::siz
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_4]] - `references` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
+- [[size_t_2]] - `references` [EXTRACTED]
+- [[string_view_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_132

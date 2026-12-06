@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Expected Face Loops"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Expected_Face_Loops
 ---
 
 # model.cpp
@@ -87,6 +87,6 @@ Recent commits:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[is_exact()]] - `contains` [EXTRACTED]
 - [[model.h]] - `imports` [EXTRACTED]
-- [[to_string()_1]] - `contains` [EXTRACTED]
+- [[to_string()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

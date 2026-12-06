@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 31
 ---
 
 # Community 34
 
-**Members:** 24 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc]] - code - include/fieldgeom/brep/tessellate.h
-- [[Extent]] - code - include/fieldgeom/brep/tessellate.h
-- [[Reach]] - code - include/fieldgeom/brep/tessellate.h
-- [[Solid_7]] - code
-- [[Transform_3]] - code
-- [[a_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[arcs]] - code - include/fieldgeom/brep/tessellate.h
-- [[b_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[edges_not_measured]] - code - include/fieldgeom/brep/tessellate.h
-- [[edges_not_measured_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[extent_of()]] - code - src/brep/tessellate.cpp
-- [[faces_beyond_edges]] - code - include/fieldgeom/brep/tessellate.h
-- [[faces_beyond_edges_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[frame_3]] - code - include/fieldgeom/brep/tessellate.h
-- [[grow()]] - code - src/brep/tessellate.cpp
-- [[max_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[merge()]] - code - src/brep/tessellate.cpp
-- [[min_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_4]] - code - include/fieldgeom/brep/tessellate.h
-- [[t0_3]] - code - include/fieldgeom/brep/tessellate.h
-- [[t1_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[uint32_t_18]] - code
-- [[valid_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
+- [[dot-find()_1]] - code - include/fieldgeom/graph/graph.h
+- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
+- [[Graphadd()]] - code - src/graph/graph.cpp
+- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
+- [[Graphadd_param()]] - code - src/graph/graph.cpp
+- [[Graphfind()]] - code - src/graph/graph.cpp
+- [[Graphrestore()]] - code - src/graph/graph.cpp
+- [[Graphvalidate()]] - code - src/graph/graph.cpp
+- [[Graphwith_node()]] - code - src/graph/graph.cpp
+- [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
+- [[Kind_6]] - code
+- [[KindInfo]] - code - src/graph/graph.cpp
+- [[Node_6]] - code
+- [[args_1]] - code - src/graph/graph.cpp
+- [[check_node()]] - code - src/graph/graph.cpp
+- [[describe()_1]] - code - src/graph/graph.cpp
+- [[error()]] - code - src/graph/graph.cpp
+- [[graph.cpp]] - code - src/graph/graph.cpp
+- [[info()]] - code - src/graph/graph.cpp
+- [[initializer_list_2]] - code
+- [[is_boolean()]] - code - src/graph/graph.cpp
+- [[kind_name()]] - code - src/graph/graph.cpp
+- [[max_inputs]] - code - src/graph/graph.cpp
+- [[min_inputs]] - code - src/graph/graph.cpp
+- [[name_18]] - code - src/graph/graph.cpp
+- [[span_4]] - code
+- [[string_29]] - code
+- [[string_view_14]] - code
+- [[supported]] - code - src/graph/graph.cpp
 - [[vector_30]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -47,19 +54,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Edge Tessellation]]
-- 5 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 21 edges to [[_COMMUNITY_Community 18]]
+- 9 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 151]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Extent]] - degree 15, connects to 5 communities
-- [[extent_of()]] - degree 13, connects to 5 communities
-- [[Reach]] - degree 11, connects to 3 communities
-- [[grow()]] - degree 5, connects to 2 communities
-- [[Arc]] - degree 7, connects to 1 community
+- [[graph.cpp]] - degree 26, connects to 5 communities
+- [[Graphvalidate()]] - degree 13, connects to 4 communities
+- [[check_node()]] - degree 10, connects to 3 communities
+- [[Graphadd()]] - degree 9, connects to 2 communities
+- [[kind_name()]] - degree 9, connects to 2 communities

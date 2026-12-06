@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Expected Face Loops"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Expected_Face_Loops
 ---
 
 # Unsupported
@@ -26,4 +26,4 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:44](vscode://file/C:/Users/3ag
 ## Connections
 - [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

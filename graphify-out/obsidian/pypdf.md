@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 91"
+community: "Community 46"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_46
 ---
 
 # pypdf
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[extract_ref_text.py]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_91
+#graphify/concept #graphify/EXTRACTED #community/Community_46

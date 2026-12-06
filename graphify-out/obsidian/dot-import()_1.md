@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 40"
+community: "Diagnostic Severity"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Diagnostic_Severity
 ---
 
 # .import()
@@ -26,4 +26,4 @@ tags:
 - [[dot-read()_1]] - `calls` [INFERRED]
 - [[Importer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

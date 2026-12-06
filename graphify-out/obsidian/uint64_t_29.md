@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 93"
+community: "Diagnostic Record"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Diagnostic_Record
 ---
 
 # uint64_t
@@ -17,7 +17,16 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Classifier]] - `references` [EXTRACTED]
-- [[Graphrestore()]] - `references` [EXTRACTED]
+- [[XCoEdge]] - `references` [EXTRACTED]
+- [[XDiag]] - `references` [EXTRACTED]
+- [[XEdge]] - `references` [EXTRACTED]
+- [[XFace]] - `references` [EXTRACTED]
+- [[XFile]] - `references` [EXTRACTED]
+- [[XGeo]] - `references` [EXTRACTED]
+- [[XLoop]] - `references` [EXTRACTED]
+- [[XShell]] - `references` [EXTRACTED]
+- [[XSolid]] - `references` [EXTRACTED]
+- [[XVertex]] - `references` [EXTRACTED]
+- [[by_entity()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

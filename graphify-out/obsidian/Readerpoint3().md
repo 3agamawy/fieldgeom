@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Geometry Reader"
+community: "Community 7"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_7
 ---
 
 # Reader::point3()
@@ -61,4 +61,4 @@ bool Reader::point3(Inst p, const Context& c, Vec3& out) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,22 +1,27 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 55"
+community: "Community 33"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_33
 ---
 
-# Surface
+# surface
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[model.h]] · [include/fieldgeom/brep/model.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:128)
+
+```cpp
+  std::uint32_t surface = kNoIndex;
+```
 <!-- context:end -->
 
 ## Connections
-- [[spline_surface()]] - `references` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_33

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 101"
+community: "Fixture Generator Geometry"
 location: "L153"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_101
+  - community/Fixture_Generator_Geometry
 ---
 
 # sqrt()
@@ -31,8 +31,8 @@ inline Interval sqrt(const Interval& a) {
 ## Connections
 - [[dot-invalid()]] - `calls` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
-- [[box_of()_1]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
+- [[box_of()]] - `calls` [INFERRED]
 - [[box_value()]] - `calls` [INFERRED]
 - [[capsule_value()]] - `calls` [INFERRED]
 - [[cone_value()]] - `calls` [INFERRED]
@@ -47,10 +47,10 @@ inline Interval sqrt(const Interval& a) {
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[plane_value()]] - `calls` [INFERRED]
-- [[point_at()_2]] - `calls` [INFERRED]
+- [[point_at()]] - `calls` [INFERRED]
 - [[quadratic()]] - `calls` [INFERRED]
 - [[rad()]] - `calls` [INFERRED]
 - [[rho_of()]] - `calls` [INFERRED]
@@ -59,4 +59,4 @@ inline Interval sqrt(const Interval& a) {
 - [[torus_value()]] - `calls` [INFERRED]
 - [[up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_101
+#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry

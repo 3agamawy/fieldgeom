@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Community 157"
+community: "Diagnostic Severity"
 location: "L20"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_157
+  - community/Diagnostic_Severity
 ---
 
 # .name()
@@ -29,4 +29,4 @@ tags:
 - [[Engineload()]] - `calls` [INFERRED]
 - [[ImporterRegistryfind()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_157
+#graphify/code #graphify/INFERRED #community/Diagnostic_Severity

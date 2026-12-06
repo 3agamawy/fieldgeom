@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 58"
+community: "Fixture Solid Builders"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Fixture_Solid_Builders
 ---
 
 # in_plane()
@@ -39,7 +39,7 @@ Tri in_plane(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 <!-- context:end -->
 
 ## Connections
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
@@ -47,4 +47,4 @@ Tri in_plane(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 - [[odd()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

@@ -14,32 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
-- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
-- [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
-- [[Features]] - code - include/fieldgeom/brep/face_set.h
-- [[None_2]] - code - include/fieldgeom/brep/face_set.h
-- [[Rays]] - code - include/fieldgeom/brep/face_set.h
-- [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_6]] - code - include/fieldgeom/brep/face_set.h
-- [[bound_only]] - code - include/fieldgeom/brep/face_set.h
-- [[bounds_2]] - code - include/fieldgeom/brep/face_set.h
-- [[closed_2]] - code - include/fieldgeom/brep/face_set.h
-- [[closest_3]] - code - include/fieldgeom/brep/face_set.h
-- [[exact_3]] - code - include/fieldgeom/brep/face_set.h
-- [[face_9]] - code - include/fieldgeom/brep/face_set.h
-- [[faces_4]] - code - include/fieldgeom/brep/face_set.h
-- [[gradient_3]] - code - include/fieldgeom/brep/face_set.h
-- [[has_closest_1]] - code - include/fieldgeom/brep/face_set.h
-- [[id_3]] - code - include/fieldgeom/brep/face_set.h
-- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
-- [[lower_ok_2]] - code - include/fieldgeom/brep/face_set.h
-- [[sign_by]] - code - include/fieldgeom/brep/face_set.h
-- [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_26]] - code
-- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
-- [[upper_ok_2]] - code - include/fieldgeom/brep/face_set.h
-- [[value_5]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-Reference()]] - code - src/eval/reference.cpp
+- [[dot-eval()_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-range()]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
+- [[Compiled]] - code - include/fieldgeom/compile/program.h
+- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
+- [[FaceSet]] - code - include/fieldgeom/compile/program.h
+- [[InstanceInfo]] - code - include/fieldgeom/compile/program.h
+- [[Program]] - code - include/fieldgeom/compile/program.h
+- [[Reference]] - code - src/eval/reference.cpp
+- [[bounds_2]] - code - include/fieldgeom/compile/program.h
+- [[diagnostics_2]] - code - include/fieldgeom/compile/program.h
+- [[face_sets]] - code - include/fieldgeom/compile/program.h
+- [[instances_1]] - code - include/fieldgeom/compile/program.h
+- [[leaves]] - code - include/fieldgeom/compile/program.h
+- [[make_reference_evaluator()]] - code - src/eval/reference.cpp
+- [[path_6]] - code - include/fieldgeom/compile/program.h
+- [[program_2]] - code - include/fieldgeom/compile/program.h
+- [[program_]] - code - src/eval/reference.cpp
+- [[root_class]] - code - include/fieldgeom/compile/program.h
+- [[shared_ptr_7]] - code
+- [[shared_ptr_8]] - code
+- [[tape]] - code - include/fieldgeom/compile/program.h
+- [[threads_]] - code - src/eval/reference.cpp
+- [[unique_ptr_4]] - code
+- [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,17 +49,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 139]]
+- 7 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Parameter Value Kinds]]
+- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_View Check Script]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
 
 ## Top bridge nodes
-- [[FaceSetSample]] - degree 15, connects to 5 communities
-- [[FaceSetInfo]] - degree 15, connects to 4 communities
-- [[SignBy]] - degree 6, connects to 1 community
-- [[FaceSetinfo()]] - degree 3, connects to 1 community
+- [[Program]] - degree 37, connects to 16 communities
+- [[Compiled]] - degree 9, connects to 4 communities
+- [[Reference]] - degree 9, connects to 3 communities
+- [[InstanceInfo]] - degree 5, connects to 2 communities
+- [[Evaluator]] - degree 6, connects to 1 community

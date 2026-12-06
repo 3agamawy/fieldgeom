@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 43"
+community: "Community 2"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_2
 ---
 
 # JsonError
@@ -30,10 +30,10 @@ struct JsonError {
 - [[Parser]] - `references` [EXTRACTED]
 - [[column]] - `defines` [EXTRACTED]
 - [[json_value.h]] - `contains` [EXTRACTED]
-- [[line_2]] - `defines` [EXTRACTED]
-- [[message]] - `defines` [EXTRACTED]
+- [[line_3]] - `defines` [EXTRACTED]
+- [[message_1]] - `defines` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[string_22]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_2

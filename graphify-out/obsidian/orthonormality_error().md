@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 99"
+community: "Importer Registry Tests"
 location: "L43"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_99
+  - community/Importer_Registry_Tests
 ---
 
 # orthonormality_error()
@@ -30,7 +30,7 @@ double orthonormality_error(const Frame3& f) {
 - [[dot-transform_of()]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[dot()_2]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_99
+#graphify/code #graphify/INFERRED #community/Importer_Registry_Tests

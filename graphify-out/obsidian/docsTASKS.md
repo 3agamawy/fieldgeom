@@ -1,11 +1,11 @@
 ---
 source_file: "docs/TASKS.md"
 type: "document"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # docs/TASKS.md
@@ -172,4 +172,4 @@ Plan only, in `docs/PRODUCT_ROADMAP.md`, until you approve it after Phase 3.
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records

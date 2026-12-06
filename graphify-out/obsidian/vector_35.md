@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `references` [EXTRACTED]
+- [[ModelCheck]] - `references` [EXTRACTED]
+- [[SolidCheck]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/View_Page_Builder

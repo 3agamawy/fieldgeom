@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Fixture Shell Emission"
+community: "Community 41"
 location: "L812"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_41
 ---
 
 # What a reader holds after converting a written value: (v / k) * k.
@@ -25,4 +25,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[scaled()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/rationale #graphify/EXTRACTED #community/Community_41

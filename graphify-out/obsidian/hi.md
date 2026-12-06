@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 134"
-location: "L20"
+community: "Brief, Phases and Plan"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Brief_Phases_and_Plan
 ---
 
 # hi
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:20)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:36)
 
 ```cpp
-  Vec3 hi{};
+  double reach = 0.0;      // a lower bound of the distance to the face's box
+  double lo = kInf;        // the distance to the face lies in [lo, hi]
+  double hi = kInf;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box3]] - `defines` [EXTRACTED]
+- [[Hit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

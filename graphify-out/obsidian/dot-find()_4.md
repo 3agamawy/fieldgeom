@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 121"
+community: "Community 142"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_142
 ---
 
 # .find()
@@ -29,6 +29,6 @@ in [[check.cpp]] · [src/brep/check.cpp:36](vscode://file/C:/Users/3agamawy/fiel
 
 ## Connections
 - [[Scratch_1]] - `method` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_142

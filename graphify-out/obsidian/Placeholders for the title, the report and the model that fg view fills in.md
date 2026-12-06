@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "View Page Builder"
+community: "Community 56"
 location: "L6"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/View_Page_Builder
+  - community/Community_56
 ---
 
 # Placeholders for the title, the report and the model that fg view fills in
@@ -50,4 +50,4 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:6-30
 - [[view_model_json()]] - `references` [INFERRED]
 - [[view_page()]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/View_Page_Builder
+#graphify/concept #graphify/INFERRED #community/Community_56

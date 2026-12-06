@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Fixture Part Writers"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Fixture_Part_Writers
 ---
 
 # edge_range()
@@ -40,4 +40,4 @@ def edge_range(c, p0, p1, same, closed):
 - [[emit_solid()]] - `indirect_call` [INFERRED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

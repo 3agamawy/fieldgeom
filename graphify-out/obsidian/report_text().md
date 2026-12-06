@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Inspect Report Writer"
+community: "Edge Tessellation"
 location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Edge_Tessellation
 ---
 
 # report_text()
@@ -111,15 +111,15 @@ std::string report_text(const ImportResult& r, const ModelExtent& x) {
 - [[base_name()]] - `calls` [INFERRED]
 - [[box_text()]] - `calls` [EXTRACTED]
 - [[closed()]] - `calls` [EXTRACTED]
-- [[kinds()_1]] - `calls` [EXTRACTED]
+- [[kinds()]] - `calls` [EXTRACTED]
 - [[many()]] - `calls` [EXTRACTED]
 - [[num()]] - `calls` [EXTRACTED]
 - [[point()]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[small()]] - `calls` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
-- [[to_string()]] - `calls` [INFERRED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[to_string()_1]] - `calls` [INFERRED]
 - [[totals_of()]] - `calls` [EXTRACTED]
 - [[visit()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

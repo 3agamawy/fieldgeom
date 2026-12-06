@@ -1,28 +1,22 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: ""
 type: "code"
-community: "Community 19"
-location: "L35"
+community: "Report Totals"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Report_Totals
 ---
 
-# solid
+# Solid
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:35)
-
-```cpp
-  std::uint32_t part = 0;   // index into ImportResult::parts
-  std::uint32_t solid = 0;  // index into the part's Model::solids
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[SceneSolid]] - `defines` [EXTRACTED]
+- [[dot-solid()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Report_Totals

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "rationale"
-community: "Community 51"
+community: "Assembly Representation Mapping"
 location: "L18"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Assembly_Representation_Mapping
 ---
 
 # Rule 4: everything random is seeded
@@ -25,4 +25,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:18](vscode://file/C:/Users/3agamawy/fi
 - [[Deterministic, seeded, no hidden global state]] - `references` [INFERRED]
 - [[Test rules (seven)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_51
+#graphify/rationale #graphify/EXTRACTED #community/Assembly_Representation_Mapping

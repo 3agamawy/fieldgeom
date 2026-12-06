@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 58"
+community: "Fixture Solid Builders"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Fixture_Solid_Builders
 ---
 
 # PFace
@@ -44,17 +44,17 @@ struct PFace {
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
 - [[around]] - `defines` [EXTRACTED]
-- [[box_8]] - `defines` [EXTRACTED]
+- [[box_5]] - `defines` [EXTRACTED]
 - [[boxed]] - `defines` [EXTRACTED]
-- [[exact_4]] - `defines` [EXTRACTED]
+- [[exact_3]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[g_1]] - `defines` [EXTRACTED]
+- [[g_2]] - `defines` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `references` [EXTRACTED]
 - [[in_torus()]] - `references` [EXTRACTED]
 - [[in_trim()]] - `references` [EXTRACTED]
-- [[known_2]] - `defines` [EXTRACTED]
+- [[known_1]] - `defines` [EXTRACTED]
 - [[model_face]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
@@ -62,7 +62,7 @@ struct PFace {
 - [[sense]] - `defines` [EXTRACTED]
 - [[trim]] - `defines` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

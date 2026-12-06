@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 68"
+community: "Damage Records"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Damage_Records
 ---
 
 # status
@@ -26,4 +26,4 @@ in [[cli.cpp]] · [apps/fg/cli.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom
 ## Connections
 - [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

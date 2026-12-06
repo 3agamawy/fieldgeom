@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 58"
+community: "Fixture Solid Builders"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Fixture_Solid_Builders
 ---
 
 # model_face
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:72](vscode://file/C:/Users/3
 ## Connections
 - [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

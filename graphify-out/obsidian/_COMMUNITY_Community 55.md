@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 25
 ---
 
 # Community 55
 
-**Members:** 14 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - code
-- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
-- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
-- [[Surface_7]] - code
-- [[TEST()_11]] - code - tests/reader_test.cpp
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
-- [[UnitVariantsAreTheSamePart]] - code
-- [[import()]] - code - tests/reader_test.cpp
-- [[near]] - code - src/brep/face_set.cpp
-- [[read_file()_1]] - code - tests/reader_test.cpp
-- [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_33]] - code
-- [[with_spline_surface()]] - code - tests/reader_test.cpp
+- [[ACancelledJobBuildsNothing]] - code
+- [[APartAloneIsItsSolid]] - code
+- [[AnAssemblyThatBreaksItsPromisesIsReported]] - code
+- [[AnAssemblyThatExpandsBeyondTheLimitIsRefused]] - code
+- [[AnImportWithoutASolidHasNoProgram]] - code
+- [[BuildingTwiceGivesTheSameField]] - code
+- [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - code
+- [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - code
+- [[Scene_9]] - code
+- [[ScenePtr]] - code - tests/assembly_test.cpp
+- [[TEST()_16]] - code - tests/assembly_test.cpp
+- [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - code
+- [[WhatASolidCannotAnswerIsInTheDiagnostics]] - code
+- [[half_space()]] - code - tests/brep_support.h
+- [[import_step()]] - code - tests/brep_support.h
+- [[load()_1]] - code - tests/solid_leaf_test.cpp
+- [[loaded()]] - code - tests/face_set_test.cpp
+- [[names()]] - code - tests/assembly_test.cpp
+- [[scene_of()]] - code - tests/assembly_test.cpp
+- [[string_38]] - code
+- [[string_39]] - code
+- [[tower()]] - code - tests/assembly_test.cpp
+- [[twin_of()]] - code - tests/brep_support.h
+- [[uint32_t_23]] - code
+- [[unique_ptr_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +48,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 128]]
+- 10 edges to [[_COMMUNITY_Community 79]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 103]]
+- 4 edges to [[_COMMUNITY_Core Unit Tests]]
+- 3 edges to [[_COMMUNITY_Parameter Value Kinds]]
+- 2 edges to [[_COMMUNITY_Community 75]]
 - 2 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
-- 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_View Check Script]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
 
 ## Top bridge nodes
-- [[TEST()_11]] - degree 15, connects to 4 communities
-- [[import()]] - degree 6, connects to 3 communities
-- [[string_33]] - degree 6, connects to 2 communities
-- [[spline_surface()]] - degree 4, connects to 2 communities
-- [[read_file()_1]] - degree 5, connects to 1 community
+- [[TEST()_16]] - degree 27, connects to 9 communities
+- [[twin_of()]] - degree 12, connects to 5 communities
+- [[import_step()]] - degree 10, connects to 4 communities
+- [[load()_1]] - degree 8, connects to 4 communities
+- [[loaded()]] - degree 6, connects to 4 communities

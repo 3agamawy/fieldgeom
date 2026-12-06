@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 157"
+community: "Diagnostic Severity"
 location: "L609"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Diagnostic_Severity
 ---
 
 # .probe()
@@ -37,4 +37,4 @@ in [[reader.cpp]] · [src/step/reader.cpp:609](vscode://file/C:/Users/3agamawy/f
 - [[Probe]] - `references` [EXTRACTED]
 - [[StepImporter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

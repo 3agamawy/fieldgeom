@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 19"
+community: "Expected Geometry Data"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Expected_Geometry_Data
 ---
 
 # Builder
@@ -111,16 +111,17 @@ class Builder {
 - [[dot-solids()]] - `method` [EXTRACTED]
 - [[dot-unite()]] - `method` [EXTRACTED]
 - [[dot-usable()]] - `method` [EXTRACTED]
+- [[F8 what an assembly gets wrong is reported, not dropped in silence]] - `rationale_for` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_6]] - `references` [EXTRACTED]
+- [[Scene_10]] - `references` [EXTRACTED]
 - [[part_nodes_]] - `defines` [EXTRACTED]
 - [[part_used_]] - `defines` [EXTRACTED]
 - [[placed_]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint64_t_26]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

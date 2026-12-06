@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/shim.js"
 type: "code"
-community: "Explainer Pages"
+community: "Reader Core"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # ramp()
@@ -25,4 +25,4 @@ function ramp(p,n,c,dk){var fill=dk?c[5]:c[0],st=dk?c[2]:c[4],th=dk?c[1]:c[5],ts
 ## Connections
 - [[shim.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/code #graphify/EXTRACTED #community/Reader_Core

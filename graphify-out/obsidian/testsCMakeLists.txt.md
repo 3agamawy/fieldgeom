@@ -1,11 +1,11 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "document"
-community: "Product Readiness and Identity"
+community: "Assembly Representation Mapping"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Assembly_Representation_Mapping
 ---
 
 # tests/CMakeLists.txt
@@ -122,6 +122,6 @@ Opening comment:
 - [[Test layering which module may include which]] - `references` [EXTRACTED]
 - [[The tests are told where samples and the test data live]] - `references` [EXTRACTED]
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/document #graphify/EXTRACTED #community/Assembly_Representation_Mapping

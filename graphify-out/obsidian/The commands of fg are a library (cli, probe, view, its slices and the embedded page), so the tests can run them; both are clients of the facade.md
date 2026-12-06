@@ -1,15 +1,15 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "rationale"
-community: "Community 141"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_30
 ---
 
-# The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade
+# The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -36,4 +36,4 @@ Groups it belongs to:
 - [[cli_test.cpp]] - `references` [EXTRACTED]
 - [[view.cpp]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_141
+#graphify/rationale #graphify/EXTRACTED #community/Community_30

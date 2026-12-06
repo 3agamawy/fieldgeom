@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 94"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_94
 ---
 
 # usable()
@@ -30,7 +30,7 @@ bool usable(const BSplineCurve& c) {
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[is_closed()]] - `calls` [EXTRACTED]
 - [[parameter_of()_1]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_94

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 139"
+community: "B-spline Forms"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/B-spline_Forms
 ---
 
 # info
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:95](vscode://file/C:/Users/3
 ## Connections
 - [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

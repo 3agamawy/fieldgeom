@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Expected Face Loops"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Expected_Face_Loops
 ---
 
 # BSpline
@@ -25,4 +25,4 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:52](vscode://file/C:/Users/3ag
 ## Connections
 - [[CurveKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

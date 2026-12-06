@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 141"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_30
 ---
 
 # cli.cpp
@@ -340,7 +340,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
+- [[The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[Viewed]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
@@ -348,13 +348,13 @@ Recent commits:
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
-- [[html_text()_1]] - `contains` [EXTRACTED]
+- [[html_text()]] - `contains` [EXTRACTED]
 - [[index_page()]] - `contains` [EXTRACTED]
 - [[inspect()]] - `contains` [EXTRACTED]
 - [[map_3]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_2]] - `contains` [EXTRACTED]
+- [[run()]] - `contains` [EXTRACTED]
 - [[set_3]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
@@ -362,4 +362,4 @@ Recent commits:
 - [[view()]] - `contains` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_30

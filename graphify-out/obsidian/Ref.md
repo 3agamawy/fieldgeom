@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Parameter Value Kinds"
+community: "Community 130"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Parameter_Value_Kinds
+  - community/Community_130
 ---
 
 # Ref
@@ -26,4 +26,4 @@ in [[part21.h]] · [include/fieldgeom/step/part21.h:33](vscode://file/C:/Users/3
 ## Connections
 - [[ValueKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Parameter_Value_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_130

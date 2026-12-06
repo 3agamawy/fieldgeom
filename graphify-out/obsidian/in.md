@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 56"
+community: "Brief, Phases and Plan"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Brief_Phases_and_Plan
 ---
 
 # in
@@ -25,4 +25,4 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:38](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[Hit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

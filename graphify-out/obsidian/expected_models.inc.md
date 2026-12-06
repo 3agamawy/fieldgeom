@@ -1,12 +1,12 @@
 ---
 source_file: "tests/data/step/expected_models.inc"
 type: "code"
-community: "Expected Models Include"
+community: "Community 186"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Models_Include
+  - community/Community_186
 ---
 
 # expected_models.inc
@@ -1392,4 +1392,4 @@ Opening comment:
 > ```
 <!-- context:end -->
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Models_Include
+#graphify/code #graphify/EXTRACTED #community/Community_186

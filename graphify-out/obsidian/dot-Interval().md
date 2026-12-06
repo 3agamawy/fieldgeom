@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 90"
+community: "Fixture Generator Geometry"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Fixture_Generator_Geometry
 ---
 
 # .Interval()
@@ -25,4 +25,4 @@ tags:
 - [[Interval]] - `method` [EXTRACTED]
 - [[operator-()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry

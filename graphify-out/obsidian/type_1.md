@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 127"
-location: "L85"
+community: "Community 5"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_5
 ---
 
 # type
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:85)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:62)
 
 ```cpp
-  std::string type;  // for an instance written with several type names: the names joined by '+'
+  std::uint32_t type = 0;   // index into ExchangeFile::names
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CensusEntry]] - `defines` [EXTRACTED]
+- [[Record]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_5

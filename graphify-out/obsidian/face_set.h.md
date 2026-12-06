@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 60"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_87
 ---
 
 # face_set.h
@@ -140,6 +140,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[F3 a solid names itself by a content id, the SHA-256 of a canonical dump of everything its answers depend on]] - `rationale_for` [INFERRED]
 - [[FaceSet_1]] - `contains` [EXTRACTED]
 - [[FaceSetInfo]] - `contains` [EXTRACTED]
 - [[FaceSetQuery]] - `contains` [EXTRACTED]
@@ -162,4 +163,4 @@ Opening comment:
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_87

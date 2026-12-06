@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Inspect Report Writer"
+community: "Edge Tessellation"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Edge_Tessellation
 ---
 
 # write_census()
@@ -46,6 +46,6 @@ void write_census(JsonWriter& j, const ImportResult& r) {
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_json()]] - `calls` [EXTRACTED]
-- [[to_string()]] - `calls` [INFERRED]
+- [[to_string()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

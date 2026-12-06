@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Census State"
-location: "L67"
+community: "Community 11"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_11
 ---
 
 # Ignored
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:67)
+in [[schema.h]] · [src/step/schema.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:38)
 
 ```cpp
-  enum class State : std::uint8_t { Unseen, Used, Reported, Ignored };
+  Deferred,     // geometry that is read in P5. Today its faces are bound-only
+  Unsupported,  // geometry that is not read
+  Ignored,      // not geometry: presentation, annotation, administration, property values
 ```
 <!-- context:end -->
 
 ## Connections
-- [[State]] - `case_of` [EXTRACTED]
+- [[Role]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_11

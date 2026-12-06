@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 55"
+community: "Real Files Tests"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Real_Files_Tests
 ---
 
 # import()
@@ -25,10 +25,10 @@ fg::io::ImportResult import(const std::string& name) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
-- [[TEST_P()]] - `calls` [EXTRACTED]
-- [[read_file()_1]] - `calls` [EXTRACTED]
+- [[TEST()]] - `calls` [EXTRACTED]
+- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[read_file()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

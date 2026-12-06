@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Assembly Reader"
+community: "Community 74"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_74
 ---
 
 # .context_of()
@@ -28,4 +28,4 @@ tags:
 - [[Readerplacement_from_mapped_item()]] - `calls` [EXTRACTED]
 - [[Readerplacement_from_relationship()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_74

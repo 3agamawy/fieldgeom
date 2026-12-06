@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Explainer Pages"
 location: "L62"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Explainer_Pages
 ---
 
 # P4: upload and viewer, the first client of the engine API
@@ -37,7 +37,7 @@ Groups it belongs to:
 - [[Client service (fg_service executable, P4) HTTP and event stream over the facade]] - `references` [EXTRACTED]
 - [[Client web (TypeScript browser UI, P4) uses the service protocol only]] - `references` [EXTRACTED]
 - [[Deferred until the user says go P4, P5, P6 and the Python bindings]] - `references` [EXTRACTED]
-- [[Hook P4 a versioned service protocol; picking returns PatchId and FeatureRef; the UI keeps no model state]] - `references` [EXTRACTED]
+- [[Hook P4 a versioned service protocol; picking returns PatchId and ElementRef; the UI keeps no model state]] - `references` [EXTRACTED]
 - [[Ju et al. 2002 Dual Contouring of Hermite Data]] - `conceptually_related_to` [EXTRACTED]
 - [[Long-running work runs as cancellable jobs with progress]] - `references` [EXTRACTED]
 - [[Mesh extraction dual contouring over boundary cells, with a patch id on every triangle]] - `references` [EXTRACTED]
@@ -57,4 +57,4 @@ Groups it belongs to:
 - [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - `references` [EXTRACTED]
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

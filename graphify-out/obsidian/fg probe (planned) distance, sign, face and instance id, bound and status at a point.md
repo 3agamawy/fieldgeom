@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 10"
+community: "Expected Geometry Checks"
 location: "L21"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_10
+  - community/Expected_Geometry_Checks
 ---
 
 # fg probe (planned): distance, sign, face and instance id, bound and status at a point
@@ -27,4 +27,4 @@ Open in VS Code: [docs/COST_PLAN.md:21](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Hover probe the distance, which leaf decided it, and a circle of that radius that holds no surface]] - `conceptually_related_to` [INFERRED]
 - [[Step 2 P2 slimmed, with slices (fg probe)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_10
+#graphify/concept #graphify/INFERRED #community/Expected_Geometry_Checks

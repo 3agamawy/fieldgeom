@@ -1,22 +1,28 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 85"
+community: "Community 62"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_62
 ---
 
-# Spline
+# spline
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[model.h]] · [include/fieldgeom/brep/model.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:81)
+
+```cpp
+  // BSpline: index into Model::splines, or kNoIndex when its data could not be read.
+  std::uint32_t spline = kNoIndex;
+```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_18]] - `references` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_62

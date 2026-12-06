@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 139"
+community: "B-spline Forms"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/B-spline_Forms
 ---
 
 # FaceSet::Data
@@ -41,19 +41,19 @@ struct FaceSet::Data {
 - [[PFace]] - `references` [EXTRACTED]
 - [[PVertex]] - `references` [EXTRACTED]
 - [[boxes]] - `defines` [EXTRACTED]
-- [[edges_1]] - `defines` [EXTRACTED]
-- [[exact_2]] - `defines` [EXTRACTED]
+- [[edges_3]] - `defines` [EXTRACTED]
+- [[exact_5]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[faces_1]] - `defines` [EXTRACTED]
+- [[faces_5]] - `defines` [EXTRACTED]
 - [[flip]] - `defines` [EXTRACTED]
 - [[info_1]] - `defines` [EXTRACTED]
 - [[nodes]] - `defines` [EXTRACTED]
 - [[of_model]] - `defines` [EXTRACTED]
 - [[order]] - `defines` [EXTRACTED]
-- [[reach_1]] - `defines` [EXTRACTED]
+- [[reach_2]] - `defines` [EXTRACTED]
 - [[slack]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
-- [[vertices_1]] - `defines` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
+- [[vertices_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

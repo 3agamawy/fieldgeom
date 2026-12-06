@@ -1,41 +1,27 @@
 ---
-source_file: "src/step/part21.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 58"
-location: "L110"
+community: "Community 153"
+location: "L449"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_153
 ---
 
-# Data
+# data
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:110)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:449](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:449)
 
 ```cpp
-  enum class Mode { Header, Data };
+  const char* data;                   // goes between the standard head and tail
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `references` [EXTRACTED]
-- [[FaceSet_1]] - `references` [EXTRACTED]
-- [[Mode]] - `case_of` [EXTRACTED]
-- [[by_rays()]] - `references` [EXTRACTED]
-- [[cross_edge()]] - `references` [EXTRACTED]
-- [[edge_sign()]] - `references` [EXTRACTED]
-- [[hit_face()]] - `references` [EXTRACTED]
-- [[in_plane()]] - `references` [EXTRACTED]
-- [[in_ruled()]] - `references` [EXTRACTED]
-- [[in_sphere()]] - `references` [EXTRACTED]
-- [[in_trim()]] - `references` [EXTRACTED]
-- [[odd()]] - `references` [EXTRACTED]
-- [[prepare_sphere()]] - `references` [EXTRACTED]
-- [[prepare_torus()]] - `references` [EXTRACTED]
-- [[vertex_sign()]] - `references` [EXTRACTED]
+- [[Damage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_153

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 90"
+community: "Fixture Generator Geometry"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Fixture_Generator_Geometry
 ---
 
 # is()
@@ -30,4 +30,4 @@ constexpr bool is(const Interval& a, double x) { return a.lo() == x && a.hi() ==
 - [[operator-()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry

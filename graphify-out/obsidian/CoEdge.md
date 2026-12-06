@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 33"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_33
 ---
 
 # CoEdge
@@ -27,10 +27,10 @@ struct CoEdge {
 
 ## Connections
 - [[Loop]] - `references` [EXTRACTED]
-- [[edge_3]] - `defines` [EXTRACTED]
+- [[edge_2]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[reversed]] - `defines` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_33

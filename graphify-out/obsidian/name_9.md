@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "B-rep Topology Types"
-location: "L145"
+community: "Community 164"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_164
 ---
 
 # name
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:145)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:74](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:74)
 
 ```cpp
-  std::vector<Shell> shells;  // the outer shell first
-  std::string name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid]] - `defines` [EXTRACTED]
+- [[XSolid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_164

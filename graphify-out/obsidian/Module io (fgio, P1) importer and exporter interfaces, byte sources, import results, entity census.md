@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Explainer Pages"
 location: "L98"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Explainer_Pages
 ---
 
 # Module io (fg::io, P1): importer and exporter interfaces, byte sources, import results, entity census
@@ -34,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:98](vscode://file/C:/Users/3agamawy/field
 - [[importer.h]] - `implements` [INFERRED]
 - [[source.h]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

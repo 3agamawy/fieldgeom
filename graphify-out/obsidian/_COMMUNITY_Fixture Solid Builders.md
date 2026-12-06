@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 44
 ---
 
 # Fixture Solid Builders
 
-**Members:** 37 nodes
+**Members:** 44 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,43 +16,50 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_1]] - code - tools/gen_step_fixtures.py
-- [[dot-_c()]] - code - tools/gen_step_fixtures.py
-- [[dot-_s()]] - code - tools/gen_step_fixtures.py
-- [[dot-all_shells()]] - code - tools/gen_step_fixtures.py
-- [[dot-circle()]] - code - tools/gen_step_fixtures.py
-- [[dot-cone()]] - code - tools/gen_step_fixtures.py
-- [[dot-cyl()]] - code - tools/gen_step_fixtures.py
-- [[dot-e()]] - code - tools/gen_step_fixtures.py
-- [[dot-ellipse()]] - code - tools/gen_step_fixtures.py
-- [[dot-f()]] - code - tools/gen_step_fixtures.py
-- [[dot-line()]] - code - tools/gen_step_fixtures.py
-- [[dot-plane()]] - code - tools/gen_step_fixtures.py
-- [[dot-seg()]] - code - tools/gen_step_fixtures.py
-- [[dot-sphere()]] - code - tools/gen_step_fixtures.py
-- [[dot-torus()]] - code - tools/gen_step_fixtures.py
-- [[dot-v()]] - code - tools/gen_step_fixtures.py
-- [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - rationale - tools/gen_step_fixtures.py
-- [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - rationale - tools/gen_step_fixtures.py
-- [[A straight edge from v0 to v1.]] - rationale - tools/gen_step_fixtures.py
-- [[Geo]] - code - tools/gen_step_fixtures.py
-- [[Solid_2]] - code - tools/gen_step_fixtures.py
-- [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
-- [[The same cone with nothing at its apex the side face has the base circle as…]] - rationale - tools/gen_step_fixtures.py
-- [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
-- [[box_solid()]] - code - tools/gen_step_fixtures.py
-- [[bracket_solid()]] - code - tools/gen_step_fixtures.py
-- [[cone_apex_solid()]] - code - tools/gen_step_fixtures.py
-- [[cone_bare_apex_solid()]] - code - tools/gen_step_fixtures.py
-- [[cut_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[frustum_solid()]] - code - tools/gen_step_fixtures.py
-- [[neg()]] - code - tools/gen_step_fixtures.py
-- [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_solid()]] - code - tools/gen_step_fixtures.py
-- [[torus_solid()]] - code - tools/gen_step_fixtures.py
-- [[wedge_solid()]] - code - tools/gen_step_fixtures.py
+- [[Arc_1]] - code - src/brep/trim.cpp
+- [[Data_1]] - code - src/step/part21.cpp
+- [[Kind]] - code - src/brep/trim.cpp
+- [[KnownPoint]] - code - src/brep/face_set_data.h
+- [[Maybe]] - code - include/fieldgeom/brep/kernel.h
+- [[No]] - code - include/fieldgeom/brep/kernel.h
+- [[PFace]] - code - src/brep/face_set_data.h
+- [[Path]] - code - src/brep/trim.cpp
+- [[Ray_1]] - code - src/brep/trim.cpp
+- [[Ruling]] - code - src/brep/trim.cpp
+- [[Tri]] - code - include/fieldgeom/brep/kernel.h
+- [[Yes]] - code - include/fieldgeom/brep/kernel.h
+- [[a_2]] - code - src/brep/trim.cpp
+- [[around]] - code - src/brep/face_set_data.h
+- [[both()]] - code - src/brep/face_set_data.h
+- [[box_5]] - code - src/brep/face_set_data.h
+- [[boxed]] - code - src/brep/face_set_data.h
+- [[cross()]] - code - include/fieldgeom/core/ivec.h
+- [[cross_edge()]] - code - src/brep/trim.cpp
+- [[d]] - code - src/brep/trim.cpp
+- [[dot()]] - code - include/fieldgeom/core/ivec.h
+- [[exact_3]] - code - src/brep/face_set_data.h
+- [[g_2]] - code - src/brep/face_set_data.h
+- [[in_plane()]] - code - src/brep/trim.cpp
+- [[in_ruled()]] - code - src/brep/trim.cpp
+- [[in_sphere()]] - code - src/brep/trim.cpp
+- [[in_torus()]] - code - src/brep/trim.cpp
+- [[in_trim()]] - code - src/brep/trim.cpp
+- [[inside]] - code - src/brep/face_set_data.h
+- [[known_1]] - code - src/brep/face_set_data.h
+- [[m_1]] - code - src/brep/trim.cpp
+- [[model_face]] - code - src/brep/face_set_data.h
+- [[o_1]] - code - src/brep/trim.cpp
+- [[odd()]] - code - src/brep/trim.cpp
+- [[on_path()]] - code - src/brep/trim.cpp
+- [[on_stretch()]] - code - src/brep/kernel.cpp
+- [[point_6]] - code - src/brep/face_set_data.h
+- [[q]] - code - src/brep/trim.cpp
+- [[sense]] - code - src/brep/face_set_data.h
+- [[to_frame()]] - code - src/brep/face_set_data.h
+- [[trim]] - code - src/brep/face_set_data.h
+- [[trim.cpp]] - code - src/brep/trim.cpp
+- [[tube]] - code - src/brep/face_set_data.h
+- [[u]] - code - src/brep/trim.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,15 +69,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 17 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 16 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 155]]
+- 18 edges to [[_COMMUNITY_Fixture Generator Geometry]]
+- 13 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 12 edges to [[_COMMUNITY_Community 19]]
+- 10 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 8 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_B-spline Forms]]
+- 3 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[bracket_solid()]] - degree 15, connects to 3 communities
-- [[cut_cylinder_solid()]] - degree 15, connects to 3 communities
-- [[frustum_solid()]] - degree 15, connects to 3 communities
-- [[cone_apex_solid()]] - degree 14, connects to 3 communities
-- [[cone_bare_apex_solid()]] - degree 14, connects to 3 communities
+- [[PFace]] - degree 28, connects to 6 communities
+- [[Data_1]] - degree 15, connects to 5 communities
+- [[cross_edge()]] - degree 18, connects to 4 communities
+- [[dot()]] - degree 8, connects to 4 communities
+- [[Tri]] - degree 18, connects to 3 communities

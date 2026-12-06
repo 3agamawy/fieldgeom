@@ -1,11 +1,11 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 155
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-ends()]] - code - tools/gen_step_fixtures.py
-- [[Start and end vertex of one use of an edge.]] - rationale - tools/gen_step_fixtures.py
+- [[Box_4]] - code - include/fieldgeom/prim/primitive.h
+- [[Capsule_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Cone_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Cylinder_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Plane_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Shape_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Sphere_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Torus_1]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[dot-ends()]] - degree 2, connects to 1 community
+- [[Shape_1]] - degree 8, connects to 1 community

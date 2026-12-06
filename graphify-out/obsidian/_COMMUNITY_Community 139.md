@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 11
 ---
 
 # Community 139
 
-**Members:** 35 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,41 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetData]] - code - src/brep/face_set_data.h
-- [[Node_1]] - code - src/brep/face_set_data.h
-- [[PEdge]] - code - src/brep/face_set_data.h
-- [[PVertex]] - code - src/brep/face_set_data.h
-- [[TrimUse]] - code - src/brep/face_set_data.h
-- [[along]] - code - src/brep/face_set_data.h
-- [[box_4]] - code - src/brep/face_set_data.h
-- [[boxes]] - code - src/brep/face_set_data.h
-- [[child]] - code - src/brep/face_set_data.h
-- [[count_1]] - code - src/brep/face_set_data.h
-- [[decided]] - code - src/brep/face_set_data.h
-- [[edge_2]] - code - src/brep/face_set_data.h
-- [[edges_1]] - code - src/brep/face_set_data.h
-- [[exact_2]] - code - src/brep/face_set_data.h
-- [[face_4]] - code - src/brep/face_set_data.h
-- [[faces_1]] - code - src/brep/face_set_data.h
-- [[first]] - code - src/brep/face_set_data.h
-- [[flip]] - code - src/brep/face_set_data.h
-- [[info_1]] - code - src/brep/face_set_data.h
-- [[nodes]] - code - src/brep/face_set_data.h
-- [[normal]] - code - src/brep/face_set_data.h
-- [[of_model]] - code - src/brep/face_set_data.h
-- [[order]] - code - src/brep/face_set_data.h
-- [[point]] - code - src/brep/face_set_data.h
-- [[reach_1]] - code - src/brep/face_set_data.h
-- [[seam]] - code - src/brep/face_set_data.h
-- [[slack]] - code - src/brep/face_set_data.h
-- [[st]] - code - src/brep/face_set_data.h
-- [[uint32_t_10]] - code
-- [[uint8_t_3]] - code
-- [[uses_1]] - code - src/brep/face_set_data.h
-- [[v0_1]] - code - src/brep/face_set_data.h
-- [[v1_1]] - code - src/brep/face_set_data.h
-- [[vector_15]] - code
-- [[vertices_1]] - code - src/brep/face_set_data.h
+- [[Box_3]] - code - include/fieldgeom/compile/program.h
+- [[Capsule]] - code - include/fieldgeom/compile/program.h
+- [[Cone]] - code - include/fieldgeom/compile/program.h
+- [[Cylinder]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_3]] - code - include/fieldgeom/compile/program.h
+- [[LeafKind]] - code - include/fieldgeom/compile/program.h
+- [[Plane_1]] - code - include/fieldgeom/compile/program.h
+- [[Revolve]] - code - include/fieldgeom/compile/program.h
+- [[Sphere]] - code - include/fieldgeom/compile/program.h
+- [[Sweep_1]] - code - include/fieldgeom/compile/program.h
+- [[Torus]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,19 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[PEdge]] - degree 13, connects to 4 communities
-- [[FaceSetData]] - degree 20, connects to 3 communities
-- [[PVertex]] - degree 7, connects to 3 communities
-- [[TrimUse]] - degree 6, connects to 3 communities
-- [[Node_1]] - degree 8, connects to 2 communities
+- [[LeafKind]] - degree 14, connects to 3 communities

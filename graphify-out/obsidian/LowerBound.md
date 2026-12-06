@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 93"
+community: "Surface and Curve Kinds"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Surface_and_Curve_Kinds
 ---
 
 # LowerBound
@@ -24,4 +24,4 @@ enum class DistanceKind : std::uint8_t { Exact, LowerBound, Unknown };
 ## Connections
 - [[DistanceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

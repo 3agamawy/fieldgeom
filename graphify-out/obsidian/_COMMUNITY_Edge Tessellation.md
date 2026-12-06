@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 28
 ---
 
 # Edge Tessellation
 
-**Members:** 21 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,27 +18,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
-- [[Surface_5]] - code
-- [[cut()]] - code - src/brep/tessellate.cpp
-- [[degree]] - code - include/fieldgeom/brep/model.h
-- [[distance_to_chord()]] - code - src/brep/tessellate.cpp
-- [[edge_polyline()]] - code - src/brep/tessellate.cpp
-- [[high()]] - code - src/brep/tessellate.cpp
-- [[holds_apex()]] - code - src/brep/tessellate.cpp
-- [[is_closed()]] - code - src/brep/tessellate.cpp
-- [[knots]] - code - include/fieldgeom/brep/model.h
-- [[low()]] - code - src/brep/tessellate.cpp
-- [[parameter_of()_1]] - code - src/brep/tessellate.cpp
-- [[point_at()_1]] - code - src/brep/tessellate.cpp
-- [[points_5]] - code - include/fieldgeom/brep/model.h
-- [[reach_of()]] - code - src/brep/tessellate.cpp
-- [[spline_polyline()]] - code - src/brep/tessellate.cpp
-- [[stretch()]] - code - src/brep/tessellate.cpp
-- [[tessellate.cpp]] - code - src/brep/tessellate.cpp
-- [[usable()]] - code - src/brep/tessellate.cpp
-- [[vector_40]] - code
-- [[weights]] - code - include/fieldgeom/brep/model.h
+- [[base_name()]] - code - src/io/source.cpp
+- [[box()]] - code - src/io/report.cpp
+- [[box_text()]] - code - src/io/report.cpp
+- [[closed()]] - code - src/io/report.cpp
+- [[curve_name()]] - code - src/io/report.cpp
+- [[edges_by_kind()]] - code - src/io/report.cpp
+- [[faces_by_kind()]] - code - src/io/report.cpp
+- [[kinds()]] - code - src/io/report.cpp
+- [[many()]] - code - src/io/report.cpp
+- [[num()]] - code - src/io/report.cpp
+- [[point()]] - code - src/io/report.cpp
+- [[report.cpp]] - code - src/io/report.cpp
+- [[report_json()]] - code - src/io/report.cpp
+- [[report_text()]] - code - src/io/report.cpp
+- [[small()]] - code - src/io/report.cpp
+- [[source()]] - code - src/io/report.cpp
+- [[string_32]] - code
+- [[string_view_15]] - code
+- [[surface_name()]] - code - src/io/report.cpp
+- [[to_string()_1]] - code - src/io/importer.cpp
+- [[totals_of()]] - code - src/io/report.cpp
+- [[vec()]] - code - src/io/report.cpp
+- [[write_assembly()]] - code - src/io/report.cpp
+- [[write_census()]] - code - src/io/report.cpp
+- [[write_diagnostics()]] - code - src/io/report.cpp
+- [[write_file()]] - code - src/io/report.cpp
+- [[write_parts()]] - code - src/io/report.cpp
+- [[write_summary()]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,20 +55,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 99]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 85]]
-- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 5 edges to [[_COMMUNITY_Community 110]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 12 edges to [[_COMMUNITY_Community 16]]
+- 9 edges to [[_COMMUNITY_Community 75]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_View Page Builder]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_Community 166]]
+- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 161]]
 
 ## Top bridge nodes
-- [[BSplineCurve]] - degree 28, connects to 7 communities
-- [[tessellate.cpp]] - degree 21, connects to 4 communities
-- [[edge_polyline()]] - degree 10, connects to 3 communities
-- [[spline_polyline()]] - degree 10, connects to 2 communities
-- [[reach_of()]] - degree 7, connects to 2 communities
+- [[report.cpp]] - degree 31, connects to 6 communities
+- [[report_json()]] - degree 15, connects to 5 communities
+- [[write_summary()]] - degree 10, connects to 5 communities
+- [[report_text()]] - degree 19, connects to 4 communities
+- [[write_parts()]] - degree 11, connects to 4 communities

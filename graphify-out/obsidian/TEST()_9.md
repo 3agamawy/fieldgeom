@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "CLI Tests"
-location: "L68"
+community: "Community 27"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_27
 ---
 
 # TEST()
@@ -14,67 +14,73 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:68)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:152](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:152)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Cli.SaysHowItIsUsed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:68)
-- [`Cli.WrongUsageIsAnErrorWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:82)
-- [`Cli.InspectSaysWhatIsInAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:99)
-- [`Cli.TheExitCodeSaysWhetherTheModelHasErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:111)
-- [`Cli.ProbeSaysWhatTheFieldIsAtAPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:130)
-- [`Cli.ProbeNamesTheOccurrenceAndWritesJson`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:151)
-- [`Cli.ProbeReadsManyPointsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:171)
-- [`Cli.ProbeRefusesWhatItCannotAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:208)
-- [`Cli.ProbeAnswersForAShapeFileAndNamesTheNode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:238): A shape file is probed like a STEP file. It has no part and no face of a file to name: the answer names the node of the graph whose surface is nearest.
-- [`Cli.ViewCutsAShapeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:280): `fg view` cuts a shape file like any other model. There are no edges to draw, and that is not called "no solid": the shape has a field.
-- [`Cli.ViewWritesOnePagePerModelAndAnIndex`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:309)
-- [`Cli.ViewCallsAFileWithoutASolidNoSolidAndNotFailed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:348)
-- [`Slices.ThePlanesCutAcrossEachAxisAndReachBeyondTheModel`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:436): The planes cut the box of the field across each axis and reach beyond it on every side.
-- [`Slices.EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:480): What the picture shows is what the probe says: every sample of every slice is the probe at its point, bit for bit, and the page carries those very bits. The same holds for a shape file, which has no imported solid at all.
-- [`Slices.AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:527)
-- [`Cli.ViewTakesTheNumberOfSlices`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:547)
-- [`View.ThePageHoldsTheReportAndTheEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:570)
-- [`View.AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:601)
-- [`View.NamesFromAFileCannotBreakThePage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:620)
+- [`Spline.ARationalCurveOfDegreeTwoIsAnExactQuarterCircle`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:152)
+- [`Spline.EvaluationAgreesWithTheDefinitionOfTheBasisFunctions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:170)
+- [`Spline.ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:186)
+- [`Spline.ParameterOfFindsTheNearestPointAndTheEndsExactly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:198)
+- [`Spline.ClosedMeansThatTheCurveEndsWhereItStarts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:219)
+- [`Polyline.ALineEdgeIsItsTwoEnds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:227)
+- [`Polyline.ACircleOrEllipseEdgeStaysWithinTheChordTolerance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:240)
+- [`Polyline.ASplineEdgeStaysWithinTheChordTolerance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:285)
+- [`Polyline.AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:320)
+- [`Polyline.AnEdgeOverTheStartOfAClosedCurveGoesAround`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:340)
+- [`Polyline.AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:371)
+- [`SplineReader.EveryFormOfABSplineCurveIsReadAsItIsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:530)
+- [`SplineReader.TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:668)
+- [`SplineReader.ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:689)
+- [`SplineReader.AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:835)
+- [`SplineReader.AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:863)
+- [`Extent.OfASolidWithCircleEdgesIsTheBoxOfItsCircles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:879)
+- [`Extent.CountsTheFacesThatCanReachBeyondTheirEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:919)
+- [`Extent.IncludesASplineEdgeThatLeavesTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:930)
 <!-- context:end -->
 
 ## Connections
-- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - `references` [EXTRACTED]
-- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - `references` [EXTRACTED]
-- [[Cli]] - `references` [EXTRACTED]
-- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - `references` [EXTRACTED]
-- [[InspectSaysWhatIsInAFile]] - `references` [EXTRACTED]
-- [[NamesFromAFileCannotBreakThePage]] - `references` [EXTRACTED]
-- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - `references` [EXTRACTED]
-- [[ProbeNamesTheOccurrenceAndWritesJson]] - `references` [EXTRACTED]
-- [[ProbeReadsManyPointsFromAFile]] - `references` [EXTRACTED]
-- [[ProbeRefusesWhatItCannotAnswer]] - `references` [EXTRACTED]
-- [[ProbeSaysWhatTheFieldIsAtAPoint]] - `references` [EXTRACTED]
-- [[SaysHowItIsUsed]] - `references` [EXTRACTED]
-- [[Slices]] - `references` [EXTRACTED]
-- [[TheExitCodeSaysWhetherTheModelHasErrors]] - `references` [EXTRACTED]
-- [[ThePageHoldsTheReportAndTheEdges]] - `references` [EXTRACTED]
-- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - `references` [EXTRACTED]
-- [[View]] - `references` [EXTRACTED]
-- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - `references` [EXTRACTED]
-- [[ViewCutsAShapeFile]] - `references` [EXTRACTED]
-- [[ViewTakesTheNumberOfSlices]] - `references` [EXTRACTED]
-- [[ViewWritesOnePagePerModelAndAnIndex]] - `references` [EXTRACTED]
-- [[WrongUsageIsAnErrorWithAReason]] - `references` [EXTRACTED]
-- [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[count()]] - `calls` [EXTRACTED]
-- [[data()]] - `calls` [EXTRACTED]
-- [[fresh_folder()]] - `calls` [EXTRACTED]
-- [[json_number()]] - `calls` [EXTRACTED]
-- [[load()]] - `calls` [EXTRACTED]
-- [[load_path()]] - `calls` [EXTRACTED]
-- [[next_text()]] - `calls` [EXTRACTED]
-- [[number_at()]] - `calls` [EXTRACTED]
-- [[read_file()]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
-- [[scene_9]] - `calls` [EXTRACTED]
-- [[shape()]] - `calls` [EXTRACTED]
-- [[unbase64()]] - `calls` [EXTRACTED]
+- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - `references` [EXTRACTED]
+- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - `references` [EXTRACTED]
+- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - `references` [EXTRACTED]
+- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - `references` [EXTRACTED]
+- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - `references` [EXTRACTED]
+- [[ALineEdgeIsItsTwoEnds]] - `references` [EXTRACTED]
+- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - `references` [EXTRACTED]
+- [[ASplineEdgeStaysWithinTheChordTolerance]] - `references` [EXTRACTED]
+- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - `references` [EXTRACTED]
+- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - `references` [EXTRACTED]
+- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - `references` [EXTRACTED]
+- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - `references` [EXTRACTED]
+- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - `references` [EXTRACTED]
+- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - `references` [EXTRACTED]
+- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - `references` [EXTRACTED]
+- [[Extent]] - `references` [EXTRACTED]
+- [[IncludesASplineEdgeThatLeavesTheBox]] - `references` [EXTRACTED]
+- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - `references` [EXTRACTED]
+- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - `references` [EXTRACTED]
+- [[Polyline]] - `references` [EXTRACTED]
+- [[Spline]] - `references` [EXTRACTED]
+- [[SplineReader]] - `references` [EXTRACTED]
+- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - `references` [EXTRACTED]
+- [[all_diagnostics()]] - `calls` [EXTRACTED]
+- [[by_definition()]] - `calls` [EXTRACTED]
+- [[circle()]] - `calls` [EXTRACTED]
+- [[count_at()]] - `calls` [EXTRACTED]
+- [[cubic()]] - `calls` [EXTRACTED]
+- [[distance_to_polyline()]] - `calls` [EXTRACTED]
+- [[distance_to_segment()]] - `calls` [EXTRACTED]
+- [[find_curve()]] - `calls` [EXTRACTED]
+- [[high()]] - `calls` [EXTRACTED]
+- [[import_text()]] - `calls` [EXTRACTED]
+- [[length_of()]] - `calls` [EXTRACTED]
+- [[low()]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [INFERRED]
+- [[one_edge()]] - `calls` [EXTRACTED]
+- [[one_spline_edge()]] - `calls` [EXTRACTED]
+- [[quarter()]] - `calls` [EXTRACTED]
+- [[read_file()_3]] - `calls` [EXTRACTED]
+- [[spline_test.cpp]] - `contains` [EXTRACTED]
+- [[uniform()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_27

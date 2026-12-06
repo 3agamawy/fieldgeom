@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Community 132"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_132
 ---
 
 # err
@@ -24,4 +24,4 @@ in [[cli_test.cpp]] · [tests/cli_test.cpp:60](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Ran]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_132

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 46"
+community: "Community 31"
 location: "L759"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_31
 ---
 
 # Pruning rule: a child is dropped only when its lower bound exceeds the smallest upper bound
@@ -100,4 +100,4 @@ Groups it belongs to:
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_46
+#graphify/rationale #graphify/EXTRACTED #community/Community_31

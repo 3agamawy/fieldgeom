@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 33"
+community: "JSON Writer"
 location: "L402"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/JSON_Writer
 ---
 
 # Checks at import: every edge used twice, Euler characteristic, outward normals
@@ -31,6 +31,6 @@ Open in VS Code: [docs/ARCHITECTURE.md:403](vscode://file/C:/Users/3agamawy/fiel
 - [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - `references` [EXTRACTED]
 - [[Spainhour, Whitlock, Weiss 2026 Spatially Accelerated Winding Numbers for Curved Geometry]] - `conceptually_related_to` [EXTRACTED]
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
-- [[check()]] - `implements` [INFERRED]
+- [[check()_1]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

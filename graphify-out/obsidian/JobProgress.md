@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 62"
+community: "Fixture Shell Emission"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Fixture_Shell_Emission
 ---
 
 # JobProgress
@@ -34,6 +34,6 @@ struct JobProgress {
 - [[fraction]] - `defines` [EXTRACTED]
 - [[stage]] - `defines` [EXTRACTED]
 - [[state_1]] - `defines` [EXTRACTED]
-- [[string_35]] - `references` [EXTRACTED]
+- [[string_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

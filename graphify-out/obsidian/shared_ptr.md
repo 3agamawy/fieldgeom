@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-Reference()]] - `references` [EXTRACTED]
-- [[Reference]] - `references` [EXTRACTED]
-- [[make_reference_evaluator()]] - `references` [EXTRACTED]
+- [[build()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_106

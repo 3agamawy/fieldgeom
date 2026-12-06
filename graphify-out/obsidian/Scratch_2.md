@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 56"
+community: "Brief, Phases and Plan"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Brief_Phases_and_Plan
 ---
 
 # Scratch
@@ -33,7 +33,7 @@ struct Scratch {
 ## Connections
 - [[Hit]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[Nearest_3]] - `references` [EXTRACTED]
+- [[Nearest_2]] - `references` [EXTRACTED]
 - [[by_rays()]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
@@ -45,7 +45,7 @@ struct Scratch {
 - [[sign_stamp]] - `defines` [EXTRACTED]
 - [[stack]] - `defines` [EXTRACTED]
 - [[stamp]] - `defines` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

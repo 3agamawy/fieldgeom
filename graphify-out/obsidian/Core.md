@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 120"
+community: "CLI Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/CLI_Tests
 ---
 
 # Core
@@ -21,4 +21,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[ImportJobImpl]] - `inherits` [EXTRACTED]
 - [[LoadJobImpl]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

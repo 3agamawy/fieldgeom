@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "bench/harness.h"
 type: "code"
-community: "Community 126"
-location: "L48"
+community: "Expected Models Include"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Expected_Models_Include
 ---
 
 # name
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:48)
+in [[harness.h]] · [bench/harness.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:63)
 
 ```cpp
-  std::uint32_t component = 0;  // index into Assembly::components
-  Transform to_parent;          // component coordinates to parent coordinates, millimetres
   std::string name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Occurrence]] - `defines` [EXTRACTED]
+- [[Result]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Expected_Models_Include

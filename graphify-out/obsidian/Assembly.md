@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 100"
+community: "Inspect Report Writer"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Inspect_Report_Writer
 ---
 
 # Assembly
@@ -35,9 +35,9 @@ struct Assembly {
 - [[components]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[roots]] - `defines` [EXTRACTED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
-- [[vector_1]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 - [[visit()]] - `references` [EXTRACTED]
 - [[write_assembly()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

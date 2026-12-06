@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Web Stack Licences"
+community: "Community 162"
 location: "L5"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Web_Stack_Licences
+  - community/Community_162
 ---
 
 # C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH
@@ -26,4 +26,4 @@ set(CMAKE_CXX_STANDARD 20)
 - [[Compiler settings C++20, warnings as errors (W4 WX permissive-), fpprecise, no fast-math]] - `references` [INFERRED]
 - [[T1 CMake 3.24 or later, Ninja, CMake presets]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Web_Stack_Licences
+#graphify/concept #graphify/INFERRED #community/Community_162

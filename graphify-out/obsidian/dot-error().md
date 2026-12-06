@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 27"
+community: "Community 43"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_43
 ---
 
 # .error()
@@ -37,7 +37,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:218](vscode://file/C:/Users/3agam
 - [[dot-transform_of()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Node_9]] - `references` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[string_view_3]] - `references` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
+- [[string_view_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_43

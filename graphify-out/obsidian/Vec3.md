@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 99"
+community: "Brief, Phases and Plan"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Brief_Phases_and_Plan
 ---
 
 # Vec3
@@ -63,13 +63,13 @@ struct Vec3 {
 - [[Sample_1]] - `references` [EXTRACTED]
 - [[Sample]] - `references` [EXTRACTED]
 - [[SurfaceCloud]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `references` [EXTRACTED]
+- [[TEST()_15]] - `references` [EXTRACTED]
 - [[Vertex]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `references` [EXTRACTED]
 - [[assembly_points()]] - `references` [EXTRACTED]
-- [[at()_2]] - `references` [EXTRACTED]
 - [[at()]] - `references` [EXTRACTED]
 - [[at()_1]] - `references` [EXTRACTED]
+- [[at()_2]] - `references` [EXTRACTED]
 - [[box_between()]] - `references` [EXTRACTED]
 - [[box_distance()]] - `references` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
@@ -96,7 +96,7 @@ struct Vec3 {
 - [[expect_nearest()]] - `references` [EXTRACTED]
 - [[expect_vec()]] - `references` [EXTRACTED]
 - [[foot()_1]] - `references` [EXTRACTED]
-- [[grow()]] - `references` [EXTRACTED]
+- [[grow()_1]] - `references` [EXTRACTED]
 - [[half_space()]] - `references` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
 - [[implicit()]] - `references` [EXTRACTED]
@@ -107,24 +107,24 @@ struct Vec3 {
 - [[loop_points()]] - `references` [EXTRACTED]
 - [[make_frame()_1]] - `references` [EXTRACTED]
 - [[moved()]] - `references` [EXTRACTED]
-- [[nearest()]] - `references` [EXTRACTED]
 - [[nearest()_1]] - `references` [EXTRACTED]
+- [[nearest()]] - `references` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
 - [[nearest_on()]] - `references` [EXTRACTED]
-- [[norm()_2]] - `references` [EXTRACTED]
+- [[norm()_1]] - `references` [EXTRACTED]
 - [[on_twin_surface()]] - `references` [EXTRACTED]
-- [[operator+()_1]] - `references` [EXTRACTED]
+- [[operator+()]] - `references` [EXTRACTED]
 - [[parameter_of()]] - `references` [EXTRACTED]
 - [[parameter_of()_1]] - `references` [EXTRACTED]
 - [[placed()]] - `references` [EXTRACTED]
 - [[plain_field()]] - `references` [EXTRACTED]
 - [[plain_value()]] - `references` [EXTRACTED]
 - [[point()]] - `references` [EXTRACTED]
-- [[point_at()]] - `references` [EXTRACTED]
 - [[point_at()_1]] - `references` [EXTRACTED]
+- [[point_at()_2]] - `references` [EXTRACTED]
 - [[points()]] - `references` [EXTRACTED]
 - [[points_around()]] - `references` [EXTRACTED]
-- [[probe()_1]] - `references` [EXTRACTED]
+- [[probe()]] - `references` [EXTRACTED]
 - [[put()]] - `references` [EXTRACTED]
 - [[quarter()]] - `references` [EXTRACTED]
 - [[query_points()]] - `references` [EXTRACTED]
@@ -144,7 +144,7 @@ struct Vec3 {
 - [[text_of()]] - `references` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
 - [[to_local()]] - `references` [EXTRACTED]
-- [[to_world()_2]] - `references` [EXTRACTED]
+- [[to_world()_1]] - `references` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
 - [[vec()]] - `references` [EXTRACTED]
@@ -155,8 +155,8 @@ struct Vec3 {
 - [[winding()]] - `references` [EXTRACTED]
 - [[write_json()]] - `references` [EXTRACTED]
 - [[write_text()]] - `references` [EXTRACTED]
-- [[x_5]] - `defines` [EXTRACTED]
-- [[y_4]] - `defines` [EXTRACTED]
-- [[z_4]] - `defines` [EXTRACTED]
+- [[x_1]] - `defines` [EXTRACTED]
+- [[y_1]] - `defines` [EXTRACTED]
+- [[z_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

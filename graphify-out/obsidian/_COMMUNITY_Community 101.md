@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 101
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-invalid()]] - code - include/fieldgeom/core/interval.h
-- [[box_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[capsule_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[cone_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[cylinder_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[down()]] - code - include/fieldgeom/core/interval.h
-- [[extent()]] - code - src/brep/kernel.cpp
-- [[kernels.h]] - code - include/fieldgeom/prim/kernels.h
-- [[plane_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[rad()]] - code - include/fieldgeom/core/ivec.h
-- [[range()]] - code - src/prim/primitive.cpp
-- [[sphere_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[sqr()]] - code - include/fieldgeom/core/interval.h
-- [[sqrt()]] - code - include/fieldgeom/core/interval.h
-- [[torus_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[up()]] - code - include/fieldgeom/core/interval.h
+- [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - concept - docs/ARCHITECTURE.md
+- [[F10 queries take the compiled program, not a scene object]] - rationale - docs/DECISIONS.md
+- [[Sample_2]] - code
+- [[SliceRequest]] - code - include/fieldgeom/query/query.h
+- [[height]] - code - include/fieldgeom/query/query.h
+- [[nx]] - code - include/fieldgeom/query/query.h
+- [[ny]] - code - include/fieldgeom/query/query.h
+- [[plane]] - code - include/fieldgeom/query/query.h
+- [[probe()]] - code - src/query/query.cpp
+- [[slice()]] - code - src/query/query.cpp
+- [[slice_points()]] - code - src/query/query.cpp
+- [[span]] - code
+- [[uint32_t_1]] - code
+- [[vector_2]] - code
+- [[width]] - code - include/fieldgeom/query/query.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,20 +38,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 90]]
-- 15 edges to [[_COMMUNITY_Community 83]]
-- 13 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[sqr()]] - degree 33, connects to 7 communities
-- [[sqrt()]] - degree 30, connects to 7 communities
-- [[kernels.h]] - degree 12, connects to 4 communities
-- [[rad()]] - degree 7, connects to 4 communities
-- [[range()]] - degree 13, connects to 2 communities
+- [[probe()]] - degree 8, connects to 4 communities
+- [[SliceRequest]] - degree 11, connects to 3 communities
+- [[slice()]] - degree 7, connects to 2 communities
+- [[slice_points()]] - degree 5, connects to 2 communities

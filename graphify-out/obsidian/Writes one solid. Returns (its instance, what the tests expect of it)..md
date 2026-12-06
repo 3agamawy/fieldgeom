@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Fixture Shell Emission"
+community: "Community 41"
 location: "L817"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_41
 ---
 
 # Writes one solid. Returns (its instance, what the tests expect of it).
@@ -33,4 +33,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[emit_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/rationale #graphify/EXTRACTED #community/Community_41

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Reader Core"
+community: "Community 8"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_8
 ---
 
 # name_ent_
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:210](vscode://file/C:/Users/3aga
 ## Connections
 - [[Reader]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Core
+#graphify/code #graphify/EXTRACTED #community/Community_8

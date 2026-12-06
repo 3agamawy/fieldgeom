@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Exchange-File Records"
+community: "Fixture Shell Emission"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Fixture_Shell_Emission
 ---
 
 # string_view
@@ -17,14 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerdiag()]] - `references` [EXTRACTED]
-- [[Readerenum_text()]] - `references` [EXTRACTED]
-- [[Readerfollow()]] - `references` [EXTRACTED]
-- [[Readerfollow_item()]] - `references` [EXTRACTED]
-- [[Readerfollow_optional()]] - `references` [EXTRACTED]
-- [[Readerrole()]] - `references` [EXTRACTED]
-- [[Readertext()]] - `references` [EXTRACTED]
-- [[Readerunusable()]] - `references` [EXTRACTED]
-- [[read()]] - `references` [EXTRACTED]
+- [[dot-report()_4]] - `references` [EXTRACTED]
+- [[dot-report()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

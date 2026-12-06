@@ -1,29 +1,22 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: ""
 type: "code"
-community: "Community 72"
-location: "L38"
+community: "Community 180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_180
 ---
 
-# units
+# Units
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:38)
-
-```cpp
-  std::string name;   // the product's name. Empty when the file names none
-  brep::Model model;  // millimetres, in the part's own frame
-  Units units;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Part]] - `defines` [EXTRACTED]
+- [[Context_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_180

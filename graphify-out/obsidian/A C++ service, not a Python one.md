@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Web Stack Licences"
+community: "Community 144"
 location: "L1192"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_144
 ---
 
 # A C++ service, not a Python one
@@ -40,4 +40,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:75](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/rationale #graphify/EXTRACTED #community/Community_144

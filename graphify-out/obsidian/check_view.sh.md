@@ -1,12 +1,12 @@
 ---
 source_file: "tools/check_view.sh"
 type: "code"
-community: "View Check Script"
+community: "Community 184"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Check_Script
+  - community/Community_184
 ---
 
 # check_view.sh
@@ -66,4 +66,4 @@ Opening comment:
 ## Connections
 - [[check_view.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Check_Script
+#graphify/code #graphify/EXTRACTED #community/Community_184

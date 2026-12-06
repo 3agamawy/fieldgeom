@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 5"
+community: "Community 10"
 location: "L511"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_10
 ---
 
 # Freeform faces (P5): certified branch-and-bound over the parameter domain, after Snyder 1992
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:511](vscode://file/C:/Users/3agamawy/fiel
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 102"
+community: "Product Readiness and Identity"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Product_Readiness_and_Identity
 ---
 
 # lu
@@ -24,4 +24,4 @@ in [[prim_support.h]] · [tests/prim_support.h:109](vscode://file/C:/Users/3agam
 ## Connections
 - [[Patch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

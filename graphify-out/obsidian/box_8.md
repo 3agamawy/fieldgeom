@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 58"
-location: "L84"
+community: "B-spline Forms"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/B-spline_Forms
 ---
 
 # box
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:84)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:88)
 
 ```cpp
   Box3 box;
@@ -22,6 +22,6 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:84](vscode://file/C:/Users/3
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[Node_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

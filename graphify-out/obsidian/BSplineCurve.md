@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 27"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_27
 ---
 
 # BSplineCurve
@@ -38,24 +38,24 @@ struct BSplineCurve {
 - [[cubic()]] - `references` [EXTRACTED]
 - [[cut()]] - `references` [EXTRACTED]
 - [[degree]] - `defines` [EXTRACTED]
-- [[high()]] - `references` [EXTRACTED]
 - [[high()_1]] - `references` [EXTRACTED]
+- [[high()]] - `references` [EXTRACTED]
 - [[is_closed()]] - `references` [EXTRACTED]
 - [[knots]] - `defines` [EXTRACTED]
-- [[low()]] - `references` [EXTRACTED]
 - [[low()_1]] - `references` [EXTRACTED]
+- [[low()]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()_1]] - `references` [EXTRACTED]
-- [[point_at()_1]] - `references` [EXTRACTED]
-- [[points_5]] - `defines` [EXTRACTED]
+- [[point_at()_2]] - `references` [EXTRACTED]
+- [[points_4]] - `defines` [EXTRACTED]
 - [[quarter()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
-- [[uniform()_1]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 - [[weights]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_27

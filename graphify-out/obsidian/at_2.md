@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 30"
-location: "L39"
+community: "Community 43"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_43
 ---
 
 # at
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:39)
+in [[compile.cpp]] · [src/compile/compile.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:134)
 
 ```cpp
-  char axis = 'x';                    // the model axis the plane is at right angles to
-  double at = 0.0;                    // where it cuts that axis, mm
+  std::uint32_t at = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slice]] - `defines` [EXTRACTED]
+- [[Slot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_43

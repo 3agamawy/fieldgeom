@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 7"
+community: "Community 17"
 location: "L25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_17
 ---
 
 # Second pass (brief version 2): what was asked and what was done
@@ -46,4 +46,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:25](vscode://file/C:/Users/3agamawy/
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_7
+#graphify/concept #graphify/EXTRACTED #community/Community_17

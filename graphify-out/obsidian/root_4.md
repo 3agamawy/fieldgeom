@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/shape.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 79"
-location: "L43"
+community: "Community 61"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_61
 ---
 
 # root
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.h]] · [include/fieldgeom/graph/shape.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h:43)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:50)
 
 ```cpp
-  NodeId root;
+  graph::NodeId root;                     // v == 0: the import holds no solid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_61

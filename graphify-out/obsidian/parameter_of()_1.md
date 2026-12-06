@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 94"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_94
 ---
 
 # parameter_of()
@@ -66,10 +66,10 @@ double parameter_of(const BSplineCurve& c, Vec3 p) noexcept {
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[high()]] - `calls` [EXTRACTED]
-- [[low()]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[high()_1]] - `calls` [EXTRACTED]
+- [[low()_1]] - `calls` [EXTRACTED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_94

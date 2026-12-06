@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 location: "L210"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # Building on Windows with tools/build.ps1
@@ -38,4 +38,4 @@ Open in VS Code: [README.md:210](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[build.ps1]] - `references` [EXTRACTED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

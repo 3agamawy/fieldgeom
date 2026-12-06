@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 58"
+community: "Fixture Solid Builders"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Fixture_Solid_Builders
 ---
 
 # Kind
@@ -27,4 +27,4 @@ in [[trim.cpp]] · [src/brep/trim.cpp:17](vscode://file/C:/Users/3agamawy/fieldg
 - [[Ray_1]] - `case_of` [EXTRACTED]
 - [[Ruling]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Surface and Curve Kinds"
-location: "L36"
+community: "Community 83"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_83
 ---
 
 # Plane
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:36)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:65)
 
 ```cpp
   Plane,
@@ -22,6 +22,6 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:36](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceKind]] - `case_of` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_83

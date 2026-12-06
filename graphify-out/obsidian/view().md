@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 68"
+community: "Community 107"
 location: "L124"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_68
+  - community/Community_107
 ---
 
 # view()
@@ -104,6 +104,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[dot-total()]] - `calls` [INFERRED]
+- [[H10 fg view shows a shape file as slices only]] - `rationale_for` [INFERRED]
 - [[P1.13 fg view, a 3D edge outline beside the inspect report]] - `implements` [INFERRED]
 - [[Step 1 done fg inspect, fg view and the engine API]] - `references` [EXTRACTED]
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `implements` [INFERRED]
@@ -112,10 +113,10 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[evaluate_slices()]] - `calls` [INFERRED]
 - [[index_page()]] - `calls` [EXTRACTED]
 - [[plan_slices()]] - `calls` [INFERRED]
-- [[run()_2]] - `calls` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
+- [[string_3]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_68
+#graphify/code #graphify/INFERRED #community/Community_107

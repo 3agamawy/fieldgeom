@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Reader Core"
+community: "Community 8"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_8
 ---
 
 # .placeholder_curve()
@@ -25,4 +25,4 @@ tags:
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readercurve()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Core
+#graphify/code #graphify/EXTRACTED #community/Community_8

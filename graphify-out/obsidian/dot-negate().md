@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 27"
+community: "Community 43"
 location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_43
 ---
 
 # .negate()
@@ -30,4 +30,4 @@ in [[compile.cpp]] · [src/compile/compile.cpp:233](vscode://file/C:/Users/3agam
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_43

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Product Readiness and Identity"
+community: "Explainer Pages"
 location: "L170"
 tags:
   - graphify/rationale
-  - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - graphify/INFERRED
+  - community/Explainer_Pages
 ---
 
 # Large imported data is named by content hash (ResourceId), not stored in the graph
@@ -27,7 +27,8 @@ Open in VS Code: [docs/ARCHITECTURE.md:170](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[A project is saved as canonical JSON plus resources named by content hash]] - `references` [INFERRED]
 - [[Field graph (section 3) nodes, parameters and ids]] - `references` [EXTRACTED]
+- [[H7 an imported solid is named in a shape file by its content id, and its data is not stored yet]] - `references` [INFERRED]
 - [[S9 imported data is stored beside the project by content hash, not inside the graph]] - `semantically_similar_to` [INFERRED]
 - [[Serialization one canonical JSON document that always produces the same bytes]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/rationale #graphify/INFERRED #community/Explainer_Pages

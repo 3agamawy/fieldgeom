@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 122"
-location: "L103"
+community: "Community 128"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_128
 ---
 
 # gradient
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:103)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:67)
 
 ```cpp
-  Vec3 gradient;  // unit vector in world axes
+  bool gradient = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafSample]] - `defines` [EXTRACTED]
+- [[EvalOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_128

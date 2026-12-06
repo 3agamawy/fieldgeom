@@ -1,11 +1,11 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "document"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # docs/PROJECT_BRIEF.md
@@ -183,4 +183,4 @@ Groups it belongs to:
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/graph/shape.h"
 type: "code"
-community: "Community 19"
-location: "L49"
+community: "Community 150"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_150
 ---
 
 # graph
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:49)
+in [[shape.h]] · [include/fieldgeom/graph/shape.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h:42)
 
 ```cpp
-  graph::Graph graph;
+  Graph graph;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Shape]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_150

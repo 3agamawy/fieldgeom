@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 41"
 location: "L900"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_41
 ---
 
 # pcurve()
@@ -31,4 +31,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:900](vscode://file/C:
 ## Connections
 - [[emit_solid()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_41

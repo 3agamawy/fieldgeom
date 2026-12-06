@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 103"
+community: "Community 149"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_149
 ---
 
 # determinism_test.cpp
@@ -252,7 +252,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_1]] - `contains` [EXTRACTED]
+- [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - `rationale_for` [INFERRED]
+- [[TEST()_6]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -275,4 +276,4 @@ Opening comment:
 - [[update_wanted()]] - `contains` [EXTRACTED]
 - [[vector_56]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_149

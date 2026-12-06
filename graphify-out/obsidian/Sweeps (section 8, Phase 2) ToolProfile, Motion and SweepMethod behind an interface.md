@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 5"
+community: "Community 10"
 location: "L811"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_10
 ---
 
 # Sweeps (section 8, Phase 2): ToolProfile, Motion and SweepMethod behind an interface
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:811](vscode://file/C:/Users/3agamawy/fiel
 - [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - `references` [INFERRED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 35"
+community: "B-rep Topology Types"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/B-rep_Topology_Types
 ---
 
 # plane_foot()
@@ -37,4 +37,4 @@ Foot plane_foot(const Params& k, const IVec3& p) {
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[sqr_norm()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

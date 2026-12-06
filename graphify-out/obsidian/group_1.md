@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 128"
-location: "L103"
+community: "Geometry Reader"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Geometry_Reader
 ---
 
 # group
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:103)
+in [[reader_impl.h]] · [src/step/reader_impl.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:78)
 
 ```cpp
-  const char* group;
+    std::uint32_t group = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFile]] - `defines` [EXTRACTED]
+- [[RepInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

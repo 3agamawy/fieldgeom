@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Fixture Generator Geometry"
+community: "Fixture Part Writers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Fixture_Part_Writers
 ---
 
 # math
@@ -33,4 +33,4 @@ tags:
 - [[write_assembly()_1]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/concept #graphify/EXTRACTED #community/Fixture_Part_Writers

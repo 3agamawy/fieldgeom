@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/sha256.cpp"
 type: "code"
-community: "Community 103"
+community: "Community 69"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_69
 ---
 
 # to_hex()
@@ -34,6 +34,6 @@ std::string to_hex(const Digest& digest) {
 - [[dot-face_set()]] - `calls` [INFERRED]
 - [[Digest]] - `references` [EXTRACTED]
 - [[sha256.cpp]] - `contains` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_69

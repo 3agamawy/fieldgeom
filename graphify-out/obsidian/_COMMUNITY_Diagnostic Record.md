@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 16
 ---
 
 # Diagnostic Record
 
-**Members:** 9 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,15 +17,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
-- [[code_4]] - code - include/fieldgeom/core/diagnostic.h
-- [[effect]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[line_5]] - code - include/fieldgeom/core/diagnostic.h
-- [[message_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint32_t_34]] - code
+- [[XCoEdge]] - code - tests/reader_test.cpp
+- [[XFace]] - code - tests/reader_test.cpp
+- [[XLoop]] - code - tests/reader_test.cpp
+- [[by_entity()]] - code - tests/reader_test.cpp
+- [[coedges_1]] - code - tests/reader_test.cpp
+- [[edge_4]] - code - tests/reader_test.cpp
+- [[id_11]] - code - tests/reader_test.cpp
+- [[loops_2]] - code - tests/reader_test.cpp
+- [[map_1]] - code
+- [[reversed_1]] - code - tests/reader_test.cpp
+- [[same_1]] - code - tests/reader_test.cpp
+- [[same_cycle()]] - code - tests/reader_test.cpp
+- [[surface_9]] - code - tests/reader_test.cpp
+- [[uint64_t_29]] - code
+- [[vector_55]] - code
+- [[vertex_3]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,14 +42,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Expected Edge Data]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 164]]
+- 2 edges to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 
 ## Top bridge nodes
-- [[Diagnostic]] - degree 23, connects to 8 communities
+- [[uint64_t_29]] - degree 11, connects to 7 communities
+- [[vector_55]] - degree 9, connects to 5 communities
+- [[same_cycle()]] - degree 5, connects to 4 communities
+- [[by_entity()]] - degree 7, connects to 3 communities
+- [[XFace]] - degree 9, connects to 2 communities

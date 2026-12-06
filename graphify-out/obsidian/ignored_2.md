@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 127"
-location: "L90"
+community: "Community 72"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_72
 ---
 
 # ignored
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:90)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:111)
 
 ```cpp
-  std::uint64_t used = 0;      // read into the result
-  std::uint64_t ignored = 0;   // left out by a stated rule
+  std::uint64_t ignored = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CensusEntry]] - `defines` [EXTRACTED]
+- [[Accounting]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_72

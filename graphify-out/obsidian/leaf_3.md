@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 69"
+community: "Parameter Value Kinds"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Parameter_Value_Kinds
 ---
 
 # leaf
@@ -24,4 +24,4 @@ in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:70](vscode://file/C:/Us
 ## Connections
 - [[Pair]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Parameter_Value_Kinds

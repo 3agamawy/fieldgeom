@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 29
 ---
 
 # Community 41
 
-**Members:** 6 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-version()]] - code - include/fieldgeom/api/engine.h
-- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
-- [[major]] - code - include/fieldgeom/api/engine.h
-- [[minor]] - code - include/fieldgeom/api/engine.h
-- [[patch_1]] - code - include/fieldgeom/api/engine.h
-- [[uint16_t]] - code
+- [[dot-file()]] - code - tools/gen_step_fixtures.py
+- [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
+- [[The transform first b, then a.]] - rationale - tools/gen_step_fixtures.py
+- [[What a reader holds after converting a written value (v  k)  k.]] - rationale - tools/gen_step_fixtures.py
+- [[Writes one solid. Returns (its instance, what the tests expect of it).]] - rationale - tools/gen_step_fixtures.py
+- [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - rationale - tools/gen_step_fixtures.py
+- [[compose()]] - code - tools/gen_step_fixtures.py
+- [[cstr()]] - code - tools/gen_step_fixtures.py
+- [[dump_geo()]] - code - tools/gen_step_fixtures.py
+- [[dump_part()]] - code - tools/gen_step_fixtures.py
+- [[emit_solid()]] - code - tools/gen_step_fixtures.py
+- [[expand()]] - code - tools/gen_step_fixtures.py
+- [[find()]] - code - tools/gen_step_fixtures.py
+- [[flag()]] - code - tools/gen_step_fixtures.py
+- [[frame12()]] - code - tools/gen_step_fixtures.py
+- [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
+- [[grow()]] - code - tools/gen_step_fixtures.py
+- [[hx()]] - code - tools/gen_step_fixtures.py
+- [[inverse()]] - code - tools/gen_step_fixtures.py
+- [[lengths()]] - code - tools/gen_step_fixtures.py
+- [[open_shell()]] - code - tools/gen_step_fixtures.py
+- [[pcurve()]] - code - tools/gen_step_fixtures.py
+- [[place()_1]] - code - tools/gen_step_fixtures.py
+- [[reversed_loop()]] - code - tools/gen_step_fixtures.py
+- [[rotate()]] - code - tools/gen_step_fixtures.py
+- [[scaled()]] - code - tools/gen_step_fixtures.py
+- [[shell_stats()]] - code - tools/gen_step_fixtures.py
+- [[to_world()]] - code - tools/gen_step_fixtures.py
+- [[vec3()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +52,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 27 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 17 edges to [[_COMMUNITY_Community 26]]
+- 11 edges to [[_COMMUNITY_API Tests]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[ApiVersion]] - degree 7, connects to 2 communities
-- [[dot-version()]] - degree 2, connects to 1 community
+- [[gen_step_fixtures.py]] - degree 65, connects to 8 communities
+- [[emit_solid()]] - degree 19, connects to 4 communities
+- [[place()_1]] - degree 5, connects to 2 communities
+- [[open_shell()]] - degree 3, connects to 2 communities
+- [[scaled()]] - degree 6, connects to 1 community

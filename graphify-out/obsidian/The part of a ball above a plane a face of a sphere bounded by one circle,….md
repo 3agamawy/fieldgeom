@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Fixture Solid Builders"
+community: "Community 26"
 location: "L632"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_26
 ---
 
 # The part of a ball above a plane: a face of a sphere bounded by one circle,…
@@ -33,4 +33,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[sphere_cap_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/rationale #graphify/EXTRACTED #community/Community_26

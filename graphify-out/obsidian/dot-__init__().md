@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 153"
+community: "Community 102"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_102
 ---
 
 # .__init__()
@@ -28,4 +28,4 @@ in [[express_attrs.py]] · [tools/express_attrs.py:56](vscode://file/C:/Users/3a
 ## Connections
 - [[Entity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_102

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "B-spline Forms"
+community: "Importer Registry Tests"
 location: "L522"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Importer_Registry_Tests
 ---
 
 # same_sense
@@ -24,4 +24,4 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:522](vscode://file/C:/Users/3ag
 ## Connections
 - [[Form]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Importer_Registry_Tests

@@ -1,28 +1,29 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Parameter Value Kinds"
-location: "L36"
+community: "Community 177"
+location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Parameter_Value_Kinds
+  - community/Community_177
 ---
 
-# Other
+# other
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:36)
+in [[brep_support.h]] · [tests/brep_support.h:385](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:385)
 
 ```cpp
-  Other    // a form of the format's third edition that is kept as text and not interpreted
-};
+  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
+  std::uint32_t face = brep::kNoIndex;                        // the face it is on
+  double other = std::numeric_limits<double>::infinity();     // nearest sample of any other face
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ValueKind]] - `case_of` [EXTRACTED]
+- [[NearestFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Parameter_Value_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_177

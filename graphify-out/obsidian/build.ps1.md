@@ -1,12 +1,12 @@
 ---
 source_file: "tools/build.ps1"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # build.ps1
@@ -157,4 +157,4 @@ Recent commits:
 - [[P1 criterion 11 a clean build on MSVC and clang-cl]] - `implements` [INFERRED]
 - [[T8 toolsbuild.ps1 is the entry point on Windows]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

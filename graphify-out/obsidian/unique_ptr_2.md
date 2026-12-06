@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 23"
+community: "CLI Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/CLI_Tests
 ---
 
 # unique_ptr
@@ -17,7 +17,18 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ImporterRegistry]] - `references` [EXTRACTED]
-- [[Job]] - `references` [EXTRACTED]
+- [[Enginecreate()]] - `references` [EXTRACTED]
+- [[Engineevaluate()]] - `references` [EXTRACTED]
+- [[Engineimport()]] - `references` [EXTRACTED]
+- [[Engineimport_file()]] - `references` [EXTRACTED]
+- [[Engineload()]] - `references` [EXTRACTED]
+- [[Engineload_file()]] - `references` [EXTRACTED]
+- [[EvalJobEvalJob()]] - `references` [EXTRACTED]
+- [[ImportJobImpl]] - `references` [EXTRACTED]
+- [[ImportJobImportJob()]] - `references` [EXTRACTED]
+- [[ImporterRegistryadd()]] - `references` [EXTRACTED]
+- [[JobJob()]] - `references` [EXTRACTED]
+- [[LoadJobImpl]] - `references` [EXTRACTED]
+- [[LoadJobLoadJob()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

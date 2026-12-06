@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Web Stack Licences"
+community: "Community 123"
 location: "L92"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Web_Stack_Licences
+  - community/Community_123
 ---
 
 # Ask before copying third-party code or adopting a constraining licence; prefer permissive ones
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:92](vscode://file/C:/Users/3agamawy/fiel
 - [[T12 a licence report of the whole dependency tree before any npm package is adopted]] - `references` [INFERRED]
 - [[T9 dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Web_Stack_Licences
+#graphify/rationale #graphify/INFERRED #community/Community_123

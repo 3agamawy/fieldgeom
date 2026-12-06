@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 72
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Part]] - code - include/fieldgeom/io/importer.h
-- [[Probe]] - code - include/fieldgeom/io/importer.h
-- [[Units]] - code - include/fieldgeom/io/importer.h
-- [[angle_name]] - code - include/fieldgeom/io/importer.h
-- [[angle_to_rad]] - code - include/fieldgeom/io/importer.h
-- [[check]] - code - include/fieldgeom/io/importer.h
-- [[detail_1]] - code - include/fieldgeom/io/importer.h
-- [[length_name]] - code - include/fieldgeom/io/importer.h
-- [[length_to_mm]] - code - include/fieldgeom/io/importer.h
-- [[model_4]] - code - include/fieldgeom/io/importer.h
-- [[name_17]] - code - include/fieldgeom/io/importer.h
-- [[recognized]] - code - include/fieldgeom/io/importer.h
-- [[source_11]] - code - include/fieldgeom/io/importer.h
-- [[stated_2]] - code - include/fieldgeom/io/importer.h
-- [[stated_tolerance]] - code - include/fieldgeom/io/importer.h
-- [[string_42]] - code
-- [[units_5]] - code - include/fieldgeom/io/importer.h
+- [[Accounting]] - code - include/fieldgeom/io/importer.h
+- [[CensusEntry]] - code - include/fieldgeom/io/importer.h
+- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
+- [[Ignored_4]] - code - include/fieldgeom/io/importer.h
+- [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
+- [[Read]] - code - include/fieldgeom/io/importer.h
+- [[Treatment]] - code - include/fieldgeom/io/importer.h
+- [[Unknown_3]] - code - include/fieldgeom/io/importer.h
+- [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
+- [[count_3]] - code - include/fieldgeom/io/importer.h
+- [[ignored_2]] - code - include/fieldgeom/io/importer.h
+- [[ignored_3]] - code - include/fieldgeom/io/importer.h
+- [[instances_3]] - code - include/fieldgeom/io/importer.h
+- [[kind_13]] - code - include/fieldgeom/io/importer.h
+- [[reported_1]] - code - include/fieldgeom/io/importer.h
+- [[reported_2]] - code - include/fieldgeom/io/importer.h
+- [[treatment_1]] - code - include/fieldgeom/io/importer.h
+- [[type_2]] - code - include/fieldgeom/io/importer.h
+- [[uint64_t_19]] - code
+- [[used_1]] - code - include/fieldgeom/io/importer.h
+- [[used_2]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,22 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
 
 ## Top bridge nodes
-- [[Part]] - degree 16, connects to 8 communities
-- [[string_42]] - degree 8, connects to 4 communities
-- [[Probe]] - degree 6, connects to 2 communities
-- [[Units]] - degree 8, connects to 1 community
+- [[CensusEntry]] - degree 14, connects to 4 communities
+- [[Accounting]] - degree 9, connects to 3 communities
+- [[Treatment]] - degree 8, connects to 2 communities
+- [[uint64_t_19]] - degree 4, connects to 2 communities
+- [[P1.9 census, accounting, diagnostics]] - degree 4, connects to 2 communities

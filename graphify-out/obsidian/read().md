@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 5"
 location: "L588"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_5
 ---
 
 # read()
@@ -40,6 +40,6 @@ io::ImportResult read(std::string_view bytes, std::string_view name, JobContext&
 - [[JobContext]] - `references` [EXTRACTED]
 - [[parse_exchange_file()]] - `calls` [INFERRED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_16]] - `references` [EXTRACTED]
+- [[string_view_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_5

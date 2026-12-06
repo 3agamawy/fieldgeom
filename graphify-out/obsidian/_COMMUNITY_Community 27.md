@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 36
 ---
 
 # Community 27
 
-**Members:** 29 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,35 +14,42 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Lowering()]] - code - src/compile/compile.cpp
-- [[dot-emit()]] - code - src/compile/compile.cpp
-- [[dot-error()]] - code - src/compile/compile.cpp
-- [[dot-everything()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-face_set()]] - code - src/compile/compile.cpp
-- [[dot-instance_of()]] - code - src/compile/compile.cpp
-- [[dot-lower()]] - code - src/compile/compile.cpp
-- [[dot-negate()]] - code - src/compile/compile.cpp
-- [[dot-primitive()]] - code - src/compile/compile.cpp
-- [[dot-push()_1]] - code - src/compile/compile.cpp
-- [[dot-sizes()]] - code - src/compile/compile.cpp
-- [[dot-transform_of()]] - code - src/compile/compile.cpp
-- [[dot-world_box()]] - code - src/compile/compile.cpp
-- [[Context_1]] - code - src/compile/compile.cpp
-- [[Leaf_2]] - code
-- [[Lowering]] - code - src/compile/compile.cpp
-- [[Node_9]] - code
-- [[Resources]] - code - include/fieldgeom/compile/program.h
-- [[Slot]] - code - src/compile/compile.cpp
-- [[at_1]] - code - src/compile/compile.cpp
-- [[box_7]] - code - src/compile/compile.cpp
-- [[describe()_3]] - code - src/compile/compile.cpp
-- [[identity]] - code - src/compile/compile.cpp
-- [[number()_2]] - code - src/compile/compile.cpp
-- [[path_5]] - code - src/compile/compile.cpp
-- [[scale_2]] - code - src/compile/compile.cpp
-- [[string_17]] - code
-- [[to_local]] - code - src/compile/compile.cpp
-- [[vector_26]] - code
+- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - code
+- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - code
+- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - code
+- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - code
+- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - code
+- [[ALineEdgeIsItsTwoEnds]] - code
+- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - code
+- [[ASplineEdgeStaysWithinTheChordTolerance]] - code
+- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - code
+- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - code
+- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - code
+- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
+- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - code
+- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - code
+- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
+- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
+- [[IncludesASplineEdgeThatLeavesTheBox]] - code
+- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
+- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
+- [[Polyline]] - code
+- [[Spline]] - code
+- [[SplineReader]] - code
+- [[TEST()_9]] - code - tests/spline_test.cpp
+- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
+- [[by_definition()]] - code - tests/spline_test.cpp
+- [[cubic()]] - code - tests/spline_test.cpp
+- [[degree]] - code - include/fieldgeom/brep/model.h
+- [[high()]] - code - tests/spline_test.cpp
+- [[knots]] - code - include/fieldgeom/brep/model.h
+- [[low()]] - code - tests/spline_test.cpp
+- [[one_edge()]] - code - tests/spline_test.cpp
+- [[one_spline_edge()]] - code - tests/spline_test.cpp
+- [[points_4]] - code - include/fieldgeom/brep/model.h
+- [[quarter()]] - code - tests/spline_test.cpp
+- [[uniform()]] - code - tests/spline_test.cpp
+- [[weights]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,28 +59,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 133]]
-- 7 edges to [[_COMMUNITY_Community 134]]
-- 5 edges to [[_COMMUNITY_Community 95]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Diagnostic Record]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 9 edges to [[_COMMUNITY_Community 94]]
+- 9 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Importer Registry Tests]]
+- 3 edges to [[_COMMUNITY_Expected Shell Data]]
+- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Fuzz Test]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[Lowering]] - degree 18, connects to 4 communities
-- [[dot-lower()]] - degree 16, connects to 4 communities
-- [[Context_1]] - degree 12, connects to 4 communities
-- [[dot-everything()]] - degree 6, connects to 4 communities
-- [[dot-face_set()]] - degree 13, connects to 3 communities
+- [[BSplineCurve]] - degree 28, connects to 8 communities
+- [[TEST()_9]] - degree 42, connects to 4 communities
+- [[by_definition()]] - degree 7, connects to 3 communities
+- [[one_edge()]] - degree 5, connects to 3 communities
+- [[one_spline_edge()]] - degree 5, connects to 2 communities

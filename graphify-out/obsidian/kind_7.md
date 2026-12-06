@@ -1,27 +1,23 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: ""
 type: "code"
-community: "Community 150"
-location: "L77"
+community: "Community 40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_40
 ---
 
-# kind
+# Kind
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:77)
-
-```cpp
-  SurfaceKind kind = SurfaceKind::Plane;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceGeom]] - `defines` [EXTRACTED]
+- [[has_kind()]] - `references` [EXTRACTED]
+- [[is_primitive()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_40

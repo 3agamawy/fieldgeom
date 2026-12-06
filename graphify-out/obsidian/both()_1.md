@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 69"
+community: "Parameter Value Kinds"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Parameter_Value_Kinds
 ---
 
 # both()
@@ -38,10 +38,10 @@ Pair both(const Solid& s, const Wrap& wrap) {
 ## Connections
 - [[Pair]] - `references` [EXTRACTED]
 - [[Solid_1]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[Wrap]] - `references` [EXTRACTED]
 - [[only()]] - `calls` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Parameter_Value_Kinds

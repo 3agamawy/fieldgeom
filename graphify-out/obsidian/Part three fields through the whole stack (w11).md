@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/index.html"
 type: "concept"
-community: "Explainer Pages"
+community: "Reader Core"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # Part three: fields through the whole stack (w11)
@@ -35,4 +35,4 @@ window.addEventListener('message',e=>{const d=e.data;if(!d||typeof d.fgH!=='numb
 - [[interactivesindex.html]] - `references` [EXTRACTED]
 - [[interactivesw11-whole-stack.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Reader_Core

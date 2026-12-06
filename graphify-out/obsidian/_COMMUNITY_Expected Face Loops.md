@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Expected Face Loops
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,26 +17,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XCoEdge]] - code - tests/reader_test.cpp
-- [[XFace]] - code - tests/reader_test.cpp
-- [[XLoop]] - code - tests/reader_test.cpp
-- [[XSolid]] - code - tests/reader_test.cpp
-- [[box_max]] - code - tests/reader_test.cpp
-- [[box_min]] - code - tests/reader_test.cpp
-- [[coedges_1]] - code - tests/reader_test.cpp
-- [[edge_4]] - code - tests/reader_test.cpp
-- [[has_box]] - code - tests/reader_test.cpp
-- [[id_9]] - code - tests/reader_test.cpp
-- [[id_10]] - code - tests/reader_test.cpp
-- [[loops_2]] - code - tests/reader_test.cpp
-- [[name_19]] - code - tests/reader_test.cpp
-- [[reversed_1]] - code - tests/reader_test.cpp
-- [[same_1]] - code - tests/reader_test.cpp
-- [[shells_3]] - code - tests/reader_test.cpp
-- [[surface_8]] - code - tests/reader_test.cpp
-- [[uint64_t_27]] - code
-- [[vector_52]] - code
-- [[vertex_2]] - code - tests/reader_test.cpp
+- [[BSpline]] - code - include/fieldgeom/brep/model.h
+- [[BSpline_1]] - code - include/fieldgeom/brep/model.h
+- [[Circle]] - code - include/fieldgeom/brep/model.h
+- [[Cone_2]] - code - include/fieldgeom/brep/model.h
+- [[CurveKind]] - code - include/fieldgeom/brep/model.h
+- [[Cylinder_2]] - code - include/fieldgeom/brep/model.h
+- [[Ellipse]] - code - include/fieldgeom/brep/model.h
+- [[Extrusion]] - code - include/fieldgeom/brep/model.h
+- [[Line_6]] - code - include/fieldgeom/brep/model.h
+- [[Plane_3]] - code - include/fieldgeom/brep/model.h
+- [[Revolution]] - code - include/fieldgeom/brep/model.h
+- [[Sphere_2]] - code - include/fieldgeom/brep/model.h
+- [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
+- [[Torus_2]] - code - include/fieldgeom/brep/model.h
+- [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
+- [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
+- [[is_exact()_1]] - code - include/fieldgeom/brep/model.h
+- [[model.cpp]] - code - src/brep/model.cpp
+- [[to_string()_4]] - code - src/brep/model.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,19 +45,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Expected Part Data]]
-- 4 edges to [[_COMMUNITY_Expected Geometry Checks]]
-- 4 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Expected Shell Data]]
-- 3 edges to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 161]]
 
 ## Top bridge nodes
-- [[uint64_t_27]] - degree 11, connects to 7 communities
-- [[XSolid]] - degree 12, connects to 4 communities
-- [[vector_52]] - degree 9, connects to 4 communities
-- [[XFace]] - degree 9, connects to 2 communities
-- [[XLoop]] - degree 8, connects to 2 communities
+- [[SurfaceKind]] - degree 16, connects to 5 communities
+- [[CurveKind]] - degree 13, connects to 5 communities
+- [[model.cpp]] - degree 4, connects to 3 communities
+- [[is_exact()_1]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "Community 101"
+community: "Fixture Generator Geometry"
 location: "L68"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_101
+  - community/Fixture_Generator_Geometry
 ---
 
 # capsule_value()
@@ -30,4 +30,4 @@ S capsule_value(double r, double h, const S& x, const S& y, const S& z) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_101
+#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry

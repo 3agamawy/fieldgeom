@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-contains()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-is_finite()]] - code - include/fieldgeom/core/ivec.h
-- [[Box3]] - code - include/fieldgeom/core/ivec.h
-- [[box_distance()]] - code - src/brep/face_set.cpp
-- [[edge_box()]] - code - src/brep/face_set_build.cpp
-- [[face_box()]] - code - src/brep/face_set_build.cpp
-- [[grown()]] - code - src/brep/face_set_build.cpp
-- [[hi]] - code - include/fieldgeom/core/ivec.h
-- [[inflate()]] - code - include/fieldgeom/core/ivec.h
-- [[intersection()]] - code - src/compile/compile.cpp
-- [[lo]] - code - include/fieldgeom/core/ivec.h
+- [[Scene_3]] - code
+- [[base64()]] - code - apps/fg/view_slices.cpp
+- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
+- [[put()_1]] - code - apps/fg/view_slices.cpp
+- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
+- [[put_f64()]] - code - apps/fg/view_slices.cpp
+- [[shared_ptr_3]] - code
+- [[string_12]] - code
+- [[vector_15]] - code
+- [[vector()_1]] - code - apps/fg/view_slices.cpp
+- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,33 +34,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 83]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 160]]
+- 2 edges to [[_COMMUNITY_Community 16]]
 - 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[Box3]] - degree 34, connects to 17 communities
-- [[face_box()]] - degree 11, connects to 7 communities
-- [[inflate()]] - degree 8, connects to 7 communities
-- [[edge_box()]] - degree 7, connects to 4 communities
-- [[dot-is_finite()]] - degree 6, connects to 3 communities
+- [[view_slices_json()]] - degree 14, connects to 7 communities
+- [[evaluate_slices()]] - degree 7, connects to 4 communities
+- [[vector()_1]] - degree 4, connects to 3 communities
+- [[put()_1]] - degree 5, connects to 1 community
+- [[base64()]] - degree 4, connects to 1 community

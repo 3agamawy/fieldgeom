@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Assembly Representation Mapping"
+community: "Geometry Reader"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Geometry_Reader
 ---
 
 # child_group
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:100](vscode://file/C:/Users/3aga
 ## Connections
 - [[Mapped]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

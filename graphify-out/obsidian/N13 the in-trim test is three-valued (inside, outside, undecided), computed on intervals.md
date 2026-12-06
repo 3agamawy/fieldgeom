@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 33"
+community: "JSON Writer"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/JSON_Writer
 ---
 
 # N13: the in-trim test is three-valued (inside, outside, undecided), computed on intervals
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:108](vscode://file/C:/Users/3agamawy/fieldge
 - [[Interval arithmetic for bounds and culling, not sampled culling]] - `references` [EXTRACTED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer

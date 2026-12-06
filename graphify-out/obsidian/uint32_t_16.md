@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Assembly Representation Mapping"
+community: "Inspect Report Writer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Inspect_Report_Writer
 ---
 
 # uint32_t
@@ -17,12 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-remember()]] - `references` [EXTRACTED]
-- [[Group]] - `references` [EXTRACTED]
-- [[Mapped]] - `references` [EXTRACTED]
-- [[Reader]] - `references` [EXTRACTED]
-- [[RepInfo]] - `references` [EXTRACTED]
-- [[Usage]] - `references` [EXTRACTED]
-- [[built_]] - `references` [EXTRACTED]
+- [[Assembly]] - `references` [EXTRACTED]
+- [[FileInfo]] - `references` [EXTRACTED]
+- [[Occurrence]] - `references` [EXTRACTED]
+- [[Placed]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Community 157"
+community: "Diagnostic Severity"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Diagnostic_Severity
 ---
 
 # ByteSource
@@ -50,8 +50,8 @@ class ByteSource {
 - [[LoadJobImpl]] - `references` [EXTRACTED]
 - [[MemorySource]] - `inherits` [EXTRACTED]
 - [[P1.1 core additions, B-rep data model, byte sources]] - `implements` [INFERRED]
-- [[TEST()_13]] - `references` [EXTRACTED]
+- [[TEST()_15]] - `references` [EXTRACTED]
 - [[read_all()]] - `references` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

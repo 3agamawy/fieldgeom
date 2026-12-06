@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "Community 101"
+community: "Fixture Generator Geometry"
 location: "L45"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_101
+  - community/Fixture_Generator_Geometry
 ---
 
 # sphere_value()
@@ -30,4 +30,4 @@ S sphere_value(double r, const S& x, const S& y, const S& z) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_101
+#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry

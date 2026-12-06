@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 67"
+community: "Diagnostics Test Helpers"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Diagnostics_Test_Helpers
 ---
 
 # distance
@@ -26,4 +26,4 @@ in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:86](vscode://file/C:/U
 ## Connections
 - [[Detail]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

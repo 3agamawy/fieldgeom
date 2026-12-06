@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 127"
-location: "L111"
+community: "Community 176"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_176
 ---
 
-# ignored
+# Ignored
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:111)
+in [[reader_impl.h]] · [src/step/reader_impl.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:67)
 
 ```cpp
-  std::uint64_t ignored = 0;
+  enum class State : std::uint8_t { Unseen, Used, Reported, Ignored };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Accounting]] - `defines` [EXTRACTED]
+- [[State]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_176

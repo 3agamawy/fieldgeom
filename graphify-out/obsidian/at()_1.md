@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 150"
-location: "L74"
+community: "Product Readiness and Identity"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Product_Readiness_and_Identity
 ---
 
 # at()
@@ -14,24 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:74](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:74)
+in [[prim_support.h]] · [tests/prim_support.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:66)
 
 ```cpp
-Vec3 at(const Stretch& st, double t) {
-  if (st.kind == CurveKind::Line) {
-    return st.frame.origin + t * st.frame.x;
-  }
-  return st.frame.origin + st.a * std::cos(t) * st.frame.x + st.b * std::sin(t) * st.frame.y;
-}
+inline Sample at(const Case& c, Vec3 p) { return fg::prim::eval(c.shape, c.k, IVec3(p)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[Case]] - `references` [EXTRACTED]
+- [[Sample_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[brute_nearest()]] - `calls` [EXTRACTED]
-- [[expect_nearest()]] - `calls` [EXTRACTED]
-- [[kernel_test.cpp]] - `contains` [EXTRACTED]
+- [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

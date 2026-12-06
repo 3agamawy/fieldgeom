@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 121"
+community: "Community 142"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_142
 ---
 
 # Scratch
@@ -48,10 +48,10 @@ struct Scratch {
 - [[parent]] - `defines` [EXTRACTED]
 - [[touched_edges]] - `defines` [EXTRACTED]
 - [[touched_vertices]] - `defines` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[uint8_t_3]] - `references` [EXTRACTED]
 - [[uses]] - `defines` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 - [[vertex_seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_142

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 117"
+community: "Community 28"
 location: "L62"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_117
+  - community/Community_28
 ---
 
 # random_point()
@@ -24,19 +24,19 @@ inline Vec3 random_point(std::mt19937_64& rng, double reach) {
 <!-- context:end -->
 
 ## Connections
+- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()_21]] - `calls` [INFERRED]
+- [[TEST()_17]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
 - [[TEST()_4]] - `calls` [INFERRED]
-- [[TEST()_19]] - `calls` [INFERRED]
-- [[TEST()_7]] - `calls` [INFERRED]
-- [[TEST()_6]] - `calls` [INFERRED]
-- [[TEST()]] - `calls` [INFERRED]
-- [[TEST()_15]] - `calls` [INFERRED]
+- [[TEST()_3]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [EXTRACTED]
-- [[mt19937_64]] - `references` [EXTRACTED]
+- [[mt19937_64_3]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[query_points()]] - `calls` [EXTRACTED]
-- [[random_frame()]] - `calls` [INFERRED]
+- [[random_frame()_1]] - `calls` [INFERRED]
 - [[random_part()]] - `calls` [INFERRED]
 - [[solid_points()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_117
+#graphify/code #graphify/INFERRED #community/Community_28

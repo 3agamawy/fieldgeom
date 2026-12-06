@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "B-rep Topology Types"
-location: "L137"
+community: "Community 138"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_138
 ---
 
 # faces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:137)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:25)
 
 ```cpp
-  std::vector<std::uint32_t> faces;
+  std::uint32_t faces = 0;       // faces of the solid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shell]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_138

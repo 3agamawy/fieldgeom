@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 16"
-location: "L56"
+community: "Community 52"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_52
 ---
 
 # program
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:56)
+in [[program.h]] · [include/fieldgeom/compile/program.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:119)
 
 ```cpp
-  std::shared_ptr<const fg::compile::Program> program;  // the twin, compiled
+  std::shared_ptr<const Program> program;  // null when there are errors
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[Compiled]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 116"
-location: "L82"
+community: "Community 139"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_139
 ---
 
 # Sweep
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:82)
+in [[program.h]] · [include/fieldgeom/compile/program.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:38)
 
 ```cpp
-  Sweep,
+  Sweep
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[LeafKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_139

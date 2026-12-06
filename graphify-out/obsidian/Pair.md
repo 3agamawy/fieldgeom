@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 69"
+community: "Parameter Value Kinds"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Parameter_Value_Kinds
 ---
 
 # Pair
@@ -32,8 +32,8 @@ struct Pair {
 - [[compare()]] - `references` [EXTRACTED]
 - [[leaf_3]] - `defines` [EXTRACTED]
 - [[shared_ptr_11]] - `references` [EXTRACTED]
-- [[solid_8]] - `defines` [EXTRACTED]
+- [[solid_7]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 - [[twin_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Parameter_Value_Kinds

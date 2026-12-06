@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Community 157"
+community: "Diagnostic Severity"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Diagnostic_Severity
 ---
 
 # .~ByteSource()
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[ByteSource]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

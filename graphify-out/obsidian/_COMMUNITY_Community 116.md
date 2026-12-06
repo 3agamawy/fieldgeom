@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 116
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_2]] - code - include/fieldgeom/graph/graph.h
-- [[Capsule]] - code - include/fieldgeom/graph/graph.h
-- [[Complement]] - code - include/fieldgeom/graph/graph.h
-- [[Cone]] - code - include/fieldgeom/graph/graph.h
-- [[Cylinder]] - code - include/fieldgeom/graph/graph.h
-- [[Difference]] - code - include/fieldgeom/graph/graph.h
-- [[FaceSet_2]] - code - include/fieldgeom/graph/graph.h
-- [[Intersection]] - code - include/fieldgeom/graph/graph.h
-- [[Kind_1]] - code - include/fieldgeom/graph/graph.h
-- [[Offset]] - code - include/fieldgeom/graph/graph.h
-- [[Plane]] - code - include/fieldgeom/graph/graph.h
-- [[Profile2D]] - code - include/fieldgeom/graph/graph.h
-- [[Revolve]] - code - include/fieldgeom/graph/graph.h
-- [[Scale_1]] - code - include/fieldgeom/graph/graph.h
-- [[Sphere]] - code - include/fieldgeom/graph/graph.h
-- [[Sweep_1]] - code - include/fieldgeom/graph/graph.h
-- [[Torus]] - code - include/fieldgeom/graph/graph.h
-- [[Transform]] - code - include/fieldgeom/graph/graph.h
-- [[Union]] - code - include/fieldgeom/graph/graph.h
+- [[Part]] - code - include/fieldgeom/io/importer.h
+- [[Units]] - code - include/fieldgeom/io/importer.h
+- [[angle_name]] - code - include/fieldgeom/io/importer.h
+- [[angle_to_rad]] - code - include/fieldgeom/io/importer.h
+- [[check]] - code - include/fieldgeom/io/importer.h
+- [[length_name]] - code - include/fieldgeom/io/importer.h
+- [[length_to_mm]] - code - include/fieldgeom/io/importer.h
+- [[model_2]] - code - include/fieldgeom/io/importer.h
+- [[name_4]] - code - include/fieldgeom/io/importer.h
+- [[source_1]] - code - include/fieldgeom/io/importer.h
+- [[stated_1]] - code - include/fieldgeom/io/importer.h
+- [[stated_tolerance]] - code - include/fieldgeom/io/importer.h
+- [[units_3]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,8 +36,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 
 ## Top bridge nodes
-- [[Kind_1]] - degree 20, connects to 2 communities
+- [[Part]] - degree 16, connects to 9 communities
+- [[Units]] - degree 8, connects to 2 communities

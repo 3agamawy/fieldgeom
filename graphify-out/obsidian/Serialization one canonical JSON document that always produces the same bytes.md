@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Community 150"
 location: "L1289"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_150
 ---
 
 # Serialization: one canonical JSON document that always produces the same bytes
@@ -27,8 +27,11 @@ Open in VS Code: [docs/ARCHITECTURE.md:1349](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
+- [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - `references` [EXTRACTED]
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - `references` [EXTRACTED]
 - [[Large imported data is named by content hash (ResourceId), not stored in the graph]] - `references` [EXTRACTED]
+- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - `references` [EXTRACTED]
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[The field graph is the design model parametric, editable, serializable, diffable]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Community_150

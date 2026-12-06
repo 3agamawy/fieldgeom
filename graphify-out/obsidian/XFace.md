@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Diagnostic Record"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Diagnostic_Record
 ---
 
 # XFace
@@ -28,12 +28,12 @@ struct XFace {
 ## Connections
 - [[XLoop]] - `references` [EXTRACTED]
 - [[XPart]] - `references` [EXTRACTED]
-- [[id_9]] - `defines` [EXTRACTED]
+- [[id_11]] - `defines` [EXTRACTED]
 - [[loops_2]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_1]] - `defines` [EXTRACTED]
-- [[surface_8]] - `defines` [EXTRACTED]
-- [[uint64_t_27]] - `references` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[surface_9]] - `defines` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

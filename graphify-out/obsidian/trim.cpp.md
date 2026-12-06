@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 58"
+community: "Fixture Solid Builders"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Fixture_Solid_Builders
 ---
 
 # trim.cpp
@@ -383,4 +383,4 @@ Opening comment:
 - [[odd()]] - `contains` [EXTRACTED]
 - [[on_path()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

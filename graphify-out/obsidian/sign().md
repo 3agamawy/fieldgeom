@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Community 92"
+community: "Byte Sources"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Byte_Sources
 ---
 
 # sign()
@@ -28,4 +28,4 @@ int sign(double x) { return (x > 0.0) - (x < 0.0); }
 - [[exact_sum()]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 101"
+community: "Fixture Generator Geometry"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Fixture_Generator_Geometry
 ---
 
 # extent()
@@ -24,9 +24,9 @@ double extent(double a, double b, double xi, double yi) {
 <!-- context:end -->
 
 ## Connections
-- [[box_of()_1]] - `calls` [EXTRACTED]
+- [[box_of()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry

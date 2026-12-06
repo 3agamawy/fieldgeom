@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 5"
+community: "Community 10"
 location: "L508"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_10
 ---
 
 # Museth 2021: NanoVDB
@@ -43,4 +43,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:508](vscode://file/C:/Users/3agamawy
 - [[Reference documents and reading rules (brief section 11)]] - `cites` [EXTRACTED]
 - [[Sifakis et al. 2026 Dynamic GPU Sparse Grids in NanoVDB]] - `semantically_similar_to` [INFERRED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_5
+#graphify/paper #graphify/EXTRACTED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 10"
+community: "JSON Writer"
 location: "L30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/JSON_Writer
 ---
 
 # A3: should B-spline edge curves be handled before P5? Recommendation: yes
@@ -33,8 +33,9 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:30](vscode://file/C:/Users/3agamawy/fie
 - [[N12 a face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume]] - `conceptually_related_to` [INFERRED]
 - [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - `references` [EXTRACTED]
 - [[R4 B-spline curves of edges are read as data, for drawing and measuring only]] - `conceptually_related_to` [INFERRED]
+- [[U20 B-spline edge curves are their own step right after step 2, behind its own gate and before step 3]] - `references` [INFERRED]
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 - [[reportsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

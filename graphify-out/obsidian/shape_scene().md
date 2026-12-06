@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 71"
 location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_71
 ---
 
 # shape_scene()
@@ -44,11 +44,12 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
 - [[dot-cancelled()]] - `calls` [INFERRED]
 - [[dot-report()]] - `calls` [INFERRED]
 - [[Engineload()]] - `calls` [INFERRED]
+- [[H9 a shape file that cannot be read loads as a scene without a field]] - `rationale_for` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
-- [[Scene_6]] - `references` [EXTRACTED]
+- [[Scene_10]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
+- [[shared_ptr_10]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_71

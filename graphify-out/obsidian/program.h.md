@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 60"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_87
 ---
 
 # program.h
@@ -174,7 +174,7 @@ Opening comment:
 - [[Op]] - `contains` [EXTRACTED]
 - [[Placement]] - `contains` [EXTRACTED]
 - [[Program]] - `contains` [EXTRACTED]
-- [[Resources]] - `contains` [EXTRACTED]
+- [[Resources_1]] - `contains` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
@@ -197,4 +197,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_56]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_87

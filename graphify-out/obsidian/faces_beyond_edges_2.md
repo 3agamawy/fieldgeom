@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Report Totals"
+community: "Community 95"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Report_Totals
+  - community/Community_95
 ---
 
 # faces_beyond_edges
@@ -24,4 +24,4 @@ in [[report.cpp]] · [src/io/report.cpp:19](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Totals]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Report_Totals
+#graphify/code #graphify/EXTRACTED #community/Community_95

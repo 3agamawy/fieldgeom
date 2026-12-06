@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/query.cpp"
 type: "code"
-community: "Community 67"
+community: "Brief, Phases and Plan"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Brief_Phases_and_Plan
 ---
 
 # closest_point()
@@ -37,8 +37,9 @@ Closest closest_point(const compile::Program& program, const Vec3& p) {
 ## Connections
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[Closest]] - `references` [EXTRACTED]
+- [[F11 closest_point gives a point only where the witness check certifies it]] - `rationale_for` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

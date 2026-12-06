@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Assembly Reader"
+community: "Community 74"
 location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_74
 ---
 
 # .product_name()
@@ -25,4 +25,4 @@ tags:
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readercomponent_for_product()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_74

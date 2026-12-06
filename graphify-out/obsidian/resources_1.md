@@ -1,27 +1,32 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 71"
-location: "L93"
+community: "Community 43"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_43
 ---
 
-# resources
+# Resources
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:93)
+in [[program.h]] · [include/fieldgeom/compile/program.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:116)
 
 ```cpp
-  std::vector<ResourceId> resources;
+// Where the imported solids come from: the blob a FaceSet node names by its content hash.
+using Resources = std::function<std::shared_ptr<const brep::FaceSet>(const graph::ResourceId&)>;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node]] - `defines` [EXTRACTED]
+- [[dot-Lowering()]] - `references` [EXTRACTED]
+- [[Lowering]] - `references` [EXTRACTED]
+- [[compile()]] - `references` [EXTRACTED]
+- [[only()]] - `references` [EXTRACTED]
+- [[program.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_43

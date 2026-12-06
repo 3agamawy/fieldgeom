@@ -14,29 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
-- [[dot-close()_1]] - code - tools/gen_step_fixtures.py
-- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
-- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
-- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
-- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_2]] - code - tools/gen_step_fixtures.py
-- [[Units_1]] - code - tools/gen_step_fixtures.py
-- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
-- [[drop_context()]] - code - tools/gen_step_fixtures.py
-- [[end_patch()]] - code - tools/gen_step_fixtures.py
-- [[no_part()]] - code - tools/gen_step_fixtures.py
-- [[revolution()]] - code - tools/gen_step_fixtures.py
-- [[saved_views()]] - code - tools/gen_step_fixtures.py
-- [[single()]] - code - tools/gen_step_fixtures.py
-- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
-- [[truncate()]] - code - tools/gen_step_fixtures.py
-- [[unbalance()]] - code - tools/gen_step_fixtures.py
-- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
-- [[unknown()]] - code - tools/gen_step_fixtures.py
-- [[write_assembly()_1]] - code - tools/gen_step_fixtures.py
-- [[write_parts()_1]] - code - tools/gen_step_fixtures.py
+- [[As built in step 2 an import becomes one field, apiScene]] - concept - docs/ARCHITECTURE.md
+- [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - rationale - docs/DECISIONS.md
+- [[FaceSet_5]] - code
+- [[Scene]] - code - include/fieldgeom/api/scene.h
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child_1]] - code - include/fieldgeom/api/scene.h
+- [[components_1]] - code - include/fieldgeom/api/scene.h
+- [[diagnostics_3]] - code - include/fieldgeom/api/scene.h
+- [[graph_3]] - code - include/fieldgeom/api/scene.h
+- [[import]] - code - include/fieldgeom/api/scene.h
+- [[node_10]] - code - include/fieldgeom/api/scene.h
+- [[node_11]] - code - include/fieldgeom/api/scene.h
+- [[occurrences]] - code - include/fieldgeom/api/scene.h
+- [[parent_2]] - code - include/fieldgeom/api/scene.h
+- [[part_5]] - code - include/fieldgeom/api/scene.h
+- [[program_3]] - code - include/fieldgeom/api/scene.h
+- [[root_4]] - code - include/fieldgeom/api/scene.h
+- [[set_1]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_9]] - code
+- [[solid_4]] - code - include/fieldgeom/api/scene.h
+- [[solids_4]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,15 +46,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 11 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 11 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 7 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[write_parts()_1]] - degree 40, connects to 5 communities
-- [[write_assembly()_1]] - degree 14, connects to 5 communities
-- [[single()]] - degree 9, connects to 3 communities
-- [[Shape_2]] - degree 8, connects to 1 community
-- [[single_unbalanced()]] - degree 8, connects to 1 community
+- [[Scene]] - degree 20, connects to 7 communities
+- [[SceneSolid]] - degree 10, connects to 2 communities
+- [[SceneOccurrence]] - degree 7, connects to 2 communities
+- [[uint32_t_25]] - degree 3, connects to 1 community

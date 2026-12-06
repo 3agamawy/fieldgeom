@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Real Files Tests
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,16 +19,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-contains()_1]] - code - include/fieldgeom/core/ivec.h
-- [[dot-contains()_2]] - code - include/fieldgeom/core/interval.h
-- [[ExchangeFileLayer]] - code
-- [[RealFiles]] - code
-- [[TEST()_2]] - code - tests/real_files_test.cpp
-- [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
-- [[WholeImport]] - code
-- [[path_1]] - code
-- [[sample_files()]] - code - tests/real_files_test.cpp
-- [[vector_4]] - code
+- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - code
+- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
+- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
+- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
+- [[Surface_2]] - code
+- [[TEST()]] - code - tests/reader_test.cpp
+- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
+- [[UnitVariantsAreTheSamePart]] - code
+- [[import()]] - code - tests/reader_test.cpp
+- [[near]] - code - src/brep/face_set.cpp
+- [[read_file()]] - code - tests/reader_test.cpp
+- [[spline_surface()]] - code - tests/reader_test.cpp
+- [[string_2]] - code
+- [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,13 +42,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 
 ## Top bridge nodes
-- [[TEST()_2]] - degree 8, connects to 2 communities
-- [[dot-contains()_1]] - degree 3, connects to 2 communities
-- [[sample_files()]] - degree 4, connects to 1 community
-- [[dot-contains()_2]] - degree 3, connects to 1 community
+- [[TEST()]] - degree 15, connects to 4 communities
+- [[import()]] - degree 6, connects to 3 communities
+- [[string_2]] - degree 6, connects to 2 communities
+- [[spline_surface()]] - degree 4, connects to 2 communities
+- [[read_file()]] - degree 5, connects to 1 community

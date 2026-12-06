@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Census State"
+community: "Community 176"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_176
 ---
 
 # Reported
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:67](vscode://file/C:/Users/3agam
 ## Connections
 - [[State]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_176

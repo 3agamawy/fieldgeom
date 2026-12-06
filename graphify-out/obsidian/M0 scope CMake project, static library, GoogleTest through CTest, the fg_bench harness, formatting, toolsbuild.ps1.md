@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/M0.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 location: "L5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # M0 scope: CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, tools/build.ps1
@@ -38,4 +38,4 @@ Open in VS Code: [docs/specs/M0.md:5](vscode://file/C:/Users/3agamawy/fieldgeom/
 - [[build.ps1]] - `references` [EXTRACTED]
 - [[specsM0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 79"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_79
 ---
 
 # kernel_test.cpp
@@ -674,9 +674,9 @@ Opening comment:
 ## Connections
 - [[Brute]] - `contains` [EXTRACTED]
 - [[Case_1]] - `contains` [EXTRACTED]
-- [[TEST()_6]] - `contains` [EXTRACTED]
+- [[TEST()_10]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[at()_1]] - `contains` [EXTRACTED]
+- [[at()_2]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `contains` [EXTRACTED]
 - [[check.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -687,15 +687,15 @@ Opening comment:
 - [[gtest]] - `imports` [EXTRACTED]
 - [[implicit()]] - `contains` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[make_stretch()]] - `contains` [EXTRACTED]
+- [[make_stretch()_1]] - `contains` [EXTRACTED]
 - [[poly()]] - `contains` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[random_case()]] - `contains` [EXTRACTED]
 - [[random_direction()]] - `contains` [EXTRACTED]
-- [[random_frame()_1]] - `contains` [EXTRACTED]
+- [[random_frame()]] - `contains` [EXTRACTED]
 - [[random_surface()]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `contains` [EXTRACTED]
 - [[vector_56]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_79

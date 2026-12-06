@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 157"
+community: "Diagnostic Severity"
 location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Diagnostic_Severity
 ---
 
 # Engine::load()
@@ -59,11 +59,12 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
 - [[dot-size()]] - `calls` [INFERRED]
 - [[ByteSource]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
+- [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - `rationale_for` [INFERRED]
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[LoadJob]] - `references` [EXTRACTED]
 - [[build_scene()]] - `calls` [INFERRED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[shape_scene()]] - `calls` [INFERRED]
-- [[unique_ptr_1]] - `references` [EXTRACTED]
+- [[unique_ptr_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

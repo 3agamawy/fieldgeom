@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 33"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_33
 ---
 
 # Face
@@ -43,15 +43,15 @@ struct Face {
 - [[is_exact()]] - `references` [EXTRACTED]
 - [[loops]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[name_8]] - `defines` [EXTRACTED]
+- [[name_16]] - `defines` [EXTRACTED]
 - [[planar_area()]] - `references` [EXTRACTED]
 - [[same_sense_1]] - `defines` [EXTRACTED]
 - [[source_7]] - `defines` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
-- [[surface_2]] - `defines` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
+- [[surface_7]] - `defines` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_33

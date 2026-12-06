@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 28"
-location: "L31"
+community: "Community 114"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_114
 ---
 
 # open_loops
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.h]] · [include/fieldgeom/brep/check.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:31)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:69](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:69)
 
 ```cpp
-  std::uint32_t pieces = 0;             // groups of faces joined through shared edges
-  std::uint32_t open_loops = 0;         // loops whose edges do not join end to start
+  std::uint32_t v, e, f, l, open_loops, boundary, nonmanifold, misoriented;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShellCheck]] - `defines` [EXTRACTED]
+- [[XShell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_114

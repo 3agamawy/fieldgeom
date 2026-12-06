@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 10"
+community: "Community 13"
 location: "L60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_13
 ---
 
 # GATE S1 (hard): step 2 starts only when the user explicitly says so
@@ -38,8 +38,9 @@ Groups it belongs to:
 - [[Current state step 1 is done, stopped at GATE S1]] - `references` [EXTRACTED]
 - [[GATE 1 stop after P6 for the review of Phase 1]] - `conceptually_related_to` [INFERRED]
 - [[Step 1 finish P1, with the edge view (fg inspect and fg view)]] - `references` [EXTRACTED]
+- [[Step 2 started on 2026-12-05 (GATE S1 open) parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate]] - `references` [EXTRACTED]
 - [[Step 2 P2 slimmed, with slices (fg probe)]] - `references` [EXTRACTED]
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_13

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.cpp"
 type: "code"
-community: "Community 141"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_30
 ---
 
 # view.cpp
@@ -197,9 +197,9 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
+- [[The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[html_text()]] - `contains` [EXTRACTED]
+- [[html_text()_1]] - `contains` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[matrix()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
@@ -209,4 +209,4 @@ Recent commits:
 - [[view_model_json()]] - `contains` [EXTRACTED]
 - [[view_page()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_30

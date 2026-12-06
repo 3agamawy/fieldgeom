@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/sha256.h"
 type: "code"
-community: "Community 103"
+community: "Community 69"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_69
 ---
 
 # Digest
@@ -29,4 +29,4 @@ using Digest = std::array<std::uint8_t, 32>;
 - [[sha256.h]] - `contains` [EXTRACTED]
 - [[to_hex()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_69

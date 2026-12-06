@@ -1,29 +1,23 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: ""
 type: "code"
-community: "Community 146"
-location: "L83"
+community: "Brief, Phases and Plan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Brief_Phases_and_Plan
 ---
 
-# nearest
+# Nearest
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:83)
-
-```cpp
-  double value = 0.0;       // the smallest part distance
-  double second = 0.0;      // the next smallest
-  std::size_t nearest = 0;  // the placed part that gives the smallest
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Truth]] - `defines` [EXTRACTED]
+- [[Scratch_2]] - `references` [EXTRACTED]
+- [[near_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

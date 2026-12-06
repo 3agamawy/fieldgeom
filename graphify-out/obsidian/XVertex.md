@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Expected Edge Data"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Expected_Edge_Data
 ---
 
 # XVertex
@@ -27,9 +27,9 @@ struct XVertex {
 ## Connections
 - [[XPart]] - `references` [EXTRACTED]
 - [[XV3]] - `references` [EXTRACTED]
-- [[id_4]] - `defines` [EXTRACTED]
+- [[id]] - `defines` [EXTRACTED]
 - [[p]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_27]] - `references` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

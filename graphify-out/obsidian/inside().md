@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 102"
+community: "Product Readiness and Identity"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Product_Readiness_and_Identity
 ---
 
 # inside()
@@ -44,8 +44,8 @@ inline bool inside(const Case& c, Vec3 p) {
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[TEST()]] - `calls` [INFERRED]
+- [[TEST()_4]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

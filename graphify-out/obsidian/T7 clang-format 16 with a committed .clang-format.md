@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Web Stack Licences"
+community: "Community 162"
 location: "L40"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_162
 ---
 
 # T7: clang-format 16 with a committed .clang-format
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:43](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - `references` [INFERRED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/rationale #graphify/EXTRACTED #community/Community_162

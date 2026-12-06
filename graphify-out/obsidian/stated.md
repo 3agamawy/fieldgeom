@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 109"
-location: "L71"
+community: "Expected Edge Data"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Expected_Edge_Data
 ---
 
 # stated
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:71)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:83)
 
 ```cpp
-    double stated = -1.0;  // the stated uncertainty in millimetres. Negative: none
+  double length, angle, stated, measured;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Context_2]] - `defines` [EXTRACTED]
+- [[XPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

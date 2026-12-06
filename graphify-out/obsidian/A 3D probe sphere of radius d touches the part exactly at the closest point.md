@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w05-plate-3d.html"
 type: "concept"
-community: "Explainer Pages"
+community: "Reader Core"
 location: "L109"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # A 3D probe sphere of radius d touches the part exactly at the closest point
@@ -25,4 +25,4 @@ From [[interactivesw05-plate-3d.html|docs/interactives/w05-plate-3d.html]] · [d
 - [[Hover probe the distance, which leaf decided it, and a circle of that radius that holds no surface]] - `semantically_similar_to` [INFERRED]
 - [[interactivesw05-plate-3d.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Reader_Core

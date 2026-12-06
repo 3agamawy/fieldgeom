@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Community 110"
 location: "L86"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_110
 ---
 
 # Order of Q1 to Q5: a machining-first order would reach G-code sooner; the user chooses
@@ -31,4 +31,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:86](vscode://file/C:/Users/3agamawy/fi
 - [[Phase 3 deeper engine]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Community_110

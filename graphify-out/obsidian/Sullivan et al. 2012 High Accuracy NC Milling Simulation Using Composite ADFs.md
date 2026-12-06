@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 5"
+community: "Community 10"
 location: "L49"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_10
 ---
 
 # Sullivan et al. 2012: High Accuracy NC Milling Simulation Using Composite ADFs
@@ -92,4 +92,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:49](vscode://file/C:/Users/3agamawy/
 - [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - `conceptually_related_to` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_5
+#graphify/paper #graphify/EXTRACTED #community/Community_10

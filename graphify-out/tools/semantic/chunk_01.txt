@@ -1,10 +1,10 @@
 # Chunk 1: the brief, the cost plan, tasks, decisions, open questions, roadmap, environment
 F cl CLAUDE.md 109
 F br docs/PROJECT_BRIEF.md 135
-F cp docs/COST_PLAN.md 99
-F ta docs/TASKS.md 102
-F de docs/DECISIONS.md 134
-F oq docs/OPEN_QUESTIONS.md 162
+F cp docs/COST_PLAN.md 117
+F ta docs/TASKS.md 128
+F de docs/DECISIONS.md 174
+F oq docs/OPEN_QUESTIONS.md 176
 F pr docs/PRODUCT_ROADMAP.md 157
 F en docs/ENVIRONMENT.md 110
 
@@ -501,7 +501,7 @@ N pr:hook_p1_p2 | Hook P1 and P2: engine facade, job context and command log exi
 N pr:hook_p2_patchid | Hook P2: every result carries a PatchId; a face table with a geometric signature; a canonical text form of the graph | c | @L102
 N pr:hook_p2_selections | Hook P2: selections are stored as lists of PatchId, not as screen state | c | @L103
 N pr:hook_p3 | Hook P3: nothing above the backend interface knows the GPU technology; cache builds are cancellable jobs | c | @L104
-N pr:hook_p4 | Hook P4: a versioned service protocol; picking returns PatchId and FeatureRef; the UI keeps no model state | c | @L105
+N pr:hook_p4 | Hook P4: a versioned service protocol; picking returns PatchId and ElementRef; the UI keeps no model state | c | @L105
 N pr:hook_p5 | Hook P5: B-spline faces become evaluated faces | c | @L106
 N pr:hook_p6 | Hook P6: the census of real files and the data to match faces between two exports | c | @L107
 N pr:hook_c1_c2 | Hook C1 and C2: a sweep is a leaf with the move index as its instance; cells record the first move that cut them | c | @L108
@@ -609,3 +609,86 @@ E en:machine ref br:gate_g1 I85 en
 H br:phase1_pipeline | Phase 1 pipeline: STEP reader, B-rep to field, GPU evaluation, viewer | form | X | br:p1 br:p2 br:p3 br:p4
 H cp:stepwise_order | The cost plan's four steps and the hard gate between the first two | form | X | cp:step1 cp:gate_s1 cp:step2 cp:step3 cp:step4
 H de:no_silent_loss | Nothing is dropped or guessed: S8, N12 and R1 keep every fault and every unevaluated face visible | participate_in | I85 | de:s8 de:n12 de:r1 br:never_fail_silently
+N ta:step2_started | Step 2 started on 2026-12-05 (GATE S1 open): parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate | c | @L20
+N ta:part2a_done | Part 2a is done: an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed | c | @L25
+N ta:part2b_done | Part 2b is done: a shape can be written as a file without STEP; fg probe and fg view take a shape file | c | @L31
+N ta:part2c_next | Part 2c is next: the feature layer (criteria 25 to 29) | c | @L33
+N de:u18 | U18: step 2 started on 2026-12-05, which opens GATE S1 | r | @L29
+N de:u19 | U19: step 2 also gets fields without STEP and a feature layer | r | @L30
+N de:u20 | U20: B-spline edge curves are their own step right after step 2, behind its own gate and before step 3 | r | @L31
+N de:u21 | U21: pass criteria 23 to 29 confirmed on 2026-12-05 | r | @L32
+N de:f1 | F1: a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5 | r | @L144
+N de:f2 | F2: a face on a surface of revolution or extrusion gets no box; its solid has no answer and face_set.unbounded says so | r | @L145
+N de:f3 | F3: a solid names itself by a content id, the SHA-256 of a canonical dump of everything its answers depend on | r | @L146
+N de:f4 | F4: PatchId.face of an imported solid is the index of the face in the part's model | r | @L147
+N de:f5 | F5: a cone face that holds its apex with no vertex or edge there reaches the apex | r | @L148
+N de:f6 | F6: inside or outside by rays: six fixed directions; a ray is given up within 4 x tau of a face's edges | r | @L149
+N de:f7 | F7: an import becomes one field (api::Scene): a FaceSet node per solid, unions for parts and components, a Transform per use | r | @L150
+N de:f8 | F8: what an assembly gets wrong is reported, not dropped in silence | r | @L151
+N de:f9 | F9: jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0 | r | @L152
+N de:f10 | F10: queries take the compiled program, not a scene object | r | @L153
+N de:f11 | F11: closest_point gives a point only where the witness check certifies it | r | @L154
+N de:f12 | F12: what fg probe prints: value, side, error bound, status, gradient, the name of the surface, the closest point | r | @L155
+N de:f13 | F13: slices in fg view: 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model | r | @L156
+N de:f14 | F14: determinism is checked against stored digests, written by one compiler and checked by both | r | @L157
+N de:f15 | F15: the test on real files prints one line per folder under samples/, never a line per file | r | @L158
+N de:f16 | F16: the Python bindings (P2 criterion 19) are not built in step 2 | r | @L159
+N de:h1 | H1: a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes | r | @L165
+N de:h2 | H2: a number is written in the shortest form that reads back to the same float64, and minus zero as -0 | r | @L166
+N de:h3 | H3: the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used | r | @L167
+N de:h4 | H4: the JSON reader is our own, limited to 64 MiB and 64 levels of nesting | r | @L168
+N de:h5 | H5: a shape file is told by its content (it starts with a brace), not by its name | r | @L169
+N de:h6 | H6: ids are never given out twice, across a save and a load (next_ids) | r | @L170
+N de:h7 | H7: an imported solid is named in a shape file by its content id, and its data is not stored yet | r | @L171
+N de:h8 | H8: the shape file has no checksum; a changed digit gives another valid shape | r | @L172
+N de:h9 | H9: a shape file that cannot be read loads as a scene without a field | r | @L173
+N de:h10 | H10: fg view shows a shape file as slices only | r | @L174
+N oq:a6 | A6: inside or outside by rays in a file with large gaps: a known limit, not a question for the user | c | @L68
+E ta:step2_started ref de:u18 X ta
+E ta:step2_started ref cp:gate_s1 X ta
+E ta:part2a_done ref r2: X ta
+E ta:part2b_done ref r2:part2b X ta
+E ta:part2c_next ref s2:part_2c X ta
+E de:u19 ref s2:additions X de
+E de:u20 ref oq:a3 I85 de
+E de:u21 ref s2:criteria_23_29 X de
+E de:f1 why src_brep_face_set_build_builder_bound_only I95 de
+E de:f3 why include_fieldgeom_brep_face_set I85 de
+E de:f5 why src_brep_tessellate_holds_apex I95 de
+E de:f5 why src_brep_face_set_build_builder I85 de
+E de:f6 why src_brep_face_set_by_rays I95 de
+E de:f6 ref oq:a6 X de
+E de:f7 why include_fieldgeom_api_scene_scene I95 de
+E de:f8 why src_api_scene_builder I85 de
+E de:f9 why include_fieldgeom_api_engine_loadjob I95 de
+E de:f9 why include_fieldgeom_api_engine_evaljob I95 de
+E de:f10 why src_query_query_probe I95 de
+E de:f11 why src_query_query_closest_point I95 de
+E de:f12 why apps_fg_probe_cpp_apps_fg_probe I95 de
+E de:f13 why apps_fg_view_slices_plan_slices I95 de
+E de:f14 why tests_determinism_test I95 de
+E de:f15 why tests_real_files_test I95 de
+E de:f15 ref de:u16 X de
+E de:h1 why src_graph_shape_to_json I95 de
+E de:h1 ref ar:serialization X de
+E de:h3 why src_graph_shape_reader I95 de
+E de:h3 why src_graph_shape_from_json I95 de
+E de:h4 why src_core_json_value_parse_json I95 de
+E de:h5 why src_graph_shape_looks_like_shape I95 de
+E de:h5 why src_api_engine_engine_load I95 de
+E de:h6 why src_graph_graph_graph_restore I95 de
+E de:h7 ref ar:resource_by_hash I85 de
+E de:h8 ref r2:damage_unnoticed X de
+E de:h9 why src_api_scene_shape_scene I95 de
+E de:h10 why apps_fg_cli_view I95 de
+E oq:a6 rel src_brep_face_set_by_rays I85 oq
+N cp:step2_parts | Changed on 2026-12-05: GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate | c | @L27
+N cp:later_feature_steps | Later, as their own steps: commands that design features, recognising features on imported parts, fillets, shells, patterns, drafts and threads | c | @L42
+E cp:step2_parts ref de:u18 X cp
+E cp:step2_parts ref cp:step2 X cp
+E cp:step2_parts ref s2:additions X cp
+E cp:later_feature_steps ref s2:declaring_not_designing I85 cp
+E de:f16 ref cp:slimmed_p2 X de
+E de:f2 ref de:f1 I75 de
+E de:f4 why include_fieldgeom_api_scene_patchinfo I85 de
+E de:h2 ref s2:c23 I85 de

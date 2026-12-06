@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 35"
+community: "B-rep Topology Types"
 location: "L91"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_35
+  - community/B-rep_Topology_Types
 ---
 
 # direction()
@@ -48,11 +48,11 @@ inline bool direction(const IVec3& v, IVec3& out) {
 - [[in_sphere()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
 - [[radial()]] - `calls` [INFERRED]
 - [[sphere_foot()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_35
+#graphify/code #graphify/INFERRED #community/B-rep_Topology_Types

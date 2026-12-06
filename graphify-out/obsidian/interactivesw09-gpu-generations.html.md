@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w09-gpu-generations.html"
 type: "document"
-community: "Explainer Pages"
+community: "Reader Core"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # interactives/w09-gpu-generations.html
@@ -120,4 +120,4 @@ Groups it belongs to:
 - [[Part two CPU versus GPU (w06 to w10)]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/document #graphify/EXTRACTED #community/Reader_Core

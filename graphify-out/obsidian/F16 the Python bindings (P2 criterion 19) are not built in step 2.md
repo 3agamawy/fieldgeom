@@ -1,0 +1,28 @@
+---
+source_file: "docs/DECISIONS.md"
+type: "rationale"
+community: "Expected Geometry Checks"
+location: "L159"
+tags:
+  - graphify/rationale
+  - graphify/EXTRACTED
+  - community/Expected_Geometry_Checks
+---
+
+# F16: the Python bindings (P2 criterion 19) are not built in step 2
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Imported solids, scene, queries and slices, as built in step 2a
+> | # | Decision | Why | Cost to change |
+> |---|---|---|---|
+> | F16 | **The Python bindings (P2 criterion 19) are not built in step 2** | `COST_PLAN.md`, "Slimmed P2". They wait until you say go | Cheap |
+
+Open in VS Code: [docs/DECISIONS.md:159](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:159)
+<!-- context:end -->
+
+## Connections
+- [[Slimmed P2 criteria 1 to 18 and 22, no Python bindings]] - `references` [EXTRACTED]
+
+#graphify/rationale #graphify/EXTRACTED #community/Expected_Geometry_Checks

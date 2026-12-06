@@ -1,11 +1,11 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # CLAUDE.md
@@ -153,4 +153,4 @@ Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records

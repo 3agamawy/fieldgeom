@@ -1,27 +1,22 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: ""
 type: "code"
-community: "B-rep Topology Types"
-location: "L128"
+community: "Real Files Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Real_Files_Tests
 ---
 
-# surface
+# Surface
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:128)
-
-```cpp
-  std::uint32_t surface = kNoIndex;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Face]] - `defines` [EXTRACTED]
+- [[spline_surface()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

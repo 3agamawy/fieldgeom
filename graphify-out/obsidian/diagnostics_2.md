@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 19"
-location: "L59"
+community: "Community 52"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_52
 ---
 
 # diagnostics
@@ -14,17 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:59)
+in [[program.h]] · [include/fieldgeom/compile/program.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:120)
 
 ```cpp
-  // What building the field found, after the import's own diagnostics: face_set.* for what a
-  // solid cannot answer, scene.empty for an import without a solid, scene.too_many_placements,
-  // scene.part_not_placed, scene.bad_occurrence.
-  Diagnostics diagnostics;
+  std::shared_ptr<const Program> program;  // null when there are errors
+  std::vector<Diagnostic> diagnostics;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Compiled]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_52

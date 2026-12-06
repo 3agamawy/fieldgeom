@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Web Stack Licences"
+community: "Community 144"
 location: "L1158"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Web_Stack_Licences
+  - community/Community_144
 ---
 
 # Proposed web stack and licences: cpp-httplib, nlohmann/json, TypeScript, Vite, React, three.js; nothing copyleft
@@ -40,4 +40,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1158](vscode://file/C:/Users/3agamawy/fie
 - [[cpp-httplib (MIT, planned for the service in P4)]] - `references` [INFERRED]
 - [[nlohmannjson (MIT, planned for the service and the project file)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Web_Stack_Licences
+#graphify/concept #graphify/INFERRED #community/Community_144

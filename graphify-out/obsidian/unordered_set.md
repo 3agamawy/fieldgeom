@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Reader Core"
+community: "Community 8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_8
 ---
 
 # unordered_set
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[Reader]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Core
+#graphify/code #graphify/EXTRACTED #community/Community_8

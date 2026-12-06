@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Fixture Part Writers"
 location: "L833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Fixture_Part_Writers
 ---
 
 # frame_of()
@@ -28,4 +28,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:833](vscode://file/C:
 - [[emit_solid()]] - `contains` [EXTRACTED]
 - [[make_frame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

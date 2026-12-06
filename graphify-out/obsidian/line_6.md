@@ -1,29 +1,27 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Damage Records"
-location: "L451"
+community: "Expected Face Loops"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Expected_Face_Loops
 ---
 
-# line
+# Line
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:451](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:451)
+in [[model.h]] · [include/fieldgeom/brep/model.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:49)
 
 ```cpp
-  const char* data;                   // goes between the standard head and tail
-  const char* code;                   // the diagnostic expected
-  std::uint32_t line;                 // its line
+  Line,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Damage]] - `defines` [EXTRACTED]
+- [[CurveKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

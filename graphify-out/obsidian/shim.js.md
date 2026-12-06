@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/shim.js"
 type: "code"
-community: "Explainer Pages"
+community: "Reader Core"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # shim.js
@@ -60,4 +60,4 @@ Recent commits:
 - [[post()]] - `indirect_call` [INFERRED]
 - [[ramp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/code #graphify/EXTRACTED #community/Reader_Core

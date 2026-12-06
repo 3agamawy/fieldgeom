@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 69"
+community: "Parameter Value Kinds"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Parameter_Value_Kinds
 ---
 
 # only()
@@ -27,10 +27,10 @@ fg::compile::Resources only(const std::shared_ptr<const FaceSet>& set) {
 
 ## Connections
 - [[FaceSet_7]] - `references` [EXTRACTED]
-- [[Resources]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[Resources_1]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[both()_1]] - `calls` [EXTRACTED]
 - [[shared_ptr_11]] - `references` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Parameter_Value_Kinds

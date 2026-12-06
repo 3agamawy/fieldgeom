@@ -1,11 +1,11 @@
 ---
 type: community
-members: 40
+members: 22
 ---
 
 # Community 69
 
-**Members:** 40 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,46 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AShearedPlacementIsRefused]] - code
-- [[ASolidThatIsNotExactMustSaySo]] - code
-- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - code
-- [[AloneItAnswersAsItsFaceSet]] - code
-- [[AnOpenOrUnboundedSolidPromisesNothing]] - code
-- [[CompileSaysWhatIsWrongWithAResource]] - code
-- [[FaceSet_7]] - code
-- [[InsideBooleansItBehavesLikeItsTwin]] - code
-- [[Pair]] - code - tests/solid_leaf_test.cpp
-- [[PlacedAndScaledItAnswersLikeItsTwin]] - code
-- [[Solid_1]] - code - tests/solid_leaf_test.cpp
-- [[SolidLeaf]] - code
-- [[TEST()_15]] - code - tests/solid_leaf_test.cpp
-- [[Tally]] - code - tests/solid_leaf_test.cpp
-- [[Wrap]] - code - tests/solid_leaf_test.cpp
-- [[both()_1]] - code - tests/solid_leaf_test.cpp
-- [[certified_1]] - code - tests/solid_leaf_test.cpp
-- [[cloud_2]] - code - tests/solid_leaf_test.cpp
-- [[compare()]] - code - tests/solid_leaf_test.cpp
-- [[diagnostics_5]] - code - tests/solid_leaf_test.cpp
-- [[failures]] - code - tests/solid_leaf_test.cpp
-- [[file_4]] - code - tests/solid_leaf_test.cpp
-- [[import_step()]] - code - tests/brep_support.h
-- [[leaf_3]] - code - tests/solid_leaf_test.cpp
-- [[load()_1]] - code - tests/solid_leaf_test.cpp
-- [[loaded()]] - code - tests/face_set_test.cpp
-- [[model_3]] - code - tests/solid_leaf_test.cpp
-- [[only()]] - code - tests/solid_leaf_test.cpp
-- [[points_7]] - code - tests/solid_leaf_test.cpp
-- [[result_3]] - code - tests/solid_leaf_test.cpp
-- [[set_2]] - code - tests/solid_leaf_test.cpp
-- [[shared_ptr_11]] - code
-- [[solid_8]] - code - tests/solid_leaf_test.cpp
-- [[string_39]] - code
-- [[string_40]] - code
-- [[twin_2]] - code - tests/solid_leaf_test.cpp
-- [[twin_certified]] - code - tests/solid_leaf_test.cpp
-- [[unique_ptr_6]] - code
-- [[vector_47]] - code
-- [[widest]] - code - tests/solid_leaf_test.cpp
+- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
+- [[dot-finish()]] - code - include/fieldgeom/core/sha256.h
+- [[dot-update()]] - code - include/fieldgeom/core/sha256.h
+- [[Digest]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256block()]] - code - src/core/sha256.cpp
+- [[Sha256finish()]] - code - src/core/sha256.cpp
+- [[Sha256update()]] - code - src/core/sha256.cpp
+- [[array_4]] - code
+- [[buffer_]] - code - include/fieldgeom/core/sha256.h
+- [[bytes__1]] - code - include/fieldgeom/core/sha256.h
+- [[filled_]] - code - include/fieldgeom/core/sha256.h
+- [[sha256()]] - code - src/core/sha256.cpp
+- [[size_t_9]] - code
+- [[span_9]] - code
+- [[state_]] - code - include/fieldgeom/core/sha256.h
+- [[string_42]] - code
+- [[to_hex()]] - code - src/core/sha256.cpp
+- [[uint32_t_29]] - code
+- [[uint64_t_18]] - code
+- [[uint8_t_4]] - code
+- [[uint8_t_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,24 +45,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 60]]
-- 8 edges to [[_COMMUNITY_Community 16]]
-- 8 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Report Totals]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
-- [[TEST()_15]] - degree 24, connects to 6 communities
-- [[Solid_1]] - degree 16, connects to 5 communities
-- [[import_step()]] - degree 10, connects to 5 communities
-- [[Pair]] - degree 9, connects to 3 communities
-- [[compare()]] - degree 8, connects to 3 communities
+- [[Sha256]] - degree 21, connects to 4 communities
+- [[Digest]] - degree 6, connects to 3 communities
+- [[to_hex()]] - degree 4, connects to 2 communities
+- [[Sha256update()]] - degree 5, connects to 1 community
+- [[sha256()]] - degree 5, connects to 1 community

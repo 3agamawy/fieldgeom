@@ -14,19 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-all()]] - code - bench/harness.h
-- [[dot-metrics()]] - code - bench/harness.h
-- [[Benchmark]] - code - bench/harness.h
-- [[Registry]] - code - bench/harness.h
-- [[benchmarks_]] - code - bench/harness.h
-- [[body]] - code - bench/harness.h
-- [[function_2]] - code
-- [[is_selected()]] - code - bench/harness.cpp
-- [[name_2]] - code - bench/harness.h
-- [[run()]] - code - bench/harness.cpp
-- [[run_benchmarks()]] - code - bench/harness.cpp
+- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
+- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
+- [[RecordingJob]] - code - tests/part21_test.cpp
+- [[all_messages()]] - code - tests/part21_test.cpp
+- [[cancel_after_]] - code - tests/part21_test.cpp
+- [[codes()]] - code - tests/part21_test.cpp
+- [[dump()]] - code - tests/part21_test.cpp
+- [[fractions]] - code - tests/part21_test.cpp
+- [[many_instances()]] - code - tests/part21_test.cpp
+- [[polls_]] - code - tests/part21_test.cpp
+- [[stages]] - code - tests/part21_test.cpp
+- [[string_8]] - code
 - [[vector_8]] - code
-- [[vector_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +36,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 153]]
 
 ## Top bridge nodes
-- [[run_benchmarks()]] - degree 13, connects to 5 communities
-- [[run()]] - degree 8, connects to 3 communities
-- [[Registry]] - degree 8, connects to 2 communities
-- [[Benchmark]] - degree 8, connects to 2 communities
-- [[vector_9]] - degree 5, connects to 2 communities
+- [[RecordingJob]] - degree 11, connects to 3 communities
+- [[codes()]] - degree 6, connects to 3 communities
+- [[all_messages()]] - degree 5, connects to 3 communities
+- [[dump()]] - degree 4, connects to 3 communities
+- [[many_instances()]] - degree 3, connects to 2 communities

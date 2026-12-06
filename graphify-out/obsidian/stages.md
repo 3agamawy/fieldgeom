@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Community 118"
 location: "L702"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_118
 ---
 
 # stages
@@ -24,4 +24,4 @@ in [[part21_test.cpp]] · [tests/part21_test.cpp:702](vscode://file/C:/Users/3ag
 ## Connections
 - [[RecordingJob]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_118

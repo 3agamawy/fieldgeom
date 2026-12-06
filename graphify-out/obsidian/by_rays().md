@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 56"
+community: "Brief, Phases and Plan"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Brief_Phases_and_Plan
 ---
 
 # by_rays()
@@ -84,7 +84,9 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 ## Connections
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
-- [[Data]] - `references` [EXTRACTED]
+- [[A6 inside or outside by rays in a file with large gaps a known limit, not a question for the user]] - `conceptually_related_to` [INFERRED]
+- [[Data_1]] - `references` [EXTRACTED]
+- [[F6 inside or outside by rays six fixed directions; a ray is given up within 4 x tau of a face's edges]] - `rationale_for` [INFERRED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `calls` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
@@ -96,4 +98,4 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[ray_may_meet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

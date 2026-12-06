@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 16"
+community: "View Check Script"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/View_Check_Script
 ---
 
 # diagnostics
@@ -24,4 +24,4 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:54](vscode://file/C:/Users/
 ## Connections
 - [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/View_Check_Script

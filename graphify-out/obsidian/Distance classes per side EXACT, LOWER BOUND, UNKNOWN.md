@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 7"
+community: "JSON Writer"
 location: "L32"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_7
+  - community/JSON_Writer
 ---
 
 # Distance classes per side: EXACT, LOWER BOUND, UNKNOWN
@@ -30,4 +30,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:32](vscode://file/C:/Users/3agamawy/fiel
 - [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - `conceptually_related_to` [EXTRACTED]
 - [[Technical requirements (brief section 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_7
+#graphify/concept #graphify/INFERRED #community/JSON_Writer

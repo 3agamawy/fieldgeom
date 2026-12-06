@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 93"
+community: "Surface and Curve Kinds"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Surface_and_Curve_Kinds
 ---
 
 # memo_
@@ -24,4 +24,4 @@ in [[graph.cpp]] · [src/graph/graph.cpp:210](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Classifier]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

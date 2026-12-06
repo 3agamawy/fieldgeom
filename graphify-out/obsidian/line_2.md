@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 43"
-location: "L35"
+community: "Community 170"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_170
 ---
 
 # line
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:35)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:98)
 
 ```cpp
-  std::uint32_t line = 0;    // from 1
+  std::uint64_t id;    // 0: any instance
+  std::uint32_t line;  // 0: any line
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonError]] - `defines` [EXTRACTED]
+- [[XDiag]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_170

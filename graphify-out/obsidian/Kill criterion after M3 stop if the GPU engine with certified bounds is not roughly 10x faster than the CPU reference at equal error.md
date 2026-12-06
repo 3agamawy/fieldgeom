@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v1.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Exchange-File Records"
 location: "L55"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Exchange-File_Records
 ---
 
 # Kill criterion after M3: stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error
@@ -33,4 +33,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v1.md:55](vscode://file/C:/Users/3a
 - [[GATE G1 thesis check, the GPU engine about 10x the CPU reference at equal error]] - `semantically_similar_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

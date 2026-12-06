@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Report Totals"
+community: "Community 95"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Report_Totals
+  - community/Community_95
 ---
 
 # Totals
@@ -30,22 +30,22 @@ struct Totals {
 
 ## Connections
 - [[closed_solids]] - `defines` [EXTRACTED]
-- [[edges_4]] - `defines` [EXTRACTED]
+- [[edges_5]] - `defines` [EXTRACTED]
 - [[edges_by_kind_1]] - `defines` [EXTRACTED]
 - [[edges_not_measured_2]] - `defines` [EXTRACTED]
-- [[faces_5]] - `defines` [EXTRACTED]
+- [[faces_7]] - `defines` [EXTRACTED]
 - [[faces_beyond_edges_2]] - `defines` [EXTRACTED]
 - [[faces_by_kind_1]] - `defines` [EXTRACTED]
 - [[faces_not_exact]] - `defines` [EXTRACTED]
 - [[measured_tolerance_2]] - `defines` [EXTRACTED]
 - [[open_shells]] - `defines` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
-- [[shells_2]] - `defines` [EXTRACTED]
-- [[solids_5]] - `defines` [EXTRACTED]
+- [[shells_3]] - `defines` [EXTRACTED]
+- [[solids_6]] - `defines` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
-- [[uint64_t_21]] - `references` [EXTRACTED]
+- [[uint64_t_28]] - `references` [EXTRACTED]
 - [[unmeasured_1]] - `defines` [EXTRACTED]
-- [[vertices_3]] - `defines` [EXTRACTED]
+- [[vertices_4]] - `defines` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Report_Totals
+#graphify/code #graphify/EXTRACTED #community/Community_95

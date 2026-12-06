@@ -1,9 +1,9 @@
 # Chunk 6: the page of fg view, the four CMake files, the two archived briefs
-F vp apps/fg/view_page.html 696
-F cm CMakeLists.txt 56
-F cma apps/CMakeLists.txt 25
-F cmb bench/CMakeLists.txt 23
-F cmt tests/CMakeLists.txt 63
+F vp apps/fg/view_page.html 1000
+F cm CMakeLists.txt 69
+F cma apps/CMakeLists.txt 26
+F cmb bench/CMakeLists.txt 24
+F cmt tests/CMakeLists.txt 74
 F b1 docs/archive/PROJECT_BRIEF_v1.md 121
 F b2 docs/archive/PROJECT_BRIEF_v2_step_first_draft.md 154
 
@@ -26,7 +26,7 @@ N cm:version_defs | Project version 0.0.1, passed to the library as definitions 
 N cm:bench_before_tests | The bench folder comes before the tests, because the harness has unit tests of its own | c | @L52
 
 N cma:embed_page | The page of fg view is embedded in the tool as bytes at build time | c | @L4
-N cma:cli_library | The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade | r | @L1 | A command the user runs is the same code the tests run
+N cma:cli_library | The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade | r | @L1 | A command the user runs is the same code the tests run
 N cma:fg_exe | The executable fg, from main.cpp, linked to the command library | c | @L23
 
 N cmb:harness_library | The benchmark harness is a library so that it can be unit tested | r | @L1
@@ -34,7 +34,7 @@ N cmb:records_build | The harness records the compiler and the build type with e
 N cmb:empty_harness_test | Test bench.empty_harness: with a filter that matches nothing the harness still writes a valid document | c | @L15
 
 N cmt:googletest_fetch | GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository | r | @L1
-N cmt:test_sources | fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests | c | @L14
+N cmt:test_sources | fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism and shape tests | c | @L14
 N cmt:samples_dir | The tests are told where samples/ and the test data live | c | @L34
 N cmt:layering_test | Test layering: which module may include which | c | @L42
 N cmt:inspect_tests | fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors | c | @L47
@@ -156,3 +156,16 @@ E b2: rel b1: I85 b2
 H cmt:build_and_tests | How the build is wired: one library, the command library, the harness library, GoogleTest and the CMake-script tests | form | X | cm:one_library cma:cli_library cmb:harness_library cmt:googletest_fetch cmt:layering_test cmt:inspect_tests
 H vp:view_page_parts | The page of fg view: offline data blocks, two edge layers, colour modes, picking and the report panel | form | X | vp:offline_page vp:edge_layers vp:colour_modes vp:picking vp:report_panel
 H b2:brief_lineage | The brief's lineage: version 1, the step-first draft, version 2 | participate_in | I85 | b1: b2: br:
+N vp:slices | Slices: cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them | c | @L396
+N vp:slice_layers | A slice has four layers: distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown) | c | @L419
+N vp:slice_probe | The read-out under the pointer: point, distance, error bound, status, and the part and face or the graph node that is nearest | c | @L582
+N vp:slices_frame_shape | A shape file has no edges to draw: the slices then give the size of the view | c | @L218
+N vp:slice_links | A link can open the page on one slice, one layer and one probed sample | c | @L978
+E vp:slices ref de:f13 I95 vp
+E vp:slices ref s2:c24 I95 vp
+E vp:slices data apps_fg_view_slices_plan_slices I85 vp
+E vp:slice_layers ref vp:slices X vp
+E vp:slice_probe ref vp:slices X vp
+E vp:slice_probe ref de:f12 I75 vp
+E vp:slices_frame_shape ref de:h10 I95 vp
+E vp:slice_links ref vp:link_hash X vp

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 27"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_27
 ---
 
 # knots
@@ -24,4 +24,4 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:91](vscode://file/C:/Users/3ag
 ## Connections
 - [[BSplineCurve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_27

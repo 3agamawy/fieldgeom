@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 7"
+community: "Community 17"
 location: "L1066"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_17
 ---
 
 # Ju et al. 2002: Dual Contouring of Hermite Data
@@ -45,4 +45,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1066](vscode://file/C:/Users/3agamaw
 - [[Reference documents and reading rules (brief section 11)]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_7
+#graphify/paper #graphify/EXTRACTED #community/Community_17

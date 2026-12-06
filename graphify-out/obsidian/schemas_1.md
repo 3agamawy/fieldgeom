@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "File Header"
-location: "L85"
+community: "Inspect Report Writer"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Inspect_Report_Writer
 ---
 
 # schemas
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:85)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:99)
 
 ```cpp
-  std::vector<std::string> schemas;
+  std::vector<std::string> schemas;  // as the file states them
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Header]] - `defines` [EXTRACTED]
+- [[FileInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

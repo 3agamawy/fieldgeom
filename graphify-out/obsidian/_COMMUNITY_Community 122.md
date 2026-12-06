@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 12
 ---
 
 # Community 122
 
-**Members:** 22 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Instr]] - code - include/fieldgeom/compile/program.h
-- [[Leaf_1]] - code - include/fieldgeom/compile/program.h
-- [[LeafSample]] - code - include/fieldgeom/compile/program.h
-- [[Max]] - code - include/fieldgeom/compile/program.h
-- [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min]] - code - include/fieldgeom/compile/program.h
-- [[MinRange]] - code - include/fieldgeom/compile/program.h
-- [[Neg]] - code - include/fieldgeom/compile/program.h
-- [[Offset_1]] - code - include/fieldgeom/compile/program.h
-- [[Op]] - code - include/fieldgeom/compile/program.h
-- [[a]] - code - include/fieldgeom/compile/program.h
-- [[b]] - code - include/fieldgeom/compile/program.h
-- [[c]] - code - include/fieldgeom/compile/program.h
-- [[closest_1]] - code - include/fieldgeom/compile/program.h
-- [[face_1]] - code - include/fieldgeom/compile/program.h
-- [[gradient_1]] - code - include/fieldgeom/compile/program.h
-- [[has_closest]] - code - include/fieldgeom/compile/program.h
-- [[lower_ok]] - code - include/fieldgeom/compile/program.h
-- [[op_1]] - code - include/fieldgeom/compile/program.h
-- [[uint32_t_5]] - code
-- [[upper_ok]] - code - include/fieldgeom/compile/program.h
-- [[value_1]] - code - include/fieldgeom/compile/program.h
+- [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - concept - docs/specs/P2.md
+- [[Changed on 2026-12-05 GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate]] - concept - docs/COST_PLAN.md
+- [[Declaring, not designing a feature is declared on nodes or faces that exist; building and recognising features are later steps]] - concept - docs/specs/P2.md
+- [[Every feature has a status after every edit ok, changed, broken, not checked, waiting or missing]] - concept - docs/specs/P2.md
+- [[Face names are stored as data; a name that cannot be found never falls back to the nearest face]] - concept - docs/specs/P2.md
+- [[Later, as their own steps commands that design features, recognising features on imported parts, fillets, shells, patterns, drafts and threads]] - concept - docs/COST_PLAN.md
+- [[Part 2c is next the feature layer (criteria 25 to 29)]] - concept - docs/TASKS.md
+- [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - concept - docs/specs/P2.md
+- [[Step 2 started on 2026-12-05 (GATE S1 open) parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate]] - concept - docs/TASKS.md
+- [[The feature catalogue holes, pockets, slots, steps, bosses, ribs, chamfers, fillets, patterns, shells, drafts, threads and more]] - concept - docs/specs/P2.md
+- [[U18 step 2 started on 2026-12-05, which opens GATE S1]] - rationale - docs/DECISIONS.md
+- [[U19 step 2 also gets fields without STEP and a feature layer]] - rationale - docs/DECISIONS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,18 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[LeafSample]] - degree 14, connects to 6 communities
-- [[Op]] - degree 11, connects to 3 communities
-- [[Instr]] - degree 9, connects to 3 communities
-- [[uint32_t_5]] - degree 3, connects to 1 community
+- [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - degree 4, connects to 1 community
+- [[Changed on 2026-12-05 GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate]] - degree 3, connects to 1 community
+- [[Step 2 started on 2026-12-05 (GATE S1 open) parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate]] - degree 2, connects to 1 community

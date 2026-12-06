@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 124"
+community: "Community 86"
 location: "L129"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_124
+  - community/Community_86
 ---
 
 # R4: B-spline curves of edges are read as data, for drawing and measuring only
@@ -36,4 +36,4 @@ Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 - [[Two layers of edge pieces drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_124
+#graphify/rationale #graphify/INFERRED #community/Community_86

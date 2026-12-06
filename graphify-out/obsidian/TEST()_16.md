@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 77"
+community: "Community 55"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_55
 ---
 
 # TEST()
@@ -41,7 +41,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[BuildingTwiceGivesTheSameField]] - `references` [EXTRACTED]
 - [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - `references` [EXTRACTED]
 - [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - `references` [EXTRACTED]
-- [[Scene_10]] - `references` [EXTRACTED]
+- [[Scene_9]] - `references` [EXTRACTED]
 - [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - `references` [EXTRACTED]
 - [[WhatASolidCannotAnswerIsInTheDiagnostics]] - `references` [EXTRACTED]
 - [[assembly_points()]] - `calls` [EXTRACTED]
@@ -59,4 +59,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[truth()]] - `calls` [EXTRACTED]
 - [[twin_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_55

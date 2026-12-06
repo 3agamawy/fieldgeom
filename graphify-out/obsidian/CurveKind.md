@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Expected Face Loops"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Expected_Face_Loops
 ---
 
 # CurveKind
@@ -32,14 +32,14 @@ enum class CurveKind : std::uint8_t {
 - [[Circle]] - `case_of` [EXTRACTED]
 - [[Curve]] - `references` [EXTRACTED]
 - [[Ellipse]] - `case_of` [EXTRACTED]
-- [[Line_4]] - `case_of` [EXTRACTED]
+- [[Line_6]] - `case_of` [EXTRACTED]
 - [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Unsupported_3]] - `case_of` [EXTRACTED]
 - [[is_exact()_1]] - `references` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
-- [[to_string()_1]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FileInfo]] - code - include/fieldgeom/io/importer.h
-- [[application_protocol]] - code - include/fieldgeom/io/importer.h
-- [[bytes]] - code - include/fieldgeom/io/importer.h
-- [[complete]] - code - include/fieldgeom/io/importer.h
-- [[format]] - code - include/fieldgeom/io/importer.h
-- [[lines]] - code - include/fieldgeom/io/importer.h
-- [[name_6]] - code - include/fieldgeom/io/importer.h
-- [[originating_system]] - code - include/fieldgeom/io/importer.h
-- [[preprocessor]] - code - include/fieldgeom/io/importer.h
-- [[schemas]] - code - include/fieldgeom/io/importer.h
-- [[time_stamp]] - code - include/fieldgeom/io/importer.h
+- [[Options]] - code - bench/harness.h
+- [[ParseOutcome]] - code - bench/harness.cpp
+- [[commit]] - code - bench/harness.h
+- [[error]] - code - bench/harness.cpp
+- [[filter]] - code - bench/harness.h
+- [[help]] - code - bench/harness.cpp
+- [[list_2]] - code - bench/harness.h
+- [[options_1]] - code - bench/harness.cpp
+- [[out_path]] - code - bench/harness.h
+- [[parse_arguments()]] - code - bench/harness.cpp
+- [[repetitions_1]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[FileInfo]] - degree 17, connects to 6 communities
+- [[Options]] - degree 11, connects to 4 communities
+- [[ParseOutcome]] - degree 7, connects to 2 communities
+- [[parse_arguments()]] - degree 3, connects to 2 communities

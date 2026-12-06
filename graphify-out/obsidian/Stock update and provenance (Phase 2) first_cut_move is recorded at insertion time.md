@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 5"
+community: "Community 10"
 location: "L787"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_10
 ---
 
 # Stock update and provenance (Phase 2): first_cut_move is recorded at insertion time
@@ -56,4 +56,4 @@ Groups it belongs to:
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [EXTRACTED]
 - [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_10

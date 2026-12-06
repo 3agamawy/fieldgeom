@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 5"
 location: "L1289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_5
 ---
 
 # to_text()
@@ -36,4 +36,4 @@ std::string to_text(const ExchangeFile& file, const Value& value) {
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[string]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_5

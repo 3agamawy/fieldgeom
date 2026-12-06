@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 119"
+community: "Web Stack Licences"
 location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Web_Stack_Licences
 ---
 
 # Part 2b: fields without STEP, the shape file
@@ -84,4 +84,4 @@ Open in VS Code: [docs/reports/P2.md:119](vscode://file/C:/Users/3agamawy/fieldg
 - [[What exists_1]] - `contains` [EXTRACTED]
 - [[reportsP2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_119
+#graphify/document #graphify/EXTRACTED #community/Web_Stack_Licences

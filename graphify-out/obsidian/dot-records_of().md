@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 5"
 location: "L103"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Exchange-File_Records
+  - community/Community_5
 ---
 
 # .records_of()
@@ -38,4 +38,4 @@ tags:
 - [[span_5]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Exchange-File_Records
+#graphify/code #graphify/INFERRED #community/Community_5

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Product Readiness and Identity"
+community: "Explainer Pages"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Explainer_Pages
 ---
 
 # S1: the project lives in its own folder fieldgeom with namespace fg
@@ -36,4 +36,4 @@ Open in VS Code: [docs/DECISIONS.md:79](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages

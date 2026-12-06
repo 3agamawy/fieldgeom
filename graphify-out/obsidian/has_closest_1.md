@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 52"
+community: "Community 147"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_147
 ---
 
 # has_closest
@@ -25,4 +25,4 @@ in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:55](vscode://file/C:/Use
 ## Connections
 - [[FaceSetSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_147

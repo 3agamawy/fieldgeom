@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Geometry Checks"
+community: "Diagnostic Record"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Diagnostic_Record
 ---
 
 # map
@@ -20,4 +20,4 @@ tags:
 - [[Classifier]] - `references` [EXTRACTED]
 - [[by_entity()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

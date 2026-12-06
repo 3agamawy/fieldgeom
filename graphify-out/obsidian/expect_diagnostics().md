@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 58"
 location: "L374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_58
 ---
 
 # expect_diagnostics()
@@ -51,8 +51,8 @@ void expect_diagnostics(const fg::io::ImportResult& r, const XFile& x) {
 - [[dot-items()]] - `calls` [INFERRED]
 - [[Diagnostics]] - `references` [INFERRED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST_P()]] - `calls` [EXTRACTED]
+- [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[XFile]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_58

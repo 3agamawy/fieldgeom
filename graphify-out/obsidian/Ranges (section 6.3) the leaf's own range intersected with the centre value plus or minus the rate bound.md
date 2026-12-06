@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 7"
+community: "Community 17"
 location: "L688"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_17
 ---
 
 # Ranges (section 6.3): the leaf's own range intersected with the centre value plus or minus the rate bound
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:688](vscode://file/C:/Users/3agamawy/fiel
 - [[Galin et al. 2020 Segment Tracing Using Local Lipschitz Bounds]] - `cites` [EXTRACTED]
 - [[Mass properties as enclosures computed from ranges]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_7
+#graphify/concept #graphify/EXTRACTED #community/Community_17

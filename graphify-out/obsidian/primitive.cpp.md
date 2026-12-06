@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 35"
+community: "B-rep Topology Types"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/B-rep_Topology_Types
 ---
 
 # primitive.cpp
@@ -442,7 +442,7 @@ Opening comment:
 - [[bounds()]] - `contains` [EXTRACTED]
 - [[box_foot()]] - `contains` [EXTRACTED]
 - [[capsule_foot()]] - `contains` [EXTRACTED]
-- [[check()_1]] - `contains` [EXTRACTED]
+- [[check()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cone_foot()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
@@ -455,7 +455,7 @@ Opening comment:
 - [[initializer_list_3]] - `imports` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
 - [[name()_1]] - `contains` [EXTRACTED]
-- [[number()_3]] - `contains` [EXTRACTED]
+- [[number()_1]] - `contains` [EXTRACTED]
 - [[offer_cap()]] - `contains` [EXTRACTED]
 - [[param_count()]] - `contains` [EXTRACTED]
 - [[plane_foot()]] - `contains` [EXTRACTED]
@@ -467,4 +467,4 @@ Opening comment:
 - [[sphere_foot()]] - `contains` [EXTRACTED]
 - [[torus_foot()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 127"
+community: "Community 86"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_127
+  - community/Community_86
 ---
 
 # Never fail silently: unsupported or malformed STEP entities are reported in the API and UI
@@ -33,4 +33,4 @@ Groups it belongs to:
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `references` [EXTRACTED]
 - [[Two layers of edge pieces drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_127
+#graphify/rationale #graphify/INFERRED #community/Community_86

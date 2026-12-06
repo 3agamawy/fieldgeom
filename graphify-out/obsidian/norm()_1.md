@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 83"
-location: "L69"
+community: "Importer Registry Tests"
+location: "L27"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_83
+  - community/Importer_Registry_Tests
 ---
 
 # norm()
@@ -14,30 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:69)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:27)
 
 ```cpp
-inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
+inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [INFERRED]
-- [[brute_nearest()]] - `calls` [INFERRED]
-- [[direction()]] - `calls` [EXTRACTED]
-- [[ends_of()]] - `calls` [INFERRED]
-- [[evaluate_with()]] - `calls` [INFERRED]
-- [[expect_foot()]] - `calls` [INFERRED]
-- [[expect_nearest()]] - `calls` [INFERRED]
-- [[foot()_1]] - `calls` [INFERRED]
-- [[implicit()]] - `calls` [INFERRED]
-- [[ivec.h]] - `contains` [EXTRACTED]
-- [[nearest_on_circle()]] - `calls` [INFERRED]
-- [[nearest_on_ellipse()]] - `calls` [INFERRED]
-- [[random_direction()]] - `calls` [INFERRED]
-- [[sqr_norm()]] - `calls` [EXTRACTED]
-- [[sqrt()]] - `calls` [INFERRED]
+- [[Readerset_range()]] - `calls` [INFERRED]
+- [[TEST()_9]] - `calls` [INFERRED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[any_perpendicular()]] - `calls` [INFERRED]
+- [[check()_1]] - `calls` [INFERRED]
+- [[distance_to()]] - `calls` [INFERRED]
+- [[distance_to_segment()]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [EXTRACTED]
+- [[length_of()]] - `calls` [INFERRED]
+- [[make_frame()_1]] - `calls` [INFERRED]
+- [[orthonormality_error()]] - `calls` [INFERRED]
+- [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_83
+#graphify/code #graphify/INFERRED #community/Importer_Registry_Tests

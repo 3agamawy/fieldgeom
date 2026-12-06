@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 106"
+community: "Community 52"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_52
 ---
 
 # .Reference()
@@ -25,6 +25,6 @@ in [[reference.cpp]] · [src/eval/reference.cpp:249](vscode://file/C:/Users/3aga
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
 - [[Reference]] - `method` [EXTRACTED]
-- [[shared_ptr]] - `references` [EXTRACTED]
+- [[shared_ptr_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_52

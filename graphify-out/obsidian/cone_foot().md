@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 35"
+community: "B-rep Topology Types"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/B-rep_Topology_Types
 ---
 
 # cone_foot()
@@ -61,4 +61,4 @@ Foot cone_foot(const Params& k, const IVec3& p) {
 - [[rho_of()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

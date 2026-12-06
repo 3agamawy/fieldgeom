@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 20
 ---
 
 # File Header
 
-**Members:** 13 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,19 +17,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Header]] - code - include/fieldgeom/step/part21.h
-- [[author]] - code - include/fieldgeom/step/part21.h
-- [[authorization]] - code - include/fieldgeom/step/part21.h
-- [[description]] - code - include/fieldgeom/step/part21.h
-- [[implementation_level]] - code - include/fieldgeom/step/part21.h
-- [[name_18]] - code - include/fieldgeom/step/part21.h
-- [[organization]] - code - include/fieldgeom/step/part21.h
-- [[originating_system_1]] - code - include/fieldgeom/step/part21.h
-- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
-- [[schemas_1]] - code - include/fieldgeom/step/part21.h
-- [[string_44]] - code
-- [[time_stamp_1]] - code - include/fieldgeom/step/part21.h
-- [[vector_50]] - code
+- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
+- [[dot-name()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-name()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-ok()]] - code - include/fieldgeom/io/source.h
+- [[dot-operator=()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-read_at()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_2]] - code - include/fieldgeom/io/source.h
+- [[FileSource]] - code - include/fieldgeom/io/source.h
+- [[FileSourceread_at()]] - code - src/io/source.cpp
+- [[MemorySource]] - code - include/fieldgeom/io/source.h
+- [[MemorySourceread_at()]] - code - src/io/source.cpp
+- [[bytes__2]] - code - include/fieldgeom/io/source.h
+- [[file_]] - code - include/fieldgeom/io/source.h
+- [[size_t_10]] - code
+- [[span_10]] - code
+- [[string_47]] - code
+- [[uint64_t_23]] - code
+- [[uint64_t_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,10 +46,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 160]]
 
 ## Top bridge nodes
-- [[Header]] - degree 14, connects to 2 communities
-- [[string_44]] - degree 2, connects to 1 community
-- [[vector_50]] - degree 2, connects to 1 community
+- [[FileSource]] - degree 13, connects to 3 communities
+- [[MemorySource]] - degree 9, connects to 3 communities
+- [[FileSourceread_at()]] - degree 5, connects to 1 community
+- [[MemorySourceread_at()]] - degree 5, connects to 1 community
+- [[uint64_t_24]] - degree 3, connects to 1 community

@@ -1,27 +1,27 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 27"
-location: "L78"
+community: "Community 83"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_83
 ---
 
-# scale
+# Scale
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:78)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:76)
 
 ```cpp
-  Interval scale{1.0};  // the product of the Scale factors above
+  Scale,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Context_1]] - `defines` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_83

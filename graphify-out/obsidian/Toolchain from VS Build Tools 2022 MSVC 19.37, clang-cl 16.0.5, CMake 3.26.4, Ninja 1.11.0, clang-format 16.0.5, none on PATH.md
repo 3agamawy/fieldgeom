@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Web Stack Licences"
+community: "Community 162"
 location: "L20"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Web_Stack_Licences
+  - community/Community_162
 ---
 
 # Toolchain from VS Build Tools 2022: MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:20](vscode://file/C:/Users/3agamawy/fieldg
 - [[T7 clang-format 16 with a committed .clang-format]] - `references` [INFERRED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Web_Stack_Licences
+#graphify/concept #graphify/INFERRED #community/Community_162

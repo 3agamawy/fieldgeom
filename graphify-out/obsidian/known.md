@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 19"
-location: "L80"
+community: "Community 11"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_11
 ---
 
-# known
+# Known
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:80)
+in [[schema.h]] · [src/step/schema.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:35)
 
 ```cpp
-  bool known = false;       // false: the patch does not belong to a solid of this scene
+  Known,        // read
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `defines` [EXTRACTED]
+- [[Role]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_11

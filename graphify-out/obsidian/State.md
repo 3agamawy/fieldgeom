@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Census State"
+community: "Community 176"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_176
 ---
 
 # State
@@ -22,10 +22,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Ignored]] - `case_of` [EXTRACTED]
+- [[Ignored_1]] - `case_of` [EXTRACTED]
 - [[Reader]] - `defines` [EXTRACTED]
 - [[Reported]] - `case_of` [EXTRACTED]
 - [[Unseen]] - `case_of` [EXTRACTED]
 - [[Used]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_176

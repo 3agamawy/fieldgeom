@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 33"
+community: "Community 23"
 location: "L167"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_23
 ---
 
 # P2 criterion 22: on real files the normal rule agrees with ray parity
@@ -24,5 +24,6 @@ Open in VS Code: [docs/specs/P2.md:167](vscode://file/C:/Users/3agamawy/fieldgeo
 
 ## Connections
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
+- [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/Community_23

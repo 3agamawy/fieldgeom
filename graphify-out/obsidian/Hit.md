@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 56"
+community: "Brief, Phases and Plan"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Brief_Phases_and_Plan
 ---
 
 # Hit
@@ -34,15 +34,15 @@ struct Hit {
 - [[Foot_2]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[face_10]] - `defines` [EXTRACTED]
+- [[face_3]] - `defines` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[foot_3]] - `defines` [EXTRACTED]
-- [[hi_1]] - `defines` [EXTRACTED]
+- [[hi]] - `defines` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
 - [[in]] - `defines` [EXTRACTED]
 - [[interior]] - `defines` [EXTRACTED]
-- [[lo_1]] - `defines` [EXTRACTED]
-- [[reach_2]] - `defines` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[lo]] - `defines` [EXTRACTED]
+- [[reach_1]] - `defines` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

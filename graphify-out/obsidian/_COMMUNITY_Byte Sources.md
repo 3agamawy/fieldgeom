@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 27
 ---
 
 # Byte Sources
 
-**Members:** 20 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,26 +18,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
-- [[dot-name()_1]] - code - include/fieldgeom/io/source.h
-- [[dot-name()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-ok()]] - code - include/fieldgeom/io/source.h
-- [[dot-operator=()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
-- [[dot-read_at()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_1]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_2]] - code - include/fieldgeom/io/source.h
-- [[FileSource]] - code - include/fieldgeom/io/source.h
-- [[FileSourceread_at()]] - code - src/io/source.cpp
-- [[MemorySource]] - code - include/fieldgeom/io/source.h
-- [[MemorySourceread_at()]] - code - src/io/source.cpp
-- [[bytes__2]] - code - include/fieldgeom/io/source.h
-- [[file_]] - code - include/fieldgeom/io/source.h
-- [[size_t_8]] - code
-- [[span_7]] - code
-- [[string_31]] - code
-- [[uint64_t_16]] - code
-- [[uint64_t_17]] - code
+- [[AWiderInputNeverGivesANarrowerResult]] - code
+- [[ComparisonsAreThreeValued]] - code
+- [[Exact]] - code - tests/interval_test.cpp
+- [[FloatingPoint]] - code
+- [[MinMaxAbsNegationAndHullAreExact]] - code
+- [[OperationsOnIntervalsEncloseEveryPointResult]] - code
+- [[OperationsThatAreExactByNatureAddNoWidth]] - code
+- [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
+- [[RoundsToNearestWithoutContractionOrReassociation]] - code
+- [[TEST()_14]] - code - tests/interval_test.cpp
+- [[ZeroAndInfinity]] - code
+- [[cfenv]] - concept
+- [[encloses()]] - code - tests/interval_test.cpp
+- [[err_sign]] - code - tests/interval_test.cpp
+- [[exact_product()]] - code - tests/interval_test.cpp
+- [[exact_quotient()]] - code - tests/interval_test.cpp
+- [[exact_sqrt()]] - code - tests/interval_test.cpp
+- [[exact_sum()]] - code - tests/interval_test.cpp
+- [[interval_test.cpp]] - code - tests/interval_test.cpp
+- [[mt19937_64_5]] - code
+- [[one_step_wide()]] - code - tests/interval_test.cpp
+- [[pick()]] - code - tests/interval_test.cpp
+- [[random_interval()]] - code - tests/interval_test.cpp
+- [[random_value()]] - code - tests/interval_test.cpp
+- [[rounded]] - code - tests/interval_test.cpp
+- [[sign()]] - code - tests/interval_test.cpp
+- [[unit()_1]] - code - tests/interval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,14 +54,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Core Unit Tests]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 137]]
+- 10 edges to [[_COMMUNITY_Fixture Generator Geometry]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[FileSource]] - degree 13, connects to 3 communities
-- [[MemorySource]] - degree 9, connects to 3 communities
-- [[FileSourceread_at()]] - degree 5, connects to 1 community
-- [[MemorySourceread_at()]] - degree 5, connects to 1 community
-- [[uint64_t_17]] - degree 3, connects to 1 community
+- [[interval_test.cpp]] - degree 20, connects to 3 communities
+- [[TEST()_14]] - degree 24, connects to 1 community
+- [[pick()]] - degree 5, connects to 1 community
+- [[random_interval()]] - degree 5, connects to 1 community
+- [[encloses()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L100"
+community: "Surface and Curve Kinds"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Surface_and_Curve_Kinds
 ---
 
 # complete
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:100)
+in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:20)
 
 ```cpp
-  bool is_step = false;    // the file began with the format's opening marker
-  bool complete = false;   // the closing marker was reached
+  double lipschitz = 1.0;  // the field changes by at most this much per mm
+  bool complete = true;    // false when part of the boundary is known only by a bounding volume
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `defines` [EXTRACTED]
+- [[DistanceClass]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Community 45"
+community: "Community 11"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_11
 ---
 
 # RawEntity
@@ -27,8 +27,8 @@ struct RawEntity {
 
 ## Connections
 - [[attrs_2]] - `defines` [EXTRACTED]
-- [[name_12]] - `defines` [EXTRACTED]
+- [[name_2]] - `defines` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
 - [[supers_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_11

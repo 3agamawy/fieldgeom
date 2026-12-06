@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 100"
+community: "Inspect Report Writer"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Inspect_Report_Writer
 ---
 
 # Component
@@ -35,10 +35,10 @@ struct Component {
 - [[children]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[int32_t]] - `references` [EXTRACTED]
-- [[name]] - `defines` [EXTRACTED]
-- [[part_1]] - `defines` [EXTRACTED]
-- [[source]] - `defines` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
-- [[vector_1]] - `references` [EXTRACTED]
+- [[name_12]] - `defines` [EXTRACTED]
+- [[part_3]] - `defines` [EXTRACTED]
+- [[source_3]] - `defines` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

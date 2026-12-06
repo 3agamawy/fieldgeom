@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # Community 75
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-entire()]] - code - include/fieldgeom/core/interval.h
-- [[Scratch]] - code - src/eval/reference.cpp
-- [[Slot_1]] - code - src/eval/reference.cpp
-- [[at_point]] - code - src/eval/reference.cpp
-- [[evaluate()]] - code - src/eval/reference.cpp
-- [[evaluate_with()]] - code - src/eval/reference.cpp
-- [[f_1]] - code - src/eval/reference.cpp
-- [[field_range()]] - code - src/eval/reference.cpp
-- [[flipped]] - code - src/eval/reference.cpp
-- [[lower_ok_3]] - code - src/eval/reference.cpp
-- [[max_of()]] - code - src/eval/reference.cpp
-- [[min_of()]] - code - src/eval/reference.cpp
-- [[neg_of()]] - code - src/eval/reference.cpp
-- [[offset_of()]] - code - src/eval/reference.cpp
-- [[over_box]] - code - src/eval/reference.cpp
-- [[reference.cpp]] - code - src/eval/reference.cpp
-- [[run()_3]] - code - src/eval/reference.cpp
-- [[samples_2]] - code - src/eval/reference.cpp
-- [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_31]] - code
-- [[upper_ok_3]] - code - src/eval/reference.cpp
-- [[vector_49]] - code
-- [[winner]] - code - src/eval/reference.cpp
-- [[witness()]] - code - src/eval/reference.cpp
+- [[Box_1]] - code - tests/report_test.cpp
+- [[ImportResult]] - code - include/fieldgeom/io/importer.h
+- [[Transform_2]] - code - include/fieldgeom/core/vec.h
+- [[accounting_1]] - code - include/fieldgeom/io/importer.h
+- [[assembly_1]] - code - include/fieldgeom/io/importer.h
+- [[cancelled_3]] - code - include/fieldgeom/io/importer.h
+- [[census]] - code - include/fieldgeom/io/importer.h
+- [[diagnostics_4]] - code - include/fieldgeom/io/importer.h
+- [[file_2]] - code - include/fieldgeom/io/importer.h
+- [[function_3]] - code
+- [[importer.cpp]] - code - src/io/importer.cpp
+- [[max_2]] - code - tests/report_test.cpp
+- [[measure()]] - code - src/io/report.cpp
+- [[min_2]] - code - tests/report_test.cpp
+- [[parts]] - code - include/fieldgeom/io/importer.h
+- [[placed_3]] - code - tests/report_test.cpp
+- [[uint32_t_33]] - code
+- [[uint64_t_21]] - code
+- [[uint64_t_22]] - code
+- [[visit()]] - code - src/io/importer.cpp
+- [[walk()]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,23 +44,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 90]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 9 edges to [[_COMMUNITY_Edge Tessellation]]
+- 6 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Real Files Tests]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Expected Part Data]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_View Check Script]]
+- 1 edge to [[_COMMUNITY_Parameter Value Kinds]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[evaluate_with()]] - degree 14, connects to 6 communities
-- [[evaluate()]] - degree 7, connects to 5 communities
-- [[reference.cpp]] - degree 19, connects to 3 communities
-- [[dot-entire()]] - degree 8, connects to 3 communities
-- [[field_range()]] - degree 7, connects to 3 communities
+- [[ImportResult]] - degree 53, connects to 25 communities
+- [[visit()]] - degree 7, connects to 3 communities
+- [[importer.cpp]] - degree 4, connects to 3 communities
+- [[walk()]] - degree 8, connects to 2 communities
+- [[Box_1]] - degree 7, connects to 2 communities

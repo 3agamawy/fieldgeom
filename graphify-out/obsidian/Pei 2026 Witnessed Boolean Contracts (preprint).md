@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 5"
+community: "Community 10"
 location: "L209"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_10
 ---
 
 # Pei 2026: Witnessed Boolean Contracts (preprint)
@@ -79,4 +79,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:209](vscode://file/C:/Users/3agamawy
 - [[What each status promises certified, bound-only, unknown]] - `conceptually_related_to` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_5
+#graphify/paper #graphify/EXTRACTED #community/Community_10

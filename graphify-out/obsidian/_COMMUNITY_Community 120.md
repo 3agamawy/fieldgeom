@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 12
 ---
 
 # Community 120
 
-**Members:** 35 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,41 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-samples()]] - code - include/fieldgeom/api/engine.h
-- [[dot-wait()]] - code - include/fieldgeom/api/engine.h
-- [[Core]] - code
-- [[Engineevaluate()]] - code - src/api/engine.cpp
-- [[EvalJob]] - code - include/fieldgeom/api/engine.h
-- [[EvalJobEvalJob()]] - code - src/api/engine.cpp
-- [[EvalJobImpl]] - code - src/api/engine.cpp
-- [[EvalJobsamples()]] - code - src/api/engine.cpp
-- [[ImportJobImpl]] - code - src/api/engine.cpp
-- [[ImportJobImportJob()]] - code - src/api/engine.cpp
-- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
-- [[JobJob()]] - code - src/api/engine.cpp
-- [[LoadJobImpl]] - code - src/api/engine.cpp
-- [[LoadJobLoadJob()]] - code - src/api/engine.cpp
-- [[LoadJobscene()]] - code - src/api/engine.cpp
-- [[Sample_4]] - code
-- [[Scene_2]] - code
-- [[atomic_2]] - concept
-- [[cancel]] - code - src/api/engine.cpp
-- [[engine.cpp]] - code - src/api/engine.cpp
-- [[exception]] - concept
-- [[mutex_2]] - concept
-- [[options_1]] - code - src/api/engine.cpp
-- [[points_2]] - code - src/api/engine.cpp
-- [[result_1]] - code - src/api/engine.cpp
-- [[samples]] - code - src/api/engine.cpp
-- [[scene_3]] - code - src/api/engine.cpp
-- [[scene_4]] - code - src/api/engine.cpp
-- [[shared_ptr_1]] - code
-- [[source_2]] - code - src/api/engine.cpp
-- [[source_3]] - code - src/api/engine.cpp
-- [[span_2]] - code
-- [[threads]] - code - src/api/engine.cpp
-- [[unique_ptr_1]] - code
-- [[vector_10]] - code
+- [[AShearedPlacementIsRefused]] - code
+- [[ASolidThatIsNotExactMustSaySo]] - code
+- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - code
+- [[AloneItAnswersAsItsFaceSet]] - code
+- [[AnOpenOrUnboundedSolidPromisesNothing]] - code
+- [[CompileSaysWhatIsWrongWithAResource]] - code
+- [[InsideBooleansItBehavesLikeItsTwin]] - code
+- [[PlacedAndScaledItAnswersLikeItsTwin]] - code
+- [[SolidLeaf]] - code
+- [[TEST()_3]] - code - tests/solid_leaf_test.cpp
+- [[place()]] - code - tests/solid_leaf_test.cpp
+- [[placed()]] - code - tests/solid_leaf_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,24 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 157]]
-- 6 edges to [[_COMMUNITY_Community 74]]
-- 6 edges to [[_COMMUNITY_Community 141]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Parameter Value Kinds]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Core Unit Tests]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[engine.cpp]] - degree 38, connects to 10 communities
-- [[EvalJobImpl]] - degree 14, connects to 3 communities
-- [[unique_ptr_1]] - degree 13, connects to 3 communities
-- [[Engineevaluate()]] - degree 9, connects to 3 communities
-- [[ImportJobImpl]] - degree 7, connects to 2 communities
+- [[TEST()_3]] - degree 24, connects to 8 communities
+- [[place()]] - degree 5, connects to 4 communities
+- [[placed()]] - degree 4, connects to 3 communities

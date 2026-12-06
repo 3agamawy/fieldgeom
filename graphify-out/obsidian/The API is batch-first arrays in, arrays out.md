@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Explainer Pages"
+community: "Reader Core"
 location: "L651"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # The API is batch-first: arrays in, arrays out
@@ -61,4 +61,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:651](vscode://file/C:/Users/3agamawy/fiel
 - [[Every scan point is an independent query, the kind of work a GPU is built for]] - `semantically_similar_to` [INFERRED]
 - [[For 1M points the copy over PCIe is a large share of GPU time, so keeping data on the GPU matters as much as the chip]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Explainer_Pages
+#graphify/rationale #graphify/INFERRED #community/Reader_Core

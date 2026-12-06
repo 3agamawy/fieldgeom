@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 21
 ---
 
 # Community 74
 
-**Members:** 14 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Job()]] - code - include/fieldgeom/api/engine.h
-- [[dot-cancel()]] - code - include/fieldgeom/api/engine.h
-- [[dot-failure()]] - code - include/fieldgeom/api/engine.h
-- [[dot-operator=()]] - code - include/fieldgeom/api/engine.h
-- [[dot-progress()]] - code - include/fieldgeom/api/engine.h
-- [[dot-scene()]] - code - include/fieldgeom/api/engine.h
-- [[Core_1]] - code
-- [[Job]] - code - include/fieldgeom/api/engine.h
-- [[Jobcancel()]] - code - src/api/engine.cpp
-- [[Jobfailure()]] - code - src/api/engine.cpp
-- [[Jobwait()]] - code - src/api/engine.cpp
-- [[LoadJob]] - code - include/fieldgeom/api/engine.h
-- [[core_]] - code - include/fieldgeom/api/engine.h
-- [[progress]] - code - src/api/engine.cpp
+- [[dot-context_of()]] - code - src/step/reader_impl.h
+- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
+- [[dot-placement_frame()]] - code - src/step/reader_impl.h
+- [[dot-product_name()]] - code - src/step/reader_impl.h
+- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
+- [[dot-text()_1]] - code - src/step/reader_impl.h
+- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
+- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
+- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
+- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
+- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
+- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
+- [[Readerremove_cycles()]] - code - src/step/reader_assembly.cpp
+- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
+- [[Transform_1]] - code
+- [[inverse()_1]] - code - include/fieldgeom/core/vec.h
+- [[pair_key()]] - code - src/step/reader_assembly.cpp
+- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
+- [[string_45]] - code
+- [[uint32_t_32]] - code
+- [[uint64_t_20]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,15 +44,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 120]]
-- 4 edges to [[_COMMUNITY_Community 23]]
+- 38 edges to [[_COMMUNITY_Community 7]]
+- 19 edges to [[_COMMUNITY_Community 8]]
 - 3 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Importer Registry Tests]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Fuzz Test]]
 
 ## Top bridge nodes
-- [[Job]] - degree 17, connects to 4 communities
-- [[LoadJob]] - degree 6, connects to 4 communities
-- [[Jobwait()]] - degree 4, connects to 2 communities
-- [[Jobfailure()]] - degree 3, connects to 2 communities
-- [[Jobcancel()]] - degree 2, connects to 1 community
+- [[reader_assembly.cpp]] - degree 25, connects to 9 communities
+- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
+- [[Readerremove_cycles()]] - degree 6, connects to 4 communities
+- [[Readerplacement_from_relationship()]] - degree 18, connects to 3 communities
+- [[Readerresolve_mapped()]] - degree 7, connects to 3 communities

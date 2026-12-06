@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Expected Edge Data"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Expected_Edge_Data
 ---
 
 # XPart
@@ -37,18 +37,18 @@ struct XPart {
 - [[XSolid]] - `references` [EXTRACTED]
 - [[XVertex]] - `references` [EXTRACTED]
 - [[angle]] - `defines` [EXTRACTED]
-- [[curves_1]] - `defines` [EXTRACTED]
-- [[edges_6]] - `defines` [EXTRACTED]
+- [[curves]] - `defines` [EXTRACTED]
+- [[edges]] - `defines` [EXTRACTED]
 - [[expect_part()]] - `references` [EXTRACTED]
-- [[faces_7]] - `defines` [EXTRACTED]
+- [[faces]] - `defines` [EXTRACTED]
 - [[length]] - `defines` [EXTRACTED]
 - [[measured]] - `defines` [EXTRACTED]
-- [[name_14]] - `defines` [EXTRACTED]
+- [[name]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[solids_7]] - `defines` [EXTRACTED]
-- [[stated_1]] - `defines` [EXTRACTED]
-- [[surfaces_1]] - `defines` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
-- [[vertices_4]] - `defines` [EXTRACTED]
+- [[solids]] - `defines` [EXTRACTED]
+- [[stated]] - `defines` [EXTRACTED]
+- [[surfaces]] - `defines` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
+- [[vertices]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

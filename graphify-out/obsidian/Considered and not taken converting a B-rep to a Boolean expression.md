@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 5"
+community: "Community 10"
 location: "L1390"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_10
 ---
 
 # Considered and not taken: converting a B-rep to a Boolean expression
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1456](vscode://file/C:/Users/3agamawy/fie
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `conceptually_related_to` [INFERRED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/Community_10

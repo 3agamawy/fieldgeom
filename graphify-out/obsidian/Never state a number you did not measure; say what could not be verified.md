@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Explainer Pages"
+community: "Reader Core"
 location: "L97"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # Never state a number you did not measure; say what could not be verified
@@ -25,4 +25,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:97](vscode://file/C:/Users/3agamawy/fiel
 - [[The pages are modelled illustrations, not measurements]] - `rationale_for` [INFERRED]
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Explainer_Pages
+#graphify/rationale #graphify/INFERRED #community/Reader_Core

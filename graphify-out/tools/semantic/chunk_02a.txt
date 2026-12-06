@@ -1,5 +1,5 @@
 # Chunk 2, part a: ARCHITECTURE.md sections 1 to 4.7 (lines 1 to 480)
-F ar docs/ARCHITECTURE.md 1416
+F ar docs/ARCHITECTURE.md 1483
 
 N ar:design_one_page | The design in one page: every solid is a field, and the graph of fields is the model | r | @L19 | Everything else is derived from the graph and can be thrown away and rebuilt
 N ar:pipeline | Pipeline: importers, project, graph, compile to a program (flat tape), evaluator, spatial cache, queries | c | @L26

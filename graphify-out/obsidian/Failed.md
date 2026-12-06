@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 147"
-location: "L189"
+community: "Fixture Shell Emission"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Fixture_Shell_Emission
 ---
 
 # Failed
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:189)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:39)
 
 ```cpp
-  enum class Placement : std::uint8_t { Ok, Unsupported, Failed };  // the last two: reported
+enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placement_1]] - `case_of` [EXTRACTED]
+- [[JobState]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

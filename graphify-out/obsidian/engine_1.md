@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Parser Tests"
 location: "L418"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Parser_Tests
 ---
 
 # engine
@@ -24,4 +24,4 @@ in [[cli_test.cpp]] · [tests/cli_test.cpp:418](vscode://file/C:/Users/3agamawy/
 ## Connections
 - [[Loaded_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

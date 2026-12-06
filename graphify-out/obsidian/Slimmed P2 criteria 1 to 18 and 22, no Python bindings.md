@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 33"
+community: "Expected Geometry Checks"
 location: "L48"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Expected_Geometry_Checks
 ---
 
 # Slimmed P2: criteria 1 to 18 and 22, no Python bindings
@@ -31,9 +31,10 @@ Open in VS Code: [docs/COST_PLAN.md:65](vscode://file/C:/Users/3agamawy/fieldgeo
 <!-- context:end -->
 
 ## Connections
+- [[F16 the Python bindings (P2 criterion 19) are not built in step 2]] - `references` [EXTRACTED]
 - [[P2 criteria 20 and 21 determinism, and a clean build on both compilers]] - `references` [EXTRACTED]
 - [[P2 criterion 19 Python equals C++ bit for bit]] - `references` [EXTRACTED]
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[Step 2 P2 slimmed, with slices (fg probe)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/Expected_Geometry_Checks

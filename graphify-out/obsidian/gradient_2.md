@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/primitive.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 129"
-location: "L31"
+community: "Community 141"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_141
 ---
 
 # gradient
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:31)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:51)
 
 ```cpp
-  Interval value;          // contains the exact signed distance
-  IVec3 closest;           // contains a point that is exactly on the surface: a nearest one
-  Vec3 gradient;           // unit vector, the direction in which the distance grows fastest
+  double value = 0.0;        // field value in mm, negative inside
+  double error_bound = 0.0;  // >= 0, mm; what it means depends on the status
+  Vec3 gradient;             // gradient of the winning leaf, in world axes
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample]] - `defines` [EXTRACTED]
+- [[Sample_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_141

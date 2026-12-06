@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 61"
+community: "API Tests"
 location: "L998"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/API_Tests
 ---
 
 # Shape
@@ -69,4 +69,4 @@ class Shape:
 - [[single_unbalanced()]] - `calls` [EXTRACTED]
 - [[write_assembly()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/API_Tests

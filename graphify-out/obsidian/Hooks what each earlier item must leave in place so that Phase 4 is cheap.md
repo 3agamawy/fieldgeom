@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "rationale"
-community: "Community 46"
+community: "Assembly Reader"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Assembly_Reader
 ---
 
 # Hooks: what each earlier item must leave in place so that Phase 4 is cheap
@@ -57,9 +57,9 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:93](vscode://file/C:/Users/3agamawy/fi
 - [[Hook P2 every result carries a PatchId; a face table with a geometric signature; a canonical text form of the graph]] - `references` [EXTRACTED]
 - [[Hook P2 selections are stored as lists of PatchId, not as screen state]] - `references` [EXTRACTED]
 - [[Hook P3 nothing above the backend interface knows the GPU technology; cache builds are cancellable jobs]] - `references` [EXTRACTED]
-- [[Hook P4 a versioned service protocol; picking returns PatchId and FeatureRef; the UI keeps no model state]] - `references` [EXTRACTED]
+- [[Hook P4 a versioned service protocol; picking returns PatchId and ElementRef; the UI keeps no model state]] - `references` [EXTRACTED]
 - [[Hook P5 B-spline faces become evaluated faces]] - `references` [EXTRACTED]
 - [[Hook P6 the census of real files and the data to match faces between two exports]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_46
+#graphify/rationale #graphify/EXTRACTED #community/Assembly_Reader

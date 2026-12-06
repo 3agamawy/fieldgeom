@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 5"
 location: "L607"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_5
 ---
 
 # .info()
@@ -28,4 +28,4 @@ in [[reader.cpp]] · [src/step/reader.cpp:607](vscode://file/C:/Users/3agamawy/f
 - [[Readersrc()]] - `calls` [EXTRACTED]
 - [[StepImporter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_5

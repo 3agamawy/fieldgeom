@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 58"
+community: "Fixture Solid Builders"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Fixture_Solid_Builders
 ---
 
 # Path
@@ -36,12 +36,12 @@ struct Path {
 - [[a_2]] - `defines` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[d]] - `defines` [EXTRACTED]
-- [[m]] - `defines` [EXTRACTED]
-- [[o]] - `defines` [EXTRACTED]
+- [[m_1]] - `defines` [EXTRACTED]
+- [[o_1]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[on_path()]] - `references` [EXTRACTED]
 - [[q]] - `defines` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 - [[u]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

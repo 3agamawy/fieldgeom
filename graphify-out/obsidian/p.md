@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Expected Edge Data"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Expected_Edge_Data
 ---
 
 # p
@@ -24,4 +24,4 @@ in [[reader_test.cpp]] · [tests/reader_test.cpp:39](vscode://file/C:/Users/3aga
 ## Connections
 - [[XVertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

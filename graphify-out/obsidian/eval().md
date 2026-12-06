@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 35"
+community: "B-rep Topology Types"
 location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/B-rep_Topology_Types
 ---
 
 # eval()
@@ -42,10 +42,10 @@ Sample eval(Shape s, const Params& k, const IVec3& p) {
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Params_2]] - `references` [EXTRACTED]
-- [[Sample_8]] - `references` [EXTRACTED]
-- [[Shape_8]] - `references` [EXTRACTED]
+- [[Sample_7]] - `references` [EXTRACTED]
+- [[Shape_5]] - `references` [EXTRACTED]
 - [[direction()]] - `calls` [INFERRED]
 - [[foot()]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

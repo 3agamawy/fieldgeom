@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 35"
+community: "B-rep Topology Types"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/B-rep_Topology_Types
 ---
 
 # foot()
@@ -43,7 +43,7 @@ Foot foot(Shape s, const Params& k, const IVec3& p) {
 - [[Foot_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Params_2]] - `references` [EXTRACTED]
-- [[Shape_8]] - `references` [EXTRACTED]
+- [[Shape_5]] - `references` [EXTRACTED]
 - [[box_foot()]] - `calls` [EXTRACTED]
 - [[capsule_foot()]] - `calls` [EXTRACTED]
 - [[cone_foot()]] - `calls` [EXTRACTED]
@@ -54,4 +54,4 @@ Foot foot(Shape s, const Params& k, const IVec3& p) {
 - [[sphere_foot()]] - `calls` [EXTRACTED]
 - [[torus_foot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

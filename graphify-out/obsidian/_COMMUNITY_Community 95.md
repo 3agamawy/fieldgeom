@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 95
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-IVec3()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-apply()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
-- [[IAffine]] - code - include/fieldgeom/core/ivec.h
-- [[Placement]] - code - include/fieldgeom/compile/program.h
-- [[back]] - code - include/fieldgeom/compile/program.h
-- [[c_2]] - code - include/fieldgeom/core/ivec.h
-- [[g_3]] - code - include/fieldgeom/compile/program.h
-- [[identity_1]] - code - include/fieldgeom/compile/program.h
-- [[m_1]] - code - include/fieldgeom/core/ivec.h
-- [[stretch_1]] - code - include/fieldgeom/compile/program.h
-- [[then()]] - code - include/fieldgeom/core/ivec.h
-- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
-- [[to_local_1]] - code - include/fieldgeom/compile/program.h
-- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
+- [[Totals]] - code - src/io/report.cpp
+- [[closed_solids]] - code - src/io/report.cpp
+- [[edges_5]] - code - src/io/report.cpp
+- [[edges_by_kind_1]] - code - src/io/report.cpp
+- [[edges_not_measured_2]] - code - src/io/report.cpp
+- [[faces_7]] - code - src/io/report.cpp
+- [[faces_beyond_edges_2]] - code - src/io/report.cpp
+- [[faces_by_kind_1]] - code - src/io/report.cpp
+- [[faces_not_exact]] - code - src/io/report.cpp
+- [[measured_tolerance_2]] - code - src/io/report.cpp
+- [[open_shells]] - code - src/io/report.cpp
+- [[shells_3]] - code - src/io/report.cpp
+- [[solids_6]] - code - src/io/report.cpp
+- [[uint64_t_28]] - code
+- [[unmeasured_1]] - code - src/io/report.cpp
+- [[vertices_4]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,18 +39,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 4 edges to [[_COMMUNITY_Edge Tessellation]]
 
 ## Top bridge nodes
-- [[IAffine]] - degree 14, connects to 5 communities
-- [[dot-IVec3()]] - degree 5, connects to 4 communities
-- [[Placement]] - degree 9, connects to 3 communities
-- [[world_to_frame()]] - degree 6, connects to 3 communities
-- [[dot-apply()]] - degree 4, connects to 2 communities
+- [[Totals]] - degree 18, connects to 1 community
+- [[uint64_t_28]] - degree 2, connects to 1 community

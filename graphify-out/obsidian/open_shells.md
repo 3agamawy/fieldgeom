@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Report Totals"
+community: "Community 95"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Report_Totals
+  - community/Community_95
 ---
 
 # open_shells
@@ -24,4 +24,4 @@ in [[report.cpp]] · [src/io/report.cpp:15](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Totals]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Report_Totals
+#graphify/code #graphify/EXTRACTED #community/Community_95

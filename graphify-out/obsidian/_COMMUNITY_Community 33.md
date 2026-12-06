@@ -1,11 +1,11 @@
 ---
 type: community
-members: 70
+members: 33
 ---
 
 # Community 33
 
-**Members:** 70 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,76 +14,39 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Assemblies a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only]] - concept - docs/ARCHITECTURE.md
-- [[Bærentzen, Aanæs 2005 Signed Distance Computation Using the Angle Weighted Pseudonormal]] - paper - docs/refs/READING_LIST.md
-- [[CertifyExact a failed check escalates to a branch-and-bound closest-point search]] - concept - docs/ARCHITECTURE.md
-- [[Checks at import every edge used twice, Euler characteristic, outward normals]] - concept - docs/ARCHITECTURE.md
-- [[Closed-form foot points on plane, sphere, cylinder, cone and torus]] - concept - docs/ARCHITECTURE.md
-- [[Closest point on an edge curve line and circle in closed form, ellipse by an interval-isolated quartic]] - concept - docs/ARCHITECTURE.md
-- [[Distance to one trimmed face the interior term (foot points) and the boundary term (edges)]] - concept - docs/ARCHITECTURE.md
-- [[Every result carries an error bound]] - rationale - docs/PROJECT_BRIEF.md
-- [[Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box]] - concept - docs/ARCHITECTURE.md
-- [[Floating point (section 6.4) float64, no fast-math, outward rounding with nextafter, degenerate intervals]] - concept - docs/ARCHITECTURE.md
-- [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - concept - docs/ARCHITECTURE.md
-- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook P2 selections are stored as lists of PatchId, not as screen state]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Imported geometry B-rep face-set leaf with a face BVH and exact closest point on trimmed analytic faces]] - concept - docs/PROJECT_BRIEF.md
-- [[In-trim test is a surface point inside the face Three-valued, decided along the surface's coordinate curves]] - concept - docs/ARCHITECTURE.md
-- [[Interval arithmetic for bounds and culling, not sampled culling]] - rationale - docs/PROJECT_BRIEF.md
-- [[Karras 2012 Maximizing Parallelism in the Construction of BVHs]] - paper - docs/refs/READING_LIST.md
-- [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - concept - docs/specs/P1.md
-- [[Leaf-level instructions the tape is made of whole leaves, not arithmetic]] - rationale - docs/ARCHITECTURE.md
-- [[MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves)]] - concept - docs/ARCHITECTURE.md
-- [[N10 the sign of an imported solid comes from the nearest face, edge or vertex; ray parity is the fallback]] - rationale - docs/DECISIONS.md
-- [[N11 the tolerance of a file is measured at import and 2 x tau is part of every error bound]] - rationale - docs/DECISIONS.md
-- [[N13 the in-trim test is three-valued (inside, outside, undecided), computed on intervals]] - rationale - docs/DECISIONS.md
-- [[N2 tape instructions are whole primitives, not arithmetic operations]] - rationale - docs/DECISIONS.md
-- [[N3 intervals round outward with nextafter; the rounding mode is never changed]] - rationale - docs/DECISIONS.md
-- [[N4 the CPU reference evaluates points as degenerate intervals]] - rationale - docs/DECISIONS.md
-- [[N5 kernels use only correctly rounded operations]] - rationale - docs/DECISIONS.md
-- [[N6 no fast-math and no fused multiply-add contraction, checked by a test]] - rationale - docs/DECISIONS.md
-- [[N9 an imported solid is one leaf whose value is the exact distance to its trimmed faces]] - rationale - docs/DECISIONS.md
-- [[Not in P2 spatial cache, GPU, display, B-spline evaluation, sweeps]] - concept - docs/specs/P2.md
-- [[Numerics decisions (N1 to N14)]] - concept - docs/DECISIONS.md
-- [[One interface for every leaf leaf_eval and leaf_range]] - rationale - docs/ARCHITECTURE.md
-- [[P1 criterion 8 the measured tolerance equals the constructed displacement]] - concept - docs/specs/P1.md
-- [[P2 criteria 1 to 6 (foundation) intervals enclose, kernels, lower bound, declared classes, Booleans and offsets, witness check]] - concept - docs/specs/P2.md
-- [[P2 criteria 13 and 14 special positions, and the fallback]] - concept - docs/specs/P2.md
-- [[P2 criteria 20 and 21 determinism, and a clean build on both compilers]] - concept - docs/specs/P2.md
-- [[P2 criteria 8 and 9 distance against closed forms and against brute force]] - concept - docs/specs/P2.md
-- [[P2 criterion 10 the largest error bound on the test models is at most 1 nm (a target until measured)]] - concept - docs/specs/P2.md
-- [[P2 criterion 11 the in-trim test against the slow method]] - concept - docs/specs/P2.md
-- [[P2 criterion 12 face and instance identity equals the brute-force nearest face]] - concept - docs/specs/P2.md
-- [[P2 criterion 15 file tolerance, the bound holds on perturbed models]] - concept - docs/specs/P2.md
-- [[P2 criterion 16 bound-only faces never give a confident wrong answer]] - concept - docs/specs/P2.md
-- [[P2 criterion 17 the hierarchy changes nothing, bit for bit]] - concept - docs/specs/P2.md
-- [[P2 criterion 18 assemblies, with contacts reported as bound-only]] - concept - docs/specs/P2.md
-- [[P2 criterion 19 Python equals C++ bit for bit]] - concept - docs/specs/P2.md
-- [[P2 criterion 22 on real files the normal rule agrees with ray parity]] - concept - docs/specs/P2.md
-- [[P2 foundation Interval, primitives, graph, compile, the CPU evaluator with the witness check, probe and closest point]] - concept - docs/specs/P2.md
-- [[P2 pass criteria (22 checks)]] - concept - docs/specs/P2.md
-- [[P2 B-rep to field, CPU float64 reference]] - concept - docs/PROJECT_BRIEF.md
-- [[Pipeline importers, project, graph, compile to a program (flat tape), evaluator, spatial cache, queries]] - concept - docs/ARCHITECTURE.md
-- [[Q1.5 Imported parts as a base feature]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Robust sign strategy for imported solids (pseudo-normals, winding numbers, or both)]] - concept - docs/PROJECT_BRIEF.md
-- [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - concept - docs/ARCHITECTURE.md
-- [[Slimmed P2 criteria 1 to 18 and 22, no Python bindings]] - concept - docs/COST_PLAN.md
-- [[The design in one page every solid is a field, and the graph of fields is the model]] - rationale - docs/ARCHITECTURE.md
-- [[The error bound of a face-set result rounding + in-trim + file tolerance (2 x tau)]] - concept - docs/specs/P2.md
-- [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - rationale - docs/ARCHITECTURE.md
-- [[The face-set leaf is built in ten steps, each with its tests first]] - concept - docs/specs/P2.md
-- [[The fourteen positions that needed approval]] - concept - docs/ARCHITECTURE.md
-- [[The probe measures its distance to all five faces (four planes, one cylinder) and the smallest wins]] - concept - docs/interactives/w03-face-set.html
-- [[The revolved 2D profile moves out of P2 and is built with C1 or P5, whichever comes first]] - rationale - docs/specs/P2.md
-- [[The tolerance of the file is measured on import and 2 x tau is part of every error bound]] - rationale - docs/ARCHITECTURE.md
-- [[The witness check moves into P2]] - rationale - docs/specs/P2.md
-- [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - concept - docs/ARCHITECTURE.md
-- [[Tolerance per part stated by the file against measured (the largest gap between pieces the file joins)]] - concept - apps/fg/view_page.html
-- [[Transforms are folded into leaves, so evaluation never walks a transform stack]] - concept - docs/ARCHITECTURE.md
-- [[What a result from a face set promises certified, with rounding, in-trim and tolerance terms]] - concept - docs/ARCHITECTURE.md
-- [[What the tests must show before the face set is relied on (section 4.11)]] - concept - docs/ARCHITECTURE.md
-- [[Why small errors in the in-trim test are harmless delta is added to the error bound]] - rationale - docs/ARCHITECTURE.md
-- [[specsP2]] - document - docs/specs/P2.md
+- [[CoEdge]] - code - include/fieldgeom/brep/model.h
+- [[Face]] - code - include/fieldgeom/brep/model.h
+- [[Loop]] - code - include/fieldgeom/brep/model.h
+- [[Shell]] - code - include/fieldgeom/brep/model.h
+- [[Solid]] - code - include/fieldgeom/brep/model.h
+- [[SourceRef]] - code - include/fieldgeom/core/diagnostic.h
+- [[Vertex]] - code - include/fieldgeom/brep/model.h
+- [[closed_2]] - code - include/fieldgeom/brep/model.h
+- [[coedges]] - code - include/fieldgeom/brep/model.h
+- [[complete_1]] - code - include/fieldgeom/brep/model.h
+- [[edge_2]] - code - include/fieldgeom/brep/model.h
+- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[faces_3]] - code - include/fieldgeom/brep/model.h
+- [[is_void_1]] - code - include/fieldgeom/brep/model.h
+- [[loops]] - code - include/fieldgeom/brep/model.h
+- [[name_16]] - code - include/fieldgeom/brep/model.h
+- [[name_17]] - code - include/fieldgeom/brep/model.h
+- [[point_7]] - code - include/fieldgeom/brep/model.h
+- [[reversed]] - code - include/fieldgeom/brep/model.h
+- [[same_sense_1]] - code - include/fieldgeom/brep/model.h
+- [[shells_1]] - code - include/fieldgeom/brep/model.h
+- [[source_7]] - code - include/fieldgeom/brep/model.h
+- [[source_8]] - code - include/fieldgeom/brep/model.h
+- [[source_9]] - code - include/fieldgeom/brep/model.h
+- [[source_10]] - code - include/fieldgeom/brep/model.h
+- [[string_28]] - code
+- [[string_view_13]] - code
+- [[surface_7]] - code - include/fieldgeom/brep/model.h
+- [[to_boundary()]] - code - tests/brep_support.h
+- [[uint32_t_17]] - code
+- [[vector_29]] - code
+- [[vertex_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,31 +56,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 5]]
-- 16 edges to [[_COMMUNITY_Community 10]]
-- 12 edges to [[_COMMUNITY_Community 76]]
-- 11 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 11 edges to [[_COMMUNITY_Community 46]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Explainer Pages]]
-- 5 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Web Stack Licences]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 10 edges to [[_COMMUNITY_Expected Shell Data]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 - 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Core Unit Tests]]
 
 ## Top bridge nodes
-- [[P2 B-rep to field, CPU float64 reference]] - degree 19, connects to 7 communities
-- [[The fourteen positions that needed approval]] - degree 15, connects to 7 communities
-- [[specsP2]] - degree 16, connects to 6 communities
-- [[Numerics decisions (N1 to N14)]] - degree 15, connects to 5 communities
-- [[Every result carries an error bound]] - degree 11, connects to 5 communities
+- [[SourceRef]] - degree 22, connects to 12 communities
+- [[Face]] - degree 24, connects to 9 communities
+- [[Shell]] - degree 13, connects to 5 communities
+- [[to_boundary()]] - degree 6, connects to 5 communities
+- [[Loop]] - degree 9, connects to 3 communities

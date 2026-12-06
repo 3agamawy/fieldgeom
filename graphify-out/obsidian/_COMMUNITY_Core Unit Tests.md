@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 23
 ---
 
 # Core Unit Tests
 
-**Members:** 26 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,32 +17,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AnyPerpendicular]] - code
-- [[Arithmetic]] - code
-- [[BaseName]] - code
-- [[BrepModel]] - code
-- [[ComposeAndInverse]] - code
-- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - code
-- [[CrossIsRightHanded]] - code
-- [[DefaultIsIdentity]] - code
-- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - code
-- [[IsFinite]] - code
-- [[KeepsOrderCountsAndCaps]] - code
-- [[KindNamesAndExactness]] - code
-- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - code
-- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - code
-- [[MakeFrameRejectsBadInput]] - code
-- [[NullContextNeverCancels]] - code
-- [[SeverityNames]] - code
-- [[StandardExamples]] - code
-- [[TEST()_13]] - code - tests/core_test.cpp
-- [[bytes_of()]] - code - tests/core_test.cpp
-- [[mt19937_64_5]] - code
-- [[random_vec()]] - code - tests/core_test.cpp
-- [[span_8]] - code
-- [[string_34]] - code
-- [[uint8_t_5]] - code
-- [[uniform()]] - code - tests/core_test.cpp
+- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - code
+- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
+- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
+- [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
+- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - code
+- [[AnOpenShellIsNeverCertified]] - code
+- [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
+- [[DistanceSignAndFaceAgreeWithTheReferences]] - code
+- [[EveryTestModelIsPreparedInFull]] - code
+- [[FaceSet_4]] - code
+- [[InTrimAgreesWithTheSlowTest]] - code
+- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
+- [[SpecialPositionsKeepEveryPromise]] - code
+- [[TEST()_17]] - code - tests/face_set_test.cpp
+- [[TheContentIdNamesTheSolidAndNothingElse]] - code
+- [[TheFoldOfTheWedgeFallsBackToRays]] - code
+- [[TheHierarchyChangesNothing]] - code
+- [[expect_honest()]] - code - tests/face_set_test.cpp
+- [[full_tier()]] - code - tests/brep_support.h
+- [[half_width()]] - code - tests/face_set_test.cpp
+- [[magnitude()]] - code - tests/face_set_test.cpp
+- [[uint64_t_17]] - code
+- [[vector_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,16 +49,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Byte Sources]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 5 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 127]]
+- 4 edges to [[_COMMUNITY_Community 103]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_View Check Script]]
+- 2 edges to [[_COMMUNITY_Expected Shell Data]]
+- 2 edges to [[_COMMUNITY_Fixture Generator Geometry]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 31, connects to 7 communities
-- [[random_vec()]] - degree 5, connects to 2 communities
-- [[bytes_of()]] - degree 5, connects to 1 community
-- [[uniform()]] - degree 4, connects to 1 community
+- [[TEST()_17]] - degree 39, connects to 12 communities
+- [[expect_honest()]] - degree 11, connects to 4 communities
+- [[full_tier()]] - degree 5, connects to 3 communities
+- [[magnitude()]] - degree 4, connects to 2 communities
+- [[half_width()]] - degree 3, connects to 2 communities

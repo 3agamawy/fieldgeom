@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 101"
+community: "Fixture Generator Geometry"
 location: "L79"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_101
+  - community/Fixture_Generator_Geometry
 ---
 
 # rad()
@@ -35,4 +35,4 @@ inline double rad(const IVec3& a) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_101
+#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry

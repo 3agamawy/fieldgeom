@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Web Stack Licences"
+community: "Community 123"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_123
 ---
 
 # T9: dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:45](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/rationale #graphify/EXTRACTED #community/Community_123

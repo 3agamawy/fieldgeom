@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 58"
+community: "Fixture Solid Builders"
 location: "L63"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_58
+  - community/Fixture_Solid_Builders
 ---
 
 # cross_edge()
@@ -104,21 +104,21 @@ bool cross_edge(const FaceSet::Data& d, const PEdge& e, const Path& path, int& c
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Path]] - `references` [EXTRACTED]
 - [[above()]] - `calls` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]
-- [[dot()_1]] - `calls` [INFERRED]
+- [[dot()]] - `calls` [INFERRED]
 - [[end_of()]] - `calls` [INFERRED]
 - [[hull()]] - `calls` [INFERRED]
 - [[odd()]] - `calls` [EXTRACTED]
 - [[on_path()]] - `calls` [EXTRACTED]
 - [[on_stretch()]] - `calls` [INFERRED]
-- [[point_at()_2]] - `calls` [INFERRED]
+- [[point_at()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_58
+#graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 119"
+community: "Web Stack Licences"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Web_Stack_Licences
 ---
 
 # reports/P2.md
@@ -201,7 +201,11 @@ Numbers `0x5eed2b23`, probe points `0x5eed2b24`, damaged copies `0x5eed2b25`.
 <!-- context:end -->
 
 ## Connections
+- [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - `contains` [EXTRACTED]
+- [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - `references` [EXTRACTED]
 - [[Part 2b fields without STEP, the shape file]] - `contains` [EXTRACTED]
+- [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - `references` [EXTRACTED]
+- [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_119
+#graphify/document #graphify/EXTRACTED #community/Web_Stack_Licences

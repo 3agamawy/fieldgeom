@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 69"
+community: "Parameter Value Kinds"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Parameter_Value_Kinds
 ---
 
 # shared_ptr
@@ -21,4 +21,4 @@ tags:
 - [[Solid_1]] - `references` [EXTRACTED]
 - [[only()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Parameter_Value_Kinds

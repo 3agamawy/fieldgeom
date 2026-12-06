@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "rationale"
-community: "Community 51"
+community: "Assembly Representation Mapping"
 location: "L16"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Assembly_Representation_Mapping
 ---
 
 # Rule 3: references are independent, never the same code path
@@ -29,4 +29,4 @@ Groups it belongs to:
 - [[Five independent references Boolean twin, closed forms, brute force, slow in-trim, ray parity]] - `references` [INFERRED]
 - [[Test rules (seven)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_51
+#graphify/rationale #graphify/EXTRACTED #community/Assembly_Representation_Mapping

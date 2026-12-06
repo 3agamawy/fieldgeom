@@ -1,15 +1,15 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 141"
+community: "Community 30"
 location: "L14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_30
 ---
 
-# fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests
+# fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism and shape tests
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -56,4 +56,4 @@ add_executable(
 - [[spline_test.cpp]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_141
+#graphify/concept #graphify/EXTRACTED #community/Community_30

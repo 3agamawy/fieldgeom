@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 26
 ---
 
 # Surface and Curve Kinds
 
-**Members:** 19 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,25 +17,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BSpline]] - code - include/fieldgeom/brep/model.h
-- [[BSpline_1]] - code - include/fieldgeom/brep/model.h
-- [[Circle]] - code - include/fieldgeom/brep/model.h
-- [[Cone_3]] - code - include/fieldgeom/brep/model.h
-- [[CurveKind]] - code - include/fieldgeom/brep/model.h
-- [[Cylinder_3]] - code - include/fieldgeom/brep/model.h
-- [[Ellipse]] - code - include/fieldgeom/brep/model.h
-- [[Extrusion]] - code - include/fieldgeom/brep/model.h
-- [[Line_4]] - code - include/fieldgeom/brep/model.h
-- [[Plane_4]] - code - include/fieldgeom/brep/model.h
-- [[Revolution]] - code - include/fieldgeom/brep/model.h
-- [[Sphere_3]] - code - include/fieldgeom/brep/model.h
-- [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
-- [[Torus_3]] - code - include/fieldgeom/brep/model.h
-- [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
-- [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
-- [[is_exact()_1]] - code - include/fieldgeom/brep/model.h
-- [[model.cpp]] - code - src/brep/model.cpp
-- [[to_string()_1]] - code - src/brep/model.cpp
+- [[dot-Classifier()]] - code - src/graph/graph.cpp
+- [[dot-input()]] - code - src/graph/graph.cpp
+- [[dot-of()]] - code - src/graph/graph.cpp
+- [[dot-offset()_1]] - code - src/graph/graph.cpp
+- [[dot-rule()]] - code - src/graph/graph.cpp
+- [[dot-swapped()]] - code - src/graph/graph.cpp
+- [[dot-union_of()]] - code - src/graph/graph.cpp
+- [[Classifier]] - code - src/graph/graph.cpp
+- [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
+- [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
+- [[Exact_4]] - code - include/fieldgeom/core/distance_class.h
+- [[Graphclassify()]] - code - src/graph/graph.cpp
+- [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
+- [[Unknown_2]] - code - include/fieldgeom/core/distance_class.h
+- [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
+- [[complete_3]] - code - include/fieldgeom/core/distance_class.h
+- [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
+- [[inside_1]] - code - include/fieldgeom/core/distance_class.h
+- [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
+- [[memo_]] - code - src/graph/graph.cpp
+- [[no_promise()]] - code - src/graph/graph.cpp
+- [[outside]] - code - include/fieldgeom/core/distance_class.h
+- [[size_t_6]] - code
+- [[to_string()_3]] - code - include/fieldgeom/core/distance_class.h
+- [[uint64_t_13]] - code
+- [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,16 +52,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 150]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 9 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[CurveKind]] - degree 13, connects to 5 communities
-- [[SurfaceKind]] - degree 16, connects to 4 communities
-- [[model.cpp]] - degree 4, connects to 3 communities
-- [[is_exact()_1]] - degree 3, connects to 1 community
+- [[Classifier]] - degree 13, connects to 3 communities
+- [[Graphclassify()]] - degree 5, connects to 3 communities
+- [[distance_class.h]] - degree 8, connects to 2 communities
+- [[dot-of()]] - degree 7, connects to 2 communities
+- [[DistanceClass]] - degree 16, connects to 1 community

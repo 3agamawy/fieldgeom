@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 123"
+community: "Census State"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Census_State
 ---
 
 # write_text()
@@ -50,15 +50,15 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 
 ## Connections
 - [[Closest]] - `references` [EXTRACTED]
-- [[Sample_5]] - `references` [EXTRACTED]
-- [[Scene_5]] - `references` [EXTRACTED]
+- [[Sample_3]] - `references` [EXTRACTED]
+- [[Scene_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[name()]] - `calls` [EXTRACTED]
 - [[optional]] - `references` [EXTRACTED]
-- [[probe()]] - `calls` [EXTRACTED]
+- [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[side_of()]] - `calls` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_4]] - `references` [EXTRACTED]
 - [[text_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Census_State

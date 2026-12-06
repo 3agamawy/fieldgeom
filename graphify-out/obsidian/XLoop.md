@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Diagnostic Record"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Diagnostic_Record
 ---
 
 # XLoop
@@ -30,8 +30,8 @@ struct XLoop {
 - [[coedges_1]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint64_t_27]] - `references` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
-- [[vertex_2]] - `defines` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
+- [[vertex_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

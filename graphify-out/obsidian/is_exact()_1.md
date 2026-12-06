@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Expected Face Loops"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Expected_Face_Loops
 ---
 
 # is_exact()
@@ -26,4 +26,4 @@ constexpr bool is_exact(SurfaceKind k) noexcept { return k <= SurfaceKind::Torus
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

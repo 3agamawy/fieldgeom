@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 141"
+community: "Community 77"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_77
 ---
 
 # probe.cpp
@@ -317,6 +317,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
+- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - `rationale_for` [INFERRED]
 - [[Named]] - `contains` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -325,9 +326,9 @@ Recent commits:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[model.h]] - `imports` [EXTRACTED]
 - [[name()]] - `contains` [EXTRACTED]
-- [[number()_1]] - `contains` [EXTRACTED]
+- [[number()]] - `contains` [EXTRACTED]
 - [[optional_1]] - `imports` [EXTRACTED]
-- [[probe()]] - `contains` [EXTRACTED]
+- [[probe()_1]] - `contains` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[read_points()]] - `contains` [EXTRACTED]
@@ -339,4 +340,4 @@ Recent commits:
 - [[write_json()]] - `contains` [EXTRACTED]
 - [[write_text()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_77

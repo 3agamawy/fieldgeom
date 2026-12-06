@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 5"
+community: "Community 10"
 location: "L842"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_10
 ---
 
 # Inverted trajectory: the swept field is the smallest tool distance over the motion
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:842](vscode://file/C:/Users/3agamawy/fiel
 - [[Sweeps (section 8, Phase 2) ToolProfile, Motion and SweepMethod behind an interface]] - `references` [EXTRACTED]
 - [[Wang et al. 2025 Swept Volume Computation with Enhanced Geometric Detail Preservation]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_10

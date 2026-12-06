@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 74"
+community: "Community 60"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_60
 ---
 
 # LoadJob
@@ -36,8 +36,9 @@ class LoadJob final : public Job {
 - [[dot-scene()]] - `method` [EXTRACTED]
 - [[Engineload()]] - `references` [EXTRACTED]
 - [[Engineload_file()]] - `references` [EXTRACTED]
+- [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - `rationale_for` [INFERRED]
 - [[Job]] - `inherits` [EXTRACTED]
 - [[LoadJobscene()]] - `method` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_60

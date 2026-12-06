@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 27
 ---
 
 # Community 45
 
-**Members:** 52 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,58 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-attr()]] - code - src/step/schema.h
-- [[dot-classify()_1]] - code - src/step/schema.h
-- [[dot-find()_3]] - code - src/step/schema.h
-- [[dot-get()_2]] - code - src/step/schema.h
-- [[dot-info()_4]] - code - src/step/schema.h
-- [[dot-is_a()]] - code - src/step/schema.h
-- [[dot-offset()]] - code - src/step/schema.h
-- [[dot-principal()]] - code - src/step/reader_impl.h
-- [[AttrsAttrs()]] - code - src/step/reader.cpp
-- [[Deferred_1]] - code - src/step/schema.h
-- [[Ent]] - code - src/step/schema.h
-- [[EntityInfo]] - code - src/step/schema.h
-- [[Ignored_4]] - code - src/step/schema.h
-- [[Known_1]] - code - src/step/schema.h
-- [[None_1]] - code - src/step/schema.h
-- [[RawClass]] - code - src/step/schema.cpp
-- [[RawEntity]] - code - src/step/schema.cpp
-- [[Role]] - code - src/step/schema.h
-- [[Schema]] - code - src/step/schema.h
-- [[SchemaSchema()]] - code - src/step/schema.cpp
-- [[Schemaget()]] - code - src/step/schema.cpp
-- [[Unknown_1]] - code - src/step/schema.h
-- [[Unsupported_2]] - code - src/step/schema.h
-- [[ancestors]] - code - src/step/schema.h
-- [[array_2]] - code
-- [[attrs_1]] - code - src/step/schema.h
-- [[attrs_2]] - code - src/step/schema.cpp
-- [[by_name_]] - code - src/step/schema.h
-- [[entities_]] - code - src/step/schema.h
-- [[label]] - code - src/step/schema.h
-- [[label_1]] - code - src/step/schema.cpp
-- [[layout]] - code - src/step/schema.h
-- [[matches()]] - code - src/step/schema.cpp
-- [[name_11]] - code - src/step/schema.h
-- [[name_12]] - code - src/step/schema.cpp
-- [[pair_3]] - code
-- [[pattern]] - code - src/step/schema.cpp
-- [[role_1]] - code - src/step/schema.h
-- [[role_2]] - code - src/step/schema.h
-- [[role_3]] - code - src/step/schema.cpp
-- [[schema.cpp]] - code - src/step/schema.cpp
-- [[string_view_19]] - code
-- [[string_view_20]] - code
-- [[supers]] - code - src/step/schema.h
-- [[supers_1]] - code - src/step/schema.cpp
-- [[table_error()]] - code - src/step/schema.cpp
-- [[uint16_t_1]] - code
-- [[uint64_t_15]] - code
-- [[unordered_map_1]] - code
-- [[vector_41]] - code
-- [[vector_42]] - code
-- [[words()]] - code - src/step/schema.cpp
+- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - code
+- [[ADamagedFileIsReadAndSaysSo]] - code
+- [[ADamagedFileLoadsAsASceneWithoutAField]] - code
+- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - code
+- [[AFileThatIsNotThereFailsWithAMessage]] - code
+- [[AJobReportsProgressAndCanBeCancelled]] - code
+- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - code
+- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - code
+- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - code
+- [[AnImportGivesWhatTheReaderGives]] - code
+- [[AnImporterThatThrowsFailsItsJobOnly]] - code
+- [[ContentThatNoImporterKnowsFails]] - code
+- [[DestroyingAJobCancelsItAndWaits]] - code
+- [[HasAVersionAndReadsStep]] - code
+- [[JobsRunSideBySide]] - code
+- [[LoadingGivesTheFieldOfTheFile]] - code
+- [[Query]] - code
+- [[ReadsFromMemoryAsFromAFile]] - code
+- [[StatesHaveNames]] - code
+- [[TEST()_13]] - code - tests/api_test.cpp
+- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
+- [[data()_1]] - code - tests/api_test.cpp
+- [[report_of()]] - code - tests/api_test.cpp
+- [[some_points()]] - code - tests/api_test.cpp
+- [[string_33]] - code
+- [[uint64_t_10]] - code
+- [[vector_38]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,18 +50,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Exchange-File Records]]
-- 7 edges to [[_COMMUNITY_Geometry Reader]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Reader Core]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Fuzz Test]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[schema.cpp]] - degree 16, connects to 5 communities
-- [[Schema]] - degree 19, connects to 4 communities
-- [[Ent]] - degree 14, connects to 4 communities
-- [[Role]] - degree 10, connects to 2 communities
-- [[dot-principal()]] - degree 3, connects to 2 communities
+- [[TEST()_13]] - degree 26, connects to 3 communities
+- [[some_points()]] - degree 5, connects to 2 communities
+- [[report_of()]] - degree 4, connects to 2 communities
+- [[data()_1]] - degree 3, connects to 1 community

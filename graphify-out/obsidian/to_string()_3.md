@@ -1,12 +1,12 @@
 ---
-source_file: "src/core/diagnostic.cpp"
+source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Diagnostic Severity"
-location: "L7"
+community: "Surface and Curve Kinds"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Surface_and_Curve_Kinds
 ---
 
 # to_string()
@@ -14,25 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.cpp]] · [src/core/diagnostic.cpp:7](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/diagnostic.cpp:7)
+in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:30)
 
 ```cpp
-const char* to_string(Severity s) noexcept {
-  switch (s) {
-    case Severity::Info:
-      return "info";
-    case Severity::Warning:
-      return "warning";
-    case Severity::Error:
-      return "error";
+constexpr const char* to_string(DistanceKind k) {
+  switch (k) {
+    case DistanceKind::Exact:
+      return "exact";
+    case DistanceKind::LowerBound:
+      return "lower bound";
+    case DistanceKind::Unknown:
+      return "unknown";
   }
-  return "unknown";
+  return "?";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Severity]] - `references` [EXTRACTED]
-- [[diagnostic.cpp]] - `contains` [EXTRACTED]
+- [[DistanceKind]] - `references` [EXTRACTED]
+- [[distance_class.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

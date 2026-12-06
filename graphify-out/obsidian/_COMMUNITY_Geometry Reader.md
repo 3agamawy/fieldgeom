@@ -1,11 +1,11 @@
 ---
 type: community
-members: 54
+members: 30
 ---
 
 # Geometry Reader
 
-**Members:** 54 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -23,59 +23,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-attr_name()]] - code - src/step/schema.h
-- [[dot-diag()]] - code - src/step/reader_impl.h
-- [[dot-direction3()]] - code - src/step/reader_impl.h
-- [[dot-follow_optional()]] - code - src/step/reader_impl.h
-- [[dot-frame()]] - code - src/step/reader_impl.h
-- [[dot-get()_1]] - code - src/step/reader_impl.h
-- [[dot-is()]] - code - src/step/reader_impl.h
-- [[dot-label()]] - code - src/step/reader_impl.h
-- [[dot-number()_1]] - code - src/step/reader_impl.h
-- [[dot-point3()]] - code - src/step/reader_impl.h
-- [[dot-remember()]] - code - src/step/reader_impl.h
-- [[dot-reported()]] - code - src/step/reader_impl.h
-- [[dot-role()]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-target()]] - code - src/step/reader_impl.h
-- [[dot-unusable()]] - code - src/step/reader_impl.h
-- [[Attr]] - code - src/step/schema.h
-- [[Context_4]] - code
-- [[Context_5]] - code
-- [[Context_6]] - code
-- [[Inst_1]] - code - src/step/reader_impl.h
-- [[Placement_3]] - code
-- [[Readercontext_of()]] - code - src/step/reader_units.cpp
-- [[Readercurve()]] - code - src/step/reader_geometry.cpp
-- [[Readerdirection3()]] - code - src/step/reader_geometry.cpp
-- [[Readeredge()]] - code - src/step/reader_topology.cpp
-- [[Readerfollow()]] - code - src/step/reader.cpp
-- [[Readerfollow_item()]] - code - src/step/reader.cpp
-- [[Readerfollow_optional()]] - code - src/step/reader.cpp
-- [[Readerframe()]] - code - src/step/reader_geometry.cpp
-- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
-- [[Readernot_a_representation()]] - code - src/step/reader_assembly.cpp
-- [[Readerplaceholder_curve()]] - code - src/step/reader_geometry.cpp
-- [[Readerplaceholder_surface()]] - code - src/step/reader_geometry.cpp
-- [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
-- [[Readerpoint3()]] - code - src/step/reader_geometry.cpp
-- [[Readerrep_has_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_usage()]] - code - src/step/reader_assembly.cpp
-- [[Readerscan_items()]] - code - src/step/reader_assembly.cpp
-- [[Readerset_range()]] - code - src/step/reader_topology.cpp
-- [[Readerspline()]] - code - src/step/reader_geometry.cpp
-- [[Readersurface()]] - code - src/step/reader_geometry.cpp
-- [[Readersurface_box()]] - code - src/step/reader_geometry.cpp
-- [[Readerunusable()]] - code - src/step/reader.cpp
-- [[Readervertex()]] - code - src/step/reader_topology.cpp
-- [[index]] - code - src/step/schema.h
-- [[int32_t_3]] - code
-- [[owner]] - code - src/step/schema.h
-- [[reader_geometry.cpp]] - code - src/step/reader_geometry.cpp
-- [[string_view_12]] - code
-- [[string_view_13]] - code
-- [[uint32_t_20]] - code
-- [[uint32_t_21]] - code
+- [[Group]] - code - src/step/reader_impl.h
+- [[Mapped]] - code - src/step/reader_impl.h
+- [[RepInfo]] - code - src/step/reader_impl.h
+- [[Usage]] - code - src/step/reader_impl.h
+- [[built_]] - code - src/step/reader_impl.h
+- [[child]] - code - src/step/reader_impl.h
+- [[child_group]] - code - src/step/reader_impl.h
+- [[component_3]] - code - src/step/reader_impl.h
+- [[done]] - code - src/step/reader_impl.h
+- [[group_1]] - code - src/step/reader_impl.h
+- [[inst]] - code - src/step/reader_impl.h
+- [[int32_t_1]] - code
+- [[item]] - code - src/step/reader_impl.h
+- [[map_2]] - code - src/step/reader_impl.h
+- [[mapped_1]] - code - src/step/reader_impl.h
+- [[mapped_rep]] - code - src/step/reader_impl.h
+- [[origin]] - code - src/step/reader_impl.h
+- [[parent_1]] - code - src/step/reader_impl.h
+- [[parent_group]] - code - src/step/reader_impl.h
+- [[part_4]] - code - src/step/reader_impl.h
+- [[placed_2]] - code - src/step/reader_impl.h
+- [[products]] - code - src/step/reader_impl.h
+- [[rep]] - code - src/step/reader_impl.h
+- [[reps]] - code - src/step/reader_impl.h
+- [[solids_1]] - code - src/step/reader_impl.h
+- [[uint32_t_19]] - code
+- [[usage_1]] - code - src/step/reader_impl.h
+- [[usage_only]] - code - src/step/reader_impl.h
+- [[valid]] - code - src/step/reader_impl.h
 - [[vector_34]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -86,25 +62,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 53 edges to [[_COMMUNITY_Reader Core]]
-- 45 edges to [[_COMMUNITY_Assembly Reader]]
-- 37 edges to [[_COMMUNITY_Community 31]]
-- 25 edges to [[_COMMUNITY_Exchange-File Records]]
-- 11 edges to [[_COMMUNITY_Community 143]]
-- 7 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Community 99]]
-- 6 edges to [[_COMMUNITY_Assembly Representation Mapping]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
-- [[Inst_1]] - degree 52, connects to 8 communities
-- [[dot-diag()]] - degree 30, connects to 5 communities
-- [[dot-reported()]] - degree 26, connects to 5 communities
-- [[dot-label()]] - degree 28, connects to 4 communities
-- [[dot-is()]] - degree 21, connects to 4 communities
+- [[Mapped]] - degree 12, connects to 3 communities
+- [[RepInfo]] - degree 11, connects to 3 communities
+- [[Group]] - degree 10, connects to 2 communities
+- [[uint32_t_19]] - degree 7, connects to 2 communities
+- [[built_]] - degree 3, connects to 2 communities

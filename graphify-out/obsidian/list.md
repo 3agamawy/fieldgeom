@@ -1,27 +1,29 @@
 ---
-source_file: "bench/harness.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 132"
-location: "L77"
+community: "Community 130"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_130
 ---
 
-# list
+# List
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:77)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:34)
 
 ```cpp
-  bool list = false;
+  Binary,  // "1F": the characters between the quotation marks
+  Ref,     // #123
+  List,    // ( ... )
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Options]] - `defines` [EXTRACTED]
+- [[ValueKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_130

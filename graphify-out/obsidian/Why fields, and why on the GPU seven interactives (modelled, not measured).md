@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Reader Core"
 location: "L17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # Why fields, and why on the GPU: seven interactives (modelled, not measured)
@@ -100,4 +100,4 @@ Open in VS Code: [README.md:17](vscode://file/C:/Users/3agamawy/fieldgeom/README
 - [[interactivesw10-two-chip-race.html]] - `references` [EXTRACTED]
 - [[interactivesw11-whole-stack.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Reader_Core

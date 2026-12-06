@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Diagnostic Record"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Diagnostic_Record
 ---
 
 # same
@@ -24,4 +24,4 @@ in [[reader_test.cpp]] · [tests/reader_test.cpp:62](vscode://file/C:/Users/3aga
 ## Connections
 - [[XFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

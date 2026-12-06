@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 7"
+community: "Community 17"
 location: "L1057"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_7
+  - community/Community_17
 ---
 
 # libfive and nTop: no certified distance bound and no persistent identity found (weak evidence)
@@ -32,4 +32,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1057](vscode://file/C:/Users/3agamaw
 - [[Differentiator analytic fields + certified bounds + provenance, not GPU alone]] - `references` [INFERRED]
 - [[Keeter 2018 Implicit kernels for solid modeling (libfive talk slides)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_7
+#graphify/concept #graphify/INFERRED #community/Community_17

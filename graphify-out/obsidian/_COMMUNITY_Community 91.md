@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 17
 ---
 
 # Community 91
 
-**Members:** 27 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,32 +15,22 @@ Where its members come from:
 
 ## Members
 - [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
-- [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
-- [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
-- [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
-- [[Json]] - code
-- [[Out]] - code - tools/gen_step_fixtures.py
-- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
-- [[argparse]] - concept
-- [[collections]] - concept
-- [[extract_ref_text.py]] - code - tools/extract_ref_text.py
-- [[fetch()]] - code - tools/fetch_refs.py
-- [[fetch_refs.py]] - code - tools/fetch_refs.py
-- [[main()_3]] - code - tools/extract_ref_text.py
-- [[main()_4]] - code - tools/fetch_refs.py
-- [[main()_5]] - code - tools/gen_step_fixtures.py
-- [[main()_6]] - code - tools/samples_census.py
-- [[os]] - concept
-- [[pathlib]] - concept
-- [[pypdf]] - concept
-- [[read_manifest()]] - code - tools/fetch_refs.py
-- [[samples_census.py]] - code - tools/samples_census.py
-- [[subprocess]] - concept
-- [[sys]] - concept
-- [[time]] - concept
-- [[urllib_error]] - concept
-- [[urllib_parse]] - concept
-- [[urllib_request]] - concept
+- [[dot-add()_4]] - code - tools/gen_step_fixtures.py
+- [[dot-context()]] - code - tools/gen_step_fixtures.py
+- [[dot-direction()]] - code - tools/gen_step_fixtures.py
+- [[dot-line_of()]] - code - tools/gen_step_fixtures.py
+- [[dot-placement()]] - code - tools/gen_step_fixtures.py
+- [[dot-point()]] - code - tools/gen_step_fixtures.py
+- [[dot-product()]] - code - tools/gen_step_fixtures.py
+- [[dot-reserve()]] - code - tools/gen_step_fixtures.py
+- [[dot-set()]] - code - tools/gen_step_fixtures.py
+- [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - rationale - tools/gen_step_fixtures.py
+- [[Collects the instances of one file. One instance per line, so lines are known.]] - rationale - tools/gen_step_fixtures.py
+- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - rationale - tools/gen_step_fixtures.py
+- [[Writer]] - code - tools/gen_step_fixtures.py
+- [[extrusion()]] - code - tools/gen_step_fixtures.py
+- [[rational_curve()]] - code - tools/gen_step_fixtures.py
+- [[real()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,17 +40,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_API Tests]]
+- 3 edges to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[main()_5]] - degree 7, connects to 2 communities
-- [[sys]] - degree 6, connects to 2 communities
-- [[fetch_refs.py]] - degree 12, connects to 1 community
-- [[extract_ref_text.py]] - degree 7, connects to 1 community
-- [[main()_4]] - degree 6, connects to 1 community
+- [[Writer]] - degree 17, connects to 2 communities
+- [[real()]] - degree 8, connects to 1 community
+- [[extrusion()]] - degree 2, connects to 1 community
+- [[rational_curve()]] - degree 2, connects to 1 community

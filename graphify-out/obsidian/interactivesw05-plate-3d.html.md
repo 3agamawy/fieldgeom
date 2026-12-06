@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w05-plate-3d.html"
 type: "document"
-community: "Explainer Pages"
+community: "Reader Core"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Reader_Core
 ---
 
 # interactives/w05-plate-3d.html
@@ -175,4 +175,4 @@ Groups it belongs to:
 - [[imgplate-3d.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/document #graphify/EXTRACTED #community/Reader_Core

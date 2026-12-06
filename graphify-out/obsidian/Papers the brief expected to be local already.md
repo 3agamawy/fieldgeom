@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 5"
+community: "Community 17"
 location: "L888"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_17
 ---
 
 # Papers the brief expected to be local already
@@ -89,4 +89,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:888](vscode://file/C:/Users/3agamawy
 - [[Karakoç 2024 SDF toolpath generator for additive manufacturing]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 33"
+community: "Expected Geometry Checks"
 location: "L123"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Expected_Geometry_Checks
 ---
 
 # P2 pass criteria (22 checks)
@@ -39,7 +39,9 @@ Open in VS Code: [docs/specs/P2.md:3](vscode://file/C:/Users/3agamawy/fieldgeom/
 - [[P2 criterion 22 on real files the normal rule agrees with ray parity]] - `references` [EXTRACTED]
 - [[P2 criterion 7 the sign equals the Boolean twin's at 100,000 points per model]] - `references` [EXTRACTED]
 - [[P2 tests by module]] - `references` [EXTRACTED]
+- [[Part 2a criteria 1 to 18 and 20 to 22 pass; 306 of 306 tests on each compiler at the full tier]] - `references` [EXTRACTED]
 - [[Slimmed P2 criteria 1 to 18 and 22, no Python bindings]] - `references` [EXTRACTED]
+- [[reportsP2]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/Expected_Geometry_Checks

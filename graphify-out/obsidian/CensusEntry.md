@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 127"
+community: "Community 72"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_72
 ---
 
 # CensusEntry
@@ -35,15 +35,15 @@ struct CensusEntry {
 - [[Never fail silently is enforced by construction an importer produces data or a Diagnostic for every entity]] - `implements` [INFERRED]
 - [[P1.9 census, accounting, diagnostics]] - `implements` [INFERRED]
 - [[Treatment]] - `references` [EXTRACTED]
-- [[count]] - `defines` [EXTRACTED]
-- [[ignored_2]] - `defines` [EXTRACTED]
+- [[count_3]] - `defines` [EXTRACTED]
+- [[ignored_3]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[kind_4]] - `defines` [EXTRACTED]
+- [[kind_13]] - `defines` [EXTRACTED]
 - [[reported_2]] - `defines` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
 - [[treatment_1]] - `defines` [EXTRACTED]
-- [[type_1]] - `defines` [EXTRACTED]
-- [[uint64_t_4]] - `references` [EXTRACTED]
+- [[type_2]] - `defines` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
 - [[used_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_72

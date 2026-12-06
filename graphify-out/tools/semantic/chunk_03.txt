@@ -1,10 +1,11 @@
 # Chunk 3: the specs, the test plan and the P1 report
 F s1 docs/specs/P1.md 177
-F s2 docs/specs/P2.md 173
+F s2 docs/specs/P2.md 228
 F sc docs/specs/C1.md 129
 F m0 docs/specs/M0.md 68
 F tp docs/specs/TEST_PLAN.md 126
 F rp docs/reports/P1.md 64
+F r2 docs/reports/P2.md 175
 
 # ---- specs/P1.md
 N s1:goal | P1 goal: read a STEP file into neutral B-rep data, check it, and say exactly what is in it | c | @L8
@@ -242,3 +243,58 @@ E ta:current_state ref rp: X ta
 H s1:reader_layers | The three layers of the STEP reader: exchange file, entity meaning, B-rep building and checking | form | X | s1:layer1 s1:layer2 s1:layer3
 H s2:independent_checks | P2 results are checked against independent references, never against the same code | participate_in | X | s2:references s2:c07 s2:c08_09 s2:c11 s2:c13_14
 H tp:evidence_chain | The evidence chain: a spec with criteria, tests first, independent references, a report with measured numbers | participate_in | I85 | de:p5 tp:rule_tests_first tp:rule_independent tp:rule_measured tp:report_contents
+N s2:additions | Added to step 2 on 2026-12-05: part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer) | c | @L177
+N s2:part_2b | Part 2b, fields without STEP: a shape file that fg probe and fg view accept; it is the graph's own canonical JSON | c | @L185
+N s2:part_2c | Part 2c, the feature layer: records over the graph that say what a piece of geometry is; field-native, no B-rep | c | @L188
+N s2:feature_catalogue | The feature catalogue: holes, pockets, slots, steps, bosses, ribs, chamfers, fillets, patterns, shells, drafts, threads and more | c | @L192
+N s2:declaring_not_designing | Declaring, not designing: a feature is declared on nodes or faces that exist; building and recognising features are later steps | c | @L195
+N s2:face_names | Face names are stored as data; a name that cannot be found never falls back to the nearest face | c | @L199
+N s2:feature_status | Every feature has a status after every edit: ok, changed, broken, not checked, waiting or missing | c | @L201
+N s2:criteria_23_29 | Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05 | c | @L211
+N s2:c23 | P2 criterion 23: a saved shape reads back as the same shape | c | @L218
+N s2:c24 | P2 criterion 24: every sampled slice value equals the probe at the same point, bit for bit | c | @L219
+N s2:c25 | P2 criterion 25, the hole test: a 40 x 30 x 12 block minus a 10 mm through hole; the feature layer survives an edit | c | @L220
+N s2:c26 | P2 criterion 26: a hole that is too wide is noticed | c | @L221
+N s2:c27 | P2 criterion 27: names and status; a reference is never silently moved to something else | c | @L222
+N s2:c28 | P2 criterion 28: coverage, every surface leads somewhere | c | @L223
+N s2:c29 | P2 criterion 29, the outside check: volumes of about a dozen SolidCraft reference parts within four standard errors | c | @L224
+N r2:what_exists_2a | What exists after part 2a: the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view | c | @L12
+N r2:criteria_2a | Part 2a: criteria 1 to 18 and 20 to 22 pass; 306 of 306 tests on each compiler at the full tier | c | @L26
+N r2:real_files | Real files (criterion 22): 0 disagreements between the sign and the ray count | c | @L53
+N r2:two_defects | Two defects were found by the check on real files and fixed, each with a test of its own | c | @L73
+N r2:weaker_2a | Where the tests of part 2a are weaker than the spec asked, and what is not built | c | @L98
+N r2:part2b | Part 2b: fields without STEP, the shape file; 321 of 321 tests pass on both compilers | c | @L119
+N r2:c23_result | Criterion 23 passes: the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused | c | @L142
+N r2:c24_result | Criterion 24 passes: 9,348 and 7,503 slice samples of the two example shapes equal their probes in every bit | c | @L151
+N r2:damage_unnoticed | Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one | c | @L157
+N r2:weaker_2b | Part 2b, weaker than asked and not built: no store for imported data, empty model tables in the page, fg inspect takes STEP only, no diff | c | @L165
+E s2:additions ref s2:part_2b X s2
+E s2:additions ref s2:part_2c X s2
+E s2:part_2b ref ar:serialization X s2
+E s2:part_2b impl include_fieldgeom_graph_shape_shape I95 s2
+E s2:part_2c ref s2:feature_catalogue X s2
+E s2:part_2c ref s2:declaring_not_designing X s2
+E s2:part_2c ref s2:face_names X s2
+E s2:part_2c ref s2:feature_status X s2
+E s2:criteria_23_29 ref s2:c23 X s2
+E s2:criteria_23_29 ref s2:c24 X s2
+E s2:criteria_23_29 ref s2:c25 X s2
+E s2:criteria_23_29 ref s2:c26 X s2
+E s2:criteria_23_29 ref s2:c27 X s2
+E s2:criteria_23_29 ref s2:c28 X s2
+E s2:criteria_23_29 ref s2:c29 X s2
+E s2:c23 ref tests_shape_test I95 s2
+E r2: ref s2:criteria X r2
+E r2: ref r2:what_exists_2a X r2
+E r2: ref r2:weaker_2a X r2
+E r2:criteria_2a ref s2:criteria X r2
+E r2:real_files ref s2:c22 X r2
+E r2:real_files ref tests_real_files_test I95 r2
+E r2:two_defects ref de:f5 X r2
+E r2:two_defects ref de:f6 X r2
+E r2:part2b ref s2:part_2b X r2
+E r2:c23_result ref s2:c23 X r2
+E r2:c23_result ref tests_shape_test I95 r2
+E r2:c24_result ref s2:c24 X r2
+E r2:damage_unnoticed ref tests_shape_test I95 r2
+E r2:weaker_2b ref de:h7 X r2

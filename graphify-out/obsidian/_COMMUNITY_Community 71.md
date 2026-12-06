@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 21
 ---
 
 # Community 71
 
-**Members:** 42 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,48 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-active_inputs()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-add_face_set()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-add_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-classify()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-params()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-restore()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-validate()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-value()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-with_node()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-with_param()]] - code - include/fieldgeom/graph/graph.h
-- [[Graph]] - code - include/fieldgeom/graph/graph.h
-- [[Graphfind_param()]] - code - src/graph/graph.cpp
-- [[Graphvalue()]] - code - src/graph/graph.cpp
-- [[Graphwith_param()]] - code - src/graph/graph.cpp
-- [[Node]] - code - include/fieldgeom/graph/graph.h
-- [[Param]] - code - include/fieldgeom/graph/graph.h
-- [[ParamId]] - code - include/fieldgeom/graph/graph.h
-- [[Scalar]] - code - include/fieldgeom/graph/graph.h
-- [[Shape_10]] - code
-- [[args_1]] - code - include/fieldgeom/graph/graph.h
-- [[block_with_hole()]] - code - tests/shape_test.cpp
-- [[id_5]] - code - include/fieldgeom/graph/graph.h
-- [[id_6]] - code - include/fieldgeom/graph/graph.h
-- [[inputs]] - code - include/fieldgeom/graph/graph.h
-- [[kind_10]] - code - include/fieldgeom/graph/graph.h
-- [[name_15]] - code - include/fieldgeom/graph/graph.h
-- [[name_16]] - code - include/fieldgeom/graph/graph.h
-- [[next_node_]] - code - include/fieldgeom/graph/graph.h
-- [[next_param_]] - code - include/fieldgeom/graph/graph.h
-- [[one_of_everything()]] - code - tests/shape_test.cpp
-- [[resources_1]] - code - include/fieldgeom/graph/graph.h
-- [[span_9]] - code
-- [[string_41]] - code
-- [[suppressed]] - code - include/fieldgeom/graph/graph.h
-- [[uint64_t_25]] - code
-- [[v]] - code - include/fieldgeom/graph/graph.h
-- [[value_7]] - code - include/fieldgeom/graph/graph.h
-- [[vector_48]] - code
+- [[dot-Share()]] - code - src/api/engine.cpp
+- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
+- [[dot-cancelled()_1]] - code - src/api/engine.cpp
+- [[dot-cancelled()_3]] - code - src/core/job.cpp
+- [[dot-import()_2]] - code - tests/api_test.cpp
+- [[dot-report()]] - code - include/fieldgeom/core/job.h
+- [[dot-report()_3]] - code - src/core/job.cpp
+- [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
+- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
+- [[JobContext]] - code - include/fieldgeom/core/job.h
+- [[NullJobContext]] - code - src/core/job.cpp
+- [[Share]] - code - src/api/engine.cpp
+- [[build_scene()]] - code - src/api/scene.cpp
+- [[from_]] - code - src/api/engine.cpp
+- [[job.cpp]] - code - src/core/job.cpp
+- [[null_job_context()]] - code - src/core/job.cpp
+- [[shape_scene()]] - code - src/api/scene.cpp
+- [[shared_ptr_10]] - code
+- [[string_view_23]] - code
+- [[string_view_24]] - code
+- [[to_]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,26 +44,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 18]]
-- 12 edges to [[_COMMUNITY_Community 79]]
-- 8 edges to [[_COMMUNITY_Community 111]]
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 114]]
-- 6 edges to [[_COMMUNITY_Community 50]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 161]]
 
 ## Top bridge nodes
-- [[Graph]] - degree 74, connects to 14 communities
-- [[Node]] - degree 16, connects to 4 communities
-- [[Scalar]] - degree 8, connects to 4 communities
-- [[Param]] - degree 11, connects to 3 communities
-- [[ParamId]] - degree 7, connects to 2 communities
+- [[JobContext]] - degree 27, connects to 13 communities
+- [[dot-import()_2]] - degree 9, connects to 4 communities
+- [[build_scene()]] - degree 6, connects to 4 communities
+- [[shape_scene()]] - degree 10, connects to 3 communities
+- [[Share]] - degree 7, connects to 2 communities
