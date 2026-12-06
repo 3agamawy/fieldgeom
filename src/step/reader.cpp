@@ -25,6 +25,9 @@ Attrs::Attrs() {
   circle_radius = s.attr(Ent::CIRCLE, "radius");
   semi_axis_1 = s.attr(Ent::ELLIPSE, "semi_axis_1");
   semi_axis_2 = s.attr(Ent::ELLIPSE, "semi_axis_2");
+  semi_axis = s.attr(Ent::HYPERBOLA, "semi_axis");
+  semi_imag_axis = s.attr(Ent::HYPERBOLA, "semi_imag_axis");
+  focal_dist = s.attr(Ent::PARABOLA, "focal_dist");
   basis_curve = s.attr(Ent::TRIMMED_CURVE, "basis_curve");
   curve_3d = s.attr(Ent::SURFACE_CURVE, "curve_3d");
   spline_degree = s.attr(Ent::B_SPLINE_CURVE, "degree");

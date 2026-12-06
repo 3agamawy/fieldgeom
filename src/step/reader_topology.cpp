@@ -91,14 +91,16 @@ void Reader::set_range(brep::Edge& e, Inst inst) {
     e.t1 = t1;
     return;
   }
-  if (!brep::is_exact(c.kind)) return;
+  if (!brep::is_conic(c.kind)) return;
   e.t0 = brep::parameter_of(c, p0);
-  if (c.kind == brep::CurveKind::Line) {
+  if (c.kind != brep::CurveKind::Circle && c.kind != brep::CurveKind::Ellipse) {
+    // A line, a hyperbola or a parabola: an open curve, on which two points have one order.
     e.t1 = brep::parameter_of(c, p1);
     if (e.t1 != e.t0 && (e.t1 > e.t0) != e.same_sense) {
       diag(Severity::Warning, "step.edge_direction", inst,
-           label(inst) + " says it runs " + (e.same_sense ? "along" : "against") +
-               " its line, and its vertices lie the other way round",
+           label(inst) + " says it runs " + (e.same_sense ? "along" : "against") + " its " +
+               (c.kind == brep::CurveKind::Line ? "line" : "curve") +
+               ", and its vertices lie the other way round",
            "the direction the vertices give is used");
       e.same_sense = e.t1 > e.t0;
     }

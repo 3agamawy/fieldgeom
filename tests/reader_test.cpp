@@ -152,6 +152,10 @@ std::map<std::uint64_t, std::uint32_t> by_entity(const std::vector<T>& items) {
   return m;
 }
 
+// The kinds whose placement and numbers the reader holds.
+bool has_frame(fg::brep::SurfaceKind k) { return fg::brep::is_exact(k); }
+bool has_frame(fg::brep::CurveKind k) { return fg::brep::is_conic(k); }
+
 // `lenient`: an expected item the reader never reached is not a fault (damaged files).
 template <class Item>
 void expect_geometry(const std::vector<Item>& items, const std::vector<XGeo>& want,
@@ -166,7 +170,7 @@ void expect_geometry(const std::vector<Item>& items, const std::vector<XGeo>& wa
     }
     const Item& g = items[it->second];
     EXPECT_STREQ(fg::brep::to_string(g.kind), x.kind) << tag;
-    if (!fg::brep::is_exact(g.kind)) continue;
+    if (!has_frame(g.kind)) continue;
     expect_vec(g.frame.origin, x.o, tag + " origin");
     if (!is_zero(x.x)) expect_vec(g.frame.x, x.x, tag + " x");
     if (!is_zero(x.y)) expect_vec(g.frame.y, x.y, tag + " y");
@@ -250,8 +254,11 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
     EXPECT_EQ(id_of_vertex(e.v0), xe.v0) << tag;
     EXPECT_EQ(id_of_vertex(e.v1), xe.v1) << tag;
     EXPECT_EQ(e.same_sense, xe.same) << tag;
-    // The range is computed, not stated: it agrees to rounding of a few operations.
-    const double tol = 1e-12 * std::max({1.0, std::fabs(xe.t0), std::fabs(xe.t1)});
+    // The range is computed, not stated: it agrees to rounding of a few operations. On a
+    // B-spline curve it is found by a search, to about 1e-9 of the curve's range.
+    const bool searched = m.curves[e.curve].kind == fg::brep::CurveKind::BSpline;
+    const double tol =
+        (searched ? 1e-7 : 1e-12) * std::max({1.0, std::fabs(xe.t0), std::fabs(xe.t1)});
     EXPECT_NEAR(e.t0, xe.t0, tol) << tag;
     EXPECT_NEAR(e.t1, xe.t1, tol) << tag;
   }

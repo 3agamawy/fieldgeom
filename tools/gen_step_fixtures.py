@@ -107,16 +107,60 @@ class Geo:
         self.params = tuple(float(p) for p in params)
         self.written = None
         self.omit = ''
+        self.data = None  # a B-spline curve: (degree, points, weights or None, knots)
         if kind == 'line':
             self.frame = (o, unit(axis), None, None)
         else:
             self.frame = make_frame(o, axis, ref)
 
 
+def spline_geo(degree, points, weights, knots):
+    g = Geo('b_spline', (0.0, 0.0, 0.0), Z, X)
+    g.data = (degree, [tuple(float(c) for c in p) for p in points], weights, knots)
+    return g
+
+
+def spline_point(data, t):
+    """De Boor's scheme. A parameter beyond the range continues from the curve's other end."""
+    p, pts, wts, knots = data
+    n = len(pts)
+    lo, hi = knots[p], knots[n]
+    if t > hi:
+        t -= hi - lo
+    elif t < lo:
+        t += hi - lo
+    t = min(max(t, lo), hi)
+    k = p
+    while k < n - 1 and knots[k + 1] <= t:
+        k += 1
+    while k > p and not knots[k + 1] > knots[k]:
+        k -= 1
+    w = [1.0 if wts is None else wts[k - p + j] for j in range(p + 1)]
+    d = [mul(pts[k - p + j], w[j]) for j in range(p + 1)]
+    for r in range(1, p + 1):
+        for j in range(p, r - 1, -1):
+            i = k - p + j
+            span = knots[i + p - r + 1] - knots[i]
+            a = (t - knots[i]) / span if span > 0.0 else 0.0
+            d[j] = add(mul(d[j - 1], 1.0 - a), mul(d[j], a))
+            w[j] = (1.0 - a) * w[j - 1] + a * w[j]
+    return div(d[p], w[p])
+
+
 def curve_point(c, t):
+    """By the conventions of brep/model.h. A hyperbola has the parameter tanh(u / 2)."""
+    if c.kind == 'b_spline':
+        return spline_point(c.data, t)
     o, x, y, _ = c.frame
     if c.kind == 'line':
         return add(o, mul(x, t))
+    if c.kind == 'hyperbola':
+        a, b = c.params
+        return add(o, add(mul(x, a * (1.0 + t * t) / (1.0 - t * t)),
+                          mul(y, 2.0 * b * t / (1.0 - t * t))))
+    if c.kind == 'parabola':
+        f = c.params[0]
+        return add(o, add(mul(x, f * t * t), mul(y, 2.0 * f * t)))
     a = c.params[0]
     b = c.params[1] if c.kind == 'ellipse' else a
     return add(o, add(mul(x, a * math.cos(t)), mul(y, b * math.sin(t))))
@@ -126,6 +170,9 @@ def curve_tangent(c, t):
     o, x, y, _ = c.frame
     if c.kind == 'line':
         return x
+    if c.kind in ('b_spline', 'hyperbola', 'parabola'):
+        h = 1e-6
+        return unit(sub(curve_point(c, t + h), curve_point(c, t - h)))
     a = c.params[0]
     b = c.params[1] if c.kind == 'ellipse' else a
     return unit(add(mul(x, -a * math.sin(t)), mul(y, b * math.cos(t))))
@@ -137,6 +184,11 @@ def curve_param(c, p):
     d = sub(p, o)
     if c.kind == 'line':
         return dot(d, x)
+    if c.kind == 'hyperbola':
+        s = dot(d, y) / c.params[1]
+        return s / (1.0 + math.sqrt(1.0 + s * s))
+    if c.kind == 'parabola':
+        return dot(d, y) / (2.0 * c.params[0])
     a = c.params[0]
     b = c.params[1] if c.kind == 'ellipse' else a
     return math.atan2(dot(d, y) / b, dot(d, x) / a)
@@ -144,7 +196,7 @@ def curve_param(c, p):
 
 def edge_range(c, p0, p1, same, closed):
     t0 = curve_param(c, p0)
-    if c.kind == 'line':
+    if c.kind in ('line', 'hyperbola', 'parabola'):
         return t0, curve_param(c, p1)
     if closed:
         return t0, t0 + (2 * PI if same else -2 * PI)
@@ -225,6 +277,8 @@ class Solid:
         self.bound_reversed = set()  # (face, loop): written the other way round with orientation .F.
         self.dangling_face = None    # this face's surface reference is written as #99999
         self.tips = []    # points a face reaches with no vertex or edge there: they count for the box
+        self.ranges = {}  # edge -> (t0, t1) on a B-spline curve, where the model says it
+        self.gap = 1e-9   # how far an edge may lie from its faces: more for a fitted curve
 
     def v(self, p):
         self.verts.append(tuple(float(c) for c in p))
@@ -246,6 +300,22 @@ class Solid:
 
     def ellipse(self, c, axis, ref, a, b):
         return self._c(Geo('ellipse', c, axis, ref, (a, b)))
+
+    def hyperbola(self, c, axis, ref, a, b):
+        return self._c(Geo('hyperbola', c, axis, ref, (a, b)))
+
+    def parabola(self, c, axis, ref, focal):
+        return self._c(Geo('parabola', c, axis, ref, (focal,)))
+
+    def spline(self, degree, points, weights, knots):
+        return self._c(spline_geo(degree, points, weights, knots))
+
+    def range_of(self, ei):
+        """Where edge number ei runs on its curve."""
+        if ei in self.ranges:
+            return self.ranges[ei]
+        c, v0, v1, same = self.edges[ei]
+        return edge_range(self.curves[c], self.verts[v0], self.verts[v1], same, v0 == v1)
 
     def plane(self, o, n, ref):
         return self._s(Geo('plane', o, n, ref))
@@ -336,11 +406,13 @@ def shell_stats(s, faces):
 def check_solid(s, genus):
     """Asserts that the model is a valid, outward-oriented boundary of its twin."""
     tol = 1e-9
-    for (c, v0, v1, same) in s.edges:
+    for ei, (c, v0, v1, same) in enumerate(s.edges):
         g = s.curves[c]
-        t0, t1 = edge_range(g, s.verts[v0], s.verts[v1], same, v0 == v1)
-        assert norm(sub(curve_point(g, t0), s.verts[v0])) < tol, (s.name, 'edge start')
-        assert norm(sub(curve_point(g, t1), s.verts[v1])) < tol, (s.name, 'edge end')
+        t0, t1 = s.range_of(ei)
+        assert norm(sub(curve_point(g, t0), s.verts[v0])) < tol, (s.name, 'edge start', ei)
+        assert norm(sub(curve_point(g, t1), s.verts[v1])) < tol, (s.name, 'edge end', ei)
+        if g.kind in ('hyperbola', 'parabola', 'b_spline'):
+            assert (t1 > t0) == same, (s.name, 'edge direction', ei)
     face_of = {}
     for fi, (_, _, loops) in enumerate(s.faces):
         for loop in loops:
@@ -364,11 +436,11 @@ def check_solid(s, genus):
             for (e, fwd) in loop:
                 c, v0, v1, same = s.edges[e]
                 g = s.curves[c]
-                t0, t1 = edge_range(g, s.verts[v0], s.verts[v1], same, v0 == v1)
-                for k in range(5):
-                    p = curve_point(g, t0 + (t1 - t0) * k / 4.0)
+                t0, t1 = s.range_of(e)
+                for k in range(65):
+                    p = curve_point(g, t0 + (t1 - t0) * k / 64.0)
                     q, _ = surf_project(surf, p)
-                    assert norm(sub(q, p)) < tol, (s.name, 'edge off surface', fi, e)
+                    assert norm(sub(q, p)) < s.gap, (s.name, 'edge off surface', fi, e)
                 for k in (1, 2, 3):
                     t = t0 + (t1 - t0) * k / 4.0
                     p = curve_point(g, t)
@@ -667,6 +739,140 @@ def wedge_solid(name):
     return s
 
 
+def fitted_closed_spline(point, slope, n):
+    """A closed cubic B-spline curve through n points of a closed curve, with the curve's own
+    slopes there. `point(a)` and `slope(a)` give the curve and its derivative for a from 0 to 1.
+    Between the n points the result is close to the curve and not on it. Knots 0, 1, ... n."""
+    pts = []
+    for i in range(n):
+        a0, a1 = i / float(n), ((i + 1) % n) / float(n)
+        p0, p1 = point(a0), point(a1)
+        pts += [p0, add(p0, div(slope(a0), 3.0 * n)), sub(p1, div(slope(a1), 3.0 * n))]
+    pts.append(pts[0])
+    knots = [0.0] * 4 + [float(i) for i in range(1, n) for _ in range(3)] + [float(n)] * 4
+    return 3, pts, None, knots
+
+
+def circle_as_spline(c, r, elevate=0):
+    """The circle of radius r about c, level, as a closed B-spline curve with weights that starts
+    at +x: four quarter arcs of degree 2, each written `elevate` degrees higher than it needs.
+    Knots 0 to 4. Every form is the circle exactly."""
+    half = math.sqrt(0.5)
+    corners = [(1, 0), (1, 1), (0, 1), (-1, 1), (-1, 0), (-1, -1), (0, -1), (1, -1), (1, 0)]
+    pts = [add(c, (r * x, r * y, 0.0)) for (x, y) in corners]
+    wts = [1.0, half] * 4 + [1.0]
+    out_pts, out_wts = [pts[0]], [1.0]
+    for q in range(4):
+        # One arc as points times weights, and weights: raising the degree is linear in those.
+        hp = [(mul(pts[2 * q + j], wts[2 * q + j]), wts[2 * q + j]) for j in range(3)]
+        for _ in range(elevate):
+            m = float(len(hp))
+            hp = ([hp[0]] +
+                  [(add(mul(hp[i - 1][0], i / m), mul(hp[i][0], 1.0 - i / m)),
+                    hp[i - 1][1] * (i / m) + hp[i][1] * (1.0 - i / m)) for i in range(1, len(hp))] +
+                  [hp[-1]])
+        for (xyz, wt) in hp[1:]:
+            out_pts.append(div(xyz, wt))
+            out_wts.append(wt)
+    degree = 2 + elevate
+    knots = ([0.0] * (degree + 1) + [float(q) for q in (1, 2, 3) for _ in range(degree)] +
+             [4.0] * (degree + 1))
+    return degree, out_pts, out_wts, knots
+
+
+def cross_hole_solid(name, big, h, small, n=32):
+    """A cylinder about z, from -h to h, with a hole drilled through it along x. The two closed
+    curves where the hole meets the cylinder are no conics. The file gives each as a cubic
+    B-spline curve fitted to it, as CAD systems do: it lies within a few hundredths of a micron
+    of both faces, and not on them."""
+    o, bottom, top = (0.0, 0.0, 0.0), (0.0, 0.0, -h), (0.0, 0.0, h)
+    s = Solid(name, ('d', ('cyl', o, Z, big, -h, h), ('cyl', o, X, small, -1000.0, 1000.0)))
+    s.gap = 1e-4
+    # The seam of the big cylinder is on the side the hole does not reach.
+    vb, vt = s.v((0.0, big, -h)), s.v((0.0, big, h))
+    eb = s.e(s.circle(bottom, Z, Y, big), vb, vb)
+    et = s.e(s.circle(top, Z, Y, big), vt, vt)
+    es = s.seg(vb, vt)
+    rims = []
+    for side in (1.0, -1.0):
+        def point(a, side=side):
+            c, sn = math.cos(2 * PI * a), math.sin(2 * PI * a)
+            return (side * math.sqrt(big * big - small * small * c * c), small * c, small * sn)
+
+        def slope(a, side=side):
+            c, sn = math.cos(2 * PI * a), math.sin(2 * PI * a)
+            x = side * small * small * c * sn / math.sqrt(big * big - small * small * c * c)
+            return mul((x, -small * sn, small * c), 2 * PI)
+        # The edge starts at the top of the hole, a quarter of the way along its curve, and so
+        # passes the place where the curve starts.
+        v = s.v(point(0.25))
+        e = s.e(s.spline(*fitted_closed_spline(point, slope, n)), v, v)
+        s.ranges[e] = (0.25 * n, 1.25 * n)
+        rims.append((v, e))
+    (vp, ep), (vm, em) = rims
+    seam = s.seg(vm, vp)
+    s.f(s.plane(bottom, Z, X), False, [[(eb, False)]])
+    s.f(s.cyl(o, Z, Y, big), True,
+        [[(eb, True), (es, True), (et, False), (es, False)], [(ep, False)], [(em, True)]])
+    # The wall of the hole: material is outside it, so the face looks at the hole's axis.
+    s.f(s.cyl(o, X, Z, small), False, [[(seam, True), (ep, True), (seam, False), (em, False)]])
+    s.f(s.plane(top, Z, X), True, [[(et, True)]])
+    return s
+
+
+def cut_cone_solid(name, r0, height, d, zc):
+    """A cone, base radius r0 at z = 0 and apex at `height`, cut by two planes. The plane x = d
+    is parallel to the axis and meets the cone in a hyperbola. The other plane is parallel to the
+    cone's line on its -x side, passes the axis at height zc, meets the cone in a parabola and
+    takes the apex away. The two cuts do not meet."""
+    o = (0.0, 0.0, 0.0)
+    tan_a = r0 / height
+    slant = math.hypot(r0, height)
+    up = (r0 / slant, 0.0, height / slant)   # along the cone's line on its -x side, upwards
+    n = (-height / slant, 0.0, r0 / slant)   # the normal of the second plane, out of the solid
+    s = Solid(name, ('i', ('cone', o, neg(Z), r0, tan_a, -height, 0.0), ('half', (d, 0.0, 0.0), X),
+                     ('half', (0.0, 0.0, zc), n)))
+    yf = math.sqrt(r0 * r0 - d * d)
+    xq = -zc * r0 / height                   # where the second plane meets the base
+    yq = math.sqrt(r0 * r0 - xq * xq)
+    f1, f2 = s.v((d, yf, 0.0)), s.v((d, -yf, 0.0))
+    q1, q2 = s.v((xq, yq, 0.0)), s.v((xq, -yq, 0.0))
+    base = s.circle(o, Z, X, r0)
+    arc_a, arc_b = s.e(base, f1, q1), s.e(base, q2, f2)
+    chord_f, chord_q = s.seg(f2, f1), s.seg(q1, q2)
+    # The hyperbola has its centre at the apex's height and opens downwards.
+    hyp = s.e(s.hyperbola((d, 0.0, height), X, neg(Z), d / tan_a, d), f2, f1)
+    # The parabola has its vertex on the cone's line on the +x side and opens down that plane.
+    zv = 0.5 * (zc + height)
+    vertex = ((height - zv) * tan_a, 0.0, zv)
+    focal = yq * yq / (4.0 * dot(sub(s.verts[q1], vertex), neg(up)))
+    par = s.e(s.parabola(vertex, n, neg(up), focal), q1, q2)
+    s.f(s.plane(o, neg(Z), X), True,
+        [[(arc_b, False), (chord_q, False), (arc_a, False), (chord_f, False)]])
+    s.f(s.cone(o, neg(Z), X, r0, math.atan(tan_a)), True,
+        [[(arc_a, True), (par, True), (arc_b, True), (hyp, True)]])
+    s.f(s.plane((d, 0.0, 0.0), X, Y), True, [[(chord_f, True), (hyp, False)]])
+    s.f(s.plane((0.0, 0.0, zc), n, Y), True, [[(chord_q, True), (par, False)]])
+    return s
+
+
+def sphere_bands_solid(name, c, r, z0, z1, elevate=0):
+    """A ball in three faces of one sphere: below a level circle, between two, and above the
+    second. The upper circle is written as a B-spline curve."""
+    s = Solid(name, ('sphere', c, r))
+    c0, c1 = add(c, mul(Z, z0)), add(c, mul(Z, z1))
+    r0, r1 = math.sqrt(r * r - z0 * z0), math.sqrt(r * r - z1 * z1)
+    v0, v1 = s.v(add(c0, mul(X, r0))), s.v(add(c1, mul(X, r1)))
+    e0 = s.e(s.circle(c0, Z, X, r0), v0, v0)
+    e1 = s.e(s.spline(*circle_as_spline(c1, r1, elevate)), v1, v1)
+    s.ranges[e1] = (0.0, 4.0)
+    ball = s.sphere(c, Z, X, r)
+    s.f(ball, True, [[(e0, False)]])
+    s.f(ball, True, [[(e0, True)], [(e1, False)]])
+    s.f(ball, True, [[(e1, True)]])
+    return s
+
+
 # -------------------------------------------------------------------------------- STEP writing
 def real(x):
     """A number as the exchange format writes a REAL: digits, a full stop, optional exponent."""
@@ -813,6 +1019,32 @@ def scaled(v, k):
     return (v / k) * k
 
 
+def write_spline(w, data, k, degree=None, weights=None, knots=None, points=True):
+    """Writes a B-spline curve. The keywords replace what the curve really has, for files that
+    state a curve wrongly."""
+    p, pts, wts, kn = data
+    p = p if degree is None else degree
+    wts = wts if weights is None else weights
+    kn = kn if knots is None else knots
+    refs = '(%s)' % ','.join('#%d' % w.point(q, k) for q in pts) if points else '$'
+    uniq, mult = [], []
+    for x in kn:
+        if uniq and uniq[-1] == x:
+            mult[-1] += 1
+        else:
+            uniq.append(x)
+            mult.append(1)
+    with_knots = "(%s),(%s),.UNSPECIFIED." % (','.join(str(m) for m in mult),
+                                              ','.join(real(x) for x in uniq))
+    if wts is None:
+        return w.add("B_SPLINE_CURVE_WITH_KNOTS('',%d,%s,.UNSPECIFIED.,.F.,.F.,%s)" %
+                     (p, refs, with_knots))
+    return w.add("(BOUNDED_CURVE()B_SPLINE_CURVE(%d,%s,.UNSPECIFIED.,.F.,.F.)"
+                 "B_SPLINE_CURVE_WITH_KNOTS(%s)CURVE()GEOMETRIC_REPRESENTATION_ITEM()"
+                 "RATIONAL_B_SPLINE_CURVE((%s))REPRESENTATION_ITEM(''))" %
+                 (p, refs, with_knots, ','.join(real(x) for x in wts)))
+
+
 def emit_solid(w, s, u):
     """Writes one solid. Returns (its instance, what the tests expect of it)."""
     k = u.len
@@ -822,7 +1054,9 @@ def emit_solid(w, s, u):
     # (short of the true box by less than 3e-7 of the largest radius). None when a curve is
     # written as something else, whose shape this script does not know.
     inf = float('inf')
-    box = None if any(g.written for g in s.curves) else [[inf] * 3, [-inf] * 3]
+    drawn = ('b_spline', 'hyperbola', 'parabola')  # a reader's box of these is a measurement
+    unknown = any(g.written or g.kind in drawn for g in s.curves)
+    box = None if unknown else [[inf] * 3, [-inf] * 3]
     xp['box'] = box
 
     def grow(b, p):
@@ -874,13 +1108,18 @@ def emit_solid(w, s, u):
             cid = w.add("LINE('',#%d,#%d)" % (p, vec))
             x = div(g.axis, norm(g.axis))
             xp['curves'].append((cid, 'line', (conv(g.o), x, (0.0,) * 3, (0.0,) * 3), (0.0, 0.0)))
+        elif g.kind == 'b_spline':
+            cid = write_spline(w, g.data, k)
+            xp['curves'].append((cid, 'b_spline', IDENT, (0.0, 0.0)))
         else:
             a2p = w.placement(g.o, g.axis, g.ref, k, g.omit)
             if g.kind == 'circle':
                 cid = w.add("CIRCLE('',#%d,%s)" % (a2p, real(g.params[0] / k)))
+            elif g.kind == 'parabola':
+                cid = w.add("PARABOLA('',#%d,%s)" % (a2p, real(g.params[0] / k)))
             else:
-                cid = w.add("ELLIPSE('',#%d,%s,%s)" %
-                            (a2p, real(g.params[0] / k), real(g.params[1] / k)))
+                cid = w.add("%s('',#%d,%s,%s)" % (g.kind.upper(), a2p, real(g.params[0] / k),
+                                                 real(g.params[1] / k)))
             xp['curves'].append((cid, g.kind, frame_of(g), (lengths(g) + (0.0, 0.0))[:2]))
         curve_ids.append(cid)
 
@@ -927,6 +1166,8 @@ def emit_solid(w, s, u):
         if g.written:
             # A curve the reader holds as data only: the hook says where the edge runs on it.
             t0, t1 = getattr(g.written, 'edge_range', (0.0, 0.0))
+        elif g.kind == 'b_spline':
+            t0, t1 = s.ranges[ei]  # the knots have no unit
         else:
             # The range a reader finds from the converted data, by the model's conventions.
             gc = Geo(g.kind, conv(g.o), g.axis, g.ref, lengths(g))
@@ -1310,7 +1551,8 @@ def write_parts(out):
 
     def rational_curve(w, k, a=s.verts[edge3[1]], b=s.verts[edge3[2]]):
         # A quarter circle from a to b that leaves the box sideways: control points a, m, b with
-        # the weights 1, cos(45 degrees), 1. The reader draws it and does not evaluate it.
+        # the weights 1, cos(45 degrees), 1. It does not lie on the box's faces, which a reader
+        # measures as a gap of several millimetres.
         half = 0.5 * (b[0] - a[0])
         m = (a[0] + half, a[1] + half, a[2])
         return w.add("(BOUNDED_CURVE()B_SPLINE_CURVE(2,(#%d,#%d,#%d),.CIRCULAR_ARC.,.F.,.F.)"
@@ -1324,10 +1566,7 @@ def write_parts(out):
            diags=lambda w, sh, m: [
                ('step.deferred_surface', sh.solids[0][1]['ids']['surface'][s.faces[5][0]],
                 w.line_of(sh.solids[0][1]['ids']['surface'][s.faces[5][0]]), 1),
-               ('step.deferred_curve', sh.solids[0][1]['ids']['curve'][edge0[0]],
-                w.line_of(sh.solids[0][1]['ids']['curve'][edge0[0]]), 1),
-               ('step.deferred_curve', sh.solids[0][1]['ids']['curve'][edge3[0]],
-                w.line_of(sh.solids[0][1]['ids']['curve'][edge3[0]]), 1)])
+               ('brep.gap', sh.solids[0][0], 0, 1)])
 
     # The bracket with the end face of its horizontal leg (the plane x = 40) written as a
     # B-spline surface: one flat patch that covers the face with 1 mm to spare on every side.
@@ -1435,6 +1674,34 @@ def write_parts(out):
                 gap = max(gap, point_line_distance(conv(s.verts[moved]), conv(g.o), g.frame[1]))
         single(out, fname, 'tolerance', [s], u, check=False, measured=gap,
                diags=lambda w, sh, m: [('brep.gap', sh.solids[0][0], 0, 1)])
+
+    # --- edges on B-spline curves, a hyperbola and a parabola -----------------------------------
+    # The fitted curves miss their faces by less than the tenth of a micron this file states.
+    single(out, 'cylinder_cross_hole.stp', 'fitted',
+           [cross_hole_solid('cross hole', 8.0, 10.0, 3.0)], genus=1, uncertainty=1e-4)
+    single(out, 'cone_two_cuts.stp', 'valid', [cut_cone_solid('cut cone', 12.0, 15.0, 5.0, 9.0)])
+    bands = lambda elevate=0: sphere_bands_solid('bands', (1.0, -2.0, 3.0), 12.0, -4.0, 5.0,
+                                                 elevate)
+    single(out, 'sphere_bands.stp', 'valid', [bands()], ap='AP242')
+
+    # --- the same ball with its upper circle written so that it cannot be evaluated --------------
+    curve_of = lambda sh: sh.solids[0][1]['ids']['curve'][1]
+    one_at_curve = lambda code: (lambda w, sh, m: [(code, curve_of(sh), w.line_of(curve_of(sh)), 1)])
+    # Degree 18: a curve a reader can draw, above the degree that is evaluated.
+    single(out, 'sphere_bands_degree_18.stp', 'refused', [bands(16)],
+           diags=one_at_curve('step.unsupported_curve'))
+    _, _, good_weights, _ = circle_as_spline((0.0, 0.0, 0.0), 1.0)
+    for fname, code, wrong in (
+            ('sphere_bands_negative_weight.stp', 'step.invalid_geometry',
+             dict(weights=[-w if i == 3 else w for i, w in enumerate(good_weights)])),
+            ('sphere_bands_decreasing_knots.stp', 'step.invalid_geometry',
+             dict(knots=[0.0, 0.0, 0.0, 1.0, 1.0, 3.0, 3.0, 2.0, 2.0, 4.0, 4.0, 4.0])),
+            ('sphere_bands_no_points.stp', 'step.invalid_instance', dict(points=False))):
+        s = bands()
+        g = s.curves[1]
+        g.written = lambda w, k, data=g.data, wrong=wrong: (write_spline(w, data, k, **wrong),
+                                                            'b_spline')
+        single(out, fname, 'refused', [s], check=False, diags=one_at_curve(code))
 
 
 # ------------------------------------------------------------------------------------ assemblies

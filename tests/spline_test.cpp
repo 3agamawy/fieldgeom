@@ -637,9 +637,10 @@ TEST(SplineReader, EveryFormOfABSplineCurveIsReadAsItIsWritten) {
     const Found got = find_curve(r, box.curve);
     ASSERT_NE(got.curve, nullptr) << all_diagnostics(r);
     ASSERT_NE(got.edge, nullptr);
-    // Still a curve that is not evaluated exactly, and said to be one. Nothing else is wrong.
+    // A curve that is read like any other: nothing is said about it, and nothing is wrong.
     EXPECT_EQ(got.curve->kind, fg::brep::CurveKind::BSpline);
-    EXPECT_EQ(count_at(r, "step.deferred_curve", box.curve), 1u);
+    EXPECT_EQ(count_at(r, "step.deferred_curve", box.curve), 0u);
+    EXPECT_EQ(count_at(r, "step.unsupported_curve", box.curve), 0u);
     EXPECT_EQ(r.diagnostics.total(fg::Severity::Error), 0u) << all_diagnostics(r);
     EXPECT_EQ(r.diagnostics.count("step.edge_direction"), 0u) << all_diagnostics(r);
     EXPECT_EQ(r.accounting.instances,
@@ -760,7 +761,8 @@ TEST(SplineReader, ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept) {
     ASSERT_NE(got.edge, nullptr);
     EXPECT_EQ(got.curve->kind, fg::brep::CurveKind::BSpline);
     EXPECT_EQ(got.curve->spline, kNoIndex);
-    EXPECT_EQ(count_at(r, "step.deferred_curve", box.curve), 1u);
+    // The one thing said about the curve is what is wrong with it.
+    EXPECT_EQ(count_at(r, "step.deferred_curve", box.curve), 0u);
     EXPECT_EQ(count_at(r, f.code, f.at == 0 ? box.curve : f.at), 1u) << all_diagnostics(r);
     // When the fault lies in another instance, the curve says that it cannot use it.
     EXPECT_EQ(count_at(r, "step.unusable", box.curve), f.at == 0 ? 0u : 1u) << all_diagnostics(r);

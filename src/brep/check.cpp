@@ -6,11 +6,12 @@
 #include <numeric>
 #include <string>
 
+#include "fieldgeom/brep/tessellate.h"
+
 namespace fg::brep {
 namespace {
 
 constexpr double kTwoPi = 6.283185307179586476925286766559;
-constexpr int kSamples = 16;  // intervals per edge: 17 points
 
 std::string number(double v) {
   char buf[32];
@@ -198,11 +199,13 @@ bool planar_area(const Model& m, const Face& face, double& twice_area) {
     for (const CoEdge& ce : loop.coedges) {
       if (!valid(m, ce)) return false;
       const Edge& e = m.edges[ce.edge];
-      if (e.curve >= m.curves.size() || !is_exact(m.curves[e.curve].kind)) return false;
+      const int steps = steps_along(m, e);
+      if (steps == 0) return false;
       const double from = ce.reversed ? e.t1 : e.t0;
       const double to = ce.reversed ? e.t0 : e.t1;
-      for (int k = 0; k < kSamples; ++k) {
-        const Vec3 p = point_at(m.curves[e.curve], from + (to - from) * k / kSamples);
+      for (int k = 0; k < steps; ++k) {
+        Vec3 p;
+        if (!point_on(m, e, from + (to - from) * k / steps, p) || !is_finite(p)) return false;
         const Vec3 d = p - plane.frame.origin;
         const double u = dot(d, plane.frame.x);
         const double v = dot(d, plane.frame.y);
@@ -238,6 +241,14 @@ Vec3 point_at(const Curve& c, double t) noexcept {
     case CurveKind::Ellipse:
       return c.frame.origin + (c.params[0] * std::cos(t)) * c.frame.x +
              (c.params[1] * std::sin(t)) * c.frame.y;
+    case CurveKind::Hyperbola: {
+      const double down = 1.0 - t * t;
+      return c.frame.origin + (c.params[0] * (1.0 + t * t) / down) * c.frame.x +
+             (2.0 * c.params[1] * t / down) * c.frame.y;
+    }
+    case CurveKind::Parabola:
+      return c.frame.origin + (c.params[0] * t * t) * c.frame.x +
+             (2.0 * c.params[0] * t) * c.frame.y;
     default:
       return c.frame.origin;
   }
@@ -274,6 +285,13 @@ double parameter_of(const Curve& c, Vec3 p) noexcept {
       if (t <= -kTwoPi / 2) t += kTwoPi;
       return t;
     }
+    case CurveKind::Hyperbola: {
+      // With s = sinh(u) = y / b: tanh(u / 2) = s / (1 + cosh(u)).
+      const double s = dot(d, c.frame.y) / c.params[1];
+      return s / (1.0 + std::sqrt(1.0 + s * s));
+    }
+    case CurveKind::Parabola:
+      return dot(d, c.frame.y) / (2.0 * c.params[0]);
     default:
       return 0.0;
   }
@@ -355,27 +373,31 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
             const Edge& e = model.edges[ce.edge];
             const bool has_curve = e.curve < model.curves.size();
             const CurveKind ck = has_curve ? model.curves[e.curve].kind : CurveKind::Unsupported;
+            // A gap that is not a number is no measurement: it is left out.
+            const auto gap = [&sc](double g) {
+              if (g > sc.measured_tolerance && std::isfinite(g)) sc.measured_tolerance = g;
+            };
+            const int steps = steps_along(model, e);
             if (edge_stamp[ce.edge] != stamp) {
               edge_stamp[ce.edge] = stamp;
               ++sc.edges_by_kind[static_cast<int>(ck)];
-              if (has_curve && is_exact(ck) && e.v0 < model.vertices.size() &&
-                  e.v1 < model.vertices.size()) {
-                const Curve& c = model.curves[e.curve];
-                sc.measured_tolerance = std::max(
-                    {sc.measured_tolerance, norm(point_at(c, e.t0) - model.vertices[e.v0].point),
-                     norm(point_at(c, e.t1) - model.vertices[e.v1].point)});
+              Vec3 start, end;
+              if (steps != 0 && e.v0 < model.vertices.size() && e.v1 < model.vertices.size() &&
+                  point_on(model, e, e.t0, start) && point_on(model, e, e.t1, end)) {
+                gap(norm(start - model.vertices[e.v0].point));
+                gap(norm(end - model.vertices[e.v1].point));
               }
             }
-            if (!(has_curve && is_exact(ck) && exact_surface)) {
+            if (steps == 0 || !exact_surface) {
               ++sc.unmeasured;
               continue;
             }
-            const Curve& c = model.curves[e.curve];
             const Surface& surface = model.surfaces[face.surface];
-            for (int k = 0; k <= kSamples; ++k) {
-              const double t = e.t0 + (e.t1 - e.t0) * k / kSamples;
-              sc.measured_tolerance =
-                  std::max(sc.measured_tolerance, distance_to(surface, point_at(c, t)));
+            for (int k = 0; k <= steps; ++k) {
+              Vec3 p;
+              if (point_on(model, e, e.t0 + (e.t1 - e.t0) * k / steps, p)) {
+                gap(distance_to(surface, p));
+              }
             }
           }
         }

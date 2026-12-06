@@ -14,10 +14,13 @@
 
 namespace fg::brep {
 
-// The point of a curve at parameter t. Line, circle and ellipse only: otherwise the origin.
+// The point of a curve at parameter t. The conics only: otherwise the origin. A hyperbola is
+// origin + (a (1 + t^2) x + 2 b t y) / (1 - t^2) with t between -1 and 1, which is
+// a cosh(u) x + b sinh(u) y for t = tanh(u / 2). A parabola is origin + f t^2 x + 2 f t y.
 Vec3 point_at(const Curve& c, double t) noexcept;
 // The parameter of the curve point nearest to p. Line: millimetres along it. Circle and ellipse:
-// an angle in (-pi, pi]. Other kinds: 0.
+// an angle in (-pi, pi]. Hyperbola and parabola: the parameter of the curve point at the height
+// of p along the frame's y, which is the nearest one when p lies on the curve. Other kinds: 0.
 double parameter_of(const Curve& c, Vec3 p) noexcept;
 // The distance from p to the whole, untrimmed surface. The five exact kinds only: otherwise 0.
 double distance_to(const Surface& s, Vec3 p) noexcept;
@@ -45,9 +48,12 @@ struct SolidCheck {
   std::vector<ShellCheck> shells;  // in the order of Solid::shells
   // The largest gap found, in millimetres: between a vertex and the end of an edge's curve, and
   // between an edge's curve and the surfaces of the faces that use it. The second is sampled at
-  // 17 points along each edge, so it is a lower bound of the true gap.
+  // 17 points along each edge, and on a B-spline curve at 16 more for each further stretch
+  // between two knots, so it is a lower bound of the true gap.
   double measured_tolerance = 0.0;
-  std::uint32_t unmeasured = 0;  // uses of an edge whose curve or surface is not an exact kind
+  // Uses of an edge that could not be measured: its surface is not an exact kind, or its curve
+  // is neither a conic nor a B-spline curve with its data.
+  std::uint32_t unmeasured = 0;
   std::uint32_t faces_by_kind[kSurfaceKindCount] = {};
   std::uint32_t edges_by_kind[kCurveKindCount] = {};
 };

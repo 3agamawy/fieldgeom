@@ -88,8 +88,8 @@ void faces_by_kind(JsonWriter& j, const Count* counts) {
 template <typename Count>
 void edges_by_kind(JsonWriter& j, const Count* counts) {
   j.begin_object(true);
-  for (int k = 0; k < brep::kCurveKindCount; ++k) {
-    j.key(brep::to_string(static_cast<brep::CurveKind>(k))).count(counts[k]);
+  for (const brep::CurveKind kind : brep::kCurveKindOrder) {
+    j.key(brep::to_string(kind)).count(counts[static_cast<int>(kind)]);
   }
   j.end_object();
 }
@@ -357,7 +357,18 @@ std::string kinds(const Count* counts, int n, Name name) {
 }
 
 const char* surface_name(int k) { return brep::to_string(static_cast<brep::SurfaceKind>(k)); }
-const char* curve_name(int k) { return brep::to_string(static_cast<brep::CurveKind>(k)); }
+
+template <typename Count>
+std::string curve_kinds(const Count* counts) {
+  std::string out;
+  for (const brep::CurveKind kind : brep::kCurveKindOrder) {
+    const Count n = counts[static_cast<int>(kind)];
+    if (n == 0) continue;
+    if (!out.empty()) out += ", ";
+    out += std::to_string(n) + " " + brep::to_string(kind);
+  }
+  return out.empty() ? "none" : out;
+}
 
 }  // namespace
 
@@ -460,7 +471,7 @@ std::string report_text(const ImportResult& r, const ModelExtent& x) {
        many(t.faces, "face", "faces") + ", " + many(t.edges, "edge", "edges") + ", " +
        many(t.vertices, "vertex", "vertices"));
   line("  faces: " + kinds(t.faces_by_kind, brep::kSurfaceKindCount, surface_name));
-  line("  edges: " + kinds(t.edges_by_kind, brep::kCurveKindCount, curve_name));
+  line("  edges: " + curve_kinds(t.edges_by_kind));
   if (t.faces_not_exact != 0) {
     line("  " + many(t.faces_not_exact, "face is", "faces are") +
          " not evaluated exactly yet (a surface or an edge curve that is read later)");

@@ -14,12 +14,14 @@
 
 namespace fg::io {
 
-inline constexpr int kReportVersion = 1;
-// The chord tolerance, in millimetres, at which B-spline edges are measured for the boxes.
+// 2: the edges are counted for hyperbolas and parabolas too.
+inline constexpr int kReportVersion = 2;
+// The chord tolerance, in millimetres, at which B-spline, hyperbola and parabola edges are
+// measured for the boxes.
 inline constexpr double kBoxTolerance = 0.001;
 
 // How far a model reaches. The boxes hold vertices and edges. They are exact along lines,
-// circles and ellipses and within the chord tolerance along B-spline edges. A face on a sphere,
+// circles and ellipses and within the chord tolerance along the other edges. A face on a sphere,
 // a torus or a surface that is not exact can reach beyond its edges: the counts in each Extent
 // say how many such faces there are, and how many edges could not be measured at all.
 struct ModelExtent {

@@ -36,6 +36,7 @@ inline constexpr std::uint32_t kFailed = 0xFFFFFFFEu;  // tried before, could no
 struct Attrs {
   Attr item_name, coordinates, direction_ratios, vector_orientation, location, axis, ref_direction;
   Attr line_pnt, line_dir, conic_position, circle_radius, semi_axis_1, semi_axis_2;
+  Attr semi_axis, semi_imag_axis, focal_dist;
   Attr basis_curve, curve_3d;
   Attr spline_degree, control_points_list, knot_multiplicities, spline_knots, weights_data;
   Attr surface_u_degree, surface_v_degree, surface_points, surface_weights;

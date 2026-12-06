@@ -1,5 +1,5 @@
 {
-  "report_version": 1,
+  "report_version": 2,
   "file": {
     "name": "bracket.stp",
     "format": "STEP",
@@ -20,7 +20,7 @@
     "edges": 33,
     "vertices": 22,
     "faces_by_kind": {"plane": 8, "cylinder": 5, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
-    "edges_by_kind": {"line": 23, "circle": 10, "ellipse": 0, "b_spline": 0, "unsupported": 0},
+    "edges_by_kind": {"line": 23, "circle": 10, "ellipse": 0, "hyperbola": 0, "parabola": 0, "b_spline": 0, "unsupported": 0},
     "faces_not_exact": 0,
     "measured_tolerance_mm": 2.220446049250313e-15,
     "edge_uses_not_measured_for_tolerance": 0,
@@ -60,7 +60,7 @@
           "measured_tolerance_mm": 2.220446049250313e-15,
           "edge_uses_not_measured_for_tolerance": 0,
           "faces_by_kind": {"plane": 8, "cylinder": 5, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
-          "edges_by_kind": {"line": 23, "circle": 10, "ellipse": 0, "b_spline": 0, "unsupported": 0},
+          "edges_by_kind": {"line": 23, "circle": 10, "ellipse": 0, "hyperbola": 0, "parabola": 0, "b_spline": 0, "unsupported": 0},
           "shells": [
             {"id": 412, "void": false, "closed": true, "genus": 2, "vertices": 22, "edges": 33, "faces": 13, "loops": 17, "pieces": 1, "open_loops": 0, "boundary_edges": 0, "nonmanifold_edges": 0, "misoriented_edges": 0, "incomplete_faces": 0}
           ]

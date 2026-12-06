@@ -183,11 +183,17 @@ FG_ENTITY(CONTEXT_DEPENDENT_SHAPE_REPRESENTATION, "",
           "representation_relation represented_product_relation")
 
 // --- what happens to instances that nothing refers to -------------------------------------
+// B-spline curves are read. Each is named here, before the patterns below would catch it.
+FG_CLASS("B_SPLINE_CURVE", Known, "")
+FG_CLASS("B_SPLINE_CURVE_WITH_KNOTS", Known, "")
+FG_CLASS("RATIONAL_B_SPLINE_CURVE", Known, "")
+FG_CLASS("BEZIER_CURVE", Known, "")
+FG_CLASS("UNIFORM_CURVE", Known, "")
+FG_CLASS("QUASI_UNIFORM_CURVE", Known, "")
 // Geometry that P5 will read.
 FG_CLASS("B_SPLINE_*", Deferred, "B-spline geometry, read in P5")
 FG_CLASS("RATIONAL_B_SPLINE_*", Deferred, "B-spline geometry, read in P5")
 FG_CLASS("BEZIER_*", Deferred, "B-spline geometry, read in P5")
-FG_CLASS("UNIFORM_CURVE", Deferred, "B-spline geometry, read in P5")
 FG_CLASS("UNIFORM_SURFACE", Deferred, "B-spline geometry, read in P5")
 FG_CLASS("QUASI_UNIFORM_*", Deferred, "B-spline geometry, read in P5")
 FG_CLASS("SURFACE_OF_REVOLUTION", Deferred, "surface of revolution, read in P5")
@@ -195,8 +201,6 @@ FG_CLASS("SURFACE_OF_LINEAR_EXTRUSION", Deferred, "extrusion surface, read in P5
 // Geometry that is not read.
 FG_CLASS("DEGENERATE_TOROIDAL_SURFACE", Unsupported, "self-intersecting torus")
 FG_CLASS("OFFSET_*", Unsupported, "offset curve or surface")
-FG_CLASS("PARABOLA", Unsupported, "parabola")
-FG_CLASS("HYPERBOLA", Unsupported, "hyperbola")
 FG_CLASS("POLYLINE", Unsupported, "polyline")
 FG_CLASS("COMPOSITE_CURVE*", Unsupported, "composite curve")
 FG_CLASS("RECTANGULAR_TRIMMED_SURFACE", Unsupported, "trimmed surface")

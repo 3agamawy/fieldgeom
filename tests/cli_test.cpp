@@ -105,7 +105,7 @@ TEST(Cli, InspectSaysWhatIsInAFile) {
       << r.out;
   r = run({"inspect", "--json", data("box.stp")});
   EXPECT_EQ(r.code, 0);
-  EXPECT_EQ(r.out.rfind("{\n  \"report_version\": 1,", 0), 0u) << r.out.substr(0, 80);
+  EXPECT_EQ(r.out.rfind("{\n  \"report_version\": 2,", 0), 0u) << r.out.substr(0, 80);
 }
 
 TEST(Cli, TheExitCodeSaysWhetherTheModelHasErrors) {

@@ -21,10 +21,19 @@ double parameter_of(const BSplineCurve& c, Vec3 p) noexcept;
 // True when the curve ends where it starts, within 1e-7 of its size.
 bool is_closed(const BSplineCurve& c) noexcept;
 
+// The point of an edge's curve at parameter t. A conic by its formula. A B-spline curve by its
+// data, where a parameter beyond the curve's range continues from the curve's other end, as on
+// an edge that passes the place where a closed curve starts. False when the curve has neither.
+bool point_on(const Model& m, const Edge& e, double t, Vec3& out) noexcept;
+// How many equal steps along the edge show its shape: 16, and for a B-spline curve 16 for each
+// stretch between two knots, 4096 at most. 0 when point_on() is false.
+int steps_along(const Model& m, const Edge& e) noexcept;
+
 // Appends the points of an edge, from its start to its end, at least two of them, so that the
 // curve stays within `chord_tolerance` (mm) of the polyline. For lines, circles and ellipses
-// that is a bound. For a B-spline curve it is checked at three places inside every piece, which
-// is a measurement and no proof, and a stretch between two knots gets at most 4096 pieces.
+// that is a bound. For a B-spline curve, a hyperbola and a parabola it is checked at three
+// places inside every piece, which is a measurement and no proof, and a stretch between two
+// knots, or a whole hyperbola or parabola edge, gets at most 4096 pieces.
 // Returns false, appending nothing, when the edge's curve cannot be evaluated: its kind is not
 // drawn, its data are missing, or its points are not finite.
 bool edge_polyline(const Model& m, const Edge& e, double chord_tolerance, std::vector<Vec3>& out);
@@ -56,8 +65,8 @@ struct Reach {
 Reach reach_of(const Model& m, const Solid& s, double chord_tolerance);
 
 // The box of the vertices and edges of one solid, after `placement` moved it. Exact along
-// lines, circles and ellipses. Along a B-spline edge the box can be too small by the chord
-// tolerance, and is never too large.
+// lines, circles and ellipses. Along a B-spline, hyperbola or parabola edge the box can be too
+// small by the chord tolerance, and is never too large.
 Extent extent_of(const Reach& r, const Transform& placement);
 // The same in the solid's own frame.
 Extent extent_of(const Model& m, const Solid& s, double chord_tolerance);

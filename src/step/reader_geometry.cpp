@@ -16,6 +16,8 @@ constexpr std::string_view kNoSurface =
     "its solid is given";
 constexpr std::string_view kNoData =
     "the edge is kept and cannot be drawn or measured: only its two ends are known";
+constexpr std::string_view kBoundsOnly =
+    "the edge is kept and is not evaluated exactly: results near it are bounds only";
 constexpr std::string_view kNoBox =
     "nothing says how far the face reaches, so no distance to its solid is given";
 constexpr std::int64_t kMaxSplineDegree = 32;  // what brep::point_at evaluates
@@ -156,14 +158,29 @@ std::uint32_t Reader::curve(Inst edge) {
   std::string_view what;
   const Role r = role(c, &what);
   bool done = false;
-  if (r == Role::Deferred) {
+  const bool spline_curve = is(c, Ent::B_SPLINE_CURVE);
+  if (r == Role::Deferred || (r == Role::Known && spline_curve)) {
     out.kind = brep::CurveKind::BSpline;
-    diag(Severity::Warning, "step.deferred_curve", c,
-         label(c) + " (" + std::string(what) + ") is the curve of " + edge_text,
-         "the edge is kept and is not evaluated exactly: results near it are bounds only");
-    reported(c);
-    // Its data are read all the same, so that the edge can be drawn and measured.
-    if (is(c, Ent::B_SPLINE_CURVE)) out.spline = spline(c);
+    if (spline_curve) out.spline = spline(c);
+    if (r == Role::Deferred) {
+      // It carries a type that is not read yet. Its data were read all the same, where it has
+      // them, so that the edge can be drawn and measured.
+      diag(Severity::Warning, "step.deferred_curve", c,
+           label(c) + " (" + std::string(what) + ") is the curve of " + edge_text,
+           std::string(kBoundsOnly));
+      reported(c);
+    } else if (out.spline == brep::kNoIndex) {
+      reported(c);  // spline() said why
+    } else if (const std::uint32_t degree = part_->model.splines[out.spline].degree;
+               degree > brep::kMaxCurveDegree) {
+      diag(Severity::Warning, "step.unsupported_curve", c,
+           label(c) + " has degree " + std::to_string(degree) +
+               ": curves are evaluated up to degree " + std::to_string(brep::kMaxCurveDegree),
+           std::string(kBoundsOnly));
+      reported(c);
+    } else {
+      use(c);
+    }
     done = true;
   } else if (r != Role::Known || is(c, Ent::PCURVE) || !is(c, Ent::CURVE)) {
     const bool pcurve = r == Role::Known && is(c, Ent::PCURVE);
@@ -212,13 +229,26 @@ std::uint32_t Reader::curve(Inst edge) {
     done = true;
   }
   if (!done) {
+    // A conic: one length for a circle (its radius) and a parabola (its focal distance), two
+    // for an ellipse and a hyperbola (their semi-axes).
     const bool circle = is(c, Ent::CIRCLE);
     const bool ellipse = is(c, Ent::ELLIPSE);
-    const Inst position = circle || ellipse ? follow(c, a_.conic_position, kNoCurve) : kNoInst;
+    const bool hyperbola = is(c, Ent::HYPERBOLA);
+    const bool parabola = is(c, Ent::PARABOLA);
+    const bool conic = circle || ellipse || hyperbola || parabola;
+    const bool two = ellipse || hyperbola;
+    const char* length = parabola ? "focal distance" : hyperbola ? "semi-axis" : "radius";
+    const Inst position = conic ? follow(c, a_.conic_position, kNoCurve) : kNoInst;
     double a = 0.0;
     double b = 0.0;
     const double k = ctx_->units.length_to_mm;
-    if (!circle && !ellipse) {
+    const auto lengths = [&] {
+      if (circle) return number(get(c, a_.circle_radius), a);
+      if (parabola) return number(get(c, a_.focal_dist), a);
+      if (ellipse) return number(get(c, a_.semi_axis_1), a) && number(get(c, a_.semi_axis_2), b);
+      return number(get(c, a_.semi_axis), a) && number(get(c, a_.semi_imag_axis), b);
+    };
+    if (!conic) {
       diag(Severity::Error, "step.unexpected_type", c,
            label(c) + " stands where the curve of " + edge_text + " is needed",
            std::string(kNoCurve));
@@ -227,27 +257,30 @@ std::uint32_t Reader::curve(Inst edge) {
       // reported by follow()
     } else if (!frame(position, *ctx_, out.frame)) {
       unusable(c, a_.conic_position, position, kNoCurve);
-    } else if (circle ? !number(get(c, a_.circle_radius), a)
-                      : !(number(get(c, a_.semi_axis_1), a) && number(get(c, a_.semi_axis_2), b))) {
-      diag(Severity::Error, "step.invalid_instance", c, label(c) + " lacks a radius",
+    } else if (!lengths()) {
+      diag(Severity::Error, "step.invalid_instance", c, label(c) + " lacks a " + length,
            std::string(kNoCurve));
       reported(c);
     } else {
       a *= k;
-      b = circle ? a : b * k;
+      b = two ? b * k : a;
       if (!(a > 0.0) || !(b > 0.0) || !std::isfinite(a) || !std::isfinite(b)) {
         diag(Severity::Error, "step.invalid_geometry", c,
-             label(c) + " has a radius that is not a positive number", std::string(kNoCurve));
+             label(c) + " has a " + length + " that is not a positive number",
+             std::string(kNoCurve));
         reported(c);
       } else {
-        out.kind = circle ? brep::CurveKind::Circle : brep::CurveKind::Ellipse;
+        out.kind = circle      ? brep::CurveKind::Circle
+                   : ellipse   ? brep::CurveKind::Ellipse
+                   : hyperbola ? brep::CurveKind::Hyperbola
+                               : brep::CurveKind::Parabola;
         out.params[0] = a;
-        if (ellipse) out.params[1] = b;
+        if (two) out.params[1] = b;
         use(c);
       }
     }
   }
-  if (!brep::is_exact(out.kind)) out.frame = Frame3{};
+  if (!brep::is_conic(out.kind)) out.frame = Frame3{};
   part_->model.curves.push_back(out);
   const auto index = static_cast<std::uint32_t>(part_->model.curves.size() - 1);
   remember(c, 'c', index);
