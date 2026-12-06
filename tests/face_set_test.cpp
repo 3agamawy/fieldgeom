@@ -583,6 +583,69 @@ TEST(FaceSet, AFileWithGapsGetsAWiderBoundThatHolds) {
 }
 
 // ----------------------------------------------------------------------------- criterion 16
+// What is asked of a solid some of whose faces are known only as boxes, against the same solid
+// with every face evaluated. `boxes` are the boxes of those faces as the test knows them.
+void expect_honest(const Loaded& full, const FaceSet& set, const fg::brep::Model& m,
+                   const std::vector<Box3>& boxes, std::uint64_t seed, const char* label) {
+  const auto to_boxes = [&](Vec3 p) {
+    double best = 1e300;
+    for (const Box3& b : boxes) {
+      const Vec3 d{std::max({b.lo.x - p.x, p.x - b.hi.x, 0.0}),
+                   std::max({b.lo.y - p.y, p.y - b.hi.y, 0.0}),
+                   std::max({b.lo.z - p.z, p.z - b.hi.z, 0.0})};
+      best = std::min(best, norm(d));
+    }
+    return best;
+  };
+  std::mt19937_64 rng(seed);
+  const int count = full_tier() ? 100000 : 5000;
+  const std::vector<Vec3> points = solid_points(m, full.cloud, full.box, rng, count);
+  int certified = 0;
+  int unknown = 0;
+  int failures = 0;
+  for (const Vec3& p : points) {
+    const FaceSetSample whole = full.set->eval(p);
+    const FaceSetSample part = set.eval(p);
+    const double distance = magnitude(whole.value).hi();
+    const double reach = to_boxes(p);
+    const bool sure = part.lower_ok && part.upper_ok;
+    certified += sure ? 1 : 0;
+    unknown += sure ? 0 : 1;
+    const auto fail = [&](const char* what) {
+      if (++failures <= 5) {
+        ADD_FAILURE() << label << ": " << what << " at (" << p.x << ", " << p.y << ", " << p.z
+                      << ")";
+      }
+    };
+    if (sure) {
+      // No certified result differs from the full model beyond its bound.
+      if (part.value.hi() < whole.value.lo() || part.value.lo() > whole.value.hi()) {
+        fail("a certified result differs from the full model");
+      }
+      if (!part.has_closest) {
+        fail("a certified result has no closest point");
+      }
+    }
+    // Far from those faces: certified, and the same numbers as the full model.
+    if (reach > distance + 1e-6) {
+      if (!sure) {
+        fail("unknown far from the faces that are not evaluated");
+      } else if (!(part.value == whole.value)) {
+        fail("far from the faces that are not evaluated the value changed");
+      }
+    }
+    // Where one of them is the nearest face: nothing is promised.
+    if (reach < magnitude(whole.value).lo() - 1e-6 && sure) {
+      fail("certified where a face that is not evaluated is nearer");
+    }
+  }
+  EXPECT_EQ(failures, 0) << label;
+  EXPECT_GT(certified, count / 10) << label;
+  EXPECT_GT(unknown, count / 100) << label;
+  std::cout << "[   info   ] " << label << ": " << certified << " certified, " << unknown
+            << " unknown\n";
+}
+
 // The bracket with one straight edge given a curve the kernel does not evaluate. The two faces
 // that use the edge are then known only as boxes.
 TEST(FaceSet, AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer) {
@@ -648,83 +711,81 @@ TEST(FaceSet, AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer) {
     }
   }
   ASSERT_EQ(boxes.size(), 2U);
-  const auto to_boxes = [&](Vec3 p) {
-    double best = 1e300;
-    for (const Box3& b : boxes) {
-      const Vec3 d{std::max({b.lo.x - p.x, p.x - b.hi.x, 0.0}),
-                   std::max({b.lo.y - p.y, p.y - b.hi.y, 0.0}),
-                   std::max({b.lo.z - p.z, p.z - b.hi.z, 0.0})};
-      best = std::min(best, norm(d));
-    }
-    return best;
-  };
+  expect_honest(full, *set, m, boxes, kSeed + 16, "bracket with two faces as boxes");
+}
 
-  std::mt19937_64 rng(kSeed + 16);
-  const int count = full_tier() ? 100000 : 5000;
-  const std::vector<Vec3> points = solid_points(m, full.cloud, full.box, rng, count);
-  int certified = 0;
-  int unknown = 0;
-  int failures = 0;
-  for (const Vec3& p : points) {
-    const FaceSetSample whole = full.set->eval(p);
-    const FaceSetSample part = set->eval(p);
-    const double distance = magnitude(whole.value).hi();
-    const double reach = to_boxes(p);
-    const bool sure = part.lower_ok && part.upper_ok;
-    certified += sure ? 1 : 0;
-    unknown += sure ? 0 : 1;
-    const auto fail = [&](const char* what) {
-      if (++failures <= 5) {
-        ADD_FAILURE() << what << " at (" << p.x << ", " << p.y << ", " << p.z << ")";
-      }
-    };
-    if (sure) {
-      // No certified result differs from the full model beyond its bound.
-      if (part.value.hi() < whole.value.lo() || part.value.lo() > whole.value.hi()) {
-        fail("a certified result differs from the full model");
-      }
-      if (!part.has_closest) {
-        fail("a certified result has no closest point");
-      }
-    }
-    // Far from the two faces: certified, and the same numbers as the full model.
-    if (reach > distance + 1e-6) {
-      if (!sure) {
-        fail("unknown far from the faces that are not evaluated");
-      } else if (!(part.value == whole.value)) {
-        fail("far from the faces that are not evaluated the value changed");
-      }
-    }
-    // Where one of them is the nearest face: nothing is promised.
-    if (reach < magnitude(whole.value).lo() - 1e-6 && sure) {
-      fail("certified where a face that is not evaluated is nearer");
-    }
-  }
-  EXPECT_EQ(failures, 0);
-  EXPECT_GT(certified, count / 10);
-  EXPECT_GT(unknown, count / 100);
-  std::cout << "[   info   ] bracket with two faces as boxes: " << certified << " certified, "
-            << unknown << " unknown\n";
+// The same from a file: the bracket with the end face of one leg on a B-spline surface. The
+// reader keeps the box of the surface's control points, which the test knows from the fixture
+// (tools/gen_step_fixtures.py).
+TEST(FaceSet, ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints) {
+  const Loaded& full = loaded("bracket.stp");
+  const fg::io::ImportResult r = import_step("bracket_bspline.stp");
+  ASSERT_EQ(r.parts.size(), 1U);
+  const fg::brep::Model& m = r.parts[0].model;
+  // The same tolerance as the full model, so that the numbers can be compared bit for bit.
+  EXPECT_LE(r.parts[0].check.solids.at(0).measured_tolerance, full.tolerance);
+  fg::Diagnostics diagnostics;
+  const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, full.tolerance, diagnostics);
+  EXPECT_EQ(set->info().bound_only, 1U);
+  EXPECT_EQ(set->info().unbounded, 0U);
+  EXPECT_EQ(set->info().exact + 1U, set->info().faces);
+  EXPECT_TRUE(set->info().bounds.is_finite());
+  EXPECT_TRUE(set->info().closed);
+  EXPECT_EQ(diagnostics.count("face_set.bound_only"), 1U);
+  EXPECT_FALSE(diagnostics.has_errors());
+  const std::vector<Box3> boxes = {Box3{{40.0, -1.0, -1.0}, {40.0, 25.0, 5.0}}};
+  expect_honest(full, *set, m, boxes, kSeed + 17, "bracket with a B-spline face");
+}
+
+// The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational:
+// every face still has a box, so the solid can be asked.
+TEST(FaceSet, BSplineEdgesAndSurfacesAllGetBoxes) {
+  const fg::io::ImportResult r = import_step("box_bspline.stp");
+  ASSERT_EQ(r.parts.size(), 1U);
+  fg::Diagnostics diagnostics;
+  const std::shared_ptr<const FaceSet> set = FaceSet::build(
+      r.parts[0].model, 0, r.parts[0].check.solids.at(0).measured_tolerance, diagnostics);
+  EXPECT_EQ(set->info().faces, 6U);
+  EXPECT_EQ(set->info().unbounded, 0U);
+  EXPECT_GE(set->info().bound_only, 3U);
+  EXPECT_EQ(set->info().exact + set->info().bound_only, 6U);
+  EXPECT_TRUE(set->info().bounds.is_finite());
+  EXPECT_FALSE(diagnostics.has_errors());
+  // The top face is known as the 100 x 100 patch of its control points, at z = 12.7.
+  EXPECT_LE(set->info().bounds.lo.x, -50.0);
+  EXPECT_GE(set->info().bounds.hi.x, 50.0);
+  EXPECT_LE(set->info().bounds.hi.z, 12.7 + 1e-6);
+  // Beside the box, level with it, the patch is nearer than any face that is evaluated.
+  const FaceSetSample s = set->eval({-30.0, 15.0, 6.0});
+  EXPECT_FALSE(s.lower_ok && s.upper_ok);
 }
 
 // A face whose surface is of a kind that gives no box leaves nothing to say about the solid.
 TEST(FaceSet, AFaceWithoutABoxMakesTheWholeSolidUnknown) {
   const Loaded& full = loaded("bracket.stp");
-  fg::brep::Model m = *full.model;
-  m.surfaces[m.faces[m.solids[0].shells[0].faces[2]].surface].kind =
-      fg::brep::SurfaceKind::Unsupported;
-  fg::Diagnostics diagnostics;
-  const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, full.tolerance, diagnostics);
-  EXPECT_EQ(set->info().unbounded, 1U);
-  EXPECT_FALSE(set->info().bounds.is_finite());
-  EXPECT_EQ(diagnostics.count("face_set.unbounded"), 1U);
-  EXPECT_TRUE(diagnostics.has_errors());
-  std::mt19937_64 rng(kSeed + 18);
-  for (int i = 0; i < 200; ++i) {
-    const FaceSetSample s = set->eval(random_point(rng, 60.0));
-    EXPECT_FALSE(s.lower_ok);
-    EXPECT_FALSE(s.upper_ok);
-    EXPECT_FALSE(s.has_closest);
+  // A kind the reader could not use at all, and a B-spline surface whose box it could not
+  // establish (a weight that is not positive, say).
+  for (const fg::brep::SurfaceKind kind :
+       {fg::brep::SurfaceKind::Unsupported, fg::brep::SurfaceKind::BSpline,
+        fg::brep::SurfaceKind::Revolution, fg::brep::SurfaceKind::Extrusion}) {
+    SCOPED_TRACE(to_string(kind));
+    fg::brep::Model m = *full.model;
+    fg::brep::Surface& surface = m.surfaces[m.faces[m.solids[0].shells[0].faces[2]].surface];
+    surface.kind = kind;
+    surface.boxed = false;
+    fg::Diagnostics diagnostics;
+    const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, full.tolerance, diagnostics);
+    EXPECT_EQ(set->info().unbounded, 1U);
+    EXPECT_FALSE(set->info().bounds.is_finite());
+    EXPECT_EQ(diagnostics.count("face_set.unbounded"), 1U);
+    EXPECT_TRUE(diagnostics.has_errors());
+    std::mt19937_64 rng(kSeed + 18);
+    for (int i = 0; i < 200; ++i) {
+      const FaceSetSample s = set->eval(random_point(rng, 60.0));
+      EXPECT_FALSE(s.lower_ok);
+      EXPECT_FALSE(s.upper_ok);
+      EXPECT_FALSE(s.has_closest);
+    }
   }
 }
 

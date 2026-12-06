@@ -142,6 +142,12 @@ bool face_box(const Model& m, const Face& face, bool geom, const SurfaceGeom& g,
     out = box_of(g, 0.0, 0.0);
     return out.is_finite();
   }
+  if (!geom && face.surface < m.surfaces.size() && m.surfaces[face.surface].boxed) {
+    // A surface that is not evaluated, with the importer's box around all of it (a B-spline
+    // surface: the box of its control points).
+    out = m.surfaces[face.surface].box;
+    return out.is_finite() && out.lo.x <= out.hi.x && out.lo.y <= out.hi.y && out.lo.z <= out.hi.z;
+  }
   if (!geom || !face.complete) {
     return false;
   }
