@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Diagnosticscount()]] - `references` [EXTRACTED]
+- [[ViewStats]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Census_State

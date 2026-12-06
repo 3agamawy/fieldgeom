@@ -1,12 +1,12 @@
 ---
 source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 51"
+community: "Expected Face Loops"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Expected_Face_Loops
 ---
 
 # eval_test.cpp
@@ -479,7 +479,7 @@ Opening comment:
 
 ## Connections
 - [[Block]] - `contains` [EXTRACTED]
-- [[TEST()_12]] - `contains` [EXTRACTED]
+- [[TEST()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[block_with_hole()]] - `contains` [EXTRACTED]
 - [[build()]] - `contains` [EXTRACTED]
@@ -493,4 +493,4 @@ Opening comment:
 - [[string_64]] - `imports` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

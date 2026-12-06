@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 156
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XV3]] - code - tests/reader_test.cpp
-- [[expect_geometry()]] - code - tests/reader_test.cpp
-- [[expect_part()]] - code - tests/reader_test.cpp
-- [[expect_vec()]] - code - tests/reader_test.cpp
-- [[is_zero()]] - code - tests/reader_test.cpp
-- [[scale_of()]] - code - tests/reader_test.cpp
-- [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x_2]] - code - tests/reader_test.cpp
-- [[y_1]] - code - tests/reader_test.cpp
-- [[z_1]] - code - tests/reader_test.cpp
+- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
+- [[code_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[effect]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[line]] - code - include/fieldgeom/core/diagnostic.h
+- [[message]] - code - include/fieldgeom/core/diagnostic.h
+- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[uint32_t_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,19 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[expect_part()]] - degree 10, connects to 6 communities
-- [[XV3]] - degree 10, connects to 4 communities
-- [[expect_geometry()]] - degree 8, connects to 3 communities
-- [[expect_vec()]] - degree 8, connects to 3 communities
-- [[within_ulp()]] - degree 4, connects to 1 community
+- [[Diagnostic]] - degree 25, connects to 9 communities

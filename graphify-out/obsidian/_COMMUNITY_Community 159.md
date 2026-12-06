@@ -14,15 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Damage]] - code - tests/part21_test.cpp
-- [[code_2]] - code - tests/part21_test.cpp
-- [[data]] - code - tests/part21_test.cpp
-- [[id_5]] - code - tests/part21_test.cpp
-- [[line_1]] - code - tests/part21_test.cpp
-- [[name_10]] - code - tests/part21_test.cpp
-- [[remain]] - code - tests/part21_test.cpp
-- [[uint32_t_10]] - code
-- [[uint64_t_10]] - code
+- [[IsWhatInspectPrints]] - code
+- [[TEST_P()_1]] - code - tests/report_test.cpp
+- [[model_names()]] - code - tests/report_test.cpp
+- [[path_6]] - code
+- [[read_file()_3]] - code - tests/report_test.cpp
+- [[read_model()]] - code - tests/report_test.cpp
+- [[string_20]] - code
+- [[update_wanted()]] - code - tests/report_test.cpp
+- [[vector_20]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 
 ## Top bridge nodes
-- [[Damage]] - degree 10, connects to 2 communities
+- [[TEST_P()_1]] - degree 7, connects to 3 communities
+- [[read_model()]] - degree 6, connects to 3 communities
+- [[model_names()]] - degree 4, connects to 2 communities
+- [[read_file()_3]] - degree 5, connects to 1 community
+- [[update_wanted()]] - degree 2, connects to 1 community

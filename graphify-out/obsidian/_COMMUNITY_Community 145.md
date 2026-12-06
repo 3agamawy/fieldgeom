@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Scene_2]] - code
-- [[base64()]] - code - apps/fg/view_slices.cpp
-- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
-- [[put()_1]] - code - apps/fg/view_slices.cpp
-- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
-- [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_6]] - code
-- [[string_14]] - code
-- [[vector_19]] - code
-- [[vector()]] - code - apps/fg/view_slices.cpp
-- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
+- [[Options]] - code - bench/harness.h
+- [[ParseOutcome]] - code - bench/harness.cpp
+- [[commit]] - code - bench/harness.h
+- [[error_1]] - code - bench/harness.cpp
+- [[filter]] - code - bench/harness.h
+- [[help]] - code - bench/harness.cpp
+- [[list_2]] - code - bench/harness.h
+- [[options_2]] - code - bench/harness.cpp
+- [[out_path]] - code - bench/harness.h
+- [[parse_arguments()]] - code - bench/harness.cpp
+- [[repetitions_1]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 3 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[view_slices_json()]] - degree 14, connects to 7 communities
-- [[evaluate_slices()]] - degree 7, connects to 4 communities
-- [[vector()]] - degree 4, connects to 3 communities
-- [[put()_1]] - degree 5, connects to 1 community
-- [[base64()]] - degree 4, connects to 1 community
+- [[Options]] - degree 11, connects to 4 communities
+- [[ParseOutcome]] - degree 7, connects to 2 communities
+- [[parse_arguments()]] - degree 3, connects to 2 communities

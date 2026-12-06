@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 84"
+community: "Community 86"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_86
 ---
 
 # .value()
@@ -66,6 +66,6 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:81](vscode://file/C:/Users/3ag
 - [[dot-word()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_86

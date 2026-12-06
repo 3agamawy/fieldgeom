@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 54"
-location: "L90"
+community: "Community 97"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_97
 ---
 
 # Plane
@@ -14,20 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:90)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:36)
 
 ```cpp
-// Reference geometry: a named point, axis, plane or coordinate system. The numbers are in world
-// millimetres, and each may be a parameter:
-//   point  x, y, z
-//   axis   a point on it, then its direction
-//   plane  a point on it, then its normal
-//   frame  the origin, then the x, y and z axes (as a Transform node takes them)
-enum class DatumKind : std::uint8_t { Point, Axis, Plane, Frame };
+  Plane,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DatumKind]] - `case_of` [EXTRACTED]
+- [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_97

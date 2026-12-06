@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 139"
+community: "B-rep Topology Types"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/B-rep_Topology_Types
 ---
 
 # vector
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[points_around()]] - `references` [EXTRACTED]
+- [[Scratch_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

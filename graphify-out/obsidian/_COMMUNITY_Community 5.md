@@ -1,11 +1,11 @@
 ---
 type: community
-members: 64
+members: 60
 ---
 
 # Community 5
 
-**Members:** 64 nodes
+**Members:** 60 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,70 +14,66 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A 3D probe sphere of radius d touches the part exactly at the closest point]] - concept - docs/interactives/w05-plate-3d.html
-- [[An edit passes three converters on the translated side and none on the field side]] - rationale - docs/interactives/w11-whole-stack.html
-- [[B-rep in 3D 6 faces and 12 edges, 7 and 14 with the hole inside, 8 and 18 when it breaks through]] - concept - docs/interactives/w05-plate-3d.html
-- [[B-rep kernel column (Open CASCADE, Parasolid) editable B-rep, topology and NURBS, case-by-case surface intersection, Booleans rebuild topology, mostly serial CPU with healing, tessellate then render]] - concept - docs/interactives/w01-stack.html
-- [[Each hole cuts the result of the one before, so B-rep Booleans run one after another]] - rationale - docs/interactives/w07-brep-pipeline.html
-- [[Each page sits in an iframe whose height follows a message (fgH) posted through shim.js]] - concept - docs/interactives/index.html
-- [[Eleven explainer pages, one line each on what it shows]] - concept - docs/interactives/README.md
-- [[Every scan point is an independent query, the kind of work a GPU is built for]] - rationale - docs/interactives/w08-brep-vs-field.html
-- [[Faces grouped into nested boxes, split at the median along the longer side, at most four faces per box]] - concept - docs/interactives/w04-bvh.html
-- [[Field graph nodes primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets]] - concept - docs/PROJECT_BRIEF.md
-- [[Field in 3D see-through shells at d = 0.12, 0.24 and 0.36, ray-marched in WebGL]] - concept - docs/interactives/w05-plate-3d.html
-- [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - concept - docs/interactives/w11-whole-stack.html
-- [[Five devices compared i7-8700K, GTX 1080, RX 9070 XT (HIP, not CUDA), RTX 5090, H200; peak specs at 40% GPU and 50% CPU efficiency]] - concept - docs/interactives/w09-gpu-generations.html
-- [[For 1M points the copy over PCIe is a large share of GPU time, so keeping data on the GPU matters as much as the chip]] - rationale - docs/interactives/w09-gpu-generations.html
-- [[Four jobs raced, B-rep kernel on CPU against field on GPU build the part, edit every hole, measure 1M scan points, redraw one frame]] - concept - docs/interactives/w08-brep-vs-field.html
-- [[GPU figures from AMD (RX 9070 XT), TechPowerUp (RTX 5090) and the NVIDIA H200 datasheet; all illustrative until step 4 measures them]] - rationale - docs/interactives/index.html
-- [[GPU launch and copy overhead decides small jobs]] - concept - docs/interactives/w06-cpu-gpu-fields.html
-- [[Hover probe the distance, which leaf decided it, and a circle of that radius that holds no surface]] - concept - docs/interactives/w02-plate-2d.html
-- [[In a field a Boolean is one more max() and an edit changes one number; there is no topology to rebuild]] - rationale - docs/interactives/w08-brep-vs-field.html
-- [[Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs]] - concept - docs/interactives/w06-cpu-gpu-fields.html
-- [[Moving a B-rep kernel onto the GPU does not shorten the chain of Booleans and adds copies]] - rationale - docs/interactives/w07-brep-pipeline.html
-- [[Node kinds primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep]] - concept - docs/ARCHITECTURE.md
-- [[One kernel serves CAD, CAM, CNC and CMM through the same field graph]] - rationale - docs/PROJECT_BRIEF.md
-- [[Part one B-rep versus field (w01 to w05)]] - concept - docs/interactives/index.html
-- [[Part three fields through the whole stack (w11)]] - concept - docs/interactives/index.html
-- [[Part two CPU versus GPU (w06 to w10)]] - concept - docs/interactives/index.html
-- [[Race any two of five chips on the same field, with precision, resolution and face count]] - concept - docs/interactives/w10-two-chip-race.html
-- [[Served by GitHub Pages from docs on main (docs.nojekyll)]] - concept - docs/interactives/README.md
-- [[The API is batch-first arrays in, arrays out]] - rationale - docs/ARCHITECTURE.md
-- [[The B-rep side changes topology as the hole moves a second loop inside, or split edge, trimmed arc and six vertices when it crosses the edge]] - concept - docs/interactives/w02-plate-2d.html
-- [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - concept - docs/interactives/w02-plate-2d.html
-- [[The outward normal at the closest point decides inside or outside; at a corner the two faces' normals are added]] - concept - docs/interactives/w03-face-set.html
-- [[The pictures in img are what the top README shows, taken from the pages in a headless browser]] - concept - docs/interactives/README.md
-- [[Three timelines for drilling holes, tessellating and drawing all on CPU, the usual split, and the kernel pushed onto the GPU]] - concept - docs/interactives/w07-brep-pipeline.html
-- [[Too little work leaves most warp slots of a big chip idle]] - concept - docs/interactives/w10-two-chip-race.html
-- [[Translated stack design B-rep, display triangles, CAM mesh, inspection mesh; three conversions, ids lost, errors add up]] - concept - docs/interactives/w11-whole-stack.html
-- [[Warps of 32 points move in lockstep, so lanes wait for the slowest ray]] - concept - docs/interactives/w06-cpu-gpu-fields.html
-- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - concept - README.md
-- [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - concept - README.md
-- [[imgbrep-pipeline.png]] - image - docs/interactives/img/brep-pipeline.png
-- [[imgbrep-vs-field.png]] - image - docs/interactives/img/brep-vs-field.png
-- [[imgbvh.png]] - image - docs/interactives/img/bvh.png
-- [[imgcpu-gpu.png]] - image - docs/interactives/img/cpu-gpu.png
-- [[imgface-set.png]] - image - docs/interactives/img/face-set.png
-- [[imgplate-2d.png]] - image - docs/interactives/img/plate-2d.png
-- [[imgplate-3d.png]] - image - docs/interactives/img/plate-3d.png
-- [[imgtwo-chip-race.png]] - image - docs/interactives/img/two-chip-race.png
-- [[imgwhole-stack.png]] - image - docs/interactives/img/whole-stack.png
-- [[interactivesREADME]] - document - docs/interactives/README.md
-- [[interactivesindex.html]] - document - docs/interactives/index.html
-- [[interactivesw01-stack.html]] - document - docs/interactives/w01-stack.html
-- [[interactivesw02-plate-2d.html]] - document - docs/interactives/w02-plate-2d.html
-- [[interactivesw03-face-set.html]] - document - docs/interactives/w03-face-set.html
-- [[interactivesw04-bvh.html]] - document - docs/interactives/w04-bvh.html
-- [[interactivesw05-plate-3d.html]] - document - docs/interactives/w05-plate-3d.html
-- [[interactivesw06-cpu-gpu-fields.html]] - document - docs/interactives/w06-cpu-gpu-fields.html
-- [[interactivesw07-brep-pipeline.html]] - document - docs/interactives/w07-brep-pipeline.html
-- [[interactivesw08-brep-vs-field.html]] - document - docs/interactives/w08-brep-vs-field.html
-- [[interactivesw09-gpu-generations.html]] - document - docs/interactives/w09-gpu-generations.html
-- [[interactivesw10-two-chip-race.html]] - document - docs/interactives/w10-two-chip-race.html
-- [[interactivesw11-whole-stack.html]] - document - docs/interactives/w11-whole-stack.html
-- [[post()]] - code - docs/interactives/shim.js
-- [[ramp()]] - code - docs/interactives/shim.js
-- [[shim.js]] - code - docs/interactives/shim.js
+- [[A1 one more real STEP file is wanted, a part with freeform surfaces]] - concept - docs/OPEN_QUESTIONS.md
+- [[A2 which CAD systems and STEP exporters do the customers use]] - concept - docs/OPEN_QUESTIONS.md
+- [[A3 should B-spline edge curves be handled before P5 Recommendation yes]] - concept - docs/OPEN_QUESTIONS.md
+- [[A5 an independent check against Open CASCADE, in tests only Recommendation yes]] - concept - docs/OPEN_QUESTIONS.md
+- [[An honest limit generated files prove agreement with my reading of the format, not with real CAD systems]] - rationale - docs/specs/P1.md
+- [[An independent check against Open CASCADE in tests only discussed and deferred]] - concept - docs/COST_PLAN.md
+- [[B2 Node.js with npm install, before P4]] - concept - docs/OPEN_QUESTIONS.md
+- [[B4 pass criteria for P3 to P6 go on without waiting while they stay within the test plan]] - concept - docs/OPEN_QUESTIONS.md
+- [[C1 where does the GPU run for customers Four options workstation, hosted, on-site server, WebGPU]] - concept - docs/OPEN_QUESTIONS.md
+- [[C5 matching faces between two exports of the same part]] - concept - docs/OPEN_QUESTIONS.md
+- [[Consumer cards run float64 at 132 to 164 speed; the H200 runs it at half speed and could run the float64 reference directly]] - rationale - docs/interactives/w09-gpu-generations.html
+- [[Current state step 1 is done, stopped at GATE S1]] - concept - docs/TASKS.md
+- [[Decisions made by the user (U1 to U17)]] - concept - docs/DECISIONS.md
+- [[Deliberately left open (section 16)]] - concept - docs/ARCHITECTURE.md
+- [[Entity groups and their treatment read, recognized for P5, unsupported, ignored by design]] - concept - docs/specs/P1.md
+- [[Equal accuracy needs a definition before the voxel baseline is built]] - concept - docs/refs/READING_LIST.md
+- [[F15 the test on real files prints one line per folder under samples, never a line per file]] - rationale - docs/DECISIONS.md
+- [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - rationale - docs/ARCHITECTURE.md
+- [[Farjana, Han 2018 Persistent Identification of Topological Entities in CAD (not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[GATE 1 stop after P6 for the review of Phase 1]] - concept - docs/PROJECT_BRIEF.md
+- [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - concept - docs/COST_PLAN.md
+- [[Hook P3 nothing above the backend interface knows the GPU technology; cache builds are cancellable jobs]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook P5 B-spline faces become evaluated faces]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook P6 the census of real files and the data to match faces between two exports]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Koch et al. 2019 ABC, a big CAD model dataset]] - paper - docs/refs/READING_LIST.md
+- [[Large models one mesh per part, coarse first and refined as jobs, binary transfer by content hash]] - concept - docs/ARCHITECTURE.md
+- [[Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[N12 a face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume]] - rationale - docs/DECISIONS.md
+- [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - rationale - docs/PROJECT_BRIEF.md
+- [[Node.js and npm are not installed; needed for P4]] - concept - docs/ENVIRONMENT.md
+- [[Not given yet a stable face name across re-imports, and names for the pieces of a split face]] - concept - docs/ARCHITECTURE.md
+- [[Outline of the checks for P3 to P6 (not criteria yet)]] - concept - docs/specs/TEST_PLAN.md
+- [[P2 test models the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts]] - concept - docs/specs/P2.md
+- [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - concept - docs/PROJECT_BRIEF.md
+- [[P6 hardening on real files]] - concept - docs/PROJECT_BRIEF.md
+- [[Platform a web application; the service runs locally in Phase 1]] - rationale - docs/PROJECT_BRIEF.md
+- [[Process P4 sample CAD files from outside our generator stay in samples, which git ignores]] - rationale - docs/DECISIONS.md
+- [[Rule 6 generated STEP files are committed; files from elsewhere stay in samples and their tests are skipped when absent]] - rationale - docs/specs/TEST_PLAN.md
+- [[Stopped after part 2c for the user's go on part 2d, the B-spline edge curves, which have their own gate]] - concept - docs/TASKS.md
+- [[T10 test STEP files are generated by our own Python script and committed under testsdatastep]] - rationale - docs/DECISIONS.md
+- [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - concept - docs/specs/P1.md
+- [[The user's wish of 2026-12-06 for A5 once B-splines are read, install CadQuery and score the engine on the BenchCAD edit set (overlap measure of the 748 beforeafter pairs against the recorded_84f50f1a]] - concept - docs/OPEN_QUESTIONS.md
+- [[The web application (section 13)]] - concept - docs/ARCHITECTURE.md
+- [[U11 the three thesis-check definitions are settled before gate G1]] - rationale - docs/DECISIONS.md
+- [[U12 naming of faces that an edit splits or merges is done in M7]] - rationale - docs/DECISIONS.md
+- [[U13 the project's own code has no licence yet]] - rationale - docs/DECISIONS.md
+- [[U16 the user's own STEP files are private and secret and stay on this computer only]] - rationale - docs/DECISIONS.md
+- [[U17 the view index calls a file without a solid no solid, not failed]] - rationale - docs/DECISIONS.md
+- [[U20 B-spline edge curves are their own step right after step 2, behind its own gate and before step 3]] - rationale - docs/DECISIONS.md
+- [[U2 the names fieldgeom and fg are kept]] - rationale - docs/DECISIONS.md
+- [[U5 the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM]] - rationale - docs/DECISIONS.md
+- [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
+- [[U8 named parameters only; expressions in M7; angles in radians]] - rationale - docs/DECISIONS.md
+- [[U9 the platform is a web application]] - rationale - docs/DECISIONS.md
+- [[Verify the licence of sample STEP files and keep them out of git]] - rationale - docs/PROJECT_BRIEF.md
+- [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - concept - docs/TASKS.md
+- [[Where customer CAD files are stored in Phase 1 nothing leaves the machine; loopback only, with a random token]] - concept - docs/ARCHITECTURE.md
+- [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - concept - docs/ARCHITECTURE.md
+- [[Where the GPU runs for customers is not decided]] - concept - docs/PROJECT_BRIEF.md
+- [[docsOPEN_QUESTIONS]] - document - docs/OPEN_QUESTIONS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,19 +83,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 5 edges to [[_COMMUNITY_Assembly Reader]]
-- 4 edges to [[_COMMUNITY_Exchange-File Records]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Assembly Representation Mapping]]
-- 2 edges to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 17 edges to [[_COMMUNITY_Community 17]]
+- 17 edges to [[_COMMUNITY_Community 2]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 10]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 10 edges to [[_COMMUNITY_Parser Tests]]
+- 7 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 4 edges to [[_COMMUNITY_Community 155]]
+- 4 edges to [[_COMMUNITY_View Page Builder]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[interactivesw03-face-set.html]] - degree 8, connects to 2 communities
-- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 2 communities
-- [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - degree 6, connects to 2 communities
-- [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - degree 5, connects to 2 communities
-- [[Field graph nodes primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets]] - degree 4, connects to 2 communities
+- [[Decisions made by the user (U1 to U17)]] - degree 18, connects to 7 communities
+- [[docsOPEN_QUESTIONS]] - degree 19, connects to 6 communities
+- [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - degree 13, connects to 5 communities
+- [[P6 hardening on real files]] - degree 11, connects to 4 communities
+- [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - degree 8, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Edge Tessellation"
+community: "Byte Sources"
 location: "L193"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Edge_Tessellation
+  - community/Byte_Sources
 ---
 
 # L13: fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:193](vscode://file/C:/Users/3agamawy/fieldge
 - [[features.cpp]] - `rationale_for` [INFERRED]
 - [[fgmodel.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Edge_Tessellation
+#graphify/rationale #graphify/INFERRED #community/Byte_Sources

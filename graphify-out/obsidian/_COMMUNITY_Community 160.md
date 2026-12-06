@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 160
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_5]] - code - include/fieldgeom/prim/primitive.h
-- [[Capsule_2]] - code - include/fieldgeom/prim/primitive.h
-- [[Cone_2]] - code - include/fieldgeom/prim/primitive.h
-- [[Cylinder_2]] - code - include/fieldgeom/prim/primitive.h
-- [[Plane_3]] - code - include/fieldgeom/prim/primitive.h
-- [[Shape_1]] - code - include/fieldgeom/prim/primitive.h
-- [[Sphere_2]] - code - include/fieldgeom/prim/primitive.h
-- [[Torus_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Damage]] - code - tests/part21_test.cpp
+- [[code_2]] - code - tests/part21_test.cpp
+- [[data]] - code - tests/part21_test.cpp
+- [[id_5]] - code - tests/part21_test.cpp
+- [[line_1]] - code - tests/part21_test.cpp
+- [[name_15]] - code - tests/part21_test.cpp
+- [[remain]] - code - tests/part21_test.cpp
+- [[uint32_t_11]] - code
+- [[uint64_t_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Shape_1]] - degree 8, connects to 1 community
+- [[Damage]] - degree 10, connects to 2 communities

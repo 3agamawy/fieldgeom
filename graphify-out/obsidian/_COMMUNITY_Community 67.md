@@ -14,32 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - code
-- [[ANumberReadsBackToTheSameBits]] - code
-- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - code
-- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - code
-- [[JsonReader]] - code
-- [[ReadsEveryKindOfValue]] - code
-- [[Sample_9]] - code
-- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
-- [[Scalar]] - code - include/fieldgeom/graph/graph.h
-- [[Shape_14]] - code
-- [[TEST()_18]] - code - tests/shape_test.cpp
-- [[TextReadsBackAsItWasWritten]] - code
-- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
-- [[TheStoredFilesAreTheShapesBuiltInCode]] - code
-- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
-- [[WhatIsNotJsonIsRefusedWithThePlace]] - code
-- [[bits()]] - code - tests/shape_test.cpp
-- [[block_with_hole()_1]] - code - tests/shape_test.cpp
-- [[edited()_1]] - code - tests/shape_test.cpp
-- [[one_of_everything()]] - code - tests/shape_test.cpp
-- [[points()]] - code - tests/shape_test.cpp
-- [[same_bits()]] - code - tests/shape_test.cpp
-- [[stored()]] - code - tests/shape_test.cpp
-- [[string_43]] - code
-- [[uint64_t_25]] - code
-- [[vector_49]] - code
+- [[AnyPerpendicular]] - code
+- [[Arithmetic]] - code
+- [[BaseName]] - code
+- [[BrepModel]] - code
+- [[ComposeAndInverse]] - code
+- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - code
+- [[CrossIsRightHanded]] - code
+- [[DefaultIsIdentity]] - code
+- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - code
+- [[IsFinite]] - code
+- [[KeepsOrderCountsAndCaps]] - code
+- [[KindNamesAndExactness]] - code
+- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - code
+- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - code
+- [[MakeFrameRejectsBadInput]] - code
+- [[NullContextNeverCancels]] - code
+- [[SeverityNames]] - code
+- [[StandardExamples]] - code
+- [[TEST()_19]] - code - tests/core_test.cpp
+- [[bytes_of()]] - code - tests/core_test.cpp
+- [[mt19937_64_7]] - code
+- [[random_vec()]] - code - tests/core_test.cpp
+- [[span_10]] - code
+- [[string_48]] - code
+- [[uint8_t_4]] - code
+- [[uniform()]] - code - tests/core_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,22 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[Scalar]] - degree 12, connects to 9 communities
-- [[TEST()_18]] - degree 22, connects to 2 communities
-- [[block_with_hole()_1]] - degree 6, connects to 2 communities
-- [[one_of_everything()]] - degree 5, connects to 2 communities
-- [[points()]] - degree 5, connects to 2 communities
+- [[TEST()_19]] - degree 31, connects to 8 communities
+- [[random_vec()]] - degree 5, connects to 2 communities
+- [[bytes_of()]] - degree 5, connects to 1 community
+- [[uniform()]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 128
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XShell]] - code - tests/reader_test.cpp
-- [[boundary]] - code - tests/reader_test.cpp
-- [[closed]] - code - tests/reader_test.cpp
-- [[e]] - code - tests/reader_test.cpp
-- [[f]] - code - tests/reader_test.cpp
-- [[faces_3]] - code - tests/reader_test.cpp
-- [[genus]] - code - tests/reader_test.cpp
-- [[id_3]] - code - tests/reader_test.cpp
-- [[is_void]] - code - tests/reader_test.cpp
-- [[l]] - code - tests/reader_test.cpp
-- [[misoriented]] - code - tests/reader_test.cpp
-- [[nonmanifold]] - code - tests/reader_test.cpp
-- [[open_loops]] - code - tests/reader_test.cpp
-- [[v]] - code - tests/reader_test.cpp
+- [[Header]] - code - include/fieldgeom/step/part21.h
+- [[author]] - code - include/fieldgeom/step/part21.h
+- [[authorization]] - code - include/fieldgeom/step/part21.h
+- [[description]] - code - include/fieldgeom/step/part21.h
+- [[implementation_level]] - code - include/fieldgeom/step/part21.h
+- [[name_10]] - code - include/fieldgeom/step/part21.h
+- [[organization]] - code - include/fieldgeom/step/part21.h
+- [[originating_system]] - code - include/fieldgeom/step/part21.h
+- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
+- [[schemas]] - code - include/fieldgeom/step/part21.h
+- [[string_10]] - code
+- [[time_stamp]] - code - include/fieldgeom/step/part21.h
+- [[vector_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,12 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 176]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[XShell]] - degree 18, connects to 4 communities
-- [[f]] - degree 2, connects to 1 community
+- [[Header]] - degree 14, connects to 2 communities
+- [[string_10]] - degree 2, connects to 1 community
+- [[vector_9]] - degree 2, connects to 1 community

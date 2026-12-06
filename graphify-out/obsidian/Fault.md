@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "B-spline Forms"
+community: "Community 72"
 location: "L682"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_72
 ---
 
 # Fault
@@ -29,9 +29,9 @@ struct Fault {
 ## Connections
 - [[at_3]] - `defines` [EXTRACTED]
 - [[code_4]] - `defines` [EXTRACTED]
-- [[name_21]] - `defines` [EXTRACTED]
+- [[name_23]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_23]] - `references` [EXTRACTED]
 - [[written_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_72

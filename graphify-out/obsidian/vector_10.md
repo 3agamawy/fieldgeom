@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_13
 ---
 
 # vector
@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[EntityInfo]] - `references` [EXTRACTED]
-- [[Schema]] - `references` [EXTRACTED]
+- [[quadratic()]] - `references` [EXTRACTED]
+- [[ray_hits()]] - `references` [EXTRACTED]
+- [[roots()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_13

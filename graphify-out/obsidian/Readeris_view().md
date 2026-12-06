@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Explainer Pages"
+community: "CLI Tests"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/CLI_Tests
 ---
 
 # Reader::is_view()
@@ -40,4 +40,4 @@ bool Reader::is_view(Inst i) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

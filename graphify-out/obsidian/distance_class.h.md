@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 62"
+community: "Community 75"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_75
 ---
 
 # distance_class.h
@@ -86,7 +86,7 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[to_string()_4]] - `contains` [EXTRACTED]
+- [[to_string()_3]] - `contains` [EXTRACTED]
 - [[weaker()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_75

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 24"
+community: "Community 31"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_31
 ---
 
 # nearest_on_circle()
@@ -53,7 +53,7 @@ Nearest nearest_on_circle(const Stretch& st, const IVec3& p) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Nearest_3]] - `references` [EXTRACTED]
+- [[Nearest_4]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[aim_radial()]] - `calls` [EXTRACTED]
 - [[ends_of()]] - `calls` [EXTRACTED]
@@ -67,4 +67,4 @@ Nearest nearest_on_circle(const Stretch& st, const IVec3& p) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_31

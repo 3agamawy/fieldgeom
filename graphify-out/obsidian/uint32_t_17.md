@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Explainer Pages"
+community: "Community 30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_30
 ---
 
 # uint32_t
@@ -17,10 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `references` [EXTRACTED]
-- [[Instance]] - `references` [EXTRACTED]
-- [[ParseLimits]] - `references` [EXTRACTED]
-- [[Record]] - `references` [EXTRACTED]
-- [[Value]] - `references` [EXTRACTED]
+- [[RefPart]] - `references` [EXTRACTED]
+- [[tower()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/code #graphify/EXTRACTED #community/Community_30

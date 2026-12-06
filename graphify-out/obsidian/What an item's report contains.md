@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "CLI Tests"
+community: "View Page Builder"
 location: "L95"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/View_Page_Builder
 ---
 
 # What an item's report contains
@@ -34,4 +34,4 @@ Groups it belongs to:
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CLI_Tests
+#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder

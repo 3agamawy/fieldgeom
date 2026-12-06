@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 141"
 location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_141
 ---
 
 # .face()
@@ -106,12 +106,12 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:299](vscode://file/C:/Users/3a
 - [[dot-sampled_leaf()]] - `calls` [EXTRACTED]
 - [[Checker]] - `method` [EXTRACTED]
 - [[FaceCheck]] - `references` [EXTRACTED]
-- [[Status_5]] - `references` [EXTRACTED]
-- [[face_count()_1]] - `calls` [EXTRACTED]
+- [[Status_3]] - `references` [EXTRACTED]
+- [[face_count()]] - `calls` [EXTRACTED]
 - [[face_exists()]] - `calls` [EXTRACTED]
-- [[face_text()_1]] - `calls` [EXTRACTED]
+- [[face_text()]] - `calls` [EXTRACTED]
 - [[has_axis()]] - `calls` [EXTRACTED]
-- [[node_text()_1]] - `calls` [EXTRACTED]
+- [[node_text()]] - `calls` [EXTRACTED]
 - [[note()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_141

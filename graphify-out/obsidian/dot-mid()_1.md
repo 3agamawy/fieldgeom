@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 23"
+community: "Community 21"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_23
+  - community/Community_21
 ---
 
 # .mid()
@@ -37,4 +37,4 @@ tags:
 - [[roots()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_23
+#graphify/code #graphify/INFERRED #community/Community_21

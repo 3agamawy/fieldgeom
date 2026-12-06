@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 76"
+community: "Expected Shell Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Expected_Shell_Data
 ---
 
 # vector
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Scratch]] - `references` [EXTRACTED]
-- [[run()_3]] - `references` [EXTRACTED]
+- [[dot-unite()]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

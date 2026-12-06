@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Census State"
+community: "Community 111"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_111
 ---
 
 # Severity
@@ -33,4 +33,4 @@ enum class Severity : std::uint8_t { Info, Warning, Error };
 - [[diagnostic.h]] - `contains` [EXTRACTED]
 - [[to_string()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_111

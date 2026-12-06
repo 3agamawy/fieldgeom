@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Options]] - code - bench/harness.h
-- [[ParseOutcome]] - code - bench/harness.cpp
-- [[commit]] - code - bench/harness.h
-- [[error_1]] - code - bench/harness.cpp
-- [[filter]] - code - bench/harness.h
-- [[help]] - code - bench/harness.cpp
-- [[list_2]] - code - bench/harness.h
-- [[options_1]] - code - bench/harness.cpp
-- [[out_path]] - code - bench/harness.h
-- [[parse_arguments()]] - code - bench/harness.cpp
-- [[repetitions_1]] - code - bench/harness.h
+- [[Box_2]] - code - include/fieldgeom/compile/program.h
+- [[Capsule]] - code - include/fieldgeom/compile/program.h
+- [[Cone]] - code - include/fieldgeom/compile/program.h
+- [[Cylinder]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_2]] - code - include/fieldgeom/compile/program.h
+- [[LeafKind]] - code - include/fieldgeom/compile/program.h
+- [[Plane_1]] - code - include/fieldgeom/compile/program.h
+- [[Revolve]] - code - include/fieldgeom/compile/program.h
+- [[Sphere]] - code - include/fieldgeom/compile/program.h
+- [[Sweep_1]] - code - include/fieldgeom/compile/program.h
+- [[Torus]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +35,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 135]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
 
 ## Top bridge nodes
-- [[Options]] - degree 11, connects to 4 communities
-- [[ParseOutcome]] - degree 7, connects to 2 communities
-- [[parse_arguments()]] - degree 3, connects to 2 communities
+- [[LeafKind]] - degree 17, connects to 4 communities

@@ -14,33 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()]] - code - src/core/json_value.cpp
-- [[dot-get()]] - code - include/fieldgeom/core/json_value.h
-- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
-- [[JsonError]] - code - include/fieldgeom/core/json_value.h
-- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValue]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValueget()]] - code - src/core/json_value.cpp
-- [[column]] - code - include/fieldgeom/core/json_value.h
-- [[count_3]] - code - include/fieldgeom/core/json_value.h
-- [[flag]] - code - include/fieldgeom/core/json_value.h
-- [[is_count]] - code - include/fieldgeom/core/json_value.h
-- [[items]] - code - include/fieldgeom/core/json_value.h
-- [[line_4]] - code - include/fieldgeom/core/json_value.h
-- [[line_5]] - code - include/fieldgeom/core/json_value.h
-- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
-- [[max_depth]] - code - include/fieldgeom/core/json_value.h
-- [[members]] - code - include/fieldgeom/core/json_value.h
-- [[message_1]] - code - include/fieldgeom/core/json_value.h
-- [[number_3]] - code - include/fieldgeom/core/json_value.h
-- [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_9]] - code
-- [[string_41]] - code
-- [[string_view_25]] - code
-- [[text_1]] - code - include/fieldgeom/core/json_value.h
-- [[uint32_t_27]] - code
-- [[uint64_t_21]] - code
-- [[vector_46]] - code
+- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - code
+- [[ADamagedFileIsReadAndSaysSo]] - code
+- [[ADamagedFileLoadsAsASceneWithoutAField]] - code
+- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - code
+- [[AFileThatIsNotThereFailsWithAMessage]] - code
+- [[AJobReportsProgressAndCanBeCancelled]] - code
+- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - code
+- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - code
+- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - code
+- [[AnImportGivesWhatTheReaderGives]] - code
+- [[AnImporterThatThrowsFailsItsJobOnly]] - code
+- [[ContentThatNoImporterKnowsFails]] - code
+- [[DestroyingAJobCancelsItAndWaits]] - code
+- [[HasAVersionAndReadsStep]] - code
+- [[JobsRunSideBySide]] - code
+- [[LoadingGivesTheFieldOfTheFile]] - code
+- [[Query]] - code
+- [[ReadsFromMemoryAsFromAFile]] - code
+- [[StatesHaveNames]] - code
+- [[TEST()_17]] - code - tests/api_test.cpp
+- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
+- [[data()_2]] - code - tests/api_test.cpp
+- [[report_of()]] - code - tests/api_test.cpp
+- [[some_points()]] - code - tests/api_test.cpp
+- [[string_45]] - code
+- [[uint64_t_19]] - code
+- [[vector_50]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,15 +50,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 84]]
-- 11 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 166]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[JsonValue]] - degree 33, connects to 5 communities
-- [[parse_json()]] - degree 8, connects to 3 communities
-- [[JsonError]] - degree 9, connects to 2 communities
-- [[JsonLimits]] - degree 8, connects to 2 communities
-- [[string_view_25]] - degree 5, connects to 1 community
+- [[TEST()_17]] - degree 26, connects to 3 communities
+- [[some_points()]] - degree 5, connects to 2 communities
+- [[report_of()]] - degree 4, connects to 2 communities
+- [[data()_2]] - degree 3, connects to 1 community

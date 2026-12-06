@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 7"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_7
 ---
 
 # kernel_sizes()
@@ -30,10 +30,10 @@ inline Params kernel_sizes(const Graph& g, const Node& n) {
 
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
-- [[Node_8]] - `references` [EXTRACTED]
-- [[Params_1]] - `references` [EXTRACTED]
+- [[Node_14]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
 - [[plain_field()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_7

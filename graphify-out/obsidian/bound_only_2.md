@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 95"
-location: "L66"
+community: "Community 74"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_74
 ---
 
 # bound_only
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:66](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:66)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:27)
 
 ```cpp
-  std::uint32_t bound_only = 0;
+  std::uint32_t faces = 0;       // faces of the solid
+  std::uint32_t exact = 0;       // evaluated exactly
+  std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_74

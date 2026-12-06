@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 76"
-location: "L39"
+community: "Community 84"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_84
 ---
 
 # lower_ok
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:39)
+in [[program.h]] · [include/fieldgeom/compile/program.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:109)
 
 ```cpp
-  bool lower_ok = false;
+  bool lower_ok = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slot_1]] - `defines` [EXTRACTED]
+- [[LeafRange]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_84

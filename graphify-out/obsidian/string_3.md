@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Diagnosticsadd()]] - `references` [EXTRACTED]
-- [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
+- [[html_text()]] - `references` [EXTRACTED]
+- [[view_model_json()]] - `references` [EXTRACTED]
+- [[view_page()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Census_State

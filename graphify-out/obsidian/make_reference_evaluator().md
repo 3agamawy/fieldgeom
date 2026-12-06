@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 130"
+community: "Community 59"
 location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_59
 ---
 
 # make_reference_evaluator()
@@ -28,7 +28,7 @@ std::unique_ptr<Evaluator> make_reference_evaluator(std::shared_ptr<const Progra
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[unique_ptr_1]] - `references` [EXTRACTED]
+- [[shared_ptr_11]] - `references` [EXTRACTED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_59

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 10"
+community: "Community 16"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_16
 ---
 
 # Reader::point3()
@@ -55,10 +55,10 @@ bool Reader::point3(Inst p, const Context& c, Vec3& out) {
 - [[dot-number()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Context_4]] - `references` [EXTRACTED]
+- [[Context_5]] - `references` [EXTRACTED]
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_16

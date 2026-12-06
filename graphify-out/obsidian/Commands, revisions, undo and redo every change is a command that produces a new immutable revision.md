@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Exchange-File Records"
+community: "Community 6"
 location: "L1057"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_6
 ---
 
 # Commands, revisions, undo and redo: every change is a command that produces a new immutable revision
@@ -63,4 +63,4 @@ Groups it belongs to:
 - [[S6 every change to a project is a command that produces a new immutable revision]] - `semantically_similar_to` [INFERRED]
 - [[The Graph is a value an edit returns a new version and old versions stay valid]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

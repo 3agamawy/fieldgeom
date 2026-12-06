@@ -1,12 +1,12 @@
 ---
 source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 51"
+community: "Expected Face Loops"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Expected_Face_Loops
 ---
 
 # graph_test.cpp
@@ -313,7 +313,7 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[box()_2]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[codes()_2]] - `contains` [EXTRACTED]
+- [[codes()_1]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[has()]] - `contains` [EXTRACTED]
@@ -324,4 +324,4 @@ Opening comment:
 - [[string_64]] - `imports` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

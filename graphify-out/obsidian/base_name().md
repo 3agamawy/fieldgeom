@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/source.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 23"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_23
 ---
 
 # base_name()
@@ -27,7 +27,7 @@ std::string_view base_name(std::string_view path) noexcept {
 ## Connections
 - [[report_text()]] - `calls` [INFERRED]
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[string_view_20]] - `references` [EXTRACTED]
 - [[write_file()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_23

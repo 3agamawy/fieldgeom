@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 71"
-location: "L144"
+community: "Community 58"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_58
 ---
 
 # shells
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:144)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:45)
 
 ```cpp
-  std::vector<Shell> shells;  // the outer shell first
+  std::vector<ShellCheck> shells;  // in the order of Solid::shells
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid]] - `defines` [EXTRACTED]
+- [[SolidCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_58

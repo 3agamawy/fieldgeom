@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 27"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_27
 ---
 
 # info()
@@ -27,4 +27,4 @@ const KindInfo& info(Kind k) { return kInfo[static_cast<int>(k)]; }
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_27

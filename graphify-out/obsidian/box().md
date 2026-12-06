@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 23"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_23
 ---
 
 # box()
@@ -42,4 +42,4 @@ void box(JsonWriter& j, const brep::Extent& e) {
 - [[write_parts()]] - `calls` [EXTRACTED]
 - [[write_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_23

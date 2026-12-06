@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 168"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_168
 ---
 
 # by_name
@@ -24,4 +24,4 @@ in [[feature.h]] · [include/fieldgeom/graph/feature.h:174](vscode://file/C:/Use
 ## Connections
 - [[ReferenceCount]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_168

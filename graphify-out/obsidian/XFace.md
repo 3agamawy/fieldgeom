@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 111"
+community: "Community 114"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_114
 ---
 
 # XFace
@@ -28,12 +28,12 @@ struct XFace {
 ## Connections
 - [[XLoop]] - `references` [EXTRACTED]
 - [[XPart]] - `references` [EXTRACTED]
-- [[id]] - `defines` [EXTRACTED]
-- [[loops]] - `defines` [EXTRACTED]
+- [[id_1]] - `defines` [EXTRACTED]
+- [[loops_1]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same]] - `defines` [EXTRACTED]
-- [[surface_1]] - `defines` [EXTRACTED]
-- [[uint64_t_3]] - `references` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
+- [[surface_2]] - `defines` [EXTRACTED]
+- [[uint64_t_4]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_114

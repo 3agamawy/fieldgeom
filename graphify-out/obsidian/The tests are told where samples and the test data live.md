@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "CLI Tests"
+community: "Assembly Reader"
 location: "L34"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/CLI_Tests
+  - community/Assembly_Reader
 ---
 
 # The tests are told where samples/ and the test data live
@@ -46,4 +46,4 @@ endif()
 - [[real_files_test.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/CLI_Tests
+#graphify/concept #graphify/INFERRED #community/Assembly_Reader

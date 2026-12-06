@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 16"
+community: "JSON Writer"
 location: "L221"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/JSON_Writer
 ---
 
 # Criterion 26 passes: the 35 mm hole reports changed (open on 24 of 72 sides) with where and remedy; 60 mm reports broken
@@ -30,4 +30,4 @@ Open in VS Code: [docs/reports/P2.md:221](vscode://file/C:/Users/3agamawy/fieldg
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 - [[feature_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 111"
+community: "Community 114"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_114
 ---
 
 # XLoop
@@ -27,11 +27,11 @@ struct XLoop {
 ## Connections
 - [[XCoEdge]] - `references` [EXTRACTED]
 - [[XFace]] - `references` [EXTRACTED]
-- [[coedges]] - `defines` [EXTRACTED]
+- [[coedges_1]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint64_t_3]] - `references` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
-- [[vertex_1]] - `defines` [EXTRACTED]
+- [[uint64_t_4]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
+- [[vertex_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_114

@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-sampled_leaf()]] - code - src/feature/check.cpp
-- [[Checker]] - code - src/feature/check.cpp
-- [[LeafTally]] - code - src/feature/check.cpp
-- [[Tally]] - code - src/feature/check.cpp
-- [[bound_only_2]] - code - src/feature/check.cpp
-- [[covered_1]] - code - src/feature/check.cpp
-- [[faces_11]] - code - src/feature/check.cpp
-- [[has]] - code - src/feature/check.cpp
-- [[leaves_]] - code - src/feature/check.cpp
-- [[map_3]] - code
-- [[options_]] - code - src/feature/check.cpp
-- [[program__1]] - code - src/feature/check.cpp
-- [[sampled]] - code - src/feature/check.cpp
-- [[samples_5]] - code - src/feature/check.cpp
-- [[shown_1]] - code - src/feature/check.cpp
-- [[shows]] - code - src/feature/check.cpp
-- [[tallies_]] - code - src/feature/check.cpp
-- [[uint8_t_7]] - code
-- [[unknown_5]] - code - src/feature/check.cpp
-- [[vector_63]] - code
+- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
+- [[dot-name()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-name()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-ok()]] - code - include/fieldgeom/io/source.h
+- [[dot-operator=()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-read_at()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_3]] - code - include/fieldgeom/io/source.h
+- [[FileSource]] - code - include/fieldgeom/io/source.h
+- [[FileSourceread_at()]] - code - src/io/source.cpp
+- [[MemorySource]] - code - include/fieldgeom/io/source.h
+- [[MemorySourceread_at()]] - code - src/io/source.cpp
+- [[bytes__2]] - code - include/fieldgeom/io/source.h
+- [[file_]] - code - include/fieldgeom/io/source.h
+- [[size_t_15]] - code
+- [[span_13]] - code
+- [[string_60]] - code
+- [[uint64_t_33]] - code
+- [[uint64_t_34]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,13 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
 
 ## Top bridge nodes
-- [[Checker]] - degree 17, connects to 3 communities
-- [[Tally]] - degree 12, connects to 1 community
-- [[LeafTally]] - degree 8, connects to 1 community
-- [[dot-sampled_leaf()]] - degree 4, connects to 1 community
-- [[vector_63]] - degree 4, connects to 1 community
+- [[FileSource]] - degree 13, connects to 3 communities
+- [[MemorySource]] - degree 9, connects to 3 communities
+- [[FileSourceread_at()]] - degree 5, connects to 1 community
+- [[MemorySourceread_at()]] - degree 5, connects to 1 community
+- [[uint64_t_34]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 23"
 location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_23
 ---
 
 # surface_name()
@@ -24,4 +24,4 @@ const char* surface_name(int k) { return brep::to_string(static_cast<brep::Surfa
 ## Connections
 - [[report.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_23

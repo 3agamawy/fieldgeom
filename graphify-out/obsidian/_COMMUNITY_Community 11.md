@@ -1,11 +1,11 @@
 ---
 type: community
-members: 53
+members: 52
 ---
 
 # Community 11
 
-**Members:** 53 nodes
+**Members:** 52 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,59 +14,58 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Interval()]] - code - include/fieldgeom/core/interval.h
-- [[dot-box()_1]] - code - include/fieldgeom/core/ivec.h
-- [[dot-hi()]] - code - include/fieldgeom/core/interval.h
-- [[dot-invalid()]] - code - include/fieldgeom/core/interval.h
-- [[dot-lo()]] - code - include/fieldgeom/core/interval.h
-- [[dot-offer()]] - code - src/prim/primitive.cpp
-- [[dot-range()_1]] - code - src/eval/reference.cpp
-- [[Interval]] - code - include/fieldgeom/core/interval.h
-- [[Root]] - code - include/fieldgeom/brep/kernel.h
-- [[above()]] - code - src/brep/trim.cpp
-- [[abs()]] - code - include/fieldgeom/core/interval.h
-- [[arc_between()]] - code - src/brep/face_set_build.cpp
-- [[box_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[capsule_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[certainly_less()]] - code - include/fieldgeom/core/interval.h
-- [[cone_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[cylinder_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[down()]] - code - include/fieldgeom/core/interval.h
-- [[extent()]] - code - src/brep/kernel.cpp
-- [[horner()]] - code - src/brep/kernel.cpp
-- [[horner_slope()]] - code - src/brep/kernel.cpp
-- [[hull()]] - code - include/fieldgeom/core/interval.h
-- [[intersect()]] - code - src/brep/kernel.cpp
-- [[interval.h]] - code - include/fieldgeom/core/interval.h
-- [[is()]] - code - include/fieldgeom/core/interval.h
-- [[kernels.h]] - code - include/fieldgeom/prim/kernels.h
-- [[make_stretch()]] - code - src/brep/face_set_build.cpp
-- [[max()]] - code - include/fieldgeom/core/interval.h
-- [[min()]] - code - include/fieldgeom/core/interval.h
-- [[operator+()]] - code - include/fieldgeom/core/ivec.h
-- [[operator-()]] - code - include/fieldgeom/core/interval.h
-- [[plane_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[positive()]] - code - src/brep/face_set_data.h
-- [[possibly_less()]] - code - include/fieldgeom/core/interval.h
-- [[prepare_sphere()]] - code - src/brep/face_set_build.cpp
-- [[product()]] - code - include/fieldgeom/core/interval.h
-- [[quadratic()]] - code - src/brep/kernel.cpp
-- [[rad()]] - code - include/fieldgeom/core/ivec.h
-- [[range()]] - code - src/prim/primitive.cpp
-- [[ray_hits()]] - code - src/brep/kernel.cpp
-- [[roots()]] - code - src/brep/kernel.cpp
-- [[simple]] - code - include/fieldgeom/brep/kernel.h
-- [[span]] - code
-- [[sphere_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[sqr()]] - code - include/fieldgeom/core/interval.h
-- [[sqr_norm()]] - code - include/fieldgeom/core/ivec.h
-- [[sqrt()]] - code - include/fieldgeom/core/interval.h
-- [[torus_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[up()]] - code - include/fieldgeom/core/interval.h
-- [[vector_3]] - code
-- [[width()]] - code - tests/prim_support.h
-- [[with_sign_of()]] - code - include/fieldgeom/prim/kernels.h
-- [[x]] - code - include/fieldgeom/brep/kernel.h
+- [[CoEdge]] - code - include/fieldgeom/brep/model.h
+- [[Face]] - code - include/fieldgeom/brep/model.h
+- [[Loop]] - code - include/fieldgeom/brep/model.h
+- [[Model]] - code - include/fieldgeom/brep/model.h
+- [[Shell]] - code - include/fieldgeom/brep/model.h
+- [[Solid]] - code - include/fieldgeom/brep/model.h
+- [[SourceRef]] - code - include/fieldgeom/core/diagnostic.h
+- [[Vertex]] - code - include/fieldgeom/brep/model.h
+- [[brepcheck.cpp]] - code - src/brep/check.cpp
+- [[check()]] - code - src/brep/check.cpp
+- [[check_shell()]] - code - src/brep/check.cpp
+- [[closed]] - code - include/fieldgeom/brep/model.h
+- [[coedges]] - code - include/fieldgeom/brep/model.h
+- [[complete]] - code - include/fieldgeom/brep/model.h
+- [[curves]] - code - include/fieldgeom/brep/model.h
+- [[edge_1]] - code - include/fieldgeom/brep/model.h
+- [[edges_1]] - code - include/fieldgeom/brep/model.h
+- [[entity_id]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_type]] - code - include/fieldgeom/core/diagnostic.h
+- [[faces]] - code - include/fieldgeom/brep/model.h
+- [[faces_1]] - code - include/fieldgeom/brep/model.h
+- [[is_exact()]] - code - src/brep/model.cpp
+- [[is_void]] - code - include/fieldgeom/brep/model.h
+- [[loops]] - code - include/fieldgeom/brep/model.h
+- [[name_3]] - code - include/fieldgeom/brep/model.h
+- [[name_4]] - code - include/fieldgeom/brep/model.h
+- [[number()]] - code - src/brep/check.cpp
+- [[numeric]] - concept
+- [[planar_area()]] - code - src/brep/check.cpp
+- [[point]] - code - include/fieldgeom/brep/model.h
+- [[point_at()]] - code - src/brep/check.cpp
+- [[ref()]] - code - src/brep/check.cpp
+- [[refit_edges()]] - code - tests/face_set_test.cpp
+- [[reversed]] - code - include/fieldgeom/brep/model.h
+- [[same_sense]] - code - include/fieldgeom/brep/model.h
+- [[shells]] - code - include/fieldgeom/brep/model.h
+- [[solids]] - code - include/fieldgeom/brep/model.h
+- [[source_2]] - code - include/fieldgeom/brep/model.h
+- [[source_3]] - code - include/fieldgeom/brep/model.h
+- [[source_4]] - code - include/fieldgeom/brep/model.h
+- [[source_5]] - code - include/fieldgeom/brep/model.h
+- [[splines]] - code - include/fieldgeom/brep/model.h
+- [[string_4]] - code
+- [[string_5]] - code
+- [[string_view_1]] - code
+- [[surface_1]] - code - include/fieldgeom/brep/model.h
+- [[surfaces]] - code - include/fieldgeom/brep/model.h
+- [[uint32_t_1]] - code
+- [[valid()]] - code - src/brep/check.cpp
+- [[vector]] - code
+- [[vertex_1]] - code - include/fieldgeom/brep/model.h
+- [[vertices]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,38 +75,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 52 edges to [[_COMMUNITY_Community 24]]
-- 22 edges to [[_COMMUNITY_Community 23]]
-- 21 edges to [[_COMMUNITY_Community 21]]
-- 13 edges to [[_COMMUNITY_Community 6]]
-- 11 edges to [[_COMMUNITY_Community 72]]
-- 10 edges to [[_COMMUNITY_Community 60]]
-- 10 edges to [[_COMMUNITY_Community 31]]
-- 10 edges to [[_COMMUNITY_Community 51]]
-- 9 edges to [[_COMMUNITY_Community 26]]
-- 7 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_API Tests]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 189]]
-- 1 edge to [[_COMMUNITY_Community 174]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Parser Tests]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 191]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 10 edges to [[_COMMUNITY_Community 69]]
+- 10 edges to [[_COMMUNITY_Exchange-File Records]]
+- 8 edges to [[_COMMUNITY_Community 60]]
+- 7 edges to [[_COMMUNITY_Community 133]]
+- 7 edges to [[_COMMUNITY_Community 77]]
+- 6 edges to [[_COMMUNITY_Community 83]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Expected Face Loops]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Real Files Tests]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Expected Part Data]]
 
 ## Top bridge nodes
-- [[Interval]] - degree 69, connects to 17 communities
-- [[dot-hi()]] - degree 39, connects to 9 communities
-- [[dot-lo()]] - degree 38, connects to 8 communities
-- [[sqr()]] - degree 33, connects to 5 communities
-- [[sqrt()]] - degree 30, connects to 5 communities
+- [[Model]] - degree 49, connects to 15 communities
+- [[SourceRef]] - degree 22, connects to 11 communities
+- [[Face]] - degree 23, connects to 6 communities
+- [[brepcheck.cpp]] - degree 17, connects to 6 communities
+- [[check()]] - degree 17, connects to 5 communities

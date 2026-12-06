@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_59
 ---
 
 # span
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-nodes()]] - `references` [EXTRACTED]
-- [[dot-params()]] - `references` [EXTRACTED]
+- [[dot-eval()_2]] - `references` [EXTRACTED]
+- [[dot-range()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_59

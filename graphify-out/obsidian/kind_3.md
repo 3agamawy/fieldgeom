@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 126"
-location: "L129"
+community: "Community 112"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_112
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:129)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:66)
 
 ```cpp
-  std::string_view kind;
+  RelationKind kind = RelationKind::DependsOn;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[KindRule]] - `defines` [EXTRACTED]
+- [[Relation]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_112

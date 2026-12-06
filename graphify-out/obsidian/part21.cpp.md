@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 88"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_88
 ---
 
 # part21.cpp
@@ -1392,4 +1392,4 @@ Recent commits:
 - [[unordered_map_3]] - `imports` [EXTRACTED]
 - [[utf8_sequence()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_88

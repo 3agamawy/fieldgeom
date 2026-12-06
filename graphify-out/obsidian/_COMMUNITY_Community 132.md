@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 132
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Header]] - code - include/fieldgeom/step/part21.h
-- [[author]] - code - include/fieldgeom/step/part21.h
-- [[authorization]] - code - include/fieldgeom/step/part21.h
-- [[description]] - code - include/fieldgeom/step/part21.h
-- [[implementation_level]] - code - include/fieldgeom/step/part21.h
-- [[name_7]] - code - include/fieldgeom/step/part21.h
-- [[organization]] - code - include/fieldgeom/step/part21.h
-- [[originating_system]] - code - include/fieldgeom/step/part21.h
-- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
-- [[schemas]] - code - include/fieldgeom/step/part21.h
-- [[string_10]] - code
-- [[time_stamp]] - code - include/fieldgeom/step/part21.h
-- [[vector_14]] - code
+- [[A shape file has no edges to draw the slices then give the size of the view]] - concept - apps/fg/view_page.html
+- [[H10 fg view shows a shape file as slices only]] - rationale - docs/DECISIONS.md
+- [[Step 1 done fg inspect, fg view and the engine API]] - concept - README.md
+- [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - concept - docs/reports/P1.md
+- [[html_text()_1]] - code - apps/fg/cli.cpp
+- [[index_page()]] - code - apps/fg/cli.cpp
+- [[inspect()]] - code - apps/fg/cli.cpp
+- [[run()_1]] - code - apps/fg/cli.cpp
+- [[string_11]] - code
+- [[string_view_9]] - code
+- [[vector_11]] - code
+- [[view()]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +35,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Assembly Reader]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_B-spline Forms]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 165]]
+- 2 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Parser Tests]]
 
 ## Top bridge nodes
-- [[Header]] - degree 14, connects to 2 communities
-- [[string_10]] - degree 2, connects to 1 community
-- [[vector_14]] - degree 2, connects to 1 community
+- [[view()]] - degree 16, connects to 7 communities
+- [[inspect()]] - degree 11, connects to 5 communities
+- [[run()_1]] - degree 8, connects to 4 communities
+- [[index_page()]] - degree 7, connects to 3 communities
+- [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - degree 5, connects to 3 communities

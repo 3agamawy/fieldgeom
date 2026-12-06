@@ -1,12 +1,12 @@
 ---
-source_file: "tests/oracle_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 16"
-location: "L56"
+community: "Community 163"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_163
 ---
 
 # id
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[oracle_test.cpp]] · [tests/oracle_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:56)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:48)
 
 ```cpp
-  const char* id;           // SolidCraft's name of the case
+  std::uint64_t id, curve, v0, v1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `defines` [EXTRACTED]
+- [[XEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_163

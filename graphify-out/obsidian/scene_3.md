@@ -1,22 +1,29 @@
 ---
-source_file: ""
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 100"
+location: "L517"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_100
 ---
 
-# Scene
+# scene
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[cli_test.cpp]] · [tests/cli_test.cpp:517](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:517)
+
+```cpp
+  std::shared_ptr<const fg::api::Scene> scene;
+```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded_1]] - `references` [EXTRACTED]
+- [[Loaded_1]] - `defines` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[load_path()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_100

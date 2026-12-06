@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 45"
-location: "L109"
+community: "Community 59"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_59
 ---
 
 # instances
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:109)
+in [[program.h]] · [include/fieldgeom/compile/program.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:86)
 
 ```cpp
-  std::uint64_t instances = 0;
+  std::vector<InstanceInfo> instances;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Accounting]] - `defines` [EXTRACTED]
+- [[Program]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_59

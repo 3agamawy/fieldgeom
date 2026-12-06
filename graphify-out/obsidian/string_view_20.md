@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Edge Tessellation"
+community: "Community 23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_23
 ---
 
 # string_view
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[joined()]] - `references` [EXTRACTED]
-- [[label()_1]] - `references` [EXTRACTED]
-- [[spaced()]] - `references` [EXTRACTED]
+- [[base_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 41"
+community: "Edge Tessellation"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Edge_Tessellation
 ---
 
 # type_name()
@@ -43,4 +43,4 @@ const char* type_name(Type t) {
 - [[Type]] - `references` [EXTRACTED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

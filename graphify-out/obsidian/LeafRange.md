@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 184"
+community: "Community 84"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_84
 ---
 
 # LeafRange
@@ -29,9 +29,9 @@ struct LeafRange {
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
 - [[leaf_range()]] - `references` [EXTRACTED]
-- [[lower_ok_1]] - `defines` [EXTRACTED]
+- [[lower_ok_3]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[upper_ok_1]] - `defines` [EXTRACTED]
-- [[value_7]] - `defines` [EXTRACTED]
+- [[upper_ok_3]] - `defines` [EXTRACTED]
+- [[value_10]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_84

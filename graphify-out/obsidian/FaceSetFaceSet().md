@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 31"
+community: "B-rep Topology Types"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/B-rep_Topology_Types
 ---
 
 # FaceSet::FaceSet()
@@ -24,4 +24,4 @@ FaceSet::FaceSet() = default;
 ## Connections
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

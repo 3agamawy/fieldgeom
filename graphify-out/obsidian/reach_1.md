@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 31"
+community: "B-rep Topology Types"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/B-rep_Topology_Types
 ---
 
 # reach
@@ -25,4 +25,4 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:34](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[Hit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

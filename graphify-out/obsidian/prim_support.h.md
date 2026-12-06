@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 51"
+community: "Expected Face Loops"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Expected_Face_Loops
 ---
 
 # prim_support.h
@@ -265,4 +265,4 @@ Opening comment:
 - [[vector_66]] - `imports` [EXTRACTED]
 - [[width()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

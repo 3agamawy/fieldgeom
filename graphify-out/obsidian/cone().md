@@ -1,12 +1,12 @@
 ---
 source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 7"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_7
 ---
 
 # cone()
@@ -30,4 +30,4 @@ NodeId cone(Graph& g, double x, double y, double z0, double r0, double z1, doubl
 - [[NodeId]] - `references` [EXTRACTED]
 - [[oracle_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_7

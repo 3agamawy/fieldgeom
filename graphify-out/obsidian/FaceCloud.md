@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 69"
+community: "Exchange-File Records"
 location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Exchange-File_Records
 ---
 
 # FaceCloud
@@ -34,6 +34,6 @@ struct FaceCloud {
 - [[nearest_face()]] - `references` [EXTRACTED]
 - [[points_4]] - `defines` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

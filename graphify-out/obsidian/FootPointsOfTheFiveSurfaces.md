@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 26"
+community: "Fixture Solid Builders"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Fixture_Solid_Builders
 ---
 
 # FootPointsOfTheFiveSurfaces
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_10]] - `references` [EXTRACTED]
+- [[TEST()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

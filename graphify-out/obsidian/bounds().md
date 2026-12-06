@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 21"
 location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_21
 ---
 
 # bounds()
@@ -47,8 +47,8 @@ Box3 bounds(Shape s, const Params& k) {
 ## Connections
 - [[dot-everything()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Params_1]] - `references` [EXTRACTED]
-- [[Shape_7]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
+- [[Shape_8]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_21

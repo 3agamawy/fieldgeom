@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 116"
+community: "Community 117"
 location: "L953"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_116
+  - community/Community_117
 ---
 
 # As built in step 2: probe, closest_point, slice_points and slice, all taking the compiled program
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:953](vscode://file/C:/Users/3agamawy/fiel
 - [[F10 queries take the compiled program, not a scene object]] - `references` [INFERRED]
 - [[probe()]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_116
+#graphify/concept #graphify/INFERRED #community/Community_117

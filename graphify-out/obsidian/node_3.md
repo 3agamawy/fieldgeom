@@ -1,27 +1,22 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: ""
 type: "code"
-community: "Community 139"
-location: "L42"
+community: "Community 33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_33
 ---
 
-# node
+# Node
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:42)
-
-```cpp
-  std::uint64_t node = 0;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `defines` [EXTRACTED]
+- [[Named]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_33

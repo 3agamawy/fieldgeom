@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Exchange-File Records"
+community: "Community 6"
 location: "L100"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_6
 ---
 
 # Module step (fg::step, P1): ISO 10303-21 parser, entity mapping, units, assembly tree
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:100](vscode://file/C:/Users/3agamawy/fiel
 - [[part21.h]] - `implements` [INFERRED]
 - [[reader.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/concept #graphify/EXTRACTED #community/Community_6

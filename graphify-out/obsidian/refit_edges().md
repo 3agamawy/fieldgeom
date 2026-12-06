@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "API Tests"
+community: "Community 11"
 location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/API_Tests
+  - community/Community_11
 ---
 
 # refit_edges()
@@ -41,7 +41,7 @@ void refit_edges(fg::brep::Model& m) {
 
 ## Connections
 - [[Model]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/API_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_11

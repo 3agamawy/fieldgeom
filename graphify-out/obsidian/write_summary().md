@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 23"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_23
 ---
 
 # write_summary()
@@ -62,4 +62,4 @@ void write_summary(JsonWriter& j, const ImportResult& r, const ModelExtent& x, c
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_23

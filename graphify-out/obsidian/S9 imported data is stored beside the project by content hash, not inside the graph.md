@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Exchange-File Records"
+community: "Community 6"
 location: "L87"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_6
 ---
 
 # S9: imported data is stored beside the project by content hash, not inside the graph
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:90](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Large imported data is named by content hash (ResourceId), not stored in the graph]] - `semantically_similar_to` [INFERRED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

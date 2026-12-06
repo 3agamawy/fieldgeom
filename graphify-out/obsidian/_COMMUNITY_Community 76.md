@@ -14,30 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-entire()]] - code - include/fieldgeom/core/interval.h
-- [[Scratch]] - code - src/eval/reference.cpp
-- [[Slot_1]] - code - src/eval/reference.cpp
-- [[at_point]] - code - src/eval/reference.cpp
-- [[evaluate()]] - code - src/eval/reference.cpp
-- [[evaluate_with()]] - code - src/eval/reference.cpp
-- [[f_1]] - code - src/eval/reference.cpp
-- [[field_range()]] - code - src/eval/reference.cpp
-- [[flipped]] - code - src/eval/reference.cpp
-- [[lower_ok_3]] - code - src/eval/reference.cpp
-- [[max_of()]] - code - src/eval/reference.cpp
-- [[min_of()]] - code - src/eval/reference.cpp
-- [[neg_of()]] - code - src/eval/reference.cpp
-- [[offset_of()]] - code - src/eval/reference.cpp
-- [[over_box]] - code - src/eval/reference.cpp
-- [[reference.cpp]] - code - src/eval/reference.cpp
-- [[run()_3]] - code - src/eval/reference.cpp
-- [[samples_2]] - code - src/eval/reference.cpp
-- [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_32]] - code
-- [[upper_ok_3]] - code - src/eval/reference.cpp
-- [[vector_56]] - code
-- [[winner]] - code - src/eval/reference.cpp
-- [[witness()]] - code - src/eval/reference.cpp
+- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - code
+- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - code
+- [[Cli]] - code
+- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - code
+- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - code
+- [[FeaturesSaysWhatAnEditDidToAFeature]] - code
+- [[InspectSaysWhatIsInAFile]] - code
+- [[NamesFromAFileCannotBreakThePage]] - code
+- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - code
+- [[ProbeNamesTheOccurrenceAndWritesJson]] - code
+- [[ProbeReadsManyPointsFromAFile]] - code
+- [[ProbeRefusesWhatItCannotAnswer]] - code
+- [[ProbeSaysWhatTheFieldIsAtAPoint]] - code
+- [[SaysHowItIsUsed]] - code
+- [[TEST()_20]] - code - tests/cli_test.cpp
+- [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
+- [[ThePageHoldsTheReportAndTheEdges]] - code
+- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
+- [[View]] - code
+- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
+- [[ViewCutsAShapeFile]] - code
+- [[ViewTakesTheNumberOfSlices]] - code
+- [[ViewWritesOnePagePerModelAndAnIndex]] - code
+- [[WrongUsageIsAnErrorWithAReason]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,25 +47,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 173]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[evaluate_with()]] - degree 14, connects to 7 communities
-- [[evaluate()]] - degree 7, connects to 5 communities
-- [[reference.cpp]] - degree 19, connects to 4 communities
-- [[dot-entire()]] - degree 8, connects to 3 communities
-- [[field_range()]] - degree 7, connects to 3 communities
+- [[TEST()_20]] - degree 38, connects to 4 communities

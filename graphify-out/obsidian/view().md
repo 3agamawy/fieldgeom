@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 125"
+community: "Community 132"
 location: "L128"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_125
+  - community/Community_132
 ---
 
 # view()
@@ -113,10 +113,10 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[evaluate_slices()]] - `calls` [INFERRED]
 - [[index_page()]] - `calls` [EXTRACTED]
 - [[plan_slices()]] - `calls` [INFERRED]
-- [[run()]] - `calls` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[vector_13]] - `references` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_125
+#graphify/code #graphify/INFERRED #community/Community_132

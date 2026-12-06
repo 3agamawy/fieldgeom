@@ -1,12 +1,12 @@
 ---
 source_file: "tools/extract_ref_text.py"
 type: "code"
-community: "Community 59"
+community: "Community 62"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_62
 ---
 
 # extract_ref_text.py
@@ -98,4 +98,4 @@ Usage (from the repository root, with the project .venv):
 - [[pypdf]] - `imports_from` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_62

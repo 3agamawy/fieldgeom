@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "CLI Tests"
+community: "Fixture Shell Emission"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Fixture_Shell_Emission
 ---
 
 # Process P3: legal and patent observations are reported in chat only
@@ -34,4 +34,4 @@ Open in VS Code: [docs/DECISIONS.md:114](vscode://file/C:/Users/3agamawy/fieldge
 - [[Legal and patent concerns do not steer design and stay out of the repo]] - `references` [EXTRACTED]
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CLI_Tests
+#graphify/rationale #graphify/EXTRACTED #community/Fixture_Shell_Emission

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Geometry Reader"
+community: "Diagnostics Test Helpers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Diagnostics_Test_Helpers
 ---
 
 # vector
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ImporterRegistry]] - `references` [EXTRACTED]
+- [[FaceSetData]] - `references` [EXTRACTED]
+- [[PFace]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "View Page Builder"
-location: "L102"
+community: "Community 50"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_50
 ---
 
 # node
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:102)
+in [[history.h]] · [include/fieldgeom/graph/history.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:30)
 
 ```cpp
-  NodeId node;
+struct AddNode {  // "graph.add_node": node.id is not used, the node gets the graph's next id
+  Node node;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placed_1]] - `defines` [EXTRACTED]
+- [[AddNode]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_50

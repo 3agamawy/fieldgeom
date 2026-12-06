@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 26"
+community: "Fixture Solid Builders"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Fixture_Solid_Builders
 ---
 
 # make_stretch()
@@ -44,9 +44,9 @@ Stretch make_stretch(CurveKind kind, const Frame3& f, double a, double b, double
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[random_case()]] - `calls` [EXTRACTED]
 - [[sweep_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

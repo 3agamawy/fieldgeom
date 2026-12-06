@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Diagnostic Record"
+community: "Community 16"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Record
+  - community/Community_16
 ---
 
 # .stopped()
@@ -51,4 +51,4 @@ bool Reader::stopped() {
 - [[Readersurface_box()]] - `calls` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record
+#graphify/code #graphify/EXTRACTED #community/Community_16

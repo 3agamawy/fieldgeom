@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AMovedSphereAnswersInWorldCoordinates]] - code
-- [[AScaleAboveAnOffsetScalesItsDistance]] - code
-- [[Compile]] - code
-- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
-- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
-- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
-- [[RefusesAFrameThatIsNotRigid]] - code
-- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
-- [[SuppressedInputsOfABooleanAreLeftOut]] - code
-- [[TEST()_3]] - code - tests/compile_test.cpp
-- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
+- [[Sample_4]] - code
+- [[Slice]] - code - apps/fg/view.h
+- [[Slices]] - code - apps/fg/view.h
+- [[at]] - code - apps/fg/view.h
+- [[axis_1]] - code - apps/fg/view.h
+- [[list_1]] - code - apps/fg/view.h
+- [[note_2]] - code - apps/fg/view.h
+- [[request]] - code - apps/fg/view.h
+- [[samples_3]] - code - apps/fg/view.h
+- [[string_14]] - code
+- [[vector_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 2 edges to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[TEST()_3]] - degree 19, connects to 6 communities
+- [[Slices]] - degree 10, connects to 4 communities
+- [[Slice]] - degree 9, connects to 2 communities

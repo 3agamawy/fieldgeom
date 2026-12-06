@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 24"
+community: "Fixture Solid Builders"
 location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_24
+  - community/Fixture_Solid_Builders
 ---
 
 # norm()
@@ -24,7 +24,7 @@ inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [INFERRED]
 - [[brute_nearest()]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [EXTRACTED]
 - [[ends_of()]] - `calls` [INFERRED]
@@ -40,4 +40,4 @@ inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 - [[sqr_norm()]] - `calls` [EXTRACTED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders

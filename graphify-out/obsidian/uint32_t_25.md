@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Instr]] - `references` [EXTRACTED]
-- [[Leaf]] - `references` [EXTRACTED]
-- [[LeafSample]] - `references` [EXTRACTED]
+- [[Extent]] - `references` [EXTRACTED]
+- [[Reach]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

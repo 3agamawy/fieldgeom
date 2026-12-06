@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 28"
+community: "Community 165"
 location: "L49"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_28
+  - community/Community_165
 ---
 
 # fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors
@@ -32,4 +32,4 @@ Groups it belongs to:
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_28
+#graphify/concept #graphify/INFERRED #community/Community_165

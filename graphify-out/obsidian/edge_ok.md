@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 97"
+community: "Community 83"
 location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_83
 ---
 
 # edge_ok
@@ -25,4 +25,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:344](vscode://file/C:/
 ## Connections
 - [[Builder]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_83

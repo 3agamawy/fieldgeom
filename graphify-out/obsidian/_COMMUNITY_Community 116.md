@@ -14,21 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - concept - docs/ARCHITECTURE.md
-- [[F10 queries take the compiled program, not a scene object]] - rationale - docs/DECISIONS.md
-- [[Sample_2]] - code
-- [[SliceRequest]] - code - include/fieldgeom/query/query.h
-- [[height]] - code - include/fieldgeom/query/query.h
-- [[nx]] - code - include/fieldgeom/query/query.h
-- [[ny]] - code - include/fieldgeom/query/query.h
-- [[plane_1]] - code - include/fieldgeom/query/query.h
-- [[probe()]] - code - src/query/query.cpp
-- [[slice()]] - code - src/query/query.cpp
-- [[slice_points()]] - code - src/query/query.cpp
-- [[span_1]] - code
-- [[uint32_t_5]] - code
-- [[vector_8]] - code
-- [[width]] - code - include/fieldgeom/query/query.h
+- [[dot-add()_2]] - code - bench/harness.h
+- [[dot-metric()]] - code - bench/harness.h
+- [[dot-no_accuracy()]] - code - bench/harness.h
+- [[Context_3]] - code
+- [[append_key()]] - code - bench/harness.cpp
+- [[append_number()]] - code - bench/harness.cpp
+- [[append_string()]] - code - bench/harness.cpp
+- [[function]] - code
+- [[int64_t]] - code
+- [[main()]] - code - bench/main.cpp
+- [[probe_model()]] - code - bench/main.cpp
+- [[string_7]] - code
+- [[string_view_3]] - code
+- [[to_json()]] - code - bench/harness.cpp
+- [[vector_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +38,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 7 edges to [[_COMMUNITY_Assembly Reader]]
+- 4 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[probe()]] - degree 8, connects to 4 communities
-- [[SliceRequest]] - degree 11, connects to 3 communities
-- [[slice()]] - degree 7, connects to 2 communities
-- [[slice_points()]] - degree 5, connects to 2 communities
+- [[to_json()]] - degree 12, connects to 5 communities
+- [[probe_model()]] - degree 6, connects to 2 communities
+- [[dot-add()_2]] - degree 5, connects to 2 communities
+- [[dot-metric()]] - degree 4, connects to 2 communities
+- [[dot-no_accuracy()]] - degree 4, connects to 2 communities

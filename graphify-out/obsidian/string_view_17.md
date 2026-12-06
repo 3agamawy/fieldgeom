@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Explainer Pages"
+community: "Community 19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_19
 ---
 
 # string_view
@@ -17,14 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerdiag()]] - `references` [EXTRACTED]
-- [[Readerenum_text()]] - `references` [EXTRACTED]
-- [[Readerfollow()]] - `references` [EXTRACTED]
-- [[Readerfollow_item()]] - `references` [EXTRACTED]
-- [[Readerfollow_optional()]] - `references` [EXTRACTED]
-- [[Readerrole()]] - `references` [EXTRACTED]
-- [[Readertext()]] - `references` [EXTRACTED]
-- [[Readerunusable()]] - `references` [EXTRACTED]
-- [[read()]] - `references` [EXTRACTED]
+- [[dot-enum_name()]] - `references` [EXTRACTED]
+- [[dot-string()_1]] - `references` [EXTRACTED]
+- [[dot-type_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/code #graphify/EXTRACTED #community/Community_19

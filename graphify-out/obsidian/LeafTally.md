@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 95"
+community: "Community 125"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_125
 ---
 
 # LeafTally
@@ -28,10 +28,10 @@ struct LeafTally {
 - [[dot-sampled_leaf()]] - `references` [EXTRACTED]
 - [[Checker]] - `references` [EXTRACTED]
 - [[Tally]] - `references` [EXTRACTED]
-- [[faces_11]] - `defines` [EXTRACTED]
+- [[faces_6]] - `defines` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `references` [EXTRACTED]
 - [[sampled]] - `defines` [EXTRACTED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_125

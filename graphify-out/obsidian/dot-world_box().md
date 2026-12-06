@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 6"
+community: "Fixture Part Writers"
 location: "L395"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Fixture_Part_Writers
 ---
 
 # .world_box()
@@ -42,6 +42,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:395](vscode://file/C:/Users/3agam
 - [[Box3]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Placement_3]] - `references` [EXTRACTED]
-- [[to_world()_1]] - `calls` [EXTRACTED]
+- [[to_world()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

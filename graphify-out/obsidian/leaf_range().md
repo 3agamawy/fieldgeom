@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 84"
 location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_84
 ---
 
 # leaf_range()
@@ -74,6 +74,6 @@ LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& b
 - [[is_primitive()_2]] - `calls` [EXTRACTED]
 - [[shape_of()_1]] - `calls` [EXTRACTED]
 - [[to_own()]] - `calls` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_84

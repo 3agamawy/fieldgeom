@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 118"
+community: "Fixture Shell Emission"
 location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Fixture_Shell_Emission
 ---
 
 # table_full()
@@ -32,4 +32,4 @@ in [[express_attrs.py]] · [tools/express_attrs.py:194](vscode://file/C:/Users/3
 - [[cmd_check()]] - `contains` [EXTRACTED]
 - [[table_full()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

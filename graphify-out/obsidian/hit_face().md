@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 31"
+community: "B-rep Topology Types"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/B-rep_Topology_Types
 ---
 
 # hit_face()
@@ -58,6 +58,6 @@ Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[foot_3]] - `calls` [EXTRACTED]
 - [[near_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

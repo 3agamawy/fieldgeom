@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/primitive.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 160"
-location: "L19"
+community: "Community 97"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/Community_97
 ---
 
 # Torus
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:19)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:40)
 
 ```cpp
-enum class Shape : std::uint8_t { Plane, Sphere, Box, Cylinder, Capsule, Cone, Torus };
+  Torus,  // these five are exact
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `case_of` [EXTRACTED]
+- [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_160
+#graphify/code #graphify/EXTRACTED #community/Community_97

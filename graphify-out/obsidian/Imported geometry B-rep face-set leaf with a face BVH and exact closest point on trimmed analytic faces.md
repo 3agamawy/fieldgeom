@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Community 2"
 location: "L34"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_2
 ---
 
 # Imported geometry: B-rep face-set leaf with a face BVH and exact closest point on trimmed analytic faces
@@ -33,4 +33,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:34](vscode://file/C:/Users/3agamawy/fiel
 - [[The probe measures its distance to all five faces (four planes, one cylinder) and the smallest wins]] - `references` [INFERRED]
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Community_2

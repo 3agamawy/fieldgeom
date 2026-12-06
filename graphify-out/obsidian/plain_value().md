@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 7"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_7
 ---
 
 # plain_value()
@@ -41,11 +41,11 @@ inline double plain_value(Shape s, const Params& k, Vec3 p) {
 <!-- context:end -->
 
 ## Connections
-- [[Params_1]] - `references` [EXTRACTED]
-- [[Shape_8]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
+- [[Shape_14]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[plain_field()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_7

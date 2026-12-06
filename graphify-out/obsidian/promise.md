@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 141"
+community: "Community 139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_139
 ---
 
 # promise
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[Seen]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_139

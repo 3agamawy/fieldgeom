@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "View Page Builder"
 location: "L67"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/View_Page_Builder
 ---
 
 # P2 tests by module
@@ -43,4 +43,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:67](vscode://file/C:/Users/3agamawy/fi
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder

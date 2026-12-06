@@ -16,23 +16,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - document - docs/reports/P2.md
-- [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - concept - docs/TASKS.md
-- [[Part 2b fields without STEP, the shape file]] - document - docs/reports/P2.md
-- [[Pass criteria]] - document - docs/reports/P2.md
-- [[Pass criteria_1]] - document - docs/reports/P2.md
-- [[Real files (criterion 22)]] - document - docs/reports/P2.md
-- [[Reported without a gate]] - document - docs/reports/P2.md
-- [[Reported without a gate_1]] - document - docs/reports/P2.md
-- [[Seeds]] - document - docs/reports/P2.md
-- [[Seeds_1]] - document - docs/reports/P2.md
-- [[Weaker than asked, and not built]] - document - docs/reports/P2.md
-- [[What exists]] - document - docs/reports/P2.md
-- [[What exists_1]] - document - docs/reports/P2.md
-- [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - concept - docs/reports/P2.md
-- [[Where the tests are weaker than the spec asked, and what is not built]] - document - docs/reports/P2.md
-- [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - concept - docs/reports/P2.md
-- [[reportsP2]] - document - docs/reports/P2.md
+- [[Box_1]] - code - tests/report_test.cpp
+- [[Occurrence]] - code - include/fieldgeom/io/importer.h
+- [[Placed]] - code - include/fieldgeom/io/importer.h
+- [[Transform]] - code - include/fieldgeom/core/vec.h
+- [[component_1]] - code - include/fieldgeom/io/importer.h
+- [[component_2]] - code - include/fieldgeom/io/importer.h
+- [[max]] - code - tests/report_test.cpp
+- [[min]] - code - tests/report_test.cpp
+- [[name_1]] - code - include/fieldgeom/io/importer.h
+- [[path_3]] - code - include/fieldgeom/io/importer.h
+- [[placed_2]] - code - tests/report_test.cpp
+- [[source]] - code - include/fieldgeom/io/importer.h
+- [[to_parent]] - code - include/fieldgeom/io/importer.h
+- [[to_root]] - code - include/fieldgeom/io/importer.h
+- [[uint32_t]] - code
+- [[uint64_t]] - code
+- [[walk()]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,7 +42,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 5 edges to [[_COMMUNITY_Geometry Reader]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[reportsP2]] - degree 6, connects to 1 community
+- [[Occurrence]] - degree 14, connects to 6 communities
+- [[walk()]] - degree 8, connects to 3 communities
+- [[Placed]] - degree 8, connects to 2 communities
+- [[Box_1]] - degree 7, connects to 2 communities
+- [[Transform]] - degree 4, connects to 1 community

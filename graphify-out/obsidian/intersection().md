@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 6"
+community: "Fixture Part Writers"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Fixture_Part_Writers
 ---
 
 # intersection()
@@ -29,4 +29,4 @@ Box3 intersection(const Box3& a, const Box3& b) {
 - [[Box3]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

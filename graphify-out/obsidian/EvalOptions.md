@@ -37,8 +37,8 @@ struct EvalOptions {
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[exact_budget]] - `defines` [EXTRACTED]
 - [[exact_tolerance_mm]] - `defines` [EXTRACTED]
-- [[gradient_2]] - `defines` [EXTRACTED]
+- [[gradient_1]] - `defines` [EXTRACTED]
 - [[probe()]] - `references` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

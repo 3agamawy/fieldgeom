@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Reader"
+community: "Community 18"
 location: "L600"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_18
 ---
 
 # Evaluation API (section 6): Sample with value, error_bound, gradient, PatchId and Status
@@ -66,4 +66,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:600](vscode://file/C:/Users/3agamawy/fiel
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_18

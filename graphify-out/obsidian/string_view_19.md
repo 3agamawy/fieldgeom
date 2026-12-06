@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 41"
+community: "Assembly Representation Mapping"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Assembly_Representation_Mapping
 ---
 
 # string_view
@@ -17,11 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_1]] - `references` [EXTRACTED]
-- [[dot-known()]] - `references` [EXTRACTED]
-- [[dot-member()]] - `references` [EXTRACTED]
-- [[from_json()]] - `references` [EXTRACTED]
-- [[hex_to()]] - `references` [EXTRACTED]
-- [[looks_like_shape()]] - `references` [EXTRACTED]
+- [[append_string()_1]] - `references` [EXTRACTED]
+- [[json_string()]] - `references` [EXTRACTED]
+- [[utf8_length()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

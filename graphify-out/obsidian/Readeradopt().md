@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "File Header"
+community: "Expected Part Data"
 location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Expected_Part_Data
 ---
 
 # Reader::adopt()
@@ -34,6 +34,6 @@ void Reader::adopt(std::uint32_t component, std::uint32_t g) {
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

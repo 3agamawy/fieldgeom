@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Explainer Pages"
+community: "Community 19"
 location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_19
 ---
 
 # Reader::list()
@@ -29,6 +29,6 @@ std::span<const Value> Reader::list(const Value* v) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
+- [[span_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/code #graphify/EXTRACTED #community/Community_19

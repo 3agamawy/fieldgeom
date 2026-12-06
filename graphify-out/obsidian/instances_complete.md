@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 74"
+community: "Census State"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Census_State
 ---
 
 # instances_complete
@@ -26,4 +26,4 @@ in [[view.h]] · [apps/fg/view.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/a
 ## Connections
 - [[ViewStats]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Census_State

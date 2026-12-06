@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 27"
 location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_27
 ---
 
 # Graph::restore()
@@ -54,10 +54,10 @@ bool Graph::restore(std::vector<Node> nodes, std::vector<Param> params, std::uin
 - [[dot-read()]] - `calls` [EXTRACTED]
 - [[Graph]] - `method` [EXTRACTED]
 - [[H6 ids are never given out twice, across a save and a load (next_ids)]] - `rationale_for` [INFERRED]
-- [[Node_10]] - `references` [EXTRACTED]
+- [[Node_2]] - `references` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_27

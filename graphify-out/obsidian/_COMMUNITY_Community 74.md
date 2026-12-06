@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Community 74
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ModelExtent]] - code - include/fieldgeom/io/report.h
-- [[Placeholders for the title, the report and the model that fg view fills in]] - concept - apps/fg/view_page.html
-- [[ViewStats]] - code - apps/fg/view.h
-- [[chord_tolerance]] - code - apps/fg/view.h
-- [[chord_tolerance_1]] - code - include/fieldgeom/io/report.h
-- [[complete_4]] - code - include/fieldgeom/io/report.h
-- [[edges_6]] - code - apps/fg/view.h
-- [[edges_not_drawn]] - code - apps/fg/view.h
-- [[html_text()_1]] - code - apps/fg/view.cpp
-- [[instances_4]] - code - apps/fg/view.h
-- [[instances_complete]] - code - apps/fg/view.h
-- [[matrix()]] - code - apps/fg/view.cpp
-- [[placed_parts]] - code - include/fieldgeom/io/report.h
-- [[segments]] - code - apps/fg/view.h
-- [[solids_7]] - code - include/fieldgeom/io/report.h
-- [[string_48]] - code
-- [[string_view_27]] - code
-- [[tight]] - code - include/fieldgeom/io/report.h
-- [[total]] - code - include/fieldgeom/io/report.h
-- [[uint64_t_27]] - code
-- [[uint64_t_28]] - code
-- [[vector_54]] - code
-- [[view_model_json()]] - code - apps/fg/view.cpp
-- [[view_page()]] - code - apps/fg/view.cpp
+- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
+- [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
+- [[Features_8]] - code - include/fieldgeom/brep/face_set.h
+- [[None_3]] - code - include/fieldgeom/brep/face_set.h
+- [[Rays]] - code - include/fieldgeom/brep/face_set.h
+- [[SignBy]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_8]] - code - include/fieldgeom/brep/face_set.h
+- [[bound_only_2]] - code - include/fieldgeom/brep/face_set.h
+- [[bounds_2]] - code - include/fieldgeom/brep/face_set.h
+- [[closed_3]] - code - include/fieldgeom/brep/face_set.h
+- [[closest_4]] - code - include/fieldgeom/brep/face_set.h
+- [[exact_4]] - code - include/fieldgeom/brep/face_set.h
+- [[face_12]] - code - include/fieldgeom/brep/face_set.h
+- [[faces_10]] - code - include/fieldgeom/brep/face_set.h
+- [[gradient_3]] - code - include/fieldgeom/brep/face_set.h
+- [[has_closest_2]] - code - include/fieldgeom/brep/face_set.h
+- [[id_15]] - code - include/fieldgeom/brep/face_set.h
+- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
+- [[lower_ok_2]] - code - include/fieldgeom/brep/face_set.h
+- [[sign_by]] - code - include/fieldgeom/brep/face_set.h
+- [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
+- [[uint32_t_31]] - code
+- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
+- [[upper_ok_2]] - code - include/fieldgeom/brep/face_set.h
+- [[value_8]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,20 +48,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 3 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[view_page()]] - degree 11, connects to 5 communities
-- [[ModelExtent]] - degree 18, connects to 3 communities
-- [[view_model_json()]] - degree 9, connects to 3 communities
-- [[matrix()]] - degree 4, connects to 3 communities
-- [[ViewStats]] - degree 11, connects to 2 communities
+- [[FaceSetInfo]] - degree 15, connects to 5 communities
+- [[FaceSetSample]] - degree 15, connects to 5 communities
+- [[SignBy]] - degree 6, connects to 1 community

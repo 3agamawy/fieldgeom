@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 16"
+community: "JSON Writer"
 location: "L210"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/JSON_Writer
 ---
 
 # Criterion 25 passes: on the wall at most 2.6e-15 mm before and 5.3e-15 mm after the edit, 17,300 far points with 0 differing in any bit, undo gives the first file back byte for byte
@@ -34,4 +34,4 @@ Open in VS Code: [docs/reports/P2.md:210](vscode://file/C:/Users/3agamawy/fieldg
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 - [[feature_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

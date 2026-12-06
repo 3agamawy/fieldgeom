@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_11
 ---
 
 # vector
@@ -17,7 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-list_param()]] - `references` [EXTRACTED]
-- [[Parser_1]] - `references` [EXTRACTED]
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[Face]] - `references` [EXTRACTED]
+- [[Loop]] - `references` [EXTRACTED]
+- [[Model]] - `references` [EXTRACTED]
+- [[Shell]] - `references` [EXTRACTED]
+- [[Solid]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_11

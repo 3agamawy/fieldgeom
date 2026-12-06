@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 23"
 location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_23
 ---
 
 # box_text()
@@ -32,6 +32,6 @@ std::string box_text(const brep::Extent& e) {
 - [[point()]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_29]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_23

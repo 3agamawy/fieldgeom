@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 45"
+community: "Geometry Reader"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Geometry_Reader
 ---
 
 # accounting
@@ -25,4 +25,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:120](vscode://file/C:/User
 ## Connections
 - [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

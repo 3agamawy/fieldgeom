@@ -1,12 +1,12 @@
 ---
 source_file: "tools/fetch_refs.py"
 type: "code"
-community: "Community 59"
+community: "Community 62"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_62
 ---
 
 # fetch_refs.py
@@ -149,4 +149,4 @@ Rules it follows:
 - [[urllib_parse]] - `imports` [EXTRACTED]
 - [[urllib_request]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_62

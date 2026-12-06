@@ -1,5 +1,5 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "src/step/schema.cpp"
 type: "code"
 community: "Brief, Phases and Plan"
 location: "L24"
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.h]] · [src/step/schema.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:24)
+in [[schema.cpp]] · [src/step/schema.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.cpp:24)
 
 ```cpp
-#define FG_CLASS(pattern, role, label)
+  Role role;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ent]] - `case_of` [EXTRACTED]
+- [[RawClass]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

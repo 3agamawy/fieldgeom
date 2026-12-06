@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 33"
+community: "Community 35"
 location: "L553"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_35
 ---
 
 # bracket_solid()
@@ -95,11 +95,11 @@ def bracket_solid(name):
 - [[dot-v()]] - `calls` [INFERRED]
 - [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - `rationale_for` [EXTRACTED]
 - [[Solid_2]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [EXTRACTED]
+- [[cross()_2]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 - [[unit()_2]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_35

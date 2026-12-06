@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 94"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_94
 ---
 
 # next_feature
@@ -24,4 +24,4 @@ in [[feature.h]] · [include/fieldgeom/graph/feature.h:105](vscode://file/C:/Use
 ## Connections
 - [[Features]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_94

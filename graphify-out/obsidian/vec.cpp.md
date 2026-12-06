@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 51"
+community: "Expected Face Loops"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Expected_Face_Loops
 ---
 
 # vec.cpp
@@ -80,8 +80,8 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any_perpendicular()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[make_frame()_1]] - `contains` [EXTRACTED]
+- [[make_frame()]] - `contains` [EXTRACTED]
 - [[orthonormality_error()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

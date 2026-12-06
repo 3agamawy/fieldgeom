@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 74"
+community: "Expected Part Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Expected_Part_Data
 ---
 
 # vector
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `references` [EXTRACTED]
+- [[Readerloose_solids()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

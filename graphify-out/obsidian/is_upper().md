@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 88"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_88
 ---
 
 # is_upper()
@@ -25,4 +25,4 @@ constexpr bool is_upper(char c) { return c >= 'A' && c <= 'Z'; }
 - [[is_letter()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_88

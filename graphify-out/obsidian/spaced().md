@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Edge Tessellation"
+community: "Byte Sources"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Byte_Sources
 ---
 
 # spaced()
@@ -27,8 +27,8 @@ std::string spaced(std::string_view name) {
 
 ## Connections
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
-- [[string_view_20]] - `references` [EXTRACTED]
-- [[write_text()]] - `calls` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
+- [[string_view_26]] - `references` [EXTRACTED]
+- [[write_text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

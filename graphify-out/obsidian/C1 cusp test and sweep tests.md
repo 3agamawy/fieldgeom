@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "View Page Builder"
 location: "L68"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/View_Page_Builder
 ---
 
 # C1: cusp test and sweep tests
@@ -36,4 +36,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:68](vscode://file/C:/Users/3agamawy/fiel
 - [[U14 the C1 pass criteria are explained and confirmed before C1 starts]] - `references` [EXTRACTED]
 - [[specsC1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder

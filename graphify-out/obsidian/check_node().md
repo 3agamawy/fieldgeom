@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 27"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_27
 ---
 
 # check_node()
@@ -76,11 +76,11 @@ std::vector<Diagnostic> check_node(const Graph& g, const Node& n) {
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Node_10]] - `references` [EXTRACTED]
-- [[describe()_1]] - `calls` [EXTRACTED]
+- [[Node_2]] - `references` [EXTRACTED]
+- [[describe()]] - `calls` [EXTRACTED]
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `calls` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_27

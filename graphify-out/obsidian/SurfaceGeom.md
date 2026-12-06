@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 26"
+community: "Fixture Solid Builders"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Fixture_Solid_Builders
 ---
 
 # SurfaceGeom
@@ -38,9 +38,9 @@ struct SurfaceGeom {
 - [[expect_foot()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[foot()_1]] - `references` [EXTRACTED]
-- [[frame_4]] - `defines` [EXTRACTED]
+- [[frame_1]] - `defines` [EXTRACTED]
 - [[implicit()]] - `references` [EXTRACTED]
-- [[k_2]] - `defines` [EXTRACTED]
+- [[k_1]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
 - [[kind_8]] - `defines` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
@@ -48,4 +48,4 @@ struct SurfaceGeom {
 - [[r]] - `defines` [EXTRACTED]
 - [[ray_hits()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

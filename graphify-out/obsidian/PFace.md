@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 21"
+community: "Community 26"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_26
 ---
 
 # PFace
@@ -44,11 +44,11 @@ struct PFace {
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
 - [[around]] - `defines` [EXTRACTED]
-- [[box_6]] - `defines` [EXTRACTED]
+- [[box_4]] - `defines` [EXTRACTED]
 - [[boxed]] - `defines` [EXTRACTED]
 - [[exact_2]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[g]] - `defines` [EXTRACTED]
+- [[g_2]] - `defines` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `references` [EXTRACTED]
@@ -62,7 +62,7 @@ struct PFace {
 - [[sense]] - `defines` [EXTRACTED]
 - [[trim]] - `defines` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_26

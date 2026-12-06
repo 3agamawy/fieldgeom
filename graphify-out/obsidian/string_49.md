@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "File Header"
+community: "Community 72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Community_72
 ---
 
 # string
@@ -17,7 +17,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readeradd_occurrence()]] - `references` [EXTRACTED]
-- [[Readerproduct_name()]] - `references` [EXTRACTED]
+- [[dot-with()]] - `references` [EXTRACTED]
+- [[Box]] - `references` [EXTRACTED]
+- [[Ring]] - `references` [EXTRACTED]
+- [[all_diagnostics()]] - `references` [EXTRACTED]
+- [[count_at()]] - `references` [EXTRACTED]
+- [[import_text()]] - `references` [EXTRACTED]
+- [[read_file()_4]] - `references` [EXTRACTED]
+- [[replace_all()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Community_72

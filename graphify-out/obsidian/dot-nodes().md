@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 71"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_71
 ---
 
 # .nodes()
@@ -24,7 +24,7 @@ tags:
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
-- [[span_9]] - `references` [EXTRACTED]
+- [[span_11]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_71

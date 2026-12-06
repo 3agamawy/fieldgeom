@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 41"
+community: "Edge Tessellation"
 location: "L463"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Edge_Tessellation
 ---
 
 # .feature()
@@ -111,6 +111,6 @@ in [[shape.cpp]] · [src/graph/shape.cpp:463](vscode://file/C:/Users/3agamawy/fi
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[relation_name()]] - `calls` [INFERRED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "JSON Writer"
+community: "Community 5"
 location: "L64"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_5
 ---
 
 # P6: hardening on real files
@@ -41,4 +41,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:64](vscode://file/C:/Users/3agamawy/fiel
 - [[Phase 1 STEP in, SDF engine, see it]] - `references` [EXTRACTED]
 - [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_5

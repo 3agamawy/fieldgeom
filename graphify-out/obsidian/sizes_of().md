@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 84"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_84
 ---
 
 # sizes_of()
@@ -43,6 +43,6 @@ std::span<const Size> sizes_of(Kind k) {
 - [[Kind_15]] - `references` [EXTRACTED]
 - [[Size]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[span]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_84

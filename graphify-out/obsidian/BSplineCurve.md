@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 77"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_77
 ---
 
 # BSplineCurve
@@ -52,10 +52,10 @@ struct BSplineCurve {
 - [[quarter()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
-- [[uniform()]] - `references` [EXTRACTED]
+- [[uint32_t_1]] - `references` [EXTRACTED]
+- [[uniform()_1]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[vector]] - `references` [EXTRACTED]
 - [[weights_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_77

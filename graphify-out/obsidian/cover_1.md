@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 69"
+community: "Exchange-File Records"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Exchange-File_Records
 ---
 
 # cover
@@ -24,4 +24,4 @@ in [[brep_support.h]] · [tests/brep_support.h:253](vscode://file/C:/Users/3agam
 ## Connections
 - [[FaceCloud]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

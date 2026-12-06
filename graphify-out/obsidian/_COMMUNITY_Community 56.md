@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # Community 56
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - code
-- [[ADamagedFileIsReadAndSaysSo]] - code
-- [[ADamagedFileLoadsAsASceneWithoutAField]] - code
-- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - code
-- [[AFileThatIsNotThereFailsWithAMessage]] - code
-- [[AJobReportsProgressAndCanBeCancelled]] - code
-- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - code
-- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - code
-- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - code
-- [[AnImportGivesWhatTheReaderGives]] - code
-- [[AnImporterThatThrowsFailsItsJobOnly]] - code
-- [[ContentThatNoImporterKnowsFails]] - code
-- [[DestroyingAJobCancelsItAndWaits]] - code
-- [[HasAVersionAndReadsStep]] - code
-- [[JobsRunSideBySide]] - code
-- [[LoadingGivesTheFieldOfTheFile]] - code
-- [[Query]] - code
-- [[ReadsFromMemoryAsFromAFile]] - code
-- [[StatesHaveNames]] - code
-- [[TEST()_14]] - code - tests/api_test.cpp
-- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
-- [[data()_1]] - code - tests/api_test.cpp
-- [[report_of()]] - code - tests/api_test.cpp
-- [[some_points()]] - code - tests/api_test.cpp
-- [[string_39]] - code
-- [[uint64_t_20]] - code
-- [[vector_44]] - code
+- [[ByteOrderMark]] - code
+- [[CommentsAnywhereBetweenTokens]] - code
+- [[ComplexInstances]] - code
+- [[DamagedInstancesAreReportedAndTheRestIsRead]] - code
+- [[DamagedStructure]] - code
+- [[DuplicateInstanceNames]] - code
+- [[EveryParameterKind]] - code
+- [[LargeFile]] - code
+- [[LineBreaksAreNotSignificantEvenInsideTokens]] - code
+- [[LineNumbersWithEveryLineEnding]] - code
+- [[ManyErrorsAreCountedAndCapped]] - code
+- [[MinimalFileAndHeader]] - code
+- [[NestingIsLimited]] - code
+- [[NonStandardFormsAreAcceptedAndCounted]] - code
+- [[NotAStepFile]] - code
+- [[Numbers]] - code
+- [[Part21]] - code
+- [[ProgressIsReportedAndCancellationStopsTheWork]] - code
+- [[ReferencesForwardBackwardAndUndefined]] - code
+- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - code
+- [[SeveralDataSectionsAndTheParameterForm]] - code
+- [[SignatureSections]] - code
+- [[Strings]] - code
+- [[TEST()_16]] - code - tests/part21_test.cpp
+- [[TextFormIsAFixedPoint]] - code
+- [[TheEffectNamesTheLinesThatWereSkipped]] - code
+- [[TruncatedFiles]] - code
+- [[UserDefinedKeyword]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,14 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 7 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 188]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
 
 ## Top bridge nodes
-- [[TEST()_14]] - degree 26, connects to 3 communities
-- [[some_points()]] - degree 5, connects to 2 communities
-- [[report_of()]] - degree 4, connects to 2 communities
-- [[data()_1]] - degree 3, connects to 1 community
+- [[TEST()_16]] - degree 36, connects to 3 communities
+- [[Numbers]] - degree 3, connects to 2 communities

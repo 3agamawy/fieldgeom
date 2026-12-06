@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
 community: "Community 71"
-location: "L132"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:132)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:90)
 
 ```cpp
-  bool complete = true;  // false: part of its boundary could not be read
-  std::string name;
+  std::string name;  // optional, for people
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Face]] - `defines` [EXTRACTED]
+- [[Node]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_71

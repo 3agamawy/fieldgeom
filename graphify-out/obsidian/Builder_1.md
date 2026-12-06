@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Expected Shell Data"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Expected_Shell_Data
 ---
 
 # Builder
@@ -114,14 +114,14 @@ class Builder {
 - [[F8 what an assembly gets wrong is reported, not dropped in silence]] - `rationale_for` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_11]] - `references` [EXTRACTED]
+- [[Scene_13]] - `references` [EXTRACTED]
 - [[part_nodes_]] - `defines` [EXTRACTED]
 - [[part_used_]] - `defines` [EXTRACTED]
 - [[placed_]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
-- [[uint64_t_26]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

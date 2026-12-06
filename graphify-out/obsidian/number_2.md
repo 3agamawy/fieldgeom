@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 166"
-location: "L19"
+community: "Community 93"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_166
+  - community/Community_93
 ---
 
-# Number
+# number
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:19)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:50)
 
 ```cpp
-  enum class Type : std::uint8_t { Null, Bool, Number, String, Array, Object };
+  std::uint32_t number = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Type]] - `case_of` [EXTRACTED]
+- [[FaceName]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_166
+#graphify/code #graphify/EXTRACTED #community/Community_93

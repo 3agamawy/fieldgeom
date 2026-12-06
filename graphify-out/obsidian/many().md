@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 23"
 location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_23
 ---
 
 # many()
@@ -26,7 +26,7 @@ std::string many(std::uint64_t n, const char* one, const char* more) {
 ## Connections
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_29]] - `references` [EXTRACTED]
-- [[uint64_t_2]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
+- [[uint64_t_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_23

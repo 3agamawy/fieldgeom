@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 177
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Answer]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[Outcome]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[Q Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[Source Nodes]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[Hand]] - code - tests/prim_test.cpp
+- [[Shape_6]] - code
+- [[k]] - code - tests/prim_test.cpp
+- [[p_1]] - code - tests/prim_test.cpp
+- [[shape_7]] - code - tests/prim_test.cpp
+- [[value_4]] - code - tests/prim_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +27,11 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_177
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+
+## Top bridge nodes
+- [[Hand]] - degree 8, connects to 3 communities

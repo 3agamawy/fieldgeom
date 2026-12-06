@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "CLI Tests"
+community: "Fixture Shell Emission"
 location: "L92"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Fixture_Shell_Emission
 ---
 
 # Legal and patent concerns do not steer design and stay out of the repo
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:92](vscode://file/C:/Users/3agamawy/fiel
 - [[Legal and licensing rules (brief section 7)]] - `references` [EXTRACTED]
 - [[Process P3 legal and patent observations are reported in chat only]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CLI_Tests
+#graphify/rationale #graphify/EXTRACTED #community/Fixture_Shell_Emission

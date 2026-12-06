@@ -1,11 +1,11 @@
 ---
 type: community
-members: 40
+members: 39
 ---
 
 # Assembly Reader
 
-**Members:** 40 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,46 +14,45 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A defect traces straight to the design face, its STEP entity and instance, with its own error bound]] - rationale - docs/interactives/w11-whole-stack.html
-- [[C3 cut playback, 3-axis and 3+2]] - concept - docs/PROJECT_BRIEF.md
-- [[C4 simple toolpath generators on the field]] - concept - docs/PROJECT_BRIEF.md
-- [[C4 the Mazak machine control options and sample programs are needed for Q3]] - concept - docs/OPEN_QUESTIONS.md
-- [[Controller-neutral toolpath format moves with the tool axis as a direction; arcs stay arcs]] - concept - docs/ARCHITECTURE.md
-- [[Drawing generation views from patch-id changes, sections as 2D fields, dimensions attached by PatchId]] - concept - docs/ARCHITECTURE.md
-- [[Evaluation API (section 6) Sample with value, error_bound, gradient, PatchId and Status]] - concept - docs/ARCHITECTURE.md
-- [[Evaluation API value, gradient, error_bound, patch_id and status (certified, bound-only, unknown)]] - concept - docs/PROJECT_BRIEF.md
-- [[Every answer names the STEP face that produced it]] - concept - docs/interactives/w03-face-set.html
-- [[Every item keeps the id and type of its STEP entity (SourceRef)]] - rationale - docs/ARCHITECTURE.md
-- [[Face table of an imported solid STEP entity id, name, surface kind and geometric signature]] - concept - docs/ARCHITECTURE.md
-- [[First post-processor target Mazak ISO on a VARIAXIS 630-5X with an M640M]] - concept - docs/PROJECT_BRIEF.md
-- [[Hook C3 the toolpath format keeps arcs and the tool axis; stock is a field node; a setup has a frame]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook C4 a strategy is a function registered by name that returns a toolpath]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook P2 every result carries a PatchId; a face table with a geometric signature; a canonical text form of the graph]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Identity and provenance (section 9) PatchId is (node, face, instance), from ids that are never reused]] - rationale - docs/ARCHITECTURE.md
-- [[Inspection (CMM) probe contact is a sphere cast followed by the certified distance at the contact]] - concept - docs/ARCHITECTURE.md
-- [[Machine models a chain of axes with solids that are fields; collision is queryclearance]] - concept - docs/ARCHITECTURE.md
-- [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - concept - docs/ARCHITECTURE.md
-- [[P1 goal read a STEP file into neutral B-rep data, check it, and say exactly what is in it]] - concept - docs/specs/P1.md
-- [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - rationale - docs/PROJECT_BRIEF.md
-- [[Post-processors one per target controller behind one interface; the G-code reader is the inverse]] - concept - docs/ARCHITECTURE.md
-- [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - concept - docs/ARCHITECTURE.md
-- [[Q2.2 Tool library]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q2.4 Simulation view]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q2.5 Machine models kinematics, travel limits, collision]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q2 CAM application]] - concept - docs/PROJECT_BRIEF.md
-- [[Q3.1 Post-processor framework]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q3.2 Mazak ISO post]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q3.3 Verifying the emitted G-code]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q3.4 Posts for our own controllers]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q3 output, post-processors and G-code for our own controllers]] - concept - docs/PROJECT_BRIEF.md
-- [[Q5.1 Inspection plan]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q5.2 Probe paths]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q5.3 Deviation reports]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q5.4 Output for measuring machines]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q5 CMM inspection]] - concept - docs/PROJECT_BRIEF.md
-- [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - concept - docs/ARCHITECTURE.md
-- [[Queries closest point, ray and sphere cast, engagement volume, collision, clearance]] - concept - docs/PROJECT_BRIEF.md
-- [[What each status promises certified, bound-only, unknown]] - concept - docs/ARCHITECTURE.md
+- [[A7 a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified a known gap, found in three files of the BenchCAD edit set]] - concept - docs/OPEN_QUESTIONS.md
+- [[F17 the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count]] - rationale - docs/DECISIONS.md
+- [[FileSourceFileSource()]] - code - src/io/source.cpp
+- [[MemorySourceMemorySource()]] - code - src/io/source.cpp
+- [[P1 criterion 12 every real file under samples loads]] - concept - docs/specs/P1.md
+- [[P2 criterion 22 on real files the normal rule agrees with ray parity]] - concept - docs/specs/P2.md
+- [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - concept - docs/reports/P2.md
+- [[The tests are told where samples and the test data live]] - concept - tests/CMakeLists.txt
+- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - concept - README.md
+- [[Version]] - code - include/fieldgeom/version.h
+- [[charconv]] - concept
+- [[cli.cpp]] - code - apps/fg/cli.cpp
+- [[cli.h]] - code - apps/fg/cli.h
+- [[cstdio]] - concept
+- [[cstring]] - concept
+- [[fcntl]] - concept
+- [[features.h]] - code - apps/fg/features.h
+- [[fgmain.cpp]] - code - apps/fg/main.cpp
+- [[filesystem]] - concept
+- [[harness.cpp]] - code - bench/harness.cpp
+- [[io]] - concept
+- [[json_value.cpp]] - code - src/core/json_value.cpp
+- [[main()_1]] - code - apps/fg/main.cpp
+- [[major_version]] - code - include/fieldgeom/version.h
+- [[map_5]] - concept
+- [[minor_version]] - code - include/fieldgeom/version.h
+- [[patch_version]] - code - include/fieldgeom/version.h
+- [[probe.h]] - code - apps/fg/probe.h
+- [[psapi]] - concept
+- [[real_files_test.cpp]] - code - tests/real_files_test.cpp
+- [[resource_1]] - concept
+- [[source.cpp]] - code - src/io/source.cpp
+- [[string_32]] - code
+- [[system_error]] - concept
+- [[thread_2]] - concept
+- [[tuple]] - concept
+- [[version.h]] - code - include/fieldgeom/version.h
+- [[view_slices.cpp]] - code - apps/fg/view_slices.cpp
+- [[windows]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,24 +62,55 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Exchange-File Records]]
-- 11 edges to [[_COMMUNITY_Community 17]]
-- 8 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 7 edges to [[_COMMUNITY_JSON Writer]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Assembly Representation Mapping]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Parser Tests]]
-- 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 22 edges to [[_COMMUNITY_Expected Face Loops]]
+- 20 edges to [[_COMMUNITY_Community 40]]
+- 16 edges to [[_COMMUNITY_Community 41]]
+- 12 edges to [[_COMMUNITY_File Header]]
+- 7 edges to [[_COMMUNITY_Community 116]]
+- 7 edges to [[_COMMUNITY_Community 143]]
+- 5 edges to [[_COMMUNITY_Community 132]]
+- 5 edges to [[_COMMUNITY_Community 133]]
+- 4 edges to [[_COMMUNITY_Community 134]]
+- 3 edges to [[_COMMUNITY_JSON Writer]]
+- 3 edges to [[_COMMUNITY_Byte Sources]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 151]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Parser Tests]]
 
 ## Top bridge nodes
-- [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - degree 19, connects to 7 communities
-- [[Evaluation API (section 6) Sample with value, error_bound, gradient, PatchId and Status]] - degree 9, connects to 6 communities
-- [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - degree 14, connects to 5 communities
-- [[Identity and provenance (section 9) PatchId is (node, face, instance), from ids that are never reused]] - degree 11, connects to 5 communities
-- [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - degree 13, connects to 4 communities
+- [[real_files_test.cpp]] - degree 35, connects to 9 communities
+- [[harness.cpp]] - degree 30, connects to 9 communities
+- [[map_5]] - degree 11, connects to 8 communities
+- [[cstdio]] - degree 13, connects to 7 communities
+- [[cli.cpp]] - degree 22, connects to 6 communities

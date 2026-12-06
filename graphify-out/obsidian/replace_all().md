@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "B-spline Forms"
+community: "Community 72"
 location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_72
 ---
 
 # replace_all()
@@ -29,6 +29,6 @@ void replace_all(std::string& text, const std::string& what, const std::string& 
 ## Connections
 - [[dot-with()]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_72

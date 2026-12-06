@@ -14,10 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Failed]] - code - src/step/reader_impl.h
-- [[Ok]] - code - src/step/reader_impl.h
-- [[Placement_1]] - code - src/step/reader_impl.h
-- [[Unsupported_1]] - code - src/step/reader_impl.h
+- [[Context_2]] - code - src/step/reader_impl.h
+- [[Units_5]] - code
+- [[stated_2]] - code - src/step/reader_impl.h
+- [[units_4]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[Placement_1]] - degree 4, connects to 1 community
+- [[Context_2]] - degree 4, connects to 1 community

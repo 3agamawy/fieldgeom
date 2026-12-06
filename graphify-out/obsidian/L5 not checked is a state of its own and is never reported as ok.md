@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Surface and Curve Kinds"
+community: "Community 135"
 location: "L185"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_135
 ---
 
 # L5: "not checked" is a state of its own and is never reported as ok
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:185](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[featurecheck.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Surface_and_Curve_Kinds
+#graphify/rationale #graphify/INFERRED #community/Community_135

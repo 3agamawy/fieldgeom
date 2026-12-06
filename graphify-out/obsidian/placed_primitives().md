@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 7"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_7
 ---
 
 # placed_primitives()
@@ -32,6 +32,6 @@ inline std::vector<Placed> placed_primitives(const Graph& g, NodeId root) {
 - [[collect()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `calls` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_7

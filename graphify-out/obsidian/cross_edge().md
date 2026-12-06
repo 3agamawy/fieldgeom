@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 21"
+community: "Community 26"
 location: "L63"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_21
+  - community/Community_26
 ---
 
 # cross_edge()
@@ -115,10 +115,10 @@ bool cross_edge(const FaceSet::Data& d, const PEdge& e, const Path& path, int& c
 - [[odd()]] - `calls` [EXTRACTED]
 - [[on_path()]] - `calls` [EXTRACTED]
 - [[on_stretch()]] - `calls` [INFERRED]
-- [[point_at()]] - `calls` [INFERRED]
+- [[point_at()_1]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_21
+#graphify/code #graphify/INFERRED #community/Community_26

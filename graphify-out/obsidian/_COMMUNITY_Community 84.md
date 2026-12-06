@@ -14,28 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-append_utf8()]] - code - src/core/json_value.cpp
-- [[dot-array()]] - code - src/core/json_value.cpp
-- [[dot-document()]] - code - src/core/json_value.cpp
-- [[dot-fail()_2]] - code - src/core/json_value.cpp
-- [[dot-hex4()]] - code - src/core/json_value.cpp
-- [[dot-more()]] - code - src/core/json_value.cpp
-- [[dot-number()_2]] - code - src/core/json_value.cpp
-- [[dot-object()]] - code - src/core/json_value.cpp
-- [[dot-peek()_1]] - code - src/core/json_value.cpp
-- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
-- [[dot-string()]] - code - src/core/json_value.cpp
-- [[dot-utf8()]] - code - src/core/json_value.cpp
-- [[dot-value()_1]] - code - src/core/json_value.cpp
-- [[dot-word()]] - code - src/core/json_value.cpp
-- [[Parser]] - code - src/core/json_value.cpp
-- [[at_]] - code - src/core/json_value.cpp
-- [[line__1]] - code - src/core/json_value.cpp
-- [[line_start__1]] - code - src/core/json_value.cpp
-- [[size_t_14]] - code
-- [[string_54]] - code
-- [[text_]] - code - src/core/json_value.cpp
-- [[uint32_t_35]] - code
+- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
+- [[Kind_15]] - code
+- [[LeafRange]] - code - include/fieldgeom/compile/program.h
+- [[Placement_3]] - code
+- [[Shape_17]] - code
+- [[Size]] - code - src/compile/compile.cpp
+- [[compile.cpp]] - code - src/compile/compile.cpp
+- [[finish_placement()]] - code - src/compile/compile.cpp
+- [[is_primitive()_2]] - code - src/compile/compile.cpp
+- [[leaf_eval()]] - code - src/compile/compile.cpp
+- [[leaf_range()]] - code - src/compile/compile.cpp
+- [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
+- [[name_24]] - code - src/compile/compile.cpp
+- [[shape_of()_1]] - code - src/compile/compile.cpp
+- [[sizes_of()]] - code - src/compile/compile.cpp
+- [[string_view_30]] - code
+- [[to_own()]] - code - src/compile/compile.cpp
+- [[to_world()_2]] - code - src/compile/compile.cpp
+- [[uint32_t_34]] - code
+- [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
+- [[value_10]] - code - include/fieldgeom/compile/program.h
+- [[zero_ok]] - code - src/compile/compile.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,12 +45,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 15 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Expected Face Loops]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[Parser]] - degree 25, connects to 2 communities
-- [[dot-value()_1]] - degree 12, connects to 1 community
-- [[dot-object()]] - degree 9, connects to 1 community
-- [[dot-array()]] - degree 8, connects to 1 community
-- [[dot-document()]] - degree 6, connects to 1 community
+- [[compile.cpp]] - degree 23, connects to 6 communities
+- [[leaf_eval()]] - degree 13, connects to 5 communities
+- [[to_world()_2]] - degree 9, connects to 5 communities
+- [[leaf_range()]] - degree 12, connects to 4 communities
+- [[LeafRange]] - degree 6, connects to 2 communities

@@ -1,27 +1,27 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 6"
-location: "L135"
+community: "Community 99"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_99
 ---
 
-# box
+# Box
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:135)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:67)
 
 ```cpp
-  Box3 box = Box3::everything();
+  Box,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slot]] - `defines` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_99

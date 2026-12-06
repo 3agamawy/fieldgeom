@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/model.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 172"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_172
 ---
 
 # load_model()
@@ -43,12 +43,12 @@ Model load_model(api::Engine& engine, const std::string& file, const std::vector
 ## Connections
 - [[Engine]] - `references` [EXTRACTED]
 - [[LoadJob]] - `references` [INFERRED]
-- [[Model_6]] - `references` [EXTRACTED]
-- [[edited()]] - `calls` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
+- [[edited()_1]] - `calls` [EXTRACTED]
 - [[features()]] - `calls` [INFERRED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
 - [[probe()_1]] - `calls` [INFERRED]
 - [[string_22]] - `references` [EXTRACTED]
-- [[vector_26]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_172

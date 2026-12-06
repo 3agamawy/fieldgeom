@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 21"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_21
 ---
 
 # plane_foot()
@@ -31,10 +31,10 @@ Foot plane_foot(const Params& k, const IVec3& p) {
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[Foot_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Params_1]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
 - [[direction()]] - `calls` [INFERRED]
 - [[foot()]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[sqr_norm()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_21

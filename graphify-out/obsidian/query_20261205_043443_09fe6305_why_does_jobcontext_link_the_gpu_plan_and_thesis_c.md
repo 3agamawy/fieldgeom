@@ -1,12 +1,12 @@
 ---
 source_file: "graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md"
 type: "document"
-community: "Community 177"
+community: "Community 180"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_180
 ---
 
 # query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
@@ -57,4 +57,4 @@ Bypass check: no code reimplements cancel or progress; cli.cpp L63, L149 and rep
 ## Connections
 - [[Q Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_177
+#graphify/document #graphify/EXTRACTED #community/Community_180

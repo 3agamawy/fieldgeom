@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Expected Shell Data"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Expected_Shell_Data
 ---
 
 # .unite()
@@ -32,7 +32,7 @@ in [[scene.cpp]] · [src/api/scene.cpp:96](vscode://file/C:/Users/3agamawy/field
 - [[dot-solids()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[string_45]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

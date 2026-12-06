@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "CLI Tests"
+community: "View Page Builder"
 location: "L10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/View_Page_Builder
 ---
 
 # Test rules (seven)
@@ -47,4 +47,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:10](vscode://file/C:/Users/3agamawy/fi
 - [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CLI_Tests
+#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder

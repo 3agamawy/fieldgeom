@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 7"
+community: "Parser Tests"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_7
+  - community/Parser_Tests
 ---
 
 # Deterministic, seeded, no hidden global state
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:27](vscode://file/C:/Users/3agamawy/fiel
 - [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - `references` [INFERRED]
 - [[Ties are broken by the lower leaf index, and inside a face set by the lower face index]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_7
+#graphify/rationale #graphify/INFERRED #community/Parser_Tests

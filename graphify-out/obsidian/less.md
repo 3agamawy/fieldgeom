@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Face Loops"
+community: "Community 91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_91
 ---
 
 # less
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[Diagnostics]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_91

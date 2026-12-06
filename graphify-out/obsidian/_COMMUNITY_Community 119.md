@@ -14,21 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
-- [[Features_1]] - code - include/fieldgeom/brep/face_set.h
-- [[None]] - code - include/fieldgeom/brep/face_set.h
-- [[Rays]] - code - include/fieldgeom/brep/face_set.h
-- [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_2]] - code - include/fieldgeom/brep/face_set.h
-- [[closest_1]] - code - include/fieldgeom/brep/face_set.h
-- [[face_4]] - code - include/fieldgeom/brep/face_set.h
-- [[gradient]] - code - include/fieldgeom/brep/face_set.h
-- [[has_closest]] - code - include/fieldgeom/brep/face_set.h
-- [[lower_ok]] - code - include/fieldgeom/brep/face_set.h
-- [[sign_by]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_6]] - code
-- [[upper_ok]] - code - include/fieldgeom/brep/face_set.h
-- [[value_2]] - code - include/fieldgeom/brep/face_set.h
+- [[XPart]] - code - tests/reader_test.cpp
+- [[XVertex]] - code - tests/reader_test.cpp
+- [[angle]] - code - tests/reader_test.cpp
+- [[curves_1]] - code - tests/reader_test.cpp
+- [[edges_4]] - code - tests/reader_test.cpp
+- [[faces_5]] - code - tests/reader_test.cpp
+- [[id_2]] - code - tests/reader_test.cpp
+- [[length]] - code - tests/reader_test.cpp
+- [[measured]] - code - tests/reader_test.cpp
+- [[name_6]] - code - tests/reader_test.cpp
+- [[p]] - code - tests/reader_test.cpp
+- [[solids_3]] - code - tests/reader_test.cpp
+- [[stated_1]] - code - tests/reader_test.cpp
+- [[surfaces_1]] - code - tests/reader_test.cpp
+- [[vertices_2]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 163]]
+- 1 edge to [[_COMMUNITY_Community 170]]
 
 ## Top bridge nodes
-- [[FaceSetSample]] - degree 15, connects to 5 communities
-- [[SignBy]] - degree 6, connects to 1 community
-- [[uint32_t_6]] - degree 2, connects to 1 community
+- [[XPart]] - degree 20, connects to 7 communities
+- [[XVertex]] - degree 6, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Geometry Reader"
+community: "B-spline Forms"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/B-spline_Forms
 ---
 
 # threads
@@ -26,4 +26,4 @@ in [[engine.h]] · [include/fieldgeom/api/engine.h:36](vscode://file/C:/Users/3a
 ## Connections
 - [[EngineConfig]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

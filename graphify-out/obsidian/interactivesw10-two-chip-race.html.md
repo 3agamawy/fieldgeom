@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w10-two-chip-race.html"
 type: "document"
-community: "Community 5"
+community: "Explainer Pages"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Explainer_Pages
 ---
 
 # interactives/w10-two-chip-race.html
@@ -142,4 +142,4 @@ Groups it belongs to:
 - [[imgtwo-chip-race.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_5
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

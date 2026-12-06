@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 2"
+community: "STEP Attribute Names"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # Attrs
@@ -47,7 +47,7 @@ struct Attrs {
 ## Connections
 - [[Attr]] - `references` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
-- [[axis_1]] - `defines` [EXTRACTED]
+- [[axis]] - `defines` [EXTRACTED]
 - [[basis_curve]] - `defines` [EXTRACTED]
 - [[bound]] - `defines` [EXTRACTED]
 - [[bound_orientation]] - `defines` [EXTRACTED]
@@ -123,7 +123,7 @@ struct Attrs {
 - [[uncertainty]] - `defines` [EXTRACTED]
 - [[unit_component]] - `defines` [EXTRACTED]
 - [[unit_name]] - `defines` [EXTRACTED]
-- [[units_5]] - `defines` [EXTRACTED]
+- [[units_2]] - `defines` [EXTRACTED]
 - [[usage_id]] - `defines` [EXTRACTED]
 - [[usage_name]] - `defines` [EXTRACTED]
 - [[used_representation]] - `defines` [EXTRACTED]
@@ -133,4 +133,4 @@ struct Attrs {
 - [[voids]] - `defines` [EXTRACTED]
 - [[weights_data]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

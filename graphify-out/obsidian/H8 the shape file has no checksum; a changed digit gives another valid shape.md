@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 51"
+community: "Community 154"
 location: "L173"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_154
 ---
 
 # H8: the shape file has no checksum; a changed digit gives another valid shape
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:173](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_51
+#graphify/rationale #graphify/EXTRACTED #community/Community_154

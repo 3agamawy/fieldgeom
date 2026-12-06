@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 169"
 location: "L477"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_169
 ---
 
 # unbase64()
@@ -44,9 +44,9 @@ std::vector<unsigned char> unbase64(std::string_view text) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[string_view_15]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_169

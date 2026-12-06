@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 126"
+community: "Community 124"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_124
 ---
 
 # required
@@ -24,4 +24,4 @@ in [[feature.h]] · [include/fieldgeom/graph/feature.h:125](vscode://file/C:/Use
 ## Connections
 - [[RoleRule]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_124

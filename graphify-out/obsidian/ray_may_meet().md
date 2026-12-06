@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 31"
+community: "B-rep Topology Types"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/B-rep_Topology_Types
 ---
 
 # ray_may_meet()
@@ -47,4 +47,4 @@ bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& way, double pad) {
 - [[by_rays()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

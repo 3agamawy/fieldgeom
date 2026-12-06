@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 41"
+community: "Edge Tessellation"
 location: "L168"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_41
+  - community/Edge_Tessellation
 ---
 
 # H3: the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:168](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader_1]] - `rationale_for` [INFERRED]
 - [[from_json()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_41
+#graphify/rationale #graphify/INFERRED #community/Edge_Tessellation

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 69"
+community: "Exchange-File Records"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Exchange-File_Records
 ---
 
 # chart()
@@ -52,4 +52,4 @@ inline bool chart(const brep::Surface& s, Vec3 p, double& u, double& v) {
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/data/oracle/NOTICE.md"
 type: "document"
-community: "Community 16"
+community: "JSON Writer"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/JSON_Writer
 ---
 
 # Where these reference parts come from
@@ -69,4 +69,4 @@ Open in VS Code: [tests/data/oracle/NOTICE.md:1](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[NOTICE]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_16
+#graphify/document #graphify/EXTRACTED #community/JSON_Writer

@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Hand]] - code - tests/prim_test.cpp
-- [[Shape_5]] - code
-- [[k_1]] - code - tests/prim_test.cpp
-- [[p_1]] - code - tests/prim_test.cpp
-- [[shape_6]] - code - tests/prim_test.cpp
-- [[value_6]] - code - tests/prim_test.cpp
+- [[Sample]] - code - include/fieldgeom/prim/primitive.h
+- [[closest_2]] - code - include/fieldgeom/prim/primitive.h
+- [[face_4]] - code - include/fieldgeom/prim/primitive.h
+- [[gradient_2]] - code - include/fieldgeom/prim/primitive.h
+- [[uint32_t_13]] - code
+- [[value_3]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[Hand]] - degree 8, connects to 3 communities
+- [[Sample]] - degree 9, connects to 4 communities

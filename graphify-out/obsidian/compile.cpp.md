@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_84
 ---
 
 # compile.cpp
@@ -587,13 +587,13 @@ Opening comment:
 - [[is_primitive()_2]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `contains` [EXTRACTED]
-- [[number()_2]] - `contains` [EXTRACTED]
+- [[number()_3]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape_of()_1]] - `contains` [EXTRACTED]
 - [[sizes_of()]] - `contains` [EXTRACTED]
 - [[string_64]] - `imports` [EXTRACTED]
 - [[to_own()]] - `contains` [EXTRACTED]
-- [[to_world()_1]] - `contains` [EXTRACTED]
+- [[to_world()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_84

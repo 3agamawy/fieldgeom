@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 16"
+community: "JSON Writer"
 location: "L186"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/JSON_Writer
 ---
 
 # L6: a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:186](vscode://file/C:/Users/3agamawy/fieldge
 - [[P2 criterion 27 names and status; a reference is never silently moved to something else]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer

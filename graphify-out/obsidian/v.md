@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 128"
-location: "L69"
+community: "Community 112"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Community_112
 ---
 
 # v
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:69](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:69)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:27)
 
 ```cpp
-  std::uint32_t v, e, f, l, open_loops, boundary, nonmanifold, misoriented;
+  std::uint64_t v = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XShell]] - `defines` [EXTRACTED]
+- [[FeatureId]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Community_112

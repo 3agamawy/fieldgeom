@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 60"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_60
 ---
 
 # distance_to_polyline()
@@ -28,10 +28,10 @@ double distance_to_polyline(Vec3 p, const std::vector<Vec3>& line) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_13]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[distance_to_segment()]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_60

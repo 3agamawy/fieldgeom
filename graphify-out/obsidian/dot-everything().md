@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 6"
+community: "Fixture Part Writers"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Fixture_Part_Writers
 ---
 
 # .everything()
@@ -32,4 +32,4 @@ tags:
 - [[bounds()]] - `calls` [EXTRACTED]
 - [[box_of()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

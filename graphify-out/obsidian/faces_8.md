@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 71"
-location: "L137"
+community: "Diagnostics Test Helpers"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Diagnostics_Test_Helpers
 ---
 
 # faces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:137)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:98)
 
 ```cpp
-  std::vector<std::uint32_t> faces;
+  std::vector<PFace> faces;             // in the order of the solid's shells
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shell]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Community 60"
+community: "Diagnostic Severity"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Diagnostic_Severity
 ---
 
 # err_sign
@@ -24,4 +24,4 @@ in [[interval_test.cpp]] · [tests/interval_test.cpp:62](vscode://file/C:/Users/
 ## Connections
 - [[Exact]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

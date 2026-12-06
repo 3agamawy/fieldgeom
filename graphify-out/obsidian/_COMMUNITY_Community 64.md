@@ -14,33 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
-- [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
-- [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
-- [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
-- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
-- [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
-- [[add()]] - code - tools/gen_step_fixtures.py
-- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
-- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
-- [[check_solid()]] - code - tools/gen_step_fixtures.py
-- [[cross()_1]] - code - tools/gen_step_fixtures.py
-- [[curve_param()]] - code - tools/gen_step_fixtures.py
-- [[curve_point()]] - code - tools/gen_step_fixtures.py
-- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
-- [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()_2]] - code - tools/gen_step_fixtures.py
-- [[edge_range()]] - code - tools/gen_step_fixtures.py
-- [[frame_of()_1]] - code - tools/gen_step_fixtures.py
-- [[make_frame()]] - code - tools/gen_step_fixtures.py
-- [[math]] - concept
-- [[mul()]] - code - tools/gen_step_fixtures.py
-- [[norm()_2]] - code - tools/gen_step_fixtures.py
-- [[point_line_distance()]] - code - tools/gen_step_fixtures.py
-- [[sub()]] - code - tools/gen_step_fixtures.py
-- [[surf_project()]] - code - tools/gen_step_fixtures.py
-- [[tw()]] - code - tools/gen_step_fixtures.py
-- [[unit()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-Parser()]] - code - src/core/json_value.cpp
+- [[dot-get()]] - code - include/fieldgeom/core/json_value.h
+- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
+- [[JsonError]] - code - include/fieldgeom/core/json_value.h
+- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValue]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValueget()]] - code - src/core/json_value.cpp
+- [[column]] - code - include/fieldgeom/core/json_value.h
+- [[count_2]] - code - include/fieldgeom/core/json_value.h
+- [[flag]] - code - include/fieldgeom/core/json_value.h
+- [[is_count]] - code - include/fieldgeom/core/json_value.h
+- [[items]] - code - include/fieldgeom/core/json_value.h
+- [[line_4]] - code - include/fieldgeom/core/json_value.h
+- [[line_5]] - code - include/fieldgeom/core/json_value.h
+- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
+- [[max_depth]] - code - include/fieldgeom/core/json_value.h
+- [[members]] - code - include/fieldgeom/core/json_value.h
+- [[message_1]] - code - include/fieldgeom/core/json_value.h
+- [[number_1]] - code - include/fieldgeom/core/json_value.h
+- [[parse_json()]] - code - src/core/json_value.cpp
+- [[size_t_10]] - code
+- [[string_46]] - code
+- [[string_view_28]] - code
+- [[text_1]] - code - include/fieldgeom/core/json_value.h
+- [[uint32_t_27]] - code
+- [[uint64_t_20]] - code
+- [[vector_51]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,13 +50,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 33]]
-- 27 edges to [[_COMMUNITY_Community 50]]
-- 11 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 11 edges to [[_COMMUNITY_Community 86]]
+- 11 edges to [[_COMMUNITY_Edge Tessellation]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[check_solid()]] - degree 17, connects to 3 communities
-- [[add()]] - degree 16, connects to 3 communities
-- [[math]] - degree 15, connects to 3 communities
-- [[sub()]] - degree 12, connects to 3 communities
-- [[unit()_2]] - degree 10, connects to 3 communities
+- [[JsonValue]] - degree 33, connects to 5 communities
+- [[parse_json()]] - degree 8, connects to 3 communities
+- [[JsonError]] - degree 9, connects to 2 communities
+- [[JsonLimits]] - degree 8, connects to 2 communities
+- [[string_view_28]] - degree 5, connects to 1 community

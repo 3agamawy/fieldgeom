@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 21"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_21
 ---
 
 # first_error()
@@ -29,9 +29,9 @@ std::string first_error(std::initializer_list<std::string> errors) {
 <!-- context:end -->
 
 ## Connections
-- [[check()]] - `calls` [EXTRACTED]
+- [[check()_2]] - `calls` [EXTRACTED]
 - [[initializer_list]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[string_26]] - `references` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_21

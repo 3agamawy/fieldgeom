@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 33"
+community: "Community 35"
 location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_35
 ---
 
 # .cone()
@@ -30,4 +30,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:256](vscode://file/C:
 - [[cone_bare_apex_solid()]] - `calls` [INFERRED]
 - [[frustum_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_35

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Community 60"
+community: "Diagnostic Severity"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Diagnostic_Severity
 ---
 
 # Exact
@@ -36,4 +36,4 @@ struct Exact {
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 - [[rounded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

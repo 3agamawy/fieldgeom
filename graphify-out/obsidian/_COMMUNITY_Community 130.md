@@ -14,19 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Reference()]] - code - src/eval/reference.cpp
-- [[dot-eval()_2]] - code - src/eval/reference.cpp
-- [[dot-range()]] - code - include/fieldgeom/eval/evaluator.h
-- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
-- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
-- [[Reference]] - code - src/eval/reference.cpp
-- [[Sample_3]] - code
-- [[make_reference_evaluator()]] - code - src/eval/reference.cpp
-- [[program_]] - code - src/eval/reference.cpp
-- [[shared_ptr_4]] - code
-- [[span_4]] - code
-- [[threads_]] - code - src/eval/reference.cpp
-- [[unique_ptr_1]] - code
+- [[Form]] - code - tests/spline_test.cpp
+- [[basis()]] - code - tests/spline_test.cpp
+- [[degree]] - code - tests/spline_test.cpp
+- [[knots]] - code - tests/spline_test.cpp
+- [[name_11]] - code - tests/spline_test.cpp
+- [[points]] - code - tests/spline_test.cpp
+- [[same_sense_1]] - code - tests/spline_test.cpp
+- [[size_t_3]] - code
+- [[t0]] - code - tests/spline_test.cpp
+- [[t1]] - code - tests/spline_test.cpp
+- [[uint32_t_5]] - code
+- [[weights]] - code - tests/spline_test.cpp
+- [[written]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,18 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[Reference]] - degree 9, connects to 3 communities
-- [[dot-eval()_2]] - degree 6, connects to 3 communities
-- [[Evaluator]] - degree 6, connects to 2 communities
-- [[make_reference_evaluator()]] - degree 5, connects to 2 communities
-- [[dot-Reference()]] - degree 3, connects to 1 community
+- [[basis()]] - degree 7, connects to 3 communities
+- [[Form]] - degree 13, connects to 2 communities

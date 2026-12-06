@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 54"
+community: "Community 57"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_57
 ---
 
 # error()
@@ -34,9 +34,9 @@ Diagnostic error(std::string_view code, std::uint64_t id, std::string_view type,
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
-- [[uint64_t_19]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
+- [[string_view_27]] - `references` [EXTRACTED]
+- [[uint64_t_18]] - `references` [EXTRACTED]
 - [[validate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_57

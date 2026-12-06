@@ -1,22 +1,27 @@
 ---
-source_file: ""
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 143"
+community: "Community 33"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_33
 ---
 
-# Node
+# node
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[probe.cpp]] · [apps/fg/probe.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:99)
+
+```cpp
+  const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
+```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `references` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_33

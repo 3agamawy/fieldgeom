@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 54"
+community: "Community 57"
 location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_57
 ---
 
 # expect_of()
@@ -34,6 +34,6 @@ Expect expect_of(std::string_view kind, std::string_view role) {
 - [[Expect]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[kind_rule()]] - `calls` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[string_view_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_57

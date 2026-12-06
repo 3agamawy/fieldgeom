@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Web Stack Licences"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Web_Stack_Licences
 ---
 
 # .bump()
@@ -50,4 +50,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:127](vscode://file/C:/Users/3agamawy/f
 - [[dot-skip_space()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

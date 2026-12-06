@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "tests/real_files_test.cpp"
 type: "code"
-community: "B-rep Topology Types"
-location: "L68"
+community: "Community 151"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_151
 ---
 
 # TEST()
@@ -14,71 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:68)
+in [[real_files_test.cpp]] · [tests/real_files_test.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:49)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Cli.SaysHowItIsUsed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:68)
-- [`Cli.WrongUsageIsAnErrorWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:82)
-- [`Cli.InspectSaysWhatIsInAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:99)
-- [`Cli.TheExitCodeSaysWhetherTheModelHasErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:111)
-- [`Cli.ProbeSaysWhatTheFieldIsAtAPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:130)
-- [`Cli.ProbeNamesTheOccurrenceAndWritesJson`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:151)
-- [`Cli.ProbeReadsManyPointsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:171)
-- [`Cli.ProbeRefusesWhatItCannotAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:208)
-- [`Cli.ProbeAnswersForAShapeFileAndNamesTheNode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:238): A shape file is probed like a STEP file. It has no part and no face of a file to name: the answer names the node of the graph whose surface is nearest.
-- [`Cli.ViewCutsAShapeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:280): `fg view` cuts a shape file like any other model. There are no edges to draw, and that is not called "no solid": the shape has a field.
-- [`Cli.FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:311): `fg features`: what the shape is as a design. Every feature with its state, every surface accounted for, every reference counted by how it was resolved.
-- [`Cli.FeaturesSaysWhatAnEditDidToAFeature`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:357): An edit from the command line: a parameter is set by a command before the field is built. The hole that is too wide (criterion 26) says what happened, where, and what to do.
-- [`Cli.ViewWritesOnePagePerModelAndAnIndex`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:407)
-- [`Cli.ViewCallsAFileWithoutASolidNoSolidAndNotFailed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:446)
-- [`Slices.ThePlanesCutAcrossEachAxisAndReachBeyondTheModel`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:534): The planes cut the box of the field across each axis and reach beyond it on every side.
-- [`Slices.EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:578): What the picture shows is what the probe says: every sample of every slice is the probe at its point, bit for bit, and the page carries those very bits. The same holds for a shape file, which has no imported solid at all.
-- [`Slices.AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:625)
-- [`Cli.ViewTakesTheNumberOfSlices`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:645)
-- [`View.ThePageHoldsTheReportAndTheEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:668)
-- [`View.AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:699)
-- [`View.NamesFromAFileCannotBreakThePage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:718)
+- [`RealFiles.ExchangeFileLayer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:73)
+- [`RealFiles.WholeImport`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:112): P1 criterion 12: every file is read to the end through the engine, as a client reads it, without a crash or a hang, and every instance in it is accounted for (criterion 7). What the reader made of each file is printed: the P1 report quotes these lines.
+- [`RealFiles.TheSignAgreesWithRaysAndTheStatusesAreMeasured`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:208): P2 criterion 22: on real exporter output the sign found from the nearest face, edge or vertex agrees with the sign found by counting crossings along rays, which uses no face normal. The shares of certified, bound-only and unknown results are measured over each model's field.  One line is printed per folder under samples/, never per file: the folder of the user's own files is private (docs/DECISIONS.md, U16), and a line of totals says nothing about a part.
 <!-- context:end -->
 
 ## Connections
-- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - `references` [EXTRACTED]
-- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - `references` [EXTRACTED]
-- [[Cli]] - `references` [EXTRACTED]
-- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - `references` [EXTRACTED]
-- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - `references` [EXTRACTED]
-- [[FeaturesSaysWhatAnEditDidToAFeature]] - `references` [EXTRACTED]
-- [[InspectSaysWhatIsInAFile]] - `references` [EXTRACTED]
-- [[NamesFromAFileCannotBreakThePage]] - `references` [EXTRACTED]
-- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - `references` [EXTRACTED]
-- [[ProbeNamesTheOccurrenceAndWritesJson]] - `references` [EXTRACTED]
-- [[ProbeReadsManyPointsFromAFile]] - `references` [EXTRACTED]
-- [[ProbeRefusesWhatItCannotAnswer]] - `references` [EXTRACTED]
-- [[ProbeSaysWhatTheFieldIsAtAPoint]] - `references` [EXTRACTED]
-- [[SaysHowItIsUsed]] - `references` [EXTRACTED]
-- [[Slices]] - `references` [EXTRACTED]
-- [[TheExitCodeSaysWhetherTheModelHasErrors]] - `references` [EXTRACTED]
-- [[ThePageHoldsTheReportAndTheEdges]] - `references` [EXTRACTED]
-- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - `references` [EXTRACTED]
-- [[View]] - `references` [EXTRACTED]
-- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - `references` [EXTRACTED]
-- [[ViewCutsAShapeFile]] - `references` [EXTRACTED]
-- [[ViewTakesTheNumberOfSlices]] - `references` [EXTRACTED]
-- [[ViewWritesOnePagePerModelAndAnIndex]] - `references` [EXTRACTED]
-- [[WrongUsageIsAnErrorWithAReason]] - `references` [EXTRACTED]
-- [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[count()]] - `calls` [EXTRACTED]
-- [[data()]] - `calls` [EXTRACTED]
-- [[fresh_folder()]] - `calls` [EXTRACTED]
-- [[json_number()]] - `calls` [EXTRACTED]
-- [[load()_1]] - `calls` [EXTRACTED]
-- [[load_path()]] - `calls` [EXTRACTED]
-- [[next_text()]] - `calls` [EXTRACTED]
-- [[number_at()]] - `calls` [EXTRACTED]
-- [[read_file()_1]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
-- [[scene_4]] - `calls` [EXTRACTED]
-- [[shape()]] - `calls` [EXTRACTED]
-- [[unbase64()]] - `calls` [EXTRACTED]
+- [[dot-contains()_2]] - `calls` [INFERRED]
+- [[dot-hi()]] - `calls` [INFERRED]
+- [[ExchangeFileLayer]] - `references` [EXTRACTED]
+- [[RealFiles]] - `references` [EXTRACTED]
+- [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - `references` [EXTRACTED]
+- [[WholeImport]] - `references` [EXTRACTED]
+- [[real_files_test.cpp]] - `contains` [EXTRACTED]
+- [[sample_files()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_151

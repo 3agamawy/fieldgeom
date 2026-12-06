@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "B-spline Forms"
-location: "L683"
+community: "Geometry Reader"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Geometry_Reader
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:683](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:683)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:130)
 
 ```cpp
-  const char* name;
+  std::string name;                     // "STEP"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fault]] - `defines` [EXTRACTED]
+- [[ImporterInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

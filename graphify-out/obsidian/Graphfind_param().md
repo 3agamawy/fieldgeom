@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 27"
 location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_27
 ---
 
 # Graph::find_param()
@@ -31,4 +31,4 @@ const Param* Graph::find_param(ParamId id) const {
 - [[ParamId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_27

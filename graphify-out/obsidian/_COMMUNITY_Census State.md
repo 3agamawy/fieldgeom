@@ -17,22 +17,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
-- [[DiagnosticsDiagnostics()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
-- [[Error]] - code - include/fieldgeom/core/diagnostic.h
-- [[Info]] - code - include/fieldgeom/core/diagnostic.h
-- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
-- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
-- [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
-- [[size_t_3]] - code
+- [[Placeholders for the title, the report and the model that fg view fills in]] - concept - apps/fg/view_page.html
+- [[The page writes its counts and status into data attributes of the body for checks from outside]] - concept - apps/fg/view_page.html
+- [[ViewStats]] - code - apps/fg/view.h
+- [[chord_tolerance]] - code - apps/fg/view.h
+- [[edges]] - code - apps/fg/view.h
+- [[edges_not_drawn]] - code - apps/fg/view.h
+- [[html_text()]] - code - apps/fg/view.cpp
+- [[instances_1]] - code - apps/fg/view.h
+- [[instances_complete]] - code - apps/fg/view.h
+- [[matrix()]] - code - apps/fg/view.cpp
+- [[segments]] - code - apps/fg/view.h
 - [[string_3]] - code
-- [[string_view_3]] - code
-- [[to_string()]] - code - src/core/diagnostic.cpp
-- [[uint32_t_4]] - code
+- [[string_view]] - code
 - [[uint64_t_1]] - code
+- [[view_model_json()]] - code - apps/fg/view.cpp
+- [[view_page()]] - code - apps/fg/view.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,17 +42,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Expected Face Loops]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 2 edges to [[_COMMUNITY_Community 165]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+- 4 edges to [[_COMMUNITY_Community 133]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Geometry Reader]]
+- 2 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 132]]
 
 ## Top bridge nodes
-- [[Severity]] - degree 10, connects to 4 communities
-- [[diagnostic.cpp]] - degree 9, connects to 4 communities
-- [[Diagnosticsadd()]] - degree 9, connects to 3 communities
-- [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
-- [[Diagnosticscount()]] - degree 4, connects to 1 community
+- [[view_page()]] - degree 11, connects to 5 communities
+- [[view_model_json()]] - degree 9, connects to 4 communities
+- [[matrix()]] - degree 4, connects to 3 communities
+- [[ViewStats]] - degree 11, connects to 1 community
+- [[html_text()]] - degree 4, connects to 1 community

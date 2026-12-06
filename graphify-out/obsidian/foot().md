@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 21"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_21
 ---
 
 # foot()
@@ -42,8 +42,8 @@ Foot foot(Shape s, const Params& k, const IVec3& p) {
 ## Connections
 - [[Foot_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Params_1]] - `references` [EXTRACTED]
-- [[Shape_7]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
+- [[Shape_8]] - `references` [EXTRACTED]
 - [[box_foot()]] - `calls` [EXTRACTED]
 - [[capsule_foot()]] - `calls` [EXTRACTED]
 - [[cone_foot()]] - `calls` [EXTRACTED]
@@ -54,4 +54,4 @@ Foot foot(Shape s, const Params& k, const IVec3& p) {
 - [[sphere_foot()]] - `calls` [EXTRACTED]
 - [[torus_foot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 6"
+community: "Fixture Part Writers"
 location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Fixture_Part_Writers
 ---
 
 # .negate()
@@ -30,4 +30,4 @@ in [[compile.cpp]] · [src/compile/compile.cpp:233](vscode://file/C:/Users/3agam
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

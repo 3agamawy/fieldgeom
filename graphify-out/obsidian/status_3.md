@@ -1,29 +1,25 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: ""
 type: "code"
-community: "Community 150"
-location: "L53"
+community: "Community 141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_141
 ---
 
-# status
+# Status
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:53)
-
-```cpp
-  Vec3 gradient;             // gradient of the winning leaf, in world axes
-  PatchId patch;             // the winning leaf and which of its faces
-  Status status = Status::Unknown;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Sample_1]] - `defines` [EXTRACTED]
+- [[dot-face()_1]] - `references` [EXTRACTED]
+- [[dot-of()_1]] - `references` [EXTRACTED]
+- [[check()_1]] - `references` [EXTRACTED]
+- [[note()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_141

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Exchange-File Records"
+community: "Community 6"
 location: "L99"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_6
 ---
 
 # Module io (fg::io, P1): importer and exporter interfaces, byte sources, import results, entity census
@@ -34,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:99](vscode://file/C:/Users/3agamawy/field
 - [[importer.h]] - `implements` [INFERRED]
 - [[source.h]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/concept #graphify/EXTRACTED #community/Community_6

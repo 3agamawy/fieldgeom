@@ -14,43 +14,43 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_2]] - code - tools/gen_step_fixtures.py
-- [[dot-_c()]] - code - tools/gen_step_fixtures.py
-- [[dot-_s()]] - code - tools/gen_step_fixtures.py
-- [[dot-all_shells()]] - code - tools/gen_step_fixtures.py
-- [[dot-circle()]] - code - tools/gen_step_fixtures.py
-- [[dot-cone()]] - code - tools/gen_step_fixtures.py
-- [[dot-cyl()]] - code - tools/gen_step_fixtures.py
-- [[dot-e()]] - code - tools/gen_step_fixtures.py
-- [[dot-ellipse()]] - code - tools/gen_step_fixtures.py
-- [[dot-f()]] - code - tools/gen_step_fixtures.py
-- [[dot-line()]] - code - tools/gen_step_fixtures.py
-- [[dot-plane()]] - code - tools/gen_step_fixtures.py
-- [[dot-seg()]] - code - tools/gen_step_fixtures.py
-- [[dot-sphere()]] - code - tools/gen_step_fixtures.py
-- [[dot-torus()]] - code - tools/gen_step_fixtures.py
-- [[dot-v()]] - code - tools/gen_step_fixtures.py
-- [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - rationale - tools/gen_step_fixtures.py
-- [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - rationale - tools/gen_step_fixtures.py
-- [[A straight edge from v0 to v1.]] - rationale - tools/gen_step_fixtures.py
-- [[Geo]] - code - tools/gen_step_fixtures.py
-- [[Solid_2]] - code - tools/gen_step_fixtures.py
-- [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
-- [[The same cone with nothing at its apex the side face has the base circle as…]] - rationale - tools/gen_step_fixtures.py
-- [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
-- [[box_solid()]] - code - tools/gen_step_fixtures.py
-- [[bracket_solid()]] - code - tools/gen_step_fixtures.py
-- [[cone_apex_solid()]] - code - tools/gen_step_fixtures.py
-- [[cone_bare_apex_solid()]] - code - tools/gen_step_fixtures.py
-- [[cut_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[frustum_solid()]] - code - tools/gen_step_fixtures.py
-- [[neg()]] - code - tools/gen_step_fixtures.py
-- [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_solid()]] - code - tools/gen_step_fixtures.py
-- [[torus_solid()]] - code - tools/gen_step_fixtures.py
-- [[wedge_solid()]] - code - tools/gen_step_fixtures.py
+- [[Closest]] - code - include/fieldgeom/query/query.h
+- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
+- [[Face_7]] - code
+- [[Named]] - code - apps/fg/probe.cpp
+- [[Node_3]] - code
+- [[Sample_8]] - code
+- [[Scene_11]] - code
+- [[closest_point()]] - code - src/query/query.cpp
+- [[distance_3]] - code - include/fieldgeom/query/query.h
+- [[error_bound]] - code - include/fieldgeom/query/query.h
+- [[face_6]] - code - apps/fg/probe.cpp
+- [[feature_1]] - code - apps/fg/probe.cpp
+- [[found_2]] - code - include/fieldgeom/query/query.h
+- [[info_1]] - code - apps/fg/probe.cpp
+- [[name()_1]] - code - apps/fg/probe.cpp
+- [[node_4]] - code - apps/fg/probe.cpp
+- [[number()_2]] - code - apps/fg/probe.cpp
+- [[occurrence_1]] - code - apps/fg/probe.cpp
+- [[optional_1]] - concept
+- [[owner_2]] - code - apps/fg/probe.cpp
+- [[part_4]] - code - apps/fg/probe.cpp
+- [[patch_1]] - code - include/fieldgeom/query/query.h
+- [[point_4]] - code - include/fieldgeom/query/query.h
+- [[point_error]] - code - include/fieldgeom/query/query.h
+- [[probe()_1]] - code - apps/fg/probe.cpp
+- [[probe.cpp]] - code - apps/fg/probe.cpp
+- [[read_points()]] - code - apps/fg/probe.cpp
+- [[side_of()]] - code - apps/fg/probe.cpp
+- [[status_4]] - code - include/fieldgeom/query/query.h
+- [[string_36]] - code
+- [[string_view_23]] - code
+- [[surface_6]] - code - apps/fg/probe.cpp
+- [[text_of()_1]] - code - apps/fg/probe.cpp
+- [[vector_32]] - code
+- [[vector()_1]] - code - apps/fg/probe.cpp
+- [[write_json()]] - code - apps/fg/probe.cpp
+- [[write_text()]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,15 +60,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 64]]
-- 17 edges to [[_COMMUNITY_Community 50]]
-- 16 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 193]]
+- 7 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_File Header]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[bracket_solid()]] - degree 15, connects to 3 communities
-- [[cut_cylinder_solid()]] - degree 15, connects to 3 communities
-- [[frustum_solid()]] - degree 15, connects to 3 communities
-- [[cone_apex_solid()]] - degree 14, connects to 3 communities
-- [[cone_bare_apex_solid()]] - degree 14, connects to 3 communities
+- [[probe.cpp]] - degree 24, connects to 7 communities
+- [[probe()_1]] - degree 12, connects to 5 communities
+- [[Named]] - degree 17, connects to 4 communities
+- [[closest_point()]] - degree 6, connects to 4 communities
+- [[Closest]] - degree 14, connects to 3 communities

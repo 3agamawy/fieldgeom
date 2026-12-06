@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Product Readiness and Identity"
+community: "Community 2"
 location: "L17"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Product_Readiness_and_Identity
+  - community/Community_2
 ---
 
 # U6: ties on coincident and tangent surfaces are broken by index and reported as bound-only
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:17](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[Ties are broken by the lower leaf index, and inside a face set by the lower face index]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Product_Readiness_and_Identity
+#graphify/rationale #graphify/INFERRED #community/Community_2

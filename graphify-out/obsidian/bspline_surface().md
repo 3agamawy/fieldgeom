@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 64"
+community: "API Tests"
 location: "L1293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/API_Tests
 ---
 
 # bspline_surface()
@@ -32,4 +32,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1293](vscode://file/C
 - [[mul()]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/API_Tests

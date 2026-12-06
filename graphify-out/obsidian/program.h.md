@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 51"
+community: "Expected Face Loops"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Expected_Face_Loops
 ---
 
 # program.h
@@ -174,7 +174,7 @@ Opening comment:
 - [[Op]] - `contains` [EXTRACTED]
 - [[Placement]] - `contains` [EXTRACTED]
 - [[Program]] - `contains` [EXTRACTED]
-- [[Resources_1]] - `contains` [EXTRACTED]
+- [[Resources]] - `contains` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
@@ -199,4 +199,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

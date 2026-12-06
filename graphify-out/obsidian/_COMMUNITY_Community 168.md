@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 168
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AcceptsAStatedReasonForHavingNoAccuracy]] - code
-- [[BenchHarness]] - code
-- [[DocumentIsDeterministicAndEscapesText]] - code
-- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - code
-- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - code
-- [[TEST()_7]] - code - tests/bench_harness_test.cpp
+- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
+- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
+- [[by_name]] - code - include/fieldgeom/graph/feature.h
+- [[missing]] - code - include/fieldgeom/graph/feature.h
+- [[not_found]] - code - include/fieldgeom/graph/feature.h
+- [[uint64_t_11]] - code
+- [[waiting]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Byte Sources]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 
 ## Top bridge nodes
-- [[TEST()_7]] - degree 6, connects to 1 community
+- [[ReferenceCount]] - degree 9, connects to 3 communities
+- [[uint64_t_11]] - degree 5, connects to 2 communities
+- [[dot-total()_1]] - degree 3, connects to 1 community

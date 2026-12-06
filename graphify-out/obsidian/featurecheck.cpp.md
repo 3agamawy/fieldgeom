@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 135"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_135
 ---
 
 # feature/check.cpp
@@ -524,20 +524,20 @@ Opening comment:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[Tally]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[check()_2]] - `contains` [EXTRACTED]
+- [[check()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[coverage()]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
-- [[face_count()_1]] - `contains` [EXTRACTED]
+- [[face_count()]] - `contains` [EXTRACTED]
 - [[face_exists()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
-- [[face_text()_1]] - `contains` [EXTRACTED]
+- [[face_text()]] - `contains` [EXTRACTED]
 - [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[finite()]] - `contains` [EXTRACTED]
 - [[has_axis()]] - `contains` [EXTRACTED]
-- [[is_primitive()_1]] - `contains` [EXTRACTED]
+- [[is_primitive()]] - `contains` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
-- [[node_text()_1]] - `contains` [EXTRACTED]
+- [[node_text()]] - `contains` [EXTRACTED]
 - [[nodes_under()]] - `contains` [EXTRACTED]
 - [[note()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
@@ -549,4 +549,4 @@ Opening comment:
 - [[state_name()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_135

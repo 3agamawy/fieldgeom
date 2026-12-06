@@ -1,27 +1,27 @@
 ---
-source_file: "src/brep/trim.cpp"
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 21"
-location: "L17"
+community: "B-rep Topology Types"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/B-rep_Topology_Types
 ---
 
-# Ray
+# ray
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:17)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:50)
 
 ```cpp
-  enum class Kind : std::uint8_t { Ray, Ruling, Arc };
+  std::vector<Interval> ray;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind]] - `case_of` [EXTRACTED]
+- [[Scratch_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

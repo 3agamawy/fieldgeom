@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 77"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_77
 ---
 
 # edge_polyline()
@@ -61,6 +61,6 @@ bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>&
 - [[spline_polyline()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_77

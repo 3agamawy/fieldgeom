@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Byte Sources"
-location: "L27"
+community: "Diagnostics Test Helpers"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Diagnostics_Test_Helpers
 ---
 
 # edges
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:27)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:97)
 
 ```cpp
-  std::uint32_t edges = 0;
+  std::vector<PEdge> edges;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShellCheck]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

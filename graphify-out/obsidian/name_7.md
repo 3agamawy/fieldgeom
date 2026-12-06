@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 132"
-location: "L78"
+community: "Brief, Phases and Plan"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Brief_Phases_and_Plan
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:78)
+in [[schema.h]] · [src/step/schema.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:48)
 
 ```cpp
-  std::string name;
+  std::string_view name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Header]] - `defines` [EXTRACTED]
+- [[EntityInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

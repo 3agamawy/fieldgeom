@@ -14,16 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-accuracy()]] - code - bench/harness.h
-- [[dot-metrics()]] - code - bench/harness.h
-- [[dot-no_accuracy_reason()]] - code - bench/harness.h
-- [[Context]] - code - bench/harness.h
-- [[Metric]] - code - bench/harness.h
-- [[name_9]] - code - bench/harness.h
-- [[string_17]] - code
-- [[unit]] - code - bench/harness.h
-- [[value_4]] - code - bench/harness.h
-- [[vector_22]] - code
+- [[XV3]] - code - tests/reader_test.cpp
+- [[expect_geometry()]] - code - tests/reader_test.cpp
+- [[expect_part()]] - code - tests/reader_test.cpp
+- [[expect_vec()]] - code - tests/reader_test.cpp
+- [[is_zero()]] - code - tests/reader_test.cpp
+- [[scale_of()]] - code - tests/reader_test.cpp
+- [[within_ulp()]] - code - tests/reader_test.cpp
+- [[x_3]] - code - tests/reader_test.cpp
+- [[y_2]] - code - tests/reader_test.cpp
+- [[z_2]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +33,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 129]]
-- 5 edges to [[_COMMUNITY_Community 135]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
-- [[string_17]] - degree 7, connects to 4 communities
-- [[Context]] - degree 12, connects to 3 communities
-- [[Metric]] - degree 8, connects to 2 communities
-- [[vector_22]] - degree 5, connects to 2 communities
-- [[dot-metrics()]] - degree 4, connects to 1 community
+- [[expect_part()]] - degree 10, connects to 6 communities
+- [[XV3]] - degree 10, connects to 4 communities
+- [[expect_geometry()]] - degree 8, connects to 3 communities
+- [[expect_vec()]] - degree 8, connects to 3 communities
+- [[within_ulp()]] - degree 4, connects to 1 community

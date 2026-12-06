@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 94"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_94
 ---
 
 # Features
@@ -48,8 +48,8 @@ struct Features {
 - [[next_datum]] - `defines` [EXTRACTED]
 - [[next_feature]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [INFERRED]
-- [[uint64_t_15]] - `references` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [INFERRED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_94

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 27"
+community: "Community 40"
 location: "L164"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_40
 ---
 
 # P1 criterion 4: units (the mm, inch and metre models agree)
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P1.md:164](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_27
+#graphify/concept #graphify/EXTRACTED #community/Community_40

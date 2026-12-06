@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Checker()]] - code - src/feature/check.cpp
-- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
-- [[FaceCheck]] - code - include/fieldgeom/feature/check.h
-- [[bound_only_1]] - code - include/fieldgeom/feature/check.h
-- [[checked]] - code - include/fieldgeom/feature/check.h
-- [[covered]] - code - include/fieldgeom/feature/check.h
-- [[expect_2]] - code - include/fieldgeom/feature/check.h
-- [[imported_samples]] - code - include/fieldgeom/feature/check.h
-- [[name_24]] - code - include/fieldgeom/feature/check.h
-- [[resolved_1]] - code - include/fieldgeom/feature/check.h
-- [[samples_3]] - code - include/fieldgeom/feature/check.h
-- [[samples_4]] - code - include/fieldgeom/feature/check.h
-- [[sectors]] - code - include/fieldgeom/feature/check.h
-- [[sectors_1]] - code - include/fieldgeom/feature/check.h
-- [[sectors_shown]] - code - include/fieldgeom/feature/check.h
-- [[seed]] - code - include/fieldgeom/feature/check.h
-- [[shown]] - code - include/fieldgeom/feature/check.h
-- [[uint32_t_37]] - code
-- [[uint64_t_32]] - code
-- [[unknown_4]] - code - include/fieldgeom/feature/check.h
+- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
+- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
+- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-report()_2]] - code - tests/part21_test.cpp
+- [[RecordingJob]] - code - tests/part21_test.cpp
+- [[all_diagnostics()]] - code - tests/spline_test.cpp
+- [[all_messages()]] - code - tests/part21_test.cpp
+- [[cancel_after_]] - code - tests/part21_test.cpp
+- [[codes()_2]] - code - tests/part21_test.cpp
+- [[dump()]] - code - tests/part21_test.cpp
+- [[first()]] - code - tests/part21_test.cpp
+- [[fractions]] - code - tests/part21_test.cpp
+- [[many_instances()]] - code - tests/part21_test.cpp
+- [[polls_]] - code - tests/part21_test.cpp
+- [[stages]] - code - tests/part21_test.cpp
+- [[string_58]] - code
+- [[string_view_31]] - code
+- [[vector_62]] - code
+- [[vector_63]] - code
+- [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,16 +43,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 120]]
+- 8 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 188]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[FaceCheck]] - degree 18, connects to 6 communities
-- [[CheckOptions]] - degree 11, connects to 3 communities
-- [[dot-Checker()]] - degree 4, connects to 3 communities
+- [[dot-items()]] - degree 18, connects to 12 communities
+- [[first()]] - degree 6, connects to 4 communities
+- [[all_diagnostics()]] - degree 5, connects to 4 communities
+- [[codes()_2]] - degree 6, connects to 3 communities
+- [[all_messages()]] - degree 5, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "CLI Tests"
+community: "Fixture Shell Emission"
 location: "L49"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/CLI_Tests
+  - community/Fixture_Shell_Emission
 ---
 
 # Layer 2: what the entities mean, a table of entity types and attribute orders
@@ -48,4 +48,4 @@ Groups it belongs to:
 - [[entity_table.inc]] - `implements` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/CLI_Tests
+#graphify/concept #graphify/INFERRED #community/Fixture_Shell_Emission

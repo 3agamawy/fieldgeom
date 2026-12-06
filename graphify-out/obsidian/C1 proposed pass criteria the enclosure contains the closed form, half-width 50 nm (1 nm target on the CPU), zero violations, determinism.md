@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "View Page Builder"
 location: "L111"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Assembly_Representation_Mapping
+  - community/View_Page_Builder
 ---
 
 # C1 proposed pass criteria: the enclosure contains the closed form, half-width 50 nm (1 nm target on the CPU), zero violations, determinism
@@ -43,4 +43,4 @@ Open in VS Code: [docs/specs/C1.md:111](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[U14 the C1 pass criteria are explained and confirmed before C1 starts]] - `references` [INFERRED]
 - [[specsC1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/INFERRED #community/View_Page_Builder

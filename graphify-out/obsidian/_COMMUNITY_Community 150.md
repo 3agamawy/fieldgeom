@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Community 150
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BoundOnly]] - code - include/fieldgeom/eval/evaluator.h
-- [[Certified]] - code - include/fieldgeom/eval/evaluator.h
-- [[Sample_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Status_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Unknown_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[error_bound]] - code - include/fieldgeom/eval/evaluator.h
-- [[gradient_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[patch_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[status_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[to_string()_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[value_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-accuracy()]] - code - bench/harness.h
+- [[dot-metrics()]] - code - bench/harness.h
+- [[dot-no_accuracy_reason()]] - code - bench/harness.h
+- [[Context]] - code - bench/harness.h
+- [[Metric]] - code - bench/harness.h
+- [[name_14]] - code - bench/harness.h
+- [[string_18]] - code
+- [[unit]] - code - bench/harness.h
+- [[value_2]] - code - bench/harness.h
+- [[vector_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +33,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 6 edges to [[_COMMUNITY_Community 127]]
+- 5 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
 
 ## Top bridge nodes
-- [[Sample_1]] - degree 10, connects to 4 communities
-- [[Status_1]] - degree 8, connects to 3 communities
-- [[to_string()_1]] - degree 2, connects to 1 community
+- [[string_18]] - degree 7, connects to 4 communities
+- [[Context]] - degree 12, connects to 3 communities
+- [[Metric]] - degree 8, connects to 2 communities
+- [[vector_18]] - degree 5, connects to 2 communities
+- [[dot-metrics()]] - degree 4, connects to 1 community

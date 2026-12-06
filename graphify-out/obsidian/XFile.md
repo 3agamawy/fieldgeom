@@ -44,7 +44,7 @@ struct XFile {
 - [[occurrences]] - `defines` [EXTRACTED]
 - [[parts]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_3]] - `references` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
+- [[uint64_t_4]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

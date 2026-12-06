@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "document"
-community: "Assembly Representation Mapping"
+community: "View Page Builder"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/View_Page_Builder
 ---
 
 # specs/C1.md
@@ -162,4 +162,4 @@ number of boxes, the scene and point counts, and the seeds.
 - [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - `references` [EXTRACTED]
 - [[What C1 builds tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/document #graphify/EXTRACTED #community/View_Page_Builder

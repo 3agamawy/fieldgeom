@@ -14,25 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_2]] - code - include/fieldgeom/graph/graph.h
-- [[Capsule]] - code - include/fieldgeom/graph/graph.h
-- [[Complement]] - code - include/fieldgeom/graph/graph.h
-- [[Cone]] - code - include/fieldgeom/graph/graph.h
-- [[Cylinder]] - code - include/fieldgeom/graph/graph.h
-- [[Difference]] - code - include/fieldgeom/graph/graph.h
-- [[FaceSet_2]] - code - include/fieldgeom/graph/graph.h
-- [[Intersection]] - code - include/fieldgeom/graph/graph.h
-- [[Kind_1]] - code - include/fieldgeom/graph/graph.h
-- [[Offset]] - code - include/fieldgeom/graph/graph.h
-- [[Plane]] - code - include/fieldgeom/graph/graph.h
-- [[Profile2D]] - code - include/fieldgeom/graph/graph.h
-- [[Revolve]] - code - include/fieldgeom/graph/graph.h
-- [[Scale]] - code - include/fieldgeom/graph/graph.h
-- [[Sphere]] - code - include/fieldgeom/graph/graph.h
-- [[Sweep_1]] - code - include/fieldgeom/graph/graph.h
-- [[Torus]] - code - include/fieldgeom/graph/graph.h
-- [[Transform]] - code - include/fieldgeom/graph/graph.h
-- [[Union]] - code - include/fieldgeom/graph/graph.h
+- [[Loaded_1]] - code - tests/cli_test.cpp
+- [[Ran]] - code - tests/cli_test.cpp
+- [[Scene_2]] - code
+- [[code]] - code - tests/cli_test.cpp
+- [[data()]] - code - tests/cli_test.cpp
+- [[engine_1]] - code - tests/cli_test.cpp
+- [[err]] - code - tests/cli_test.cpp
+- [[fresh_folder()]] - code - tests/cli_test.cpp
+- [[json_number()]] - code - tests/cli_test.cpp
+- [[load()]] - code - tests/cli_test.cpp
+- [[load_path()]] - code - tests/cli_test.cpp
+- [[out_1]] - code - tests/cli_test.cpp
+- [[path_2]] - code
+- [[read_file()]] - code - tests/cli_test.cpp
+- [[run()]] - code - tests/cli_test.cpp
+- [[scene_3]] - code - tests/cli_test.cpp
+- [[shape()]] - code - tests/cli_test.cpp
+- [[shared_ptr]] - code
+- [[string]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,8 +42,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[Kind_1]] - degree 20, connects to 2 communities
+- [[Loaded_1]] - degree 9, connects to 3 communities
+- [[run()]] - degree 5, connects to 3 communities
+- [[json_number()]] - degree 4, connects to 3 communities
+- [[load()]] - degree 6, connects to 2 communities
+- [[load_path()]] - degree 6, connects to 2 communities

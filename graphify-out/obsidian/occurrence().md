@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Expected Shell Data"
 location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Expected_Shell_Data
 ---
 
 # occurrence()
@@ -28,4 +28,4 @@ const io::Occurrence& occurrence(const Scene& scene, std::uint32_t index) {
 - [[path_text()]] - `calls` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

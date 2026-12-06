@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 13"
+community: "Community 8"
 location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_8
 ---
 
 # without_context_
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:216](vscode://file/C:/Users/3aga
 ## Connections
 - [[Reader]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_8

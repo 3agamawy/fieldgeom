@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 41"
+community: "Edge Tessellation"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Edge_Tessellation
 ---
 
 # .Reader()
@@ -26,4 +26,4 @@ in [[shape.cpp]] · [src/graph/shape.cpp:77](vscode://file/C:/Users/3agamawy/fie
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[from_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

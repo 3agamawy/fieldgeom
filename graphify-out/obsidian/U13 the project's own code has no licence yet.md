@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Assembly Representation Mapping"
+community: "Community 5"
 location: "L24"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_5
 ---
 
 # U13: the project's own code has no licence yet
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:24](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

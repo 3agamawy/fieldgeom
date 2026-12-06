@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 51
 ---
 
 # Community 13
 
-**Members:** 52 nodes
+**Members:** 51 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,58 +14,57 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add_occurrence()]] - code - src/step/reader_impl.h
-- [[dot-adopt()]] - code - src/step/reader_impl.h
-- [[dot-build_part()]] - code - src/step/reader_impl.h
-- [[dot-component_for_group()]] - code - src/step/reader_impl.h
-- [[dot-component_for_product()]] - code - src/step/reader_impl.h
-- [[dot-curve()]] - code - src/step/reader_impl.h
-- [[dot-id()_1]] - code - src/step/reader_impl.h
-- [[dot-is_view()]] - code - src/step/reader_impl.h
-- [[dot-list()_1]] - code - src/step/reader_impl.h
-- [[dot-loose_solids()]] - code - src/step/reader_impl.h
-- [[dot-placeholder_curve()]] - code - src/step/reader_impl.h
-- [[dot-placeholder_surface()]] - code - src/step/reader_impl.h
-- [[dot-placement_from_mapped_item()]] - code - src/step/reader_impl.h
-- [[dot-placement_from_relationship()]] - code - src/step/reader_impl.h
-- [[dot-read_structure()]] - code - src/step/reader_impl.h
-- [[dot-remove_cycles()]] - code - src/step/reader_impl.h
-- [[dot-resolve_mapped()]] - code - src/step/reader_impl.h
-- [[dot-resolve_usage()]] - code - src/step/reader_impl.h
-- [[dot-scan_items()]] - code - src/step/reader_impl.h
-- [[dot-set_range()]] - code - src/step/reader_impl.h
-- [[dot-spline()]] - code - src/step/reader_impl.h
-- [[dot-surface_box()]] - code - src/step/reader_impl.h
-- [[Reader]] - code - src/step/reader_impl.h
-- [[Readermissing_face()]] - code - src/step/reader_topology.cpp
-- [[built_as_]] - code - src/step/reader_impl.h
-- [[built_stamp_]] - code - src/step/reader_impl.h
-- [[cancelled_]] - code - src/step/reader_impl.h
-- [[component_group_]] - code - src/step/reader_impl.h
-- [[component_of_product_]] - code - src/step/reader_impl.h
-- [[contexts_]] - code - src/step/reader_impl.h
-- [[ctx_]] - code - src/step/reader_impl.h
-- [[group_of_product_]] - code - src/step/reader_impl.h
-- [[groups_]] - code - src/step/reader_impl.h
-- [[kNoGroup]] - code - src/step/reader_impl.h
-- [[limit_reported_]] - code - src/step/reader_impl.h
-- [[mapped_index_]] - code - src/step/reader_impl.h
-- [[name_ent_]] - code - src/step/reader_impl.h
-- [[no_context_]] - code - src/step/reader_impl.h
-- [[part_]] - code - src/step/reader_impl.h
-- [[rep_index_]] - code - src/step/reader_impl.h
-- [[rep_items_]] - code - src/step/reader_impl.h
-- [[reps_]] - code - src/step/reader_impl.h
-- [[solids_read_]] - code - src/step/reader_impl.h
-- [[stamp_]] - code - src/step/reader_impl.h
-- [[uint64_t_6]] - code
-- [[unordered_map_2]] - code
-- [[unordered_set]] - code
-- [[usage_of_mapped_]] - code - src/step/reader_impl.h
-- [[usages_]] - code - src/step/reader_impl.h
-- [[without_context_]] - code - src/step/reader_impl.h
-- [[work_]] - code - src/step/reader_impl.h
-- [[work_limit_]] - code - src/step/reader_impl.h
+- [[dot-IVec3()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-Interval()]] - code - include/fieldgeom/core/interval.h
+- [[dot-box()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-hi()]] - code - include/fieldgeom/core/interval.h
+- [[dot-invalid()]] - code - include/fieldgeom/core/interval.h
+- [[dot-is_finite()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-lo()]] - code - include/fieldgeom/core/interval.h
+- [[dot-offer()]] - code - src/prim/primitive.cpp
+- [[dot-range()_1]] - code - src/eval/reference.cpp
+- [[Box3]] - code - include/fieldgeom/core/ivec.h
+- [[Interval]] - code - include/fieldgeom/core/interval.h
+- [[Range]] - code - include/fieldgeom/eval/evaluator.h
+- [[Root]] - code - include/fieldgeom/brep/kernel.h
+- [[abs()]] - code - include/fieldgeom/core/interval.h
+- [[arc_between()]] - code - src/brep/face_set_build.cpp
+- [[certainly_less()]] - code - include/fieldgeom/core/interval.h
+- [[down()]] - code - include/fieldgeom/core/interval.h
+- [[edge_box()]] - code - src/brep/face_set_build.cpp
+- [[face_box()]] - code - src/brep/face_set_build.cpp
+- [[face_set_build.cpp]] - code - src/brep/face_set_build.cpp
+- [[grown()]] - code - src/brep/face_set_build.cpp
+- [[hi]] - code - include/fieldgeom/core/ivec.h
+- [[hi_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[horner()]] - code - src/brep/kernel.cpp
+- [[horner_slope()]] - code - src/brep/kernel.cpp
+- [[hull()]] - code - include/fieldgeom/core/interval.h
+- [[hull()_1]] - code - include/fieldgeom/core/ivec.h
+- [[inflate()]] - code - include/fieldgeom/core/ivec.h
+- [[intersect()]] - code - src/brep/kernel.cpp
+- [[interval.h]] - code - include/fieldgeom/core/interval.h
+- [[is()]] - code - include/fieldgeom/core/interval.h
+- [[lo]] - code - include/fieldgeom/core/ivec.h
+- [[lo_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[make_stretch()]] - code - src/brep/face_set_build.cpp
+- [[max()]] - code - include/fieldgeom/core/interval.h
+- [[min()]] - code - include/fieldgeom/core/interval.h
+- [[operator+()]] - code - include/fieldgeom/core/ivec.h
+- [[operator-()]] - code - include/fieldgeom/core/interval.h
+- [[possibly_less()]] - code - include/fieldgeom/core/interval.h
+- [[prepare_sphere()]] - code - src/brep/face_set_build.cpp
+- [[prepare_torus()]] - code - src/brep/face_set_build.cpp
+- [[product()]] - code - include/fieldgeom/core/interval.h
+- [[ray_hits()]] - code - src/brep/kernel.cpp
+- [[roots()]] - code - src/brep/kernel.cpp
+- [[simple]] - code - include/fieldgeom/brep/kernel.h
+- [[span_4]] - code
+- [[up()]] - code - include/fieldgeom/core/interval.h
+- [[vector_10]] - code
+- [[width()]] - code - tests/prim_support.h
+- [[with_sign_of()]] - code - include/fieldgeom/prim/kernels.h
+- [[x_1]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,31 +74,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 53 edges to [[_COMMUNITY_Community 10]]
-- 23 edges to [[_COMMUNITY_Explainer Pages]]
-- 22 edges to [[_COMMUNITY_File Header]]
-- 17 edges to [[_COMMUNITY_Diagnostic Record]]
-- 7 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 3 edges to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 52 edges to [[_COMMUNITY_Community 31]]
+- 19 edges to [[_COMMUNITY_Community 26]]
+- 17 edges to [[_COMMUNITY_Community 21]]
+- 13 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 12 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 11 edges to [[_COMMUNITY_Community 133]]
+- 10 edges to [[_COMMUNITY_Community 83]]
+- 9 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 8 edges to [[_COMMUNITY_Community 46]]
+- 8 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 6 edges to [[_COMMUNITY_Expected Face Loops]]
+- 5 edges to [[_COMMUNITY_Community 84]]
+- 4 edges to [[_COMMUNITY_Diagnostic Record]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Exchange-File Records]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 181]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 164]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
-- [[Reader]] - degree 170, connects to 20 communities
-- [[dot-read_structure()]] - degree 26, connects to 4 communities
-- [[dot-component_for_product()]] - degree 4, connects to 2 communities
-- [[Readermissing_face()]] - degree 4, connects to 2 communities
-- [[dot-placeholder_surface()]] - degree 3, connects to 1 community
+- [[Interval]] - degree 69, connects to 19 communities
+- [[Box3]] - degree 35, connects to 18 communities
+- [[dot-hi()]] - degree 39, connects to 10 communities
+- [[dot-lo()]] - degree 38, connects to 8 communities
+- [[face_set_build.cpp]] - degree 18, connects to 7 communities

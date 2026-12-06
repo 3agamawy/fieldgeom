@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 141"
 location: "L414"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_141
 ---
 
 # state_name()
@@ -38,8 +38,8 @@ std::string_view state_name(State s) {
 <!-- context:end -->
 
 ## Connections
-- [[State_3]] - `references` [EXTRACTED]
+- [[State_2]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[string_view_22]] - `references` [EXTRACTED]
+- [[string_view_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_141

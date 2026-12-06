@@ -64,8 +64,8 @@ class Schema {
 - [[by_name_]] - `defines` [EXTRACTED]
 - [[entities_]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
-- [[unordered_map_1]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[string_view_6]] - `references` [EXTRACTED]
+- [[unordered_map]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

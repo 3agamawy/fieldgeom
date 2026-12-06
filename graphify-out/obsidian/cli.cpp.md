@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 58"
+community: "Assembly Reader"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Assembly_Reader
 ---
 
 # cli.cpp
@@ -355,13 +355,13 @@ Recent commits:
 - [[features.h]] - `imports` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
-- [[html_text()]] - `contains` [EXTRACTED]
+- [[html_text()_1]] - `contains` [EXTRACTED]
 - [[index_page()]] - `contains` [EXTRACTED]
 - [[inspect()]] - `contains` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
+- [[run()_1]] - `contains` [EXTRACTED]
 - [[set_4]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
@@ -369,4 +369,4 @@ Recent commits:
 - [[view()]] - `contains` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

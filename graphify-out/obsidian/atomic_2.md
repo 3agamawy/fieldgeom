@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 35"
+community: "Product Readiness and Identity"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Product_Readiness_and_Identity
 ---
 
 # atomic
@@ -20,4 +20,4 @@ tags:
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_35
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

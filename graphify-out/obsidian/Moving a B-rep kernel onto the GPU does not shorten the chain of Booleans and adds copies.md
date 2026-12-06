@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w07-brep-pipeline.html"
 type: "rationale"
-community: "Community 5"
+community: "Explainer Pages"
 location: "L43"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Explainer_Pages
 ---
 
 # Moving a B-rep kernel onto the GPU does not shorten the chain of Booleans and adds copies
@@ -28,4 +28,4 @@ From [[interactivesw07-brep-pipeline.html|docs/interactives/w07-brep-pipeline.ht
 - [[In a field a Boolean is one more max() and an edit changes one number; there is no topology to rebuild]] - `conceptually_related_to` [INFERRED]
 - [[interactivesw07-brep-pipeline.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages

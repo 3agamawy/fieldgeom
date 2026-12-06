@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 43"
+community: "Diagnostics Counts"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Diagnostics_Counts
 ---
 
 # Usage
@@ -34,4 +34,4 @@ tags:
 - [[uint32_t_22]] - `references` [EXTRACTED]
 - [[valid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

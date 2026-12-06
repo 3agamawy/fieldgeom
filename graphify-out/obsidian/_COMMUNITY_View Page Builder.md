@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # View Page Builder
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,38 +17,39 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval]] - code
-- [[Kind_10]] - code
-- [[Node_8]] - code
-- [[OffsetsScaleAndComplement]] - code
-- [[Placed_1]] - code - tests/scene_support.h
-- [[RangesContainTheFieldOverABox]] - code
-- [[Shape_8]] - code
-- [[TEST()_12]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[changes_sign_near()]] - code - tests/scene_support.h
-- [[collect()]] - code - tests/scene_support.h
-- [[frame_5]] - code - tests/scene_support.h
-- [[frame_of()]] - code - tests/scene_support.h
-- [[has_kind()]] - code - tests/scene_support.h
-- [[is_primitive()]] - code - tests/scene_support.h
-- [[k_3]] - code - tests/scene_support.h
-- [[kernel_sizes()]] - code - tests/scene_support.h
-- [[node_9]] - code - tests/scene_support.h
-- [[placed_primitives()]] - code - tests/scene_support.h
-- [[plain_field()]] - code - tests/scene_support.h
-- [[plain_value()]] - code - tests/scene_support.h
-- [[scale_1]] - code - tests/scene_support.h
-- [[shape_9]] - code - tests/scene_support.h
-- [[surface_cloud()]] - code - tests/scene_support.h
-- [[vector_36]] - code
+- [[Brute-force reference sizes spacing 0.02 mm, 100 scenes of 200 points, 100,000 points per imported model]] - concept - docs/specs/TEST_PLAN.md
+- [[Brute-force reference surface samples are kept only where the composite field changes sign]] - concept - docs/specs/C1.md
+- [[C1 proposed pass criteria the enclosure contains the closed form, half-width 50 nm (1 nm target on the CPU), zero violations, determinism]] - concept - docs/specs/C1.md
+- [[C1 status a proposal, not approved and not due until Phase 2; the old M1 spec kept as written]] - concept - docs/specs/C1.md
+- [[C1 tests kept from the first plan]] - concept - docs/specs/TEST_PLAN.md
+- [[C1 cusp test and sweep tests]] - concept - docs/PROJECT_BRIEF.md
+- [[Expected cusp height 0.6251 um for R = 2 mm and s = 100 um]] - concept - docs/PROJECT_BRIEF.md
+- [[Expected cusp height R - sqrt(R2 - (s2)2) = 0.000625097686779504 mm]] - concept - docs/specs/C1.md
+- [[GoogleTest cases are discovered by CTest and labelled unit]] - concept - tests/CMakeLists.txt
+- [[M1 was the closed-form cusp test, 0.6251 um]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Never state a number you did not measure; say what could not be verified]] - rationale - docs/PROJECT_BRIEF.md
+- [[P2 foundation Interval, primitives, graph, compile, the CPU evaluator with the witness check, probe and closest point]] - concept - docs/specs/P2.md
+- [[P2 tests by module]] - concept - docs/specs/TEST_PLAN.md
+- [[Process P5 each plan item gets a spec with pass criteria before it starts and a report with measured numbers when it ends]] - rationale - docs/DECISIONS.md
+- [[Property tests on random scenes of two to eight primitives]] - concept - docs/specs/C1.md
+- [[Rule 1 tests before implementation]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 2 every tolerance is derived, not chosen]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 4 everything random is seeded]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 5 a number in a document comes from a test or benchmark that was run]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - rationale - docs/specs/TEST_PLAN.md
+- [[T4 property tests use a small in-house seeded generator]] - rationale - docs/DECISIONS.md
+- [[Test rules (seven)]] - concept - docs/specs/TEST_PLAN.md
+- [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - concept - docs/specs/TEST_PLAN.md
+- [[Tests before implementation; every claim comes from a test or benchmark that was run]] - rationale - docs/PROJECT_BRIEF.md
+- [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - concept - docs/specs/C1.md
+- [[The pages are modelled illustrations, not measurements]] - rationale - docs/interactives/README.md
+- [[The revolved 2D profile moves out of P2 and is built with C1 or P5, whichever comes first]] - rationale - docs/specs/P2.md
+- [[The witness check moves into P2]] - rationale - docs/specs/P2.md
+- [[U14 the C1 pass criteria are explained and confirmed before C1 starts]] - rationale - docs/DECISIONS.md
+- [[What C1 builds tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark]] - concept - docs/specs/C1.md
+- [[What an item's report contains]] - concept - docs/specs/TEST_PLAN.md
+- [[specsC1]] - document - docs/specs/C1.md
+- [[specsTEST_PLAN]] - document - docs/specs/TEST_PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,22 +59,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 51]]
-- 11 edges to [[_COMMUNITY_Community 77]]
-- 9 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 8 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_API Tests]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Parser Tests]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[plain_field()]] - degree 17, connects to 8 communities
-- [[surface_cloud()]] - degree 14, connects to 6 communities
-- [[collect()]] - degree 14, connects to 5 communities
-- [[TEST()_12]] - degree 21, connects to 4 communities
-- [[Placed_1]] - degree 12, connects to 4 communities
+- [[C1 cusp test and sweep tests]] - degree 9, connects to 2 communities
+- [[specsTEST_PLAN]] - degree 9, connects to 2 communities
+- [[Test rules (seven)]] - degree 8, connects to 2 communities
+- [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - degree 3, connects to 2 communities
+- [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - degree 6, connects to 1 community

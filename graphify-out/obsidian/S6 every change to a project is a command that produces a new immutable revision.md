@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Exchange-File Records"
+community: "Community 6"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Exchange-File_Records
+  - community/Community_6
 ---
 
 # S6: every change to a project is a command that produces a new immutable revision
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:84](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Edits are commands on the field graph (undo, redo, history)]] - `references` [INFERRED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Exchange-File_Records
+#graphify/rationale #graphify/INFERRED #community/Community_6

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/trim.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 21"
-location: "L19"
+community: "Community 122"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_122
 ---
 
 # a
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:19)
+in [[program.h]] · [include/fieldgeom/compile/program.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:70)
 
 ```cpp
-  IVec3 a;  // a point of the plane the path lies in
+  std::uint32_t a = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Path]] - `defines` [EXTRACTED]
+- [[Instr]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_122

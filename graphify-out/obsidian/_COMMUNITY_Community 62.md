@@ -14,33 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Classifier()]] - code - src/graph/graph.cpp
-- [[dot-input()]] - code - src/graph/graph.cpp
-- [[dot-of()]] - code - src/graph/graph.cpp
-- [[dot-offset()_1]] - code - src/graph/graph.cpp
-- [[dot-rule()]] - code - src/graph/graph.cpp
-- [[dot-swapped()]] - code - src/graph/graph.cpp
-- [[dot-union_of()]] - code - src/graph/graph.cpp
-- [[Classifier]] - code - src/graph/graph.cpp
-- [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
-- [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
-- [[Exact_4]] - code - include/fieldgeom/core/distance_class.h
-- [[Graphclassify()]] - code - src/graph/graph.cpp
-- [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
-- [[Unknown_3]] - code - include/fieldgeom/core/distance_class.h
-- [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
-- [[complete_2]] - code - include/fieldgeom/core/distance_class.h
-- [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
-- [[inside_1]] - code - include/fieldgeom/core/distance_class.h
-- [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
-- [[map_1]] - code
-- [[memo_]] - code - src/graph/graph.cpp
-- [[no_promise()]] - code - src/graph/graph.cpp
-- [[outside]] - code - include/fieldgeom/core/distance_class.h
-- [[size_t_10]] - code
-- [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
-- [[uint64_t_22]] - code
-- [[weaker()]] - code - include/fieldgeom/core/distance_class.h
+- [[dot-__init__()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
+- [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
+- [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
+- [[Json]] - code
+- [[Out]] - code - tools/gen_step_fixtures.py
+- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
+- [[argparse]] - concept
+- [[collections]] - concept
+- [[extract_ref_text.py]] - code - tools/extract_ref_text.py
+- [[fetch()]] - code - tools/fetch_refs.py
+- [[fetch_refs.py]] - code - tools/fetch_refs.py
+- [[main()_3]] - code - tools/extract_ref_text.py
+- [[main()_4]] - code - tools/fetch_refs.py
+- [[main()_5]] - code - tools/gen_step_fixtures.py
+- [[main()_6]] - code - tools/samples_census.py
+- [[os]] - concept
+- [[pathlib]] - concept
+- [[pypdf]] - concept
+- [[read_manifest()]] - code - tools/fetch_refs.py
+- [[samples_census.py]] - code - tools/samples_census.py
+- [[subprocess]] - concept
+- [[sys]] - concept
+- [[time]] - concept
+- [[urllib_error]] - concept
+- [[urllib_parse]] - concept
+- [[urllib_request]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,18 +50,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[distance_class.h]] - degree 8, connects to 3 communities
-- [[Graphclassify()]] - degree 5, connects to 3 communities
-- [[Classifier]] - degree 13, connects to 2 communities
-- [[dot-of()]] - degree 7, connects to 2 communities
-- [[DistanceClass]] - degree 16, connects to 1 community
+- [[main()_5]] - degree 7, connects to 2 communities
+- [[sys]] - degree 6, connects to 2 communities
+- [[fetch_refs.py]] - degree 12, connects to 1 community
+- [[extract_ref_text.py]] - degree 7, connects to 1 community
+- [[main()_4]] - degree 6, connects to 1 community

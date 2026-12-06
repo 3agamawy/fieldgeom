@@ -1,29 +1,22 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: ""
 type: "code"
-community: "Community 36"
-location: "L54"
+community: "Byte Sources"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Byte_Sources
 ---
 
-# features
+# Features
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:54)
-
-```cpp
-  // What the graph's nodes are called as a design: features, their face names and datums. Only
-  // a shape file holds any. An import starts with none, and every face of it is unrecognised.
-  graph::Features features;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[feature_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

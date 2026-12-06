@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 152"
+community: "Assembly Reader"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Assembly_Reader
 ---
 
 # fcntl
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[fgmain.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_152
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader

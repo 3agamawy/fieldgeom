@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 21"
+community: "Community 26"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_26
 ---
 
 # Path
@@ -33,10 +33,10 @@ struct Path {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Kind]] - `defines` [EXTRACTED]
-- [[a]] - `defines` [EXTRACTED]
+- [[a_1]] - `defines` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[d]] - `defines` [EXTRACTED]
-- [[m]] - `defines` [EXTRACTED]
+- [[m_1]] - `defines` [EXTRACTED]
 - [[o_1]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[on_path()]] - `references` [EXTRACTED]
@@ -44,4 +44,4 @@ struct Path {
 - [[trim.cpp]] - `contains` [EXTRACTED]
 - [[u]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_26

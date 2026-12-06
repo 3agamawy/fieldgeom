@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "View Page Builder"
 location: "L87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/View_Page_Builder
 ---
 
 # Brute-force reference sizes: spacing 0.02 mm, 100 scenes of 200 points, 100,000 points per imported model
@@ -31,4 +31,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:87](vscode://file/C:/Users/3agamawy/fi
 - [[Brute-force reference surface samples are kept only where the composite field changes sign]] - `references` [INFERRED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder

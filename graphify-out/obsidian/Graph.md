@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 7"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_7
 ---
 
 # Graph
@@ -118,15 +118,15 @@ class Graph {
 - [[TEST()_23]] - `references` [EXTRACTED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[apply()]] - `references` [INFERRED]
-- [[block_with_hole()_2]] - `references` [INFERRED]
 - [[block_with_hole()_1]] - `references` [INFERRED]
+- [[block_with_hole()_2]] - `references` [INFERRED]
 - [[box()_2]] - `references` [EXTRACTED]
 - [[box()_1]] - `references` [EXTRACTED]
 - [[box_between()]] - `references` [EXTRACTED]
 - [[build()]] - `references` [EXTRACTED]
 - [[changes_sign_near()]] - `references` [EXTRACTED]
 - [[check_node()]] - `references` [EXTRACTED]
-- [[codes()_2]] - `references` [EXTRACTED]
+- [[codes()_1]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
 - [[combine()]] - `references` [EXTRACTED]
 - [[compile()]] - `references` [EXTRACTED]
@@ -134,8 +134,8 @@ class Graph {
 - [[count_references()]] - `references` [EXTRACTED]
 - [[cylinder()]] - `references` [EXTRACTED]
 - [[cylinder_at()]] - `references` [EXTRACTED]
-- [[face_text()]] - `references` [EXTRACTED]
-- [[frame_of()]] - `references` [EXTRACTED]
+- [[face_text()_1]] - `references` [EXTRACTED]
+- [[frame_of()_1]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[half_space()]] - `references` [EXTRACTED]
 - [[has_kind()]] - `references` [EXTRACTED]
@@ -144,8 +144,8 @@ class Graph {
 - [[name()_1]] - `references` [INFERRED]
 - [[next_node_]] - `defines` [EXTRACTED]
 - [[next_param_]] - `defines` [EXTRACTED]
-- [[node_text()]] - `references` [EXTRACTED]
 - [[node_text()_1]] - `references` [EXTRACTED]
+- [[node_text()]] - `references` [EXTRACTED]
 - [[nodes_under()]] - `references` [EXTRACTED]
 - [[one_of_everything()]] - `references` [INFERRED]
 - [[owner_of()]] - `references` [EXTRACTED]
@@ -160,11 +160,11 @@ class Graph {
 - [[sides()]] - `references` [EXTRACTED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_22]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
-- [[write_json()]] - `references` [INFERRED]
-- [[write_text()]] - `references` [INFERRED]
+- [[write_json()_1]] - `references` [INFERRED]
+- [[write_text()_1]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_7

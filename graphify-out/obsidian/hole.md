@@ -1,12 +1,12 @@
 ---
 source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 102"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_102
 ---
 
 # hole
@@ -24,4 +24,4 @@ in [[eval_test.cpp]] · [tests/eval_test.cpp:54](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Block]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_102

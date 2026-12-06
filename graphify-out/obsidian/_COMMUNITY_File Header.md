@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # File Header
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,30 +18,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-context_of()]] - code - src/step/reader_impl.h
-- [[dot-follow()]] - code - src/step/reader_impl.h
-- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
-- [[dot-placement_frame()]] - code - src/step/reader_impl.h
-- [[dot-product_name()]] - code - src/step/reader_impl.h
-- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
-- [[dot-src()]] - code - src/step/reader_impl.h
-- [[dot-use()]] - code - src/step/reader_impl.h
-- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
-- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
-- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
-- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
-- [[Transform_3]] - code
-- [[inverse()_1]] - code - include/fieldgeom/core/vec.h
-- [[pair_key()]] - code - src/step/reader_assembly.cpp
-- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
-- [[string_49]] - code
-- [[uint32_t_33]] - code
-- [[uint64_t_29]] - code
+- [[Determinism]] - code
+- [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - rationale - docs/DECISIONS.md
+- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
+- [[TEST()_21]] - code - tests/determinism_test.cpp
+- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
+- [[api_test.cpp]] - code - tests/api_test.cpp
+- [[benchmain.cpp]] - code - bench/main.cpp
+- [[bench_harness_test.cpp]] - code - tests/bench_harness_test.cpp
+- [[chrono]] - concept
+- [[determinism_test.cpp]] - code - tests/determinism_test.cpp
+- [[engine.h]] - code - include/fieldgeom/api/engine.h
+- [[evaluator.h]] - code - include/fieldgeom/eval/evaluator.h
+- [[fgmodel.h]] - code - apps/fg/model.h
+- [[future]] - concept
+- [[memory]] - concept
+- [[query.h]] - code - include/fieldgeom/query/query.h
+- [[scene.cpp]] - code - src/api/scene.cpp
+- [[scene.h]] - code - include/fieldgeom/api/scene.h
+- [[span_15]] - concept
+- [[stdexcept]] - concept
+- [[update_wanted()_1]] - code - tests/determinism_test.cpp
+- [[view.h]] - code - apps/fg/view.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,25 +50,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 45 edges to [[_COMMUNITY_Community 10]]
-- 22 edges to [[_COMMUNITY_Community 13]]
-- 12 edges to [[_COMMUNITY_Diagnostic Record]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 161]]
-- 2 edges to [[_COMMUNITY_Parser Tests]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 35 edges to [[_COMMUNITY_Expected Face Loops]]
+- 35 edges to [[_COMMUNITY_Community 41]]
+- 18 edges to [[_COMMUNITY_Community 40]]
+- 12 edges to [[_COMMUNITY_Assembly Reader]]
+- 11 edges to [[_COMMUNITY_Community 133]]
+- 8 edges to [[_COMMUNITY_Community 79]]
+- 6 edges to [[_COMMUNITY_Expected Shell Data]]
+- 5 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_B-spline Forms]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Byte Sources]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_JSON Writer]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[reader_assembly.cpp]] - degree 25, connects to 10 communities
-- [[dot-use()]] - degree 24, connects to 4 communities
-- [[dot-follow()]] - degree 16, connects to 4 communities
-- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
-- [[Readerplacement_from_relationship()]] - degree 18, connects to 3 communities
+- [[engine.h]] - degree 34, connects to 13 communities
+- [[evaluator.h]] - degree 28, connects to 10 communities
+- [[scene.h]] - degree 29, connects to 8 communities
+- [[api_test.cpp]] - degree 29, connects to 7 communities
+- [[view.h]] - degree 17, connects to 7 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 123
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XPart]] - code - tests/reader_test.cpp
-- [[XVertex]] - code - tests/reader_test.cpp
-- [[angle]] - code - tests/reader_test.cpp
-- [[curves]] - code - tests/reader_test.cpp
-- [[edges_2]] - code - tests/reader_test.cpp
-- [[faces_2]] - code - tests/reader_test.cpp
-- [[id_2]] - code - tests/reader_test.cpp
-- [[length]] - code - tests/reader_test.cpp
-- [[measured]] - code - tests/reader_test.cpp
-- [[name_4]] - code - tests/reader_test.cpp
-- [[p]] - code - tests/reader_test.cpp
-- [[solids_2]] - code - tests/reader_test.cpp
-- [[stated]] - code - tests/reader_test.cpp
-- [[surfaces]] - code - tests/reader_test.cpp
-- [[vertices_1]] - code - tests/reader_test.cpp
+- [[Leaf]] - code - include/fieldgeom/compile/program.h
+- [[Placement]] - code - include/fieldgeom/compile/program.h
+- [[back]] - code - include/fieldgeom/compile/program.h
+- [[bounds]] - code - include/fieldgeom/compile/program.h
+- [[g_1]] - code - include/fieldgeom/compile/program.h
+- [[identity]] - code - include/fieldgeom/compile/program.h
+- [[instance_1]] - code - include/fieldgeom/compile/program.h
+- [[kind_4]] - code - include/fieldgeom/compile/program.h
+- [[params]] - code - include/fieldgeom/compile/program.h
+- [[place]] - code - include/fieldgeom/compile/program.h
+- [[resource]] - code - include/fieldgeom/compile/program.h
+- [[source_6]] - code - include/fieldgeom/compile/program.h
+- [[stretch_1]] - code - include/fieldgeom/compile/program.h
+- [[to_local]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 156]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 167]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[XPart]] - degree 20, connects to 7 communities
-- [[XVertex]] - degree 6, connects to 3 communities
+- [[Leaf]] - degree 15, connects to 7 communities
+- [[Placement]] - degree 9, connects to 3 communities

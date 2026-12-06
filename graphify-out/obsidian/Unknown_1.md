@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 150"
-location: "L26"
+community: "Community 125"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_125
 ---
 
-# Unknown
+# unknown
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:26)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:65)
 
 ```cpp
-enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
+  std::uint32_t unknown = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Status_1]] - `case_of` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_125

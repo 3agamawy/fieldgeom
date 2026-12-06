@@ -1,11 +1,11 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "document"
-community: "JSON Writer"
+community: "Community 5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_5
 ---
 
 # docs/OPEN_QUESTIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 197 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 202 lines
 
 Recent commits:
 
+- 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
 - 2026-12-05 · `7a264aad` · docs: A7, a closed shell that is not the boundary of a solid
 - 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
 - 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
@@ -26,7 +27,7 @@ Recent commits:
 - 2026-12-03 · `9f2e69ce` · P1.0: verify format sources, add checked entity table
 - 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
 - 2026-12-03 · `453721db` · Record M0 outcome and update the task list
-- 2026-12-03 · `9d6c16e6` · Add decisions and open questions
+- and 1 earlier
 
 ### Full text
 
@@ -96,6 +97,11 @@ right, but no second program has confirmed a number in them (`reports/P1.md`).
   risk left in P1.
 - **Still open, by your choice on 2026-12-05.** To be raised again after the B-spline edge-curve
   step and before step 3.
+- On 2026-12-06 you said what you want from it: once B-splines are read, install CadQuery (which
+  brings Open CASCADE) and score the engine on the BenchCAD edit set, by working out its overlap
+  measure for the 748 before/after pairs and comparing with the values recorded there. The install
+  still waits for your yes at that point. Files that need B-spline surfaces (P5) stay outside the
+  score until those are read.
 
 **A6. Inside or outside by rays, in a file with large gaps.** Not a question for you: a known limit.
 Where the nearest edge has no side of its own, the sign comes from counting how often a ray passes
@@ -250,4 +256,4 @@ CAD side, at the latest before M7, as the brief says.
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/JSON_Writer
+#graphify/document #graphify/EXTRACTED #community/Community_5

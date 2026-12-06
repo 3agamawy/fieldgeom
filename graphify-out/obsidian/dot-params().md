@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Edge Tessellation"
+community: "Byte Sources"
 location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Edge_Tessellation
+  - community/Byte_Sources
 ---
 
 # .params()
@@ -25,10 +25,10 @@ tags:
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
-- [[edited()]] - `calls` [INFERRED]
-- [[span_9]] - `references` [EXTRACTED]
+- [[edited()_1]] - `calls` [INFERRED]
+- [[span_11]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `calls` [INFERRED]
-- [[write_json()]] - `calls` [INFERRED]
-- [[write_text()]] - `calls` [INFERRED]
+- [[write_json()_1]] - `calls` [INFERRED]
+- [[write_text()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Edge_Tessellation
+#graphify/code #graphify/INFERRED #community/Byte_Sources

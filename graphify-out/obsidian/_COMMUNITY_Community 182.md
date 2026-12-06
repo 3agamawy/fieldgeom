@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SceneOptions]] - code - tests/scene_support.h
-- [[complements]] - code - tests/scene_support.h
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
+- [[ByName]] - code - include/fieldgeom/graph/feature.h
+- [[Found_1]] - code - include/fieldgeom/graph/feature.h
+- [[Missing_1]] - code - include/fieldgeom/graph/feature.h
+- [[NotFound]] - code - include/fieldgeom/graph/feature.h
+- [[Waiting_1]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[SceneOptions]] - degree 7, connects to 2 communities
+- [[Found_1]] - degree 6, connects to 2 communities

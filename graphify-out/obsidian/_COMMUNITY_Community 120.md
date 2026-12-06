@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 120
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Compiled]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet]] - code - include/fieldgeom/compile/program.h
-- [[InstanceInfo]] - code - include/fieldgeom/compile/program.h
-- [[Program]] - code - include/fieldgeom/compile/program.h
-- [[bounds]] - code - include/fieldgeom/compile/program.h
-- [[diagnostics_2]] - code - include/fieldgeom/compile/program.h
-- [[face_sets]] - code - include/fieldgeom/compile/program.h
-- [[instances_1]] - code - include/fieldgeom/compile/program.h
-- [[leaves]] - code - include/fieldgeom/compile/program.h
-- [[path_3]] - code - include/fieldgeom/compile/program.h
-- [[program_2]] - code - include/fieldgeom/compile/program.h
-- [[root_class]] - code - include/fieldgeom/compile/program.h
-- [[shared_ptr_2]] - code
-- [[tape]] - code - include/fieldgeom/compile/program.h
-- [[vector_11]] - code
+- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - code
+- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
+- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
+- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
+- [[Surface_3]] - code
+- [[TEST()_2]] - code - tests/reader_test.cpp
+- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
+- [[UnitVariantsAreTheSamePart]] - code
+- [[import()]] - code - tests/reader_test.cpp
+- [[near]] - code - src/brep/face_set.cpp
+- [[read_file()_1]] - code - tests/reader_test.cpp
+- [[spline_surface()]] - code - tests/reader_test.cpp
+- [[string_9]] - code
+- [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,28 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 76]]
-- 4 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Geometry Reader]]
+- 2 edges to [[_COMMUNITY_Community 153]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[Program]] - degree 44, connects to 18 communities
-- [[Compiled]] - degree 9, connects to 4 communities
-- [[InstanceInfo]] - degree 5, connects to 2 communities
-- [[FaceSet]] - degree 2, connects to 1 community
+- [[TEST()_2]] - degree 15, connects to 4 communities
+- [[import()]] - degree 6, connects to 3 communities
+- [[string_9]] - degree 6, connects to 2 communities
+- [[spline_surface()]] - degree 4, connects to 2 communities
+- [[read_file()_1]] - degree 5, connects to 1 community

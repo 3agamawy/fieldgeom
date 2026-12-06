@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Expected Shell Data"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Expected_Shell_Data
 ---
 
 # add_capped()
@@ -24,6 +24,6 @@ std::uint64_t add_capped(std::uint64_t a, std::uint64_t b) { return std::min(kCo
 ## Connections
 - [[dot-count()_2]] - `calls` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_26]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

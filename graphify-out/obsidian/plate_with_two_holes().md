@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 8"
+community: "Surface and Curve Kinds"
 location: "L522"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Surface_and_Curve_Kinds
 ---
 
 # plate_with_two_holes()
@@ -50,10 +50,10 @@ Shape plate_with_two_holes() {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_17]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [EXTRACTED]
-- [[block_with_hole()_2]] - `calls` [EXTRACTED]
+- [[Shape_13]] - `references` [EXTRACTED]
+- [[TEST()_14]] - `calls` [EXTRACTED]
+- [[block_with_hole()_1]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[must()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

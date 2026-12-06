@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 123"
-location: "L86"
+community: "Community 113"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_113
 ---
 
 # edges
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:86)
+in [[report.cpp]] · [src/io/report.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:16)
 
 ```cpp
-  std::vector<XEdge> edges;
+  std::uint64_t faces = 0, edges = 0, vertices = 0, faces_not_exact = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XPart]] - `defines` [EXTRACTED]
+- [[Totals]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_113

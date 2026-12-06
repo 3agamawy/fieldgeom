@@ -14,27 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-FaceSet()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-build()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-eval()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-in_trim()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-info()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-inside_by_rays()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-operator=()_1]] - code - include/fieldgeom/brep/face_set.h
-- [[FaceSet_1]] - code - include/fieldgeom/brep/face_set.h
-- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
-- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
-- [[bound_only]] - code - include/fieldgeom/brep/face_set.h
-- [[bounds_2]] - code - include/fieldgeom/brep/face_set.h
-- [[closed_3]] - code - include/fieldgeom/brep/face_set.h
-- [[data_]] - code - include/fieldgeom/brep/face_set.h
-- [[exact_5]] - code - include/fieldgeom/brep/face_set.h
-- [[faces_9]] - code - include/fieldgeom/brep/face_set.h
-- [[id_16]] - code - include/fieldgeom/brep/face_set.h
-- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
-- [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
-- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
-- [[unique_ptr_5]] - code
+- [[dot-fail()]] - code - src/step/part21.cpp
+- [[dot-intern()]] - code - src/step/part21.cpp
+- [[dot-lenient()]] - code - src/step/part21.cpp
+- [[dot-parse_binary()]] - code - src/step/part21.cpp
+- [[dot-parse_enum()]] - code - src/step/part21.cpp
+- [[dot-parse_number()]] - code - src/step/part21.cpp
+- [[dot-parse_param()]] - code - src/step/part21.cpp
+- [[dot-parse_string()]] - code - src/step/part21.cpp
+- [[dot-push()]] - code - src/step/part21.cpp
+- [[dot-read_keyword()]] - code - src/step/part21.cpp
+- [[dot-read_uint()]] - code - src/step/part21.cpp
+- [[ExchangeFilefind()]] - code - src/step/part21.cpp
+- [[hex_value()]] - code - src/step/part21.cpp
+- [[int64_t_2]] - code
+- [[is_digit()]] - code - src/step/part21.cpp
+- [[is_letter()]] - code - src/step/part21.cpp
+- [[is_lower()]] - code - src/step/part21.cpp
+- [[is_upper()]] - code - src/step/part21.cpp
+- [[part21.cpp]] - code - src/step/part21.cpp
+- [[to_upper()]] - code - src/step/part21.cpp
+- [[uint64_t_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,17 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 61 edges to [[_COMMUNITY_Web Stack Licences]]
+- 23 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 158]]
+- 3 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_Expected Face Loops]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 
 ## Top bridge nodes
-- [[FaceSet_1]] - degree 18, connects to 6 communities
-- [[FaceSetInfo]] - degree 15, connects to 5 communities
-- [[FaceSetinfo()]] - degree 3, connects to 1 community
+- [[part21.cpp]] - degree 52, connects to 8 communities
+- [[dot-lenient()]] - degree 8, connects to 4 communities
+- [[dot-parse_string()]] - degree 12, connects to 3 communities
+- [[dot-fail()]] - degree 12, connects to 3 communities
+- [[dot-intern()]] - degree 6, connects to 3 communities

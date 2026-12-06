@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w10-two-chip-race.html"
 type: "concept"
-community: "Community 5"
+community: "Explainer Pages"
 location: "L40"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_5
+  - community/Explainer_Pages
 ---
 
 # Race any two of five chips on the same field, with precision, resolution and face count
@@ -31,4 +31,4 @@ const DEV={
 - [[Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs]] - `semantically_similar_to` [INFERRED]
 - [[interactivesw10-two-chip-race.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_5
+#graphify/concept #graphify/INFERRED #community/Explainer_Pages

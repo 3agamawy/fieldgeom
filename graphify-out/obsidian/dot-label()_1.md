@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 8"
+community: "Community 118"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_118
 ---
 
 # .label()
@@ -25,7 +25,7 @@ tags:
 
 ## Connections
 - [[History]] - `method` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
-- [[string_view_28]] - `references` [EXTRACTED]
+- [[size_t_2]] - `references` [EXTRACTED]
+- [[string_view_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_118

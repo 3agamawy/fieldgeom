@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 103"
-location: "L153"
+community: "Community 64"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_64
 ---
 
 # number
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:153](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:153)
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:22)
 
 ```cpp
-  std::string role;  // empty: the face is under a maker of the feature but has no name
-  std::uint32_t number = 0;
+  bool flag = false;             // Bool
+  double number = 0.0;           // Number
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Owner]] - `defines` [EXTRACTED]
+- [[JsonValue]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_64

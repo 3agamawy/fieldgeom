@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Leaf_2]] - code - include/fieldgeom/compile/program.h
-- [[Max]] - code - include/fieldgeom/compile/program.h
-- [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min]] - code - include/fieldgeom/compile/program.h
-- [[MinRange]] - code - include/fieldgeom/compile/program.h
-- [[Neg]] - code - include/fieldgeom/compile/program.h
-- [[Offset_1]] - code - include/fieldgeom/compile/program.h
-- [[Op]] - code - include/fieldgeom/compile/program.h
-- [[codes()_1]] - code - tests/compile_test.cpp
-- [[ops()]] - code - tests/compile_test.cpp
-- [[string_11]] - code
-- [[vector_15]] - code
+- [[FaceCheck]] - code - include/fieldgeom/feature/check.h
+- [[bound_only_1]] - code - include/fieldgeom/feature/check.h
+- [[checked]] - code - include/fieldgeom/feature/check.h
+- [[covered_1]] - code - include/fieldgeom/feature/check.h
+- [[expect_2]] - code - include/fieldgeom/feature/check.h
+- [[name_13]] - code - include/fieldgeom/feature/check.h
+- [[resolved_1]] - code - include/fieldgeom/feature/check.h
+- [[samples_1]] - code - include/fieldgeom/feature/check.h
+- [[sectors]] - code - include/fieldgeom/feature/check.h
+- [[sectors_shown]] - code - include/fieldgeom/feature/check.h
+- [[shown_1]] - code - include/fieldgeom/feature/check.h
+- [[unknown_2]] - code - include/fieldgeom/feature/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,13 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[Op]] - degree 11, connects to 3 communities
-- [[codes()_1]] - degree 5, connects to 3 communities
-- [[ops()]] - degree 5, connects to 3 communities
+- [[FaceCheck]] - degree 18, connects to 7 communities

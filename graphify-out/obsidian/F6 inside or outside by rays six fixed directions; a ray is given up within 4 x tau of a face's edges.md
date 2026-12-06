@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 31"
+community: "B-rep Topology Types"
 location: "L149"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/B-rep_Topology_Types
 ---
 
 # F6: inside or outside by rays: six fixed directions; a ray is given up within 4 x tau of a face's edges
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:149](vscode://file/C:/Users/3agamawy/fieldge
 - [[Two defects were found by the check on real files and fixed, each with a test of its own]] - `references` [EXTRACTED]
 - [[by_rays()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/B-rep_Topology_Types

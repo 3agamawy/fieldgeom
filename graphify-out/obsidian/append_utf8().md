@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 19"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_19
 ---
 
 # append_utf8()
@@ -41,7 +41,7 @@ void append_utf8(std::string& out, std::uint32_t cp) {
 ## Connections
 - [[dot-parse_string()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
-- [[uint32_t]] - `references` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_19

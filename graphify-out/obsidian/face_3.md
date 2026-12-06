@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 103"
-location: "L40"
+community: "B-rep Topology Types"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/B-rep_Topology_Types
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:40)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:33)
 
 ```cpp
-  std::uint32_t face = 0;
+  std::uint32_t face = 0;  // index into Data::faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceOrigin]] - `defines` [EXTRACTED]
+- [[Hit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

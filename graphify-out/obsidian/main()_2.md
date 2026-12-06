@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/main.cpp"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 152"
-location: "L13"
+community: "Fixture Shell Emission"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Fixture_Shell_Emission
 ---
 
 # main()
@@ -14,27 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgmain.cpp]] · [apps/fg/main.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/main.cpp:13)
+in [[express_attrs.py]] · [tools/express_attrs.py:216](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:216)
 
-```cpp
-int main(int argc, char** argv) {
-#ifdef _WIN32
-  // Reports are the same bytes on every platform: no translation of line ends.
-  _setmode(_fileno(stdout), _O_BINARY);
-#endif
-  std::vector<std::string> args;
-  for (int i = 1; i < argc; ++i) args.emplace_back(argv[i]);
-  std::string out;
-  std::string err;
-  const int code = fg::cli::run(args, out, err);
-  std::fwrite(out.data(), 1, out.size(), stdout);
-  std::fwrite(err.data(), 1, err.size(), stderr);
-  return code;
-}
+```python
+def main():
+    if len(sys.argv) < 3 or sys.argv[1] not in ('show', 'check'):
+        print(__doc__)
+        return 2
+    return cmd_show(sys.argv[2:]) if sys.argv[1] == 'show' else cmd_check(sys.argv[2:])
 ```
 <!-- context:end -->
 
 ## Connections
-- [[fgmain.cpp]] - `contains` [EXTRACTED]
+- [[cmd_check()]] - `calls` [EXTRACTED]
+- [[cmd_show()]] - `calls` [EXTRACTED]
+- [[express_attrs.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

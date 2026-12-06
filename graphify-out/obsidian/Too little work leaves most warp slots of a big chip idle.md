@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w10-two-chip-race.html"
 type: "concept"
-community: "Community 5"
+community: "Explainer Pages"
 location: "L84"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Explainer_Pages
 ---
 
 # Too little work leaves most warp slots of a big chip idle
@@ -26,4 +26,4 @@ From [[interactivesw10-two-chip-race.html|docs/interactives/w10-two-chip-race.ht
 - [[imgtwo-chip-race.png]] - `references` [EXTRACTED]
 - [[interactivesw10-two-chip-race.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

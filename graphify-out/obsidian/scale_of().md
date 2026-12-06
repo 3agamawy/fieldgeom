@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 156"
+community: "Community 153"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_153
 ---
 
 # scale_of()
@@ -26,4 +26,4 @@ double scale_of(const XV3& v) { return std::max({std::fabs(v.x), std::fabs(v.y),
 - [[expect_vec()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_153

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # Edge Tessellation
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,35 +20,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-params()]] - code - include/fieldgeom/graph/graph.h
-- [[Features_7]] - code
-- [[L13 fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file]] - rationale - docs/DECISIONS.md
-- [[Report]] - code - apps/fg/features.cpp
-- [[Scene_10]] - code
+- [[dot-Reader()]] - code - src/graph/shape.cpp
+- [[dot-datum()]] - code - src/graph/shape.cpp
+- [[dot-fail()_1]] - code - src/graph/shape.cpp
+- [[dot-feature()]] - code - src/graph/shape.cpp
+- [[dot-id()]] - code - src/graph/shape.cpp
+- [[dot-known()]] - code - src/graph/shape.cpp
+- [[dot-member()]] - code - src/graph/shape.cpp
+- [[dot-node()]] - code - src/graph/shape.cpp
+- [[dot-param()]] - code - src/graph/shape.cpp
+- [[dot-read()]] - code - src/graph/shape.cpp
+- [[dot-scalars()]] - code - src/graph/shape.cpp
+- [[dot-small()]] - code - src/graph/shape.cpp
+- [[H3 the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used]] - rationale - docs/DECISIONS.md
+- [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - rationale - docs/DECISIONS.md
+- [[Node_7]] - code
+- [[Reader_1]] - code - src/graph/shape.cpp
 - [[Shape_11]] - code
-- [[Status_4]] - code
-- [[count_of()]] - code - apps/fg/features.cpp
-- [[counted]] - code - apps/fg/features.cpp
-- [[coverage_1]] - code - apps/fg/features.cpp
-- [[expect_key()]] - code - apps/fg/features.cpp
-- [[face_text()]] - code - apps/fg/features.cpp
-- [[feature_text()]] - code - apps/fg/features.cpp
-- [[features()]] - code - apps/fg/features.cpp
-- [[features.cpp]] - code - apps/fg/features.cpp
-- [[finding()]] - code - apps/fg/features.cpp
-- [[joined()]] - code - apps/fg/features.cpp
-- [[label()_1]] - code - apps/fg/features.cpp
-- [[node_text()]] - code - apps/fg/features.cpp
-- [[references]] - code - apps/fg/features.cpp
-- [[size_t_8]] - code
-- [[spaced()]] - code - apps/fg/features.cpp
-- [[states]] - code - apps/fg/features.cpp
-- [[string_34]] - code
-- [[string_view_20]] - code
-- [[text_of()_1]] - code - apps/fg/features.cpp
-- [[vector_41]] - code
-- [[write_json()]] - code - apps/fg/features.cpp
-- [[write_text()]] - code - apps/fg/features.cpp
+- [[from_json()]] - code - src/graph/shape.cpp
+- [[hex_to()]] - code - src/graph/shape.cpp
+- [[initializer_list_2]] - code
+- [[known_kinds()]] - code - src/graph/shape.cpp
+- [[looks_like_shape()]] - code - src/graph/shape.cpp
+- [[node_lines_]] - code - src/graph/shape.cpp
+- [[ok_]] - code - src/graph/shape.cpp
+- [[string_38]] - code
+- [[string_view_24]] - code
+- [[type_name()]] - code - src/graph/shape.cpp
+- [[uint32_t_23]] - code
+- [[uint64_t_17]] - code
+- [[vector_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,28 +59,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 11 edges to [[_COMMUNITY_Community 64]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[features.cpp]] - degree 28, connects to 5 communities
-- [[features()]] - degree 10, connects to 4 communities
-- [[write_text()]] - degree 15, connects to 2 communities
-- [[Report]] - degree 14, connects to 2 communities
-- [[write_json()]] - degree 9, connects to 2 communities
+- [[dot-read()]] - degree 13, connects to 4 communities
+- [[dot-datum()]] - degree 10, connects to 3 communities
+- [[dot-feature()]] - degree 10, connects to 3 communities
+- [[from_json()]] - degree 7, connects to 3 communities
+- [[Reader_1]] - degree 20, connects to 2 communities

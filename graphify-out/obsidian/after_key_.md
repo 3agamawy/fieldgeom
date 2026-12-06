@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Community 18"
+community: "Assembly Representation Mapping"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Assembly_Representation_Mapping
 ---
 
 # after_key_
@@ -24,4 +24,4 @@ in [[json.h]] · [include/fieldgeom/core/json.h:51](vscode://file/C:/Users/3agam
 ## Connections
 - [[JsonWriter]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

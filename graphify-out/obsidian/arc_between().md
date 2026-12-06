@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 11"
+community: "Community 13"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_13
 ---
 
 # arc_between()
@@ -45,4 +45,4 @@ bool arc_between(const Dir2& from, const Dir2& to, Stretch& out) {
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_13

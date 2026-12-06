@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 121"
-location: "L89"
+community: "Community 112"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_112
 ---
 
 # kind
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:89)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:74)
 
 ```cpp
-  Kind kind = Kind::Union;
+  std::string name;             // for people: "H1"
+  std::string kind;             // a kind of the catalogue below: "hole"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node]] - `defines` [EXTRACTED]
+- [[Feature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_112

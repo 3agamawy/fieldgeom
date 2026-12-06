@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 2"
+community: "STEP Attribute Names"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # spline_knots
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:40](vscode://file/C:/Users/3agam
 ## Connections
 - [[Attrs]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

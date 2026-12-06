@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Byte Sources"
+community: "Community 58"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Community_58
 ---
 
 # ShellCheck
@@ -43,19 +43,19 @@ struct ShellCheck {
 - [[boundary_edges]] - `defines` [EXTRACTED]
 - [[brepcheck.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[closed_1]] - `defines` [EXTRACTED]
-- [[edges_5]] - `defines` [EXTRACTED]
-- [[faces_7]] - `defines` [EXTRACTED]
+- [[closed_2]] - `defines` [EXTRACTED]
+- [[edges_6]] - `defines` [EXTRACTED]
+- [[faces_9]] - `defines` [EXTRACTED]
 - [[genus_1]] - `defines` [EXTRACTED]
 - [[incomplete_faces]] - `defines` [EXTRACTED]
-- [[int32_t_3]] - `references` [EXTRACTED]
-- [[loops_1]] - `defines` [EXTRACTED]
+- [[int32_t_2]] - `references` [EXTRACTED]
+- [[loops_2]] - `defines` [EXTRACTED]
 - [[misoriented_edges]] - `defines` [EXTRACTED]
 - [[nonmanifold_edges]] - `defines` [EXTRACTED]
 - [[open_loops_1]] - `defines` [EXTRACTED]
 - [[pieces]] - `defines` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 - [[vertices_4]] - `defines` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Community_58

@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/model.h"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 163"
-location: "L19"
+community: "Product Readiness and Identity"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Product_Readiness_and_Identity
 ---
 
 # scene
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgmodel.h]] · [apps/fg/model.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h:19)
+in [[engine.cpp]] · [src/api/engine.cpp:156](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:156)
 
 ```cpp
-  std::shared_ptr<const api::Scene> scene;  // null: not loaded, and `err` says why
+  std::shared_ptr<const Scene> scene;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model_1]] - `defines` [EXTRACTED]
+- [[LoadJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 6"
+community: "Fixture Part Writers"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Fixture_Part_Writers
 ---
 
 # .Lowering()
@@ -29,7 +29,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:140](vscode://file/C:/Users/3agam
 - [[Graph]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Resources_1]] - `references` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[Resources]] - `references` [EXTRACTED]
+- [[vector_43]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

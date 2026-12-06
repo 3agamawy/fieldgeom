@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 91"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_91
 ---
 
 # Diagnostics
@@ -98,26 +98,26 @@ class Diagnostics {
 - [[Scene]] - `references` [EXTRACTED]
 - [[Solid_1]] - `references` [EXTRACTED]
 - [[TEST()_19]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `references` [INFERRED]
+- [[TEST()_2]] - `references` [INFERRED]
 - [[all_messages()]] - `references` [EXTRACTED]
 - [[apply()]] - `references` [EXTRACTED]
-- [[check()_1]] - `references` [EXTRACTED]
+- [[check()]] - `references` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[codes()]] - `references` [EXTRACTED]
+- [[codes()_2]] - `references` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [INFERRED]
 - [[first()]] - `references` [EXTRACTED]
 - [[from_json()]] - `references` [EXTRACTED]
 - [[less]] - `references` [EXTRACTED]
-- [[map_2]] - `references` [EXTRACTED]
+- [[map_3]] - `references` [EXTRACTED]
 - [[max_per_code_]] - `defines` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [INFERRED]
-- [[size_t_12]] - `references` [EXTRACTED]
-- [[string_52]] - `references` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
 - [[totals_]] - `defines` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_91

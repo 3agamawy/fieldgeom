@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 86
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AModelWithoutSolidsHasNoBox]] - code
-- [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - code
-- [[IsWhatInspectPrints]] - code
-- [[NamesTheFileWithoutItsFolders]] - code
-- [[NothingInAStringCanEndAScriptBlock]] - code
-- [[NumbersAreShortAndReadBackExactly]] - code
-- [[Report_1]] - code
-- [[StringsAreEscaped]] - code
-- [[TEST()_22]] - code - tests/report_test.cpp
-- [[TEST_P()_1]] - code - tests/report_test.cpp
-- [[TextThatIsNotUtf8IsReplaced]] - code
-- [[TheLayoutIsFixed]] - code
-- [[TheTextFormSaysTheSame]] - code
-- [[TheTotalBoxHoldsEveryPlacedPart]] - code
-- [[model_names()]] - code - tests/report_test.cpp
-- [[path_10]] - code
-- [[read_file()_5]] - code - tests/report_test.cpp
-- [[read_model()]] - code - tests/report_test.cpp
-- [[string_57]] - code
-- [[update_wanted()_1]] - code - tests/report_test.cpp
-- [[vector_60]] - code
+- [[dot-append_utf8()]] - code - src/core/json_value.cpp
+- [[dot-array()]] - code - src/core/json_value.cpp
+- [[dot-document()]] - code - src/core/json_value.cpp
+- [[dot-fail()_2]] - code - src/core/json_value.cpp
+- [[dot-hex4()]] - code - src/core/json_value.cpp
+- [[dot-more()]] - code - src/core/json_value.cpp
+- [[dot-number()_2]] - code - src/core/json_value.cpp
+- [[dot-object()]] - code - src/core/json_value.cpp
+- [[dot-peek()_1]] - code - src/core/json_value.cpp
+- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
+- [[dot-string()]] - code - src/core/json_value.cpp
+- [[dot-utf8()]] - code - src/core/json_value.cpp
+- [[dot-value()_1]] - code - src/core/json_value.cpp
+- [[dot-word()]] - code - src/core/json_value.cpp
+- [[Parser]] - code - src/core/json_value.cpp
+- [[at_]] - code - src/core/json_value.cpp
+- [[line__1]] - code - src/core/json_value.cpp
+- [[line_start__1]] - code - src/core/json_value.cpp
+- [[size_t_13]] - code
+- [[string_54]] - code
+- [[text_]] - code - src/core/json_value.cpp
+- [[uint32_t_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,16 +45,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 11 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
 
 ## Top bridge nodes
-- [[TEST()_22]] - degree 16, connects to 3 communities
-- [[TEST_P()_1]] - degree 7, connects to 3 communities
-- [[read_model()]] - degree 6, connects to 2 communities
-- [[read_file()_5]] - degree 5, connects to 1 community
-- [[model_names()]] - degree 4, connects to 1 community
+- [[Parser]] - degree 25, connects to 2 communities
+- [[dot-value()_1]] - degree 12, connects to 1 community
+- [[dot-object()]] - degree 9, connects to 1 community
+- [[dot-array()]] - degree 8, connects to 1 community
+- [[dot-document()]] - degree 6, connects to 1 community

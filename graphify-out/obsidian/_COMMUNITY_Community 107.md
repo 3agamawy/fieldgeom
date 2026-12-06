@@ -14,22 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Job()]] - code - include/fieldgeom/api/engine.h
-- [[dot-cancel()]] - code - include/fieldgeom/api/engine.h
-- [[dot-failure()]] - code - include/fieldgeom/api/engine.h
-- [[dot-operator=()]] - code - include/fieldgeom/api/engine.h
-- [[dot-progress()]] - code - include/fieldgeom/api/engine.h
-- [[dot-samples()]] - code - include/fieldgeom/api/engine.h
-- [[dot-scene()]] - code - include/fieldgeom/api/engine.h
-- [[As built in step 2 the facade is interface 0.2.0 and there is no Project yet]] - concept - docs/ARCHITECTURE.md
-- [[Core]] - code
-- [[EvalJob]] - code - include/fieldgeom/api/engine.h
-- [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - rationale - docs/DECISIONS.md
-- [[Job]] - code - include/fieldgeom/api/engine.h
-- [[Jobcancel()]] - code - src/api/engine.cpp
-- [[Jobfailure()]] - code - src/api/engine.cpp
-- [[LoadJob]] - code - include/fieldgeom/api/engine.h
-- [[core_]] - code - include/fieldgeom/api/engine.h
+- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - code
+- [[ANumberReadsBackToTheSameBits]] - code
+- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - code
+- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - code
+- [[JsonReader]] - code
+- [[ReadsEveryKindOfValue]] - code
+- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
+- [[TEST()_1]] - code - tests/shape_test.cpp
+- [[TextReadsBackAsItWasWritten]] - code
+- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
+- [[TheStoredFilesAreTheShapesBuiltInCode]] - code
+- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
+- [[WhatIsNotJsonIsRefusedWithThePlace]] - code
+- [[edited()]] - code - tests/shape_test.cpp
+- [[stored()]] - code - tests/shape_test.cpp
+- [[string_2]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,16 +39,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Geometry Reader]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 
 ## Top bridge nodes
-- [[LoadJob]] - degree 8, connects to 5 communities
-- [[Job]] - degree 17, connects to 4 communities
-- [[EvalJob]] - degree 6, connects to 2 communities
-- [[Jobfailure()]] - degree 3, connects to 2 communities
-- [[Jobcancel()]] - degree 2, connects to 1 community
+- [[TEST()_1]] - degree 22, connects to 4 communities
+- [[edited()]] - degree 4, connects to 2 communities
+- [[stored()]] - degree 3, connects to 1 community

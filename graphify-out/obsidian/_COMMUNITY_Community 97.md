@@ -14,25 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-bound_only()]] - code - src/brep/face_set_build.cpp
-- [[dot-corners()]] - code - src/brep/face_set_build.cpp
-- [[dot-edge()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-grow()]] - code - src/brep/face_set_build.cpp
-- [[dot-read_loops()]] - code - src/brep/face_set_build.cpp
-- [[dot-run()_2]] - code - src/brep/face_set_build.cpp
-- [[Builder]] - code - src/brep/face_set_build.cpp
-- [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - rationale - docs/DECISIONS.md
-- [[FaceSet_7]] - code
-- [[FaceSetbuild()]] - code - src/brep/face_set_build.cpp
-- [[Two defects were found by the check on real files and fixed, each with a test of its own]] - concept - docs/reports/P2.md
-- [[edge_of]] - code - src/brep/face_set_build.cpp
-- [[edge_ok]] - code - src/brep/face_set_build.cpp
-- [[ref()_1]] - code - src/brep/face_set_build.cpp
-- [[shared_ptr_14]] - code
-- [[string_60]] - code
-- [[uint32_t_38]] - code
-- [[vector_64]] - code
-- [[vertex_bad]] - code - src/brep/face_set_build.cpp
+- [[BSpline]] - code - include/fieldgeom/brep/model.h
+- [[BSpline_1]] - code - include/fieldgeom/brep/model.h
+- [[Circle]] - code - include/fieldgeom/brep/model.h
+- [[Cone_2]] - code - include/fieldgeom/brep/model.h
+- [[CurveKind]] - code - include/fieldgeom/brep/model.h
+- [[Cylinder_2]] - code - include/fieldgeom/brep/model.h
+- [[Ellipse]] - code - include/fieldgeom/brep/model.h
+- [[Extrusion]] - code - include/fieldgeom/brep/model.h
+- [[Line_6]] - code - include/fieldgeom/brep/model.h
+- [[Plane_4]] - code - include/fieldgeom/brep/model.h
+- [[Revolution]] - code - include/fieldgeom/brep/model.h
+- [[Sphere_2]] - code - include/fieldgeom/brep/model.h
+- [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
+- [[Torus_2]] - code - include/fieldgeom/brep/model.h
+- [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
+- [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
+- [[brepmodel.cpp]] - code - src/brep/model.cpp
+- [[is_exact()_1]] - code - include/fieldgeom/brep/model.h
+- [[to_string()_5]] - code - src/brep/model.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,28 +42,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Parser Tests]]
-- 2 edges to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 4 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 
 ## Top bridge nodes
-- [[FaceSetbuild()]] - degree 12, connects to 6 communities
-- [[dot-run()_2]] - degree 14, connects to 5 communities
-- [[dot-corners()]] - degree 9, connects to 5 communities
-- [[Builder]] - degree 16, connects to 4 communities
-- [[dot-read_loops()]] - degree 7, connects to 2 communities
+- [[CurveKind]] - degree 13, connects to 5 communities
+- [[SurfaceKind]] - degree 16, connects to 4 communities
+- [[brepmodel.cpp]] - degree 4, connects to 3 communities
+- [[is_exact()_1]] - degree 3, connects to 1 community

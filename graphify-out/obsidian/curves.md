@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 123"
-location: "L85"
+community: "Community 11"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_11
 ---
 
 # curves
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:85)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:152](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:152)
 
 ```cpp
-  std::vector<XGeo> curves, surfaces;
+  std::vector<Curve> curves;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XPart]] - `defines` [EXTRACTED]
+- [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_11

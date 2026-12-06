@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "document"
-community: "Assembly Representation Mapping"
+community: "View Page Builder"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/View_Page_Builder
 ---
 
 # specs/TEST_PLAN.md
@@ -161,4 +161,4 @@ second evaluator without change, which is also how P3 compares the GPU with the 
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - `references` [EXTRACTED]
 - [[What an item's report contains]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/document #graphify/EXTRACTED #community/View_Page_Builder

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/fetch_refs.py"
 type: "rationale"
-community: "Community 59"
+community: "Community 62"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_62
 ---
 
 # Download the reference papers listed in docs/refs/sources.tsv into docs/refs/.…
@@ -24,4 +24,4 @@ From [[fetch_refs.py|tools/fetch_refs.py]] · [tools/fetch_refs.py:1](vscode://f
 ## Connections
 - [[fetch_refs.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_59
+#graphify/rationale #graphify/EXTRACTED #community/Community_62

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 112"
+community: "Brief, Phases and Plan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Brief_Phases_and_Plan
 ---
 
 # vector
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Damage]] - `references` [EXTRACTED]
-- [[RecordingJob]] - `references` [EXTRACTED]
-- [[codes()]] - `references` [EXTRACTED]
+- [[words()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

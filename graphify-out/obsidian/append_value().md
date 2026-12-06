@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Explainer Pages"
+community: "Community 19"
 location: "L1219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_19
 ---
 
 # append_value()
@@ -90,7 +90,7 @@ void append_value(const ExchangeFile& file, const Value& v, std::string& out, in
 - [[append_real()]] - `calls` [EXTRACTED]
 - [[append_value()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/code #graphify/EXTRACTED #community/Community_19

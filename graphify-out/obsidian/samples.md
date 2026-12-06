@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 144"
-location: "L41"
+community: "Community 125"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_125
 ---
 
 # samples
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:41)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:62)
 
 ```cpp
-  double at = 0.0;                    // where it cuts that axis, mm
-  query::SliceRequest request;        // the plane and its points
-  std::vector<eval::Sample> samples;  // one per point, row by row. Empty until evaluated
+  std::uint32_t samples = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slice]] - `defines` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_125

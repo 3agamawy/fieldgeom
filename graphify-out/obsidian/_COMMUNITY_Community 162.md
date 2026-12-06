@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XEdge]] - code - tests/reader_test.cpp
-- [[curve_3]] - code - tests/reader_test.cpp
-- [[id_7]] - code - tests/reader_test.cpp
-- [[same_1]] - code - tests/reader_test.cpp
-- [[t0_1]] - code - tests/reader_test.cpp
-- [[t1_1]] - code - tests/reader_test.cpp
-- [[v0_1]] - code - tests/reader_test.cpp
-- [[v1_1]] - code - tests/reader_test.cpp
+- [[Box_3]] - code - include/fieldgeom/prim/primitive.h
+- [[Capsule_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Cone_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Cylinder_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Plane_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Shape_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Sphere_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Torus_1]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[XEdge]] - degree 10, connects to 3 communities
+- [[Shape_1]] - degree 8, connects to 1 community

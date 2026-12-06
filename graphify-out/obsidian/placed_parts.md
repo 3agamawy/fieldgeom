@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Community 74"
+community: "Community 23"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_23
 ---
 
 # placed_parts
@@ -24,4 +24,4 @@ in [[report.h]] · [include/fieldgeom/io/report.h:31](vscode://file/C:/Users/3ag
 ## Connections
 - [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_23

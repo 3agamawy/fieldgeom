@@ -29,8 +29,8 @@ struct RawClass {
 - [[Role]] - `references` [EXTRACTED]
 - [[label_1]] - `defines` [EXTRACTED]
 - [[pattern]] - `defines` [EXTRACTED]
-- [[role_5]] - `defines` [EXTRACTED]
+- [[role_3]] - `defines` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
+- [[string_view_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

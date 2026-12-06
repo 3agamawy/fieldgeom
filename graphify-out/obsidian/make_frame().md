@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 64"
-location: "L62"
+community: "Community 60"
+location: "L25"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_64
+  - graphify/INFERRED
+  - community/Community_60
 ---
 
 # make_frame()
@@ -14,31 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:62](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:62)
+in [[vec.cpp]] · [src/core/vec.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.cpp:25)
 
-```python
-def make_frame(o, axis, ref):
-    """The same arithmetic, in the same order, as fg::make_frame: (origin, x, y, z)."""
-    z = div(axis, norm(axis))
-    r = div(ref, norm(ref))
-    c = dot(z, r)
-    xr = sub(r, mul(z, c))
-    x = div(xr, norm(xr))
-    return (o, x, cross(z, x), z)
+```cpp
+bool make_frame(Vec3 origin, Vec3 axis, Vec3 ref, Frame3& out, double& skew) {
+  if (!is_finite(origin) || !is_finite(axis) || !is_finite(ref)) return false;
+  const double na = norm(axis);
+  const double nr = norm(ref);
+  if (!(na > 0.0) || !(nr > 0.0) || !std::isfinite(na) || !std::isfinite(nr)) return false;
+  const Vec3 z = axis / na;
+  const Vec3 r = ref / nr;
+  const double c = dot(z, r);
+  const Vec3 xr = r - c * z;
+  const double nx = norm(xr);
+  // Parallel within rounding: there is no x direction to keep.
+  if (!(nx > 1e-12)) return false;
+  const Vec3 x = xr / nx;
+  out = {origin, x, cross(z, x), z};
+  skew = std::fabs(c);
+  return true;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `calls` [EXTRACTED]
-- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - `rationale_for` [EXTRACTED]
-- [[cross()_1]] - `calls` [EXTRACTED]
-- [[div()]] - `calls` [EXTRACTED]
-- [[dot()_2]] - `calls` [EXTRACTED]
-- [[frame_of()_1]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
-- [[sub()]] - `calls` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[Readerframe()]] - `calls` [INFERRED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[cross()_1]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
+- [[is_finite()]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
+- [[vec.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/INFERRED #community/Community_60

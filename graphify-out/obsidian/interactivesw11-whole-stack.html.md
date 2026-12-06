@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w11-whole-stack.html"
 type: "document"
-community: "Community 5"
+community: "Explainer Pages"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Explainer_Pages
 ---
 
 # interactives/w11-whole-stack.html
@@ -125,4 +125,4 @@ Recent commits:
 - [[imgwhole-stack.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_5
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

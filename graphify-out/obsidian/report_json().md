@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 23"
 location: "L424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_23
 ---
 
 # report_json()
@@ -42,7 +42,7 @@ std::string report_json(const ImportResult& r, const ModelExtent& x) {
 - [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - `rationale_for` [INFERRED]
 - [[The inspection tool fg inspect file --json]] - `implements` [INFERRED]
 - [[report.cpp]] - `contains` [EXTRACTED]
-- [[string_29]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
 - [[totals_of()]] - `calls` [EXTRACTED]
 - [[write_assembly()]] - `calls` [EXTRACTED]
 - [[write_census()]] - `calls` [EXTRACTED]
@@ -51,4 +51,4 @@ std::string report_json(const ImportResult& r, const ModelExtent& x) {
 - [[write_parts()]] - `calls` [EXTRACTED]
 - [[write_summary()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_23

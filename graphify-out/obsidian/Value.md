@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Explainer Pages"
+community: "Community 19"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_19
 ---
 
 # Value
@@ -63,9 +63,9 @@ struct Value {
 - [[ValueKind]] - `references` [EXTRACTED]
 - [[append_value()]] - `references` [EXTRACTED]
 - [[aux]] - `defines` [EXTRACTED]
-- [[kind_9]] - `defines` [EXTRACTED]
+- [[kind_7]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/code #graphify/EXTRACTED #community/Community_19

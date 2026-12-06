@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 46"
+community: "Community 45"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_45
 ---
 
 # Job::Core
@@ -103,8 +103,8 @@ struct Job::Core : JobContext {
 - [[mutex_1]] - `defines` [EXTRACTED]
 - [[mutex]] - `references` [EXTRACTED]
 - [[progress]] - `defines` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 - [[thread_1]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_45

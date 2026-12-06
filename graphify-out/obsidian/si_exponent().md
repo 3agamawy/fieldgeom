@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_units.cpp"
 type: "code"
-community: "Community 161"
+community: "Community 146"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/Community_146
 ---
 
 # si_exponent()
@@ -38,4 +38,4 @@ bool si_exponent(std::string_view prefix, int& exponent) {
 - [[reader_units.cpp]] - `contains` [EXTRACTED]
 - [[string_view_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/Community_146

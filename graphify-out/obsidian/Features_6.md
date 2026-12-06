@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostics Counts"
+community: "Surface and Curve Kinds"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Surface_and_Curve_Kinds
 ---
 
 # Features
@@ -17,9 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[count_references()]] - `references` [EXTRACTED]
-- [[owner_of()]] - `references` [EXTRACTED]
-- [[resolve()]] - `references` [EXTRACTED]
-- [[validate()]] - `references` [EXTRACTED]
+- [[TEST()_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

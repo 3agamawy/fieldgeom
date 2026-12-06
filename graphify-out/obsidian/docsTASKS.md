@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 134 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 136 lines
 
 Recent commits:
 
+- 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
 - 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
 - 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
 - 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
 - 2026-12-03 · `5cf86227` · docs: P1 report, step 1 done, stopped at GATE S1
 - 2026-12-03 · `c5e9514e` · docs: cost plan with early edge view and hard gate after step 1
-- 2026-12-03 · `a617feb5` · P1.2: exchange-file parser
-- and 5 earlier
+- and 6 earlier
 
 ### Full text
 
@@ -84,7 +84,9 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 ##### Waiting on you
 
 - [x] GATE S1: step 2 started on 2026-12-05
-- [!] Open CASCADE in tests only? (A5, to be raised after the B-spline edge-curve step)
+- [!] Open CASCADE in tests only? (A5, to be raised after the B-spline edge-curve step). With it:
+  the score on the BenchCAD edit set, which you asked on 2026-12-06 to be reminded of then
+- [!] A closed shell whose faces cross is still answered as certified (A7): build the small check?
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system

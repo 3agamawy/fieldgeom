@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 148"
+community: "Community 109"
 location: "L1375"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_109
 ---
 
 # As built in step 2b: the canonical JSON document is the shape file; diff and the store for imported data are not built yet
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1375](vscode://file/C:/Users/3agamawy/fie
 - [[Serialization one canonical JSON document that always produces the same bytes]] - `references` [EXTRACTED]
 - [[Shape]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_148
+#graphify/concept #graphify/EXTRACTED #community/Community_109

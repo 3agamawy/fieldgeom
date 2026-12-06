@@ -17,28 +17,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add_once()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-by_code()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-count()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-has_errors()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-total()]] - code - include/fieldgeom/core/diagnostic.h
-- [[CodeCount]] - code - include/fieldgeom/core/diagnostic.h
-- [[Counts]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnostics]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnosticsby_code()]] - code - src/core/diagnostic.cpp
-- [[code_5]] - code - include/fieldgeom/core/diagnostic.h
-- [[kept]] - code - include/fieldgeom/core/diagnostic.h
-- [[kept_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[less]] - code
-- [[map_2]] - code
-- [[max_per_code_]] - code - include/fieldgeom/core/diagnostic.h
-- [[size_t_12]] - code
-- [[string_52]] - code
-- [[total_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[total_2]] - code - include/fieldgeom/core/diagnostic.h
-- [[totals_]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint64_t_30]] - code
-- [[vector_59]] - code
+- [[algorithm]] - concept
+- [[assembly_test.cpp]] - code - tests/assembly_test.cpp
+- [[brepcheck.h]] - code - include/fieldgeom/brep/check.h
+- [[brep_support.h]] - code - tests/brep_support.h
+- [[cmath]] - concept
+- [[compile_test.cpp]] - code - tests/compile_test.cpp
+- [[eval_test.cpp]] - code - tests/eval_test.cpp
+- [[face_set_test.cpp]] - code - tests/face_set_test.cpp
+- [[feature_test.cpp]] - code - tests/feature_test.cpp
+- [[functional]] - concept
+- [[graph_test.cpp]] - code - tests/graph_test.cpp
+- [[gtest]] - concept
+- [[iostream]] - concept
+- [[kernel_test.cpp]] - code - tests/kernel_test.cpp
+- [[prim_support.h]] - code - tests/prim_support.h
+- [[prim_test.cpp]] - code - tests/prim_test.cpp
+- [[program.h]] - code - include/fieldgeom/compile/program.h
+- [[random]] - concept
+- [[scene_support.h]] - code - tests/scene_support.h
+- [[solid_leaf_test.cpp]] - code - tests/solid_leaf_test.cpp
+- [[vec.cpp]] - code - src/core/vec.cpp
+- [[vector_66]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,40 +48,61 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 138]]
-- 6 edges to [[_COMMUNITY_Census State]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_STEP Attribute Names]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Explainer Pages]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Parser Tests]]
-- 2 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 47 edges to [[_COMMUNITY_Community 41]]
+- 36 edges to [[_COMMUNITY_Community 40]]
+- 35 edges to [[_COMMUNITY_File Header]]
+- 25 edges to [[_COMMUNITY_Community 133]]
+- 22 edges to [[_COMMUNITY_Assembly Reader]]
+- 19 edges to [[_COMMUNITY_Exchange-File Records]]
+- 18 edges to [[_COMMUNITY_Community 7]]
+- 16 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 15 edges to [[_COMMUNITY_Community 24]]
+- 14 edges to [[_COMMUNITY_JSON Writer]]
+- 13 edges to [[_COMMUNITY_Community 30]]
+- 11 edges to [[_COMMUNITY_Community 54]]
+- 11 edges to [[_COMMUNITY_Community 28]]
+- 10 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 7 edges to [[_COMMUNITY_Community 90]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 154]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 136]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_CLI Tests]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[Diagnostics]] - degree 56, connects to 23 communities
-- [[dot-has_errors()]] - degree 8, connects to 6 communities
-- [[dot-total()]] - degree 7, connects to 3 communities
-- [[uint64_t_30]] - degree 6, connects to 2 communities
-- [[Diagnosticsby_code()]] - degree 4, connects to 1 community
+- [[algorithm]] - degree 48, connects to 24 communities
+- [[cmath]] - degree 48, connects to 22 communities
+- [[program.h]] - degree 35, connects to 13 communities
+- [[brepcheck.h]] - degree 19, connects to 10 communities
+- [[vector_66]] - degree 57, connects to 9 communities

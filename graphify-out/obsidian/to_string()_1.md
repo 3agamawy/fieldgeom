@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "src/io/importer.cpp"
 type: "code"
-community: "Community 150"
-location: "L27"
+community: "Community 23"
+location: "L5"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_150
+  - graphify/INFERRED
+  - community/Community_23
 ---
 
 # to_string()
@@ -14,25 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:27)
+in [[importer.cpp]] · [src/io/importer.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/importer.cpp:5)
 
 ```cpp
-constexpr const char* to_string(Status s) {
-  switch (s) {
-    case Status::Certified:
-      return "certified";
-    case Status::BoundOnly:
-      return "bound-only";
-    case Status::Unknown:
+const char* to_string(Treatment t) noexcept {
+  switch (t) {
+    case Treatment::Read:
+      return "read";
+    case Treatment::Ignored:
+      return "ignored";
+    case Treatment::Deferred:
+      return "deferred";
+    case Treatment::Unsupported:
+      return "unsupported";
+    case Treatment::Unknown:
       return "unknown";
   }
-  return "?";
+  return "unknown";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Status_1]] - `references` [EXTRACTED]
-- [[evaluator.h]] - `contains` [EXTRACTED]
+- [[Treatment]] - `references` [EXTRACTED]
+- [[importer.cpp]] - `contains` [EXTRACTED]
+- [[report_text()]] - `calls` [INFERRED]
+- [[write_census()]] - `calls` [INFERRED]
+- [[write_diagnostics()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/INFERRED #community/Community_23

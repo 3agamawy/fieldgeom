@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 188
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in step 2 the volume of a bound-only face is one box]] - concept - docs/ARCHITECTURE.md
-- [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - rationale - docs/DECISIONS.md
-- [[F2 a face on a surface of revolution or extrusion gets no box; its solid has no answer and face_set.unbounded says so]] - rationale - docs/DECISIONS.md
+- [[Parsed]] - code - tests/part21_test.cpp
+- [[diags_1]] - code - tests/part21_test.cpp
+- [[file_1]] - code - tests/part21_test.cpp
+- [[parse()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - degree 3, connects to 1 community
+- [[Parsed]] - degree 6, connects to 3 communities
+- [[parse()]] - degree 4, connects to 3 communities

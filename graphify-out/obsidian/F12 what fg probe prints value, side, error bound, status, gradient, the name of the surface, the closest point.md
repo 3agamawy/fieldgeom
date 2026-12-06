@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 170"
+community: "Community 173"
 location: "L155"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_170
+  - community/Community_173
 ---
 
 # F12: what fg probe prints: value, side, error bound, status, gradient, the name of the surface, the closest point
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:155](vscode://file/C:/Users/3agamawy/fieldge
 - [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - `references` [INFERRED]
 - [[probe.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_170
+#graphify/rationale #graphify/INFERRED #community/Community_173

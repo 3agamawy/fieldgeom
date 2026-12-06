@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 140"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_140
 ---
 
 # vertex_seen
@@ -26,4 +26,4 @@ in [[brepcheck.cpp]] · [src/brep/check.cpp:31](vscode://file/C:/Users/3agamawy/
 ## Connections
 - [[Scratch_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_140

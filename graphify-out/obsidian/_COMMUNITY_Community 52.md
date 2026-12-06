@@ -14,34 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ByteOrderMark]] - code
-- [[CommentsAnywhereBetweenTokens]] - code
-- [[ComplexInstances]] - code
-- [[DamagedInstancesAreReportedAndTheRestIsRead]] - code
-- [[DamagedStructure]] - code
-- [[DuplicateInstanceNames]] - code
-- [[EveryParameterKind]] - code
-- [[LargeFile]] - code
-- [[LineBreaksAreNotSignificantEvenInsideTokens]] - code
-- [[LineNumbersWithEveryLineEnding]] - code
-- [[ManyErrorsAreCountedAndCapped]] - code
-- [[MinimalFileAndHeader]] - code
-- [[NestingIsLimited]] - code
-- [[NonStandardFormsAreAcceptedAndCounted]] - code
-- [[NotAStepFile]] - code
-- [[Numbers]] - code
-- [[Part21]] - code
-- [[ProgressIsReportedAndCancellationStopsTheWork]] - code
-- [[ReferencesForwardBackwardAndUndefined]] - code
-- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - code
-- [[SeveralDataSectionsAndTheParameterForm]] - code
-- [[SignatureSections]] - code
-- [[Strings]] - code
-- [[TEST()_13]] - code - tests/part21_test.cpp
-- [[TextFormIsAFixedPoint]] - code
-- [[TheEffectNamesTheLinesThatWereSkipped]] - code
-- [[TruncatedFiles]] - code
-- [[UserDefinedKeyword]] - code
+- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - code
+- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - code
+- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - code
+- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - code
+- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - code
+- [[ALineEdgeIsItsTwoEnds]] - code
+- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - code
+- [[ASplineEdgeStaysWithinTheChordTolerance]] - code
+- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - code
+- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - code
+- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - code
+- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - code
+- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - code
+- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
+- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
+- [[IncludesASplineEdgeThatLeavesTheBox]] - code
+- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
+- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
+- [[Polyline]] - code
+- [[Spline]] - code
+- [[SplineReader]] - code
+- [[TEST()_13]] - code - tests/spline_test.cpp
+- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
+- [[by_definition()]] - code - tests/spline_test.cpp
+- [[high()]] - code - tests/spline_test.cpp
+- [[low()]] - code - tests/spline_test.cpp
+- [[one_edge()]] - code - tests/spline_test.cpp
+- [[one_spline_edge()]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,13 +51,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 77]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 36, connects to 4 communities
-- [[Numbers]] - degree 3, connects to 2 communities
+- [[TEST()_13]] - degree 42, connects to 6 communities
+- [[by_definition()]] - degree 7, connects to 4 communities
+- [[one_edge()]] - degree 5, connects to 3 communities
+- [[one_spline_edge()]] - degree 5, connects to 3 communities
+- [[high()]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Parser Tests"
+community: "Community 60"
 location: "L27"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Parser_Tests
+  - community/Community_60
 ---
 
 # norm()
@@ -23,16 +23,16 @@ inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
 
 ## Connections
 - [[Readerset_range()]] - `calls` [INFERRED]
-- [[TEST()_9]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
-- [[check()_1]] - `calls` [INFERRED]
+- [[check()]] - `calls` [INFERRED]
 - [[distance_to()]] - `calls` [INFERRED]
 - [[distance_to_segment()]] - `calls` [INFERRED]
 - [[dot()_1]] - `calls` [EXTRACTED]
 - [[length_of()]] - `calls` [INFERRED]
-- [[make_frame()_1]] - `calls` [INFERRED]
+- [[make_frame()]] - `calls` [INFERRED]
 - [[orthonormality_error()]] - `calls` [INFERRED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Parser_Tests
+#graphify/code #graphify/INFERRED #community/Community_60

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 71"
-location: "L145"
+community: "Community 72"
+location: "L683"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_72
 ---
 
 # name
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:145)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:683](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:683)
 
 ```cpp
-  std::vector<Shell> shells;  // the outer shell first
-  std::string name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_72

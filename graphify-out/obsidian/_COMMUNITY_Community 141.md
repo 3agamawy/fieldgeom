@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-TestImporter()]] - code - tests/api_test.cpp
-- [[dot-info()_2]] - code - tests/api_test.cpp
-- [[Seen]] - code - tests/api_test.cpp
-- [[TestImporter]] - code - tests/api_test.cpp
-- [[atomic]] - code
-- [[cancelled]] - code - tests/api_test.cpp
-- [[finished]] - code - tests/api_test.cpp
-- [[ioImporter]] - code
-- [[promise]] - code
-- [[seen_]] - code - tests/api_test.cpp
-- [[shared_ptr_5]] - code
-- [[started]] - code - tests/api_test.cpp
+- [[dot-face()_1]] - code - src/feature/check.cpp
+- [[dot-of()_1]] - code - src/feature/check.cpp
+- [[State_2]] - code
+- [[Status_3]] - code
+- [[check()_1]] - code - src/feature/check.cpp
+- [[face_text()]] - code - src/feature/check.cpp
+- [[node_text()]] - code - src/feature/check.cpp
+- [[note()]] - code - src/feature/check.cpp
+- [[rank()]] - code - src/feature/check.cpp
+- [[state_name()]] - code - src/feature/check.cpp
+- [[string_13]] - code
+- [[string_view_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 9 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[TestImporter]] - degree 9, connects to 3 communities
-- [[Seen]] - degree 8, connects to 1 community
-- [[dot-info()_2]] - degree 2, connects to 1 community
+- [[check()_1]] - degree 7, connects to 5 communities
+- [[dot-face()_1]] - degree 11, connects to 4 communities
+- [[dot-of()_1]] - degree 10, connects to 2 communities
+- [[node_text()]] - degree 6, connects to 2 communities
+- [[face_text()]] - degree 5, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 88"
+community: "B-rep Topology Types"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/B-rep_Topology_Types
 ---
 
 # FaceSet
@@ -69,6 +69,6 @@ class FaceSet {
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
 - [[data_]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_5]] - `references` [EXTRACTED]
+- [[unique_ptr_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

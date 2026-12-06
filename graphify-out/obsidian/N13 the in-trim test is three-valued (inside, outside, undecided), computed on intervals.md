@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Product Readiness and Identity"
+community: "Community 2"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_2
 ---
 
 # N13: the in-trim test is three-valued (inside, outside, undecided), computed on intervals
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:108](vscode://file/C:/Users/3agamawy/fieldge
 - [[Interval arithmetic for bounds and culling, not sampled culling]] - `references` [EXTRACTED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

@@ -1,23 +1,28 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 50"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_50
 ---
 
-# Node
+# node
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[history.h]] · [include/fieldgeom/graph/history.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:36)
+
+```cpp
+struct SetSuppressed {  // "graph.suppress"
+  NodeId node;
+```
 <!-- context:end -->
 
 ## Connections
-- [[AddNode]] - `references` [EXTRACTED]
-- [[SetNode]] - `references` [EXTRACTED]
+- [[SetSuppressed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_50

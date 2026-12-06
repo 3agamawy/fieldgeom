@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample_4]] - code
-- [[Slice]] - code - apps/fg/view.h
-- [[Slices]] - code - apps/fg/view.h
-- [[at_1]] - code - apps/fg/view.h
-- [[axis]] - code - apps/fg/view.h
-- [[list_1]] - code - apps/fg/view.h
-- [[note_1]] - code - apps/fg/view.h
-- [[request]] - code - apps/fg/view.h
-- [[samples]] - code - apps/fg/view.h
-- [[string_13]] - code
-- [[vector_18]] - code
+- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - rationale - docs/specs/M0.md
+- [[CMakeLists.txt]] - document - CMakeLists.txt
+- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
+- [[T5 benchmarks use an in-house harness with JSON output]] - rationale - docs/DECISIONS.md
+- [[The bench folder comes before the tests, because the harness has unit tests of its own]] - concept - CMakeLists.txt
+- [[The benchmark harness is a library so that it can be unit tested]] - rationale - bench/CMakeLists.txt
+- [[The harness records the compiler and the build type with every run]] - concept - bench/CMakeLists.txt
+- [[benchCMakeLists.txt]] - document - bench/CMakeLists.txt
+- [[version()]] - code - src/version.cpp
+- [[version.cpp]] - code - src/version.cpp
+- [[version_string()]] - code - src/version.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +34,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 3 edges to [[_COMMUNITY_Community 134]]
+- 3 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Slices]] - degree 10, connects to 4 communities
-- [[Slice]] - degree 9, connects to 2 communities
+- [[CMakeLists.txt]] - degree 7, connects to 4 communities
+- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 3 communities
+- [[The benchmark harness is a library so that it can be unit tested]] - degree 6, connects to 2 communities
+- [[version.cpp]] - degree 5, connects to 2 communities
+- [[T5 benchmarks use an in-house harness with JSON output]] - degree 4, connects to 2 communities

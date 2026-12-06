@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 100"
-location: "L75"
+community: "Expected Edge Data"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Expected_Edge_Data
 ---
 
 # Transform
@@ -14,14 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:75)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:41)
 
 ```cpp
-  Transform,
+using Transform = Frame3;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[Occurrence]] - `references` [EXTRACTED]
+- [[Placed]] - `references` [EXTRACTED]
+- [[vec.h]] - `contains` [EXTRACTED]
+- [[walk()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

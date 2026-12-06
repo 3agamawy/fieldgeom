@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 123"
-location: "L87"
+community: "Community 112"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_112
 ---
 
 # faces
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:87)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:76)
 
 ```cpp
-  std::vector<XFace> faces;
+  std::string kind;             // a kind of the catalogue below: "hole"
+  std::vector<NodeId> makers;   // the nodes it owns: what makes its geometry
+  std::vector<FaceName> faces;  // its named faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XPart]] - `defines` [EXTRACTED]
+- [[Feature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_112

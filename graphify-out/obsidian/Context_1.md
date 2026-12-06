@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 6"
+community: "Fixture Part Writers"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Fixture_Part_Writers
 ---
 
 # Context
@@ -38,8 +38,8 @@ struct Context {
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[identity_1]] - `defines` [EXTRACTED]
 - [[path_9]] - `defines` [EXTRACTED]
-- [[scale_2]] - `defines` [EXTRACTED]
+- [[scale]] - `defines` [EXTRACTED]
 - [[to_local_1]] - `defines` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[vector_43]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

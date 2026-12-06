@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "B-spline Forms"
+community: "Community 72"
 location: "L785"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_72
 ---
 
 # Ring
@@ -77,10 +77,10 @@ struct Ring {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curve_5]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
 - [[text_3]] - `defines` [EXTRACTED]
 - [[uint64_t_23]] - `references` [EXTRACTED]
-- [[vertex_2]] - `defines` [EXTRACTED]
+- [[vertex_3]] - `defines` [EXTRACTED]
 - [[was]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_72

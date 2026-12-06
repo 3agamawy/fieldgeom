@@ -17,33 +17,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Box()]] - code - tests/spline_test.cpp
-- [[dot-Ring()]] - code - tests/spline_test.cpp
-- [[dot-with()]] - code - tests/spline_test.cpp
-- [[Box]] - code - tests/spline_test.cpp
-- [[Fault]] - code - tests/spline_test.cpp
-- [[Ring]] - code - tests/spline_test.cpp
-- [[a_3]] - code - tests/spline_test.cpp
-- [[all_diagnostics()]] - code - tests/spline_test.cpp
-- [[at_3]] - code - tests/spline_test.cpp
-- [[b_2]] - code - tests/spline_test.cpp
-- [[circle()]] - code - tests/spline_test.cpp
-- [[code_4]] - code - tests/spline_test.cpp
-- [[count_at()]] - code - tests/spline_test.cpp
-- [[curve_4]] - code - tests/spline_test.cpp
-- [[curve_5]] - code - tests/spline_test.cpp
-- [[find_curve()]] - code - tests/spline_test.cpp
-- [[import_text()]] - code - tests/spline_test.cpp
-- [[name_21]] - code - tests/spline_test.cpp
-- [[read_file()_4]] - code - tests/spline_test.cpp
-- [[replace_all()]] - code - tests/spline_test.cpp
-- [[string_42]] - code
-- [[text_2]] - code - tests/spline_test.cpp
-- [[text_3]] - code - tests/spline_test.cpp
-- [[uint64_t_23]] - code
-- [[vertex_2]] - code - tests/spline_test.cpp
-- [[was]] - code - tests/spline_test.cpp
-- [[written_1]] - code - tests/spline_test.cpp
+- [[dot-Engine()]] - code - include/fieldgeom/api/engine.h
+- [[dot-create()]] - code - include/fieldgeom/api/engine.h
+- [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
+- [[dot-fail()_3]] - code - src/api/engine.cpp
+- [[dot-import()]] - code - include/fieldgeom/api/engine.h
+- [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
+- [[dot-load()]] - code - include/fieldgeom/api/engine.h
+- [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
+- [[dot-result()]] - code - include/fieldgeom/api/engine.h
+- [[dot-version()]] - code - include/fieldgeom/api/engine.h
+- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
+- [[Engine]] - code - include/fieldgeom/api/engine.h
+- [[Enginecreate()]] - code - src/api/engine.cpp
+- [[Engineimport_file()]] - code - src/api/engine.cpp
+- [[Engineload_file()]] - code - src/api/engine.cpp
+- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
+- [[ImportJob]] - code - include/fieldgeom/api/engine.h
+- [[ImportJobresult()]] - code - src/api/engine.cpp
+- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
+- [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - rationale - docs/DECISIONS.md
+- [[config_]] - code - include/fieldgeom/api/engine.h
+- [[major]] - code - include/fieldgeom/api/engine.h
+- [[minor]] - code - include/fieldgeom/api/engine.h
+- [[patch_2]] - code - include/fieldgeom/api/engine.h
+- [[string_47]] - code
+- [[threads_1]] - code - include/fieldgeom/api/engine.h
+- [[uint16_t_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,18 +53,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Parser Tests]]
-- 1 edge to [[_COMMUNITY_Community 136]]
+- 11 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 110]]
+- 4 edges to [[_COMMUNITY_File Header]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[count_at()]] - degree 6, connects to 4 communities
-- [[all_diagnostics()]] - degree 5, connects to 4 communities
-- [[circle()]] - degree 5, connects to 4 communities
-- [[find_curve()]] - degree 5, connects to 4 communities
-- [[Ring]] - degree 10, connects to 3 communities
+- [[Engine]] - degree 30, connects to 12 communities
+- [[ImportJob]] - degree 9, connects to 4 communities
+- [[dot-fail()_3]] - degree 8, connects to 4 communities
+- [[Engineimport_file()]] - degree 8, connects to 2 communities
+- [[Engineload_file()]] - degree 8, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "tests/core_test.cpp"
 type: "code"
-community: "Fixture Solid Builders"
-location: "L71"
+community: "Community 67"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_67
 ---
 
 # uniform()
@@ -14,23 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:71)
+in [[core_test.cpp]] · [tests/core_test.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:25)
 
 ```cpp
-// Knots at equal distances and none repeated: the curve does not reach its end control points.
-BSplineCurve uniform() {
-  BSplineCurve c;
-  c.degree = 2;
-  c.points = {{-5, -5, 0}, {5, 5, 0}, {35, 5, 0}, {45, -5, 0}};
-  c.knots = {-2.0, -1.0, 0.0, 1.0, 2.0, 3.0, 4.0};
-  return c;
+double uniform(std::mt19937_64& rng, double lo, double hi) {
+  // 53 random bits: the same sequence on every compiler, unlike the standard distributions.
+  const double u = static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
+  return lo + (hi - lo) * u;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
-- [[spline_test.cpp]] - `contains` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[core_test.cpp]] - `contains` [EXTRACTED]
+- [[mt19937_64_7]] - `references` [EXTRACTED]
+- [[random_vec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_67

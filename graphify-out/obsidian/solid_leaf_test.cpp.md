@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 51"
+community: "Expected Face Loops"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Expected_Face_Loops
 ---
 
 # solid_leaf_test.cpp
@@ -505,11 +505,11 @@ Opening comment:
 ## Connections
 - [[Pair]] - `contains` [EXTRACTED]
 - [[Solid_1]] - `contains` [EXTRACTED]
-- [[TEST()_2]] - `contains` [EXTRACTED]
+- [[TEST()_9]] - `contains` [EXTRACTED]
 - [[Tally_1]] - `contains` [EXTRACTED]
 - [[Wrap]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[both()]] - `contains` [EXTRACTED]
+- [[both()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compare()]] - `contains` [EXTRACTED]
@@ -518,7 +518,7 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
-- [[load()]] - `contains` [EXTRACTED]
+- [[load()_1]] - `contains` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[only()]] - `contains` [EXTRACTED]
 - [[place()]] - `contains` [EXTRACTED]
@@ -528,4 +528,4 @@ Opening comment:
 - [[string_64]] - `imports` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

@@ -31,7 +31,7 @@ Where its members come from:
 - [[name]] - code - tests/reader_test.cpp
 - [[occurrences]] - code - tests/reader_test.cpp
 - [[parts]] - code - tests/reader_test.cpp
-- [[size_t_1]] - code
+- [[size_t]] - code
 - [[testingTestWithParamstdsize_t]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -42,16 +42,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 176]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 156]]
+- 8 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Geometry Reader]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 153]]
 
 ## Top bridge nodes
 - [[XFile]] - degree 16, connects to 5 communities

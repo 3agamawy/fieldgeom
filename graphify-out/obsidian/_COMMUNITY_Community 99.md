@@ -14,25 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Broken]] - code - include/fieldgeom/feature/check.h
-- [[Changed]] - code - include/fieldgeom/feature/check.h
-- [[Coverage]] - code - include/fieldgeom/feature/check.h
-- [[Missing_2]] - code - include/fieldgeom/feature/check.h
-- [[NotChecked]] - code - include/fieldgeom/feature/check.h
-- [[Ok_1]] - code - include/fieldgeom/feature/check.h
-- [[State]] - code - include/fieldgeom/feature/check.h
-- [[Status]] - code - include/fieldgeom/feature/check.h
-- [[Waiting_2]] - code - include/fieldgeom/feature/check.h
-- [[faces_12]] - code - include/fieldgeom/feature/check.h
-- [[feature_6]] - code - include/fieldgeom/feature/check.h
-- [[in_features]] - code - include/fieldgeom/feature/check.h
-- [[remedy]] - code - include/fieldgeom/feature/check.h
-- [[state_4]] - code - include/fieldgeom/feature/check.h
-- [[string_61]] - code
-- [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_65]] - code
-- [[what]] - code - include/fieldgeom/feature/check.h
-- [[where_1]] - code - include/fieldgeom/feature/check.h
+- [[Box_9]] - code - include/fieldgeom/graph/graph.h
+- [[Capsule_2]] - code - include/fieldgeom/graph/graph.h
+- [[Complement]] - code - include/fieldgeom/graph/graph.h
+- [[Cone_3]] - code - include/fieldgeom/graph/graph.h
+- [[Cylinder_3]] - code - include/fieldgeom/graph/graph.h
+- [[Difference]] - code - include/fieldgeom/graph/graph.h
+- [[FaceSet_7]] - code - include/fieldgeom/graph/graph.h
+- [[Intersection]] - code - include/fieldgeom/graph/graph.h
+- [[Kind_1]] - code - include/fieldgeom/graph/graph.h
+- [[Offset_1]] - code - include/fieldgeom/graph/graph.h
+- [[Plane_5]] - code - include/fieldgeom/graph/graph.h
+- [[Profile2D]] - code - include/fieldgeom/graph/graph.h
+- [[Revolve_1]] - code - include/fieldgeom/graph/graph.h
+- [[Scale_2]] - code - include/fieldgeom/graph/graph.h
+- [[Sphere_3]] - code - include/fieldgeom/graph/graph.h
+- [[Sweep_4]] - code - include/fieldgeom/graph/graph.h
+- [[Torus_3]] - code - include/fieldgeom/graph/graph.h
+- [[Transform_3]] - code - include/fieldgeom/graph/graph.h
+- [[Union]] - code - include/fieldgeom/graph/graph.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,15 +42,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[Status]] - degree 12, connects to 3 communities
-- [[Coverage]] - degree 6, connects to 3 communities
-- [[State]] - degree 8, connects to 1 community
-- [[state_4]] - degree 2, connects to 1 community
+- [[Kind_1]] - degree 20, connects to 2 communities

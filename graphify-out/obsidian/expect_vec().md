@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 156"
+community: "Community 153"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_153
 ---
 
 # expect_vec()
@@ -34,7 +34,7 @@ void expect_vec(const fg::Vec3& got, const XV3& want, const std::string& what) {
 - [[expect_part()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[scale_of()]] - `calls` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_153

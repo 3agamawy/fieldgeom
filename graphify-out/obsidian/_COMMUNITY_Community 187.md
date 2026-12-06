@@ -14,10 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Parsed]] - code - tests/part21_test.cpp
-- [[diags_1]] - code - tests/part21_test.cpp
-- [[file_3]] - code - tests/part21_test.cpp
-- [[parse()]] - code - tests/part21_test.cpp
+- [[Failed]] - code - src/step/reader_impl.h
+- [[Ok]] - code - src/step/reader_impl.h
+- [[Placement_1]] - code - src/step/reader_impl.h
+- [[Unsupported_1]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[Parsed]] - degree 6, connects to 3 communities
-- [[parse()]] - degree 4, connects to 3 communities
+- [[Placement_1]] - degree 4, connects to 1 community

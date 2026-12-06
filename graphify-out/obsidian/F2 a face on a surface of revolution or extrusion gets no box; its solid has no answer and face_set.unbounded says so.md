@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 188"
+community: "Community 83"
 location: "L145"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_188
+  - community/Community_83
 ---
 
 # F2: a face on a surface of revolution or extrusion gets no box; its solid has no answer and face_set.unbounded says so
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:145](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_188
+#graphify/rationale #graphify/INFERRED #community/Community_83

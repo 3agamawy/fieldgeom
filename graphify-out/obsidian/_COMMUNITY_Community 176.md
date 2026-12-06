@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XDiag]] - code - tests/reader_test.cpp
-- [[code_3]] - code - tests/reader_test.cpp
-- [[id_9]] - code - tests/reader_test.cpp
-- [[line_2]] - code - tests/reader_test.cpp
-- [[n]] - code - tests/reader_test.cpp
-- [[uint32_t_12]] - code
+- [[dot-cancelled()_3]] - code - src/core/job.cpp
+- [[dot-report()_3]] - code - src/core/job.cpp
+- [[NullJobContext]] - code - src/core/job.cpp
+- [[job.cpp]] - code - src/core/job.cpp
+- [[null_job_context()]] - code - src/core/job.cpp
+- [[string_view_16]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 
 ## Top bridge nodes
-- [[XDiag]] - degree 8, connects to 3 communities
-- [[uint32_t_12]] - degree 3, connects to 2 communities
+- [[job.cpp]] - degree 4, connects to 2 communities
+- [[NullJobContext]] - degree 4, connects to 1 community
+- [[null_job_context()]] - degree 2, connects to 1 community

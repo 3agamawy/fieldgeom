@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 7"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_7
 ---
 
 # next_param_
@@ -24,4 +24,4 @@ in [[graph.h]] · [include/fieldgeom/graph/graph.h:158](vscode://file/C:/Users/3
 ## Connections
 - [[Graph]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_7

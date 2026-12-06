@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 31"
+community: "B-rep Topology Types"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/B-rep_Topology_Types
 ---
 
 # Hit
@@ -34,7 +34,7 @@ struct Hit {
 - [[Foot_2]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[face_10]] - `defines` [EXTRACTED]
+- [[face_3]] - `defines` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[foot_3]] - `defines` [EXTRACTED]
 - [[hi_2]] - `defines` [EXTRACTED]
@@ -43,6 +43,6 @@ struct Hit {
 - [[interior]] - `defines` [EXTRACTED]
 - [[lo_2]] - `defines` [EXTRACTED]
 - [[reach_1]] - `defines` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

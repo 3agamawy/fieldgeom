@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/README.md"
 type: "concept"
-community: "Community 5"
+community: "Explainer Pages"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Explainer_Pages
 ---
 
 # Eleven explainer pages, one line each on what it shows
@@ -35,4 +35,4 @@ Open in VS Code: [docs/interactives/README.md:3](vscode://file/C:/Users/3agamawy
 - [[interactivesw10-two-chip-race.html]] - `references` [EXTRACTED]
 - [[interactivesw11-whole-stack.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

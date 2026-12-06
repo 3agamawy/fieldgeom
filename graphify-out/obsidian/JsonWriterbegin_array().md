@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json.cpp"
 type: "code"
-community: "Community 18"
+community: "Assembly Representation Mapping"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Assembly_Representation_Mapping
 ---
 
 # JsonWriter::begin_array()
@@ -31,4 +31,4 @@ JsonWriter& JsonWriter::begin_array(bool on_one_line) {
 - [[JsonWriter]] - `method` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

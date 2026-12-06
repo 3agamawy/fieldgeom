@@ -1,11 +1,11 @@
 ---
 type: community
-members: 54
+members: 52
 ---
 
 # Community 10
 
-**Members:** 54 nodes
+**Members:** 52 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,60 +14,58 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-attr_name()]] - code - src/step/schema.h
-- [[dot-diag()]] - code - src/step/reader_impl.h
-- [[dot-direction3()]] - code - src/step/reader_impl.h
-- [[dot-follow_optional()]] - code - src/step/reader_impl.h
-- [[dot-frame()]] - code - src/step/reader_impl.h
-- [[dot-get()_1]] - code - src/step/reader_impl.h
-- [[dot-is()]] - code - src/step/reader_impl.h
-- [[dot-label()]] - code - src/step/reader_impl.h
-- [[dot-number()_1]] - code - src/step/reader_impl.h
-- [[dot-point3()]] - code - src/step/reader_impl.h
-- [[dot-remember()]] - code - src/step/reader_impl.h
-- [[dot-reported()]] - code - src/step/reader_impl.h
-- [[dot-role()]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-target()]] - code - src/step/reader_impl.h
-- [[dot-unusable()]] - code - src/step/reader_impl.h
-- [[Attr]] - code - src/step/schema.h
-- [[Context_3]] - code
-- [[Context_4]] - code
-- [[Context_5]] - code
-- [[Inst]] - code - src/step/reader_impl.h
-- [[Placement_2]] - code
-- [[Readercontext_of()]] - code - src/step/reader_units.cpp
-- [[Readercurve()]] - code - src/step/reader_geometry.cpp
-- [[Readerdirection3()]] - code - src/step/reader_geometry.cpp
-- [[Readeredge()]] - code - src/step/reader_topology.cpp
-- [[Readerfollow()]] - code - src/step/reader.cpp
-- [[Readerfollow_item()]] - code - src/step/reader.cpp
-- [[Readerfollow_optional()]] - code - src/step/reader.cpp
-- [[Readerframe()]] - code - src/step/reader_geometry.cpp
-- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
-- [[Readernot_a_representation()]] - code - src/step/reader_assembly.cpp
-- [[Readerplaceholder_curve()]] - code - src/step/reader_geometry.cpp
-- [[Readerplaceholder_surface()]] - code - src/step/reader_geometry.cpp
-- [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
-- [[Readerpoint3()]] - code - src/step/reader_geometry.cpp
-- [[Readerrep_has_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_usage()]] - code - src/step/reader_assembly.cpp
-- [[Readerscan_items()]] - code - src/step/reader_assembly.cpp
-- [[Readerset_range()]] - code - src/step/reader_topology.cpp
-- [[Readerspline()]] - code - src/step/reader_geometry.cpp
-- [[Readersurface()]] - code - src/step/reader_geometry.cpp
-- [[Readersurface_box()]] - code - src/step/reader_geometry.cpp
-- [[Readerunusable()]] - code - src/step/reader.cpp
-- [[Readervertex()]] - code - src/step/reader_topology.cpp
-- [[index]] - code - src/step/schema.h
-- [[int32_t]] - code
-- [[owner_1]] - code - src/step/schema.h
-- [[reader_geometry.cpp]] - code - src/step/reader_geometry.cpp
-- [[string_view_1]] - code
-- [[string_view_2]] - code
-- [[uint32_t_1]] - code
-- [[uint32_t_2]] - code
-- [[vector_1]] - code
+- [[A link can open the page on one colouring and one picked edge]] - concept - apps/fg/view_page.html
+- [[A link can open the page on one slice, one layer and one probed sample]] - concept - apps/fg/view_page.html
+- [[A stop report of at most 12 lines after each step]] - concept - docs/COST_PLAN.md
+- [[Click an edge the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part]] - concept - apps/fg/view_page.html
+- [[Colour by face (an edge shows the colours of its two faces in turns), by placed part, or by curve kind]] - concept - apps/fg/view_page.html
+- [[Cost habits short specs and reports, short build output, warn before an overrun]] - rationale - docs/COST_PLAN.md
+- [[Deferred until the user says go P4, P5, P6 and the Python bindings]] - concept - docs/COST_PLAN.md
+- [[Estimated total of the four steps 14.5 to 26 hours, about $377 to $676 (estimates, not measurements)]] - concept - docs/COST_PLAN.md
+- [[Every item keeps the id and type of its STEP entity (SourceRef)]] - rationale - docs/ARCHITECTURE.md
+- [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - concept - docs/specs/P1.md
+- [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - concept - docs/ARCHITECTURE.md
+- [[Never fail silently is enforced by construction an importer produces data or a Diagnostic for every entity]] - rationale - docs/ARCHITECTURE.md
+- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not converted deferred, unsupported and unknown entity types, each with its count]] - concept - apps/fg/view_page.html
+- [[Not in P1 distance, sign, B-spline evaluation, display, face matching, writing STEP]] - concept - docs/specs/P1.md
+- [[One reader fault was found on the real files and fixed a saved view was read as an assembly placement]] - concept - docs/reports/P1.md
+- [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - concept - docs/specs/P1.md
+- [[P1 goal read a STEP file into neutral B-rep data, check it, and say exactly what is in it]] - concept - docs/specs/P1.md
+- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - concept - docs/TASKS.md
+- [[P1.12 real files (37 public files and two of the user's)]] - concept - docs/TASKS.md
+- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - concept - docs/TASKS.md
+- [[P1.1 core additions, B-rep data model, byte sources]] - concept - docs/TASKS.md
+- [[P1.2 exchange-file parser, tests first]] - concept - docs/TASKS.md
+- [[P1.3 damaged-input and random-corruption tests]] - concept - docs/TASKS.md
+- [[P1.4 test-file generator and the 38 generated models]] - concept - docs/TASKS.md
+- [[P1.5 units and contexts]] - concept - docs/TASKS.md
+- [[P1.7 validation and measured tolerance]] - concept - docs/TASKS.md
+- [[P1.8 assemblies]] - concept - docs/TASKS.md
+- [[P1 STEP reader (own, read-only)]] - concept - docs/PROJECT_BRIEF.md
+- [[P4 as drafted orbit view of GPU meshes, sections, click-to-probe, error-bound heat map, deviation against an uploaded STL, a runbook]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - concept - README.md
+- [[R1 a fault is reported at the instance where it is found; what depends on it reports step.unusable]] - rationale - docs/DECISIONS.md
+- [[R2 a part is one group of representations that describe the same shape]] - rationale - docs/DECISIONS.md
+- [[R3 a saved view (draughting model) places nothing]] - rationale - docs/DECISIONS.md
+- [[R4 B-spline curves of edges are read as data, for drawing and measuring only]] - rationale - docs/DECISIONS.md
+- [[R8 fg view holds its data as JSON in inert script blocks and builds all text with textContent]] - rationale - docs/DECISIONS.md
+- [[Reader, report and view decisions as built in P1 (R1 to R9)]] - concept - docs/DECISIONS.md
+- [[Report and model are JSON in inert script blocks; the page needs no network and no libraries]] - rationale - apps/fg/view_page.html
+- [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - rationale - docs/DECISIONS.md
+- [[Step 1 finish P1, with the edge view (fg inspect and fg view)]] - concept - docs/COST_PLAN.md
+- [[Step 3 finish the view]] - concept - docs/COST_PLAN.md
+- [[The browser draws and does not compute geometry picking and probing are ray casts in the engine]] - rationale - docs/ARCHITECTURE.md
+- [[The cost plan decides the order of work where it conflicts with the brief]] - rationale - docs/COST_PLAN.md
+- [[The executable fg, from main.cpp, linked to the command library]] - concept - apps/CMakeLists.txt
+- [[The page of fg view is embedded in the tool as bytes at build time]] - concept - apps/CMakeLists.txt
+- [[The view (fg view) one self-contained offline HTML page per model under outview]] - concept - docs/COST_PLAN.md
+- [[Two layers of edge pieces drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends]] - concept - apps/fg/view_page.html
+- [[WebGL 2 draws each piece as an instanced screen-space quad with dashes, in parallel projection]] - concept - apps/fg/view_page.html
+- [[appsCMakeLists.txt]] - document - apps/CMakeLists.txt
+- [[docsCOST_PLAN]] - document - docs/COST_PLAN.md
+- [[fgview_page.html]] - document - apps/fg/view_page.html
+- [[specsP1]] - document - docs/specs/P1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,26 +75,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 53 edges to [[_COMMUNITY_Community 13]]
-- 45 edges to [[_COMMUNITY_File Header]]
-- 37 edges to [[_COMMUNITY_Diagnostic Record]]
-- 25 edges to [[_COMMUNITY_Explainer Pages]]
-- 11 edges to [[_COMMUNITY_Community 161]]
-- 7 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 6 edges to [[_COMMUNITY_Community 77]]
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Damage Records]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Parser Tests]]
+- 10 edges to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Census State]]
+- 4 edges to [[_COMMUNITY_Parser Tests]]
+- 4 edges to [[_COMMUNITY_Community 165]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_B-spline Forms]]
+- 3 edges to [[_COMMUNITY_Community 132]]
+- 3 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 155]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_Expected Part Data]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
 
 ## Top bridge nodes
-- [[Inst]] - degree 52, connects to 8 communities
-- [[dot-diag()]] - degree 30, connects to 5 communities
-- [[dot-reported()]] - degree 26, connects to 5 communities
-- [[dot-label()]] - degree 28, connects to 4 communities
-- [[dot-is()]] - degree 21, connects to 4 communities
+- [[P1 STEP reader (own, read-only)]] - degree 29, connects to 11 communities
+- [[specsP1]] - degree 13, connects to 8 communities
+- [[Reader, report and view decisions as built in P1 (R1 to R9)]] - degree 10, connects to 5 communities
+- [[fgview_page.html]] - degree 14, connects to 4 communities
+- [[docsCOST_PLAN]] - degree 12, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 138"
+community: "Community 92"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_138
+  - community/Community_92
 ---
 
 # .items()
@@ -25,21 +25,21 @@ tags:
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
-- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_16]] - `calls` [INFERRED]
 - [[all_diagnostics()]] - `calls` [INFERRED]
 - [[all_messages()]] - `calls` [INFERRED]
-- [[codes()]] - `calls` [INFERRED]
+- [[codes()_2]] - `calls` [INFERRED]
 - [[count_at()]] - `calls` [INFERRED]
-- [[edited()]] - `calls` [INFERRED]
+- [[edited()_1]] - `calls` [INFERRED]
 - [[expect_diagnostics()]] - `calls` [INFERRED]
 - [[features()]] - `calls` [INFERRED]
 - [[first()]] - `calls` [INFERRED]
 - [[must()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 - [[write_diagnostics()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_138
+#graphify/code #graphify/INFERRED #community/Community_92

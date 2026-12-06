@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "rationale"
-community: "CLI Tests"
+community: "View Page Builder"
 location: "L12"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/View_Page_Builder
 ---
 
 # Rule 1: tests before implementation
@@ -29,4 +29,4 @@ Groups it belongs to:
 - [[Test rules (seven)]] - `references` [EXTRACTED]
 - [[Tests before implementation; every claim comes from a test or benchmark that was run]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CLI_Tests
+#graphify/rationale #graphify/EXTRACTED #community/View_Page_Builder

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 173"
-location: "L90"
+community: "Community 175"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_175
 ---
 
 # closest
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:90)
+in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:30)
 
 ```cpp
-  IVec3 closest;
+  Interval value;          // contains the exact signed distance
+  IVec3 closest;           // contains a point that is exactly on the surface: a nearest one
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Detail]] - `defines` [EXTRACTED]
+- [[Sample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_175

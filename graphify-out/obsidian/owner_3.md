@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 143"
-location: "L101"
+community: "Community 93"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_93
 ---
 
 # owner
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:101](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:101)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:81)
 
 ```cpp
-  const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
-  const graph::Feature* feature = nullptr;  // the feature the surface belongs to, if any
-  graph::Owner owner;                       // and under which face name
+    graph::Owner owner;  // feature id 0 in `unrecognised`
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[Face_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_93

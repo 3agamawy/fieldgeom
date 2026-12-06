@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 7"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_7
 ---
 
 # part_twin()
@@ -35,6 +35,6 @@ NodeId part_twin(Graph& g, const std::string& name) {
 - [[cylinder_at()]] - `calls` [INFERRED]
 - [[moved()]] - `calls` [INFERRED]
 - [[reference()]] - `calls` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_7

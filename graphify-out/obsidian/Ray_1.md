@@ -1,27 +1,27 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 31"
-location: "L50"
+community: "Community 26"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_26
 ---
 
-# ray
+# Ray
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:50)
+in [[trim.cpp]] · [src/brep/trim.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:17)
 
 ```cpp
-  std::vector<Interval> ray;
+  enum class Kind : std::uint8_t { Ray, Ruling, Arc };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scratch_2]] - `defines` [EXTRACTED]
+- [[Kind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_26

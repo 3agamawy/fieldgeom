@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 50"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_50
 ---
 
 # DeclareFeature
@@ -27,7 +27,7 @@ struct DeclareFeature {  // "feature.declare": feature.id is not used
 - [[dot-operator()()_1]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
-- [[feature_3]] - `defines` [EXTRACTED]
+- [[feature_2]] - `defines` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_50

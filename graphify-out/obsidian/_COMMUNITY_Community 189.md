@@ -14,9 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Dir2]] - code - include/fieldgeom/brep/kernel.h
-- [[c]] - code - include/fieldgeom/brep/kernel.h
-- [[s]] - code - include/fieldgeom/brep/kernel.h
+- [[Level]] - code - include/fieldgeom/core/json.h
+- [[empty]] - code - include/fieldgeom/core/json.h
+- [[one_line]] - code - include/fieldgeom/core/json.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
 
 ## Top bridge nodes
-- [[Dir2]] - degree 5, connects to 3 communities
+- [[Level]] - degree 3, connects to 1 community

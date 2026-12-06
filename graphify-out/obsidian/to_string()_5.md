@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Damage Records"
+community: "Community 97"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_97
 ---
 
 # to_string()
@@ -48,4 +48,4 @@ const char* to_string(SurfaceKind k) noexcept {
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_97

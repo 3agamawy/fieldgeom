@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 56"
-location: "L32"
+community: "Surface and Curve Kinds"
+location: "L677"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Surface_and_Curve_Kinds
 ---
 
 # data()
@@ -14,18 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:32)
+in [[feature_test.cpp]] · [tests/feature_test.cpp:677](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:677)
 
 ```cpp
-std::string data(const std::string& name) {
-  return std::string(FG_TEST_DATA_DIR) + "/step/" + name;
-}
+// ------------------------------------------------------------------- criterion 28: coverage
+std::string data(const std::string& name) { return std::string(FG_TEST_DATA_DIR) + "/" + name; }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[TEST()_14]] - `calls` [EXTRACTED]
-- [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
+- [[feature_test.cpp]] - `contains` [EXTRACTED]
+- [[string_43]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

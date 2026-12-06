@@ -33,7 +33,7 @@ Where its members come from:
 - [[EntityInfo]] - code - src/step/schema.h
 - [[Ignored]] - code - src/step/schema.h
 - [[Known]] - code - src/step/schema.h
-- [[None_1]] - code - src/step/schema.h
+- [[None]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
 - [[Role]] - code - src/step/schema.h
@@ -52,24 +52,24 @@ Where its members come from:
 - [[label_1]] - code - src/step/schema.cpp
 - [[layout]] - code - src/step/schema.h
 - [[matches()]] - code - src/step/schema.cpp
-- [[name_1]] - code - src/step/schema.h
-- [[name_2]] - code - src/step/schema.cpp
+- [[name_7]] - code - src/step/schema.h
+- [[name_8]] - code - src/step/schema.cpp
 - [[pair_1]] - code
 - [[pattern]] - code - src/step/schema.cpp
-- [[role_3]] - code - src/step/schema.h
-- [[role_4]] - code - src/step/schema.h
-- [[role_5]] - code - src/step/schema.cpp
+- [[role_1]] - code - src/step/schema.h
+- [[role_2]] - code - src/step/schema.h
+- [[role_3]] - code - src/step/schema.cpp
 - [[schema.cpp]] - code - src/step/schema.cpp
+- [[string_view_5]] - code
 - [[string_view_6]] - code
-- [[string_view_7]] - code
 - [[supers]] - code - src/step/schema.h
 - [[supers_1]] - code - src/step/schema.cpp
 - [[table_error()]] - code - src/step/schema.cpp
 - [[uint16_t]] - code
-- [[uint64_t_5]] - code
-- [[unordered_map_1]] - code
-- [[vector_9]] - code
-- [[vector_10]] - code
+- [[uint64_t_6]] - code
+- [[unordered_map]] - code
+- [[vector_6]] - code
+- [[vector_7]] - code
 - [[words()]] - code - src/step/schema.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -80,18 +80,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Explainer Pages]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+- 16 edges to [[_COMMUNITY_CLI Tests]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 
 ## Top bridge nodes
 - [[schema.cpp]] - degree 16, connects to 5 communities
 - [[Schema]] - degree 19, connects to 4 communities
-- [[Ent]] - degree 14, connects to 4 communities
+- [[Ent]] - degree 14, connects to 3 communities
 - [[Role]] - degree 10, connects to 2 communities
 - [[dot-principal()]] - degree 3, connects to 2 communities

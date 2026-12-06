@@ -14,35 +14,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-file()]] - code - tools/gen_step_fixtures.py
-- [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
-- [[The transform first b, then a.]] - rationale - tools/gen_step_fixtures.py
-- [[What a reader holds after converting a written value (v  k)  k.]] - rationale - tools/gen_step_fixtures.py
-- [[Writes one solid. Returns (its instance, what the tests expect of it).]] - rationale - tools/gen_step_fixtures.py
-- [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - rationale - tools/gen_step_fixtures.py
-- [[compose()]] - code - tools/gen_step_fixtures.py
-- [[cstr()]] - code - tools/gen_step_fixtures.py
-- [[dump_geo()]] - code - tools/gen_step_fixtures.py
-- [[dump_part()]] - code - tools/gen_step_fixtures.py
-- [[emit_solid()]] - code - tools/gen_step_fixtures.py
-- [[expand()]] - code - tools/gen_step_fixtures.py
-- [[find()]] - code - tools/gen_step_fixtures.py
-- [[flag()]] - code - tools/gen_step_fixtures.py
-- [[frame12()]] - code - tools/gen_step_fixtures.py
-- [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
-- [[grow()]] - code - tools/gen_step_fixtures.py
-- [[hx()]] - code - tools/gen_step_fixtures.py
-- [[inverse()]] - code - tools/gen_step_fixtures.py
-- [[lengths()]] - code - tools/gen_step_fixtures.py
-- [[open_shell()]] - code - tools/gen_step_fixtures.py
-- [[pcurve()]] - code - tools/gen_step_fixtures.py
-- [[place()_1]] - code - tools/gen_step_fixtures.py
-- [[reversed_loop()]] - code - tools/gen_step_fixtures.py
-- [[rotate()]] - code - tools/gen_step_fixtures.py
-- [[scaled()]] - code - tools/gen_step_fixtures.py
-- [[shell_stats()]] - code - tools/gen_step_fixtures.py
-- [[to_world()]] - code - tools/gen_step_fixtures.py
-- [[vec3()]] - code - tools/gen_step_fixtures.py
+- [[dot-operator()()]] - code - src/graph/history.cpp
+- [[dot-operator()()_1]] - code - src/graph/history.cpp
+- [[AddDatum]] - code - include/fieldgeom/graph/history.h
+- [[AddNode]] - code - include/fieldgeom/graph/history.h
+- [[DeclareFeature]] - code - include/fieldgeom/graph/history.h
+- [[Node_10]] - code
+- [[RemoveDatum]] - code - include/fieldgeom/graph/history.h
+- [[RemoveFeature]] - code - include/fieldgeom/graph/history.h
+- [[RemoveNode]] - code - include/fieldgeom/graph/history.h
+- [[SetFeature]] - code - include/fieldgeom/graph/history.h
+- [[SetNode]] - code - include/fieldgeom/graph/history.h
+- [[SetParam]] - code - include/fieldgeom/graph/history.h
+- [[SetRoot]] - code - include/fieldgeom/graph/history.h
+- [[SetSuppressed]] - code - include/fieldgeom/graph/history.h
+- [[TypeOf]] - code - src/graph/history.cpp
+- [[datum_1]] - code - include/fieldgeom/graph/history.h
+- [[feature_2]] - code - include/fieldgeom/graph/history.h
+- [[feature_3]] - code - include/fieldgeom/graph/history.h
+- [[id_11]] - code - include/fieldgeom/graph/history.h
+- [[id_12]] - code - include/fieldgeom/graph/history.h
+- [[id_13]] - code - include/fieldgeom/graph/history.h
+- [[node_9]] - code - include/fieldgeom/graph/history.h
+- [[node_11]] - code - include/fieldgeom/graph/history.h
+- [[node_12]] - code - include/fieldgeom/graph/history.h
+- [[node_13]] - code - include/fieldgeom/graph/history.h
+- [[root_5]] - code - include/fieldgeom/graph/history.h
+- [[string_42]] - code
+- [[suppressed_1]] - code - include/fieldgeom/graph/history.h
+- [[value_7]] - code - include/fieldgeom/graph/history.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,18 +52,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 64]]
-- 17 edges to [[_COMMUNITY_Community 33]]
-- 11 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 11 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[gen_step_fixtures.py]] - degree 65, connects to 8 communities
-- [[emit_solid()]] - degree 19, connects to 4 communities
-- [[place()_1]] - degree 5, connects to 2 communities
-- [[open_shell()]] - degree 3, connects to 2 communities
-- [[scaled()]] - degree 6, connects to 1 community
+- [[SetParam]] - degree 6, connects to 2 communities
+- [[SetSuppressed]] - degree 6, connects to 2 communities
+- [[AddDatum]] - degree 5, connects to 2 communities
+- [[DeclareFeature]] - degree 5, connects to 2 communities
+- [[SetFeature]] - degree 5, connects to 2 communities

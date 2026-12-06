@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # Community 59
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_3]] - code - tools/gen_step_fixtures.py
-- [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
-- [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
-- [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
-- [[Json]] - code
-- [[Out]] - code - tools/gen_step_fixtures.py
-- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
-- [[argparse]] - concept
-- [[collections]] - concept
-- [[extract_ref_text.py]] - code - tools/extract_ref_text.py
-- [[fetch()]] - code - tools/fetch_refs.py
-- [[fetch_refs.py]] - code - tools/fetch_refs.py
-- [[main()_3]] - code - tools/extract_ref_text.py
-- [[main()_4]] - code - tools/fetch_refs.py
-- [[main()_5]] - code - tools/gen_step_fixtures.py
-- [[main()_6]] - code - tools/samples_census.py
-- [[os]] - concept
-- [[pathlib]] - concept
-- [[pypdf]] - concept
-- [[read_manifest()]] - code - tools/fetch_refs.py
-- [[samples_census.py]] - code - tools/samples_census.py
-- [[subprocess]] - concept
-- [[sys]] - concept
-- [[time]] - concept
-- [[urllib_error]] - concept
-- [[urllib_parse]] - concept
-- [[urllib_request]] - concept
+- [[dot-Reference()]] - code - src/eval/reference.cpp
+- [[dot-eval()_2]] - code - src/eval/reference.cpp
+- [[dot-range()]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
+- [[Compiled]] - code - include/fieldgeom/compile/program.h
+- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
+- [[FaceSet]] - code - include/fieldgeom/compile/program.h
+- [[InstanceInfo]] - code - include/fieldgeom/compile/program.h
+- [[Program]] - code - include/fieldgeom/compile/program.h
+- [[Reference]] - code - src/eval/reference.cpp
+- [[Sample_11]] - code
+- [[bounds_1]] - code - include/fieldgeom/compile/program.h
+- [[diagnostics_5]] - code - include/fieldgeom/compile/program.h
+- [[face_sets]] - code - include/fieldgeom/compile/program.h
+- [[instances_3]] - code - include/fieldgeom/compile/program.h
+- [[leaves]] - code - include/fieldgeom/compile/program.h
+- [[make_reference_evaluator()]] - code - src/eval/reference.cpp
+- [[path_10]] - code - include/fieldgeom/compile/program.h
+- [[program_4]] - code - include/fieldgeom/compile/program.h
+- [[program__1]] - code - src/eval/reference.cpp
+- [[root_class]] - code - include/fieldgeom/compile/program.h
+- [[shared_ptr_10]] - code
+- [[shared_ptr_11]] - code
+- [[span_9]] - code
+- [[tape]] - code - include/fieldgeom/compile/program.h
+- [[threads_]] - code - src/eval/reference.cpp
+- [[unique_ptr_5]] - code
+- [[vector_48]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,17 +51,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Expected Face Loops]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 100]]
 
 ## Top bridge nodes
-- [[main()_5]] - degree 7, connects to 2 communities
-- [[sys]] - degree 6, connects to 2 communities
-- [[fetch_refs.py]] - degree 12, connects to 1 community
-- [[extract_ref_text.py]] - degree 7, connects to 1 community
-- [[main()_4]] - degree 6, connects to 1 community
+- [[Program]] - degree 44, connects to 20 communities
+- [[Compiled]] - degree 9, connects to 4 communities
+- [[dot-eval()_2]] - degree 6, connects to 3 communities
+- [[Reference]] - degree 9, connects to 2 communities
+- [[Evaluator]] - degree 6, connects to 2 communities

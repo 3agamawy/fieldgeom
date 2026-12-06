@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 16"
+community: "JSON Writer"
 location: "L151"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/JSON_Writer
 ---
 
 # Criterion 24 passes: 9,348 and 7,503 slice samples of the two example shapes equal their probes in every bit
@@ -25,4 +25,4 @@ Open in VS Code: [docs/reports/P2.md:151](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[P2 criterion 24 every sampled slice value equals the probe at the same point, bit for bit]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

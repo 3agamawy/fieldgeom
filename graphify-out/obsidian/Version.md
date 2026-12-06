@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/version.h"
 type: "code"
-community: "Community 58"
+community: "Assembly Reader"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Assembly_Reader
 ---
 
 # Version
@@ -31,4 +31,4 @@ struct Version {
 - [[patch_version]] - `defines` [EXTRACTED]
 - [[version.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

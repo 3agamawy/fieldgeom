@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "JSON Writer"
+community: "Community 5"
 location: "L52"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_5
 ---
 
 # A5: an independent check against Open CASCADE, in tests only? Recommendation: yes
@@ -31,7 +31,8 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:52](vscode://file/C:/Users/3agamawy/fie
 - [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - `references` [EXTRACTED]
 - [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - `conceptually_related_to` [EXTRACTED]
 - [[Not verified, and known limits no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only]] - `conceptually_related_to` [INFERRED]
+- [[The user's wish of 2026-12-06 for A5 once B-splines are read, install CadQuery and score the engine on the BenchCAD edit set (overlap measure of the 748 beforeafter pairs against the recorded_84f50f1a]] - `references` [EXTRACTED]
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_5

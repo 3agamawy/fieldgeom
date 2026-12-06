@@ -24,33 +24,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Block]] - code - tests/eval_test.cpp
-- [[Graphwithout_node()]] - code - src/graph/graph.cpp
-- [[Kind_16]] - code
-- [[NodeId]] - code - include/fieldgeom/graph/graph.h
-- [[Scene_1]] - code - tests/scene_support.h
-- [[block_1]] - code - tests/eval_test.cpp
-- [[block_with_hole()]] - code - tests/eval_test.cpp
-- [[box()_1]] - code - tests/oracle_test.cpp
-- [[box_between()]] - code - tests/brep_support.h
-- [[build()]] - code - tests/eval_test.cpp
-- [[combine()]] - code - tests/oracle_test.cpp
-- [[compile()]] - code - src/compile/compile.cpp
-- [[cone()]] - code - tests/oracle_test.cpp
-- [[cylinder()]] - code - tests/oracle_test.cpp
-- [[cylinder_at()]] - code - tests/brep_support.h
-- [[g_2]] - code - tests/eval_test.cpp
-- [[graph_3]] - code - tests/scene_support.h
-- [[half_space()]] - code - tests/brep_support.h
-- [[hole]] - code - tests/eval_test.cpp
-- [[moved()]] - code - tests/brep_support.h
-- [[part_8]] - code - tests/eval_test.cpp
-- [[part_twin()]] - code - tests/assembly_test.cpp
-- [[root_5]] - code - tests/scene_support.h
-- [[shared_ptr_11]] - code
-- [[twin_of()]] - code - tests/brep_support.h
-- [[v_3]] - code - include/fieldgeom/graph/graph.h
-- [[vector_47]] - code
+- [[AWiderInputNeverGivesANarrowerResult]] - code
+- [[ComparisonsAreThreeValued]] - code
+- [[Exact]] - code - tests/interval_test.cpp
+- [[FloatingPoint]] - code
+- [[MinMaxAbsNegationAndHullAreExact]] - code
+- [[OperationsOnIntervalsEncloseEveryPointResult]] - code
+- [[OperationsThatAreExactByNatureAddNoWidth]] - code
+- [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
+- [[RoundsToNearestWithoutContractionOrReassociation]] - code
+- [[TEST()_18]] - code - tests/interval_test.cpp
+- [[ZeroAndInfinity]] - code
+- [[cfenv]] - concept
+- [[encloses()]] - code - tests/interval_test.cpp
+- [[err_sign]] - code - tests/interval_test.cpp
+- [[exact_product()]] - code - tests/interval_test.cpp
+- [[exact_quotient()]] - code - tests/interval_test.cpp
+- [[exact_sqrt()]] - code - tests/interval_test.cpp
+- [[exact_sum()]] - code - tests/interval_test.cpp
+- [[interval_test.cpp]] - code - tests/interval_test.cpp
+- [[mt19937_64_6]] - code
+- [[one_step_wide()]] - code - tests/interval_test.cpp
+- [[pick()]] - code - tests/interval_test.cpp
+- [[random_interval()]] - code - tests/interval_test.cpp
+- [[random_value()]] - code - tests/interval_test.cpp
+- [[rounded]] - code - tests/interval_test.cpp
+- [[sign()]] - code - tests/interval_test.cpp
+- [[unit()_1]] - code - tests/interval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,39 +60,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 10 edges to [[_COMMUNITY_Community 51]]
-- 9 edges to [[_COMMUNITY_View Page Builder]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Expected Part Data]]
-- 2 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_API Tests]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Expected Face Loops]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[NodeId]] - degree 61, connects to 22 communities
-- [[twin_of()]] - degree 12, connects to 5 communities
-- [[part_twin()]] - degree 8, connects to 4 communities
-- [[cylinder_at()]] - degree 8, connects to 4 communities
-- [[moved()]] - degree 8, connects to 4 communities
+- [[interval_test.cpp]] - degree 20, connects to 4 communities
+- [[TEST()_18]] - degree 24, connects to 2 communities
+- [[pick()]] - degree 5, connects to 1 community
+- [[random_interval()]] - degree 5, connects to 1 community
+- [[encloses()]] - degree 4, connects to 1 community

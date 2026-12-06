@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 34"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_34
 ---
 
 # Mode
@@ -24,7 +24,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:110](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[dot-resync()]] - `references` [EXTRACTED]
 - [[Data_1]] - `case_of` [EXTRACTED]
-- [[Header_1]] - `case_of` [EXTRACTED]
+- [[Header_2]] - `case_of` [EXTRACTED]
 - [[Parser_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_34

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Web Stack Licences"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Web_Stack_Licences
 ---
 
 # .parse_data_section()
@@ -41,4 +41,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:205](vscode://file/C:/Users/3agamawy/f
 - [[is_letter()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

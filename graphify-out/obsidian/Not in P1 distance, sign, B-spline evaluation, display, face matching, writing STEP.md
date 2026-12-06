@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "CLI Tests"
+community: "Community 10"
 location: "L137"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_10
 ---
 
 # Not in P1: distance, sign, B-spline evaluation, display, face matching, writing STEP
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/P1.md:137](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CLI_Tests
+#graphify/concept #graphify/EXTRACTED #community/Community_10

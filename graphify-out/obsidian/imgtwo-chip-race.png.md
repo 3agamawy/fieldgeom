@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/img/two-chip-race.png"
 type: "image"
-community: "Community 5"
+community: "Explainer Pages"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Explainer_Pages
 ---
 
 # img/two-chip-race.png
@@ -26,4 +26,4 @@ Shown in: [[README|README.md]]
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 - [[interactivesw10-two-chip-race.html]] - `references` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_5
+#graphify/image #graphify/EXTRACTED #community/Explainer_Pages

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w08-brep-vs-field.html"
 type: "rationale"
-community: "Community 5"
+community: "Explainer Pages"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_5
+  - community/Explainer_Pages
 ---
 
 # In a field a Boolean is one more max() and an edit changes one number; there is no topology to rebuild
@@ -28,4 +28,4 @@ const WHY={make:'Booleans in a B-rep are a chain of topology edits; in a field e
 - [[imgbrep-vs-field.png]] - `references` [EXTRACTED]
 - [[interactivesw08-brep-vs-field.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_5
+#graphify/rationale #graphify/INFERRED #community/Explainer_Pages

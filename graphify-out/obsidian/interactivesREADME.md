@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/README.md"
 type: "document"
-community: "Community 5"
+community: "Explainer Pages"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Explainer_Pages
 ---
 
 # interactives/README.md
@@ -57,4 +57,4 @@ They were taken from these pages in a headless browser at their default settings
 - [[The pages are modelled illustrations, not measurements]] - `references` [EXTRACTED]
 - [[The pictures in img are what the top README shows, taken from the pages in a headless browser]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_5
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

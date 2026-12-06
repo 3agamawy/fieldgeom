@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 0"
 location: "L846"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_0
 ---
 
 # Sweep methods: LinearMoveSweep (C1), InvertedTrajectorySweep (C3, M4), alternatives in M4
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:90](vscode://file/C:/Users/3agamawy/field
 - [[Wang et al. 2024 Implicit Swept Volume SDF]] - `cites` [EXTRACTED]
 - [[What C1 builds tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_0

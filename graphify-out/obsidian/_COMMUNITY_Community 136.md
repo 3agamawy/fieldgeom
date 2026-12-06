@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Edge]] - code - include/fieldgeom/brep/model.h
-- [[Found]] - code - tests/spline_test.cpp
-- [[curve_1]] - code - tests/spline_test.cpp
-- [[curve_2]] - code - include/fieldgeom/brep/model.h
-- [[edge_2]] - code - tests/spline_test.cpp
-- [[model_5]] - code - tests/spline_test.cpp
-- [[same_sense]] - code - include/fieldgeom/brep/model.h
-- [[source_1]] - code - include/fieldgeom/brep/model.h
-- [[t0]] - code - include/fieldgeom/brep/model.h
-- [[t1]] - code - include/fieldgeom/brep/model.h
-- [[v0]] - code - include/fieldgeom/brep/model.h
-- [[v1]] - code - include/fieldgeom/brep/model.h
+- [[Leaf_2]] - code - include/fieldgeom/compile/program.h
+- [[Max_1]] - code - include/fieldgeom/compile/program.h
+- [[MaxRange]] - code - include/fieldgeom/compile/program.h
+- [[Min_1]] - code - include/fieldgeom/compile/program.h
+- [[MinRange]] - code - include/fieldgeom/compile/program.h
+- [[Neg]] - code - include/fieldgeom/compile/program.h
+- [[Offset]] - code - include/fieldgeom/compile/program.h
+- [[Op]] - code - include/fieldgeom/compile/program.h
+- [[codes()]] - code - tests/compile_test.cpp
+- [[ops()]] - code - tests/compile_test.cpp
+- [[string_12]] - code
+- [[vector_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Parser Tests]]
-- 2 edges to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Expected Face Loops]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 
 ## Top bridge nodes
-- [[Edge]] - degree 17, connects to 8 communities
-- [[Found]] - degree 8, connects to 3 communities
+- [[Op]] - degree 11, connects to 3 communities
+- [[codes()]] - degree 5, connects to 3 communities
+- [[ops()]] - degree 5, connects to 3 communities

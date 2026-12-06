@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Community 18"
+community: "Assembly Representation Mapping"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Assembly_Representation_Mapping
 ---
 
 # .number()
@@ -25,4 +25,4 @@ tags:
 - [[JsonWriter]] - `method` [EXTRACTED]
 - [[JsonWriterexact()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

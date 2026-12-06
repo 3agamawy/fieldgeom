@@ -1,11 +1,11 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 192
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[check_view.sh]] - code - tools/check_view.sh
-- [[check_view.sh script]] - code - tools/check_view.sh
+- [[expected_models.inc]] - code - tests/data/step/expected_models.inc
 
 ## Live Query (requires Dataview plugin)
 

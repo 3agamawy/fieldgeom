@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L33"
+community: "Community 7"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_7
 ---
 
 # node
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:33)
+in [[scene_support.h]] · [tests/scene_support.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:102)
 
 ```cpp
-struct SetNode {  // "graph.set_node": replaces the node that has node.id
-  Node node;
+  NodeId node;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SetNode]] - `defines` [EXTRACTED]
+- [[Placed_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_7

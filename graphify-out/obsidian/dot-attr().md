@@ -41,7 +41,7 @@ Attr Schema::attr(Ent owner, std::string_view name) const {
 - [[Ent]] - `references` [EXTRACTED]
 - [[Schema]] - `method` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
+- [[string_view_5]] - `references` [EXTRACTED]
 - [[table_error()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 126"
+community: "Community 124"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_124
 ---
 
 # RoleRule
@@ -33,7 +33,7 @@ struct RoleRule {
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[meaning_1]] - `defines` [EXTRACTED]
 - [[required]] - `defines` [EXTRACTED]
-- [[role_6]] - `defines` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
+- [[role_4]] - `defines` [EXTRACTED]
+- [[string_view_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_124

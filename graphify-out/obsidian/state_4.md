@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 99"
+community: "Damage Records"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Damage_Records
 ---
 
 # state
@@ -23,6 +23,6 @@ in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:57](vscode://file/C:
 
 ## Connections
 - [[Status]] - `defines` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

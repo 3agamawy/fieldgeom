@@ -38,11 +38,11 @@ enum class Ent : std::uint16_t {
 - [[dot-principal()]] - `references` [EXTRACTED]
 - [[Attr]] - `references` [EXTRACTED]
 - [[EntityInfo]] - `references` [EXTRACTED]
-- [[None_1]] - `case_of` [EXTRACTED]
+- [[None]] - `case_of` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
 - [[Readeris()]] - `references` [EXTRACTED]
 - [[Schema]] - `references` [EXTRACTED]
-- [[role_3]] - `case_of` [EXTRACTED]
+- [[role_1]] - `case_of` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

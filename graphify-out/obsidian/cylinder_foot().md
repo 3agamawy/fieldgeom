@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 21"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_21
 ---
 
 # cylinder_foot()
@@ -37,7 +37,7 @@ Foot cylinder_foot(const Params& k, const IVec3& p) {
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[Foot_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Params_1]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]
 - [[foot()]] - `calls` [EXTRACTED]
 - [[offer_cap()]] - `calls` [EXTRACTED]
@@ -46,4 +46,4 @@ Foot cylinder_foot(const Params& k, const IVec3& p) {
 - [[rho_of()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_21

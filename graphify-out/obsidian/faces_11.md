@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 95"
-location: "L72"
+community: "Community 94"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_94
 ---
 
 # faces
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:72)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:168](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:168)
 
 ```cpp
-  bool sampled = false;  // false: the leaf has no box to take points from
-  std::vector<Tally> faces;
+  std::vector<FaceOrigin> faces;  // empty unless ByName or Waiting
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafTally]] - `defines` [EXTRACTED]
+- [[Resolved]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_94

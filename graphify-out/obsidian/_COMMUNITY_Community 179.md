@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 179
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Full]] - code - include/fieldgeom/brep/kernel.h
-- [[Half]] - code - include/fieldgeom/brep/kernel.h
-- [[Major]] - code - include/fieldgeom/brep/kernel.h
-- [[Minor]] - code - include/fieldgeom/brep/kernel.h
-- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
+- [[Sample_5]] - code
+- [[bits()]] - code - tests/shape_test.cpp
+- [[points()]] - code - tests/shape_test.cpp
+- [[same_bits()]] - code - tests/shape_test.cpp
+- [[uint64_t_12]] - code
+- [[vector_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[Sweep]] - degree 6, connects to 2 communities
+- [[points()]] - degree 5, connects to 3 communities
+- [[bits()]] - degree 4, connects to 2 communities
+- [[same_bits()]] - degree 4, connects to 2 communities

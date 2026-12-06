@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L36"
+community: "Community 79"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_79
 ---
 
 # node
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:36)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:42)
 
 ```cpp
-struct SetSuppressed {  // "graph.suppress"
-  NodeId node;
+  std::uint64_t node = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SetSuppressed]] - `defines` [EXTRACTED]
+- [[PatchId]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_79

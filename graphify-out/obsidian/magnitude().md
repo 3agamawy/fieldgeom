@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "API Tests"
+community: "Exchange-File Records"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/API_Tests
+  - community/Exchange-File_Records
 ---
 
 # magnitude()
@@ -24,8 +24,8 @@ Interval magnitude(const Interval& v) { return fg::abs(v); }
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 - [[expect_honest()]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/API_Tests
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

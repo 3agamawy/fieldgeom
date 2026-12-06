@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 21"
+community: "Community 26"
 location: "L65"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_21
+  - community/Community_26
 ---
 
 # cross()
@@ -31,4 +31,4 @@ inline IVec3 cross(const IVec3& a, const IVec3& b) {
 - [[on_path()]] - `calls` [INFERRED]
 - [[random_frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_21
+#graphify/code #graphify/INFERRED #community/Community_26

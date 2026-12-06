@@ -1,27 +1,28 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Diagnostics Counts"
-location: "L175"
+community: "Community 182"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_182
 ---
 
-# waiting
+# Waiting
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:175](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:175)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:161](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:161)
 
 ```cpp
-  std::uint64_t waiting = 0;
+  ByName,    // the feature has the face, and its node is in the graph
+  Waiting,   // found, but the feature or the face's node is suppressed
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ReferenceCount]] - `defines` [EXTRACTED]
+- [[Found_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_182

@@ -14,29 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-import()_1]] - code - include/fieldgeom/io/importer.h
-- [[dot-import()_3]] - code - src/step/reader.cpp
-- [[dot-info()_1]] - code - include/fieldgeom/io/importer.h
-- [[dot-name()]] - code - include/fieldgeom/io/source.h
-- [[dot-probe()]] - code - include/fieldgeom/io/importer.h
-- [[dot-probe()_1]] - code - tests/api_test.cpp
-- [[dot-probe()_2]] - code - src/step/reader.cpp
-- [[dot-read()_1]] - code - src/api/engine.cpp
-- [[dot-read_at()]] - code - include/fieldgeom/io/source.h
-- [[dot-size()]] - code - include/fieldgeom/io/source.h
-- [[dot-~ByteSource()]] - code - include/fieldgeom/io/source.h
-- [[dot-~Importer()]] - code - include/fieldgeom/io/importer.h
-- [[ByteSource]] - code - include/fieldgeom/io/source.h
-- [[Engineimport()]] - code - src/api/engine.cpp
-- [[Engineload()]] - code - src/api/engine.cpp
-- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
-- [[Importer]] - code - include/fieldgeom/io/importer.h
-- [[ImporterRegistryfind()]] - code - src/api/engine.cpp
-- [[StepImporter]] - code - src/step/reader.cpp
-- [[make_importer()]] - code - src/step/reader.cpp
-- [[max_bytes_1]] - code - include/fieldgeom/io/importer.h
-- [[read_all()]] - code - src/io/source.cpp
-- [[unique_ptr_4]] - code
+- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
+- [[dot-edge()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-f64()]] - code - src/brep/face_set_build.cpp
+- [[dot-finish()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-first()]] - code - src/brep/face_set_build.cpp
+- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-flush()]] - code - src/brep/face_set_build.cpp
+- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-known()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-surface()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-u32()]] - code - src/brep/face_set_build.cpp
+- [[dot-u8()]] - code - src/brep/face_set_build.cpp
+- [[dot-vec()]] - code - src/brep/face_set_build.cpp
+- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
+- [[Dump]] - code - src/brep/face_set_build.cpp
+- [[Solid_8]] - code
+- [[bytes_]] - code - src/brep/face_set_build.cpp
+- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
+- [[hash_]] - code - src/brep/face_set_build.cpp
+- [[next_edge_]] - code - src/brep/face_set_build.cpp
+- [[next_vertex_]] - code - src/brep/face_set_build.cpp
+- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,28 +46,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Geometry Reader]]
-- 8 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Explainer Pages]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 11 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[ByteSource]] - degree 20, connects to 6 communities
-- [[Engineload()]] - degree 12, connects to 5 communities
-- [[ImportOptions]] - degree 11, connects to 5 communities
-- [[Importer]] - degree 11, connects to 4 communities
-- [[dot-read()_1]] - degree 10, connects to 4 communities
+- [[Dump]] - degree 27, connects to 5 communities
+- [[dot-finish()_1]] - degree 4, connects to 2 communities
+- [[dot-edge()_2]] - degree 12, connects to 1 community
+- [[dot-u8()]] - degree 9, connects to 1 community
+- [[dot-solid()_1]] - degree 9, connects to 1 community

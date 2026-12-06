@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 41"
+community: "Edge Tessellation"
 location: "L170"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_41
+  - community/Edge_Tessellation
 ---
 
 # H5: a shape file is told by its content (it starts with a brace), not by its name
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:170](vscode://file/C:/Users/3agamawy/fieldge
 - [[Engineload()]] - `rationale_for` [INFERRED]
 - [[looks_like_shape()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_41
+#graphify/rationale #graphify/INFERRED #community/Edge_Tessellation

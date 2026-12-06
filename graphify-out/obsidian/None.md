@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 119"
-location: "L41"
+community: "Brief, Phases and Plan"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Brief_Phases_and_Plan
 ---
 
 # None
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:41)
+in [[schema.h]] · [src/step/schema.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:29)
 
 ```cpp
-  None,      // not found: the value spans both signs
+  None = 0xFFFF
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SignBy]] - `case_of` [EXTRACTED]
+- [[Ent]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

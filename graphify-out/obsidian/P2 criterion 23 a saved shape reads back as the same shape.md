@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 16"
+community: "Community 154"
 location: "L218"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_154
 ---
 
 # P2 criterion 23: a saved shape reads back as the same shape
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/P2.md:218](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - `references` [EXTRACTED]
 - [[shape_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_154

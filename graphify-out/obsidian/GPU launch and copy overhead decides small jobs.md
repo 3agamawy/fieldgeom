@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w06-cpu-gpu-fields.html"
 type: "concept"
-community: "Community 5"
+community: "Explainer Pages"
 location: "L63"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_5
+  - community/Explainer_Pages
 ---
 
 # GPU launch and copy overhead decides small jobs
@@ -50,4 +50,4 @@ function run(){R=render(...RES[st.res]);S=schedule(R);
 - [[Too little work leaves most warp slots of a big chip idle]] - `conceptually_related_to` [INFERRED]
 - [[interactivesw06-cpu-gpu-fields.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_5
+#graphify/concept #graphify/INFERRED #community/Explainer_Pages

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 191
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Range]] - code - include/fieldgeom/eval/evaluator.h
-- [[hi_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[lo_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-ends()]] - code - tools/gen_step_fixtures.py
+- [[Start and end vertex of one use of an edge.]] - rationale - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[Range]] - degree 4, connects to 2 communities
+- [[dot-ends()]] - degree 2, connects to 1 community

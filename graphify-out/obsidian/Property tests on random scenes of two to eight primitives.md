@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "View Page Builder"
 location: "L81"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/View_Page_Builder
 ---
 
 # Property tests on random scenes of two to eight primitives
@@ -54,4 +54,4 @@ Open in VS Code: [docs/specs/C1.md:81](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[specsC1]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder

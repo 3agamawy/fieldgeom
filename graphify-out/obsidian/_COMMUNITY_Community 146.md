@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - rationale - docs/specs/M0.md
-- [[CMakeLists.txt]] - document - CMakeLists.txt
-- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
-- [[T5 benchmarks use an in-house harness with JSON output]] - rationale - docs/DECISIONS.md
-- [[The bench folder comes before the tests, because the harness has unit tests of its own]] - concept - CMakeLists.txt
-- [[The benchmark harness is a library so that it can be unit tested]] - rationale - bench/CMakeLists.txt
-- [[The harness records the compiler and the build type with every run]] - concept - bench/CMakeLists.txt
-- [[benchCMakeLists.txt]] - document - bench/CMakeLists.txt
-- [[version()]] - code - src/version.cpp
-- [[version.cpp]] - code - src/version.cpp
-- [[version_string()]] - code - src/version.cpp
+- [[dot-text()_1]] - code - src/step/reader_impl.h
+- [[dot-unit_factor()]] - code - src/step/reader_impl.h
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - rationale - CMakeLists.txt
+- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
+- [[Readerunit_factor()]] - code - src/step/reader_units.cpp
+- [[lower()]] - code - src/step/reader_units.cpp
+- [[reader_units.cpp]] - code - src/step/reader_units.cpp
+- [[si_exponent()]] - code - src/step/reader_units.cpp
+- [[string_16]] - code
+- [[string_17]] - code
+- [[string_view_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,19 +34,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Diagnostic Record]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 18 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_CLI Tests]]
+- 3 edges to [[_COMMUNITY_Expected Part Data]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Expected Face Loops]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[CMakeLists.txt]] - degree 7, connects to 4 communities
-- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 3 communities
-- [[version.cpp]] - degree 5, connects to 2 communities
-- [[T5 benchmarks use an in-house harness with JSON output]] - degree 4, connects to 2 communities
-- [[version_string()]] - degree 3, connects to 2 communities
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 20 communities
+- [[Readerproduct_name()]] - degree 8, connects to 4 communities
+- [[reader_units.cpp]] - degree 8, connects to 4 communities
+- [[Readerunit_factor()]] - degree 19, connects to 3 communities
+- [[dot-text()_1]] - degree 6, connects to 2 communities

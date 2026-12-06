@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 119"
-location: "L57"
+community: "Community 122"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_122
 ---
 
 # gradient
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:57)
+in [[program.h]] · [include/fieldgeom/compile/program.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:103)
 
 ```cpp
-  Vec3 gradient;                  // unit vector: the direction in which the distance grows
+  Vec3 gradient;  // unit vector in world axes
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[LeafSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_122

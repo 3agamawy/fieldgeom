@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 30"
-location: "L81"
+community: "Assembly Reader"
+location: "L86"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_30
+  - community/Assembly_Reader
 ---
 
 # A7: a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified: a known gap, found in three files of the BenchCAD edit set
@@ -20,7 +20,7 @@ tags:
 > faces pass through each other or lie on top of each other. For such a shell "inside" has no single
 > meaning, and the engine still answers "certified".
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:81](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:81)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:86](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:86)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:81](vscode://file/C:/Users/3agamawy/fie
 - [[by_rays()]] - `conceptually_related_to` [INFERRED]
 - [[real_files_test.cpp]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_30
+#graphify/concept #graphify/INFERRED #community/Assembly_Reader

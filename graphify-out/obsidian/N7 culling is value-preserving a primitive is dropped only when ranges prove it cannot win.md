@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Assembly Representation Mapping"
+community: "Community 0"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Assembly_Representation_Mapping
+  - community/Community_0
 ---
 
 # N7: culling is value-preserving: a primitive is dropped only when ranges prove it cannot win
@@ -32,4 +32,4 @@ Open in VS Code: [docs/DECISIONS.md:102](vscode://file/C:/Users/3agamawy/fieldge
 - [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - `semantically_similar_to` [INFERRED]
 - [[U4 identical for culling means value, gradient, patch id and status, bit for bit]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Assembly_Representation_Mapping
+#graphify/rationale #graphify/INFERRED #community/Community_0

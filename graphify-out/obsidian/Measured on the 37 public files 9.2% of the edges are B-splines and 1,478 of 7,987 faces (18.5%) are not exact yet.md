@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 164"
+community: "Community 155"
 location: "L39"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_164
+  - community/Community_155
 ---
 
 # Measured on the 37 public files: 9.2% of the edges are B-splines and 1,478 of 7,987 faces (18.5%) are not exact yet
@@ -27,4 +27,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:39](vscode://file/C:/Users/3agamawy/fie
 - [[1,478 faces (18.5%) are not exact yet on a B-spline surface or bounded by a B-spline edge]] - `semantically_similar_to` [INFERRED]
 - [[A3 should B-spline edge curves be handled before P5 Recommendation yes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_164
+#graphify/concept #graphify/EXTRACTED #community/Community_155

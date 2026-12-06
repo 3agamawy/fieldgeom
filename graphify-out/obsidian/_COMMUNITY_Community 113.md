@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 113
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Viewed]] - code - apps/fg/cli.cpp
-- [[edges_1]] - code - apps/fg/cli.cpp
-- [[errors]] - code - apps/fg/cli.cpp
-- [[faces_1]] - code - apps/fg/cli.cpp
-- [[faces_not_exact_1]] - code - apps/fg/cli.cpp
-- [[file_1]] - code - apps/fg/cli.cpp
-- [[not_drawn]] - code - apps/fg/cli.cpp
-- [[note]] - code - apps/fg/cli.cpp
-- [[page]] - code - apps/fg/cli.cpp
-- [[parts_1]] - code - apps/fg/cli.cpp
-- [[solids_1]] - code - apps/fg/cli.cpp
-- [[spline_edges]] - code - apps/fg/cli.cpp
-- [[status_2]] - code - apps/fg/cli.cpp
-- [[uint64_t_4]] - code
-- [[warnings]] - code - apps/fg/cli.cpp
+- [[Totals]] - code - src/io/report.cpp
+- [[closed_solids]] - code - src/io/report.cpp
+- [[edges_2]] - code - src/io/report.cpp
+- [[edges_by_kind]] - code - src/io/report.cpp
+- [[edges_not_measured]] - code - src/io/report.cpp
+- [[faces_3]] - code - src/io/report.cpp
+- [[faces_beyond_edges]] - code - src/io/report.cpp
+- [[faces_by_kind]] - code - src/io/report.cpp
+- [[faces_not_exact]] - code - src/io/report.cpp
+- [[measured_tolerance]] - code - src/io/report.cpp
+- [[open_shells]] - code - src/io/report.cpp
+- [[shells_1]] - code - src/io/report.cpp
+- [[solids_1]] - code - src/io/report.cpp
+- [[uint64_t_3]] - code
+- [[unmeasured]] - code - src/io/report.cpp
+- [[vertices_1]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,8 +39,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[Viewed]] - degree 17, connects to 2 communities
+- [[Totals]] - degree 18, connects to 1 community
+- [[uint64_t_3]] - degree 2, connects to 1 community

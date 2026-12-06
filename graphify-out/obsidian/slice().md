@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/query.cpp"
 type: "code"
-community: "Community 116"
+community: "Community 117"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_117
 ---
 
 # slice()
@@ -34,6 +34,6 @@ void slice(const compile::Program& program, const SliceRequest& request,
 - [[probe()]] - `calls` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 - [[slice_points()]] - `calls` [EXTRACTED]
-- [[span_1]] - `references` [EXTRACTED]
+- [[span]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_117

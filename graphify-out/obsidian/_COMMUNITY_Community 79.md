@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 79
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
-- [[dot-edge()_2]] - code - src/brep/face_set_build.cpp
-- [[dot-f64()]] - code - src/brep/face_set_build.cpp
-- [[dot-finish()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-first()]] - code - src/brep/face_set_build.cpp
-- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
-- [[dot-flush()]] - code - src/brep/face_set_build.cpp
-- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-known()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-surface()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-u32()]] - code - src/brep/face_set_build.cpp
-- [[dot-u8()]] - code - src/brep/face_set_build.cpp
-- [[dot-vec()]] - code - src/brep/face_set_build.cpp
-- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
-- [[Dump]] - code - src/brep/face_set_build.cpp
-- [[Solid_7]] - code
-- [[bytes_]] - code - src/brep/face_set_build.cpp
-- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
-- [[hash_]] - code - src/brep/face_set_build.cpp
-- [[next_edge_]] - code - src/brep/face_set_build.cpp
-- [[next_vertex_]] - code - src/brep/face_set_build.cpp
-- [[uint8_t_4]] - code
-- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
+- [[BoundOnly]] - code - include/fieldgeom/eval/evaluator.h
+- [[Certified_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sample_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Status_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Unknown_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[digest_of()]] - code - tests/determinism_test.cpp
+- [[error_bound_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[face_13]] - code - include/fieldgeom/eval/evaluator.h
+- [[gradient_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[instance_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[node_16]] - code - include/fieldgeom/eval/evaluator.h
+- [[patch_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[points_around()]] - code - tests/determinism_test.cpp
+- [[put()_1]] - code - tests/determinism_test.cpp
+- [[status_7]] - code - include/fieldgeom/eval/evaluator.h
+- [[string_51]] - code
+- [[to_string()_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[uint32_t_32]] - code
+- [[uint64_t_26]] - code
+- [[uint64_t_27]] - code
+- [[value_9]] - code - include/fieldgeom/eval/evaluator.h
+- [[vector_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,16 +46,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Parser Tests]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 8 edges to [[_COMMUNITY_File Header]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
 
 ## Top bridge nodes
-- [[Dump]] - degree 27, connects to 4 communities
-- [[dot-finish()_1]] - degree 4, connects to 2 communities
-- [[dot-edge()_2]] - degree 12, connects to 1 community
-- [[dot-solid()_1]] - degree 9, connects to 1 community
-- [[dot-surface()_1]] - degree 9, connects to 1 community
+- [[Sample_1]] - degree 10, connects to 3 communities
+- [[PatchId]] - degree 10, connects to 3 communities
+- [[put()_1]] - degree 9, connects to 3 communities
+- [[digest_of()]] - degree 7, connects to 3 communities
+- [[points_around()]] - degree 6, connects to 3 communities

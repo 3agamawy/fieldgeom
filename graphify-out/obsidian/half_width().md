@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "API Tests"
+community: "Exchange-File Records"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/API_Tests
+  - community/Exchange-File_Records
 ---
 
 # half_width()
@@ -23,7 +23,7 @@ double half_width(const Interval& v) { return 0.5 * (v.hi() - v.lo()); }
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/API_Tests
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

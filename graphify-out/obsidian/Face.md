@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 71"
+community: "Community 11"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_11
 ---
 
 # Face
@@ -37,20 +37,20 @@ struct Face {
 - [[Readerbound()]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[complete_3]] - `defines` [EXTRACTED]
+- [[complete]] - `defines` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[holds_apex()]] - `references` [EXTRACTED]
 - [[is_exact()]] - `references` [EXTRACTED]
-- [[loops_2]] - `defines` [EXTRACTED]
-- [[name_22]] - `defines` [EXTRACTED]
+- [[loops]] - `defines` [EXTRACTED]
+- [[name_3]] - `defines` [EXTRACTED]
 - [[planar_area()]] - `references` [EXTRACTED]
-- [[same_sense_2]] - `defines` [EXTRACTED]
-- [[source_10]] - `defines` [EXTRACTED]
-- [[string_46]] - `references` [EXTRACTED]
-- [[surface_8]] - `defines` [EXTRACTED]
+- [[same_sense]] - `defines` [EXTRACTED]
+- [[source_3]] - `defines` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
+- [[surface_1]] - `defines` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[uint32_t_1]] - `references` [EXTRACTED]
+- [[vector]] - `references` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_11

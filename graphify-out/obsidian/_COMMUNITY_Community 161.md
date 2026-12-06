@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-enum_text()]] - code - src/step/reader_impl.h
-- [[dot-unit_factor()]] - code - src/step/reader_impl.h
-- [[Readerunit_factor()]] - code - src/step/reader_units.cpp
-- [[lower()]] - code - src/step/reader_units.cpp
-- [[reader_units.cpp]] - code - src/step/reader_units.cpp
-- [[si_exponent()]] - code - src/step/reader_units.cpp
-- [[string_20]] - code
-- [[string_view_11]] - code
+- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
+- [[IAffine]] - code - include/fieldgeom/core/ivec.h
+- [[c_1]] - code - include/fieldgeom/core/ivec.h
+- [[m]] - code - include/fieldgeom/core/ivec.h
+- [[then()]] - code - include/fieldgeom/core/ivec.h
+- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
+- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,17 +31,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Diagnostic Record]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 4 edges to [[_COMMUNITY_Community 133]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[reader_units.cpp]] - degree 8, connects to 5 communities
-- [[Readerunit_factor()]] - degree 19, connects to 4 communities
-- [[dot-enum_text()]] - degree 3, connects to 2 communities
-- [[dot-unit_factor()]] - degree 3, connects to 2 communities
+- [[IAffine]] - degree 14, connects to 6 communities
+- [[world_to_frame()]] - degree 6, connects to 4 communities
+- [[dot-apply()_1]] - degree 5, connects to 3 communities
+- [[then()]] - degree 4, connects to 2 communities
+- [[then_divide()]] - degree 3, connects to 2 communities

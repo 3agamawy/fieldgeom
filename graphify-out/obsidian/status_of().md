@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 8"
+community: "Surface and Curve Kinds"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Surface_and_Curve_Kinds
 ---
 
 # status_of()
@@ -30,8 +30,8 @@ const fg::feature::Status& status_of(const std::vector<fg::feature::Status>& all
 <!-- context:end -->
 
 ## Connections
-- [[Status_7]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[Status_6]] - `references` [EXTRACTED]
+- [[TEST()_14]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

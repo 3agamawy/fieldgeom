@@ -49,11 +49,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 33]]
-- 11 edges to [[_COMMUNITY_Community 50]]
-- 11 edges to [[_COMMUNITY_Community 64]]
+- 16 edges to [[_COMMUNITY_Community 35]]
+- 11 edges to [[_COMMUNITY_Community 51]]
+- 11 edges to [[_COMMUNITY_API Tests]]
 - 7 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
 - [[write_parts()_1]] - degree 40, connects to 5 communities

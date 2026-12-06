@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 7"
 location: "L411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_7
 ---
 
 # count_references()
@@ -43,10 +43,10 @@ ReferenceCount count_references(const Features& features, const Graph& graph) {
 <!-- context:end -->
 
 ## Connections
-- [[Features_6]] - `references` [EXTRACTED]
+- [[Features_7]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[ReferenceCount]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[resolve()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_7

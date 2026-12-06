@@ -17,25 +17,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-bound()]] - code - src/step/reader_impl.h
-- [[dot-edge()]] - code - src/step/reader_impl.h
-- [[dot-face()]] - code - src/step/reader_impl.h
-- [[dot-flag()_1]] - code - src/step/reader_impl.h
-- [[dot-follow_item()]] - code - src/step/reader_impl.h
-- [[dot-missing_face()]] - code - src/step/reader_impl.h
-- [[dot-shell()]] - code - src/step/reader_impl.h
-- [[dot-stopped()]] - code - src/step/reader_impl.h
-- [[dot-surface()]] - code - src/step/reader_impl.h
-- [[dot-text()_1]] - code - src/step/reader_impl.h
-- [[dot-vertex()]] - code - src/step/reader_impl.h
-- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - rationale - CMakeLists.txt
-- [[P1.6 geometry and topology into brepModel]] - concept - docs/TASKS.md
-- [[Readerbound()]] - code - src/step/reader_topology.cpp
-- [[Readerface()]] - code - src/step/reader_topology.cpp
-- [[Readershell()]] - code - src/step/reader_topology.cpp
-- [[Readersolid()]] - code - src/step/reader_topology.cpp
-- [[Solid_8]] - code
-- [[reader_topology.cpp]] - code - src/step/reader_topology.cpp
+- [[Dir2]] - code - include/fieldgeom/brep/kernel.h
+- [[Full]] - code - include/fieldgeom/brep/kernel.h
+- [[Half]] - code - include/fieldgeom/brep/kernel.h
+- [[Major_1]] - code - include/fieldgeom/brep/kernel.h
+- [[Minor_1]] - code - include/fieldgeom/brep/kernel.h
+- [[Stretch]] - code - include/fieldgeom/brep/kernel.h
+- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
+- [[a_4]] - code - include/fieldgeom/brep/kernel.h
+- [[b_3]] - code - include/fieldgeom/brep/kernel.h
+- [[c_2]] - code - include/fieldgeom/brep/kernel.h
+- [[d0]] - code - include/fieldgeom/brep/kernel.h
+- [[d1]] - code - include/fieldgeom/brep/kernel.h
+- [[frame_7]] - code - include/fieldgeom/brep/kernel.h
+- [[kind_18]] - code - include/fieldgeom/brep/kernel.h
+- [[s]] - code - include/fieldgeom/brep/kernel.h
+- [[sweep_3]] - code - include/fieldgeom/brep/kernel.h
+- [[t0_5]] - code - include/fieldgeom/brep/kernel.h
+- [[t1_4]] - code - include/fieldgeom/brep/kernel.h
+- [[travel()]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,38 +45,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_Community 10]]
-- 17 edges to [[_COMMUNITY_Community 13]]
-- 12 edges to [[_COMMUNITY_File Header]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 2 edges to [[_COMMUNITY_Community 161]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Parser Tests]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 9 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 21 communities
-- [[reader_topology.cpp]] - degree 15, connects to 6 communities
-- [[dot-stopped()]] - degree 10, connects to 5 communities
-- [[Readerface()]] - degree 19, connects to 4 communities
-- [[Readerbound()]] - degree 17, connects to 4 communities
+- [[Stretch]] - degree 33, connects to 8 communities
+- [[travel()]] - degree 4, connects to 3 communities
+- [[Dir2]] - degree 5, connects to 2 communities
+- [[Sweep]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w04-bvh.html"
 type: "rationale"
-community: "Assembly Representation Mapping"
+community: "Explainer Pages"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Assembly_Representation_Mapping
+  - community/Explainer_Pages
 ---
 
 # A box farther away than the closest face found so far is skipped, and the answer equals measuring every face
@@ -36,4 +36,4 @@ Groups it belongs to:
 - [[imgbvh.png]] - `references` [EXTRACTED]
 - [[interactivesw04-bvh.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Assembly_Representation_Mapping
+#graphify/rationale #graphify/INFERRED #community/Explainer_Pages

@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-all()]] - code - bench/harness.h
-- [[Benchmark]] - code - bench/harness.h
-- [[Registry]] - code - bench/harness.h
-- [[benchmarks_]] - code - bench/harness.h
-- [[body]] - code - bench/harness.h
-- [[function_2]] - code
-- [[is_selected()]] - code - bench/harness.cpp
-- [[name_8]] - code - bench/harness.h
-- [[peak_memory_bytes()]] - code - bench/harness.cpp
-- [[run()_1]] - code - bench/harness.cpp
-- [[run_benchmarks()]] - code - bench/harness.cpp
-- [[uint64_t_7]] - code
+- [[L5 not checked is a state of its own and is never reported as ok]] - rationale - docs/DECISIONS.md
+- [[Leaf_1]] - code
+- [[coverage()]] - code - src/feature/check.cpp
+- [[face_count()]] - code - src/feature/check.cpp
+- [[face_exists()]] - code - src/feature/check.cpp
+- [[featurecheck.cpp]] - code - src/feature/check.cpp
+- [[finite()]] - code - src/feature/check.cpp
+- [[has_axis()]] - code - src/feature/check.cpp
+- [[is_primitive()]] - code - src/feature/check.cpp
+- [[sample_leaf()]] - code - src/feature/check.cpp
+- [[shape_of()]] - code - src/feature/check.cpp
+- [[uint32_t_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +35,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 153]]
-- 4 edges to [[_COMMUNITY_Community 114]]
+- 9 edges to [[_COMMUNITY_Community 141]]
+- 6 edges to [[_COMMUNITY_Community 149]]
+- 5 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 13]]
 - 3 edges to [[_COMMUNITY_Community 147]]
-- 3 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 129]]
+- 3 edges to [[_COMMUNITY_Expected Face Loops]]
+- 3 edges to [[_COMMUNITY_JSON Writer]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 
 ## Top bridge nodes
-- [[run_benchmarks()]] - degree 13, connects to 6 communities
-- [[run()_1]] - degree 8, connects to 4 communities
-- [[Registry]] - degree 8, connects to 3 communities
-- [[Benchmark]] - degree 8, connects to 2 communities
-- [[is_selected()]] - degree 4, connects to 2 communities
+- [[featurecheck.cpp]] - degree 33, connects to 11 communities
+- [[sample_leaf()]] - degree 14, connects to 6 communities
+- [[face_count()]] - degree 11, connects to 2 communities
+- [[coverage()]] - degree 6, connects to 2 communities
+- [[uint32_t_6]] - degree 5, connects to 2 communities

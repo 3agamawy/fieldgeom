@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Community 80"
+community: "Community 68"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_68
 ---
 
 # ByteSource
@@ -54,4 +54,4 @@ class ByteSource {
 - [[read_all()]] - `references` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_68

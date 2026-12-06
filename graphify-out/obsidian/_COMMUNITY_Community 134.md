@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AShearedPlacementIsRefused]] - code
-- [[ASolidThatIsNotExactMustSaySo]] - code
-- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - code
-- [[AloneItAnswersAsItsFaceSet]] - code
-- [[AnOpenOrUnboundedSolidPromisesNothing]] - code
-- [[CompileSaysWhatIsWrongWithAResource]] - code
-- [[InsideBooleansItBehavesLikeItsTwin]] - code
-- [[PlacedAndScaledItAnswersLikeItsTwin]] - code
-- [[SolidLeaf]] - code
-- [[TEST()_2]] - code - tests/solid_leaf_test.cpp
-- [[place()]] - code - tests/solid_leaf_test.cpp
-- [[placed()]] - code - tests/solid_leaf_test.cpp
+- [[dot-all()]] - code - bench/harness.h
+- [[Benchmark]] - code - bench/harness.h
+- [[Registry]] - code - bench/harness.h
+- [[benchmarks_]] - code - bench/harness.h
+- [[body]] - code - bench/harness.h
+- [[function_1]] - code
+- [[is_selected()]] - code - bench/harness.cpp
+- [[name_12]] - code - bench/harness.h
+- [[peak_memory_bytes()]] - code - bench/harness.cpp
+- [[run()_2]] - code - bench/harness.cpp
+- [[run_benchmarks()]] - code - bench/harness.cpp
+- [[uint64_t_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,18 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_API Tests]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 5 edges to [[_COMMUNITY_Community 150]]
+- 4 edges to [[_COMMUNITY_Community 116]]
+- 4 edges to [[_COMMUNITY_Assembly Reader]]
+- 3 edges to [[_COMMUNITY_Community 145]]
+- 3 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[TEST()_2]] - degree 24, connects to 8 communities
-- [[place()]] - degree 5, connects to 4 communities
-- [[placed()]] - degree 4, connects to 2 communities
+- [[run_benchmarks()]] - degree 13, connects to 6 communities
+- [[run()_2]] - degree 8, connects to 4 communities
+- [[Registry]] - degree 8, connects to 3 communities
+- [[Benchmark]] - degree 8, connects to 2 communities
+- [[is_selected()]] - degree 4, connects to 2 communities

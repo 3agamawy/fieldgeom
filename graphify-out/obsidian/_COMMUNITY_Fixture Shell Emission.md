@@ -18,35 +18,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-active_inputs()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-add_face_set()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-add_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-classify()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-restore()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-validate()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-value()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-with_node()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-with_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-without_node()]] - code - include/fieldgeom/graph/graph.h
-- [[Graph]] - code - include/fieldgeom/graph/graph.h
-- [[Graphfind_param()]] - code - src/graph/graph.cpp
-- [[Graphvalue()]] - code - src/graph/graph.cpp
-- [[Graphwith_param()]] - code - src/graph/graph.cpp
-- [[Param]] - code - include/fieldgeom/graph/graph.h
-- [[ParamId]] - code - include/fieldgeom/graph/graph.h
-- [[id_12]] - code - include/fieldgeom/graph/graph.h
-- [[name_19]] - code - include/fieldgeom/graph/graph.h
-- [[next_node_]] - code - include/fieldgeom/graph/graph.h
-- [[next_param_]] - code - include/fieldgeom/graph/graph.h
-- [[span_9]] - code
-- [[to_json()_1]] - code - src/graph/shape.cpp
-- [[uint64_t_17]] - code
-- [[v_2]] - code - include/fieldgeom/graph/graph.h
-- [[value_8]] - code - include/fieldgeom/graph/graph.h
+- [[dot-__init__()_2]] - code - tools/express_attrs.py
+- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
+- [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - concept - docs/OPEN_QUESTIONS.md
+- [[Entity]] - code - tools/express_attrs.py
+- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
+- [[Layer 2 what the entities mean, a table of entity types and attribute orders]] - concept - docs/specs/P1.md
+- [[Legal and licensing rules (brief section 7)]] - concept - docs/PROJECT_BRIEF.md
+- [[Legal and patent concerns do not steer design and stay out of the repo]] - rationale - docs/PROJECT_BRIEF.md
+- [[Process P1 reference papers only from the brief's links and legitimate open copies]] - rationale - docs/DECISIONS.md
+- [[Process P2 the git author identity is set for this repository only]] - rationale - docs/DECISIONS.md
+- [[Process P3 legal and patent observations are reported in chat only]] - rationale - docs/DECISIONS.md
+- [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - rationale - docs/DECISIONS.md
+- [[Process P7 the exchange-file syntax follows a publicly hosted committee draft of the format's third edition]] - rationale - docs/DECISIONS.md
+- [[Process P8 assembly placement follows the PDM Schema Usage Guide, release 4.3]] - rationale - docs/DECISIONS.md
+- [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - rationale - docs/DECISIONS.md
+- [[Process decisions (P1 to P9)]] - concept - docs/DECISIONS.md
+- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - concept - docs/specs/P1.md
+- [[The ISO STEP standards are paywalled do not copy their text]] - rationale - docs/PROJECT_BRIEF.md
+- [[cmd_check()]] - code - tools/express_attrs.py
+- [[cmd_show()]] - code - tools/express_attrs.py
+- [[describe()_1]] - code - tools/express_attrs.py
+- [[entity_table.inc]] - code - src/step/entity_table.inc
+- [[express_attrs.py]] - code - tools/express_attrs.py
+- [[full_order()]] - code - tools/express_attrs.py
+- [[main()_2]] - code - tools/express_attrs.py
+- [[parse_schema()]] - code - tools/express_attrs.py
+- [[re]] - concept
+- [[strip_comments()]] - code - tools/express_attrs.py
+- [[table_full()]] - code - tools/express_attrs.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,36 +56,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 40]]
-- 15 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 8 edges to [[_COMMUNITY_Edge Tessellation]]
-- 8 edges to [[_COMMUNITY_View Page Builder]]
-- 5 edges to [[_COMMUNITY_Community 121]]
-- 5 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[Graph]] - degree 92, connects to 23 communities
-- [[to_json()_1]] - degree 13, connects to 8 communities
-- [[Param]] - degree 11, connects to 5 communities
-- [[ParamId]] - degree 8, connects to 3 communities
-- [[Graphvalue()]] - degree 4, connects to 2 communities
+- [[Process decisions (P1 to P9)]] - degree 10, connects to 3 communities
+- [[Legal and licensing rules (brief section 7)]] - degree 5, connects to 3 communities
+- [[Layer 2 what the entities mean, a table of entity types and attribute orders]] - degree 5, connects to 3 communities
+- [[express_attrs.py]] - degree 14, connects to 2 communities
+- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - degree 8, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "tests/api_test.cpp"
 type: "code"
-community: "API Tests"
-location: "L97"
+community: "Community 61"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/API_Tests
+  - community/Community_61
 ---
 
 # TEST()
@@ -14,66 +14,57 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:97)
+in [[api_test.cpp]] · [tests/api_test.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`FaceSet.EveryTestModelIsPreparedInFull`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:97): ------------------------------------------------------------------------- preparation
-- [`FaceSet.DistanceSignAndFaceAgreeWithTheReferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:122): ---------------------------------------------------- criteria 7, 8, 9, 10 and 12, in one sweep
-- [`FaceSet.InTrimAgreesWithTheSlowTest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:231): ----------------------------------------------------------------------------- criterion 11
-- [`FaceSet.SpecialPositionsKeepEveryPromise`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:314): ----------------------------------------------------------------------------- criterion 13 Points where a formula could divide by zero or a rule could fail to choose: every vertex, the middle of every edge, points of every face, and the centres, axes and apexes of the surfaces and curves.
-- [`FaceSet.RaysAgreeWithTheNearestFeatureAndWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:411): ----------------------------------------------------------------------------- criterion 14
-- [`FaceSet.TheFoldOfTheWedgeFallsBackToRays`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:452): Where two faces fold onto each other the nearest edge has no side of its own. The wedge has such an edge along the y axis, and the points here are the ones nearest to it.
-- [`FaceSet.AFileWithGapsGetsAWiderBoundThatHolds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:508): Every edge curve is moved 3 microns off its place. The surfaces and the vertices stay. The solid the file then states is each surface trimmed by its own, displaced, curves.
-- [`FaceSet.ARayNeverSlipsThroughTheStepBetweenTwoFaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:582): Every plane of the box is moved 0.3 mm along its own normal. The edges and the vertices stay, so each face now ends in a step of that height. A ray can pass through such a step and meet neither of the two faces, or both: it must be given up, never counted.
-- [`FaceSet.AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:707): The bracket with one straight edge given a curve the kernel does not evaluate. The two faces that use the edge are then known only as boxes.
-- [`FaceSet.ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:776): The same from a file: the bracket with the end face of one leg on a B-spline surface. The reader keeps the box of the surface's control points, which the test knows from the fixture (tools/gen_step_fixtures.py).
-- [`FaceSet.BSplineEdgesAndSurfacesAllGetBoxes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:798): The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational: every face still has a box, so the solid can be asked.
-- [`FaceSet.AFaceWithoutABoxMakesTheWholeSolidUnknown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:820): A face whose surface is of a kind that gives no box leaves nothing to say about the solid.
-- [`FaceSet.AnOpenShellIsNeverCertified`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:849): An open shell has no inside: distances are given without a promise.
-- [`FaceSet.TheHierarchyChangesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:867): ----------------------------------------------------------------------------- criterion 17
-- [`FaceSet.TheContentIdNamesTheSolidAndNothingElse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:895): ------------------------------------------------------------------------- the content id The id names what the answers depend on: the solid's geometry, its face numbers and the tolerance. Where the file kept its entities does not matter.
+- [`Engine.HasAVersionAndReadsStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
+- [`Engine.AnImportGivesWhatTheReaderGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:88)
+- [`Engine.ReadsFromMemoryAsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:108)
+- [`Engine.AFileThatIsNotThereFailsWithAMessage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:120)
+- [`Engine.ContentThatNoImporterKnowsFails`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:129)
+- [`Engine.ADamagedFileIsReadAndSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:141)
+- [`Engine.AJobReportsProgressAndCanBeCancelled`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:152)
+- [`Engine.DestroyingAJobCancelsItAndWaits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:173)
+- [`Engine.AnImporterThatThrowsFailsItsJobOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:184)
+- [`Engine.JobsRunSideBySide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:197)
+- [`Engine.LoadingGivesTheFieldOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:221)
+- [`Engine.ALoadThatFailsOrIsCancelledPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:241)
+- [`Engine.ADamagedFileLoadsAsASceneWithoutAField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:263)
+- [`Engine.AShapeFileLoadsAsTheFieldOfItsGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:284): A shape file is the engine's own format: it loads through the same call as a STEP file, with no importer, and its field is the field of the graph it holds.
+- [`Engine.ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:334): A shape file that cannot be read is a scene without a field whose diagnostics say why, as for a damaged STEP file. No part of it is used.
+- [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:350)
+- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:384)
+- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:404): ----------------------------------------------------------------------------- queries
+- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:435)
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_3]] - `calls` [INFERRED]
-- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
-- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - `references` [EXTRACTED]
-- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - `references` [EXTRACTED]
-- [[AFileWithGapsGetsAWiderBoundThatHolds]] - `references` [EXTRACTED]
-- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - `references` [EXTRACTED]
-- [[AnOpenShellIsNeverCertified]] - `references` [EXTRACTED]
-- [[BSplineEdgesAndSurfacesAllGetBoxes]] - `references` [EXTRACTED]
-- [[DistanceSignAndFaceAgreeWithTheReferences]] - `references` [EXTRACTED]
-- [[EveryTestModelIsPreparedInFull]] - `references` [EXTRACTED]
-- [[FaceSet_6]] - `references` [EXTRACTED]
-- [[InTrimAgreesWithTheSlowTest]] - `references` [EXTRACTED]
-- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - `references` [EXTRACTED]
-- [[SpecialPositionsKeepEveryPromise]] - `references` [EXTRACTED]
-- [[TheContentIdNamesTheSolidAndNothingElse]] - `references` [EXTRACTED]
-- [[TheFoldOfTheWedgeFallsBackToRays]] - `references` [EXTRACTED]
-- [[TheHierarchyChangesNothing]] - `references` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[expect_honest()]] - `calls` [EXTRACTED]
-- [[face_cloud()]] - `calls` [INFERRED]
-- [[face_set_test.cpp]] - `contains` [EXTRACTED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[half_width()]] - `calls` [EXTRACTED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[loaded()]] - `calls` [EXTRACTED]
-- [[loop_points()]] - `calls` [INFERRED]
-- [[magnitude()]] - `calls` [EXTRACTED]
-- [[nearest_face()]] - `calls` [INFERRED]
-- [[on_twin_surface()]] - `calls` [INFERRED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[refit_edges()]] - `calls` [EXTRACTED]
-- [[solid_points()]] - `calls` [INFERRED]
-- [[surface_point()]] - `calls` [INFERRED]
-- [[to_boundary()]] - `calls` [INFERRED]
-- [[to_string()_2]] - `calls` [INFERRED]
-- [[twin_of()]] - `calls` [INFERRED]
-- [[winding()]] - `calls` [INFERRED]
+- [[dot-import()_2]] - `calls` [EXTRACTED]
+- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - `references` [EXTRACTED]
+- [[ADamagedFileIsReadAndSaysSo]] - `references` [EXTRACTED]
+- [[ADamagedFileLoadsAsASceneWithoutAField]] - `references` [EXTRACTED]
+- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - `references` [EXTRACTED]
+- [[AFileThatIsNotThereFailsWithAMessage]] - `references` [EXTRACTED]
+- [[AJobReportsProgressAndCanBeCancelled]] - `references` [EXTRACTED]
+- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - `references` [EXTRACTED]
+- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - `references` [EXTRACTED]
+- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - `references` [EXTRACTED]
+- [[AnImportGivesWhatTheReaderGives]] - `references` [EXTRACTED]
+- [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
+- [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
+- [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
+- [[Engine]] - `references` [EXTRACTED]
+- [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
+- [[JobsRunSideBySide]] - `references` [EXTRACTED]
+- [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
+- [[Query]] - `references` [EXTRACTED]
+- [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
+- [[StatesHaveNames]] - `references` [EXTRACTED]
+- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
+- [[api_test.cpp]] - `contains` [EXTRACTED]
+- [[data()_2]] - `calls` [EXTRACTED]
+- [[report_of()]] - `calls` [EXTRACTED]
+- [[some_points()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/API_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_61

@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Foot]] - code - include/fieldgeom/brep/kernel.h
-- [[apex]] - code - include/fieldgeom/brep/kernel.h
-- [[distance]] - code - include/fieldgeom/brep/kernel.h
-- [[normal]] - code - include/fieldgeom/brep/kernel.h
-- [[point_1]] - code - include/fieldgeom/brep/kernel.h
-- [[side]] - code - include/fieldgeom/brep/kernel.h
+- [[Model_3]] - code
+- [[edited()_1]] - code - apps/fg/model.cpp
+- [[load_model()]] - code - apps/fg/model.cpp
+- [[string_22]] - code
+- [[text_of()]] - code - apps/fg/model.cpp
+- [[vector_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[Foot]] - degree 8, connects to 3 communities
+- [[load_model()]] - degree 9, connects to 5 communities
+- [[edited()_1]] - degree 7, connects to 3 communities
+- [[text_of()]] - degree 3, connects to 1 community

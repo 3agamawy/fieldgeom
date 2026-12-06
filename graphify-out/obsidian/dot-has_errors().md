@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 152"
 location: "L57"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Expected_Face_Loops
+  - community/Community_152
 ---
 
 # .has_errors()
@@ -24,11 +24,11 @@ tags:
 ## Connections
 - [[dot-total()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
-- [[TEST()_11]] - `calls` [INFERRED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_5]] - `calls` [INFERRED]
+- [[TEST()_1]] - `calls` [INFERRED]
 - [[TEST_P()_1]] - `calls` [INFERRED]
 - [[features()]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Expected_Face_Loops
+#graphify/code #graphify/INFERRED #community/Community_152

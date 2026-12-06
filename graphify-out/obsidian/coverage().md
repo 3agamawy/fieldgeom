@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 135"
 location: "L442"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_135
 ---
 
 # coverage()
@@ -62,10 +62,10 @@ Coverage coverage(const graph::Shape& shape, const compile::Program& program) {
 
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_12]] - `references` [EXTRACTED]
-- [[face_count()_1]] - `calls` [EXTRACTED]
+- [[Shape_5]] - `references` [EXTRACTED]
+- [[face_count()]] - `calls` [EXTRACTED]
 - [[face_exists()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[nodes_under()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_135

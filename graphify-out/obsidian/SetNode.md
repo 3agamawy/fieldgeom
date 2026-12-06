@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 50"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_50
 ---
 
 # SetNode
@@ -26,8 +26,8 @@ struct SetNode {  // "graph.set_node": replaces the node that has node.id
 ## Connections
 - [[dot-operator()()_1]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
-- [[Node_13]] - `references` [EXTRACTED]
+- [[Node_10]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[node_15]] - `defines` [EXTRACTED]
+- [[node_12]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_50

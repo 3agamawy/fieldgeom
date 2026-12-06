@@ -1,12 +1,12 @@
 ---
 source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Community 16"
+community: "JSON Writer"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/JSON_Writer
 ---
 
 # Case
@@ -28,10 +28,10 @@ struct Case {
 
 ## Connections
 - [[file_of()]] - `references` [EXTRACTED]
-- [[hi]] - `defines` [EXTRACTED]
-- [[id_6]] - `defines` [EXTRACTED]
-- [[lo]] - `defines` [EXTRACTED]
+- [[hi_3]] - `defines` [EXTRACTED]
+- [[id_16]] - `defines` [EXTRACTED]
+- [[lo_3]] - `defines` [EXTRACTED]
 - [[oracle_test.cpp]] - `contains` [EXTRACTED]
 - [[volume]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

@@ -1,28 +1,27 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 119"
-location: "L42"
+community: "Community 114"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_114
 ---
 
-# Surface
+# surface
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:42)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:61)
 
 ```cpp
-  None,      // not found: the value spans both signs
-  Surface,   // the point is on the surface within the bound, so no sign is needed
+  std::uint64_t id, surface;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SignBy]] - `case_of` [EXTRACTED]
+- [[XFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_114

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Exchange-File Records"
+community: "Community 6"
 location: "L83"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Exchange-File_Records
+  - community/Community_6
 ---
 
 # S5: one facade fg::api with three faces (C++, Python, HTTP service); clients contain no geometry code
@@ -31,4 +31,4 @@ Open in VS Code: [docs/DECISIONS.md:86](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - `semantically_similar_to` [INFERRED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Exchange-File_Records
+#graphify/rationale #graphify/INFERRED #community/Community_6

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 125"
+community: "Community 132"
 location: "L175"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_125
+  - community/Community_132
 ---
 
 # H10: fg view shows a shape file as slices only
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:175](vscode://file/C:/Users/3agamawy/fieldge
 - [[A shape file has no edges to draw the slices then give the size of the view]] - `references` [INFERRED]
 - [[view()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_125
+#graphify/rationale #graphify/INFERRED #community/Community_132

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 127
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Loaded]] - code - tests/face_set_test.cpp
-- [[at()]] - code - tests/face_set_test.cpp
-- [[box_3]] - code - tests/face_set_test.cpp
-- [[cloud_2]] - code - tests/face_set_test.cpp
-- [[diagnostics_3]] - code - tests/face_set_test.cpp
-- [[file_2]] - code - tests/face_set_test.cpp
-- [[model_3]] - code - tests/face_set_test.cpp
-- [[program_3]] - code - tests/face_set_test.cpp
-- [[result_2]] - code - tests/face_set_test.cpp
-- [[set_2]] - code - tests/face_set_test.cpp
-- [[shared_ptr_3]] - code
-- [[string_9]] - code
-- [[tolerance]] - code - tests/face_set_test.cpp
-- [[twin_2]] - code - tests/face_set_test.cpp
+- [[dot-reported_accuracy()]] - code - bench/harness.h
+- [[Accuracy]] - code - bench/harness.h
+- [[Result]] - code - bench/harness.h
+- [[accuracy_1]] - code - bench/harness.h
+- [[bound_mm]] - code - bench/harness.h
+- [[error_mm]] - code - bench/harness.h
+- [[metrics]] - code - bench/harness.h
+- [[name_9]] - code - bench/harness.h
+- [[no_accuracy_reason]] - code - bench/harness.h
+- [[optional]] - code
+- [[repetitions]] - code - bench/harness.h
+- [[seconds_median]] - code - bench/harness.h
+- [[seconds_min]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +36,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_API Tests]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Parser Tests]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 6 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 144]]
 
 ## Top bridge nodes
-- [[Loaded]] - degree 24, connects to 9 communities
-- [[at()]] - degree 5, connects to 3 communities
+- [[Result]] - degree 15, connects to 4 communities
+- [[Accuracy]] - degree 7, connects to 3 communities
+- [[optional]] - degree 5, connects to 2 communities
+- [[dot-reported_accuracy()]] - degree 4, connects to 2 communities

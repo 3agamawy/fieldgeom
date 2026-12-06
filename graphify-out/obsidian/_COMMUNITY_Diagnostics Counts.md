@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 32
 ---
 
 # Diagnostics Counts
 
-**Members:** 30 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,36 +17,38 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-empty()]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find()_1]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find_datum()]] - code - include/fieldgeom/graph/feature.h
-- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
-- [[Datum]] - code - include/fieldgeom/graph/feature.h
-- [[DatumId]] - code - include/fieldgeom/graph/feature.h
-- [[Features]] - code - include/fieldgeom/graph/feature.h
-- [[Features_6]] - code
-- [[Featuresfind_datum()]] - code - src/graph/feature.cpp
-- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
-- [[Resolved]] - code - include/fieldgeom/graph/feature.h
-- [[args_2]] - code - include/fieldgeom/graph/feature.h
-- [[by_name]] - code - include/fieldgeom/graph/feature.h
-- [[count_references()]] - code - src/graph/feature.cpp
-- [[datums]] - code - include/fieldgeom/graph/feature.h
-- [[faces_6]] - code - include/fieldgeom/graph/feature.h
-- [[how]] - code - include/fieldgeom/graph/feature.h
-- [[id_11]] - code - include/fieldgeom/graph/feature.h
-- [[kind_12]] - code - include/fieldgeom/graph/feature.h
-- [[list_3]] - code - include/fieldgeom/graph/feature.h
-- [[missing_1]] - code - include/fieldgeom/graph/feature.h
-- [[name_18]] - code - include/fieldgeom/graph/feature.h
-- [[next_datum]] - code - include/fieldgeom/graph/feature.h
-- [[next_feature]] - code - include/fieldgeom/graph/feature.h
-- [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[resolve()]] - code - src/graph/feature.cpp
-- [[uint64_t_15]] - code
-- [[v_1]] - code - include/fieldgeom/graph/feature.h
+- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
+- [[Group]] - code - src/step/reader_impl.h
+- [[Mapped]] - code - src/step/reader_impl.h
+- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
+- [[RepInfo]] - code - src/step/reader_impl.h
+- [[Usage]] - code - src/step/reader_impl.h
+- [[built_]] - code - src/step/reader_impl.h
+- [[child_2]] - code - src/step/reader_impl.h
+- [[child_group]] - code - src/step/reader_impl.h
+- [[component_3]] - code - src/step/reader_impl.h
+- [[done]] - code - src/step/reader_impl.h
+- [[group_2]] - code - src/step/reader_impl.h
+- [[inst_1]] - code - src/step/reader_impl.h
+- [[int32_t_1]] - code
+- [[item]] - code - src/step/reader_impl.h
+- [[map_4]] - code - src/step/reader_impl.h
+- [[mapped_1]] - code - src/step/reader_impl.h
+- [[mapped_rep]] - code - src/step/reader_impl.h
+- [[origin_1]] - code - src/step/reader_impl.h
+- [[parent_2]] - code - src/step/reader_impl.h
+- [[parent_group]] - code - src/step/reader_impl.h
+- [[part_8]] - code - src/step/reader_impl.h
+- [[placed_3]] - code - src/step/reader_impl.h
+- [[products]] - code - src/step/reader_impl.h
+- [[rep]] - code - src/step/reader_impl.h
+- [[reps]] - code - src/step/reader_impl.h
+- [[solids_6]] - code - src/step/reader_impl.h
+- [[uint32_t_22]] - code
+- [[usage_1]] - code - src/step/reader_impl.h
+- [[usage_only]] - code - src/step/reader_impl.h
+- [[valid]] - code - src/step/reader_impl.h
 - [[vector_39]] - code
-- [[waiting_1]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,23 +58,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Edge Tessellation]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 180]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_CLI Tests]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Expected Part Data]]
 
 ## Top bridge nodes
-- [[Datum]] - degree 14, connects to 6 communities
-- [[Features]] - degree 18, connects to 5 communities
-- [[Resolved]] - degree 7, connects to 3 communities
-- [[resolve()]] - degree 7, connects to 3 communities
-- [[ReferenceCount]] - degree 9, connects to 2 communities
+- [[Readerresolve_mapped()]] - degree 7, connects to 4 communities
+- [[Mapped]] - degree 12, connects to 3 communities
+- [[RepInfo]] - degree 11, connects to 3 communities
+- [[Group]] - degree 10, connects to 2 communities
+- [[uint32_t_22]] - degree 7, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 43"
+community: "Diagnostics Counts"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Diagnostics_Counts
 ---
 
 # uint32_t
@@ -25,4 +25,4 @@ tags:
 - [[Usage]] - `references` [EXTRACTED]
 - [[built_]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

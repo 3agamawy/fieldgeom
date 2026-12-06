@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 114
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_2]] - code - bench/harness.h
-- [[dot-metric()]] - code - bench/harness.h
-- [[dot-no_accuracy()]] - code - bench/harness.h
-- [[Context_6]] - code
-- [[append_key()]] - code - bench/harness.cpp
-- [[append_number()]] - code - bench/harness.cpp
-- [[append_string()]] - code - bench/harness.cpp
-- [[function_1]] - code
-- [[int64_t_1]] - code
-- [[main()]] - code - bench/main.cpp
-- [[probe_model()]] - code - bench/main.cpp
-- [[string_5]] - code
-- [[string_view_5]] - code
-- [[to_json()]] - code - bench/harness.cpp
-- [[vector_7]] - code
+- [[XCoEdge]] - code - tests/reader_test.cpp
+- [[XFace]] - code - tests/reader_test.cpp
+- [[XLoop]] - code - tests/reader_test.cpp
+- [[by_entity()]] - code - tests/reader_test.cpp
+- [[coedges_1]] - code - tests/reader_test.cpp
+- [[edge_2]] - code - tests/reader_test.cpp
+- [[id_1]] - code - tests/reader_test.cpp
+- [[loops_1]] - code - tests/reader_test.cpp
+- [[map]] - code
+- [[reversed_1]] - code - tests/reader_test.cpp
+- [[same]] - code - tests/reader_test.cpp
+- [[same_cycle()]] - code - tests/reader_test.cpp
+- [[surface_2]] - code - tests/reader_test.cpp
+- [[uint64_t_4]] - code
+- [[vector_2]] - code
+- [[vertex_2]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,18 +39,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 153]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 170]]
+- 2 edges to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 163]]
 - 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[to_json()]] - degree 12, connects to 5 communities
-- [[probe_model()]] - degree 6, connects to 2 communities
-- [[dot-add()_2]] - degree 5, connects to 2 communities
-- [[dot-metric()]] - degree 4, connects to 2 communities
-- [[dot-no_accuracy()]] - degree 4, connects to 2 communities
+- [[uint64_t_4]] - degree 11, connects to 7 communities
+- [[vector_2]] - degree 9, connects to 5 communities
+- [[by_entity()]] - degree 7, connects to 3 communities
+- [[same_cycle()]] - degree 5, connects to 3 communities
+- [[XFace]] - degree 9, connects to 2 communities

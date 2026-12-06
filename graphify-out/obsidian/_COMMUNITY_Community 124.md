@@ -14,20 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - code
-- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
-- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
-- [[Surface_3]] - code
-- [[TEST()_1]] - code - tests/reader_test.cpp
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
-- [[UnitVariantsAreTheSamePart]] - code
-- [[import()]] - code - tests/reader_test.cpp
-- [[near]] - code - src/brep/face_set.cpp
-- [[read_file()]] - code - tests/reader_test.cpp
-- [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_7]] - code
-- [[with_spline_surface()]] - code - tests/reader_test.cpp
+- [[KindRule]] - code - include/fieldgeom/graph/feature.h
+- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
+- [[catalogue()]] - code - src/graph/feature.cpp
+- [[expect_1]] - code - include/fieldgeom/graph/feature.h
+- [[kind_5]] - code - include/fieldgeom/graph/feature.h
+- [[meaning]] - code - include/fieldgeom/graph/feature.h
+- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
+- [[needs_source]] - code - include/fieldgeom/graph/feature.h
+- [[required]] - code - include/fieldgeom/graph/feature.h
+- [[role_4]] - code - include/fieldgeom/graph/feature.h
+- [[roles]] - code - include/fieldgeom/graph/feature.h
+- [[span_2]] - code
+- [[span_3]] - code
+- [[string_view_8]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
 
 ## Top bridge nodes
-- [[TEST()_1]] - degree 15, connects to 4 communities
-- [[import()]] - degree 6, connects to 3 communities
-- [[string_7]] - degree 6, connects to 2 communities
-- [[spline_surface()]] - degree 4, connects to 2 communities
-- [[read_file()]] - degree 5, connects to 1 community
+- [[KindRule]] - degree 10, connects to 2 communities
+- [[RoleRule]] - degree 8, connects to 2 communities
+- [[catalogue()]] - degree 3, connects to 1 community

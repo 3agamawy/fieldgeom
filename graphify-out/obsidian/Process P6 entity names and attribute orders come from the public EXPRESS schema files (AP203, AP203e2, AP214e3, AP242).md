@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "CLI Tests"
+community: "Fixture Shell Emission"
 location: "L117"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Fixture_Shell_Emission
 ---
 
 # Process P6: entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:120](vscode://file/C:/Users/3agamawy/fieldge
 - [[entity_table.inc]] - `rationale_for` [EXTRACTED]
 - [[express_attrs.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CLI_Tests
+#graphify/rationale #graphify/EXTRACTED #community/Fixture_Shell_Emission

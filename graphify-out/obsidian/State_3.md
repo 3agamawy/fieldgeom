@@ -1,24 +1,27 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 45"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_45
 ---
 
-# State
+# state
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[engine.h]] · [include/fieldgeom/api/engine.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:43)
+
+```cpp
+  JobState state = JobState::Queued;
+```
 <!-- context:end -->
 
 ## Connections
-- [[note()]] - `references` [EXTRACTED]
-- [[rank()]] - `references` [EXTRACTED]
-- [[state_name()]] - `references` [EXTRACTED]
+- [[JobProgress]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 24"
+community: "Community 21"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_21
 ---
 
 # IVec3
@@ -96,7 +96,7 @@ struct IVec3 {
 - [[on_path()]] - `references` [EXTRACTED]
 - [[operator+()]] - `references` [EXTRACTED]
 - [[plane_foot()]] - `references` [EXTRACTED]
-- [[point_at()]] - `references` [EXTRACTED]
+- [[point_at()_1]] - `references` [EXTRACTED]
 - [[rad()]] - `references` [EXTRACTED]
 - [[radial()]] - `references` [EXTRACTED]
 - [[range()]] - `references` [EXTRACTED]
@@ -106,13 +106,13 @@ struct IVec3 {
 - [[start_of()]] - `references` [EXTRACTED]
 - [[to_frame()]] - `references` [EXTRACTED]
 - [[to_own()]] - `references` [EXTRACTED]
-- [[to_world()_1]] - `references` [EXTRACTED]
+- [[to_world()_2]] - `references` [EXTRACTED]
 - [[torus_foot()]] - `references` [EXTRACTED]
 - [[turn()]] - `references` [EXTRACTED]
 - [[turned()_1]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
-- [[x_3]] - `defines` [EXTRACTED]
-- [[y_2]] - `defines` [EXTRACTED]
-- [[z_2]] - `defines` [EXTRACTED]
+- [[x_4]] - `defines` [EXTRACTED]
+- [[y_3]] - `defines` [EXTRACTED]
+- [[z_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -111,7 +111,7 @@ def write_parts(out):
 - [[bspline_surface()]] - `indirect_call` [INFERRED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [EXTRACTED]
+- [[cross()_2]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
 - [[cylinder_solid()]] - `calls` [EXTRACTED]
 - [[drop_context()]] - `indirect_call` [INFERRED]

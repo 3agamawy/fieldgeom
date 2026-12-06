@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 152"
+community: "Assembly Reader"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Assembly_Reader
 ---
 
 # cstdio
@@ -31,4 +31,4 @@ tags:
 - [[source.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_152
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader

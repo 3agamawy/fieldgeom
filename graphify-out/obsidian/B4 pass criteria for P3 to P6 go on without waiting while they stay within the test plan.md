@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "JSON Writer"
-location: "L107"
+community: "Community 5"
+location: "L112"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_5
 ---
 
 # B4: pass criteria for P3 to P6: go on without waiting while they stay within the test plan
@@ -20,11 +20,11 @@ tags:
 >   they have to depart from it. You can change any criterion at any time.
 > - If you prefer to confirm each one: say so, and I stop before every item with its spec.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:125](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:125)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:130](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:130)
 <!-- context:end -->
 
 ## Connections
 - [[Outline of the checks for P3 to P6 (not criteria yet)]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_5

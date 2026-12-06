@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Binary]] - code - include/fieldgeom/step/part21.h
-- [[Derived]] - code - include/fieldgeom/step/part21.h
-- [[Enum]] - code - include/fieldgeom/step/part21.h
-- [[Integer]] - code - include/fieldgeom/step/part21.h
-- [[List]] - code - include/fieldgeom/step/part21.h
-- [[Omitted]] - code - include/fieldgeom/step/part21.h
-- [[Other]] - code - include/fieldgeom/step/part21.h
-- [[Real]] - code - include/fieldgeom/step/part21.h
-- [[Ref]] - code - include/fieldgeom/step/part21.h
-- [[String_62]] - code - include/fieldgeom/step/part21.h
-- [[Typed]] - code - include/fieldgeom/step/part21.h
-- [[ValueKind]] - code - include/fieldgeom/step/part21.h
+- [[dot-find()_5]] - code - src/brep/check.cpp
+- [[Scratch_1]] - code - src/brep/check.cpp
+- [[first_face]] - code - src/brep/check.cpp
+- [[forward]] - code - src/brep/check.cpp
+- [[parent]] - code - src/brep/check.cpp
+- [[touched_edges]] - code - src/brep/check.cpp
+- [[touched_vertices]] - code - src/brep/check.cpp
+- [[uint32_t_7]] - code
+- [[uint8_t_1]] - code
+- [[uses]] - code - src/brep/check.cpp
+- [[vector_14]] - code
+- [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,8 +35,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[ValueKind]] - degree 13, connects to 2 communities
+- [[Scratch_1]] - degree 13, connects to 1 community
+- [[uint8_t_1]] - degree 3, connects to 1 community

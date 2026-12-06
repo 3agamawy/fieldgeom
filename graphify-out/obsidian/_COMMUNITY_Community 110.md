@@ -14,22 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Cloud]] - code - tests/prim_support.h
-- [[Patch]] - code - tests/prim_support.h
-- [[at]] - code - tests/prim_support.h
-- [[ball()]] - code - tests/prim_support.h
-- [[cases()]] - code - tests/prim_support.h
-- [[cover]] - code - tests/prim_support.h
-- [[function]] - code
-- [[lu]] - code - tests/prim_support.h
-- [[lv]] - code - tests/prim_support.h
-- [[nearest()]] - code - tests/prim_support.h
-- [[patches()]] - code - tests/prim_support.h
-- [[points]] - code - tests/prim_support.h
-- [[rect()]] - code - tests/prim_support.h
-- [[sample_surface()]] - code - tests/prim_support.h
-- [[turned()]] - code - tests/prim_support.h
-- [[vector_4]] - code
+- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
+- [[dot-find()]] - code - include/fieldgeom/api/engine.h
+- [[dot-import()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
+- [[dot-info()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-list()]] - code - include/fieldgeom/api/engine.h
+- [[dot-probe()]] - code - include/fieldgeom/io/importer.h
+- [[dot-~Importer()]] - code - include/fieldgeom/io/importer.h
+- [[Importer]] - code - include/fieldgeom/io/importer.h
+- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
+- [[ImporterRegistryadd()]] - code - src/api/engine.cpp
+- [[importers_]] - code - include/fieldgeom/api/engine.h
+- [[make_importer()]] - code - src/step/reader.cpp
+- [[unique_ptr]] - code
+- [[unique_ptr_1]] - code
+- [[vector_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,16 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 155]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_View Page Builder]]
-- 2 edges to [[_COMMUNITY_Community 122]]
+- 5 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 4 edges to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
 
 ## Top bridge nodes
-- [[patches()]] - degree 9, connects to 3 communities
-- [[sample_surface()]] - degree 6, connects to 3 communities
-- [[rect()]] - degree 5, connects to 3 communities
-- [[cases()]] - degree 4, connects to 3 communities
-- [[Patch]] - degree 10, connects to 2 communities
+- [[ImporterRegistry]] - degree 16, connects to 4 communities
+- [[Importer]] - degree 11, connects to 3 communities
+- [[ImporterRegistryadd()]] - degree 4, connects to 1 community
+- [[make_importer()]] - degree 3, connects to 1 community
+- [[dot-import()_1]] - degree 2, connects to 1 community

@@ -41,7 +41,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
 - [[Writer]] - degree 17, connects to 2 communities

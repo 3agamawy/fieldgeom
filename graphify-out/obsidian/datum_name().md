@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 54"
+community: "Community 57"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_57
 ---
 
 # datum_name()
@@ -37,8 +37,8 @@ std::string_view datum_name(DatumKind k) {
 - [[dot-datum()]] - `calls` [INFERRED]
 - [[DatumKind]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[string_view_27]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `calls` [INFERRED]
 - [[validate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_57

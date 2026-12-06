@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/version.h"
 type: "code"
-community: "Community 58"
+community: "Assembly Reader"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Assembly_Reader
 ---
 
 # version.h
@@ -60,4 +60,4 @@ Opening comment:
 - [[smoke_test.cpp]] - `imports` [EXTRACTED]
 - [[version.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

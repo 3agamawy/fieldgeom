@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Damage Records"
+community: "Community 97"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_97
 ---
 
 # is_exact()
@@ -26,4 +26,4 @@ constexpr bool is_exact(SurfaceKind k) noexcept { return k <= SurfaceKind::Torus
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_97

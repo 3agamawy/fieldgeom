@@ -14,16 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FileSourceFileSource()]] - code - src/io/source.cpp
-- [[MemorySourceMemorySource()]] - code - src/io/source.cpp
-- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - concept - README.md
-- [[cstdio]] - concept
-- [[fcntl]] - concept
-- [[fgmain.cpp]] - code - apps/fg/main.cpp
-- [[io]] - concept
-- [[main()_2]] - code - apps/fg/main.cpp
-- [[source.cpp]] - code - src/io/source.cpp
-- [[string_16]] - code
+- [[dot-has_errors()]] - code - include/fieldgeom/core/diagnostic.h
+- [[ReaderFuzz]] - code
+- [[TEST()_5]] - code - tests/reader_fuzz_test.cpp
+- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
+- [[below()]] - code - tests/reader_fuzz_test.cpp
+- [[corrupt()]] - code - tests/reader_fuzz_test.cpp
+- [[mt19937_64]] - code
+- [[read_file()_2]] - code - tests/reader_fuzz_test.cpp
+- [[size_t_4]] - code
+- [[string_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,27 +33,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 
 ## Top bridge nodes
-- [[cstdio]] - degree 13, connects to 9 communities
-- [[source.cpp]] - degree 12, connects to 8 communities
-- [[fgmain.cpp]] - degree 11, connects to 6 communities
-- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - degree 3, connects to 2 communities
-- [[string_16]] - degree 3, connects to 1 community
+- [[dot-has_errors()]] - degree 8, connects to 7 communities
+- [[TEST()_5]] - degree 6, connects to 1 community
+- [[corrupt()]] - degree 5, connects to 1 community
+- [[below()]] - degree 4, connects to 1 community
+- [[read_file()_2]] - degree 3, connects to 1 community

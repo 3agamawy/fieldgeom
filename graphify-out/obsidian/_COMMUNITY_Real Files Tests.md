@@ -18,23 +18,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[RefPart]] - code - tests/assembly_test.cpp
-- [[Truth]] - code - tests/assembly_test.cpp
-- [[assembly_points()]] - code - tests/assembly_test.cpp
-- [[box_of()]] - code - tests/assembly_test.cpp
-- [[margin]] - code - tests/assembly_test.cpp
-- [[mt19937_64]] - code
-- [[nearest_2]] - code - tests/assembly_test.cpp
-- [[part_1]] - code - tests/assembly_test.cpp
-- [[path_2]] - code - tests/assembly_test.cpp
-- [[program_1]] - code - tests/assembly_test.cpp
-- [[reference()]] - code - tests/assembly_test.cpp
-- [[second]] - code - tests/assembly_test.cpp
-- [[shared_ptr_1]] - code
-- [[size_t_2]] - code
-- [[truth()]] - code - tests/assembly_test.cpp
-- [[value_1]] - code - tests/assembly_test.cpp
-- [[vector_2]] - code
+- [[Part]] - code - include/fieldgeom/io/importer.h
+- [[Probe]] - code - include/fieldgeom/io/importer.h
+- [[Units]] - code - include/fieldgeom/io/importer.h
+- [[angle_name]] - code - include/fieldgeom/io/importer.h
+- [[angle_to_rad]] - code - include/fieldgeom/io/importer.h
+- [[check]] - code - include/fieldgeom/io/importer.h
+- [[detail_1]] - code - include/fieldgeom/io/importer.h
+- [[length_name]] - code - include/fieldgeom/io/importer.h
+- [[length_to_mm]] - code - include/fieldgeom/io/importer.h
+- [[model_2]] - code - include/fieldgeom/io/importer.h
+- [[name_2]] - code - include/fieldgeom/io/importer.h
+- [[recognized]] - code - include/fieldgeom/io/importer.h
+- [[source_1]] - code - include/fieldgeom/io/importer.h
+- [[stated]] - code - include/fieldgeom/io/importer.h
+- [[stated_tolerance]] - code - include/fieldgeom/io/importer.h
+- [[string_1]] - code
+- [[units_3]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,19 +44,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 51]]
-- 5 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 4 edges to [[_COMMUNITY_Geometry Reader]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[RefPart]] - degree 13, connects to 4 communities
-- [[assembly_points()]] - degree 8, connects to 4 communities
-- [[reference()]] - degree 6, connects to 4 communities
-- [[truth()]] - degree 6, connects to 3 communities
-- [[box_of()]] - degree 5, connects to 2 communities
+- [[Part]] - degree 16, connects to 7 communities
+- [[string_1]] - degree 8, connects to 3 communities
+- [[Probe]] - degree 6, connects to 2 communities
+- [[Units]] - degree 8, connects to 1 community

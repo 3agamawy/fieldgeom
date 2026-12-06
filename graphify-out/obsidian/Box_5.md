@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/prim/primitive.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 160"
-location: "L19"
+community: "Diagnostics Test Helpers"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/Diagnostics_Test_Helpers
 ---
 
-# Box
+# box
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:19)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:88)
 
 ```cpp
-enum class Shape : std::uint8_t { Plane, Sphere, Box, Cylinder, Capsule, Cone, Torus };
+  Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `case_of` [EXTRACTED]
+- [[Node_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_160
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

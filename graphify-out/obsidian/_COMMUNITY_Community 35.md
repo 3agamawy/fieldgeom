@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 37
 ---
 
 # Community 35
 
-**Members:** 35 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,41 +14,43 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-wait()]] - code - include/fieldgeom/api/engine.h
-- [[Core_1]] - code
-- [[Enginecreate()]] - code - src/api/engine.cpp
-- [[Engineevaluate()]] - code - src/api/engine.cpp
-- [[EvalJobEvalJob()]] - code - src/api/engine.cpp
-- [[EvalJobImpl]] - code - src/api/engine.cpp
-- [[EvalJobsamples()]] - code - src/api/engine.cpp
-- [[ImportJobImpl]] - code - src/api/engine.cpp
-- [[ImportJobImportJob()]] - code - src/api/engine.cpp
-- [[ImporterRegistryadd()]] - code - src/api/engine.cpp
-- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
-- [[JobJob()]] - code - src/api/engine.cpp
-- [[LoadJobImpl]] - code - src/api/engine.cpp
-- [[LoadJobLoadJob()]] - code - src/api/engine.cpp
-- [[LoadJobscene()]] - code - src/api/engine.cpp
-- [[Sample_8]] - code
-- [[Scene_7]] - code
-- [[atomic_2]] - concept
-- [[cancel]] - code - src/api/engine.cpp
-- [[engine.cpp]] - code - src/api/engine.cpp
-- [[exception]] - concept
-- [[mutex_2]] - concept
-- [[options_2]] - code - src/api/engine.cpp
-- [[points_3]] - code - src/api/engine.cpp
-- [[result_3]] - code - src/api/engine.cpp
-- [[samples_1]] - code - src/api/engine.cpp
-- [[scene_8]] - code - src/api/engine.cpp
-- [[scene_9]] - code - src/api/engine.cpp
-- [[shared_ptr_9]] - code
-- [[source_7]] - code - src/api/engine.cpp
-- [[source_8]] - code - src/api/engine.cpp
-- [[span_7]] - code
-- [[threads]] - code - src/api/engine.cpp
-- [[unique_ptr_2]] - code
-- [[vector_32]] - code
+- [[dot-__init__()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-_c()]] - code - tools/gen_step_fixtures.py
+- [[dot-_s()]] - code - tools/gen_step_fixtures.py
+- [[dot-all_shells()]] - code - tools/gen_step_fixtures.py
+- [[dot-circle()]] - code - tools/gen_step_fixtures.py
+- [[dot-cone()]] - code - tools/gen_step_fixtures.py
+- [[dot-cyl()]] - code - tools/gen_step_fixtures.py
+- [[dot-e()]] - code - tools/gen_step_fixtures.py
+- [[dot-ellipse()]] - code - tools/gen_step_fixtures.py
+- [[dot-f()]] - code - tools/gen_step_fixtures.py
+- [[dot-line()]] - code - tools/gen_step_fixtures.py
+- [[dot-plane()]] - code - tools/gen_step_fixtures.py
+- [[dot-seg()]] - code - tools/gen_step_fixtures.py
+- [[dot-sphere()]] - code - tools/gen_step_fixtures.py
+- [[dot-torus()]] - code - tools/gen_step_fixtures.py
+- [[dot-v()]] - code - tools/gen_step_fixtures.py
+- [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - rationale - tools/gen_step_fixtures.py
+- [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - rationale - tools/gen_step_fixtures.py
+- [[A straight edge from v0 to v1.]] - rationale - tools/gen_step_fixtures.py
+- [[Geo]] - code - tools/gen_step_fixtures.py
+- [[Solid_2]] - code - tools/gen_step_fixtures.py
+- [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
+- [[The same cone with nothing at its apex the side face has the base circle as…]] - rationale - tools/gen_step_fixtures.py
+- [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
+- [[box_solid()]] - code - tools/gen_step_fixtures.py
+- [[bracket_solid()]] - code - tools/gen_step_fixtures.py
+- [[cone_apex_solid()]] - code - tools/gen_step_fixtures.py
+- [[cone_bare_apex_solid()]] - code - tools/gen_step_fixtures.py
+- [[cut_cylinder_solid()]] - code - tools/gen_step_fixtures.py
+- [[cylinder_solid()]] - code - tools/gen_step_fixtures.py
+- [[frustum_solid()]] - code - tools/gen_step_fixtures.py
+- [[neg()]] - code - tools/gen_step_fixtures.py
+- [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
+- [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
+- [[sphere_solid()]] - code - tools/gen_step_fixtures.py
+- [[torus_solid()]] - code - tools/gen_step_fixtures.py
+- [[wedge_solid()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,25 +60,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Geometry Reader]]
-- 8 edges to [[_COMMUNITY_Community 80]]
-- 6 edges to [[_COMMUNITY_Community 107]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+- 32 edges to [[_COMMUNITY_API Tests]]
+- 17 edges to [[_COMMUNITY_Community 51]]
+- 16 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 191]]
 
 ## Top bridge nodes
-- [[engine.cpp]] - degree 38, connects to 11 communities
-- [[Engineevaluate()]] - degree 9, connects to 4 communities
-- [[EvalJobImpl]] - degree 14, connects to 3 communities
-- [[unique_ptr_2]] - degree 13, connects to 2 communities
-- [[ImportJobImpl]] - degree 7, connects to 2 communities
+- [[bracket_solid()]] - degree 15, connects to 3 communities
+- [[cut_cylinder_solid()]] - degree 15, connects to 3 communities
+- [[frustum_solid()]] - degree 15, connects to 3 communities
+- [[cone_apex_solid()]] - degree 14, connects to 3 communities
+- [[cone_bare_apex_solid()]] - degree 14, connects to 3 communities

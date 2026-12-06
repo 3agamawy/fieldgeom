@@ -18,34 +18,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-face()_1]] - code - src/feature/check.cpp
-- [[dot-of()_1]] - code - src/feature/check.cpp
-- [[L5 not checked is a state of its own and is never reported as ok]] - rationale - docs/DECISIONS.md
-- [[Leaf_3]] - code
-- [[Shape_12]] - code
-- [[State_3]] - code
-- [[Status_5]] - code
-- [[check()_2]] - code - src/feature/check.cpp
-- [[coverage()]] - code - src/feature/check.cpp
-- [[face_count()_1]] - code - src/feature/check.cpp
-- [[face_exists()]] - code - src/feature/check.cpp
-- [[face_text()_1]] - code - src/feature/check.cpp
-- [[featurecheck.cpp]] - code - src/feature/check.cpp
-- [[finite()]] - code - src/feature/check.cpp
-- [[has_axis()]] - code - src/feature/check.cpp
-- [[is_primitive()_1]] - code - src/feature/check.cpp
-- [[node_text()_1]] - code - src/feature/check.cpp
-- [[nodes_under()]] - code - src/feature/check.cpp
-- [[note()]] - code - src/feature/check.cpp
-- [[rank()]] - code - src/feature/check.cpp
-- [[sample_leaf()]] - code - src/feature/check.cpp
-- [[set]] - code
-- [[shape_of()]] - code - src/feature/check.cpp
-- [[state_name()]] - code - src/feature/check.cpp
-- [[string_37]] - code
-- [[string_view_22]] - code
-- [[uint32_t_24]] - code
-- [[uint64_t_18]] - code
+- [[AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows]] - code
+- [[AHoleThatBreaksOutOfTheBlockIsNeverCalledOk]] - code
+- [[AReferenceIsFoundByItsNameOrReportedNeverGuessed]] - code
+- [[ARefusedCommandChangesNothingAndSaysWhy]] - code
+- [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - code
+- [[FeatureLayer]] - code
+- [[Features_6]] - code
+- [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - code
+- [[Sample_10]] - code
+- [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
+- [[Shape_13]] - code
+- [[Status_6]] - code
+- [[TEST()_14]] - code - tests/feature_test.cpp
+- [[TheCatalogueHasEveryStandardKindOnce]] - code
+- [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - code
+- [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - code
+- [[block_with_hole()_1]] - code - tests/feature_test.cpp
+- [[compiled()]] - code - tests/feature_test.cpp
+- [[data()_1]] - code - tests/feature_test.cpp
+- [[must()]] - code - tests/feature_test.cpp
+- [[plate_with_two_holes()]] - code - tests/feature_test.cpp
+- [[same_bits()_1]] - code - tests/feature_test.cpp
+- [[shared_ptr_9]] - code
+- [[status_of()]] - code - tests/feature_test.cpp
+- [[stored()_1]] - code - tests/feature_test.cpp
+- [[string_43]] - code
+- [[text_of()_3]] - code - tests/feature_test.cpp
+- [[vector_44]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,29 +55,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 95]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 120]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+- 10 edges to [[_COMMUNITY_Expected Face Loops]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 121]]
 
 ## Top bridge nodes
-- [[featurecheck.cpp]] - degree 33, connects to 9 communities
-- [[sample_leaf()]] - degree 14, connects to 6 communities
-- [[check()_2]] - degree 7, connects to 3 communities
-- [[dot-face()_1]] - degree 11, connects to 2 communities
-- [[dot-of()_1]] - degree 10, connects to 2 communities
+- [[TEST()_14]] - degree 27, connects to 6 communities
+- [[must()]] - degree 8, connects to 3 communities
+- [[block_with_hole()_1]] - degree 7, connects to 3 communities
+- [[compiled()]] - degree 5, connects to 2 communities
+- [[plate_with_two_holes()]] - degree 5, connects to 1 community

@@ -16,27 +16,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
-- [[Surface_9]] - code
-- [[cut()]] - code - src/brep/tessellate.cpp
-- [[degree_1]] - code - include/fieldgeom/brep/model.h
-- [[distance_to_chord()]] - code - src/brep/tessellate.cpp
-- [[edge_polyline()]] - code - src/brep/tessellate.cpp
-- [[high()_1]] - code - src/brep/tessellate.cpp
-- [[holds_apex()]] - code - src/brep/tessellate.cpp
-- [[is_closed()]] - code - src/brep/tessellate.cpp
-- [[knots_1]] - code - include/fieldgeom/brep/model.h
-- [[low()_1]] - code - src/brep/tessellate.cpp
-- [[parameter_of()_1]] - code - src/brep/tessellate.cpp
-- [[point_at()_2]] - code - src/brep/tessellate.cpp
-- [[points_7]] - code - include/fieldgeom/brep/model.h
-- [[reach_of()]] - code - src/brep/tessellate.cpp
-- [[spline_polyline()]] - code - src/brep/tessellate.cpp
-- [[stretch()]] - code - src/brep/tessellate.cpp
-- [[tessellate.cpp]] - code - src/brep/tessellate.cpp
-- [[usable()]] - code - src/brep/tessellate.cpp
-- [[vector_61]] - code
-- [[weights_1]] - code - include/fieldgeom/brep/model.h
+- [[dot-at_end()]] - code - src/step/part21.cpp
+- [[dot-bump()]] - code - src/step/part21.cpp
+- [[dot-cur()]] - code - src/step/part21.cpp
+- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
+- [[dot-fail_eof()]] - code - src/step/part21.cpp
+- [[dot-fail_expected()]] - code - src/step/part21.cpp
+- [[dot-parse_data_section()]] - code - src/step/part21.cpp
+- [[dot-parse_header()]] - code - src/step/part21.cpp
+- [[dot-parse_instance()]] - code - src/step/part21.cpp
+- [[dot-parse_list_body()]] - code - src/step/part21.cpp
+- [[dot-parse_record()]] - code - src/step/part21.cpp
+- [[dot-read_word()]] - code - src/step/part21.cpp
+- [[dot-report_failure()]] - code - src/step/part21.cpp
+- [[dot-resync()]] - code - src/step/part21.cpp
+- [[dot-run()]] - code - src/step/part21.cpp
+- [[dot-shown()]] - code - src/step/part21.cpp
+- [[dot-skip_comment()]] - code - src/step/part21.cpp
+- [[dot-skip_section()]] - code - src/step/part21.cpp
+- [[dot-skip_signature()]] - code - src/step/part21.cpp
+- [[dot-skip_space()]] - code - src/step/part21.cpp
+- [[uint32_t_37]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,23 +46,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 77]]
-- 6 edges to [[_COMMUNITY_Community 75]]
-- 6 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 5 edges to [[_COMMUNITY_Parser Tests]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+- 61 edges to [[_COMMUNITY_Community 88]]
+- 34 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 158]]
+- 4 edges to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[BSplineCurve]] - degree 28, connects to 7 communities
-- [[tessellate.cpp]] - degree 21, connects to 5 communities
-- [[edge_polyline()]] - degree 10, connects to 3 communities
-- [[holds_apex()]] - degree 7, connects to 3 communities
-- [[spline_polyline()]] - degree 10, connects to 2 communities
+- [[dot-run()]] - degree 20, connects to 3 communities
+- [[dot-read_word()]] - degree 12, connects to 3 communities
+- [[dot-skip_section()]] - degree 11, connects to 3 communities
+- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities
+- [[dot-fail_eof()]] - degree 10, connects to 3 communities

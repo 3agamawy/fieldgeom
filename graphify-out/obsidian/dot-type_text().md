@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Explainer Pages"
+community: "CLI Tests"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/CLI_Tests
 ---
 
 # .type_text()
@@ -27,4 +27,4 @@ tags:
 - [[Readerdiag()]] - `calls` [EXTRACTED]
 - [[Readerlabel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

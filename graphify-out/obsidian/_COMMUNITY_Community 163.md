@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 163
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Model_1]] - code - apps/fg/model.h
-- [[Scene_5]] - code
-- [[edits]] - code - apps/fg/model.h
-- [[scene_6]] - code - apps/fg/model.h
-- [[shared_ptr_8]] - code
-- [[string_21]] - code
-- [[vector_25]] - code
+- [[XEdge]] - code - tests/reader_test.cpp
+- [[curve_1]] - code - tests/reader_test.cpp
+- [[id_6]] - code - tests/reader_test.cpp
+- [[same_1]] - code - tests/reader_test.cpp
+- [[t0_1]] - code - tests/reader_test.cpp
+- [[t1_1]] - code - tests/reader_test.cpp
+- [[v0]] - code - tests/reader_test.cpp
+- [[v1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Model_1]] - degree 7, connects to 1 community
+- [[XEdge]] - degree 10, connects to 3 communities

@@ -17,7 +17,7 @@ Where its members come from:
 - [[Array_5]] - code - include/fieldgeom/core/json_value.h
 - [[Bool]] - code - include/fieldgeom/core/json_value.h
 - [[Null]] - code - include/fieldgeom/core/json_value.h
-- [[Number_2]] - code - include/fieldgeom/core/json_value.h
+- [[Number]] - code - include/fieldgeom/core/json_value.h
 - [[Object]] - code - include/fieldgeom/core/json_value.h
 - [[String_63]] - code - include/fieldgeom/core/json_value.h
 - [[Type]] - code - include/fieldgeom/core/json_value.h
@@ -30,8 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
 - [[Type]] - degree 9, connects to 2 communities
