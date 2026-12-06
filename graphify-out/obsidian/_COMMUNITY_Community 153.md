@@ -39,7 +39,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 129]]
 - 2 edges to [[_COMMUNITY_Community 120]]
 - 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Community 170]]
 - 1 edge to [[_COMMUNITY_Community 101]]
 

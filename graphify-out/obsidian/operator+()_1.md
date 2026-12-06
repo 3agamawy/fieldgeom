@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 60"
+community: "B-rep Topology Types"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/B-rep_Topology_Types
 ---
 
 # operator+()
@@ -25,4 +25,4 @@ constexpr Vec3 operator+(Vec3 a, Vec3 b) { return {a.x + b.x, a.y + b.y, a.z + b
 - [[Vec3]] - `references` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

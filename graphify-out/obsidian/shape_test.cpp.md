@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Community 154"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_40
 ---
 
 # shape_test.cpp
@@ -535,4 +535,4 @@ Opening comment:
 - [[string_64]] - `imports` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_40

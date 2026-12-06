@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 160"
+community: "Community 134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/Community_134
 ---
 
 # uint64_t
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Damage]] - `references` [EXTRACTED]
+- [[peak_memory_bytes()]] - `references` [EXTRACTED]
+- [[to_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_160
+#graphify/code #graphify/EXTRACTED #community/Community_134

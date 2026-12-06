@@ -30,7 +30,7 @@ void put(std::vector<unsigned char>& out, Bits bits) {
 ## Connections
 - [[put_f32_up()]] - `calls` [EXTRACTED]
 - [[put_f64()]] - `calls` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 

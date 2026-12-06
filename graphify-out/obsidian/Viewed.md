@@ -31,9 +31,9 @@ struct Viewed {
 
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[edges_3]] - `defines` [EXTRACTED]
+- [[edges_2]] - `defines` [EXTRACTED]
 - [[errors]] - `defines` [EXTRACTED]
-- [[faces_4]] - `defines` [EXTRACTED]
+- [[faces_3]] - `defines` [EXTRACTED]
 - [[faces_not_exact_1]] - `defines` [EXTRACTED]
 - [[file]] - `defines` [EXTRACTED]
 - [[index_page()]] - `references` [EXTRACTED]
@@ -41,7 +41,7 @@ struct Viewed {
 - [[note_1]] - `defines` [EXTRACTED]
 - [[page]] - `defines` [EXTRACTED]
 - [[parts_1]] - `defines` [EXTRACTED]
-- [[solids_2]] - `defines` [EXTRACTED]
+- [[solids_1]] - `defines` [EXTRACTED]
 - [[spline_edges]] - `defines` [EXTRACTED]
 - [[status_2]] - `defines` [EXTRACTED]
 - [[string_11]] - `references` [EXTRACTED]

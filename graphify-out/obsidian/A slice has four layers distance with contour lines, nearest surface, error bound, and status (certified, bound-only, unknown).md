@@ -17,6 +17,8 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:419-443](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:419)
 
 ```html
+}
+const sliceStep = sliceReach > 0 ? niceStep(sliceReach / 10) : 1;
 const STATUS = ['certified', 'bound-only', 'unknown'];
 const STATUS_COLOUR = [[70, 168, 116], [226, 170, 60], [112, 116, 126]];
 const INSIDE = [[150, 190, 250], [22, 52, 130]], OUTSIDE = [[250, 224, 184], [140, 58, 22]];
@@ -28,20 +30,18 @@ function boundColour(b) {  // from 1e-16 mm (dark blue) to 1e-3 mm and more (red
   const k = Math.min(BOUND_STOPS.length - 2, Math.floor(t));
   return mix(BOUND_STOPS[k], BOUND_STOPS[k + 1], t - k);
 }
+// How many samples of a slice are not certified.
+const notCertified = (s) => s.status.reduce((n, st) => n + (st !== 0 ? 1 : 0), 0);
+const CHEQUER = (px, py) => (((px >> 2) + (py >> 2)) % 2 ? [96, 98, 106] : [70, 72, 80]);
 // The picture of one slice in one layer, as RGBA bytes. Distances and bounds are drawn four
 // pixels to a cell and interpolated between the samples; faces and statuses one pixel a sample.
+// A distance is drawn only between four certified samples. A value that is not certified is the
+// engine's guess, and a guess painted in the colours of an answer would be read as one.
 function paintSlice(s, layer) {
   const smooth = layer === 'distance' || layer === 'bound';
   const up = smooth ? 4 : 1;
   const w = (s.nx - 1) * up + 1, h = (s.ny - 1) * up + 1;
   const data = new Uint8Array(w * h * 4);
-  const line = 0.6 * (s.width / (s.nx - 1)) / up;  // mm: a contour line is about a pixel wide
-  for (let py = 0; py < h; ++py) {
-    const gy = py / up, j = Math.min(s.ny - 2, Math.floor(gy)), fy = gy - j;
-    for (let px = 0; px < w; ++px) {
-      const gx = px / up, i = Math.min(s.nx - 2, Math.floor(gx)), fx = gx - i;
-      const k00 = j * s.nx + i, k10 = k00 + 1, k01 = k00 + s.nx, k11 = k01 + 1;
-      const near = fy < 0.5 ? (fx < 0.5 ? k00 : k10) : (fx < 0.5 ? k01 : k11);
 ```
 <!-- context:end -->
 

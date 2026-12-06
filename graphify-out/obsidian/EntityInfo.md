@@ -45,10 +45,10 @@ struct EntityInfo {
 - [[pair_1]] - `references` [EXTRACTED]
 - [[role_2]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
+- [[string_view_4]] - `references` [EXTRACTED]
 - [[supers]] - `defines` [EXTRACTED]
 - [[uint16_t]] - `references` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

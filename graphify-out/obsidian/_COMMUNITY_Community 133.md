@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[F3 a solid names itself by a content id, the SHA-256 of a canonical dump of everything its answers depend on]] - rationale - docs/DECISIONS.md
-- [[brepmodel.h]] - code - include/fieldgeom/brep/model.h
-- [[core_test.cpp]] - code - tests/core_test.cpp
-- [[face_set.h]] - code - include/fieldgeom/brep/face_set.h
-- [[face_set_data.h]] - code - src/brep/face_set_data.h
-- [[ivec.h]] - code - include/fieldgeom/core/ivec.h
-- [[kernel.h]] - code - include/fieldgeom/brep/kernel.h
-- [[limits]] - concept
-- [[query.cpp]] - code - src/query/query.cpp
-- [[tessellate.h]] - code - include/fieldgeom/brep/tessellate.h
-- [[vec.h]] - code - include/fieldgeom/core/vec.h
-- [[view.cpp]] - code - apps/fg/view.cpp
+- [[Commands as built in step 2c eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4)]] - concept - docs/ARCHITECTURE.md
+- [[Features as built in step 2c Feature, FaceName, FaceRef, Datum and a catalogue of 27 kinds in fggraph, stored in the shape file; owner_of and resolve by name only; not built recognition, datu_b82a127e]] - concept - docs/ARCHITECTURE.md
+- [[L12 a datum holds fixed numbers or parameters point, axis, plane or frame]] - rationale - docs/DECISIONS.md
+- [[L1 features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1]] - rationale - docs/DECISIONS.md
+- [[L8 edits are eleven typed commands, applied all or none; their JSON form comes with the service (P4)]] - rationale - docs/DECISIONS.md
+- [[compare]] - concept
+- [[feature.h]] - code - include/fieldgeom/graph/feature.h
+- [[fgmodel.cpp]] - code - apps/fg/model.cpp
+- [[graph.h]] - code - include/fieldgeom/graph/graph.h
+- [[history.h]] - code - include/fieldgeom/graph/history.h
+- [[shape.h]] - code - include/fieldgeom/graph/shape.h
+- [[variant]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,48 +35,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Expected Face Loops]]
-- 20 edges to [[_COMMUNITY_Community 41]]
-- 13 edges to [[_COMMUNITY_Community 40]]
-- 11 edges to [[_COMMUNITY_Community 13]]
+- 16 edges to [[_COMMUNITY_Community 41]]
+- 13 edges to [[_COMMUNITY_Expected Face Loops]]
+- 11 edges to [[_COMMUNITY_Community 50]]
 - 11 edges to [[_COMMUNITY_File Header]]
-- 8 edges to [[_COMMUNITY_Community 60]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 148]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 5 edges to [[_COMMUNITY_Assembly Reader]]
-- 4 edges to [[_COMMUNITY_Community 161]]
-- 4 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 4 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Census State]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Diagnostic Record]]
-- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 174]]
-- 1 edge to [[_COMMUNITY_Community 181]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 5 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 93]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 172]]
+- 3 edges to [[_COMMUNITY_Byte Sources]]
+- 3 edges to [[_COMMUNITY_JSON Writer]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[brepmodel.h]] - degree 37, connects to 10 communities
-- [[vec.h]] - degree 35, connects to 10 communities
-- [[ivec.h]] - degree 30, connects to 10 communities
-- [[kernel.h]] - degree 19, connects to 10 communities
-- [[face_set.h]] - degree 23, connects to 9 communities
+- [[feature.h]] - degree 38, connects to 12 communities
+- [[graph.h]] - degree 27, connects to 11 communities
+- [[shape.h]] - degree 17, connects to 8 communities
+- [[fgmodel.cpp]] - degree 14, connects to 7 communities
+- [[history.h]] - degree 27, connects to 5 communities

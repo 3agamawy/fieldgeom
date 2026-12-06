@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 11"
-location: "L137"
+community: "Community 112"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_112
 ---
 
 # faces
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:137)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:76)
 
 ```cpp
-  std::vector<std::uint32_t> faces;
+  std::string kind;             // a kind of the catalogue below: "hole"
+  std::vector<NodeId> makers;   // the nodes it owns: what makes its geometry
+  std::vector<FaceName> faces;  // its named faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shell]] - `defines` [EXTRACTED]
+- [[Feature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_112

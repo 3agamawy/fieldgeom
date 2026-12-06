@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/job.cpp"
 type: "code"
-community: "Community 176"
+community: "Community 158"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_158
 ---
 
 # job.cpp
@@ -49,4 +49,4 @@ Recent commits:
 - [[job.h]] - `imports` [EXTRACTED]
 - [[null_job_context()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_158

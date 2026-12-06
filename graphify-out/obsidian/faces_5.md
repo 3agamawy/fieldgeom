@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 119"
-location: "L87"
+community: "Community 125"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_125
 ---
 
 # faces
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:87)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:72)
 
 ```cpp
-  std::vector<XFace> faces;
+  bool sampled = false;  // false: the leaf has no box to take points from
+  std::vector<Tally> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XPart]] - `defines` [EXTRACTED]
+- [[LeafTally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_125

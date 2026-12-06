@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Web Stack Licences"
+community: "Community 88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_88
 ---
 
 # uint32_t
@@ -27,4 +27,4 @@ tags:
 - [[Parser_1]] - `references` [EXTRACTED]
 - [[append_utf8()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_88

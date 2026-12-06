@@ -20,8 +20,8 @@ Where its members come from:
 - [[DependsOn]] - code - include/fieldgeom/graph/feature.h
 - [[Expect]] - code - include/fieldgeom/graph/feature.h
 - [[Found_3]] - code
-- [[Frame_3]] - code - include/fieldgeom/graph/feature.h
-- [[None_2]] - code - include/fieldgeom/graph/feature.h
+- [[Frame_4]] - code - include/fieldgeom/graph/feature.h
+- [[None_3]] - code - include/fieldgeom/graph/feature.h
 - [[Owns]] - code - include/fieldgeom/graph/feature.h
 - [[PatternOf]] - code - include/fieldgeom/graph/feature.h
 - [[Plane_3]] - code - include/fieldgeom/graph/feature.h
@@ -37,11 +37,11 @@ Where its members come from:
 - [[found_name()]] - code - src/graph/feature.cpp
 - [[kind_rule()]] - code - src/graph/feature.cpp
 - [[relation_name()]] - code - src/graph/feature.cpp
-- [[string_44]] - code
+- [[string_42]] - code
 - [[string_view_27]] - code
-- [[uint64_t_18]] - code
+- [[uint64_t_19]] - code
 - [[validate()]] - code - src/graph/feature.cpp
-- [[vector_46]] - code
+- [[vector_50]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,18 +51,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_JSON Writer]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Edge Tessellation]]
-- 2 edges to [[_COMMUNITY_Community 94]]
+- 9 edges to [[_COMMUNITY_Expected Face Loops]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 133]]
+- 3 edges to [[_COMMUNITY_Community 44]]
 - 2 edges to [[_COMMUNITY_Community 156]]
 - 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
 - [[validate()]] - degree 13, connects to 6 communities

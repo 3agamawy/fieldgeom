@@ -36,11 +36,11 @@ std::unique_ptr<EvalJob> Engine::evaluate(std::shared_ptr<const Scene> scene,
 - [[Engine]] - `method` [EXTRACTED]
 - [[EvalJob]] - `references` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
-- [[Scene_4]] - `references` [EXTRACTED]
+- [[Scene_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
-- [[vector_13]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Product Readiness and Identity"
-location: "L143"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:143)
+in [[engine.cpp]] · [src/api/engine.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:155)
 
 ```cpp
   std::unique_ptr<io::ByteSource> source;
@@ -22,6 +22,6 @@ in [[engine.cpp]] · [src/api/engine.cpp:143](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
-- [[ImportJobImpl]] - `defines` [EXTRACTED]
+- [[LoadJobImpl]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

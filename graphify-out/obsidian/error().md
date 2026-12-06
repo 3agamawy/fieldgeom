@@ -33,11 +33,11 @@ Diagnostic error(const Node& n, std::string_view code, std::string message, std:
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Node_2]] - `references` [EXTRACTED]
+- [[Node_8]] - `references` [EXTRACTED]
 - [[check_node()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `calls` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
-- [[string_view_21]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
+- [[string_view_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

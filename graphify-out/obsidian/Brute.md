@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 195"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_195
 ---
 
 # Brute
@@ -26,8 +26,8 @@ struct Brute {
 
 ## Connections
 - [[brute_nearest()]] - `references` [EXTRACTED]
-- [[distance_2]] - `defines` [EXTRACTED]
+- [[distance_4]] - `defines` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[t]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_195

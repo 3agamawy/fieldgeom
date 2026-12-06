@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 18
 ---
 
 # Community 60
 
-**Members:** 28 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-contains()]] - code - include/fieldgeom/core/ivec.h
-- [[KnownPoint]] - code - src/brep/face_set_data.h
-- [[SurfaceCloud]] - code - tests/scene_support.h
-- [[Vec3]] - code - include/fieldgeom/core/vec.h
-- [[any_perpendicular()]] - code - src/core/vec.cpp
-- [[cover_2]] - code - tests/scene_support.h
-- [[cross()_1]] - code - include/fieldgeom/core/vec.h
+- [[brepcheck.cpp]] - code - src/brep/check.cpp
+- [[check()_2]] - code - src/brep/check.cpp
+- [[check_shell()]] - code - src/brep/check.cpp
 - [[distance_to()]] - code - src/brep/check.cpp
-- [[distance_to_polyline()]] - code - tests/spline_test.cpp
 - [[distance_to_segment()]] - code - tests/spline_test.cpp
 - [[dot()_1]] - code - include/fieldgeom/core/vec.h
-- [[grown]] - code - tests/scene_support.h
-- [[inside]] - code - src/brep/face_set_data.h
+- [[is_exact()]] - code - src/brep/model.cpp
 - [[is_finite()]] - code - include/fieldgeom/core/vec.h
-- [[length_of()]] - code - tests/spline_test.cpp
 - [[make_frame()]] - code - src/core/vec.cpp
-- [[nearest()_1]] - code - tests/scene_support.h
 - [[norm()_1]] - code - include/fieldgeom/core/vec.h
-- [[operator+()_1]] - code - include/fieldgeom/core/vec.h
+- [[number()_3]] - code - src/brep/check.cpp
+- [[numeric]] - concept
 - [[orthonormality_error()]] - code - src/core/vec.cpp
-- [[parameter_of()]] - code - src/brep/check.cpp
-- [[point_8]] - code - src/brep/face_set_data.h
-- [[points_6]] - code - tests/scene_support.h
-- [[to_local()]] - code - include/fieldgeom/core/vec.h
-- [[vector_49]] - code
-- [[x_5]] - code - include/fieldgeom/core/vec.h
-- [[y_4]] - code - include/fieldgeom/core/vec.h
-- [[z_4]] - code - include/fieldgeom/core/vec.h
+- [[planar_area()]] - code - src/brep/check.cpp
+- [[point_at()_1]] - code - src/brep/check.cpp
+- [[ref()]] - code - src/brep/check.cpp
+- [[string_43]] - code
+- [[valid()]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,60 +41,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 7]]
 - 9 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 9 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 8 edges to [[_COMMUNITY_Community 24]]
-- 8 edges to [[_COMMUNITY_Community 77]]
-- 8 edges to [[_COMMUNITY_Exchange-File Records]]
-- 8 edges to [[_COMMUNITY_Community 133]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 148]]
-- 5 edges to [[_COMMUNITY_Expected Face Loops]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 5 edges to [[_COMMUNITY_Exchange-File Records]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Expected Face Loops]]
+- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Expected Part Data]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[Vec3]] - degree 131, connects to 44 communities
-- [[any_perpendicular()]] - degree 8, connects to 5 communities
-- [[norm()_1]] - degree 12, connects to 4 communities
-- [[dot()_1]] - degree 12, connects to 3 communities
-- [[SurfaceCloud]] - degree 8, connects to 3 communities
+- [[brepcheck.cpp]] - degree 17, connects to 7 communities
+- [[check()_2]] - degree 17, connects to 6 communities
+- [[dot()_1]] - degree 12, connects to 5 communities
+- [[norm()_1]] - degree 12, connects to 5 communities
+- [[check_shell()]] - degree 9, connects to 5 communities

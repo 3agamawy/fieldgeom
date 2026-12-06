@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 10"
+community: "Community 43"
 location: "L128"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_10
+  - community/Community_43
 ---
 
 # R3: a saved view (draughting model) places nothing
@@ -37,4 +37,4 @@ Open in VS Code: [docs/DECISIONS.md:128](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader]] - `rationale_for` [INFERRED]
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_10
+#graphify/rationale #graphify/INFERRED #community/Community_43

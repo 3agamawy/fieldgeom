@@ -15,14 +15,14 @@ Where its members come from:
 
 ## Members
 - [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
-- [[code_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[code]] - code - include/fieldgeom/core/diagnostic.h
 - [[effect]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_id]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_type]] - code - include/fieldgeom/core/diagnostic.h
 - [[line]] - code - include/fieldgeom/core/diagnostic.h
 - [[message]] - code - include/fieldgeom/core/diagnostic.h
 - [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint32_t_9]] - code
+- [[uint32_t_12]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -41,7 +41,7 @@ bool make_frame(Vec3 origin, Vec3 axis, Vec3 ref, Frame3& out, double& skew) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Readerframe()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_1]] - `calls` [INFERRED]
+- [[cross()]] - `calls` [INFERRED]
 - [[dot()_1]] - `calls` [INFERRED]
 - [[is_finite()]] - `calls` [INFERRED]
 - [[norm()_1]] - `calls` [INFERRED]

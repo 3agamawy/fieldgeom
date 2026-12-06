@@ -41,6 +41,6 @@ std::string html_text(std::string_view s) {
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[index_page()]] - `calls` [EXTRACTED]
 - [[string_11]] - `references` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
+- [[string_view_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_132

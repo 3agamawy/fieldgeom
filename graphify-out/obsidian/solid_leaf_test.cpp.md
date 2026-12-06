@@ -518,7 +518,7 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
-- [[load()_1]] - `contains` [EXTRACTED]
+- [[load()]] - `contains` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[only()]] - `contains` [EXTRACTED]
 - [[place()]] - `contains` [EXTRACTED]

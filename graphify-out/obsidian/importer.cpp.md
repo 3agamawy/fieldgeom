@@ -96,7 +96,7 @@ Recent commits:
 ## Connections
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[to_string()_1]] - `contains` [EXTRACTED]
+- [[to_string()_2]] - `contains` [EXTRACTED]
 - [[visit()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

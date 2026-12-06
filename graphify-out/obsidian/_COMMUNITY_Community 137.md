@@ -21,8 +21,8 @@ Where its members come from:
 - [[expect_2]] - code - include/fieldgeom/feature/check.h
 - [[name_13]] - code - include/fieldgeom/feature/check.h
 - [[resolved_1]] - code - include/fieldgeom/feature/check.h
-- [[samples_1]] - code - include/fieldgeom/feature/check.h
-- [[sectors]] - code - include/fieldgeom/feature/check.h
+- [[samples_2]] - code - include/fieldgeom/feature/check.h
+- [[sectors_1]] - code - include/fieldgeom/feature/check.h
 - [[sectors_shown]] - code - include/fieldgeom/feature/check.h
 - [[shown_1]] - code - include/fieldgeom/feature/check.h
 - [[unknown_2]] - code - include/fieldgeom/feature/check.h
@@ -35,13 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 167]]
+- 2 edges to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 93]]
 - 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Damage Records]]
 - 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
 
 ## Top bridge nodes
-- [[FaceCheck]] - degree 18, connects to 7 communities
+- [[FaceCheck]] - degree 18, connects to 6 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 44"
 location: "L758"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_44
 ---
 
 # from_json()
@@ -39,6 +39,6 @@ bool from_json(std::string_view text, Shape& out, Diagnostics& found) {
 - [[Shape_11]] - `references` [EXTRACTED]
 - [[parse_json()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_view_24]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_44

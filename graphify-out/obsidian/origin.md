@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 148"
+community: "Fixture Solid Builders"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Fixture_Solid_Builders
 ---
 
 # origin
@@ -24,4 +24,4 @@ in [[vec.h]] · [include/fieldgeom/core/vec.h:35](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[Frame3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

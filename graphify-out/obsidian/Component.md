@@ -34,11 +34,11 @@ struct Component {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[children]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[int32_t]] - `references` [EXTRACTED]
-- [[name_20]] - `defines` [EXTRACTED]
+- [[int32_t_1]] - `references` [EXTRACTED]
+- [[name_19]] - `defines` [EXTRACTED]
 - [[part_7]] - `defines` [EXTRACTED]
 - [[source_9]] - `defines` [EXTRACTED]
-- [[string_1]] - `references` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Geometry_Reader

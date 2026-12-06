@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Edge Tessellation"
+community: "Diagnostics Counts"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Diagnostics_Counts
 ---
 
 # uint32_t
@@ -17,8 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_1]] - `references` [EXTRACTED]
-- [[dot-small()]] - `references` [EXTRACTED]
-- [[Reader_1]] - `references` [EXTRACTED]
+- [[dot-remember()]] - `references` [EXTRACTED]
+- [[Group]] - `references` [EXTRACTED]
+- [[Mapped]] - `references` [EXTRACTED]
+- [[Reader]] - `references` [EXTRACTED]
+- [[RepInfo]] - `references` [EXTRACTED]
+- [[Usage]] - `references` [EXTRACTED]
+- [[built_]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

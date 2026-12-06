@@ -42,16 +42,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 4 edges to [[_COMMUNITY_Community 133]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
+- [[SurfaceKind]] - degree 16, connects to 5 communities
 - [[CurveKind]] - degree 13, connects to 5 communities
-- [[SurfaceKind]] - degree 16, connects to 4 communities
 - [[brepmodel.cpp]] - degree 4, connects to 3 communities
 - [[is_exact()_1]] - degree 3, connects to 1 community

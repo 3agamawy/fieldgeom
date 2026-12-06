@@ -45,7 +45,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[cylinder_at()]] - `calls` [INFERRED]
 - [[full_tier()]] - `calls` [INFERRED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[load()_1]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 - [[moved()]] - `calls` [INFERRED]
 - [[only()]] - `calls` [EXTRACTED]
 - [[place()]] - `calls` [EXTRACTED]

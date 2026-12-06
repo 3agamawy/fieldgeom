@@ -24,6 +24,6 @@ tags:
 ## Connections
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

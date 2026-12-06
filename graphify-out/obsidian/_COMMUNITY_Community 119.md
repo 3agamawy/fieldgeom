@@ -17,18 +17,18 @@ Where its members come from:
 - [[XPart]] - code - tests/reader_test.cpp
 - [[XVertex]] - code - tests/reader_test.cpp
 - [[angle]] - code - tests/reader_test.cpp
-- [[curves_1]] - code - tests/reader_test.cpp
-- [[edges_4]] - code - tests/reader_test.cpp
-- [[faces_5]] - code - tests/reader_test.cpp
+- [[curves]] - code - tests/reader_test.cpp
+- [[edges_3]] - code - tests/reader_test.cpp
+- [[faces_4]] - code - tests/reader_test.cpp
 - [[id_2]] - code - tests/reader_test.cpp
 - [[length]] - code - tests/reader_test.cpp
 - [[measured]] - code - tests/reader_test.cpp
 - [[name_6]] - code - tests/reader_test.cpp
 - [[p]] - code - tests/reader_test.cpp
-- [[solids_3]] - code - tests/reader_test.cpp
+- [[solids_2]] - code - tests/reader_test.cpp
 - [[stated_1]] - code - tests/reader_test.cpp
-- [[surfaces_1]] - code - tests/reader_test.cpp
-- [[vertices_2]] - code - tests/reader_test.cpp
+- [[surfaces]] - code - tests/reader_test.cpp
+- [[vertices_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

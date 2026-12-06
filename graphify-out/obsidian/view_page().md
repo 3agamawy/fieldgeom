@@ -48,7 +48,7 @@ std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, 
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `implements` [INFERRED]
 - [[ViewStats]] - `references` [EXTRACTED]
 - [[html_text()]] - `calls` [EXTRACTED]
-- [[string_3]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `calls` [EXTRACTED]

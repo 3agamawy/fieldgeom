@@ -36,9 +36,9 @@ graphify keeps one node for all the test cases of a file. They are:
 - [`Slices.EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:578): What the picture shows is what the probe says: every sample of every slice is the probe at its point, bit for bit, and the page carries those very bits. The same holds for a shape file, which has no imported solid at all.
 - [`Slices.AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:625)
 - [`Cli.ViewTakesTheNumberOfSlices`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:645)
-- [`View.ThePageHoldsTheReportAndTheEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:668)
-- [`View.AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:699)
-- [`View.NamesFromAFileCannotBreakThePage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:718)
+- [`View.ThePageHoldsTheReportAndTheEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:670)
+- [`View.AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:701)
+- [`View.NamesFromAFileCannotBreakThePage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:720)
 <!-- context:end -->
 
 ## Connections
@@ -68,16 +68,16 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[WrongUsageIsAnErrorWithAReason]] - `references` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[count()]] - `calls` [EXTRACTED]
-- [[data()]] - `calls` [EXTRACTED]
+- [[data()_2]] - `calls` [EXTRACTED]
 - [[fresh_folder()]] - `calls` [EXTRACTED]
 - [[json_number()]] - `calls` [EXTRACTED]
-- [[load()]] - `calls` [EXTRACTED]
+- [[load()_1]] - `calls` [EXTRACTED]
 - [[load_path()]] - `calls` [EXTRACTED]
 - [[next_text()]] - `calls` [EXTRACTED]
 - [[number_at()]] - `calls` [EXTRACTED]
-- [[read_file()]] - `calls` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
-- [[scene_3]] - `calls` [EXTRACTED]
+- [[read_file()_4]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
+- [[scene_13]] - `calls` [EXTRACTED]
 - [[shape()]] - `calls` [EXTRACTED]
 - [[unbase64()]] - `calls` [EXTRACTED]
 

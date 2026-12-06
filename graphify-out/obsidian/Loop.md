@@ -34,7 +34,7 @@ struct Loop {
 - [[loop_points()]] - `references` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
 - [[uint32_t_1]] - `references` [EXTRACTED]
-- [[vector]] - `references` [EXTRACTED]
+- [[vector_1]] - `references` [EXTRACTED]
 - [[vertex_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

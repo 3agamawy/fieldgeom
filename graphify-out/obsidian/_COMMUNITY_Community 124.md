@@ -27,7 +27,7 @@ Where its members come from:
 - [[roles]] - code - include/fieldgeom/graph/feature.h
 - [[span_2]] - code
 - [[span_3]] - code
-- [[string_view_8]] - code
+- [[string_view_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,8 +38,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
 
 ## Top bridge nodes
 - [[KindRule]] - degree 10, connects to 2 communities

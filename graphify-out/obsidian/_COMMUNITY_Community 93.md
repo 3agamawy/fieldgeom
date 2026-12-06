@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 93
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -29,10 +29,12 @@ Where its members come from:
 - [[number_4]] - code - include/fieldgeom/graph/feature.h
 - [[origin_2]] - code - include/fieldgeom/graph/feature.h
 - [[owner_3]] - code - include/fieldgeom/feature/check.h
+- [[owner_of()]] - code - src/graph/feature.cpp
+- [[reaches()]] - code - src/graph/feature.cpp
 - [[role_5]] - code - include/fieldgeom/graph/feature.h
 - [[role_6]] - code - include/fieldgeom/graph/feature.h
 - [[role_7]] - code - include/fieldgeom/graph/feature.h
-- [[string_59]] - code
+- [[string_60]] - code
 - [[uint32_t_38]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -44,18 +46,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 112]]
+- 4 edges to [[_COMMUNITY_Community 94]]
 - 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Expected Face Loops]]
 - 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
 - 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 125]]
 
 ## Top bridge nodes
 - [[FaceOrigin]] - degree 10, connects to 4 communities
-- [[Owner]] - degree 10, connects to 4 communities
 - [[FaceName]] - degree 10, connects to 4 communities
+- [[Owner]] - degree 10, connects to 3 communities
 - [[FaceRef]] - degree 9, connects to 3 communities
-- [[string_59]] - degree 5, connects to 2 communities
+- [[owner_of()]] - degree 6, connects to 3 communities

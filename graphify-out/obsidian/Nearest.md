@@ -28,10 +28,10 @@ struct Nearest {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[distance_1]] - `defines` [EXTRACTED]
+- [[distance_3]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[point_2]] - `defines` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[point_3]] - `defines` [EXTRACTED]
+- [[uint8_t_1]] - `references` [EXTRACTED]
 - [[where]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_181

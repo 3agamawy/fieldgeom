@@ -1,24 +1,27 @@
 ---
-source_file: ""
+source_file: "apps/fg/model.h"
 type: "code"
-community: "Community 143"
+community: "Community 164"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_164
 ---
 
-# Scene
+# scene
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[fgmodel.h]] · [apps/fg/model.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h:19)
+
+```cpp
+  std::shared_ptr<const api::Scene> scene;  // null: not loaded, and `err` says why
+```
 <!-- context:end -->
 
 ## Connections
-- [[evaluate_slices()]] - `references` [EXTRACTED]
-- [[plan_slices()]] - `references` [EXTRACTED]
-- [[view_slices_json()]] - `references` [EXTRACTED]
+- [[Model_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_164

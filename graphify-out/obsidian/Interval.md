@@ -111,7 +111,7 @@ class Interval {
 - [[operator+()]] - `references` [EXTRACTED]
 - [[operator-()]] - `references` [EXTRACTED]
 - [[pick()]] - `references` [EXTRACTED]
-- [[point_at()_1]] - `references` [EXTRACTED]
+- [[point_at()]] - `references` [EXTRACTED]
 - [[positive()]] - `references` [EXTRACTED]
 - [[possibly_less()]] - `references` [EXTRACTED]
 - [[quadratic()]] - `references` [EXTRACTED]

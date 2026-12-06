@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Byte Sources"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Byte_Sources
 ---
 
 # Features
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_14]] - `references` [EXTRACTED]
+- [[feature_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

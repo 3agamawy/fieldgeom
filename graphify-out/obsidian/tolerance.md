@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 123"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_123
 ---
 
 # tolerance
@@ -24,4 +24,4 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:52](vscode://file/C:/Users/
 ## Connections
 - [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_123

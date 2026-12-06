@@ -29,6 +29,6 @@ struct ParseLimits {
 - [[max_nesting]] - `defines` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

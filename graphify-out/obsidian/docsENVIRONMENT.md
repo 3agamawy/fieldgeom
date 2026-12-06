@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "document"
-community: "Parser Tests"
+community: "Community 25"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Parser_Tests
+  - community/Community_25
 ---
 
 # docs/ENVIRONMENT.md
@@ -151,4 +151,4 @@ ctest --preset default
 - [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - `references` [EXTRACTED]
 - [[What an item's report contains]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Parser_Tests
+#graphify/document #graphify/EXTRACTED #community/Community_25

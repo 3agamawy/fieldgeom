@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 133"
+community: "Community 41"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_41
 ---
 
 # vec.h
@@ -123,7 +123,7 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compose()]] - `contains` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[cross()_1]] - `contains` [EXTRACTED]
+- [[cross()]] - `contains` [EXTRACTED]
 - [[dot()_1]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -149,4 +149,4 @@ Opening comment:
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_41

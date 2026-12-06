@@ -498,11 +498,11 @@ Opening comment:
 ## Connections
 - [[RefPart]] - `contains` [EXTRACTED]
 - [[ScenePtr]] - `contains` [EXTRACTED]
-- [[TEST()_10]] - `contains` [EXTRACTED]
+- [[TEST()_11]] - `contains` [EXTRACTED]
 - [[Truth]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[assembly_points()]] - `contains` [EXTRACTED]
-- [[box_of()]] - `contains` [EXTRACTED]
+- [[box_of()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]

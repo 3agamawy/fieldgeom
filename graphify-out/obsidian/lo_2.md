@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "B-rep Topology Types"
-location: "L35"
+community: "Community 83"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_83
 ---
 
 # lo
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:35)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:19)
 
 ```cpp
-  std::uint32_t face = 0;  // index into Data::faces
-  double reach = 0.0;      // a lower bound of the distance to the face's box
-  double lo = kInf;        // the distance to the face lies in [lo, hi]
+  Vec3 lo{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[Box3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_83

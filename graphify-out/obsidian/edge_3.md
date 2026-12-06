@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L61"
+community: "Community 136"
+location: "L477"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_136
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:61)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:477)
 
 ```cpp
-  std::uint32_t edge = kNoIndex;
+  const fg::brep::Edge* edge = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TrimUse]] - `defines` [EXTRACTED]
+- [[Found]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_136

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/README.md"
 type: "rationale"
-community: "View Page Builder"
+community: "Explainer Pages"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/View_Page_Builder
+  - community/Explainer_Pages
 ---
 
 # The pages are modelled illustrations, not measurements
@@ -28,4 +28,4 @@ Open in VS Code: [docs/interactives/README.md:7](vscode://file/C:/Users/3agamawy
 - [[Rule 5 a number in a document comes from a test or benchmark that was run]] - `semantically_similar_to` [INFERRED]
 - [[interactivesREADME]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/View_Page_Builder
+#graphify/rationale #graphify/INFERRED #community/Explainer_Pages

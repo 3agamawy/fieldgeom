@@ -52,7 +52,7 @@ void expect_geometry(const std::vector<Item>& items, const std::vector<XGeo>& wa
 - [[expect_vec()]] - `calls` [EXTRACTED]
 - [[is_zero()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_2]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

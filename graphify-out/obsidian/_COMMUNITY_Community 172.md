@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Model_3]] - code
+- [[Model_5]] - code
 - [[edited()_1]] - code - apps/fg/model.cpp
 - [[load_model()]] - code - apps/fg/model.cpp
-- [[string_22]] - code
+- [[string_20]] - code
 - [[text_of()]] - code - apps/fg/model.cpp
-- [[vector_23]] - code
+- [[vector_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 133]]
 - 2 edges to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_B-spline Forms]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 33]]

@@ -29,7 +29,7 @@ Where its members come from:
 - [[many_instances()]] - code - tests/part21_test.cpp
 - [[polls_]] - code - tests/part21_test.cpp
 - [[stages]] - code - tests/part21_test.cpp
-- [[string_58]] - code
+- [[string_59]] - code
 - [[string_view_31]] - code
 - [[vector_62]] - code
 - [[vector_63]] - code
@@ -43,7 +43,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 41]]
 - 7 edges to [[_COMMUNITY_Community 56]]
 - 5 edges to [[_COMMUNITY_Community 91]]
 - 2 edges to [[_COMMUNITY_Community 156]]
@@ -51,17 +51,18 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 72]]
 - 1 edge to [[_COMMUNITY_Geometry Reader]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 158]]
 - 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Byte Sources]]
 - 1 edge to [[_COMMUNITY_Community 172]]
 - 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 101]]
 - 1 edge to [[_COMMUNITY_Community 188]]
 - 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[dot-items()]] - degree 18, connects to 12 communities

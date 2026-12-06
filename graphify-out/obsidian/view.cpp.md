@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.cpp"
 type: "code"
-community: "Community 133"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_40
 ---
 
 # view.cpp
@@ -209,4 +209,4 @@ Recent commits:
 - [[view_model_json()]] - `contains` [EXTRACTED]
 - [[view_page()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_40

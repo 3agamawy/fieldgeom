@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 2"
+community: "Community 18"
 location: "L19"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_18
 ---
 
 # The design in one page: every solid is a field, and the graph of fields is the model
@@ -88,4 +88,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:19](vscode://file/C:/Users/3agamawy/field
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/Community_18

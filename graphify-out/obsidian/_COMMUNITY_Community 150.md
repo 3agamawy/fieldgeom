@@ -20,10 +20,10 @@ Where its members come from:
 - [[Context]] - code - bench/harness.h
 - [[Metric]] - code - bench/harness.h
 - [[name_14]] - code - bench/harness.h
-- [[string_18]] - code
+- [[string_16]] - code
 - [[unit]] - code - bench/harness.h
 - [[value_2]] - code - bench/harness.h
-- [[vector_18]] - code
+- [[vector_20]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,15 +35,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 127]]
 - 5 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_File Header]]
 - 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 145]]
 - 1 edge to [[_COMMUNITY_Assembly Reader]]
 
 ## Top bridge nodes
-- [[string_18]] - degree 7, connects to 4 communities
+- [[string_16]] - degree 7, connects to 4 communities
 - [[Context]] - degree 12, connects to 3 communities
 - [[Metric]] - degree 8, connects to 2 communities
-- [[vector_18]] - degree 5, connects to 2 communities
+- [[vector_20]] - degree 5, connects to 2 communities
 - [[dot-metrics()]] - degree 4, connects to 1 community

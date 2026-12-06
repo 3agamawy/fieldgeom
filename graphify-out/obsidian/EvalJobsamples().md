@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 86"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_86
 ---
 
 # EvalJob::samples()
@@ -25,8 +25,8 @@ std::span<const eval::Sample> EvalJob::samples() const {
 
 ## Connections
 - [[EvalJob]] - `method` [EXTRACTED]
-- [[Sample_3]] - `references` [EXTRACTED]
+- [[Sample_11]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
+- [[span_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_86

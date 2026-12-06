@@ -1,28 +1,23 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: ""
 type: "code"
 community: "Community 50"
-location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
   - community/Community_50
 ---
 
-# node
+# Node
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:33)
-
-```cpp
-struct SetNode {  // "graph.set_node": replaces the node that has node.id
-  Node node;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[SetNode]] - `defines` [EXTRACTED]
+- [[AddNode]] - `references` [EXTRACTED]
+- [[SetNode]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

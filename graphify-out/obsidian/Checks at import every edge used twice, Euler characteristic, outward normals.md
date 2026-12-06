@@ -31,6 +31,6 @@ Open in VS Code: [docs/ARCHITECTURE.md:404](vscode://file/C:/Users/3agamawy/fiel
 - [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - `references` [EXTRACTED]
 - [[Spainhour, Whitlock, Weiss 2026 Spatially Accelerated Winding Numbers for Curved Geometry]] - `conceptually_related_to` [EXTRACTED]
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
-- [[check()]] - `implements` [INFERRED]
+- [[check()_2]] - `implements` [INFERRED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_2

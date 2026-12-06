@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/history.cpp"
 type: "code"
-community: "Community 121"
+community: "Community 53"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_53
 ---
 
 # History::History()
@@ -25,7 +25,7 @@ History::History(Shape first) {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_4]] - `references` [EXTRACTED]
+- [[Shape_14]] - `references` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_53

@@ -24,7 +24,7 @@ Where its members come from:
 - [[ioImporter]] - code
 - [[promise]] - code
 - [[seen_]] - code - tests/api_test.cpp
-- [[shared_ptr_1]] - code
+- [[shared_ptr_2]] - code
 - [[started]] - code - tests/api_test.cpp
 
 ## Live Query (requires Dataview plugin)

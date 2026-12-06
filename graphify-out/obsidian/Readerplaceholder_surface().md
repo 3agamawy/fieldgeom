@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Community 16"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_16
 ---
 
 # Reader::placeholder_surface()
@@ -33,6 +33,6 @@ std::uint32_t Reader::placeholder_surface(brep::SurfaceKind kind, Inst source) {
 - [[Reader]] - `method` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_16

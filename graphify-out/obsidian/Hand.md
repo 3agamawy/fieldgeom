@@ -30,10 +30,10 @@ struct Hand {
 - [[Params_2]] - `references` [EXTRACTED]
 - [[Shape_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[k]] - `defines` [EXTRACTED]
+- [[k_1]] - `defines` [EXTRACTED]
 - [[p_1]] - `defines` [EXTRACTED]
 - [[prim_test.cpp]] - `contains` [EXTRACTED]
 - [[shape_7]] - `defines` [EXTRACTED]
-- [[value_4]] - `defines` [EXTRACTED]
+- [[value_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

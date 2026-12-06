@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 64"
+community: "Community 44"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_44
 ---
 
 # JsonValue
@@ -61,13 +61,13 @@ struct JsonValue {
 - [[json_value.h]] - `contains` [EXTRACTED]
 - [[line_5]] - `defines` [EXTRACTED]
 - [[members]] - `defines` [EXTRACTED]
-- [[number_1]] - `defines` [EXTRACTED]
+- [[number]] - `defines` [EXTRACTED]
 - [[pair_3]] - `references` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[string_46]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
 - [[text_1]] - `defines` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
-- [[uint64_t_20]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 83"
+community: "Community 80"
 location: "L339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_80
 ---
 
 # Builder
@@ -115,8 +115,8 @@ struct Builder {
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_ok]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 - [[vector_59]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_80

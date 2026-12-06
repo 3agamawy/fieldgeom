@@ -1,12 +1,12 @@
 ---
 source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 85"
 location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_85
 ---
 
 # file_of()
@@ -29,4 +29,4 @@ std::filesystem::path file_of(const Case& c) {
 - [[oracle_test.cpp]] - `contains` [EXTRACTED]
 - [[path_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_85

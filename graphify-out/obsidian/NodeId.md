@@ -85,7 +85,7 @@ struct NodeId {
 - [[sides()]] - `references` [EXTRACTED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
-- [[v_3]] - `defines` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
+- [[v_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

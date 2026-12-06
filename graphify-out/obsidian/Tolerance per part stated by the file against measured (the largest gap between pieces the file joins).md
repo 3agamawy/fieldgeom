@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 2"
+community: "Community 6"
 location: "L500"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_2
+  - community/Community_6
 ---
 
 # Tolerance per part: stated by the file against measured (the largest gap between pieces the file joins)
@@ -17,6 +17,15 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:500-524](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:500)
 
 ```html
+  s.style.background = 'rgb(' + rgb.map(Math.round).join(',') + ')';
+  d.appendChild(s);
+  d.appendChild(el('span', text));
+  box.appendChild(d);
+}
+function buildSliceLegend() {
+  const box = $('slice-legend'), s = sliceView.shown;
+  box.textContent = '';
+  if (!sliceData.list.length) { box.appendChild(el('div', 'No slices: ' + sliceData.note + '.', 'warn')); return; }
   if (!s) return;
   box.appendChild(el('div', 'Slice ' + s.axis + ' = ' + fmt(s.at) + ' mm: ' + s.nx + ' x ' + s.ny +
                             ' samples, ' + fmt(s.width / (s.nx - 1)) + ' mm apart', 'dim'));
@@ -24,24 +33,15 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:500-
     swatch(box, INSIDE[1], 'inside (negative), darker with depth');
     swatch(box, OUTSIDE[1], 'outside, darker with distance');
     swatch(box, [255, 255, 255], 'the surface (distance 0)');
+    const open = notCertified(s);
+    if (open > 0) {
+      swatch(box, [96, 98, 106], 'chequered: not certified, so no distance is drawn. ' + open + ' of ' +
+                                 s.status.length + ' samples of this slice');
+    }
     box.appendChild(el('div', 'A line every ' + fmt(sliceStep) + ' mm. Between samples the picture is interpolated.', 'dim'));
   } else if (sliceView.layer === 'bound') {
     [1e-16, 1e-13, 1e-10, 1e-6, 1e-3].forEach((b, k) => swatch(box, boundColour(b), b.toExponential(0) + ' mm' + (k === 4 ? ' and more' : '')));
     swatch(box, [96, 98, 106], 'chequered: no bound, the value is not certified');
-  } else if (sliceView.layer === 'status') {
-    const n = [0, 0, 0];
-    for (const st of s.status) n[Math.min(2, st)] += 1;
-    STATUS.forEach((name, k) => swatch(box, STATUS_COLOUR[k], name + ':  ' + n[k]));
-  } else {
-    box.appendChild(el('div', 'One colour per nearest face and placement: ' + new Set(s.patch).size + ' in this slice.', 'dim'));
-  }
-}
-function showSlice() {  // after a change of axis, position or layer
-  const list = slicesOf(sliceView.axis);
-  sliceView.index = Math.max(0, Math.min(list.length - 1, sliceView.index));
-  const s = sliceView.shown = list[sliceView.index] || null;
-  const slider = $('slice-at');
-  slider.max = String(Math.max(0, list.length - 1));
 ```
 <!-- context:end -->
 
@@ -50,4 +50,4 @@ function showSlice() {  // after a change of axis, position or layer
 - [[The tolerance of the file is measured on import and 2 x tau is part of every error bound]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_2
+#graphify/concept #graphify/INFERRED #community/Community_6

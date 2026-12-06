@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 7"
+community: "Community 100"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_100
 ---
 
 # Placed
@@ -32,14 +32,14 @@ struct Placed {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Params_2]] - `references` [EXTRACTED]
-- [[Shape_14]] - `references` [EXTRACTED]
+- [[Shape_3]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
-- [[frame_6]] - `defines` [EXTRACTED]
-- [[k_3]] - `defines` [EXTRACTED]
-- [[node_15]] - `defines` [EXTRACTED]
+- [[frame]] - `defines` [EXTRACTED]
+- [[k]] - `defines` [EXTRACTED]
+- [[node_3]] - `defines` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
-- [[scale_1]] - `defines` [EXTRACTED]
+- [[scale]] - `defines` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
-- [[shape_15]] - `defines` [EXTRACTED]
+- [[shape_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_100

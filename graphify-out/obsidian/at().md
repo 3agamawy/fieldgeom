@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Fixture Solid Builders"
-location: "L74"
+community: "Community 123"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_123
 ---
 
 # at()
@@ -14,24 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:74](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:74)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:90)
 
 ```cpp
-Vec3 at(const Stretch& st, double t) {
-  if (st.kind == CurveKind::Line) {
-    return st.frame.origin + t * st.frame.x;
-  }
-  return st.frame.origin + st.a * std::cos(t) * st.frame.x + st.b * std::sin(t) * st.frame.y;
+std::string at(const Loaded& l, Vec3 p) {
+  char text[160];
+  std::snprintf(text, sizeof text, " %s at (%.17g, %.17g, %.17g)", l.file.c_str(), p.x, p.y, p.z);
+  return text;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[Loaded]] - `references` [EXTRACTED]
+- [[TEST()_12]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[brute_nearest()]] - `calls` [EXTRACTED]
-- [[expect_nearest()]] - `calls` [EXTRACTED]
-- [[kernel_test.cpp]] - `contains` [EXTRACTED]
+- [[face_set_test.cpp]] - `contains` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_123

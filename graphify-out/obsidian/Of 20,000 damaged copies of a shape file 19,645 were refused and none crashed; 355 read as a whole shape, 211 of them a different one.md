@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 154"
+community: "Community 40"
 location: "L157"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_40
 ---
 
 # Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one
@@ -27,4 +27,4 @@ Open in VS Code: [docs/reports/P2.md:157](vscode://file/C:/Users/3agamawy/fieldg
 - [[H8 the shape file has no checksum; a changed digit gives another valid shape]] - `references` [EXTRACTED]
 - [[shape_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_154
+#graphify/concept #graphify/EXTRACTED #community/Community_40

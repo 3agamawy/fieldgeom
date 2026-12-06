@@ -44,7 +44,7 @@ struct PFace {
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
 - [[around]] - `defines` [EXTRACTED]
-- [[box_4]] - `defines` [EXTRACTED]
+- [[box_5]] - `defines` [EXTRACTED]
 - [[boxed]] - `defines` [EXTRACTED]
 - [[exact_2]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
@@ -54,7 +54,7 @@ struct PFace {
 - [[in_sphere()]] - `references` [EXTRACTED]
 - [[in_torus()]] - `references` [EXTRACTED]
 - [[in_trim()]] - `references` [EXTRACTED]
-- [[known_1]] - `defines` [EXTRACTED]
+- [[known_2]] - `defines` [EXTRACTED]
 - [[model_face]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
@@ -62,7 +62,7 @@ struct PFace {
 - [[sense]] - `defines` [EXTRACTED]
 - [[trim]] - `defines` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

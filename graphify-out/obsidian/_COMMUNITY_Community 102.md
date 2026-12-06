@@ -41,13 +41,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 7]]
 - 3 edges to [[_COMMUNITY_Expected Face Loops]]
 - 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[TEST()]] - degree 21, connects to 5 communities
+- [[TEST()]] - degree 21, connects to 6 communities
 - [[Block]] - degree 8, connects to 2 communities
 - [[block_with_hole()]] - degree 3, connects to 1 community

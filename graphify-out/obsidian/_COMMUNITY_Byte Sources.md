@@ -12,16 +12,18 @@ members: 29
 
 Where its members come from:
 
-- [[interval_test.cpp|tests/interval_test.cpp]]: 16
-- names from outside the repository: 11
+- [[features.cpp|apps/fg/features.cpp]]: 19
+- names from outside the repository: 8
+- [[docsDECISIONS|docs/DECISIONS.md]]: 1
+- [[graph.h|include/fieldgeom/graph/graph.h]]: 1
 <!-- context:end -->
 
 ## Members
 - [[dot-params()]] - code - include/fieldgeom/graph/graph.h
-- [[Features_5]] - code
+- [[Features_6]] - code
 - [[L13 fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file]] - rationale - docs/DECISIONS.md
 - [[Report]] - code - apps/fg/features.cpp
-- [[Scene_12]] - code
+- [[Scene_10]] - code
 - [[Shape_12]] - code
 - [[Status_5]] - code
 - [[count_of()]] - code - apps/fg/features.cpp
@@ -40,10 +42,10 @@ Where its members come from:
 - [[size_t_9]] - code
 - [[spaced()]] - code - apps/fg/features.cpp
 - [[states]] - code - apps/fg/features.cpp
-- [[string_40]] - code
-- [[string_view_26]] - code
+- [[string_37]] - code
+- [[string_view_24]] - code
 - [[text_of()_2]] - code - apps/fg/features.cpp
-- [[vector_42]] - code
+- [[vector_45]] - code
 - [[write_json()_1]] - code - apps/fg/features.cpp
 - [[write_text()_1]] - code - apps/fg/features.cpp
 
@@ -56,30 +58,28 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 71]]
 - 3 edges to [[_COMMUNITY_Assembly Reader]]
 - 3 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 168]]
-- 2 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 133]]
 - 2 edges to [[_COMMUNITY_Community 172]]
+- 2 edges to [[_COMMUNITY_Expected Face Loops]]
 - 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
 - 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Damage Records]]
 - 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
 - 1 edge to [[_COMMUNITY_JSON Writer]]
 
 ## Top bridge nodes
 - [[features.cpp]] - degree 28, connects to 6 communities
 - [[features()]] - degree 10, connects to 4 communities
-- [[dot-params()]] - degree 7, connects to 4 communities
+- [[dot-params()]] - degree 7, connects to 3 communities
 - [[write_text()_1]] - degree 15, connects to 2 communities
 - [[Report]] - degree 14, connects to 2 communities

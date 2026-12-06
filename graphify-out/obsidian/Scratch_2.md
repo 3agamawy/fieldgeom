@@ -45,7 +45,7 @@ struct Scratch {
 - [[sign_stamp]] - `defines` [EXTRACTED]
 - [[stack]] - `defines` [EXTRACTED]
 - [[stamp]] - `defines` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

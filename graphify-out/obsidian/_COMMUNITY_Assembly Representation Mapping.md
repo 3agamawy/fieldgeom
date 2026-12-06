@@ -11,6 +11,10 @@ members: 47
 ## Context
 
 Where its members come from:
+
+- [[json.h|include/fieldgeom/core/json.h]]: 21
+- [[json.cpp|src/core/json.cpp]]: 21
+- names from outside the repository: 5
 <!-- context:end -->
 
 ## Members
@@ -55,12 +59,12 @@ Where its members come from:
 - [[json_string()]] - code - src/core/json.cpp
 - [[levels_]] - code - include/fieldgeom/core/json.h
 - [[out_]] - code - include/fieldgeom/core/json.h
-- [[size_t_6]] - code
-- [[string_25]] - code
-- [[string_26]] - code
-- [[string_view_19]] - code
+- [[size_t_5]] - code
+- [[string_23]] - code
+- [[string_24]] - code
+- [[string_view_17]] - code
 - [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_26]] - code
+- [[vector_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,14 +78,14 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Census State]]
 - 2 edges to [[_COMMUNITY_Community 143]]
-- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 189]]
 - 1 edge to [[_COMMUNITY_Byte Sources]]
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Assembly Reader]]
 - 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
 - [[JsonWriter]] - degree 64, connects to 9 communities

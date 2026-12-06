@@ -13,17 +13,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html) · 1,000 lines
+File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html) · 1,015 lines
 
 Recent commits:
 
+- 2026-12-05 · `7a096ca0` · fg view: a slice shows a distance only where the engine certified one
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `165530e1` · fg view: the file's header line reads "File exported by"
 - 2026-12-03 · `903588cb` · fg view: keep words whole in the report panel
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (1,000 lines)
+> [!abstract]- Full source (1,015 lines)
 > ```html
 > <!doctype html>
 > <html lang="en">
@@ -430,13 +431,15 @@ Recent commits:
 >   for (let i = 0; i < s.length; ++i) out[i] = s.charCodeAt(i);
 >   return out;
 > }
-> let sliceReach = 0;  // the largest distance in any slice, mm
+> let sliceReach = 0;  // the largest certified distance in any slice, mm
 > for (const s of sliceData.list) {
 >   s.value = new Float64Array(unpack(s.value).buffer);
 >   s.bound = new Float32Array(unpack(s.bound).buffer);
 >   s.patch = new Uint32Array(unpack(s.patch).buffer);
 >   s.status = unpack(s.status);
->   for (const v of s.value) if (Number.isFinite(v) && Math.abs(v) > sliceReach) sliceReach = Math.abs(v);
+>   s.value.forEach((v, k) => {
+>     if (s.status[k] === 0 && Math.abs(v) > sliceReach) sliceReach = Math.abs(v);
+>   });
 > }
 > function niceStep(x) {  // 1, 2 or 5 times a power of ten, near x
 >   const p = Math.pow(10, Math.floor(Math.log10(x))), m = x / p;
@@ -454,8 +457,13 @@ Recent commits:
 >   const k = Math.min(BOUND_STOPS.length - 2, Math.floor(t));
 >   return mix(BOUND_STOPS[k], BOUND_STOPS[k + 1], t - k);
 > }
+> // How many samples of a slice are not certified.
+> const notCertified = (s) => s.status.reduce((n, st) => n + (st !== 0 ? 1 : 0), 0);
+> const CHEQUER = (px, py) => (((px >> 2) + (py >> 2)) % 2 ? [96, 98, 106] : [70, 72, 80]);
 > // The picture of one slice in one layer, as RGBA bytes. Distances and bounds are drawn four
 > // pixels to a cell and interpolated between the samples; faces and statuses one pixel a sample.
+> // A distance is drawn only between four certified samples. A value that is not certified is the
+> // engine's guess, and a guess painted in the colours of an answer would be read as one.
 > function paintSlice(s, layer) {
 >   const smooth = layer === 'distance' || layer === 'bound';
 >   const up = smooth ? 4 : 1;
@@ -469,7 +477,9 @@ Recent commits:
 >       const k00 = j * s.nx + i, k10 = k00 + 1, k01 = k00 + s.nx, k11 = k01 + 1;
 >       const near = fy < 0.5 ? (fx < 0.5 ? k00 : k10) : (fx < 0.5 ? k01 : k11);
 >       let c;
->       if (layer === 'distance') {
+>       if (layer === 'distance' && (s.status[k00] | s.status[k10] | s.status[k01] | s.status[k11])) {
+>         c = CHEQUER(px, py);
+>       } else if (layer === 'distance') {
 >         const d = (s.value[k00] * (1 - fx) + s.value[k10] * fx) * (1 - fy) +
 >                   (s.value[k01] * (1 - fx) + s.value[k11] * fx) * fy;
 >         const t = Math.sqrt(Math.min(1, Math.abs(d) / sliceReach));
@@ -480,7 +490,7 @@ Recent commits:
 >       } else if (layer === 'bound') {
 >         // The largest bound of the four samples around: a bound is never drawn smaller than it is.
 >         c = boundColour(Math.max(s.bound[k00], s.bound[k10], s.bound[k01], s.bound[k11])) ||
->             (((px >> 2) + (py >> 2)) % 2 ? [96, 98, 106] : [70, 72, 80]);
+>             CHEQUER(px, py);
 >       } else if (layer === 'status') {
 >         c = STATUS_COLOUR[s.status[near]] || STATUS_COLOUR[2];
 >       } else {
@@ -531,6 +541,11 @@ Recent commits:
 >     swatch(box, INSIDE[1], 'inside (negative), darker with depth');
 >     swatch(box, OUTSIDE[1], 'outside, darker with distance');
 >     swatch(box, [255, 255, 255], 'the surface (distance 0)');
+>     const open = notCertified(s);
+>     if (open > 0) {
+>       swatch(box, [96, 98, 106], 'chequered: not certified, so no distance is drawn. ' + open + ' of ' +
+>                                  s.status.length + ' samples of this slice');
+>     }
 >     box.appendChild(el('div', 'A line every ' + fmt(sliceStep) + ' mm. Between samples the picture is interpolated.', 'dim'));
 >   } else if (sliceView.layer === 'bound') {
 >     [1e-16, 1e-13, 1e-10, 1e-6, 1e-3].forEach((b, k) => swatch(box, boundColour(b), b.toExponential(0) + ' mm' + (k === 4 ? ' and more' : '')));
@@ -568,6 +583,7 @@ Recent commits:
 >   buildSliceLegend();
 >   showProbe(null);
 >   document.body.dataset.fgSlice = s ? s.axis + ' ' + sliceView.index + ' ' + sliceView.layer : 'off';
+>   document.body.dataset.fgSliceOpen = s ? String(notCertified(s)) : '0';
 >   draw();
 > }
 > function drawSlice(m) {  // called by draw() before the edges
@@ -621,7 +637,7 @@ Recent commits:
 >   const t = el('table');
 >   const row = (name, text, cls) => { const tr = el('tr'); tr.appendChild(el('th', name)); tr.appendChild(el('td', text, cls)); t.appendChild(tr); };
 >   row('Point', vec(p) + ' mm');
->   row('Distance', String(v) + ' mm' + (v > b ? ', outside' : v < -b ? ', inside' : Number.isFinite(b) ? ', on the surface within the bound' : ''), 'mono');
+>   row(st === 0 ? 'Distance' : 'Distance (a guess)', String(v) + ' mm' + (v > b ? ', outside' : v < -b ? ', inside' : Number.isFinite(b) ? ', on the surface within the bound' : ', side not known'), 'mono');
 >   row('Error bound', Number.isFinite(b) ? b.toExponential(2) + ' mm' : 'none');
 >   row('Status', STATUS[st], st === 0 ? 'good' : st === 1 ? 'warn' : 'dim');
 >   if (patch && patch.kind) {  // a primitive of the graph, not an imported solid

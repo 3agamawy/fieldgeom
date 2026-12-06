@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 83"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_83
 ---
 
 # SurfaceGeom
@@ -33,19 +33,19 @@ struct SurfaceGeom {
 - [[PFace]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[big]] - `defines` [EXTRACTED]
-- [[box_of()_1]] - `references` [EXTRACTED]
+- [[box_of()]] - `references` [EXTRACTED]
 - [[cone_distance()]] - `references` [EXTRACTED]
 - [[expect_foot()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[foot()_1]] - `references` [EXTRACTED]
-- [[frame_1]] - `defines` [EXTRACTED]
+- [[frame_7]] - `defines` [EXTRACTED]
 - [[implicit()]] - `references` [EXTRACTED]
-- [[k_1]] - `defines` [EXTRACTED]
+- [[k_3]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_8]] - `defines` [EXTRACTED]
+- [[kind_15]] - `defines` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
 - [[prepare()]] - `references` [EXTRACTED]
 - [[r]] - `defines` [EXTRACTED]
 - [[ray_hits()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_83

@@ -37,7 +37,7 @@ struct PatchId {
 - [[instance_2]] - `defines` [EXTRACTED]
 - [[node_16]] - `defines` [EXTRACTED]
 - [[put()_1]] - `references` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
-- [[uint64_t_26]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[uint64_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_79

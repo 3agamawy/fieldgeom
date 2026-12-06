@@ -39,7 +39,7 @@ Tri on_path(const Path& p, const IVec3& x) {
 - [[Path]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[both()]] - `calls` [INFERRED]
-- [[cross()]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[dot()]] - `calls` [INFERRED]
 - [[positive()]] - `calls` [INFERRED]

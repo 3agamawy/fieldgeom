@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 13"
+community: "Community 83"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_83
 ---
 
 # grown()
@@ -27,4 +27,4 @@ Box3 grown(const Box3& b, double by) { return inflate(IVec3(b), by).box(); }
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_83

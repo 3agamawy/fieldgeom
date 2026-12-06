@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L384"
+community: "Diagnostics Test Helpers"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Diagnostics_Test_Helpers
 ---
 
 # face
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:384](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:384)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:54)
 
 ```cpp
-  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
-  std::uint32_t face = brep::kNoIndex;                        // the face it is on
+  std::uint32_t v0 = kNoIndex;                   // the vertex where the stretch starts
+  std::uint32_t v1 = kNoIndex;                   // and where it ends
+  std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NearestFace]] - `defines` [EXTRACTED]
+- [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

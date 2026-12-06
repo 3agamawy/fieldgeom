@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/io/importer.cpp"
 type: "code"
-community: "Community 45"
-location: "L17"
+community: "Community 23"
+location: "L5"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_45
+  - community/Community_23
 ---
 
 # to_string()
@@ -14,21 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:17)
+in [[importer.cpp]] · [src/io/importer.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/importer.cpp:5)
 
 ```cpp
-const char* to_string(JobState s) noexcept {
-  switch (s) {
-    case JobState::Queued:
-      return "queued";
-    case JobState::Running:
-      return "running";
-    case JobState::Succeeded:
-      return "succeeded";
-    case JobState::Failed:
-      return "failed";
-    case JobState::Cancelled:
-      return "cancelled";
+const char* to_string(Treatment t) noexcept {
+  switch (t) {
+    case Treatment::Read:
+      return "read";
+    case Treatment::Ignored:
+      return "ignored";
+    case Treatment::Deferred:
+      return "deferred";
+    case Treatment::Unsupported:
+      return "unsupported";
+    case Treatment::Unknown:
+      return "unknown";
   }
   return "unknown";
 }
@@ -36,12 +36,10 @@ const char* to_string(JobState s) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
-- [[TEST()_11]] - `calls` [INFERRED]
-- [[compare()]] - `calls` [INFERRED]
-- [[engine.cpp]] - `contains` [EXTRACTED]
-- [[view_slices_json()]] - `calls` [INFERRED]
+- [[Treatment]] - `references` [EXTRACTED]
+- [[importer.cpp]] - `contains` [EXTRACTED]
+- [[report_text()]] - `calls` [INFERRED]
+- [[write_census()]] - `calls` [INFERRED]
+- [[write_diagnostics()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_45
+#graphify/code #graphify/INFERRED #community/Community_23

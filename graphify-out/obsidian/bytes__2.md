@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/source.h"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 95"
-location: "L38"
+community: "Community 80"
+location: "L806"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_80
 ---
 
 # bytes_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[source.h]] · [include/fieldgeom/io/source.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:38)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:806](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:806)
 
 ```cpp
-  std::string bytes_;
+  std::vector<std::uint8_t> bytes_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[MemorySource]] - `defines` [EXTRACTED]
+- [[Dump]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_80

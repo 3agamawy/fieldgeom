@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 151"
+community: "B-rep Topology Types"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/B-rep_Topology_Types
 ---
 
 # .contains()
@@ -28,4 +28,4 @@ tags:
 - [[IVec3]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

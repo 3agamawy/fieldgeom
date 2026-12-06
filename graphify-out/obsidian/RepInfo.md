@@ -36,8 +36,8 @@ tags:
 - [[inst_1]] - `defines` [EXTRACTED]
 - [[mapped_1]] - `defines` [EXTRACTED]
 - [[solids_6]] - `defines` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 - [[usage_1]] - `defines` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

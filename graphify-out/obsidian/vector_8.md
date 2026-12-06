@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 125"
+community: "Brief, Phases and Plan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Brief_Phases_and_Plan
 ---
 
 # vector
@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Checker]] - `references` [EXTRACTED]
-- [[LeafTally]] - `references` [EXTRACTED]
-- [[Tally]] - `references` [EXTRACTED]
-- [[check()_1]] - `references` [EXTRACTED]
+- [[EntityInfo]] - `references` [EXTRACTED]
+- [[Schema]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

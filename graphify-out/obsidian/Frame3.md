@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 148"
+community: "Fixture Solid Builders"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Fixture_Solid_Builders
 ---
 
 # Frame3
@@ -44,12 +44,12 @@ struct Frame3 {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
 - [[compose()]] - `references` [EXTRACTED]
-- [[frame_of()_1]] - `references` [EXTRACTED]
+- [[frame_of()]] - `references` [EXTRACTED]
 - [[from_frame()]] - `references` [EXTRACTED]
 - [[inverse()_1]] - `references` [EXTRACTED]
 - [[local()]] - `references` [EXTRACTED]
 - [[make_frame()]] - `references` [EXTRACTED]
-- [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
 - [[origin]] - `defines` [EXTRACTED]
 - [[orthonormality_error()]] - `references` [EXTRACTED]
 - [[place()]] - `references` [EXTRACTED]
@@ -64,8 +64,8 @@ struct Frame3 {
 - [[turned()_1]] - `references` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 - [[world_to_frame()]] - `references` [EXTRACTED]
-- [[x_2]] - `defines` [EXTRACTED]
-- [[y_1]] - `defines` [EXTRACTED]
-- [[z_1]] - `defines` [EXTRACTED]
+- [[x_4]] - `defines` [EXTRACTED]
+- [[y_3]] - `defines` [EXTRACTED]
+- [[z_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

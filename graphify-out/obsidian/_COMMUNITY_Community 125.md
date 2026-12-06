@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 53
 ---
 
 # Community 125
 
-**Members:** 14 nodes
+**Members:** 53 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,59 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Checker()]] - code - src/feature/check.cpp
+- [[dot-face()_1]] - code - src/feature/check.cpp
+- [[dot-of()_1]] - code - src/feature/check.cpp
 - [[dot-sampled_leaf()]] - code - src/feature/check.cpp
+- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
+- [[Checker]] - code - src/feature/check.cpp
+- [[Leaf_2]] - code
 - [[LeafTally]] - code - src/feature/check.cpp
+- [[Shape_5]] - code
+- [[State_2]] - code
+- [[Status_3]] - code
 - [[Tally]] - code - src/feature/check.cpp
 - [[bound_only]] - code - src/feature/check.cpp
+- [[check()]] - code - src/feature/check.cpp
+- [[coverage()]] - code - src/feature/check.cpp
 - [[covered]] - code - src/feature/check.cpp
-- [[faces_6]] - code - src/feature/check.cpp
+- [[face_count()]] - code - src/feature/check.cpp
+- [[face_exists()]] - code - src/feature/check.cpp
+- [[face_text()]] - code - src/feature/check.cpp
+- [[faces_5]] - code - src/feature/check.cpp
+- [[finite()]] - code - src/feature/check.cpp
 - [[has]] - code - src/feature/check.cpp
+- [[has_axis()]] - code - src/feature/check.cpp
+- [[imported_samples]] - code - include/fieldgeom/feature/check.h
+- [[leaves_]] - code - src/feature/check.cpp
+- [[map_1]] - code
+- [[node_text()]] - code - src/feature/check.cpp
+- [[nodes_under()]] - code - src/feature/check.cpp
+- [[note()]] - code - src/feature/check.cpp
+- [[options_]] - code - src/feature/check.cpp
+- [[program_]] - code - src/feature/check.cpp
+- [[rank()]] - code - src/feature/check.cpp
+- [[sample_leaf()]] - code - src/feature/check.cpp
 - [[sampled]] - code - src/feature/check.cpp
-- [[samples]] - code - src/feature/check.cpp
+- [[samples]] - code - include/fieldgeom/feature/check.h
+- [[samples_1]] - code - src/feature/check.cpp
+- [[sectors]] - code - include/fieldgeom/feature/check.h
+- [[seed]] - code - include/fieldgeom/feature/check.h
+- [[set]] - code
+- [[shape_of()]] - code - src/feature/check.cpp
 - [[shown]] - code - src/feature/check.cpp
 - [[shows]] - code - src/feature/check.cpp
+- [[state_name()]] - code - src/feature/check.cpp
+- [[string_9]] - code
+- [[string_view_6]] - code
+- [[tallies_]] - code - src/feature/check.cpp
+- [[uint32_t_6]] - code
+- [[uint32_t_7]] - code
+- [[uint64_t_7]] - code
+- [[uint64_t_8]] - code
 - [[uint8_t]] - code
 - [[unknown_1]] - code - src/feature/check.cpp
-- [[vector_8]] - code
+- [[vector_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,12 +76,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 135]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 141]]
+- 18 edges to [[_COMMUNITY_Expected Face Loops]]
+- 6 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[dot-sampled_leaf()]] - degree 4, connects to 3 communities
-- [[LeafTally]] - degree 8, connects to 2 communities
-- [[vector_8]] - degree 4, connects to 2 communities
-- [[Tally]] - degree 12, connects to 1 community
+- [[sample_leaf()]] - degree 14, connects to 6 communities
+- [[face_count()]] - degree 11, connects to 3 communities
+- [[Checker]] - degree 17, connects to 2 communities
+- [[check()]] - degree 7, connects to 2 communities
+- [[nodes_under()]] - degree 7, connects to 2 communities

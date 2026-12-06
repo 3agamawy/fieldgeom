@@ -12,12 +12,9 @@ members: 25
 
 Where its members come from:
 
-- [[brepcheck.cpp|src/brep/check.cpp]]: 10
-- [[vec.h|include/fieldgeom/core/vec.h]]: 4
-- [[vec.cpp|src/core/vec.cpp]]: 3
-- names from outside the repository: 2
-- [[brepmodel.cpp|src/brep/model.cpp]]: 1
-- [[spline_test.cpp|tests/spline_test.cpp]]: 1
+- [[scene.cpp|src/api/scene.cpp]]: 19
+- names from outside the repository: 5
+- [[docsDECISIONS|docs/DECISIONS.md]]: 1
 <!-- context:end -->
 
 ## Members
@@ -32,7 +29,7 @@ Where its members come from:
 - [[dot-usable()]] - code - src/api/scene.cpp
 - [[Builder_1]] - code - src/api/scene.cpp
 - [[F8 what an assembly gets wrong is reported, not dropped in silence]] - rationale - docs/DECISIONS.md
-- [[Scene_13]] - code
+- [[Scene_11]] - code
 - [[add_capped()]] - code - src/api/scene.cpp
 - [[describe()_3]] - code - src/api/scene.cpp
 - [[occurrence()]] - code - src/api/scene.cpp
@@ -42,9 +39,9 @@ Where its members come from:
 - [[placed_]] - code - src/api/scene.cpp
 - [[rank_]] - code - src/api/scene.cpp
 - [[resources()]] - code - src/api/scene.cpp
-- [[string_50]] - code
-- [[uint32_t_30]] - code
-- [[uint64_t_24]] - code
+- [[string_51]] - code
+- [[uint32_t_31]] - code
+- [[uint64_t_26]] - code
 - [[vector_56]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -56,13 +53,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_File Header]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 158]]
+- 2 edges to [[_COMMUNITY_Community 157]]
 - 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Geometry Reader]]
 - 1 edge to [[_COMMUNITY_Expected Edge Data]]
 - 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes

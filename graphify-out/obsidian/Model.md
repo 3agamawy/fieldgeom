@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 11"
+community: "Exchange-File Records"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Exchange-File_Records
 ---
 
 # Model
@@ -50,21 +50,21 @@ struct Model {
 - [[Surface]] - `references` [EXTRACTED]
 - [[Vertex]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[check()]] - `references` [EXTRACTED]
+- [[check()_2]] - `references` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[curves]] - `defines` [EXTRACTED]
+- [[curves_1]] - `defines` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `references` [EXTRACTED]
-- [[edges_1]] - `defines` [EXTRACTED]
+- [[edges_5]] - `defines` [EXTRACTED]
 - [[expect_honest()]] - `references` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
-- [[faces]] - `defines` [EXTRACTED]
+- [[faces_8]] - `defines` [EXTRACTED]
 - [[holds_apex()]] - `references` [EXTRACTED]
 - [[is_exact()]] - `references` [EXTRACTED]
 - [[loop_points()]] - `references` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[one_edge()]] - `references` [EXTRACTED]
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[planar_area()]] - `references` [EXTRACTED]
@@ -72,13 +72,13 @@ struct Model {
 - [[refit_edges()]] - `references` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
-- [[solids]] - `defines` [EXTRACTED]
+- [[solids_5]] - `defines` [EXTRACTED]
 - [[splines]] - `defines` [EXTRACTED]
-- [[surfaces]] - `defines` [EXTRACTED]
+- [[surfaces_1]] - `defines` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
-- [[vector]] - `references` [EXTRACTED]
-- [[vertices]] - `defines` [EXTRACTED]
+- [[vector_1]] - `references` [EXTRACTED]
+- [[vertices_3]] - `defines` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

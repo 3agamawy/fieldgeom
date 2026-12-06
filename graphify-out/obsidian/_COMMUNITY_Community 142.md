@@ -22,9 +22,9 @@ Where its members come from:
 - [[list_1]] - code - apps/fg/view.h
 - [[note_2]] - code - apps/fg/view.h
 - [[request]] - code - apps/fg/view.h
-- [[samples_3]] - code - apps/fg/view.h
-- [[string_14]] - code
-- [[vector_15]] - code
+- [[samples_4]] - code - apps/fg/view.h
+- [[string_12]] - code
+- [[vector_16]] - code
 
 ## Live Query (requires Dataview plugin)
 

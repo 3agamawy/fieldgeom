@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
-- [[Kind_15]] - code
+- [[Kind_16]] - code
 - [[LeafRange]] - code - include/fieldgeom/compile/program.h
 - [[Placement_3]] - code
-- [[Shape_17]] - code
+- [[Shape_16]] - code
 - [[Size]] - code - src/compile/compile.cpp
 - [[compile.cpp]] - code - src/compile/compile.cpp
 - [[finish_placement()]] - code - src/compile/compile.cpp
@@ -32,7 +32,7 @@ Where its members come from:
 - [[string_view_30]] - code
 - [[to_own()]] - code - src/compile/compile.cpp
 - [[to_world()_2]] - code - src/compile/compile.cpp
-- [[uint32_t_34]] - code
+- [[uint32_t_36]] - code
 - [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
 - [[value_10]] - code - include/fieldgeom/compile/program.h
 - [[zero_ok]] - code - src/compile/compile.cpp
@@ -47,20 +47,22 @@ SORT file.name ASC
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 7 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 13]]
 - 4 edges to [[_COMMUNITY_Expected Face Loops]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 31]]
 - 2 edges to [[_COMMUNITY_Community 59]]
 - 2 edges to [[_COMMUNITY_Community 161]]
 - 2 edges to [[_COMMUNITY_Community 147]]
 - 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_File Header]]
 
 ## Top bridge nodes
 - [[compile.cpp]] - degree 23, connects to 6 communities

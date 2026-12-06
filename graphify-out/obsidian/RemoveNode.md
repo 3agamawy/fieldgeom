@@ -30,6 +30,6 @@ struct RemoveNode {
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[node_11]] - `defines` [EXTRACTED]
+- [[node_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

@@ -34,6 +34,6 @@ std::string edited(const std::string& from, const std::string& to) {
 - [[TEST()_1]] - `calls` [EXTRACTED]
 - [[block_with_hole()_2]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_107

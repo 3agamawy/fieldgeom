@@ -27,7 +27,7 @@ std::uint64_t Diagnostics::count(std::string_view code) const {
 ## Connections
 - [[Diagnostics]] - `method` [EXTRACTED]
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[string_view_2]] - `references` [EXTRACTED]
+- [[string_view_1]] - `references` [EXTRACTED]
 - [[uint64_t_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

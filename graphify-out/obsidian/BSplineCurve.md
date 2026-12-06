@@ -55,7 +55,7 @@ struct BSplineCurve {
 - [[uint32_t_1]] - `references` [EXTRACTED]
 - [[uniform()_1]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector]] - `references` [EXTRACTED]
+- [[vector_1]] - `references` [EXTRACTED]
 - [[weights_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

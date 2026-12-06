@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 74"
+community: "Expected Shell Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Expected_Shell_Data
 ---
 
 # uint32_t
@@ -17,7 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetInfo]] - `references` [EXTRACTED]
-- [[FaceSetSample]] - `references` [EXTRACTED]
+- [[dot-at()]] - `references` [EXTRACTED]
+- [[dot-component()]] - `references` [EXTRACTED]
+- [[dot-usable()]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

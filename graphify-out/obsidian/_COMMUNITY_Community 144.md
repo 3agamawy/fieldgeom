@@ -36,17 +36,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 134]]
 - 3 edges to [[_COMMUNITY_Assembly Reader]]
-- 2 edges to [[_COMMUNITY_Community 146]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 95]]
 - 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 127]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[CMakeLists.txt]] - degree 7, connects to 4 communities
+- [[CMakeLists.txt]] - degree 7, connects to 3 communities
 - [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 3 communities
 - [[The benchmark harness is a library so that it can be unit tested]] - degree 6, connects to 2 communities
 - [[version.cpp]] - degree 5, connects to 2 communities

@@ -12,8 +12,7 @@ members: 23
 
 Where its members come from:
 
-- [[scene.cpp|src/api/scene.cpp]]: 14
-- names from outside the repository: 3
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 23
 <!-- context:end -->
 
 ## Members

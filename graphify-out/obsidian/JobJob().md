@@ -25,6 +25,6 @@ Job::Job(std::unique_ptr<Core> core) : core_(std::move(core)) {}
 - [[dot-wait()]] - `calls` [INFERRED]
 - [[cancel]] - `calls` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

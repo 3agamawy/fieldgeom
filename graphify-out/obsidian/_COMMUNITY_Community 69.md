@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 22
 ---
 
 # Community 69
 
-**Members:** 26 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,31 +15,27 @@ Where its members come from:
 
 ## Members
 - [[Curve]] - code - include/fieldgeom/brep/model.h
-- [[Edge]] - code - include/fieldgeom/brep/model.h
-- [[Found]] - code - tests/spline_test.cpp
+- [[SourceRef]] - code - include/fieldgeom/core/diagnostic.h
 - [[Surface]] - code - include/fieldgeom/brep/model.h
+- [[Vertex]] - code - include/fieldgeom/brep/model.h
 - [[array_2]] - code
 - [[box_8]] - code - include/fieldgeom/brep/model.h
 - [[boxed_1]] - code - include/fieldgeom/brep/model.h
-- [[curve_2]] - code - tests/spline_test.cpp
-- [[curve_3]] - code - include/fieldgeom/brep/model.h
-- [[edge_4]] - code - tests/spline_test.cpp
-- [[frame_4]] - code - include/fieldgeom/brep/model.h
+- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[frame_5]] - code - include/fieldgeom/brep/model.h
-- [[kind_10]] - code - include/fieldgeom/brep/model.h
+- [[frame_6]] - code - include/fieldgeom/brep/model.h
 - [[kind_11]] - code - include/fieldgeom/brep/model.h
-- [[model_6]] - code - tests/spline_test.cpp
+- [[kind_12]] - code - include/fieldgeom/brep/model.h
+- [[parameter_of()]] - code - src/brep/check.cpp
 - [[params_3]] - code - include/fieldgeom/brep/model.h
 - [[params_4]] - code - include/fieldgeom/brep/model.h
-- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
+- [[point_8]] - code - include/fieldgeom/brep/model.h
 - [[source_10]] - code - include/fieldgeom/brep/model.h
 - [[source_11]] - code - include/fieldgeom/brep/model.h
 - [[source_12]] - code - include/fieldgeom/brep/model.h
 - [[spline_1]] - code - include/fieldgeom/brep/model.h
-- [[t0_4]] - code - include/fieldgeom/brep/model.h
-- [[t1_3]] - code - include/fieldgeom/brep/model.h
-- [[v0_2]] - code - include/fieldgeom/brep/model.h
-- [[v1_2]] - code - include/fieldgeom/brep/model.h
+- [[string_view_28]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,20 +45,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 133]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Exchange-File Records]]
 - 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 - 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Curve]] - degree 17, connects to 7 communities
+- [[SourceRef]] - degree 22, connects to 13 communities
+- [[Curve]] - degree 17, connects to 9 communities
 - [[Surface]] - degree 14, connects to 6 communities
-- [[Edge]] - degree 17, connects to 5 communities
-- [[Found]] - degree 8, connects to 3 communities
+- [[Vertex]] - degree 6, connects to 3 communities
+- [[parameter_of()]] - degree 4, connects to 2 communities

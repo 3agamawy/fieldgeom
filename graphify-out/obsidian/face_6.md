@@ -1,27 +1,22 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: ""
 type: "code"
-community: "Community 33"
-location: "L96"
+community: "Community 141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_141
 ---
 
-# face
+# Face
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:96](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:96)
-
-```cpp
-  const brep::Face* face = nullptr;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[Named]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_141

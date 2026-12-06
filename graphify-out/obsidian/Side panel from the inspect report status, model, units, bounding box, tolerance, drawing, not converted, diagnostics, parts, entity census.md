@@ -14,15 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:451-467](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:451)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:451-475](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:451)
 
 ```html
+      let c;
+      if (layer === 'distance' && (s.status[k00] | s.status[k10] | s.status[k01] | s.status[k11])) {
+        c = CHEQUER(px, py);
+      } else if (layer === 'distance') {
+        const d = (s.value[k00] * (1 - fx) + s.value[k10] * fx) * (1 - fy) +
+                  (s.value[k01] * (1 - fx) + s.value[k11] * fx) * fy;
+        const t = Math.sqrt(Math.min(1, Math.abs(d) / sliceReach));
+        c = d < 0 ? mix(INSIDE[0], INSIDE[1], t) : mix(OUTSIDE[0], OUTSIDE[1], t);
+        const f = Math.abs(d) / sliceStep;
         if (Math.abs(f - Math.round(f)) * sliceStep < line) c = mix(c, [20, 23, 28], 0.4);
         if (Math.abs(d) < 1.5 * line) c = [255, 255, 255];
       } else if (layer === 'bound') {
         // The largest bound of the four samples around: a bound is never drawn smaller than it is.
         c = boundColour(Math.max(s.bound[k00], s.bound[k10], s.bound[k01], s.bound[k11])) ||
-            (((px >> 2) + (py >> 2)) % 2 ? [96, 98, 106] : [70, 72, 80]);
+            CHEQUER(px, py);
       } else if (layer === 'status') {
         c = STATUS_COLOUR[s.status[near]] || STATUS_COLOUR[2];
       } else {
@@ -33,7 +42,6 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:451-
     }
   }
   return { w, h, data, smooth };
-}
 ```
 
 Groups it belongs to:

@@ -15,14 +15,14 @@ Where its members come from:
 
 ## Members
 - [[Damage]] - code - tests/part21_test.cpp
-- [[code_2]] - code - tests/part21_test.cpp
+- [[code_1]] - code - tests/part21_test.cpp
 - [[data]] - code - tests/part21_test.cpp
 - [[id_5]] - code - tests/part21_test.cpp
 - [[line_1]] - code - tests/part21_test.cpp
 - [[name_15]] - code - tests/part21_test.cpp
 - [[remain]] - code - tests/part21_test.cpp
-- [[uint32_t_11]] - code
-- [[uint64_t_9]] - code
+- [[uint32_t_15]] - code
+- [[uint64_t_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +33,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
 - [[Damage]] - degree 10, connects to 2 communities

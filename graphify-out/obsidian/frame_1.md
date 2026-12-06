@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Fixture Solid Builders"
-location: "L78"
+community: "Community 129"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_129
 ---
 
 # frame
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:78)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:93)
 
 ```cpp
-  Frame3 frame;
+  std::array<double, 12> frame;  // origin, x, y, z
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceGeom]] - `defines` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_129

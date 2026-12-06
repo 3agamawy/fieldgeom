@@ -34,11 +34,11 @@ struct Shell {
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
 - [[closed]] - `defines` [EXTRACTED]
-- [[faces_1]] - `defines` [EXTRACTED]
+- [[faces]] - `defines` [EXTRACTED]
 - [[is_void]] - `defines` [EXTRACTED]
-- [[source_4]] - `defines` [EXTRACTED]
+- [[source_3]] - `defines` [EXTRACTED]
 - [[uint32_t_1]] - `references` [EXTRACTED]
-- [[vector]] - `references` [EXTRACTED]
+- [[vector_1]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

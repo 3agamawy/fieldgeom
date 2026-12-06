@@ -50,7 +50,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[ValueIsTheDistanceToTheNearestSurfacePoint]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[cases()]] - `calls` [INFERRED]
-- [[check()_2]] - `calls` [INFERRED]
+- [[check()_1]] - `calls` [INFERRED]
 - [[f]] - `calls` [INFERRED]
 - [[inside()]] - `calls` [INFERRED]
 - [[label()]] - `calls` [INFERRED]

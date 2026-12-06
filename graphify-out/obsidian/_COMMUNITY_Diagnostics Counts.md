@@ -1,26 +1,24 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Diagnostics Counts
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 28
-- [[part21_test.cpp|tests/part21_test.cpp]]: 4
+- [[reader_impl.h|src/step/reader_impl.h]]: 27
+- names from outside the repository: 3
 <!-- context:end -->
 
 ## Members
-- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
 - [[Group]] - code - src/step/reader_impl.h
 - [[Mapped]] - code - src/step/reader_impl.h
-- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
 - [[RepInfo]] - code - src/step/reader_impl.h
 - [[Usage]] - code - src/step/reader_impl.h
 - [[built_]] - code - src/step/reader_impl.h
@@ -30,7 +28,7 @@ Where its members come from:
 - [[done]] - code - src/step/reader_impl.h
 - [[group_2]] - code - src/step/reader_impl.h
 - [[inst_1]] - code - src/step/reader_impl.h
-- [[int32_t_1]] - code
+- [[int32_t_2]] - code
 - [[item]] - code - src/step/reader_impl.h
 - [[map_4]] - code - src/step/reader_impl.h
 - [[mapped_1]] - code - src/step/reader_impl.h
@@ -44,11 +42,11 @@ Where its members come from:
 - [[rep]] - code - src/step/reader_impl.h
 - [[reps]] - code - src/step/reader_impl.h
 - [[solids_6]] - code - src/step/reader_impl.h
-- [[uint32_t_22]] - code
+- [[uint32_t_23]] - code
 - [[usage_1]] - code - src/step/reader_impl.h
 - [[usage_only]] - code - src/step/reader_impl.h
 - [[valid]] - code - src/step/reader_impl.h
-- [[vector_39]] - code
+- [[vector_41]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,14 +56,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_CLI Tests]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Expected Part Data]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Expected Part Data]]
 
 ## Top bridge nodes
-- [[Readerresolve_mapped()]] - degree 7, connects to 4 communities
 - [[Mapped]] - degree 12, connects to 3 communities
 - [[RepInfo]] - degree 11, connects to 3 communities
 - [[Group]] - degree 10, connects to 2 communities
-- [[uint32_t_22]] - degree 7, connects to 2 communities
+- [[uint32_t_23]] - degree 7, connects to 2 communities
+- [[built_]] - degree 3, connects to 2 communities

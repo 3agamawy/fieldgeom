@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 176
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-cancelled()_3]] - code - src/core/job.cpp
-- [[dot-report()_3]] - code - src/core/job.cpp
-- [[NullJobContext]] - code - src/core/job.cpp
-- [[job.cpp]] - code - src/core/job.cpp
-- [[null_job_context()]] - code - src/core/job.cpp
-- [[string_view_16]] - code
+- [[Features_3]] - code - include/fieldgeom/brep/face_set.h
+- [[None_2]] - code - include/fieldgeom/brep/face_set.h
+- [[Rays]] - code - include/fieldgeom/brep/face_set.h
+- [[SignBy]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_5]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[job.cpp]] - degree 4, connects to 2 communities
-- [[NullJobContext]] - degree 4, connects to 1 community
-- [[null_job_context()]] - degree 2, connects to 1 community
+- [[SignBy]] - degree 6, connects to 2 communities

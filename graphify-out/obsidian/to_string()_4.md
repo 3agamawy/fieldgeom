@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 79"
-location: "L27"
+community: "Community 75"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_75
 ---
 
 # to_string()
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:27)
+in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:30)
 
 ```cpp
-constexpr const char* to_string(Status s) {
-  switch (s) {
-    case Status::Certified:
-      return "certified";
-    case Status::BoundOnly:
-      return "bound-only";
-    case Status::Unknown:
+constexpr const char* to_string(DistanceKind k) {
+  switch (k) {
+    case DistanceKind::Exact:
+      return "exact";
+    case DistanceKind::LowerBound:
+      return "lower bound";
+    case DistanceKind::Unknown:
       return "unknown";
   }
   return "?";
@@ -32,7 +32,7 @@ constexpr const char* to_string(Status s) {
 <!-- context:end -->
 
 ## Connections
-- [[Status_1]] - `references` [EXTRACTED]
-- [[evaluator.h]] - `contains` [EXTRACTED]
+- [[DistanceKind]] - `references` [EXTRACTED]
+- [[distance_class.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_75

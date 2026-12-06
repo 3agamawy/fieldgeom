@@ -74,8 +74,8 @@ Tally compare(const Pair& pair, const std::vector<Vec3>& points, const std::stri
 - [[Tally_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
-- [[to_string()_2]] - `calls` [INFERRED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
+- [[to_string()_3]] - `calls` [INFERRED]
+- [[vector_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

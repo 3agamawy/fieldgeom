@@ -3,7 +3,7 @@ F cl CLAUDE.md 109
 F br docs/PROJECT_BRIEF.md 135
 F cp docs/COST_PLAN.md 117
 F ta docs/TASKS.md 136
-F de docs/DECISIONS.md 195
+F de docs/DECISIONS.md 196
 F oq docs/OPEN_QUESTIONS.md 202
 F pr docs/PRODUCT_ROADMAP.md 157
 F en docs/ENVIRONMENT.md 110
@@ -635,31 +635,32 @@ N de:f14 | F14: determinism is checked against stored digests, written by one co
 N de:f15 | F15: the test on real files prints one line per folder under samples/, never a line per file | r | @L158
 N de:f16 | F16: the Python bindings (P2 criterion 19) are not built in step 2 | r | @L159
 N de:f17 | F17: the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count | r | @L160
-N de:h1 | H1: a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes | r | @L166
-N de:h2 | H2: a number is written in the shortest form that reads back to the same float64, and minus zero as -0 | r | @L167
-N de:h3 | H3: the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used | r | @L168
-N de:h4 | H4: the JSON reader is our own, limited to 64 MiB and 64 levels of nesting | r | @L169
-N de:h5 | H5: a shape file is told by its content (it starts with a brace), not by its name | r | @L170
-N de:h6 | H6: ids are never given out twice, across a save and a load (next_ids) | r | @L171
-N de:h7 | H7: an imported solid is named in a shape file by its content id, and its data is not stored yet | r | @L172
-N de:h8 | H8: the shape file has no checksum; a changed digit gives another valid shape | r | @L173
-N de:h9 | H9: a shape file that cannot be read loads as a scene without a field | r | @L174
-N de:h10 | H10: fg view shows a shape file as slices only | r | @L175
-N de:l1 | L1: features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1 | r | @L181
-N de:l2 | L2: the kinds of feature are a fixed catalogue of 27, each with a rule for how its named faces must show: somewhere, all the way round, or nowhere | r | @L182
-N de:l3 | L3: the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do | r | @L183
-N de:l4 | L4: a face is looked at by sampling the field (20,000 seeded points per primitive, 72 sectors of 5 degrees); an opening narrower than 10 degrees can be missed | r | @L184
-N de:l5 | L5: "not checked" is a state of its own and is never reported as ok | r | @L185
-N de:l6 | L6: a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face | r | @L186
-N de:l7 | L7: a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins | r | @L187
-N de:l8 | L8: edits are eleven typed commands, applied all or none; their JSON form comes with the service (P4) | r | @L188
-N de:l9 | L9: undo and redo move along a list of whole shapes; an edit after an undo drops what was undone | r | @L189
-N de:l10 | L10: a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state "missing", not a file error | r | @L190
-N de:l11 | L11: every face of the shape is in a feature or listed as unrecognised; an import starts with every face unrecognised; recognition is not built | r | @L191
-N de:l12 | L12: a datum holds fixed numbers or parameters: point, axis, plane or frame | r | @L192
-N de:l13 | L13: fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file | r | @L193
-N de:l14 | L14: the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives | r | @L194
-N de:l15 | L15: a new module, feature (fg::feature), above eval and beside query in the layering | r | @L195
+N de:f18 | F18: the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess | r | @L161
+N de:h1 | H1: a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes | r | @L167
+N de:h2 | H2: a number is written in the shortest form that reads back to the same float64, and minus zero as -0 | r | @L168
+N de:h3 | H3: the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used | r | @L169
+N de:h4 | H4: the JSON reader is our own, limited to 64 MiB and 64 levels of nesting | r | @L170
+N de:h5 | H5: a shape file is told by its content (it starts with a brace), not by its name | r | @L171
+N de:h6 | H6: ids are never given out twice, across a save and a load (next_ids) | r | @L172
+N de:h7 | H7: an imported solid is named in a shape file by its content id, and its data is not stored yet | r | @L173
+N de:h8 | H8: the shape file has no checksum; a changed digit gives another valid shape | r | @L174
+N de:h9 | H9: a shape file that cannot be read loads as a scene without a field | r | @L175
+N de:h10 | H10: fg view shows a shape file as slices only | r | @L176
+N de:l1 | L1: features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1 | r | @L182
+N de:l2 | L2: the kinds of feature are a fixed catalogue of 27, each with a rule for how its named faces must show: somewhere, all the way round, or nowhere | r | @L183
+N de:l3 | L3: the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do | r | @L184
+N de:l4 | L4: a face is looked at by sampling the field (20,000 seeded points per primitive, 72 sectors of 5 degrees); an opening narrower than 10 degrees can be missed | r | @L185
+N de:l5 | L5: "not checked" is a state of its own and is never reported as ok | r | @L186
+N de:l6 | L6: a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face | r | @L187
+N de:l7 | L7: a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins | r | @L188
+N de:l8 | L8: edits are eleven typed commands, applied all or none; their JSON form comes with the service (P4) | r | @L189
+N de:l9 | L9: undo and redo move along a list of whole shapes; an edit after an undo drops what was undone | r | @L190
+N de:l10 | L10: a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state "missing", not a file error | r | @L191
+N de:l11 | L11: every face of the shape is in a feature or listed as unrecognised; an import starts with every face unrecognised; recognition is not built | r | @L192
+N de:l12 | L12: a datum holds fixed numbers or parameters: point, axis, plane or frame | r | @L193
+N de:l13 | L13: fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file | r | @L194
+N de:l14 | L14: the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives | r | @L195
+N de:l15 | L15: a new module, feature (fg::feature), above eval and beside query in the layering | r | @L196
 N oq:a6 | A6: inside or outside by rays in a file with large gaps: a known limit, not a question for the user | c | @L73
 N oq:a5_score | The user's wish of 2026-12-06 for A5: once B-splines are read, install CadQuery and score the engine on the BenchCAD edit set (overlap measure of the 748 before/after pairs against the recorded values); the install still waits for the user's yes | c | @L67
 N oq:a7 | A7: a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified: a known gap, found in three files of the BenchCAD edit set | c | @L86
@@ -710,6 +711,8 @@ E cp:step2_parts ref cp:step2 X cp
 E cp:step2_parts ref s2:additions X cp
 E cp:later_feature_steps ref s2:declaring_not_designing I85 cp
 E de:f16 ref cp:slimmed_p2 X de
+E de:f18 why apps_fg_view_view_page I95 de
+E de:f18 ref oq:a3 X de
 E de:f17 why tests_real_files_test I95 de
 E de:f17 ref oq:a7 X de
 E oq:a5_score ref oq:a5 X oq

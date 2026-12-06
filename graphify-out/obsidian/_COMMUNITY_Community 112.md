@@ -18,11 +18,11 @@ Where its members come from:
 - [[FeatureId]] - code - include/fieldgeom/graph/feature.h
 - [[Featuresfind()]] - code - src/graph/feature.cpp
 - [[Relation]] - code - include/fieldgeom/graph/feature.h
-- [[faces_2]] - code - include/fieldgeom/graph/feature.h
+- [[faces_1]] - code - include/fieldgeom/graph/feature.h
 - [[id]] - code - include/fieldgeom/graph/feature.h
 - [[inputs]] - code - include/fieldgeom/graph/feature.h
-- [[kind_2]] - code - include/fieldgeom/graph/feature.h
 - [[kind_3]] - code - include/fieldgeom/graph/feature.h
+- [[kind_4]] - code - include/fieldgeom/graph/feature.h
 - [[makers]] - code - include/fieldgeom/graph/feature.h
 - [[name_5]] - code - include/fieldgeom/graph/feature.h
 - [[note]] - code - include/fieldgeom/graph/feature.h
@@ -40,18 +40,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 94]]
 - 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
 - 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 168]]
 - 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
 
 ## Top bridge nodes
 - [[Feature]] - degree 24, connects to 8 communities

@@ -12,7 +12,10 @@ members: 17
 
 Where its members come from:
 
-- [[reader_test.cpp|tests/reader_test.cpp]]: 15
+- [[importer.h|include/fieldgeom/io/importer.h]]: 9
+- [[report_test.cpp|tests/report_test.cpp]]: 5
+- names from outside the repository: 2
+- [[vec.h|include/fieldgeom/core/vec.h]]: 1
 <!-- context:end -->
 
 ## Members
@@ -25,7 +28,7 @@ Where its members come from:
 - [[max]] - code - tests/report_test.cpp
 - [[min]] - code - tests/report_test.cpp
 - [[name_1]] - code - include/fieldgeom/io/importer.h
-- [[path_3]] - code - include/fieldgeom/io/importer.h
+- [[path_2]] - code - include/fieldgeom/io/importer.h
 - [[placed_2]] - code - tests/report_test.cpp
 - [[source]] - code - include/fieldgeom/io/importer.h
 - [[to_parent]] - code - include/fieldgeom/io/importer.h
@@ -43,15 +46,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Geometry Reader]]
+- 3 edges to [[_COMMUNITY_Community 41]]
 - 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 41]]
 - 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
 - [[Occurrence]] - degree 14, connects to 6 communities

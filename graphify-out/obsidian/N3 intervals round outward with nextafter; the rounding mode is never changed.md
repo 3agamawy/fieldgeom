@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 2"
+community: "Community 121"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_2
+  - community/Community_121
 ---
 
 # N3: intervals round outward with nextafter; the rounding mode is never changed
@@ -45,4 +45,4 @@ Open in VS Code: [docs/DECISIONS.md:95](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 - [[P2 criteria 1 to 6 (foundation) intervals enclose, kernels, lower bound, declared classes, Booleans and offsets, witness check]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_2
+#graphify/rationale #graphify/INFERRED #community/Community_121

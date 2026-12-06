@@ -1,28 +1,29 @@
 ---
-source_file: ""
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Expected Shell Data"
+community: "Community 76"
+location: "L517"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_76
 ---
 
-# Scene
+# scene
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[cli_test.cpp]] · [tests/cli_test.cpp:517](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:517)
+
+```cpp
+  std::shared_ptr<const fg::api::Scene> scene;
+```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()]] - `references` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
-- [[build_scene()]] - `references` [EXTRACTED]
-- [[describe()_3]] - `references` [EXTRACTED]
-- [[path_text()]] - `references` [EXTRACTED]
-- [[resources()]] - `references` [EXTRACTED]
-- [[shape_scene()]] - `references` [EXTRACTED]
+- [[Loaded_1]] - `defines` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[load_path()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_76

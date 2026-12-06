@@ -24,9 +24,9 @@ Where its members come from:
 - [[UnitVariantsAreTheSamePart]] - code
 - [[import()]] - code - tests/reader_test.cpp
 - [[near]] - code - src/brep/face_set.cpp
-- [[read_file()_1]] - code - tests/reader_test.cpp
+- [[read_file()]] - code - tests/reader_test.cpp
 - [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_9]] - code
+- [[string_6]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -48,6 +48,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[TEST()_2]] - degree 15, connects to 4 communities
 - [[import()]] - degree 6, connects to 3 communities
-- [[string_9]] - degree 6, connects to 2 communities
+- [[string_6]] - degree 6, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
-- [[read_file()_1]] - degree 5, connects to 1 community
+- [[read_file()]] - degree 5, connects to 1 community

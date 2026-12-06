@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 5"
+community: "Community 25"
 location: "L1242"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_25
 ---
 
 # Large models: one mesh per part, coarse first and refined as jobs, binary transfer by content hash
@@ -35,4 +35,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1243](vscode://file/C:/Users/3agamawy/fie
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[The web application (section 13)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_25

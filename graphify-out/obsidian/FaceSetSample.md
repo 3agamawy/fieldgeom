@@ -47,7 +47,7 @@ struct FaceSetSample {
 - [[has_closest_2]] - `defines` [EXTRACTED]
 - [[lower_ok_2]] - `defines` [EXTRACTED]
 - [[sign_by]] - `defines` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 - [[upper_ok_2]] - `defines` [EXTRACTED]
 - [[value_8]] - `defines` [EXTRACTED]
 

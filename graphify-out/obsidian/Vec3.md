@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 60"
+community: "B-rep Topology Types"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/B-rep_Topology_Types
 ---
 
 # Vec3
@@ -67,9 +67,9 @@ struct Vec3 {
 - [[Vertex]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `references` [EXTRACTED]
 - [[assembly_points()]] - `references` [EXTRACTED]
-- [[at()_2]] - `references` [EXTRACTED]
-- [[at()_1]] - `references` [EXTRACTED]
 - [[at()]] - `references` [EXTRACTED]
+- [[at()_1]] - `references` [EXTRACTED]
+- [[at()_2]] - `references` [EXTRACTED]
 - [[box_between()]] - `references` [EXTRACTED]
 - [[box_distance()]] - `references` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
@@ -81,7 +81,7 @@ struct Vec3 {
 - [[closest_point()]] - `references` [EXTRACTED]
 - [[compare()]] - `references` [EXTRACTED]
 - [[cone_distance()]] - `references` [EXTRACTED]
-- [[cross()_1]] - `references` [EXTRACTED]
+- [[cross()]] - `references` [EXTRACTED]
 - [[cylinder_at()]] - `references` [EXTRACTED]
 - [[distance_to()]] - `references` [EXTRACTED]
 - [[distance_to_chord()]] - `references` [EXTRACTED]
@@ -120,7 +120,7 @@ struct Vec3 {
 - [[plain_field()]] - `references` [EXTRACTED]
 - [[plain_value()]] - `references` [EXTRACTED]
 - [[point()]] - `references` [EXTRACTED]
-- [[point_at()]] - `references` [EXTRACTED]
+- [[point_at()_1]] - `references` [EXTRACTED]
 - [[point_at()_2]] - `references` [EXTRACTED]
 - [[points()]] - `references` [EXTRACTED]
 - [[points_around()]] - `references` [EXTRACTED]
@@ -155,8 +155,8 @@ struct Vec3 {
 - [[winding()]] - `references` [EXTRACTED]
 - [[write_json()]] - `references` [EXTRACTED]
 - [[write_text()]] - `references` [EXTRACTED]
-- [[x_5]] - `defines` [EXTRACTED]
-- [[y_4]] - `defines` [EXTRACTED]
-- [[z_4]] - `defines` [EXTRACTED]
+- [[x_2]] - `defines` [EXTRACTED]
+- [[y_1]] - `defines` [EXTRACTED]
+- [[z_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

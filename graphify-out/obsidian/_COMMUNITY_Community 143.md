@@ -14,15 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Scene_7]] - code
+- [[Scene_5]] - code
 - [[base64()]] - code - apps/fg/view_slices.cpp
 - [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
 - [[put()]] - code - apps/fg/view_slices.cpp
 - [[put_f32_up()]] - code - apps/fg/view_slices.cpp
 - [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_3]] - code
-- [[string_15]] - code
-- [[vector_16]] - code
+- [[shared_ptr_4]] - code
+- [[string_13]] - code
+- [[vector_17]] - code
 - [[vector()]] - code - apps/fg/view_slices.cpp
 - [[view_slices_json()]] - code - apps/fg/view_slices.cpp
 
@@ -38,7 +38,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Assembly Representation Mapping]]
 - 2 edges to [[_COMMUNITY_Community 142]]
 - 2 edges to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_B-spline Forms]]
 - 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 92]]

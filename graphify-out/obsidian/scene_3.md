@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 100"
-location: "L517"
+community: "Product Readiness and Identity"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Product_Readiness_and_Identity
 ---
 
 # scene
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:517](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:517)
+in [[engine.cpp]] · [src/api/engine.cpp:167](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:167)
 
 ```cpp
-  std::shared_ptr<const fg::api::Scene> scene;
+  std::shared_ptr<const Scene> scene;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded_1]] - `defines` [EXTRACTED]
-- [[TEST()_20]] - `calls` [EXTRACTED]
-- [[load_path()]] - `calls` [EXTRACTED]
+- [[EvalJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

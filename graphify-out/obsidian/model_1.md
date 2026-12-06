@@ -25,12 +25,12 @@ struct Model {
 <!-- context:end -->
 
 ## Connections
-- [[Scene_8]] - `references` [EXTRACTED]
+- [[Scene_6]] - `references` [EXTRACTED]
 - [[edits]] - `defines` [EXTRACTED]
 - [[fgmodel.h]] - `contains` [EXTRACTED]
-- [[scene_9]] - `defines` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[scene_7]] - `defines` [EXTRACTED]
+- [[shared_ptr_6]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_164

@@ -12,15 +12,8 @@ members: 27
 
 Where its members come from:
 
-- [[source.h|include/fieldgeom/io/source.h]]: 5
-- [[job.h|include/fieldgeom/core/job.h]]: 4
-- [[engine.cpp|src/api/engine.cpp]]: 4
-- [[reader.cpp|src/step/reader.cpp]]: 3
-- names from outside the repository: 2
-- [[importer.h|include/fieldgeom/io/importer.h]]: 2
-- [[scene.cpp|src/api/scene.cpp]]: 2
-- [[api_test.cpp|tests/api_test.cpp]]: 2
-- [[source.cpp|src/io/source.cpp]]: 1
+- [[interval_test.cpp|tests/interval_test.cpp]]: 16
+- names from outside the repository: 11
 <!-- context:end -->
 
 ## Members
@@ -60,15 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 13]]
+- 10 edges to [[_COMMUNITY_Community 13]]
 - 3 edges to [[_COMMUNITY_Expected Face Loops]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[interval_test.cpp]] - degree 20, connects to 4 communities
-- [[TEST()_18]] - degree 24, connects to 2 communities
+- [[interval_test.cpp]] - degree 20, connects to 3 communities
+- [[TEST()_18]] - degree 24, connects to 1 community
 - [[pick()]] - degree 5, connects to 1 community
 - [[random_interval()]] - degree 5, connects to 1 community
 - [[encloses()]] - degree 4, connects to 1 community

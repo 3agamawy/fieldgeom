@@ -45,12 +45,12 @@ struct Face {
 - [[name_3]] - `defines` [EXTRACTED]
 - [[planar_area()]] - `references` [EXTRACTED]
 - [[same_sense]] - `defines` [EXTRACTED]
-- [[source_3]] - `defines` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
+- [[source_2]] - `defines` [EXTRACTED]
+- [[string_3]] - `references` [EXTRACTED]
 - [[surface_1]] - `defines` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
 - [[uint32_t_1]] - `references` [EXTRACTED]
-- [[vector]] - `references` [EXTRACTED]
+- [[vector_1]] - `references` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

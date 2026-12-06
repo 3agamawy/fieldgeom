@@ -27,7 +27,7 @@ tags:
 - [[Diagnostics]] - `method` [EXTRACTED]
 - [[Severity]] - `references` [EXTRACTED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[uint64_t_32]] - `references` [EXTRACTED]
+- [[uint64_t_33]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[write_summary()]] - `calls` [INFERRED]
 

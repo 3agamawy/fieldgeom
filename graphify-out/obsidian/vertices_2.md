@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 119"
-location: "L84"
+community: "Diagnostics Test Helpers"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Diagnostics_Test_Helpers
 ---
 
 # vertices
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:84)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:96)
 
 ```cpp
-  std::vector<XVertex> vertices;
+  std::vector<PVertex> vertices;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XPart]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

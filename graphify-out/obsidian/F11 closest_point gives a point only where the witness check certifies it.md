@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 33"
+community: "B-rep Topology Types"
 location: "L154"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_33
+  - community/B-rep_Topology_Types
 ---
 
 # F11: closest_point gives a point only where the witness check certifies it
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:154](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[closest_point()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_33
+#graphify/rationale #graphify/INFERRED #community/B-rep_Topology_Types

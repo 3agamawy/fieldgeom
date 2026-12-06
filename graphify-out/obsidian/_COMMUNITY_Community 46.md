@@ -35,13 +35,13 @@ Where its members come from:
 - [[offset_of()]] - code - src/eval/reference.cpp
 - [[over_box]] - code - src/eval/reference.cpp
 - [[reference.cpp]] - code - src/eval/reference.cpp
-- [[run()_3]] - code - src/eval/reference.cpp
+- [[run()_2]] - code - src/eval/reference.cpp
 - [[sample_9]] - code - include/fieldgeom/eval/evaluator.h
 - [[samples_5]] - code - src/eval/reference.cpp
 - [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_24]] - code
+- [[uint32_t_27]] - code
 - [[upper_ok_1]] - code - src/eval/reference.cpp
-- [[vector_41]] - code
+- [[vector_44]] - code
 - [[winner]] - code - src/eval/reference.cpp
 - [[witness()]] - code - src/eval/reference.cpp
 
@@ -53,20 +53,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 59]]
-- 8 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 59]]
+- 6 edges to [[_COMMUNITY_Community 13]]
 - 5 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 117]]
+- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 3 edges to [[_COMMUNITY_Community 31]]
 - 3 edges to [[_COMMUNITY_Expected Face Loops]]
-- 2 edges to [[_COMMUNITY_Community 157]]
 - 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Assembly Reader]]
 
 ## Top bridge nodes
@@ -74,4 +73,4 @@ SORT file.name ASC
 - [[evaluate_with()]] - degree 14, connects to 5 communities
 - [[Detail]] - degree 11, connects to 4 communities
 - [[evaluate()]] - degree 7, connects to 4 communities
-- [[dot-entire()]] - degree 8, connects to 3 communities
+- [[field_range()]] - degree 7, connects to 4 communities

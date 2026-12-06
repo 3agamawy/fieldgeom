@@ -12,9 +12,13 @@ members: 29
 
 Where its members come from:
 
-- [[engine.cpp|src/api/engine.cpp]]: 14
-- [[engine.h|include/fieldgeom/api/engine.h]]: 7
-- names from outside the repository: 3
+- [[express_attrs.py|tools/express_attrs.py]]: 13
+- [[docsDECISIONS|docs/DECISIONS.md]]: 8
+- [[docsPROJECT_BRIEF|docs/PROJECT_BRIEF.md]]: 3
+- [[specsP1|docs/specs/P1.md]]: 2
+- names from outside the repository: 1
+- [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]]: 1
+- [[entity_table.inc|src/step/entity_table.inc]]: 1
 <!-- context:end -->
 
 ## Members
@@ -57,18 +61,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 10]]
 - 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_Community 10]]
 - 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Expected Part Data]]
 - 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
 - [[Process decisions (P1 to P9)]] - degree 10, connects to 3 communities

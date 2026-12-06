@@ -12,8 +12,10 @@ members: 16
 
 Where its members come from:
 
-- [[probe.cpp|apps/fg/probe.cpp]]: 7
+- [[view.h|apps/fg/view.h]]: 7
+- [[view.cpp|apps/fg/view.cpp]]: 4
 - names from outside the repository: 3
+- [[fgview_page.html|apps/fg/view_page.html]]: 2
 <!-- context:end -->
 
 ## Members
@@ -28,7 +30,7 @@ Where its members come from:
 - [[instances_complete]] - code - apps/fg/view.h
 - [[matrix()]] - code - apps/fg/view.cpp
 - [[segments]] - code - apps/fg/view.h
-- [[string_3]] - code
+- [[string_2]] - code
 - [[string_view]] - code
 - [[uint64_t_1]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
@@ -42,7 +44,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 133]]
+- 4 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 10]]
 - 2 edges to [[_COMMUNITY_Geometry Reader]]
 - 2 edges to [[_COMMUNITY_Assembly Representation Mapping]]

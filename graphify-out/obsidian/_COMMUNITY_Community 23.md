@@ -37,19 +37,19 @@ Where its members come from:
 - [[report_json()]] - code - src/io/report.cpp
 - [[report_text()]] - code - src/io/report.cpp
 - [[small()]] - code - src/io/report.cpp
-- [[solids_4]] - code - include/fieldgeom/io/report.h
+- [[solids_3]] - code - include/fieldgeom/io/report.h
 - [[source()]] - code - src/io/report.cpp
-- [[string_27]] - code
-- [[string_view_20]] - code
+- [[string_25]] - code
+- [[string_view_18]] - code
 - [[surface_name()]] - code - src/io/report.cpp
 - [[tight]] - code - include/fieldgeom/io/report.h
-- [[to_string()_1]] - code - src/io/importer.cpp
+- [[to_string()_2]] - code - src/io/importer.cpp
 - [[total]] - code - include/fieldgeom/io/report.h
 - [[totals_of()]] - code - src/io/report.cpp
 - [[uint64_t_14]] - code
 - [[uint64_t_15]] - code
 - [[vec()]] - code - src/io/report.cpp
-- [[vector_27]] - code
+- [[vector_30]] - code
 - [[visit()]] - code - src/io/importer.cpp
 - [[write_assembly()]] - code - src/io/report.cpp
 - [[write_census()]] - code - src/io/report.cpp
@@ -73,24 +73,25 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 91]]
 - 4 edges to [[_COMMUNITY_Community 165]]
 - 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 58]]
 - 2 edges to [[_COMMUNITY_Census State]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
 - 2 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Assembly Reader]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Expected Face Loops]]
 
 ## Top bridge nodes
-- [[report.cpp]] - degree 31, connects to 6 communities
+- [[report.cpp]] - degree 31, connects to 5 communities
 - [[report_text()]] - degree 19, connects to 4 communities
 - [[dot-total()]] - degree 7, connects to 4 communities
 - [[ModelExtent]] - degree 18, connects to 3 communities

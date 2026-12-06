@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 75"
+community: "Community 72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_72
 ---
 
 # uint64_t
@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Classifier]] - `references` [EXTRACTED]
-- [[Graphrestore()]] - `references` [EXTRACTED]
+- [[Box]] - `references` [EXTRACTED]
+- [[Fault]] - `references` [EXTRACTED]
+- [[Ring]] - `references` [EXTRACTED]
+- [[count_at()]] - `references` [EXTRACTED]
+- [[find_curve()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_72

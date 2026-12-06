@@ -28,7 +28,7 @@ Where its members come from:
 - [[genus_1]] - code - include/fieldgeom/brep/check.h
 - [[has_extent]] - code - include/fieldgeom/brep/check.h
 - [[incomplete_faces]] - code - include/fieldgeom/brep/check.h
-- [[int32_t_2]] - code
+- [[int32_t_3]] - code
 - [[loops_2]] - code - include/fieldgeom/brep/check.h
 - [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
 - [[measured_tolerance_2]] - code - include/fieldgeom/brep/check.h
@@ -38,9 +38,9 @@ Where its members come from:
 - [[pieces]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
 - [[solids_7]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_26]] - code
+- [[uint32_t_29]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_47]] - code
+- [[vector_51]] - code
 - [[vertices_4]] - code - include/fieldgeom/brep/check.h
 
 ## Live Query (requires Dataview plugin)
@@ -51,12 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Expected Face Loops]]
+- 3 edges to [[_COMMUNITY_Community 41]]
 - 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
 - [[ModelCheck]] - degree 11, connects to 4 communities

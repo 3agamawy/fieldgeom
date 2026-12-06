@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 744 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 746 lines
 
 Recent commits:
 
+- 2026-12-05 · `7a096ca0` · fg view: a slice shows a distance only where the engine certified one
 - 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
@@ -32,7 +33,7 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (744 lines)
+> [!abstract]- Full source (746 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
@@ -686,6 +687,8 @@ Opening comment:
 >   const std::string page = read_file(dir / "box.stp.html");
 >   EXPECT_EQ(count(page, "\"axis\": "), 6u);
 >   EXPECT_EQ(page.find("FG_SLICES"), std::string::npos);
+>   // The page draws a distance only where the engine certified one (DECISIONS F18).
+>   EXPECT_NE(page.find("not certified, so no distance is drawn"), std::string::npos);
 >
 >   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0"});
 >   EXPECT_EQ(r.code, 0) << r.err;
@@ -792,7 +795,7 @@ Opening comment:
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[count()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[data()]] - `contains` [EXTRACTED]
+- [[data()_2]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
@@ -802,16 +805,16 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[json_number()]] - `contains` [EXTRACTED]
-- [[load()]] - `contains` [EXTRACTED]
+- [[load()_1]] - `contains` [EXTRACTED]
 - [[load_path()]] - `contains` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[next_text()]] - `contains` [EXTRACTED]
 - [[number_at()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
-- [[read_file()]] - `contains` [EXTRACTED]
+- [[read_file()_4]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
+- [[run()_3]] - `contains` [EXTRACTED]
 - [[shape()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_64]] - `imports` [EXTRACTED]

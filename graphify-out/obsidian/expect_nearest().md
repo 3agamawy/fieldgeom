@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 31"
 location: "L140"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Solid_Builders
+  - community/Community_31
 ---
 
 # expect_nearest()
@@ -66,11 +66,11 @@ void expect_nearest(const Case& c, const Vec3& p, double tightness, const char* 
 - [[Case_2]] - `references` [EXTRACTED]
 - [[TEST()_7]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
 - [[brute_nearest()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on()]] - `calls` [INFERRED]
 - [[norm()]] - `calls` [INFERRED]
 - [[rad()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders
+#graphify/code #graphify/INFERRED #community/Community_31

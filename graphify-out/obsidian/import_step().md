@@ -28,14 +28,14 @@ inline fg::io::ImportResult import_step(const std::string& name) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
 - [[TEST()_11]] - `calls` [INFERRED]
+- [[TEST()_12]] - `calls` [INFERRED]
 - [[TEST()_9]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[load()_1]] - `calls` [INFERRED]
+- [[load()]] - `calls` [INFERRED]
 - [[loaded()]] - `calls` [INFERRED]
 - [[scene_of()]] - `calls` [INFERRED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
 - [[tower()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_30

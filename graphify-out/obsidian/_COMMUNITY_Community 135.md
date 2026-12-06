@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[L5 not checked is a state of its own and is never reported as ok]] - rationale - docs/DECISIONS.md
-- [[Leaf_1]] - code
-- [[coverage()]] - code - src/feature/check.cpp
-- [[face_count()]] - code - src/feature/check.cpp
-- [[face_exists()]] - code - src/feature/check.cpp
-- [[featurecheck.cpp]] - code - src/feature/check.cpp
-- [[finite()]] - code - src/feature/check.cpp
-- [[has_axis()]] - code - src/feature/check.cpp
-- [[is_primitive()]] - code - src/feature/check.cpp
-- [[sample_leaf()]] - code - src/feature/check.cpp
-- [[shape_of()]] - code - src/feature/check.cpp
-- [[uint32_t_6]] - code
+- [[FaceSet_2]] - code
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child]] - code - include/fieldgeom/api/scene.h
+- [[node_4]] - code - include/fieldgeom/api/scene.h
+- [[node_5]] - code - include/fieldgeom/api/scene.h
+- [[parent]] - code - include/fieldgeom/api/scene.h
+- [[part_3]] - code - include/fieldgeom/api/scene.h
+- [[set_2]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_1]] - code
+- [[solid_3]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,28 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 141]]
-- 6 edges to [[_COMMUNITY_Community 149]]
-- 5 edges to [[_COMMUNITY_Community 125]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 147]]
-- 3 edges to [[_COMMUNITY_Expected Face Loops]]
-- 3 edges to [[_COMMUNITY_JSON Writer]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 157]]
 
 ## Top bridge nodes
-- [[featurecheck.cpp]] - degree 33, connects to 11 communities
-- [[sample_leaf()]] - degree 14, connects to 6 communities
-- [[face_count()]] - degree 11, connects to 2 communities
-- [[coverage()]] - degree 6, connects to 2 communities
-- [[uint32_t_6]] - degree 5, connects to 2 communities
+- [[SceneSolid]] - degree 10, connects to 3 communities
+- [[SceneOccurrence]] - degree 7, connects to 3 communities
+- [[uint32_t_9]] - degree 3, connects to 1 community
+- [[shared_ptr_1]] - degree 2, connects to 1 community

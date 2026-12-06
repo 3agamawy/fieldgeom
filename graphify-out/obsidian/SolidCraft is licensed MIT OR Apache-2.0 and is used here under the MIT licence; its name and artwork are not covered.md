@@ -1,12 +1,12 @@
 ---
 source_file: "tests/data/oracle/NOTICE.md"
 type: "concept"
-community: "JSON Writer"
+community: "Community 85"
 location: "L20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_85
 ---
 
 # SolidCraft is licensed MIT OR Apache-2.0 and is used here under the MIT licence; its name and artwork are not covered
@@ -24,4 +24,4 @@ Open in VS Code: [tests/data/oracle/NOTICE.md:20](vscode://file/C:/Users/3agamaw
 - [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - `references` [EXTRACTED]
 - [[NOTICE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_85

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "JSON Writer"
+community: "Expected Face Loops"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Expected_Face_Loops
 ---
 
 # set
@@ -23,4 +23,4 @@ tags:
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Expected_Face_Loops

@@ -27,12 +27,12 @@ Where its members come from:
 - [[less]] - code
 - [[map_3]] - code
 - [[max_per_code_]] - code - include/fieldgeom/core/diagnostic.h
-- [[size_t_14]] - code
-- [[string_57]] - code
+- [[size_t_15]] - code
+- [[string_58]] - code
 - [[total_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[total_2]] - code - include/fieldgeom/core/diagnostic.h
 - [[totals_]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint64_t_32]] - code
+- [[uint64_t_33]] - code
 - [[vector_61]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -47,32 +47,32 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 92]]
 - 4 edges to [[_COMMUNITY_Community 23]]
 - 3 edges to [[_COMMUNITY_Community 156]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Edge Tessellation]]
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 158]]
-- 2 edges to [[_COMMUNITY_CLI Tests]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Geometry Reader]]
 - 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 188]]
 - 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 101]]
 - 1 edge to [[_COMMUNITY_Community 120]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[Diagnostics]] - degree 56, connects to 27 communities
-- [[uint64_t_32]] - degree 6, connects to 3 communities
+- [[Diagnostics]] - degree 56, connects to 26 communities
+- [[uint64_t_33]] - degree 6, connects to 3 communities
 - [[Diagnosticsby_code()]] - degree 4, connects to 1 community
-- [[string_57]] - degree 3, connects to 1 community
+- [[string_58]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 135"
+community: "Community 125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_125
 ---
 
 # uint32_t
@@ -17,10 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Checker]] - `references` [EXTRACTED]
-- [[Tally]] - `references` [EXTRACTED]
-- [[face_count()]] - `references` [EXTRACTED]
-- [[face_exists()]] - `references` [EXTRACTED]
-- [[sample_leaf()]] - `references` [EXTRACTED]
+- [[CheckOptions]] - `references` [EXTRACTED]
+- [[FaceCheck]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_125

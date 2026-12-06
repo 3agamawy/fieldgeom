@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 100"
+community: "Expected Edge Data"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Expected_Edge_Data
 ---
 
 # path
@@ -13,11 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::path` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[importer.h]] · [include/fieldgeom/io/importer.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:73)
+
+```cpp
+  std::vector<const Occurrence*> path;
+```
 <!-- context:end -->
 
 ## Connections
-- [[fresh_folder()]] - `references` [EXTRACTED]
-- [[read_file()]] - `references` [EXTRACTED]
+- [[Placed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

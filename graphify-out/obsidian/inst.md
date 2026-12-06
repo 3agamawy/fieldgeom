@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "CLI Tests"
+community: "Community 16"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_16
 ---
 
 # Inst
@@ -75,4 +75,4 @@ using Inst = std::uint32_t;  // index into ExchangeFile::instances
 - [[built_]] - `references` [EXTRACTED]
 - [[reader_impl.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_16

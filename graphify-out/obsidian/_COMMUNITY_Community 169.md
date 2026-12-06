@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 169
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[count()]] - code - tests/cli_test.cpp
-- [[next_text()]] - code - tests/cli_test.cpp
-- [[number_at()]] - code - tests/cli_test.cpp
-- [[size_t_5]] - code
-- [[string_view_15]] - code
-- [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_22]] - code
+- [[dot-result()]] - code - include/fieldgeom/api/engine.h
+- [[ImportJob]] - code - include/fieldgeom/api/engine.h
+- [[ImportJobresult()]] - code - src/api/engine.cpp
+- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
+- [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - rationale - docs/DECISIONS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
+- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 2 edges to [[_COMMUNITY_B-spline Forms]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[count()]] - degree 5, connects to 3 communities
-- [[next_text()]] - degree 4, connects to 2 communities
-- [[number_at()]] - degree 4, connects to 2 communities
-- [[unbase64()]] - degree 4, connects to 2 communities
-- [[vector_22]] - degree 3, connects to 1 community
+- [[ImportJob]] - degree 9, connects to 5 communities
+- [[P1.10 engine facade, importer registry, import as a job]] - degree 4, connects to 3 communities
+- [[ImportJobresult()]] - degree 3, connects to 2 communities
+- [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 85"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_85
 ---
 
 # read_file()
@@ -32,4 +32,4 @@ std::string read_file(const std::filesystem::path& path) {
 - [[path_1]] - `references` [EXTRACTED]
 - [[string_55]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_85

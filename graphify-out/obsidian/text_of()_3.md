@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 53"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_53
 ---
 
 # text_of()
@@ -28,6 +28,6 @@ std::string text_of(const fg::feature::Status& s) {
 - [[Status_6]] - `references` [EXTRACTED]
 - [[TEST()_14]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[string_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_53

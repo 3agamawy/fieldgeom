@@ -12,9 +12,8 @@ members: 35
 
 Where its members come from:
 
-- [[reference.cpp|src/eval/reference.cpp]]: 20
-- [[evaluator.h|include/fieldgeom/eval/evaluator.h]]: 6
-- names from outside the repository: 2
+- [[face_set_data.h|src/brep/face_set_data.h]]: 32
+- names from outside the repository: 3
 <!-- context:end -->
 
 ## Members
@@ -24,35 +23,35 @@ Where its members come from:
 - [[PVertex]] - code - src/brep/face_set_data.h
 - [[TrimUse]] - code - src/brep/face_set_data.h
 - [[along]] - code - src/brep/face_set_data.h
-- [[box_5]] - code - src/brep/face_set_data.h
+- [[box_6]] - code - src/brep/face_set_data.h
 - [[boxes]] - code - src/brep/face_set_data.h
 - [[child_1]] - code - src/brep/face_set_data.h
 - [[count_1]] - code - src/brep/face_set_data.h
 - [[decided]] - code - src/brep/face_set_data.h
-- [[edge_3]] - code - src/brep/face_set_data.h
-- [[edges_5]] - code - src/brep/face_set_data.h
+- [[edge_4]] - code - src/brep/face_set_data.h
+- [[edges_4]] - code - src/brep/face_set_data.h
 - [[exact_3]] - code - src/brep/face_set_data.h
-- [[face_9]] - code - src/brep/face_set_data.h
-- [[faces_8]] - code - src/brep/face_set_data.h
+- [[face_11]] - code - src/brep/face_set_data.h
+- [[faces_7]] - code - src/brep/face_set_data.h
 - [[first_1]] - code - src/brep/face_set_data.h
 - [[flip]] - code - src/brep/face_set_data.h
 - [[info_2]] - code - src/brep/face_set_data.h
 - [[nodes]] - code - src/brep/face_set_data.h
-- [[normal_2]] - code - src/brep/face_set_data.h
+- [[normal_3]] - code - src/brep/face_set_data.h
 - [[of_model]] - code - src/brep/face_set_data.h
 - [[order]] - code - src/brep/face_set_data.h
-- [[point_5]] - code - src/brep/face_set_data.h
+- [[point_6]] - code - src/brep/face_set_data.h
 - [[reach_2]] - code - src/brep/face_set_data.h
 - [[seam]] - code - src/brep/face_set_data.h
 - [[slack]] - code - src/brep/face_set_data.h
 - [[st_1]] - code - src/brep/face_set_data.h
-- [[uint32_t_19]] - code
-- [[uint8_t_3]] - code
+- [[uint32_t_21]] - code
+- [[uint8_t_2]] - code
 - [[uses_1]] - code - src/brep/face_set_data.h
-- [[v0_1]] - code - src/brep/face_set_data.h
-- [[v1_1]] - code - src/brep/face_set_data.h
-- [[vector_35]] - code
-- [[vertices_3]] - code - src/brep/face_set_data.h
+- [[v0_2]] - code - src/brep/face_set_data.h
+- [[v1_2]] - code - src/brep/face_set_data.h
+- [[vector_38]] - code
+- [[vertices_2]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,14 +62,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
 - [[PEdge]] - degree 13, connects to 4 communities

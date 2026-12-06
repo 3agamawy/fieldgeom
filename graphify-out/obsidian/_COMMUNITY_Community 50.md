@@ -19,7 +19,7 @@ Where its members come from:
 - [[AddDatum]] - code - include/fieldgeom/graph/history.h
 - [[AddNode]] - code - include/fieldgeom/graph/history.h
 - [[DeclareFeature]] - code - include/fieldgeom/graph/history.h
-- [[Node_10]] - code
+- [[Node_12]] - code
 - [[RemoveDatum]] - code - include/fieldgeom/graph/history.h
 - [[RemoveFeature]] - code - include/fieldgeom/graph/history.h
 - [[RemoveNode]] - code - include/fieldgeom/graph/history.h
@@ -32,17 +32,17 @@ Where its members come from:
 - [[datum_1]] - code - include/fieldgeom/graph/history.h
 - [[feature_2]] - code - include/fieldgeom/graph/history.h
 - [[feature_3]] - code - include/fieldgeom/graph/history.h
+- [[id_10]] - code - include/fieldgeom/graph/history.h
 - [[id_11]] - code - include/fieldgeom/graph/history.h
 - [[id_12]] - code - include/fieldgeom/graph/history.h
-- [[id_13]] - code - include/fieldgeom/graph/history.h
-- [[node_9]] - code - include/fieldgeom/graph/history.h
 - [[node_11]] - code - include/fieldgeom/graph/history.h
-- [[node_12]] - code - include/fieldgeom/graph/history.h
 - [[node_13]] - code - include/fieldgeom/graph/history.h
+- [[node_14]] - code - include/fieldgeom/graph/history.h
+- [[node_15]] - code - include/fieldgeom/graph/history.h
 - [[root_5]] - code - include/fieldgeom/graph/history.h
-- [[string_42]] - code
+- [[string_39]] - code
 - [[suppressed_1]] - code - include/fieldgeom/graph/history.h
-- [[value_7]] - code - include/fieldgeom/graph/history.h
+- [[value_6]] - code - include/fieldgeom/graph/history.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,12 +52,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 41]]
+- 11 edges to [[_COMMUNITY_Community 133]]
 - 3 edges to [[_COMMUNITY_Community 112]]
 - 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 121]]
+- 3 edges to [[_COMMUNITY_Community 53]]
 - 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
 - [[SetParam]] - degree 6, connects to 2 communities

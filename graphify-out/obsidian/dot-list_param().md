@@ -26,8 +26,8 @@ in [[part21.cpp]] · [src/step/part21.cpp:221](vscode://file/C:/Users/3agamawy/f
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[Record]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[size_t_8]] - `references` [EXTRACTED]
-- [[string_23]] - `references` [EXTRACTED]
-- [[vector_33]] - `references` [EXTRACTED]
+- [[size_t_6]] - `references` [EXTRACTED]
+- [[string_56]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

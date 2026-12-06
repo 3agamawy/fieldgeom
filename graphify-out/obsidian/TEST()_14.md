@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 53"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_53
 ---
 
 # TEST()
@@ -37,7 +37,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[ARefusedCommandChangesNothingAndSaysWhy]] - `references` [EXTRACTED]
 - [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - `references` [EXTRACTED]
 - [[FeatureLayer]] - `references` [EXTRACTED]
-- [[Features_6]] - `references` [EXTRACTED]
+- [[Features_7]] - `references` [EXTRACTED]
 - [[History]] - `references` [EXTRACTED]
 - [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - `references` [EXTRACTED]
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - `references` [EXTRACTED]
@@ -48,7 +48,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[block_with_hole()_1]] - `calls` [EXTRACTED]
 - [[compiled()]] - `calls` [EXTRACTED]
 - [[count()]] - `calls` [INFERRED]
-- [[data()_1]] - `calls` [EXTRACTED]
+- [[data()]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[how]] - `calls` [INFERRED]
 - [[must()]] - `calls` [EXTRACTED]
@@ -59,4 +59,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[stored()_1]] - `calls` [EXTRACTED]
 - [[text_of()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_53

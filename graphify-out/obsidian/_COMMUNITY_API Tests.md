@@ -12,7 +12,8 @@ members: 27
 
 Where its members come from:
 
-- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 23
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 26
+- names from outside the repository: 1
 <!-- context:end -->
 
 ## Members
@@ -33,7 +34,7 @@ Where its members come from:
 - [[div()]] - code - tools/gen_step_fixtures.py
 - [[dot()_2]] - code - tools/gen_step_fixtures.py
 - [[edge_range()]] - code - tools/gen_step_fixtures.py
-- [[frame_of()]] - code - tools/gen_step_fixtures.py
+- [[frame_of()_1]] - code - tools/gen_step_fixtures.py
 - [[make_frame()_1]] - code - tools/gen_step_fixtures.py
 - [[math]] - concept
 - [[mul()]] - code - tools/gen_step_fixtures.py

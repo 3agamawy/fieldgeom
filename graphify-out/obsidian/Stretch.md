@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Diagnostic Record"
+community: "Community 31"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Record
+  - community/Community_31
 ---
 
 # Stretch
@@ -41,31 +41,31 @@ struct Stretch {
 - [[PEdge]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Sweep]] - `references` [EXTRACTED]
-- [[a_4]] - `defines` [EXTRACTED]
+- [[a_2]] - `defines` [EXTRACTED]
 - [[arc_between()]] - `references` [EXTRACTED]
-- [[at()]] - `references` [EXTRACTED]
-- [[b_3]] - `defines` [EXTRACTED]
-- [[box_of()_1]] - `references` [EXTRACTED]
+- [[at()_2]] - `references` [EXTRACTED]
+- [[b_1]] - `defines` [EXTRACTED]
+- [[box_of()]] - `references` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
 - [[d0]] - `defines` [EXTRACTED]
 - [[d1]] - `defines` [EXTRACTED]
 - [[end_of()]] - `references` [EXTRACTED]
 - [[ends_of()]] - `references` [EXTRACTED]
-- [[frame_7]] - `defines` [EXTRACTED]
+- [[frame_2]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_18]] - `defines` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
+- [[kind_10]] - `defines` [EXTRACTED]
 - [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
 - [[nearest_on()]] - `references` [EXTRACTED]
 - [[nearest_on_circle()]] - `references` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `references` [EXTRACTED]
 - [[nearest_on_line()]] - `references` [EXTRACTED]
 - [[on_stretch()]] - `references` [EXTRACTED]
-- [[point_at()_1]] - `references` [EXTRACTED]
+- [[point_at()]] - `references` [EXTRACTED]
 - [[start_of()]] - `references` [EXTRACTED]
 - [[sweep_3]] - `defines` [EXTRACTED]
-- [[t0_5]] - `defines` [EXTRACTED]
-- [[t1_4]] - `defines` [EXTRACTED]
+- [[t0_4]] - `defines` [EXTRACTED]
+- [[t1_3]] - `defines` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record
+#graphify/code #graphify/EXTRACTED #community/Community_31

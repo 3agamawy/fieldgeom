@@ -15,16 +15,16 @@ Where its members come from:
 
 ## Members
 - [[Viewed]] - code - apps/fg/cli.cpp
-- [[edges_3]] - code - apps/fg/cli.cpp
+- [[edges_2]] - code - apps/fg/cli.cpp
 - [[errors]] - code - apps/fg/cli.cpp
-- [[faces_4]] - code - apps/fg/cli.cpp
+- [[faces_3]] - code - apps/fg/cli.cpp
 - [[faces_not_exact_1]] - code - apps/fg/cli.cpp
 - [[file]] - code - apps/fg/cli.cpp
 - [[not_drawn]] - code - apps/fg/cli.cpp
 - [[note_1]] - code - apps/fg/cli.cpp
 - [[page]] - code - apps/fg/cli.cpp
 - [[parts_1]] - code - apps/fg/cli.cpp
-- [[solids_2]] - code - apps/fg/cli.cpp
+- [[solids_1]] - code - apps/fg/cli.cpp
 - [[spline_edges]] - code - apps/fg/cli.cpp
 - [[status_2]] - code - apps/fg/cli.cpp
 - [[uint64_t_5]] - code

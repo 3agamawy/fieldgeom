@@ -29,6 +29,6 @@ in [[brepcheck.cpp]] · [src/brep/check.cpp:36](vscode://file/C:/Users/3agamawy/
 
 ## Connections
 - [[Scratch_1]] - `method` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_140

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Expected Part Data"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Expected_Part_Data
 ---
 
 # .not_a_representation()
@@ -26,4 +26,4 @@ tags:
 - [[Readerplacement_from_relationship()]] - `calls` [EXTRACTED]
 - [[Readerresolve_mapped()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

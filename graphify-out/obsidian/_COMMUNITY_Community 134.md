@@ -23,9 +23,9 @@ Where its members come from:
 - [[is_selected()]] - code - bench/harness.cpp
 - [[name_12]] - code - bench/harness.h
 - [[peak_memory_bytes()]] - code - bench/harness.cpp
-- [[run()_2]] - code - bench/harness.cpp
+- [[run()_1]] - code - bench/harness.cpp
 - [[run_benchmarks()]] - code - bench/harness.cpp
-- [[uint64_t_7]] - code
+- [[uint64_t_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,11 +41,11 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 145]]
 - 3 edges to [[_COMMUNITY_Community 144]]
 - 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_File Header]]
 
 ## Top bridge nodes
 - [[run_benchmarks()]] - degree 13, connects to 6 communities
-- [[run()_2]] - degree 8, connects to 4 communities
+- [[run()_1]] - degree 8, connects to 4 communities
 - [[Registry]] - degree 8, connects to 3 communities
 - [[Benchmark]] - degree 8, connects to 2 communities
 - [[is_selected()]] - degree 4, connects to 2 communities

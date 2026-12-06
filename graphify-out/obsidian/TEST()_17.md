@@ -63,7 +63,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[StatesHaveNames]] - `references` [EXTRACTED]
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[data()_2]] - `calls` [EXTRACTED]
+- [[data()_1]] - `calls` [EXTRACTED]
 - [[report_of()]] - `calls` [EXTRACTED]
 - [[some_points()]] - `calls` [EXTRACTED]
 

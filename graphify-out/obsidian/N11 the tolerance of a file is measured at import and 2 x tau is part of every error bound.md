@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 2"
+community: "Community 6"
 location: "L103"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_2
+  - community/Community_6
 ---
 
 # N11: the tolerance of a file is measured at import and 2 x tau is part of every error bound
@@ -34,4 +34,4 @@ Open in VS Code: [docs/DECISIONS.md:106](vscode://file/C:/Users/3agamawy/fieldge
 - [[The tolerance of the file is measured on import and 2 x tau is part of every error bound]] - `semantically_similar_to` [INFERRED]
 - [[Tolerance per part stated by the file against measured (the largest gap between pieces the file joins)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_2
+#graphify/rationale #graphify/INFERRED #community/Community_6

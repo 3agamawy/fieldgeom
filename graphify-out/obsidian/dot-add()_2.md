@@ -34,6 +34,6 @@ void Registry::add(std::string name, std::function<void(Context&)> body) {
 - [[function]] - `references` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[main()]] - `calls` [INFERRED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

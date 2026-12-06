@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 31"
 location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_31
 ---
 
 # expect_foot()
@@ -61,7 +61,7 @@ void expect_foot(const Surface& s, const SurfaceGeom& g, const Vec3& p, double t
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[Surface_5]] - `references` [EXTRACTED]
+- [[Surface_6]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[TEST()_7]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
@@ -71,4 +71,4 @@ void expect_foot(const Surface& s, const SurfaceGeom& g, const Vec3& p, double t
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[norm()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_31

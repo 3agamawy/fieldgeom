@@ -21,7 +21,7 @@ tags:
 - [[html_text()_1]] - `references` [EXTRACTED]
 - [[index_page()]] - `references` [EXTRACTED]
 - [[inspect()]] - `references` [EXTRACTED]
-- [[run()_1]] - `references` [EXTRACTED]
+- [[run()]] - `references` [EXTRACTED]
 - [[view()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_132

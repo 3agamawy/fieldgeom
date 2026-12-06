@@ -109,7 +109,7 @@ def emit_solid(w, s, u):
 - [[div()]] - `calls` [EXTRACTED]
 - [[edge_range()]] - `indirect_call` [INFERRED]
 - [[flag()]] - `calls` [EXTRACTED]
-- [[frame_of()]] - `contains` [EXTRACTED]
+- [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[grow()]] - `contains` [EXTRACTED]
 - [[lengths()]] - `contains` [EXTRACTED]

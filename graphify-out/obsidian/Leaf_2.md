@@ -1,12 +1,11 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: ""
 type: "code"
-community: "Community 136"
-location: "L67"
+community: "Community 125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_125
 ---
 
 # Leaf
@@ -14,17 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:67)
-
-```cpp
-// Operands a and b are the positions of earlier instructions, except for Leaf, where a is the
-// position of the leaf. Offset subtracts c, which is the node's distance in world millimetres
-// (an interval, because a scale above the node multiplies it).
-enum class Op : std::uint8_t { Leaf, Min, Max, Neg, Offset, MinRange, MaxRange };
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Op]] - `case_of` [EXTRACTED]
+- [[dot-push()_1]] - `references` [EXTRACTED]
+- [[face_count()]] - `references` [EXTRACTED]
+- [[face_exists()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_125

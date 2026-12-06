@@ -25,10 +25,10 @@ Where its members come from:
 - [[int64_t]] - code
 - [[main()]] - code - bench/main.cpp
 - [[probe_model()]] - code - bench/main.cpp
-- [[string_7]] - code
-- [[string_view_3]] - code
+- [[string_5]] - code
+- [[string_view_2]] - code
 - [[to_json()]] - code - bench/harness.cpp
-- [[vector_3]] - code
+- [[vector_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,7 +45,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_File Header]]
 - 1 edge to [[_COMMUNITY_Community 127]]
 - 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
 - [[to_json()]] - degree 12, connects to 5 communities

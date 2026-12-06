@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 36"
+community: "Community 157"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_157
 ---
 
 # PatchInfo
@@ -36,14 +36,14 @@ struct PatchInfo {
 - [[describe()_3]] - `references` [EXTRACTED]
 - [[face_8]] - `defines` [EXTRACTED]
 - [[has_face]] - `defines` [EXTRACTED]
-- [[known_2]] - `defines` [EXTRACTED]
+- [[known_1]] - `defines` [EXTRACTED]
 - [[part_5]] - `defines` [EXTRACTED]
-- [[path_8]] - `defines` [EXTRACTED]
+- [[path_5]] - `defines` [EXTRACTED]
 - [[path_text()]] - `references` [EXTRACTED]
-- [[root_3]] - `defines` [EXTRACTED]
+- [[root_2]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[solid_5]] - `defines` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[solid_4]] - `defines` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_157

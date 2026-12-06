@@ -26,7 +26,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[ReaderFuzz]] - `references` [EXTRACTED]
 - [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - `references` [EXTRACTED]
 - [[corrupt()]] - `calls` [EXTRACTED]
-- [[read_file()_2]] - `calls` [EXTRACTED]
+- [[read_file()_1]] - `calls` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_152

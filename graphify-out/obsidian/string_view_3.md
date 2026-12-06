@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 116"
+community: "Brief, Phases and Plan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Brief_Phases_and_Plan
 ---
 
 # string_view
@@ -17,9 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-metric()]] - `references` [EXTRACTED]
-- [[dot-no_accuracy()]] - `references` [EXTRACTED]
-- [[append_key()]] - `references` [EXTRACTED]
-- [[append_string()]] - `references` [EXTRACTED]
+- [[dot-attr()]] - `references` [EXTRACTED]
+- [[dot-classify()_1]] - `references` [EXTRACTED]
+- [[dot-find()_4]] - `references` [EXTRACTED]
+- [[RawClass]] - `references` [EXTRACTED]
+- [[matches()]] - `references` [EXTRACTED]
+- [[table_error()]] - `references` [EXTRACTED]
+- [[words()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

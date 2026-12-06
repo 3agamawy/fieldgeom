@@ -56,7 +56,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
 - 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
 - [[main()_5]] - degree 7, connects to 2 communities

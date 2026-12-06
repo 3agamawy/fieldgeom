@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "B-spline Forms"
+community: "Community 169"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_169
 ---
 
 # .result()
@@ -25,4 +25,4 @@ tags:
 ## Connections
 - [[ImportJob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_169

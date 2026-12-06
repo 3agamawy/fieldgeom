@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 31"
 location: "L39"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Solid_Builders
+  - community/Community_31
 ---
 
 # .is_valid()
@@ -27,4 +27,4 @@ tags:
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[expect_nearest()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders
+#graphify/code #graphify/INFERRED #community/Community_31

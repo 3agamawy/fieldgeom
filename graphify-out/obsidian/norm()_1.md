@@ -26,7 +26,7 @@ inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
 - [[TEST()_13]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
-- [[check()]] - `calls` [INFERRED]
+- [[check()_2]] - `calls` [INFERRED]
 - [[distance_to()]] - `calls` [INFERRED]
 - [[distance_to_segment()]] - `calls` [INFERRED]
 - [[dot()_1]] - `calls` [EXTRACTED]

@@ -34,7 +34,7 @@ struct XGeo {
 - [[id_4]] - `defines` [EXTRACTED]
 - [[kind_6]] - `defines` [EXTRACTED]
 - [[o]] - `defines` [EXTRACTED]
-- [[params_1]] - `defines` [EXTRACTED]
+- [[params]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_4]] - `references` [EXTRACTED]
 - [[x]] - `defines` [EXTRACTED]

@@ -14,11 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:978-979](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:978)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:978](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:978)
 
 ```html
-  } else if (key === 'slice') {  // slice=z.2: the third slice across z. slice=off: none
-    const [axis, index] = value.split('.');
+window.addEventListener('resize', draw);
 ```
 <!-- context:end -->
 

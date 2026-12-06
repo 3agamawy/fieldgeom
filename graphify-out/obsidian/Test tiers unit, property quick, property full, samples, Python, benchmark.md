@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "View Page Builder"
+community: "Community 43"
 location: "L28"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/View_Page_Builder
+  - community/Community_43
 ---
 
 # Test tiers: unit, property quick, property full, samples, Python, benchmark
@@ -37,4 +37,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:28](vscode://file/C:/Users/3agamawy/fi
 - [[T4 property tests use a small in-house seeded generator]] - `references` [INFERRED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/View_Page_Builder
+#graphify/concept #graphify/INFERRED #community/Community_43

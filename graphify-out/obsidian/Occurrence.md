@@ -39,8 +39,8 @@ struct Occurrence {
 - [[name_1]] - `defines` [EXTRACTED]
 - [[names()]] - `references` [EXTRACTED]
 - [[source]] - `defines` [EXTRACTED]
-- [[string_1]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
 - [[to_parent]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

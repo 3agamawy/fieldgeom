@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/check.cpp"
+source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 11"
-location: "L231"
+community: "Community 31"
+location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_31
 ---
 
 # point_at()
@@ -14,31 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:231](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:231)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:268)
 
 ```cpp
-Vec3 point_at(const Curve& c, double t) noexcept {
-  switch (c.kind) {
-    case CurveKind::Line:
-      return c.frame.origin + t * c.frame.x;
-    case CurveKind::Circle:
-      return c.frame.origin + (c.params[0] * std::cos(t)) * c.frame.x +
-             (c.params[0] * std::sin(t)) * c.frame.y;
-    case CurveKind::Ellipse:
-      return c.frame.origin + (c.params[0] * std::cos(t)) * c.frame.x +
-             (c.params[1] * std::sin(t)) * c.frame.y;
-    default:
-      return c.frame.origin;
-  }
+IVec3 point_at(const Stretch& st, const Interval& t) {
+  return IVec3(st.frame.origin) + t * IVec3(st.frame.x);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curve]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[brepcheck.cpp]] - `contains` [EXTRACTED]
-- [[check()]] - `calls` [EXTRACTED]
-- [[planar_area()]] - `calls` [EXTRACTED]
+- [[dot-lo()]] - `calls` [INFERRED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[Stretch]] - `references` [EXTRACTED]
+- [[box_of()]] - `calls` [EXTRACTED]
+- [[cross_edge()]] - `calls` [INFERRED]
+- [[end_of()]] - `calls` [EXTRACTED]
+- [[from_frame()]] - `calls` [EXTRACTED]
+- [[intersect()]] - `calls` [EXTRACTED]
+- [[kernel.cpp]] - `contains` [EXTRACTED]
+- [[nearest_on_line()]] - `calls` [EXTRACTED]
+- [[sqr()]] - `calls` [INFERRED]
+- [[sqrt()]] - `calls` [INFERRED]
+- [[start_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_31

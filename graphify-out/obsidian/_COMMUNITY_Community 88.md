@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 28
 ---
 
 # Community 88
 
-**Members:** 21 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,6 +17,7 @@ Where its members come from:
 - [[dot-fail()]] - code - src/step/part21.cpp
 - [[dot-intern()]] - code - src/step/part21.cpp
 - [[dot-lenient()]] - code - src/step/part21.cpp
+- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
 - [[dot-parse_binary()]] - code - src/step/part21.cpp
 - [[dot-parse_enum()]] - code - src/step/part21.cpp
 - [[dot-parse_number()]] - code - src/step/part21.cpp
@@ -25,7 +26,11 @@ Where its members come from:
 - [[dot-push()]] - code - src/step/part21.cpp
 - [[dot-read_keyword()]] - code - src/step/part21.cpp
 - [[dot-read_uint()]] - code - src/step/part21.cpp
+- [[dot-read_word()]] - code - src/step/part21.cpp
+- [[dot-skip_section()]] - code - src/step/part21.cpp
 - [[ExchangeFilefind()]] - code - src/step/part21.cpp
+- [[append_real()]] - code - src/step/part21.cpp
+- [[append_utf8()]] - code - src/step/part21.cpp
 - [[hex_value()]] - code - src/step/part21.cpp
 - [[int64_t_2]] - code
 - [[is_digit()]] - code - src/step/part21.cpp
@@ -33,8 +38,10 @@ Where its members come from:
 - [[is_lower()]] - code - src/step/part21.cpp
 - [[is_upper()]] - code - src/step/part21.cpp
 - [[part21.cpp]] - code - src/step/part21.cpp
+- [[string_56]] - code
 - [[to_upper()]] - code - src/step/part21.cpp
-- [[uint64_t_31]] - code
+- [[uint32_t_37]] - code
+- [[uint64_t_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,18 +51,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 61 edges to [[_COMMUNITY_Web Stack Licences]]
-- 23 edges to [[_COMMUNITY_Community 34]]
-- 9 edges to [[_COMMUNITY_Community 19]]
+- 72 edges to [[_COMMUNITY_Web Stack Licences]]
+- 26 edges to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 19]]
 - 5 edges to [[_COMMUNITY_Community 158]]
 - 3 edges to [[_COMMUNITY_Assembly Reader]]
 - 2 edges to [[_COMMUNITY_Expected Face Loops]]
 - 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
 - [[part21.cpp]] - degree 52, connects to 8 communities
-- [[dot-lenient()]] - degree 8, connects to 4 communities
-- [[dot-parse_string()]] - degree 12, connects to 3 communities
-- [[dot-fail()]] - degree 12, connects to 3 communities
-- [[dot-intern()]] - degree 6, connects to 3 communities
+- [[string_56]] - degree 12, connects to 3 communities
+- [[dot-skip_section()]] - degree 11, connects to 3 communities
+- [[dot-lenient()]] - degree 8, connects to 3 communities
+- [[dot-parse_param()]] - degree 24, connects to 2 communities

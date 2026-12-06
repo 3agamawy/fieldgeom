@@ -32,6 +32,6 @@ struct Case {
 - [[random_case()]] - `references` [EXTRACTED]
 - [[span_14]] - `defines` [EXTRACTED]
 - [[st]] - `defines` [EXTRACTED]
-- [[t0_2]] - `defines` [EXTRACTED]
+- [[t0_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

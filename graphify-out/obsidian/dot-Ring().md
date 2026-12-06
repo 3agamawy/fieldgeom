@@ -65,8 +65,8 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:791](vscode://file/C:/Users/3ag
 ## Connections
 - [[Ring]] - `method` [EXTRACTED]
 - [[circle()]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [INFERRED]
+- [[cross()]] - `calls` [INFERRED]
 - [[import_text()]] - `calls` [EXTRACTED]
-- [[read_file()_4]] - `calls` [EXTRACTED]
+- [[read_file()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_72

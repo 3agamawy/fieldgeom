@@ -53,16 +53,17 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 77]]
 - 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 60]]
 - 5 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 2 edges to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 42, connects to 6 communities
+- [[TEST()_13]] - degree 42, connects to 7 communities
 - [[by_definition()]] - degree 7, connects to 4 communities
 - [[one_edge()]] - degree 5, connects to 3 communities
 - [[one_spline_edge()]] - degree 5, connects to 3 communities

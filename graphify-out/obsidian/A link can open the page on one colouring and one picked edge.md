@@ -14,9 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:672-673](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:672)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:672-688](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:672)
 
 ```html
+  const part = model.parts[inst.part];
+  const edge = part.edges[hit.edge];
+  box.className = '';
+  box.appendChild(el('div', 'Edge ' + hit.edge + ' of part ' + (inst.part + 1) +
+                            (part.name ? ' "' + part.name + '"' : '')));
+  const t = el('table');
+  const row = (k, v, cls) => { const tr = el('tr'); tr.appendChild(el('th', k)); tr.appendChild(el('td', v, cls)); t.appendChild(tr); };
+  row('STEP entity', '#' + edge.id + ' EDGE_CURVE');
+  row('Curve', edge.curve + (edge.curve_id ? '  #' + edge.curve_id + ' ' + edge.curve_type : ''));
+  if (!edge.drawn) row('Drawn', 'no: its curve cannot be drawn. The dashed red line joins its two ends.', 'bad');
+  row('Faces', edge.faces.length === 0 ? 'none' :
+      edge.faces.map((f) => 'face ' + f + ' (#' + part.faces[f][0] + ' ' + part.faces[f][1] + ')').join(',  '));
+  row('Instance', (hit.inst + 1) + ' of ' + model.instances.length + ':  ' + (inst.path || '(unnamed)'));
+  box.appendChild(t);
+  document.body.dataset.fgPicked = String(edge.id);
   draw();
 }
 ```

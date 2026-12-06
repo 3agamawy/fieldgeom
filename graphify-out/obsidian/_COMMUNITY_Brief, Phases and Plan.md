@@ -12,10 +12,11 @@ members: 52
 
 Where its members come from:
 
-- [[face_set.cpp|src/brep/face_set.cpp]]: 29
-- [[vec.h|include/fieldgeom/core/vec.h]]: 5
-- names from outside the repository: 4
-- [[query.cpp|src/query/query.cpp]]: 1
+- [[schema.h|src/step/schema.h]]: 27
+- [[schema.cpp|src/step/schema.cpp]]: 14
+- names from outside the repository: 9
+- [[reader.cpp|src/step/reader.cpp]]: 1
+- [[reader_impl.h|src/step/reader_impl.h]]: 1
 <!-- context:end -->
 
 ## Members
@@ -33,7 +34,7 @@ Where its members come from:
 - [[EntityInfo]] - code - src/step/schema.h
 - [[Ignored]] - code - src/step/schema.h
 - [[Known]] - code - src/step/schema.h
-- [[None]] - code - src/step/schema.h
+- [[None_1]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
 - [[Role]] - code - src/step/schema.h
@@ -60,16 +61,16 @@ Where its members come from:
 - [[role_2]] - code - src/step/schema.h
 - [[role_3]] - code - src/step/schema.cpp
 - [[schema.cpp]] - code - src/step/schema.cpp
-- [[string_view_5]] - code
-- [[string_view_6]] - code
+- [[string_view_3]] - code
+- [[string_view_4]] - code
 - [[supers]] - code - src/step/schema.h
 - [[supers_1]] - code - src/step/schema.cpp
 - [[table_error()]] - code - src/step/schema.cpp
 - [[uint16_t]] - code
 - [[uint64_t_6]] - code
 - [[unordered_map]] - code
-- [[vector_6]] - code
 - [[vector_7]] - code
+- [[vector_8]] - code
 - [[words()]] - code - src/step/schema.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -80,17 +81,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_CLI Tests]]
+- 9 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 16]]
 - 5 edges to [[_COMMUNITY_Community 41]]
 - 3 edges to [[_COMMUNITY_Community 8]]
 - 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
 - 1 edge to [[_COMMUNITY_Assembly Reader]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
 - [[schema.cpp]] - degree 16, connects to 5 communities
 - [[Schema]] - degree 19, connects to 4 communities
-- [[Ent]] - degree 14, connects to 3 communities
+- [[Ent]] - degree 14, connects to 4 communities
 - [[Role]] - degree 10, connects to 2 communities
 - [[dot-principal()]] - degree 3, connects to 2 communities

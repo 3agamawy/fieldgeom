@@ -19,7 +19,7 @@ Where its members come from:
 - [[closed_1]] - code - tests/reader_test.cpp
 - [[e]] - code - tests/reader_test.cpp
 - [[f]] - code - tests/reader_test.cpp
-- [[faces_7]] - code - tests/reader_test.cpp
+- [[faces_6]] - code - tests/reader_test.cpp
 - [[genus]] - code - tests/reader_test.cpp
 - [[id_3]] - code - tests/reader_test.cpp
 - [[is_void_1]] - code - tests/reader_test.cpp

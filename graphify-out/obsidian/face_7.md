@@ -1,22 +1,27 @@
 ---
-source_file: ""
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 33"
+community: "B-rep Topology Types"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/B-rep_Topology_Types
 ---
 
-# Face
+# face
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[face_set.cpp]] · [src/brep/face_set.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:33)
+
+```cpp
+  std::uint32_t face = 0;  // index into Data::faces
+```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `references` [EXTRACTED]
+- [[Hit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

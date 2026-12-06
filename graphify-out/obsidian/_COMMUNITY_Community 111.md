@@ -25,8 +25,8 @@ Where its members come from:
 - [[Warning]] - code - include/fieldgeom/core/diagnostic.h
 - [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
 - [[size_t_1]] - code
-- [[string_6]] - code
-- [[string_view_2]] - code
+- [[string_4]] - code
+- [[string_view_1]] - code
 - [[to_string()]] - code - src/core/diagnostic.cpp
 - [[uint32_t_2]] - code
 - [[uint64_t_2]] - code
@@ -42,10 +42,10 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 91]]
 - 3 edges to [[_COMMUNITY_Community 41]]
 - 2 edges to [[_COMMUNITY_Community 156]]
-- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
 - [[Severity]] - degree 10, connects to 4 communities

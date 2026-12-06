@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 21"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_21
 ---
 
 # .is_valid()
@@ -25,4 +25,4 @@ tags:
 - [[dot-is_valid()_1]] - `calls` [INFERRED]
 - [[IVec3]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_21

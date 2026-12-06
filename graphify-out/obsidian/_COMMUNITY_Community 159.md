@@ -18,11 +18,11 @@ Where its members come from:
 - [[TEST_P()_1]] - code - tests/report_test.cpp
 - [[model_names()]] - code - tests/report_test.cpp
 - [[path_6]] - code
-- [[read_file()_3]] - code - tests/report_test.cpp
+- [[read_file()_2]] - code - tests/report_test.cpp
 - [[read_model()]] - code - tests/report_test.cpp
-- [[string_20]] - code
+- [[string_18]] - code
 - [[update_wanted()]] - code - tests/report_test.cpp
-- [[vector_20]] - code
+- [[vector_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,5 +42,5 @@ SORT file.name ASC
 - [[TEST_P()_1]] - degree 7, connects to 3 communities
 - [[read_model()]] - degree 6, connects to 3 communities
 - [[model_names()]] - degree 4, connects to 2 communities
-- [[read_file()_3]] - degree 5, connects to 1 community
+- [[read_file()_2]] - degree 5, connects to 1 community
 - [[update_wanted()]] - degree 2, connects to 1 community

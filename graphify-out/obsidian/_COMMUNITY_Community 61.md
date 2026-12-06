@@ -35,12 +35,12 @@ Where its members come from:
 - [[StatesHaveNames]] - code
 - [[TEST()_17]] - code - tests/api_test.cpp
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
-- [[data()_2]] - code - tests/api_test.cpp
+- [[data()_1]] - code - tests/api_test.cpp
 - [[report_of()]] - code - tests/api_test.cpp
 - [[some_points()]] - code - tests/api_test.cpp
-- [[string_45]] - code
-- [[uint64_t_19]] - code
-- [[vector_50]] - code
+- [[string_44]] - code
+- [[uint64_t_20]] - code
+- [[vector_53]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,7 +52,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_File Header]]
 - 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_B-spline Forms]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 
@@ -60,4 +60,4 @@ SORT file.name ASC
 - [[TEST()_17]] - degree 26, connects to 3 communities
 - [[some_points()]] - degree 5, connects to 2 communities
 - [[report_of()]] - degree 4, connects to 2 communities
-- [[data()_2]] - degree 3, connects to 1 community
+- [[data()_1]] - degree 3, connects to 1 community

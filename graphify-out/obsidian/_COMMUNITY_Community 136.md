@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Leaf_2]] - code - include/fieldgeom/compile/program.h
-- [[Max_1]] - code - include/fieldgeom/compile/program.h
-- [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_1]] - code - include/fieldgeom/compile/program.h
-- [[MinRange]] - code - include/fieldgeom/compile/program.h
-- [[Neg]] - code - include/fieldgeom/compile/program.h
-- [[Offset]] - code - include/fieldgeom/compile/program.h
-- [[Op]] - code - include/fieldgeom/compile/program.h
-- [[codes()]] - code - tests/compile_test.cpp
-- [[ops()]] - code - tests/compile_test.cpp
-- [[string_12]] - code
-- [[vector_12]] - code
+- [[Edge]] - code - include/fieldgeom/brep/model.h
+- [[Found]] - code - tests/spline_test.cpp
+- [[curve_1]] - code - include/fieldgeom/brep/model.h
+- [[curve_2]] - code - tests/spline_test.cpp
+- [[edge_3]] - code - tests/spline_test.cpp
+- [[model_4]] - code - tests/spline_test.cpp
+- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
+- [[source_5]] - code - include/fieldgeom/brep/model.h
+- [[t0_1]] - code - include/fieldgeom/brep/model.h
+- [[t1_1]] - code - include/fieldgeom/brep/model.h
+- [[v0]] - code - include/fieldgeom/brep/model.h
+- [[v1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,13 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Expected Face Loops]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Op]] - degree 11, connects to 3 communities
-- [[codes()]] - degree 5, connects to 3 communities
-- [[ops()]] - degree 5, connects to 3 communities
+- [[Edge]] - degree 17, connects to 8 communities
+- [[Found]] - degree 8, connects to 4 communities

@@ -17,13 +17,13 @@ Where its members come from:
 - [[XGeo]] - code - tests/reader_test.cpp
 - [[XOcc]] - code - tests/reader_test.cpp
 - [[array_1]] - code
-- [[frame]] - code - tests/reader_test.cpp
+- [[frame_1]] - code - tests/reader_test.cpp
 - [[id_4]] - code - tests/reader_test.cpp
 - [[kind_6]] - code - tests/reader_test.cpp
 - [[o]] - code - tests/reader_test.cpp
-- [[params_1]] - code - tests/reader_test.cpp
+- [[params]] - code - tests/reader_test.cpp
 - [[part_2]] - code - tests/reader_test.cpp
-- [[path_4]] - code - tests/reader_test.cpp
+- [[path_3]] - code - tests/reader_test.cpp
 - [[x]] - code - tests/reader_test.cpp
 - [[y]] - code - tests/reader_test.cpp
 - [[z]] - code - tests/reader_test.cpp

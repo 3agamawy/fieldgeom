@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 157
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
-- [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
-- [[Exact_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[None_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
-- [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
-- [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
-- [[gradient_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
+- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
+- [[face_8]] - code - include/fieldgeom/api/scene.h
+- [[has_face]] - code - include/fieldgeom/api/scene.h
+- [[known_1]] - code - include/fieldgeom/api/scene.h
+- [[part_5]] - code - include/fieldgeom/api/scene.h
+- [[path_5]] - code - include/fieldgeom/api/scene.h
+- [[root_2]] - code - include/fieldgeom/api/scene.h
+- [[solid_4]] - code - include/fieldgeom/api/scene.h
+- [[vector_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +33,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_File Header]]
 
 ## Top bridge nodes
-- [[EvalOptions]] - degree 13, connects to 6 communities
-- [[Certify]] - degree 5, connects to 1 community
+- [[PatchInfo]] - degree 14, connects to 4 communities
+- [[vector_22]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 56
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -29,7 +29,6 @@ Where its members come from:
 - [[NestingIsLimited]] - code
 - [[NonStandardFormsAreAcceptedAndCounted]] - code
 - [[NotAStepFile]] - code
-- [[Numbers]] - code
 - [[Part21]] - code
 - [[ProgressIsReportedAndCancellationStopsTheWork]] - code
 - [[ReferencesForwardBackwardAndUndefined]] - code
@@ -53,10 +52,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Expected Face Loops]]
 
 ## Top bridge nodes
-- [[TEST()_16]] - degree 36, connects to 3 communities
-- [[Numbers]] - degree 3, connects to 2 communities
+- [[TEST()_16]] - degree 36, connects to 4 communities

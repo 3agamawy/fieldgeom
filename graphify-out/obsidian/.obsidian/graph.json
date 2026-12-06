@@ -64,24 +64,10 @@
       }
     },
     {
-      "query": "tag:#community/Parser_Tests",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
-    },
-    {
       "query": "tag:#community/Assembly_Reader",
       "color": {
         "a": 1,
         "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/CLI_Tests",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
       }
     },
     {
@@ -113,13 +99,6 @@
       }
     },
     {
-      "query": "tag:#community/Edge_Tessellation",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
       "query": "tag:#community/Byte_Sources",
       "color": {
         "a": 1,
@@ -138,13 +117,6 @@
       "color": {
         "a": 1,
         "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/Surface_and_Curve_Kinds",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
       }
     },
     {
@@ -208,13 +180,6 @@
       "color": {
         "a": 1,
         "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/Diagnostic_Record",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
       }
     },
     {

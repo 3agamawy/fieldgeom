@@ -51,7 +51,7 @@ double distance_to(const Surface& s, Vec3 p) noexcept {
 - [[Surface]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
-- [[check()]] - `calls` [EXTRACTED]
+- [[check()_2]] - `calls` [EXTRACTED]
 - [[dot()_1]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[norm()_1]] - `calls` [INFERRED]

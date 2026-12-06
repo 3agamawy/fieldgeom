@@ -27,10 +27,10 @@ tags:
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Reach]] - `contains` [EXTRACTED]
-- [[a_2]] - `defines` [EXTRACTED]
-- [[b_1]] - `defines` [EXTRACTED]
-- [[frame_2]] - `defines` [EXTRACTED]
-- [[t0_3]] - `defines` [EXTRACTED]
-- [[t1_2]] - `defines` [EXTRACTED]
+- [[a_3]] - `defines` [EXTRACTED]
+- [[b_2]] - `defines` [EXTRACTED]
+- [[frame_3]] - `defines` [EXTRACTED]
+- [[t0_5]] - `defines` [EXTRACTED]
+- [[t1_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

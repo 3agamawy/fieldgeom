@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 11"
+community: "Community 69"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_69
 ---
 
 # SourceRef
@@ -42,12 +42,12 @@ struct SourceRef {
 - [[Surface]] - `references` [EXTRACTED]
 - [[Vertex]] - `references` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
-- [[entity_id]] - `defines` [EXTRACTED]
-- [[entity_type]] - `defines` [EXTRACTED]
+- [[entity_id_1]] - `defines` [EXTRACTED]
+- [[entity_type_1]] - `defines` [EXTRACTED]
 - [[ref()]] - `references` [EXTRACTED]
 - [[ref()_1]] - `references` [EXTRACTED]
 - [[source()]] - `references` [EXTRACTED]
-- [[string_view_1]] - `references` [EXTRACTED]
-- [[uint64_t_32]] - `references` [EXTRACTED]
+- [[string_view_28]] - `references` [EXTRACTED]
+- [[uint64_t_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_69

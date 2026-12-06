@@ -12,9 +12,8 @@ members: 17
 
 Where its members come from:
 
-- names from outside the repository: 8
-- [[reader_test.cpp|tests/reader_test.cpp]]: 5
-- [[face_set.cpp|src/brep/face_set.cpp]]: 1
+- [[importer.h|include/fieldgeom/io/importer.h]]: 16
+- names from outside the repository: 1
 <!-- context:end -->
 
 ## Members
@@ -33,7 +32,7 @@ Where its members come from:
 - [[source_1]] - code - include/fieldgeom/io/importer.h
 - [[stated]] - code - include/fieldgeom/io/importer.h
 - [[stated_tolerance]] - code - include/fieldgeom/io/importer.h
-- [[string_1]] - code
+- [[string]] - code
 - [[units_3]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
@@ -46,17 +45,18 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Geometry Reader]]
 - 3 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 11]]
 - 2 edges to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
 - 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 153]]
 - 1 edge to [[_COMMUNITY_Expected Edge Data]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Part]] - degree 16, connects to 7 communities
-- [[string_1]] - degree 8, connects to 3 communities
+- [[Part]] - degree 16, connects to 8 communities
+- [[string]] - degree 8, connects to 3 communities
 - [[Probe]] - degree 6, connects to 2 communities
 - [[Units]] - degree 8, connects to 1 community

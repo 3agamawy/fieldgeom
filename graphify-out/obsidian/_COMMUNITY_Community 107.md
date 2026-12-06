@@ -29,7 +29,7 @@ Where its members come from:
 - [[WhatIsNotJsonIsRefusedWithThePlace]] - code
 - [[edited()]] - code - tests/shape_test.cpp
 - [[stored()]] - code - tests/shape_test.cpp
-- [[string_2]] - code
+- [[string_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,8 +39,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 154]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 152]]
 

@@ -32,7 +32,7 @@ std::string text_of(double v) {
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_36]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
 - [[text_of()_1]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 

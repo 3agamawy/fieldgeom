@@ -27,21 +27,21 @@ function unpack(text) {
   for (let i = 0; i < s.length; ++i) out[i] = s.charCodeAt(i);
   return out;
 }
-let sliceReach = 0;  // the largest distance in any slice, mm
+let sliceReach = 0;  // the largest certified distance in any slice, mm
 for (const s of sliceData.list) {
   s.value = new Float64Array(unpack(s.value).buffer);
   s.bound = new Float32Array(unpack(s.bound).buffer);
   s.patch = new Uint32Array(unpack(s.patch).buffer);
   s.status = unpack(s.status);
-  for (const v of s.value) if (Number.isFinite(v) && Math.abs(v) > sliceReach) sliceReach = Math.abs(v);
+  s.value.forEach((v, k) => {
+    if (s.status[k] === 0 && Math.abs(v) > sliceReach) sliceReach = Math.abs(v);
+  });
 }
 function niceStep(x) {  // 1, 2 or 5 times a power of ten, near x
   const p = Math.pow(10, Math.floor(Math.log10(x))), m = x / p;
   return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p;
 }
 const sliceStep = sliceReach > 0 ? niceStep(sliceReach / 10) : 1;
-const STATUS = ['certified', 'bound-only', 'unknown'];
-const STATUS_COLOUR = [[70, 168, 116], [226, 170, 60], [112, 116, 126]];
 ```
 <!-- context:end -->
 

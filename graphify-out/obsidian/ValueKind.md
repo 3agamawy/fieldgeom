@@ -40,7 +40,7 @@ enum class ValueKind : std::uint8_t {
 - [[Integer]] - `case_of` [EXTRACTED]
 - [[List]] - `case_of` [EXTRACTED]
 - [[Omitted]] - `case_of` [EXTRACTED]
-- [[Other]] - `case_of` [EXTRACTED]
+- [[Other_1]] - `case_of` [EXTRACTED]
 - [[Real]] - `case_of` [EXTRACTED]
 - [[Ref]] - `case_of` [EXTRACTED]
 - [[String_62]] - `case_of` [EXTRACTED]

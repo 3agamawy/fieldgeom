@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 141
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-face()_1]] - code - src/feature/check.cpp
-- [[dot-of()_1]] - code - src/feature/check.cpp
-- [[State_2]] - code
-- [[Status_3]] - code
-- [[check()_1]] - code - src/feature/check.cpp
-- [[face_text()]] - code - src/feature/check.cpp
-- [[node_text()]] - code - src/feature/check.cpp
-- [[note()]] - code - src/feature/check.cpp
-- [[rank()]] - code - src/feature/check.cpp
-- [[state_name()]] - code - src/feature/check.cpp
-- [[string_13]] - code
-- [[string_view_10]] - code
+- [[Face_6]] - code
+- [[Named]] - code - apps/fg/probe.cpp
+- [[Node_6]] - code
+- [[face_5]] - code - apps/fg/probe.cpp
+- [[feature_1]] - code - apps/fg/probe.cpp
+- [[info_1]] - code - apps/fg/probe.cpp
+- [[node_7]] - code - apps/fg/probe.cpp
+- [[occurrence_1]] - code - apps/fg/probe.cpp
+- [[owner_1]] - code - apps/fg/probe.cpp
+- [[part_4]] - code - apps/fg/probe.cpp
+- [[surface_4]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,19 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 135]]
-- 4 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 167]]
 - 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[check()_1]] - degree 7, connects to 5 communities
-- [[dot-face()_1]] - degree 11, connects to 4 communities
-- [[dot-of()_1]] - degree 10, connects to 2 communities
-- [[node_text()]] - degree 6, connects to 2 communities
-- [[face_text()]] - degree 5, connects to 2 communities
+- [[Named]] - degree 17, connects to 5 communities

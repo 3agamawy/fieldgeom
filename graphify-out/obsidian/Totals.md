@@ -30,10 +30,10 @@ struct Totals {
 
 ## Connections
 - [[closed_solids]] - `defines` [EXTRACTED]
-- [[edges_2]] - `defines` [EXTRACTED]
+- [[edges_1]] - `defines` [EXTRACTED]
 - [[edges_by_kind]] - `defines` [EXTRACTED]
 - [[edges_not_measured]] - `defines` [EXTRACTED]
-- [[faces_3]] - `defines` [EXTRACTED]
+- [[faces_2]] - `defines` [EXTRACTED]
 - [[faces_beyond_edges]] - `defines` [EXTRACTED]
 - [[faces_by_kind]] - `defines` [EXTRACTED]
 - [[faces_not_exact]] - `defines` [EXTRACTED]
@@ -41,11 +41,11 @@ struct Totals {
 - [[open_shells]] - `defines` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[shells_1]] - `defines` [EXTRACTED]
-- [[solids_1]] - `defines` [EXTRACTED]
+- [[solids]] - `defines` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
 - [[uint64_t_3]] - `references` [EXTRACTED]
 - [[unmeasured]] - `defines` [EXTRACTED]
-- [[vertices_1]] - `defines` [EXTRACTED]
+- [[vertices]] - `defines` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_113

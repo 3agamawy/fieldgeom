@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 50"
+community: "Fixture Part Writers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Fixture_Part_Writers
 ---
 
 # Node
@@ -17,7 +17,11 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[AddNode]] - `references` [EXTRACTED]
-- [[SetNode]] - `references` [EXTRACTED]
+- [[dot-error()]] - `references` [EXTRACTED]
+- [[dot-face_set()]] - `references` [EXTRACTED]
+- [[dot-primitive()]] - `references` [EXTRACTED]
+- [[dot-sizes()]] - `references` [EXTRACTED]
+- [[dot-transform_of()]] - `references` [EXTRACTED]
+- [[describe()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

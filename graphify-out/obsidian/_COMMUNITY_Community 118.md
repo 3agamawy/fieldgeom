@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # Community 118
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-apply()]] - code - include/fieldgeom/graph/history.h
-- [[dot-at()_1]] - code - include/fieldgeom/graph/history.h
-- [[dot-head()]] - code - include/fieldgeom/graph/history.h
-- [[dot-label()_1]] - code - include/fieldgeom/graph/history.h
-- [[dot-redo()]] - code - include/fieldgeom/graph/history.h
-- [[dot-size()_1]] - code - include/fieldgeom/graph/history.h
-- [[dot-undo()]] - code - include/fieldgeom/graph/history.h
-- [[History]] - code - include/fieldgeom/graph/history.h
-- [[Shape_3]] - code
-- [[labels_]] - code - include/fieldgeom/graph/history.h
-- [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_2]] - code
-- [[string_8]] - code
-- [[string_view_4]] - code
-- [[vector_5]] - code
+- [[FaceCloud]] - code - tests/brep_support.h
+- [[FacePoint]] - code - tests/brep_support.h
+- [[NearestFace]] - code - tests/brep_support.h
+- [[cover]] - code - tests/brep_support.h
+- [[distance]] - code - tests/brep_support.h
+- [[face_2]] - code - tests/brep_support.h
+- [[face_3]] - code - tests/brep_support.h
+- [[mt19937_64]] - code
+- [[nearest_face()]] - code - tests/brep_support.h
+- [[normal]] - code - tests/brep_support.h
+- [[on_edge]] - code - tests/brep_support.h
+- [[other]] - code - tests/brep_support.h
+- [[point]] - code - tests/brep_support.h
+- [[points]] - code - tests/brep_support.h
+- [[solid_points()]] - code - tests/brep_support.h
+- [[uint32_t_4]] - code
+- [[vector_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,10 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 8 edges to [[_COMMUNITY_Exchange-File Records]]
+- 5 edges to [[_COMMUNITY_Expected Face Loops]]
+- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[History]] - degree 18, connects to 3 communities
-- [[dot-head()]] - degree 3, connects to 1 community
+- [[solid_points()]] - degree 13, connects to 7 communities
+- [[FaceCloud]] - degree 10, connects to 4 communities
+- [[FacePoint]] - degree 9, connects to 3 communities
+- [[nearest_face()]] - degree 5, connects to 3 communities
+- [[NearestFace]] - degree 6, connects to 1 community

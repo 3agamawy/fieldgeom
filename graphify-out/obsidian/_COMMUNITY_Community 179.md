@@ -19,7 +19,7 @@ Where its members come from:
 - [[points()]] - code - tests/shape_test.cpp
 - [[same_bits()]] - code - tests/shape_test.cpp
 - [[uint64_t_12]] - code
-- [[vector_24]] - code
+- [[vector_27]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,8 +30,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
 - [[points()]] - degree 5, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 137"
-location: "L46"
+community: "Community 125"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_125
 ---
 
 # samples
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:46)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:62)
 
 ```cpp
-  bool resolved = false;         // the name leads to a face of a leaf of the shape
-  bool checked = false;          // samples were taken and every one had an answer
-  std::uint32_t samples = 0;     // points on the face
+  std::uint32_t samples = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceCheck]] - `defines` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_125

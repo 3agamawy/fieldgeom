@@ -28,7 +28,7 @@ enum class Expect : std::uint8_t { Some, Ring, None };
 
 ## Connections
 - [[FaceCheck]] - `references` [EXTRACTED]
-- [[None_2]] - `case_of` [EXTRACTED]
+- [[None_3]] - `case_of` [EXTRACTED]
 - [[Ring_1]] - `case_of` [EXTRACTED]
 - [[RoleRule]] - `references` [EXTRACTED]
 - [[Some]] - `case_of` [EXTRACTED]

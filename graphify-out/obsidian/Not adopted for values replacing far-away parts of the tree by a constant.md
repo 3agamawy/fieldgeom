@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 0"
+community: "Community 25"
 location: "L776"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_25
 ---
 
 # Not adopted for values: replacing far-away parts of the tree by a constant
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:815](vscode://file/C:/Users/3agamawy/fiel
 - [[N14 on the GPU, ranges may come from the value at the cell centre and the rate bound alone]] - `semantically_similar_to` [INFERRED]
 - [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/Community_25

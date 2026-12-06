@@ -74,7 +74,7 @@ void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 - [[Closest]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[Sample_8]] - `references` [EXTRACTED]
-- [[Scene_11]] - `references` [EXTRACTED]
+- [[Scene_9]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[name()_1]] - `calls` [EXTRACTED]
 - [[optional]] - `references` [EXTRACTED]

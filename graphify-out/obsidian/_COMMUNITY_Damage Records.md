@@ -12,8 +12,8 @@ members: 19
 
 Where its members come from:
 
-- [[cli.cpp|apps/fg/cli.cpp]]: 14
-- names from outside the repository: 1
+- [[featurecheck.h|include/fieldgeom/feature/check.h]]: 17
+- names from outside the repository: 2
 <!-- context:end -->
 
 ## Members
@@ -45,12 +45,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Expected Face Loops]]
 - 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Byte Sources]]
 - 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
 - [[Status]] - degree 12, connects to 3 communities

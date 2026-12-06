@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 28"
-location: "L45"
+community: "Community 123"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_123
 ---
 
 # cloud
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:45)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:57)
 
 ```cpp
+  std::shared_ptr<const fg::compile::Program> program;  // the twin, compiled
   FaceCloud cloud;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `defines` [EXTRACTED]
+- [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_123

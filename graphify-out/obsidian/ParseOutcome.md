@@ -32,6 +32,6 @@ struct ParseOutcome {
 - [[help]] - `defines` [EXTRACTED]
 - [[options_2]] - `defines` [EXTRACTED]
 - [[parse_arguments()]] - `references` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145
