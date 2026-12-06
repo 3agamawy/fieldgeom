@@ -120,6 +120,8 @@ class Graph {
   // back an equal graph.
   Graph with_param(ParamId id, double value) const;
   Graph with_node(const Node& node) const;  // replaces the node that has node.id
+  // Without the node, and without every mention of it as an input. Its id is not given out again.
+  Graph without_node(NodeId id) const;
 
   // A graph from stored nodes and parameters, with the ids they were stored with
   // (graph/shape.h). False, with `out` untouched, unless the ids are above 0 and increasing and

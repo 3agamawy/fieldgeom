@@ -5,7 +5,7 @@
 # the top-level headers (fieldgeom/version.h).
 cmake_minimum_required(VERSION 3.24)
 
-set(FG_MODULES core graph prim brep compile eval query io step api)
+set(FG_MODULES core graph prim brep compile eval query feature io step api)
 set(FG_DEPS_core "")
 set(FG_DEPS_graph core)
 set(FG_DEPS_prim core)
@@ -13,9 +13,10 @@ set(FG_DEPS_brep core prim)
 set(FG_DEPS_compile core graph prim brep)
 set(FG_DEPS_eval core graph prim brep compile)
 set(FG_DEPS_query core graph prim brep compile eval)
+set(FG_DEPS_feature core graph prim brep compile eval)
 set(FG_DEPS_io core brep)
 set(FG_DEPS_step core brep io)
-set(FG_DEPS_api core graph prim brep compile eval query io step)
+set(FG_DEPS_api core graph prim brep compile eval query feature io step)
 
 set(bad 0)
 foreach(module IN LISTS FG_MODULES)

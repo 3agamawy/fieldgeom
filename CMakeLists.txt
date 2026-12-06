@@ -24,6 +24,8 @@ add_library(
   src/core/json_value.cpp
   src/core/sha256.cpp
   src/graph/graph.cpp
+  src/graph/feature.cpp
+  src/graph/history.cpp
   src/graph/shape.cpp
   src/prim/primitive.cpp
   src/brep/model.cpp
@@ -36,6 +38,7 @@ add_library(
   src/compile/compile.cpp
   src/eval/reference.cpp
   src/query/query.cpp
+  src/feature/check.cpp
   src/io/source.cpp
   src/io/importer.cpp
   src/io/report.cpp

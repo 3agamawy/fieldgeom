@@ -24,6 +24,7 @@
 #include "fieldgeom/core/diagnostic.h"
 #include "fieldgeom/core/job.h"
 #include "fieldgeom/eval/evaluator.h"
+#include "fieldgeom/graph/feature.h"
 #include "fieldgeom/graph/graph.h"
 #include "fieldgeom/io/importer.h"
 
@@ -47,7 +48,10 @@ struct SceneOccurrence {
 struct Scene {
   io::ImportResult import;
   graph::Graph graph;
-  graph::NodeId root;                     // v == 0: the import holds no solid
+  graph::NodeId root;  // v == 0: the import holds no solid
+  // What the graph's nodes are called as a design: features, their face names and datums. Only
+  // a shape file holds any. An import starts with none, and every face of it is unrecognised.
+  graph::Features features;
   std::vector<graph::NodeId> components;  // per component of the assembly. v == 0: holds no solid
   std::vector<SceneSolid> solids;         // in the order of the parts, then of their solids
   std::vector<SceneOccurrence> occurrences;

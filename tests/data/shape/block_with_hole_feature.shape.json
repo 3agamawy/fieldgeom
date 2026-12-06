@@ -1,0 +1,20 @@
+{
+  "fieldgeom_shape": 1,
+  "units": "mm",
+  "root": 3,
+  "params": [
+    {"id": 1, "name": "hole_diameter", "value": 10}
+  ],
+  "nodes": [
+    {"id": 1, "kind": "box", "name": "block", "args": [40, 30, 12]},
+    {"id": 2, "kind": "cylinder", "name": "drill", "args": [{"param": 1}, 20]},
+    {"id": 3, "kind": "difference", "name": "block with hole", "inputs": [1, 2]}
+  ],
+  "datums": [
+    {"id": 1, "kind": "axis", "name": "hole axis", "args": [0, 0, 0, 0, 0, 1]}
+  ],
+  "features": [
+    {"id": 1, "kind": "base", "name": "block", "makers": [1], "faces": [{"role": "top", "node": 1, "face": 5}, {"role": "bottom", "node": 1, "face": 4}]},
+    {"id": 2, "kind": "hole", "name": "H1", "makers": [2], "faces": [{"role": "wall", "node": 2, "face": 0}, {"role": "entry", "node": 2, "face": 2}, {"role": "exit", "node": 2, "face": 1}], "inputs": [{"feature": 1, "role": "top"}], "relations": [{"kind": "depends_on", "to": 1}], "note": "clearance hole for a pin"}
+  ]
+}

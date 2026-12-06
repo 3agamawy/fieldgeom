@@ -236,6 +236,7 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
   scene->import.file.complete = true;
   scene->graph = std::move(shape.graph);
   scene->root = shape.root;
+  scene->features = std::move(shape.features);
   if (job.cancelled()) return nullptr;
   job.report("compiling the field", 0.5);
   compile::Compiled compiled = compile::compile(scene->graph, scene->root);

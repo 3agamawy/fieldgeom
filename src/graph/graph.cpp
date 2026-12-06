@@ -294,6 +294,15 @@ Graph Graph::with_node(const Node& node) const {
   return out;
 }
 
+Graph Graph::without_node(NodeId id) const {
+  Graph out = *this;
+  std::erase_if(out.nodes_, [&](const Node& n) { return n.id == id; });
+  for (Node& n : out.nodes_) {
+    std::erase(n.inputs, id);
+  }
+  return out;
+}
+
 const Node* Graph::find(NodeId id) const {
   const auto it = std::lower_bound(nodes_.begin(), nodes_.end(), id,
                                    [](const Node& n, NodeId want) { return n.id < want; });

@@ -23,6 +23,23 @@
 // content id) and "suppressed": true. "next_ids": [node, parameter] is written only when an id
 // was given out and is no longer in the graph, so that it is never given out again.
 //
+// The features and datums of the shape (fieldgeom/graph/feature.h) follow the nodes, when there
+// are any, each by increasing id:
+//
+//     "datums": [
+//       {"id": 1, "kind": "axis", "name": "hole axis", "args": [20, 15, 0, 0, 0, 1]}
+//     ],
+//     "features": [
+//       {"id": 1, "kind": "hole", "name": "H1", "makers": [2],
+//        "faces": [{"role": "wall", "node": 2, "face": 0}],        "number" when it is not 1
+//        "inputs": [{"feature": 2, "role": "top"}],
+//        "relations": [{"kind": "depends_on", "to": 2}], "note": "...", "suppressed": true}
+//     ]
+//
+// "next_ids" then has four numbers when a feature or datum id was given out and is gone: node,
+// parameter, feature, datum. A maker or a face whose node is no longer in the graph is read as it
+// is: that is the feature's state (missing), not damage.
+//
 // Writing leaves out what is empty. Reading accepts the members of an object in any order, and
 // refuses everything it does not know: a file is never half understood.
 #pragma once
@@ -32,6 +49,7 @@
 #include <string_view>
 
 #include "fieldgeom/core/diagnostic.h"
+#include "fieldgeom/graph/feature.h"
 #include "fieldgeom/graph/graph.h"
 
 namespace fg::graph {
@@ -41,6 +59,7 @@ inline constexpr std::uint32_t kShapeVersion = 1;
 struct Shape {
   Graph graph;
   NodeId root;
+  Features features;  // what the pieces of the graph are (fieldgeom/graph/feature.h)
   friend bool operator==(const Shape&, const Shape&) = default;
 };
 
