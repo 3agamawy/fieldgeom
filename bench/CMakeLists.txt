@@ -10,6 +10,7 @@ fg_set_compiler_flags(fg_bench_harness)
 
 add_executable(fg_bench main.cpp)
 target_link_libraries(fg_bench PRIVATE fg_bench_harness)
+target_compile_definitions(fg_bench PRIVATE FG_BENCH_DATA_DIR="${PROJECT_SOURCE_DIR}/tests/data")
 fg_set_compiler_flags(fg_bench)
 
 # The harness itself is tested: with a filter that matches nothing it must still write a valid
