@@ -250,7 +250,8 @@ struct NearEdges {
 // On a torus it holds while the piece is in one part, which it is below the distance at which a
 // ball can touch the torus in two places: the smaller of the tube's radius and the hole's. (My
 // own argument.) 0: cannot tell, or the nearest boundary point is not between `least` and `most`
-// away. `at` and `left` receive that point and the way to the edge's left there.
+// away. `at` and `left` receive that point and the way to the edge's left there, also when c is
+// so near the edge that its side cannot be told.
 int side_by_nearest(const FaceSet::Data& d, const PFace& f, const Vec3& c, double least,
                     double most, NearEdges& work, IVec3* at = nullptr, IVec3* left = nullptr) {
   work.near.resize(f.trim.size());
@@ -289,18 +290,38 @@ int side_by_nearest(const FaceSet::Data& d, const PFace& f, const Vec3& c, doubl
     }
     const IVec3 to_left =
         cross(Interval(f.sense) * n, Interval(f.trim[i].along ? 1.0 : -1.0) * grows);
+    if (at != nullptr && left != nullptr) {
+      *at = x;
+      *left = to_left;
+    }
     const Interval s = dot(IVec3(c) - x, to_left);
     const int now = s.lo() > 0.0 ? 1 : (s.hi() < 0.0 ? -1 : 0);
     if (now == 0 || (side != 0 && side != now)) {
       return 0;
     }
     side = now;
-    if (at != nullptr && left != nullptr) {
-      *at = x;
-      *left = to_left;
-    }
   }
   return side;
+}
+
+// A point of an edge away from its ends: the middle of an arc of a circle, or of the middle
+// piece of a curve.
+Vec3 middle_of(const FaceSet::Data& d, const PEdge& e) {
+  if (e.pieces != kNoIndex) {
+    const PieceCurve& curve = d.curves[e.pieces];
+    const auto piece = static_cast<std::uint32_t>(curve.pieces.size() / 2);
+    return point_at(curve, piece, Interval(0.5)).mid();
+  }
+  // Up to a third of a turn: half-way between the two ends. More: a quarter turn on from the
+  // start, which every such stretch holds.
+  const Stretch& st = e.st;
+  double c = st.d0.c + st.d1.c;
+  double s = st.d0.s + st.d1.s;
+  if (st.sweep != Sweep::Minor || c * c + s * s < 1.0) {
+    c = -st.d0.s;
+    s = st.d0.c;
+  }
+  return point_at(st, Interval(c), Interval(s)).mid();
 }
 
 // Sphere: finds directions from the centre whose side of the face is certain.
@@ -345,19 +366,11 @@ bool prepare_torus_rings(const FaceSet::Data& d, PFace& f) {
     bool inside = false;
   };
   std::vector<Seed> seeds;
-  const Vec3 start = to_world(f.g.frame, Vec3{big + small, 0.0, 0.0});
-  for (int k = 0; k < 12 && seeds.size() < 4; ++k) {
-    const Vec3 probe = ring_point(f.g, start, k % 2, k / 2);
-    if (const int side = side_by_nearest(d, f, probe, 1e-3 * small, clear, work)) {
-      seeds.push_back({probe, side > 0});
-      continue;
-    }
-    // The boundary point nearest to the probe, and from it a short step to either side.
-    IVec3 x;
-    IVec3 left;
+  // From a point of the boundary, a short step to either side of its edge.
+  const auto beside = [&](const IVec3& x, const IVec3& left) {
     IVec3 unit;
-    if (side_by_nearest(d, f, probe, 0.0, kInf, work, &x, &left) == 0 || !direction(left, unit)) {
-      continue;
+    if (!direction(left, unit)) {
+      return;
     }
     for (const double way : {1.0, -1.0}) {
       const Vec3 c = foot(f.g, x.mid() + (way * step) * unit.mid()).point.mid();
@@ -365,6 +378,29 @@ bool prepare_torus_rings(const FaceSet::Data& d, PFace& f) {
         seeds.push_back({c, side > 0});
       }
     }
+  };
+  const Vec3 start = to_world(f.g.frame, Vec3{big + small, 0.0, 0.0});
+  for (int k = 0; k < 12 && seeds.size() < 4; ++k) {
+    const Vec3 probe = ring_point(f.g, start, k % 2, k / 2);
+    if (const int side = side_by_nearest(d, f, probe, 1e-3 * small, clear, work)) {
+      seeds.push_back({probe, side > 0});
+      continue;
+    }
+    // The boundary point nearest to the probe.
+    IVec3 x;
+    IVec3 left;
+    if (side_by_nearest(d, f, probe, 0.0, kInf, work, &x, &left) != 0) {
+      beside(x, left);
+    }
+  }
+  // A small face can lie where no probe finds an edge of it nearest: from any of them the
+  // nearest boundary point is then a corner. So also beside the middle of each edge.
+  const std::size_t most_seeds = seeds.size() + 8;
+  for (std::size_t i = 0; i < f.trim.size() && seeds.size() < most_seeds; ++i) {
+    IVec3 x;
+    IVec3 left(Vec3{0.0, 0.0, 0.0});
+    side_by_nearest(d, f, middle_of(d, d.edges[f.trim[i].edge]), 0.0, kInf, work, &x, &left);
+    beside(x, left);
   }
   for (int ring = 0; ring < kRings; ++ring) {
     for (const Seed& seed : seeds) {

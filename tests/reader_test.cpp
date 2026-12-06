@@ -108,10 +108,16 @@ struct XFile {
   std::vector<XDiag> diags;
 };
 
+// One statement for each file. As one initializer the table ran MSVC out of heap space (C1060)
+// when the 51st file was added.
 const std::vector<XFile>& expected_files() {
-  static const std::vector<XFile> files = {
+  static const std::vector<XFile> files = [] {
+    std::vector<XFile> all;
+#define FG_EXPECTED_FILE(...) all.push_back(XFile __VA_ARGS__);
 #include "step/expected_models.inc"
-  };
+#undef FG_EXPECTED_FILE
+    return all;
+  }();
   return files;
 }
 

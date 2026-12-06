@@ -622,6 +622,38 @@ def rounded_cylinder_solid(name, rc, h, rho):
     return s
 
 
+def torus_piece_solid(name, c, big, small, a0, a1):
+    """A small piece of a ring, as a rounded edge has it: the quarter of the tube that faces the
+    axis and down, between two planes through the axis at the angles a0 < a1. Its torus face is
+    bounded in both of the torus's angles, and by no whole circle."""
+    u = lambda a: (math.cos(a), math.sin(a), 0.0)   # away from the axis
+    t = lambda a: (-math.sin(a), math.cos(a), 0.0)  # the way the angle grows
+    s = Solid(name, ('i', ('torus', c, Z, big, small), ('half', c, Z),
+                     ('cyl', c, Z, big, -10.0 * small, 10.0 * small),
+                     ('half', c, neg(t(a0))), ('half', c, t(a1))))
+    low = sub(c, mul(Z, small))
+    vc = [s.v(add(c, mul(u(a), big))) for a in (a0, a1)]           # on the tube's centre line
+    vi = [s.v(add(c, mul(u(a), big - small))) for a in (a0, a1)]   # nearest to the axis
+    vb = [s.v(add(low, mul(u(a), big))) for a in (a0, a1)]         # lowest
+    ec = s.e(s.circle(c, Z, X, big), vc[0], vc[1])
+    ei = s.e(s.circle(c, Z, X, big - small), vi[0], vi[1])
+    eb = s.e(s.circle(low, Z, X, big), vb[0], vb[1])
+    li = [s.seg(vc[k], vi[k]) for k in (0, 1)]
+    lb = [s.seg(vc[k], vb[k]) for k in (0, 1)]
+    # A quarter of the tube's circle, from the point nearest to the axis down to the lowest.
+    ta = [s.e(s.circle(s.verts[vc[k]], neg(t(a)), u(a), small), vi[k], vb[k])
+          for k, a in ((0, a0), (1, a1))]
+    s.f(s.torus(c, Z, X, big, small), True,
+        [[(ei, True), (ta[1], True), (eb, False), (ta[0], False)]])
+    s.f(s.plane(c, Z, X), True, [[(ec, True), (li[1], True), (ei, False), (li[0], False)]])
+    s.f(s.cyl(c, Z, X, big), True, [[(eb, True), (lb[1], False), (ec, False), (lb[0], True)]])
+    s.f(s.plane(s.verts[vc[0]], neg(t(a0)), u(a0)), True,
+        [[(li[0], True), (ta[0], True), (lb[0], False)]])
+    s.f(s.plane(s.verts[vc[1]], t(a1), u(a1)), True,
+        [[(lb[1], True), (ta[1], False), (li[1], False)]])
+    return s
+
+
 def bracket_solid(name):
     """A bent plate: two legs joined by a bend, one hole through each leg. Genus 2."""
     t, rf, w, l1, l2 = 4.0, 3.0, 24.0, 40.0, 32.0
@@ -1377,9 +1409,11 @@ class Out:
             f.write('// Written by tools/gen_step_fixtures.py. Do not edit: change the generator '
                     'and run it again.\n// One entry per test file: what a correct reader holds '
                     'after reading it. Numbers are\n// hexadecimal so that nothing is lost in '
-                    'writing them.\n')
-            f.write('\n'.join(self.blocks))
-            f.write('\n')
+                    'writing them. Each entry is the argument of a\n// macro, so that the reader '
+                    'of this file can make one statement of each: as a single\n// initializer '
+                    'the table is more than MSVC compiles.\n')
+            for block in self.blocks:
+                f.write('FG_EXPECTED_FILE(\n%s\n)\n' % block.rstrip(','))
 
 
 # ----------------------------------------------------------------------------- single-part files
@@ -1700,6 +1734,9 @@ def write_parts(out):
     # Two vertices just before the place where the closed curve starts: each is nearest to the
     # curve just before its end, and one of the two edges runs on past that place.
     single(out, 'sphere_bands_split_at_seam.stp', 'valid', [bands(split=True)])
+    # A torus face bounded in both of its angles, away from the places a fixed probe would try.
+    single(out, 'torus_piece.stp', 'valid',
+           [torus_piece_solid('torus piece', (2.0, -1.0, 4.0), 14.0, 4.0, 0.3, 0.85)])
 
     # --- the same ball with its upper circle written so that it cannot be evaluated --------------
     curve_of = lambda sh: sh.solids[0][1]['ids']['curve'][1]

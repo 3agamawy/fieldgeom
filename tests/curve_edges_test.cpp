@@ -35,13 +35,15 @@ using namespace fg::test;
 
 constexpr std::uint64_t kSeed = 0x5eed'2d31;
 
-// The exact test models. All five kinds of surface are among them.
+// The exact test models. All five kinds of surface are among them. The last is a small piece of
+// a torus, as a rounded edge has it: public files showed that such a face needs its own test.
 const char* const kRewritten[] = {
     "box.stp",          "cylinder_seam.stp",      "cylinder_seamless.stp",
     "sphere_seam.stp",  "sphere_vertex_loop.stp", "torus.stp",
     "cone_frustum.stp", "cone_apex.stp",          "cone_bare_apex.stp",
     "cylinder_cut.stp", "cylinder_rounded.stp",   "bracket.stp",
-    "box_void.stp",     "sphere_cap.stp",         "wedge.stp"};
+    "box_void.stp",     "sphere_cap.stp",         "wedge.stp",
+    "torus_piece.stp"};
 // Files written with such edges: a cross hole (two fitted B-spline curves), a cone cut along a
 // hyperbola and along a parabola, a ball whose faces meet in a circle written as a B-spline
 // curve, and that ball with the circle as two edges, one of which passes the place where the

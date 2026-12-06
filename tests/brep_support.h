@@ -160,6 +160,18 @@ inline Twin twin_of(const std::string& file) {
                    {});
   } else if (file.rfind("sphere_bands", 0) == 0) {
     t.root = moved(g, g.add(Kind::Sphere, {}, {24.0}), {1.0, -2.0, 3.0});
+  } else if (file == "torus_piece.stp") {
+    // A quarter of a ring's tube between two planes through its axis: see
+    // tools/gen_step_fixtures.py, torus_piece_solid.
+    const Vec3 c{2.0, -1.0, 4.0};
+    const double a0 = 0.3;
+    const double a1 = 0.85;
+    t.root = g.add(Kind::Intersection,
+                   {moved(g, g.add(Kind::Torus, {}, {28.0, 8.0}), c), half_space(g, c, Z),
+                    cylinder_at(g, c, Z, 14.0, -40.0, 40.0),
+                    half_space(g, c, {std::sin(a0), -std::cos(a0), 0.0}),
+                    half_space(g, c, {-std::sin(a1), std::cos(a1), 0.0})},
+                   {});
   }
   return t;
 }
