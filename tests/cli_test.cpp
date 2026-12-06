@@ -64,7 +64,7 @@ TEST(Cli, SaysHowItIsUsed) {
   r = run({"version"});
   EXPECT_EQ(r.code, 0);
   EXPECT_NE(r.out.find(FG_EXPECTED_VERSION_STRING), std::string::npos) << r.out;
-  EXPECT_NE(r.out.find("engine interface 0.1.0"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("engine interface 0.2.0"), std::string::npos) << r.out;
 }
 
 TEST(Cli, WrongUsageIsAnErrorWithAReason) {

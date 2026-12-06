@@ -6,6 +6,7 @@
 #include <exception>
 #include <mutex>
 #include <thread>
+#include <utility>
 
 #include "fieldgeom/core/job.h"
 #include "fieldgeom/step/reader.h"
@@ -28,8 +29,28 @@ const char* to_string(JobState s) noexcept {
   return "unknown";
 }
 
-struct ImportJob::Impl final : JobContext {
-  // What the running import sees.
+namespace {
+
+// One step of a job that has several: its progress is a share of the whole.
+class Share final : public JobContext {
+ public:
+  Share(JobContext& whole, double from, double to) : whole_(whole), from_(from), to_(to) {}
+  void report(std::string_view stage, double fraction) override {
+    whole_.report(stage, from_ + (to_ - from_) * std::clamp(fraction, 0.0, 1.0));
+  }
+  bool cancelled() const override { return whole_.cancelled(); }
+
+ private:
+  JobContext& whole_;
+  double from_;
+  double to_;
+};
+
+}  // namespace
+
+// What every job has: its progress, its cancel flag, its failure and its thread.
+struct Job::Core : JobContext {
+  // What the running work sees.
   void report(std::string_view stage, double fraction) override {
     const std::lock_guard<std::mutex> lock(mutex);
     progress.stage = stage;
@@ -37,74 +58,150 @@ struct ImportJob::Impl final : JobContext {
   }
   bool cancelled() const override { return cancel.load(std::memory_order_relaxed); }
 
-  void finish(JobState state, std::string_view stage) {
+  void finish(JobState state) {
     const std::lock_guard<std::mutex> lock(mutex);
     progress.state = state;
-    progress.stage = stage;
+    progress.stage = state == JobState::Succeeded ? "done" : to_string(state);
     if (state == JobState::Succeeded) progress.fraction = 1.0;
   }
+  // For a job that has failed before it started, so that the caller has one way to learn of
+  // every failure.
+  void fail(std::string why) {
+    failure = std::move(why);
+    finish(JobState::Failed);
+  }
 
-  void run(const ImporterRegistry& importers, io::ByteSource& from,
-           const io::ImportOptions& options) {
-    {
-      const std::lock_guard<std::mutex> lock(mutex);
-      progress.state = JobState::Running;
+  // Runs `work` on the job's own thread. It says how the job ended, and what it throws fails
+  // the job and nothing else.
+  template <typename Work>
+  void start(const char* what, Work work) {
+    thread = std::thread([this, what, work = std::move(work)]() mutable {
+      {
+        const std::lock_guard<std::mutex> lock(mutex);
+        progress.state = JobState::Running;
+      }
+      JobState end = JobState::Cancelled;
+      try {
+        if (!cancelled()) end = work();
+      } catch (const std::exception& e) {
+        failure = std::string("the ") + what + " stopped: " + e.what();
+        end = JobState::Failed;
+      }
+      finish(end);
+    });
+  }
+
+  // Reads `from` with the importer that knows it. Only a finished import is handed out.
+  JobState read(JobContext& context, const ImporterRegistry& importers, io::ByteSource* from,
+                const io::ImportOptions& options, io::ImportResult& out) {
+    if (from == nullptr) {
+      failure = "there is nothing to read";
+      return JobState::Failed;
     }
-    try {
-      if (cancelled()) {
-        finish(JobState::Cancelled, "cancelled");
-        return;
-      }
-      const io::Importer* importer = importers.find(from);
-      if (importer == nullptr) {
-        failure = "no importer recognizes \"" + from.name() + "\"";
-        finish(JobState::Failed, "failed");
-        return;
-      }
-      io::ImportResult read = importer->import(from, options, *this);
-      if (read.cancelled || cancelled()) {
-        finish(JobState::Cancelled, "cancelled");
-        return;
-      }
-      result = std::move(read);  // only a finished import is published
-      finish(JobState::Succeeded, "done");
-    } catch (const std::exception& e) {
-      failure = std::string("the import stopped: ") + e.what();
-      finish(JobState::Failed, "failed");
+    const io::Importer* importer = importers.find(*from);
+    if (importer == nullptr) {
+      failure = "no importer recognizes \"" + from->name() + "\"";
+      return JobState::Failed;
     }
+    io::ImportResult result = importer->import(*from, options, context);
+    if (result.cancelled || cancelled()) return JobState::Cancelled;
+    out = std::move(result);
+    return JobState::Succeeded;
   }
 
   mutable std::mutex mutex;
   JobProgress progress;
   std::atomic<bool> cancel{false};
-  io::ImportResult result;
   std::string failure;
-  std::unique_ptr<io::ByteSource> source;
   std::thread thread;
 };
 
-ImportJob::ImportJob(std::unique_ptr<Impl> impl) : impl_(std::move(impl)) {}
+Job::Job(std::unique_ptr<Core> core) : core_(std::move(core)) {}
 
-ImportJob::~ImportJob() {
+Job::~Job() {
   cancel();
   wait();
 }
 
-JobProgress ImportJob::progress() const {
-  const std::lock_guard<std::mutex> lock(impl_->mutex);
-  return impl_->progress;
+JobProgress Job::progress() const {
+  const std::lock_guard<std::mutex> lock(core_->mutex);
+  return core_->progress;
 }
 
-void ImportJob::cancel() { impl_->cancel.store(true, std::memory_order_relaxed); }
+void Job::cancel() { core_->cancel.store(true, std::memory_order_relaxed); }
 
-JobState ImportJob::wait() {
-  if (impl_->thread.joinable()) impl_->thread.join();
+JobState Job::wait() {
+  if (core_->thread.joinable()) core_->thread.join();
   return progress().state;
 }
 
-const io::ImportResult& ImportJob::result() const { return impl_->result; }
-const std::string& ImportJob::failure() const { return impl_->failure; }
+const std::string& Job::failure() const { return core_->failure; }
 
+// ------------------------------------------------------------------------------- import
+struct ImportJob::Impl final : Job::Core {
+  std::unique_ptr<io::ByteSource> source;
+  io::ImportResult result;
+};
+
+ImportJob::ImportJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+
+const io::ImportResult& ImportJob::result() const {
+  return static_cast<const Impl&>(*core_).result;
+}
+
+// --------------------------------------------------------------------------------- load
+struct LoadJob::Impl final : Job::Core {
+  std::unique_ptr<io::ByteSource> source;
+  std::shared_ptr<const Scene> scene;
+};
+
+LoadJob::LoadJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+
+std::shared_ptr<const Scene> LoadJob::scene() const {
+  return static_cast<const Impl&>(*core_).scene;
+}
+
+// ----------------------------------------------------------------------------- evaluate
+struct EvalJob::Impl final : Job::Core {
+  std::shared_ptr<const Scene> scene;
+  std::vector<Vec3> points;
+  eval::EvalOptions options;
+  unsigned threads = 1;
+  std::vector<eval::Sample> samples;
+
+  JobState run() {
+    if (scene == nullptr) {
+      failure = "there is no scene to evaluate";
+      return JobState::Failed;
+    }
+    if (scene->program == nullptr) {
+      failure = "the scene has no field to evaluate";
+      return JobState::Failed;
+    }
+    const std::unique_ptr<eval::Evaluator> evaluator =
+        eval::make_reference_evaluator(scene->program, threads);
+    // In pieces, so that the job can be cancelled and can say how far it is.
+    const std::size_t piece = std::size_t{1024} * threads;
+    std::vector<eval::Sample> out(points.size());
+    for (std::size_t at = 0; at < points.size(); at += piece) {
+      if (cancelled()) return JobState::Cancelled;
+      const std::size_t n = std::min(piece, points.size() - at);
+      evaluator->eval(std::span<const Vec3>(points).subspan(at, n), options,
+                      std::span<eval::Sample>(out).subspan(at, n));
+      report("evaluating", static_cast<double>(at + n) / static_cast<double>(points.size()));
+    }
+    samples = std::move(out);
+    return JobState::Succeeded;
+  }
+};
+
+EvalJob::EvalJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+
+std::span<const eval::Sample> EvalJob::samples() const {
+  return static_cast<const Impl&>(*core_).samples;
+}
+
+// ---------------------------------------------------------------------------- importers
 void ImporterRegistry::add(std::unique_ptr<io::Importer> importer) {
   if (importer) importers_.push_back(std::move(importer));
 }
@@ -131,8 +228,10 @@ const io::Importer* ImporterRegistry::find(io::ByteSource& source) const {
   return nullptr;
 }
 
-std::unique_ptr<Engine> Engine::create(const EngineConfig&) {
-  std::unique_ptr<Engine> engine(new Engine());
+// ------------------------------------------------------------------------------- engine
+std::unique_ptr<Engine> Engine::create(const EngineConfig& config) {
+  std::unique_ptr<Engine> engine(new Engine(config));
+  engine->config_.threads = std::max(1U, config.threads);
   engine->importers_.add(step::make_importer());
   return engine;
 }
@@ -143,13 +242,8 @@ std::unique_ptr<ImportJob> Engine::import(std::unique_ptr<io::ByteSource> source
   ImportJob::Impl* job = impl.get();
   job->source = std::move(source);
   const ImporterRegistry* importers = &importers_;
-  job->thread = std::thread([job, importers, options] {
-    if (job->source == nullptr) {
-      job->failure = "there is nothing to read";
-      job->finish(JobState::Failed, "failed");
-      return;
-    }
-    job->run(*importers, *job->source, options);
+  job->start("import", [job, importers, options] {
+    return job->read(*job, *importers, job->source.get(), options, job->result);
   });
   return std::unique_ptr<ImportJob>(new ImportJob(std::move(impl)));
 }
@@ -158,13 +252,56 @@ std::unique_ptr<ImportJob> Engine::import_file(const std::string& path,
                                                const io::ImportOptions& options) {
   auto file = std::make_unique<io::FileSource>(path);
   if (!file->ok()) {
-    // A job that has failed already, so that the caller has one way to learn of every failure.
     auto impl = std::make_unique<ImportJob::Impl>();
-    impl->failure = "cannot open \"" + path + "\"";
-    impl->finish(JobState::Failed, "failed");
+    impl->fail("cannot open \"" + path + "\"");
     return std::unique_ptr<ImportJob>(new ImportJob(std::move(impl)));
   }
   return import(std::move(file), options);
+}
+
+std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
+                                      const io::ImportOptions& options) {
+  auto impl = std::make_unique<LoadJob::Impl>();
+  LoadJob::Impl* job = impl.get();
+  job->source = std::move(source);
+  const ImporterRegistry* importers = &importers_;
+  job->start("load", [job, importers, options] {
+    // Reading is the smaller share of the work, preparing the solids the larger.
+    Share reading(*job, 0.0, 0.4);
+    io::ImportResult result;
+    const JobState read = job->read(reading, *importers, job->source.get(), options, result);
+    if (read != JobState::Succeeded) return read;
+    Share building(*job, 0.4, 1.0);
+    std::shared_ptr<const Scene> scene = build_scene(std::move(result), building);
+    if (scene == nullptr || job->cancelled()) return JobState::Cancelled;
+    job->scene = std::move(scene);  // only a finished scene is published
+    return JobState::Succeeded;
+  });
+  return std::unique_ptr<LoadJob>(new LoadJob(std::move(impl)));
+}
+
+std::unique_ptr<LoadJob> Engine::load_file(const std::string& path,
+                                           const io::ImportOptions& options) {
+  auto file = std::make_unique<io::FileSource>(path);
+  if (!file->ok()) {
+    auto impl = std::make_unique<LoadJob::Impl>();
+    impl->fail("cannot open \"" + path + "\"");
+    return std::unique_ptr<LoadJob>(new LoadJob(std::move(impl)));
+  }
+  return load(std::move(file), options);
+}
+
+std::unique_ptr<EvalJob> Engine::evaluate(std::shared_ptr<const Scene> scene,
+                                          std::vector<Vec3> points,
+                                          const eval::EvalOptions& options) {
+  auto impl = std::make_unique<EvalJob::Impl>();
+  EvalJob::Impl* job = impl.get();
+  job->scene = std::move(scene);
+  job->points = std::move(points);
+  job->options = options;
+  job->threads = config_.threads;
+  job->start("evaluation", [job] { return job->run(); });
+  return std::unique_ptr<EvalJob>(new EvalJob(std::move(impl)));
 }
 
 }  // namespace fg::api
