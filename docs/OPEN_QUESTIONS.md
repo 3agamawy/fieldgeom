@@ -78,6 +78,27 @@ ray is given up when it crosses a face's surface within `4 x tau` of that face's
 - Found while checking real files in step 2: a public test file with a 0.3 mm step gave a wrong
   side at 1 of 6,222 points before the present rule, and none after.
 
+**A7. A closed shell that is not the boundary of a solid.** A known gap, with a choice to make.
+The engine takes a closed shell to be the boundary of a solid. A file can hold a closed shell whose
+faces pass through each other or lie on top of each other. For such a shell "inside" has no single
+meaning, and the engine still answers "certified".
+
+- Found on 2026-12-06 in the public BenchCAD edit set (1,496 STEP files written by Open CASCADE
+  7.9): three of its files are like this. In one, pocket outlines overlap. In two, a revolved
+  outline crosses itself. At 150 points per solid the sign from the nearest feature and the sign
+  from rays disagreed at 13, 103 and 18 points of those three files. In the other 1,493 files
+  they agreed at all 2,700,571 points compared (2,000 points per solid).
+- What the reader says today: one of the three gets a warning (`brep.face_orientation`, for a face
+  made only of hole outlines). The other two get none.
+- What would close it, in two sizes:
+  - Small: when a solid is prepared, compare the two signs at a fixed number of seeded points.
+    Where they disagree, warn and stop certifying that solid's sign. It finds cases as coarse as
+    these three. Finding nothing proves nothing.
+  - Full: an exact test that no two faces of a shell cross. It belongs with P6 (hardening on real
+    files).
+- Until one of them exists, the three files are kept apart on this computer and the tests do not
+  read them.
+
 ## B. Needed before a later item can start
 
 **B1. CUDA Toolkit, before P3.** The brief says to ask again when P3 is next. Asking now only so
