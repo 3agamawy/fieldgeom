@@ -26,11 +26,15 @@ U20). The agreed scope is in `specs/P2.md`, and you confirmed pass criteria 23 t
 probe` answers at a point, `fg view` shows slices through the field, and assemblies are placed.
 Criteria 1 to 18 and 20 to 22 pass. The Python bindings (19) are not built, as `COST_PLAN.md` says.
 The check against real files found two defects, both fixed with a test (`DECISIONS.md`, F5 and
-F6). Part 2b is next.
+F6).
+
+**2026-12-05, later still: part 2b is done** (`reports/P2.md`, "Part 2b"). A shape can be written
+as a file without any STEP: `fg probe` and `fg view` take a shape file as they take a STEP file.
+Criteria 23 and 24 pass on both compilers. Part 2c, the feature layer, is next.
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
-- [ ] 2b. Fields without STEP
+- [x] 2b. Fields without STEP (`reports/P2.md`, "Part 2b")
 - [ ] 2c. Feature layer
 - [ ] 2d. B-spline edge curves (own gate), then raise A5 again
 
@@ -95,7 +99,7 @@ None of these blocks P1 or P2.
   - [x] 2a. Kernels, face sets, sign, tolerance, bound-only faces, hierarchy, assemblies as one
     scene, jobs for loading and evaluating, `fg probe`, slices in `fg view`, determinism, real
     files. Report: `reports/P2.md`
-  - [ ] 2b. Fields without STEP: the shape file (criteria 23 and 24)
+  - [x] 2b. Fields without STEP: the shape file (criteria 23 and 24)
   - [ ] 2c. Feature layer (criteria 25 to 29)
   - [ ] Python bindings (criterion 19): deferred until you say go
 - [!] P3. GPU evaluation. Needs the CUDA install approved first

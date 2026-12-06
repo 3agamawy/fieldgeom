@@ -1353,6 +1353,12 @@ in the shortest form that reads back to the same float64. The same project alway
 same bytes, so files can be compared as text and `diff` can report added, removed and changed nodes
 by id. Imported data is referenced by hash and stored beside it.
 
+*As built in step 2b* (`graph/shape.h`, `DECISIONS.md` H1 to H10): the document is the shape file,
+`"fieldgeom_shape": 1`, with the root node and the units beside the tables. `graph::to_json` writes
+it and `graph::from_json` reads it strictly. `Engine::load` accepts it beside STEP and tells it by
+its content, so `fg probe` and `fg view` take either. Not built yet: `diff`, and the store for
+imported data (a file that names an imported solid loads without a field and says so).
+
 **Persistent identity and picking.** Every evaluation result carries a `PatchId` (section 9). Mesh
 triangles, slices, mass-property contributions, deviation reports, probe points and toolpath
 targets inherit it. Picking is a ray cast that returns it. Design-side names are node names plus
