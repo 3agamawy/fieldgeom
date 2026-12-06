@@ -60,6 +60,7 @@ class FaceSet {
 - [[dot-info()]] - `method` [EXTRACTED]
 - [[dot-inside_by_rays()]] - `method` [EXTRACTED]
 - [[dot-operator=()_1]] - `method` [EXTRACTED]
+- [[dot-solids()]] - `references` [INFERRED]
 - [[Data]] - `references` [EXTRACTED]
 - [[FaceSetbuild()]] - `references` [INFERRED]
 - [[FaceSeteval()]] - `method` [EXTRACTED]
@@ -68,6 +69,6 @@ class FaceSet {
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
 - [[data_]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_4]] - `references` [EXTRACTED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

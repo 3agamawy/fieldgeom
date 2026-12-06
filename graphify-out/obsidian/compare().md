@@ -70,11 +70,12 @@ Tally compare(const Pair& pair, const std::vector<Vec3>& points, const std::stri
 
 ## Connections
 - [[Pair]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[TEST()_14]] - `calls` [EXTRACTED]
 - [[Tally]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `calls` [INFERRED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

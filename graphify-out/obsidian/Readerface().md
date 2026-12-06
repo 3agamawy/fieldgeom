@@ -100,7 +100,7 @@ void Reader::face(Inst f, bool flip, brep::Shell& shell) {
 - [[dot-surface()]] - `calls` [EXTRACTED]
 - [[dot-text()_1]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Shell]] - `references` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]

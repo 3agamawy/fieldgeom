@@ -27,8 +27,8 @@ fg::io::ImportResult import(const std::string& name) {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[TEST()_10]] - `calls` [EXTRACTED]
 - [[TEST_P()]] - `calls` [EXTRACTED]
-- [[read_file()_2]] - `calls` [EXTRACTED]
+- [[read_file()_1]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

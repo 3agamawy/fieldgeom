@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 13"
+community: "Core Headers and Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Core_Headers_and_Tests
 ---
 
 # cli_test.cpp
@@ -14,10 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 250 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 563 lines
 
 Recent commits:
 
+- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `bd4f6be` · fg probe: the signed distance to a model at a point, or at a file of points
+- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-04 · `f0e0731` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
@@ -27,19 +30,26 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (250 lines)
+> [!abstract]- Full source (563 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
 >
+> #include <algorithm>
+> #include <cstring>
 > #include <filesystem>
 > #include <fstream>
+> #include <iostream>
+> #include <memory>
 > #include <sstream>
 > #include <string>
 > #include <vector>
 >
 > #include "cli.h"
+> #include "fieldgeom/api/engine.h"
+> #include "fieldgeom/core/json.h"
 > #include "fieldgeom/io/report.h"
+> #include "fieldgeom/query/query.h"
 > #include "fieldgeom/step/reader.h"
 > #include "view.h"
 >
@@ -92,10 +102,11 @@ Opening comment:
 >   r = run({"help"});
 >   EXPECT_EQ(r.code, 0);
 >   EXPECT_NE(r.out.find("fg view <file>"), std::string::npos);
+>   EXPECT_NE(r.out.find("fg probe <file>"), std::string::npos);
 >   r = run({"version"});
 >   EXPECT_EQ(r.code, 0);
 >   EXPECT_NE(r.out.find(FG_EXPECTED_VERSION_STRING), std::string::npos) << r.out;
->   EXPECT_NE(r.out.find("engine interface 0.1.0"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("engine interface 0.2.0"), std::string::npos) << r.out;
 > }
 >
 > TEST(Cli, WrongUsageIsAnErrorWithAReason) {
@@ -137,6 +148,121 @@ Opening comment:
 >   EXPECT_NE(r.err.find("cannot open"), std::string::npos) << r.err;
 > }
 >
+> // A number as the tool's JSON writes it.
+> std::string json_number(double v) {
+>   fg::JsonWriter w;
+>   w.number(v);
+>   std::string text = w.take();
+>   while (!text.empty() && (text.back() == '\n' || text.back() == '\r')) text.pop_back();
+>   return text;
+> }
+>
+> TEST(Cli, ProbeSaysWhatTheFieldIsAtAPoint) {
+>   // box.stp is the box from (0, 0, 0) to (40, 30.5, 12.7): this point is 3 mm off its face x = 0.
+>   Ran r = run({"probe", data("box.stp"), "-3", "10", "5"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   // The value is the middle of an enclosure, so its last digits need not be those of 3.
+>   EXPECT_NE(r.out.find("value        3"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find(" mm, outside"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("status       certified"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("part         \"box\""), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("ADVANCED_FACE"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("plane"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("closest      (0, 10, 5)"), std::string::npos) << r.out;
+>   EXPECT_EQ(r.out.find("occurrence"), std::string::npos) << "the box is placed by nothing";
+>
+>   r = run({"probe", data("box.stp"), "20", "15", "6"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("value        -6"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find(" mm, inside"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("gradient     (0, 0, -1)"), std::string::npos) << r.out;
+> }
+>
+> TEST(Cli, ProbeNamesTheOccurrenceAndWritesJson) {
+>   // 3 mm above the top of pin_1 of pinset_1, which stands on the plate at (40, 25, 8).
+>   const Ran r = run({"probe", data("assembly_nauo.stp"), "40", "25", "23", "--json"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("\"status\": \"certified\""), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("\"part\": \"pin\""), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("\"occurrence\": \"pinset_1/pin_1\""), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("\"side\": \"outside\""), std::string::npos) << r.out;
+>
+>   // The numbers are the engine's own, digit for digit.
+>   const auto engine = fg::api::Engine::create();
+>   const auto load = engine->load_file(data("assembly_nauo.stp"));
+>   ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded);
+>   const fg::eval::Sample s = fg::query::probe(*load->scene()->program, {40.0, 25.0, 23.0});
+>   EXPECT_NEAR(s.value, 3.0, 1e-9);
+>   EXPECT_NE(r.out.find("\"value\": " + json_number(s.value) + ","), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("\"error_bound\": " + json_number(s.error_bound) + ","), std::string::npos)
+>       << r.out;
+> }
+>
+> TEST(Cli, ProbeReadsManyPointsFromAFile) {
+>   const fs::path dir = fresh_folder("probe");
+>   fs::create_directories(dir);
+>   const fs::path points = dir / "points.txt";
+>   {
+>     std::ofstream out(points, std::ios::binary);
+>     out << "# three points, in millimetres\n-3 10 5\n\n20, 15, 6\r\n1e3\t0\t0\n";
+>   }
+>   Ran r = run({"probe", data("box.stp"), "--points", points.string(), "--json"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_EQ(count(r.out, "\"status\": \"certified\""), 3u) << r.out;
+>   EXPECT_NE(r.out.find("\"point\": [-3, 10, 5]"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("\"point\": [20, 15, 6]"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("\"point\": [1000, 0, 0]"), std::string::npos) << r.out;
+>   const auto engine = fg::api::Engine::create();
+>   const auto load = engine->load_file(data("box.stp"));
+>   ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded);
+>   const fg::eval::Sample far = fg::query::probe(*load->scene()->program, {1000.0, 0.0, 0.0});
+>   EXPECT_NEAR(far.value, 960.0, 1e-9);
+>   EXPECT_NE(r.out.find("\"value\": " + json_number(far.value) + ","), std::string::npos) << r.out;
+>
+>   r = run({"probe", data("box.stp"), "--points", points.string()});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_EQ(count(r.out, "status       certified"), 3u) << r.out;
+>
+>   // A line that is not a point stops the command and is named.
+>   {
+>     std::ofstream out(points, std::ios::binary);
+>     out << "1 2 3\n4 5\n";
+>   }
+>   r = run({"probe", data("box.stp"), "--points", points.string()});
+>   EXPECT_EQ(r.code, 1);
+>   EXPECT_NE(r.err.find("line 2"), std::string::npos) << r.err;
+>   EXPECT_TRUE(r.out.empty());
+>   fs::remove_all(dir);
+> }
+>
+> TEST(Cli, ProbeRefusesWhatItCannotAnswer) {
+>   for (const std::vector<std::string>& args : std::vector<std::vector<std::string>>{
+>            {"probe"},
+>            {"probe", data("box.stp")},
+>            {"probe", data("box.stp"), "1", "2"},
+>            {"probe", data("box.stp"), "1", "2", "three"},
+>            {"probe", data("box.stp"), "1", "2", "3", "4"},
+>            {"probe", data("box.stp"), "1", "2", "inf"},
+>            {"probe", data("box.stp"), "--points"},
+>            {"probe", data("box.stp"), "--points", data("no_such_points.txt")},
+>            {"probe", data("box.stp"), "1", "2", "3", "--points", "p.txt"},
+>            {"probe", data("no_such_file.stp"), "1", "2", "3"}}) {
+>     const Ran r = run(args);
+>     EXPECT_EQ(r.code, 1) << args.size();
+>     EXPECT_NE(r.err.find("fg probe: "), std::string::npos) << r.err;
+>     EXPECT_TRUE(r.out.empty()) << r.out;
+>   }
+>   // A model that has errors is still probed, and the exit code says that it has them.
+>   Ran r = run({"probe", data("box_missing_face.stp"), "-3", "10", "5"});
+>   EXPECT_EQ(r.code, 2) << r.err;
+>   EXPECT_NE(r.out.find("status       unknown"), std::string::npos) << r.out;
+>   EXPECT_NE(r.err.find("face_set.open"), std::string::npos) << r.err;
+>   // A model without a solid has no field.
+>   r = run({"probe", data("box_truncated.stp"), "1", "2", "3"});
+>   EXPECT_EQ(r.code, 2);
+>   EXPECT_NE(r.err.find("nothing to evaluate"), std::string::npos) << r.err;
+> }
+>
 > TEST(Cli, ViewWritesOnePagePerModelAndAnIndex) {
 >   const fs::path dir = fresh_folder("view");
 >   // Two files of one name, from two folders, must not write over each other.
@@ -148,7 +274,9 @@ Opening comment:
 >                      data("no_such_file.stp"), "--out", dir.string()});
 >   EXPECT_EQ(r.code, 1) << "one file could not be read";
 >   EXPECT_NE(r.out.find("box.stp: loaded -> "), std::string::npos) << r.out;
->   EXPECT_NE(r.out.find("(12 edges, 0 not drawn, 0 errors, 0 warnings)"), std::string::npos);
+>   EXPECT_NE(r.out.find("(12 edges, 0 not drawn, 15 slices, 0 errors, 0 warnings)"),
+>             std::string::npos)
+>       << r.out;
 >   EXPECT_NE(r.out.find("box_missing_face.stp: partly -> "), std::string::npos) << r.out;
 >   EXPECT_NE(r.out.find("no_such_file.stp: failed: cannot open"), std::string::npos) << r.out;
 >
@@ -193,13 +321,201 @@ Opening comment:
 >   // Nothing went wrong in reading it, so it is not called a failure.
 >   EXPECT_NE(r.out.find("line_only.stp: no solid -> "), std::string::npos) << r.out;
 >   EXPECT_EQ(r.out.find("failed"), std::string::npos) << r.out;
->   EXPECT_NE(r.out.find("(0 edges, 0 not drawn, 0 errors, 0 warnings)"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("(0 edges, 0 not drawn, 0 slices, 0 errors, 0 warnings)"), std::string::npos)
+>       << r.out;
 >
 >   const std::string index = read_file(dir / "index.html");
 >   EXPECT_NE(index.find("<td class=\"nosolid\">no solid</td>"), std::string::npos) << index;
 >   EXPECT_NE(index.find("no solid was read"), std::string::npos) << index;
 >   // It keeps the colour of "failed".
 >   EXPECT_NE(index.find(".failed,.nosolid{color:#ff6b6b}"), std::string::npos) << index;
+> }
+>
+> // ------------------------------------------------------------------------------ slices
+> // Base64 text as bytes: the reverse of what the page's data is written with.
+> std::vector<unsigned char> unbase64(std::string_view text) {
+>   std::vector<unsigned char> out;
+>   std::uint32_t held = 0;
+>   int bits = 0;
+>   for (const char c : text) {
+>     int v = -1;
+>     if (c >= 'A' && c <= 'Z') v = c - 'A';
+>     if (c >= 'a' && c <= 'z') v = c - 'a' + 26;
+>     if (c >= '0' && c <= '9') v = c - '0' + 52;
+>     if (c == '+') v = 62;
+>     if (c == '/') v = 63;
+>     if (v < 0) continue;  // the padding
+>     held = (held << 6) | static_cast<std::uint32_t>(v);
+>     bits += 6;
+>     if (bits >= 8) {
+>       bits -= 8;
+>       out.push_back(static_cast<unsigned char>((held >> bits) & 0xff));
+>     }
+>   }
+>   return out;
+> }
+> // The text of the next `"key": "..."` at or after `from`, which moves past it.
+> std::string_view next_text(std::string_view json, std::string_view key, std::size_t& from) {
+>   const std::string mark = "\"" + std::string(key) + "\": \"";
+>   const std::size_t at = json.find(mark, from);
+>   if (at == std::string_view::npos) return {};
+>   const std::size_t begin = at + mark.size();
+>   const std::size_t end = json.find('"', begin);
+>   from = end;
+>   return json.substr(begin, end - begin);
+> }
+> template <typename T>
+> T number_at(const std::vector<unsigned char>& bytes, std::size_t index) {
+>   T out{};
+>   std::memcpy(&out, bytes.data() + index * sizeof(T), sizeof(T));  // tests run on x86-64
+>   return out;
+> }
+>
+> struct Loaded {
+>   std::unique_ptr<fg::api::Engine> engine;
+>   std::shared_ptr<const fg::api::Scene> scene;
+> };
+> Loaded load(const std::string& file, unsigned threads = 3) {
+>   Loaded out;
+>   fg::api::EngineConfig config;
+>   config.threads = threads;
+>   out.engine = fg::api::Engine::create(config);
+>   const auto job = out.engine->load_file(data(file));
+>   EXPECT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
+>   out.scene = job->scene();
+>   return out;
+> }
+>
+> // The planes cut the box of the field across each axis and reach beyond it on every side.
+> TEST(Slices, ThePlanesCutAcrossEachAxisAndReachBeyondTheModel) {
+>   const Loaded m = load("assembly_nauo.stp");
+>   ASSERT_NE(m.scene->program, nullptr);
+>   const fg::Box3 box = m.scene->program->bounds;
+>   const fg::cli::Slices slices = fg::cli::plan_slices(*m.scene, 4, 61);
+>   EXPECT_TRUE(slices.note.empty());
+>   ASSERT_EQ(slices.list.size(), 12u);
+>   for (std::size_t k = 0; k < slices.list.size(); ++k) {
+>     const fg::cli::Slice& s = slices.list[k];
+>     const int a = static_cast<int>(k / 4);
+>     EXPECT_EQ(s.axis, "xyz"[a]);
+>     const double lo = a == 0 ? box.lo.x : a == 1 ? box.lo.y : box.lo.z;
+>     const double hi = a == 0 ? box.hi.x : a == 1 ? box.hi.y : box.hi.z;
+>     EXPECT_GT(s.at, lo);
+>     EXPECT_LT(s.at, hi);
+>     if (k % 4 != 0) EXPECT_GT(s.at, slices.list[k - 1].at);
+>     EXPECT_EQ(std::max(s.request.nx, s.request.ny), 61u);
+>     EXPECT_GE(std::min(s.request.nx, s.request.ny), 2u);
+>     // Square cells, within the rounding of the counts.
+>     const double dx = s.request.width / (s.request.nx - 1);
+>     const double dy = s.request.height / (s.request.ny - 1);
+>     EXPECT_NEAR(dx / dy, 1.0, 0.2);
+>     const std::vector<fg::Vec3> points = fg::query::slice_points(s.request);
+>     ASSERT_EQ(points.size(), std::size_t{s.request.nx} * s.request.ny);
+>     fg::Vec3 least = points.front();
+>     fg::Vec3 most = points.front();
+>     for (const fg::Vec3& p : points) {
+>       least = {std::min(least.x, p.x), std::min(least.y, p.y), std::min(least.z, p.z)};
+>       most = {std::max(most.x, p.x), std::max(most.y, p.y), std::max(most.z, p.z)};
+>     }
+>     // On the plane, and beyond the box along the other two axes.
+>     const double least_a = a == 0 ? least.x : a == 1 ? least.y : least.z;
+>     const double most_a = a == 0 ? most.x : a == 1 ? most.y : most.z;
+>     EXPECT_EQ(least_a, s.at);
+>     EXPECT_EQ(most_a, s.at);
+>     if (a != 0) EXPECT_TRUE(least.x < box.lo.x && most.x > box.hi.x);
+>     if (a != 1) EXPECT_TRUE(least.y < box.lo.y && most.y > box.hi.y);
+>     if (a != 2) EXPECT_TRUE(least.z < box.lo.z && most.z > box.hi.z);
+>   }
+> }
+>
+> // What the picture shows is what the probe says: every sample of every slice is the probe at
+> // its point, bit for bit, and the page carries those very bits.
+> TEST(Slices, EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits) {
+>   for (const char* file : {"assembly_nauo.stp", "bracket_bspline.stp"}) {
+>     SCOPED_TRACE(file);
+>     const Loaded m = load(file);
+>     ASSERT_NE(m.scene->program, nullptr);
+>     fg::cli::Slices slices = fg::cli::plan_slices(*m.scene, 3, 41);
+>     ASSERT_EQ(slices.list.size(), 9u);
+>     std::string why;
+>     ASSERT_TRUE(fg::cli::evaluate_slices(*m.engine, m.scene, slices, why)) << why;
+>     const std::string json = fg::cli::view_slices_json(*m.scene, slices);
+>     EXPECT_EQ(count(json, "\"axis\": "), 9u);
+>
+>     std::size_t from = 0;
+>     std::size_t samples = 0;
+>     std::size_t named = 0;
+>     for (const fg::cli::Slice& s : slices.list) {
+>       const std::vector<fg::Vec3> points = fg::query::slice_points(s.request);
+>       ASSERT_EQ(s.samples.size(), points.size());
+>       const std::vector<unsigned char> value = unbase64(next_text(json, "value", from));
+>       const std::vector<unsigned char> bound = unbase64(next_text(json, "bound", from));
+>       const std::vector<unsigned char> patch = unbase64(next_text(json, "patch", from));
+>       const std::vector<unsigned char> status = unbase64(next_text(json, "status", from));
+>       ASSERT_EQ(value.size(), points.size() * 8);
+>       ASSERT_EQ(bound.size(), points.size() * 4);
+>       ASSERT_EQ(patch.size(), points.size() * 4);
+>       ASSERT_EQ(status.size(), points.size());
+>       for (std::size_t k = 0; k < points.size(); ++k) {
+>         const fg::eval::Sample probe = fg::query::probe(*m.scene->program, points[k]);
+>         ASSERT_EQ(s.samples[k], probe) << "slice " << s.axis << " at " << s.at << ", point " << k;
+>         const double stored = number_at<double>(value, k);
+>         ASSERT_EQ(std::memcmp(&stored, &probe.value, sizeof stored), 0);
+>         const float stored_bound = number_at<float>(bound, k);
+>         ASSERT_GE(static_cast<double>(stored_bound), probe.error_bound);
+>         ASSERT_EQ(status[k], static_cast<unsigned char>(probe.status));
+>         named += number_at<std::uint32_t>(patch, k) != 0 ? 1 : 0;
+>         ++samples;
+>       }
+>     }
+>     EXPECT_EQ(named, samples) << "every sample names a surface of the table";
+>     std::cout << "[ slices   ] " << file << ": " << samples
+>               << " samples in 9 slices, each equal to its probe; " << json.size()
+>               << " bytes in the page\n";
+>   }
+> }
+>
+> TEST(Slices, AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy) {
+>   const Loaded swept = load("cylinder_swept.stp");
+>   fg::cli::Slices slices = fg::cli::plan_slices(*swept.scene, 5, 81);
+>   EXPECT_TRUE(slices.list.empty());
+>   EXPECT_NE(slices.note.find("no box"), std::string::npos) << slices.note;
+>   std::string json = fg::cli::view_slices_json(*swept.scene, slices);
+>   EXPECT_NE(json.find("no box"), std::string::npos);
+>   EXPECT_NE(json.find("face_set.unbounded"), std::string::npos) << "the page says why";
+>
+>   const Loaded empty = load("box_truncated.stp");
+>   slices = fg::cli::plan_slices(*empty.scene, 5, 81);
+>   EXPECT_TRUE(slices.list.empty());
+>   EXPECT_NE(slices.note.find("no field"), std::string::npos) << slices.note;
+>
+>   const Loaded box = load("box.stp");
+>   slices = fg::cli::plan_slices(*box.scene, 0, 81);
+>   EXPECT_TRUE(slices.list.empty());
+>   EXPECT_FALSE(slices.note.empty());
+> }
+>
+> TEST(Cli, ViewTakesTheNumberOfSlices) {
+>   const fs::path dir = fresh_folder("slices");
+>   Ran r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "2"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("6 slices"), std::string::npos) << r.out;
+>   const std::string page = read_file(dir / "box.stp.html");
+>   EXPECT_EQ(count(page, "\"axis\": "), 6u);
+>   EXPECT_EQ(page.find("FG_SLICES"), std::string::npos);
+>
+>   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("box.stp: loaded"), std::string::npos) << r.out;
+>   for (const char* bad : {"many", "-1", "26", "2.5"}) {
+>     r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", bad});
+>     EXPECT_EQ(r.code, 1) << bad;
+>     EXPECT_NE(r.err.find("--slices"), std::string::npos) << r.err;
+>   }
+>   // A solid that the field cannot bound is drawn, and the line says what is missing.
+>   r = run({"view", data("cylinder_swept.stp"), "--out", dir.string()});
+>   EXPECT_NE(r.out.find("no slices: "), std::string::npos) << r.out;
+>   fs::remove_all(dir);
 > }
 >
 > TEST(View, ThePageHoldsTheReportAndTheEdges) {
@@ -220,7 +536,7 @@ Opening comment:
 >
 >   EXPECT_EQ(page.rfind("<!doctype html>", 0), 0u);
 >   EXPECT_NE(page.find("<title>box_bspline.stp"), std::string::npos);
->   for (const char* mark : {"FG_TITLE", "FG_REPORT", "FG_MODEL"}) {
+>   for (const char* mark : {"FG_TITLE", "FG_REPORT", "FG_MODEL", "FG_SLICES"}) {
 >     EXPECT_EQ(page.find(mark), std::string::npos) << mark << " was not filled in";
 >   }
 >   // The report in the page is the report of `fg inspect --json`.
@@ -283,26 +599,39 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Loaded_1]] - `contains` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
 - [[TEST()_9]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
+- [[algorithm]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[count()]] - `contains` [EXTRACTED]
+- [[cstring]] - `imports` [EXTRACTED]
 - [[data()]] - `contains` [EXTRACTED]
+- [[engine.h]] - `imports` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests]] - `references` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fresh_folder()]] - `contains` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
-- [[read_file()_1]] - `contains` [EXTRACTED]
+- [[iostream]] - `imports` [EXTRACTED]
+- [[json.h]] - `imports` [EXTRACTED]
+- [[json_number()]] - `contains` [EXTRACTED]
+- [[load()]] - `contains` [EXTRACTED]
+- [[memory]] - `imports` [EXTRACTED]
+- [[next_text()]] - `contains` [EXTRACTED]
+- [[number_at()]] - `contains` [EXTRACTED]
+- [[query.h]] - `imports` [EXTRACTED]
+- [[read_file()]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[run()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_42]] - `imports` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[string_47]] - `imports` [EXTRACTED]
+- [[unbase64()]] - `contains` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Import Job Internals"
+community: "Community 62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Import_Job_Internals
+  - community/Community_62
 ---
 
 # thread
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ImportJobImpl]] - `references` [EXTRACTED]
+- [[JobCore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals
+#graphify/code #graphify/EXTRACTED #community/Community_62

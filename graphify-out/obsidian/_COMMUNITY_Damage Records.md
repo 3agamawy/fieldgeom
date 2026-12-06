@@ -24,8 +24,8 @@ Where its members come from:
 - [[line_4]] - code - tests/part21_test.cpp
 - [[name_22]] - code - tests/part21_test.cpp
 - [[remain]] - code - tests/part21_test.cpp
-- [[uint32_t_28]] - code
-- [[uint64_t_24]] - code
+- [[uint32_t_32]] - code
+- [[uint64_t_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,7 +36,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
 - [[Damage]] - degree 10, connects to 2 communities

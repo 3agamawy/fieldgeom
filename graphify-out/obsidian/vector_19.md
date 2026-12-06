@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Assembly Representation Mapping"
+community: "Community 16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_16
 ---
 
 # vector
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Group]] - `references` [EXTRACTED]
-- [[Reader]] - `references` [EXTRACTED]
-- [[RepInfo]] - `references` [EXTRACTED]
+- [[expect_honest()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Community_16

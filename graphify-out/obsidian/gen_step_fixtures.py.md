@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Fixture Shell Emission"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Fixture_Shell_Emission
 ---
 
 # gen_step_fixtures.py
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tools/gen_step_fixtures.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py) · 1,525 lines
+File [tools/gen_step_fixtures.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py) · 1,544 lines
 
 Recent commits:
 
+- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-05 · `dbad6b5` · test fixtures: a wedge with a fold edge and a sphere cap
 - 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
@@ -43,7 +44,7 @@ converting that file to millimetres.
 """
 ```
 
-> [!abstract]- Full source (1,525 lines)
+> [!abstract]- Full source (1,544 lines)
 > ```python
 > #!/usr/bin/env python3
 > """Writes the STEP test files of tests/data/step/ and the values the C++ tests expect.
@@ -271,6 +272,7 @@ converting that file to millimetres.
 >         self.wrap = {}    # edge -> how its curve is wrapped in the file
 >         self.bound_reversed = set()  # (face, loop): written the other way round with orientation .F.
 >         self.dangling_face = None    # this face's surface reference is written as #99999
+>         self.tips = []    # points a face reaches with no vertex or edge there: they count for the box
 >
 >     def v(self, p):
 >         self.verts.append(tuple(float(c) for c in p))
@@ -522,6 +524,19 @@ converting that file to millimetres.
 >     es = s.seg(vb, va)
 >     s.f(s.plane(c0, neg(Z), X), True, [[(eb, False)]])
 >     s.f(s.cone(c0, neg(Z), X, r0, math.atan(tan_a)), True, [[(eb, True), (es, True), (es, False)]])
+>     return s
+>
+>
+> def cone_bare_apex_solid(name, c0, r0, h):
+>     """The same cone with nothing at its apex: the side face has the base circle as its only
+>     boundary and runs up to the apex. Some exporters write a cone this way."""
+>     tan_a = r0 / h
+>     s = Solid(name, ('cone', c0, neg(Z), r0, tan_a, -h, 0.0))
+>     vb = s.v(add(c0, mul(X, r0)))
+>     eb = s.e(s.circle(c0, Z, X, r0), vb, vb)
+>     s.f(s.plane(c0, neg(Z), X), True, [[(eb, False)]])
+>     s.f(s.cone(c0, neg(Z), X, r0, math.atan(tan_a)), True, [[(eb, True)]])
+>     s.tips.append(add(c0, mul(Z, h)))
 >     return s
 >
 >
@@ -1007,6 +1022,9 @@ converting that file to millimetres.
 >                 if l[0] == 'v':
 >                     grow(box, conv(s.verts[l[1]]))
 >         xp['faces'].append((fid, surf_ids[si], same, xloops))
+>     if box:
+>         for p in s.tips:
+>             grow(box, conv(p))
 >
 >     shell_ids = []
 >     for faces, is_void in s.all_shells():
@@ -1214,6 +1232,8 @@ converting that file to millimetres.
 >     single(out, 'cone_frustum.stp', 'valid', [frustum()])
 >     single(out, 'cone_frustum_inch_deg.stp', 'units', [frustum()], Units('inch', 'deg'))
 >     single(out, 'cone_apex.stp', 'valid', [cone_apex_solid('cone', (2.0, 3.0, 0.0), 9.0, 14.0)])
+>     single(out, 'cone_bare_apex.stp', 'valid',
+>            [cone_bare_apex_solid('cone', (2.0, 3.0, 0.0), 9.0, 14.0)])
 >     single(out, 'cylinder_cut.stp', 'valid',
 >            [cut_cylinder_solid('cut cylinder', (0.0, 0.0, 0.0), 8.0, 20.0, math.radians(25.0))])
 >     single(out, 'cylinder_rounded.stp', 'valid',
@@ -1592,7 +1612,8 @@ converting that file to millimetres.
 - [[check_solid()]] - `contains` [EXTRACTED]
 - [[compose()_1]] - `contains` [EXTRACTED]
 - [[cone_apex_solid()]] - `contains` [EXTRACTED]
-- [[cross()_1]] - `contains` [EXTRACTED]
+- [[cone_bare_apex_solid()]] - `contains` [EXTRACTED]
+- [[cross()]] - `contains` [EXTRACTED]
 - [[cstr()]] - `contains` [EXTRACTED]
 - [[curve_param()]] - `contains` [EXTRACTED]
 - [[curve_point()]] - `contains` [EXTRACTED]
@@ -1609,13 +1630,13 @@ converting that file to millimetres.
 - [[frame12()]] - `contains` [EXTRACTED]
 - [[frustum_solid()]] - `contains` [EXTRACTED]
 - [[hx()]] - `contains` [EXTRACTED]
-- [[inverse()]] - `contains` [EXTRACTED]
+- [[inverse()_1]] - `contains` [EXTRACTED]
 - [[main()_5]] - `contains` [EXTRACTED]
 - [[make_frame()]] - `contains` [EXTRACTED]
 - [[math]] - `imports` [EXTRACTED]
 - [[mul()]] - `contains` [EXTRACTED]
 - [[neg()]] - `contains` [EXTRACTED]
-- [[norm()_1]] - `contains` [EXTRACTED]
+- [[norm()]] - `contains` [EXTRACTED]
 - [[os]] - `imports` [EXTRACTED]
 - [[point_line_distance()]] - `contains` [EXTRACTED]
 - [[real()]] - `contains` [EXTRACTED]
@@ -1639,4 +1660,4 @@ converting that file to millimetres.
 - [[write_assembly()_1]] - `contains` [EXTRACTED]
 - [[write_parts()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

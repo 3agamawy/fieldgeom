@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/core/job.cpp"
 type: "code"
-community: "Import Job Internals"
-location: "L33"
+community: "Job Context"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Import_Job_Internals
+  - community/Job_Context
 ---
 
 # .report()
@@ -14,20 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::ImportJob::Impl::report` · in [[engine.cpp]] · [src/api/engine.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:33)
+in [[job.cpp]] · [src/core/job.cpp:8](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/job.cpp:8)
 
 ```cpp
-  // What the running import sees.
-  void report(std::string_view stage, double fraction) override {
-    const std::lock_guard<std::mutex> lock(mutex);
-    progress.stage = stage;
-    progress.fraction = std::clamp(fraction, 0.0, 1.0);
-  }
+  void report(std::string_view, double) override {}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ImportJobImpl]] - `method` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[NullJobContext]] - `method` [EXTRACTED]
+- [[string_view_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals
+#graphify/code #graphify/EXTRACTED #community/Job_Context

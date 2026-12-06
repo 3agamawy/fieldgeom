@@ -103,7 +103,7 @@ class Interval {
 - [[magnitude()]] - `references` [EXTRACTED]
 - [[max()]] - `references` [EXTRACTED]
 - [[min()]] - `references` [EXTRACTED]
-- [[norm()]] - `references` [EXTRACTED]
+- [[norm()_1]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[offset_of()]] - `references` [EXTRACTED]
 - [[on_stretch()]] - `references` [EXTRACTED]

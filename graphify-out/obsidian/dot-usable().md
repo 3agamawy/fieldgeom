@@ -1,0 +1,34 @@
+---
+source_file: "src/api/scene.cpp"
+type: "code"
+community: "Community 19"
+location: "L169"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_19
+---
+
+# .usable()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[scene.cpp]] · [src/api/scene.cpp:169](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:169)
+
+```cpp
+  // A use that can be followed: its component was finished before the one that uses it.
+  bool usable(std::uint32_t user, const io::Occurrence& o) const {
+    return o.component < rank_.size() && rank_[o.component] < rank_[user];
+  }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-component()]] - `calls` [EXTRACTED]
+- [[dot-count()_2]] - `calls` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
+- [[Occurrence]] - `references` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_19

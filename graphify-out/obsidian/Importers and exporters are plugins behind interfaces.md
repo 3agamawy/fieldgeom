@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Web Stack Licences"
 location: "L21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Web_Stack_Licences
 ---
 
 # Importers and exporters are plugins behind interfaces
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:21](vscode://file/C:/Users/3agamawy/fiel
 - [[Q4.4 DXF, DWG and PDF import]] - `references` [EXTRACTED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Web_Stack_Licences

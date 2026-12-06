@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Reading List Papers"
+community: "Community 5"
 location: "L260"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Reading_List_Papers
+  - community/Community_5
 ---
 
 # Wang et al. 2024: Implicit Swept Volume SDF
@@ -65,4 +65,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:260](vscode://file/C:/Users/3agamawy
 - [[Sweep methods LinearMoveSweep (C1), InvertedTrajectorySweep (C3, M4), alternatives in M4]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Reading_List_Papers
+#graphify/paper #graphify/EXTRACTED #community/Community_5

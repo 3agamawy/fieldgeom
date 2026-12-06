@@ -13,15 +13,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html) · 696 lines
+File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html) · 985 lines
 
 Recent commits:
 
+- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `165530e` · fg view: the file's header line reads "File exported by"
 - 2026-12-03 · `903588c` · fg view: keep words whole in the report panel
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (696 lines)
+> [!abstract]- Full source (985 lines)
 > ```html
 > <!doctype html>
 > <html lang="en">
@@ -70,6 +71,11 @@ Recent commits:
 >             overflow-y: auto; background: rgba(28, 32, 39, .92); border: 1px solid var(--line);
 >             border-radius: 6px; padding: 8px 12px; }
 >   .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
+>   #slicebar input[type=range] { width: 110px; vertical-align: middle; }
+>   select { background: #2a303a; color: var(--text); border: 1px solid var(--line);
+>            border-radius: 4px; padding: 2px 6px; font: inherit; }
+>   #slice-legend, #slice-probe { margin-top: 8px; border-top: 1px solid var(--line); padding-top: 6px; }
+>   #slice-legend:empty, #slice-probe:empty { display: none; }
 >   #fail { display: none; position: absolute; inset: 60px 12px auto 12px; background: #3a1d1d;
 >           border: 1px solid var(--bad); border-radius: 6px; padding: 10px 14px; white-space: pre-wrap; }
 > </style>
@@ -89,17 +95,32 @@ Recent commits:
 >         <label><input type="checkbox" id="layer-edges" checked> edges</label>
 >         <label><input type="checkbox" id="layer-chords" checked> edges not drawn</label>
 >       </div>
+>       <div id="slicebar">Slice
+>         <label><input type="radio" name="slice-axis" value="off"> off</label>
+>         <label><input type="radio" name="slice-axis" value="x"> x</label>
+>         <label><input type="radio" name="slice-axis" value="y"> y</label>
+>         <label><input type="radio" name="slice-axis" value="z"> z</label>
+>         <input type="range" id="slice-at" min="0" max="0" step="1" value="0">
+>         <span id="slice-pos" class="mono"></span>
+>         <select id="slice-layer">
+>           <option value="distance">distance</option>
+>           <option value="face">nearest face</option>
+>           <option value="bound">error bound</option>
+>           <option value="status">status</option>
+>         </select>
+>       </div>
 >       <div><button id="fit">Fit</button>
 >         <span class="dim">drag: rotate &middot; right drag or shift+drag: move &middot; wheel: zoom &middot; click an edge</span>
 >       </div>
 >     </div>
 >     <div id="fail"></div>
 >     <div id="pick" class="dim">Nothing selected. Click an edge.</div>
->     <div id="legend"></div>
+>     <div id="legend"><div id="edge-legend"></div><div id="slice-legend"></div><div id="slice-probe"></div></div>
 >   </main>
 > </div>
 > <script id="fg-report" type="application/json">/*FG_REPORT*/</script>
 > <script id="fg-model" type="application/json">/*FG_MODEL*/</script>
+> <script id="fg-slices" type="application/json">/*FG_SLICES*/</script>
 > <script>
 > 'use strict';
 > // Everything below runs from this file alone: no network, no libraries.
@@ -366,6 +387,8 @@ Recent commits:
 >     m[12 + row] = -(m[row] * t[0] + m[4 + row] * t[1] + m[8 + row] * t[2]);
 >   }
 >   m[15] = 1;
+>   drawSlice(m);  // first, so that the edges stand on it
+>   gl.useProgram(program);
 >   gl.uniformMatrix4fv(uniforms.view, false, m);
 >   gl.uniform2f(uniforms.half_size, w / 2, h / 2);
 >   gl.uniform1f(uniforms.px_per_mm, cam.scale * dpr);
@@ -381,6 +404,218 @@ Recent commits:
 >   if (layers.chords.visible) pass(layers.chords, 1.6, 4, [0, 0, 0, 0]);
 >   if (picked && picked.count) pass(picked, 4.5, 9, [1, 1, 1, 0.55]);
 >   gl.bindVertexArray(null);
+> }
+>
+> // ------------------------------------------------------------------------------------- slices
+> // Cuts through the field, evaluated by the engine when the page was written. Every value here is
+> // the engine's own number with all its bits. The page only colours them.
+> const sliceData = JSON.parse($('fg-slices').textContent) ||
+>                   { note: 'this page was written without slices', list: [], patches: [], diagnostics: [] };
+> function unpack(text) {
+>   const s = atob(text), out = new Uint8Array(s.length);
+>   for (let i = 0; i < s.length; ++i) out[i] = s.charCodeAt(i);
+>   return out;
+> }
+> let sliceReach = 0;  // the largest distance in any slice, mm
+> for (const s of sliceData.list) {
+>   s.value = new Float64Array(unpack(s.value).buffer);
+>   s.bound = new Float32Array(unpack(s.bound).buffer);
+>   s.patch = new Uint32Array(unpack(s.patch).buffer);
+>   s.status = unpack(s.status);
+>   for (const v of s.value) if (Number.isFinite(v) && Math.abs(v) > sliceReach) sliceReach = Math.abs(v);
+> }
+> function niceStep(x) {  // 1, 2 or 5 times a power of ten, near x
+>   const p = Math.pow(10, Math.floor(Math.log10(x))), m = x / p;
+>   return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p;
+> }
+> const sliceStep = sliceReach > 0 ? niceStep(sliceReach / 10) : 1;
+> const STATUS = ['certified', 'bound-only', 'unknown'];
+> const STATUS_COLOUR = [[70, 168, 116], [226, 170, 60], [112, 116, 126]];
+> const INSIDE = [[150, 190, 250], [22, 52, 130]], OUTSIDE = [[250, 224, 184], [140, 58, 22]];
+> const BOUND_STOPS = [[28, 44, 110], [38, 130, 160], [120, 190, 110], [240, 210, 80], [226, 80, 60]];
+> const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+> function boundColour(b) {  // from 1e-16 mm (dark blue) to 1e-3 mm and more (red). Null: there is no bound
+>   if (!Number.isFinite(b)) return null;
+>   const t = Math.max(0, Math.min(1, (Math.log10(Math.max(b, 1e-300)) + 16) / 13)) * (BOUND_STOPS.length - 1);
+>   const k = Math.min(BOUND_STOPS.length - 2, Math.floor(t));
+>   return mix(BOUND_STOPS[k], BOUND_STOPS[k + 1], t - k);
+> }
+> // The picture of one slice in one layer, as RGBA bytes. Distances and bounds are drawn four
+> // pixels to a cell and interpolated between the samples; faces and statuses one pixel a sample.
+> function paintSlice(s, layer) {
+>   const smooth = layer === 'distance' || layer === 'bound';
+>   const up = smooth ? 4 : 1;
+>   const w = (s.nx - 1) * up + 1, h = (s.ny - 1) * up + 1;
+>   const data = new Uint8Array(w * h * 4);
+>   const line = 0.6 * (s.width / (s.nx - 1)) / up;  // mm: a contour line is about a pixel wide
+>   for (let py = 0; py < h; ++py) {
+>     const gy = py / up, j = Math.min(s.ny - 2, Math.floor(gy)), fy = gy - j;
+>     for (let px = 0; px < w; ++px) {
+>       const gx = px / up, i = Math.min(s.nx - 2, Math.floor(gx)), fx = gx - i;
+>       const k00 = j * s.nx + i, k10 = k00 + 1, k01 = k00 + s.nx, k11 = k01 + 1;
+>       const near = fy < 0.5 ? (fx < 0.5 ? k00 : k10) : (fx < 0.5 ? k01 : k11);
+>       let c;
+>       if (layer === 'distance') {
+>         const d = (s.value[k00] * (1 - fx) + s.value[k10] * fx) * (1 - fy) +
+>                   (s.value[k01] * (1 - fx) + s.value[k11] * fx) * fy;
+>         const t = Math.sqrt(Math.min(1, Math.abs(d) / sliceReach));
+>         c = d < 0 ? mix(INSIDE[0], INSIDE[1], t) : mix(OUTSIDE[0], OUTSIDE[1], t);
+>         const f = Math.abs(d) / sliceStep;
+>         if (Math.abs(f - Math.round(f)) * sliceStep < line) c = mix(c, [20, 23, 28], 0.4);
+>         if (Math.abs(d) < 1.5 * line) c = [255, 255, 255];
+>       } else if (layer === 'bound') {
+>         // The largest bound of the four samples around: a bound is never drawn smaller than it is.
+>         c = boundColour(Math.max(s.bound[k00], s.bound[k10], s.bound[k01], s.bound[k11])) ||
+>             (((px >> 2) + (py >> 2)) % 2 ? [96, 98, 106] : [70, 72, 80]);
+>       } else if (layer === 'status') {
+>         c = STATUS_COLOUR[s.status[near]] || STATUS_COLOUR[2];
+>       } else {
+>         c = s.patch[near] ? hue(s.patch[near]) : [60, 62, 70];
+>       }
+>       const o = (py * w + px) * 4;
+>       data[o] = c[0]; data[o + 1] = c[1]; data[o + 2] = c[2]; data[o + 3] = 255;
+>     }
+>   }
+>   return { w, h, data, smooth };
+> }
+>
+> const sliceView = { axis: 'off', index: 0, layer: 'distance', shown: null, tex: null, texel: [1, 1] };
+> let sliceProgram = null, sliceVao = null;
+> const sliceUniforms = {};
+> const SLICE_VS = `#version 300 es
+> uniform mat4 view;
+> uniform vec3 origin, su, sv;
+> uniform vec2 texel;
+> out vec2 uv;
+> void main() {
+>   vec2 c = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));
+>   uv = 0.5 * texel + c * (1.0 - texel);  // the corner samples sit on the corners of the plane
+>   gl_Position = view * vec4(origin + (c.x - 0.5) * su + (c.y - 0.5) * sv, 1.0);
+> }`;
+> const SLICE_FS = `#version 300 es
+> precision mediump float;
+> uniform sampler2D tex;
+> in vec2 uv;
+> out vec4 colour;
+> void main() { colour = vec4(texture(tex, uv).rgb, 0.94); }`;
+> const slicesOf = (axis) => sliceData.list.filter((s) => s.axis === axis);
+> function swatch(box, rgb, text) {
+>   const d = el('div'), s = el('span', null, 'sw');
+>   s.style.background = 'rgb(' + rgb.map(Math.round).join(',') + ')';
+>   d.appendChild(s);
+>   d.appendChild(el('span', text));
+>   box.appendChild(d);
+> }
+> function buildSliceLegend() {
+>   const box = $('slice-legend'), s = sliceView.shown;
+>   box.textContent = '';
+>   if (!sliceData.list.length) { box.appendChild(el('div', 'No slices: ' + sliceData.note + '.', 'warn')); return; }
+>   if (!s) return;
+>   box.appendChild(el('div', 'Slice ' + s.axis + ' = ' + fmt(s.at) + ' mm: ' + s.nx + ' x ' + s.ny +
+>                             ' samples, ' + fmt(s.width / (s.nx - 1)) + ' mm apart', 'dim'));
+>   if (sliceView.layer === 'distance') {
+>     swatch(box, INSIDE[1], 'inside (negative), darker with depth');
+>     swatch(box, OUTSIDE[1], 'outside, darker with distance');
+>     swatch(box, [255, 255, 255], 'the surface (distance 0)');
+>     box.appendChild(el('div', 'A line every ' + fmt(sliceStep) + ' mm. Between samples the picture is interpolated.', 'dim'));
+>   } else if (sliceView.layer === 'bound') {
+>     [1e-16, 1e-13, 1e-10, 1e-6, 1e-3].forEach((b, k) => swatch(box, boundColour(b), b.toExponential(0) + ' mm' + (k === 4 ? ' and more' : '')));
+>     swatch(box, [96, 98, 106], 'chequered: no bound, the value is not certified');
+>   } else if (sliceView.layer === 'status') {
+>     const n = [0, 0, 0];
+>     for (const st of s.status) n[Math.min(2, st)] += 1;
+>     STATUS.forEach((name, k) => swatch(box, STATUS_COLOUR[k], name + ':  ' + n[k]));
+>   } else {
+>     box.appendChild(el('div', 'One colour per nearest face and placement: ' + new Set(s.patch).size + ' in this slice.', 'dim'));
+>   }
+> }
+> function showSlice() {  // after a change of axis, position or layer
+>   const list = slicesOf(sliceView.axis);
+>   sliceView.index = Math.max(0, Math.min(list.length - 1, sliceView.index));
+>   const s = sliceView.shown = list[sliceView.index] || null;
+>   const slider = $('slice-at');
+>   slider.max = String(Math.max(0, list.length - 1));
+>   slider.value = String(sliceView.index);
+>   slider.disabled = list.length < 2;
+>   $('slice-pos').textContent = s ? s.axis + ' = ' + fmt(s.at) + ' mm' : '';
+>   if (s && gl && sliceProgram) {
+>     const img = paintSlice(s, sliceView.layer);
+>     if (!sliceView.tex) sliceView.tex = gl.createTexture();
+>     gl.bindTexture(gl.TEXTURE_2D, sliceView.tex);
+>     gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+>     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, img.w, img.h, 0, gl.RGBA, gl.UNSIGNED_BYTE, img.data);
+>     const filter = img.smooth ? gl.LINEAR : gl.NEAREST;
+>     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, filter);
+>     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, filter);
+>     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+>     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+>     sliceView.texel = [1 / img.w, 1 / img.h];
+>   }
+>   buildSliceLegend();
+>   showProbe(null);
+>   document.body.dataset.fgSlice = s ? s.axis + ' ' + sliceView.index + ' ' + sliceView.layer : 'off';
+>   draw();
+> }
+> function drawSlice(m) {  // called by draw() before the edges
+>   const s = sliceView.shown;
+>   if (!s || !sliceProgram || !sliceView.tex) return;
+>   gl.useProgram(sliceProgram);
+>   gl.enable(gl.BLEND);
+>   gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+>   gl.bindVertexArray(sliceVao);
+>   gl.activeTexture(gl.TEXTURE0);
+>   gl.bindTexture(gl.TEXTURE_2D, sliceView.tex);
+>   gl.uniform1i(sliceUniforms.tex, 0);
+>   gl.uniformMatrix4fv(sliceUniforms.view, false, m);
+>   gl.uniform3fv(sliceUniforms.origin, s.origin);
+>   gl.uniform3fv(sliceUniforms.su, s.u.map((c) => c * s.width));
+>   gl.uniform3fv(sliceUniforms.sv, s.v.map((c) => c * s.height));
+>   gl.uniform2fv(sliceUniforms.texel, sliceView.texel);
+>   gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+>   gl.disable(gl.BLEND);
+>   gl.bindVertexArray(null);
+> }
+> // The sample of the shown slice that lies under a point of the screen, or null.
+> function sliceAt(px, py) {
+>   const s = sliceView.shown;
+>   if (!s) return null;
+>   const r = cam.rot, t = cam.target;
+>   const a = (px - canvas.clientWidth / 2) / cam.scale, b = -(py - canvas.clientHeight / 2) / cam.scale;
+>   const p0 = [0, 1, 2].map((c) => t[c] + a * r[c] + b * r[3 + c]);  // a point of the line of sight
+>   const back = [r[6], r[7], r[8]], n = cross(s.u, s.v);
+>   const along = n[0] * back[0] + n[1] * back[1] + n[2] * back[2];
+>   if (Math.abs(along) < 1e-6) return null;  // the plane is seen edge-on
+>   const k = ((s.origin[0] - p0[0]) * n[0] + (s.origin[1] - p0[1]) * n[1] + (s.origin[2] - p0[2]) * n[2]) / along;
+>   const q = [0, 1, 2].map((c) => p0[c] + k * back[c] - s.origin[c]);
+>   const x = q[0] * s.u[0] + q[1] * s.u[1] + q[2] * s.u[2], y = q[0] * s.v[0] + q[1] * s.v[1] + q[2] * s.v[2];
+>   const i = Math.round((x / s.width + 0.5) * (s.nx - 1)), j = Math.round((y / s.height + 0.5) * (s.ny - 1));
+>   return i < 0 || j < 0 || i >= s.nx || j >= s.ny ? null : { s, i, j };
+> }
+> // What the engine found at one sample: its own numbers, not the interpolated picture.
+> function showProbe(hit) {
+>   const box = $('slice-probe');
+>   box.textContent = '';
+>   delete document.body.dataset.fgProbe;
+>   if (!hit) {
+>     if (sliceView.shown) box.appendChild(el('div', 'Move the pointer over the slice to read a sample.', 'dim'));
+>     return;
+>   }
+>   const s = hit.s, k = hit.j * s.nx + hit.i;
+>   const x = -0.5 * s.width + hit.i * (s.width / (s.nx - 1)), y = -0.5 * s.height + hit.j * (s.height / (s.ny - 1));
+>   const p = [0, 1, 2].map((c) => s.origin[c] + x * s.u[c] + y * s.v[c]);
+>   const v = s.value[k], b = s.bound[k], st = Math.min(2, s.status[k]), patch = sliceData.patches[s.patch[k]];
+>   const t = el('table');
+>   const row = (name, text, cls) => { const tr = el('tr'); tr.appendChild(el('th', name)); tr.appendChild(el('td', text, cls)); t.appendChild(tr); };
+>   row('Point', vec(p) + ' mm');
+>   row('Distance', String(v) + ' mm' + (v > b ? ', outside' : v < -b ? ', inside' : Number.isFinite(b) ? ', on the surface within the bound' : ''), 'mono');
+>   row('Error bound', Number.isFinite(b) ? b.toExponential(2) + ' mm' : 'none');
+>   row('Status', STATUS[st], st === 0 ? 'good' : st === 1 ? 'warn' : 'dim');
+>   if (patch) {
+>     row('Part', (patch.part || '(unnamed)') + (patch.path ? ',  placed by ' + patch.path : ''));
+>     if (patch.id !== undefined) row('Nearest face', 'face ' + patch.face + ' (#' + patch.id + ' ' + patch.type + ', ' + patch.surface + ')');
+>   }
+>   box.appendChild(t);
+>   document.body.dataset.fgProbe = String(v);
 > }
 >
 > // ------------------------------------------------------------------------------------ picking
@@ -582,6 +817,21 @@ Recent commits:
 >   if (serious.length > 0) list(fold(side, 'Errors and warnings (' + serious.length + ' listed)', serious.length <= 12), serious);
 >   if (notes.length > 0) list(fold(side, 'Notes (' + notes.length + ')', false), notes);
 >
+>   // What the signed-distance field of the model can answer, as building it found.
+>   section(side, 'Distance field');
+>   const found = sliceData.diagnostics || [];
+>   if (sliceData.list.length > 0) {
+>     side.appendChild(el('p', plural(sliceData.list.length, 'slice', 'slices') + ' through the field, evaluated when this page was written. ' +
+>         'Pick one above the drawing and move the pointer over it.'));
+>   } else {
+>     side.appendChild(el('p', 'No slices: ' + sliceData.note + '.', 'warn'));
+>   }
+>   if (found.length === 0) {
+>     if (sliceData.list.length > 0) side.appendChild(el('p', 'Every solid is evaluated exactly.', 'good'));
+>   } else {
+>     list(fold(side, 'What the field cannot answer (' + found.length + ' listed)', found.length <= 12), found);
+>   }
+>
 >   section(side, 'Parts and solids');
 >   report.parts.forEach((p, i) => {
 >     const d = fold(side, 'Part ' + (i + 1) + (p.name ? ' "' + p.name + '"' : '') + ':  ' + plural(p.solids.length, 'solid', 'solids') +
@@ -604,7 +854,7 @@ Recent commits:
 >
 > function buildLegend() {
 >   const mode = document.querySelector('input[name=mode]:checked').value;
->   const box = $('legend');
+>   const box = $('edge-legend');
 >   box.textContent = '';
 >   const swatch = (rgb, text) => {
 >     const d = el('div');
@@ -648,9 +898,34 @@ Recent commits:
 >   ['view', 'half_size', 'width', 'px_per_mm', 'dash', 'force'].forEach((n) => { uniforms[n] = gl.getUniformLocation(program, n); });
 >   setupLayer(layers.edges);
 >   setupLayer(layers.chords);
+>   sliceProgram = gl.createProgram();
+>   gl.attachShader(sliceProgram, compile(gl.VERTEX_SHADER, SLICE_VS));
+>   gl.attachShader(sliceProgram, compile(gl.FRAGMENT_SHADER, SLICE_FS));
+>   gl.linkProgram(sliceProgram);
+>   if (!gl.getProgramParameter(sliceProgram, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(sliceProgram));
+>   ['view', 'origin', 'su', 'sv', 'texel', 'tex'].forEach((n) => { sliceUniforms[n] = gl.getUniformLocation(sliceProgram, n); });
+>   sliceVao = gl.createVertexArray();
 > }
 > recolour();
 > fit(true);
+>
+> // The page opens on the middle slice across z, or across the first axis that has slices.
+> function pickAxis(axis, index) {
+>   const n = slicesOf(axis).length;
+>   sliceView.axis = n ? axis : 'off';
+>   sliceView.index = index === undefined ? Math.floor(n / 2) : index;
+>   const input = document.querySelector('input[name=slice-axis][value="' + sliceView.axis + '"]');
+>   if (input) input.checked = true;
+>   showSlice();
+> }
+> document.querySelectorAll('input[name=slice-axis]').forEach((i) => {
+>   if (i.value !== 'off' && !slicesOf(i.value).length) i.disabled = true;
+>   i.addEventListener('change', () => pickAxis(i.value));
+> });
+> $('slice-at').addEventListener('input', (e) => { sliceView.index = Number(e.target.value); showSlice(); });
+> $('slice-layer').addEventListener('change', (e) => { sliceView.layer = e.target.value; showSlice(); });
+> if (!sliceData.list.length) $('slice-layer').disabled = true;
+> pickAxis(['z', 'x', 'y'].find((a) => slicesOf(a).length) || 'off');
 >
 > let drag = null;
 > canvas.addEventListener('contextmenu', (e) => e.preventDefault());
@@ -659,7 +934,11 @@ Recent commits:
 >   drag = { x: e.clientX, y: e.clientY, moved: 0, pan: e.button === 2 || e.button === 1 || e.shiftKey };
 > });
 > canvas.addEventListener('pointermove', (e) => {
->   if (!drag) return;
+>   if (!drag) {
+>     const box = canvas.getBoundingClientRect();
+>     showProbe(sliceAt(e.clientX - box.left, e.clientY - box.top));
+>     return;
+>   }
 >   const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
 >   drag.x = e.clientX; drag.y = e.clientY; drag.moved += Math.abs(dx) + Math.abs(dy);
 >   if (drag.pan) {
@@ -707,6 +986,16 @@ Recent commits:
 >       const name = model.parts[placed.part].edges[edge].drawn ? 'edges' : 'chords';
 >       select({ name, inst: inst - 1, edge });
 >     }
+>   } else if (key === 'slice') {  // slice=z.2: the third slice across z. slice=off: none
+>     const [axis, index] = value.split('.');
+>     pickAxis(/^[xyz]$/.test(axis) ? axis : 'off', index === undefined ? undefined : parseInt(index, 10) || 0);
+>   } else if (key === 'layer') {
+>     const option = Array.from($('slice-layer').options).find((o) => o.value === value);
+>     if (option) { $('slice-layer').value = value; sliceView.layer = value; showSlice(); }
+>   } else if (key === 'probe') {  // probe=10.20: the sample in column 10 of row 20 of the shown slice
+>     const [i, j] = value.split('.').map((v) => parseInt(v, 10));
+>     const s = sliceView.shown;
+>     if (s && i >= 0 && j >= 0 && i < s.nx && j < s.ny) showProbe({ s, i, j });
 >   }
 > });
 >
@@ -715,6 +1004,7 @@ Recent commits:
 > document.body.dataset.fgSegments = String(layers.edges.count);
 > document.body.dataset.fgChords = String(layers.chords.count);
 > document.body.dataset.fgInstances = String(model.instances.length);
+> document.body.dataset.fgSlices = String(sliceData.list.length);
 > if (document.body.dataset.fgStatus !== 'error') document.body.dataset.fgStatus = 'ok';
 > </script>
 > </body>

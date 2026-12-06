@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Community 79"
 location: "L88"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_79
 ---
 
 # Module graph (fg::graph): nodes, parameters, editing, validation, distance classes, serialization, diff
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:88](vscode://file/C:/Users/3agamawy/field
 - [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - `references` [EXTRACTED]
 - [[Module project (fgproject) project model, commands, revisions, stored resources]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Community_79

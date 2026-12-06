@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Reading List Papers"
+community: "Community 5"
 location: "L47"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reading_List_Papers
+  - community/Community_5
 ---
 
 # Priority A papers
@@ -91,4 +91,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:47](vscode://file/C:/Users/3agamawy/
 - [[Wang et al. 2024 Implicit Swept Volume SDF]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers
+#graphify/concept #graphify/EXTRACTED #community/Community_5

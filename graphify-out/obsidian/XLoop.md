@@ -30,8 +30,8 @@ struct XLoop {
 - [[coedges_1]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
-- [[vertex_3]] - `defines` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
+- [[vertex_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Part Writers"
-location: "L692"
+location: "L706"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:692](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:692)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:706](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:706)
 
 ```python
 class Writer:
@@ -98,7 +98,7 @@ class Writer:
             m = self.add("PLANE_ANGLE_MEASURE_WITH_UNIT(PLANE_ANGLE_MEASURE(%s),#%d)" %
                          (real(u.ang), base))
 ```
-*… 23 more lines: [tools/gen_step_fixtures.py:692-794](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:692)*
+*… 23 more lines: [tools/gen_step_fixtures.py:706-808](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:706)*
 <!-- context:end -->
 
 ## Connections

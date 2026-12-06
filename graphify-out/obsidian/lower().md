@@ -30,7 +30,7 @@ std::string lower(std::string_view s) {
 ## Connections
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[reader_units.cpp]] - `contains` [EXTRACTED]
-- [[string_36]] - `references` [EXTRACTED]
-- [[string_view_20]] - `references` [EXTRACTED]
+- [[string_41]] - `references` [EXTRACTED]
+- [[string_view_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

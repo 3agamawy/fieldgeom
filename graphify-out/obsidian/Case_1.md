@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 119"
+community: "Community 152"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_152
 ---
 
 # Case
@@ -30,8 +30,8 @@ struct Case {
 - [[expect_nearest()]] - `references` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
-- [[span_10]] - `defines` [EXTRACTED]
+- [[span_12]] - `defines` [EXTRACTED]
 - [[st]] - `defines` [EXTRACTED]
-- [[t0_2]] - `defines` [EXTRACTED]
+- [[t0_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_152

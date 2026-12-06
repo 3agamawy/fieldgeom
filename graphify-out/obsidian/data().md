@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "CLI Tests"
-location: "L19"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:19)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:26)
 
 ```cpp
 std::string data(const std::string& name) {
@@ -26,6 +26,7 @@ std::string data(const std::string& name) {
 ## Connections
 - [[TEST()_9]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CLI_Tests

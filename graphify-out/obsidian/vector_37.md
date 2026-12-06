@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Python Tools and Fixtures"
+community: "Community 45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Python_Tools_and_Fixtures
+  - community/Community_45
 ---
 
 # vector
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[model_names()]] - `references` [EXTRACTED]
+- [[EntityInfo]] - `references` [EXTRACTED]
+- [[Schema]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Python_Tools_and_Fixtures
+#graphify/code #graphify/EXTRACTED #community/Community_45

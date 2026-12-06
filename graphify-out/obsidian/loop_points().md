@@ -43,7 +43,7 @@ inline std::vector<Vec3> loop_points(const brep::Model& m, const brep::Loop& loo
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `calls` [EXTRACTED]
 - [[to_boundary()]] - `calls` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

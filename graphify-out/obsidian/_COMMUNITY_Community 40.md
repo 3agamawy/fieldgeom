@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 30
 ---
 
 # Community 40
 
-**Members:** 21 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
+- [[dot-find()]] - code - include/fieldgeom/api/engine.h
+- [[dot-import()_1]] - code - include/fieldgeom/io/importer.h
 - [[dot-import()_3]] - code - src/step/reader.cpp
+- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
+- [[dot-info()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-list()]] - code - include/fieldgeom/api/engine.h
 - [[dot-name()]] - code - include/fieldgeom/io/source.h
+- [[dot-probe()]] - code - include/fieldgeom/io/importer.h
 - [[dot-probe()_1]] - code - tests/api_test.cpp
 - [[dot-probe()_2]] - code - src/step/reader.cpp
+- [[dot-read()]] - code - src/api/engine.cpp
 - [[dot-read_at()]] - code - include/fieldgeom/io/source.h
 - [[dot-size()]] - code - include/fieldgeom/io/source.h
 - [[dot-~ByteSource()]] - code - include/fieldgeom/io/source.h
+- [[dot-~Importer()]] - code - include/fieldgeom/io/importer.h
 - [[ByteSource]] - code - include/fieldgeom/io/source.h
-- [[FileSourceFileSource()]] - code - src/io/source.cpp
-- [[FileSourceread_at()]] - code - src/io/source.cpp
+- [[Importer]] - code - include/fieldgeom/io/importer.h
+- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
+- [[ImporterRegistryadd()]] - code - src/api/engine.cpp
 - [[ImporterRegistryfind()]] - code - src/api/engine.cpp
-- [[MemorySourceMemorySource()]] - code - src/io/source.cpp
-- [[MemorySourceread_at()]] - code - src/io/source.cpp
-- [[P1.1 core additions, B-rep data model, byte sources]] - concept - docs/TASKS.md
-- [[cstring]] - concept
+- [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - concept - docs/ARCHITECTURE.md
+- [[STL is the second importer (P4) a triangle mesh is a face set of planar faces]] - concept - docs/ARCHITECTURE.md
+- [[StepImporter]] - code - src/step/reader.cpp
+- [[importers_]] - code - include/fieldgeom/api/engine.h
+- [[make_importer()]] - code - src/step/reader.cpp
 - [[read_all()]] - code - src/io/source.cpp
-- [[size_t_3]] - code
-- [[source.cpp]] - code - src/io/source.cpp
-- [[span_5]] - code
-- [[string_23]] - code
-- [[uint64_t_10]] - code
+- [[unique_ptr_3]] - code
+- [[unique_ptr_4]] - code
+- [[vector_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,30 +53,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Byte Sources]]
+- 9 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 141]]
 - 4 edges to [[_COMMUNITY_Job Context]]
-- 3 edges to [[_COMMUNITY_Import Job Internals]]
-- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_View Page Builder]]
+- 3 edges to [[_COMMUNITY_Byte Sources]]
+- 3 edges to [[_COMMUNITY_Community 120]]
 - 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Engine Import Jobs]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Engine Facade]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
+- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
 - 1 edge to [[_COMMUNITY_Core Unit Tests]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Importer Registry Tests]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
 
 ## Top bridge nodes
-- [[ByteSource]] - degree 18, connects to 6 communities
-- [[source.cpp]] - degree 12, connects to 5 communities
-- [[dot-import()_3]] - degree 9, connects to 4 communities
-- [[ImporterRegistryfind()]] - degree 5, connects to 3 communities
-- [[P1.1 core additions, B-rep data model, byte sources]] - degree 4, connects to 3 communities
+- [[ByteSource]] - degree 20, connects to 7 communities
+- [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - degree 9, connects to 6 communities
+- [[dot-import()_3]] - degree 9, connects to 5 communities
+- [[dot-read()]] - degree 10, connects to 4 communities
+- [[ImporterRegistry]] - degree 16, connects to 3 communities

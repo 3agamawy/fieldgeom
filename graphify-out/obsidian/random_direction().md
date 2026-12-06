@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 140"
+community: "Community 119"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_119
 ---
 
 # random_direction()
@@ -31,12 +31,12 @@ Vec3 random_direction(std::mt19937_64& rng) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[mt19937_64]] - `references` [EXTRACTED]
-- [[norm()]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[random_frame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_119

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Job Progress"
-location: "L30"
+community: "Community 62"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Job_Progress
+  - community/Community_62
 ---
 
 # Failed
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:30)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:39)
 
 ```cpp
 enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
@@ -24,4 +24,4 @@ enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancell
 ## Connections
 - [[JobState]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Job_Progress
+#graphify/code #graphify/EXTRACTED #community/Community_62

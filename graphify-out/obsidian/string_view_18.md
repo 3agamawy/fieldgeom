@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Job Context"
+community: "Diagnostic Severity"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Job_Context
+  - community/Diagnostic_Severity
 ---
 
 # string_view
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-report()_2]] - `references` [EXTRACTED]
+- [[Diagnosticsadd()]] - `references` [EXTRACTED]
+- [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
+- [[Diagnosticscount()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Job_Context
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

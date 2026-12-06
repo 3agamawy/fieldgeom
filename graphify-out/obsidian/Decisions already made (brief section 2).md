@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 33"
+community: "Product Readiness and Identity"
 location: "L16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Product_Readiness_and_Identity
 ---
 
 # Decisions already made (brief section 2)
@@ -37,4 +37,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:16](vscode://file/C:/Users/3agamawy/fiel
 - [[Units millimetres internally, STEP units converted on import]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

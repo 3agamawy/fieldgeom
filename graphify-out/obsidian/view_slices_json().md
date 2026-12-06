@@ -1,0 +1,119 @@
+---
+source_file: "apps/fg/view_slices.cpp"
+type: "code"
+community: "Community 148"
+location: "L134"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_148
+---
+
+# view_slices_json()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:134)
+
+```cpp
+std::string view_slices_json(const api::Scene& scene, const Slices& slices) {
+  // Every surface a sample names, once. Entry 0 stands for "none".
+  using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
+  std::map<Key, std::uint32_t> index;
+  std::vector<eval::PatchId> patches;
+  const auto index_of = [&](const eval::PatchId& p) {
+    const auto [it, fresh] = index.try_emplace(Key{p.node, p.face, p.instance}, 0U);
+    if (fresh) {
+      patches.push_back(p);
+      it->second = static_cast<std::uint32_t>(patches.size());
+    }
+    return it->second;
+  };
+
+  JsonWriter j;
+  j.begin_object();
+  j.key("note").text(slices.note);
+  // What the field cannot answer, as building it found.
+  j.key("diagnostics").begin_array();
+  for (const Diagnostic& d : scene.diagnostics.items()) {
+    j.begin_object();
+    j.key("severity").text(to_string(d.severity));
+    j.key("code").text(d.code);
+    j.key("id").count(d.entity_id);
+    j.key("message").text(d.message);
+    j.key("effect").text(d.effect);
+    j.end_object();
+  }
+  j.end_array();
+  j.key("list").begin_array();
+  for (const Slice& s : slices.list) {
+    if (s.samples.size() != std::size_t{s.request.nx} * s.request.ny) continue;
+    std::vector<unsigned char> value;
+    std::vector<unsigned char> bound;
+    std::vector<unsigned char> patch;
+    std::vector<unsigned char> status;
+    for (const eval::Sample& sample : s.samples) {
+      put_f64(value, sample.value);
+      put_f32_up(bound, sample.error_bound);
+      put(patch, index_of(sample.patch));
+      status.push_back(static_cast<unsigned char>(sample.status));
+    }
+    j.begin_object();
+    j.key("axis").text(std::string(1, s.axis));
+    j.key("at").number(s.at);
+    j.key("origin");
+    vector(j, s.request.plane.origin);
+    j.key("u");
+    vector(j, s.request.plane.x);
+    j.key("v");
+    vector(j, s.request.plane.y);
+    j.key("width").number(s.request.width);
+    j.key("height").number(s.request.height);
+    j.key("nx").count(s.request.nx);
+    j.key("ny").count(s.request.ny);
+    j.key("value").text(base64(value));
+    j.key("bound").text(base64(bound));
+    j.key("patch").text(base64(patch));
+    j.key("status").text(base64(status));
+    j.end_object();
+  }
+  j.end_array();
+
+  j.key("patches").begin_array();
+  j.null();
+  for (const eval::PatchId& p : patches) {
+    const api::PatchInfo info = api::describe(scene, p);
+    if (!info.known) {
+      j.null();
+      continue;
+    }
+    const io::Part& part = scene.import.parts[info.part];
+    j.begin_object(true);
+    j.key("part").text(part.name);
+    j.key("path").text(api::path_text(scene, info));
+    if (info.has_face) {
+      const brep::Face& face = part.model.faces[info.face];
+      j.key("face").count(info.face);
+      j.key("id").count(face.source.entity_id);
+      j.key("type").text(face.source.entity_type);
+```
+*… 10 more lines: [apps/fg/view_slices.cpp:134-223](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:134)*
+<!-- context:end -->
+
+## Connections
+- [[dot-items()]] - `calls` [INFERRED]
+- [[JsonWriter]] - `references` [INFERRED]
+- [[Scene_6]] - `references` [EXTRACTED]
+- [[Slices]] - `references` [EXTRACTED]
+- [[base64()]] - `calls` [EXTRACTED]
+- [[put()]] - `calls` [EXTRACTED]
+- [[put_f32_up()]] - `calls` [EXTRACTED]
+- [[put_f64()]] - `calls` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `calls` [INFERRED]
+- [[vector()_1]] - `calls` [EXTRACTED]
+- [[view()]] - `calls` [INFERRED]
+- [[view_slices.cpp]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_148

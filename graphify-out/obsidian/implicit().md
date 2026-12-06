@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 119"
+community: "Community 150"
 location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_150
 ---
 
 # implicit()
@@ -39,10 +39,10 @@ double implicit(const SurfaceGeom& g, const Vec3& p) {
 
 ## Connections
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[expect_foot()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[norm()]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_150

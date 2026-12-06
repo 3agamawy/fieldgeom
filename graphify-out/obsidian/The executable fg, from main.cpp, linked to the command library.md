@@ -1,12 +1,12 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "concept"
-community: "Community 124"
+community: "Community 157"
 location: "L23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_157
 ---
 
 # The executable fg, from main.cpp, linked to the command library
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[appsCMakeLists.txt|apps/CMakeLists.txt]] · [apps/CMakeLists.txt:23](vscode://file/C:/Users/3agamawy/fieldgeom/apps/CMakeLists.txt:23)
+From [[appsCMakeLists.txt|apps/CMakeLists.txt]] · [apps/CMakeLists.txt:24](vscode://file/C:/Users/3agamawy/fieldgeom/apps/CMakeLists.txt:24)
 
 ```cmake
 add_executable(fg fg/main.cpp)
@@ -25,4 +25,4 @@ add_executable(fg fg/main.cpp)
 - [[appsCMakeLists.txt]] - `references` [EXTRACTED]
 - [[fgmain.cpp]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_124
+#graphify/concept #graphify/EXTRACTED #community/Community_157

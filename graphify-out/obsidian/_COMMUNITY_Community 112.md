@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 112
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,17 +16,15 @@ Where its members come from:
 ## Members
 - [[Arc]] - code - include/fieldgeom/brep/tessellate.h
 - [[Frame3]] - code - include/fieldgeom/core/vec.h
-- [[Sweep_1]] - code
 - [[a]] - code - include/fieldgeom/brep/tessellate.h
 - [[b]] - code - include/fieldgeom/brep/tessellate.h
 - [[compose()]] - code - include/fieldgeom/core/vec.h
 - [[frame_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[make_stretch()]] - code - tests/kernel_test.cpp
 - [[origin]] - code - include/fieldgeom/core/vec.h
-- [[place()]] - code - tests/solid_leaf_test.cpp
-- [[sweep_of()]] - code - tests/kernel_test.cpp
+- [[rotate()]] - code - include/fieldgeom/core/vec.h
 - [[t0_1]] - code - include/fieldgeom/brep/tessellate.h
 - [[t1_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[to_local()]] - code - include/fieldgeom/core/vec.h
 - [[to_world()]] - code - include/fieldgeom/core/vec.h
 - [[turn()]] - code - src/brep/face_set_data.h
 - [[x]] - code - include/fieldgeom/core/vec.h
@@ -41,31 +39,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 83]]
+- 7 edges to [[_COMMUNITY_Community 99]]
+- 6 edges to [[_COMMUNITY_Community 60]]
 - 5 edges to [[_COMMUNITY_Community 111]]
-- 5 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 83]]
 - 3 edges to [[_COMMUNITY_Assembly Reader]]
-- 3 edges to [[_COMMUNITY_Community 140]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 34]]
 - 2 edges to [[_COMMUNITY_Community 30]]
 - 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 158]]
 - 1 edge to [[_COMMUNITY_Core Unit Tests]]
 - 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 121]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 - 1 edge to [[_COMMUNITY_Inspect Report Writer]]
 
 ## Top bridge nodes
-- [[Frame3]] - degree 36, connects to 14 communities
-- [[compose()]] - degree 8, connects to 5 communities
-- [[make_stretch()]] - degree 7, connects to 5 communities
-- [[place()]] - degree 5, connects to 4 communities
-- [[to_world()]] - degree 5, connects to 3 communities
+- [[Frame3]] - degree 37, connects to 17 communities
+- [[compose()]] - degree 8, connects to 4 communities
+- [[rotate()]] - degree 7, connects to 4 communities
+- [[to_local()]] - degree 4, connects to 2 communities
+- [[to_world()]] - degree 4, connects to 2 communities

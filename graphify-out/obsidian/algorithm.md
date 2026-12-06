@@ -17,8 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check.cpp]] - `imports` [EXTRACTED]
+- [[cli.cpp]] - `imports` [EXTRACTED]
+- [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
@@ -45,6 +49,7 @@ tags:
 - [[reference.cpp]] - `imports` [EXTRACTED]
 - [[report.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
+- [[scene.cpp]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[sha256.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
@@ -53,5 +58,6 @@ tags:
 - [[tessellate.cpp]] - `imports` [EXTRACTED]
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
+- [[view_slices.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_60

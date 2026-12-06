@@ -22,7 +22,7 @@ Where its members come from:
 - [[ParseLimits]] - code - include/fieldgeom/step/part21.h
 - [[max_nesting]] - code - include/fieldgeom/step/part21.h
 - [[parse_exchange_file()]] - code - src/step/part21.cpp
-- [[string_view_3]] - code
+- [[string_view_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,6 +44,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[parse_exchange_file()]] - degree 8, connects to 6 communities
 - [[dot-Parser()]] - degree 6, connects to 4 communities
-- [[string_view_3]] - degree 10, connects to 3 communities
+- [[string_view_4]] - degree 10, connects to 3 communities
 - [[ParseLimits]] - degree 6, connects to 3 communities
 - [[NameEq]] - degree 3, connects to 2 communities

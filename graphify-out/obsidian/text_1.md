@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Spline and Edge Tests"
-location: "L786"
+community: "Community 85"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Spline_and_Edge_Tests
+  - community/Community_85
 ---
 
 # text
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:786](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:786)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:434](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:434)
 
 ```cpp
   std::string text;
@@ -22,6 +22,6 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:786](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Ring]] - `defines` [EXTRACTED]
+- [[Box]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_85

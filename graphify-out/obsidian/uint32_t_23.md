@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-spline Forms"
+community: "Community 50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_50
 ---
 
 # uint32_t
@@ -17,7 +17,14 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Form]] - `references` [EXTRACTED]
-- [[basis()]] - `references` [EXTRACTED]
+- [[dot-intern()]] - `references` [EXTRACTED]
+- [[dot-parse_list_body()]] - `references` [EXTRACTED]
+- [[dot-parse_param()]] - `references` [EXTRACTED]
+- [[dot-read_keyword()]] - `references` [EXTRACTED]
+- [[dot-report_failure()]] - `references` [EXTRACTED]
+- [[dot-skip_section()]] - `references` [EXTRACTED]
+- [[dot-skip_signature()]] - `references` [EXTRACTED]
+- [[Parser]] - `references` [EXTRACTED]
+- [[append_utf8()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_50

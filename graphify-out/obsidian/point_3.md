@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "B-rep Topology Types"
-location: "L95"
+community: "Community 151"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_151
 ---
 
 # point
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:95)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:69)
 
 ```cpp
-  Vec3 point;
+  Interval distance;       // contains the distance from p to the stretch
+  IVec3 point;             // contains a point of the stretch no farther from p than distance.hi()
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Vertex]] - `defines` [EXTRACTED]
+- [[Nearest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_151

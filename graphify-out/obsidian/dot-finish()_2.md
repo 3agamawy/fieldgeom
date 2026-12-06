@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Import Job Internals"
-location: "L40"
+community: "Community 62"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Import_Job_Internals
+  - community/Community_62
 ---
 
 # .finish()
@@ -14,23 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::ImportJob::Impl::finish` · in [[engine.cpp]] · [src/api/engine.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:40)
+`fg::api::Job::Core::finish` · in [[engine.cpp]] · [src/api/engine.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:61)
 
 ```cpp
-  void finish(JobState state, std::string_view stage) {
+  void finish(JobState state) {
     const std::lock_guard<std::mutex> lock(mutex);
     progress.state = state;
-    progress.stage = stage;
+    progress.stage = state == JobState::Succeeded ? "done" : to_string(state);
     if (state == JobState::Succeeded) progress.fraction = 1.0;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_3]] - `calls` [EXTRACTED]
-- [[Engineimport_file()]] - `calls` [EXTRACTED]
-- [[ImportJobImpl]] - `method` [EXTRACTED]
+- [[dot-fail()_1]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[JobCore]] - `method` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals
+#graphify/code #graphify/EXTRACTED #community/Community_62

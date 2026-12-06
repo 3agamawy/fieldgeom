@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 7"
+community: "Community 5"
 location: "L112"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_5
 ---
 
 # Hook M5: curves traced on fields are a reusable result type with identity
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:112](vscode://file/C:/Users/3agamawy/f
 - [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - `references` [EXTRACTED]
 - [[M5 curve tracing and 3D constant engagement (research risk)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_7
+#graphify/concept #graphify/EXTRACTED #community/Community_5

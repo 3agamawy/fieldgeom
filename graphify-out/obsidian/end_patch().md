@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 61"
-location: "L1319"
+location: "L1338"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1319](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1319)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1338](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1338)
 
 ```python
     def end_patch(w, k):

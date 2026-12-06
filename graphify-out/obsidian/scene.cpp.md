@@ -1,0 +1,326 @@
+---
+source_file: "src/api/scene.cpp"
+type: "code"
+community: "Community 141"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_141
+---
+
+# scene.cpp
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 284 lines
+
+Recent commits:
+
+- 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
+
+> [!abstract]- Full source (284 lines)
+> ```cpp
+> #include "fieldgeom/api/scene.h"
+>
+> #include <algorithm>
+> #include <map>
+> #include <span>
+> #include <utility>
+>
+> namespace fg::api {
+>
+> namespace {
+>
+> using graph::Kind;
+> using graph::NodeId;
+>
+> // The numbers of the placed solids below a component, counted without walking the expanded tree.
+> constexpr std::uint64_t kCountLimit = std::uint64_t{1} << 62;
+> std::uint64_t add_capped(std::uint64_t a, std::uint64_t b) { return std::min(kCountLimit, a + b); }
+>
+> class Builder {
+>  public:
+>   Builder(Scene& scene, JobContext& job) : s_(scene), job_(job) {}
+>
+>   // False: the job was cancelled.
+>   bool run() {
+>     if (!solids()) return false;
+>     const io::Assembly& assembly = s_.import.assembly;
+>     s_.components.assign(assembly.components.size(), NodeId{});
+>     placed_.assign(assembly.components.size(), 0);
+>     order();
+>     if (!count()) return true;  // refused, and said so
+>
+>     for (const std::uint32_t c : order_) component(c);
+>     std::vector<NodeId> tops;
+>     for (const std::uint32_t r : assembly.roots) {
+>       if (r < s_.components.size() && s_.components[r].v != 0) tops.push_back(s_.components[r]);
+>     }
+>     for (std::size_t p = 0; p < part_nodes_.size(); ++p) {
+>       if (part_nodes_[p].v == 0 || part_used_[p]) continue;
+>       const io::Part& part = s_.import.parts[p];
+>       s_.diagnostics.add(Severity::Warning, "scene.part_not_placed", part.source, 0,
+>                          "part \"" + part.name + "\" is used by no component of the assembly",
+>                          "it is kept where its own coordinates put it");
+>       tops.push_back(part_nodes_[p]);
+>     }
+>     s_.root = unite(tops, s_.import.file.name);
+>     if (s_.root.v == 0) {
+>       s_.diagnostics.add(Severity::Warning, "scene.empty", SourceRef{}, 0,
+>                          "the import holds no solid", "there is nothing to evaluate");
+>       return true;
+>     }
+>     if (job_.cancelled()) return false;
+>     job_.report("compiling the field", 0.9);
+>     compile::Compiled compiled = compile::compile(s_.graph, s_.root, resources(s_));
+>     for (Diagnostic& d : compiled.diagnostics) s_.diagnostics.add(std::move(d));
+>     s_.program = std::move(compiled.program);
+>     return true;
+>   }
+>
+>  private:
+>   // One FaceSet node per solid, and one node per part.
+>   bool solids() {
+>     std::size_t total = 0;
+>     for (const io::Part& part : s_.import.parts) total += part.model.solids.size();
+>     std::size_t done = 0;
+>     part_nodes_.assign(s_.import.parts.size(), NodeId{});
+>     part_used_.assign(s_.import.parts.size(), false);
+>     for (std::size_t p = 0; p < s_.import.parts.size(); ++p) {
+>       const io::Part& part = s_.import.parts[p];
+>       std::vector<NodeId> nodes;
+>       for (std::size_t k = 0; k < part.model.solids.size(); ++k) {
+>         if (job_.cancelled()) return false;
+>         job_.report("preparing the solids",
+>                     0.9 * static_cast<double>(done++) / static_cast<double>(total));
+>         const double tolerance = k < part.check.solids.size()
+>                                      ? part.check.solids[k].measured_tolerance
+>                                      : part.check.measured_tolerance;
+>         SceneSolid solid;
+>         solid.part = static_cast<std::uint32_t>(p);
+>         solid.solid = static_cast<std::uint32_t>(k);
+>         solid.set = brep::FaceSet::build(part.model, solid.solid, tolerance, s_.diagnostics);
+>         const brep::FaceSetInfo& info = solid.set->info();
+>         const bool exact = info.bound_only == 0 && info.unbounded == 0 && info.closed;
+>         const std::string& name = part.model.solids[k].name;
+>         solid.node = s_.graph.add_face_set(graph::ResourceId{info.id}, exact,
+>                                            name.empty() ? part.name : name);
+>         nodes.push_back(solid.node);
+>         s_.solids.push_back(std::move(solid));
+>       }
+>       part_nodes_[p] = unite(nodes, part.name);
+>     }
+>     return true;
+>   }
+>
+>   NodeId unite(const std::vector<NodeId>& inputs, const std::string& name) {
+>     if (inputs.empty()) return {};
+>     if (inputs.size() == 1) return inputs[0];
+>     return s_.graph.add(Kind::Union, std::span<const NodeId>(inputs),
+>                         std::span<const graph::Scalar>(), name);
+>   }
+>
+>   const io::Component* at(std::uint32_t c) const {
+>     const std::vector<io::Component>& all = s_.import.assembly.components;
+>     return c < all.size() ? &all[c] : nullptr;
+>   }
+>
+>   // The components under the roots, every one after the components it uses. Done with a stack
+>   // of its own, so that a deep assembly cannot overflow the call stack. An importer promises an
+>   // assembly without cycles. Should one arrive all the same, the use that closes it is left out
+>   // and reported (scene.bad_occurrence).
+>   void order() {
+>     const std::vector<io::Component>& all = s_.import.assembly.components;
+>     std::vector<std::uint8_t> state(all.size(), 0);  // 0 new, 1 open, 2 done
+>     rank_.assign(all.size(), kNoComponent);
+>     std::vector<std::pair<std::uint32_t, std::size_t>> stack;
+>     for (const std::uint32_t root : s_.import.assembly.roots) {
+>       if (root >= all.size() || state[root] != 0) continue;
+>       state[root] = 1;
+>       stack.emplace_back(root, 0);
+>       while (!stack.empty()) {
+>         const std::uint32_t c = stack.back().first;
+>         const std::size_t k = stack.back().second;
+>         if (k == all[c].children.size()) {
+>           state[c] = 2;
+>           rank_[c] = static_cast<std::uint32_t>(order_.size());
+>           order_.push_back(c);
+>           stack.pop_back();
+>           continue;
+>         }
+>         ++stack.back().second;
+>         const std::uint32_t child = all[c].children[k].component;
+>         if (child < all.size() && state[child] == 0) {
+>           state[child] = 1;
+>           stack.emplace_back(child, 0);
+>         }
+>       }
+>     }
+>   }
+>
+>   // How many placed solids the field would have. A file can make the expanded tree far larger
+>   // than itself, and every placed solid is a leaf of the program.
+>   bool count() {
+>     std::uint64_t total = 0;
+>     for (const std::uint32_t c : order_) {
+>       const io::Component& component = *at(c);
+>       std::uint64_t n = 0;
+>       if (component.part >= 0 &&
+>           static_cast<std::size_t>(component.part) < s_.import.parts.size()) {
+>         n = s_.import.parts[static_cast<std::size_t>(component.part)].model.solids.size();
+>       }
+>       for (const io::Occurrence& o : component.children) {
+>         if (usable(c, o)) n = add_capped(n, placed_[o.component]);
+>       }
+>       placed_[c] = n;
+>     }
+>     for (const std::uint32_t r : s_.import.assembly.roots) {
+>       if (at(r) != nullptr) total = add_capped(total, placed_[r]);
+>     }
+>     if (total <= kMaxPlacedSolids) return true;
+>     s_.diagnostics.add(
+>         Severity::Error, "scene.too_many_placements", SourceRef{}, 0,
+>         "the assembly places " +
+>             (total >= kCountLimit ? std::string("more than 4e18") : std::to_string(total)) +
+>             " solids, and the limit is " + std::to_string(kMaxPlacedSolids),
+>         "no field is built for this import");
+>     return false;
+>   }
+>
+>   // A use that can be followed: its component was finished before the one that uses it.
+>   bool usable(std::uint32_t user, const io::Occurrence& o) const {
+>     return o.component < rank_.size() && rank_[o.component] < rank_[user];
+>   }
+>
+>   void component(std::uint32_t c) {
+>     const io::Component& component = *at(c);
+>     std::vector<NodeId> inputs;
+>     if (component.part >= 0 && static_cast<std::size_t>(component.part) < part_nodes_.size()) {
+>       const std::size_t p = static_cast<std::size_t>(component.part);
+>       part_used_[p] = true;
+>       if (part_nodes_[p].v != 0) inputs.push_back(part_nodes_[p]);
+>     }
+>     for (std::size_t k = 0; k < component.children.size(); ++k) {
+>       const io::Occurrence& o = component.children[k];
+>       if (!usable(c, o)) {
+>         s_.diagnostics.add(
+>             Severity::Error, "scene.bad_occurrence", o.source, 0,
+>             "occurrence \"" + o.name + "\" in component \"" + component.name +
+>                 (o.component < rank_.size() ? "\" uses a component that contains it"
+>                                             : "\" names a component that does not exist"),
+>             "this use is left out of the field");
+>         continue;
+>       }
+>       if (s_.components[o.component].v == 0) continue;  // nothing to place
+>       const Frame3& f = o.to_parent;
+>       const graph::Scalar frame[12] = {f.origin.x, f.origin.y, f.origin.z, f.x.x, f.x.y, f.x.z,
+>                                        f.y.x,      f.y.y,      f.y.z,      f.z.x, f.z.y, f.z.z};
+>       const NodeId child = s_.components[o.component];
+>       const NodeId placed =
+>           s_.graph.add(Kind::Transform, std::span<const NodeId>(&child, 1), frame, o.name);
+>       s_.occurrences.push_back({placed, c, static_cast<std::uint32_t>(k)});
+>       inputs.push_back(placed);
+>     }
+>     s_.components[c] = unite(inputs, component.name);
+>   }
+>
+>   Scene& s_;
+>   JobContext& job_;
+>   std::vector<NodeId> part_nodes_;  // per part. v == 0: it has no solid
+>   std::vector<bool> part_used_;
+>   std::vector<std::uint32_t> order_;
+>   std::vector<std::uint32_t> rank_;  // per component: its place in order_
+>   std::vector<std::uint64_t> placed_;
+> };
+>
+> }  // namespace
+>
+> std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job) {
+>   auto scene = std::make_shared<Scene>();
+>   scene->import = std::move(import);
+>   Builder builder(*scene, job);
+>   if (!builder.run()) return nullptr;
+>   return scene;
+> }
+>
+> compile::Resources resources(const Scene& scene) {
+>   auto sets = std::make_shared<std::map<Digest, std::shared_ptr<const brep::FaceSet>>>();
+>   for (const SceneSolid& solid : scene.solids) sets->emplace(solid.set->info().id, solid.set);
+>   return [sets](const graph::ResourceId& id) {
+>     const auto found = sets->find(id.hash);
+>     return found == sets->end() ? std::shared_ptr<const brep::FaceSet>() : found->second;
+>   };
+> }
+>
+> PatchInfo describe(const Scene& scene, const eval::PatchId& patch) {
+>   PatchInfo out;
+>   // Nodes are numbered in the order they were made, so both tables are sorted by node.
+>   const auto solid =
+>       std::lower_bound(scene.solids.begin(), scene.solids.end(), patch.node,
+>                        [](const SceneSolid& s, std::uint64_t node) { return s.node.v < node; });
+>   if (solid == scene.solids.end() || solid->node.v != patch.node) return out;
+>   if (scene.program == nullptr || patch.instance >= scene.program->instances.size()) return out;
+>   for (const NodeId above : scene.program->instances[patch.instance].path) {
+>     const auto o =
+>         std::lower_bound(scene.occurrences.begin(), scene.occurrences.end(), above,
+>                          [](const SceneOccurrence& a, NodeId node) { return a.node < node; });
+>     if (o == scene.occurrences.end() || o->node != above) return PatchInfo{};
+>     out.path.push_back(static_cast<std::uint32_t>(o - scene.occurrences.begin()));
+>   }
+>   out.known = true;
+>   out.part = solid->part;
+>   out.solid = solid->solid;
+>   out.face = patch.face;
+>   out.has_face = patch.face < scene.import.parts[out.part].model.faces.size();
+>   out.root = kNoComponent;
+>   if (!out.path.empty()) {
+>     out.root = scene.occurrences[out.path[0]].parent;
+>   } else {
+>     const io::Assembly& assembly = scene.import.assembly;
+>     for (const std::uint32_t r : assembly.roots) {
+>       if (r < assembly.components.size() &&
+>           assembly.components[r].part == static_cast<std::int32_t>(out.part)) {
+>         out.root = r;
+>         break;
+>       }
+>     }
+>   }
+>   return out;
+> }
+>
+> const io::Occurrence& occurrence(const Scene& scene, std::uint32_t index) {
+>   const SceneOccurrence& o = scene.occurrences.at(index);
+>   return scene.import.assembly.components.at(o.parent).children.at(o.child);
+> }
+>
+> std::string path_text(const Scene& scene, const PatchInfo& info) {
+>   std::string out;
+>   for (const std::uint32_t index : info.path) {
+>     const io::Occurrence& o = occurrence(scene, index);
+>     if (!out.empty()) out += '/';
+>     out += o.name.empty() ? "#" + std::to_string(o.source.entity_id) : o.name;
+>   }
+>   return out;
+> }
+>
+> }  // namespace fg::api
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Builder_1]] - `contains` [EXTRACTED]
+- [[add_capped()]] - `contains` [EXTRACTED]
+- [[algorithm]] - `imports` [EXTRACTED]
+- [[build_scene()]] - `contains` [EXTRACTED]
+- [[describe()_2]] - `contains` [EXTRACTED]
+- [[map_3]] - `imports` [EXTRACTED]
+- [[occurrence()]] - `contains` [EXTRACTED]
+- [[path_text()]] - `contains` [EXTRACTED]
+- [[resources()]] - `contains` [EXTRACTED]
+- [[scene.h]] - `imports` [EXTRACTED]
+- [[span_13]] - `imports` [EXTRACTED]
+- [[utility]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_141

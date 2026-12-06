@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P1.md"
 type: "concept"
-community: "Fuzz Test"
+community: "Community 94"
 location: "L20"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Fuzz_Test
+  - community/Community_94
 ---
 
 # 10,000 corrupted copies: no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s
@@ -27,4 +27,4 @@ Open in VS Code: [docs/reports/P1.md:20](vscode://file/C:/Users/3agamawy/fieldge
 - [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - `references` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Fuzz_Test
+#graphify/concept #graphify/INFERRED #community/Community_94

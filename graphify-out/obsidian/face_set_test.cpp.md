@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 939 lines
+File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 993 lines
 
 Recent commits:
 
+- 2026-12-05 · `f36c6c3` · brep: a ray is given up beside a face's edge as well as on it
+- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `dd8be2a` · brep: a face set carries the content id of its solid
 - 2026-12-05 · `e9e2cf0` · brep: a face on a B-spline surface is bounded by the surface's box
 - 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
@@ -30,7 +32,7 @@ Opening comment:
 // sampled faces, a slow in-trim test by winding numbers, and counting crossings along rays.
 ```
 
-> [!abstract]- Full source (939 lines)
+> [!abstract]- Full source (993 lines)
 > ```cpp
 > // Tests for imported solids (P2 criteria 7 to 17, docs/specs/P2.md). A test never compares the
 > // code with itself: the references are the Boolean twin of each model, a brute-force search over
@@ -71,20 +73,12 @@ Opening comment:
 >
 > constexpr std::uint64_t kSeed = 0x5eed'2b07;
 >
-> const char* const kModels[] = {"box.stp",
->                                "cylinder_seam.stp",
->                                "cylinder_seamless.stp",
->                                "sphere_seam.stp",
->                                "sphere_vertex_loop.stp",
->                                "torus.stp",
->                                "cone_frustum.stp",
->                                "cone_apex.stp",
->                                "cylinder_cut.stp",
->                                "cylinder_rounded.stp",
->                                "bracket.stp",
->                                "box_void.stp",
->                                "sphere_cap.stp",
->                                "wedge.stp"};
+> const char* const kModels[] = {
+>     "box.stp",          "cylinder_seam.stp",      "cylinder_seamless.stp",
+>     "sphere_seam.stp",  "sphere_vertex_loop.stp", "torus.stp",
+>     "cone_frustum.stp", "cone_apex.stp",          "cone_bare_apex.stp",
+>     "cylinder_cut.stp", "cylinder_rounded.stp",   "bracket.stp",
+>     "box_void.stp",     "sphere_cap.stp",         "wedge.stp"};
 >
 > // One test model with everything the tests compare it against. Built once.
 > struct Loaded {
@@ -618,6 +612,68 @@ Opening comment:
 >   }
 > }
 >
+> // Every plane of the box is moved 0.3 mm along its own normal. The edges and the vertices stay,
+> // so each face now ends in a step of that height. A ray can pass through such a step and meet
+> // neither of the two faces, or both: it must be given up, never counted.
+> TEST(FaceSet, ARayNeverSlipsThroughTheStepBetweenTwoFaces) {
+>   const double delta = 0.3;
+>   const int count = full_tier() ? 100000 : 3000;
+>   fg::brep::Model m = *loaded("box.stp").model;
+>   for (fg::brep::Surface& s : m.surfaces) {
+>     if (s.kind == fg::brep::SurfaceKind::Plane) {
+>       s.frame.origin = s.frame.origin + delta * s.frame.z;
+>     }
+>   }
+>   fg::Diagnostics found;
+>   const fg::brep::ModelCheck check = fg::brep::check(m, -1.0, found);
+>   const double measured = check.solids.at(0).measured_tolerance;
+>   EXPECT_NEAR(measured, delta, 1e-9);
+>   fg::Diagnostics diagnostics;
+>   const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, measured, diagnostics);
+>   ASSERT_NE(set, nullptr);
+>   EXPECT_FALSE(set->info().inside_out);
+>
+>   const Twin twin = twin_of("box.stp");
+>   const Box3 b = loaded("box.stp").box;
+>   std::mt19937_64 rng(kSeed + 18);
+>   std::uniform_real_distribution<double> unit(0.0, 1.0);
+>   int clear = 0;
+>   int decided = 0;
+>   int failures = 0;
+>   for (int i = 0; i < count; ++i) {
+>     const Vec3 p{b.lo.x - 5.0 + unit(rng) * (b.hi.x - b.lo.x + 10.0),
+>                  b.lo.y - 5.0 + unit(rng) * (b.hi.y - b.lo.y + 10.0),
+>                  b.lo.z - 5.0 + unit(rng) * (b.hi.z - b.lo.z + 10.0)};
+>     // The solid the file states is the box up to the steps: farther from its surface the side
+>     // is the box's.
+>     const double was = plain_field(twin.g, twin.root, p);
+>     if (std::fabs(was) <= 4.0 * delta) {
+>       continue;
+>     }
+>     ++clear;
+>     const Tri rays = set->inside_by_rays(p);
+>     if (rays != Tri::Maybe) {
+>       ++decided;
+>       if ((rays == Tri::Yes) != (was < 0.0) && ++failures <= 5) {
+>         ADD_FAILURE() << "rays say " << (rays == Tri::Yes ? "inside" : "outside") << " at (" << p.x
+>                       << ", " << p.y << ", " << p.z << "), the box says " << was;
+>       }
+>     }
+>     const FaceSetSample s = set->eval(p);
+>     if (((s.value.lo() > 0.0 && was < 0.0) || (s.value.hi() < 0.0 && was > 0.0)) &&
+>         ++failures <= 5) {
+>       ADD_FAILURE() << "wrong sign at (" << p.x << ", " << p.y << ", " << p.z << "): value ["
+>                     << s.value.lo() << ", " << s.value.hi() << "], the box says " << was;
+>     }
+>   }
+>   EXPECT_EQ(failures, 0);
+>   // Giving up is allowed, but most rays are nowhere near a step.
+>   EXPECT_GT(2 * decided, clear);
+>   std::cout << "[   info   ] planes moved " << delta << " mm, measured gap " << measured
+>             << " mm: " << clear << " points clear of the surface, rays decided at " << decided
+>             << "\n";
+> }
+>
 > // ----------------------------------------------------------------------------- criterion 16
 > // What is asked of a solid some of whose faces are known only as boxes, against the same solid
 > // with every face evaluated. `boxes` are the boxes of those faces as the test knows them.
@@ -978,7 +1034,7 @@ Opening comment:
 - [[Loaded]] - `contains` [EXTRACTED]
 - [[TEST()_6]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[at()_2]] - `contains` [EXTRACTED]
+- [[at()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -998,7 +1054,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[refit_edges()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[string_42]] - `imports` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[string_47]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

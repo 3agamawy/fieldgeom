@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 2"
+community: "Community 94"
 location: "L168"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_2
+  - community/Community_94
 ---
 
 # P1 criterion 8: the measured tolerance equals the constructed displacement
@@ -27,4 +27,4 @@ Open in VS Code: [docs/specs/P1.md:168](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_2
+#graphify/concept #graphify/INFERRED #community/Community_94

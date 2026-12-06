@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 13
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[P1 criterion 9 fg inspect --json equals the stored report]] - concept - docs/specs/P1.md
-- [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]] - rationale - apps/CMakeLists.txt
+- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
+- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
 - [[Version]] - code - include/fieldgeom/version.h
+- [[benchmain.cpp]] - code - bench/main.cpp
+- [[bench_harness_test.cpp]] - code - tests/bench_harness_test.cpp
+- [[charconv]] - concept
 - [[cli.cpp]] - code - apps/fg/cli.cpp
-- [[cli.h]] - code - apps/fg/cli.h
-- [[cli_test.cpp]] - code - tests/cli_test.cpp
-- [[fcntl]] - concept
-- [[fgmain.cpp]] - code - apps/fg/main.cpp
 - [[filesystem]] - concept
-- [[fstream]] - concept
 - [[harness.cpp]] - code - bench/harness.cpp
-- [[io]] - concept
-- [[main()]] - code - apps/fg/main.cpp
+- [[harness.h]] - code - bench/harness.h
+- [[main()]] - code - bench/main.cpp
 - [[major_version]] - code - include/fieldgeom/version.h
-- [[map_3]] - concept
 - [[minor_version]] - code - include/fieldgeom/version.h
+- [[optional_1]] - concept
 - [[patch_version]] - code - include/fieldgeom/version.h
+- [[probe.cpp]] - code - apps/fg/probe.cpp
+- [[probe.h]] - code - apps/fg/probe.h
 - [[psapi]] - concept
 - [[resource_1]] - concept
-- [[set_2]] - concept
-- [[sstream]] - concept
+- [[set_3]] - concept
+- [[stdexcept]] - concept
 - [[system_error]] - concept
-- [[utility]] - concept
 - [[version.h]] - code - include/fieldgeom/version.h
 - [[windows]] - concept
 
@@ -49,33 +48,27 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 19 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 10 edges to [[_COMMUNITY_Community 123]]
 - 10 edges to [[_COMMUNITY_Community 60]]
-- 8 edges to [[_COMMUNITY_Community 132]]
-- 7 edges to [[_COMMUNITY_CLI Tests]]
-- 7 edges to [[_COMMUNITY_Step 1 Commands and Report]]
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 5 edges to [[_COMMUNITY_Python Tools and Fixtures]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 132]]
+- 7 edges to [[_COMMUNITY_Community 141]]
+- 5 edges to [[_COMMUNITY_Community 136]]
+- 5 edges to [[_COMMUNITY_Step 1 Commands and Report]]
+- 5 edges to [[_COMMUNITY_Community 143]]
+- 4 edges to [[_COMMUNITY_Community 94]]
 - 3 edges to [[_COMMUNITY_Community 137]]
-- 3 edges to [[_COMMUNITY_Community 143]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Fuzz Test]]
+- 2 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_View Index Entries]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
 - 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
-- [[harness.cpp]] - degree 30, connects to 9 communities
-- [[fgmain.cpp]] - degree 11, connects to 6 communities
-- [[fstream]] - degree 8, connects to 5 communities
-- [[map_3]] - degree 6, connects to 5 communities
-- [[sstream]] - degree 6, connects to 5 communities
+- [[harness.cpp]] - degree 30, connects to 10 communities
+- [[cli.cpp]] - degree 21, connects to 6 communities
+- [[harness.h]] - degree 17, connects to 6 communities
+- [[probe.cpp]] - degree 21, connects to 4 communities
+- [[bench_harness_test.cpp]] - degree 8, connects to 4 communities

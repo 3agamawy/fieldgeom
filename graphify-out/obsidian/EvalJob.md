@@ -1,0 +1,42 @@
+---
+source_file: "include/fieldgeom/api/engine.h"
+type: "code"
+community: "Community 120"
+location: "L95"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_120
+---
+
+# EvalJob
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::api::EvalJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:95)
+
+```cpp
+// Evaluating a batch of points on a scene.
+class EvalJob final : public Job {
+ public:
+  // After wait(): one sample per point, in the order of the points. Empty unless the job
+  // succeeded.
+  std::span<const eval::Sample> samples() const;
+
+ private:
+  friend class Engine;
+  struct Impl;
+  explicit EvalJob(std::unique_ptr<Impl> impl);
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-samples()]] - `method` [EXTRACTED]
+- [[Engineevaluate()]] - `references` [EXTRACTED]
+- [[EvalJobsamples()]] - `method` [EXTRACTED]
+- [[Job]] - `inherits` [EXTRACTED]
+- [[engine.h]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_120

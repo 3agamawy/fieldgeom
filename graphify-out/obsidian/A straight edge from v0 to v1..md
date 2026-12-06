@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Fixture Solid Builders"
-location: "L269"
+location: "L270"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:269-270](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:269)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:270-271](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:270)
 
 ```python
         """A straight edge from v0 to v1."""

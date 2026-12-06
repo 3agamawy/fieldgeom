@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Core Headers and Tests"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Headers_and_Tests
+  - community/Community_60
 ---
 
 # api_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 209 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 375 lines
 
 Recent commits:
 
+- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
@@ -27,23 +28,32 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (209 lines)
+> [!abstract]- Full source (375 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
 > #include <gtest/gtest.h>
 >
+> #include <algorithm>
 > #include <atomic>
 > #include <chrono>
+> #include <cmath>
 > #include <future>
+> #include <iostream>
 > #include <memory>
+> #include <random>
+> #include <span>
 > #include <stdexcept>
 > #include <string>
 > #include <thread>
+> #include <vector>
 >
 > #include "fieldgeom/api/engine.h"
+> #include "fieldgeom/api/scene.h"
 > #include "fieldgeom/core/job.h"
+> #include "fieldgeom/eval/evaluator.h"
 > #include "fieldgeom/io/report.h"
+> #include "fieldgeom/query/query.h"
 > #include "fieldgeom/step/reader.h"
 >
 > namespace {
@@ -101,7 +111,7 @@ Opening comment:
 > TEST(Engine, HasAVersionAndReadsStep) {
 >   const auto engine = Engine::create();
 >   EXPECT_EQ(engine->version().major, 0);
->   EXPECT_EQ(engine->version().minor, 1);
+>   EXPECT_EQ(engine->version().minor, 2);
 >   const auto list = engine->importers().list();
 >   ASSERT_EQ(list.size(), 1u);
 >   EXPECT_EQ(list[0].name, "STEP");
@@ -229,6 +239,163 @@ Opening comment:
 >   }
 > }
 >
+> // ------------------------------------------------------------------- load and evaluate
+> std::vector<fg::Vec3> some_points(int count, std::uint64_t seed) {
+>   std::mt19937_64 rng(seed);
+>   std::uniform_real_distribution<double> x(-40.0, 120.0);
+>   std::uniform_real_distribution<double> y(-40.0, 100.0);
+>   std::uniform_real_distribution<double> z(-70.0, 40.0);
+>   std::vector<fg::Vec3> out;
+>   for (int i = 0; i < count; ++i) out.push_back({x(rng), y(rng), z(rng)});
+>   return out;
+> }
+>
+> TEST(Engine, LoadingGivesTheFieldOfTheFile) {
+>   const auto engine = Engine::create();
+>   const auto job = engine->load_file(data("assembly_nauo.stp"));
+>   ASSERT_EQ(job->wait(), JobState::Succeeded) << job->failure();
+>   EXPECT_EQ(job->progress().fraction, 1.0);
+>   const std::shared_ptr<const fg::api::Scene> scene = job->scene();
+>   ASSERT_NE(scene, nullptr);
+>   ASSERT_NE(scene->program, nullptr);
+>
+>   // The same as reading the file and building the scene by hand.
+>   const auto read = engine->import_file(data("assembly_nauo.stp"));
+>   ASSERT_EQ(read->wait(), JobState::Succeeded);
+>   EXPECT_EQ(report_of(scene->import), report_of(read->result()));
+>   fg::io::ImportResult copy = read->result();
+>   const auto by_hand = fg::api::build_scene(std::move(copy), fg::null_job_context());
+>   ASSERT_NE(by_hand, nullptr);
+>   EXPECT_EQ(scene->graph, by_hand->graph);
+>   EXPECT_EQ(scene->root, by_hand->root);
+> }
+>
+> TEST(Engine, ALoadThatFailsOrIsCancelledPublishesNothing) {
+>   const auto seen = std::make_shared<Seen>();
+>   const auto engine = Engine::create();
+>   engine->importers().add(std::make_unique<TestImporter>(seen));
+>
+>   const auto missing = engine->load_file(data("no_such_file.stp"));
+>   EXPECT_EQ(missing->wait(), JobState::Failed);
+>   EXPECT_NE(missing->failure().find("cannot open"), std::string::npos) << missing->failure();
+>   EXPECT_EQ(missing->scene(), nullptr);
+>
+>   const auto unknown = engine->load(std::make_unique<fg::io::MemorySource>("notes.txt", "hello"));
+>   EXPECT_EQ(unknown->wait(), JobState::Failed);
+>   EXPECT_NE(unknown->failure().find("no importer"), std::string::npos) << unknown->failure();
+>   EXPECT_EQ(unknown->scene(), nullptr);
+>
+>   const auto stopped = engine->load(std::make_unique<fg::io::MemorySource>("a", "TESTFORMAT"));
+>   seen->started.get_future().wait();
+>   stopped->cancel();
+>   EXPECT_EQ(stopped->wait(), JobState::Cancelled);
+>   EXPECT_EQ(stopped->scene(), nullptr);
+> }
+>
+> TEST(Engine, ADamagedFileLoadsAsASceneWithoutAField) {
+>   const auto engine = Engine::create();
+>   const auto job = engine->load(std::make_unique<fg::io::MemorySource>("x.stp", "garbage"));
+>   ASSERT_EQ(job->wait(), JobState::Succeeded) << job->failure();
+>   ASSERT_NE(job->scene(), nullptr);
+>   EXPECT_EQ(job->scene()->program, nullptr);
+>   EXPECT_TRUE(job->scene()->import.diagnostics.has_errors());
+>   EXPECT_EQ(job->scene()->diagnostics.count("scene.empty"), 1U);
+>
+>   // There is nothing to evaluate, and the evaluation says so.
+>   const auto eval = engine->evaluate(job->scene(), some_points(10, 1));
+>   EXPECT_EQ(eval->wait(), JobState::Failed);
+>   EXPECT_NE(eval->failure().find("no field"), std::string::npos) << eval->failure();
+>   EXPECT_TRUE(eval->samples().empty());
+>   const auto none = engine->evaluate(nullptr, some_points(10, 1));
+>   EXPECT_EQ(none->wait(), JobState::Failed);
+>   EXPECT_FALSE(none->failure().empty());
+> }
+>
+> TEST(Engine, ABatchIsEvaluatedAsAJobAndThreadsChangeNothing) {
+>   const std::vector<fg::Vec3> points = some_points(6000, 0x5eed'0b17);
+>   std::vector<fg::eval::Sample> first;
+>   for (const unsigned threads : {1U, 2U, 5U}) {
+>     fg::api::EngineConfig config;
+>     config.threads = threads;
+>     const auto engine = Engine::create(config);
+>     const auto load = engine->load_file(data("assembly_mapped.stp"));
+>     ASSERT_EQ(load->wait(), JobState::Succeeded);
+>     const auto job = engine->evaluate(load->scene(), points);
+>     ASSERT_EQ(job->wait(), JobState::Succeeded) << job->failure();
+>     EXPECT_EQ(job->progress().fraction, 1.0);
+>     const std::span<const fg::eval::Sample> got = job->samples();
+>     ASSERT_EQ(got.size(), points.size());
+>     if (first.empty()) {
+>       first.assign(got.begin(), got.end());
+>       // One at a time, by the reference evaluator and by the probe: the same numbers.
+>       for (std::size_t i = 0; i < points.size(); i += 7) {
+>         EXPECT_EQ(got[i], fg::eval::evaluate(*load->scene()->program, points[i]).sample);
+>         EXPECT_EQ(got[i], fg::query::probe(*load->scene()->program, points[i]));
+>       }
+>     } else {
+>       EXPECT_TRUE(std::equal(got.begin(), got.end(), first.begin())) << threads << " threads";
+>     }
+>   }
+>   // An empty batch is a job like any other.
+>   const auto engine = Engine::create();
+>   const auto load = engine->load_file(data("box.stp"));
+>   ASSERT_EQ(load->wait(), JobState::Succeeded);
+>   const auto empty = engine->evaluate(load->scene(), {});
+>   EXPECT_EQ(empty->wait(), JobState::Succeeded);
+>   EXPECT_TRUE(empty->samples().empty());
+> }
+>
+> TEST(Engine, AnEvaluationCanBeCancelledAndThenPublishesNothing) {
+>   const auto engine = Engine::create();
+>   const auto load = engine->load_file(data("assembly_nauo.stp"));
+>   ASSERT_EQ(load->wait(), JobState::Succeeded);
+>   // Far more points than can be done before the cancel arrives.
+>   const auto job = engine->evaluate(load->scene(), some_points(400'000, 7));
+>   const auto give_up = std::chrono::steady_clock::now() + std::chrono::seconds(60);
+>   while (job->progress().fraction <= 0.0 && std::chrono::steady_clock::now() < give_up) {
+>     std::this_thread::yield();
+>   }
+>   const fg::api::JobProgress p = job->progress();
+>   EXPECT_EQ(p.state, JobState::Running);
+>   EXPECT_GT(p.fraction, 0.0);
+>   EXPECT_LT(p.fraction, 1.0);
+>   job->cancel();
+>   EXPECT_EQ(job->wait(), JobState::Cancelled);
+>   EXPECT_TRUE(job->samples().empty());
+> }
+>
+> // ----------------------------------------------------------------------------- queries
+> TEST(Query, TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives) {
+>   const auto engine = Engine::create();
+>   const auto load = engine->load_file(data("assembly_nauo.stp"));
+>   ASSERT_EQ(load->wait(), JobState::Succeeded);
+>   const fg::compile::Program& program = *load->scene()->program;
+>   int found = 0;
+>   int not_found = 0;
+>   for (const fg::Vec3& p : some_points(2000, 0x5eed'c105)) {
+>     const fg::eval::Sample probe = fg::query::probe(program, p);
+>     const fg::query::Closest c = fg::query::closest_point(program, p);
+>     EXPECT_EQ(c.status, probe.status);
+>     EXPECT_EQ(c.patch, probe.patch);
+>     EXPECT_EQ(c.found, probe.status == fg::eval::Status::Certified);
+>     if (!c.found) {
+>       ++not_found;
+>       continue;
+>     }
+>     ++found;
+>     // The point is on the surface, and it is as far away as the probe says.
+>     const fg::eval::Sample there = fg::query::probe(program, c.point);
+>     EXPECT_LE(std::abs(there.value), there.error_bound + c.point_error + 1e-12);
+>     EXPECT_NEAR(norm(c.point - p), std::abs(probe.value),
+>                 probe.error_bound + c.point_error + 1e-12);
+>     EXPECT_EQ(c.distance, std::abs(probe.value));
+>     EXPECT_EQ(c.error_bound, probe.error_bound);
+>   }
+>   EXPECT_GT(found, 1500);
+>   std::cout << "[ query    ] closest point: " << found << " found, " << not_found
+>             << " not certified\n";
+> }
+>
 > TEST(Engine, StatesHaveNames) {
 >   EXPECT_STREQ(fg::api::to_string(JobState::Queued), "queued");
 >   EXPECT_STREQ(fg::api::to_string(JobState::Running), "running");
@@ -244,22 +411,32 @@ Opening comment:
 ## Connections
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen]] - `contains` [EXTRACTED]
-- [[TEST()_14]] - `contains` [EXTRACTED]
+- [[TEST()_13]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
+- [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
+- [[cmath]] - `imports` [EXTRACTED]
 - [[data()_1]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
+- [[evaluator.h]] - `imports` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests]] - `references` [EXTRACTED]
 - [[future]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
+- [[iostream]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
+- [[query.h]] - `imports` [EXTRACTED]
+- [[random]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[report_of()]] - `contains` [EXTRACTED]
+- [[scene.h]] - `imports` [EXTRACTED]
+- [[some_points()]] - `contains` [EXTRACTED]
+- [[span_13]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_42]] - `imports` [EXTRACTED]
+- [[string_47]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_60

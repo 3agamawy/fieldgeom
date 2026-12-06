@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 45"
+community: "Community 18"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_18
 ---
 
 # Attr
@@ -39,4 +39,4 @@ struct Attr {
 - [[schema.h]] - `contains` [EXTRACTED]
 - [[uint16_t_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_18

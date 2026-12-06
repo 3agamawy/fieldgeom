@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.cpp"
 type: "code"
-community: "Community 94"
+community: "Core Headers and Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Core_Headers_and_Tests
 ---
 
 # view.cpp
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp) · 168 lines
+File [apps/fg/view.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp) · 170 lines
 
 Recent commits:
 
+- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (168 lines)
+> [!abstract]- Full source (170 lines)
 > ```cpp
 > #include "view.h"
 >
@@ -170,15 +171,17 @@ Recent commits:
 >   return j.take();
 > }
 >
-> std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, ViewStats& stats) {
->   // The page is cut at its three marks first, so that nothing a file says can pose as a mark.
+> std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, ViewStats& stats,
+>                       const std::string& slices_json) {
+>   // The page is cut at its four marks first, so that nothing a file says can pose as a mark.
 >   const std::string_view page(reinterpret_cast<const char*>(kPage), sizeof kPage);
->   const std::string_view marks[] = {"<!--FG_TITLE-->", "/*FG_REPORT*/", "/*FG_MODEL*/"};
+>   const std::string_view marks[] = {"<!--FG_TITLE-->", "/*FG_REPORT*/", "/*FG_MODEL*/",
+>                                     "/*FG_SLICES*/"};
 >   const std::string fill[] = {html_text(io::base_name(r.file.name)), io::report_json(r, extent),
->                               view_model_json(r, extent, stats)};
+>                               view_model_json(r, extent, stats), slices_json};
 >   std::string out;
 >   std::size_t from = 0;
->   for (std::size_t i = 0; i < 3; ++i) {
+>   for (std::size_t i = 0; i < 4; ++i) {
 >     const std::size_t at = page.find(marks[i], from);
 >     if (at == std::string_view::npos) break;
 >     out.append(page, from, at - from);
@@ -201,9 +204,9 @@ Recent commits:
 - [[matrix()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_model_json()]] - `contains` [EXTRACTED]
 - [[view_page()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

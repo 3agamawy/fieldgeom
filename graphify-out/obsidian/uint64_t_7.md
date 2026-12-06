@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "View Page Builder"
+community: "Community 19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_19
 ---
 
 # uint64_t
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ViewStats]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
+- [[add_capped()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_19

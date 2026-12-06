@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Engine Import Jobs"
-location: "L157"
+community: "Community 23"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Engine_Import_Jobs
+  - community/Community_23
 ---
 
 # Engine::import_file()
@@ -14,17 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::import_file` · in [[engine.cpp]] · [src/api/engine.cpp:157](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:157)
+`fg::api::Engine::import_file` · in [[engine.cpp]] · [src/api/engine.cpp:251](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:251)
 
 ```cpp
 std::unique_ptr<ImportJob> Engine::import_file(const std::string& path,
                                                const io::ImportOptions& options) {
   auto file = std::make_unique<io::FileSource>(path);
   if (!file->ok()) {
-    // A job that has failed already, so that the caller has one way to learn of every failure.
     auto impl = std::make_unique<ImportJob::Impl>();
-    impl->failure = "cannot open \"" + path + "\"";
-    impl->finish(JobState::Failed, "failed");
+    impl->fail("cannot open \"" + path + "\"");
     return std::unique_ptr<ImportJob>(new ImportJob(std::move(impl)));
   }
   return import(std::move(file), options);
@@ -33,13 +31,13 @@ std::unique_ptr<ImportJob> Engine::import_file(const std::string& path,
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-fail()_1]] - `calls` [EXTRACTED]
 - [[dot-import()]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[ImportJob]] - `references` [EXTRACTED]
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
-- [[unique_ptr_1]] - `references` [EXTRACTED]
+- [[string_29]] - `references` [EXTRACTED]
+- [[unique_ptr]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Engine_Import_Jobs
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -32,6 +32,6 @@ std::string many_instances(int count) {
 ## Connections
 - [[TEST()_7]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

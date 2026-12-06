@@ -57,12 +57,12 @@ Where its members come from:
 - [[json_string()]] - code - src/core/json.cpp
 - [[levels_]] - code - include/fieldgeom/core/json.h
 - [[out_]] - code - include/fieldgeom/core/json.h
-- [[size_t_8]] - code
-- [[string_37]] - code
-- [[string_38]] - code
-- [[string_view_21]] - code
+- [[size_t_9]] - code
+- [[string_42]] - code
+- [[string_43]] - code
+- [[string_view_22]] - code
 - [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_41]] - code
+- [[vector_49]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,15 +73,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Community 148]]
 - 2 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[JsonWriter]] - degree 54, connects to 6 communities
+- [[JsonWriter]] - degree 60, connects to 8 communities
 - [[json.cpp]] - degree 23, connects to 4 communities

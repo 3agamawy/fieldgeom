@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Python Tools and Fixtures"
+community: "Community 77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Python_Tools_and_Fixtures
+  - community/Community_77
 ---
 
 # string
@@ -17,8 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[model_names()]] - `references` [EXTRACTED]
-- [[read_file()_3]] - `references` [EXTRACTED]
-- [[read_model()]] - `references` [EXTRACTED]
+- [[names()]] - `references` [EXTRACTED]
+- [[part_twin()]] - `references` [EXTRACTED]
+- [[scene_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Python_Tools_and_Fixtures
+#graphify/code #graphify/EXTRACTED #community/Community_77

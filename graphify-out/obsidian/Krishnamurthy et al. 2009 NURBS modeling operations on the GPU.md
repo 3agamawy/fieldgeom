@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Reading List Papers"
+community: "Community 2"
 location: "L1261"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Reading_List_Papers
+  - community/Community_2
 ---
 
 # Krishnamurthy et al. 2009: NURBS modeling operations on the GPU
@@ -38,4 +38,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1261](vscode://file/C:/Users/3agamaw
 - [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - `references` [EXTRACTED]
 - [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Reading_List_Papers
+#graphify/paper #graphify/EXTRACTED #community/Community_2

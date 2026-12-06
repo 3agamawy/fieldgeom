@@ -33,8 +33,8 @@ struct Loop {
 - [[loop_points()]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[vector_16]] - `references` [EXTRACTED]
 - [[vertex_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

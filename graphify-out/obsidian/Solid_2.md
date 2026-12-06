@@ -28,6 +28,7 @@ class Solid:
         self.wrap = {}    # edge -> how its curve is wrapped in the file
         self.bound_reversed = set()  # (face, loop): written the other way round with orientation .F.
         self.dangling_face = None    # this face's surface reference is written as #99999
+        self.tips = []    # points a face reaches with no vertex or edge there: they count for the box
 
     def v(self, p):
         self.verts.append(tuple(float(c) for c in p))
@@ -89,7 +90,7 @@ class Solid:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()]] - `method` [EXTRACTED]
+- [[dot-__init__()_1]] - `method` [EXTRACTED]
 - [[dot-_c()]] - `method` [EXTRACTED]
 - [[dot-_s()]] - `method` [EXTRACTED]
 - [[dot-all_shells()]] - `method` [EXTRACTED]
@@ -109,6 +110,7 @@ class Solid:
 - [[box_solid()]] - `calls` [EXTRACTED]
 - [[bracket_solid()]] - `calls` [EXTRACTED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
+- [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
 - [[cylinder_solid()]] - `calls` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]

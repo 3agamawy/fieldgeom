@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Fixture Shell Emission"
-location: "L293"
+location: "L294"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:293-296](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:293)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:294-297](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:294)
 
 ```python
     """Counts and defects of one shell, found here without reference to the C++ reader."""

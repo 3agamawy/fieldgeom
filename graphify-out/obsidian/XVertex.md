@@ -27,9 +27,9 @@ struct XVertex {
 ## Connections
 - [[XPart]] - `references` [EXTRACTED]
 - [[XV3]] - `references` [EXTRACTED]
-- [[id_6]] - `defines` [EXTRACTED]
+- [[id_5]] - `defines` [EXTRACTED]
 - [[p_1]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

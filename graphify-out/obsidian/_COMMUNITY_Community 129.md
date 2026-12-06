@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Sample]] - code - include/fieldgeom/prim/primitive.h
 - [[closest_2]] - code - include/fieldgeom/prim/primitive.h
-- [[face_3]] - code - include/fieldgeom/prim/primitive.h
+- [[face_4]] - code - include/fieldgeom/prim/primitive.h
 - [[gradient_3]] - code - include/fieldgeom/prim/primitive.h
 - [[uint32_t_6]] - code
 - [[value_4]] - code - include/fieldgeom/prim/primitive.h
@@ -30,9 +30,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
 - [[Sample]] - degree 9, connects to 4 communities

@@ -64,13 +64,14 @@ SORT file.name ASC
 - 23 edges to [[_COMMUNITY_Community 46]]
 - 8 edges to [[_COMMUNITY_Exchange-File Records]]
 - 6 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_Job Context]]
 - 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Job Context]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Reading List Papers]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes

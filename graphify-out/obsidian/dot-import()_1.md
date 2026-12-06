@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Import Job Internals"
+community: "Community 40"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Import_Job_Internals
+  - community/Community_40
 ---
 
 # .import()
@@ -23,7 +23,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_3]] - `calls` [INFERRED]
+- [[dot-read()]] - `calls` [INFERRED]
 - [[Importer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals
+#graphify/code #graphify/EXTRACTED #community/Community_40

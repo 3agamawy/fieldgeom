@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 2"
+community: "Community 10"
 location: "L55"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_10
 ---
 
 # Entity groups and their treatment: read, recognized for P5, unsupported, ignored by design
@@ -36,4 +36,4 @@ Open in VS Code: [docs/specs/P1.md:55](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[Not converted deferred, unsupported and unknown entity types, each with its count]] - `references` [INFERRED]
 - [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_10

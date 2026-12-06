@@ -54,9 +54,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 4 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
 - 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
+- 2 edges to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[TEST()_7]] - degree 36, connects to 3 communities
+- [[TEST()_7]] - degree 36, connects to 4 communities

@@ -18,7 +18,7 @@ Where its members come from:
 ## Members
 - [[XEdge]] - code - tests/reader_test.cpp
 - [[curve_1]] - code - tests/reader_test.cpp
-- [[id_1]] - code - tests/reader_test.cpp
+- [[id]] - code - tests/reader_test.cpp
 - [[same]] - code - tests/reader_test.cpp
 - [[t0]] - code - tests/reader_test.cpp
 - [[t1]] - code - tests/reader_test.cpp
@@ -35,7 +35,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Expected Part Data]]
 - 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
 - [[XEdge]] - degree 10, connects to 3 communities

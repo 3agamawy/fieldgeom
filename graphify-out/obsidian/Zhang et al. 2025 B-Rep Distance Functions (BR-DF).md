@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Reading List Papers"
+community: "Product Readiness and Identity"
 location: "L842"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Reading_List_Papers
+  - community/Product_Readiness_and_Identity
 ---
 
 # Zhang et al. 2025: B-Rep Distance Functions (BR-DF)
@@ -41,4 +41,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:842](vscode://file/C:/Users/3agamawy
 - [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - `semantically_similar_to` [INFERRED]
 - [[Priority B papers]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Reading_List_Papers
+#graphify/paper #graphify/EXTRACTED #community/Product_Readiness_and_Identity

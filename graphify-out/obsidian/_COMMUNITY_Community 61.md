@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 23
 ---
 
 # Community 61
 
-**Members:** 20 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,7 +17,9 @@ Where its members come from:
 - [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
 - [[dot-close()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
 - [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
+- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
 - [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
 - [[Shape_1]] - code - tools/gen_step_fixtures.py
 - [[Units_1]] - code - tools/gen_step_fixtures.py
@@ -33,6 +35,7 @@ Where its members come from:
 - [[unbalance()]] - code - tools/gen_step_fixtures.py
 - [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
 - [[unknown()]] - code - tools/gen_step_fixtures.py
+- [[write_assembly()_1]] - code - tools/gen_step_fixtures.py
 - [[write_parts()_1]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
@@ -43,15 +46,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 11 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 8 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 4 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 16 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 11 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 11 edges to [[_COMMUNITY_Fixture Generator Geometry]]
+- 7 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[write_parts()_1]] - degree 39, connects to 5 communities
-- [[single()]] - degree 9, connects to 2 communities
-- [[Shape_1]] - degree 8, connects to 2 communities
-- [[Units_1]] - degree 6, connects to 2 communities
+- [[write_parts()_1]] - degree 40, connects to 5 communities
+- [[write_assembly()_1]] - degree 14, connects to 5 communities
+- [[single()]] - degree 9, connects to 3 communities
+- [[Shape_1]] - degree 8, connects to 1 community
 - [[single_unbalanced()]] - degree 8, connects to 1 community

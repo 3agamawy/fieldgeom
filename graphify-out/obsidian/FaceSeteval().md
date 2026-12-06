@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 56"
-location: "L245"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::eval` · in [[face_set.cpp]] · [src/brep/face_set.cpp:245](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:245)
+`fg::brep::FaceSet::eval` · in [[face_set.cpp]] · [src/brep/face_set.cpp:244](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:244)
 
 ```cpp
 FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
@@ -98,7 +98,7 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   }
   if (winner == nullptr) {
 ```
-*… 98 more lines: [src/brep/face_set.cpp:245-422](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:245)*
+*… 98 more lines: [src/brep/face_set.cpp:244-421](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:244)*
 <!-- context:end -->
 
 ## Connections

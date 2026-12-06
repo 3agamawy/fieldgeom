@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 71"
+community: "Byte Sources"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Byte_Sources
 ---
 
 # span
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Graphadd()]] - `references` [EXTRACTED]
+- [[FileSourceread_at()]] - `references` [EXTRACTED]
+- [[MemorySourceread_at()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

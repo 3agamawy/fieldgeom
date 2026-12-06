@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Engine Facade"
+community: "Community 40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Engine_Facade
+  - community/Community_40
 ---
 
 # unique_ptr
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ImportJob]] - `references` [EXTRACTED]
 - [[ImporterRegistry]] - `references` [EXTRACTED]
+- [[Job]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Engine_Facade
+#graphify/code #graphify/EXTRACTED #community/Community_40

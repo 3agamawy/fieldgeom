@@ -17,25 +17,25 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:163-181](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:163)
 
 ```html
-function colourLayer(layer, mode, isChord) {
-  for (let k = 0; k < layer.count; ++k) {
-    const inst = model.instances[layer.ref[k * 2]];
-    const edge = model.parts[inst.part].edges[layer.ref[k * 2 + 1]];
-    let a, b;
-    if (isChord) {
-      a = CURVE_COLOUR.unsupported; b = [20, 23, 28];  // red, broken by the background
-    } else if (mode === 'instance') {
-      a = b = hue(layer.ref[k * 2]);
-    } else if (mode === 'curve') {
-      a = b = CURVE_COLOUR[edge.curve] || CURVE_COLOUR.unsupported;
-    } else {
-      const f = edge.faces;
-      a = f.length > 0 ? hue(faceBase[inst.part] + f[0]) : [150, 150, 150];
-      b = f.length > 1 ? hue(faceBase[inst.part] + f[1]) : a;
-    }
-    layer.col.set([a[0], a[1], a[2], 255, b[0], b[1], b[2], 255], k * 8);
-  }
+      const p = edge.points;
+      let prev = place(inst.matrix, p[0], p[1], p[2]);
+      let along = 0;
+      for (let i = 3; i + 2 < p.length; i += 3) {
+        const next = place(inst.matrix, p[i], p[i + 1], p[i + 2]);
+        const len = Math.hypot(next[0] - prev[0], next[1] - prev[1], next[2] - prev[2]);
+        layer.geo.set([prev[0], prev[1], prev[2], next[0], next[1], next[2], along, along + len],
+                      k * 8);
+        layer.ref[k * 2] = ii;
+        layer.ref[k * 2 + 1] = ei;
+        along += len;
+        prev = next;
+        ++k;
+      }
+    });
+  });
+  return layer;
 }
+const layers = { edges: buildLayer(true), chords: buildLayer(false) };
 ```
 
 Groups it belongs to:

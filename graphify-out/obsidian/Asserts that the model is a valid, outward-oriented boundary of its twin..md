@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Fixture Generator Geometry"
-location: "L336"
+location: "L337"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:336-360](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:336)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:337-361](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:337)
 
 ```python
     """Asserts that the model is a valid, outward-oriented boundary of its twin."""

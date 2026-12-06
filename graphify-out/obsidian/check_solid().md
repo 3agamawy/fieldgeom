@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Generator Geometry"
-location: "L335"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:335](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:335)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:336](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:336)
 
 ```python
 def check_solid(s, genus):
@@ -80,14 +80,14 @@ def check_solid(s, genus):
 ## Connections
 - [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - `rationale_for` [EXTRACTED]
 - [[add()]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [EXTRACTED]
+- [[cross()]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[curve_tangent()]] - `calls` [EXTRACTED]
 - [[edge_range()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
 - [[shell_stats()]] - `calls` [EXTRACTED]
 - [[single()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]

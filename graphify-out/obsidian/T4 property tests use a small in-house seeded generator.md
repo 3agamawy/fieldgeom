@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 10"
+community: "Web Stack Licences"
 location: "L37"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Web_Stack_Licences
 ---
 
 # T4: property tests use a small in-house seeded generator
@@ -39,4 +39,4 @@ Open in VS Code: [docs/DECISIONS.md:37](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - `references` [INFERRED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_10
+#graphify/rationale #graphify/EXTRACTED #community/Web_Stack_Licences

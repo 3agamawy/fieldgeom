@@ -29,6 +29,7 @@ tags:
 - [[Vec3]] - `references` [EXTRACTED]
 - [[by_rays()]] - `calls` [INFERRED]
 - [[capsule_foot()]] - `calls` [INFERRED]
+- [[closest_point()]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[expect_nearest()]] - `calls` [INFERRED]

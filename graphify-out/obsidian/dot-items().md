@@ -32,8 +32,10 @@ tags:
 - [[count_at()]] - `calls` [INFERRED]
 - [[expect_diagnostics()]] - `calls` [INFERRED]
 - [[first()]] - `calls` [INFERRED]
+- [[probe()]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
+- [[view_slices_json()]] - `calls` [INFERRED]
 - [[write_diagnostics()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Diagnostics_Counts

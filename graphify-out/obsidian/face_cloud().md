@@ -58,6 +58,16 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
             }
           }
         }
+        // A cone face may run to its apex with no vertex or edge there: the loops then go around
+        // the apex, and the heights between them miss the tip.
+        if (s.kind == brep::SurfaceKind::Cone) {
+          const double apex = -s.params[0] / std::tan(s.params[1]);
+          if (std::isfinite(apex) &&
+              winding(m, face, s.frame.origin + apex * s.frame.z, per_edge) != 0) {
+            lo_v = std::min(lo_v, apex);
+            hi_v = std::max(hi_v, apex);
+          }
+        }
       }
       for (const brep::Loop& loop : face.loops) {
         const std::vector<Vec3> pts = loop_points(m, loop, per_edge);
@@ -87,32 +97,23 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
             keep = winding(m, face, fp.point, per_edge) != 0;
           }
           if (keep) {
-            cloud.points.push_back(fp);
-          }
-          last = fp;
-        }
-      }
-      cloud.cover = std::max(cloud.cover, cell + edge_step);
-    }
-  }
-  return cloud;
-}
 ```
+*… 10 more lines: [tests/brep_support.h:291-380](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:291)*
 <!-- context:end -->
 
 ## Connections
 - [[FaceCloud]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[TEST()_6]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[load()]] - `calls` [INFERRED]
+- [[load()_1]] - `calls` [INFERRED]
 - [[loaded()]] - `calls` [INFERRED]
 - [[loop_points()]] - `calls` [EXTRACTED]
-- [[norm()]] - `calls` [INFERRED]
 - [[on_twin_surface()]] - `calls` [EXTRACTED]
 - [[surface_point()]] - `calls` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

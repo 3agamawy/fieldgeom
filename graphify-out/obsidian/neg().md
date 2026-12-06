@@ -27,6 +27,7 @@ def neg(a):
 - [[bracket_solid()]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
+- [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]

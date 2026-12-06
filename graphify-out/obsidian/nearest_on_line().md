@@ -44,7 +44,7 @@ Nearest nearest_on_line(const Stretch& st, const IVec3& p) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Nearest_3]] - `references` [EXTRACTED]
+- [[Nearest_4]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]

@@ -209,10 +209,10 @@ Opening comment:
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[span_11]] - `imports` [EXTRACTED]
-- [[string_42]] - `imports` [EXTRACTED]
-- [[string_view_22]] - `imports` [EXTRACTED]
+- [[span_13]] - `imports` [EXTRACTED]
+- [[string_47]] - `imports` [EXTRACTED]
+- [[string_view_23]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

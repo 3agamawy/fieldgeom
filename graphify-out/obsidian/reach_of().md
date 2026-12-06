@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 34"
-location: "L241"
+community: "Edge Tessellation"
+location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Edge_Tessellation
 ---
 
 # reach_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:241](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:241)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:271](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:271)
 
 ```cpp
 Reach reach_of(const Model& m, const Solid& s, double chord_tolerance) {
@@ -29,6 +29,16 @@ Reach reach_of(const Model& m, const Solid& s, double chord_tolerance) {
       if (kind != SurfaceKind::Plane && kind != SurfaceKind::Cylinder &&
           kind != SurfaceKind::Cone) {
         ++out.faces_beyond_edges;
+      }
+      // Plane, cylinder and cone faces stay within the hull of their edges, with one exception:
+      // the tip of a cone that is in the face.
+      if (kind == SurfaceKind::Cone) {
+        const Surface& cone = m.surfaces[face.surface];
+        const Vec3 apex =
+            cone.frame.origin - (cone.params[0] / std::tan(cone.params[1])) * cone.frame.z;
+        if (is_finite(apex) && holds_apex(m, face, cone, chord_tolerance)) {
+          out.points.push_back(apex);
+        }
       }
       for (const Loop& loop : face.loops) {
         if (loop.coedges.empty() && loop.vertex < m.vertices.size()) {
@@ -66,9 +76,10 @@ Reach reach_of(const Model& m, const Solid& s, double chord_tolerance) {
 ## Connections
 - [[Model]] - `references` [EXTRACTED]
 - [[Reach]] - `references` [EXTRACTED]
-- [[Solid_4]] - `references` [EXTRACTED]
+- [[Solid_6]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[extent_of()]] - `calls` [EXTRACTED]
+- [[holds_apex()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

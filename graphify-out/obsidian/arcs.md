@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
 community: "Community 34"
-location: "L50"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:50)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:52)
 
 ```cpp
-  std::vector<Vec3> points;  // vertices, the ends of line edges, the polylines of B-spline edges
   std::vector<Arc> arcs;
 ```
 <!-- context:end -->

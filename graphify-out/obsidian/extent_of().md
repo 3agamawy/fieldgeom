@@ -2,7 +2,7 @@
 source_file: "src/brep/tessellate.cpp"
 type: "code"
 community: "Community 34"
-location: "L285"
+location: "L325"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:285](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:285)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:325)
 
 ```cpp
 Extent extent_of(const Reach& r, const Transform& placement) {
@@ -49,18 +49,17 @@ Extent extent_of(const Reach& r, const Transform& placement) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-at()]] - `calls` [INFERRED]
 - [[Extent]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - `rationale_for` [INFERRED]
 - [[Reach]] - `references` [EXTRACTED]
-- [[Solid_4]] - `references` [EXTRACTED]
-- [[Transform_2]] - `references` [EXTRACTED]
-- [[at_2]] - `calls` [INFERRED]
+- [[Solid_6]] - `references` [EXTRACTED]
+- [[Transform_3]] - `references` [EXTRACTED]
 - [[compose()]] - `calls` [INFERRED]
 - [[extent_of()]] - `calls` [EXTRACTED]
 - [[grow()]] - `calls` [EXTRACTED]
 - [[reach_of()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[to_world()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

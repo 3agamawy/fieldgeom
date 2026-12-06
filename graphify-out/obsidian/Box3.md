@@ -59,6 +59,7 @@ struct Box3 {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bounds()]] - `references` [EXTRACTED]
 - [[box_distance()]] - `references` [EXTRACTED]
+- [[box_of()_1]] - `references` [EXTRACTED]
 - [[box_of()]] - `references` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[expect_honest()]] - `references` [EXTRACTED]

@@ -112,9 +112,9 @@ bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[string_view_11]] - `references` [EXTRACTED]
+- [[string_view_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Geometry_Reader

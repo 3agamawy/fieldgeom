@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 103"
-location: "L347"
+community: "Community 154"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_154
 ---
 
 # .edge()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:347](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:347)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:348](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:348)
 
 ```cpp
   // The prepared edge for a model edge, made on first use.
@@ -41,6 +41,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:347](vscode://file/C:/
 - [[dot-read_loops()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[make_stretch()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_1]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_154

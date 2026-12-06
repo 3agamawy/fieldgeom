@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Spline and Edge Tests"
+community: "Inspect Report Writer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Spline_and_Edge_Tests
+  - community/Inspect_Report_Writer
 ---
 
 # string
@@ -17,13 +17,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-with()]] - `references` [EXTRACTED]
-- [[Box]] - `references` [EXTRACTED]
-- [[Ring]] - `references` [EXTRACTED]
-- [[all_diagnostics()]] - `references` [EXTRACTED]
-- [[count_at()]] - `references` [EXTRACTED]
-- [[import_text()]] - `references` [EXTRACTED]
-- [[read_file()]] - `references` [EXTRACTED]
-- [[replace_all()]] - `references` [EXTRACTED]
+- [[box_text()]] - `references` [EXTRACTED]
+- [[kinds()_1]] - `references` [EXTRACTED]
+- [[many()]] - `references` [EXTRACTED]
+- [[num()]] - `references` [EXTRACTED]
+- [[point()]] - `references` [EXTRACTED]
+- [[report_json()]] - `references` [EXTRACTED]
+- [[report_text()]] - `references` [EXTRACTED]
+- [[small()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

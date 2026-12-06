@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 141"
-location: "L372"
+community: "Community 87"
+location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_87
 ---
 
 # NearestFace
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::test::NearestFace` · in [[brep_support.h]] · [tests/brep_support.h:372](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:372)
+`fg::test::NearestFace` · in [[brep_support.h]] · [tests/brep_support.h:382](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:382)
 
 ```cpp
 struct NearestFace {
@@ -27,10 +27,10 @@ struct NearestFace {
 
 ## Connections
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[distance_2]] - `defines` [EXTRACTED]
-- [[face_6]] - `defines` [EXTRACTED]
+- [[distance_5]] - `defines` [EXTRACTED]
+- [[face_11]] - `defines` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
-- [[other]] - `defines` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[other_1]] - `defines` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_87

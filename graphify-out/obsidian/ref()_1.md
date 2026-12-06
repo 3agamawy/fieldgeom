@@ -28,6 +28,6 @@ std::string ref(const SourceRef& s) {
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
-- [[string_40]] - `references` [EXTRACTED]
+- [[string_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

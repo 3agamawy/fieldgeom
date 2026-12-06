@@ -30,15 +30,15 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[component_3]] - `defines` [EXTRACTED]
-- [[int32_t_2]] - `references` [EXTRACTED]
-- [[part_4]] - `defines` [EXTRACTED]
+- [[int32_t_1]] - `references` [EXTRACTED]
+- [[part_7]] - `defines` [EXTRACTED]
 - [[products]] - `defines` [EXTRACTED]
 - [[reps]] - `defines` [EXTRACTED]
-- [[uint32_t_12]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 - [[usage_only]] - `defines` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

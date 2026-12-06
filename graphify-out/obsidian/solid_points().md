@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 87"
-location: "L406"
+community: "Community 16"
+location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_16
 ---
 
 # solid_points()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:406](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:406)
+in [[brep_support.h]] · [tests/brep_support.h:416](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:416)
 
 ```cpp
 // Query points for a solid: all over a box twice its size, and close to its faces, edges and
@@ -54,14 +54,15 @@ inline std::vector<Vec3> solid_points(const brep::Model& m, const FaceCloud& clo
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceCloud]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [INFERRED]
 - [[TEST()_15]] - `calls` [INFERRED]
+- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[expect_honest()]] - `calls` [INFERRED]
 - [[mt19937_64_4]] - `references` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_16

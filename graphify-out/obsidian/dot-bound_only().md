@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 103"
-location: "L395"
+community: "Community 154"
+location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_154
 ---
 
 # .bound_only()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:395](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:395)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:396](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:396)
 
 ```cpp
   void bound_only(const Face& face, const char* why) {
@@ -31,4 +31,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:395](vscode://file/C:/
 - [[Face]] - `references` [EXTRACTED]
 - [[ref()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_154

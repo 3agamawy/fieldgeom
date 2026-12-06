@@ -2,7 +2,7 @@
 source_file: "tests/api_test.cpp"
 type: "code"
 community: "Importer Registry Tests"
-location: "L32"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:32)
+in [[api_test.cpp]] · [tests/api_test.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:41)
 
 ```cpp
 // What a test importer did, seen from the test.

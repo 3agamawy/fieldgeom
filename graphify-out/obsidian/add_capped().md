@@ -1,0 +1,29 @@
+---
+source_file: "src/api/scene.cpp"
+type: "code"
+community: "Community 19"
+location: "L17"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_19
+---
+
+# add_capped()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[scene.cpp]] · [src/api/scene.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:17)
+
+```cpp
+std::uint64_t add_capped(std::uint64_t a, std::uint64_t b) { return std::min(kCountLimit, a + b); }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-count()_2]] - `calls` [EXTRACTED]
+- [[scene.cpp]] - `contains` [EXTRACTED]
+- [[uint64_t_7]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_19

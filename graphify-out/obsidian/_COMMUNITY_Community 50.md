@@ -34,7 +34,7 @@ Where its members come from:
 - [[dot-skip_section()]] - code - src/step/part21.cpp
 - [[dot-skip_signature()]] - code - src/step/part21.cpp
 - [[dot-skip_space()]] - code - src/step/part21.cpp
-- [[uint32_t_19]] - code
+- [[uint32_t_23]] - code
 
 ## Live Query (requires Dataview plugin)
 

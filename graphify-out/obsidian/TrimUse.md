@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 139"
+community: "Community 162"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_162
 ---
 
 # TrimUse
@@ -29,8 +29,8 @@ struct TrimUse {
 - [[dot-read_loops()]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[along]] - `defines` [EXTRACTED]
-- [[edge_1]] - `defines` [EXTRACTED]
+- [[edge_2]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_162

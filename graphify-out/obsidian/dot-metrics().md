@@ -25,6 +25,6 @@ tags:
 - [[Context]] - `method` [EXTRACTED]
 - [[Metric]] - `references` [EXTRACTED]
 - [[run_benchmarks()]] - `calls` [INFERRED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[vector_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

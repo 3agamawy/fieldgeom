@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 61"
-location: "L1142"
+location: "L1159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1142](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1142)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1159](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1159)
 
 ```python
 def write_parts(out):
@@ -45,6 +45,8 @@ def write_parts(out):
     single(out, 'cone_frustum.stp', 'valid', [frustum()])
     single(out, 'cone_frustum_inch_deg.stp', 'units', [frustum()], Units('inch', 'deg'))
     single(out, 'cone_apex.stp', 'valid', [cone_apex_solid('cone', (2.0, 3.0, 0.0), 9.0, 14.0)])
+    single(out, 'cone_bare_apex.stp', 'valid',
+           [cone_bare_apex_solid('cone', (2.0, 3.0, 0.0), 9.0, 14.0)])
     single(out, 'cylinder_cut.stp', 'valid',
            [cut_cylinder_solid('cut cylinder', (0.0, 0.0, 0.0), 8.0, 20.0, math.radians(25.0))])
     single(out, 'cylinder_rounded.stp', 'valid',
@@ -95,10 +97,8 @@ def write_parts(out):
     single(out, 'box_open_loop.stp', 'damaged', [s], check=False,
            diags=lambda w, sh, m: [
                ('brep.open_loop', sh.solids[0][1]['ids']['face'][3], 0, 1),
-               ('brep.boundary_edge', sh.solids[0][1]['ids']['edge'][gone], 0, 1),
-               ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
 ```
-*… 197 more lines: [tools/gen_step_fixtures.py:1142-1418](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1142)*
+*… 199 more lines: [tools/gen_step_fixtures.py:1159-1437](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1159)*
 <!-- context:end -->
 
 ## Connections
@@ -110,7 +110,8 @@ def write_parts(out):
 - [[bspline_curve()]] - `indirect_call` [INFERRED]
 - [[bspline_surface()]] - `indirect_call` [INFERRED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [EXTRACTED]
+- [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
+- [[cross()]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
 - [[cylinder_solid()]] - `calls` [EXTRACTED]
 - [[drop_context()]] - `indirect_call` [INFERRED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Damage Records"
+community: "Community 85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_85
 ---
 
 # uint64_t
@@ -17,6 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Damage]] - `references` [EXTRACTED]
+- [[Box]] - `references` [EXTRACTED]
+- [[Fault]] - `references` [EXTRACTED]
+- [[Ring]] - `references` [EXTRACTED]
+- [[count_at()]] - `references` [EXTRACTED]
+- [[find_curve()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_85

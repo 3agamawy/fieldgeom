@@ -25,9 +25,9 @@ def dot(a, b):
 ## Connections
 - [[curve_param()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[inverse()]] - `calls` [EXTRACTED]
+- [[inverse()_1]] - `calls` [EXTRACTED]
 - [[make_frame()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
 - [[point_line_distance()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Job Progress"
+community: "Core Unit Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Job_Progress
+  - community/Core_Unit_Tests
 ---
 
 # string
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[JobProgress]] - `references` [EXTRACTED]
+- [[bytes_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Job_Progress
+#graphify/code #graphify/EXTRACTED #community/Core_Unit_Tests

@@ -46,7 +46,7 @@ Where its members come from:
 - [[first_record]] - code - include/fieldgeom/step/part21.h
 - [[header_2]] - code - include/fieldgeom/step/part21.h
 - [[header_records]] - code - include/fieldgeom/step/part21.h
-- [[id_4]] - code - include/fieldgeom/step/part21.h
+- [[id_3]] - code - include/fieldgeom/step/part21.h
 - [[id_index]] - code - include/fieldgeom/step/part21.h
 - [[instances_4]] - code - include/fieldgeom/step/part21.h
 - [[is_step]] - code - include/fieldgeom/step/part21.h
@@ -54,18 +54,18 @@ Where its members come from:
 - [[line_1]] - code - include/fieldgeom/step/part21.h
 - [[lines_1]] - code - include/fieldgeom/step/part21.h
 - [[names]] - code - include/fieldgeom/step/part21.h
-- [[pair_1]] - code
+- [[pair_2]] - code
 - [[record_count]] - code - include/fieldgeom/step/part21.h
 - [[records]] - code - include/fieldgeom/step/part21.h
-- [[span_3]] - code
-- [[span_4]] - code
-- [[string_22]] - code
-- [[string_view_13]] - code
-- [[text_2]] - code - include/fieldgeom/step/part21.h
+- [[span_6]] - code
+- [[span_7]] - code
+- [[string_23]] - code
+- [[string_view_14]] - code
+- [[text]] - code - include/fieldgeom/step/part21.h
 - [[to_text()]] - code - src/step/part21.cpp
 - [[type_1]] - code - include/fieldgeom/step/part21.h
-- [[uint32_t_18]] - code
-- [[uint64_t_9]] - code
+- [[uint32_t_22]] - code
+- [[uint64_t_12]] - code
 - [[values]] - code - include/fieldgeom/step/part21.h
 
 ## Live Query (requires Dataview plugin)
@@ -76,22 +76,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 18]]
+- 25 edges to [[_COMMUNITY_Community 18]]
 - 9 edges to [[_COMMUNITY_Community 46]]
 - 8 edges to [[_COMMUNITY_Community 0]]
 - 4 edges to [[_COMMUNITY_Reader Core]]
-- 4 edges to [[_COMMUNITY_Community 45]]
 - 4 edges to [[_COMMUNITY_Core Headers and Tests]]
 - 4 edges to [[_COMMUNITY_Community 50]]
 - 3 edges to [[_COMMUNITY_File Header]]
 - 3 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 2 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
 - 1 edge to [[_COMMUNITY_Parameter Value Kinds]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
 
 ## Top bridge nodes
-- [[ExchangeFile]] - degree 44, connects to 9 communities
-- [[Value]] - degree 26, connects to 8 communities
-- [[Record]] - degree 12, connects to 4 communities
-- [[string_22]] - degree 12, connects to 3 communities
+- [[ExchangeFile]] - degree 44, connects to 10 communities
+- [[Value]] - degree 26, connects to 6 communities
+- [[Record]] - degree 12, connects to 3 communities
+- [[string_23]] - degree 12, connects to 3 communities
 - [[Instance]] - degree 11, connects to 2 communities

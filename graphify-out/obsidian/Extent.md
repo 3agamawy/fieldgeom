@@ -39,11 +39,11 @@ struct Extent {
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[faces_beyond_edges]] - `defines` [EXTRACTED]
 - [[grow()]] - `references` [EXTRACTED]
-- [[max_1]] - `defines` [EXTRACTED]
+- [[max_2]] - `defines` [EXTRACTED]
 - [[merge()]] - `references` [EXTRACTED]
-- [[min_1]] - `defines` [EXTRACTED]
+- [[min_2]] - `defines` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 - [[valid_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

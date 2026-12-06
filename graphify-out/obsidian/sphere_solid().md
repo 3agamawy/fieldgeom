@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Solid Builders"
-location: "L481"
+location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:481](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:481)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:495](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:495)
 
 ```python
 def sphere_solid(name, c, r, vertex_loop=False):

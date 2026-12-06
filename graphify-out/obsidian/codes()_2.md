@@ -30,7 +30,7 @@ std::vector<std::string> codes(const fg::Diagnostics& d) {
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[TEST()_7]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

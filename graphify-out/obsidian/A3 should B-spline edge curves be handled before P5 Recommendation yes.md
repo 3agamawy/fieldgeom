@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 2"
+community: "Community 10"
 location: "L30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_10
 ---
 
 # A3: should B-spline edge curves be handled before P5? Recommendation: yes
@@ -37,4 +37,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:30](vscode://file/C:/Users/3agamawy/fie
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 - [[reportsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_10

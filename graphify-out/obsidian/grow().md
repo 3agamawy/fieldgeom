@@ -34,7 +34,6 @@ void grow(Extent& e, Vec3 p) {
 - [[Extent]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[extent_of()]] - `calls` [EXTRACTED]
-- [[is_finite()]] - `calls` [INFERRED]
 - [[merge()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 

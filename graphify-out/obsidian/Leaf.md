@@ -38,12 +38,12 @@ struct Leaf {
 - [[Program]] - `references` [EXTRACTED]
 - [[bounds]] - `defines` [EXTRACTED]
 - [[instance_2]] - `defines` [EXTRACTED]
-- [[kind_6]] - `defines` [EXTRACTED]
+- [[kind_4]] - `defines` [EXTRACTED]
 - [[params]] - `defines` [EXTRACTED]
 - [[place]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[resource]] - `defines` [EXTRACTED]
-- [[source_2]] - `defines` [EXTRACTED]
+- [[source_4]] - `defines` [EXTRACTED]
 - [[uint32_t_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

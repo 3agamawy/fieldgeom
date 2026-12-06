@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Inspect Report Writer"
+community: "View Page Builder"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/View_Page_Builder
 ---
 
 # census
@@ -24,4 +24,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:119](vscode://file/C:/User
 ## Connections
 - [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

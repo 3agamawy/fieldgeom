@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Job Context"
+community: "Report Totals"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Job_Context
+  - community/Report_Totals
 ---
 
 # uint64_t
@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Accounting]] - `references` [EXTRACTED]
-- [[CensusEntry]] - `references` [EXTRACTED]
-- [[FileInfo]] - `references` [EXTRACTED]
-- [[ImportOptions]] - `references` [EXTRACTED]
+- [[Totals]] - `references` [EXTRACTED]
+- [[many()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Job_Context
+#graphify/code #graphify/EXTRACTED #community/Report_Totals

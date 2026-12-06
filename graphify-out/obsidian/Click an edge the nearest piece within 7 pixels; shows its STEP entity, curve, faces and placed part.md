@@ -14,31 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:361-383](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:361)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:362-381](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:362)
 
 ```html
-// ------------------------------------------------------------------------------------ picking
-function nearest(px, py) {
-  const w = canvas.clientWidth, h = canvas.clientHeight;
-  let best = null, bestD = 7, bestZ = -Infinity;  // within 7 pixels
-  for (const name of ['edges', 'chords']) {
-    const layer = layers[name];
-    if (!layer.visible) continue;
-    const g = layer.geo;
-    for (let k = 0; k < layer.count; ++k) {
-      const a = toScreen([g[k * 8], g[k * 8 + 1], g[k * 8 + 2]], w, h);
-      const b = toScreen([g[k * 8 + 3], g[k * 8 + 4], g[k * 8 + 5]], w, h);
-      const dx = b[0] - a[0], dy = b[1] - a[1], l2 = dx * dx + dy * dy;
-      const s = l2 > 0 ? Math.max(0, Math.min(1, ((px - a[0]) * dx + (py - a[1]) * dy) / l2)) : 0;
-      const d = Math.hypot(px - a[0] - s * dx, py - a[1] - s * dy);
-      const z = a[2] + s * (b[2] - a[2]);
-      if (d < bestD - 0.75 || (d < bestD + 0.75 && d < 7 && z > bestZ)) {
-        bestD = Math.min(d, bestD); bestZ = z;
-        best = { name, inst: layer.ref[k * 2], edge: layer.ref[k * 2 + 1] };
-      }
-    }
   }
-  return best;
+  m[15] = 1;
+  drawSlice(m);  // first, so that the edges stand on it
+  gl.useProgram(program);
+  gl.uniformMatrix4fv(uniforms.view, false, m);
+  gl.uniform2f(uniforms.half_size, w / 2, h / 2);
+  gl.uniform1f(uniforms.px_per_mm, cam.scale * dpr);
+  const pass = (layer, width, dash, force) => {
+    if (!layer.count) return;
+    gl.bindVertexArray(layer.vao);
+    gl.uniform1f(uniforms.width, width * dpr);
+    gl.uniform1f(uniforms.dash, dash * dpr);
+    gl.uniform4fv(uniforms.force, force);
+    gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, layer.count);
+  };
+  if (layers.edges.visible) pass(layers.edges, 1.6, 9, [0, 0, 0, 0]);
+  if (layers.chords.visible) pass(layers.chords, 1.6, 4, [0, 0, 0, 0]);
+  if (picked && picked.count) pass(picked, 4.5, 9, [1, 1, 1, 0.55]);
+  gl.bindVertexArray(null);
 }
 ```
 

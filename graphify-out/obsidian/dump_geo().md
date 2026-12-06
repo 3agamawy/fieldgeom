@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Model Dump Functions"
-location: "L1039"
+community: "Fixture Shell Emission"
+location: "L1056"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Dump_Functions
+  - community/Fixture_Shell_Emission
 ---
 
 # dump_geo()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1039](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1039)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1056](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1056)
 
 ```python
 def dump_geo(g):
@@ -30,4 +30,4 @@ def dump_geo(g):
 - [[hx()]] - `calls` [EXTRACTED]
 - [[vec3()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Dump_Functions
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

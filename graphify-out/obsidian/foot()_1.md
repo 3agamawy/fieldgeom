@@ -108,7 +108,7 @@ Foot foot(const SurfaceGeom& g, const Vec3& p) {
 - [[hull()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[local()]] - `calls` [EXTRACTED]
-- [[norm()]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[turned()_1]] - `calls` [EXTRACTED]

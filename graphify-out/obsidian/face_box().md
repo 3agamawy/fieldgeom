@@ -59,6 +59,7 @@ bool face_box(const Model& m, const Face& face, bool geom, const SurfaceGeom& g,
     return true;
   }
   // Cylinder, cone: the band of the surface between the lowest and the highest boundary point.
+  // A cone face that reaches its apex with no boundary there is completed by the caller.
   double z0 = kInf;
   double z1 = -kInf;
   for (int corner = 0; corner < 8; ++corner) {
@@ -84,7 +85,7 @@ bool face_box(const Model& m, const Face& face, bool geom, const SurfaceGeom& g,
 - [[Face]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[box_of()]] - `calls` [INFERRED]
+- [[box_of()_1]] - `calls` [INFERRED]
 - [[edge_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 

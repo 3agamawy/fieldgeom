@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Assembly Reader"
+community: "Geometry Reader"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Geometry_Reader
 ---
 
 # .unusable()
@@ -38,4 +38,4 @@ tags:
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

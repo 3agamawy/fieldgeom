@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 65 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 67 lines
 
 Recent commits:
 
+- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
+- 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
 - 2026-12-05 · `ebc8d37` · core: SHA-256, the content hash that names stored blobs
 - 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 - 2026-12-05 · `1e17a5f` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
@@ -25,11 +27,9 @@ Recent commits:
 - 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
 - 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
-- and 3 earlier
+- and 5 earlier
 
-> [!abstract]- Full source (65 lines)
+> [!abstract]- Full source (67 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -66,6 +66,7 @@ Recent commits:
 >   src/brep/face_set.cpp
 >   src/compile/compile.cpp
 >   src/eval/reference.cpp
+>   src/query/query.cpp
 >   src/io/source.cpp
 >   src/io/importer.cpp
 >   src/io/report.cpp
@@ -76,6 +77,7 @@ Recent commits:
 >   src/step/reader_geometry.cpp
 >   src/step/reader_topology.cpp
 >   src/step/reader_assembly.cpp
+>   src/api/scene.cpp
 >   src/api/engine.cpp)
 > add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 > target_include_directories(fieldgeom PUBLIC include)

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
 community: "Community 34"
-location: "L52"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:52)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:54)
 
 ```cpp
   std::uint32_t edges_not_measured = 0;

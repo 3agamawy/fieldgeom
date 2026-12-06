@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 45"
-location: "L48"
+community: "B-spline Forms"
+location: "L520"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/B-spline_Forms
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.h]] · [src/step/schema.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:48)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:520](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:520)
 
 ```cpp
-  std::string_view name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EntityInfo]] - `defines` [EXTRACTED]
+- [[Form]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

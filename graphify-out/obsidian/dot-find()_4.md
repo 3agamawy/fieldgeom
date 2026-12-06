@@ -29,6 +29,6 @@ in [[check.cpp]] · [src/brep/check.cpp:36](vscode://file/C:/Users/3agamawy/fiel
 
 ## Connections
 - [[Scratch_1]] - `method` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint32_t_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State

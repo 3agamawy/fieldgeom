@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 119"
+community: "Community 150"
 location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_150
 ---
 
 # prepare()
@@ -48,9 +48,9 @@ bool prepare(const Surface& s, SurfaceGeom& out) {
 
 ## Connections
 - [[dot-run()_2]] - `calls` [INFERRED]
-- [[Surface_1]] - `references` [EXTRACTED]
+- [[Surface_3]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [INFERRED]
+- [[TEST()_3]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_150

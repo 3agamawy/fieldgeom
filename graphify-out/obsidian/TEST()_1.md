@@ -1,12 +1,12 @@
 ---
-source_file: "tests/real_files_test.cpp"
+source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Real Files Tests"
-location: "L42"
+community: "Community 114"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Real_Files_Tests
+  - community/Community_114
 ---
 
 # TEST()
@@ -14,20 +14,41 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[real_files_test.cpp]] · [tests/real_files_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:42)
+in [[graph_test.cpp]] · [tests/graph_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`RealFiles.ExchangeFileLayer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:42)
-- [`RealFiles.WholeImport`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:81): P1 criterion 12: every file is read to the end through the engine, as a client reads it, without a crash or a hang, and every instance in it is accounted for (criterion 7). What the reader made of each file is printed: the P1 report quotes these lines.
+- [`Graph.IdsGoUpAndAreNeverReused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
+- [`Graph.AnEditGivesANewGraphAndLeavesTheOldOneAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:68)
+- [`Graph.PrimitivesAndExactImportedSolidsAreExactOnBothSides`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:93)
+- [`Graph.ClassesFollowTheTable`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:109)
+- [`Graph.AnOffsetOfASideThatIsOnlyABoundIsRejected`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:152)
+- [`Graph.AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:175)
+- [`Graph.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:191)
+- [`Graph.ValidateNamesWhatCannotBeBuilt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:221)
+- [`Graph.ACycleIsFoundAndNotFollowedForever`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:255)
+- [`Graph.ASharedInputIsCheckedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:267)
 <!-- context:end -->
 
 ## Connections
-- [[dot-total()]] - `calls` [INFERRED]
-- [[ExchangeFileLayer]] - `references` [EXTRACTED]
-- [[RealFiles]] - `references` [EXTRACTED]
-- [[WholeImport]] - `references` [EXTRACTED]
-- [[real_files_test.cpp]] - `contains` [EXTRACTED]
-- [[sample_files()]] - `calls` [EXTRACTED]
+- [[ACycleIsFoundAndNotFollowedForever]] - `references` [EXTRACTED]
+- [[ASharedInputIsCheckedOnce]] - `references` [EXTRACTED]
+- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - `references` [EXTRACTED]
+- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - `references` [EXTRACTED]
+- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - `references` [EXTRACTED]
+- [[ClassesFollowTheTable]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[IdsGoUpAndAreNeverReused]] - `references` [EXTRACTED]
+- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - `references` [EXTRACTED]
+- [[Scalar]] - `calls` [INFERRED]
+- [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
+- [[ValidateNamesWhatCannotBeBuilt]] - `references` [EXTRACTED]
+- [[box()]] - `calls` [EXTRACTED]
+- [[codes()]] - `calls` [EXTRACTED]
+- [[graph_test.cpp]] - `contains` [EXTRACTED]
+- [[has()]] - `calls` [EXTRACTED]
+- [[kinds()]] - `calls` [EXTRACTED]
+- [[sides()]] - `calls` [EXTRACTED]
+- [[sphere()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_114

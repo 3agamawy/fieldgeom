@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Geometry Reader"
+community: "Assembly Reader"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Assembly_Reader
 ---
 
 # Reader::placeholder_curve()
@@ -30,9 +30,9 @@ std::uint32_t Reader::placeholder_curve(brep::CurveKind kind, Inst source) {
 ## Connections
 - [[dot-src()]] - `calls` [EXTRACTED]
 - [[CurveKind]] - `references` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

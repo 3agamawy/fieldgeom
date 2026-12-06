@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/core/job.cpp"
 type: "code"
-community: "Import Job Internals"
-location: "L38"
+community: "Job Context"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Import_Job_Internals
+  - community/Job_Context
 ---
 
 # .cancelled()
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::ImportJob::Impl::cancelled` · in [[engine.cpp]] · [src/api/engine.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:38)
+in [[job.cpp]] · [src/core/job.cpp:9](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/job.cpp:9)
 
 ```cpp
-  bool cancelled() const override { return cancel.load(std::memory_order_relaxed); }
+  bool cancelled() const override { return false; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_3]] - `calls` [EXTRACTED]
-- [[ImportJobImpl]] - `method` [EXTRACTED]
+- [[NullJobContext]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals
+#graphify/code #graphify/EXTRACTED #community/Job_Context

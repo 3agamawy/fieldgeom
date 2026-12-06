@@ -2,7 +2,7 @@
 source_file: "apps/fg/view.h"
 type: "code"
 community: "View Page Builder"
-location: "L21"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:21)
+in [[view.h]] · [apps/fg/view.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:27)
 
 ```cpp
   std::uint64_t edges = 0;            // of all parts, each counted once

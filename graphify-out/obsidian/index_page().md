@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Step 1 Commands and Report"
-location: "L82"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:82)
+in [[cli.cpp]] · [apps/fg/cli.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:90)
 
 ```cpp
 std::string index_page(const std::vector<Viewed>& rows) {
@@ -56,8 +56,8 @@ std::string index_page(const std::vector<Viewed>& rows) {
 - [[Viewed]] - `references` [EXTRACTED]
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[html_text()_1]] - `calls` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
-- [[vector_33]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Step_1_Commands_and_Report

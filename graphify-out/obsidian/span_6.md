@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Core Unit Tests"
+community: "Exchange-File Records"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Unit_Tests
+  - community/Exchange-File_Records
 ---
 
 # span
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[bytes_of()]] - `references` [EXTRACTED]
+- [[dot-items()_1]] - `references` [EXTRACTED]
+- [[dot-params()_1]] - `references` [EXTRACTED]
+- [[dot-records_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Core_Unit_Tests
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

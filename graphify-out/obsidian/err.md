@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "CLI Tests"
-location: "L49"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:49)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:56)
 
 ```cpp
   std::string out, err;

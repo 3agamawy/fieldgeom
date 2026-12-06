@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L701"
+community: "Job Context"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Job_Context
 ---
 
 # .cancelled()
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:701](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:701)
+in [[engine.cpp]] · [src/api/engine.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:41)
 
 ```cpp
-  bool cancelled() const override { return cancel_after_ >= 0 && polls_++ >= cancel_after_; }
+  bool cancelled() const override { return whole_.cancelled(); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RecordingJob]] - `method` [EXTRACTED]
+- [[Share]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Job_Context

@@ -23,6 +23,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:44](vscode://file/C:/Users/3agamawy/fi
 
 ## Connections
 - [[NameEq]] - `method` [EXTRACTED]
-- [[string_view_3]] - `references` [EXTRACTED]
+- [[string_view_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

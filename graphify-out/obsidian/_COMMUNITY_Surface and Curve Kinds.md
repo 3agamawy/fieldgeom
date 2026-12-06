@@ -26,7 +26,7 @@ Where its members come from:
 - [[Ellipse]] - code - include/fieldgeom/brep/model.h
 - [[Extrusion]] - code - include/fieldgeom/brep/model.h
 - [[Line_2]] - code - include/fieldgeom/brep/model.h
-- [[Plane_3]] - code - include/fieldgeom/brep/model.h
+- [[Plane_4]] - code - include/fieldgeom/brep/model.h
 - [[Revolution]] - code - include/fieldgeom/brep/model.h
 - [[Sphere_3]] - code - include/fieldgeom/brep/model.h
 - [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
@@ -45,19 +45,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 3 edges to [[_COMMUNITY_Community 119]]
 - 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 - 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[CurveKind]] - degree 13, connects to 6 communities
 - [[SurfaceKind]] - degree 16, connects to 5 communities
+- [[CurveKind]] - degree 13, connects to 5 communities
 - [[model.cpp]] - degree 4, connects to 3 communities
-- [[is_exact()]] - degree 4, connects to 2 communities
+- [[is_exact()]] - degree 3, connects to 1 community

@@ -30,8 +30,8 @@ struct Metric {
 - [[Context]] - `references` [EXTRACTED]
 - [[Result]] - `references` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
-- [[name_5]] - `defines` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
+- [[name_6]] - `defines` [EXTRACTED]
+- [[string_4]] - `references` [EXTRACTED]
 - [[unit]] - `defines` [EXTRACTED]
 - [[value_1]] - `defines` [EXTRACTED]
 

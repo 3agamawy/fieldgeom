@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Generator Geometry"
-location: "L1274"
+location: "L1293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1274](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1274)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1293](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1293)
 
 ```python
     def bspline_surface(w, k, g=top):

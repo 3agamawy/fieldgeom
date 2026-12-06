@@ -30,6 +30,6 @@ double length_of(const std::vector<Vec3>& line) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[norm()_2]] - `calls` [INFERRED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

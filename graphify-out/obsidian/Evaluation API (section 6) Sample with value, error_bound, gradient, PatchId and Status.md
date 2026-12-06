@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 2"
+community: "Product Readiness and Identity"
 location: "L599"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Product_Readiness_and_Identity
 ---
 
 # Evaluation API (section 6): Sample with value, error_bound, gradient, PatchId and Status
@@ -92,4 +92,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:599](vscode://file/C:/Users/3agamawy/fiel
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

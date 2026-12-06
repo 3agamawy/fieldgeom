@@ -16,9 +16,9 @@ Where its members come from:
 ## Members
 - [[Foot]] - code - include/fieldgeom/brep/kernel.h
 - [[apex]] - code - include/fieldgeom/brep/kernel.h
-- [[distance_3]] - code - include/fieldgeom/brep/kernel.h
-- [[normal_2]] - code - include/fieldgeom/brep/kernel.h
-- [[point_2]] - code - include/fieldgeom/brep/kernel.h
+- [[distance_1]] - code - include/fieldgeom/brep/kernel.h
+- [[normal]] - code - include/fieldgeom/brep/kernel.h
+- [[point_1]] - code - include/fieldgeom/brep/kernel.h
 - [[side]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
@@ -30,8 +30,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
 - [[Foot]] - degree 8, connects to 3 communities

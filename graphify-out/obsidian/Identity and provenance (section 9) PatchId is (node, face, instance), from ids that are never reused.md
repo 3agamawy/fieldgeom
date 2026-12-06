@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 7"
+community: "Product Readiness and Identity"
 location: "L858"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Product_Readiness_and_Identity
 ---
 
 # Identity and provenance (section 9): PatchId is (node, face, instance), from ids that are never reused
@@ -73,4 +73,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:858](vscode://file/C:/Users/3agamawy/fiel
 - [[What a result from a face set promises certified, with rounding, in-trim and tolerance terms]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity

@@ -22,13 +22,6 @@
       }
     },
     {
-      "query": "tag:#community/Reading_List_Papers",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
-    },
-    {
       "query": "tag:#community/Reader_Core",
       "color": {
         "a": 1,
@@ -99,13 +92,6 @@
       }
     },
     {
-      "query": "tag:#community/Engine_Import_Jobs",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
       "query": "tag:#community/Inspect_Report_Writer",
       "color": {
         "a": 1,
@@ -169,13 +155,6 @@
       }
     },
     {
-      "query": "tag:#community/Engine_Facade",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
       "query": "tag:#community/Diagnostics_Counts",
       "color": {
         "a": 1,
@@ -229,13 +208,6 @@
       "color": {
         "a": 1,
         "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/Job_Progress",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
       }
     },
     {
@@ -309,13 +281,6 @@
       }
     },
     {
-      "query": "tag:#community/Import_Job_Internals",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
       "query": "tag:#community/Expected_Geometry_Checks",
       "color": {
         "a": 1,
@@ -341,13 +306,6 @@
       "color": {
         "a": 1,
         "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/Model_Dump_Functions",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
       }
     },
     {

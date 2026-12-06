@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Import Job Internals"
-location: "L82"
+community: "Community 30"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Import_Job_Internals
+  - community/Community_30
 ---
 
 # source
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:82)
+in [[model.h]] · [include/fieldgeom/brep/model.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:67)
 
 ```cpp
-  std::unique_ptr<io::ByteSource> source;
+  SourceRef source;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ImportJobImpl]] - `defines` [EXTRACTED]
+- [[Surface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals
+#graphify/code #graphify/EXTRACTED #community/Community_30

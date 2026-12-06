@@ -38,12 +38,12 @@ struct CensusEntry {
 - [[count]] - `defines` [EXTRACTED]
 - [[ignored_2]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[kind_4]] - `defines` [EXTRACTED]
+- [[kind_2]] - `defines` [EXTRACTED]
 - [[reported_2]] - `defines` [EXTRACTED]
 - [[string]] - `references` [EXTRACTED]
 - [[treatment_1]] - `defines` [EXTRACTED]
 - [[type]] - `defines` [EXTRACTED]
-- [[uint64_t_20]] - `references` [EXTRACTED]
+- [[uint64_t_4]] - `references` [EXTRACTED]
 - [[used_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_127

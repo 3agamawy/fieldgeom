@@ -1,0 +1,28 @@
+---
+source_file: "src/api/scene.cpp"
+type: "code"
+community: "Community 19"
+location: "L208"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_19
+---
+
+# part_used_
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[scene.cpp]] · [src/api/scene.cpp:208](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:208)
+
+```cpp
+  std::vector<NodeId> part_nodes_;  // per part. v == 0: it has no solid
+  std::vector<bool> part_used_;
+```
+<!-- context:end -->
+
+## Connections
+- [[Builder_1]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Reading List Papers"
+community: "Community 5"
 location: "L77"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reading_List_Papers
+  - community/Community_5
 ---
 
 # M6: accessibility and sequencing against the PARC baseline
@@ -40,4 +40,4 @@ Groups it belongs to:
 - [[Q2.3 Operations roughing, finishing, 3+2 and continuous 5-axis]] - `references` [EXTRACTED]
 - [[Q5.2 Probe paths]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers
+#graphify/concept #graphify/EXTRACTED #community/Community_5

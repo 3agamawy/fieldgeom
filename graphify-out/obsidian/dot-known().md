@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 103"
-location: "L689"
+community: "Community 121"
+location: "L719"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_121
 ---
 
 # .known()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:689](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:689)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:719](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:719)
 
 ```cpp
   // Writes whether the thing is there at all, and says so.
@@ -33,4 +33,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:689](vscode://file/C:/
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_121

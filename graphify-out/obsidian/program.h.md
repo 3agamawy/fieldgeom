@@ -174,7 +174,8 @@ Opening comment:
 - [[Op]] - `contains` [EXTRACTED]
 - [[Placement]] - `contains` [EXTRACTED]
 - [[Program]] - `contains` [EXTRACTED]
-- [[Resources_1]] - `contains` [EXTRACTED]
+- [[Resources]] - `contains` [EXTRACTED]
+- [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -189,8 +190,10 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
+- [[query.h]] - `imports` [EXTRACTED]
+- [[scene.h]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

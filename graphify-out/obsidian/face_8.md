@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 52"
-location: "L58"
+community: "Community 35"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_35
 ---
 
 # face
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:58)
+in [[primitive.cpp]] · [src/prim/primitive.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:20)
 
 ```cpp
-  Vec3 gradient;                  // unit vector: the direction in which the distance grows
-  std::uint32_t face = kNoIndex;  // the nearest face: an index into Model::faces
+  Vec3 normal;  // outward unit normal of the face there
+  std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[Foot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_35

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 14
 ---
 
 # Community 153
 
-**Members:** 4 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BuildInfo]] - code - bench/harness.h
-- [[build_type]] - code - bench/harness.h
-- [[compiler]] - code - bench/harness.h
-- [[library_version]] - code - bench/harness.h
+- [[dot-__init__()]] - code - tools/express_attrs.py
+- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
+- [[Entity]] - code - tools/express_attrs.py
+- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
+- [[cmd_check()]] - code - tools/express_attrs.py
+- [[cmd_show()]] - code - tools/express_attrs.py
+- [[describe()_1]] - code - tools/express_attrs.py
+- [[express_attrs.py]] - code - tools/express_attrs.py
+- [[full_order()]] - code - tools/express_attrs.py
+- [[main()_1]] - code - tools/express_attrs.py
+- [[parse_schema()]] - code - tools/express_attrs.py
+- [[re]] - concept
+- [[strip_comments()]] - code - tools/express_attrs.py
+- [[table_full()]] - code - tools/express_attrs.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[BuildInfo]] - degree 6, connects to 3 communities
+- [[express_attrs.py]] - degree 14, connects to 3 communities

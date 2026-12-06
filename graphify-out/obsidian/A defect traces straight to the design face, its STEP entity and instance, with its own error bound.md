@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w11-whole-stack.html"
 type: "rationale"
-community: "CAM, CMM and Queries"
+community: "Community 30"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/CAM_CMM_and_Queries
+  - community/Community_30
 ---
 
 # A defect traces straight to the design face, its STEP entity and instance, with its own error bound
@@ -33,4 +33,4 @@ build();
 - [[Q5 CMM inspection]] - `conceptually_related_to` [INFERRED]
 - [[interactivesw11-whole-stack.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/CAM_CMM_and_Queries
+#graphify/rationale #graphify/INFERRED #community/Community_30

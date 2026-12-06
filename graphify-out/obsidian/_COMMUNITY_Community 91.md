@@ -50,19 +50,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Fixture Generator Geometry]]
+- 5 edges to [[_COMMUNITY_Fixture Shell Emission]]
 - 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Model Dump Functions]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Python Tools and Fixtures]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 153]]
 - 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Reading List Papers]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[main()_5]] - degree 7, connects to 3 communities
+- [[main()_5]] - degree 7, connects to 2 communities
 - [[sys]] - degree 6, connects to 2 communities
-- [[Out]] - degree 5, connects to 2 communities
 - [[fetch_refs.py]] - degree 12, connects to 1 community
 - [[extract_ref_text.py]] - degree 7, connects to 1 community
+- [[main()_4]] - degree 6, connects to 1 community

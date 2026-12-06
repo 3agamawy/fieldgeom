@@ -29,8 +29,8 @@ Where its members come from:
 - [[measured_tolerance_2]] - code - src/io/report.cpp
 - [[open_shells]] - code - src/io/report.cpp
 - [[shells_3]] - code - src/io/report.cpp
-- [[solids_4]] - code - src/io/report.cpp
-- [[uint64_t_17]] - code
+- [[solids_5]] - code - src/io/report.cpp
+- [[uint64_t_20]] - code
 - [[unmeasured_1]] - code - src/io/report.cpp
 - [[vertices_3]] - code - src/io/report.cpp
 
@@ -46,4 +46,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Totals]] - degree 18, connects to 1 community
-- [[uint64_t_17]] - degree 2, connects to 1 community
+- [[uint64_t_20]] - degree 2, connects to 1 community

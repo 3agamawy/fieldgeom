@@ -39,7 +39,7 @@ inline Interval sqr(const Interval& a) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[TEST()_17]] - `calls` [INFERRED]
 - [[box_foot()]] - `calls` [INFERRED]
-- [[box_of()]] - `calls` [INFERRED]
+- [[box_of()_1]] - `calls` [INFERRED]
 - [[box_value()]] - `calls` [INFERRED]
 - [[capsule_value()]] - `calls` [INFERRED]
 - [[cone_foot()]] - `calls` [INFERRED]

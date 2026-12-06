@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 15
 ---
 
 # Community 147
 
-**Members:** 7 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CodeCount]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnosticsby_code()]] - code - src/core/diagnostic.cpp
-- [[code_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[kept]] - code - include/fieldgeom/core/diagnostic.h
-- [[string_10]] - code
-- [[total]] - code - include/fieldgeom/core/diagnostic.h
-- [[vector_14]] - code
+- [[BoundsContainTheSurface]] - code
+- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
+- [[ConeTipAgainstBruteForce]] - code
+- [[FaceNumbers]] - code
+- [[GradientMatchesCentralDifferences]] - code
+- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
+- [[HandComputedValues]] - code
+- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
+- [[Prim]] - code
+- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
+- [[SignAgreesWithTheDefinitionOfEachShape]] - code
+- [[SizesAreChecked]] - code
+- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
+- [[TEST()_5]] - code - tests/prim_test.cpp
+- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Diagnostic Record]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 4 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[Diagnosticsby_code()]] - degree 4, connects to 2 communities
-- [[string_10]] - degree 3, connects to 2 communities
-- [[CodeCount]] - degree 7, connects to 1 community
+- [[TEST()_5]] - degree 25, connects to 6 communities

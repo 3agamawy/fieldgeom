@@ -17,15 +17,17 @@ tags:
 in [[view.cpp]] · [apps/fg/view.cpp:149](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp:149)
 
 ```cpp
-std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, ViewStats& stats) {
-  // The page is cut at its three marks first, so that nothing a file says can pose as a mark.
+std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, ViewStats& stats,
+                      const std::string& slices_json) {
+  // The page is cut at its four marks first, so that nothing a file says can pose as a mark.
   const std::string_view page(reinterpret_cast<const char*>(kPage), sizeof kPage);
-  const std::string_view marks[] = {"<!--FG_TITLE-->", "/*FG_REPORT*/", "/*FG_MODEL*/"};
+  const std::string_view marks[] = {"<!--FG_TITLE-->", "/*FG_REPORT*/", "/*FG_MODEL*/",
+                                    "/*FG_SLICES*/"};
   const std::string fill[] = {html_text(io::base_name(r.file.name)), io::report_json(r, extent),
-                              view_model_json(r, extent, stats)};
+                              view_model_json(r, extent, stats), slices_json};
   std::string out;
   std::size_t from = 0;
-  for (std::size_t i = 0; i < 3; ++i) {
+  for (std::size_t i = 0; i < 4; ++i) {
     const std::size_t at = page.find(marks[i], from);
     if (at == std::string_view::npos) break;
     out.append(page, from, at - from);
@@ -46,7 +48,7 @@ std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, 
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `implements` [INFERRED]
 - [[ViewStats]] - `references` [EXTRACTED]
 - [[html_text()]] - `calls` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[string_22]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `calls` [EXTRACTED]

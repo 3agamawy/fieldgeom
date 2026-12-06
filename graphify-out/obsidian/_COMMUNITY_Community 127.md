@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # Community 127
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -32,11 +32,12 @@ Where its members come from:
 - [[ignored_1]] - code - include/fieldgeom/io/importer.h
 - [[ignored_2]] - code - include/fieldgeom/io/importer.h
 - [[instances]] - code - include/fieldgeom/io/importer.h
-- [[kind_4]] - code - include/fieldgeom/io/importer.h
+- [[kind_2]] - code - include/fieldgeom/io/importer.h
 - [[reported_1]] - code - include/fieldgeom/io/importer.h
 - [[reported_2]] - code - include/fieldgeom/io/importer.h
 - [[treatment_1]] - code - include/fieldgeom/io/importer.h
 - [[type]] - code - include/fieldgeom/io/importer.h
+- [[uint64_t_4]] - code
 - [[used_1]] - code - include/fieldgeom/io/importer.h
 - [[used_2]] - code - include/fieldgeom/io/importer.h
 
@@ -48,20 +49,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Inspect Report Writer]]
 - 3 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 2 edges to [[_COMMUNITY_Job Context]]
-- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 94]]
 - 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[CensusEntry]] - degree 14, connects to 4 communities
-- [[Accounting]] - degree 9, connects to 3 communities
+- [[CensusEntry]] - degree 14, connects to 3 communities
 - [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - degree 7, connects to 3 communities
+- [[Accounting]] - degree 9, connects to 2 communities
 - [[Treatment]] - degree 8, connects to 2 communities
-- [[Not converted deferred, unsupported and unknown entity types, each with its count]] - degree 4, connects to 2 communities
+- [[uint64_t_4]] - degree 4, connects to 2 communities

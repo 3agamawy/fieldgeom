@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Community 7"
 location: "L119"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_7
 ---
 
 # C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath
@@ -30,4 +30,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:120](vscode://file/C:/Users/3agamawy/fi
 - [[Q1 CAD application]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Community_7

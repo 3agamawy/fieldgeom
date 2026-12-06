@@ -29,6 +29,8 @@ struct EvalOptions {
 ## Connections
 - [[dot-eval()_2]] - `references` [EXTRACTED]
 - [[Certify]] - `references` [EXTRACTED]
+- [[Engineevaluate()]] - `references` [EXTRACTED]
+- [[EvalJobImpl]] - `references` [EXTRACTED]
 - [[certify_1]] - `defines` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
@@ -36,6 +38,7 @@ struct EvalOptions {
 - [[exact_budget]] - `defines` [EXTRACTED]
 - [[exact_tolerance_mm]] - `defines` [EXTRACTED]
 - [[gradient_1]] - `defines` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[probe()_1]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_120

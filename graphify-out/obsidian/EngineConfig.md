@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Engine Facade"
-location: "L28"
+community: "Community 23"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Engine_Facade
+  - community/Community_23
 ---
 
 # EngineConfig
@@ -14,15 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EngineConfig` · in [[engine.h]] · [include/fieldgeom/api/engine.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:28)
+`fg::api::EngineConfig` · in [[engine.h]] · [include/fieldgeom/api/engine.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:33)
 
 ```cpp
-struct EngineConfig {};  // threads, backend, memory limit and seed arrive with their phases
+struct EngineConfig {
+  // Threads a batch of points is split over. No result depends on this number. The backend, the
+  // memory limit and the seed arrive with their phases.
+  unsigned threads = 1;
+};
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-Engine()]] - `references` [EXTRACTED]
+- [[Engine]] - `references` [EXTRACTED]
 - [[Enginecreate()]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
+- [[threads_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Engine_Facade
+#graphify/code #graphify/EXTRACTED #community/Community_23

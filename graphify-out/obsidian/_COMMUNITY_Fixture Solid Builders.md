@@ -1,22 +1,22 @@
 ---
 type: community
-members: 35
+members: 37
 ---
 
 # Fixture Solid Builders
 
-**Members:** 35 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 35
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 37
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-_c()]] - code - tools/gen_step_fixtures.py
 - [[dot-_s()]] - code - tools/gen_step_fixtures.py
 - [[dot-all_shells()]] - code - tools/gen_step_fixtures.py
@@ -38,10 +38,12 @@ Where its members come from:
 - [[Geo]] - code - tools/gen_step_fixtures.py
 - [[Solid_2]] - code - tools/gen_step_fixtures.py
 - [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
+- [[The same cone with nothing at its apex the side face has the base circle as…]] - rationale - tools/gen_step_fixtures.py
 - [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
 - [[box_solid()]] - code - tools/gen_step_fixtures.py
 - [[bracket_solid()]] - code - tools/gen_step_fixtures.py
 - [[cone_apex_solid()]] - code - tools/gen_step_fixtures.py
+- [[cone_bare_apex_solid()]] - code - tools/gen_step_fixtures.py
 - [[cut_cylinder_solid()]] - code - tools/gen_step_fixtures.py
 - [[cylinder_solid()]] - code - tools/gen_step_fixtures.py
 - [[frustum_solid()]] - code - tools/gen_step_fixtures.py
@@ -60,16 +62,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 43 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 11 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 32 edges to [[_COMMUNITY_Fixture Generator Geometry]]
+- 17 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 16 edges to [[_COMMUNITY_Community 61]]
 - 2 edges to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 155]]
 
 ## Top bridge nodes
-- [[box_solid()]] - degree 11, connects to 4 communities
+- [[bracket_solid()]] - degree 15, connects to 3 communities
+- [[cut_cylinder_solid()]] - degree 15, connects to 3 communities
 - [[frustum_solid()]] - degree 15, connects to 3 communities
-- [[cylinder_solid()]] - degree 13, connects to 3 communities
-- [[Solid_2]] - degree 29, connects to 2 communities
-- [[bracket_solid()]] - degree 15, connects to 2 communities
+- [[cone_apex_solid()]] - degree 14, connects to 3 communities
+- [[cone_bare_apex_solid()]] - degree 14, connects to 3 communities

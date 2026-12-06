@@ -2,7 +2,7 @@
 source_file: "tests/face_set_test.cpp"
 type: "code"
 community: "Community 126"
-location: "L56"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:56)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:48)
 
 ```cpp
 // One test model with everything the tests compare it against. Built once.
@@ -37,12 +37,12 @@ struct Loaded {
 - [[Box3]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[FaceCloud]] - `references` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Twin]] - `references` [EXTRACTED]
-- [[at()_2]] - `references` [EXTRACTED]
+- [[at()_1]] - `references` [EXTRACTED]
 - [[box_4]] - `defines` [EXTRACTED]
 - [[cloud_1]] - `defines` [EXTRACTED]
 - [[diagnostics_1]] - `defines` [EXTRACTED]
@@ -52,7 +52,7 @@ struct Loaded {
 - [[loaded()]] - `references` [EXTRACTED]
 - [[model_1]] - `defines` [EXTRACTED]
 - [[program_1]] - `defines` [EXTRACTED]
-- [[result_1]] - `defines` [EXTRACTED]
+- [[result_2]] - `defines` [EXTRACTED]
 - [[set]] - `defines` [EXTRACTED]
 - [[shared_ptr_1]] - `references` [EXTRACTED]
 - [[string_7]] - `references` [EXTRACTED]

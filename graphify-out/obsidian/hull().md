@@ -27,7 +27,7 @@ constexpr Box3 hull(const Box3& a, const Box3& b) {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[box_of()]] - `calls` [INFERRED]
+- [[box_of()_1]] - `calls` [INFERRED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[foot()_1]] - `calls` [INFERRED]
 - [[hull()]] - `calls` [EXTRACTED]

@@ -20,7 +20,7 @@ Where its members come from:
 - [[Cone]] - code - include/fieldgeom/graph/graph.h
 - [[Cylinder]] - code - include/fieldgeom/graph/graph.h
 - [[Difference]] - code - include/fieldgeom/graph/graph.h
-- [[FaceSet_3]] - code - include/fieldgeom/graph/graph.h
+- [[FaceSet_2]] - code - include/fieldgeom/graph/graph.h
 - [[Intersection]] - code - include/fieldgeom/graph/graph.h
 - [[Kind_1]] - code - include/fieldgeom/graph/graph.h
 - [[Offset]] - code - include/fieldgeom/graph/graph.h
@@ -29,9 +29,9 @@ Where its members come from:
 - [[Revolve]] - code - include/fieldgeom/graph/graph.h
 - [[Scale_1]] - code - include/fieldgeom/graph/graph.h
 - [[Sphere]] - code - include/fieldgeom/graph/graph.h
-- [[Sweep_2]] - code - include/fieldgeom/graph/graph.h
+- [[Sweep_1]] - code - include/fieldgeom/graph/graph.h
 - [[Torus]] - code - include/fieldgeom/graph/graph.h
-- [[Transform]] - code - include/fieldgeom/graph/graph.h
+- [[Transform_1]] - code - include/fieldgeom/graph/graph.h
 - [[Union]] - code - include/fieldgeom/graph/graph.h
 
 ## Live Query (requires Dataview plugin)
@@ -42,10 +42,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 101]]
 - 2 edges to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Core Headers and Tests]]
 
 ## Top bridge nodes
-- [[Kind_1]] - degree 25, connects to 4 communities
+- [[Kind_1]] - degree 25, connects to 5 communities

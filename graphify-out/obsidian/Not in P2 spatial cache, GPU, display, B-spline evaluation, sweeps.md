@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 2"
+community: "Community 51"
 location: "L108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_51
 ---
 
 # Not in P2: spatial cache, GPU, display, B-spline evaluation, sweeps
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:111](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_51

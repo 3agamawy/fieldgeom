@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 94"
+community: "Core Headers and Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Core_Headers_and_Tests
 ---
 
 # tessellate.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/tessellate.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h) · 64 lines
+File [include/fieldgeom/brep/tessellate.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h) · 66 lines
 
 Recent commits:
 
+- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 
@@ -30,7 +31,7 @@ Opening comment:
 // used to evaluate fields.
 ```
 
-> [!abstract]- Full source (64 lines)
+> [!abstract]- Full source (66 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -80,7 +81,9 @@ Opening comment:
 >     Frame3 frame;
 >     double a = 0.0, b = 0.0, t0 = 0.0, t1 = 0.0;
 >   };
->   std::vector<Vec3> points;  // vertices, the ends of line edges, the polylines of B-spline edges
+>   // Vertices, the ends of line edges, the polylines of B-spline edges, and the apex of a cone
+>   // face that has it inside with no vertex there.
+>   std::vector<Vec3> points;
 >   std::vector<Arc> arcs;
 >   std::uint32_t faces_beyond_edges = 0;
 >   std::uint32_t edges_not_measured = 0;
@@ -112,7 +115,7 @@ Opening comment:
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[tessellate.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

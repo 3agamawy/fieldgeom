@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Core Headers and Tests"
+community: "Community 141"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Headers_and_Tests
+  - community/Community_141
 ---
 
 # engine.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 94 lines
+File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 150 lines
 
 Recent commits:
 
+- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
@@ -26,22 +27,24 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 //
 // The engine facade: the one door every client goes through, the command-line tool and the
-// tests included (docs/ARCHITECTURE.md, section 12). In P1 it holds the importers and runs an
-// import as a job that reports progress and can be cancelled. Projects, commands and the other
-// kinds of job come with the phases that need them.
+// tests included (docs/ARCHITECTURE.md, section 12). It holds the importers and runs the work
+// that can take long as jobs that report progress and can be cancelled: reading a model, turning
+// it into its field, and evaluating a batch of points. Projects, commands and the other kinds of
+// job come with the phases that need them.
 //
 // An engine has no global state: two engines in one process know nothing of each other. An
 // engine must outlive the jobs it started, and importers are added before jobs are started.
 ```
 
-> [!abstract]- Full source (94 lines)
+> [!abstract]- Full source (150 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
 > // The engine facade: the one door every client goes through, the command-line tool and the
-> // tests included (docs/ARCHITECTURE.md, section 12). In P1 it holds the importers and runs an
-> // import as a job that reports progress and can be cancelled. Projects, commands and the other
-> // kinds of job come with the phases that need them.
+> // tests included (docs/ARCHITECTURE.md, section 12). It holds the importers and runs the work
+> // that can take long as jobs that report progress and can be cancelled: reading a model, turning
+> // it into its field, and evaluating a batch of points. Projects, commands and the other kinds of
+> // job come with the phases that need them.
 > //
 > // An engine has no global state: two engines in one process know nothing of each other. An
 > // engine must outlive the jobs it started, and importers are added before jobs are started.
@@ -49,9 +52,13 @@ Opening comment:
 >
 > #include <cstdint>
 > #include <memory>
+> #include <span>
 > #include <string>
 > #include <vector>
 >
+> #include "fieldgeom/api/scene.h"
+> #include "fieldgeom/core/vec.h"
+> #include "fieldgeom/eval/evaluator.h"
 > #include "fieldgeom/io/importer.h"
 > #include "fieldgeom/io/source.h"
 >
@@ -59,11 +66,15 @@ Opening comment:
 >
 > struct ApiVersion {
 >   std::uint16_t major = 0;  // a change here may break clients. 0: nothing is promised yet
->   std::uint16_t minor = 1;
+>   std::uint16_t minor = 2;
 >   std::uint16_t patch = 0;
 > };
 >
-> struct EngineConfig {};  // threads, backend, memory limit and seed arrive with their phases
+> struct EngineConfig {
+>   // Threads a batch of points is split over. No result depends on this number. The backend, the
+>   // memory limit and the seed arrive with their phases.
+>   unsigned threads = 1;
+> };
 >
 > enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
 > const char* to_string(JobState s) noexcept;
@@ -74,28 +85,63 @@ Opening comment:
 >   double fraction = 0.0;  // the share of the job that is done, from 0 to 1
 > };
 >
-> // One import, running on a thread of its own. Destroying the job cancels it and waits.
-> class ImportJob {
+> // A piece of work running on a thread of its own. Destroying the job cancels it and waits. A job
+> // that failed or was cancelled publishes nothing: its outputs are empty.
+> class Job {
 >  public:
->   ~ImportJob();
->   ImportJob(const ImportJob&) = delete;
->   ImportJob& operator=(const ImportJob&) = delete;
+>   virtual ~Job();
+>   Job(const Job&) = delete;
+>   Job& operator=(const Job&) = delete;
 >
 >   JobProgress progress() const;  // cheap, from any thread, at any time
->   void cancel();                 // cooperative: the import stops at its next check
+>   void cancel();                 // cooperative: the work stops at its next check
 >   // Waits for the job to end and says how it ended.
 >   JobState wait();
->   // After wait(): what was read. Empty unless the job succeeded: a job that failed or was
->   // cancelled publishes nothing.
->   const io::ImportResult& result() const;
 >   // After wait() returned Failed: why.
 >   const std::string& failure() const;
+>
+>  protected:
+>   struct Core;
+>   explicit Job(std::unique_ptr<Core> core);
+>   std::unique_ptr<Core> core_;
+> };
+>
+> // Reading a model.
+> class ImportJob final : public Job {
+>  public:
+>   // After wait(): what was read. Empty unless the job succeeded.
+>   const io::ImportResult& result() const;
 >
 >  private:
 >   friend class Engine;
 >   struct Impl;
 >   explicit ImportJob(std::unique_ptr<Impl> impl);
->   std::unique_ptr<Impl> impl_;
+> };
+>
+> // Reading a model and turning it into its field.
+> class LoadJob final : public Job {
+>  public:
+>   // After wait(): the scene. Null unless the job succeeded. A scene whose file holds nothing
+>   // that can be evaluated is still a scene: its diagnostics say why it has no program.
+>   std::shared_ptr<const Scene> scene() const;
+>
+>  private:
+>   friend class Engine;
+>   struct Impl;
+>   explicit LoadJob(std::unique_ptr<Impl> impl);
+> };
+>
+> // Evaluating a batch of points on a scene.
+> class EvalJob final : public Job {
+>  public:
+>   // After wait(): one sample per point, in the order of the points. Empty unless the job
+>   // succeeded.
+>   std::span<const eval::Sample> samples() const;
+>
+>  private:
+>   friend class Engine;
+>   struct Impl;
+>   explicit EvalJob(std::unique_ptr<Impl> impl);
 > };
 >
 > class ImporterRegistry {
@@ -124,8 +170,20 @@ Opening comment:
 >   std::unique_ptr<ImportJob> import_file(const std::string& path,
 >                                          const io::ImportOptions& options = {});
 >
+>   // The same, and then the model's field: its solids prepared and its graph compiled.
+>   std::unique_ptr<LoadJob> load(std::unique_ptr<io::ByteSource> source,
+>                                 const io::ImportOptions& options = {});
+>   std::unique_ptr<LoadJob> load_file(const std::string& path,
+>                                      const io::ImportOptions& options = {});
+>
+>   // Starts evaluating the points on the scene's field and returns at once. The answers are
+>   // those of the reference evaluator, whatever the number of threads.
+>   std::unique_ptr<EvalJob> evaluate(std::shared_ptr<const Scene> scene, std::vector<Vec3> points,
+>                                     const eval::EvalOptions& options = {});
+>
 >  private:
->   Engine() = default;
+>   explicit Engine(const EngineConfig& config) : config_(config) {}
+>   EngineConfig config_;
 >   ImporterRegistry importers_;
 > };
 >
@@ -137,20 +195,30 @@ Opening comment:
 - [[ApiVersion]] - `contains` [EXTRACTED]
 - [[Engine]] - `contains` [EXTRACTED]
 - [[EngineConfig]] - `contains` [EXTRACTED]
+- [[EvalJob]] - `contains` [EXTRACTED]
 - [[ImportJob]] - `contains` [EXTRACTED]
 - [[ImporterRegistry]] - `contains` [EXTRACTED]
+- [[Job]] - `contains` [EXTRACTED]
 - [[JobProgress]] - `contains` [EXTRACTED]
 - [[JobState]] - `contains` [EXTRACTED]
+- [[LoadJob]] - `contains` [EXTRACTED]
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - `implements` [INFERRED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
+- [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
+- [[evaluator.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
+- [[probe.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
+- [[scene.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_42]] - `imports` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[span_13]] - `imports` [EXTRACTED]
+- [[string_47]] - `imports` [EXTRACTED]
+- [[vec.h]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
+- [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_141

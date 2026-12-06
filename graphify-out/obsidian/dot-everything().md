@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 27"
+community: "Community 134"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_134
 ---
 
 # .everything()
@@ -30,6 +30,6 @@ tags:
 - [[dot-world_box()]] - `calls` [EXTRACTED]
 - [[Box3]] - `method` [EXTRACTED]
 - [[bounds()]] - `calls` [EXTRACTED]
-- [[box_of()]] - `calls` [EXTRACTED]
+- [[box_of()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_134

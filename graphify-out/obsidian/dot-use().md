@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Assembly Reader"
+community: "Geometry Reader"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Geometry_Reader
 ---
 
 # .use()
@@ -25,7 +25,7 @@ tags:
 
 ## Connections
 - [[dot-read_structure()]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readeradopt()]] - `calls` [EXTRACTED]
 - [[Readerbound()]] - `calls` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "View Index Entries"
+community: "Reader Core"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Index_Entries
+  - community/Reader_Core
 ---
 
 # uint64_t
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Viewed]] - `references` [EXTRACTED]
+- [[dot-id()]] - `references` [EXTRACTED]
+- [[Reader]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Index_Entries
+#graphify/code #graphify/EXTRACTED #community/Reader_Core

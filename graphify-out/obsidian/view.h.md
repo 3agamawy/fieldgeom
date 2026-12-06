@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h) · 32 lines
+File [apps/fg/view.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h) · 62 lines
 
 Recent commits:
 
+- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
@@ -31,7 +32,7 @@ Opening comment:
 // the import result and nothing of the reader.
 ```
 
-> [!abstract]- Full source (32 lines)
+> [!abstract]- Full source (62 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -42,10 +43,16 @@ Opening comment:
 > #pragma once
 >
 > #include <cstdint>
+> #include <memory>
 > #include <string>
+> #include <vector>
 >
+> #include "fieldgeom/api/engine.h"
+> #include "fieldgeom/api/scene.h"
+> #include "fieldgeom/eval/evaluator.h"
 > #include "fieldgeom/io/importer.h"
 > #include "fieldgeom/io/report.h"
+> #include "fieldgeom/query/query.h"
 >
 > namespace fg::cli {
 >
@@ -61,21 +68,54 @@ Opening comment:
 > // The data the page draws, as JSON.
 > std::string view_model_json(const io::ImportResult& r, const io::ModelExtent& extent,
 >                             ViewStats& stats);
-> // The whole page.
-> std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, ViewStats& stats);
+>
+> // One planar cut through the field of the model.
+> struct Slice {
+>   char axis = 'x';                    // the model axis the plane is at right angles to
+>   double at = 0.0;                    // where it cuts that axis, mm
+>   query::SliceRequest request;        // the plane and its points
+>   std::vector<eval::Sample> samples;  // one per point, row by row. Empty until evaluated
+> };
+> struct Slices {
+>   std::string note;  // when there are none: why
+>   std::vector<Slice> list;
+> };
+> // Where to cut: `per_axis` planes across each axis of the box of the field, each reaching a
+> // little beyond the box, with `points` points along its longer side.
+> Slices plan_slices(const api::Scene& scene, unsigned per_axis, unsigned points);
+> // Evaluates all the planes as one job of the engine. False, with `why`, when it did not succeed.
+> bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene>& scene,
+>                      Slices& slices, std::string& why);
+> // The slices as the page holds them. Every value is stored with all its bits (little-endian
+> // float64 in base64), the error bounds as float32 rounded up, and each sample's surface as an
+> // index into a table that names the part, the face and the occurrence.
+> std::string view_slices_json(const api::Scene& scene, const Slices& slices);
+>
+> // The whole page. `slices_json` is what view_slices_json gave, or "null" for a page without.
+> std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, ViewStats& stats,
+>                       const std::string& slices_json = "null");
 >
 > }  // namespace fg::cli
 > ```
 <!-- context:end -->
 
 ## Connections
+- [[Slice]] - `contains` [EXTRACTED]
+- [[Slices]] - `contains` [EXTRACTED]
 - [[ViewStats]] - `contains` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[engine.h]] - `imports` [EXTRACTED]
+- [[evaluator.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
+- [[memory]] - `imports` [EXTRACTED]
+- [[query.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[string_42]] - `imports` [EXTRACTED]
+- [[scene.h]] - `imports` [EXTRACTED]
+- [[string_47]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
+- [[view_slices.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

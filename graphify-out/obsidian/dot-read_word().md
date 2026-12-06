@@ -32,7 +32,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:189](vscode://file/C:/Users/3agamawy/f
 - [[is_digit()]] - `calls` [EXTRACTED]
 - [[is_letter()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string_22]] - `references` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
 - [[to_upper()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

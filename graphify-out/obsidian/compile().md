@@ -41,8 +41,8 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
 - [[Compiled]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Resources_1]] - `references` [EXTRACTED]
-- [[TEST()_5]] - `calls` [INFERRED]
+- [[Resources]] - `references` [EXTRACTED]
+- [[TEST()_4]] - `calls` [INFERRED]
 - [[build()]] - `calls` [INFERRED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 

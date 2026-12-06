@@ -64,10 +64,9 @@ bool cut(const BSplineCurve& c, double s0, double s1, double tol, std::vector<do
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[distance_to_chord()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
 - [[point_at()]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

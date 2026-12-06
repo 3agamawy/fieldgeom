@@ -1,12 +1,12 @@
 ---
 source_file: "src/version.cpp"
 type: "code"
-community: "Community 136"
+community: "Community 143"
 location: "L7"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_136
+  - community/Community_143
 ---
 
 # version_string()
@@ -26,4 +26,4 @@ const char* version_string() noexcept { return FG_VERSION_STRING; }
 - [[run()]] - `calls` [INFERRED]
 - [[version.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_136
+#graphify/code #graphify/INFERRED #community/Community_143

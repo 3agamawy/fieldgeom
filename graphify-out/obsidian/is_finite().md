@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 34"
+community: "Community 99"
 location: "L28"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_34
+  - graphify/EXTRACTED
+  - community/Community_99
 ---
 
 # is_finite()
@@ -25,9 +25,7 @@ inline bool is_finite(Vec3 a) {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[grow()]] - `calls` [INFERRED]
 - [[make_frame()_1]] - `calls` [INFERRED]
-- [[spline_polyline()]] - `calls` [INFERRED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_99

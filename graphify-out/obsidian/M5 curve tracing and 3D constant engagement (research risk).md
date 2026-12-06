@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Reading List Papers"
+community: "Community 5"
 location: "L76"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reading_List_Papers
+  - community/Community_5
 ---
 
 # M5: curve tracing and 3D constant engagement (research risk)
@@ -35,4 +35,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:76](vscode://file/C:/Users/3agamawy/fiel
 - [[Qu et al. 2025 INF-3DP, Implicit Neural Fields for Collision-Free Multi-Axis 3D Printing]] - `conceptually_related_to` [EXTRACTED]
 - [[Shen et al. 2025 Spiral Toolpaths by Scalar Field Optimization]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers
+#graphify/concept #graphify/EXTRACTED #community/Community_5

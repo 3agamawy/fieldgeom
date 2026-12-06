@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 61"
-location: "L1260"
+location: "L1279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1260](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1260)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1279](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1279)
 
 ```python
     # diags are computed before the text edit runs, so the edit can use the shape they recorded

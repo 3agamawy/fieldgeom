@@ -18,12 +18,17 @@ tags:
 
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[assembly_test.cpp]] - `imports` [EXTRACTED]
+- [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
+- [[real_files_test.cpp]] - `imports` [EXTRACTED]
+- [[scene.h]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
+- [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_60

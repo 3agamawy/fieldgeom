@@ -20,5 +20,7 @@ tags:
 - [[dot-reported_accuracy()]] - `references` [EXTRACTED]
 - [[Context]] - `references` [EXTRACTED]
 - [[Result]] - `references` [EXTRACTED]
+- [[write_json()]] - `references` [EXTRACTED]
+- [[write_text()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

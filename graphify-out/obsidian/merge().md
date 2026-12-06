@@ -2,7 +2,7 @@
 source_file: "src/brep/tessellate.cpp"
 type: "code"
 community: "Community 34"
-location: "L318"
+location: "L358"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:318](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:318)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:358](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:358)
 
 ```cpp
 void merge(Extent& into, const Extent& other) {

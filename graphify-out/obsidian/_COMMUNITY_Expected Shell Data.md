@@ -39,13 +39,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 2 edges to [[_COMMUNITY_Expected Face Loops]]
 - 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
 - 1 edge to [[_COMMUNITY_Expected Solid Data]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[XShell]] - degree 18, connects to 5 communities
+- [[XShell]] - degree 18, connects to 4 communities
 - [[f]] - degree 2, connects to 1 community

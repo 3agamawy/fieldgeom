@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 56"
-location: "L243"
+location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::inside_by_rays` · in [[face_set.cpp]] · [src/brep/face_set.cpp:243](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:243)
+`fg::brep::FaceSet::inside_by_rays` · in [[face_set.cpp]] · [src/brep/face_set.cpp:242](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:242)
 
 ```cpp
 Tri FaceSet::inside_by_rays(const Vec3& p) const { return by_rays(*data_, scratch_for(*data_), p); }

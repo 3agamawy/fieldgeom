@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Inspect Report Writer"
+community: "View Page Builder"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/View_Page_Builder
 ---
 
 # ImportResult
@@ -32,6 +32,7 @@ struct ImportResult {
 ## Connections
 - [[dot-import()_3]] - `references` [EXTRACTED]
 - [[dot-import()_2]] - `references` [EXTRACTED]
+- [[dot-read()]] - `references` [EXTRACTED]
 - [[Accounting]] - `references` [EXTRACTED]
 - [[Assembly]] - `references` [EXTRACTED]
 - [[CensusEntry]] - `references` [EXTRACTED]
@@ -45,18 +46,20 @@ struct ImportResult {
 - [[Part]] - `references` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
 - [[ReaderReader()]] - `references` [EXTRACTED]
+- [[Scene]] - `references` [EXTRACTED]
 - [[Solid_1]] - `references` [EXTRACTED]
 - [[accounting_1]] - `defines` [EXTRACTED]
 - [[all_diagnostics()]] - `references` [EXTRACTED]
 - [[assembly_1]] - `defines` [EXTRACTED]
+- [[build_scene()]] - `references` [EXTRACTED]
 - [[cancelled]] - `defines` [EXTRACTED]
 - [[census]] - `defines` [EXTRACTED]
 - [[count_at()]] - `references` [EXTRACTED]
-- [[diagnostics_2]] - `defines` [EXTRACTED]
+- [[diagnostics_4]] - `defines` [EXTRACTED]
 - [[expect_accounting()]] - `references` [EXTRACTED]
 - [[expect_assembly()]] - `references` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [EXTRACTED]
-- [[file_1]] - `defines` [EXTRACTED]
+- [[file_2]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
 - [[import()]] - `references` [EXTRACTED]
 - [[import_step()]] - `references` [EXTRACTED]
@@ -66,12 +69,14 @@ struct ImportResult {
 - [[parts_1]] - `defines` [EXTRACTED]
 - [[read()]] - `references` [EXTRACTED]
 - [[read_model()]] - `references` [EXTRACTED]
+- [[reference()]] - `references` [EXTRACTED]
 - [[report_json()]] - `references` [EXTRACTED]
 - [[report_of()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [EXTRACTED]
 - [[spline_surface()]] - `references` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[tower()]] - `references` [EXTRACTED]
+- [[vector_1]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
 - [[walk()]] - `references` [EXTRACTED]
@@ -79,4 +84,4 @@ struct ImportResult {
 - [[write_parts()]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

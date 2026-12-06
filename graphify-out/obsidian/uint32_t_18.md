@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Exchange-File Records"
+community: "Assembly Reader"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Assembly_Reader
 ---
 
 # uint32_t
@@ -17,10 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `references` [EXTRACTED]
-- [[Instance]] - `references` [EXTRACTED]
-- [[ParseLimits]] - `references` [EXTRACTED]
-- [[Record]] - `references` [EXTRACTED]
-- [[Value]] - `references` [EXTRACTED]
+- [[Readercurve()]] - `references` [EXTRACTED]
+- [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
+- [[Readerplaceholder_surface()]] - `references` [EXTRACTED]
+- [[Readerspline()]] - `references` [EXTRACTED]
+- [[Readersurface()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

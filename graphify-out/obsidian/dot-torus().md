@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Solid Builders"
-location: "L261"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:261](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:261)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:262](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:262)
 
 ```python
     def torus(self, c, axis, ref, big, small):

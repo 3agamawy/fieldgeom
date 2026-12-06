@@ -51,9 +51,9 @@ in [[compile.cpp]] · [src/compile/compile.cpp:239](vscode://file/C:/Users/3agam
 - [[dot-lower()]] - `calls` [EXTRACTED]
 - [[IAffine]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_4]] - `references` [EXTRACTED]
-- [[describe()_1]] - `calls` [EXTRACTED]
-- [[number()]] - `calls` [EXTRACTED]
+- [[Node_6]] - `references` [EXTRACTED]
+- [[describe()_3]] - `calls` [EXTRACTED]
+- [[number()_1]] - `calls` [EXTRACTED]
 - [[orthonormality_error()]] - `calls` [INFERRED]
 - [[world_to_frame()]] - `calls` [INFERRED]
 

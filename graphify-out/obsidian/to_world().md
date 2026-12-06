@@ -28,7 +28,6 @@ constexpr Vec3 to_world(const Frame3& f, Vec3 local) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[compose()]] - `calls` [EXTRACTED]
-- [[extent_of()]] - `calls` [INFERRED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_112

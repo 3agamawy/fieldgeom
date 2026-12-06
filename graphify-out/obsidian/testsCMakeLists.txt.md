@@ -1,11 +1,11 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "document"
-community: "Community 10"
+community: "Web Stack Licences"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Web_Stack_Licences
 ---
 
 # tests/CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 71 lines
+File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 72 lines
 
 Recent commits:
 
+- 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
 - 2026-12-05 · `50a34c5` · compile: an imported solid is a leaf of a program
 - 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 - 2026-12-05 · `1e17a5f` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
 - 2026-12-05 · `e33642b` · core: Interval with outward rounding (P2 criterion 1)
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
-- and 6 earlier
+- and 7 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 # repository. See docs/DECISIONS.md, T3 and T9.
 ```
 
-> [!abstract]- Full source (71 lines)
+> [!abstract]- Full source (72 lines)
 > ```cmake
 > # GoogleTest is fetched at configure time and pinned by archive hash. Nothing is copied into the
 > # repository. See docs/DECISIONS.md, T3 and T9.
@@ -63,6 +63,7 @@ Opening comment:
 >   kernel_test.cpp
 >   face_set_test.cpp
 >   solid_leaf_test.cpp
+>   assembly_test.cpp
 >   part21_test.cpp
 >   reader_test.cpp
 >   reader_fuzz_test.cpp
@@ -121,4 +122,4 @@ Opening comment:
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report and CLI tests]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_10
+#graphify/document #graphify/EXTRACTED #community/Web_Stack_Licences

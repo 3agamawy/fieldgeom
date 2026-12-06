@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Fixture Solid Builders"
-location: "L618"
+location: "L632"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:618-627](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:618)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:632-641](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:632)
 
 ```python
     """The part of a ball above a plane: a face of a sphere bounded by one circle, with no seam."""

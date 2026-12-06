@@ -44,8 +44,8 @@ std::string with_spline_surface(const std::string& points, const std::string& we
 
 ## Connections
 - [[TEST()_10]] - `calls` [EXTRACTED]
-- [[read_file()_2]] - `calls` [EXTRACTED]
+- [[read_file()_1]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

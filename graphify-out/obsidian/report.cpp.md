@@ -626,7 +626,7 @@ Recent commits:
 - [[edges_by_kind()]] - `contains` [EXTRACTED]
 - [[faces_by_kind()]] - `contains` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
-- [[kinds()]] - `contains` [EXTRACTED]
+- [[kinds()_1]] - `contains` [EXTRACTED]
 - [[many()]] - `contains` [EXTRACTED]
 - [[measure()]] - `contains` [EXTRACTED]
 - [[num()]] - `contains` [EXTRACTED]

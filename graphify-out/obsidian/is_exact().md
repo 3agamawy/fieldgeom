@@ -24,7 +24,6 @@ constexpr bool is_exact(SurfaceKind k) noexcept { return k <= SurfaceKind::Torus
 ## Connections
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[make_stretch()_1]] - `calls` [INFERRED]
 - [[model.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

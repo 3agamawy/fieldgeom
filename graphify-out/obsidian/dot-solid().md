@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 157"
+community: "Assembly Reader"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Assembly_Reader
 ---
 
 # .solid()
@@ -26,4 +26,4 @@ tags:
 - [[Readerbuild_part()]] - `calls` [EXTRACTED]
 - [[Readerloose_solids()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

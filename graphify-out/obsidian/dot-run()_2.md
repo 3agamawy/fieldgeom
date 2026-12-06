@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 103"
-location: "L473"
+community: "Community 154"
+location: "L474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_154
 ---
 
 # .run()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:473](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:473)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:474](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:474)
 
 ```cpp
   void run(std::uint32_t solid_index) {
@@ -62,6 +62,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:473](vscode://file/C:/
     // What is exact, and a box for every face.
     const double pad0 = d.info.tolerance;
     bool any_box = false;
+    std::vector<char> is_cone(d.faces.size(), 0);
     for (std::uint32_t index = 0; index < d.faces.size(); ++index) {
       PFace& f = d.faces[index];
       const Face& face = m.faces[f.model_face];
@@ -95,10 +96,9 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:473](vscode://file/C:/
         f.known.clear();
       }
       f.boxed = face_box(m, face, geom, f.g, f.box);
-      if (f.boxed) {
-        const Vec3 far{std::max(std::fabs(f.box.lo.x), std::fabs(f.box.hi.x)),
+      is_cone[index] = geom && f.g.kind == SurfaceKind::Cone ? 1 : 0;
 ```
-*… 56 more lines: [src/brep/face_set_build.cpp:473-608](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:473)*
+*… 85 more lines: [src/brep/face_set_build.cpp:474-638](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:474)*
 <!-- context:end -->
 
 ## Connections
@@ -115,6 +115,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:473](vscode://file/C:/
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[ref()]] - `calls` [EXTRACTED]
-- [[uint32_t_1]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_154

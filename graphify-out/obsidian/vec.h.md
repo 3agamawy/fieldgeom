@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 94"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_60
 ---
 
 # vec.h
@@ -116,19 +116,20 @@ Opening comment:
 - [[Frame3]] - `contains` [EXTRACTED]
 - [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - `implements` [INFERRED]
 - [[P1.1 core additions, B-rep data model, byte sources]] - `implements` [INFERRED]
-- [[Transform_2]] - `contains` [EXTRACTED]
+- [[Transform]] - `contains` [EXTRACTED]
 - [[Vec3]] - `contains` [EXTRACTED]
 - [[check.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compose()]] - `contains` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[cross()]] - `contains` [EXTRACTED]
+- [[cross()_2]] - `contains` [EXTRACTED]
 - [[dot()_2]] - `contains` [EXTRACTED]
+- [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[inverse()_1]] - `contains` [EXTRACTED]
+- [[inverse()]] - `contains` [EXTRACTED]
 - [[is_finite()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
@@ -137,6 +138,7 @@ Opening comment:
 - [[operator+()_1]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
+- [[query.h]] - `imports` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[rotate()]] - `contains` [EXTRACTED]
@@ -147,4 +149,4 @@ Opening comment:
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_60

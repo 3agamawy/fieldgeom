@@ -114,7 +114,7 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
 - [[dot()_2]] - `calls` [INFERRED]
 - [[is_exact()_1]] - `calls` [INFERRED]
 - [[norm()_2]] - `calls` [INFERRED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[number()_3]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 - [[point_at()_2]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]

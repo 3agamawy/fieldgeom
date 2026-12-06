@@ -35,7 +35,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[dot-has_errors()]] - `calls` [INFERRED]
 - [[IsWhatInspectPrints]] - `references` [EXTRACTED]
 - [[StoredReport]] - `references` [EXTRACTED]
-- [[read_file()_3]] - `calls` [EXTRACTED]
+- [[read_file()_2]] - `calls` [EXTRACTED]
 - [[read_model()]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
 - [[update_wanted()]] - `calls` [EXTRACTED]

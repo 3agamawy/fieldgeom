@@ -1,0 +1,38 @@
+---
+source_file: "include/fieldgeom/api/scene.h"
+type: "code"
+community: "Community 19"
+location: "L40"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_19
+---
+
+# SceneOccurrence
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::api::SceneOccurrence` · in [[scene.h]] · [include/fieldgeom/api/scene.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:40)
+
+```cpp
+// One use of a component inside another and the Transform node that stands for it.
+struct SceneOccurrence {
+  graph::NodeId node;
+  std::uint32_t parent = 0;  // index into Assembly::components: the component that uses
+  std::uint32_t child = 0;   // index into that component's children
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[NodeId]] - `references` [EXTRACTED]
+- [[Scene]] - `references` [EXTRACTED]
+- [[child_1]] - `defines` [EXTRACTED]
+- [[node_4]] - `defines` [EXTRACTED]
+- [[parent]] - `defines` [EXTRACTED]
+- [[scene.h]] - `contains` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_19

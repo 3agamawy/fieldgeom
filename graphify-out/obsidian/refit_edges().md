@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 16"
-location: "L496"
+community: "Community 30"
+location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_30
 ---
 
 # refit_edges()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:496](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:496)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:488](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:488)
 
 ```cpp
 // ----------------------------------------------------------------------------- criterion 15
@@ -44,4 +44,4 @@ void refit_edges(fg::brep::Model& m) {
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_30

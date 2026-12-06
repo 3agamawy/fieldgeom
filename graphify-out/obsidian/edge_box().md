@@ -69,7 +69,7 @@ bool edge_box(const Model& m, const Edge& e, Box3& out) {
 - [[Box3]] - `references` [EXTRACTED]
 - [[Edge]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[box_of()]] - `calls` [INFERRED]
+- [[box_of()_1]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 

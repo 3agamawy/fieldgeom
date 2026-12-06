@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Import Job Internals"
-location: "L81"
+community: "Community 62"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Import_Job_Internals
+  - community/Community_62
 ---
 
 # failure
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:81)
+in [[engine.cpp]] · [src/api/engine.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:115)
 
 ```cpp
   std::string failure;
@@ -22,6 +22,6 @@ in [[engine.cpp]] · [src/api/engine.cpp:81](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[ImportJobImpl]] - `defines` [EXTRACTED]
+- [[JobCore]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals
+#graphify/code #graphify/EXTRACTED #community/Community_62

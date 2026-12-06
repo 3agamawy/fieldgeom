@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 83"
+community: "Community 152"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_152
 ---
 
 # Stretch
@@ -41,19 +41,19 @@ struct Stretch {
 - [[PEdge]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Sweep]] - `references` [EXTRACTED]
-- [[a_4]] - `defines` [EXTRACTED]
+- [[a_2]] - `defines` [EXTRACTED]
 - [[arc_between()]] - `references` [EXTRACTED]
-- [[at()_1]] - `references` [EXTRACTED]
-- [[b_3]] - `defines` [EXTRACTED]
-- [[box_of()]] - `references` [EXTRACTED]
+- [[at()_2]] - `references` [EXTRACTED]
+- [[b_2]] - `defines` [EXTRACTED]
+- [[box_of()_1]] - `references` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
 - [[d0]] - `defines` [EXTRACTED]
 - [[d1]] - `defines` [EXTRACTED]
 - [[end_of()]] - `references` [EXTRACTED]
 - [[ends_of()]] - `references` [EXTRACTED]
-- [[frame_6]] - `defines` [EXTRACTED]
+- [[frame_3]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_11]] - `defines` [EXTRACTED]
+- [[kind_6]] - `defines` [EXTRACTED]
 - [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[make_stretch()]] - `references` [EXTRACTED]
 - [[nearest_on()]] - `references` [EXTRACTED]
@@ -64,8 +64,8 @@ struct Stretch {
 - [[point_at()_1]] - `references` [EXTRACTED]
 - [[start_of()]] - `references` [EXTRACTED]
 - [[sweep_4]] - `defines` [EXTRACTED]
-- [[t0_5]] - `defines` [EXTRACTED]
-- [[t1_4]] - `defines` [EXTRACTED]
+- [[t0_2]] - `defines` [EXTRACTED]
+- [[t1_2]] - `defines` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_152

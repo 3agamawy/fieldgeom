@@ -23,7 +23,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[face_count()]] - `references` [EXTRACTED]
 - [[face_name()]] - `references` [EXTRACTED]
 - [[foot()]] - `references` [EXTRACTED]
-- [[name()]] - `references` [EXTRACTED]
+- [[name()_1]] - `references` [EXTRACTED]
 - [[param_count()]] - `references` [EXTRACTED]
 - [[range()]] - `references` [EXTRACTED]
 

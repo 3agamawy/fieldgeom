@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Solid Builders"
-location: "L468"
+location: "L469"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:468](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:468)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:469](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:469)
 
 ```python
 def cone_apex_solid(name, c0, r0, h):

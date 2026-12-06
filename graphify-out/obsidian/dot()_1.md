@@ -25,16 +25,13 @@ inline Interval dot(const IVec3& a, const IVec3& b) { return a.x * b.x + a.y * b
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `calls` [INFERRED]
-- [[half_space()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[local()]] - `calls` [INFERRED]
 - [[nearest()_1]] - `calls` [INFERRED]
-- [[nearest_face()]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[surface_cloud()]] - `calls` [INFERRED]
-- [[to_boundary()]] - `calls` [INFERRED]
 - [[to_frame()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_58

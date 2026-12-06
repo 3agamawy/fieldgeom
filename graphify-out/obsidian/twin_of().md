@@ -34,7 +34,7 @@ inline Twin twin_of(const std::string& file) {
     t.root = moved(g, g.add(Kind::Torus, {}, {40.0, 12.0}), {0.0, 0.0, 5.0});
   } else if (file == "cone_frustum.stp") {
     t.root = moved(g, g.add(Kind::Cone, {}, {12.0, 22.0, 15.0}), {0.0, 0.0, 7.5});
-  } else if (file == "cone_apex.stp") {
+  } else if (file == "cone_apex.stp" || file == "cone_bare_apex.stp") {
     t.root = moved(g, g.add(Kind::Cone, {}, {18.0, 0.0, 14.0}), {2.0, 3.0, 7.0});
   } else if (file == "cylinder_cut.stp") {
     const double phi = 25.0 * kPi / 180.0;
@@ -97,6 +97,7 @@ inline Twin twin_of(const std::string& file) {
 <!-- context:end -->
 
 ## Connections
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[TEST()_6]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[both()_1]] - `calls` [INFERRED]
@@ -104,9 +105,9 @@ inline Twin twin_of(const std::string& file) {
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[cylinder_at()]] - `calls` [EXTRACTED]
 - [[half_space()]] - `calls` [EXTRACTED]
-- [[load()]] - `calls` [INFERRED]
+- [[load()_1]] - `calls` [INFERRED]
 - [[loaded()]] - `calls` [INFERRED]
 - [[moved()]] - `calls` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_144

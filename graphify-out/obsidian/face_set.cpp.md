@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 424 lines
+File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 423 lines
 
 Recent commits:
 
+- 2026-12-05 · `f36c6c3` · brep: a ray is given up beside a face's edge as well as on it
 - 2026-12-05 · `50a34c5` · compile: an imported solid is a leaf of a program
 - 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
@@ -35,7 +36,7 @@ Opening comment:
 // its faces, and the sign comes from the feature the nearest point lies on.
 ```
 
-> [!abstract]- Full source (424 lines)
+> [!abstract]- Full source (423 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -211,7 +212,7 @@ Opening comment:
 >     bool ok = true;
 >     for (std::size_t index = 0; index < d.faces.size() && ok; ++index) {
 >       const PFace& f = d.faces[index];
->       if (!ray_may_meet(f.box, p, way, pad)) {
+>       if (!ray_may_meet(f.box, p, way, pad + margin)) {
 >         continue;
 >       }
 >       bool starts_on = false;
@@ -230,14 +231,13 @@ Opening comment:
 >       for (const Interval& t : s.ray) {
 >         const IVec3 x = IVec3(p) + t * IVec3(way);
 >         const Tri in = in_trim(d, f, x);
->         if (in == Tri::No) {
->           continue;
->         }
 >         if (in == Tri::Maybe) {
 >           ok = false;
 >           break;
 >         }
->         // Two faces of a file with gaps may disagree about where their common edge runs.
+>         // Two faces of a file with gaps may disagree about where their common edge runs: a ray
+>         // that passes that close to it may go through both of them or through neither. So the
+>         // ray is given up beside the face as well as on it.
 >         if (margin > 0.0) {
 >           const Vec3 at = x.mid();
 >           for (const TrimUse& use : f.trim) {
@@ -250,7 +250,7 @@ Opening comment:
 >             break;
 >           }
 >         }
->         ++count;
+>         count += in == Tri::Yes ? 1 : 0;
 >       }
 >     }
 >     if (ok) {
@@ -484,7 +484,7 @@ Opening comment:
 - [[ray_may_meet()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
 - [[sign_of()]] - `contains` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

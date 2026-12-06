@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Reading List Papers"
+community: "Community 2"
 location: "L393"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reading_List_Papers
+  - community/Community_2
 ---
 
 # Fallback and independent check: ray crossing parity; the generalized winding number is the replacement
@@ -37,4 +37,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:393](vscode://file/C:/Users/3agamawy/fiel
 - [[Spainhour, Whitlock, Weiss 2026 Spatially Accelerated Winding Numbers for Curved Geometry]] - `cites` [EXTRACTED]
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers
+#graphify/concept #graphify/EXTRACTED #community/Community_2

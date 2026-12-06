@@ -14,40 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:129-160](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:129)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:128-143](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:128)
 
 ```html
-function buildLayer(wantDrawn) {
-  let count = 0;
-  for (const inst of model.instances) {
-    for (const edge of model.parts[inst.part].edges) {
-      if (edge.drawn === wantDrawn) count += Math.max(0, edge.points.length / 3 - 1);
-    }
-  }
-  const layer = { count, geo: new Float32Array(count * 8), col: new Uint8Array(count * 8),
-                  ref: new Uint32Array(count * 2), visible: true };
-  let k = 0;
-  model.instances.forEach((inst, ii) => {
-    const part = model.parts[inst.part];
-    part.edges.forEach((edge, ei) => {
-      if (edge.drawn !== wantDrawn) return;
-      const p = edge.points;
-      let prev = place(inst.matrix, p[0], p[1], p[2]);
-      let along = 0;
-      for (let i = 3; i + 2 < p.length; i += 3) {
-        const next = place(inst.matrix, p[i], p[i + 1], p[i + 2]);
-        const len = Math.hypot(next[0] - prev[0], next[1] - prev[1], next[2] - prev[2]);
-        layer.geo.set([prev[0], prev[1], prev[2], next[0], next[1], next[2], along, along + len],
-                      k * 8);
-        layer.ref[k * 2] = ii;
-        layer.ref[k * 2 + 1] = ei;
-        along += len;
-        prev = next;
-        ++k;
-      }
-    });
-  });
-  return layer;
+// ----------------------------------------------------------------------------------- geometry
+// One entry per straight piece of an edge, of every place where a part stands.
+const CURVE_COLOUR = { line: [142, 190, 255], circle: [99, 210, 151], ellipse: [242, 193, 78],
+                       b_spline: [226, 122, 255], unsupported: [255, 107, 107] };
+function hue(n) {  // a colour per number, far from its neighbours
+  const h = (n * 0.61803398875) % 1, s = 0.62, l = 0.62;
+  const f = (k) => {
+    const t = (k + h * 12) % 12;
+    return Math.round(255 * (l - s * Math.min(l, 1 - l) * Math.max(-1, Math.min(t - 3, 9 - t, 1))));
+  };
+  return [f(0), f(8), f(4)];
+}
+function place(m, x, y, z) {  // origin + x * X + y * Y + z * Z
+  return [m[0] + x * m[3] + y * m[6] + z * m[9], m[1] + x * m[4] + y * m[7] + z * m[10],
+          m[2] + x * m[5] + y * m[8] + z * m[11]];
 }
 ```
 

@@ -14,24 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:672-686](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:672)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:672-696](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:672)
 
 ```html
-// A link can open the page on one edge and one colouring:  page.html#colour=instance&pick=1.7
-// (pick = placed part, counted from 1, then the edge's index in its part).
-new URLSearchParams(location.hash.slice(1)).forEach((value, key) => {
-  if (key === 'colour') {
-    const input = document.querySelector('input[name=mode][value="' + value.replace(/[^a-z]/g, '') + '"]');
-    if (input) { input.checked = true; recolour(); }
-  } else if (key === 'pick') {
-    const [inst, edge] = value.split('.').map((v) => parseInt(v, 10));
-    const placed = model.instances[inst - 1];
-    if (placed && model.parts[placed.part].edges[edge]) {
-      const name = model.parts[placed.part].edges[edge].drawn ? 'edges' : 'chords';
-      select({ name, inst: inst - 1, edge });
-    }
+  return t;
+}
+function kinds(obj) {
+  const parts = Object.keys(obj).filter((k) => obj[k] > 0).map((k) => obj[k] + ' ' + k);
+  return parts.length ? parts.join(', ') : 'none';
+}
+function fold(parent, title, open) {
+  const d = el('details');
+  d.open = !!open;
+  d.appendChild(el('summary', title));
+  parent.appendChild(d);
+  return d;
+}
+function buildReport() {
+  const side = $('side'), f = report.file, s = report.summary;
+  side.appendChild(el('h1', f.name));
+  side.appendChild(el('p', [f.format, f.application_protocol, plural(report.accounting.instances, 'instance', 'instances'),
+                            plural(f.lines, 'line', 'lines')].filter(Boolean).join(' · '), 'dim'));
+  if (f.originating_system || f.preprocessor) {
+    side.appendChild(el('p', 'File exported by ' + [f.originating_system, f.preprocessor].filter(Boolean).join(' / '), 'dim'));
   }
-});
+  const status = s.errors > 0 ? ['Read, with ' + plural(s.errors, 'error', 'errors') + ' and ' + plural(s.warnings, 'warning', 'warnings'), 'bad']
+               : s.warnings > 0 ? ['Read, with ' + plural(s.warnings, 'warning', 'warnings'), 'warn']
+               : ['Read without errors or warnings', 'good'];
+  side.appendChild(el('p', status[0], status[1]));
 ```
 <!-- context:end -->
 

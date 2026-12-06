@@ -1033,13 +1033,13 @@ Opening comment:
 - [[one_edge()]] - `contains` [EXTRACTED]
 - [[one_spline_edge()]] - `contains` [EXTRACTED]
 - [[quarter()]] - `contains` [EXTRACTED]
-- [[read_file()]] - `contains` [EXTRACTED]
+- [[read_file()_3]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[replace_all()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_42]] - `imports` [EXTRACTED]
+- [[string_47]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[uniform()]] - `contains` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

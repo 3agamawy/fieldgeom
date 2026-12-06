@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 103"
-location: "L338"
+community: "Community 154"
+location: "L339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_154
 ---
 
 # Builder
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:338](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:338)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:339](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:339)
 
 ```cpp
 struct Builder {
@@ -98,7 +98,7 @@ struct Builder {
         const PEdge& pout = d.edges[edge_of[out.edge]];
         const bool along_in = e_in.same_sense != in.reversed;
 ```
-*… 192 more lines: [src/brep/face_set_build.cpp:338-609](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:338)*
+*… 221 more lines: [src/brep/face_set_build.cpp:339-639](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:339)*
 <!-- context:end -->
 
 ## Connections
@@ -114,8 +114,8 @@ struct Builder {
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_ok]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_1]] - `references` [EXTRACTED]
-- [[vector_4]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_154

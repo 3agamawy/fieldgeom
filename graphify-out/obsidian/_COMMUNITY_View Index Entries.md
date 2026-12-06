@@ -24,13 +24,13 @@ Where its members come from:
 - [[faces_not_exact_1]] - code - apps/fg/cli.cpp
 - [[file_3]] - code - apps/fg/cli.cpp
 - [[not_drawn]] - code - apps/fg/cli.cpp
-- [[note]] - code - apps/fg/cli.cpp
+- [[note_1]] - code - apps/fg/cli.cpp
 - [[page]] - code - apps/fg/cli.cpp
 - [[parts_2]] - code - apps/fg/cli.cpp
-- [[solids_5]] - code - apps/fg/cli.cpp
+- [[solids_6]] - code - apps/fg/cli.cpp
 - [[spline_edges]] - code - apps/fg/cli.cpp
-- [[status_2]] - code - apps/fg/cli.cpp
-- [[uint64_t_18]] - code
+- [[status_3]] - code - apps/fg/cli.cpp
+- [[uint64_t_22]] - code
 - [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)

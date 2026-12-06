@@ -30,7 +30,7 @@ struct ParseOutcome {
 - [[error]] - `defines` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[help]] - `defines` [EXTRACTED]
-- [[options_1]] - `defines` [EXTRACTED]
+- [[options_2]] - `defines` [EXTRACTED]
 - [[parse_arguments()]] - `references` [EXTRACTED]
 - [[string_8]] - `references` [EXTRACTED]
 

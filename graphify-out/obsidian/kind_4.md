@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 127"
-location: "L87"
+community: "Community 142"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_142
 ---
 
 # kind
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:87)
+in [[program.h]] · [include/fieldgeom/compile/program.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:55)
 
 ```cpp
-  std::string type;  // for an instance written with several type names: the names joined by '+'
-  Treatment treatment = Treatment::Unknown;  // what the importer does with this type as a rule
-  std::string kind;  // what the type is, in a few words: "tessellated geometry". May be empty
+  LeafKind kind = LeafKind::Sphere;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CensusEntry]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_142

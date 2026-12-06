@@ -22,7 +22,7 @@ Where its members come from:
 - [[closest_1]] - code - include/fieldgeom/compile/program.h
 - [[face_2]] - code - include/fieldgeom/compile/program.h
 - [[gradient_2]] - code - include/fieldgeom/compile/program.h
-- [[has_closest_1]] - code - include/fieldgeom/compile/program.h
+- [[has_closest]] - code - include/fieldgeom/compile/program.h
 - [[lower_ok]] - code - include/fieldgeom/compile/program.h
 - [[op_1]] - code - include/fieldgeom/compile/program.h
 - [[uint32_t_5]] - code
@@ -42,7 +42,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 133]]

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Part Writers"
-location: "L737"
+community: "Community 61"
+location: "L751"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Part_Writers
+  - community/Community_61
 ---
 
 # .text()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:737](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:737)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:751](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:751)
 
 ```python
     def text(self):
@@ -29,4 +29,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:737](vscode://file/C:
 - [[single_unbalanced()]] - `calls` [INFERRED]
 - [[write_assembly()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Part_Writers
+#graphify/code #graphify/INFERRED #community/Community_61

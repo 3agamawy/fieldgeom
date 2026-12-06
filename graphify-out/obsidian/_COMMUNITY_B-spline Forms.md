@@ -21,15 +21,15 @@ Where its members come from:
 - [[basis()]] - code - tests/spline_test.cpp
 - [[degree_1]] - code - tests/spline_test.cpp
 - [[knots_1]] - code - tests/spline_test.cpp
-- [[name_17]] - code - tests/spline_test.cpp
-- [[points_5]] - code - tests/spline_test.cpp
+- [[name_15]] - code - tests/spline_test.cpp
+- [[points_6]] - code - tests/spline_test.cpp
 - [[same_sense_2]] - code - tests/spline_test.cpp
-- [[size_t_7]] - code
-- [[t0_4]] - code - tests/spline_test.cpp
-- [[t1_3]] - code - tests/spline_test.cpp
-- [[uint32_t_23]] - code
+- [[size_t_8]] - code
+- [[t0_5]] - code - tests/spline_test.cpp
+- [[t1_4]] - code - tests/spline_test.cpp
+- [[uint32_t_26]] - code
 - [[weights_1]] - code - tests/spline_test.cpp
-- [[written_1]] - code - tests/spline_test.cpp
+- [[written]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 10"
+community: "Community 141"
 location: "L34"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_10
+  - community/Community_141
 ---
 
 # The tests are told where samples/ and the test data live
@@ -14,10 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:34](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:34)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:34-49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:34)
 
 ```cmake
+  cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)
+target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)
+target_compile_definitions(
+  fg_tests
+  PRIVATE FG_EXPECTED_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}
+          FG_EXPECTED_VERSION_MINOR=${PROJECT_VERSION_MINOR}
+          FG_EXPECTED_VERSION_PATCH=${PROJECT_VERSION_PATCH}
+          FG_EXPECTED_VERSION_STRING="${PROJECT_VERSION}"
+          FG_SAMPLES_DIR="${PROJECT_SOURCE_DIR}/samples"
+          FG_TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data")
+fg_set_compiler_flags(fg_tests)
+if(TARGET fg_bench_harness)
+  target_sources(fg_tests PRIVATE bench_harness_test.cpp)
+  target_link_libraries(fg_tests PRIVATE fg_bench_harness)
+endif()
 ```
 <!-- context:end -->
 
@@ -27,4 +42,4 @@ target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_
 - [[real_files_test.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_10
+#graphify/concept #graphify/INFERRED #community/Community_141

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Model Dump Functions"
-location: "L1035"
+community: "Fixture Shell Emission"
+location: "L1052"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Dump_Functions
+  - community/Fixture_Shell_Emission
 ---
 
 # frame12()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1035](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1035)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1052](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1052)
 
 ```python
 def frame12(f):
@@ -27,4 +27,4 @@ def frame12(f):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[hx()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Dump_Functions
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

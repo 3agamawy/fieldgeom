@@ -1,11 +1,11 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "document"
-community: "Community 124"
+community: "Community 157"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_157
 ---
 
 # apps/CMakeLists.txt
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/apps/CMakeLists.txt) · 25 lines
+File [apps/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/apps/CMakeLists.txt) · 26 lines
 
 Recent commits:
 
+- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `bd4f6be` · fg probe: the signed distance to a model at a point, or at a file of points
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
@@ -26,7 +28,7 @@ Opening comment:
 # (tests/cli_test.cpp). Both are clients of the engine facade.
 ```
 
-> [!abstract]- Full source (25 lines)
+> [!abstract]- Full source (26 lines)
 > ```cmake
 > # The command-line tool `fg`. Its commands are a library so that the tests can run them
 > # (tests/cli_test.cpp). Both are clients of the engine facade.
@@ -42,7 +44,8 @@ Opening comment:
 >   COMMENT "Embedding the page of fg view"
 >   VERBATIM)
 >
-> add_library(fg_cli STATIC fg/cli.cpp fg/view.cpp ${FG_VIEW_INC})
+> add_library(fg_cli STATIC fg/cli.cpp fg/probe.cpp fg/view.cpp fg/view_slices.cpp
+>                           ${FG_VIEW_INC})
 > target_include_directories(
 >   fg_cli
 >   PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/fg
@@ -62,4 +65,4 @@ Opening comment:
 - [[The executable fg, from main.cpp, linked to the command library]] - `references` [EXTRACTED]
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_124
+#graphify/document #graphify/EXTRACTED #community/Community_157

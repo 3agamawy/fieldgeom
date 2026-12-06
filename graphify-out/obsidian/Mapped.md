@@ -32,7 +32,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `defines` [EXTRACTED]
 - [[Readerplacement_from_mapped_item()]] - `references` [EXTRACTED]
 - [[child_group]] - `defines` [EXTRACTED]
@@ -43,6 +43,6 @@ tags:
 - [[origin_1]] - `defines` [EXTRACTED]
 - [[parent_group]] - `defines` [EXTRACTED]
 - [[rep]] - `defines` [EXTRACTED]
-- [[uint32_t_12]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

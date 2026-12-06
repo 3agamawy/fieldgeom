@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 60"
+community: "Core Headers and Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Core_Headers_and_Tests
 ---
 
 # brep_support.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/brep_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h) · 435 lines
+File [tests/brep_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h) · 445 lines
 
 Recent commits:
 
+- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
@@ -29,7 +30,7 @@ Opening comment:
 // clouds of points for brute-force searches.
 ```
 
-> [!abstract]- Full source (435 lines)
+> [!abstract]- Full source (445 lines)
 > ```cpp
 > // Test helpers for imported solids. Everything here is a reference the production code is
 > // compared against, and shares nothing with it: the test models once more as Booleans of
@@ -120,7 +121,7 @@ Opening comment:
 >     t.root = moved(g, g.add(Kind::Torus, {}, {40.0, 12.0}), {0.0, 0.0, 5.0});
 >   } else if (file == "cone_frustum.stp") {
 >     t.root = moved(g, g.add(Kind::Cone, {}, {12.0, 22.0, 15.0}), {0.0, 0.0, 7.5});
->   } else if (file == "cone_apex.stp") {
+>   } else if (file == "cone_apex.stp" || file == "cone_bare_apex.stp") {
 >     t.root = moved(g, g.add(Kind::Cone, {}, {18.0, 0.0, 14.0}), {2.0, 3.0, 7.0});
 >   } else if (file == "cylinder_cut.stp") {
 >     const double phi = 25.0 * kPi / 180.0;
@@ -362,6 +363,16 @@ Opening comment:
 >             }
 >           }
 >         }
+>         // A cone face may run to its apex with no vertex or edge there: the loops then go around
+>         // the apex, and the heights between them miss the tip.
+>         if (s.kind == brep::SurfaceKind::Cone) {
+>           const double apex = -s.params[0] / std::tan(s.params[1]);
+>           if (std::isfinite(apex) &&
+>               winding(m, face, s.frame.origin + apex * s.frame.z, per_edge) != 0) {
+>             lo_v = std::min(lo_v, apex);
+>             hi_v = std::max(hi_v, apex);
+>           }
+>         }
 >       }
 >       for (const brep::Loop& loop : face.loops) {
 >         const std::vector<Vec3> pts = loop_points(m, loop, per_edge);
@@ -475,6 +486,7 @@ Opening comment:
 - [[NearestFace]] - `contains` [EXTRACTED]
 - [[Twin]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[box_between()]] - `contains` [EXTRACTED]
 - [[chart()]] - `contains` [EXTRACTED]
 - [[check.h]] - `imports` [EXTRACTED]
@@ -501,11 +513,11 @@ Opening comment:
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_points()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_42]] - `imports` [EXTRACTED]
+- [[string_47]] - `imports` [EXTRACTED]
 - [[surface_point()]] - `contains` [EXTRACTED]
 - [[to_boundary()]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `contains` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 - [[winding()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

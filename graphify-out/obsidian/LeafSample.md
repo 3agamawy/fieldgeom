@@ -43,7 +43,7 @@ struct LeafSample {
 - [[closest_1]] - `defines` [EXTRACTED]
 - [[face_2]] - `defines` [EXTRACTED]
 - [[gradient_2]] - `defines` [EXTRACTED]
-- [[has_closest_1]] - `defines` [EXTRACTED]
+- [[has_closest]] - `defines` [EXTRACTED]
 - [[leaf_eval()]] - `references` [EXTRACTED]
 - [[lower_ok]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]

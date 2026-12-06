@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Engine Facade"
-location: "L81"
+community: "Community 40"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Engine_Facade
+  - community/Community_40
 ---
 
 # .importers()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::importers` · in [[engine.h]] · [include/fieldgeom/api/engine.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:81)
+`fg::api::Engine::importers` · in [[engine.h]] · [include/fieldgeom/api/engine.h:125](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:125)
 
 ```cpp
   ImporterRegistry& importers() noexcept { return importers_; }
@@ -25,4 +25,4 @@ tags:
 - [[Engine]] - `method` [EXTRACTED]
 - [[ImporterRegistry]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Engine_Facade
+#graphify/code #graphify/EXTRACTED #community/Community_40

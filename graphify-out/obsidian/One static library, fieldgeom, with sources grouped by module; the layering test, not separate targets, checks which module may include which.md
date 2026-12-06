@@ -40,10 +40,10 @@ add_library(
   src/brep/face_set.cpp
   src/compile/compile.cpp
   src/eval/reference.cpp
+  src/query/query.cpp
   src/io/source.cpp
   src/io/importer.cpp
   src/io/report.cpp
-  src/step/part21.cpp
 ```
 
 Groups it belongs to:

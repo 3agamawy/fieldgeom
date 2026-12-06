@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Community 79"
 location: "L87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_79
 ---
 
 # Module core (fg): vectors, transforms, Interval, ids, diagnostics, job context
@@ -34,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:87](vscode://file/C:/Users/3agamawy/field
 - [[job.h]] - `implements` [INFERRED]
 - [[vec.h]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Community_79

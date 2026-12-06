@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Fixture Shell Emission"
-location: "L803"
+location: "L817"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:803-812](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:803)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:817-826](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:817)
 
 ```python
     """Writes one solid. Returns (its instance, what the tests expect of it)."""

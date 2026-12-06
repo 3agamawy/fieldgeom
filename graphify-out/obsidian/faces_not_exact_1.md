@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "View Index Entries"
-location: "L79"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:79)
+in [[cli.cpp]] · [apps/fg/cli.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:87)
 
 ```cpp
   std::uint64_t spline_edges = 0, faces_not_exact = 0, errors = 0, warnings = 0;

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 43"
+community: "Community 153"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_153
 ---
 
 # full_order()
@@ -35,8 +35,8 @@ def full_order(entities, name, seen=None):
 ## Connections
 - [[Attributes in exchange-file order supertypes first, each once, then the…]] - `rationale_for` [EXTRACTED]
 - [[cmd_check()]] - `calls` [EXTRACTED]
-- [[describe()_2]] - `calls` [EXTRACTED]
+- [[describe()_1]] - `calls` [EXTRACTED]
 - [[express_attrs.py]] - `contains` [EXTRACTED]
 - [[full_order()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_153

@@ -1,39 +1,43 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # Job Context
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
+- [[engine.cpp|src/api/engine.cpp]]: 5
 - [[job.cpp|src/core/job.cpp]]: 5
 - [[job.h|include/fieldgeom/core/job.h]]: 4
-- names from outside the repository: 2
-- [[importer.h|include/fieldgeom/io/importer.h]]: 2
+- names from outside the repository: 1
+- [[docsPRODUCT_ROADMAP|docs/PRODUCT_ROADMAP.md]]: 1
 - [[api_test.cpp|tests/api_test.cpp]]: 1
 <!-- context:end -->
 
 ## Members
+- [[dot-Share()]] - code - src/api/engine.cpp
 - [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
-- [[dot-cancelled()_2]] - code - src/core/job.cpp
+- [[dot-cancelled()_1]] - code - src/api/engine.cpp
+- [[dot-cancelled()_3]] - code - src/core/job.cpp
 - [[dot-import()_2]] - code - tests/api_test.cpp
 - [[dot-report()]] - code - include/fieldgeom/core/job.h
-- [[dot-report()_2]] - code - src/core/job.cpp
+- [[dot-report()_3]] - code - src/core/job.cpp
 - [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
-- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
+- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - concept - docs/PRODUCT_ROADMAP.md
 - [[JobContext]] - code - include/fieldgeom/core/job.h
 - [[NullJobContext]] - code - src/core/job.cpp
+- [[Share]] - code - src/api/engine.cpp
+- [[from_]] - code - src/api/engine.cpp
 - [[job.cpp]] - code - src/core/job.cpp
-- [[max_bytes]] - code - include/fieldgeom/io/importer.h
 - [[null_job_context()]] - code - src/core/job.cpp
-- [[string_view_18]] - code
-- [[uint64_t_20]] - code
+- [[string_view_20]] - code
+- [[to_]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,29 +48,30 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 3 edges to [[_COMMUNITY_Community 19]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Engine Import Jobs]]
-- 2 edges to [[_COMMUNITY_Import Job Internals]]
-- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 23]]
 - 2 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Core Unit Tests]]
 - 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
 - 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Engine Facade]]
-- 1 edge to [[_COMMUNITY_Reading List Papers]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Importer Registry Tests]]
 - 1 edge to [[_COMMUNITY_Geometry Reader]]
 - 1 edge to [[_COMMUNITY_API Tests]]
 - 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 20, connects to 12 communities
-- [[ImportOptions]] - degree 9, connects to 5 communities
-- [[dot-import()_2]] - degree 9, connects to 4 communities
+- [[JobContext]] - degree 26, connects to 12 communities
+- [[dot-import()_2]] - degree 9, connects to 5 communities
+- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - degree 5, connects to 3 communities
+- [[Share]] - degree 7, connects to 2 communities
 - [[job.cpp]] - degree 4, connects to 2 communities
-- [[uint64_t_20]] - degree 4, connects to 2 communities

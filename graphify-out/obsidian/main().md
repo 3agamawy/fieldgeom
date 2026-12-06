@@ -1,8 +1,8 @@
 ---
-source_file: "apps/fg/main.cpp"
+source_file: "bench/main.cpp"
 type: "code"
 community: "Community 13"
-location: "L13"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,27 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgmain.cpp]] · [apps/fg/main.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/main.cpp:13)
+in [[benchmain.cpp]] · [bench/main.cpp:3](vscode://file/C:/Users/3agamawy/fieldgeom/bench/main.cpp:3)
 
 ```cpp
 int main(int argc, char** argv) {
-#ifdef _WIN32
-  // Reports are the same bytes on every platform: no translation of line ends.
-  _setmode(_fileno(stdout), _O_BINARY);
-#endif
-  std::vector<std::string> args;
-  for (int i = 1; i < argc; ++i) args.emplace_back(argv[i]);
-  std::string out;
-  std::string err;
-  const int code = fg::cli::run(args, out, err);
-  std::fwrite(out.data(), 1, out.size(), stdout);
-  std::fwrite(err.data(), 1, err.size(), stderr);
-  return code;
+  fg::bench::Registry registry;
+  // Benchmarks are added here, one registry.add(...) call each. None exist in M0.
+  return fg::bench::run(registry, argc, argv);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[fgmain.cpp]] - `contains` [EXTRACTED]
+- [[benchmain.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

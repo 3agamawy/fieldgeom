@@ -2,7 +2,7 @@
 source_file: "tests/face_set_test.cpp"
 type: "code"
 community: "Community 16"
-location: "L590"
+location: "L644"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:590](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:590)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:644](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:644)
 
 ```cpp
 // ----------------------------------------------------------------------------- criterion 16
@@ -85,7 +85,7 @@ void expect_honest(const Loaded& full, const FaceSet& set, const fg::brep::Model
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
 - [[Loaded]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[TEST()_6]] - `calls` [EXTRACTED]
@@ -93,7 +93,7 @@ void expect_honest(const Loaded& full, const FaceSet& set, const fg::brep::Model
 - [[full_tier()]] - `calls` [INFERRED]
 - [[magnitude()]] - `calls` [EXTRACTED]
 - [[solid_points()]] - `calls` [INFERRED]
-- [[uint64_t_3]] - `references` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_16

@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "CLI Tests"
-location: "L51"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:51)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:58)
 
 ```cpp
 Ran run(const std::vector<std::string>& args) {
@@ -29,7 +29,7 @@ Ran run(const std::vector<std::string>& args) {
 - [[Ran]] - `references` [EXTRACTED]
 - [[TEST()_9]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CLI_Tests

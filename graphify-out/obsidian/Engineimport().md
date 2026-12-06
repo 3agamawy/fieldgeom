@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Engine Import Jobs"
-location: "L140"
+community: "Community 23"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Engine_Import_Jobs
+  - community/Community_23
 ---
 
 # Engine::import()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::import` · in [[engine.cpp]] · [src/api/engine.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:140)
+`fg::api::Engine::import` · in [[engine.cpp]] · [src/api/engine.cpp:239](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:239)
 
 ```cpp
 std::unique_ptr<ImportJob> Engine::import(std::unique_ptr<io::ByteSource> source,
@@ -23,13 +23,8 @@ std::unique_ptr<ImportJob> Engine::import(std::unique_ptr<io::ByteSource> source
   ImportJob::Impl* job = impl.get();
   job->source = std::move(source);
   const ImporterRegistry* importers = &importers_;
-  job->thread = std::thread([job, importers, options] {
-    if (job->source == nullptr) {
-      job->failure = "there is nothing to read";
-      job->finish(JobState::Failed, "failed");
-      return;
-    }
-    job->run(*importers, *job->source, options);
+  job->start("import", [job, importers, options] {
+    return job->read(*job, *importers, job->source.get(), options, job->result);
   });
   return std::unique_ptr<ImportJob>(new ImportJob(std::move(impl)));
 }
@@ -42,7 +37,6 @@ std::unique_ptr<ImportJob> Engine::import(std::unique_ptr<io::ByteSource> source
 - [[ImportJob]] - `references` [EXTRACTED]
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[thread_1]] - `calls` [EXTRACTED]
-- [[unique_ptr_1]] - `references` [EXTRACTED]
+- [[unique_ptr]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Engine_Import_Jobs
+#graphify/code #graphify/EXTRACTED #community/Community_23

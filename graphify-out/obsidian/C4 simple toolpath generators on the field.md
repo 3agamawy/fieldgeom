@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Reading List Papers"
+community: "CAM, CMM and Queries"
 location: "L71"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reading_List_Papers
+  - community/CAM_CMM_and_Queries
 ---
 
 # C4: simple toolpath generators on the field
@@ -31,4 +31,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:71](vscode://file/C:/Users/3agamawy/fiel
 - [[Phase 2 cuts (only after Phase 1 is approved)]] - `references` [EXTRACTED]
 - [[Q2.3 Operations roughing, finishing, 3+2 and continuous 5-axis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers
+#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries

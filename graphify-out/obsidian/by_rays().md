@@ -31,7 +31,7 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
     bool ok = true;
     for (std::size_t index = 0; index < d.faces.size() && ok; ++index) {
       const PFace& f = d.faces[index];
-      if (!ray_may_meet(f.box, p, way, pad)) {
+      if (!ray_may_meet(f.box, p, way, pad + margin)) {
         continue;
       }
       bool starts_on = false;
@@ -50,14 +50,13 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
       for (const Interval& t : s.ray) {
         const IVec3 x = IVec3(p) + t * IVec3(way);
         const Tri in = in_trim(d, f, x);
-        if (in == Tri::No) {
-          continue;
-        }
         if (in == Tri::Maybe) {
           ok = false;
           break;
         }
-        // Two faces of a file with gaps may disagree about where their common edge runs.
+        // Two faces of a file with gaps may disagree about where their common edge runs: a ray
+        // that passes that close to it may go through both of them or through neither. So the
+        // ray is given up beside the face as well as on it.
         if (margin > 0.0) {
           const Vec3 at = x.mid();
           for (const TrimUse& use : f.trim) {
@@ -70,7 +69,7 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
             break;
           }
         }
-        ++count;
+        count += in == Tri::Yes ? 1 : 0;
       }
     }
     if (ok) {
@@ -83,7 +82,6 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-in_trim()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[Data]] - `references` [EXTRACTED]

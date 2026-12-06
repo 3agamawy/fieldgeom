@@ -41,8 +41,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:151](vscode://file/C:/Users/3agamawy/f
 - [[dot-read_keyword()]] - `calls` [EXTRACTED]
 - [[dot-read_uint()]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[TEST()_6]] - `calls` [INFERRED]
-- [[TEST()_15]] - `calls` [INFERRED]
-- [[string_22]] - `references` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

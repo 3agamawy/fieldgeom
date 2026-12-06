@@ -31,7 +31,7 @@ struct Tally {
 - [[certified_1]] - `defines` [EXTRACTED]
 - [[compare()]] - `references` [EXTRACTED]
 - [[failures]] - `defines` [EXTRACTED]
-- [[points_2]] - `defines` [EXTRACTED]
+- [[points_3]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 - [[twin_certified]] - `defines` [EXTRACTED]
 - [[widest]] - `defines` [EXTRACTED]

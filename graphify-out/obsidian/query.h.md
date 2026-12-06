@@ -1,0 +1,114 @@
+---
+source_file: "include/fieldgeom/query/query.h"
+type: "code"
+community: "Community 60"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_60
+---
+
+# query.h
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [include/fieldgeom/query/query.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h) · 57 lines
+
+Recent commits:
+
+- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
+
+Opening comment:
+
+```cpp
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// Queries on a field (docs/ARCHITECTURE.md, section 10). P2 has the first two: the probe and the
+// closest point. They take the compiled program. The spatial index and the backend that make a
+// query fast join it in P3.
+//
+// Every answer carries its status and its bound. What is not certified is said to be so, and no
+// point is given that the evaluator could not stand behind.
+```
+
+> [!abstract]- Full source (57 lines)
+> ```cpp
+> // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+> //
+> // Queries on a field (docs/ARCHITECTURE.md, section 10). P2 has the first two: the probe and the
+> // closest point. They take the compiled program. The spatial index and the backend that make a
+> // query fast join it in P3.
+> //
+> // Every answer carries its status and its bound. What is not certified is said to be so, and no
+> // point is given that the evaluator could not stand behind.
+> #pragma once
+>
+> #include <cstdint>
+> #include <span>
+> #include <vector>
+>
+> #include "fieldgeom/compile/program.h"
+> #include "fieldgeom/core/vec.h"
+> #include "fieldgeom/eval/evaluator.h"
+>
+> namespace fg::query {
+>
+> // The field at a point: value, error bound, gradient, patch and status.
+> eval::Sample probe(const compile::Program& program, const Vec3& p,
+>                    const eval::EvalOptions& options = {});
+>
+> struct Closest {
+>   // True where the result is certified: the witness check found the nearest surface point
+>   // (docs/ARCHITECTURE.md, section 6.2). The search that finds it everywhere else is not built
+>   // yet, so elsewhere no point is given.
+>   bool found = false;
+>   Vec3 point;                // within point_error of a nearest point of the surface
+>   double point_error = 0.0;  // mm
+>   double distance = 0.0;     // from p to the surface, mm, never negative
+>   double error_bound = 0.0;  // of the distance, with the meaning the status gives it
+>   eval::PatchId patch;       // the surface the point lies on
+>   eval::Status status = eval::Status::Unknown;
+> };
+> Closest closest_point(const compile::Program& program, const Vec3& p);
+>
+> // A planar cut through the field: nx by ny points on a rectangle of width by height millimetres,
+> // centred on the plane's origin, with its sides along the plane's x and y axes.
+> struct SliceRequest {
+>   Frame3 plane;
+>   double width = 0.0;
+>   double height = 0.0;
+>   std::uint32_t nx = 0;  // points along x, at least 2
+>   std::uint32_t ny = 0;  // points along y, at least 2
+> };
+> // The points of a slice, row by row: point (i, j) is entry j * nx + i and lies at
+> // (-width / 2 + i * width / (nx - 1), -height / 2 + j * height / (ny - 1)) in the plane. Empty
+> // for a request with fewer than 2 points a side.
+> std::vector<Vec3> slice_points(const SliceRequest& request);
+> // The field at those points. `out` must have nx * ny entries. A large slice belongs in an
+> // evaluation job, which can be cancelled: hand it slice_points().
+> void slice(const compile::Program& program, const SliceRequest& request,
+>            std::span<eval::Sample> out);
+>
+> }  // namespace fg::query
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Closest]] - `contains` [EXTRACTED]
+- [[SliceRequest]] - `contains` [EXTRACTED]
+- [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[cli_test.cpp]] - `imports` [EXTRACTED]
+- [[cstdint]] - `imports` [EXTRACTED]
+- [[evaluator.h]] - `imports` [EXTRACTED]
+- [[probe.cpp]] - `imports` [EXTRACTED]
+- [[program.h]] - `imports` [EXTRACTED]
+- [[query.cpp]] - `imports` [EXTRACTED]
+- [[span_13]] - `imports` [EXTRACTED]
+- [[vec.h]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
+- [[view.h]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_60

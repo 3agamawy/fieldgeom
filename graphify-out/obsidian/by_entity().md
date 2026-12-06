@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Geometry Checks"
+community: "Expected Face Loops"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Expected_Face_Loops
 ---
 
 # by_entity()
@@ -31,8 +31,8 @@ std::map<std::uint64_t, std::uint32_t> by_entity(const std::vector<T>& items) {
 - [[expect_part()]] - `calls` [EXTRACTED]
 - [[map_1]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

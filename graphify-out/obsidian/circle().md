@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Spline and Edge Tests"
+community: "Community 85"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Spline_and_Edge_Tests
+  - community/Community_85
 ---
 
 # circle()
@@ -42,4 +42,4 @@ BSplineCurve circle(Vec3 centre, Vec3 x, Vec3 y, double r, int start) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_85

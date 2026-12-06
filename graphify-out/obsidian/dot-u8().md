@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 103"
-location: "L628"
+community: "Community 121"
+location: "L658"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_121
 ---
 
 # .u8()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:628](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:628)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:658](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:658)
 
 ```cpp
   void u8(std::uint8_t v) {
@@ -35,6 +35,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:628](vscode://file/C:/
 - [[dot-surface()_1]] - `calls` [EXTRACTED]
 - [[dot-u32()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[uint8_t_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_121

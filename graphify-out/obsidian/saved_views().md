@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 61"
-location: "L1370"
+location: "L1389"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1370](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1370)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1389](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1389)
 
 ```python
     # --- saved views: a part that a view shows is not a part placed in an assembly ---------------

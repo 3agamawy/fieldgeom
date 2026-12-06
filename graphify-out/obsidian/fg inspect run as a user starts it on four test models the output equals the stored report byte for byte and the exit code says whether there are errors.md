@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Step 1 Commands and Report"
+community: "Community 124"
 location: "L47"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Step_1_Commands_and_Report
+  - community/Community_124
 ---
 
 # fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors
@@ -17,7 +17,7 @@ tags:
 From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:47)
 
 ```cmake
-  target_link_libraries(fg_tests PRIVATE fg_bench_harness)
+  target_sources(fg_tests PRIVATE bench_harness_test.cpp)
 ```
 
 Groups it belongs to:
@@ -32,4 +32,4 @@ Groups it belongs to:
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Step_1_Commands_and_Report
+#graphify/concept #graphify/INFERRED #community/Community_124

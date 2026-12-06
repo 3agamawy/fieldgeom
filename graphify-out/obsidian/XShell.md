@@ -42,9 +42,9 @@ struct XShell {
 - [[nonmanifold]] - `defines` [EXTRACTED]
 - [[open_loops_1]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
 - [[v_2]] - `defines` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 58"
+community: "Community 27"
 location: "L77"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_58
+  - graphify/EXTRACTED
+  - community/Community_27
 ---
 
 # to_local
@@ -23,8 +23,5 @@ in [[compile.cpp]] · [src/compile/compile.cpp:77](vscode://file/C:/Users/3agama
 
 ## Connections
 - [[Context_1]] - `defines` [EXTRACTED]
-- [[TEST()_6]] - `calls` [INFERRED]
-- [[make_stretch()_1]] - `calls` [INFERRED]
-- [[prepare_torus()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_27

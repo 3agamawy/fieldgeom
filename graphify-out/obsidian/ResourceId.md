@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 101"
+community: "Topology Scratch State"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Topology_Scratch_State
 ---
 
 # ResourceId
@@ -28,9 +28,9 @@ struct ResourceId {
 ## Connections
 - [[Graphadd_face_set()]] - `references` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
-- [[array]] - `references` [EXTRACTED]
+- [[array_4]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[hash]] - `defines` [EXTRACTED]
-- [[uint8_t]] - `references` [EXTRACTED]
+- [[uint8_t_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State

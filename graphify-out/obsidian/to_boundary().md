@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 119"
+community: "B-rep Topology Types"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/B-rep_Topology_Types
 ---
 
 # to_boundary()
@@ -42,8 +42,6 @@ inline double to_boundary(const brep::Model& m, const brep::Face& face, Vec3 q,
 - [[TEST()_6]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
 - [[loop_points()]] - `calls` [EXTRACTED]
-- [[norm()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

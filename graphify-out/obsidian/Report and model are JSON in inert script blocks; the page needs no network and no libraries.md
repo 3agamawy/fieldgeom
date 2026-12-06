@@ -16,22 +16,34 @@ tags:
 
 **Why:** The page must open from the file alone, on any machine
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:76-88](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:76)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:76-100](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:76)
 
 ```html
+        <label><input type="radio" name="slice-axis" value="z"> z</label>
+        <input type="range" id="slice-at" min="0" max="0" step="1" value="0">
+        <span id="slice-pos" class="mono"></span>
+        <select id="slice-layer">
+          <option value="distance">distance</option>
+          <option value="face">nearest face</option>
+          <option value="bound">error bound</option>
+          <option value="status">status</option>
+        </select>
+      </div>
+      <div><button id="fit">Fit</button>
+        <span class="dim">drag: rotate &middot; right drag or shift+drag: move &middot; wheel: zoom &middot; click an edge</span>
+      </div>
+    </div>
+    <div id="fail"></div>
+    <div id="pick" class="dim">Nothing selected. Click an edge.</div>
+    <div id="legend"><div id="edge-legend"></div><div id="slice-legend"></div><div id="slice-probe"></div></div>
+  </main>
+</div>
 <script id="fg-report" type="application/json">/*FG_REPORT*/</script>
 <script id="fg-model" type="application/json">/*FG_MODEL*/</script>
+<script id="fg-slices" type="application/json">/*FG_SLICES*/</script>
 <script>
 'use strict';
 // Everything below runs from this file alone: no network, no libraries.
-const $ = (id) => document.getElementById(id);
-function fail(message) {
-  const box = $('fail');
-  box.style.display = 'block';
-  box.textContent = 'This page could not draw the model.\n' + message;
-  document.body.dataset.fgStatus = 'error';
-}
-window.addEventListener('error', (e) => fail(e.message));
 ```
 
 Groups it belongs to:

@@ -227,11 +227,12 @@ Opening comment:
 - [[graph_test.cpp]] - `imports` [EXTRACTED]
 - [[initializer_list_2]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
+- [[scene.h]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[span_11]] - `imports` [EXTRACTED]
-- [[string_42]] - `imports` [EXTRACTED]
-- [[string_view_22]] - `imports` [EXTRACTED]
+- [[span_13]] - `imports` [EXTRACTED]
+- [[string_47]] - `imports` [EXTRACTED]
+- [[string_view_23]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

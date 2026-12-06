@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/solid_leaf_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp) · 467 lines
+File [tests/solid_leaf_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp) · 468 lines
 
 Recent commits:
 
+- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `50a34c5` · compile: an imported solid is a leaf of a program
 
 Opening comment:
@@ -28,7 +29,7 @@ Opening comment:
 // the model put through the same graph, which reaches the evaluator through the primitives only.
 ```
 
-> [!abstract]- Full source (467 lines)
+> [!abstract]- Full source (468 lines)
 > ```cpp
 > // Tests for an imported solid as a leaf of a field graph (docs/specs/P2.md, section 2.2): alone,
 > // placed and scaled, and inside Booleans with primitives. The reference is the Boolean twin of
@@ -183,8 +184,9 @@ Opening comment:
 >   return scale == 1.0 ? moved : g.add(Kind::Scale, {moved}, {scale});
 > }
 >
-> const char* const kSolids[] = {"box.stp",     "cylinder_seam.stp", "torus.stp", "cone_apex.stp",
->                                "bracket.stp", "box_void.stp",      "wedge.stp"};
+> const char* const kSolids[] = {"box.stp",       "cylinder_seam.stp",  "torus.stp",
+>                                "cone_apex.stp", "cone_bare_apex.stp", "bracket.stp",
+>                                "box_void.stp",  "wedge.stp"};
 >
 > // ------------------------------------------------------------------------------- alone
 > // A graph that is one imported solid gives the face set's own answer, with its status.
@@ -503,7 +505,7 @@ Opening comment:
 ## Connections
 - [[Pair]] - `contains` [EXTRACTED]
 - [[Solid_1]] - `contains` [EXTRACTED]
-- [[TEST()_15]] - `contains` [EXTRACTED]
+- [[TEST()_14]] - `contains` [EXTRACTED]
 - [[Tally]] - `contains` [EXTRACTED]
 - [[Wrap]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -516,14 +518,14 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
-- [[load()]] - `contains` [EXTRACTED]
+- [[load()_1]] - `contains` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[only()]] - `contains` [EXTRACTED]
-- [[place()]] - `contains` [EXTRACTED]
+- [[place()_1]] - `contains` [EXTRACTED]
 - [[placed()]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_42]] - `imports` [EXTRACTED]
-- [[vector_44]] - `imports` [EXTRACTED]
+- [[string_47]] - `imports` [EXTRACTED]
+- [[vector_52]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Part Writers"
-location: "L734"
+community: "Community 61"
+location: "L748"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_61
 ---
 
 # .data_lines()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:734](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:734)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:748](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:748)
 
 ```python
     def data_lines(self):
@@ -26,4 +26,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:734](vscode://file/C:
 - [[dot-text()_2]] - `calls` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_61

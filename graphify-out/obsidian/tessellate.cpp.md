@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/tessellate.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp) · 327 lines
+File [src/brep/tessellate.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp) · 367 lines
 
 Recent commits:
 
+- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 
-> [!abstract]- Full source (327 lines)
+> [!abstract]- Full source (367 lines)
 > ```cpp
 > #include "fieldgeom/brep/tessellate.h"
 >
@@ -263,6 +264,36 @@ Recent commits:
 >   }
 > }
 >
+> namespace {
+>
+> // Does a cone face have its apex in it? Seen along the axis the face is a region of the plane
+> // with the apex in the middle, and the apex is inside when an odd number of the face's loops go
+> // around it an odd number of times. A face can hold its apex with no vertex or edge there. False
+> // when an edge cannot be followed: that edge is then counted as not measured.
+> bool holds_apex(const Model& m, const Face& face, const Surface& s, double chord_tolerance) {
+>   bool inside = false;
+>   std::vector<Vec3> pts;
+>   for (const Loop& loop : face.loops) {
+>     pts.clear();
+>     for (const CoEdge& ce : loop.coedges) {
+>       if (ce.edge >= m.edges.size()) return false;
+>       const auto first = static_cast<std::ptrdiff_t>(pts.size());
+>       if (!edge_polyline(m, m.edges[ce.edge], chord_tolerance, pts)) return false;
+>       if (ce.reversed) std::reverse(pts.begin() + first, pts.end());
+>     }
+>     double turn = 0.0;
+>     for (std::size_t i = 0; i < pts.size(); ++i) {
+>       const Vec3 a = to_local(s.frame, pts[i]);
+>       const Vec3 b = to_local(s.frame, pts[(i + 1) % pts.size()]);
+>       turn += std::atan2(a.x * b.y - a.y * b.x, a.x * b.x + a.y * b.y);
+>     }
+>     if (std::lround(turn / (2.0 * kPi)) % 2 != 0) inside = !inside;
+>   }
+>   return inside;
+> }
+>
+> }  // namespace
+>
 > Reach reach_of(const Model& m, const Solid& s, double chord_tolerance) {
 >   Reach out;
 >   std::vector<std::uint32_t> edges;
@@ -275,6 +306,16 @@ Recent commits:
 >       if (kind != SurfaceKind::Plane && kind != SurfaceKind::Cylinder &&
 >           kind != SurfaceKind::Cone) {
 >         ++out.faces_beyond_edges;
+>       }
+>       // Plane, cylinder and cone faces stay within the hull of their edges, with one exception:
+>       // the tip of a cone that is in the face.
+>       if (kind == SurfaceKind::Cone) {
+>         const Surface& cone = m.surfaces[face.surface];
+>         const Vec3 apex =
+>             cone.frame.origin - (cone.params[0] / std::tan(cone.params[1])) * cone.frame.z;
+>         if (is_finite(apex) && holds_apex(m, face, cone, chord_tolerance)) {
+>           out.points.push_back(apex);
+>         }
 >       }
 >       for (const Loop& loop : face.loops) {
 >         if (loop.coedges.empty() && loop.vertex < m.vertices.size()) {
@@ -364,6 +405,7 @@ Recent commits:
 - [[extent_of()]] - `contains` [EXTRACTED]
 - [[grow()]] - `contains` [EXTRACTED]
 - [[high()_1]] - `contains` [EXTRACTED]
+- [[holds_apex()]] - `contains` [EXTRACTED]
 - [[is_closed()]] - `contains` [EXTRACTED]
 - [[low()_1]] - `contains` [EXTRACTED]
 - [[merge()]] - `contains` [EXTRACTED]

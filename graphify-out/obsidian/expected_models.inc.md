@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/data/step/expected_models.inc](vscode://file/C:/Users/3agamawy/fieldgeom/tests/data/step/expected_models.inc) · 1,339 lines
+File [tests/data/step/expected_models.inc](vscode://file/C:/Users/3agamawy/fieldgeom/tests/data/step/expected_models.inc) · 1,353 lines
 
 Recent commits:
 
+- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-05 · `dbad6b5` · test fixtures: a wedge with a fold edge and a sphere cap
 - 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
@@ -33,7 +34,7 @@ Opening comment:
 // hexadecimal so that nothing is lost in writing them.
 ```
 
-> [!abstract]- Full source (1,339 lines)
+> [!abstract]- Full source (1,353 lines)
 > ```cpp
 > // Written by tools/gen_step_fixtures.py. Do not edit: change the generator and run it again.
 > // One entry per test file: what a correct reader holds after reading it. Numbers are
@@ -308,6 +309,20 @@ Opening comment:
 >      {{58, 34, true, {{0, {{53, true}}}}},
 >       {64, 39, true, {{0, {{53, false}, {54, false}, {54, true}}}}}},
 >      {{66, "cone", true, {-0x1.c000000000000p+2, -0x1.8000000000000p+2, 0x0.0p+0}, {0x1.6000000000000p+3, 0x1.8000000000000p+3, 0x1.c000000000003p+3}, {{65, false, true, 0, 2, 2, 2, 2, 0, 0, 0, 0, {58, 64}}}}}},
+>    },
+>    {},
+>    {}},
+>   {"cone_bare_apex.stp", "valid", true, 48,
+>    {
+>     {"cone_bare_apex", 0x1.0000000000000p+0, 0x1.0000000000000p+0, 0x1.0c6f7a0b5ed8dp-20, -0x1.0000000000000p+0,
+>      {{46, {0x1.6000000000000p+3, 0x1.8000000000000p+1, 0x0.0p+0}}},
+>      {{44, "circle", {0x1.0000000000000p+1, 0x1.8000000000000p+1, 0x0.0p+0}, {0x1.0000000000000p+0, 0x0.0p+0, 0x0.0p+0}, {0x0.0p+0, 0x1.0000000000000p+0, 0x0.0p+0}, {0x0.0p+0, 0x0.0p+0, 0x1.0000000000000p+0}, {0x1.2000000000000p+3, 0x0.0p+0}}},
+>      {{34, "plane", {0x1.0000000000000p+1, 0x1.8000000000000p+1, 0x0.0p+0}, {0x1.0000000000000p+0, 0x0.0p+0, 0x0.0p+0}, {0x0.0p+0, -0x1.0000000000000p+0, 0x0.0p+0}, {-0x0.0p+0, -0x0.0p+0, -0x1.0000000000000p+0}, {0x0.0p+0, 0x0.0p+0}},
+>       {39, "cone", {0x1.0000000000000p+1, 0x1.8000000000000p+1, 0x0.0p+0}, {0x1.0000000000000p+0, 0x0.0p+0, 0x0.0p+0}, {0x0.0p+0, -0x1.0000000000000p+0, 0x0.0p+0}, {-0x0.0p+0, -0x0.0p+0, -0x1.0000000000000p+0}, {0x1.2000000000000p+3, 0x1.2486589dba9e0p-1}}},
+>      {{47, 44, 46, 46, 0x0.0p+0, 0x1.921fb54442d18p+2, true}},
+>      {{51, 34, true, {{0, {{47, true}}}}},
+>       {55, 39, true, {{0, {{47, false}}}}}},
+>      {{57, "cone", true, {-0x1.c000000000000p+2, -0x1.8000000000000p+2, 0x0.0p+0}, {0x1.6000000000000p+3, 0x1.8000000000000p+3, 0x1.c000000000000p+3}, {{56, false, true, 0, 1, 1, 2, 2, 0, 0, 0, 0, {51, 55}}}}}},
 >    },
 >    {},
 >    {}},

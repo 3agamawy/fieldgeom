@@ -20,12 +20,12 @@ Where its members come from:
 - [[Derived]] - code - include/fieldgeom/step/part21.h
 - [[Enum]] - code - include/fieldgeom/step/part21.h
 - [[Integer]] - code - include/fieldgeom/step/part21.h
-- [[List_1]] - code - include/fieldgeom/step/part21.h
+- [[List_2]] - code - include/fieldgeom/step/part21.h
 - [[Omitted]] - code - include/fieldgeom/step/part21.h
-- [[Other_1]] - code - include/fieldgeom/step/part21.h
+- [[Other]] - code - include/fieldgeom/step/part21.h
 - [[Real]] - code - include/fieldgeom/step/part21.h
 - [[Ref]] - code - include/fieldgeom/step/part21.h
-- [[String_41]] - code - include/fieldgeom/step/part21.h
+- [[String_46]] - code - include/fieldgeom/step/part21.h
 - [[Typed]] - code - include/fieldgeom/step/part21.h
 - [[ValueKind]] - code - include/fieldgeom/step/part21.h
 

@@ -24,8 +24,9 @@ tags:
 ## Connections
 - [[dot-total()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
 - [[TEST_P()_1]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [INFERRED]
+- [[probe()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Diagnostics_Counts

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Import Job Internals"
+community: "Step 1 Commands and Report"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Import_Job_Internals
+  - community/Step_1_Commands_and_Report
 ---
 
 # string_view
@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_2]] - `references` [EXTRACTED]
-- [[dot-report()_3]] - `references` [EXTRACTED]
+- [[html_text()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals
+#graphify/code #graphify/EXTRACTED #community/Step_1_Commands_and_Report

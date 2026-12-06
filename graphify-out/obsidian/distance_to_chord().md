@@ -29,8 +29,6 @@ double distance_to_chord(Vec3 p, Vec3 a, Vec3 b) {
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cut()]] - `calls` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

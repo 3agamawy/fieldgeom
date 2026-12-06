@@ -45,13 +45,13 @@ struct Scratch {
 - [[check_shell()]] - `references` [EXTRACTED]
 - [[first_face]] - `defines` [EXTRACTED]
 - [[forward]] - `defines` [EXTRACTED]
-- [[parent_1]] - `defines` [EXTRACTED]
+- [[parent_2]] - `defines` [EXTRACTED]
 - [[touched_edges]] - `defines` [EXTRACTED]
 - [[touched_vertices]] - `defines` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
-- [[uint8_t]] - `references` [EXTRACTED]
+- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[uint8_t_5]] - `references` [EXTRACTED]
 - [[uses_1]] - `defines` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 - [[vertex_seen]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State

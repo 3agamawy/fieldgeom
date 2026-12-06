@@ -28,16 +28,19 @@ struct Occurrence {
 <!-- context:end -->
 
 ## Connections
+- [[dot-usable()]] - `references` [EXTRACTED]
 - [[Component]] - `references` [EXTRACTED]
 - [[Placed]] - `references` [EXTRACTED]
+- [[RefPart]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[Transform_2]] - `references` [EXTRACTED]
+- [[Transform]] - `references` [EXTRACTED]
 - [[component_1]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[name_1]] - `defines` [EXTRACTED]
+- [[name_3]] - `defines` [EXTRACTED]
+- [[names()]] - `references` [EXTRACTED]
 - [[source_1]] - `defines` [EXTRACTED]
 - [[string]] - `references` [EXTRACTED]
 - [[to_parent]] - `defines` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[uint32_t]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

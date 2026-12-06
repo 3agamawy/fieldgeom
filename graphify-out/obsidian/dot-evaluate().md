@@ -1,0 +1,30 @@
+---
+source_file: "include/fieldgeom/api/engine.h"
+type: "code"
+community: "Community 23"
+location: "L141"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_23
+---
+
+# .evaluate()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::api::Engine::evaluate` · in [[engine.h]] · [include/fieldgeom/api/engine.h:141](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:141)
+
+```cpp
+  // Starts evaluating the points on the scene's field and returns at once. The answers are
+  // those of the reference evaluator, whatever the number of threads.
+  std::unique_ptr<EvalJob> evaluate(std::shared_ptr<const Scene> scene, std::vector<Vec3> points,
+                                    const eval::EvalOptions& options = {});
+```
+<!-- context:end -->
+
+## Connections
+- [[Engine]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Step 1 Commands and Report"
-location: "L244"
+location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:244](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:244)
+in [[cli.cpp]] · [apps/fg/cli.cpp:272](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:272)
 
 ```cpp
 int run(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -31,6 +31,7 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
   }
   if (args[0] == "inspect") return inspect(args, out, err);
   if (args[0] == "view") return view(args, out, err);
+  if (args[0] == "probe") return probe(args, out, err);
   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
   return 1;
 }
@@ -40,8 +41,9 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[inspect()]] - `calls` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
-- [[vector_33]] - `references` [EXTRACTED]
+- [[probe()]] - `calls` [INFERRED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
 - [[view()]] - `calls` [EXTRACTED]
 

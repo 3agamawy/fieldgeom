@@ -36,7 +36,7 @@ struct Curve {
 - [[Model]] - `references` [EXTRACTED]
 - [[Ring]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[array_3]] - `references` [EXTRACTED]
+- [[array_1]] - `references` [EXTRACTED]
 - [[frame_4]] - `defines` [EXTRACTED]
 - [[kind_7]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
@@ -44,8 +44,8 @@ struct Curve {
 - [[parameter_of()_1]] - `references` [EXTRACTED]
 - [[params_1]] - `defines` [EXTRACTED]
 - [[point_at()_2]] - `references` [EXTRACTED]
-- [[source_7]] - `defines` [EXTRACTED]
+- [[source_10]] - `defines` [EXTRACTED]
 - [[spline]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

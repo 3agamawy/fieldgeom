@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Fixture Shell Emission"
-location: "L798"
+location: "L812"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:798-799](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:798)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:812-813](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:812)
 
 ```python
     """What a reader holds after converting a written value: (v / k) * k."""

@@ -1,0 +1,62 @@
+---
+source_file: "include/fieldgeom/api/engine.h"
+type: "code"
+community: "Community 62"
+location: "L50"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_62
+---
+
+# Job
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::api::Job` · in [[engine.h]] · [include/fieldgeom/api/engine.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:50)
+
+```cpp
+// A piece of work running on a thread of its own. Destroying the job cancels it and waits. A job
+// that failed or was cancelled publishes nothing: its outputs are empty.
+class Job {
+ public:
+  virtual ~Job();
+  Job(const Job&) = delete;
+  Job& operator=(const Job&) = delete;
+
+  JobProgress progress() const;  // cheap, from any thread, at any time
+  void cancel();                 // cooperative: the work stops at its next check
+  // Waits for the job to end and says how it ended.
+  JobState wait();
+  // After wait() returned Failed: why.
+  const std::string& failure() const;
+
+ protected:
+  struct Core;
+  explicit Job(std::unique_ptr<Core> core);
+  std::unique_ptr<Core> core_;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-Job()]] - `method` [EXTRACTED]
+- [[dot-cancel()]] - `method` [EXTRACTED]
+- [[dot-failure()]] - `method` [EXTRACTED]
+- [[dot-operator=()]] - `method` [EXTRACTED]
+- [[dot-progress()]] - `method` [EXTRACTED]
+- [[dot-wait()]] - `method` [EXTRACTED]
+- [[Core_1]] - `references` [EXTRACTED]
+- [[EvalJob]] - `inherits` [EXTRACTED]
+- [[ImportJob]] - `inherits` [EXTRACTED]
+- [[Jobcancel()]] - `method` [EXTRACTED]
+- [[Jobfailure()]] - `method` [EXTRACTED]
+- [[Jobprogress()]] - `method` [EXTRACTED]
+- [[Jobwait()]] - `method` [EXTRACTED]
+- [[LoadJob]] - `inherits` [EXTRACTED]
+- [[core_]] - `defines` [EXTRACTED]
+- [[engine.h]] - `contains` [EXTRACTED]
+- [[unique_ptr_3]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_62

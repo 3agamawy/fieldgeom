@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_6]] - code - include/fieldgeom/compile/program.h
+- [[Box_5]] - code - include/fieldgeom/compile/program.h
 - [[Capsule_2]] - code - include/fieldgeom/compile/program.h
 - [[Cone_2]] - code - include/fieldgeom/compile/program.h
 - [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_4]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_3]] - code - include/fieldgeom/compile/program.h
 - [[Leaf]] - code - include/fieldgeom/compile/program.h
 - [[LeafKind]] - code - include/fieldgeom/compile/program.h
 - [[Plane_2]] - code - include/fieldgeom/compile/program.h
@@ -28,11 +28,11 @@ Where its members come from:
 - [[Torus_2]] - code - include/fieldgeom/compile/program.h
 - [[bounds]] - code - include/fieldgeom/compile/program.h
 - [[instance_2]] - code - include/fieldgeom/compile/program.h
-- [[kind_6]] - code - include/fieldgeom/compile/program.h
+- [[kind_4]] - code - include/fieldgeom/compile/program.h
 - [[params]] - code - include/fieldgeom/compile/program.h
 - [[place]] - code - include/fieldgeom/compile/program.h
 - [[resource]] - code - include/fieldgeom/compile/program.h
-- [[source_2]] - code - include/fieldgeom/compile/program.h
+- [[source_4]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 

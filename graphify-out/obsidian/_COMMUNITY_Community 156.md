@@ -17,7 +17,7 @@ Where its members come from:
 - [[Tally]] - code - tests/solid_leaf_test.cpp
 - [[certified_1]] - code - tests/solid_leaf_test.cpp
 - [[failures]] - code - tests/solid_leaf_test.cpp
-- [[points_2]] - code - tests/solid_leaf_test.cpp
+- [[points_3]] - code - tests/solid_leaf_test.cpp
 - [[twin_certified]] - code - tests/solid_leaf_test.cpp
 - [[widest]] - code - tests/solid_leaf_test.cpp
 

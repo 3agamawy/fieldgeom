@@ -28,6 +28,7 @@ struct Component {
 <!-- context:end -->
 
 ## Connections
+- [[dot-at()]] - `references` [EXTRACTED]
 - [[Assembly]] - `references` [EXTRACTED]
 - [[Occurrence]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
@@ -38,6 +39,6 @@ struct Component {
 - [[part_1]] - `defines` [EXTRACTED]
 - [[source]] - `defines` [EXTRACTED]
 - [[string]] - `references` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[vector_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

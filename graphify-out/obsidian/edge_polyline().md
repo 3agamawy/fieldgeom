@@ -55,11 +55,12 @@ bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>&
 - [[Edge]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[holds_apex()]] - `calls` [EXTRACTED]
 - [[point_at()]] - `calls` [EXTRACTED]
 - [[reach_of()]] - `calls` [EXTRACTED]
 - [[spline_polyline()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

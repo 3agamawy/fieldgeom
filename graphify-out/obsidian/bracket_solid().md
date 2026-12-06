@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Solid Builders"
-location: "L539"
+location: "L553"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:539](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:539)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:553](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:553)
 
 ```python
 def bracket_solid(name):
@@ -95,7 +95,7 @@ def bracket_solid(name):
 - [[dot-v()]] - `calls` [INFERRED]
 - [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - `rationale_for` [EXTRACTED]
 - [[Solid_2]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [EXTRACTED]
+- [[cross()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]

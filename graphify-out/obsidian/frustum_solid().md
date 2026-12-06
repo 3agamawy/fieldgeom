@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Solid Builders"
-location: "L453"
+location: "L454"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:453](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:453)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:454](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:454)
 
 ```python
 def frustum_solid(name, c0, r0, r1, h):
