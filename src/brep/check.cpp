@@ -352,6 +352,8 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
   for (Solid& solid : model.solids) {
     SolidCheck sc;
     ++stamp;
+    // Where the largest gap of this solid was measured, for the message.
+    std::string worst;
     for (Shell& shell : solid.shells) {
       sc.shells.push_back(check_shell(model, shell, scratch, diags));
       for (std::uint32_t fi : shell.faces) {
@@ -363,20 +365,25 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
         ++sc.faces_by_kind[static_cast<int>(kind)];
         const bool exact_surface = has_surface && is_exact(kind);
         for (const Loop& loop : face.loops) {
+          // A gap that is not a number is no measurement: it is left out.
+          const auto gap = [&](double g, const char* first, const SourceRef& a, const char* second,
+                               const SourceRef& b) {
+            if (g > sc.measured_tolerance && std::isfinite(g)) {
+              sc.measured_tolerance = g;
+              worst =
+                  std::string("between ") + first + " " + ref(a) + " and " + second + " " + ref(b);
+            }
+          };
           if (loop.coedges.empty() && loop.vertex < model.vertices.size() && exact_surface) {
-            sc.measured_tolerance = std::max(
-                sc.measured_tolerance,
-                distance_to(model.surfaces[face.surface], model.vertices[loop.vertex].point));
+            const Vertex& alone = model.vertices[loop.vertex];
+            gap(distance_to(model.surfaces[face.surface], alone.point), "vertex", alone.source,
+                "the surface of face", face.source);
           }
           for (const CoEdge& ce : loop.coedges) {
             if (!valid(model, ce)) continue;
             const Edge& e = model.edges[ce.edge];
             const bool has_curve = e.curve < model.curves.size();
             const CurveKind ck = has_curve ? model.curves[e.curve].kind : CurveKind::Unsupported;
-            // A gap that is not a number is no measurement: it is left out.
-            const auto gap = [&sc](double g) {
-              if (g > sc.measured_tolerance && std::isfinite(g)) sc.measured_tolerance = g;
-            };
             const int steps = steps_along(model, e);
             if (edge_stamp[ce.edge] != stamp) {
               edge_stamp[ce.edge] = stamp;
@@ -384,8 +391,10 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
               Vec3 start, end;
               if (steps != 0 && e.v0 < model.vertices.size() && e.v1 < model.vertices.size() &&
                   point_on(model, e, e.t0, start) && point_on(model, e, e.t1, end)) {
-                gap(norm(start - model.vertices[e.v0].point));
-                gap(norm(end - model.vertices[e.v1].point));
+                gap(norm(start - model.vertices[e.v0].point), "the curve of edge", e.source,
+                    "its first vertex", model.vertices[e.v0].source);
+                gap(norm(end - model.vertices[e.v1].point), "the curve of edge", e.source,
+                    "its second vertex", model.vertices[e.v1].source);
               }
             }
             if (steps == 0 || !exact_surface) {
@@ -396,7 +405,8 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
             for (int k = 0; k <= steps; ++k) {
               Vec3 p;
               if (point_on(model, e, e.t0 + (e.t1 - e.t0) * k / steps, p)) {
-                gap(distance_to(surface, p));
+                gap(distance_to(surface, p), "the curve of edge", e.source, "the surface of face",
+                    face.source);
               }
             }
           }
@@ -416,7 +426,7 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
       diags.add(Severity::Warning, "brep.gap", solid.source, 0,
                 "the largest gap in solid " + ref(solid.source) + " is " +
                     number(sc.measured_tolerance) + " mm, more than the " +
-                    number(stated_tolerance) + " mm the file states",
+                    number(stated_tolerance) + " mm the file states. It is " + worst,
                 "results are trusted only to the measured gap");
     }
     out.measured_tolerance = std::max(out.measured_tolerance, sc.measured_tolerance);

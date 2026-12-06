@@ -117,7 +117,7 @@
     ],
     "items": [
       {"severity": "warning", "code": "step.deferred_surface", "id": 59, "type": "B_SPLINE_SURFACE_WITH_KNOTS", "line": 57, "message": "B_SPLINE_SURFACE_WITH_KNOTS #59 (B-spline geometry, read in P5) is the surface of face #176", "effect": "the face is kept and is not evaluated exactly: results near it are bounds only"},
-      {"severity": "warning", "code": "brep.gap", "id": 178, "type": "MANIFOLD_SOLID_BREP", "line": 0, "message": "the largest gap in solid #178 is 8.284271247461902 mm, more than the 1e-06 mm the file states", "effect": "results are trusted only to the measured gap"}
+      {"severity": "warning", "code": "brep.gap", "id": 178, "type": "MANIFOLD_SOLID_BREP", "line": 0, "message": "the largest gap in solid #178 is 8.284271247461902 mm, more than the 1e-06 mm the file states. It is between the curve of edge #126 and the surface of face #162", "effect": "results are trusted only to the measured gap"}
     ]
   }
 }

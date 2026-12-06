@@ -112,7 +112,7 @@
       {"code": "brep.gap", "count": 1, "listed": 1}
     ],
     "items": [
-      {"severity": "warning", "code": "brep.gap", "id": 179, "type": "MANIFOLD_SOLID_BREP", "line": 0, "message": "the largest gap in solid #179 is 0.009999999999999431 mm, more than the 1e-06 mm the file states", "effect": "results are trusted only to the measured gap"}
+      {"severity": "warning", "code": "brep.gap", "id": 179, "type": "MANIFOLD_SOLID_BREP", "line": 0, "message": "the largest gap in solid #179 is 0.009999999999999431 mm, more than the 1e-06 mm the file states. It is between the curve of edge #127 and its second vertex #123", "effect": "results are trusted only to the measured gap"}
     ]
   }
 }
