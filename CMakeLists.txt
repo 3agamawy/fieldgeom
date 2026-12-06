@@ -32,6 +32,7 @@ add_library(
   src/brep/check.cpp
   src/brep/tessellate.cpp
   src/brep/kernel.cpp
+  src/brep/bezier.cpp
   src/brep/trim.cpp
   src/brep/face_set_build.cpp
   src/brep/face_set.cpp

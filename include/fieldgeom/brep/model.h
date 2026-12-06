@@ -11,6 +11,10 @@
 //   Loops run with the face on their left when seen from the side the face normal points to.
 //   Curves. Line: origin + t * x, t in mm. Circle: origin + r (cos t * x + sin t * y).
 //   Ellipse: origin + a cos t * x + b sin t * y.
+//   Hyperbola: origin + a cosh(u) * x + b sinh(u) * y, the branch on the side of +x. Its
+//   parameter here is t = tanh(u / 2), between -1 and 1: the point is
+//   origin + (a (1 + t^2) * x + 2 b t * y) / (1 - t^2), which needs no hyperbolic function.
+//   Parabola: origin + f t^2 * x + 2 f t * y, with f the distance from the vertex to the focus.
 //   Surfaces, with (c, s) the cosine and sine of the angle around frame z:
 //     Cylinder  origin + r (c x + s y) + v z
 //     Cone      origin + (r + v tan(a)) (c x + s y) + v z      r >= 0, 0 < a < pi/2
@@ -45,19 +49,31 @@ enum class SurfaceKind : std::uint8_t {
 };
 inline constexpr int kSurfaceKindCount = 9;
 
+// The numbers are part of a solid's content id, so a new kind is added at the end.
 enum class CurveKind : std::uint8_t {
-  Line,
-  Circle,
-  Ellipse,  // exact
-  BSpline,  // recognized, read in P5
-  Unsupported
+  Line = 0,
+  Circle = 1,
+  Ellipse = 2,      // these three have a closed form
+  BSpline = 3,      // evaluated as pieces (brep/bezier.h) when its numbers could be read
+  Unsupported = 4,  // anything else, or one of the others with invalid values
+  Hyperbola = 5,    // these two are evaluated as one piece each
+  Parabola = 6
 };
-inline constexpr int kCurveKindCount = 5;
+inline constexpr int kCurveKindCount = 7;
+// The order in which reports list the kinds.
+inline constexpr CurveKind kCurveKindOrder[kCurveKindCount] = {
+    CurveKind::Line,     CurveKind::Circle,  CurveKind::Ellipse,    CurveKind::Hyperbola,
+    CurveKind::Parabola, CurveKind::BSpline, CurveKind::Unsupported};
 
 const char* to_string(SurfaceKind k) noexcept;
 const char* to_string(CurveKind k) noexcept;
 constexpr bool is_exact(SurfaceKind k) noexcept { return k <= SurfaceKind::Torus; }
+// Line, circle or ellipse: a curve with a closed form.
 constexpr bool is_exact(CurveKind k) noexcept { return k <= CurveKind::Ellipse; }
+// A curve whose frame and numbers say where it runs: the three above, hyperbola and parabola.
+constexpr bool is_conic(CurveKind k) noexcept {
+  return k <= CurveKind::Ellipse || k == CurveKind::Hyperbola || k == CurveKind::Parabola;
+}
 
 struct Surface {
   SurfaceKind kind = SurfaceKind::Unsupported;
@@ -75,7 +91,7 @@ struct Surface {
 struct Curve {
   CurveKind kind = CurveKind::Unsupported;
   Frame3 frame;
-  // Circle: {r}. Ellipse: {a, b}.
+  // Circle: {r}. Ellipse: {a, b}. Hyperbola: {a, b}. Parabola: {f}.
   std::array<double, 2> params{};
   // BSpline: index into Model::splines, or kNoIndex when its data could not be read.
   std::uint32_t spline = kNoIndex;
@@ -90,6 +106,8 @@ struct BSplineCurve {
   std::vector<double> weights;
   std::vector<double> knots;
 };
+// The highest degree a B-spline curve may have for its edges to be evaluated.
+inline constexpr std::uint32_t kMaxCurveDegree = 16;
 
 struct Vertex {
   Vec3 point;
@@ -100,7 +118,8 @@ struct Vertex {
 // `same_sense` is true and downwards otherwise. A closed edge has v0 == v1 and covers one whole
 // period. On a B-spline curve with data, t0 and t1 are the parameters nearest to the two
 // vertices, and an edge that passes the point where a closed curve starts has t1 on the far side
-// of t0. For other curves that are not exact, t0 and t1 are 0.
+// of t0. On a hyperbola and a parabola t0 < t1 exactly when `same_sense` is true. For other
+// curves, t0 and t1 are 0.
 struct Edge {
   std::uint32_t curve = kNoIndex;
   std::uint32_t v0 = kNoIndex;
@@ -158,7 +177,7 @@ struct Model {
 };
 
 // True when the face can be evaluated exactly today: an exact surface, a complete boundary, and
-// exact curves on every edge.
+// on every edge a line, a conic or a B-spline curve with its data and a degree up to 16.
 bool is_exact(const Model& m, const Face& f) noexcept;
 
 }  // namespace fg::brep

@@ -21,6 +21,7 @@ add_executable(
   compile_test.cpp
   eval_test.cpp
   kernel_test.cpp
+  bezier_test.cpp
   face_set_test.cpp
   solid_leaf_test.cpp
   assembly_test.cpp

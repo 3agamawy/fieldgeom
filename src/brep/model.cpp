@@ -38,6 +38,10 @@ const char* to_string(CurveKind k) noexcept {
       return "b_spline";
     case CurveKind::Unsupported:
       return "unsupported";
+    case CurveKind::Hyperbola:
+      return "hyperbola";
+    case CurveKind::Parabola:
+      return "parabola";
   }
   return "unknown";
 }
@@ -49,7 +53,13 @@ bool is_exact(const Model& m, const Face& f) noexcept {
     for (const CoEdge& ce : loop.coedges) {
       if (ce.edge >= m.edges.size()) return false;
       const Edge& e = m.edges[ce.edge];
-      if (e.curve >= m.curves.size() || !is_exact(m.curves[e.curve].kind)) return false;
+      if (e.curve >= m.curves.size()) return false;
+      const Curve& c = m.curves[e.curve];
+      if (is_conic(c.kind)) continue;
+      // A B-spline curve is evaluated when its numbers were read and its degree is in range.
+      if (c.kind != CurveKind::BSpline || c.spline >= m.splines.size()) return false;
+      const std::uint32_t degree = m.splines[c.spline].degree;
+      if (degree < 1 || degree > kMaxCurveDegree) return false;
     }
   }
   return true;

@@ -316,8 +316,24 @@ TEST(BrepModel, KindNamesAndExactness) {
   f.surface = 0;
   f.loops.push_back({{{0, false}}, fg::brep::kNoIndex});
   EXPECT_TRUE(fg::brep::is_exact(m, f));
-  f.loops[0].coedges.push_back({1, true});  // an edge on a B-spline curve
+  f.loops[0].coedges.push_back({1, true});  // an edge on a B-spline curve without its numbers
   EXPECT_FALSE(fg::brep::is_exact(m, f));
+  m.splines.push_back({3, {}, {}, {}});  // with them
+  m.curves[1].spline = 0;
+  EXPECT_TRUE(fg::brep::is_exact(m, f));
+  m.splines[0].degree = fg::brep::kMaxCurveDegree + 1;  // of a degree that is not evaluated
+  EXPECT_FALSE(fg::brep::is_exact(m, f));
+  m.curves[1].kind = CurveKind::Hyperbola;
+  EXPECT_TRUE(fg::brep::is_exact(m, f));
+  m.curves[1].kind = CurveKind::Parabola;
+  EXPECT_TRUE(fg::brep::is_exact(m, f));
+  m.curves[1].kind = CurveKind::Unsupported;
+  EXPECT_FALSE(fg::brep::is_exact(m, f));
+  EXPECT_STREQ(fg::brep::to_string(CurveKind::Hyperbola), "hyperbola");
+  EXPECT_STREQ(fg::brep::to_string(CurveKind::Parabola), "parabola");
+  EXPECT_TRUE(fg::brep::is_conic(CurveKind::Parabola));
+  EXPECT_FALSE(fg::brep::is_conic(CurveKind::BSpline));
+  EXPECT_FALSE(fg::brep::is_exact(CurveKind::Hyperbola));
   f.loops[0].coedges.pop_back();
   f.surface = 1;
   EXPECT_FALSE(fg::brep::is_exact(m, f));
