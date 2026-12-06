@@ -37,20 +37,12 @@ using namespace fg::test;
 
 constexpr std::uint64_t kSeed = 0x5eed'2b07;
 
-const char* const kModels[] = {"box.stp",
-                               "cylinder_seam.stp",
-                               "cylinder_seamless.stp",
-                               "sphere_seam.stp",
-                               "sphere_vertex_loop.stp",
-                               "torus.stp",
-                               "cone_frustum.stp",
-                               "cone_apex.stp",
-                               "cylinder_cut.stp",
-                               "cylinder_rounded.stp",
-                               "bracket.stp",
-                               "box_void.stp",
-                               "sphere_cap.stp",
-                               "wedge.stp"};
+const char* const kModels[] = {
+    "box.stp",          "cylinder_seam.stp",      "cylinder_seamless.stp",
+    "sphere_seam.stp",  "sphere_vertex_loop.stp", "torus.stp",
+    "cone_frustum.stp", "cone_apex.stp",          "cone_bare_apex.stp",
+    "cylinder_cut.stp", "cylinder_rounded.stp",   "bracket.stp",
+    "box_void.stp",     "sphere_cap.stp",         "wedge.stp"};
 
 // One test model with everything the tests compare it against. Built once.
 struct Loaded {

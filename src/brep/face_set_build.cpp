@@ -180,6 +180,7 @@ bool face_box(const Model& m, const Face& face, bool geom, const SurfaceGeom& g,
     return true;
   }
   // Cylinder, cone: the band of the surface between the lowest and the highest boundary point.
+  // A cone face that reaches its apex with no boundary there is completed by the caller.
   double z0 = kInf;
   double z1 = -kInf;
   for (int corner = 0; corner < 8; ++corner) {
@@ -515,6 +516,7 @@ struct Builder {
     // What is exact, and a box for every face.
     const double pad0 = d.info.tolerance;
     bool any_box = false;
+    std::vector<char> is_cone(d.faces.size(), 0);
     for (std::uint32_t index = 0; index < d.faces.size(); ++index) {
       PFace& f = d.faces[index];
       const Face& face = m.faces[f.model_face];
@@ -548,6 +550,7 @@ struct Builder {
         f.known.clear();
       }
       f.boxed = face_box(m, face, geom, f.g, f.box);
+      is_cone[index] = geom && f.g.kind == SurfaceKind::Cone ? 1 : 0;
       if (f.boxed) {
         const Vec3 far{std::max(std::fabs(f.box.lo.x), std::fabs(f.box.hi.x)),
                        std::max(std::fabs(f.box.lo.y), std::fabs(f.box.hi.y)),
@@ -576,12 +579,39 @@ struct Builder {
                   "no distance to this solid is given anywhere");
       }
     }
-    if (d.info.unbounded != 0 || !any_box) {
-      d.info.bounds = Box3::everything();
-    }
     // Twice the measured gap (docs/specs/P2.md, section 3), and the rounding of frames that
     // are orthonormal only to the last bit.
     d.slack = 2.0 * d.info.tolerance + 64.0 * 2.3e-16 * (1.0 + d.reach);
+
+    // A cone face may run up to the apex with no boundary there: a file need not put a vertex
+    // or an edge at the apex. The band between the lowest and the highest boundary point then
+    // misses part of the face, so the box takes the apex in unless the apex is certainly
+    // outside the face. For a face that is not evaluated nothing can tell, and it is taken in.
+    for (std::uint32_t index = 0; index < d.faces.size(); ++index) {
+      PFace& f = d.faces[index];
+      if (!f.boxed || is_cone[index] == 0) {
+        continue;
+      }
+      const Vec3 apex = f.g.frame.origin - (f.g.r / f.g.k) * f.g.frame.z;
+      if (!is_finite(apex)) {
+        continue;
+      }
+      // The trim test refuses whatever lies outside the face's box, so the apex is asked about
+      // with the box that has it, and the band comes back when the answer is a certain no.
+      const double far = std::max({std::fabs(apex.x), std::fabs(apex.y), std::fabs(apex.z)});
+      const Box3 band = f.box;
+      f.box = hull(f.box, grown(Box3{apex, apex}, pad0 + 1e-9 * (1.0 + far)));
+      if (f.exact && in_trim(d, f, IVec3(apex)) == Tri::No) {
+        f.box = band;
+        continue;
+      }
+      d.reach = std::max(d.reach, far);
+      d.info.bounds = hull(d.info.bounds, f.box);
+    }
+    d.slack = 2.0 * d.info.tolerance + 64.0 * 2.3e-16 * (1.0 + d.reach);
+    if (d.info.unbounded != 0 || !any_box) {
+      d.info.bounds = Box3::everything();
+    }
 
     // The normals of the vertices.
     std::vector<Vec3> sum(m.vertices.size());

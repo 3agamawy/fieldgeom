@@ -87,7 +87,7 @@ inline Twin twin_of(const std::string& file) {
     t.root = moved(g, g.add(Kind::Torus, {}, {40.0, 12.0}), {0.0, 0.0, 5.0});
   } else if (file == "cone_frustum.stp") {
     t.root = moved(g, g.add(Kind::Cone, {}, {12.0, 22.0, 15.0}), {0.0, 0.0, 7.5});
-  } else if (file == "cone_apex.stp") {
+  } else if (file == "cone_apex.stp" || file == "cone_bare_apex.stp") {
     t.root = moved(g, g.add(Kind::Cone, {}, {18.0, 0.0, 14.0}), {2.0, 3.0, 7.0});
   } else if (file == "cylinder_cut.stp") {
     const double phi = 25.0 * kPi / 180.0;
@@ -327,6 +327,16 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
               lo_u = std::min(lo_u, l.x);
               hi_u = std::max(hi_u, l.x);
             }
+          }
+        }
+        // A cone face may run to its apex with no vertex or edge there: the loops then go around
+        // the apex, and the heights between them miss the tip.
+        if (s.kind == brep::SurfaceKind::Cone) {
+          const double apex = -s.params[0] / std::tan(s.params[1]);
+          if (std::isfinite(apex) &&
+              winding(m, face, s.frame.origin + apex * s.frame.z, per_edge) != 0) {
+            lo_v = std::min(lo_v, apex);
+            hi_v = std::max(hi_v, apex);
           }
         }
       }

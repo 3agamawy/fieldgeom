@@ -224,6 +224,7 @@ class Solid:
         self.wrap = {}    # edge -> how its curve is wrapped in the file
         self.bound_reversed = set()  # (face, loop): written the other way round with orientation .F.
         self.dangling_face = None    # this face's surface reference is written as #99999
+        self.tips = []    # points a face reaches with no vertex or edge there: they count for the box
 
     def v(self, p):
         self.verts.append(tuple(float(c) for c in p))
@@ -475,6 +476,19 @@ def cone_apex_solid(name, c0, r0, h):
     es = s.seg(vb, va)
     s.f(s.plane(c0, neg(Z), X), True, [[(eb, False)]])
     s.f(s.cone(c0, neg(Z), X, r0, math.atan(tan_a)), True, [[(eb, True), (es, True), (es, False)]])
+    return s
+
+
+def cone_bare_apex_solid(name, c0, r0, h):
+    """The same cone with nothing at its apex: the side face has the base circle as its only
+    boundary and runs up to the apex. Some exporters write a cone this way."""
+    tan_a = r0 / h
+    s = Solid(name, ('cone', c0, neg(Z), r0, tan_a, -h, 0.0))
+    vb = s.v(add(c0, mul(X, r0)))
+    eb = s.e(s.circle(c0, Z, X, r0), vb, vb)
+    s.f(s.plane(c0, neg(Z), X), True, [[(eb, False)]])
+    s.f(s.cone(c0, neg(Z), X, r0, math.atan(tan_a)), True, [[(eb, True)]])
+    s.tips.append(add(c0, mul(Z, h)))
     return s
 
 
@@ -960,6 +974,9 @@ def emit_solid(w, s, u):
                 if l[0] == 'v':
                     grow(box, conv(s.verts[l[1]]))
         xp['faces'].append((fid, surf_ids[si], same, xloops))
+    if box:
+        for p in s.tips:
+            grow(box, conv(p))
 
     shell_ids = []
     for faces, is_void in s.all_shells():
@@ -1167,6 +1184,8 @@ def write_parts(out):
     single(out, 'cone_frustum.stp', 'valid', [frustum()])
     single(out, 'cone_frustum_inch_deg.stp', 'units', [frustum()], Units('inch', 'deg'))
     single(out, 'cone_apex.stp', 'valid', [cone_apex_solid('cone', (2.0, 3.0, 0.0), 9.0, 14.0)])
+    single(out, 'cone_bare_apex.stp', 'valid',
+           [cone_bare_apex_solid('cone', (2.0, 3.0, 0.0), 9.0, 14.0)])
     single(out, 'cylinder_cut.stp', 'valid',
            [cut_cylinder_solid('cut cylinder', (0.0, 0.0, 0.0), 8.0, 20.0, math.radians(25.0))])
     single(out, 'cylinder_rounded.stp', 'valid',

@@ -151,8 +151,9 @@ NodeId place(Graph& g, NodeId n, const Frame3& f, double scale) {
   return scale == 1.0 ? moved : g.add(Kind::Scale, {moved}, {scale});
 }
 
-const char* const kSolids[] = {"box.stp",     "cylinder_seam.stp", "torus.stp", "cone_apex.stp",
-                               "bracket.stp", "box_void.stp",      "wedge.stp"};
+const char* const kSolids[] = {"box.stp",       "cylinder_seam.stp",  "torus.stp",
+                               "cone_apex.stp", "cone_bare_apex.stp", "bracket.stp",
+                               "box_void.stp",  "wedge.stp"};
 
 // ------------------------------------------------------------------------------- alone
 // A graph that is one imported solid gives the face set's own answer, with its status.

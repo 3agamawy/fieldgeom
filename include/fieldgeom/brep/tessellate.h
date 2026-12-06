@@ -46,7 +46,9 @@ struct Reach {
     Frame3 frame;
     double a = 0.0, b = 0.0, t0 = 0.0, t1 = 0.0;
   };
-  std::vector<Vec3> points;  // vertices, the ends of line edges, the polylines of B-spline edges
+  // Vertices, the ends of line edges, the polylines of B-spline edges, and the apex of a cone
+  // face that has it inside with no vertex there.
+  std::vector<Vec3> points;
   std::vector<Arc> arcs;
   std::uint32_t faces_beyond_edges = 0;
   std::uint32_t edges_not_measured = 0;
