@@ -8,6 +8,10 @@
 // point is given that the evaluator could not stand behind.
 #pragma once
 
+#include <cstdint>
+#include <span>
+#include <vector>
+
 #include "fieldgeom/compile/program.h"
 #include "fieldgeom/core/vec.h"
 #include "fieldgeom/eval/evaluator.h"
@@ -31,5 +35,23 @@ struct Closest {
   eval::Status status = eval::Status::Unknown;
 };
 Closest closest_point(const compile::Program& program, const Vec3& p);
+
+// A planar cut through the field: nx by ny points on a rectangle of width by height millimetres,
+// centred on the plane's origin, with its sides along the plane's x and y axes.
+struct SliceRequest {
+  Frame3 plane;
+  double width = 0.0;
+  double height = 0.0;
+  std::uint32_t nx = 0;  // points along x, at least 2
+  std::uint32_t ny = 0;  // points along y, at least 2
+};
+// The points of a slice, row by row: point (i, j) is entry j * nx + i and lies at
+// (-width / 2 + i * width / (nx - 1), -height / 2 + j * height / (ny - 1)) in the plane. Empty
+// for a request with fewer than 2 points a side.
+std::vector<Vec3> slice_points(const SliceRequest& request);
+// The field at those points. `out` must have nx * ny entries. A large slice belongs in an
+// evaluation job, which can be cancelled: hand it slice_points().
+void slice(const compile::Program& program, const SliceRequest& request,
+           std::span<eval::Sample> out);
 
 }  // namespace fg::query

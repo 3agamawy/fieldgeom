@@ -1,10 +1,13 @@
 #include "cli.h"
 
+#include <algorithm>
+#include <charconv>
 #include <filesystem>
 #include <fstream>
 #include <map>
 #include <set>
 #include <system_error>
+#include <thread>
 
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/io/report.h"
@@ -19,6 +22,7 @@ const char* const kUsage =
     "usage:\n"
     "  fg inspect <file> [--json]        report what is in a model file\n"
     "  fg view <file>... [--out <dir>]   write one web page per model (default: out/view)\n"
+    "                    [--slices <n>]  cuts through the field per axis, 0 to 25 (default: 5)\n"
     "  fg probe <file> <x> <y> <z>       the signed distance to a model at a point, in mm\n"
     "  fg probe <file> --points <file>   the same at every point of a text file\n"
     "                  [--json]\n"
@@ -118,9 +122,17 @@ std::string index_page(const std::vector<Viewed>& rows) {
 int view(const std::vector<std::string>& args, std::string& out, std::string& err) {
   std::vector<std::string> files;
   std::string dir = "out/view";
+  unsigned per_axis = 5;
   for (std::size_t i = 1; i < args.size(); ++i) {
     if (args[i] == "--out" && i + 1 < args.size()) {
       dir = args[++i];
+    } else if (args[i] == "--slices" && i + 1 < args.size()) {
+      const std::string& n = args[++i];
+      const auto read = std::from_chars(n.data(), n.data() + n.size(), per_axis);
+      if (read.ec != std::errc() || read.ptr != n.data() + n.size() || per_axis > 25) {
+        err += "fg view: --slices takes a number from 0 to 25, not \"" + n + "\"\n" + kUsage;
+        return 1;
+      }
     } else if (!args[i].starts_with("--")) {
       files.push_back(args[i]);
     } else {
@@ -139,14 +151,17 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     return 1;
   }
 
-  const auto engine = api::Engine::create();
+  // The slices are many points: they are split over the processors. No result depends on it.
+  api::EngineConfig config;
+  config.threads = std::max(1U, std::thread::hardware_concurrency());
+  const auto engine = api::Engine::create(config);
   std::vector<Viewed> rows;
   std::set<std::string> used_names;
   int code = 0;
   for (const std::string& file : files) {
     Viewed v;
     v.file = file;
-    const auto job = engine->import_file(file);
+    const auto job = engine->load_file(file);
     const api::JobState state = job->wait();
     if (state != api::JobState::Succeeded) {
       v.status = "failed";
@@ -156,10 +171,17 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
       code = 1;
       continue;
     }
-    const io::ImportResult& r = job->result();
+    const std::shared_ptr<const api::Scene> scene = job->scene();
+    const io::ImportResult& r = scene->import;
     const io::ModelExtent extent = io::measure(r);
+    Slices slices = plan_slices(*scene, per_axis, 81);
+    std::string why;
+    if (!evaluate_slices(*engine, scene, slices, why)) {
+      slices.list.clear();
+      slices.note = "the slices could not be evaluated: " + why;
+    }
     ViewStats stats;
-    const std::string page = view_page(r, extent, stats);
+    const std::string page = view_page(r, extent, stats, view_slices_json(*scene, slices));
 
     // The page is named after the file. Two files of one name get a number.
     const std::string base = std::filesystem::path(file).filename().string();
@@ -212,6 +234,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
       v.note += (v.note.empty() ? "" : "; ") + what;
     };
     if (v.solids == 0) add("no solid was read");
+    if (v.solids != 0 && per_axis != 0 && slices.list.empty()) add("no slices: " + slices.note);
     if (v.not_drawn != 0) add(std::to_string(v.not_drawn) + " edge(s) not drawn");
     if (v.errors != 0) add(std::to_string(v.errors) + " error(s): see the page");
     if (!not_converted.empty()) {
@@ -229,7 +252,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     if (v.solids == 0) code = 1;
     out += file + ": " + v.status + " -> " + target.generic_string() + "  (" +
            std::to_string(v.edges) + " edges, " + std::to_string(v.not_drawn) + " not drawn, " +
-           std::to_string(v.errors) + " errors, " + std::to_string(v.warnings) + " warnings)" +
+           std::to_string(slices.list.size()) + " slices, " + std::to_string(v.errors) +
+           " errors, " + std::to_string(v.warnings) + " warnings)" +
            (v.note.empty() ? "" : "  left out: " + v.note) + "\n";
     rows.push_back(v);
   }

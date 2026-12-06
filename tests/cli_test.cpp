@@ -1,8 +1,12 @@
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 #include <gtest/gtest.h>
 
+#include <algorithm>
+#include <cstring>
 #include <filesystem>
 #include <fstream>
+#include <iostream>
+#include <memory>
 #include <sstream>
 #include <string>
 #include <vector>
@@ -236,7 +240,9 @@ TEST(Cli, ViewWritesOnePagePerModelAndAnIndex) {
                      data("no_such_file.stp"), "--out", dir.string()});
   EXPECT_EQ(r.code, 1) << "one file could not be read";
   EXPECT_NE(r.out.find("box.stp: loaded -> "), std::string::npos) << r.out;
-  EXPECT_NE(r.out.find("(12 edges, 0 not drawn, 0 errors, 0 warnings)"), std::string::npos);
+  EXPECT_NE(r.out.find("(12 edges, 0 not drawn, 15 slices, 0 errors, 0 warnings)"),
+            std::string::npos)
+      << r.out;
   EXPECT_NE(r.out.find("box_missing_face.stp: partly -> "), std::string::npos) << r.out;
   EXPECT_NE(r.out.find("no_such_file.stp: failed: cannot open"), std::string::npos) << r.out;
 
@@ -281,13 +287,201 @@ TEST(Cli, ViewCallsAFileWithoutASolidNoSolidAndNotFailed) {
   // Nothing went wrong in reading it, so it is not called a failure.
   EXPECT_NE(r.out.find("line_only.stp: no solid -> "), std::string::npos) << r.out;
   EXPECT_EQ(r.out.find("failed"), std::string::npos) << r.out;
-  EXPECT_NE(r.out.find("(0 edges, 0 not drawn, 0 errors, 0 warnings)"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("(0 edges, 0 not drawn, 0 slices, 0 errors, 0 warnings)"), std::string::npos)
+      << r.out;
 
   const std::string index = read_file(dir / "index.html");
   EXPECT_NE(index.find("<td class=\"nosolid\">no solid</td>"), std::string::npos) << index;
   EXPECT_NE(index.find("no solid was read"), std::string::npos) << index;
   // It keeps the colour of "failed".
   EXPECT_NE(index.find(".failed,.nosolid{color:#ff6b6b}"), std::string::npos) << index;
+}
+
+// ------------------------------------------------------------------------------ slices
+// Base64 text as bytes: the reverse of what the page's data is written with.
+std::vector<unsigned char> unbase64(std::string_view text) {
+  std::vector<unsigned char> out;
+  std::uint32_t held = 0;
+  int bits = 0;
+  for (const char c : text) {
+    int v = -1;
+    if (c >= 'A' && c <= 'Z') v = c - 'A';
+    if (c >= 'a' && c <= 'z') v = c - 'a' + 26;
+    if (c >= '0' && c <= '9') v = c - '0' + 52;
+    if (c == '+') v = 62;
+    if (c == '/') v = 63;
+    if (v < 0) continue;  // the padding
+    held = (held << 6) | static_cast<std::uint32_t>(v);
+    bits += 6;
+    if (bits >= 8) {
+      bits -= 8;
+      out.push_back(static_cast<unsigned char>((held >> bits) & 0xff));
+    }
+  }
+  return out;
+}
+// The text of the next `"key": "..."` at or after `from`, which moves past it.
+std::string_view next_text(std::string_view json, std::string_view key, std::size_t& from) {
+  const std::string mark = "\"" + std::string(key) + "\": \"";
+  const std::size_t at = json.find(mark, from);
+  if (at == std::string_view::npos) return {};
+  const std::size_t begin = at + mark.size();
+  const std::size_t end = json.find('"', begin);
+  from = end;
+  return json.substr(begin, end - begin);
+}
+template <typename T>
+T number_at(const std::vector<unsigned char>& bytes, std::size_t index) {
+  T out{};
+  std::memcpy(&out, bytes.data() + index * sizeof(T), sizeof(T));  // tests run on x86-64
+  return out;
+}
+
+struct Loaded {
+  std::unique_ptr<fg::api::Engine> engine;
+  std::shared_ptr<const fg::api::Scene> scene;
+};
+Loaded load(const std::string& file, unsigned threads = 3) {
+  Loaded out;
+  fg::api::EngineConfig config;
+  config.threads = threads;
+  out.engine = fg::api::Engine::create(config);
+  const auto job = out.engine->load_file(data(file));
+  EXPECT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
+  out.scene = job->scene();
+  return out;
+}
+
+// The planes cut the box of the field across each axis and reach beyond it on every side.
+TEST(Slices, ThePlanesCutAcrossEachAxisAndReachBeyondTheModel) {
+  const Loaded m = load("assembly_nauo.stp");
+  ASSERT_NE(m.scene->program, nullptr);
+  const fg::Box3 box = m.scene->program->bounds;
+  const fg::cli::Slices slices = fg::cli::plan_slices(*m.scene, 4, 61);
+  EXPECT_TRUE(slices.note.empty());
+  ASSERT_EQ(slices.list.size(), 12u);
+  for (std::size_t k = 0; k < slices.list.size(); ++k) {
+    const fg::cli::Slice& s = slices.list[k];
+    const int a = static_cast<int>(k / 4);
+    EXPECT_EQ(s.axis, "xyz"[a]);
+    const double lo = a == 0 ? box.lo.x : a == 1 ? box.lo.y : box.lo.z;
+    const double hi = a == 0 ? box.hi.x : a == 1 ? box.hi.y : box.hi.z;
+    EXPECT_GT(s.at, lo);
+    EXPECT_LT(s.at, hi);
+    if (k % 4 != 0) EXPECT_GT(s.at, slices.list[k - 1].at);
+    EXPECT_EQ(std::max(s.request.nx, s.request.ny), 61u);
+    EXPECT_GE(std::min(s.request.nx, s.request.ny), 2u);
+    // Square cells, within the rounding of the counts.
+    const double dx = s.request.width / (s.request.nx - 1);
+    const double dy = s.request.height / (s.request.ny - 1);
+    EXPECT_NEAR(dx / dy, 1.0, 0.2);
+    const std::vector<fg::Vec3> points = fg::query::slice_points(s.request);
+    ASSERT_EQ(points.size(), std::size_t{s.request.nx} * s.request.ny);
+    fg::Vec3 least = points.front();
+    fg::Vec3 most = points.front();
+    for (const fg::Vec3& p : points) {
+      least = {std::min(least.x, p.x), std::min(least.y, p.y), std::min(least.z, p.z)};
+      most = {std::max(most.x, p.x), std::max(most.y, p.y), std::max(most.z, p.z)};
+    }
+    // On the plane, and beyond the box along the other two axes.
+    const double least_a = a == 0 ? least.x : a == 1 ? least.y : least.z;
+    const double most_a = a == 0 ? most.x : a == 1 ? most.y : most.z;
+    EXPECT_EQ(least_a, s.at);
+    EXPECT_EQ(most_a, s.at);
+    if (a != 0) EXPECT_TRUE(least.x < box.lo.x && most.x > box.hi.x);
+    if (a != 1) EXPECT_TRUE(least.y < box.lo.y && most.y > box.hi.y);
+    if (a != 2) EXPECT_TRUE(least.z < box.lo.z && most.z > box.hi.z);
+  }
+}
+
+// What the picture shows is what the probe says: every sample of every slice is the probe at
+// its point, bit for bit, and the page carries those very bits.
+TEST(Slices, EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits) {
+  for (const char* file : {"assembly_nauo.stp", "bracket_bspline.stp"}) {
+    SCOPED_TRACE(file);
+    const Loaded m = load(file);
+    ASSERT_NE(m.scene->program, nullptr);
+    fg::cli::Slices slices = fg::cli::plan_slices(*m.scene, 3, 41);
+    ASSERT_EQ(slices.list.size(), 9u);
+    std::string why;
+    ASSERT_TRUE(fg::cli::evaluate_slices(*m.engine, m.scene, slices, why)) << why;
+    const std::string json = fg::cli::view_slices_json(*m.scene, slices);
+    EXPECT_EQ(count(json, "\"axis\": "), 9u);
+
+    std::size_t from = 0;
+    std::size_t samples = 0;
+    std::size_t named = 0;
+    for (const fg::cli::Slice& s : slices.list) {
+      const std::vector<fg::Vec3> points = fg::query::slice_points(s.request);
+      ASSERT_EQ(s.samples.size(), points.size());
+      const std::vector<unsigned char> value = unbase64(next_text(json, "value", from));
+      const std::vector<unsigned char> bound = unbase64(next_text(json, "bound", from));
+      const std::vector<unsigned char> patch = unbase64(next_text(json, "patch", from));
+      const std::vector<unsigned char> status = unbase64(next_text(json, "status", from));
+      ASSERT_EQ(value.size(), points.size() * 8);
+      ASSERT_EQ(bound.size(), points.size() * 4);
+      ASSERT_EQ(patch.size(), points.size() * 4);
+      ASSERT_EQ(status.size(), points.size());
+      for (std::size_t k = 0; k < points.size(); ++k) {
+        const fg::eval::Sample probe = fg::query::probe(*m.scene->program, points[k]);
+        ASSERT_EQ(s.samples[k], probe) << "slice " << s.axis << " at " << s.at << ", point " << k;
+        const double stored = number_at<double>(value, k);
+        ASSERT_EQ(std::memcmp(&stored, &probe.value, sizeof stored), 0);
+        const float stored_bound = number_at<float>(bound, k);
+        ASSERT_GE(static_cast<double>(stored_bound), probe.error_bound);
+        ASSERT_EQ(status[k], static_cast<unsigned char>(probe.status));
+        named += number_at<std::uint32_t>(patch, k) != 0 ? 1 : 0;
+        ++samples;
+      }
+    }
+    EXPECT_EQ(named, samples) << "every sample names a surface of the table";
+    std::cout << "[ slices   ] " << file << ": " << samples
+              << " samples in 9 slices, each equal to its probe; " << json.size()
+              << " bytes in the page\n";
+  }
+}
+
+TEST(Slices, AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy) {
+  const Loaded swept = load("cylinder_swept.stp");
+  fg::cli::Slices slices = fg::cli::plan_slices(*swept.scene, 5, 81);
+  EXPECT_TRUE(slices.list.empty());
+  EXPECT_NE(slices.note.find("no box"), std::string::npos) << slices.note;
+  std::string json = fg::cli::view_slices_json(*swept.scene, slices);
+  EXPECT_NE(json.find("no box"), std::string::npos);
+  EXPECT_NE(json.find("face_set.unbounded"), std::string::npos) << "the page says why";
+
+  const Loaded empty = load("box_truncated.stp");
+  slices = fg::cli::plan_slices(*empty.scene, 5, 81);
+  EXPECT_TRUE(slices.list.empty());
+  EXPECT_NE(slices.note.find("no field"), std::string::npos) << slices.note;
+
+  const Loaded box = load("box.stp");
+  slices = fg::cli::plan_slices(*box.scene, 0, 81);
+  EXPECT_TRUE(slices.list.empty());
+  EXPECT_FALSE(slices.note.empty());
+}
+
+TEST(Cli, ViewTakesTheNumberOfSlices) {
+  const fs::path dir = fresh_folder("slices");
+  Ran r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "2"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_NE(r.out.find("6 slices"), std::string::npos) << r.out;
+  const std::string page = read_file(dir / "box.stp.html");
+  EXPECT_EQ(count(page, "\"axis\": "), 6u);
+  EXPECT_EQ(page.find("FG_SLICES"), std::string::npos);
+
+  r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_NE(r.out.find("box.stp: loaded"), std::string::npos) << r.out;
+  for (const char* bad : {"many", "-1", "26", "2.5"}) {
+    r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", bad});
+    EXPECT_EQ(r.code, 1) << bad;
+    EXPECT_NE(r.err.find("--slices"), std::string::npos) << r.err;
+  }
+  // A solid that the field cannot bound is drawn, and the line says what is missing.
+  r = run({"view", data("cylinder_swept.stp"), "--out", dir.string()});
+  EXPECT_NE(r.out.find("no slices: "), std::string::npos) << r.out;
+  fs::remove_all(dir);
 }
 
 TEST(View, ThePageHoldsTheReportAndTheEdges) {
@@ -308,7 +502,7 @@ TEST(View, ThePageHoldsTheReportAndTheEdges) {
 
   EXPECT_EQ(page.rfind("<!doctype html>", 0), 0u);
   EXPECT_NE(page.find("<title>box_bspline.stp"), std::string::npos);
-  for (const char* mark : {"FG_TITLE", "FG_REPORT", "FG_MODEL"}) {
+  for (const char* mark : {"FG_TITLE", "FG_REPORT", "FG_MODEL", "FG_SLICES"}) {
     EXPECT_EQ(page.find(mark), std::string::npos) << mark << " was not filled in";
   }
   // The report in the page is the report of `fg inspect --json`.
