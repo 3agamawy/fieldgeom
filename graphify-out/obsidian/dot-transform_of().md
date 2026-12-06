@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 6"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_6
 ---
 
 # .transform_of()
@@ -51,10 +51,10 @@ in [[compile.cpp]] · [src/compile/compile.cpp:239](vscode://file/C:/Users/3agam
 - [[dot-lower()]] - `calls` [EXTRACTED]
 - [[IAffine]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_4]] - `references` [EXTRACTED]
-- [[describe()_1]] - `calls` [EXTRACTED]
-- [[number()]] - `calls` [EXTRACTED]
+- [[Node_17]] - `references` [EXTRACTED]
+- [[describe()_2]] - `calls` [EXTRACTED]
+- [[number()_2]] - `calls` [EXTRACTED]
 - [[orthonormality_error()]] - `calls` [INFERRED]
 - [[world_to_frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_6

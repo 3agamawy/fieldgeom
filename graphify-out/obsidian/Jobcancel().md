@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 107"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_107
 ---
 
 # Job::cancel()
@@ -25,4 +25,4 @@ void Job::cancel() { core_->cancel.store(true, std::memory_order_relaxed); }
 - [[Job]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_107

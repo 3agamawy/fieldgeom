@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 10"
-location: "L395"
+community: "Community 124"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_124
 ---
 
 # read_file()
@@ -14,24 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:395](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:395)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:119)
 
 ```cpp
+// ---------------------------------------------------------------- helpers
 std::string read_file(const std::string& name) {
   std::ifstream in(std::string(FG_TEST_DATA_DIR) + "/step/" + name, std::ios::binary);
-  EXPECT_TRUE(in.good()) << name;
-  std::ostringstream text;
-  text << in.rdbuf();
-  return text.str();
+  std::ostringstream s;
+  s << in.rdbuf();
+  return s.str();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Box()]] - `calls` [EXTRACTED]
-- [[dot-Ring()]] - `calls` [EXTRACTED]
-- [[TEST()]] - `calls` [EXTRACTED]
-- [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_3]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[import()]] - `calls` [EXTRACTED]
+- [[reader_test.cpp]] - `contains` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
+- [[with_spline_surface()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_124

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Exchange-File Records"
+community: "CLI Tests"
 location: "L67"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Exchange-File_Records
+  - community/CLI_Tests
 ---
 
 # Layer 3: building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)
@@ -40,7 +40,7 @@ Groups it belongs to:
 ## Connections
 - [[Reader]] - `implements` [INFERRED]
 - [[The tolerance of the file is measured on import and 2 x tau is part of every error bound]] - `references` [INFERRED]
-- [[check()_2]] - `implements` [INFERRED]
+- [[check()_1]] - `implements` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Exchange-File_Records
+#graphify/concept #graphify/INFERRED #community/CLI_Tests

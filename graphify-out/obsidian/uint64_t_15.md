@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 19"
+community: "Diagnostics Counts"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Diagnostics_Counts
 ---
 
 # uint64_t
@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `references` [EXTRACTED]
-- [[Instance]] - `references` [EXTRACTED]
+- [[dot-total()_1]] - `references` [EXTRACTED]
+- [[DatumId]] - `references` [EXTRACTED]
+- [[FeatureId]] - `references` [EXTRACTED]
+- [[Features]] - `references` [EXTRACTED]
+- [[ReferenceCount]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

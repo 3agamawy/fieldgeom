@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 21"
+community: "Community 11"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_11
 ---
 
 # sqr_norm()
@@ -26,9 +26,9 @@ inline Interval sqr_norm(const IVec3& a) { return sqr(a.x) + sqr(a.y) + sqr(a.z)
 - [[Interval]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
 - [[plane_foot()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_11

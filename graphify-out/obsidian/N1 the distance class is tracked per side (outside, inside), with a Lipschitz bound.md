@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "View Page Builder"
+community: "Exchange-File Records"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/View_Page_Builder
+  - community/Exchange-File_Records
 ---
 
 # N1: the distance class is tracked per side (outside, inside), with a Lipschitz bound
@@ -45,4 +45,4 @@ Open in VS Code: [docs/DECISIONS.md:93](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Distance classes per side EXACT, LOWER BOUND, UNKNOWN]] - `references` [INFERRED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/View_Page_Builder
+#graphify/rationale #graphify/INFERRED #community/Exchange-File_Records

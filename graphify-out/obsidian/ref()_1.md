@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/check.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 41"
-location: "L21"
+community: "Community 97"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_97
 ---
 
 # ref()
@@ -14,20 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:21)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:17)
 
 ```cpp
-std::string ref(const SourceRef& s) {
-  return s.entity_id == 0 ? std::string("(no id)") : "#" + std::to_string(s.entity_id);
-}
+std::string ref(const SourceRef& s) { return "#" + std::to_string(s.entity_id); }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-bound_only()]] - `calls` [EXTRACTED]
+- [[dot-run()_2]] - `calls` [EXTRACTED]
+- [[FaceSetbuild()]] - `calls` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[brepcheck.cpp]] - `contains` [EXTRACTED]
-- [[check()_2]] - `calls` [EXTRACTED]
-- [[check_shell()]] - `calls` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
+- [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_97

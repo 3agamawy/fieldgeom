@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 117"
+community: "Census State"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Census_State
 ---
 
 # .add()
@@ -26,4 +26,4 @@ tags:
 - [[Diagnosticsadd()]] - `calls` [EXTRACTED]
 - [[Diagnosticsadd_once()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Census_State

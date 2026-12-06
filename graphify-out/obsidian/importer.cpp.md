@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/importer.cpp"
 type: "code"
-community: "Community 56"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_28
 ---
 
 # importer.cpp
@@ -96,7 +96,7 @@ Recent commits:
 ## Connections
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[to_string()_4]] - `contains` [EXTRACTED]
+- [[to_string()_3]] - `contains` [EXTRACTED]
 - [[visit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_28

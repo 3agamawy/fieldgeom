@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 74"
-location: "L383"
+community: "Expected Shell Data"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Expected_Shell_Data
 ---
 
 # distance
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:383](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:383)
+in [[query.h]] · [include/fieldgeom/query/query.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:32)
 
 ```cpp
-  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
+  Vec3 point;                // within point_error of a nearest point of the surface
+  double point_error = 0.0;  // mm
+  double distance = 0.0;     // from p to the surface, mm, never negative
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NearestFace]] - `defines` [EXTRACTED]
+- [[Closest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 59"
+community: "Community 56"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_56
 ---
 
 # report_of()
@@ -25,8 +25,8 @@ std::string report_of(const fg::io::ImportResult& r) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [EXTRACTED]
+- [[TEST()_14]] - `calls` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_56

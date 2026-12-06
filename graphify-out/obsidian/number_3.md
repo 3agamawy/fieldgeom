@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 94"
-location: "L59"
+community: "Community 61"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_61
 ---
 
 # number
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:59)
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:22)
 
 ```cpp
-  std::uint32_t number = 1;
+  bool flag = false;             // Bool
+  double number = 0.0;           // Number
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceRef]] - `defines` [EXTRACTED]
+- [[JsonValue]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_61

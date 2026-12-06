@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 58"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_28
 ---
 
 # report.cpp
@@ -618,7 +618,7 @@ Recent commits:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[Totals]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[box()_1]] - `contains` [EXTRACTED]
+- [[box()]] - `contains` [EXTRACTED]
 - [[box_text()]] - `contains` [EXTRACTED]
 - [[closed()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
@@ -647,4 +647,4 @@ Recent commits:
 - [[write_shell()]] - `contains` [EXTRACTED]
 - [[write_summary()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_28

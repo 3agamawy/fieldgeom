@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json.cpp"
 type: "code"
-community: "Community 17"
+community: "Community 18"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_18
 ---
 
 # append_string()
@@ -58,8 +58,8 @@ void append_string(std::string& out, std::string_view value) {
 - [[JsonWritertext()]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 - [[json_string()]] - `calls` [EXTRACTED]
-- [[string_29]] - `references` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
 - [[utf8_length()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_18

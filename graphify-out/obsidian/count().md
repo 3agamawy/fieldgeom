@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "B-rep Topology Types"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/B-rep_Topology_Types
 ---
 
 # count()
@@ -29,10 +29,10 @@ std::size_t count(std::string_view text, std::string_view what) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_3]] - `calls` [EXTRACTED]
-- [[TEST()_22]] - `calls` [INFERRED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[TEST()_20]] - `calls` [INFERRED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[size_t_4]] - `references` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
+- [[string_view_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

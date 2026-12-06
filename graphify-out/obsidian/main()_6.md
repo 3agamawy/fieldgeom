@@ -1,12 +1,12 @@
 ---
 source_file: "tools/samples_census.py"
 type: "code"
-community: "Community 60"
+community: "Community 59"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_59
 ---
 
 # main()
@@ -80,4 +80,4 @@ def main(argv):
 - [[subprocess]] - `calls` [EXTRACTED]
 - [[time]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_59

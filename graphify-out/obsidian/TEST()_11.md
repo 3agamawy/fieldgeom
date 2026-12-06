@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bench_harness_test.cpp"
+source_file: "tests/reader_fuzz_test.cpp"
 type: "code"
-community: "Community 164"
-location: "L17"
+community: "Community 27"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_164
+  - community/Community_27
 ---
 
 # TEST()
@@ -14,22 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bench_harness_test.cpp]] · [tests/bench_harness_test.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:17)
+in [[reader_fuzz_test.cpp]] · [tests/reader_fuzz_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`BenchHarness.RunsSelectedBenchmarksAndKeepsTheirReports`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:17)
-- [`BenchHarness.AcceptsAStatedReasonForHavingNoAccuracy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:46)
-- [`BenchHarness.RejectsABenchmarkThatSaysNothingAboutAccuracy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:56)
-- [`BenchHarness.DocumentIsDeterministicAndEscapesText`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:63)
+- [`ReaderFuzz.TenThousandCorruptedCopiesNeitherCrashNorHang`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
 <!-- context:end -->
 
 ## Connections
-- [[AcceptsAStatedReasonForHavingNoAccuracy]] - `references` [EXTRACTED]
-- [[BenchHarness]] - `references` [EXTRACTED]
-- [[DocumentIsDeterministicAndEscapesText]] - `references` [EXTRACTED]
-- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - `references` [EXTRACTED]
-- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - `references` [EXTRACTED]
-- [[bench_harness_test.cpp]] - `contains` [EXTRACTED]
+- [[dot-has_errors()]] - `calls` [INFERRED]
+- [[ReaderFuzz]] - `references` [EXTRACTED]
+- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - `references` [EXTRACTED]
+- [[corrupt()]] - `calls` [EXTRACTED]
+- [[read_file()_3]] - `calls` [EXTRACTED]
+- [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_164
+#graphify/code #graphify/EXTRACTED #community/Community_27

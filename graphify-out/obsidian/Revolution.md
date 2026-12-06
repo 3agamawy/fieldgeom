@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 100"
+community: "Damage Records"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Damage_Records
 ---
 
 # Revolution
@@ -24,4 +24,4 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:42](vscode://file/C:/Users
 ## Connections
 - [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

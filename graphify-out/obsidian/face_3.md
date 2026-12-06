@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Product Readiness and Identity"
-location: "L33"
+community: "Community 103"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_103
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:33)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:40)
 
 ```cpp
-  std::uint32_t face = 0;  // index into Data::faces
+  std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[FaceOrigin]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_103

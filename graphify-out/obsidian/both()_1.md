@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Geometry Reader"
-location: "L72"
+community: "Community 21"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_21
 ---
 
 # both()
@@ -14,34 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:72)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:34)
 
 ```cpp
-Pair both(const Solid& s, const Wrap& wrap) {
-  Pair out;
-  Graph g;
-  out.leaf = g.add_face_set(ResourceId{s.set->info().id}, true, s.file);
-  const Compiled a = fg::compile::compile(g, wrap(g, out.leaf), only(s.set));
-  for (const fg::Diagnostic& d : a.diagnostics) {
-    ADD_FAILURE() << s.file << ": " << d.code << ": " << d.message;
+inline Tri both(Tri a, Tri b) {
+  if (a == Tri::No || b == Tri::No) {
+    return Tri::No;
   }
-  out.solid = a.program;
-  Twin t = twin_of(s.file);
-  const Compiled b = fg::compile::compile(t.g, wrap(t.g, t.root));
-  EXPECT_TRUE(b.diagnostics.empty()) << s.file;
-  out.twin = b.program;
-  return out;
+  return (a == Tri::Yes && b == Tri::Yes) ? Tri::Yes : Tri::Maybe;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Pair]] - `references` [EXTRACTED]
-- [[Solid_1]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [EXTRACTED]
-- [[Wrap]] - `references` [EXTRACTED]
-- [[only()]] - `calls` [EXTRACTED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[twin_of()]] - `calls` [INFERRED]
+- [[Tri]] - `references` [EXTRACTED]
+- [[face_set_data.h]] - `contains` [EXTRACTED]
+- [[in_torus()]] - `calls` [INFERRED]
+- [[on_path()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_21

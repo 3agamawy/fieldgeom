@@ -1,11 +1,11 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "document"
-community: "View Page Builder"
+community: "JSON Writer"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/JSON_Writer
 ---
 
 # docs/OPEN_QUESTIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 176 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 197 lines
 
 Recent commits:
 
+- 2026-12-05 · `7a264aad` · docs: A7, a closed shell that is not the boundary of a solid
 - 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
 - 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
 - 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
@@ -108,6 +109,27 @@ ray is given up when it crosses a face's surface within `4 x tau` of that face's
   winding number. To be decided with P6 (hardening on real files).
 - Found while checking real files in step 2: a public test file with a 0.3 mm step gave a wrong
   side at 1 of 6,222 points before the present rule, and none after.
+
+**A7. A closed shell that is not the boundary of a solid.** A known gap, with a choice to make.
+The engine takes a closed shell to be the boundary of a solid. A file can hold a closed shell whose
+faces pass through each other or lie on top of each other. For such a shell "inside" has no single
+meaning, and the engine still answers "certified".
+
+- Found on 2026-12-06 in the public BenchCAD edit set (1,496 STEP files written by Open CASCADE
+  7.9): three of its files are like this. In one, pocket outlines overlap. In two, a revolved
+  outline crosses itself. At 150 points per solid the sign from the nearest feature and the sign
+  from rays disagreed at 13, 103 and 18 points of those three files. In the other 1,493 files
+  they agreed at all 2,700,571 points compared (2,000 points per solid).
+- What the reader says today: one of the three gets a warning (`brep.face_orientation`, for a face
+  made only of hole outlines). The other two get none.
+- What would close it, in two sizes:
+  - Small: when a solid is prepared, compare the two signs at a fixed number of seeded points.
+    Where they disagree, warn and stop certifying that solid's sign. It finds cases as coarse as
+    these three. Finding nothing proves nothing.
+  - Full: an exact test that no two faces of a shell cross. It belongs with P6 (hardening on real
+    files).
+- Until one of them exists, the three files are kept apart on this computer and the tests do not
+  read them.
 
 ##### B. Needed before a later item can start
 
@@ -228,4 +250,4 @@ CAD side, at the latest before M7, as the brief says.
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/document #graphify/EXTRACTED #community/JSON_Writer

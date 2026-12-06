@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 102"
-location: "L42"
+community: "Brief, Phases and Plan"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Brief_Phases_and_Plan
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:42)
+in [[schema.h]] · [src/step/schema.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:48)
 
 ```cpp
-  graph::FaceName name;
+  std::string_view name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceCheck]] - `defines` [EXTRACTED]
+- [[EntityInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

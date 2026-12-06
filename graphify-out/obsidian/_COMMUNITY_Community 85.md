@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Community 85
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-finish()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-update()]] - code - include/fieldgeom/core/sha256.h
-- [[Digest]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256block()]] - code - src/core/sha256.cpp
-- [[Sha256finish()]] - code - src/core/sha256.cpp
-- [[Sha256update()]] - code - src/core/sha256.cpp
-- [[array_4]] - code
-- [[buffer_]] - code - include/fieldgeom/core/sha256.h
-- [[bytes_]] - code - include/fieldgeom/core/sha256.h
-- [[filled_]] - code - include/fieldgeom/core/sha256.h
-- [[sha256()]] - code - src/core/sha256.cpp
-- [[size_t_14]] - code
-- [[span_11]] - code
-- [[state_]] - code - include/fieldgeom/core/sha256.h
-- [[string_57]] - code
-- [[to_hex()]] - code - src/core/sha256.cpp
-- [[uint32_t_35]] - code
-- [[uint64_t_30]] - code
-- [[uint8_t_6]] - code
-- [[uint8_t_7]] - code
+- [[ACancelledJobBuildsNothing]] - code
+- [[APartAloneIsItsSolid]] - code
+- [[AnAssemblyThatBreaksItsPromisesIsReported]] - code
+- [[AnAssemblyThatExpandsBeyondTheLimitIsRefused]] - code
+- [[AnImportWithoutASolidHasNoProgram]] - code
+- [[BuildingTwiceGivesTheSameField]] - code
+- [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - code
+- [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - code
+- [[Scene_13]] - code
+- [[ScenePtr]] - code - tests/assembly_test.cpp
+- [[TEST()_21]] - code - tests/assembly_test.cpp
+- [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - code
+- [[WhatASolidCannotAnswerIsInTheDiagnostics]] - code
+- [[import_step()]] - code - tests/brep_support.h
+- [[loaded()]] - code - tests/face_set_test.cpp
+- [[names()]] - code - tests/assembly_test.cpp
+- [[scene_of()]] - code - tests/assembly_test.cpp
+- [[string_55]] - code
+- [[string_56]] - code
+- [[tower()]] - code - tests/assembly_test.cpp
+- [[uint32_t_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,18 +44,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 177]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Real Files Tests]]
+- 4 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 4 edges to [[_COMMUNITY_API Tests]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 158]]
 
 ## Top bridge nodes
-- [[Sha256]] - degree 21, connects to 4 communities
-- [[Digest]] - degree 6, connects to 3 communities
-- [[to_hex()]] - degree 4, connects to 2 communities
-- [[Sha256update()]] - degree 5, connects to 1 community
-- [[sha256()]] - degree 5, connects to 1 community
+- [[TEST()_21]] - degree 27, connects to 9 communities
+- [[import_step()]] - degree 10, connects to 5 communities
+- [[loaded()]] - degree 6, connects to 5 communities
+- [[names()]] - degree 5, connects to 3 communities
+- [[tower()]] - degree 5, connects to 2 communities

@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Block]] - code - tests/eval_test.cpp
-- [[block_1]] - code - tests/eval_test.cpp
-- [[block_with_hole()_1]] - code - tests/eval_test.cpp
-- [[g_1]] - code - tests/eval_test.cpp
-- [[hole]] - code - tests/eval_test.cpp
-- [[part_2]] - code - tests/eval_test.cpp
+- [[A slice has four layers distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown)]] - concept - apps/fg/view_page.html
+- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - rationale - docs/DECISIONS.md
+- [[F13 slices in fg view 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model]] - rationale - docs/DECISIONS.md
+- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - concept - apps/fg/view_page.html
+- [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - concept - apps/fg/view_page.html
+- [[plan_slices()]] - code - apps/fg/view_slices.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[Block]] - degree 8, connects to 2 communities
-- [[block_with_hole()_1]] - degree 3, connects to 2 communities
+- [[plan_slices()]] - degree 6, connects to 4 communities
+- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - degree 5, connects to 1 community
+- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - degree 2, connects to 1 community

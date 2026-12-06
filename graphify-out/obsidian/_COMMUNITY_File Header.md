@@ -18,30 +18,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
-- [[dot-close()_1]] - code - tools/gen_step_fixtures.py
-- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
-- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
-- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
-- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_2]] - code - tools/gen_step_fixtures.py
-- [[Units_1]] - code - tools/gen_step_fixtures.py
-- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
-- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
-- [[drop_context()]] - code - tools/gen_step_fixtures.py
-- [[end_patch()]] - code - tools/gen_step_fixtures.py
-- [[no_part()]] - code - tools/gen_step_fixtures.py
-- [[revolution()]] - code - tools/gen_step_fixtures.py
-- [[saved_views()]] - code - tools/gen_step_fixtures.py
-- [[single()]] - code - tools/gen_step_fixtures.py
-- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
-- [[truncate()]] - code - tools/gen_step_fixtures.py
-- [[unbalance()]] - code - tools/gen_step_fixtures.py
-- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
-- [[unknown()]] - code - tools/gen_step_fixtures.py
-- [[write_assembly()_1]] - code - tools/gen_step_fixtures.py
-- [[write_parts()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-context_of()]] - code - src/step/reader_impl.h
+- [[dot-follow()]] - code - src/step/reader_impl.h
+- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
+- [[dot-placement_frame()]] - code - src/step/reader_impl.h
+- [[dot-product_name()]] - code - src/step/reader_impl.h
+- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
+- [[dot-src()]] - code - src/step/reader_impl.h
+- [[dot-use()]] - code - src/step/reader_impl.h
+- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
+- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
+- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
+- [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
+- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
+- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
+- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
+- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
+- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
+- [[Transform_3]] - code
+- [[inverse()_1]] - code - include/fieldgeom/core/vec.h
+- [[pair_key()]] - code - src/step/reader_assembly.cpp
+- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
+- [[string_49]] - code
+- [[uint32_t_33]] - code
+- [[uint64_t_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,14 +51,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 18]]
-- 18 edges to [[_COMMUNITY_Community 31]]
-- 7 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 60]]
+- 45 edges to [[_COMMUNITY_Community 10]]
+- 22 edges to [[_COMMUNITY_Community 13]]
+- 12 edges to [[_COMMUNITY_Diagnostic Record]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Parser Tests]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[write_parts()_1]] - degree 40, connects to 4 communities
-- [[write_assembly()_1]] - degree 14, connects to 4 communities
-- [[single()]] - degree 9, connects to 2 communities
-- [[bspline_surface()]] - degree 3, connects to 2 communities
-- [[Shape_2]] - degree 8, connects to 1 community
+- [[reader_assembly.cpp]] - degree 25, connects to 10 communities
+- [[dot-use()]] - degree 24, connects to 4 communities
+- [[dot-follow()]] - degree 16, connects to 4 communities
+- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
+- [[Readerplacement_from_relationship()]] - degree 18, connects to 3 communities

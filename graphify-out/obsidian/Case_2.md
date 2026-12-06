@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 26"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_26
 ---
 
 # Case
@@ -32,6 +32,6 @@ struct Case {
 - [[random_case()]] - `references` [EXTRACTED]
 - [[span_14]] - `defines` [EXTRACTED]
 - [[st]] - `defines` [EXTRACTED]
-- [[t0_2]] - `defines` [EXTRACTED]
+- [[t0_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 11"
+community: "Brief, Phases and Plan"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Brief_Phases_and_Plan
 ---
 
 # supers
@@ -26,4 +26,4 @@ in [[schema.h]] · [src/step/schema.h:51](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[EntityInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

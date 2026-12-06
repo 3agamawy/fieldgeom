@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 13"
+community: "Surface and Curve Kinds"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Surface_and_Curve_Kinds
 ---
 
 # face_exists()
@@ -30,9 +30,9 @@ bool face_exists(const compile::Leaf& leaf, std::uint32_t face) {
 
 ## Connections
 - [[dot-face()_1]] - `calls` [EXTRACTED]
-- [[Leaf_1]] - `references` [EXTRACTED]
+- [[Leaf_3]] - `references` [EXTRACTED]
 - [[coverage()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

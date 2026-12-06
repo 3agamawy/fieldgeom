@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Fixture Part Writers"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Fixture_Part_Writers
 ---
 
 # DeclareFeature
@@ -30,4 +30,4 @@ struct DeclareFeature {  // "feature.declare": feature.id is not used
 - [[feature_3]] - `defines` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

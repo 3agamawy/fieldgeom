@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Exchange-File Records"
+community: "Product Readiness and Identity"
 location: "L403"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Product_Readiness_and_Identity
 ---
 
 # Checks at import: every edge used twice, Euler characteristic, outward normals
@@ -31,6 +31,6 @@ Open in VS Code: [docs/ARCHITECTURE.md:404](vscode://file/C:/Users/3agamawy/fiel
 - [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - `references` [EXTRACTED]
 - [[Spainhour, Whitlock, Weiss 2026 Spatially Accelerated Winding Numbers for Curved Geometry]] - `conceptually_related_to` [EXTRACTED]
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
-- [[check()_2]] - `implements` [INFERRED]
+- [[check()_1]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

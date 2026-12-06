@@ -14,21 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_1]] - code - tools/express_attrs.py
-- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
-- [[Entity]] - code - tools/express_attrs.py
-- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
-- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - concept - docs/TASKS.md
-- [[cmd_check()]] - code - tools/express_attrs.py
-- [[cmd_show()]] - code - tools/express_attrs.py
-- [[describe()]] - code - tools/express_attrs.py
-- [[express_attrs.py]] - code - tools/express_attrs.py
-- [[full_order()]] - code - tools/express_attrs.py
-- [[main()_1]] - code - tools/express_attrs.py
-- [[parse_schema()]] - code - tools/express_attrs.py
-- [[re]] - concept
-- [[strip_comments()]] - code - tools/express_attrs.py
-- [[table_full()]] - code - tools/express_attrs.py
+- [[XPart]] - code - tests/reader_test.cpp
+- [[XVertex]] - code - tests/reader_test.cpp
+- [[angle]] - code - tests/reader_test.cpp
+- [[curves]] - code - tests/reader_test.cpp
+- [[edges_2]] - code - tests/reader_test.cpp
+- [[faces_2]] - code - tests/reader_test.cpp
+- [[id_2]] - code - tests/reader_test.cpp
+- [[length]] - code - tests/reader_test.cpp
+- [[measured]] - code - tests/reader_test.cpp
+- [[name_4]] - code - tests/reader_test.cpp
+- [[p]] - code - tests/reader_test.cpp
+- [[solids_2]] - code - tests/reader_test.cpp
+- [[stated]] - code - tests/reader_test.cpp
+- [[surfaces]] - code - tests/reader_test.cpp
+- [[vertices_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,10 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 167]]
 
 ## Top bridge nodes
-- [[express_attrs.py]] - degree 14, connects to 2 communities
-- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - degree 2, connects to 1 community
+- [[XPart]] - degree 20, connects to 7 communities
+- [[XVertex]] - degree 6, connects to 3 communities

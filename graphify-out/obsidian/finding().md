@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 51"
+community: "Edge Tessellation"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Edge_Tessellation
 ---
 
 # finding()
@@ -44,7 +44,7 @@ std::string finding(const feature::FaceCheck& c) {
 ## Connections
 - [[FaceCheck]] - `references` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
-- [[write_text()_1]] - `calls` [EXTRACTED]
+- [[string_34]] - `references` [EXTRACTED]
+- [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "File Header"
 location: "L511"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/File_Header
 ---
 
 # Reader::resolve_mapped()
@@ -52,4 +52,4 @@ void Reader::resolve_mapped(Inst item, const RepInfo& rep) {
 - [[RepInfo]] - `references` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/File_Header

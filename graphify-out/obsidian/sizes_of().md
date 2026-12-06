@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 6"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_6
 ---
 
 # sizes_of()
@@ -40,9 +40,9 @@ std::span<const Size> sizes_of(Kind k) {
 
 ## Connections
 - [[dot-sizes()]] - `calls` [EXTRACTED]
-- [[Kind_5]] - `references` [EXTRACTED]
+- [[Kind_15]] - `references` [EXTRACTED]
 - [[Size]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
+- [[span]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_6

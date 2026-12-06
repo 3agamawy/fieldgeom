@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-file()]] - code - tools/gen_step_fixtures.py
-- [[cstr()]] - code - tools/gen_step_fixtures.py
-- [[dump_geo()]] - code - tools/gen_step_fixtures.py
-- [[dump_part()]] - code - tools/gen_step_fixtures.py
-- [[frame12()]] - code - tools/gen_step_fixtures.py
-- [[hx()]] - code - tools/gen_step_fixtures.py
-- [[vec3()]] - code - tools/gen_step_fixtures.py
+- [[Model_1]] - code - apps/fg/model.h
+- [[Scene_5]] - code
+- [[edits]] - code - apps/fg/model.h
+- [[scene_6]] - code - apps/fg/model.h
+- [[shared_ptr_8]] - code
+- [[string_21]] - code
+- [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[dump_part()]] - degree 6, connects to 1 community
-- [[hx()]] - degree 5, connects to 1 community
-- [[dump_geo()]] - degree 4, connects to 1 community
-- [[dot-file()]] - degree 4, connects to 1 community
-- [[vec3()]] - degree 4, connects to 1 community
+- [[Model_1]] - degree 7, connects to 1 community

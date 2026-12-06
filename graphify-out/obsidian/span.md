@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Census State"
+community: "Community 11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_11
 ---
 
 # span
@@ -17,6 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[KindRule]] - `references` [EXTRACTED]
+- [[horner()]] - `references` [EXTRACTED]
+- [[horner_slope()]] - `references` [EXTRACTED]
+- [[roots()]] - `references` [EXTRACTED]
+- [[sizes_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_11

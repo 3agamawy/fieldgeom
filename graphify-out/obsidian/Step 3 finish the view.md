@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Explainer Pages"
+community: "JSON Writer"
 location: "L22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/JSON_Writer
 ---
 
 # Step 3: finish the view
@@ -31,4 +31,4 @@ Groups it belongs to:
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `references` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

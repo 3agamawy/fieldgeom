@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 11"
+community: "Brief, Phases and Plan"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Brief_Phases_and_Plan
 ---
 
 # .find()
@@ -36,6 +36,6 @@ Ent Schema::find(std::string_view name) const {
 - [[Ent]] - `references` [EXTRACTED]
 - [[Schema]] - `method` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_3]] - `references` [EXTRACTED]
+- [[string_view_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 11"
+community: "Brief, Phases and Plan"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Brief_Phases_and_Plan
 ---
 
 # EntityInfo
@@ -41,14 +41,14 @@ struct EntityInfo {
 - [[attrs_1]] - `defines` [EXTRACTED]
 - [[label]] - `defines` [EXTRACTED]
 - [[layout]] - `defines` [EXTRACTED]
-- [[name_4]] - `defines` [EXTRACTED]
+- [[name_1]] - `defines` [EXTRACTED]
 - [[pair_1]] - `references` [EXTRACTED]
-- [[role_3]] - `defines` [EXTRACTED]
+- [[role_4]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
-- [[string_view_4]] - `references` [EXTRACTED]
+- [[string_view_7]] - `references` [EXTRACTED]
 - [[supers]] - `defines` [EXTRACTED]
 - [[uint16_t]] - `references` [EXTRACTED]
 - [[uint64_t_5]] - `references` [EXTRACTED]
-- [[vector_6]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

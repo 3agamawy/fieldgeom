@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 51"
+community: "Edge Tessellation"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Edge_Tessellation
 ---
 
 # coverage
@@ -26,4 +26,4 @@ in [[features.cpp]] · [apps/fg/features.cpp:104](vscode://file/C:/Users/3agamaw
 - [[Report]] - `defines` [EXTRACTED]
 - [[features()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

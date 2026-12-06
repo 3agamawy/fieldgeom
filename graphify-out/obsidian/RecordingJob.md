@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 112"
 location: "L694"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_112
 ---
 
 # RecordingJob
@@ -45,7 +45,7 @@ class RecordingJob final : public fg::JobContext {
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[polls_]] - `defines` [EXTRACTED]
 - [[stages]] - `defines` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[string_4]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_112

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 10"
-location: "L789"
+community: "Community 111"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_111
 ---
 
 # vertex
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:789](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:789)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:57)
 
 ```cpp
-  Vec3 vertex;
+  std::uint64_t vertex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ring]] - `defines` [EXTRACTED]
+- [[XLoop]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_111

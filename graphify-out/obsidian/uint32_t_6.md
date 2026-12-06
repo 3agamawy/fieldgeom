@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 107"
+community: "Community 119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_119
 ---
 
 # uint32_t
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[walk()]] - `references` [EXTRACTED]
+- [[FaceSetInfo]] - `references` [EXTRACTED]
+- [[FaceSetSample]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_119

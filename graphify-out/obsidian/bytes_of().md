@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "B-spline Forms"
+community: "Community 68"
 location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_68
 ---
 
 # bytes_of()
@@ -29,7 +29,7 @@ std::span<const std::uint8_t> bytes_of(const std::string& s) {
 - [[TEST()_19]] - `calls` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
 - [[span_10]] - `references` [EXTRACTED]
-- [[string_52]] - `references` [EXTRACTED]
-- [[uint8_t_5]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
+- [[uint8_t_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_68

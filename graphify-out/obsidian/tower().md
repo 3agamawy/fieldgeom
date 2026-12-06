@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 85"
 location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_85
 ---
 
 # tower()
@@ -41,9 +41,9 @@ fg::io::ImportResult tower(std::uint32_t levels) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_85

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 64
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,32 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - code
-- [[ANumberReadsBackToTheSameBits]] - code
-- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - code
-- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - code
-- [[JsonReader]] - code
-- [[ReadsEveryKindOfValue]] - code
-- [[Sample_8]] - code
-- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
-- [[Scalar]] - code - include/fieldgeom/graph/graph.h
-- [[Shape_15]] - code
-- [[TEST()_18]] - code - tests/shape_test.cpp
-- [[TextReadsBackAsItWasWritten]] - code
-- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
-- [[TheStoredFilesAreTheShapesBuiltInCode]] - code
-- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
-- [[WhatIsNotJsonIsRefusedWithThePlace]] - code
-- [[bits()]] - code - tests/shape_test.cpp
-- [[block_with_hole()_2]] - code - tests/shape_test.cpp
-- [[edited()_1]] - code - tests/shape_test.cpp
-- [[one_of_everything()]] - code - tests/shape_test.cpp
-- [[points()]] - code - tests/shape_test.cpp
-- [[same_bits()]] - code - tests/shape_test.cpp
-- [[stored()]] - code - tests/shape_test.cpp
-- [[string_51]] - code
-- [[uint64_t_24]] - code
-- [[vector_50]] - code
+- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
+- [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
+- [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
+- [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
+- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
+- [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
+- [[add()]] - code - tools/gen_step_fixtures.py
+- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
+- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
+- [[check_solid()]] - code - tools/gen_step_fixtures.py
+- [[cross()_1]] - code - tools/gen_step_fixtures.py
+- [[curve_param()]] - code - tools/gen_step_fixtures.py
+- [[curve_point()]] - code - tools/gen_step_fixtures.py
+- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
+- [[div()]] - code - tools/gen_step_fixtures.py
+- [[dot()_2]] - code - tools/gen_step_fixtures.py
+- [[edge_range()]] - code - tools/gen_step_fixtures.py
+- [[frame_of()_1]] - code - tools/gen_step_fixtures.py
+- [[make_frame()]] - code - tools/gen_step_fixtures.py
+- [[math]] - concept
+- [[mul()]] - code - tools/gen_step_fixtures.py
+- [[norm()_2]] - code - tools/gen_step_fixtures.py
+- [[point_line_distance()]] - code - tools/gen_step_fixtures.py
+- [[sub()]] - code - tools/gen_step_fixtures.py
+- [[surf_project()]] - code - tools/gen_step_fixtures.py
+- [[tw()]] - code - tools/gen_step_fixtures.py
+- [[unit()_2]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,23 +50,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 32 edges to [[_COMMUNITY_Community 33]]
+- 27 edges to [[_COMMUNITY_Community 50]]
+- 11 edges to [[_COMMUNITY_Expected Geometry Data]]
 
 ## Top bridge nodes
-- [[Scalar]] - degree 12, connects to 10 communities
-- [[TEST()_18]] - degree 22, connects to 2 communities
-- [[block_with_hole()_2]] - degree 6, connects to 2 communities
-- [[one_of_everything()]] - degree 5, connects to 2 communities
-- [[points()]] - degree 5, connects to 2 communities
+- [[check_solid()]] - degree 17, connects to 3 communities
+- [[add()]] - degree 16, connects to 3 communities
+- [[math]] - degree 15, connects to 3 communities
+- [[sub()]] - degree 12, connects to 3 communities
+- [[unit()_2]] - degree 10, connects to 3 communities

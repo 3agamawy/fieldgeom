@@ -712,7 +712,7 @@ Opening comment:
 - [[aim()]] - `contains` [EXTRACTED]
 - [[aim_radial()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[box_of()]] - `contains` [EXTRACTED]
+- [[box_of()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[end_of()]] - `contains` [EXTRACTED]
 - [[ends_of()]] - `contains` [EXTRACTED]
@@ -738,6 +738,6 @@ Opening comment:
 - [[ray_hits()]] - `contains` [EXTRACTED]
 - [[roots()]] - `contains` [EXTRACTED]
 - [[start_of()]] - `contains` [EXTRACTED]
-- [[turned()]] - `contains` [EXTRACTED]
+- [[turned()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

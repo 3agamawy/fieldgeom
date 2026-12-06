@@ -14,43 +14,43 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve]] - code - include/fieldgeom/brep/model.h
-- [[Edge]] - code - include/fieldgeom/brep/model.h
-- [[Found]] - code - tests/spline_test.cpp
-- [[Model]] - code - include/fieldgeom/brep/model.h
-- [[Surface]] - code - include/fieldgeom/brep/model.h
-- [[array_2]] - code
-- [[box_8]] - code - include/fieldgeom/brep/model.h
-- [[boxed_1]] - code - include/fieldgeom/brep/model.h
-- [[curve_4]] - code - tests/spline_test.cpp
-- [[curve_5]] - code - include/fieldgeom/brep/model.h
-- [[curves_1]] - code - include/fieldgeom/brep/model.h
-- [[edge_1]] - code - tests/spline_test.cpp
-- [[edges_3]] - code - include/fieldgeom/brep/model.h
-- [[faces_6]] - code - include/fieldgeom/brep/model.h
-- [[frame_5]] - code - include/fieldgeom/brep/model.h
-- [[frame_6]] - code - include/fieldgeom/brep/model.h
-- [[kind_11]] - code - include/fieldgeom/brep/model.h
-- [[kind_12]] - code - include/fieldgeom/brep/model.h
-- [[model_4]] - code - tests/spline_test.cpp
-- [[one_edge()]] - code - tests/spline_test.cpp
-- [[one_spline_edge()]] - code - tests/spline_test.cpp
-- [[params_3]] - code - include/fieldgeom/brep/model.h
-- [[params_4]] - code - include/fieldgeom/brep/model.h
-- [[refit_edges()]] - code - tests/face_set_test.cpp
-- [[same_sense_1]] - code - include/fieldgeom/brep/model.h
-- [[solids_3]] - code - include/fieldgeom/brep/model.h
-- [[source_2]] - code - include/fieldgeom/brep/model.h
-- [[source_3]] - code - include/fieldgeom/brep/model.h
-- [[source_4]] - code - include/fieldgeom/brep/model.h
-- [[spline_1]] - code - include/fieldgeom/brep/model.h
-- [[splines]] - code - include/fieldgeom/brep/model.h
-- [[surfaces_1]] - code - include/fieldgeom/brep/model.h
-- [[t0_5]] - code - include/fieldgeom/brep/model.h
-- [[t1_4]] - code - include/fieldgeom/brep/model.h
-- [[v0_1]] - code - include/fieldgeom/brep/model.h
-- [[v1_1]] - code - include/fieldgeom/brep/model.h
-- [[vertices_2]] - code - include/fieldgeom/brep/model.h
+- [[dot-__init__()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-_c()]] - code - tools/gen_step_fixtures.py
+- [[dot-_s()]] - code - tools/gen_step_fixtures.py
+- [[dot-all_shells()]] - code - tools/gen_step_fixtures.py
+- [[dot-circle()]] - code - tools/gen_step_fixtures.py
+- [[dot-cone()]] - code - tools/gen_step_fixtures.py
+- [[dot-cyl()]] - code - tools/gen_step_fixtures.py
+- [[dot-e()]] - code - tools/gen_step_fixtures.py
+- [[dot-ellipse()]] - code - tools/gen_step_fixtures.py
+- [[dot-f()]] - code - tools/gen_step_fixtures.py
+- [[dot-line()]] - code - tools/gen_step_fixtures.py
+- [[dot-plane()]] - code - tools/gen_step_fixtures.py
+- [[dot-seg()]] - code - tools/gen_step_fixtures.py
+- [[dot-sphere()]] - code - tools/gen_step_fixtures.py
+- [[dot-torus()]] - code - tools/gen_step_fixtures.py
+- [[dot-v()]] - code - tools/gen_step_fixtures.py
+- [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - rationale - tools/gen_step_fixtures.py
+- [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - rationale - tools/gen_step_fixtures.py
+- [[A straight edge from v0 to v1.]] - rationale - tools/gen_step_fixtures.py
+- [[Geo]] - code - tools/gen_step_fixtures.py
+- [[Solid_2]] - code - tools/gen_step_fixtures.py
+- [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
+- [[The same cone with nothing at its apex the side face has the base circle as…]] - rationale - tools/gen_step_fixtures.py
+- [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
+- [[box_solid()]] - code - tools/gen_step_fixtures.py
+- [[bracket_solid()]] - code - tools/gen_step_fixtures.py
+- [[cone_apex_solid()]] - code - tools/gen_step_fixtures.py
+- [[cone_bare_apex_solid()]] - code - tools/gen_step_fixtures.py
+- [[cut_cylinder_solid()]] - code - tools/gen_step_fixtures.py
+- [[cylinder_solid()]] - code - tools/gen_step_fixtures.py
+- [[frustum_solid()]] - code - tools/gen_step_fixtures.py
+- [[neg()]] - code - tools/gen_step_fixtures.py
+- [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
+- [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
+- [[sphere_solid()]] - code - tools/gen_step_fixtures.py
+- [[torus_solid()]] - code - tools/gen_step_fixtures.py
+- [[wedge_solid()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,33 +60,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 36]]
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Edge Tessellation]]
-- 7 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 154]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
+- 32 edges to [[_COMMUNITY_Community 64]]
+- 17 edges to [[_COMMUNITY_Community 50]]
+- 16 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 193]]
 
 ## Top bridge nodes
-- [[Model]] - degree 49, connects to 18 communities
-- [[Edge]] - degree 17, connects to 6 communities
-- [[Curve]] - degree 17, connects to 6 communities
-- [[Surface]] - degree 14, connects to 6 communities
-- [[one_spline_edge()]] - degree 5, connects to 3 communities
+- [[bracket_solid()]] - degree 15, connects to 3 communities
+- [[cut_cylinder_solid()]] - degree 15, connects to 3 communities
+- [[frustum_solid()]] - degree 15, connects to 3 communities
+- [[cone_apex_solid()]] - degree 14, connects to 3 communities
+- [[cone_bare_apex_solid()]] - degree 14, connects to 3 communities

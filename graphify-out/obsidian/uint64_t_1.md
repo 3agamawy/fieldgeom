@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "STEP Attribute Names"
+community: "Census State"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Census_State
 ---
 
 # uint64_t
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-id()]] - `references` [EXTRACTED]
+- [[Diagnosticscount()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Census_State

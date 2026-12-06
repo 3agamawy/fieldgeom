@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 61"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_61
 ---
 
 # .Parser()
@@ -26,6 +26,6 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:23](vscode://file/C:/Users/3ag
 - [[JsonError]] - `references` [EXTRACTED]
 - [[JsonLimits]] - `references` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[string_view_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_61

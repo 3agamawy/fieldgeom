@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 85"
+community: "Expected Face Loops"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Expected_Face_Loops
 ---
 
 # uint64_t
@@ -17,6 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Sha256]] - `references` [EXTRACTED]
+- [[dot-total()]] - `references` [EXTRACTED]
+- [[CodeCount]] - `references` [EXTRACTED]
+- [[Counts]] - `references` [EXTRACTED]
+- [[Diagnostic]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [EXTRACTED]
+- [[SourceRef]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 52"
+community: "Fixture Shell Emission"
 location: "L601"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_52
+  - community/Fixture_Shell_Emission
 ---
 
 # to_json()
@@ -108,12 +108,12 @@ std::string to_json(const Shape& shape) {
 - [[dot-params()]] - `calls` [INFERRED]
 - [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - `rationale_for` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
-- [[Shape_3]] - `references` [EXTRACTED]
+- [[Shape_10]] - `references` [EXTRACTED]
 - [[datum_name()]] - `calls` [INFERRED]
 - [[hex_of()]] - `calls` [EXTRACTED]
 - [[kind_name()]] - `calls` [INFERRED]
 - [[relation_name()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_52
+#graphify/code #graphify/INFERRED #community/Fixture_Shell_Emission

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 51"
+community: "Edge Tessellation"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Edge_Tessellation
 ---
 
 # feature_text()
@@ -27,10 +27,10 @@ std::string feature_text(const graph::Features& all, graph::FeatureId id) {
 
 ## Connections
 - [[FeatureId]] - `references` [EXTRACTED]
-- [[Features_5]] - `references` [EXTRACTED]
+- [[Features_7]] - `references` [EXTRACTED]
 - [[Features]] - `references` [INFERRED]
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
-- [[write_text()_1]] - `calls` [EXTRACTED]
+- [[string_34]] - `references` [EXTRACTED]
+- [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

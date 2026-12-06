@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_102
 ---
 
 # unique_ptr
@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Loaded_1]] - `references` [EXTRACTED]
-- [[make_reference_evaluator()]] - `references` [EXTRACTED]
+- [[load()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_102

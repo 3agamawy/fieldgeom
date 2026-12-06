@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/primitive.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 167"
-location: "L29"
+community: "Community 150"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_150
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:29)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:49)
 
 ```cpp
-  Interval value;          // contains the exact signed distance
+  double value = 0.0;        // field value in mm, negative inside
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample]] - `defines` [EXTRACTED]
+- [[Sample_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/Community_150

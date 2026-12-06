@@ -14,25 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_2]] - code - include/fieldgeom/compile/program.h
-- [[Capsule]] - code - include/fieldgeom/compile/program.h
-- [[Cone_1]] - code - include/fieldgeom/compile/program.h
-- [[Cylinder_1]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_2]] - code - include/fieldgeom/compile/program.h
-- [[Leaf]] - code - include/fieldgeom/compile/program.h
-- [[LeafKind]] - code - include/fieldgeom/compile/program.h
-- [[Plane_1]] - code - include/fieldgeom/compile/program.h
-- [[Revolve]] - code - include/fieldgeom/compile/program.h
-- [[Sphere_1]] - code - include/fieldgeom/compile/program.h
-- [[Sweep_1]] - code - include/fieldgeom/compile/program.h
-- [[Torus_1]] - code - include/fieldgeom/compile/program.h
-- [[bounds]] - code - include/fieldgeom/compile/program.h
-- [[instance_1]] - code - include/fieldgeom/compile/program.h
-- [[kind_2]] - code - include/fieldgeom/compile/program.h
-- [[params]] - code - include/fieldgeom/compile/program.h
-- [[place]] - code - include/fieldgeom/compile/program.h
-- [[resource]] - code - include/fieldgeom/compile/program.h
-- [[source]] - code - include/fieldgeom/compile/program.h
+- [[GeneratedFile]] - code - tests/reader_test.cpp
+- [[ReadsAsWritten]] - code
+- [[TEST_P()]] - code - tests/reader_test.cpp
+- [[TestParamInfo]] - code
+- [[XFile]] - code - tests/reader_test.cpp
+- [[diags]] - code - tests/reader_test.cpp
+- [[exact_codes]] - code - tests/reader_test.cpp
+- [[expect_accounting()]] - code - tests/reader_test.cpp
+- [[expect_assembly()]] - code - tests/reader_test.cpp
+- [[expect_diagnostics()]] - code - tests/reader_test.cpp
+- [[expected_files()]] - code - tests/reader_test.cpp
+- [[file_label()]] - code - tests/reader_test.cpp
+- [[group_1]] - code - tests/reader_test.cpp
+- [[instances]] - code - tests/reader_test.cpp
+- [[name]] - code - tests/reader_test.cpp
+- [[occurrences]] - code - tests/reader_test.cpp
+- [[parts]] - code - tests/reader_test.cpp
+- [[size_t_1]] - code
+- [[testingTestWithParamstdsize_t]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,16 +42,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 8 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
-- [[Leaf]] - degree 15, connects to 7 communities
-- [[LeafKind]] - degree 17, connects to 3 communities
+- [[XFile]] - degree 16, connects to 5 communities
+- [[expect_diagnostics()]] - degree 6, connects to 4 communities
+- [[TEST_P()]] - degree 9, connects to 3 communities
+- [[expect_accounting()]] - degree 4, connects to 3 communities
+- [[expected_files()]] - degree 5, connects to 2 communities

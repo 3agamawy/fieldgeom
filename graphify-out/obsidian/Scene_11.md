@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 80"
+community: "Expected Part Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Expected_Part_Data
 ---
 
 # Scene
@@ -17,9 +17,12 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[Engineevaluate()]] - `references` [EXTRACTED]
-- [[EvalJobImpl]] - `references` [EXTRACTED]
-- [[LoadJobImpl]] - `references` [EXTRACTED]
-- [[LoadJobscene()]] - `references` [EXTRACTED]
+- [[dot-Builder()]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
+- [[build_scene()]] - `references` [EXTRACTED]
+- [[describe()_3]] - `references` [EXTRACTED]
+- [[path_text()]] - `references` [EXTRACTED]
+- [[resources()]] - `references` [EXTRACTED]
+- [[shape_scene()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 168"
+community: "Edge Tessellation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Edge_Tessellation
 ---
 
 # size_t
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Truth]] - `references` [EXTRACTED]
+- [[count_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_168
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

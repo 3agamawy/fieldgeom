@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 34"
 location: "L53"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_34
 ---
 
 # A project-local .venv holding pypdf, ignored by git
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:53](vscode://file/C:/Users/3agamawy/fieldg
 - [[extract_ref_text.py]] - `references` [INFERRED]
 - [[pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_34

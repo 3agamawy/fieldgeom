@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 26"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_26
 ---
 
 # big
@@ -25,4 +25,4 @@ in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:80](vscode://file/C:/Users/3
 ## Connections
 - [[SurfaceGeom]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_26

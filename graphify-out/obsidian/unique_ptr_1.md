@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_130
 ---
 
 # unique_ptr
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_1]] - `references` [EXTRACTED]
+- [[Loaded_1]] - `references` [EXTRACTED]
+- [[make_reference_evaluator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_130

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 88"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_88
 ---
 
 # FaceSet
@@ -69,6 +69,6 @@ class FaceSet {
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
 - [[data_]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_1]] - `references` [EXTRACTED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_88

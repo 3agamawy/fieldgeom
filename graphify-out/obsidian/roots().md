@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 21"
+community: "Community 11"
 location: "L503"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_11
 ---
 
 # roots()
@@ -97,14 +97,14 @@ void roots(std::span<const Interval> c, double lo, double hi, std::vector<Root>&
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Root]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
 - [[horner()]] - `calls` [EXTRACTED]
 - [[horner_slope()]] - `calls` [EXTRACTED]
 - [[intersect()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[ray_hits()]] - `calls` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[span]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_11

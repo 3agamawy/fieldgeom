@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "CLI Tests"
+community: "Community 40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_40
 ---
 
 # string_view
@@ -17,6 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[number()_2]] - `references` [EXTRACTED]
+- [[Graphadd()]] - `references` [EXTRACTED]
+- [[Graphadd_face_set()]] - `references` [EXTRACTED]
+- [[Graphadd_param()]] - `references` [EXTRACTED]
+- [[KindInfo]] - `references` [EXTRACTED]
+- [[error()]] - `references` [EXTRACTED]
+- [[kind_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_40

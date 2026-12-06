@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json.cpp"
 type: "code"
-community: "Community 17"
+community: "Community 18"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_18
 ---
 
 # JsonWriter::text()
@@ -31,4 +31,4 @@ JsonWriter& JsonWriter::text(std::string_view value) {
 - [[append_string()_1]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_18

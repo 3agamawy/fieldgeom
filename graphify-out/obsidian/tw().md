@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 18"
+community: "Community 64"
 location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_64
 ---
 
 # tw()
@@ -49,12 +49,12 @@ def tw(t, p):
 ## Connections
 - [[An implicit function of the solid negative inside. Not a distance.]] - `rationale_for` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
-- [[dot()]] - `calls` [EXTRACTED]
+- [[dot()_2]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[norm()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_64

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 86"
+community: "Community 8"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_8
 ---
 
 # text_of()
@@ -26,8 +26,8 @@ std::string text_of(const fg::feature::Status& s) {
 
 ## Connections
 - [[Status_7]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[string_58]] - `references` [EXTRACTED]
+- [[string_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_8

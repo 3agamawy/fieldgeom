@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "rationale"
-community: "Community 8"
+community: "Exchange-File Records"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Exchange-File_Records
 ---
 
 # Every record refers to geometry by node id or PatchId, never by a copy
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:147](vscode://file/C:/Users/3agamawy/f
 - [[Data-model sketches of later records Selection, Sketch, Feature, Stock, Setup, Tool, Operation, Toolpath, Post, Machine, Drawing, InspectionPlan]] - `references` [EXTRACTED]
 - [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_8
+#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records

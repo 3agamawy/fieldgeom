@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 136
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XV3]] - code - tests/reader_test.cpp
-- [[by_entity()]] - code - tests/reader_test.cpp
-- [[expect_geometry()]] - code - tests/reader_test.cpp
-- [[expect_part()]] - code - tests/reader_test.cpp
-- [[expect_vec()]] - code - tests/reader_test.cpp
-- [[is_zero()]] - code - tests/reader_test.cpp
-- [[map_1]] - code
-- [[scale_of()]] - code - tests/reader_test.cpp
-- [[uint32_t_12]] - code
-- [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x]] - code - tests/reader_test.cpp
-- [[y]] - code - tests/reader_test.cpp
-- [[z]] - code - tests/reader_test.cpp
+- [[Edge]] - code - include/fieldgeom/brep/model.h
+- [[Found]] - code - tests/spline_test.cpp
+- [[curve_1]] - code - tests/spline_test.cpp
+- [[curve_2]] - code - include/fieldgeom/brep/model.h
+- [[edge_2]] - code - tests/spline_test.cpp
+- [[model_5]] - code - tests/spline_test.cpp
+- [[same_sense]] - code - include/fieldgeom/brep/model.h
+- [[source_1]] - code - include/fieldgeom/brep/model.h
+- [[t0]] - code - include/fieldgeom/brep/model.h
+- [[t1]] - code - include/fieldgeom/brep/model.h
+- [[v0]] - code - include/fieldgeom/brep/model.h
+- [[v1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,21 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Parser Tests]]
+- 2 edges to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[expect_part()]] - degree 10, connects to 6 communities
-- [[XV3]] - degree 10, connects to 4 communities
-- [[expect_geometry()]] - degree 8, connects to 3 communities
-- [[expect_vec()]] - degree 8, connects to 3 communities
-- [[by_entity()]] - degree 7, connects to 2 communities
+- [[Edge]] - degree 17, connects to 8 communities
+- [[Found]] - degree 8, connects to 3 communities

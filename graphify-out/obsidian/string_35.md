@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Geometry Reader"
+community: "Community 46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_46
 ---
 
 # string
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `references` [EXTRACTED]
-- [[compare()]] - `references` [EXTRACTED]
-- [[load()_1]] - `references` [EXTRACTED]
+- [[JobProgress]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_46

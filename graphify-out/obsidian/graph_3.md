@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 35"
-location: "L50"
+community: "Diagnostic Severity"
+location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Diagnostic_Severity
 ---
 
 # graph
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:50)
+in [[scene_support.h]] · [tests/scene_support.h:331](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:331)
 
 ```cpp
-  graph::Graph graph;
+  Graph graph;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Scene_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

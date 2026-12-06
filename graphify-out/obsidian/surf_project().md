@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 18"
+community: "Community 64"
 location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_64
 ---
 
 # surf_project()
@@ -50,12 +50,12 @@ def surf_project(s, p):
 - [[add()]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
-- [[dot()]] - `calls` [EXTRACTED]
+- [[dot()_2]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[norm()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_64

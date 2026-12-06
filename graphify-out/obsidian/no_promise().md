@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 72"
+community: "Community 62"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_62
 ---
 
 # no_promise()
@@ -33,4 +33,4 @@ DistanceClass no_promise() {
 - [[DistanceClass]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_62

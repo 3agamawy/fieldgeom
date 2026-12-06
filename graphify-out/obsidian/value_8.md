@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Surface and Curve Kinds"
-location: "L27"
+community: "Fixture Shell Emission"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Fixture_Shell_Emission
 ---
 
 # value
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:27)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:103)
 
 ```cpp
   double value = 0.0;
@@ -22,6 +22,6 @@ in [[history.h]] · [include/fieldgeom/graph/history.h:27](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[SetParam]] - `defines` [EXTRACTED]
+- [[Param]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "document"
-community: "Exchange-File Records"
+community: "Product Readiness and Identity"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Product_Readiness_and_Identity
 ---
 
 # specs/P2.md
@@ -271,4 +271,4 @@ on the two cone-band parts of known volume.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the tests must show before the face set is relied on (section 4.11)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/document #graphify/EXTRACTED #community/Product_Readiness_and_Identity

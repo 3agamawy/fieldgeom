@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 88"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_88
 ---
 
 # data_
@@ -24,4 +24,4 @@ in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:97](vscode://file/C:/Use
 ## Connections
 - [[FaceSet_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_88

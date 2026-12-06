@@ -1,11 +1,11 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "document"
-community: "Explainer Pages"
+community: "JSON Writer"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/JSON_Writer
 ---
 
 # docs/COST_PLAN.md
@@ -156,4 +156,4 @@ What to watch for:
 - [[The cost plan decides the order of work where it conflicts with the brief]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/document #graphify/EXTRACTED #community/JSON_Writer

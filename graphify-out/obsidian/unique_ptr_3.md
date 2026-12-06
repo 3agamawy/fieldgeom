@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Fixture Shell Emission"
+community: "Geometry Reader"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Geometry_Reader
 ---
 
 # unique_ptr
@@ -20,4 +20,4 @@ tags:
 - [[ImporterRegistry]] - `references` [EXTRACTED]
 - [[Job]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

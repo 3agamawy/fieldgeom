@@ -1,27 +1,22 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: ""
 type: "code"
-community: "Fixture Part Writers"
-location: "L83"
+community: "Community 23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_23
 ---
 
-# sample
+# Sample
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:83)
-
-```cpp
-  Sample sample;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Detail]] - `defines` [EXTRACTED]
+- [[eval()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_23

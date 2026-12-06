@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "JSON Writer"
+community: "Diagnostic Record"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Diagnostic_Record
 ---
 
 # .flag()
@@ -28,4 +28,4 @@ tags:
 - [[Readerface()]] - `calls` [EXTRACTED]
 - [[Readershell()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

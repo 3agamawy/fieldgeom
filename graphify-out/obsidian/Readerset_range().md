@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 10"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_10
 ---
 
 # Reader::set_range()
@@ -107,7 +107,7 @@ void Reader::set_range(brep::Edge& e, Inst inst) {
 - [[Edge]] - `references` [EXTRACTED]
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_10

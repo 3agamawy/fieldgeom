@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 161"
+community: "STEP Attribute Names"
 location: "L1281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/STEP_Attribute_Names
 ---
 
 # parse_exchange_file()
@@ -35,6 +35,6 @@ ExchangeFile parse_exchange_file(std::string_view bytes, Diagnostics& diagnostic
 - [[ParseLimits]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[read()]] - `calls` [INFERRED]
-- [[string_view_14]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

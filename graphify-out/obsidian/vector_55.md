@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[cut()]] - `references` [EXTRACTED]
-- [[edge_polyline()]] - `references` [EXTRACTED]
-- [[spline_polyline()]] - `references` [EXTRACTED]
-- [[stretch()]] - `references` [EXTRACTED]
+- [[Reach]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

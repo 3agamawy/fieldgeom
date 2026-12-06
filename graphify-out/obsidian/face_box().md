@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 154"
+community: "Community 6"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_6
 ---
 
 # face_box()
@@ -85,8 +85,8 @@ bool face_box(const Model& m, const Face& face, bool geom, const SurfaceGeom& g,
 - [[Face]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[box_of()]] - `calls` [INFERRED]
+- [[box_of()_1]] - `calls` [INFERRED]
 - [[edge_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 111"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_27
 ---
 
 # feature_test.cpp
@@ -834,9 +834,9 @@ Opening comment:
 - [[Criterion 27 passes waiting, missing and not found as stated; wall still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess]] - `references` [INFERRED]
 - [[Criterion 28 passes on eight models every face is in a feature or unrecognised, none in both and none in neither]] - `references` [INFERRED]
 - [[Numbers]] - `imports` [EXTRACTED]
-- [[TEST()_22]] - `contains` [EXTRACTED]
+- [[TEST()_20]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[block_with_hole()]] - `contains` [EXTRACTED]
+- [[block_with_hole()_2]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compiled()]] - `contains` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -866,4 +866,4 @@ Opening comment:
 - [[text_of()_3]] - `contains` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_27

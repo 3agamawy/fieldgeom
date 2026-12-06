@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/cli.cpp"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 120"
-location: "L90"
+community: "Community 150"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_150
 ---
 
 # status
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:90)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:53)
 
 ```cpp
-  std::string file;    // as given
-  std::string page;    // the page's file name, empty when none was written
-  std::string status;  // "loaded", "partly", "no solid", "failed" (could not be read or written)
+  Vec3 gradient;             // gradient of the winning leaf, in world axes
+  PatchId patch;             // the winning leaf and which of its faces
+  Status status = Status::Unknown;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Viewed]] - `defines` [EXTRACTED]
+- [[Sample_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_150

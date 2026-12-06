@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Census State"
-location: "L119"
+community: "Community 119"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_119
 ---
 
 # None
@@ -14,19 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:119)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:41)
 
 ```cpp
-// ------------------------------------------------------------------------------- the catalogue
-// How a named face must show on the finished part for the feature to be what it says it is:
-//   Some  somewhere                 a floor, a flat wall, a chamfer
-//   Ring  all the way round its axis  the wall of a hole, a turned shoulder
-//   None  nowhere                   the two ends of the tool of a through hole: openings
-enum class Expect : std::uint8_t { Some, Ring, None };
+  None,      // not found: the value spans both signs
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Expect]] - `case_of` [EXTRACTED]
+- [[SignBy]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_119

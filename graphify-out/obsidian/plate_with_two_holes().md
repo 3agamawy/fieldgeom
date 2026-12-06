@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 162"
+community: "Community 8"
 location: "L522"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_8
 ---
 
 # plate_with_two_holes()
@@ -50,10 +50,10 @@ Shape plate_with_two_holes() {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_9]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
-- [[block_with_hole()]] - `calls` [EXTRACTED]
+- [[Shape_17]] - `references` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[block_with_hole()_2]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[must()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_8

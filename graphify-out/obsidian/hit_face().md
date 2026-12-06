@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 31"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_31
 ---
 
 # hit_face()
@@ -58,6 +58,6 @@ Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[foot_3]] - `calls` [EXTRACTED]
 - [[near_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_31

@@ -14,30 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
-- [[Surface_8]] - code
-- [[cubic()]] - code - tests/spline_test.cpp
-- [[cut()]] - code - src/brep/tessellate.cpp
-- [[degree_1]] - code - include/fieldgeom/brep/model.h
-- [[distance_to_chord()]] - code - src/brep/tessellate.cpp
-- [[edge_polyline()]] - code - src/brep/tessellate.cpp
-- [[high()_1]] - code - src/brep/tessellate.cpp
-- [[holds_apex()]] - code - src/brep/tessellate.cpp
-- [[is_closed()]] - code - src/brep/tessellate.cpp
-- [[knots_1]] - code - include/fieldgeom/brep/model.h
-- [[low()_1]] - code - src/brep/tessellate.cpp
-- [[parameter_of()_1]] - code - src/brep/tessellate.cpp
-- [[point_at()_2]] - code - src/brep/tessellate.cpp
-- [[points_6]] - code - include/fieldgeom/brep/model.h
-- [[quarter()]] - code - tests/spline_test.cpp
-- [[reach_of()]] - code - src/brep/tessellate.cpp
-- [[spline_polyline()]] - code - src/brep/tessellate.cpp
-- [[stretch()]] - code - src/brep/tessellate.cpp
-- [[tessellate.cpp]] - code - src/brep/tessellate.cpp
-- [[uniform()_1]] - code - tests/spline_test.cpp
-- [[usable()]] - code - src/brep/tessellate.cpp
+- [[Arc]] - code - include/fieldgeom/brep/tessellate.h
+- [[Extent]] - code - include/fieldgeom/brep/tessellate.h
+- [[Reach]] - code - include/fieldgeom/brep/tessellate.h
+- [[Solid_6]] - code
+- [[Transform_2]] - code
+- [[a_4]] - code - include/fieldgeom/brep/tessellate.h
+- [[arcs]] - code - include/fieldgeom/brep/tessellate.h
+- [[b_3]] - code - include/fieldgeom/brep/tessellate.h
+- [[edges_not_measured_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[edges_not_measured_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[extent_of()]] - code - src/brep/tessellate.cpp
+- [[faces_beyond_edges_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[faces_beyond_edges_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[frame_7]] - code - include/fieldgeom/brep/tessellate.h
+- [[grow()_1]] - code - src/brep/tessellate.cpp
+- [[max_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[merge()]] - code - src/brep/tessellate.cpp
+- [[min_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[points_5]] - code - include/fieldgeom/brep/tessellate.h
+- [[t0_5]] - code - include/fieldgeom/brep/tessellate.h
+- [[t1_4]] - code - include/fieldgeom/brep/tessellate.h
+- [[uint32_t_31]] - code
+- [[valid_1]] - code - include/fieldgeom/brep/tessellate.h
 - [[vector_55]] - code
-- [[weights_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,21 +47,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Edge Tessellation]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 6 edges to [[_COMMUNITY_Web Stack Licences]]
+- 5 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Parser Tests]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[BSplineCurve]] - degree 28, connects to 6 communities
-- [[tessellate.cpp]] - degree 21, connects to 5 communities
-- [[holds_apex()]] - degree 7, connects to 3 communities
-- [[quarter()]] - degree 4, connects to 3 communities
-- [[edge_polyline()]] - degree 10, connects to 2 communities
+- [[Extent]] - degree 15, connects to 5 communities
+- [[extent_of()]] - degree 13, connects to 5 communities
+- [[Reach]] - degree 11, connects to 3 communities
+- [[grow()_1]] - degree 5, connects to 2 communities
+- [[Arc]] - degree 7, connects to 1 community

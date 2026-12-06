@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 31"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_31
 ---
 
 # FaceSetQuery
@@ -31,4 +31,4 @@ struct FaceSetQuery {
 - [[hierarchy]] - `defines` [EXTRACTED]
 - [[rays_only]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_31

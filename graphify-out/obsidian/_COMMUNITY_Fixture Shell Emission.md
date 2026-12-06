@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 29
 ---
 
 # Fixture Shell Emission
 
-**Members:** 30 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,36 +18,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Engine()]] - code - include/fieldgeom/api/engine.h
-- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-create()]] - code - include/fieldgeom/api/engine.h
-- [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
-- [[dot-find()]] - code - include/fieldgeom/api/engine.h
-- [[dot-import()]] - code - include/fieldgeom/api/engine.h
-- [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
-- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
-- [[dot-list()]] - code - include/fieldgeom/api/engine.h
-- [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
-- [[dot-result()]] - code - include/fieldgeom/api/engine.h
-- [[dot-version()]] - code - include/fieldgeom/api/engine.h
-- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
-- [[Engine]] - code - include/fieldgeom/api/engine.h
-- [[Enginecreate()]] - code - src/api/engine.cpp
-- [[Engineimport_file()]] - code - src/api/engine.cpp
-- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
-- [[ImportJob]] - code - include/fieldgeom/api/engine.h
-- [[ImportJobresult()]] - code - src/api/engine.cpp
-- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
-- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
-- [[config_]] - code - include/fieldgeom/api/engine.h
-- [[importers_]] - code - include/fieldgeom/api/engine.h
-- [[major_1]] - code - include/fieldgeom/api/engine.h
-- [[minor_1]] - code - include/fieldgeom/api/engine.h
-- [[patch_3]] - code - include/fieldgeom/api/engine.h
-- [[threads]] - code - include/fieldgeom/api/engine.h
-- [[uint16_t_1]] - code
-- [[unique_ptr_3]] - code
-- [[vector_41]] - code
+- [[dot-active_inputs()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-add_face_set()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-add_param()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-classify()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-restore()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-validate()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-value()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-with_node()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-with_param()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-without_node()]] - code - include/fieldgeom/graph/graph.h
+- [[Graph]] - code - include/fieldgeom/graph/graph.h
+- [[Graphfind_param()]] - code - src/graph/graph.cpp
+- [[Graphvalue()]] - code - src/graph/graph.cpp
+- [[Graphwith_param()]] - code - src/graph/graph.cpp
+- [[Param]] - code - include/fieldgeom/graph/graph.h
+- [[ParamId]] - code - include/fieldgeom/graph/graph.h
+- [[id_12]] - code - include/fieldgeom/graph/graph.h
+- [[name_19]] - code - include/fieldgeom/graph/graph.h
+- [[next_node_]] - code - include/fieldgeom/graph/graph.h
+- [[next_param_]] - code - include/fieldgeom/graph/graph.h
+- [[span_9]] - code
+- [[to_json()_1]] - code - src/graph/shape.cpp
+- [[uint64_t_17]] - code
+- [[v_2]] - code - include/fieldgeom/graph/graph.h
+- [[value_8]] - code - include/fieldgeom/graph/graph.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,27 +56,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 19 edges to [[_COMMUNITY_Community 40]]
+- 15 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 8 edges to [[_COMMUNITY_Edge Tessellation]]
+- 8 edges to [[_COMMUNITY_View Page Builder]]
+- 5 edges to [[_COMMUNITY_Community 121]]
+- 5 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 30, connects to 12 communities
-- [[ImportJob]] - degree 9, connects to 5 communities
-- [[Engineimport_file()]] - degree 8, connects to 4 communities
-- [[ImporterRegistry]] - degree 16, connects to 3 communities
-- [[ApiVersion]] - degree 7, connects to 2 communities
+- [[Graph]] - degree 92, connects to 23 communities
+- [[to_json()_1]] - degree 13, connects to 8 communities
+- [[Param]] - degree 11, connects to 5 communities
+- [[ParamId]] - degree 8, connects to 3 communities
+- [[Graphvalue()]] - degree 4, connects to 2 communities

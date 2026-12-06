@@ -14,31 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Axis_2]] - code - include/fieldgeom/graph/feature.h
-- [[DatumKind]] - code - include/fieldgeom/graph/feature.h
-- [[Features_7]] - code
-- [[Found_3]] - code
-- [[Frame_7]] - code - include/fieldgeom/graph/feature.h
-- [[Plane_5]] - code - include/fieldgeom/graph/feature.h
-- [[Point_7]] - code - include/fieldgeom/graph/feature.h
-- [[count_references()]] - code - src/graph/feature.cpp
-- [[datum_arg_count()]] - code - src/graph/feature.cpp
-- [[datum_name()]] - code - src/graph/feature.cpp
-- [[error()_1]] - code - src/graph/feature.cpp
-- [[expect_name()]] - code - src/graph/feature.cpp
-- [[expect_of()]] - code - src/graph/feature.cpp
-- [[feature.cpp]] - code - src/graph/feature.cpp
-- [[found_name()]] - code - src/graph/feature.cpp
-- [[kind_rule()]] - code - src/graph/feature.cpp
-- [[owner_of()]] - code - src/graph/feature.cpp
-- [[reaches()]] - code - src/graph/feature.cpp
-- [[relation_name()]] - code - src/graph/feature.cpp
-- [[resolve()]] - code - src/graph/feature.cpp
-- [[string_54]] - code
-- [[string_view_25]] - code
-- [[uint64_t_27]] - code
-- [[validate()]] - code - src/graph/feature.cpp
+- [[CoEdge]] - code - include/fieldgeom/brep/model.h
+- [[Face]] - code - include/fieldgeom/brep/model.h
+- [[Loop]] - code - include/fieldgeom/brep/model.h
+- [[Shell]] - code - include/fieldgeom/brep/model.h
+- [[Solid]] - code - include/fieldgeom/brep/model.h
+- [[closed_2]] - code - include/fieldgeom/brep/model.h
+- [[coedges_1]] - code - include/fieldgeom/brep/model.h
+- [[complete_3]] - code - include/fieldgeom/brep/model.h
+- [[edge_4]] - code - include/fieldgeom/brep/model.h
+- [[faces_8]] - code - include/fieldgeom/brep/model.h
+- [[is_void_1]] - code - include/fieldgeom/brep/model.h
+- [[loops_2]] - code - include/fieldgeom/brep/model.h
+- [[name_22]] - code - include/fieldgeom/brep/model.h
+- [[name_23]] - code - include/fieldgeom/brep/model.h
+- [[reversed_1]] - code - include/fieldgeom/brep/model.h
+- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
+- [[shells_3]] - code - include/fieldgeom/brep/model.h
+- [[source_10]] - code - include/fieldgeom/brep/model.h
+- [[source_11]] - code - include/fieldgeom/brep/model.h
+- [[source_12]] - code - include/fieldgeom/brep/model.h
+- [[string_46]] - code
+- [[surface_8]] - code - include/fieldgeom/brep/model.h
+- [[uint32_t_30]] - code
 - [[vector_52]] - code
+- [[vertex_3]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,26 +48,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 95]]
-- 4 edges to [[_COMMUNITY_Census State]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_STEP Attribute Names]]
-- 2 edges to [[_COMMUNITY_Byte Sources]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Web Stack Licences]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Damage Records]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 8 edges to [[_COMMUNITY_Parser Tests]]
+- 5 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 165]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Web Stack Licences]]
+- 2 edges to [[_COMMUNITY_Diagnostic Record]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 
 ## Top bridge nodes
-- [[feature.cpp]] - degree 24, connects to 9 communities
-- [[validate()]] - degree 13, connects to 5 communities
-- [[resolve()]] - degree 7, connects to 3 communities
-- [[relation_name()]] - degree 6, connects to 3 communities
-- [[DatumKind]] - degree 8, connects to 2 communities
+- [[Face]] - degree 23, connects to 8 communities
+- [[Shell]] - degree 13, connects to 6 communities
+- [[Loop]] - degree 9, connects to 3 communities
+- [[Solid]] - degree 9, connects to 3 communities
+- [[uint32_t_30]] - degree 7, connects to 3 communities

@@ -14,70 +14,70 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add_occurrence()]] - code - src/step/reader_impl.h
-- [[dot-adopt()]] - code - src/step/reader_impl.h
-- [[dot-bound()]] - code - src/step/reader_impl.h
-- [[dot-build_part()]] - code - src/step/reader_impl.h
-- [[dot-component_for_group()]] - code - src/step/reader_impl.h
-- [[dot-component_for_product()]] - code - src/step/reader_impl.h
-- [[dot-curve()]] - code - src/step/reader_impl.h
-- [[dot-edge()]] - code - src/step/reader_impl.h
-- [[dot-enum_text()]] - code - src/step/reader_impl.h
-- [[dot-face()]] - code - src/step/reader_impl.h
-- [[dot-follow_optional()]] - code - src/step/reader_impl.h
-- [[dot-id()_1]] - code - src/step/reader_impl.h
-- [[dot-is_view()]] - code - src/step/reader_impl.h
-- [[dot-list()_1]] - code - src/step/reader_impl.h
-- [[dot-loose_solids()]] - code - src/step/reader_impl.h
-- [[dot-placeholder_curve()]] - code - src/step/reader_impl.h
-- [[dot-placeholder_surface()]] - code - src/step/reader_impl.h
-- [[dot-placement_from_mapped_item()]] - code - src/step/reader_impl.h
-- [[dot-placement_from_relationship()]] - code - src/step/reader_impl.h
-- [[dot-read_structure()]] - code - src/step/reader_impl.h
-- [[dot-remove_cycles()]] - code - src/step/reader_impl.h
-- [[dot-resolve_mapped()]] - code - src/step/reader_impl.h
-- [[dot-resolve_usage()]] - code - src/step/reader_impl.h
-- [[dot-scan_items()]] - code - src/step/reader_impl.h
-- [[dot-set_range()]] - code - src/step/reader_impl.h
-- [[dot-shell()]] - code - src/step/reader_impl.h
-- [[dot-spline()]] - code - src/step/reader_impl.h
-- [[dot-surface()]] - code - src/step/reader_impl.h
-- [[dot-surface_box()]] - code - src/step/reader_impl.h
-- [[Context_2]] - code - src/step/reader_impl.h
-- [[Reader]] - code - src/step/reader_impl.h
-- [[Readerflag()]] - code - src/step/reader.cpp
-- [[Readermissing_face()]] - code - src/step/reader_topology.cpp
-- [[Units_5]] - code
-- [[built_as_]] - code - src/step/reader_impl.h
-- [[built_stamp_]] - code - src/step/reader_impl.h
-- [[cancelled_]] - code - src/step/reader_impl.h
-- [[component_group_]] - code - src/step/reader_impl.h
-- [[component_of_product_]] - code - src/step/reader_impl.h
-- [[contexts_]] - code - src/step/reader_impl.h
-- [[ctx_]] - code - src/step/reader_impl.h
-- [[group_of_product_]] - code - src/step/reader_impl.h
-- [[groups_]] - code - src/step/reader_impl.h
-- [[kNoGroup]] - code - src/step/reader_impl.h
-- [[limit_reported_]] - code - src/step/reader_impl.h
-- [[mapped_index_]] - code - src/step/reader_impl.h
-- [[name_ent_]] - code - src/step/reader_impl.h
-- [[no_context_]] - code - src/step/reader_impl.h
-- [[part_]] - code - src/step/reader_impl.h
-- [[rep_index_]] - code - src/step/reader_impl.h
-- [[rep_items_]] - code - src/step/reader_impl.h
-- [[reps_]] - code - src/step/reader_impl.h
-- [[solids_read_]] - code - src/step/reader_impl.h
-- [[stamp_]] - code - src/step/reader_impl.h
-- [[stated_2]] - code - src/step/reader_impl.h
-- [[uint64_t_22]] - code
-- [[units_4]] - code - src/step/reader_impl.h
-- [[unordered_map_2]] - code
-- [[unordered_set]] - code
-- [[usage_of_mapped_]] - code - src/step/reader_impl.h
-- [[usages_]] - code - src/step/reader_impl.h
-- [[without_context_]] - code - src/step/reader_impl.h
-- [[work_]] - code - src/step/reader_impl.h
-- [[work_limit_]] - code - src/step/reader_impl.h
+- [[dot-IVec3()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-Lowering()]] - code - src/compile/compile.cpp
+- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-contains()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-emit()]] - code - src/compile/compile.cpp
+- [[dot-error()]] - code - src/compile/compile.cpp
+- [[dot-everything()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-face_set()]] - code - src/compile/compile.cpp
+- [[dot-instance_of()]] - code - src/compile/compile.cpp
+- [[dot-is_finite()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-lower()]] - code - src/compile/compile.cpp
+- [[dot-negate()]] - code - src/compile/compile.cpp
+- [[dot-primitive()]] - code - src/compile/compile.cpp
+- [[dot-push()_1]] - code - src/compile/compile.cpp
+- [[dot-sizes()]] - code - src/compile/compile.cpp
+- [[dot-transform_of()]] - code - src/compile/compile.cpp
+- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-world_box()]] - code - src/compile/compile.cpp
+- [[Box3]] - code - include/fieldgeom/core/ivec.h
+- [[Context_1]] - code - src/compile/compile.cpp
+- [[IAffine]] - code - include/fieldgeom/core/ivec.h
+- [[Kind_15]] - code
+- [[Lowering]] - code - src/compile/compile.cpp
+- [[Node_17]] - code
+- [[Placement_3]] - code
+- [[Resources_1]] - code - include/fieldgeom/compile/program.h
+- [[Shape_13]] - code
+- [[Size]] - code - src/compile/compile.cpp
+- [[Slot]] - code - src/compile/compile.cpp
+- [[at_2]] - code - src/compile/compile.cpp
+- [[box_9]] - code - src/compile/compile.cpp
+- [[c_2]] - code - include/fieldgeom/core/ivec.h
+- [[compile.cpp]] - code - src/compile/compile.cpp
+- [[describe()_2]] - code - src/compile/compile.cpp
+- [[edge_box()]] - code - src/brep/face_set_build.cpp
+- [[face_box()]] - code - src/brep/face_set_build.cpp
+- [[finish_placement()]] - code - src/compile/compile.cpp
+- [[grown()]] - code - src/brep/face_set_build.cpp
+- [[hi_3]] - code - include/fieldgeom/core/ivec.h
+- [[identity_1]] - code - src/compile/compile.cpp
+- [[intersection()]] - code - src/compile/compile.cpp
+- [[is_primitive()_2]] - code - src/compile/compile.cpp
+- [[leaf_eval()]] - code - src/compile/compile.cpp
+- [[leaf_range()]] - code - src/compile/compile.cpp
+- [[lo_3]] - code - include/fieldgeom/core/ivec.h
+- [[m_1]] - code - include/fieldgeom/core/ivec.h
+- [[name_20]] - code - src/compile/compile.cpp
+- [[number()_2]] - code - src/compile/compile.cpp
+- [[path_9]] - code - src/compile/compile.cpp
+- [[scale_2]] - code - src/compile/compile.cpp
+- [[shape_of()_1]] - code - src/compile/compile.cpp
+- [[sizes_of()]] - code - src/compile/compile.cpp
+- [[string_40]] - code
+- [[string_view_24]] - code
+- [[then()]] - code - include/fieldgeom/core/ivec.h
+- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
+- [[to_local_1]] - code - src/compile/compile.cpp
+- [[to_own()]] - code - src/compile/compile.cpp
+- [[to_world()_1]] - code - src/compile/compile.cpp
+- [[uint32_t_26]] - code
+- [[vector_45]] - code
+- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
+- [[zero_ok]] - code - src/compile/compile.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,29 +87,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 66 edges to [[_COMMUNITY_JSON Writer]]
-- 29 edges to [[_COMMUNITY_Community 27]]
-- 22 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 7 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 19]]
+- 16 edges to [[_COMMUNITY_Community 24]]
+- 13 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 72]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 120]]
+- 5 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 4 edges to [[_COMMUNITY_Parser Tests]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_API Tests]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 - 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 182]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[Reader]] - degree 170, connects to 18 communities
-- [[dot-read_structure()]] - degree 26, connects to 3 communities
-- [[dot-component_for_product()]] - degree 4, connects to 2 communities
-- [[Readerflag()]] - degree 4, connects to 2 communities
-- [[Readermissing_face()]] - degree 4, connects to 2 communities
+- [[Box3]] - degree 35, connects to 18 communities
+- [[face_box()]] - degree 11, connects to 7 communities
+- [[leaf_range()]] - degree 12, connects to 6 communities
+- [[compile.cpp]] - degree 23, connects to 5 communities
+- [[leaf_eval()]] - degree 13, connects to 5 communities

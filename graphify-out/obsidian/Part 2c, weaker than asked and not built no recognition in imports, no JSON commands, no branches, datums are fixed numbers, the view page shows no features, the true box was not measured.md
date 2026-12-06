@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 23"
+community: "Community 16"
 location: "L292"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_16
 ---
 
 # Part 2c, weaker than asked and not built: no recognition in imports, no JSON commands, no branches, datums are fixed numbers, the view page shows no features, the true box was not measured
@@ -46,4 +46,4 @@ Open in VS Code: [docs/reports/P2.md:292](vscode://file/C:/Users/3agamawy/fieldg
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 - [[The outside check is coarse a defect that moves a volume by less than 0.1 to 0.5 % could pass]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_23
+#graphify/concept #graphify/EXTRACTED #community/Community_16

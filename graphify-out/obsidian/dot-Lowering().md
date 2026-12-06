@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 6"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_6
 ---
 
 # .Lowering()
@@ -29,7 +29,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:140](vscode://file/C:/Users/3agam
 - [[Graph]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Resources]] - `references` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[Resources_1]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_6

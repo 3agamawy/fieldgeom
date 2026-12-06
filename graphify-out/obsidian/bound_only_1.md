@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 13"
-location: "L66"
+community: "Community 92"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_92
 ---
 
 # bound_only
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:66](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:66)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:50)
 
 ```cpp
-  std::uint32_t bound_only = 0;
+  std::uint32_t covered = 0;     // on the part, but another face that lies in the same place wins
+  std::uint32_t unknown = 0;     // the field gave no bound there
+  std::uint32_t bound_only = 0;  // of shown and covered: answered with a bound only
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally]] - `defines` [EXTRACTED]
+- [[FaceCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_92

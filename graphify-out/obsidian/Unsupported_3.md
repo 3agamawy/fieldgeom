@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 182"
-location: "L189"
+community: "Damage Records"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_182
+  - community/Damage_Records
 ---
 
 # Unsupported
@@ -14,14 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:189)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:53)
 
 ```cpp
-  enum class Placement : std::uint8_t { Ok, Unsupported, Failed };  // the last two: reported
+  Ellipse,  // exact
+  BSpline,  // recognized, read in P5
+  Unsupported
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placement_1]] - `case_of` [EXTRACTED]
+- [[CurveKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_182
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

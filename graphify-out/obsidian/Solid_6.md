@@ -1,27 +1,23 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: ""
 type: "code"
-community: "Geometry Reader"
-location: "L68"
+community: "Community 75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_75
 ---
 
-# solid
+# Solid
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:68)
-
-```cpp
-  std::shared_ptr<const Program> solid;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Pair]] - `defines` [EXTRACTED]
+- [[extent_of()]] - `references` [EXTRACTED]
+- [[reach_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_75

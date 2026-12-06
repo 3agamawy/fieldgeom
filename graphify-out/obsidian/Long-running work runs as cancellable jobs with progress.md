@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 8"
+community: "Exchange-File Records"
 location: "L21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Exchange-File_Records
 ---
 
 # Long-running work runs as cancellable jobs with progress
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:21](vscode://file/C:/Users/3agamawy/fiel
 - [[Product-ready from day one the engine and the app are separate]] - `references` [EXTRACTED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

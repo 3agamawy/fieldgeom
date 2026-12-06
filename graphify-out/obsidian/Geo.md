@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 31"
+community: "Community 33"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_33
 ---
 
 # Geo
@@ -39,7 +39,7 @@ class Geo:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_4]] - `method` [EXTRACTED]
 - [[dot-circle()]] - `calls` [EXTRACTED]
 - [[dot-cone()]] - `calls` [EXTRACTED]
 - [[dot-cyl()]] - `calls` [EXTRACTED]
@@ -52,4 +52,4 @@ class Geo:
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_33

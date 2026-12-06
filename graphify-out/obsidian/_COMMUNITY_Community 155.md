@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 155
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Damage]] - code - tests/part21_test.cpp
-- [[code_2]] - code - tests/part21_test.cpp
-- [[data]] - code - tests/part21_test.cpp
-- [[id_4]] - code - tests/part21_test.cpp
-- [[line_3]] - code - tests/part21_test.cpp
-- [[name_13]] - code - tests/part21_test.cpp
-- [[remain]] - code - tests/part21_test.cpp
-- [[uint32_t_17]] - code
-- [[uint64_t_12]] - code
+- [[Case]] - code - tests/prim_support.h
+- [[Sample_5]] - code
+- [[Shape_4]] - code
+- [[at()_1]] - code - tests/prim_support.h
+- [[inside()]] - code - tests/prim_support.h
+- [[k]] - code - tests/prim_support.h
+- [[label()]] - code - tests/prim_support.h
+- [[shape_3]] - code - tests/prim_support.h
+- [[size_1]] - code - tests/prim_support.h
+- [[string_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[Damage]] - degree 10, connects to 2 communities
+- [[Case]] - degree 13, connects to 4 communities
+- [[inside()]] - degree 4, connects to 3 communities
+- [[at()_1]] - degree 4, connects to 2 communities
+- [[label()]] - degree 4, connects to 2 communities

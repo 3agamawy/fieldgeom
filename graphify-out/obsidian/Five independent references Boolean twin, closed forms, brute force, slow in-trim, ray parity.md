@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "rationale"
-community: "Community 45"
+community: "Product Readiness and Identity"
 location: "L83"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Product_Readiness_and_Identity
 ---
 
 # Five independent references: Boolean twin, closed forms, brute force, slow in-trim, ray parity
@@ -34,4 +34,4 @@ Groups it belongs to:
 - [[Rule 3 references are independent, never the same code path]] - `references` [INFERRED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_45
+#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity

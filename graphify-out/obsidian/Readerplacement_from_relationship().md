@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "File Header"
 location: "L561"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/File_Header
 ---
 
 # Reader::placement_from_relationship()
@@ -106,6 +106,6 @@ bool Reader::placement_from_relationship(Inst rr, std::uint32_t child_group,
 - [[compose()_1]] - `calls` [INFERRED]
 - [[inverse()_1]] - `calls` [INFERRED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/File_Header

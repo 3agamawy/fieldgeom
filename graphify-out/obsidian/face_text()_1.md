@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/features.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 51"
-location: "L45"
+community: "Surface and Curve Kinds"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Surface_and_Curve_Kinds
 ---
 
 # face_text()
@@ -14,21 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[features.cpp]] · [apps/fg/features.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:45)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:170](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:170)
 
 ```cpp
-std::string face_text(const graph::Graph& g, const graph::FaceOrigin& f) {
-  return "face " + std::to_string(f.face) + " of " + node_text(g, f.node);
+std::string face_text(const FaceName& n) {
+  return "\"" + n.role + "\"" + (n.number == 1 ? "" : " " + std::to_string(n.number));
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceOrigin]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[features.cpp]] - `contains` [EXTRACTED]
-- [[node_text()_1]] - `calls` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
-- [[write_text()_1]] - `calls` [EXTRACTED]
+- [[dot-face()_1]] - `calls` [EXTRACTED]
+- [[dot-of()_1]] - `calls` [EXTRACTED]
+- [[FaceName]] - `references` [EXTRACTED]
+- [[featurecheck.cpp]] - `contains` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

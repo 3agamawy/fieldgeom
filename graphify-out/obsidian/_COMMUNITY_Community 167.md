@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 167
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample]] - code - include/fieldgeom/prim/primitive.h
-- [[closest_1]] - code - include/fieldgeom/prim/primitive.h
-- [[face_5]] - code - include/fieldgeom/prim/primitive.h
-- [[gradient_2]] - code - include/fieldgeom/prim/primitive.h
-- [[uint32_t_19]] - code
-- [[value_3]] - code - include/fieldgeom/prim/primitive.h
+- [[XSolid]] - code - tests/reader_test.cpp
+- [[box_max]] - code - tests/reader_test.cpp
+- [[box_min]] - code - tests/reader_test.cpp
+- [[has_box]] - code - tests/reader_test.cpp
+- [[id_8]] - code - tests/reader_test.cpp
+- [[name_11]] - code - tests/reader_test.cpp
+- [[shells_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[Sample]] - degree 9, connects to 4 communities
+- [[XSolid]] - degree 12, connects to 5 communities

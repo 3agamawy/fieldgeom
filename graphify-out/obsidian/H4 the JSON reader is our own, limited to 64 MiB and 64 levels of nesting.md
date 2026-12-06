@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "STEP Attribute Names"
-location: "L168"
+community: "Community 61"
+location: "L169"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/STEP_Attribute_Names
+  - community/Community_61
 ---
 
 # H4: the JSON reader is our own, limited to 64 MiB and 64 levels of nesting
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | H4 | **The JSON reader is our own** (`core/json_value`), limited to 64 MiB and 64 levels of nesting | No dependency for a small, fixed job. The limits keep a hostile upload from exhausting memory or the stack | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:168](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:168)
+Open in VS Code: [docs/DECISIONS.md:169](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:169)
 <!-- context:end -->
 
 ## Connections
 - [[parse_json()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/STEP_Attribute_Names
+#graphify/rationale #graphify/INFERRED #community/Community_61

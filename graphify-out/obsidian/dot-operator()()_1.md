@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/history.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Fixture Part Writers"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Fixture_Part_Writers
 ---
 
 # .operator()()
@@ -43,6 +43,6 @@ in [[history.cpp]] · [src/graph/history.cpp:15](vscode://file/C:/Users/3agamawy
 - [[SetParam]] - `references` [EXTRACTED]
 - [[SetRoot]] - `references` [EXTRACTED]
 - [[SetSuppressed]] - `references` [EXTRACTED]
-- [[string_45]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Real Files Tests"
+community: "Community 101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Real_Files_Tests
+  - community/Community_101
 ---
 
 # TestParamInfo
@@ -19,4 +19,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[file_label()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_101

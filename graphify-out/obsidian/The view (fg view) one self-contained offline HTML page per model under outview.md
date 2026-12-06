@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Explainer Pages"
+community: "JSON Writer"
 location: "L27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/JSON_Writer
 ---
 
 # The view (fg view): one self-contained offline HTML page per model under out/view
@@ -33,4 +33,4 @@ Open in VS Code: [docs/COST_PLAN.md:46](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[view()]] - `implements` [INFERRED]
 - [[view_page()]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

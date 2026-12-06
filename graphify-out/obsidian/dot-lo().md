@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 21"
+community: "Community 11"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_21
+  - community/Community_11
 ---
 
 # .lo()
@@ -43,7 +43,7 @@ tags:
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
-- [[make_stretch()_1]] - `calls` [INFERRED]
+- [[make_stretch()]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
@@ -61,4 +61,4 @@ tags:
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_21
+#graphify/code #graphify/INFERRED #community/Community_11

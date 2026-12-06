@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 23"
-location: "L190"
+community: "Community 16"
+location: "L191"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_16
 ---
 
 # L11: every face of the shape is in a feature or listed as unrecognised; an import starts with every face unrecognised; recognition is not built
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | L11 | **Every face of the shape is either in a feature (named by it, or under one of its makers) or listed as unrecognised.** An import starts with every face unrecognised. Recognising features in an import is not built | P2 criterion 28: nothing is left unaccounted for, and nothing is claimed that was not declared | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:190](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:190)
+Open in VS Code: [docs/DECISIONS.md:191](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:191)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:190](vscode://file/C:/Users/3agamawy/fieldge
 - [[Part 2c, weaker than asked and not built no recognition in imports, no JSON commands, no branches, datums are fixed numbers, the view page shows no features, the true box was not measured]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_23
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

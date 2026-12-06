@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Edge Tessellation"
+community: "Community 30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_30
 ---
 
 # cstddef
@@ -25,4 +25,4 @@ tags:
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/concept #graphify/EXTRACTED #community/Community_30

@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 58"
+community: "Community 28"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_28
 ---
 
 # vec()
@@ -26,8 +26,8 @@ void vec(JsonWriter& j, Vec3 v) {
 ## Connections
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[box()_1]] - `calls` [EXTRACTED]
+- [[box()]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[write_assembly()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_28

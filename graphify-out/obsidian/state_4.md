@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 40"
-location: "L43"
+community: "Community 99"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_99
 ---
 
 # state
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:43)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:57)
 
 ```cpp
-  JobState state = JobState::Queued;
+  State state = State::NotChecked;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JobProgress]] - `defines` [EXTRACTED]
+- [[Status]] - `defines` [EXTRACTED]
+- [[TEST()_20]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_99

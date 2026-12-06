@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Geometry Reader"
+community: "View Page Builder"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/View_Page_Builder
 ---
 
 # vector
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[compare()]] - `references` [EXTRACTED]
+- [[SurfaceCloud]] - `references` [EXTRACTED]
+- [[collect()]] - `references` [EXTRACTED]
+- [[placed_primitives()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

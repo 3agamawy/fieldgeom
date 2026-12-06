@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 94"
-location: "L151"
+community: "Community 99"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_99
 ---
 
 # feature
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:151](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:151)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:56)
 
 ```cpp
-  FeatureId feature;
+  graph::FeatureId feature;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Owner]] - `defines` [EXTRACTED]
+- [[Status]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_99

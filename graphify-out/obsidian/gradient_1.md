@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 144"
-location: "L67"
+community: "Community 150"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_150
 ---
 
 # gradient
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:67)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:51)
 
 ```cpp
-  bool gradient = true;
+  double value = 0.0;        // field value in mm, negative inside
+  double error_bound = 0.0;  // >= 0, mm; what it means depends on the status
+  Vec3 gradient;             // gradient of the winning leaf, in world axes
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalOptions]] - `defines` [EXTRACTED]
+- [[Sample_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_150

@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 58"
+community: "Community 28"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_28
 ---
 
 # write_parts()
@@ -82,7 +82,7 @@ void write_parts(JsonWriter& j, const ImportResult& r, const ModelExtent& x) {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[ModelExtent]] - `references` [EXTRACTED]
-- [[box()_1]] - `calls` [EXTRACTED]
+- [[box()]] - `calls` [EXTRACTED]
 - [[closed()]] - `calls` [EXTRACTED]
 - [[edges_by_kind()]] - `calls` [EXTRACTED]
 - [[faces_by_kind()]] - `calls` [EXTRACTED]
@@ -91,4 +91,4 @@ void write_parts(JsonWriter& j, const ImportResult& r, const ModelExtent& x) {
 - [[source()]] - `calls` [EXTRACTED]
 - [[write_shell()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_28

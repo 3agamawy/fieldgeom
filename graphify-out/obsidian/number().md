@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "B-rep Topology Types"
-location: "L29"
+community: "Community 23"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_23
 ---
 
 # number()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:29)
+in [[primitive.cpp]] · [src/prim/primitive.cpp:197](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:197)
 
 ```cpp
 std::string number(double x) {
@@ -26,9 +26,9 @@ std::string number(double x) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-sizes()]] - `calls` [EXTRACTED]
-- [[dot-transform_of()]] - `calls` [EXTRACTED]
-- [[compile.cpp]] - `contains` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[check()]] - `calls` [EXTRACTED]
+- [[primitive.cpp]] - `contains` [EXTRACTED]
+- [[size_error()]] - `calls` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Fixture Part Writers"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Fixture_Part_Writers
 ---
 
 # AddNode
@@ -30,4 +30,4 @@ struct AddNode {  // "graph.add_node": node.id is not used, the node gets the gr
 - [[history.h]] - `contains` [EXTRACTED]
 - [[node_12]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

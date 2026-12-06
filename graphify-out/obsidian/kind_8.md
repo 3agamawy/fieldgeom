@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 24"
-location: "L38"
+community: "Community 26"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_26
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:38)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:77)
 
 ```cpp
-  CurveKind kind = CurveKind::Line;  // Line, Circle or Ellipse
+  SurfaceKind kind = SurfaceKind::Plane;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stretch]] - `defines` [EXTRACTED]
+- [[SurfaceGeom]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_26

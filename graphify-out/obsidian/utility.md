@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Edge Tessellation"
+community: "Community 58"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_58
 ---
 
 # utility
@@ -31,4 +31,4 @@ tags:
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[source.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/concept #graphify/EXTRACTED #community/Community_58

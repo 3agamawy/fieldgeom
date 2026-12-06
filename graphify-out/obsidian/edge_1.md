@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 33"
-location: "L477"
+community: "Community 111"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_111
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:477)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:53)
 
 ```cpp
-  const fg::brep::Edge* edge = nullptr;
+  std::uint64_t edge;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
+- [[XCoEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_111

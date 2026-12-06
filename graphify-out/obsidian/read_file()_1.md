@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "B-rep Topology Types"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/B-rep_Topology_Types
 ---
 
 # read_file()
@@ -27,9 +27,9 @@ std::string read_file(const fs::path& path) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[path_3]] - `references` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[path_5]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

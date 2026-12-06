@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 40"
+community: "Community 46"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_46
 ---
 
 # JobState
@@ -25,7 +25,7 @@ enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancell
 - [[dot-finish()_2]] - `references` [EXTRACTED]
 - [[dot-read()_1]] - `references` [EXTRACTED]
 - [[dot-run()_4]] - `references` [EXTRACTED]
-- [[Cancelled_2]] - `case_of` [EXTRACTED]
+- [[Cancelled_3]] - `case_of` [EXTRACTED]
 - [[Failed_1]] - `case_of` [EXTRACTED]
 - [[Jobwait()]] - `references` [EXTRACTED]
 - [[JobProgress]] - `references` [EXTRACTED]
@@ -33,6 +33,6 @@ enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancell
 - [[Running]] - `case_of` [EXTRACTED]
 - [[Succeeded]] - `case_of` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[to_string()_3]] - `references` [EXTRACTED]
+- [[to_string()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_46

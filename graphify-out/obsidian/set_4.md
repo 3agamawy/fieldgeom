@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 61"
+community: "Community 27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_27
 ---
 
 # set
@@ -23,4 +23,4 @@ tags:
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_61
+#graphify/concept #graphify/EXTRACTED #community/Community_27

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 87"
+community: "Community 107"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_107
 ---
 
 # Job
@@ -47,7 +47,7 @@ class Job {
 - [[dot-operator=()]] - `method` [EXTRACTED]
 - [[dot-progress()]] - `method` [EXTRACTED]
 - [[dot-wait()]] - `method` [EXTRACTED]
-- [[Core_1]] - `references` [EXTRACTED]
+- [[Core]] - `references` [EXTRACTED]
 - [[EvalJob]] - `inherits` [EXTRACTED]
 - [[ImportJob]] - `inherits` [EXTRACTED]
 - [[Jobcancel()]] - `method` [EXTRACTED]
@@ -59,4 +59,4 @@ class Job {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[unique_ptr_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_107

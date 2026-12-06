@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 6"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_6
 ---
 
 # shape_of()
@@ -24,9 +24,9 @@ prim::Shape shape_of(LeafKind k) { return static_cast<prim::Shape>(k); }
 ## Connections
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[LeafKind]] - `references` [EXTRACTED]
-- [[Shape_7]] - `references` [EXTRACTED]
+- [[Shape_13]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [EXTRACTED]
 - [[leaf_range()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_6

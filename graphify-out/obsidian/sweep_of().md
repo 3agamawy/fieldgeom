@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 26"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_26
 ---
 
 # sweep_of()
@@ -27,8 +27,8 @@ Sweep sweep_of(double span) {
 <!-- context:end -->
 
 ## Connections
-- [[Sweep_3]] - `references` [EXTRACTED]
+- [[Sweep_4]] - `references` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[make_stretch()]] - `calls` [EXTRACTED]
+- [[make_stretch()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_26

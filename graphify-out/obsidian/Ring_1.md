@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Census State"
+community: "Community 54"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_54
 ---
 
 # Ring
@@ -29,4 +29,4 @@ enum class Expect : std::uint8_t { Some, Ring, None };
 ## Connections
 - [[Expect]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_54

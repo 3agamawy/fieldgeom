@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_23
 ---
 
 # uint32_t
@@ -17,9 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-instance_of()]] - `references` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
-- [[leaf_eval()]] - `references` [EXTRACTED]
-- [[leaf_range()]] - `references` [EXTRACTED]
+- [[Foot_1]] - `references` [EXTRACTED]
+- [[face_name()]] - `references` [EXTRACTED]
+- [[offer_cap()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_23

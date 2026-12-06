@@ -1,29 +1,27 @@
 ---
-source_file: "include/fieldgeom/core/diagnostic.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Byte Sources"
-location: "L32"
+community: "Damage Records"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Damage_Records
 ---
 
-# line
+# Line
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:32)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:49)
 
 ```cpp
-  std::uint64_t entity_id = 0;  // 0: not about one instance
-  std::string entity_type;      // may be empty
-  std::uint32_t line = 0;       // line in the file, from 1. 0: unknown
+  Line,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Diagnostic]] - `defines` [EXTRACTED]
+- [[CurveKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

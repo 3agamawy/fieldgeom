@@ -14,32 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[C3 cut playback, 3-axis and 3+2]] - concept - docs/PROJECT_BRIEF.md
-- [[C4 simple toolpath generators on the field]] - concept - docs/PROJECT_BRIEF.md
-- [[C4 the Mazak machine control options and sample programs are needed for Q3]] - concept - docs/OPEN_QUESTIONS.md
-- [[Controller-neutral toolpath format moves with the tool axis as a direction; arcs stay arcs]] - concept - docs/ARCHITECTURE.md
-- [[Face table of an imported solid STEP entity id, name, surface kind and geometric signature]] - concept - docs/ARCHITECTURE.md
-- [[First post-processor target Mazak ISO on a VARIAXIS 630-5X with an M640M]] - concept - docs/PROJECT_BRIEF.md
-- [[Hook C3 the toolpath format keeps arcs and the tool axis; stock is a field node; a setup has a frame]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook C4 a strategy is a function registered by name that returns a toolpath]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook M4 motion is expressed as tool poses over time, independent of any machine]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook M5 curves traced on fields are a reusable result type with identity]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook M6 accessibility is a query with a bound, not a voxel map]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook M7 feature history as a view, sketch profiles, blends, mass properties, meshing, names for split faces]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook P2 every result carries a PatchId; a face table with a geometric signature; a canonical text form of the graph]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook P3 nothing above the backend interface knows the GPU technology; cache builds are cancellable jobs]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook P5 B-spline faces become evaluated faces]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - rationale - docs/PRODUCT_ROADMAP.md
-- [[Post-processors one per target controller behind one interface; the G-code reader is the inverse]] - concept - docs/ARCHITECTURE.md
-- [[Q2.2 Tool library]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q2.4 Simulation view]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q2.5 Machine models kinematics, travel limits, collision]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q2 CAM application]] - concept - docs/PROJECT_BRIEF.md
-- [[Q3.1 Post-processor framework]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q3.2 Mazak ISO post]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q3.3 Verifying the emitted G-code]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q3.4 Posts for our own controllers]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q3 output, post-processors and G-code for our own controllers]] - concept - docs/PROJECT_BRIEF.md
+- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - code
+- [[ANumberReadsBackToTheSameBits]] - code
+- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - code
+- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - code
+- [[JsonReader]] - code
+- [[ReadsEveryKindOfValue]] - code
+- [[Sample_9]] - code
+- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
+- [[Scalar]] - code - include/fieldgeom/graph/graph.h
+- [[Shape_14]] - code
+- [[TEST()_18]] - code - tests/shape_test.cpp
+- [[TextReadsBackAsItWasWritten]] - code
+- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
+- [[TheStoredFilesAreTheShapesBuiltInCode]] - code
+- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
+- [[WhatIsNotJsonIsRefusedWithThePlace]] - code
+- [[bits()]] - code - tests/shape_test.cpp
+- [[block_with_hole()_1]] - code - tests/shape_test.cpp
+- [[edited()_1]] - code - tests/shape_test.cpp
+- [[one_of_everything()]] - code - tests/shape_test.cpp
+- [[points()]] - code - tests/shape_test.cpp
+- [[same_bits()]] - code - tests/shape_test.cpp
+- [[stored()]] - code - tests/shape_test.cpp
+- [[string_43]] - code
+- [[uint64_t_25]] - code
+- [[vector_49]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,18 +49,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Explainer Pages]]
-- 4 edges to [[_COMMUNITY_View Page Builder]]
-- 3 edges to [[_COMMUNITY_Exchange-File Records]]
+- 8 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Fixture Shell Emission]]
 - 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Parser Tests]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - degree 16, connects to 5 communities
-- [[C3 cut playback, 3-axis and 3+2]] - degree 15, connects to 3 communities
-- [[Q2 CAM application]] - degree 6, connects to 3 communities
-- [[Hook P2 every result carries a PatchId; a face table with a geometric signature; a canonical text form of the graph]] - degree 4, connects to 2 communities
-- [[C4 simple toolpath generators on the field]] - degree 4, connects to 2 communities
+- [[Scalar]] - degree 12, connects to 9 communities
+- [[TEST()_18]] - degree 22, connects to 2 communities
+- [[block_with_hole()_1]] - degree 6, connects to 2 communities
+- [[one_of_everything()]] - degree 5, connects to 2 communities
+- [[points()]] - degree 5, connects to 2 communities

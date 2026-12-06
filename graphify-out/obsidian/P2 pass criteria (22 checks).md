@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Exchange-File Records"
+community: "Product Readiness and Identity"
 location: "L123"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Product_Readiness_and_Identity
 ---
 
 # P2 pass criteria (22 checks)
@@ -44,4 +44,4 @@ Open in VS Code: [docs/specs/P2.md:3](vscode://file/C:/Users/3agamawy/fieldgeom/
 - [[reportsP2]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

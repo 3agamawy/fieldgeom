@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 31"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_31
 ---
 
 # edge_sign()
@@ -46,4 +46,4 @@ int edge_sign(const FaceSet::Data& d, const PEdge& e, const IVec3& x, const Vec3
 - [[normal_at()]] - `calls` [INFERRED]
 - [[sign_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_31

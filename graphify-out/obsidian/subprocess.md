@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 60"
+community: "Community 59"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_59
 ---
 
 # subprocess
@@ -20,4 +20,4 @@ tags:
 - [[main()_6]] - `calls` [EXTRACTED]
 - [[samples_census.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_60
+#graphify/concept #graphify/EXTRACTED #community/Community_59

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 31"
+community: "Community 33"
 location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_33
 ---
 
 # .ellipse()
@@ -28,4 +28,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:247](vscode://file/C:
 - [[Solid_2]] - `method` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_33

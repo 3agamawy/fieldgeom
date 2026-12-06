@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Explainer Pages"
+community: "JSON Writer"
 location: "L80"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/JSON_Writer
 ---
 
 # A stop report of at most 12 lines after each step
@@ -26,4 +26,4 @@ Open in VS Code: [docs/COST_PLAN.md:80](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

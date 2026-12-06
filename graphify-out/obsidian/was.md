@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 10"
+community: "B-spline Forms"
 location: "L788"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/B-spline_Forms
 ---
 
 # was
@@ -24,4 +24,4 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:788](vscode://file/C:/Users/3ag
 ## Connections
 - [[Ring]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

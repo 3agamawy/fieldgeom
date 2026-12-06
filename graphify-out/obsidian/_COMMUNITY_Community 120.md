@@ -14,21 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Viewed]] - code - apps/fg/cli.cpp
-- [[edges_1]] - code - apps/fg/cli.cpp
-- [[errors]] - code - apps/fg/cli.cpp
-- [[faces_2]] - code - apps/fg/cli.cpp
-- [[faces_not_exact_1]] - code - apps/fg/cli.cpp
-- [[file]] - code - apps/fg/cli.cpp
-- [[not_drawn]] - code - apps/fg/cli.cpp
-- [[note_1]] - code - apps/fg/cli.cpp
-- [[page]] - code - apps/fg/cli.cpp
-- [[parts_1]] - code - apps/fg/cli.cpp
-- [[solids_1]] - code - apps/fg/cli.cpp
-- [[spline_edges]] - code - apps/fg/cli.cpp
-- [[status_3]] - code - apps/fg/cli.cpp
-- [[uint64_t_9]] - code
-- [[warnings]] - code - apps/fg/cli.cpp
+- [[Compiled]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet]] - code - include/fieldgeom/compile/program.h
+- [[InstanceInfo]] - code - include/fieldgeom/compile/program.h
+- [[Program]] - code - include/fieldgeom/compile/program.h
+- [[bounds]] - code - include/fieldgeom/compile/program.h
+- [[diagnostics_2]] - code - include/fieldgeom/compile/program.h
+- [[face_sets]] - code - include/fieldgeom/compile/program.h
+- [[instances_1]] - code - include/fieldgeom/compile/program.h
+- [[leaves]] - code - include/fieldgeom/compile/program.h
+- [[path_3]] - code - include/fieldgeom/compile/program.h
+- [[program_2]] - code - include/fieldgeom/compile/program.h
+- [[root_class]] - code - include/fieldgeom/compile/program.h
+- [[shared_ptr_2]] - code
+- [[tape]] - code - include/fieldgeom/compile/program.h
+- [[vector_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,8 +38,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 76]]
+- 4 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 130]]
+- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 
 ## Top bridge nodes
-- [[Viewed]] - degree 17, connects to 2 communities
+- [[Program]] - degree 44, connects to 18 communities
+- [[Compiled]] - degree 9, connects to 4 communities
+- [[InstanceInfo]] - degree 5, connects to 2 communities
+- [[FaceSet]] - degree 2, connects to 1 community

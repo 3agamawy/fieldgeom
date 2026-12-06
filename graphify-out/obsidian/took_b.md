@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 76"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_76
 ---
 
 # took_b
@@ -25,4 +25,4 @@ in [[reference.cpp]] · [src/eval/reference.cpp:42](vscode://file/C:/Users/3agam
 ## Connections
 - [[Slot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_76

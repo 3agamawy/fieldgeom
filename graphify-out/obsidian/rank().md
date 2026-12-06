@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 13"
+community: "Surface and Curve Kinds"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Surface_and_Curve_Kinds
 ---
 
 # rank()
@@ -43,4 +43,4 @@ int rank(State s) {
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[note()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

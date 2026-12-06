@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 13"
+community: "Surface and Curve Kinds"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Surface_and_Curve_Kinds
 ---
 
 # note()
@@ -34,9 +34,9 @@ void note(Status& s, State state, std::string what, std::string where, std::stri
 - [[dot-face()_1]] - `calls` [EXTRACTED]
 - [[dot-of()_1]] - `calls` [EXTRACTED]
 - [[State_3]] - `references` [EXTRACTED]
-- [[Status_4]] - `references` [EXTRACTED]
+- [[Status_5]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[rank()]] - `calls` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

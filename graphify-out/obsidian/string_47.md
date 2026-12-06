@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 58"
+community: "Expected Shell Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Expected_Shell_Data
 ---
 
 # string
@@ -17,13 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[box_text()]] - `references` [EXTRACTED]
-- [[kinds()]] - `references` [EXTRACTED]
-- [[many()]] - `references` [EXTRACTED]
-- [[num()]] - `references` [EXTRACTED]
-- [[point()]] - `references` [EXTRACTED]
-- [[report_json()]] - `references` [EXTRACTED]
-- [[report_text()]] - `references` [EXTRACTED]
-- [[small()]] - `references` [EXTRACTED]
+- [[Named]] - `references` [EXTRACTED]
+- [[probe()_1]] - `references` [EXTRACTED]
+- [[read_points()]] - `references` [EXTRACTED]
+- [[text_of()_2]] - `references` [EXTRACTED]
+- [[write_text()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

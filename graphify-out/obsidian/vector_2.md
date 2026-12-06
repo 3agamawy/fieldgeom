@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 103"
+community: "Real Files Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Real_Files_Tests
 ---
 
 # vector
@@ -17,7 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Coverage]] - `references` [EXTRACTED]
-- [[Status]] - `references` [EXTRACTED]
+- [[RefPart]] - `references` [EXTRACTED]
+- [[assembly_points()]] - `references` [EXTRACTED]
+- [[box_of()]] - `references` [EXTRACTED]
+- [[names()]] - `references` [EXTRACTED]
+- [[reference()]] - `references` [EXTRACTED]
+- [[truth()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 180
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BuildInfo]] - code - bench/harness.h
-- [[build_type]] - code - bench/harness.h
-- [[compiler]] - code - bench/harness.h
-- [[library_version]] - code - bench/harness.h
+- [[ByName]] - code - include/fieldgeom/graph/feature.h
+- [[Found_1]] - code - include/fieldgeom/graph/feature.h
+- [[Missing]] - code - include/fieldgeom/graph/feature.h
+- [[NotFound]] - code - include/fieldgeom/graph/feature.h
+- [[Waiting]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[BuildInfo]] - degree 6, connects to 3 communities
+- [[Found_1]] - degree 6, connects to 2 communities

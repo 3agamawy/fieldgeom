@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 41"
 location: "L596"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_41
 ---
 
 # node_lines_
@@ -24,4 +24,4 @@ in [[shape.cpp]] · [src/graph/shape.cpp:596](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Reader_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_41

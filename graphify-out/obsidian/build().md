@@ -1,12 +1,12 @@
 ---
 source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Diagnostic Severity"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Diagnostic_Severity
 ---
 
 # build()
@@ -32,9 +32,9 @@ std::shared_ptr<const Program> build(const Graph& g, NodeId root) {
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_12]] - `calls` [EXTRACTED]
 - [[compile()]] - `calls` [INFERRED]
 - [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
+- [[shared_ptr_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

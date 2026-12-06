@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 46"
+community: "Community 40"
 location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_40
 ---
 
 # Graph::active_inputs()
@@ -33,9 +33,9 @@ std::vector<NodeId> Graph::active_inputs(const Node& node) const {
 ## Connections
 - [[dot-find()_2]] - `calls` [EXTRACTED]
 - [[Graph]] - `method` [EXTRACTED]
-- [[Node_11]] - `references` [EXTRACTED]
+- [[Node_10]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_10
 ---
 
 # string_view
@@ -17,11 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_1]] - `references` [EXTRACTED]
-- [[dot-known()]] - `references` [EXTRACTED]
-- [[dot-member()]] - `references` [EXTRACTED]
-- [[from_json()]] - `references` [EXTRACTED]
-- [[hex_to()]] - `references` [EXTRACTED]
-- [[looks_like_shape()]] - `references` [EXTRACTED]
+- [[Readernot_a_representation()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_10

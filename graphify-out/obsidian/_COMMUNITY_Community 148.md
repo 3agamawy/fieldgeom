@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - rationale - docs/specs/M0.md
-- [[CMakeLists.txt]] - document - CMakeLists.txt
-- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
-- [[T5 benchmarks use an in-house harness with JSON output]] - rationale - docs/DECISIONS.md
-- [[The bench folder comes before the tests, because the harness has unit tests of its own]] - concept - CMakeLists.txt
-- [[The benchmark harness is a library so that it can be unit tested]] - rationale - bench/CMakeLists.txt
-- [[The harness records the compiler and the build type with every run]] - concept - bench/CMakeLists.txt
-- [[benchCMakeLists.txt]] - document - bench/CMakeLists.txt
-- [[version()]] - code - src/version.cpp
-- [[version.cpp]] - code - src/version.cpp
-- [[version_string()]] - code - src/version.cpp
+- [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - concept - docs/ARCHITECTURE.md
+- [[Features_2]] - code
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - rationale - docs/DECISIONS.md
+- [[Part 2b is done a shape can be written as a file without STEP; fg probe and fg view take a shape file]] - concept - docs/TASKS.md
+- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - concept - docs/specs/P2.md
+- [[Part 2b fields without STEP, the shape file; 321 of 321 tests pass on both compilers]] - concept - docs/reports/P2.md
+- [[Serialization one canonical JSON document that always produces the same bytes]] - concept - docs/ARCHITECTURE.md
+- [[Shape]] - code - include/fieldgeom/graph/shape.h
+- [[features_3]] - code - include/fieldgeom/graph/shape.h
+- [[graph_1]] - code - include/fieldgeom/graph/shape.h
+- [[root_1]] - code - include/fieldgeom/graph/shape.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 142]]
-- 3 edges to [[_COMMUNITY_Community 141]]
-- 3 edges to [[_COMMUNITY_Assembly Representation Mapping]]
-- 2 edges to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
 
 ## Top bridge nodes
-- [[CMakeLists.txt]] - degree 7, connects to 3 communities
-- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 3 communities
-- [[The benchmark harness is a library so that it can be unit tested]] - degree 6, connects to 2 communities
-- [[version.cpp]] - degree 5, connects to 2 communities
-- [[T5 benchmarks use an in-house harness with JSON output]] - degree 4, connects to 2 communities
+- [[Shape]] - degree 9, connects to 3 communities
+- [[Serialization one canonical JSON document that always produces the same bytes]] - degree 6, connects to 2 communities
+- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - degree 4, connects to 1 community
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - degree 3, connects to 1 community

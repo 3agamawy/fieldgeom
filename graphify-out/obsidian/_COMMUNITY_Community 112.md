@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 112
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - document - docs/reports/P2.md
-- [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - concept - docs/TASKS.md
-- [[Part 2b fields without STEP, the shape file]] - document - docs/reports/P2.md
-- [[Pass criteria]] - document - docs/reports/P2.md
-- [[Pass criteria_1]] - document - docs/reports/P2.md
-- [[Real files (criterion 22)]] - document - docs/reports/P2.md
-- [[Reported without a gate]] - document - docs/reports/P2.md
-- [[Reported without a gate_1]] - document - docs/reports/P2.md
-- [[Seeds]] - document - docs/reports/P2.md
-- [[Seeds_1]] - document - docs/reports/P2.md
-- [[Weaker than asked, and not built]] - document - docs/reports/P2.md
-- [[What exists]] - document - docs/reports/P2.md
-- [[What exists_1]] - document - docs/reports/P2.md
-- [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - concept - docs/reports/P2.md
-- [[Where the tests are weaker than the spec asked, and what is not built]] - document - docs/reports/P2.md
-- [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - concept - docs/reports/P2.md
-- [[reportsP2]] - document - docs/reports/P2.md
+- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
+- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
+- [[dot-report()_2]] - code - tests/part21_test.cpp
+- [[RecordingJob]] - code - tests/part21_test.cpp
+- [[all_messages()]] - code - tests/part21_test.cpp
+- [[cancel_after_]] - code - tests/part21_test.cpp
+- [[codes()]] - code - tests/part21_test.cpp
+- [[dump()]] - code - tests/part21_test.cpp
+- [[fractions]] - code - tests/part21_test.cpp
+- [[many_instances()]] - code - tests/part21_test.cpp
+- [[polls_]] - code - tests/part21_test.cpp
+- [[stages]] - code - tests/part21_test.cpp
+- [[string_4]] - code
+- [[string_view_4]] - code
+- [[vector_6]] - code
+- [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +39,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 
 ## Top bridge nodes
-- [[reportsP2]] - degree 6, connects to 1 community
+- [[codes()]] - degree 6, connects to 4 communities
+- [[all_messages()]] - degree 5, connects to 4 communities
+- [[dump()]] - degree 4, connects to 3 communities
+- [[RecordingJob]] - degree 11, connects to 2 communities
+- [[wrap()]] - degree 4, connects to 2 communities

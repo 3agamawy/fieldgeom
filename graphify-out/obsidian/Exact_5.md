@@ -1,27 +1,28 @@
 ---
-source_file: "include/fieldgeom/core/distance_class.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 72"
-location: "L14"
+community: "Community 88"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_88
 ---
 
-# Exact
+# exact
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:14](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:14)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:26)
 
 ```cpp
-enum class DistanceKind : std::uint8_t { Exact, LowerBound, Unknown };
+  std::uint32_t faces = 0;       // faces of the solid
+  std::uint32_t exact = 0;       // evaluated exactly
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DistanceKind]] - `case_of` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_88

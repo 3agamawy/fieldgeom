@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Explainer Pages"
+community: "JSON Writer"
 location: "L19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/JSON_Writer
 ---
 
 # Step 1: finish P1, with the edge view (fg inspect and fg view)
@@ -35,4 +35,4 @@ Groups it belongs to:
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[inspect()]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

@@ -14,21 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - concept - docs/ARCHITECTURE.md
-- [[F10 queries take the compiled program, not a scene object]] - rationale - docs/DECISIONS.md
-- [[Sample_3]] - code
-- [[SliceRequest]] - code - include/fieldgeom/query/query.h
-- [[height]] - code - include/fieldgeom/query/query.h
-- [[nx]] - code - include/fieldgeom/query/query.h
-- [[ny]] - code - include/fieldgeom/query/query.h
-- [[plane_3]] - code - include/fieldgeom/query/query.h
-- [[probe()]] - code - src/query/query.cpp
-- [[slice()]] - code - src/query/query.cpp
-- [[slice_points()]] - code - src/query/query.cpp
-- [[span_2]] - code
-- [[uint32_t_10]] - code
-- [[vector_11]] - code
-- [[width]] - code - include/fieldgeom/query/query.h
+- [[between()]] - code - tests/prim_support.h
+- [[mt19937_64_1]] - code
+- [[mt19937_64_2]] - code
+- [[mt19937_64_3]] - code
+- [[query_points()]] - code - tests/prim_support.h
+- [[random_case()]] - code - tests/kernel_test.cpp
+- [[random_direction()]] - code - tests/kernel_test.cpp
+- [[random_frame()]] - code - tests/kernel_test.cpp
+- [[random_frame()_1]] - code - tests/scene_support.h
+- [[random_part()]] - code - tests/scene_support.h
+- [[random_point()]] - code - tests/prim_support.h
+- [[random_scene()]] - code - tests/scene_support.h
+- [[random_surface()]] - code - tests/kernel_test.cpp
+- [[random_tree()]] - code - tests/scene_support.h
+- [[unit()]] - code - tests/prim_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,16 +38,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Edge Tessellation]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 12 edges to [[_COMMUNITY_Community 51]]
+- 8 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 77]]
+- 4 edges to [[_COMMUNITY_API Tests]]
+- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 3 edges to [[_COMMUNITY_Community 115]]
+- 3 edges to [[_COMMUNITY_Community 142]]
+- 3 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Community 182]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[probe()]] - degree 8, connects to 4 communities
-- [[SliceRequest]] - degree 11, connects to 3 communities
-- [[slice()]] - degree 7, connects to 2 communities
-- [[slice_points()]] - degree 5, connects to 2 communities
+- [[between()]] - degree 20, connects to 9 communities
+- [[random_point()]] - degree 14, connects to 8 communities
+- [[random_part()]] - degree 10, connects to 5 communities
+- [[query_points()]] - degree 8, connects to 5 communities
+- [[random_tree()]] - degree 10, connects to 4 communities

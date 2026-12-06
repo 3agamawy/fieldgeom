@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 116"
+community: "Community 97"
 location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_97
 ---
 
 # .grow()
@@ -56,6 +56,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:441](vscode://file/C:/
 - [[dot-grow()]] - `calls` [EXTRACTED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_97

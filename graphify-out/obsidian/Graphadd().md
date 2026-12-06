@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 46"
+community: "Community 40"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_40
 ---
 
 # Graph::add()
@@ -34,12 +34,12 @@ NodeId Graph::add(Kind kind, std::span<const NodeId> inputs, std::span<const Sca
 ## Connections
 - [[dot-add()_3]] - `calls` [EXTRACTED]
 - [[Graph]] - `method` [EXTRACTED]
-- [[Kind_13]] - `references` [EXTRACTED]
+- [[Kind_11]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[initializer_list_2]] - `references` [EXTRACTED]
+- [[initializer_list_1]] - `references` [EXTRACTED]
 - [[span_8]] - `references` [EXTRACTED]
-- [[string_view_22]] - `references` [EXTRACTED]
+- [[string_view_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_40

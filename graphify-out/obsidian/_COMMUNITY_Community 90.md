@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 90
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
-- [[dot-edge()_2]] - code - src/brep/face_set_build.cpp
-- [[dot-f64()]] - code - src/brep/face_set_build.cpp
-- [[dot-first()]] - code - src/brep/face_set_build.cpp
-- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
-- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-known()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-surface()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-u32()]] - code - src/brep/face_set_build.cpp
-- [[dot-u8()]] - code - src/brep/face_set_build.cpp
-- [[dot-vec()]] - code - src/brep/face_set_build.cpp
-- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
-- [[Dump]] - code - src/brep/face_set_build.cpp
-- [[Solid_8]] - code
-- [[bytes__1]] - code - src/brep/face_set_build.cpp
-- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
-- [[hash_]] - code - src/brep/face_set_build.cpp
-- [[next_edge_]] - code - src/brep/face_set_build.cpp
-- [[next_vertex_]] - code - src/brep/face_set_build.cpp
-- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
+- [[ACycleIsFoundAndNotFollowedForever]] - code
+- [[ASharedInputIsCheckedOnce]] - code
+- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - code
+- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - code
+- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - code
+- [[ClassesFollowTheTable]] - code
+- [[IdsGoUpAndAreNeverReused]] - code
+- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
+- [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
+- [[TEST()_23]] - code - tests/graph_test.cpp
+- [[ValidateNamesWhatCannotBeBuilt]] - code
+- [[box()_2]] - code - tests/graph_test.cpp
+- [[codes()_2]] - code - tests/graph_test.cpp
+- [[has()]] - code - tests/graph_test.cpp
+- [[kinds()_1]] - code - tests/graph_test.cpp
+- [[pair_3]] - code
+- [[sides()]] - code - tests/graph_test.cpp
+- [[sphere()]] - code - tests/graph_test.cpp
+- [[string_58]] - code
+- [[vector_62]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,18 +43,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 116]]
-- 5 edges to [[_COMMUNITY_Community 177]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 4 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[Dump]] - degree 27, connects to 6 communities
-- [[dot-u8()]] - degree 9, connects to 2 communities
-- [[dot-edge()_2]] - degree 12, connects to 1 community
-- [[dot-solid()_1]] - degree 9, connects to 1 community
-- [[dot-surface()_1]] - degree 9, connects to 1 community
+- [[sides()]] - degree 6, connects to 4 communities
+- [[TEST()_23]] - degree 19, connects to 3 communities
+- [[codes()_2]] - degree 6, connects to 3 communities
+- [[box()_2]] - degree 4, connects to 3 communities
+- [[sphere()]] - degree 4, connects to 3 communities

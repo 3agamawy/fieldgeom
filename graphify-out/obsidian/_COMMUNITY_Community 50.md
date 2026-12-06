@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 29
 ---
 
 # Community 50
 
-**Members:** 30 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,36 +14,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Group]] - code - src/step/reader_impl.h
-- [[Mapped]] - code - src/step/reader_impl.h
-- [[RepInfo]] - code - src/step/reader_impl.h
-- [[Usage]] - code - src/step/reader_impl.h
-- [[built_]] - code - src/step/reader_impl.h
-- [[child_2]] - code - src/step/reader_impl.h
-- [[child_group]] - code - src/step/reader_impl.h
-- [[component_3]] - code - src/step/reader_impl.h
-- [[done]] - code - src/step/reader_impl.h
-- [[group_2]] - code - src/step/reader_impl.h
-- [[inst_1]] - code - src/step/reader_impl.h
-- [[int32_t]] - code
-- [[item]] - code - src/step/reader_impl.h
-- [[map_4]] - code - src/step/reader_impl.h
-- [[mapped_1]] - code - src/step/reader_impl.h
-- [[mapped_rep]] - code - src/step/reader_impl.h
-- [[origin_1]] - code - src/step/reader_impl.h
-- [[parent_2]] - code - src/step/reader_impl.h
-- [[parent_group]] - code - src/step/reader_impl.h
-- [[part_7]] - code - src/step/reader_impl.h
-- [[placed_3]] - code - src/step/reader_impl.h
-- [[products]] - code - src/step/reader_impl.h
-- [[rep]] - code - src/step/reader_impl.h
-- [[reps]] - code - src/step/reader_impl.h
-- [[solids_6]] - code - src/step/reader_impl.h
-- [[uint32_t_27]] - code
-- [[usage_1]] - code - src/step/reader_impl.h
-- [[usage_only]] - code - src/step/reader_impl.h
-- [[valid_1]] - code - src/step/reader_impl.h
-- [[vector_43]] - code
+- [[dot-file()]] - code - tools/gen_step_fixtures.py
+- [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
+- [[The transform first b, then a.]] - rationale - tools/gen_step_fixtures.py
+- [[What a reader holds after converting a written value (v  k)  k.]] - rationale - tools/gen_step_fixtures.py
+- [[Writes one solid. Returns (its instance, what the tests expect of it).]] - rationale - tools/gen_step_fixtures.py
+- [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - rationale - tools/gen_step_fixtures.py
+- [[compose()]] - code - tools/gen_step_fixtures.py
+- [[cstr()]] - code - tools/gen_step_fixtures.py
+- [[dump_geo()]] - code - tools/gen_step_fixtures.py
+- [[dump_part()]] - code - tools/gen_step_fixtures.py
+- [[emit_solid()]] - code - tools/gen_step_fixtures.py
+- [[expand()]] - code - tools/gen_step_fixtures.py
+- [[find()]] - code - tools/gen_step_fixtures.py
+- [[flag()]] - code - tools/gen_step_fixtures.py
+- [[frame12()]] - code - tools/gen_step_fixtures.py
+- [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
+- [[grow()]] - code - tools/gen_step_fixtures.py
+- [[hx()]] - code - tools/gen_step_fixtures.py
+- [[inverse()]] - code - tools/gen_step_fixtures.py
+- [[lengths()]] - code - tools/gen_step_fixtures.py
+- [[open_shell()]] - code - tools/gen_step_fixtures.py
+- [[pcurve()]] - code - tools/gen_step_fixtures.py
+- [[place()_1]] - code - tools/gen_step_fixtures.py
+- [[reversed_loop()]] - code - tools/gen_step_fixtures.py
+- [[rotate()]] - code - tools/gen_step_fixtures.py
+- [[scaled()]] - code - tools/gen_step_fixtures.py
+- [[shell_stats()]] - code - tools/gen_step_fixtures.py
+- [[to_world()]] - code - tools/gen_step_fixtures.py
+- [[vec3()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,14 +52,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_JSON Writer]]
+- 27 edges to [[_COMMUNITY_Community 64]]
+- 17 edges to [[_COMMUNITY_Community 33]]
+- 11 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[RepInfo]] - degree 11, connects to 4 communities
-- [[Mapped]] - degree 12, connects to 3 communities
-- [[Group]] - degree 10, connects to 2 communities
-- [[uint32_t_27]] - degree 7, connects to 2 communities
-- [[built_]] - degree 3, connects to 2 communities
+- [[gen_step_fixtures.py]] - degree 65, connects to 8 communities
+- [[emit_solid()]] - degree 19, connects to 4 communities
+- [[place()_1]] - degree 5, connects to 2 communities
+- [[open_shell()]] - degree 3, connects to 2 communities
+- [[scaled()]] - degree 6, connects to 1 community

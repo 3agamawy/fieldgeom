@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 114"
+community: "Community 122"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_122
 ---
 
 # query_points()
@@ -34,12 +34,12 @@ inline std::vector<Vec3> query_points(const Case& c, std::mt19937_64& rng, int c
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_3]] - `calls` [EXTRACTED]
-- [[mt19937_64]] - `references` [EXTRACTED]
+- [[at]] - `calls` [EXTRACTED]
+- [[mt19937_64_1]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[random_point()]] - `calls` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[vector_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_122

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 154"
+community: "Community 6"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_6
 ---
 
 # Box3
@@ -59,20 +59,20 @@ struct Box3 {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bounds()]] - `references` [EXTRACTED]
 - [[box_distance()]] - `references` [EXTRACTED]
-- [[box_of()]] - `references` [EXTRACTED]
 - [[box_of()_1]] - `references` [EXTRACTED]
+- [[box_of()]] - `references` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[expect_honest()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[finite()]] - `references` [EXTRACTED]
 - [[grown()]] - `references` [EXTRACTED]
-- [[hi_2]] - `defines` [EXTRACTED]
+- [[hi_3]] - `defines` [EXTRACTED]
 - [[hull()_1]] - `references` [EXTRACTED]
 - [[intersection()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[lo_2]] - `defines` [EXTRACTED]
+- [[lo_3]] - `defines` [EXTRACTED]
 - [[points_around()]] - `references` [EXTRACTED]
 - [[ray_may_meet()]] - `references` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_6

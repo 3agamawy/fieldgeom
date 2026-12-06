@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 34"
 location: "L59"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_34
 ---
 
 # nanobind (BSD-3-Clause, planned for the Python bindings in P2)
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:59](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[U3 GoogleTest and nanobind are acceptable]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_34

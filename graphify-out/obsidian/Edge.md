@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 33"
+community: "Community 136"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_136
 ---
 
 # Edge
@@ -40,17 +40,17 @@ struct Edge {
 - [[Readerset_range()]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[curve_5]] - `defines` [EXTRACTED]
+- [[curve_2]] - `defines` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `references` [EXTRACTED]
-- [[make_stretch()_1]] - `references` [EXTRACTED]
-- [[same_sense_1]] - `defines` [EXTRACTED]
-- [[source_4]] - `defines` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
+- [[same_sense]] - `defines` [EXTRACTED]
+- [[source_1]] - `defines` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
-- [[t0_5]] - `defines` [EXTRACTED]
-- [[t1_4]] - `defines` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[v0_1]] - `defines` [EXTRACTED]
-- [[v1_1]] - `defines` [EXTRACTED]
+- [[t0]] - `defines` [EXTRACTED]
+- [[t1]] - `defines` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[v0]] - `defines` [EXTRACTED]
+- [[v1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_136

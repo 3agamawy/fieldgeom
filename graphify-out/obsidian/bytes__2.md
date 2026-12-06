@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Diagnostic Record"
+community: "Community 94"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Record
+  - community/Community_94
 ---
 
 # bytes_
@@ -24,4 +24,4 @@ in [[source.h]] · [include/fieldgeom/io/source.h:38](vscode://file/C:/Users/3ag
 ## Connections
 - [[MemorySource]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record
+#graphify/code #graphify/EXTRACTED #community/Community_94

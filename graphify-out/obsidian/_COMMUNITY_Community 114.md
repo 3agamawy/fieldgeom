@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 114
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SceneOptions]] - code - tests/scene_support.h
-- [[between()]] - code - tests/prim_support.h
-- [[complements]] - code - tests/scene_support.h
-- [[mt19937_64]] - code
-- [[mt19937_64_1]] - code
-- [[mt19937_64_2]] - code
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[query_points()]] - code - tests/prim_support.h
-- [[random_frame()]] - code - tests/scene_support.h
-- [[random_part()]] - code - tests/scene_support.h
-- [[random_point()]] - code - tests/prim_support.h
-- [[random_scene()]] - code - tests/scene_support.h
-- [[random_tree()]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
-- [[solid_points()]] - code - tests/brep_support.h
-- [[unit()]] - code - tests/prim_support.h
+- [[dot-add()_2]] - code - bench/harness.h
+- [[dot-metric()]] - code - bench/harness.h
+- [[dot-no_accuracy()]] - code - bench/harness.h
+- [[Context_6]] - code
+- [[append_key()]] - code - bench/harness.cpp
+- [[append_number()]] - code - bench/harness.cpp
+- [[append_string()]] - code - bench/harness.cpp
+- [[function_1]] - code
+- [[int64_t_1]] - code
+- [[main()]] - code - bench/main.cpp
+- [[probe_model()]] - code - bench/main.cpp
+- [[string_5]] - code
+- [[string_view_5]] - code
+- [[to_json()]] - code - bench/harness.cpp
+- [[vector_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,25 +38,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Damage Records]]
-- 6 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Expected Shell Data]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 3 edges to [[_COMMUNITY_Geometry Reader]]
-- 3 edges to [[_COMMUNITY_Community 119]]
-- 3 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[between()]] - degree 20, connects to 8 communities
-- [[random_point()]] - degree 14, connects to 8 communities
-- [[solid_points()]] - degree 13, connects to 8 communities
-- [[query_points()]] - degree 8, connects to 4 communities
-- [[random_part()]] - degree 10, connects to 3 communities
+- [[to_json()]] - degree 12, connects to 5 communities
+- [[probe_model()]] - degree 6, connects to 2 communities
+- [[dot-add()_2]] - degree 5, connects to 2 communities
+- [[dot-metric()]] - degree 4, connects to 2 communities
+- [[dot-no_accuracy()]] - degree 4, connects to 2 communities

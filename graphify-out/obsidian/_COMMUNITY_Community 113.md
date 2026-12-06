@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 113
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BoundOnly]] - code - include/fieldgeom/eval/evaluator.h
-- [[Certified]] - code - include/fieldgeom/eval/evaluator.h
-- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
-- [[Sample_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Status_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Unknown_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[error_bound]] - code - include/fieldgeom/eval/evaluator.h
-- [[face_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[gradient]] - code - include/fieldgeom/eval/evaluator.h
-- [[instance_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[node_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[patch_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[status_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[to_string()_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[uint32_t_7]] - code
-- [[uint64_t_6]] - code
-- [[value_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Viewed]] - code - apps/fg/cli.cpp
+- [[edges_1]] - code - apps/fg/cli.cpp
+- [[errors]] - code - apps/fg/cli.cpp
+- [[faces_1]] - code - apps/fg/cli.cpp
+- [[faces_not_exact_1]] - code - apps/fg/cli.cpp
+- [[file_1]] - code - apps/fg/cli.cpp
+- [[not_drawn]] - code - apps/fg/cli.cpp
+- [[note]] - code - apps/fg/cli.cpp
+- [[page]] - code - apps/fg/cli.cpp
+- [[parts_1]] - code - apps/fg/cli.cpp
+- [[solids_1]] - code - apps/fg/cli.cpp
+- [[spline_edges]] - code - apps/fg/cli.cpp
+- [[status_2]] - code - apps/fg/cli.cpp
+- [[uint64_t_4]] - code
+- [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,17 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_CLI Tests]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[PatchId]] - degree 10, connects to 4 communities
-- [[Sample_1]] - degree 10, connects to 3 communities
-- [[Status_1]] - degree 8, connects to 3 communities
-- [[to_string()_1]] - degree 2, connects to 1 community
-- [[uint32_t_7]] - degree 2, connects to 1 community
+- [[Viewed]] - degree 17, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "File Header"
+community: "Expected Geometry Data"
 location: "L1441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Expected_Geometry_Data
 ---
 
 # write_assembly()
@@ -115,6 +115,6 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
 - [[main()_5]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[place()]] - `contains` [EXTRACTED]
+- [[place()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

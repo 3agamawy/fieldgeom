@@ -1,11 +1,11 @@
 ---
 type: community
-members: 49
+members: 52
 ---
 
 # Community 13
 
-**Members:** 49 nodes
+**Members:** 52 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,55 +14,58 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Checker()]] - code - src/feature/check.cpp
-- [[dot-face()_1]] - code - src/feature/check.cpp
-- [[dot-of()_1]] - code - src/feature/check.cpp
-- [[dot-sampled_leaf()]] - code - src/feature/check.cpp
-- [[Checker]] - code - src/feature/check.cpp
-- [[L5 not checked is a state of its own and is never reported as ok]] - rationale - docs/DECISIONS.md
-- [[Leaf_1]] - code
-- [[LeafTally]] - code - src/feature/check.cpp
-- [[Shape_6]] - code
-- [[State_3]] - code
-- [[Status_4]] - code
-- [[Tally]] - code - src/feature/check.cpp
-- [[bound_only_1]] - code - src/feature/check.cpp
-- [[check()]] - code - src/feature/check.cpp
-- [[coverage()]] - code - src/feature/check.cpp
-- [[covered_1]] - code - src/feature/check.cpp
-- [[face_count()]] - code - src/feature/check.cpp
-- [[face_exists()]] - code - src/feature/check.cpp
-- [[face_text()]] - code - src/feature/check.cpp
-- [[faces_4]] - code - src/feature/check.cpp
-- [[featurecheck.cpp]] - code - src/feature/check.cpp
-- [[finite()]] - code - src/feature/check.cpp
-- [[has]] - code - src/feature/check.cpp
-- [[has_axis()]] - code - src/feature/check.cpp
-- [[is_primitive()]] - code - src/feature/check.cpp
-- [[leaves_]] - code - src/feature/check.cpp
-- [[map]] - code
-- [[node_text()]] - code - src/feature/check.cpp
-- [[nodes_under()]] - code - src/feature/check.cpp
-- [[note()]] - code - src/feature/check.cpp
-- [[options_]] - code - src/feature/check.cpp
-- [[program_]] - code - src/feature/check.cpp
-- [[rank()]] - code - src/feature/check.cpp
-- [[sample_leaf()]] - code - src/feature/check.cpp
-- [[sampled]] - code - src/feature/check.cpp
-- [[samples_3]] - code - src/feature/check.cpp
-- [[set]] - code
-- [[shape_of()]] - code - src/feature/check.cpp
-- [[shown_1]] - code - src/feature/check.cpp
-- [[shows]] - code - src/feature/check.cpp
-- [[state_name()]] - code - src/feature/check.cpp
-- [[string_15]] - code
-- [[string_view_10]] - code
-- [[tallies_]] - code - src/feature/check.cpp
-- [[uint32_t_11]] - code
-- [[uint64_t_10]] - code
-- [[uint8_t]] - code
-- [[unknown_3]] - code - src/feature/check.cpp
-- [[vector_13]] - code
+- [[dot-add_occurrence()]] - code - src/step/reader_impl.h
+- [[dot-adopt()]] - code - src/step/reader_impl.h
+- [[dot-build_part()]] - code - src/step/reader_impl.h
+- [[dot-component_for_group()]] - code - src/step/reader_impl.h
+- [[dot-component_for_product()]] - code - src/step/reader_impl.h
+- [[dot-curve()]] - code - src/step/reader_impl.h
+- [[dot-id()_1]] - code - src/step/reader_impl.h
+- [[dot-is_view()]] - code - src/step/reader_impl.h
+- [[dot-list()_1]] - code - src/step/reader_impl.h
+- [[dot-loose_solids()]] - code - src/step/reader_impl.h
+- [[dot-placeholder_curve()]] - code - src/step/reader_impl.h
+- [[dot-placeholder_surface()]] - code - src/step/reader_impl.h
+- [[dot-placement_from_mapped_item()]] - code - src/step/reader_impl.h
+- [[dot-placement_from_relationship()]] - code - src/step/reader_impl.h
+- [[dot-read_structure()]] - code - src/step/reader_impl.h
+- [[dot-remove_cycles()]] - code - src/step/reader_impl.h
+- [[dot-resolve_mapped()]] - code - src/step/reader_impl.h
+- [[dot-resolve_usage()]] - code - src/step/reader_impl.h
+- [[dot-scan_items()]] - code - src/step/reader_impl.h
+- [[dot-set_range()]] - code - src/step/reader_impl.h
+- [[dot-spline()]] - code - src/step/reader_impl.h
+- [[dot-surface_box()]] - code - src/step/reader_impl.h
+- [[Reader]] - code - src/step/reader_impl.h
+- [[Readermissing_face()]] - code - src/step/reader_topology.cpp
+- [[built_as_]] - code - src/step/reader_impl.h
+- [[built_stamp_]] - code - src/step/reader_impl.h
+- [[cancelled_]] - code - src/step/reader_impl.h
+- [[component_group_]] - code - src/step/reader_impl.h
+- [[component_of_product_]] - code - src/step/reader_impl.h
+- [[contexts_]] - code - src/step/reader_impl.h
+- [[ctx_]] - code - src/step/reader_impl.h
+- [[group_of_product_]] - code - src/step/reader_impl.h
+- [[groups_]] - code - src/step/reader_impl.h
+- [[kNoGroup]] - code - src/step/reader_impl.h
+- [[limit_reported_]] - code - src/step/reader_impl.h
+- [[mapped_index_]] - code - src/step/reader_impl.h
+- [[name_ent_]] - code - src/step/reader_impl.h
+- [[no_context_]] - code - src/step/reader_impl.h
+- [[part_]] - code - src/step/reader_impl.h
+- [[rep_index_]] - code - src/step/reader_impl.h
+- [[rep_items_]] - code - src/step/reader_impl.h
+- [[reps_]] - code - src/step/reader_impl.h
+- [[solids_read_]] - code - src/step/reader_impl.h
+- [[stamp_]] - code - src/step/reader_impl.h
+- [[uint64_t_6]] - code
+- [[unordered_map_2]] - code
+- [[unordered_set]] - code
+- [[usage_of_mapped_]] - code - src/step/reader_impl.h
+- [[usages_]] - code - src/step/reader_impl.h
+- [[without_context_]] - code - src/step/reader_impl.h
+- [[work_]] - code - src/step/reader_impl.h
+- [[work_limit_]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,30 +75,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 5 edges to [[_COMMUNITY_Community 102]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Damage Records]]
-- 3 edges to [[_COMMUNITY_Edge Tessellation]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 53 edges to [[_COMMUNITY_Community 10]]
+- 23 edges to [[_COMMUNITY_Explainer Pages]]
+- 22 edges to [[_COMMUNITY_File Header]]
+- 17 edges to [[_COMMUNITY_Diagnostic Record]]
+- 7 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 3 edges to [[_COMMUNITY_Community 161]]
 - 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 181]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[featurecheck.cpp]] - degree 33, connects to 9 communities
-- [[sample_leaf()]] - degree 14, connects to 5 communities
-- [[Checker]] - degree 17, connects to 2 communities
-- [[check()]] - degree 7, connects to 2 communities
-- [[dot-Checker()]] - degree 4, connects to 2 communities
+- [[Reader]] - degree 170, connects to 20 communities
+- [[dot-read_structure()]] - degree 26, connects to 4 communities
+- [[dot-component_for_product()]] - degree 4, connects to 2 communities
+- [[Readermissing_face()]] - degree 4, connects to 2 communities
+- [[dot-placeholder_surface()]] - degree 3, connects to 1 community

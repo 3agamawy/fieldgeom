@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 31"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_31
 ---
 
 # Scratch
@@ -33,19 +33,19 @@ struct Scratch {
 ## Connections
 - [[Hit]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[Nearest_2]] - `references` [EXTRACTED]
+- [[Nearest_4]] - `references` [EXTRACTED]
 - [[by_rays()]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
 - [[hits]] - `defines` [EXTRACTED]
 - [[near]] - `defines` [EXTRACTED]
 - [[near_stamp]] - `defines` [EXTRACTED]
-- [[ray]] - `defines` [EXTRACTED]
+- [[ray_1]] - `defines` [EXTRACTED]
 - [[scratch_for()]] - `references` [EXTRACTED]
 - [[sign_stamp]] - `defines` [EXTRACTED]
 - [[stack]] - `defines` [EXTRACTED]
 - [[stamp]] - `defines` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_31

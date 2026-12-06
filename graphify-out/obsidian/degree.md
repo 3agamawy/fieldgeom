@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 138"
+community: "Fixture Solid Builders"
 location: "L523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Fixture_Solid_Builders
 ---
 
 # degree
@@ -24,4 +24,4 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:523](vscode://file/C:/Users/3ag
 ## Connections
 - [[Form]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostic Severity"
+community: "File Header"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/File_Header
 ---
 
 # Transform
@@ -22,4 +22,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[Readerplacement_from_relationship()]] - `references` [EXTRACTED]
 - [[matrix()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/File_Header

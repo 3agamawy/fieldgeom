@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Fixture Part Writers"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Fixture_Part_Writers
 ---
 
 # suppressed
@@ -24,4 +24,4 @@ in [[history.h]] · [include/fieldgeom/graph/history.h:37](vscode://file/C:/User
 ## Connections
 - [[SetSuppressed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

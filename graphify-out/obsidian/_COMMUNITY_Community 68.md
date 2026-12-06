@@ -14,32 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
-- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
-- [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
-- [[Features_6]] - code - include/fieldgeom/brep/face_set.h
-- [[None_3]] - code - include/fieldgeom/brep/face_set.h
-- [[Rays]] - code - include/fieldgeom/brep/face_set.h
-- [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_6]] - code - include/fieldgeom/brep/face_set.h
-- [[bound_only_2]] - code - include/fieldgeom/brep/face_set.h
-- [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
-- [[closed_3]] - code - include/fieldgeom/brep/face_set.h
-- [[closest_3]] - code - include/fieldgeom/brep/face_set.h
-- [[exact_4]] - code - include/fieldgeom/brep/face_set.h
-- [[face_10]] - code - include/fieldgeom/brep/face_set.h
-- [[faces_10]] - code - include/fieldgeom/brep/face_set.h
-- [[gradient_3]] - code - include/fieldgeom/brep/face_set.h
-- [[has_closest_1]] - code - include/fieldgeom/brep/face_set.h
-- [[id_13]] - code - include/fieldgeom/brep/face_set.h
-- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
-- [[lower_ok_2]] - code - include/fieldgeom/brep/face_set.h
-- [[sign_by]] - code - include/fieldgeom/brep/face_set.h
-- [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_31]] - code
-- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
-- [[upper_ok_2]] - code - include/fieldgeom/brep/face_set.h
-- [[value_9]] - code - include/fieldgeom/brep/face_set.h
+- [[AnyPerpendicular]] - code
+- [[Arithmetic]] - code
+- [[BaseName]] - code
+- [[BrepModel]] - code
+- [[ComposeAndInverse]] - code
+- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - code
+- [[CrossIsRightHanded]] - code
+- [[DefaultIsIdentity]] - code
+- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - code
+- [[IsFinite]] - code
+- [[KeepsOrderCountsAndCaps]] - code
+- [[KindNamesAndExactness]] - code
+- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - code
+- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - code
+- [[MakeFrameRejectsBadInput]] - code
+- [[NullContextNeverCancels]] - code
+- [[SeverityNames]] - code
+- [[StandardExamples]] - code
+- [[TEST()_19]] - code - tests/core_test.cpp
+- [[bytes_of()]] - code - tests/core_test.cpp
+- [[mt19937_64_7]] - code
+- [[random_vec()]] - code - tests/core_test.cpp
+- [[span_10]] - code
+- [[string_44]] - code
+- [[uint8_t_3]] - code
+- [[uniform()_1]] - code - tests/core_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,17 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Edge Tessellation]]
-- 3 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
 
 ## Top bridge nodes
-- [[FaceSetSample]] - degree 15, connects to 5 communities
-- [[FaceSetInfo]] - degree 15, connects to 4 communities
-- [[SignBy]] - degree 6, connects to 1 community
-- [[FaceSetinfo()]] - degree 3, connects to 1 community
+- [[TEST()_19]] - degree 31, connects to 8 communities
+- [[random_vec()]] - degree 5, connects to 2 communities
+- [[bytes_of()]] - degree 5, connects to 1 community
+- [[uniform()_1]] - degree 4, connects to 1 community

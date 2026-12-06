@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 6"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_6
 ---
 
 # zero_ok
@@ -24,4 +24,4 @@ in [[compile.cpp]] · [src/compile/compile.cpp:45](vscode://file/C:/Users/3agama
 ## Connections
 - [[Size]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_6

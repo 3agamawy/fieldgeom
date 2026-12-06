@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Surface and Curve Kinds
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,35 +18,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-operator()()]] - code - src/graph/history.cpp
-- [[dot-operator()()_1]] - code - src/graph/history.cpp
-- [[AddDatum]] - code - include/fieldgeom/graph/history.h
-- [[AddNode]] - code - include/fieldgeom/graph/history.h
-- [[DeclareFeature]] - code - include/fieldgeom/graph/history.h
-- [[Node_13]] - code
-- [[RemoveDatum]] - code - include/fieldgeom/graph/history.h
-- [[RemoveFeature]] - code - include/fieldgeom/graph/history.h
-- [[RemoveNode]] - code - include/fieldgeom/graph/history.h
-- [[SetFeature]] - code - include/fieldgeom/graph/history.h
-- [[SetNode]] - code - include/fieldgeom/graph/history.h
-- [[SetParam]] - code - include/fieldgeom/graph/history.h
-- [[SetRoot]] - code - include/fieldgeom/graph/history.h
-- [[SetSuppressed]] - code - include/fieldgeom/graph/history.h
-- [[TypeOf]] - code - src/graph/history.cpp
-- [[datum_1]] - code - include/fieldgeom/graph/history.h
-- [[feature_3]] - code - include/fieldgeom/graph/history.h
-- [[feature_4]] - code - include/fieldgeom/graph/history.h
-- [[id_10]] - code - include/fieldgeom/graph/history.h
-- [[id_11]] - code - include/fieldgeom/graph/history.h
-- [[id_12]] - code - include/fieldgeom/graph/history.h
-- [[node_12]] - code - include/fieldgeom/graph/history.h
-- [[node_14]] - code - include/fieldgeom/graph/history.h
-- [[node_15]] - code - include/fieldgeom/graph/history.h
-- [[node_16]] - code - include/fieldgeom/graph/history.h
-- [[root_5]] - code - include/fieldgeom/graph/history.h
-- [[string_45]] - code
-- [[suppressed_1]] - code - include/fieldgeom/graph/history.h
-- [[value_8]] - code - include/fieldgeom/graph/history.h
+- [[dot-face()_1]] - code - src/feature/check.cpp
+- [[dot-of()_1]] - code - src/feature/check.cpp
+- [[L5 not checked is a state of its own and is never reported as ok]] - rationale - docs/DECISIONS.md
+- [[Leaf_3]] - code
+- [[Shape_12]] - code
+- [[State_3]] - code
+- [[Status_5]] - code
+- [[check()_2]] - code - src/feature/check.cpp
+- [[coverage()]] - code - src/feature/check.cpp
+- [[face_count()_1]] - code - src/feature/check.cpp
+- [[face_exists()]] - code - src/feature/check.cpp
+- [[face_text()_1]] - code - src/feature/check.cpp
+- [[featurecheck.cpp]] - code - src/feature/check.cpp
+- [[finite()]] - code - src/feature/check.cpp
+- [[has_axis()]] - code - src/feature/check.cpp
+- [[is_primitive()_1]] - code - src/feature/check.cpp
+- [[node_text()_1]] - code - src/feature/check.cpp
+- [[nodes_under()]] - code - src/feature/check.cpp
+- [[note()]] - code - src/feature/check.cpp
+- [[rank()]] - code - src/feature/check.cpp
+- [[sample_leaf()]] - code - src/feature/check.cpp
+- [[set]] - code
+- [[shape_of()]] - code - src/feature/check.cpp
+- [[state_name()]] - code - src/feature/check.cpp
+- [[string_37]] - code
+- [[string_view_22]] - code
+- [[uint32_t_24]] - code
+- [[uint64_t_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,16 +55,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Web Stack Licences]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 95]]
+- 13 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 120]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 - 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
 
 ## Top bridge nodes
-- [[SetParam]] - degree 6, connects to 2 communities
-- [[SetSuppressed]] - degree 6, connects to 2 communities
-- [[AddDatum]] - degree 5, connects to 2 communities
-- [[DeclareFeature]] - degree 5, connects to 2 communities
-- [[SetFeature]] - degree 5, connects to 2 communities
+- [[featurecheck.cpp]] - degree 33, connects to 9 communities
+- [[sample_leaf()]] - degree 14, connects to 6 communities
+- [[check()_2]] - degree 7, connects to 3 communities
+- [[dot-face()_1]] - degree 11, connects to 2 communities
+- [[dot-of()_1]] - degree 10, connects to 2 communities

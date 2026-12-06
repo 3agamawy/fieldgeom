@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 45"
+community: "Assembly Representation Mapping"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Assembly_Representation_Mapping
 ---
 
 # U14: the C1 pass criteria are explained and confirmed before C1 starts
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:25](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[C1 cusp test and sweep tests]] - `references` [EXTRACTED]
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_45
+#graphify/rationale #graphify/EXTRACTED #community/Assembly_Representation_Mapping

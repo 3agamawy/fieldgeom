@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "View Page Builder"
+community: "JSON Writer"
 location: "L432"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/JSON_Writer
 ---
 
 # Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume
@@ -38,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:453](vscode://file/C:/Users/3agamawy/fiel
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer

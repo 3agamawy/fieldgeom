@@ -1,12 +1,12 @@
 ---
 source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 170"
+community: "Diagnostic Severity"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Diagnostic_Severity
 ---
 
 # Block
@@ -31,10 +31,10 @@ struct Block {
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[block_1]] - `defines` [EXTRACTED]
-- [[block_with_hole()_1]] - `references` [EXTRACTED]
+- [[block_with_hole()]] - `references` [EXTRACTED]
 - [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[g_1]] - `defines` [EXTRACTED]
+- [[g_2]] - `defines` [EXTRACTED]
 - [[hole]] - `defines` [EXTRACTED]
-- [[part_2]] - `defines` [EXTRACTED]
+- [[part_8]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

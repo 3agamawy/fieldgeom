@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Assembly Reader"
-location: "L65"
+community: "Community 64"
+location: "L50"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Assembly_Reader
+  - graphify/EXTRACTED
+  - community/Community_64
 ---
 
 # cross()
@@ -14,21 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:65)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:50](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:50)
 
-```cpp
-inline IVec3 cross(const IVec3& a, const IVec3& b) {
-  return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
-}
+```python
+def cross(a, b):
+    return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IVec3]] - `references` [EXTRACTED]
-- [[in_ruled()]] - `calls` [INFERRED]
-- [[in_sphere()]] - `calls` [INFERRED]
-- [[ivec.h]] - `contains` [EXTRACTED]
-- [[on_path()]] - `calls` [INFERRED]
-- [[random_frame()_1]] - `calls` [INFERRED]
+- [[bracket_solid()]] - `calls` [EXTRACTED]
+- [[check_solid()]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[make_frame()]] - `calls` [EXTRACTED]
+- [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_64

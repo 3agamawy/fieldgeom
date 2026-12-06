@@ -14,53 +14,53 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_2]] - code - tools/gen_step_fixtures.py
-- [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
-- [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
-- [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
-- [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
-- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
-- [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
-- [[The transform first b, then a.]] - rationale - tools/gen_step_fixtures.py
-- [[What a reader holds after converting a written value (v  k)  k.]] - rationale - tools/gen_step_fixtures.py
-- [[Writes one solid. Returns (its instance, what the tests expect of it).]] - rationale - tools/gen_step_fixtures.py
-- [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - rationale - tools/gen_step_fixtures.py
-- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
-- [[check_solid()]] - code - tools/gen_step_fixtures.py
-- [[compose()]] - code - tools/gen_step_fixtures.py
-- [[cross()]] - code - tools/gen_step_fixtures.py
-- [[curve_param()]] - code - tools/gen_step_fixtures.py
-- [[curve_point()]] - code - tools/gen_step_fixtures.py
-- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
-- [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()]] - code - tools/gen_step_fixtures.py
-- [[edge_range()]] - code - tools/gen_step_fixtures.py
-- [[emit_solid()]] - code - tools/gen_step_fixtures.py
-- [[expand()]] - code - tools/gen_step_fixtures.py
-- [[find()]] - code - tools/gen_step_fixtures.py
-- [[flag()]] - code - tools/gen_step_fixtures.py
-- [[frame_of()]] - code - tools/gen_step_fixtures.py
-- [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
-- [[grow()_1]] - code - tools/gen_step_fixtures.py
-- [[inverse()]] - code - tools/gen_step_fixtures.py
-- [[lengths()]] - code - tools/gen_step_fixtures.py
-- [[make_frame()]] - code - tools/gen_step_fixtures.py
-- [[math]] - concept
-- [[mul()]] - code - tools/gen_step_fixtures.py
-- [[norm()]] - code - tools/gen_step_fixtures.py
-- [[open_shell()]] - code - tools/gen_step_fixtures.py
-- [[pcurve()]] - code - tools/gen_step_fixtures.py
-- [[place()]] - code - tools/gen_step_fixtures.py
-- [[point_line_distance()]] - code - tools/gen_step_fixtures.py
-- [[reversed_loop()]] - code - tools/gen_step_fixtures.py
-- [[rotate()]] - code - tools/gen_step_fixtures.py
-- [[scaled()]] - code - tools/gen_step_fixtures.py
-- [[shell_stats()]] - code - tools/gen_step_fixtures.py
-- [[sub()]] - code - tools/gen_step_fixtures.py
-- [[surf_project()]] - code - tools/gen_step_fixtures.py
-- [[to_world()_1]] - code - tools/gen_step_fixtures.py
-- [[tw()]] - code - tools/gen_step_fixtures.py
-- [[unit()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-before_value()]] - code - include/fieldgeom/core/json.h
+- [[dot-begin_array()]] - code - include/fieldgeom/core/json.h
+- [[dot-begin_object()]] - code - include/fieldgeom/core/json.h
+- [[dot-close()]] - code - include/fieldgeom/core/json.h
+- [[dot-count()_1]] - code - include/fieldgeom/core/json.h
+- [[dot-end_array()]] - code - include/fieldgeom/core/json.h
+- [[dot-end_object()]] - code - include/fieldgeom/core/json.h
+- [[dot-exact()]] - code - include/fieldgeom/core/json.h
+- [[dot-flag()]] - code - include/fieldgeom/core/json.h
+- [[dot-integer()]] - code - include/fieldgeom/core/json.h
+- [[dot-key()]] - code - include/fieldgeom/core/json.h
+- [[dot-null()]] - code - include/fieldgeom/core/json.h
+- [[dot-number()]] - code - include/fieldgeom/core/json.h
+- [[dot-separate()]] - code - include/fieldgeom/core/json.h
+- [[dot-single()]] - code - include/fieldgeom/core/json.h
+- [[dot-take()]] - code - include/fieldgeom/core/json.h
+- [[dot-text()]] - code - include/fieldgeom/core/json.h
+- [[JsonWriter]] - code - include/fieldgeom/core/json.h
+- [[JsonWriterbefore_value()]] - code - src/core/json.cpp
+- [[JsonWriterbegin_array()]] - code - src/core/json.cpp
+- [[JsonWriterbegin_object()]] - code - src/core/json.cpp
+- [[JsonWriterclose()]] - code - src/core/json.cpp
+- [[JsonWritercount()]] - code - src/core/json.cpp
+- [[JsonWriterend_array()]] - code - src/core/json.cpp
+- [[JsonWriterend_object()]] - code - src/core/json.cpp
+- [[JsonWriterexact()]] - code - src/core/json.cpp
+- [[JsonWriterflag()]] - code - src/core/json.cpp
+- [[JsonWriterinteger()]] - code - src/core/json.cpp
+- [[JsonWriterkey()]] - code - src/core/json.cpp
+- [[JsonWriternull()]] - code - src/core/json.cpp
+- [[JsonWriternumber()]] - code - src/core/json.cpp
+- [[JsonWriterseparate()]] - code - src/core/json.cpp
+- [[JsonWritersingle()]] - code - src/core/json.cpp
+- [[JsonWritertake()]] - code - src/core/json.cpp
+- [[JsonWritertext()]] - code - src/core/json.cpp
+- [[after_key_]] - code - include/fieldgeom/core/json.h
+- [[append_string()_1]] - code - src/core/json.cpp
+- [[json.cpp]] - code - src/core/json.cpp
+- [[json_string()]] - code - src/core/json.cpp
+- [[levels_]] - code - include/fieldgeom/core/json.h
+- [[out_]] - code - include/fieldgeom/core/json.h
+- [[size_t_5]] - code
+- [[string_23]] - code
+- [[string_24]] - code
+- [[string_view_13]] - code
+- [[utf8_length()]] - code - src/core/json.cpp
+- [[vector_27]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,18 +70,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_Community 31]]
-- 21 edges to [[_COMMUNITY_File Header]]
-- 6 edges to [[_COMMUNITY_Community 163]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
+- 12 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Expected Shell Data]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
 
 ## Top bridge nodes
-- [[gen_step_fixtures.py]] - degree 65, connects to 8 communities
-- [[emit_solid()]] - degree 19, connects to 3 communities
-- [[mul()]] - degree 18, connects to 2 communities
-- [[check_solid()]] - degree 17, connects to 2 communities
-- [[math]] - degree 15, connects to 2 communities
+- [[JsonWriter]] - degree 64, connects to 10 communities
+- [[json.cpp]] - degree 24, connects to 4 communities

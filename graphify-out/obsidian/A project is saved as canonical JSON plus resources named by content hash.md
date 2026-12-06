@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 8"
+community: "Exchange-File Records"
 location: "L1101"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Exchange-File_Records
 ---
 
 # A project is saved as canonical JSON plus resources named by content hash
@@ -26,4 +26,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1171](vscode://file/C:/Users/3agamawy/fie
 - [[Large imported data is named by content hash (ResourceId), not stored in the graph]] - `references` [INFERRED]
 - [[Project model (section 12.4) Project, Part, Assembly, Resources, Graph now; Stock, Setup, Tool, Operation, Toolpath, Post later]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

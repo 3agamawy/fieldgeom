@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Diagnostics Counts
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,38 +17,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ACancelledJobBuildsNothing]] - code
-- [[APartAloneIsItsSolid]] - code
-- [[AnAssemblyThatBreaksItsPromisesIsReported]] - code
-- [[AnAssemblyThatExpandsBeyondTheLimitIsRefused]] - code
-- [[AnImportWithoutASolidHasNoProgram]] - code
-- [[BuildingTwiceGivesTheSameField]] - code
-- [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - code
-- [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - code
-- [[RefPart]] - code - tests/assembly_test.cpp
-- [[Scene_8]] - code
-- [[ScenePtr]] - code - tests/assembly_test.cpp
-- [[TEST()_14]] - code - tests/assembly_test.cpp
-- [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - code
-- [[WhatASolidCannotAnswerIsInTheDiagnostics]] - code
-- [[assembly_points()]] - code - tests/assembly_test.cpp
-- [[box_of()_1]] - code - tests/assembly_test.cpp
-- [[import_step()]] - code - tests/brep_support.h
-- [[loaded()]] - code - tests/face_set_test.cpp
-- [[mt19937_64_5]] - code
-- [[names()]] - code - tests/assembly_test.cpp
-- [[part_6]] - code - tests/assembly_test.cpp
-- [[path_8]] - code - tests/assembly_test.cpp
-- [[program_3]] - code - tests/assembly_test.cpp
-- [[reference()]] - code - tests/assembly_test.cpp
-- [[scene_of()]] - code - tests/assembly_test.cpp
-- [[shared_ptr_10]] - code
-- [[string_39]] - code
-- [[string_40]] - code
-- [[tower()]] - code - tests/assembly_test.cpp
-- [[truth()]] - code - tests/assembly_test.cpp
-- [[uint32_t_24]] - code
-- [[vector_38]] - code
+- [[dot-empty()]] - code - include/fieldgeom/graph/feature.h
+- [[dot-find()_1]] - code - include/fieldgeom/graph/feature.h
+- [[dot-find_datum()]] - code - include/fieldgeom/graph/feature.h
+- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
+- [[Datum]] - code - include/fieldgeom/graph/feature.h
+- [[DatumId]] - code - include/fieldgeom/graph/feature.h
+- [[Features]] - code - include/fieldgeom/graph/feature.h
+- [[Features_6]] - code
+- [[Featuresfind_datum()]] - code - src/graph/feature.cpp
+- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
+- [[Resolved]] - code - include/fieldgeom/graph/feature.h
+- [[args_2]] - code - include/fieldgeom/graph/feature.h
+- [[by_name]] - code - include/fieldgeom/graph/feature.h
+- [[count_references()]] - code - src/graph/feature.cpp
+- [[datums]] - code - include/fieldgeom/graph/feature.h
+- [[faces_6]] - code - include/fieldgeom/graph/feature.h
+- [[how]] - code - include/fieldgeom/graph/feature.h
+- [[id_11]] - code - include/fieldgeom/graph/feature.h
+- [[kind_12]] - code - include/fieldgeom/graph/feature.h
+- [[list_3]] - code - include/fieldgeom/graph/feature.h
+- [[missing_1]] - code - include/fieldgeom/graph/feature.h
+- [[name_18]] - code - include/fieldgeom/graph/feature.h
+- [[next_datum]] - code - include/fieldgeom/graph/feature.h
+- [[next_feature]] - code - include/fieldgeom/graph/feature.h
+- [[not_found]] - code - include/fieldgeom/graph/feature.h
+- [[resolve()]] - code - src/graph/feature.cpp
+- [[uint64_t_15]] - code
+- [[v_1]] - code - include/fieldgeom/graph/feature.h
+- [[vector_39]] - code
+- [[waiting_1]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,24 +56,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Damage Records]]
 - 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Geometry Reader]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Edge Tessellation]]
+- 3 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 180]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[TEST()_14]] - degree 27, connects to 8 communities
-- [[loaded()]] - degree 6, connects to 5 communities
-- [[import_step()]] - degree 10, connects to 4 communities
-- [[RefPart]] - degree 13, connects to 3 communities
-- [[assembly_points()]] - degree 8, connects to 3 communities
+- [[Datum]] - degree 14, connects to 6 communities
+- [[Features]] - degree 18, connects to 5 communities
+- [[Resolved]] - degree 7, connects to 3 communities
+- [[resolve()]] - degree 7, connects to 3 communities
+- [[ReferenceCount]] - degree 9, connects to 2 communities

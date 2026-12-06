@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 31"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_31
 ---
 
 # by_rays()
@@ -85,6 +85,7 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[A6 inside or outside by rays in a file with large gaps a known limit, not a question for the user]] - `conceptually_related_to` [INFERRED]
+- [[A7 a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified a known gap, found in three files of the BenchCAD edit set]] - `conceptually_related_to` [INFERRED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[F6 inside or outside by rays six fixed directions; a ray is given up within 4 x tau of a face's edges]] - `rationale_for` [INFERRED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
@@ -98,4 +99,4 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[ray_may_meet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_31

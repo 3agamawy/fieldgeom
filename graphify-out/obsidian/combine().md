@@ -1,12 +1,12 @@
 ---
 source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Diagnostic Severity"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Diagnostic_Severity
 ---
 
 # combine()
@@ -26,9 +26,9 @@ NodeId combine(Graph& g, Kind kind, const std::vector<NodeId>& parts) {
 
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
-- [[Kind_10]] - `references` [EXTRACTED]
+- [[Kind_16]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[oracle_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

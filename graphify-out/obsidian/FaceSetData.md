@@ -41,10 +41,10 @@ struct FaceSet::Data {
 - [[PFace]] - `references` [EXTRACTED]
 - [[PVertex]] - `references` [EXTRACTED]
 - [[boxes]] - `defines` [EXTRACTED]
-- [[edges_5]] - `defines` [EXTRACTED]
+- [[edges_4]] - `defines` [EXTRACTED]
 - [[exact_3]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[faces_8]] - `defines` [EXTRACTED]
+- [[faces_5]] - `defines` [EXTRACTED]
 - [[flip]] - `defines` [EXTRACTED]
 - [[info_2]] - `defines` [EXTRACTED]
 - [[nodes]] - `defines` [EXTRACTED]
@@ -52,8 +52,8 @@ struct FaceSet::Data {
 - [[order]] - `defines` [EXTRACTED]
 - [[reach_2]] - `defines` [EXTRACTED]
 - [[slack]] - `defines` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
 - [[vertices_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

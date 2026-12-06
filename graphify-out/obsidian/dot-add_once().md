@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Byte Sources"
+community: "Expected Face Loops"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Expected_Face_Loops
 ---
 
 # .add_once()
@@ -27,4 +27,4 @@ tags:
 ## Connections
 - [[Diagnostics]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

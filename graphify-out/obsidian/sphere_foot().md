@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 16"
+community: "Community 23"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_23
 ---
 
 # sphere_foot()
@@ -31,9 +31,9 @@ Foot sphere_foot(const Params& k, const IVec3& p) {
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[Foot_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Params_2]] - `references` [EXTRACTED]
+- [[Params_1]] - `references` [EXTRACTED]
 - [[direction()]] - `calls` [INFERRED]
 - [[foot()]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_23

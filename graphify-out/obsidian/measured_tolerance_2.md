@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 55"
+community: "Byte Sources"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Byte_Sources
 ---
 
 # measured_tolerance
@@ -27,4 +27,4 @@ in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:49](vscode://file/C:/Users
 ## Connections
 - [[SolidCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

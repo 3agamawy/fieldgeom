@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-TestImporter()]] - code - tests/api_test.cpp
-- [[Seen]] - code - tests/api_test.cpp
-- [[TestImporter]] - code - tests/api_test.cpp
-- [[atomic]] - code
-- [[cancelled]] - code - tests/api_test.cpp
-- [[finished]] - code - tests/api_test.cpp
-- [[ioImporter]] - code
-- [[promise]] - code
-- [[seen_]] - code - tests/api_test.cpp
-- [[shared_ptr_3]] - code
-- [[started]] - code - tests/api_test.cpp
+- [[dot-find()_5]] - code - src/brep/check.cpp
+- [[Scratch_1]] - code - src/brep/check.cpp
+- [[first_face]] - code - src/brep/check.cpp
+- [[forward]] - code - src/brep/check.cpp
+- [[parent]] - code - src/brep/check.cpp
+- [[touched_edges]] - code - src/brep/check.cpp
+- [[touched_vertices]] - code - src/brep/check.cpp
+- [[uint32_t_9]] - code
+- [[uses]] - code - src/brep/check.cpp
+- [[vector_21]] - code
+- [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,11 +34,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Parser Tests]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[TestImporter]] - degree 9, connects to 4 communities
-- [[Seen]] - degree 8, connects to 1 community
+- [[Scratch_1]] - degree 13, connects to 2 communities

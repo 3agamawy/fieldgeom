@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 106"
-location: "L38"
+community: "Community 109"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_109
 ---
 
 # faces_beyond_edges
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:38)
+in [[report.cpp]] · [src/io/report.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:19)
 
 ```cpp
-  // Faces that can reach beyond their edges and vertices: on spheres, tori and surfaces that
-  // are not exact. When this is not zero the box may be too small.
-  std::uint32_t faces_beyond_edges = 0;
+  std::uint64_t faces_beyond_edges = 0, edges_not_measured = 0, unmeasured = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `defines` [EXTRACTED]
+- [[Totals]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_109

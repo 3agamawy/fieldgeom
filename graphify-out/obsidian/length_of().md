@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 41"
+community: "Fixture Solid Builders"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Fixture_Solid_Builders
 ---
 
 # length_of()
@@ -26,10 +26,10 @@ double length_of(const std::vector<Vec3>& line) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()]] - `calls` [EXTRACTED]
+- [[TEST()_9]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[digest_of()]] - code - tests/determinism_test.cpp
-- [[points_around()]] - code - tests/determinism_test.cpp
-- [[put()_1]] - code - tests/determinism_test.cpp
-- [[string_27]] - code
-- [[uint64_t_14]] - code
-- [[vector_24]] - code
+- [[Model_6]] - code
+- [[edited()]] - code - apps/fg/model.cpp
+- [[load_model()]] - code - apps/fg/model.cpp
+- [[string_22]] - code
+- [[text_of()]] - code - apps/fg/model.cpp
+- [[vector_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
 
 ## Top bridge nodes
-- [[put()_1]] - degree 9, connects to 4 communities
-- [[digest_of()]] - degree 7, connects to 3 communities
-- [[points_around()]] - degree 6, connects to 3 communities
+- [[load_model()]] - degree 9, connects to 5 communities
+- [[edited()]] - degree 7, connects to 3 communities
+- [[text_of()]] - degree 3, connects to 1 community

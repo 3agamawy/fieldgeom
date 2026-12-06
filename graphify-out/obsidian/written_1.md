@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 138"
-location: "L521"
+community: "B-spline Forms"
+location: "L684"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/B-spline_Forms
 ---
 
 # written
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:521](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:521)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:684](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:684)
 
 ```cpp
   const char* written;
@@ -22,6 +22,6 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:521](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Form]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

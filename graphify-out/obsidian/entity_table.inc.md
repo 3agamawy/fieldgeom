@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/entity_table.inc"
 type: "code"
-community: "Expected Geometry Data"
+community: "CLI Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/CLI_Tests
 ---
 
 # entity_table.inc
@@ -346,4 +346,4 @@ Opening comment:
 - [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - `rationale_for` [EXTRACTED]
 - [[schema.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

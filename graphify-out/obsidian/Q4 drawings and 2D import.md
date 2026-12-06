@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "View Page Builder"
+community: "JSON Writer"
 location: "L84"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/JSON_Writer
 ---
 
 # Q4: drawings and 2D import
@@ -34,4 +34,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:84](vscode://file/C:/Users/3agamawy/fiel
 - [[Q4.3 Drawing output (DXF and PDF)]] - `references` [EXTRACTED]
 - [[Q4.4 DXF, DWG and PDF import]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

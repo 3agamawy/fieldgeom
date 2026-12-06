@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 74
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceCloud]] - code - tests/brep_support.h
-- [[FacePoint]] - code - tests/brep_support.h
-- [[NearestFace]] - code - tests/brep_support.h
-- [[Surface_7]] - code
-- [[Twin]] - code - tests/brep_support.h
-- [[chart()]] - code - tests/brep_support.h
-- [[cover_2]] - code - tests/brep_support.h
-- [[distance_5]] - code - tests/brep_support.h
-- [[face_11]] - code - tests/brep_support.h
-- [[face_12]] - code - tests/brep_support.h
-- [[face_cloud()]] - code - tests/brep_support.h
-- [[g_3]] - code - tests/brep_support.h
-- [[loop_points()]] - code - tests/brep_support.h
-- [[nearest_face()]] - code - tests/brep_support.h
-- [[normal_3]] - code - tests/brep_support.h
-- [[on_edge]] - code - tests/brep_support.h
-- [[on_twin_surface()]] - code - tests/brep_support.h
-- [[other_1]] - code - tests/brep_support.h
-- [[point_8]] - code - tests/brep_support.h
-- [[points_5]] - code - tests/brep_support.h
-- [[root_6]] - code - tests/brep_support.h
-- [[surface_point()]] - code - tests/brep_support.h
-- [[uint32_t_33]] - code
+- [[ModelExtent]] - code - include/fieldgeom/io/report.h
+- [[Placeholders for the title, the report and the model that fg view fills in]] - concept - apps/fg/view_page.html
+- [[ViewStats]] - code - apps/fg/view.h
+- [[chord_tolerance]] - code - apps/fg/view.h
+- [[chord_tolerance_1]] - code - include/fieldgeom/io/report.h
+- [[complete_4]] - code - include/fieldgeom/io/report.h
+- [[edges_6]] - code - apps/fg/view.h
+- [[edges_not_drawn]] - code - apps/fg/view.h
+- [[html_text()_1]] - code - apps/fg/view.cpp
+- [[instances_4]] - code - apps/fg/view.h
+- [[instances_complete]] - code - apps/fg/view.h
+- [[matrix()]] - code - apps/fg/view.cpp
+- [[placed_parts]] - code - include/fieldgeom/io/report.h
+- [[segments]] - code - apps/fg/view.h
+- [[solids_7]] - code - include/fieldgeom/io/report.h
+- [[string_48]] - code
+- [[string_view_27]] - code
+- [[tight]] - code - include/fieldgeom/io/report.h
+- [[total]] - code - include/fieldgeom/io/report.h
+- [[uint64_t_27]] - code
+- [[uint64_t_28]] - code
 - [[vector_54]] - code
-- [[winding()]] - code - tests/brep_support.h
+- [[view_model_json()]] - code - apps/fg/view.cpp
+- [[view_page()]] - code - apps/fg/view.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,21 +47,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Damage Records]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
 
 ## Top bridge nodes
-- [[face_cloud()]] - degree 13, connects to 5 communities
-- [[loop_points()]] - degree 9, connects to 5 communities
-- [[winding()]] - degree 8, connects to 5 communities
-- [[FaceCloud]] - degree 10, connects to 4 communities
-- [[on_twin_surface()]] - degree 6, connects to 4 communities
+- [[view_page()]] - degree 11, connects to 5 communities
+- [[ModelExtent]] - degree 18, connects to 3 communities
+- [[view_model_json()]] - degree 9, connects to 3 communities
+- [[matrix()]] - degree 4, connects to 3 communities
+- [[ViewStats]] - degree 11, connects to 2 communities

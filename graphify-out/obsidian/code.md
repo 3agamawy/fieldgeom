@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 10"
-location: "L685"
+community: "Community 138"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_138
 ---
 
 # code
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:685](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:685)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:29)
 
 ```cpp
-  const char* code;
+  std::string code;             // stable identifier, e.g. "step.syntax"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fault]] - `defines` [EXTRACTED]
+- [[Diagnostic]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_138

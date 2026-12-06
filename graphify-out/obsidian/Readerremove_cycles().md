@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Explainer Pages"
 location: "L673"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Explainer_Pages
 ---
 
 # Reader::remove_cycles()
@@ -82,4 +82,4 @@ void Reader::remove_cycles() {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Explainer_Pages

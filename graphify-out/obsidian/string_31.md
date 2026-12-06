@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 27"
+community: "Geometry Reader"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Geometry_Reader
 ---
 
 # string
@@ -17,8 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerdiag()]] - `references` [EXTRACTED]
-- [[Readerlabel()]] - `references` [EXTRACTED]
-- [[Readertype_text()]] - `references` [EXTRACTED]
+- [[dot-fail()_3]] - `references` [EXTRACTED]
+- [[Engineimport_file()]] - `references` [EXTRACTED]
+- [[Engineload_file()]] - `references` [EXTRACTED]
+- [[JobCore]] - `references` [EXTRACTED]
+- [[Jobfailure()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

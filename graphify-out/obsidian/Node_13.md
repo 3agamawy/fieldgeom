@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Fixture Part Writers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Fixture_Part_Writers
 ---
 
 # Node
@@ -20,4 +20,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[AddNode]] - `references` [EXTRACTED]
 - [[SetNode]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

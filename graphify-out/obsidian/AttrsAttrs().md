@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 11"
+community: "Brief, Phases and Plan"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Brief_Phases_and_Plan
 ---
 
 # Attrs::Attrs()
@@ -106,4 +106,4 @@ Attrs::Attrs() {
 - [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

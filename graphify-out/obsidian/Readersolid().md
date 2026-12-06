@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Diagnostic Record"
 location: "L407"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Diagnostic_Record
 ---
 
 # Reader::solid()
@@ -62,4 +62,4 @@ void Reader::solid(Inst s) {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

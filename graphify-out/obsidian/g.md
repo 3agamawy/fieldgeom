@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 124"
-location: "L50"
+community: "Community 21"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_21
 ---
 
 # g
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:50)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:75)
 
 ```cpp
-  IAffine to_local;       // world -> the leaf's own frame
-  Interval stretch{1.0};  // a world distance is an own-frame distance times a factor in here
-  double g = 1.0;         // transpose(M) * M = g * (I + E), M the matrix of to_local, and
+  bool exact = false;  // evaluated. Otherwise only the box counts
+  bool boxed = false;  // `box` contains the whole face
+  SurfaceGeom g;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placement]] - `defines` [EXTRACTED]
+- [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_21

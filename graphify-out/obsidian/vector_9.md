@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[number_at()]] - `references` [EXTRACTED]
-- [[run()]] - `references` [EXTRACTED]
-- [[unbase64()]] - `references` [EXTRACTED]
+- [[words()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

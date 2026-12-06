@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Byte Sources"
+community: "Expected Face Loops"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Expected_Face_Loops
 ---
 
 # totals_
@@ -24,4 +24,4 @@ in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:77](vscode://file/C:
 ## Connections
 - [[Diagnostics]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

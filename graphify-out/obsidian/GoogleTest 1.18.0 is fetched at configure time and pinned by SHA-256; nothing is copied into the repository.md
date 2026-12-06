@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "rationale"
-community: "Assembly Representation Mapping"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_34
 ---
 
 # GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository
@@ -42,4 +42,4 @@ Groups it belongs to:
 - [[T9 dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

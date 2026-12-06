@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 127"
-location: "L454"
+community: "B-rep Topology Types"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/B-rep_Topology_Types
 ---
 
 # TEST()
@@ -14,34 +14,71 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:454](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:68)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:419)
-- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
-- [`Reader.ABSplineSurfaceKeepsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:525)
-- [`Reader.ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:580)
-- [`Reader.ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:597): Whatever keeps the box from being known is said, and then there is no box: a face without one leaves nothing to say about its solid, which is better than a box that might not hold it.
-- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:632)
-- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:655)
+- [`Cli.SaysHowItIsUsed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:68)
+- [`Cli.WrongUsageIsAnErrorWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:82)
+- [`Cli.InspectSaysWhatIsInAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:99)
+- [`Cli.TheExitCodeSaysWhetherTheModelHasErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:111)
+- [`Cli.ProbeSaysWhatTheFieldIsAtAPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:130)
+- [`Cli.ProbeNamesTheOccurrenceAndWritesJson`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:151)
+- [`Cli.ProbeReadsManyPointsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:171)
+- [`Cli.ProbeRefusesWhatItCannotAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:208)
+- [`Cli.ProbeAnswersForAShapeFileAndNamesTheNode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:238): A shape file is probed like a STEP file. It has no part and no face of a file to name: the answer names the node of the graph whose surface is nearest.
+- [`Cli.ViewCutsAShapeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:280): `fg view` cuts a shape file like any other model. There are no edges to draw, and that is not called "no solid": the shape has a field.
+- [`Cli.FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:311): `fg features`: what the shape is as a design. Every feature with its state, every surface accounted for, every reference counted by how it was resolved.
+- [`Cli.FeaturesSaysWhatAnEditDidToAFeature`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:357): An edit from the command line: a parameter is set by a command before the field is built. The hole that is too wide (criterion 26) says what happened, where, and what to do.
+- [`Cli.ViewWritesOnePagePerModelAndAnIndex`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:407)
+- [`Cli.ViewCallsAFileWithoutASolidNoSolidAndNotFailed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:446)
+- [`Slices.ThePlanesCutAcrossEachAxisAndReachBeyondTheModel`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:534): The planes cut the box of the field across each axis and reach beyond it on every side.
+- [`Slices.EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:578): What the picture shows is what the probe says: every sample of every slice is the probe at its point, bit for bit, and the page carries those very bits. The same holds for a shape file, which has no imported solid at all.
+- [`Slices.AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:625)
+- [`Cli.ViewTakesTheNumberOfSlices`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:645)
+- [`View.ThePageHoldsTheReportAndTheEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:668)
+- [`View.AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:699)
+- [`View.NamesFromAFileCannotBreakThePage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:718)
 <!-- context:end -->
 
 ## Connections
-- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
-- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - `references` [EXTRACTED]
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - `references` [EXTRACTED]
-- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [INFERRED]
-- [[Reader]] - `references` [EXTRACTED]
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - `references` [EXTRACTED]
-- [[UnitVariantsAreTheSamePart]] - `references` [EXTRACTED]
-- [[expect_accounting()]] - `calls` [EXTRACTED]
-- [[import()]] - `calls` [EXTRACTED]
-- [[near]] - `calls` [INFERRED]
-- [[read_file()_2]] - `calls` [EXTRACTED]
-- [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[spline_surface()]] - `calls` [EXTRACTED]
-- [[with_spline_surface()]] - `calls` [EXTRACTED]
+- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - `references` [EXTRACTED]
+- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - `references` [EXTRACTED]
+- [[Cli]] - `references` [EXTRACTED]
+- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - `references` [EXTRACTED]
+- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - `references` [EXTRACTED]
+- [[FeaturesSaysWhatAnEditDidToAFeature]] - `references` [EXTRACTED]
+- [[InspectSaysWhatIsInAFile]] - `references` [EXTRACTED]
+- [[NamesFromAFileCannotBreakThePage]] - `references` [EXTRACTED]
+- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - `references` [EXTRACTED]
+- [[ProbeNamesTheOccurrenceAndWritesJson]] - `references` [EXTRACTED]
+- [[ProbeReadsManyPointsFromAFile]] - `references` [EXTRACTED]
+- [[ProbeRefusesWhatItCannotAnswer]] - `references` [EXTRACTED]
+- [[ProbeSaysWhatTheFieldIsAtAPoint]] - `references` [EXTRACTED]
+- [[SaysHowItIsUsed]] - `references` [EXTRACTED]
+- [[Slices]] - `references` [EXTRACTED]
+- [[TheExitCodeSaysWhetherTheModelHasErrors]] - `references` [EXTRACTED]
+- [[ThePageHoldsTheReportAndTheEdges]] - `references` [EXTRACTED]
+- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - `references` [EXTRACTED]
+- [[View]] - `references` [EXTRACTED]
+- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - `references` [EXTRACTED]
+- [[ViewCutsAShapeFile]] - `references` [EXTRACTED]
+- [[ViewTakesTheNumberOfSlices]] - `references` [EXTRACTED]
+- [[ViewWritesOnePagePerModelAndAnIndex]] - `references` [EXTRACTED]
+- [[WrongUsageIsAnErrorWithAReason]] - `references` [EXTRACTED]
+- [[cli_test.cpp]] - `contains` [EXTRACTED]
+- [[count()]] - `calls` [EXTRACTED]
+- [[data()]] - `calls` [EXTRACTED]
+- [[fresh_folder()]] - `calls` [EXTRACTED]
+- [[json_number()]] - `calls` [EXTRACTED]
+- [[load()_1]] - `calls` [EXTRACTED]
+- [[load_path()]] - `calls` [EXTRACTED]
+- [[next_text()]] - `calls` [EXTRACTED]
+- [[number_at()]] - `calls` [EXTRACTED]
+- [[read_file()_1]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
+- [[scene_4]] - `calls` [EXTRACTED]
+- [[shape()]] - `calls` [EXTRACTED]
+- [[unbase64()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

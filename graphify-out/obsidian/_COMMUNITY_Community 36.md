@@ -14,41 +14,41 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CoEdge]] - code - include/fieldgeom/brep/model.h
-- [[Face]] - code - include/fieldgeom/brep/model.h
-- [[Loop]] - code - include/fieldgeom/brep/model.h
-- [[Shell]] - code - include/fieldgeom/brep/model.h
-- [[Solid]] - code - include/fieldgeom/brep/model.h
-- [[SourceRef]] - code - include/fieldgeom/core/diagnostic.h
-- [[Vertex]] - code - include/fieldgeom/brep/model.h
-- [[closed_1]] - code - include/fieldgeom/brep/model.h
-- [[coedges]] - code - include/fieldgeom/brep/model.h
-- [[complete_2]] - code - include/fieldgeom/brep/model.h
-- [[edge_2]] - code - include/fieldgeom/brep/model.h
-- [[entity_id]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type]] - code - include/fieldgeom/core/diagnostic.h
-- [[faces_7]] - code - include/fieldgeom/brep/model.h
-- [[is_void_1]] - code - include/fieldgeom/brep/model.h
-- [[loops]] - code - include/fieldgeom/brep/model.h
-- [[name_14]] - code - include/fieldgeom/brep/model.h
-- [[name_15]] - code - include/fieldgeom/brep/model.h
-- [[point_4]] - code - include/fieldgeom/brep/model.h
-- [[reversed]] - code - include/fieldgeom/brep/model.h
-- [[same_cycle()]] - code - tests/reader_test.cpp
-- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
-- [[shells_1]] - code - include/fieldgeom/brep/model.h
-- [[source_5]] - code - include/fieldgeom/brep/model.h
-- [[source_6]] - code - include/fieldgeom/brep/model.h
-- [[source_7]] - code - include/fieldgeom/brep/model.h
-- [[source_8]] - code - include/fieldgeom/brep/model.h
-- [[string_34]] - code
-- [[string_view_20]] - code
-- [[surface_5]] - code - include/fieldgeom/brep/model.h
-- [[to_boundary()]] - code - tests/brep_support.h
-- [[uint32_t_22]] - code
-- [[vector_34]] - code
-- [[vertex_2]] - code - include/fieldgeom/brep/model.h
-- [[write_shell()]] - code - src/io/report.cpp
+- [[As built in step 2 an import becomes one field, apiScene]] - concept - docs/ARCHITECTURE.md
+- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
+- [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - rationale - docs/DECISIONS.md
+- [[FaceSet_5]] - code
+- [[Features_4]] - code
+- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
+- [[Scene]] - code - include/fieldgeom/api/scene.h
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child]] - code - include/fieldgeom/api/scene.h
+- [[components_1]] - code - include/fieldgeom/api/scene.h
+- [[diagnostics_4]] - code - include/fieldgeom/api/scene.h
+- [[face_11]] - code - include/fieldgeom/api/scene.h
+- [[features_5]] - code - include/fieldgeom/api/scene.h
+- [[graph_2]] - code - include/fieldgeom/api/scene.h
+- [[has_face]] - code - include/fieldgeom/api/scene.h
+- [[import]] - code - include/fieldgeom/api/scene.h
+- [[known_2]] - code - include/fieldgeom/api/scene.h
+- [[node_6]] - code - include/fieldgeom/api/scene.h
+- [[node_7]] - code - include/fieldgeom/api/scene.h
+- [[occurrences_1]] - code - include/fieldgeom/api/scene.h
+- [[parent_1]] - code - include/fieldgeom/api/scene.h
+- [[part_5]] - code - include/fieldgeom/api/scene.h
+- [[part_6]] - code - include/fieldgeom/api/scene.h
+- [[path_8]] - code - include/fieldgeom/api/scene.h
+- [[program_4]] - code - include/fieldgeom/api/scene.h
+- [[root_2]] - code - include/fieldgeom/api/scene.h
+- [[root_3]] - code - include/fieldgeom/api/scene.h
+- [[set_3]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_10]] - code
+- [[solid_4]] - code - include/fieldgeom/api/scene.h
+- [[solid_5]] - code - include/fieldgeom/api/scene.h
+- [[solids_4]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_19]] - code
+- [[vector_33]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,35 +58,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Edge Tessellation]]
-- 4 edges to [[_COMMUNITY_Community 116]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_JSON Writer]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 
 ## Top bridge nodes
-- [[SourceRef]] - degree 22, connects to 12 communities
-- [[Face]] - degree 23, connects to 8 communities
-- [[to_boundary()]] - degree 6, connects to 5 communities
-- [[Shell]] - degree 13, connects to 4 communities
-- [[same_cycle()]] - degree 5, connects to 4 communities
+- [[Scene]] - degree 22, connects to 6 communities
+- [[PatchInfo]] - degree 14, connects to 3 communities
+- [[SceneSolid]] - degree 10, connects to 2 communities
+- [[SceneOccurrence]] - degree 7, connects to 2 communities

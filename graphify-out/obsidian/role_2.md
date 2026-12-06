@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 11"
-location: "L24"
+community: "Community 103"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_103
 ---
 
 # role
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.h]] · [src/step/schema.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:24)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:152](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:152)
 
 ```cpp
-#define FG_CLASS(pattern, role, label)
+  std::string role;  // empty: the face is under a maker of the feature but has no name
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ent]] - `case_of` [EXTRACTED]
+- [[Owner]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_103

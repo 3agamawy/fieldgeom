@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 56"
-location: "L54"
+community: "Fixture Shell Emission"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Fixture_Shell_Emission
 ---
 
 # name
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:54)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:102)
 
 ```cpp
   std::string name;
@@ -22,6 +22,6 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:54](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Component]] - `defines` [EXTRACTED]
+- [[Param]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

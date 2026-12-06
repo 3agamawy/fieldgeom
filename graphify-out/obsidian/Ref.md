@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 145"
+community: "Community 140"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_140
 ---
 
 # Ref
@@ -26,4 +26,4 @@ in [[part21.h]] · [include/fieldgeom/step/part21.h:33](vscode://file/C:/Users/3
 ## Connections
 - [[ValueKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_140

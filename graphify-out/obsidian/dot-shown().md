@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 92"
+community: "STEP Attribute Names"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/STEP_Attribute_Names
 ---
 
 # .shown()
@@ -35,6 +35,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:180](vscode://file/C:/Users/3agamawy/f
 - [[dot-read_keyword()]] - `calls` [EXTRACTED]
 - [[dot-run()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

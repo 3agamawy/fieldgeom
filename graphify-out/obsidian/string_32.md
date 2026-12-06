@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "CLI Tests"
+community: "Community 40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_40
 ---
 
 # string
@@ -17,10 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `references` [EXTRACTED]
-- [[probe()_1]] - `references` [EXTRACTED]
-- [[read_points()]] - `references` [EXTRACTED]
-- [[text_of()_1]] - `references` [EXTRACTED]
-- [[write_text()]] - `references` [EXTRACTED]
+- [[describe()_1]] - `references` [EXTRACTED]
+- [[error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Census State"
+community: "Community 54"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_54
 ---
 
 # Expect
@@ -28,7 +28,7 @@ enum class Expect : std::uint8_t { Some, Ring, None };
 
 ## Connections
 - [[FaceCheck]] - `references` [EXTRACTED]
-- [[None]] - `case_of` [EXTRACTED]
+- [[None_3]] - `case_of` [EXTRACTED]
 - [[Ring_1]] - `case_of` [EXTRACTED]
 - [[RoleRule]] - `references` [EXTRACTED]
 - [[Some]] - `case_of` [EXTRACTED]
@@ -37,4 +37,4 @@ enum class Expect : std::uint8_t { Some, Ring, None };
 - [[expect_of()]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_54

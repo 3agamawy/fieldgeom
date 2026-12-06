@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Assembly Reader"
+community: "Community 21"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_21
 ---
 
 # odd()
@@ -41,4 +41,4 @@ Tri odd(const FaceSet::Data& d, const PFace& f, const Path& path) {
 - [[in_sphere()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_21

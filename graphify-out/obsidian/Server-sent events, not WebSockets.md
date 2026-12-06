@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Assembly Representation Mapping"
+community: "Community 34"
 location: "L1220"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_34
 ---
 
 # Server-sent events, not WebSockets
@@ -39,4 +39,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1280](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 186
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-ends()]] - code - tools/gen_step_fixtures.py
-- [[Start and end vertex of one use of an edge.]] - rationale - tools/gen_step_fixtures.py
+- [[Failed]] - code - src/step/reader_impl.h
+- [[Ok]] - code - src/step/reader_impl.h
+- [[Placement_1]] - code - src/step/reader_impl.h
+- [[Unsupported_1]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[dot-ends()]] - degree 2, connects to 1 community
+- [[Placement_1]] - degree 4, connects to 1 community

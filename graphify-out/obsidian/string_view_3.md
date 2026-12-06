@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 11"
+community: "Census State"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Census_State
 ---
 
 # string_view
@@ -17,12 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-attr()]] - `references` [EXTRACTED]
-- [[dot-classify()_1]] - `references` [EXTRACTED]
-- [[dot-find()_4]] - `references` [EXTRACTED]
-- [[RawClass]] - `references` [EXTRACTED]
-- [[matches()]] - `references` [EXTRACTED]
-- [[table_error()]] - `references` [EXTRACTED]
-- [[words()]] - `references` [EXTRACTED]
+- [[Diagnosticsadd()]] - `references` [EXTRACTED]
+- [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
+- [[Diagnosticscount()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Census_State

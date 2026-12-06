@@ -1,27 +1,28 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "STEP Attribute Names"
-location: "L19"
+community: "Community 103"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_103
 ---
 
-# Number
+# number
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:19)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:153](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:153)
 
 ```cpp
-  enum class Type : std::uint8_t { Null, Bool, Number, String, Array, Object };
+  std::string role;  // empty: the face is under a maker of the feature but has no name
+  std::uint32_t number = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Type]] - `case_of` [EXTRACTED]
+- [[Owner]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_103

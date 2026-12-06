@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Face Loops"
+community: "Expected Shell Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Expected_Shell_Data
 ---
 
 # string_view
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-report()_2]] - `references` [EXTRACTED]
-- [[first()]] - `references` [EXTRACTED]
-- [[parse()]] - `references` [EXTRACTED]
-- [[wrap()]] - `references` [EXTRACTED]
+- [[number()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

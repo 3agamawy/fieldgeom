@@ -16,32 +16,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Accounting]] - code - include/fieldgeom/io/importer.h
-- [[CensusEntry]] - code - include/fieldgeom/io/importer.h
-- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_4]] - code - include/fieldgeom/io/importer.h
-- [[Never fail silently is enforced by construction an importer produces data or a Diagnostic for every entity]] - rationale - docs/ARCHITECTURE.md
-- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - rationale - docs/PROJECT_BRIEF.md
-- [[Not converted deferred, unsupported and unknown entity types, each with its count]] - concept - apps/fg/view_page.html
-- [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - concept - docs/specs/P1.md
-- [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
-- [[Read]] - code - include/fieldgeom/io/importer.h
-- [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - rationale - docs/DECISIONS.md
-- [[Treatment]] - code - include/fieldgeom/io/importer.h
-- [[Unknown_4]] - code - include/fieldgeom/io/importer.h
-- [[Unsupported_4]] - code - include/fieldgeom/io/importer.h
-- [[count_3]] - code - include/fieldgeom/io/importer.h
-- [[ignored_2]] - code - include/fieldgeom/io/importer.h
-- [[ignored_3]] - code - include/fieldgeom/io/importer.h
-- [[instances_3]] - code - include/fieldgeom/io/importer.h
-- [[kind_15]] - code - include/fieldgeom/io/importer.h
-- [[reported_1]] - code - include/fieldgeom/io/importer.h
-- [[reported_2]] - code - include/fieldgeom/io/importer.h
-- [[treatment_1]] - code - include/fieldgeom/io/importer.h
-- [[type_2]] - code - include/fieldgeom/io/importer.h
-- [[uint64_t_25]] - code
-- [[used_1]] - code - include/fieldgeom/io/importer.h
-- [[used_2]] - code - include/fieldgeom/io/importer.h
+- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - code
+- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
+- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
+- [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
+- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - code
+- [[AnOpenShellIsNeverCertified]] - code
+- [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
+- [[DistanceSignAndFaceAgreeWithTheReferences]] - code
+- [[EveryTestModelIsPreparedInFull]] - code
+- [[FaceSet_6]] - code
+- [[InTrimAgreesWithTheSlowTest]] - code
+- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
+- [[SpecialPositionsKeepEveryPromise]] - code
+- [[TEST()_17]] - code - tests/face_set_test.cpp
+- [[TheContentIdNamesTheSolidAndNothingElse]] - code
+- [[TheFoldOfTheWedgeFallsBackToRays]] - code
+- [[TheHierarchyChangesNothing]] - code
+- [[expect_honest()]] - code - tests/face_set_test.cpp
+- [[full_tier()]] - code - tests/brep_support.h
+- [[half_width()]] - code - tests/face_set_test.cpp
+- [[magnitude()]] - code - tests/face_set_test.cpp
+- [[mt19937_64_6]] - code
+- [[refit_edges()]] - code - tests/face_set_test.cpp
+- [[solid_points()]] - code - tests/brep_support.h
+- [[uint64_t_24]] - code
+- [[vector_48]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,23 +51,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Edge Tessellation]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 2 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 69]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 122]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Parser Tests]]
+- 3 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 158]]
 - 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 
 ## Top bridge nodes
-- [[CensusEntry]] - degree 14, connects to 3 communities
-- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - degree 7, connects to 3 communities
-- [[Accounting]] - degree 9, connects to 2 communities
-- [[Treatment]] - degree 8, connects to 2 communities
-- [[uint64_t_25]] - degree 4, connects to 2 communities
+- [[TEST()_17]] - degree 39, connects to 9 communities
+- [[solid_points()]] - degree 13, connects to 8 communities
+- [[expect_honest()]] - degree 11, connects to 4 communities
+- [[full_tier()]] - degree 5, connects to 3 communities
+- [[magnitude()]] - degree 4, connects to 2 communities

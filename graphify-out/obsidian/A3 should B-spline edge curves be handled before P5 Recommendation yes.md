@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "View Page Builder"
+community: "JSON Writer"
 location: "L30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/JSON_Writer
 ---
 
 # A3: should B-spline edge curves be handled before P5? Recommendation: yes
@@ -38,4 +38,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:30](vscode://file/C:/Users/3agamawy/fie
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 - [[reportsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

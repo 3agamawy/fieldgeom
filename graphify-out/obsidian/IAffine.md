@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 124"
+community: "Community 6"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_6
 ---
 
 # IAffine
@@ -46,11 +46,11 @@ struct IAffine {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Placement]] - `references` [EXTRACTED]
-- [[c]] - `defines` [EXTRACTED]
+- [[c_2]] - `defines` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[m]] - `defines` [EXTRACTED]
+- [[m_1]] - `defines` [EXTRACTED]
 - [[then()]] - `references` [EXTRACTED]
 - [[then_divide()]] - `references` [EXTRACTED]
 - [[world_to_frame()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_6

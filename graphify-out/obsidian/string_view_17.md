@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 27"
+community: "Explainer Pages"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Explainer_Pages
 ---
 
 # string_view
@@ -27,4 +27,4 @@ tags:
 - [[Readerunusable()]] - `references` [EXTRACTED]
 - [[read()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Explainer_Pages

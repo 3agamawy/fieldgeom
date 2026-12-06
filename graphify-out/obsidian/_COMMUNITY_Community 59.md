@@ -14,33 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - code
-- [[ADamagedFileIsReadAndSaysSo]] - code
-- [[ADamagedFileLoadsAsASceneWithoutAField]] - code
-- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - code
-- [[AFileThatIsNotThereFailsWithAMessage]] - code
-- [[AJobReportsProgressAndCanBeCancelled]] - code
-- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - code
-- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - code
-- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - code
-- [[AnImportGivesWhatTheReaderGives]] - code
-- [[AnImporterThatThrowsFailsItsJobOnly]] - code
-- [[ContentThatNoImporterKnowsFails]] - code
-- [[DestroyingAJobCancelsItAndWaits]] - code
-- [[HasAVersionAndReadsStep]] - code
-- [[JobsRunSideBySide]] - code
-- [[LoadingGivesTheFieldOfTheFile]] - code
-- [[Query]] - code
-- [[ReadsFromMemoryAsFromAFile]] - code
-- [[StatesHaveNames]] - code
-- [[TEST()_16]] - code - tests/api_test.cpp
-- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
-- [[data()_1]] - code - tests/api_test.cpp
-- [[report_of()]] - code - tests/api_test.cpp
-- [[some_points()]] - code - tests/api_test.cpp
-- [[string_48]] - code
-- [[uint64_t_21]] - code
-- [[vector_48]] - code
+- [[dot-__init__()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
+- [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
+- [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
+- [[Json]] - code
+- [[Out]] - code - tools/gen_step_fixtures.py
+- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
+- [[argparse]] - concept
+- [[collections]] - concept
+- [[extract_ref_text.py]] - code - tools/extract_ref_text.py
+- [[fetch()]] - code - tools/fetch_refs.py
+- [[fetch_refs.py]] - code - tools/fetch_refs.py
+- [[main()_3]] - code - tools/extract_ref_text.py
+- [[main()_4]] - code - tools/fetch_refs.py
+- [[main()_5]] - code - tools/gen_step_fixtures.py
+- [[main()_6]] - code - tools/samples_census.py
+- [[os]] - concept
+- [[pathlib]] - concept
+- [[pypdf]] - concept
+- [[read_manifest()]] - code - tools/fetch_refs.py
+- [[samples_census.py]] - code - tools/samples_census.py
+- [[subprocess]] - concept
+- [[sys]] - concept
+- [[time]] - concept
+- [[urllib_error]] - concept
+- [[urllib_parse]] - concept
+- [[urllib_request]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,14 +50,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[TEST()_16]] - degree 26, connects to 3 communities
-- [[some_points()]] - degree 5, connects to 2 communities
-- [[report_of()]] - degree 4, connects to 2 communities
-- [[data()_1]] - degree 3, connects to 1 community
+- [[main()_5]] - degree 7, connects to 2 communities
+- [[sys]] - degree 6, connects to 2 communities
+- [[fetch_refs.py]] - degree 12, connects to 1 community
+- [[extract_ref_text.py]] - degree 7, connects to 1 community
+- [[main()_4]] - degree 6, connects to 1 community

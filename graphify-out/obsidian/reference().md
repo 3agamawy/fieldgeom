@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
+community: "Real Files Tests"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Real_Files_Tests
 ---
 
 # reference()
@@ -42,9 +42,9 @@ std::vector<RefPart> reference(const fg::io::ImportResult& r) {
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[RefPart]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[part_twin()]] - `calls` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

@@ -1,23 +1,27 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 26"
+community: "Explainer Pages"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Explainer_Pages
 ---
 
-# Kind
+# kind
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[part21.h]] · [include/fieldgeom/step/part21.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:46)
+
+```cpp
+  ValueKind kind = ValueKind::Omitted;
+```
 <!-- context:end -->
 
 ## Connections
-- [[has_kind()]] - `references` [EXTRACTED]
-- [[is_primitive()_2]] - `references` [EXTRACTED]
+- [[Value]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Explainer_Pages

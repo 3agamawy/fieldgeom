@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 27"
+community: "Explainer Pages"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Explainer_Pages
 ---
 
 # .ent()
@@ -29,4 +29,4 @@ tags:
 - [[Readeris()]] - `calls` [EXTRACTED]
 - [[Record]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Explainer_Pages

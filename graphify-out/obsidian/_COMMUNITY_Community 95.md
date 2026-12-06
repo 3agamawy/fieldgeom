@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-empty()]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find()_1]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find_datum()]] - code - include/fieldgeom/graph/feature.h
-- [[Datum]] - code - include/fieldgeom/graph/feature.h
-- [[DatumId]] - code - include/fieldgeom/graph/feature.h
-- [[Features]] - code - include/fieldgeom/graph/feature.h
-- [[Featuresfind_datum()]] - code - src/graph/feature.cpp
-- [[Resolved]] - code - include/fieldgeom/graph/feature.h
-- [[args_2]] - code - include/fieldgeom/graph/feature.h
-- [[datums]] - code - include/fieldgeom/graph/feature.h
-- [[faces_12]] - code - include/fieldgeom/graph/feature.h
-- [[how]] - code - include/fieldgeom/graph/feature.h
-- [[id_15]] - code - include/fieldgeom/graph/feature.h
-- [[kind_18]] - code - include/fieldgeom/graph/feature.h
-- [[list_3]] - code - include/fieldgeom/graph/feature.h
-- [[name_24]] - code - include/fieldgeom/graph/feature.h
-- [[next_datum]] - code - include/fieldgeom/graph/feature.h
-- [[next_feature]] - code - include/fieldgeom/graph/feature.h
-- [[v_4]] - code - include/fieldgeom/graph/feature.h
-- [[vector_64]] - code
+- [[dot-sampled_leaf()]] - code - src/feature/check.cpp
+- [[Checker]] - code - src/feature/check.cpp
+- [[LeafTally]] - code - src/feature/check.cpp
+- [[Tally]] - code - src/feature/check.cpp
+- [[bound_only_2]] - code - src/feature/check.cpp
+- [[covered_1]] - code - src/feature/check.cpp
+- [[faces_11]] - code - src/feature/check.cpp
+- [[has]] - code - src/feature/check.cpp
+- [[leaves_]] - code - src/feature/check.cpp
+- [[map_3]] - code
+- [[options_]] - code - src/feature/check.cpp
+- [[program__1]] - code - src/feature/check.cpp
+- [[sampled]] - code - src/feature/check.cpp
+- [[samples_5]] - code - src/feature/check.cpp
+- [[shown_1]] - code - src/feature/check.cpp
+- [[shows]] - code - src/feature/check.cpp
+- [[tallies_]] - code - src/feature/check.cpp
+- [[uint8_t_7]] - code
+- [[unknown_5]] - code - src/feature/check.cpp
+- [[vector_63]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,22 +43,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Web Stack Licences]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 2 edges to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 176]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 13 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 120]]
 
 ## Top bridge nodes
-- [[Features]] - degree 18, connects to 6 communities
-- [[Datum]] - degree 14, connects to 6 communities
-- [[Resolved]] - degree 7, connects to 4 communities
-- [[DatumId]] - degree 6, connects to 3 communities
-- [[Featuresfind_datum()]] - degree 4, connects to 1 community
+- [[Checker]] - degree 17, connects to 3 communities
+- [[Tally]] - degree 12, connects to 1 community
+- [[LeafTally]] - degree 8, connects to 1 community
+- [[dot-sampled_leaf()]] - degree 4, connects to 1 community
+- [[vector_63]] - degree 4, connects to 1 community

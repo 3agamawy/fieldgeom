@@ -14,34 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ByteOrderMark]] - code
-- [[CommentsAnywhereBetweenTokens]] - code
-- [[ComplexInstances]] - code
-- [[DamagedInstancesAreReportedAndTheRestIsRead]] - code
-- [[DamagedStructure]] - code
-- [[DuplicateInstanceNames]] - code
-- [[EveryParameterKind]] - code
-- [[LargeFile]] - code
-- [[LineBreaksAreNotSignificantEvenInsideTokens]] - code
-- [[LineNumbersWithEveryLineEnding]] - code
-- [[ManyErrorsAreCountedAndCapped]] - code
-- [[MinimalFileAndHeader]] - code
-- [[NestingIsLimited]] - code
-- [[NonStandardFormsAreAcceptedAndCounted]] - code
-- [[NotAStepFile]] - code
-- [[Numbers]] - code
-- [[Part21]] - code
-- [[ProgressIsReportedAndCancellationStopsTheWork]] - code
-- [[ReferencesForwardBackwardAndUndefined]] - code
-- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - code
-- [[SeveralDataSectionsAndTheParameterForm]] - code
-- [[SignatureSections]] - code
-- [[Strings]] - code
-- [[TEST()_15]] - code - tests/part21_test.cpp
-- [[TextFormIsAFixedPoint]] - code
-- [[TheEffectNamesTheLinesThatWereSkipped]] - code
-- [[TruncatedFiles]] - code
-- [[UserDefinedKeyword]] - code
+- [[AdjacentTo]] - code - include/fieldgeom/graph/feature.h
+- [[Axis_2]] - code - include/fieldgeom/graph/feature.h
+- [[DatumKind]] - code - include/fieldgeom/graph/feature.h
+- [[DependsOn]] - code - include/fieldgeom/graph/feature.h
+- [[Expect]] - code - include/fieldgeom/graph/feature.h
+- [[Found_2]] - code
+- [[Frame_6]] - code - include/fieldgeom/graph/feature.h
+- [[None_3]] - code - include/fieldgeom/graph/feature.h
+- [[Owns]] - code - include/fieldgeom/graph/feature.h
+- [[PatternOf]] - code - include/fieldgeom/graph/feature.h
+- [[Plane_4]] - code - include/fieldgeom/graph/feature.h
+- [[Point_6]] - code - include/fieldgeom/graph/feature.h
+- [[RelationKind]] - code - include/fieldgeom/graph/feature.h
+- [[Ring_1]] - code - include/fieldgeom/graph/feature.h
+- [[Some]] - code - include/fieldgeom/graph/feature.h
+- [[datum_arg_count()]] - code - src/graph/feature.cpp
+- [[datum_name()]] - code - src/graph/feature.cpp
+- [[error()_1]] - code - src/graph/feature.cpp
+- [[expect_name()]] - code - src/graph/feature.cpp
+- [[expect_of()]] - code - src/graph/feature.cpp
+- [[found_name()]] - code - src/graph/feature.cpp
+- [[kind_rule()]] - code - src/graph/feature.cpp
+- [[relation_name()]] - code - src/graph/feature.cpp
+- [[string_38]] - code
+- [[string_view_23]] - code
+- [[uint64_t_19]] - code
+- [[validate()]] - code - src/graph/feature.cpp
+- [[vector_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,11 +51,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Expected Face Loops]]
+- 9 edges to [[_COMMUNITY_Community 117]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 - 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[TEST()_15]] - degree 36, connects to 2 communities
-- [[Numbers]] - degree 3, connects to 2 communities
+- [[validate()]] - degree 13, connects to 6 communities
+- [[Expect]] - degree 9, connects to 4 communities
+- [[datum_name()]] - degree 6, connects to 3 communities
+- [[relation_name()]] - degree 6, connects to 3 communities
+- [[DatumKind]] - degree 8, connects to 2 communities

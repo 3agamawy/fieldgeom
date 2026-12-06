@@ -24,16 +24,16 @@ Where its members come from:
 - [[PVertex]] - code - src/brep/face_set_data.h
 - [[TrimUse]] - code - src/brep/face_set_data.h
 - [[along]] - code - src/brep/face_set_data.h
-- [[box_9]] - code - src/brep/face_set_data.h
+- [[box_8]] - code - src/brep/face_set_data.h
 - [[boxes]] - code - src/brep/face_set_data.h
 - [[child_1]] - code - src/brep/face_set_data.h
-- [[count_2]] - code - src/brep/face_set_data.h
+- [[count_1]] - code - src/brep/face_set_data.h
 - [[decided]] - code - src/brep/face_set_data.h
 - [[edge_3]] - code - src/brep/face_set_data.h
-- [[edges_5]] - code - src/brep/face_set_data.h
+- [[edges_4]] - code - src/brep/face_set_data.h
 - [[exact_3]] - code - src/brep/face_set_data.h
-- [[face_9]] - code - src/brep/face_set_data.h
-- [[faces_8]] - code - src/brep/face_set_data.h
+- [[face_12]] - code - src/brep/face_set_data.h
+- [[faces_5]] - code - src/brep/face_set_data.h
 - [[first_1]] - code - src/brep/face_set_data.h
 - [[flip]] - code - src/brep/face_set_data.h
 - [[info_2]] - code - src/brep/face_set_data.h
@@ -46,12 +46,12 @@ Where its members come from:
 - [[seam]] - code - src/brep/face_set_data.h
 - [[slack]] - code - src/brep/face_set_data.h
 - [[st_1]] - code - src/brep/face_set_data.h
-- [[uint32_t_23]] - code
-- [[uint8_t_3]] - code
+- [[uint32_t_20]] - code
+- [[uint8_t_2]] - code
 - [[uses_1]] - code - src/brep/face_set_data.h
 - [[v0_2]] - code - src/brep/face_set_data.h
 - [[v1_2]] - code - src/brep/face_set_data.h
-- [[vector_35]] - code
+- [[vector_34]] - code
 - [[vertices_3]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
@@ -62,19 +62,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Edge Tessellation]]
-- 4 edges to [[_COMMUNITY_Assembly Reader]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 72]]
 - 2 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
+- [[PEdge]] - degree 13, connects to 4 communities
 - [[FaceSetData]] - degree 20, connects to 3 communities
-- [[PEdge]] - degree 13, connects to 3 communities
 - [[PVertex]] - degree 7, connects to 3 communities
 - [[TrimUse]] - degree 6, connects to 3 communities
 - [[Node_1]] - degree 8, connects to 2 communities

@@ -1,50 +1,28 @@
 ---
-source_file: "include/fieldgeom/prim/primitive.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 16"
-location: "L26"
+community: "Parser Tests"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Parser_Tests
 ---
 
-# Params
+# params
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:26)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:79)
 
 ```cpp
-// The sizes of one primitive, in the order kernels.h lists them:
-//   plane (nx, ny, nz, d)   sphere (r)        box (hx, hy, hz)   cylinder (r, h)
-//   capsule (r, h)          cone (r1, r2, h)  torus (R, r)
-// Entries that a shape does not use are zero.
-using Params = std::array<double, 8>;
+  // Circle: {r}. Ellipse: {a, b}.
+  std::array<double, 2> params{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-sizes()]] - `references` [EXTRACTED]
-- [[Case]] - `references` [EXTRACTED]
-- [[Hand]] - `references` [EXTRACTED]
-- [[Leaf]] - `references` [EXTRACTED]
-- [[Placed_1]] - `references` [EXTRACTED]
-- [[bounds()]] - `references` [EXTRACTED]
-- [[box_foot()]] - `references` [EXTRACTED]
-- [[capsule_foot()]] - `references` [EXTRACTED]
-- [[check()_1]] - `references` [EXTRACTED]
-- [[cone_foot()]] - `references` [EXTRACTED]
-- [[cylinder_foot()]] - `references` [EXTRACTED]
-- [[eval()]] - `references` [EXTRACTED]
-- [[foot()]] - `references` [EXTRACTED]
-- [[kernel_sizes()]] - `references` [EXTRACTED]
-- [[plain_value()]] - `references` [EXTRACTED]
-- [[plane_foot()]] - `references` [EXTRACTED]
-- [[primitive.h]] - `contains` [EXTRACTED]
-- [[range()]] - `references` [EXTRACTED]
-- [[sphere_foot()]] - `references` [EXTRACTED]
-- [[torus_foot()]] - `references` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

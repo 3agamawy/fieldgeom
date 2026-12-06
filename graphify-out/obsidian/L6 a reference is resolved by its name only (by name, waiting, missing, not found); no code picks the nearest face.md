@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 23"
-location: "L185"
+community: "Community 16"
+location: "L186"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_16
 ---
 
 # L6: a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face
@@ -19,11 +19,11 @@ tags:
 > |---|---|---|---|
 > | L6 | **A reference is resolved by its name only**: found by name, waiting (its maker is suppressed), missing (its maker was deleted) or not found. There is no code that picks the nearest face | P2 criterion 27. A reference that moves to another face without a word is the worst failure of history-based CAD | Costly to weaken: models would start to depend on guesses |
 
-Open in VS Code: [docs/DECISIONS.md:185](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:185)
+Open in VS Code: [docs/DECISIONS.md:186](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:186)
 <!-- context:end -->
 
 ## Connections
 - [[P2 criterion 27 names and status; a reference is never silently moved to something else]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_23
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

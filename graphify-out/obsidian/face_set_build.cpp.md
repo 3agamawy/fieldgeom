@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Damage Records"
+community: "Community 51"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_51
 ---
 
 # face_set_build.cpp
@@ -906,12 +906,12 @@ Opening comment:
 - [[face_box()]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[grown()]] - `contains` [EXTRACTED]
-- [[make_stretch()_1]] - `contains` [EXTRACTED]
+- [[make_stretch()]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `contains` [EXTRACTED]
-- [[ref()]] - `contains` [EXTRACTED]
+- [[ref()_1]] - `contains` [EXTRACTED]
 - [[string_64]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_51

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Expected Shell Data
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,31 +21,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Case]] - code - tests/prim_support.h
-- [[Cloud]] - code - tests/prim_support.h
-- [[Patch]] - code - tests/prim_support.h
-- [[Sample_9]] - code
-- [[Shape_17]] - code
-- [[at_3]] - code - tests/prim_support.h
-- [[at()_2]] - code - tests/prim_support.h
-- [[ball()]] - code - tests/prim_support.h
-- [[cases()]] - code - tests/prim_support.h
-- [[cover_1]] - code - tests/prim_support.h
-- [[function_3]] - code
-- [[inside()]] - code - tests/prim_support.h
-- [[k_3]] - code - tests/prim_support.h
-- [[lu]] - code - tests/prim_support.h
-- [[lv]] - code - tests/prim_support.h
-- [[nearest()_1]] - code - tests/prim_support.h
-- [[patches()]] - code - tests/prim_support.h
-- [[points_4]] - code - tests/prim_support.h
-- [[rect()]] - code - tests/prim_support.h
-- [[sample_surface()]] - code - tests/prim_support.h
-- [[shape_16]] - code - tests/prim_support.h
-- [[size_1]] - code - tests/prim_support.h
-- [[surface_cloud()]] - code - tests/scene_support.h
-- [[turned()_1]] - code - tests/prim_support.h
+- [[Closest]] - code - include/fieldgeom/query/query.h
+- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
+- [[Sample_10]] - code
+- [[Scene_12]] - code
+- [[closest_point()]] - code - src/query/query.cpp
+- [[distance_5]] - code - include/fieldgeom/query/query.h
+- [[error_bound_1]] - code - include/fieldgeom/query/query.h
+- [[found_3]] - code - include/fieldgeom/query/query.h
+- [[name()_1]] - code - apps/fg/probe.cpp
+- [[number()_3]] - code - apps/fg/probe.cpp
+- [[patch_3]] - code - include/fieldgeom/query/query.h
+- [[point_8]] - code - include/fieldgeom/query/query.h
+- [[point_error]] - code - include/fieldgeom/query/query.h
+- [[probe()_1]] - code - apps/fg/probe.cpp
+- [[read_points()]] - code - apps/fg/probe.cpp
+- [[side_of()]] - code - apps/fg/probe.cpp
+- [[status_6]] - code - include/fieldgeom/query/query.h
+- [[string_47]] - code
+- [[string_view_26]] - code
+- [[text_of()_2]] - code - apps/fg/probe.cpp
 - [[vector_53]] - code
+- [[vector()_1]] - code - apps/fg/probe.cpp
+- [[write_json()_1]] - code - apps/fg/probe.cpp
+- [[write_text()_1]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,19 +54,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Damage Records]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 9 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[surface_cloud()]] - degree 14, connects to 6 communities
-- [[Case]] - degree 13, connects to 4 communities
-- [[inside()]] - degree 4, connects to 3 communities
-- [[Patch]] - degree 10, connects to 2 communities
-- [[Cloud]] - degree 7, connects to 2 communities
+- [[probe()_1]] - degree 12, connects to 6 communities
+- [[Closest]] - degree 14, connects to 4 communities
+- [[write_json()_1]] - degree 11, connects to 4 communities
+- [[name()_1]] - degree 8, connects to 4 communities
+- [[closest_point()]] - degree 6, connects to 4 communities

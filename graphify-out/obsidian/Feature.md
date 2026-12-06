@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 93"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_93
 ---
 
 # Feature
@@ -45,17 +45,17 @@ struct Feature {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Relation]] - `references` [EXTRACTED]
 - [[SetFeature]] - `references` [EXTRACTED]
-- [[faces_11]] - `defines` [EXTRACTED]
+- [[faces_10]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[id_14]] - `defines` [EXTRACTED]
+- [[id_17]] - `defines` [EXTRACTED]
 - [[inputs_1]] - `defines` [EXTRACTED]
-- [[kind_16]] - `defines` [EXTRACTED]
+- [[kind_17]] - `defines` [EXTRACTED]
 - [[makers]] - `defines` [EXTRACTED]
-- [[name_23]] - `defines` [EXTRACTED]
+- [[name_25]] - `defines` [EXTRACTED]
 - [[note_2]] - `defines` [EXTRACTED]
 - [[relations]] - `defines` [EXTRACTED]
-- [[string_60]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
 - [[suppressed_2]] - `defines` [EXTRACTED]
-- [[vector_64]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_93

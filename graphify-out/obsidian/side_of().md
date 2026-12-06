@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Expected Shell Data"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Expected_Shell_Data
 ---
 
 # side_of()
@@ -26,9 +26,9 @@ const char* side_of(const eval::Sample& s) {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_6]] - `references` [EXTRACTED]
+- [[Sample_10]] - `references` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[write_json()]] - `calls` [EXTRACTED]
-- [[write_text()]] - `calls` [EXTRACTED]
+- [[write_json()_1]] - `calls` [EXTRACTED]
+- [[write_text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

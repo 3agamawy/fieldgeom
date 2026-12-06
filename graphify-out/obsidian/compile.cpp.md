@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_6
 ---
 
 # compile.cpp
@@ -580,20 +580,20 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compile()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
-- [[describe()_1]] - `contains` [EXTRACTED]
+- [[describe()_2]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[finish_placement()]] - `contains` [EXTRACTED]
 - [[intersection()]] - `contains` [EXTRACTED]
-- [[is_primitive()_1]] - `contains` [EXTRACTED]
+- [[is_primitive()_2]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `contains` [EXTRACTED]
-- [[number()]] - `contains` [EXTRACTED]
+- [[number()_2]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape_of()_1]] - `contains` [EXTRACTED]
 - [[sizes_of()]] - `contains` [EXTRACTED]
 - [[string_64]] - `imports` [EXTRACTED]
 - [[to_own()]] - `contains` [EXTRACTED]
-- [[to_world()]] - `contains` [EXTRACTED]
+- [[to_world()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 8"
+community: "Exchange-File Records"
 location: "L117"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Exchange-File_Records
 ---
 
 # Field graph (section 3): nodes, parameters and ids
@@ -89,4 +89,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:117](vscode://file/C:/Users/3agamawy/fiel
 - [[The field graph is the design model parametric, editable, serializable, diffable]] - `references` [INFERRED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

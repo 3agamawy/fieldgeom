@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 13"
+community: "Surface and Curve Kinds"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Surface_and_Curve_Kinds
 ---
 
 # set
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[nodes_under()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

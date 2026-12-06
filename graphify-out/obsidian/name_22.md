@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 57"
-location: "L36"
+community: "Community 71"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_71
 ---
 
 # name
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:36)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:132)
 
 ```cpp
-  std::string name;   // the product's name. Empty when the file names none
+  bool complete = true;  // false: part of its boundary could not be read
+  std::string name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Part]] - `defines` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_71

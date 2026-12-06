@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 94"
+community: "Community 93"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_93
 ---
 
 # FaceRef
@@ -32,10 +32,10 @@ struct FaceRef {
 - [[FeatureId]] - `references` [EXTRACTED]
 - [[feature_5]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[number_3]] - `defines` [EXTRACTED]
+- [[number_4]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [EXTRACTED]
-- [[role_6]] - `defines` [EXTRACTED]
-- [[string_60]] - `references` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[role_7]] - `defines` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_93

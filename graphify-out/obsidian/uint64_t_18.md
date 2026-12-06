@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Byte Sources"
+community: "Surface and Curve Kinds"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Surface_and_Curve_Kinds
 ---
 
 # uint64_t
@@ -17,11 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-total()]] - `references` [EXTRACTED]
-- [[CodeCount]] - `references` [EXTRACTED]
-- [[Counts]] - `references` [EXTRACTED]
-- [[Diagnostic]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [EXTRACTED]
-- [[SourceRef]] - `references` [EXTRACTED]
+- [[Checker]] - `references` [EXTRACTED]
+- [[nodes_under()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

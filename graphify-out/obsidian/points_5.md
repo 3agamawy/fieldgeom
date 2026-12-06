@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 74"
-location: "L252"
+community: "Community 75"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_75
 ---
 
 # points
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:252](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:252)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:51)
 
 ```cpp
-  std::vector<FacePoint> points;
+  // Vertices, the ends of line edges, the polylines of B-spline edges, and the apex of a cone
+  // face that has it inside with no vertex there.
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceCloud]] - `defines` [EXTRACTED]
+- [[Reach]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_75

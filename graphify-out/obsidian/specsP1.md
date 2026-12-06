@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "document"
-community: "Expected Geometry Data"
+community: "CLI Tests"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/CLI_Tests
 ---
 
 # specs/P1.md
@@ -217,4 +217,4 @@ verified.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[reportsP1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/document #graphify/EXTRACTED #community/CLI_Tests

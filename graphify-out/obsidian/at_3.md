@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Expected Shell Data"
-location: "L108"
+community: "B-spline Forms"
+location: "L686"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/B-spline_Forms
 ---
 
 # at
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:108)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:686](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:686)
 
 ```cpp
-  std::function<Vec3(double, double)> at;
+  std::uint64_t at;  // the instance that reports it. 0: the curve
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Patch]] - `defines` [EXTRACTED]
-- [[query_points()]] - `calls` [EXTRACTED]
-- [[sample_surface()]] - `calls` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
 community: "Community 26"
-location: "L46"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:46)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:78)
 
 ```cpp
-  struct Arc {  // an edge on a circle or an ellipse: frame.origin + a cos t x + b sin t y
-    Frame3 frame;
+  Frame3 frame;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Arc]] - `defines` [EXTRACTED]
+- [[SurfaceGeom]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

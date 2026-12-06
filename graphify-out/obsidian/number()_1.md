@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 16"
-location: "L197"
+community: "Parser Tests"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Parser_Tests
 ---
 
 # number()
@@ -14,21 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:197](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:197)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:15)
 
 ```cpp
-std::string number(double x) {
-  char buffer[40];
-  std::snprintf(buffer, sizeof buffer, "%.17g", x);
-  return buffer;
+std::string number(double v) {
+  char buf[32];
+  const auto r = std::to_chars(buf, buf + sizeof buf, v);
+  return std::string(buf, r.ptr);
 }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()_1]] - `calls` [EXTRACTED]
-- [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[size_error()]] - `calls` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

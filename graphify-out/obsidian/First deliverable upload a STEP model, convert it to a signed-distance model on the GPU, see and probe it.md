@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 17"
 location: "L14"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_17
 ---
 
 # First deliverable: upload a STEP model, convert it to a signed-distance model on the GPU, see and probe it
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:14](vscode://file/C:/Users/3agamawy/fiel
 - [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - `semantically_similar_to` [INFERRED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_17

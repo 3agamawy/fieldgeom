@@ -90,7 +90,7 @@ Where its members come from:
 - [[uncertainty]] - code - src/step/reader_impl.h
 - [[unit_component]] - code - src/step/reader_impl.h
 - [[unit_name]] - code - src/step/reader_impl.h
-- [[units_2]] - code - src/step/reader_impl.h
+- [[units_5]] - code - src/step/reader_impl.h
 - [[usage_id]] - code - src/step/reader_impl.h
 - [[usage_name]] - code - src/step/reader_impl.h
 - [[used_representation]] - code - src/step/reader_impl.h
@@ -108,9 +108,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
 - [[Attrs]] - degree 87, connects to 3 communities

@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Tally_1]] - code - tests/solid_leaf_test.cpp
-- [[certified_1]] - code - tests/solid_leaf_test.cpp
-- [[failures]] - code - tests/solid_leaf_test.cpp
-- [[points_2]] - code - tests/solid_leaf_test.cpp
-- [[twin_certified]] - code - tests/solid_leaf_test.cpp
-- [[widest]] - code - tests/solid_leaf_test.cpp
+- [[Foot]] - code - include/fieldgeom/brep/kernel.h
+- [[apex]] - code - include/fieldgeom/brep/kernel.h
+- [[distance]] - code - include/fieldgeom/brep/kernel.h
+- [[normal]] - code - include/fieldgeom/brep/kernel.h
+- [[point_1]] - code - include/fieldgeom/brep/kernel.h
+- [[side]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[Tally_1]] - degree 7, connects to 2 communities
+- [[Foot]] - degree 8, connects to 3 communities

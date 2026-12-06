@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 100"
+community: "Damage Records"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Damage_Records
 ---
 
 # CurveKind
@@ -32,14 +32,14 @@ enum class CurveKind : std::uint8_t {
 - [[Circle]] - `case_of` [EXTRACTED]
 - [[Curve]] - `references` [EXTRACTED]
 - [[Ellipse]] - `case_of` [EXTRACTED]
-- [[Line_2]] - `case_of` [EXTRACTED]
+- [[Line_6]] - `case_of` [EXTRACTED]
 - [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[Unsupported]] - `case_of` [EXTRACTED]
+- [[Unsupported_3]] - `case_of` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[is_exact()]] - `references` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
+- [[is_exact()_1]] - `references` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
-- [[to_string()]] - `references` [EXTRACTED]
+- [[to_string()_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

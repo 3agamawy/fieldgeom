@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "Explainer Pages"
+community: "JSON Writer"
 location: "L6"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/JSON_Writer
 ---
 
 # Current state: step 1 is done, stopped at GATE S1
@@ -31,4 +31,4 @@ Open in VS Code: [docs/TASKS.md:6](vscode://file/C:/Users/3agamawy/fieldgeom/doc
 - [[docsTASKS]] - `references` [EXTRACTED]
 - [[reportsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

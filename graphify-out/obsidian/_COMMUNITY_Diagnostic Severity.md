@@ -24,33 +24,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-context_of()]] - code - src/step/reader_impl.h
-- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
-- [[dot-placement_frame()]] - code - src/step/reader_impl.h
-- [[dot-product_name()]] - code - src/step/reader_impl.h
-- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-src()]] - code - src/step/reader_impl.h
-- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
-- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
-- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
-- [[Readerplaceholder_curve()]] - code - src/step/reader_geometry.cpp
-- [[Readerplaceholder_surface()]] - code - src/step/reader_geometry.cpp
-- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
-- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
-- [[Readerremove_cycles()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
-- [[Transform_3]] - code
-- [[inverse()_1]] - code - include/fieldgeom/core/vec.h
-- [[pair_key()]] - code - src/step/reader_assembly.cpp
-- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
-- [[string_50]] - code
-- [[uint32_t_29]] - code
-- [[uint32_t_30]] - code
-- [[uint64_t_23]] - code
+- [[Block]] - code - tests/eval_test.cpp
+- [[Graphwithout_node()]] - code - src/graph/graph.cpp
+- [[Kind_16]] - code
+- [[NodeId]] - code - include/fieldgeom/graph/graph.h
+- [[Scene_1]] - code - tests/scene_support.h
+- [[block_1]] - code - tests/eval_test.cpp
+- [[block_with_hole()]] - code - tests/eval_test.cpp
+- [[box()_1]] - code - tests/oracle_test.cpp
+- [[box_between()]] - code - tests/brep_support.h
+- [[build()]] - code - tests/eval_test.cpp
+- [[combine()]] - code - tests/oracle_test.cpp
+- [[compile()]] - code - src/compile/compile.cpp
+- [[cone()]] - code - tests/oracle_test.cpp
+- [[cylinder()]] - code - tests/oracle_test.cpp
+- [[cylinder_at()]] - code - tests/brep_support.h
+- [[g_2]] - code - tests/eval_test.cpp
+- [[graph_3]] - code - tests/scene_support.h
+- [[half_space()]] - code - tests/brep_support.h
+- [[hole]] - code - tests/eval_test.cpp
+- [[moved()]] - code - tests/brep_support.h
+- [[part_8]] - code - tests/eval_test.cpp
+- [[part_twin()]] - code - tests/assembly_test.cpp
+- [[root_5]] - code - tests/scene_support.h
+- [[shared_ptr_11]] - code
+- [[twin_of()]] - code - tests/brep_support.h
+- [[v_3]] - code - include/fieldgeom/graph/graph.h
+- [[vector_47]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,26 +60,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 43 edges to [[_COMMUNITY_JSON Writer]]
-- 22 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 15 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 10 edges to [[_COMMUNITY_Community 51]]
+- 9 edges to [[_COMMUNITY_View Page Builder]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 77]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 122]]
+- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Expected Part Data]]
+- 2 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_API Tests]]
 
 ## Top bridge nodes
-- [[reader_assembly.cpp]] - degree 25, connects to 10 communities
-- [[Readerplacement_from_relationship()]] - degree 18, connects to 4 communities
-- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
-- [[Readerresolve_mapped()]] - degree 7, connects to 4 communities
-- [[Readerplaceholder_curve()]] - degree 6, connects to 4 communities
+- [[NodeId]] - degree 61, connects to 22 communities
+- [[twin_of()]] - degree 12, connects to 5 communities
+- [[part_twin()]] - degree 8, connects to 4 communities
+- [[cylinder_at()]] - degree 8, connects to 4 communities
+- [[moved()]] - degree 8, connects to 4 communities

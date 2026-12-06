@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 13"
+community: "Surface and Curve Kinds"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Surface_and_Curve_Kinds
 ---
 
 # shape_of()
@@ -23,8 +23,8 @@ prim::Shape shape_of(compile::LeafKind k) { return static_cast<prim::Shape>(k); 
 
 ## Connections
 - [[LeafKind]] - `references` [EXTRACTED]
-- [[Shape_6]] - `references` [EXTRACTED]
-- [[face_count()]] - `calls` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
+- [[face_count()_1]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

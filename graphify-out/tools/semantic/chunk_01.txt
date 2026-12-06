@@ -3,8 +3,8 @@ F cl CLAUDE.md 109
 F br docs/PROJECT_BRIEF.md 135
 F cp docs/COST_PLAN.md 117
 F ta docs/TASKS.md 134
-F de docs/DECISIONS.md 194
-F oq docs/OPEN_QUESTIONS.md 176
+F de docs/DECISIONS.md 195
+F oq docs/OPEN_QUESTIONS.md 197
 F pr docs/PRODUCT_ROADMAP.md 157
 F en docs/ENVIRONMENT.md 110
 
@@ -420,17 +420,17 @@ N oq:a4 | A4: what the user's "approved" covers | c | @L47
 N oq:a5 | A5: an independent check against Open CASCADE, in tests only? Recommendation: yes | c | @L52 | A reader that only its author has checked is the largest risk left in P1
 N oq:b1 | B1: CUDA Toolkit install, before P3 | c | @L69
 N oq:b2 | B2: Node.js with npm install, before P4 | c | @L77
-N oq:b3 | B3: Python packages for P2 go into the project's own .venv | c | @L82
-N oq:b4 | B4: pass criteria for P3 to P6: go on without waiting while they stay within the test plan | c | @L86
-N oq:c1 | C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU | c | @L96 | Recommendation: keep all four possible and decide after GATE 1 with measurements
-N oq:c2 | C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath | c | @L119
-N oq:c3 | C3: the NanoVDB licence is Apache 2.0; nothing is built on it | c | @L125
-N oq:c4 | C4: the Mazak machine: control options and sample programs are needed for Q3 | c | @L130
-N oq:c5 | C5: matching faces between two exports of the same part | c | @L134
-N oq:d1 | D1: the text of the ISO STEP standards was not obtained; what could not be verified | c | @L140
-N oq:knot_rule | Unverified: the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves | c | @L150
-N oq:d2 | D2: four reference papers are still missing; none blocks a decision in Phase 1 or 2 | c | @L155
-N oq:d3 | D3: the review of libfive and nTop is still owed before M7 | c | @L161
+N oq:b3 | B3: Python packages for P2 go into the project's own .venv | c | @L103
+N oq:b4 | B4: pass criteria for P3 to P6: go on without waiting while they stay within the test plan | c | @L107
+N oq:c1 | C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU | c | @L117 | Recommendation: keep all four possible and decide after GATE 1 with measurements
+N oq:c2 | C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath | c | @L140
+N oq:c3 | C3: the NanoVDB licence is Apache 2.0; nothing is built on it | c | @L146
+N oq:c4 | C4: the Mazak machine: control options and sample programs are needed for Q3 | c | @L151
+N oq:c5 | C5: matching faces between two exports of the same part | c | @L155
+N oq:d1 | D1: the text of the ISO STEP standards was not obtained; what could not be verified | c | @L161
+N oq:knot_rule | Unverified: the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves | c | @L171
+N oq:d2 | D2: four reference papers are still missing; none blocks a decision in Phase 1 or 2 | c | @L176
+N oq:d3 | D3: the review of libfive and nTop is still owed before M7 | c | @L182
 G ref X oq oq: oq:a1 oq:a2 oq:a3 oq:a4 oq:a5 oq:b1 oq:b2 oq:b3 oq:b4 oq:c1 oq:c2 oq:c3 oq:c4 oq:c5 oq:d1 oq:d2 oq:d3
 E oq:a1 ref br:p5 X oq
 E oq:a1 ref de:u16 X oq
@@ -634,32 +634,34 @@ N de:f13 | F13: slices in fg view: 5 planes per axis by default, 81 samples on t
 N de:f14 | F14: determinism is checked against stored digests, written by one compiler and checked by both | r | @L157
 N de:f15 | F15: the test on real files prints one line per folder under samples/, never a line per file | r | @L158
 N de:f16 | F16: the Python bindings (P2 criterion 19) are not built in step 2 | r | @L159
-N de:h1 | H1: a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes | r | @L165
-N de:h2 | H2: a number is written in the shortest form that reads back to the same float64, and minus zero as -0 | r | @L166
-N de:h3 | H3: the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used | r | @L167
-N de:h4 | H4: the JSON reader is our own, limited to 64 MiB and 64 levels of nesting | r | @L168
-N de:h5 | H5: a shape file is told by its content (it starts with a brace), not by its name | r | @L169
-N de:h6 | H6: ids are never given out twice, across a save and a load (next_ids) | r | @L170
-N de:h7 | H7: an imported solid is named in a shape file by its content id, and its data is not stored yet | r | @L171
-N de:h8 | H8: the shape file has no checksum; a changed digit gives another valid shape | r | @L172
-N de:h9 | H9: a shape file that cannot be read loads as a scene without a field | r | @L173
-N de:h10 | H10: fg view shows a shape file as slices only | r | @L174
-N de:l1 | L1: features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1 | r | @L180
-N de:l2 | L2: the kinds of feature are a fixed catalogue of 27, each with a rule for how its named faces must show: somewhere, all the way round, or nowhere | r | @L181
-N de:l3 | L3: the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do | r | @L182
-N de:l4 | L4: a face is looked at by sampling the field (20,000 seeded points per primitive, 72 sectors of 5 degrees); an opening narrower than 10 degrees can be missed | r | @L183
-N de:l5 | L5: "not checked" is a state of its own and is never reported as ok | r | @L184
-N de:l6 | L6: a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face | r | @L185
-N de:l7 | L7: a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins | r | @L186
-N de:l8 | L8: edits are eleven typed commands, applied all or none; their JSON form comes with the service (P4) | r | @L187
-N de:l9 | L9: undo and redo move along a list of whole shapes; an edit after an undo drops what was undone | r | @L188
-N de:l10 | L10: a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state "missing", not a file error | r | @L189
-N de:l11 | L11: every face of the shape is in a feature or listed as unrecognised; an import starts with every face unrecognised; recognition is not built | r | @L190
-N de:l12 | L12: a datum holds fixed numbers or parameters: point, axis, plane or frame | r | @L191
-N de:l13 | L13: fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file | r | @L192
-N de:l14 | L14: the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives | r | @L193
-N de:l15 | L15: a new module, feature (fg::feature), above eval and beside query in the layering | r | @L194
+N de:f17 | F17: the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count | r | @L160
+N de:h1 | H1: a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes | r | @L166
+N de:h2 | H2: a number is written in the shortest form that reads back to the same float64, and minus zero as -0 | r | @L167
+N de:h3 | H3: the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used | r | @L168
+N de:h4 | H4: the JSON reader is our own, limited to 64 MiB and 64 levels of nesting | r | @L169
+N de:h5 | H5: a shape file is told by its content (it starts with a brace), not by its name | r | @L170
+N de:h6 | H6: ids are never given out twice, across a save and a load (next_ids) | r | @L171
+N de:h7 | H7: an imported solid is named in a shape file by its content id, and its data is not stored yet | r | @L172
+N de:h8 | H8: the shape file has no checksum; a changed digit gives another valid shape | r | @L173
+N de:h9 | H9: a shape file that cannot be read loads as a scene without a field | r | @L174
+N de:h10 | H10: fg view shows a shape file as slices only | r | @L175
+N de:l1 | L1: features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1 | r | @L181
+N de:l2 | L2: the kinds of feature are a fixed catalogue of 27, each with a rule for how its named faces must show: somewhere, all the way round, or nowhere | r | @L182
+N de:l3 | L3: the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do | r | @L183
+N de:l4 | L4: a face is looked at by sampling the field (20,000 seeded points per primitive, 72 sectors of 5 degrees); an opening narrower than 10 degrees can be missed | r | @L184
+N de:l5 | L5: "not checked" is a state of its own and is never reported as ok | r | @L185
+N de:l6 | L6: a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face | r | @L186
+N de:l7 | L7: a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins | r | @L187
+N de:l8 | L8: edits are eleven typed commands, applied all or none; their JSON form comes with the service (P4) | r | @L188
+N de:l9 | L9: undo and redo move along a list of whole shapes; an edit after an undo drops what was undone | r | @L189
+N de:l10 | L10: a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state "missing", not a file error | r | @L190
+N de:l11 | L11: every face of the shape is in a feature or listed as unrecognised; an import starts with every face unrecognised; recognition is not built | r | @L191
+N de:l12 | L12: a datum holds fixed numbers or parameters: point, axis, plane or frame | r | @L192
+N de:l13 | L13: fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file | r | @L193
+N de:l14 | L14: the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives | r | @L194
+N de:l15 | L15: a new module, feature (fg::feature), above eval and beside query in the layering | r | @L195
 N oq:a6 | A6: inside or outside by rays in a file with large gaps: a known limit, not a question for the user | c | @L68
+N oq:a7 | A7: a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified: a known gap, found in three files of the BenchCAD edit set | c | @L81
 E ta:step2_started ref de:u18 X ta
 E ta:step2_started ref cp:gate_s1 X ta
 E ta:part2a_done ref r2: X ta
@@ -707,6 +709,10 @@ E cp:step2_parts ref cp:step2 X cp
 E cp:step2_parts ref s2:additions X cp
 E cp:later_feature_steps ref s2:declaring_not_designing I85 cp
 E de:f16 ref cp:slimmed_p2 X de
+E de:f17 why tests_real_files_test I95 de
+E de:f17 ref oq:a7 X de
+E oq:a7 rel src_brep_face_set_by_rays I85 oq
+E oq:a7 rel tests_real_files_test I85 oq
 E de:f2 ref de:f1 I75 de
 E de:f4 why include_fieldgeom_api_scene_patchinfo I85 de
 E de:h2 ref s2:c23 I85 de

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 99"
+community: "Community 57"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_57
 ---
 
 # R2: a part is one group of representations that describe the same shape
@@ -36,4 +36,4 @@ Open in VS Code: [docs/DECISIONS.md:128](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 - [[reader_assembly.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_99
+#graphify/rationale #graphify/EXTRACTED #community/Community_57

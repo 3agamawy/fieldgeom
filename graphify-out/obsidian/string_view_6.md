@@ -17,8 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[count()]] - `references` [EXTRACTED]
-- [[next_text()]] - `references` [EXTRACTED]
-- [[unbase64()]] - `references` [EXTRACTED]
+- [[dot-attr()]] - `references` [EXTRACTED]
+- [[dot-classify()_1]] - `references` [EXTRACTED]
+- [[dot-find()_4]] - `references` [EXTRACTED]
+- [[RawClass]] - `references` [EXTRACTED]
+- [[matches()]] - `references` [EXTRACTED]
+- [[table_error()]] - `references` [EXTRACTED]
+- [[words()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

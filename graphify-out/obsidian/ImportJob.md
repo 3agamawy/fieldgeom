@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Geometry Reader"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Geometry_Reader
 ---
 
 # ImportJob
@@ -42,4 +42,4 @@ class ImportJob final : public Job {
 - [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - `rationale_for` [INFERRED]
 - [[engine.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

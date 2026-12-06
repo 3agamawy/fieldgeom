@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Diagnostic Record"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Diagnostic_Record
 ---
 
 # reader_topology.cpp
@@ -485,4 +485,4 @@ Opening comment:
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

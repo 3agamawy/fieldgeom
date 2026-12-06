@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 13"
+community: "Surface and Curve Kinds"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Surface_and_Curve_Kinds
 ---
 
 # sample_leaf()
@@ -98,11 +98,11 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
 - [[CheckOptions]] - `references` [EXTRACTED]
 - [[LeafTally]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[face_count()]] - `calls` [EXTRACTED]
+- [[face_count()_1]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[finite()]] - `calls` [EXTRACTED]
 - [[has_axis()]] - `calls` [EXTRACTED]
-- [[is_primitive()]] - `calls` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[is_primitive()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

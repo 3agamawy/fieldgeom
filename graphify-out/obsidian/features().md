@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 51"
+community: "Edge Tessellation"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Edge_Tessellation
 ---
 
 # features()
@@ -83,10 +83,10 @@ int features(const std::vector<std::string>& args, std::string& out, std::string
 - [[coverage_1]] - `calls` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[load_model()]] - `calls` [INFERRED]
-- [[run()_3]] - `calls` [INFERRED]
-- [[string_43]] - `references` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
-- [[write_json()_1]] - `calls` [EXTRACTED]
-- [[write_text()_1]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [INFERRED]
+- [[string_34]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
+- [[write_json()]] - `calls` [EXTRACTED]
+- [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

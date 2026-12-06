@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Geometry Reader
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,40 +17,39 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AShearedPlacementIsRefused]] - code
-- [[ASolidThatIsNotExactMustSaySo]] - code
-- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - code
-- [[AloneItAnswersAsItsFaceSet]] - code
-- [[AnOpenOrUnboundedSolidPromisesNothing]] - code
-- [[CompileSaysWhatIsWrongWithAResource]] - code
-- [[FaceSet_6]] - code
-- [[InsideBooleansItBehavesLikeItsTwin]] - code
-- [[Pair]] - code - tests/solid_leaf_test.cpp
-- [[PlacedAndScaledItAnswersLikeItsTwin]] - code
-- [[Solid_1]] - code - tests/solid_leaf_test.cpp
-- [[SolidLeaf]] - code
-- [[TEST()_13]] - code - tests/solid_leaf_test.cpp
-- [[Wrap]] - code - tests/solid_leaf_test.cpp
-- [[both()_1]] - code - tests/solid_leaf_test.cpp
-- [[cloud_2]] - code - tests/solid_leaf_test.cpp
-- [[compare()]] - code - tests/solid_leaf_test.cpp
-- [[diagnostics_3]] - code - tests/solid_leaf_test.cpp
-- [[file_2]] - code - tests/solid_leaf_test.cpp
-- [[leaf_2]] - code - tests/solid_leaf_test.cpp
-- [[load()_1]] - code - tests/solid_leaf_test.cpp
-- [[model_5]] - code - tests/solid_leaf_test.cpp
-- [[only()]] - code - tests/solid_leaf_test.cpp
-- [[place()_1]] - code - tests/solid_leaf_test.cpp
-- [[placed()]] - code - tests/solid_leaf_test.cpp
-- [[result_2]] - code - tests/solid_leaf_test.cpp
-- [[set_3]] - code - tests/solid_leaf_test.cpp
-- [[shared_ptr_9]] - code
-- [[solid_6]] - code - tests/solid_leaf_test.cpp
-- [[string_35]] - code
-- [[to_string()_3]] - code - src/api/engine.cpp
-- [[twin_2]] - code - tests/solid_leaf_test.cpp
-- [[unique_ptr_2]] - code
-- [[vector_36]] - code
+- [[dot-Engine()]] - code - include/fieldgeom/api/engine.h
+- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
+- [[dot-create()]] - code - include/fieldgeom/api/engine.h
+- [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
+- [[dot-fail()_3]] - code - src/api/engine.cpp
+- [[dot-find()]] - code - include/fieldgeom/api/engine.h
+- [[dot-import()]] - code - include/fieldgeom/api/engine.h
+- [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
+- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
+- [[dot-list()]] - code - include/fieldgeom/api/engine.h
+- [[dot-load()]] - code - include/fieldgeom/api/engine.h
+- [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
+- [[dot-result()]] - code - include/fieldgeom/api/engine.h
+- [[dot-version()]] - code - include/fieldgeom/api/engine.h
+- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
+- [[Engine]] - code - include/fieldgeom/api/engine.h
+- [[Engineimport_file()]] - code - src/api/engine.cpp
+- [[Engineload_file()]] - code - src/api/engine.cpp
+- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
+- [[ImportJob]] - code - include/fieldgeom/api/engine.h
+- [[ImportJobresult()]] - code - src/api/engine.cpp
+- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
+- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
+- [[config_]] - code - include/fieldgeom/api/engine.h
+- [[importers_]] - code - include/fieldgeom/api/engine.h
+- [[major_1]] - code - include/fieldgeom/api/engine.h
+- [[minor_1]] - code - include/fieldgeom/api/engine.h
+- [[patch_2]] - code - include/fieldgeom/api/engine.h
+- [[string_31]] - code
+- [[threads_1]] - code - include/fieldgeom/api/engine.h
+- [[uint16_t_1]] - code
+- [[unique_ptr_3]] - code
+- [[vector_35]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,27 +59,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Damage Records]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 79]]
+- 11 edges to [[_COMMUNITY_Community 35]]
+- 8 edges to [[_COMMUNITY_Community 80]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Exchange-File Records]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_API Tests]]
+- 1 edge to [[_COMMUNITY_Community 134]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 24, connects to 6 communities
-- [[Solid_1]] - degree 16, connects to 5 communities
-- [[to_string()_3]] - degree 7, connects to 5 communities
-- [[load()_1]] - degree 8, connects to 4 communities
-- [[Pair]] - degree 9, connects to 3 communities
+- [[Engine]] - degree 30, connects to 11 communities
+- [[ImportJob]] - degree 9, connects to 5 communities
+- [[dot-fail()_3]] - degree 8, connects to 4 communities
+- [[ImporterRegistry]] - degree 16, connects to 3 communities
+- [[Engineload_file()]] - degree 8, connects to 3 communities

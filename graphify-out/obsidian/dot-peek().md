@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 28"
+community: "STEP Attribute Names"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/STEP_Attribute_Names
 ---
 
 # .peek()
@@ -33,4 +33,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:134](vscode://file/C:/Users/3agamawy/f
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[is_ignored()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

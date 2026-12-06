@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 134
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Header]] - code - include/fieldgeom/step/part21.h
-- [[author]] - code - include/fieldgeom/step/part21.h
-- [[authorization]] - code - include/fieldgeom/step/part21.h
-- [[description]] - code - include/fieldgeom/step/part21.h
-- [[implementation_level]] - code - include/fieldgeom/step/part21.h
-- [[name_8]] - code - include/fieldgeom/step/part21.h
-- [[organization]] - code - include/fieldgeom/step/part21.h
-- [[originating_system]] - code - include/fieldgeom/step/part21.h
-- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
-- [[schemas]] - code - include/fieldgeom/step/part21.h
-- [[string_17]] - code
-- [[time_stamp]] - code - include/fieldgeom/step/part21.h
-- [[vector_14]] - code
+- [[AShearedPlacementIsRefused]] - code
+- [[ASolidThatIsNotExactMustSaySo]] - code
+- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - code
+- [[AloneItAnswersAsItsFaceSet]] - code
+- [[AnOpenOrUnboundedSolidPromisesNothing]] - code
+- [[CompileSaysWhatIsWrongWithAResource]] - code
+- [[InsideBooleansItBehavesLikeItsTwin]] - code
+- [[PlacedAndScaledItAnswersLikeItsTwin]] - code
+- [[SolidLeaf]] - code
+- [[TEST()_2]] - code - tests/solid_leaf_test.cpp
+- [[place()]] - code - tests/solid_leaf_test.cpp
+- [[placed()]] - code - tests/solid_leaf_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +35,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_API Tests]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[Header]] - degree 14, connects to 2 communities
-- [[string_17]] - degree 2, connects to 1 community
-- [[vector_14]] - degree 2, connects to 1 community
+- [[TEST()_2]] - degree 24, connects to 8 communities
+- [[place()]] - degree 5, connects to 4 communities
+- [[placed()]] - degree 4, connects to 2 communities

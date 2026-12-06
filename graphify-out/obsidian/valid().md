@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 41"
+community: "Parser Tests"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Parser_Tests
 ---
 
 # valid()
@@ -25,8 +25,8 @@ bool valid(const Model& m, const CoEdge& ce) { return ce.edge < m.edges.size(); 
 - [[CoEdge]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
-- [[check()_2]] - `calls` [EXTRACTED]
+- [[check()_1]] - `calls` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

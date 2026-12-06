@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 16"
+community: "Community 23"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_23
 ---
 
 # key_
@@ -24,4 +24,4 @@ in [[primitive.cpp]] · [src/prim/primitive.cpp:40](vscode://file/C:/Users/3agam
 ## Connections
 - [[Nearest_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_23

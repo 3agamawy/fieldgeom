@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 83"
-location: "L174"
+community: "Community 125"
+location: "L175"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_83
+  - community/Community_125
 ---
 
 # H10: fg view shows a shape file as slices only
@@ -19,11 +19,11 @@ tags:
 > |---|---|---|---|
 > | H10 | **`fg view` shows a shape file as slices only, and the page's model tables stay empty** | Agreed in `specs/P2.md` (2b): a shaded picture needs meshing (P4). The tree of the shape comes with the feature layer (2c) | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:174](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:174)
+Open in VS Code: [docs/DECISIONS.md:175](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:175)
 <!-- context:end -->
 
 ## Connections
 - [[A shape file has no edges to draw the slices then give the size of the view]] - `references` [INFERRED]
 - [[view()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_83
+#graphify/rationale #graphify/INFERRED #community/Community_125

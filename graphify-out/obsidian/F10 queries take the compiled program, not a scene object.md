@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 122"
+community: "Community 116"
 location: "L153"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_122
+  - community/Community_116
 ---
 
 # F10: queries take the compiled program, not a scene object
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:153](vscode://file/C:/Users/3agamawy/fieldge
 - [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - `references` [INFERRED]
 - [[probe()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_122
+#graphify/rationale #graphify/INFERRED #community/Community_116

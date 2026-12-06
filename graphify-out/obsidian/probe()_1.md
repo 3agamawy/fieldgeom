@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Expected Shell Data"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Expected_Shell_Data
 ---
 
 # probe()
@@ -106,13 +106,13 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[dot-items()]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[load_model()]] - `calls` [INFERRED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[number()_3]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[run()_3]] - `calls` [INFERRED]
-- [[string_32]] - `references` [EXTRACTED]
-- [[vector_31]] - `references` [EXTRACTED]
-- [[write_json()]] - `calls` [EXTRACTED]
-- [[write_text()]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [INFERRED]
+- [[string_47]] - `references` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
+- [[write_json()_1]] - `calls` [EXTRACTED]
+- [[write_text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

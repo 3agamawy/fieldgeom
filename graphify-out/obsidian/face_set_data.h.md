@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_72
 ---
 
 # face_set_data.h
@@ -157,7 +157,7 @@ Opening comment:
 - [[PFace]] - `contains` [EXTRACTED]
 - [[PVertex]] - `contains` [EXTRACTED]
 - [[TrimUse]] - `contains` [EXTRACTED]
-- [[both()]] - `contains` [EXTRACTED]
+- [[both()_1]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.cpp]] - `imports` [EXTRACTED]
@@ -174,4 +174,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 36"
+community: "Community 71"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_71
 ---
 
 # Loop
@@ -30,11 +30,11 @@ struct Loop {
 - [[CoEdge]] - `references` [EXTRACTED]
 - [[Face]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[coedges]] - `defines` [EXTRACTED]
+- [[coedges_1]] - `defines` [EXTRACTED]
 - [[loop_points()]] - `references` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
-- [[vertex_2]] - `defines` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
+- [[vertex_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_71

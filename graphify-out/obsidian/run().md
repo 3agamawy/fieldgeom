@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L62"
+community: "Community 125"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_125
 ---
 
 # run()
@@ -14,22 +14,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:62)
+in [[cli.cpp]] · [apps/fg/cli.cpp:295](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:295)
 
 ```cpp
-Ran run(const std::vector<std::string>& args) {
-  Ran r;
-  r.code = fg::cli::run(args, r.out, r.err);
-  return r;
+int run(const std::vector<std::string>& args, std::string& out, std::string& err) {
+  if (args.empty() || args[0] == "help" || args[0] == "--help" || args[0] == "-h") {
+    out += kUsage;
+    return args.empty() ? 1 : 0;
+  }
+  if (args[0] == "version" || args[0] == "--version") {
+    const api::ApiVersion api = api::Engine::create()->version();
+    out += std::string("fieldgeom ") + version_string() + ", engine interface " +
+           std::to_string(api.major) + "." + std::to_string(api.minor) + "." +
+           std::to_string(api.patch) + "\n";
+    return 0;
+  }
+  if (args[0] == "inspect") return inspect(args, out, err);
+  if (args[0] == "view") return view(args, out, err);
+  if (args[0] == "probe") return probe(args, out, err);
+  if (args[0] == "features") return features(args, out, err);
+  err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
+  return 1;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ran]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
-- [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[cli.cpp]] - `contains` [EXTRACTED]
+- [[features()]] - `calls` [INFERRED]
+- [[inspect()]] - `calls` [EXTRACTED]
+- [[probe()_1]] - `calls` [INFERRED]
+- [[string_8]] - `references` [EXTRACTED]
+- [[vector_13]] - `references` [EXTRACTED]
+- [[version_string()]] - `calls` [INFERRED]
+- [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_125

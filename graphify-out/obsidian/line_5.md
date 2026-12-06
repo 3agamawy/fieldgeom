@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 19"
-location: "L69"
+community: "Community 61"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_61
 ---
 
 # line
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:69)
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:28)
 
 ```cpp
-  std::uint32_t line = 0;          // the line its "#id" stands on, from 1
+  std::vector<JsonValue> items;  // Array
+  std::vector<std::pair<std::string, JsonValue>> members;  // Object, in the order of the text
+  std::uint32_t line = 0;                                  // where the value starts, from 1
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Instance]] - `defines` [EXTRACTED]
+- [[JsonValue]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_61

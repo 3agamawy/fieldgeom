@@ -14,44 +14,44 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_3]] - code - tools/gen_step_fixtures.py
-- [[dot-_c()]] - code - tools/gen_step_fixtures.py
-- [[dot-_s()]] - code - tools/gen_step_fixtures.py
-- [[dot-all_shells()]] - code - tools/gen_step_fixtures.py
-- [[dot-circle()]] - code - tools/gen_step_fixtures.py
-- [[dot-cone()]] - code - tools/gen_step_fixtures.py
-- [[dot-cyl()]] - code - tools/gen_step_fixtures.py
-- [[dot-e()]] - code - tools/gen_step_fixtures.py
-- [[dot-ellipse()]] - code - tools/gen_step_fixtures.py
-- [[dot-f()]] - code - tools/gen_step_fixtures.py
-- [[dot-line()]] - code - tools/gen_step_fixtures.py
-- [[dot-plane()]] - code - tools/gen_step_fixtures.py
-- [[dot-seg()]] - code - tools/gen_step_fixtures.py
-- [[dot-sphere()]] - code - tools/gen_step_fixtures.py
-- [[dot-torus()]] - code - tools/gen_step_fixtures.py
-- [[dot-v()]] - code - tools/gen_step_fixtures.py
-- [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - rationale - tools/gen_step_fixtures.py
-- [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - rationale - tools/gen_step_fixtures.py
-- [[A straight edge from v0 to v1.]] - rationale - tools/gen_step_fixtures.py
-- [[Geo]] - code - tools/gen_step_fixtures.py
-- [[Solid_2]] - code - tools/gen_step_fixtures.py
-- [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
-- [[The same cone with nothing at its apex the side face has the base circle as…]] - rationale - tools/gen_step_fixtures.py
-- [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
-- [[add()]] - code - tools/gen_step_fixtures.py
-- [[box_solid()]] - code - tools/gen_step_fixtures.py
-- [[bracket_solid()]] - code - tools/gen_step_fixtures.py
-- [[cone_apex_solid()]] - code - tools/gen_step_fixtures.py
-- [[cone_bare_apex_solid()]] - code - tools/gen_step_fixtures.py
-- [[cut_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[frustum_solid()]] - code - tools/gen_step_fixtures.py
-- [[neg()]] - code - tools/gen_step_fixtures.py
-- [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_solid()]] - code - tools/gen_step_fixtures.py
-- [[torus_solid()]] - code - tools/gen_step_fixtures.py
-- [[wedge_solid()]] - code - tools/gen_step_fixtures.py
+- [[A6 inside or outside by rays in a file with large gaps a known limit, not a question for the user]] - concept - docs/OPEN_QUESTIONS.md
+- [[F6 inside or outside by rays six fixed directions; a ray is given up within 4 x tau of a face's edges]] - rationale - docs/DECISIONS.md
+- [[FaceSetFaceSet()]] - code - src/brep/face_set.cpp
+- [[FaceSeteval()]] - code - src/brep/face_set.cpp
+- [[FaceSetin_trim()]] - code - src/brep/face_set.cpp
+- [[FaceSetinside_by_rays()]] - code - src/brep/face_set.cpp
+- [[FaceSetQuery]] - code - include/fieldgeom/brep/face_set.h
+- [[Foot_2]] - code
+- [[Hit]] - code - src/brep/face_set.cpp
+- [[Nearest_4]] - code
+- [[Scratch_2]] - code - src/brep/face_set.cpp
+- [[box_distance()]] - code - src/brep/face_set.cpp
+- [[by_rays()]] - code - src/brep/face_set.cpp
+- [[edge_sign()]] - code - src/brep/face_set.cpp
+- [[face_10]] - code - src/brep/face_set.cpp
+- [[face_set.cpp]] - code - src/brep/face_set.cpp
+- [[foot_3]] - code - src/brep/face_set.cpp
+- [[hi_2]] - code - src/brep/face_set.cpp
+- [[hierarchy]] - code - include/fieldgeom/brep/face_set.h
+- [[hit_face()]] - code - src/brep/face_set.cpp
+- [[hits]] - code - src/brep/face_set.cpp
+- [[in]] - code - src/brep/face_set.cpp
+- [[interior]] - code - src/brep/face_set.cpp
+- [[lo_2]] - code - src/brep/face_set.cpp
+- [[near_of()]] - code - src/brep/face_set.cpp
+- [[near_stamp]] - code - src/brep/face_set.cpp
+- [[ray_1]] - code - src/brep/face_set.cpp
+- [[ray_may_meet()]] - code - src/brep/face_set.cpp
+- [[rays_only]] - code - include/fieldgeom/brep/face_set.h
+- [[reach_1]] - code - src/brep/face_set.cpp
+- [[scratch_for()]] - code - src/brep/face_set.cpp
+- [[sign_of()]] - code - src/brep/face_set.cpp
+- [[sign_stamp]] - code - src/brep/face_set.cpp
+- [[stack]] - code - src/brep/face_set.cpp
+- [[stamp]] - code - src/brep/face_set.cpp
+- [[uint32_t_18]] - code
+- [[vector_31]] - code
+- [[vertex_sign()]] - code - src/brep/face_set.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,14 +61,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_Community 18]]
-- 18 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 186]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 9 edges to [[_COMMUNITY_Community 77]]
+- 8 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[Solid_2]] - degree 30, connects to 2 communities
-- [[add()]] - degree 16, connects to 2 communities
-- [[bracket_solid()]] - degree 15, connects to 2 communities
-- [[cut_cylinder_solid()]] - degree 15, connects to 2 communities
-- [[frustum_solid()]] - degree 15, connects to 2 communities
+- [[FaceSeteval()]] - degree 19, connects to 7 communities
+- [[by_rays()]] - degree 16, connects to 6 communities
+- [[edge_sign()]] - degree 8, connects to 4 communities
+- [[face_set.cpp]] - degree 21, connects to 3 communities
+- [[hit_face()]] - degree 11, connects to 3 communities

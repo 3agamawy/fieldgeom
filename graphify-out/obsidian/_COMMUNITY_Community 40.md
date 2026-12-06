@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 31
 ---
 
 # Community 40
 
-**Members:** 34 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,40 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-cancelled()_4]] - code - src/api/engine.cpp
-- [[dot-eval()_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[dot-fail()_3]] - code - src/api/engine.cpp
-- [[dot-finish()_2]] - code - src/api/engine.cpp
-- [[dot-load()]] - code - include/fieldgeom/api/engine.h
-- [[dot-report()_1]] - code - src/api/engine.cpp
-- [[dot-report()_4]] - code - src/api/engine.cpp
-- [[dot-run()_4]] - code - src/api/engine.cpp
-- [[dot-start()]] - code - src/api/engine.cpp
-- [[Cancelled_2]] - code - include/fieldgeom/api/engine.h
-- [[Engineload_file()]] - code - src/api/engine.cpp
-- [[Failed_1]] - code - include/fieldgeom/api/engine.h
-- [[JobCore]] - code - src/api/engine.cpp
-- [[Jobfailure()]] - code - src/api/engine.cpp
-- [[Jobprogress()]] - code - src/api/engine.cpp
-- [[Jobwait()]] - code - src/api/engine.cpp
-- [[JobProgress]] - code - include/fieldgeom/api/engine.h
-- [[JobState]] - code - include/fieldgeom/api/engine.h
-- [[Queued]] - code - include/fieldgeom/api/engine.h
-- [[Running]] - code - include/fieldgeom/api/engine.h
-- [[Succeeded]] - code - include/fieldgeom/api/engine.h
-- [[atomic_1]] - code
-- [[failure]] - code - src/api/engine.cpp
-- [[fraction]] - code - include/fieldgeom/api/engine.h
-- [[mutex]] - code
-- [[mutex_1]] - code - src/api/engine.cpp
-- [[progress]] - code - src/api/engine.cpp
-- [[stage]] - code - include/fieldgeom/api/engine.h
-- [[state_4]] - code - include/fieldgeom/api/engine.h
-- [[string_36]] - code
-- [[string_37]] - code
-- [[string_view_21]] - code
-- [[thread]] - code
-- [[thread_1]] - code - src/api/engine.cpp
+- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
+- [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
+- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
+- [[Graphadd()]] - code - src/graph/graph.cpp
+- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
+- [[Graphadd_param()]] - code - src/graph/graph.cpp
+- [[Graphfind()]] - code - src/graph/graph.cpp
+- [[Graphrestore()]] - code - src/graph/graph.cpp
+- [[Graphvalidate()]] - code - src/graph/graph.cpp
+- [[Graphwith_node()]] - code - src/graph/graph.cpp
+- [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
+- [[Kind_11]] - code
+- [[KindInfo]] - code - src/graph/graph.cpp
+- [[Node_10]] - code
+- [[args_1]] - code - src/graph/graph.cpp
+- [[check_node()]] - code - src/graph/graph.cpp
+- [[describe()_1]] - code - src/graph/graph.cpp
+- [[error()]] - code - src/graph/graph.cpp
+- [[graph.cpp]] - code - src/graph/graph.cpp
+- [[info()]] - code - src/graph/graph.cpp
+- [[initializer_list_1]] - code
+- [[is_boolean()]] - code - src/graph/graph.cpp
+- [[kind_name()]] - code - src/graph/graph.cpp
+- [[max_inputs]] - code - src/graph/graph.cpp
+- [[min_inputs]] - code - src/graph/graph.cpp
+- [[name_17]] - code - src/graph/graph.cpp
+- [[span_8]] - code
+- [[string_32]] - code
+- [[string_view_18]] - code
+- [[supported]] - code - src/graph/graph.cpp
+- [[vector_37]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,22 +54,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 3 edges to [[_COMMUNITY_Geometry Reader]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 19 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 9 edges to [[_COMMUNITY_Community 62]]
+- 6 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 3 edges to [[_COMMUNITY_Community 138]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[Engineload_file()]] - degree 8, connects to 5 communities
-- [[JobCore]] - degree 18, connects to 4 communities
-- [[dot-fail()_3]] - degree 8, connects to 4 communities
-- [[JobState]] - degree 12, connects to 3 communities
-- [[JobProgress]] - degree 9, connects to 2 communities
+- [[graph.cpp]] - degree 27, connects to 6 communities
+- [[Graphvalidate()]] - degree 12, connects to 3 communities
+- [[check_node()]] - degree 10, connects to 3 communities
+- [[Graphadd()]] - degree 9, connects to 3 communities
+- [[Graphrestore()]] - degree 8, connects to 3 communities

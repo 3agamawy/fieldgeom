@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
+community: "Real Files Tests"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Real_Files_Tests
 ---
 
 # RefPart
@@ -31,14 +31,14 @@ struct RefPart {
 - [[Program]] - `references` [EXTRACTED]
 - [[assembly_points()]] - `references` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
-- [[box_of()_1]] - `references` [EXTRACTED]
-- [[part_6]] - `defines` [EXTRACTED]
-- [[path_8]] - `defines` [EXTRACTED]
-- [[program_3]] - `defines` [EXTRACTED]
+- [[box_of()]] - `references` [EXTRACTED]
+- [[part_1]] - `defines` [EXTRACTED]
+- [[path_2]] - `defines` [EXTRACTED]
+- [[program_1]] - `defines` [EXTRACTED]
 - [[reference()]] - `references` [EXTRACTED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
+- [[shared_ptr_1]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

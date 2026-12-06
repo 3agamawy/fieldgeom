@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Assembly Representation Mapping"
-location: "L82"
+community: "Community 34"
+location: "L103"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_34
 ---
 
 # B3: Python packages for P2 go into the project's own .venv
@@ -21,7 +21,7 @@ tags:
 > `ENVIRONMENT.md` has said since the first gate. Nothing system-wide. I will do this at the start of
 > the bindings work unless you object.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:95](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:95)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:116](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:116)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:95](vscode://file/C:/Users/3agamawy/fie
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_34

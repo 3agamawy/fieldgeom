@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 183"
+community: "Community 188"
 location: "L477"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_183
+  - community/Community_188
 ---
 
 # As built in step 2: the volume of a bound-only face is one box
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:477](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_183
+#graphify/concept #graphify/INFERRED #community/Community_188

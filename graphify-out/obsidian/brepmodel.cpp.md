@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 100"
+community: "Damage Records"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Damage_Records
 ---
 
 # brep/model.cpp
@@ -86,7 +86,7 @@ Recent commits:
 ## Connections
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
-- [[is_exact()_1]] - `contains` [EXTRACTED]
-- [[to_string()]] - `contains` [EXTRACTED]
+- [[is_exact()]] - `contains` [EXTRACTED]
+- [[to_string()_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

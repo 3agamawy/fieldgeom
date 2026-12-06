@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 187"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_187
 ---
 
 # Parsed
@@ -28,8 +28,8 @@ struct Parsed {
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
 - [[diags_1]] - `defines` [EXTRACTED]
-- [[file_4]] - `defines` [EXTRACTED]
+- [[file_3]] - `defines` [EXTRACTED]
 - [[parse()]] - `references` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_187

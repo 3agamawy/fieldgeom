@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 112"
 location: "L706"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_112
 ---
 
 # cancel_after_
@@ -24,4 +24,4 @@ in [[part21_test.cpp]] · [tests/part21_test.cpp:706](vscode://file/C:/Users/3ag
 ## Connections
 - [[RecordingJob]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_112

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 145
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Binary]] - code - include/fieldgeom/step/part21.h
-- [[Derived]] - code - include/fieldgeom/step/part21.h
-- [[Enum]] - code - include/fieldgeom/step/part21.h
-- [[Integer]] - code - include/fieldgeom/step/part21.h
-- [[List_1]] - code - include/fieldgeom/step/part21.h
-- [[Omitted]] - code - include/fieldgeom/step/part21.h
-- [[Other]] - code - include/fieldgeom/step/part21.h
-- [[Real]] - code - include/fieldgeom/step/part21.h
-- [[Ref]] - code - include/fieldgeom/step/part21.h
-- [[String_63]] - code - include/fieldgeom/step/part21.h
-- [[Typed]] - code - include/fieldgeom/step/part21.h
-- [[ValueKind]] - code - include/fieldgeom/step/part21.h
+- [[Scene_2]] - code
+- [[base64()]] - code - apps/fg/view_slices.cpp
+- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
+- [[put()_1]] - code - apps/fg/view_slices.cpp
+- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
+- [[put_f64()]] - code - apps/fg/view_slices.cpp
+- [[shared_ptr_6]] - code
+- [[string_14]] - code
+- [[vector_19]] - code
+- [[vector()]] - code - apps/fg/view_slices.cpp
+- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,8 +34,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 7 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 170]]
 
 ## Top bridge nodes
-- [[ValueKind]] - degree 13, connects to 2 communities
+- [[view_slices_json()]] - degree 14, connects to 7 communities
+- [[evaluate_slices()]] - degree 7, connects to 4 communities
+- [[vector()]] - degree 4, connects to 3 communities
+- [[put()_1]] - degree 5, connects to 1 community
+- [[base64()]] - degree 4, connects to 1 community

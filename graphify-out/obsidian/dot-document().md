@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 84"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_84
 ---
 
 # .document()
@@ -48,4 +48,4 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:26](vscode://file/C:/Users/3ag
 - [[Parser]] - `method` [EXTRACTED]
 - [[parse_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_84

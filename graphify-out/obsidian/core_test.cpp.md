@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_72
 ---
 
 # core_test.cpp
@@ -425,7 +425,7 @@ Opening comment:
 - [[source.h]] - `imports` [EXTRACTED]
 - [[span_15]] - `imports` [EXTRACTED]
 - [[string_64]] - `imports` [EXTRACTED]
-- [[uniform()]] - `contains` [EXTRACTED]
+- [[uniform()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_72

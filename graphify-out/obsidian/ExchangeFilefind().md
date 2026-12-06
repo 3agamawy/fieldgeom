@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 91"
+community: "STEP Attribute Names"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/STEP_Attribute_Names
 ---
 
 # ExchangeFile::find()
@@ -29,8 +29,8 @@ std::int64_t ExchangeFile::find(std::uint64_t id) const {
 
 ## Connections
 - [[ExchangeFile]] - `method` [EXTRACTED]
-- [[int64_t_2]] - `references` [EXTRACTED]
+- [[int64_t]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_31]] - `references` [EXTRACTED]
+- [[uint64_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

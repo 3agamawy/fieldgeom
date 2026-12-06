@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 36"
-location: "L116"
+community: "Community 136"
+location: "L477"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_136
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:116)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:477)
 
 ```cpp
-  std::uint32_t edge = kNoIndex;
+  const fg::brep::Edge* edge = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CoEdge]] - `defines` [EXTRACTED]
+- [[Found]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_136

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 33"
-location: "L110"
+community: "Fixture Solid Builders"
+location: "L522"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Fixture_Solid_Builders
 ---
 
 # same_sense
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:110)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:522](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:522)
 
 ```cpp
-  bool same_sense = true;
+  bool same_sense;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Edge]] - `defines` [EXTRACTED]
+- [[Form]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

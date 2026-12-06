@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[file_label()]] - `references` [EXTRACTED]
+- [[Truth]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

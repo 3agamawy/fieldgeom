@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 8"
+community: "Exchange-File Records"
 location: "L102"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Exchange-File_Records
 ---
 
 # Module api (fg::api): engine facade, job system, importer and exporter registry
@@ -33,4 +33,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:102](vscode://file/C:/Users/3agamawy/fiel
 - [[Module query (fgquery) probe, closest point, casts, slices, clearance, deviation, mass properties]] - `references` [EXTRACTED]
 - [[engine.h]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

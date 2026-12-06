@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 51"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Edge_Tessellation
 ---
 
 # features.cpp
@@ -371,7 +371,7 @@ Recent commits:
 - [[count_of()]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[expect_key()]] - `contains` [EXTRACTED]
-- [[face_text()_1]] - `contains` [EXTRACTED]
+- [[face_text()]] - `contains` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
 - [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[feature_text()]] - `contains` [EXTRACTED]
@@ -383,12 +383,12 @@ Recent commits:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[label()_1]] - `contains` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
-- [[node_text()_1]] - `contains` [EXTRACTED]
+- [[node_text()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[spaced()]] - `contains` [EXTRACTED]
-- [[text_of()_2]] - `contains` [EXTRACTED]
-- [[write_json()_1]] - `contains` [EXTRACTED]
-- [[write_text()_1]] - `contains` [EXTRACTED]
+- [[text_of()_1]] - `contains` [EXTRACTED]
+- [[write_json()]] - `contains` [EXTRACTED]
+- [[write_text()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

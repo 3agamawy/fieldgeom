@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 34"
 location: "L1177"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Assembly_Representation_Mapping
+  - community/Community_34
 ---
 
 # Proposed web stack and licences: cpp-httplib, nlohmann/json, TypeScript, Vite, React, three.js; nothing copyleft
@@ -40,4 +40,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1177](vscode://file/C:/Users/3agamawy/fie
 - [[cpp-httplib (MIT, planned for the service in P4)]] - `references` [INFERRED]
 - [[nlohmannjson (MIT, planned for the service and the project file)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/INFERRED #community/Community_34

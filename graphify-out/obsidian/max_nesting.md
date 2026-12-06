@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 161"
+community: "STEP Attribute Names"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/STEP_Attribute_Names
 ---
 
 # max_nesting
@@ -24,4 +24,4 @@ in [[part21.h]] · [include/fieldgeom/step/part21.h:138](vscode://file/C:/Users/
 ## Connections
 - [[ParseLimits]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

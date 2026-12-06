@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 161
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()_1]] - code - src/step/part21.cpp
-- [[dot-operator()()_3]] - code - src/step/part21.cpp
-- [[NameEq]] - code - src/step/part21.cpp
-- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
-- [[max_nesting]] - code - include/fieldgeom/step/part21.h
-- [[parse_exchange_file()]] - code - src/step/part21.cpp
-- [[string_view_14]] - code
+- [[dot-enum_text()]] - code - src/step/reader_impl.h
+- [[dot-unit_factor()]] - code - src/step/reader_impl.h
+- [[Readerunit_factor()]] - code - src/step/reader_units.cpp
+- [[lower()]] - code - src/step/reader_units.cpp
+- [[reader_units.cpp]] - code - src/step/reader_units.cpp
+- [[si_exponent()]] - code - src/step/reader_units.cpp
+- [[string_20]] - code
+- [[string_view_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,18 +31,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 11 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 2 edges to [[_COMMUNITY_Diagnostic Record]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[parse_exchange_file()]] - degree 8, connects to 6 communities
-- [[dot-Parser()_1]] - degree 6, connects to 4 communities
-- [[string_view_14]] - degree 10, connects to 3 communities
-- [[ParseLimits]] - degree 6, connects to 3 communities
-- [[NameEq]] - degree 3, connects to 2 communities
+- [[reader_units.cpp]] - degree 8, connects to 5 communities
+- [[Readerunit_factor()]] - degree 19, connects to 4 communities
+- [[dot-enum_text()]] - degree 3, connects to 2 communities
+- [[dot-unit_factor()]] - degree 3, connects to 2 communities

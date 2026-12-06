@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "View Page Builder"
+community: "JSON Writer"
 location: "L38"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/JSON_Writer
 ---
 
 # Stopped after part 2c for the user's go on part 2d, the B-spline edge curves, which have their own gate
@@ -27,4 +27,4 @@ Open in VS Code: [docs/TASKS.md:38](vscode://file/C:/Users/3agamawy/fieldgeom/do
 ## Connections
 - [[U20 B-spline edge curves are their own step right after step 2, behind its own gate and before step 3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

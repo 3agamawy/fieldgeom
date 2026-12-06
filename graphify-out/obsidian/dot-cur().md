@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 92"
+community: "STEP Attribute Names"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/STEP_Attribute_Names
 ---
 
 # .cur()
@@ -44,4 +44,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:126](vscode://file/C:/Users/3agamawy/f
 - [[dot-skip_space()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

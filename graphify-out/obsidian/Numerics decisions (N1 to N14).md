@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Parser Tests"
+community: "Community 7"
 location: "L89"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Parser_Tests
+  - community/Community_7
 ---
 
 # Numerics decisions (N1 to N14)
@@ -39,4 +39,4 @@ Open in VS Code: [docs/DECISIONS.md:89](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[N9 an imported solid is one leaf whose value is the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Parser_Tests
+#graphify/concept #graphify/EXTRACTED #community/Community_7

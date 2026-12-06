@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 8"
+community: "Exchange-File Records"
 location: "L91"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Exchange-File_Records
 ---
 
 # Module sweep (fg::sweep, Phase 2): tool profile, motion, sweep methods
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:91](vscode://file/C:/Users/3agamawy/field
 - [[Phase 2 cuts (only after Phase 1 is approved)]] - `references` [EXTRACTED]
 - [[Sweeps (section 8, Phase 2) ToolProfile, Motion and SweepMethod behind an interface]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

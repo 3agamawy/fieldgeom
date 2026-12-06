@@ -1,12 +1,12 @@
 ---
-source_file: "tests/real_files_test.cpp"
+source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 153"
-location: "L49"
+community: "Community 26"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_26
 ---
 
 # TEST()
@@ -14,23 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[real_files_test.cpp]] · [tests/real_files_test.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:49)
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:179](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`RealFiles.ExchangeFileLayer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:49)
-- [`RealFiles.WholeImport`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:88): P1 criterion 12: every file is read to the end through the engine, as a client reads it, without a crash or a hang, and every instance in it is accounted for (criterion 7). What the reader made of each file is printed: the P1 report quotes these lines.
-- [`RealFiles.TheSignAgreesWithRaysAndTheStatusesAreMeasured`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:184): P2 criterion 22: on real exporter output the sign found from the nearest face, edge or vertex agrees with the sign found by counting crossings along rays, which uses no face normal. The shares of certified, bound-only and unknown results are measured over each model's field.  One line is printed per folder under samples/, never per file: the folder of the user's own files is private (docs/DECISIONS.md, U16), and a line of totals says nothing about a part.
+- [`Kernel.NearestPointOfASegmentAnArcAndAnEllipticalArc`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
+- [`Kernel.NearestPointAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:195)
+- [`Kernel.ADirectionIsOnAStretchOrNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:225)
+- [`Kernel.RootsOfAPolynomialAreAllEnclosed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:261)
+- [`Kernel.FootPointsOfTheFiveSurfaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:423)
+- [`Kernel.FootPointsAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:441)
+- [`Kernel.NormalsAtSurfacePoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:475)
+- [`Kernel.RaysCrossSurfacesWhereTheImplicitFunctionChangesSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:505)
+- [`Kernel.ARayMayStartOnASurfaceWhenTheCallerAsks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:569): A ray that starts on a surface is refused, unless the caller asks to be told: then the crossing at the start is reported and left out of the list, and what it means is the caller's to decide (the face set looks at the face there).
 <!-- context:end -->
 
 ## Connections
-- [[dot-contains()_2]] - `calls` [INFERRED]
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[ExchangeFileLayer]] - `references` [EXTRACTED]
-- [[RealFiles]] - `references` [EXTRACTED]
-- [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - `references` [EXTRACTED]
-- [[WholeImport]] - `references` [EXTRACTED]
-- [[real_files_test.cpp]] - `contains` [EXTRACTED]
-- [[sample_files()]] - `calls` [EXTRACTED]
+- [[ADirectionIsOnAStretchOrNot]] - `references` [EXTRACTED]
+- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - `references` [EXTRACTED]
+- [[FootPointsAtSpecialPositions]] - `references` [EXTRACTED]
+- [[FootPointsOfTheFiveSurfaces]] - `references` [EXTRACTED]
+- [[Kernel]] - `references` [EXTRACTED]
+- [[NearestPointAtSpecialPositions]] - `references` [EXTRACTED]
+- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - `references` [EXTRACTED]
+- [[NormalsAtSurfacePoints]] - `references` [EXTRACTED]
+- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - `references` [EXTRACTED]
+- [[RootsOfAPolynomialAreAllEnclosed]] - `references` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[expect_foot()]] - `calls` [EXTRACTED]
+- [[expect_nearest()]] - `calls` [EXTRACTED]
+- [[implicit()]] - `calls` [EXTRACTED]
+- [[kernel_test.cpp]] - `contains` [EXTRACTED]
+- [[make_stretch()_1]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [INFERRED]
+- [[normal_at()]] - `calls` [INFERRED]
+- [[on_stretch()]] - `calls` [INFERRED]
+- [[poly()]] - `calls` [EXTRACTED]
+- [[prepare()]] - `calls` [INFERRED]
+- [[random_case()]] - `calls` [EXTRACTED]
+- [[random_direction()]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_surface()]] - `calls` [EXTRACTED]
+- [[ray_hits()]] - `calls` [INFERRED]
+- [[roots()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_26

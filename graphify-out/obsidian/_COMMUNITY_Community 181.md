@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 181
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[LeafRange]] - code - include/fieldgeom/compile/program.h
-- [[lower_ok]] - code - include/fieldgeom/compile/program.h
-- [[upper_ok]] - code - include/fieldgeom/compile/program.h
-- [[value_6]] - code - include/fieldgeom/compile/program.h
+- [[Ignored_1]] - code - src/step/reader_impl.h
+- [[Reported]] - code - src/step/reader_impl.h
+- [[State_1]] - code - src/step/reader_impl.h
+- [[Unseen]] - code - src/step/reader_impl.h
+- [[Used]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[LeafRange]] - degree 6, connects to 3 communities
+- [[State_1]] - degree 5, connects to 1 community

@@ -14,49 +14,49 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A C++ service, not a Python one]] - rationale - docs/ARCHITECTURE.md
-- [[A project-local .venv holding pypdf, ignored by git]] - concept - docs/ENVIRONMENT.md
-- [[Around it the facade grows to import, compile, evaluate; Python bindings; fg probe]] - concept - docs/specs/P2.md
-- [[Ask before copying third-party code or adopting a constraining licence; prefer permissive ones]] - rationale - docs/PROJECT_BRIEF.md
-- [[B3 Python packages for P2 go into the project's own .venv]] - concept - docs/OPEN_QUESTIONS.md
-- [[C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH]] - concept - CMakeLists.txt
-- [[Compiler settings C++20, warnings as errors (W4 WX permissive-), fpprecise, no fast-math]] - concept - docs/specs/M0.md
+- [[A box farther away than the closest face found so far is skipped, and the answer equals measuring every face]] - rationale - docs/interactives/w04-bvh.html
+- [[Brute-force reference sizes spacing 0.02 mm, 100 scenes of 200 points, 100,000 points per imported model]] - concept - docs/specs/TEST_PLAN.md
+- [[Brute-force reference surface samples are kept only where the composite field changes sign]] - concept - docs/specs/C1.md
+- [[C1 proposed pass criteria the enclosure contains the closed form, half-width 50 nm (1 nm target on the CPU), zero violations, determinism]] - concept - docs/specs/C1.md
+- [[C1 status a proposal, not approved and not due until Phase 2; the old M1 spec kept as written]] - concept - docs/specs/C1.md
+- [[C1 tests kept from the first plan]] - concept - docs/specs/TEST_PLAN.md
+- [[C1 cusp test and sweep tests]] - concept - docs/PROJECT_BRIEF.md
+- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - concept - docs/PROJECT_BRIEF.md
 - [[Decisions made by the user (U1 to U17)]] - concept - docs/DECISIONS.md
-- [[GoogleTest 1.18.0 (BSD-3-Clause, tests only)]] - concept - docs/DECISIONS.md
-- [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]] - rationale - tests/CMakeLists.txt
-- [[GoogleTest cases are discovered by CTest and labelled unit]] - concept - tests/CMakeLists.txt
+- [[Equal accuracy needs a definition before the voxel baseline is built]] - concept - docs/refs/READING_LIST.md
+- [[Expected cusp height 0.6251 um for R = 2 mm and s = 100 um]] - concept - docs/PROJECT_BRIEF.md
+- [[Expected cusp height R - sqrt(R2 - (s2)2) = 0.000625097686779504 mm]] - concept - docs/specs/C1.md
+- [[Hook C1 and C2 a sweep is a leaf with the move index as its instance; cells record the first move that cut them]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[Mongoose was checked and excluded (GPL version 2 or commercial)]] - concept - docs/DECISIONS.md
-- [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - concept - docs/ARCHITECTURE.md
-- [[Server-sent events, not WebSockets]] - rationale - docs/ARCHITECTURE.md
-- [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - rationale - docs/DECISIONS.md
-- [[T12 a licence report of the whole dependency tree before any npm package is adopted]] - rationale - docs/DECISIONS.md
-- [[T1 CMake 3.24 or later, Ninja, CMake presets]] - rationale - docs/DECISIONS.md
-- [[T2 MSVC is the primary compiler, clang-cl the second]] - rationale - docs/DECISIONS.md
-- [[T3 unit tests with GoogleTest, pinned by SHA-256 and downloaded at configure time]] - rationale - docs/DECISIONS.md
-- [[T4 property tests use a small in-house seeded generator]] - rationale - docs/DECISIONS.md
-- [[T6 Python bindings with nanobind]] - rationale - docs/DECISIONS.md
-- [[T7 clang-format 16 with a committed .clang-format]] - rationale - docs/DECISIONS.md
-- [[T9 dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in]] - rationale - docs/DECISIONS.md
-- [[Test layering which module may include which]] - concept - tests/CMakeLists.txt
-- [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - concept - docs/specs/TEST_PLAN.md
-- [[Third-party components in use and planned, with their licences]] - concept - docs/DECISIONS.md
-- [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - concept - docs/ENVIRONMENT.md
-- [[Tooling decisions (T1 to T12)]] - concept - docs/DECISIONS.md
-- [[TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4)]] - concept - docs/DECISIONS.md
+- [[M1 was the closed-form cusp test, 0.6251 um]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[N7 culling is value-preserving a primitive is dropped only when ranges prove it cannot win]] - rationale - docs/DECISIONS.md
+- [[P2 foundation Interval, primitives, graph, compile, the CPU evaluator with the witness check, probe and closest point]] - concept - docs/specs/P2.md
+- [[P2 tests by module]] - concept - docs/specs/TEST_PLAN.md
+- [[Per-cell face lists a face is dropped only when it can never be the nearest one in the cell]] - concept - docs/ARCHITECTURE.md
+- [[Property tests on random scenes of two to eight primitives]] - concept - docs/specs/C1.md
+- [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - rationale - docs/ARCHITECTURE.md
+- [[Question for the user parametric feature history, API-first, or both]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Stock = base minus the union of sweeps exact inside, lower bound outside]] - concept - docs/ARCHITECTURE.md
+- [[Sweep methods LinearMoveSweep (C1), InvertedTrajectorySweep (C3, M4), alternatives in M4]] - concept - docs/ARCHITECTURE.md
+- [[Sweeps (section 8, Phase 2) ToolProfile, Motion and SweepMethod behind an interface]] - concept - docs/ARCHITECTURE.md
+- [[Technical requirements (brief section 3)]] - concept - docs/PROJECT_BRIEF.md
+- [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - concept - docs/specs/C1.md
+- [[The revolved 2D profile moves out of P2 and is built with C1 or P5, whichever comes first]] - rationale - docs/specs/P2.md
+- [[The witness check moves into P2]] - rationale - docs/specs/P2.md
+- [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - concept - docs/PROJECT_BRIEF.md
+- [[U11 the three thesis-check definitions are settled before gate G1]] - rationale - docs/DECISIONS.md
 - [[U13 the project's own code has no licence yet]] - rationale - docs/DECISIONS.md
+- [[U14 the C1 pass criteria are explained and confirmed before C1 starts]] - rationale - docs/DECISIONS.md
+- [[U1 the CAD user model is API-first first; feature history comes later as a view over the same graph]] - rationale - docs/DECISIONS.md
 - [[U2 the names fieldgeom and fg are kept]] - rationale - docs/DECISIONS.md
-- [[U3 GoogleTest and nanobind are acceptable]] - rationale - docs/DECISIONS.md
+- [[U4 identical for culling means value, gradient, patch id and status, bit for bit]] - rationale - docs/DECISIONS.md
 - [[U5 the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM]] - rationale - docs/DECISIONS.md
 - [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
 - [[U8 named parameters only; expressions in M7; angles in radians]] - rationale - docs/DECISIONS.md
 - [[U9 the platform is a web application]] - rationale - docs/DECISIONS.md
-- [[cpp-httplib (MIT, planned for the service in P4)]] - concept - docs/DECISIONS.md
-- [[docsDECISIONS]] - document - docs/DECISIONS.md
-- [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - concept - docs/DECISIONS.md
-- [[nlohmannjson (MIT, planned for the service and the project file)]] - concept - docs/DECISIONS.md
-- [[pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs)]] - concept - docs/DECISIONS.md
-- [[testsCMakeLists.txt]] - document - tests/CMakeLists.txt
+- [[What C1 builds tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark]] - concept - docs/specs/C1.md
+- [[specsC1]] - document - docs/specs/C1.md
+- [[specsTEST_PLAN]] - document - docs/specs/TEST_PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,25 +66,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Parser Tests]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Explainer Pages]]
-- 4 edges to [[_COMMUNITY_Community 5]]
+- 22 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 7]]
+- 8 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 7 edges to [[_COMMUNITY_JSON Writer]]
+- 4 edges to [[_COMMUNITY_Assembly Reader]]
 - 4 edges to [[_COMMUNITY_Exchange-File Records]]
-- 4 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 3 edges to [[_COMMUNITY_Community 148]]
-- 3 edges to [[_COMMUNITY_View Page Builder]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[Decisions made by the user (U1 to U17)]] - degree 18, connects to 7 communities
-- [[docsDECISIONS]] - degree 7, connects to 4 communities
-- [[testsCMakeLists.txt]] - degree 7, connects to 4 communities
-- [[Tooling decisions (T1 to T12)]] - degree 13, connects to 3 communities
-- [[Test layering which module may include which]] - degree 4, connects to 3 communities
+- [[Technical requirements (brief section 3)]] - degree 8, connects to 6 communities
+- [[Decisions made by the user (U1 to U17)]] - degree 18, connects to 5 communities
+- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - degree 12, connects to 4 communities
+- [[specsTEST_PLAN]] - degree 9, connects to 4 communities
+- [[Sweeps (section 8, Phase 2) ToolProfile, Motion and SweepMethod behind an interface]] - degree 6, connects to 3 communities

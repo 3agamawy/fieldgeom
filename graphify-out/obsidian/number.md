@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "STEP Attribute Names"
-location: "L22"
+community: "Community 103"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_103
 ---
 
 # number
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:22)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:50)
 
 ```cpp
-  bool flag = false;             // Bool
-  double number = 0.0;           // Number
+  std::uint32_t number = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonValue]] - `defines` [EXTRACTED]
+- [[FaceName]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_103

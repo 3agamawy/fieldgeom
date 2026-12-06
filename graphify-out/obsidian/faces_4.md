@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 13"
-location: "L72"
+community: "Parser Tests"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Parser_Tests
 ---
 
 # faces
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:72)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:156)
 
 ```cpp
-  bool sampled = false;  // false: the leaf has no box to take points from
-  std::vector<Tally> faces;
+  std::vector<Face> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafTally]] - `defines` [EXTRACTED]
+- [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

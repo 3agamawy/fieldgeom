@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_test.cpp"
+source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 64"
-location: "L166"
+community: "Community 8"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_8
 ---
 
 # block_with_hole()
@@ -14,19 +14,38 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_test.cpp]] · [tests/shape_test.cpp:166](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:166)
+in [[feature_test.cpp]] · [tests/feature_test.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:62)
 
 ```cpp
-// ---------------------------------------------------------------------------------- the shapes
-// The block of the hole test (criterion 25): 40 x 30 x 12, minus a through hole whose diameter
-// is a named parameter. The drill is longer than the block is thick: features overlap.
 Shape block_with_hole() {
   Shape s;
   fg::graph::Graph& g = s.graph;
-  const fg::graph::ParamId d = g.add_param("hole_diameter", 10.0);
+  const ParamId d = g.add_param("hole_diameter", 10.0);
   const NodeId block = g.add(Kind::Box, {}, {40.0, 30.0, 12.0}, "block");
   const NodeId drill = g.add(Kind::Cylinder, {}, {Scalar(d), 20.0}, "drill");
   s.root = g.add(Kind::Difference, {block, drill}, {}, "block with hole");
+
+  Feature base;
+  base.name = "block";
+  base.kind = "base";
+  base.makers = {block};
+  base.faces = {{"top", 1, {block, 5}}, {"bottom", 1, {block, 4}}};
+  Feature hole;
+  hole.name = "H1";
+  hole.kind = "hole";
+  hole.makers = {drill};
+  // The tool is longer than the block is thick: it passes beyond both faces, and its two ends
+  // are openings.
+  hole.faces = {{"wall", 1, {drill, 0}}, {"entry", 1, {drill, 2}}, {"exit", 1, {drill, 1}}};
+  hole.inputs = {FaceRef{kBase, "top", 1}};
+  hole.relations = {{fg::graph::RelationKind::DependsOn, kBase}};
+  hole.note = "clearance hole for a pin";
+  Datum axis;
+  axis.name = "hole axis";
+  axis.kind = fg::graph::DatumKind::Axis;
+  axis.args = {0.0, 0.0, 0.0, 0.0, 0.0, 1.0};
+  must(s, {fg::graph::DeclareFeature{base}, fg::graph::DeclareFeature{hole},
+           fg::graph::AddDatum{axis}});
   return s;
 }
 ```
@@ -35,9 +54,10 @@ Shape block_with_hole() {
 ## Connections
 - [[Graph]] - `references` [INFERRED]
 - [[Scalar]] - `calls` [INFERRED]
-- [[Shape_15]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [EXTRACTED]
-- [[edited()_1]] - `calls` [EXTRACTED]
-- [[shape_test.cpp]] - `contains` [EXTRACTED]
+- [[Shape_17]] - `references` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[feature_test.cpp]] - `contains` [EXTRACTED]
+- [[must()]] - `calls` [EXTRACTED]
+- [[plate_with_two_holes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_8

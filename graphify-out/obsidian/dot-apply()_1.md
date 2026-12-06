@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 124"
+community: "Community 6"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_6
 ---
 
 # .apply()
@@ -28,4 +28,4 @@ tags:
 - [[sample_leaf()]] - `calls` [INFERRED]
 - [[to_own()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_6

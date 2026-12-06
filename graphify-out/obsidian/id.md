@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 126"
-location: "L38"
+community: "Community 111"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_111
 ---
 
 # id
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:38)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:61)
 
 ```cpp
-  std::uint64_t id;
+  std::uint64_t id, surface;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XVertex]] - `defines` [EXTRACTED]
+- [[XFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_111

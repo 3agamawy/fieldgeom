@@ -14,33 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AWiderInputNeverGivesANarrowerResult]] - code
-- [[ComparisonsAreThreeValued]] - code
-- [[Exact]] - code - tests/interval_test.cpp
-- [[FloatingPoint]] - code
-- [[MinMaxAbsNegationAndHullAreExact]] - code
-- [[OperationsOnIntervalsEncloseEveryPointResult]] - code
-- [[OperationsThatAreExactByNatureAddNoWidth]] - code
-- [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
-- [[RoundsToNearestWithoutContractionOrReassociation]] - code
-- [[TEST()_17]] - code - tests/interval_test.cpp
-- [[ZeroAndInfinity]] - code
-- [[cfenv]] - concept
-- [[encloses()]] - code - tests/interval_test.cpp
-- [[err_sign]] - code - tests/interval_test.cpp
-- [[exact_product()]] - code - tests/interval_test.cpp
-- [[exact_quotient()]] - code - tests/interval_test.cpp
-- [[exact_sqrt()]] - code - tests/interval_test.cpp
-- [[exact_sum()]] - code - tests/interval_test.cpp
-- [[interval_test.cpp]] - code - tests/interval_test.cpp
-- [[mt19937_64_6]] - code
-- [[one_step_wide()]] - code - tests/interval_test.cpp
-- [[pick()]] - code - tests/interval_test.cpp
-- [[random_interval()]] - code - tests/interval_test.cpp
-- [[random_value()]] - code - tests/interval_test.cpp
-- [[rounded]] - code - tests/interval_test.cpp
-- [[sign()]] - code - tests/interval_test.cpp
-- [[unit()_2]] - code - tests/interval_test.cpp
+- [[dot-Classifier()]] - code - src/graph/graph.cpp
+- [[dot-input()]] - code - src/graph/graph.cpp
+- [[dot-of()]] - code - src/graph/graph.cpp
+- [[dot-offset()_1]] - code - src/graph/graph.cpp
+- [[dot-rule()]] - code - src/graph/graph.cpp
+- [[dot-swapped()]] - code - src/graph/graph.cpp
+- [[dot-union_of()]] - code - src/graph/graph.cpp
+- [[Classifier]] - code - src/graph/graph.cpp
+- [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
+- [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
+- [[Exact_4]] - code - include/fieldgeom/core/distance_class.h
+- [[Graphclassify()]] - code - src/graph/graph.cpp
+- [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
+- [[Unknown_3]] - code - include/fieldgeom/core/distance_class.h
+- [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
+- [[complete_2]] - code - include/fieldgeom/core/distance_class.h
+- [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
+- [[inside_1]] - code - include/fieldgeom/core/distance_class.h
+- [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
+- [[map_1]] - code
+- [[memo_]] - code - src/graph/graph.cpp
+- [[no_promise()]] - code - src/graph/graph.cpp
+- [[outside]] - code - include/fieldgeom/core/distance_class.h
+- [[size_t_10]] - code
+- [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
+- [[uint64_t_22]] - code
+- [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,15 +50,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Damage Records]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[interval_test.cpp]] - degree 20, connects to 4 communities
-- [[TEST()_17]] - degree 24, connects to 2 communities
-- [[pick()]] - degree 5, connects to 1 community
-- [[random_interval()]] - degree 5, connects to 1 community
-- [[encloses()]] - degree 4, connects to 1 community
+- [[distance_class.h]] - degree 8, connects to 3 communities
+- [[Graphclassify()]] - degree 5, connects to 3 communities
+- [[Classifier]] - degree 13, connects to 2 communities
+- [[dot-of()]] - degree 7, connects to 2 communities
+- [[DistanceClass]] - degree 16, connects to 1 community

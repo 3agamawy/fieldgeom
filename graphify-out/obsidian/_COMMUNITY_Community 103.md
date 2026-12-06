@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 103
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Broken]] - code - include/fieldgeom/feature/check.h
-- [[Changed]] - code - include/fieldgeom/feature/check.h
-- [[Coverage]] - code - include/fieldgeom/feature/check.h
-- [[Missing]] - code - include/fieldgeom/feature/check.h
-- [[NotChecked]] - code - include/fieldgeom/feature/check.h
-- [[Ok]] - code - include/fieldgeom/feature/check.h
-- [[State]] - code - include/fieldgeom/feature/check.h
-- [[Status]] - code - include/fieldgeom/feature/check.h
-- [[Waiting]] - code - include/fieldgeom/feature/check.h
-- [[faces]] - code - include/fieldgeom/feature/check.h
-- [[feature_1]] - code - include/fieldgeom/feature/check.h
-- [[in_features]] - code - include/fieldgeom/feature/check.h
-- [[remedy]] - code - include/fieldgeom/feature/check.h
-- [[state_2]] - code - include/fieldgeom/feature/check.h
-- [[string_4]] - code
-- [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_2]] - code
-- [[what]] - code - include/fieldgeom/feature/check.h
-- [[where]] - code - include/fieldgeom/feature/check.h
+- [[Face_1]] - code - include/fieldgeom/feature/check.h
+- [[FaceName]] - code - include/fieldgeom/graph/feature.h
+- [[FaceOrigin]] - code - include/fieldgeom/graph/feature.h
+- [[Owner]] - code - include/fieldgeom/graph/feature.h
+- [[face_2]] - code - include/fieldgeom/feature/check.h
+- [[face_3]] - code - include/fieldgeom/graph/feature.h
+- [[feature_1]] - code - include/fieldgeom/graph/feature.h
+- [[node_2]] - code - include/fieldgeom/graph/feature.h
+- [[number]] - code - include/fieldgeom/graph/feature.h
+- [[number_1]] - code - include/fieldgeom/graph/feature.h
+- [[origin]] - code - include/fieldgeom/graph/feature.h
+- [[owner_2]] - code - include/fieldgeom/feature/check.h
+- [[owner_of()]] - code - src/graph/feature.cpp
+- [[reaches()]] - code - src/graph/feature.cpp
+- [[role_1]] - code - include/fieldgeom/graph/feature.h
+- [[role_2]] - code - include/fieldgeom/graph/feature.h
+- [[string_2]] - code
+- [[uint32_t_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,15 +41,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 5 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
 
 ## Top bridge nodes
-- [[Status]] - degree 12, connects to 3 communities
-- [[Coverage]] - degree 6, connects to 3 communities
-- [[State]] - degree 8, connects to 1 community
-- [[state_2]] - degree 2, connects to 1 community
+- [[FaceOrigin]] - degree 10, connects to 4 communities
+- [[FaceName]] - degree 10, connects to 4 communities
+- [[Owner]] - degree 10, connects to 3 communities
+- [[owner_of()]] - degree 6, connects to 3 communities
+- [[reaches()]] - degree 4, connects to 3 communities

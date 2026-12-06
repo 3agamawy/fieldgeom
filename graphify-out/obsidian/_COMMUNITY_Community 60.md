@@ -14,33 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
-- [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
-- [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
-- [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
-- [[Json]] - code
-- [[Out]] - code - tools/gen_step_fixtures.py
-- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
-- [[argparse]] - concept
-- [[collections]] - concept
-- [[extract_ref_text.py]] - code - tools/extract_ref_text.py
-- [[fetch()]] - code - tools/fetch_refs.py
-- [[fetch_refs.py]] - code - tools/fetch_refs.py
-- [[main()_3]] - code - tools/extract_ref_text.py
-- [[main()_4]] - code - tools/fetch_refs.py
-- [[main()_5]] - code - tools/gen_step_fixtures.py
-- [[main()_6]] - code - tools/samples_census.py
-- [[os]] - concept
-- [[pathlib]] - concept
-- [[pypdf]] - concept
-- [[read_manifest()]] - code - tools/fetch_refs.py
-- [[samples_census.py]] - code - tools/samples_census.py
-- [[subprocess]] - concept
-- [[sys]] - concept
-- [[time]] - concept
-- [[urllib_error]] - concept
-- [[urllib_parse]] - concept
-- [[urllib_request]] - concept
+- [[AWiderInputNeverGivesANarrowerResult]] - code
+- [[ComparisonsAreThreeValued]] - code
+- [[Exact]] - code - tests/interval_test.cpp
+- [[FloatingPoint]] - code
+- [[MinMaxAbsNegationAndHullAreExact]] - code
+- [[OperationsOnIntervalsEncloseEveryPointResult]] - code
+- [[OperationsThatAreExactByNatureAddNoWidth]] - code
+- [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
+- [[RoundsToNearestWithoutContractionOrReassociation]] - code
+- [[TEST()_16]] - code - tests/interval_test.cpp
+- [[ZeroAndInfinity]] - code
+- [[cfenv]] - concept
+- [[encloses()]] - code - tests/interval_test.cpp
+- [[err_sign]] - code - tests/interval_test.cpp
+- [[exact_product()]] - code - tests/interval_test.cpp
+- [[exact_quotient()]] - code - tests/interval_test.cpp
+- [[exact_sqrt()]] - code - tests/interval_test.cpp
+- [[exact_sum()]] - code - tests/interval_test.cpp
+- [[interval_test.cpp]] - code - tests/interval_test.cpp
+- [[mt19937_64_5]] - code
+- [[one_step_wide()]] - code - tests/interval_test.cpp
+- [[pick()]] - code - tests/interval_test.cpp
+- [[random_interval()]] - code - tests/interval_test.cpp
+- [[random_value()]] - code - tests/interval_test.cpp
+- [[rounded]] - code - tests/interval_test.cpp
+- [[sign()]] - code - tests/interval_test.cpp
+- [[unit()_1]] - code - tests/interval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,18 +50,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 163]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[main()_5]] - degree 7, connects to 2 communities
-- [[sys]] - degree 6, connects to 2 communities
-- [[Out]] - degree 5, connects to 2 communities
-- [[fetch_refs.py]] - degree 12, connects to 1 community
-- [[extract_ref_text.py]] - degree 7, connects to 1 community
+- [[interval_test.cpp]] - degree 20, connects to 3 communities
+- [[TEST()_16]] - degree 24, connects to 1 community
+- [[pick()]] - degree 5, connects to 1 community
+- [[random_interval()]] - degree 5, connects to 1 community
+- [[encloses()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 13"
+community: "Surface and Curve Kinds"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Surface_and_Curve_Kinds
 ---
 
 # .of()
@@ -105,12 +105,12 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:214](vscode://file/C:/Users/3a
 - [[dot-face()_1]] - `calls` [EXTRACTED]
 - [[Checker]] - `method` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
-- [[Status_4]] - `references` [EXTRACTED]
-- [[check()]] - `calls` [EXTRACTED]
-- [[face_text()]] - `calls` [EXTRACTED]
-- [[node_text()]] - `calls` [EXTRACTED]
+- [[Status_5]] - `references` [EXTRACTED]
+- [[check()_2]] - `calls` [EXTRACTED]
+- [[face_text()_1]] - `calls` [EXTRACTED]
+- [[node_text()_1]] - `calls` [EXTRACTED]
 - [[nodes_under()]] - `calls` [EXTRACTED]
 - [[note()]] - `calls` [EXTRACTED]
 - [[rank()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 23"
+community: "Community 16"
 location: "L220"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_16
 ---
 
 # P2 criterion 25, the hole test: a 40 x 30 x 12 block minus a 10 mm through hole; the feature layer survives an edit
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:220](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Criterion 25 passes on the wall at most 2.6e-15 mm before and 5.3e-15 mm after the edit, 17,300 far points with 0 differing in any bit, undo gives the first file back byte for byte]] - `references` [EXTRACTED]
 - [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_23
+#graphify/concept #graphify/EXTRACTED #community/Community_16

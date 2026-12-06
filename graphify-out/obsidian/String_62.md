@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "STEP Attribute Names"
-location: "L19"
+community: "Community 140"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_140
 ---
 
 # String
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:19)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:30)
 
 ```cpp
-  enum class Type : std::uint8_t { Null, Bool, Number, String, Array, Object };
+  String,  // decoded to UTF-8
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Type]] - `case_of` [EXTRACTED]
+- [[ValueKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_140

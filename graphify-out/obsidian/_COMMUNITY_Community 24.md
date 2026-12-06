@@ -14,17 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Dir2]] - code - include/fieldgeom/brep/kernel.h
 - [[Ends]] - code - src/brep/kernel.cpp
-- [[Nearest_4]] - code
+- [[IVec3]] - code - include/fieldgeom/core/ivec.h
+- [[Nearest_3]] - code
 - [[Stretch]] - code - include/fieldgeom/brep/kernel.h
 - [[a_1]] - code - include/fieldgeom/brep/kernel.h
 - [[aim()]] - code - src/brep/kernel.cpp
 - [[aim_radial()]] - code - src/brep/kernel.cpp
-- [[b_1]] - code - include/fieldgeom/brep/kernel.h
-- [[box_of()]] - code - src/brep/kernel.cpp
-- [[c_1]] - code - include/fieldgeom/brep/kernel.h
-- [[cross_edge()]] - code - src/brep/trim.cpp
+- [[b]] - code - include/fieldgeom/brep/kernel.h
+- [[box_of()_1]] - code - src/brep/kernel.cpp
 - [[d0]] - code - include/fieldgeom/brep/kernel.h
 - [[d1]] - code - include/fieldgeom/brep/kernel.h
 - [[e0]] - code - src/brep/kernel.cpp
@@ -32,30 +30,32 @@ Where its members come from:
 - [[end_of()]] - code - src/brep/kernel.cpp
 - [[ends_of()]] - code - src/brep/kernel.cpp
 - [[foot()_1]] - code - src/brep/kernel.cpp
-- [[frame_2]] - code - include/fieldgeom/brep/kernel.h
+- [[frame_1]] - code - include/fieldgeom/brep/kernel.h
 - [[from_frame()]] - code - src/brep/kernel.cpp
 - [[hull()_1]] - code - include/fieldgeom/core/ivec.h
+- [[inflate()]] - code - include/fieldgeom/core/ivec.h
 - [[kernel.cpp]] - code - src/brep/kernel.cpp
-- [[kind_8]] - code - include/fieldgeom/brep/kernel.h
+- [[kind_5]] - code - include/fieldgeom/brep/kernel.h
 - [[local()]] - code - src/brep/kernel.cpp
 - [[nearest_on()]] - code - src/brep/kernel.cpp
 - [[nearest_on_circle()]] - code - src/brep/kernel.cpp
 - [[nearest_on_ellipse()]] - code - src/brep/kernel.cpp
 - [[nearest_on_line()]] - code - src/brep/kernel.cpp
-- [[norm()_1]] - code - include/fieldgeom/core/ivec.h
+- [[norm()]] - code - include/fieldgeom/core/ivec.h
 - [[normal_at()]] - code - src/brep/kernel.cpp
 - [[offer_ends()]] - code - src/brep/kernel.cpp
-- [[on_stretch()]] - code - src/brep/kernel.cpp
 - [[p0]] - code - src/brep/kernel.cpp
 - [[p1]] - code - src/brep/kernel.cpp
 - [[point_at()]] - code - src/brep/kernel.cpp
-- [[s]] - code - include/fieldgeom/brep/kernel.h
 - [[start_of()]] - code - src/brep/kernel.cpp
-- [[sweep_4]] - code - include/fieldgeom/brep/kernel.h
+- [[sweep_3]] - code - include/fieldgeom/brep/kernel.h
 - [[t0_3]] - code - include/fieldgeom/brep/kernel.h
-- [[t1_2]] - code - include/fieldgeom/brep/kernel.h
+- [[t1_3]] - code - include/fieldgeom/brep/kernel.h
 - [[travel()]] - code - src/brep/face_set_build.cpp
-- [[turned()]] - code - src/brep/kernel.cpp
+- [[turned()_1]] - code - src/brep/kernel.cpp
+- [[x_3]] - code - include/fieldgeom/core/ivec.h
+- [[y_2]] - code - include/fieldgeom/core/ivec.h
+- [[z_2]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,27 +65,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 21]]
-- 24 edges to [[_COMMUNITY_Community 16]]
-- 19 edges to [[_COMMUNITY_Community 133]]
-- 17 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 8 edges to [[_COMMUNITY_Assembly Reader]]
-- 6 edges to [[_COMMUNITY_Edge Tessellation]]
-- 5 edges to [[_COMMUNITY_Community 154]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Damage Records]]
+- 52 edges to [[_COMMUNITY_Community 11]]
+- 21 edges to [[_COMMUNITY_Community 23]]
+- 20 edges to [[_COMMUNITY_Community 21]]
+- 16 edges to [[_COMMUNITY_Community 26]]
+- 16 edges to [[_COMMUNITY_Community 6]]
+- 8 edges to [[_COMMUNITY_Community 77]]
+- 7 edges to [[_COMMUNITY_Community 72]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 51]]
 - 2 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[Stretch]] - degree 33, connects to 8 communities
-- [[norm()_1]] - degree 17, connects to 6 communities
-- [[normal_at()]] - degree 13, connects to 6 communities
+- [[IVec3]] - degree 75, connects to 18 communities
+- [[Stretch]] - degree 33, connects to 9 communities
+- [[norm()]] - degree 17, connects to 6 communities
 - [[kernel.cpp]] - degree 31, connects to 5 communities
-- [[cross_edge()]] - degree 18, connects to 5 communities
+- [[normal_at()]] - degree 13, connects to 5 communities

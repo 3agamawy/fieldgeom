@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ACycleIsFoundAndNotFollowedForever]] - code
-- [[ASharedInputIsCheckedOnce]] - code
-- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - code
-- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - code
-- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - code
-- [[ClassesFollowTheTable]] - code
-- [[IdsGoUpAndAreNeverReused]] - code
-- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
-- [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
-- [[TEST()_23]] - code - tests/graph_test.cpp
-- [[ValidateNamesWhatCannotBeBuilt]] - code
-- [[box()_2]] - code - tests/graph_test.cpp
-- [[codes()_2]] - code - tests/graph_test.cpp
-- [[has()]] - code - tests/graph_test.cpp
-- [[kinds()_1]] - code - tests/graph_test.cpp
-- [[pair_3]] - code
-- [[sides()]] - code - tests/graph_test.cpp
-- [[sphere()]] - code - tests/graph_test.cpp
-- [[string_59]] - code
-- [[vector_63]] - code
+- [[FaceRef]] - code - include/fieldgeom/graph/feature.h
+- [[Feature]] - code - include/fieldgeom/graph/feature.h
+- [[FeatureId]] - code - include/fieldgeom/graph/feature.h
+- [[Featuresfind()]] - code - src/graph/feature.cpp
+- [[Relation]] - code - include/fieldgeom/graph/feature.h
+- [[faces_10]] - code - include/fieldgeom/graph/feature.h
+- [[feature_5]] - code - include/fieldgeom/graph/feature.h
+- [[id_17]] - code - include/fieldgeom/graph/feature.h
+- [[inputs_1]] - code - include/fieldgeom/graph/feature.h
+- [[kind_17]] - code - include/fieldgeom/graph/feature.h
+- [[kind_18]] - code - include/fieldgeom/graph/feature.h
+- [[makers]] - code - include/fieldgeom/graph/feature.h
+- [[name_25]] - code - include/fieldgeom/graph/feature.h
+- [[note_2]] - code - include/fieldgeom/graph/feature.h
+- [[number_4]] - code - include/fieldgeom/graph/feature.h
+- [[relations]] - code - include/fieldgeom/graph/feature.h
+- [[role_7]] - code - include/fieldgeom/graph/feature.h
+- [[suppressed_2]] - code - include/fieldgeom/graph/feature.h
+- [[to]] - code - include/fieldgeom/graph/feature.h
+- [[v_4]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +43,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Damage Records]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 5 edges to [[_COMMUNITY_Community 103]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 117]]
 
 ## Top bridge nodes
-- [[TEST()_23]] - degree 19, connects to 3 communities
-- [[sides()]] - degree 6, connects to 3 communities
-- [[codes()_2]] - degree 6, connects to 2 communities
-- [[box()_2]] - degree 4, connects to 2 communities
-- [[kinds()_1]] - degree 4, connects to 2 communities
+- [[Feature]] - degree 24, connects to 8 communities
+- [[FeatureId]] - degree 11, connects to 6 communities
+- [[FaceRef]] - degree 9, connects to 3 communities
+- [[Relation]] - degree 6, connects to 2 communities
+- [[Featuresfind()]] - degree 4, connects to 2 communities

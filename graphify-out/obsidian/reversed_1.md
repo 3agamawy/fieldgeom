@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 97"
-location: "L54"
+community: "Community 71"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_71
 ---
 
 # reversed
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:54)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:117](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:117)
 
 ```cpp
-  bool reversed;
+  bool reversed = false;  // the loop runs the edge from v1 to v0
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XCoEdge]] - `defines` [EXTRACTED]
+- [[CoEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_71

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 6"
+community: "Community 13"
 location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_13
 ---
 
 # group_of_product_
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:242](vscode://file/C:/Users/3aga
 ## Connections
 - [[Reader]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_13

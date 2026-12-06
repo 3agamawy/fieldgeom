@@ -14,28 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Instr]] - code - include/fieldgeom/compile/program.h
-- [[Leaf_3]] - code - include/fieldgeom/compile/program.h
-- [[LeafSample]] - code - include/fieldgeom/compile/program.h
-- [[Max_2]] - code - include/fieldgeom/compile/program.h
-- [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_2]] - code - include/fieldgeom/compile/program.h
-- [[MinRange]] - code - include/fieldgeom/compile/program.h
-- [[Neg]] - code - include/fieldgeom/compile/program.h
-- [[Offset_1]] - code - include/fieldgeom/compile/program.h
-- [[Op]] - code - include/fieldgeom/compile/program.h
-- [[a_4]] - code - include/fieldgeom/compile/program.h
-- [[b_3]] - code - include/fieldgeom/compile/program.h
-- [[c_2]] - code - include/fieldgeom/compile/program.h
-- [[closest_4]] - code - include/fieldgeom/compile/program.h
-- [[face_13]] - code - include/fieldgeom/compile/program.h
-- [[gradient_4]] - code - include/fieldgeom/compile/program.h
-- [[has_closest_2]] - code - include/fieldgeom/compile/program.h
-- [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[op_1]] - code - include/fieldgeom/compile/program.h
-- [[uint32_t_34]] - code
-- [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[value_10]] - code - include/fieldgeom/compile/program.h
+- [[dot-append_utf8()]] - code - src/core/json_value.cpp
+- [[dot-array()]] - code - src/core/json_value.cpp
+- [[dot-document()]] - code - src/core/json_value.cpp
+- [[dot-fail()_2]] - code - src/core/json_value.cpp
+- [[dot-hex4()]] - code - src/core/json_value.cpp
+- [[dot-more()]] - code - src/core/json_value.cpp
+- [[dot-number()_2]] - code - src/core/json_value.cpp
+- [[dot-object()]] - code - src/core/json_value.cpp
+- [[dot-peek()_1]] - code - src/core/json_value.cpp
+- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
+- [[dot-string()]] - code - src/core/json_value.cpp
+- [[dot-utf8()]] - code - src/core/json_value.cpp
+- [[dot-value()_1]] - code - src/core/json_value.cpp
+- [[dot-word()]] - code - src/core/json_value.cpp
+- [[Parser]] - code - src/core/json_value.cpp
+- [[at_]] - code - src/core/json_value.cpp
+- [[line__1]] - code - src/core/json_value.cpp
+- [[line_start__1]] - code - src/core/json_value.cpp
+- [[size_t_14]] - code
+- [[string_54]] - code
+- [[text_]] - code - src/core/json_value.cpp
+- [[uint32_t_35]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,18 +45,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 119]]
+- 11 edges to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[LeafSample]] - degree 14, connects to 6 communities
-- [[Op]] - degree 11, connects to 3 communities
-- [[Instr]] - degree 9, connects to 3 communities
-- [[uint32_t_34]] - degree 3, connects to 1 community
+- [[Parser]] - degree 25, connects to 2 communities
+- [[dot-value()_1]] - degree 12, connects to 1 community
+- [[dot-object()]] - degree 9, connects to 1 community
+- [[dot-array()]] - degree 8, connects to 1 community
+- [[dot-document()]] - degree 6, connects to 1 community

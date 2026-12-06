@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 124"
-location: "L108"
+community: "Community 21"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_21
 ---
 
 # m
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:108)
+in [[trim.cpp]] · [src/brep/trim.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:20)
 
 ```cpp
-  Interval m[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};
+  IVec3 a;  // a point of the plane the path lies in
+  IVec3 m;  // the normal of that plane
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IAffine]] - `defines` [EXTRACTED]
+- [[Path]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_21

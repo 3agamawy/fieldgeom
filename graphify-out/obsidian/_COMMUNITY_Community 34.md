@@ -14,42 +14,42 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A link can open the page on one colouring and one picked edge]] - concept - apps/fg/view_page.html
-- [[A link can open the page on one slice, one layer and one probed sample]] - concept - apps/fg/view_page.html
-- [[Click an edge the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part]] - concept - apps/fg/view_page.html
-- [[Colour by face (an edge shows the colours of its two faces in turns), by placed part, or by curve kind]] - concept - apps/fg/view_page.html
-- [[ModelExtent]] - code - include/fieldgeom/io/report.h
-- [[Placeholders for the title, the report and the model that fg view fills in]] - concept - apps/fg/view_page.html
-- [[R8 fg view holds its data as JSON in inert script blocks and builds all text with textContent]] - rationale - docs/DECISIONS.md
-- [[Report and model are JSON in inert script blocks; the page needs no network and no libraries]] - rationale - apps/fg/view_page.html
-- [[The executable fg, from main.cpp, linked to the command library]] - concept - apps/CMakeLists.txt
-- [[The page of fg view is embedded in the tool as bytes at build time]] - concept - apps/CMakeLists.txt
-- [[The page writes its counts and status into data attributes of the body for checks from outside]] - concept - apps/fg/view_page.html
-- [[ViewStats]] - code - apps/fg/view.h
-- [[WebGL 2 draws each piece as an instanced screen-space quad with dashes, in parallel projection]] - concept - apps/fg/view_page.html
-- [[appsCMakeLists.txt]] - document - apps/CMakeLists.txt
-- [[chord_tolerance]] - code - apps/fg/view.h
-- [[chord_tolerance_1]] - code - include/fieldgeom/io/report.h
-- [[complete_1]] - code - include/fieldgeom/io/report.h
-- [[edges_4]] - code - apps/fg/view.h
-- [[edges_not_drawn]] - code - apps/fg/view.h
-- [[fgview_page.html]] - document - apps/fg/view_page.html
-- [[html_text()]] - code - apps/fg/view.cpp
-- [[instances_2]] - code - apps/fg/view.h
-- [[instances_complete]] - code - apps/fg/view.h
-- [[matrix()]] - code - apps/fg/view.cpp
-- [[placed_parts]] - code - include/fieldgeom/io/report.h
-- [[segments]] - code - apps/fg/view.h
-- [[solids_4]] - code - include/fieldgeom/io/report.h
-- [[string_33]] - code
-- [[string_view_19]] - code
-- [[tight]] - code - include/fieldgeom/io/report.h
-- [[total]] - code - include/fieldgeom/io/report.h
-- [[uint64_t_16]] - code
-- [[uint64_t_17]] - code
-- [[vector_32]] - code
-- [[view_model_json()]] - code - apps/fg/view.cpp
-- [[view_page()]] - code - apps/fg/view.cpp
+- [[A C++ service, not a Python one]] - rationale - docs/ARCHITECTURE.md
+- [[A project-local .venv holding pypdf, ignored by git]] - concept - docs/ENVIRONMENT.md
+- [[Around it the facade grows to import, compile, evaluate; Python bindings; fg probe]] - concept - docs/specs/P2.md
+- [[Ask before copying third-party code or adopting a constraining licence; prefer permissive ones]] - rationale - docs/PROJECT_BRIEF.md
+- [[B3 Python packages for P2 go into the project's own .venv]] - concept - docs/OPEN_QUESTIONS.md
+- [[C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH]] - concept - CMakeLists.txt
+- [[Changed on 2026-12-05 GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate]] - concept - docs/COST_PLAN.md
+- [[Compiler settings C++20, warnings as errors (W4 WX permissive-), fpprecise, no fast-math]] - concept - docs/specs/M0.md
+- [[GoogleTest 1.18.0 (BSD-3-Clause, tests only)]] - concept - docs/DECISIONS.md
+- [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]] - rationale - tests/CMakeLists.txt
+- [[Mongoose was checked and excluded (GPL version 2 or commercial)]] - concept - docs/DECISIONS.md
+- [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - concept - docs/ARCHITECTURE.md
+- [[Q4.4 DXF, DWG and PDF import]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Server-sent events, not WebSockets]] - rationale - docs/ARCHITECTURE.md
+- [[Step 2 started on 2026-12-05 (GATE S1 open) parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate]] - concept - docs/TASKS.md
+- [[Step 2 P2 slimmed, with slices (fg probe)]] - concept - docs/COST_PLAN.md
+- [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - rationale - docs/DECISIONS.md
+- [[T12 a licence report of the whole dependency tree before any npm package is adopted]] - rationale - docs/DECISIONS.md
+- [[T1 CMake 3.24 or later, Ninja, CMake presets]] - rationale - docs/DECISIONS.md
+- [[T2 MSVC is the primary compiler, clang-cl the second]] - rationale - docs/DECISIONS.md
+- [[T3 unit tests with GoogleTest, pinned by SHA-256 and downloaded at configure time]] - rationale - docs/DECISIONS.md
+- [[T6 Python bindings with nanobind]] - rationale - docs/DECISIONS.md
+- [[T7 clang-format 16 with a committed .clang-format]] - rationale - docs/DECISIONS.md
+- [[T9 dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in]] - rationale - docs/DECISIONS.md
+- [[Third-party components in use and planned, with their licences]] - concept - docs/DECISIONS.md
+- [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - concept - docs/ENVIRONMENT.md
+- [[Tooling decisions (T1 to T12)]] - concept - docs/DECISIONS.md
+- [[TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4)]] - concept - docs/DECISIONS.md
+- [[U18 step 2 started on 2026-12-05, which opens GATE S1]] - rationale - docs/DECISIONS.md
+- [[U3 GoogleTest and nanobind are acceptable]] - rationale - docs/DECISIONS.md
+- [[cpp-httplib (MIT, planned for the service in P4)]] - concept - docs/DECISIONS.md
+- [[docsDECISIONS]] - document - docs/DECISIONS.md
+- [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - concept - docs/COST_PLAN.md
+- [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - concept - docs/DECISIONS.md
+- [[nlohmannjson (MIT, planned for the service and the project file)]] - concept - docs/DECISIONS.md
+- [[pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs)]] - concept - docs/DECISIONS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,24 +59,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 43]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Explainer Pages]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_API Tests]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 7 edges to [[_COMMUNITY_Exchange-File Records]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_JSON Writer]]
+- 4 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 3 edges to [[_COMMUNITY_CLI Tests]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[ModelExtent]] - degree 18, connects to 4 communities
-- [[fgview_page.html]] - degree 14, connects to 4 communities
-- [[view_page()]] - degree 11, connects to 4 communities
-- [[view_model_json()]] - degree 9, connects to 3 communities
-- [[matrix()]] - degree 4, connects to 3 communities
+- [[docsDECISIONS]] - degree 7, connects to 5 communities
+- [[Tooling decisions (T1 to T12)]] - degree 13, connects to 4 communities
+- [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - degree 12, connects to 3 communities
+- [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - degree 7, connects to 2 communities
+- [[Step 2 P2 slimmed, with slices (fg probe)]] - degree 6, connects to 2 communities

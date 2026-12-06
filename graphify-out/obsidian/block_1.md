@@ -1,12 +1,12 @@
 ---
 source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 170"
+community: "Diagnostic Severity"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Diagnostic_Severity
 ---
 
 # block
@@ -24,4 +24,4 @@ in [[eval_test.cpp]] · [tests/eval_test.cpp:53](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Block]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

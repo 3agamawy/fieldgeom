@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 144
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-eval()_2]] - code - src/eval/reference.cpp
-- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
-- [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
-- [[Exact_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[None_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[Sample_4]] - code
-- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
-- [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
-- [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
-- [[gradient_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[span_4]] - code
+- [[Slice]] - code - apps/fg/view.h
+- [[Slices]] - code - apps/fg/view.h
+- [[at_1]] - code - apps/fg/view.h
+- [[axis]] - code - apps/fg/view.h
+- [[list_1]] - code - apps/fg/view.h
+- [[note_1]] - code - apps/fg/view.h
+- [[request]] - code - apps/fg/view.h
+- [[samples]] - code - apps/fg/view.h
+- [[string_13]] - code
+- [[vector_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 170]]
 
 ## Top bridge nodes
-- [[EvalOptions]] - degree 13, connects to 5 communities
-- [[dot-eval()_2]] - degree 6, connects to 3 communities
-- [[Certify]] - degree 5, connects to 1 community
-- [[span_4]] - degree 2, connects to 1 community
+- [[Slices]] - degree 10, connects to 4 communities
+- [[Slice]] - degree 9, connects to 2 communities

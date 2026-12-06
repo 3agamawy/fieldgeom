@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 31"
+community: "Community 33"
 location: "L250"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_31
+  - community/Community_33
 ---
 
 # .plane()
@@ -37,4 +37,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:250](vscode://file/C:
 - [[sphere_cap_solid()]] - `calls` [INFERRED]
 - [[wedge_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_31
+#graphify/code #graphify/INFERRED #community/Community_33

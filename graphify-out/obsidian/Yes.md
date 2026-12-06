@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Assembly Reader"
+community: "Community 21"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_21
 ---
 
 # Yes
@@ -25,4 +25,4 @@ enum class Tri : std::uint8_t { No, Yes, Maybe };
 ## Connections
 - [[Tri]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_21

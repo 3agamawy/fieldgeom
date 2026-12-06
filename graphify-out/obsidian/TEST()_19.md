@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "B-spline Forms"
+community: "Community 68"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_68
 ---
 
 # TEST()
@@ -70,6 +70,6 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[bytes_of()]] - `calls` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
 - [[random_vec()]] - `calls` [EXTRACTED]
-- [[uniform()]] - `calls` [EXTRACTED]
+- [[uniform()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_68

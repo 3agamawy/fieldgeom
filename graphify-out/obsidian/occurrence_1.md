@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Community 143"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_143
 ---
 
 # occurrence
@@ -24,4 +24,4 @@ in [[probe.cpp]] · [apps/fg/probe.cpp:98](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_143

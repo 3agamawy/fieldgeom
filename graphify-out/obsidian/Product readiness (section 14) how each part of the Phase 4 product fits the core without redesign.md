@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 5"
+community: "Assembly Reader"
 location: "L1290"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Assembly_Reader
 ---
 
 # Product readiness (section 14): how each part of the Phase 4 product fits the core without redesign
@@ -38,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1352](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader

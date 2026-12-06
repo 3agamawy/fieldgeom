@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 27"
+community: "Community 10"
 location: "L328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_10
 ---
 
 # Reader::follow_item()
@@ -49,4 +49,4 @@ Inst Reader::follow_item(Inst from, Attr a, const Value& v, std::string_view eff
 - [[reader.cpp]] - `contains` [EXTRACTED]
 - [[string_view_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_10

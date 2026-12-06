@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Community 31"
 location: "L68"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_31
 ---
 
 # A6: inside or outside by rays in a file with large gaps: a known limit, not a question for the user
@@ -27,4 +27,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:68](vscode://file/C:/Users/3agamawy/fie
 - [[F6 inside or outside by rays six fixed directions; a ray is given up within 4 x tau of a face's edges]] - `references` [EXTRACTED]
 - [[by_rays()]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Community_31

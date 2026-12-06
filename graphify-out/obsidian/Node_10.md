@@ -1,29 +1,30 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: ""
 type: "code"
-community: "Community 35"
-location: "L37"
+community: "Community 40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_40
 ---
 
-# node
+# Node
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:37)
-
-```cpp
-  std::uint32_t part = 0;   // index into ImportResult::parts
-  std::uint32_t solid = 0;  // index into the part's Model::solids
-  graph::NodeId node;       // its FaceSet node
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[SceneSolid]] - `defines` [EXTRACTED]
+- [[dot-input()]] - `references` [EXTRACTED]
+- [[dot-rule()]] - `references` [EXTRACTED]
+- [[Graphactive_inputs()]] - `references` [EXTRACTED]
+- [[Graphfind()]] - `references` [EXTRACTED]
+- [[Graphrestore()]] - `references` [EXTRACTED]
+- [[Graphwith_node()]] - `references` [EXTRACTED]
+- [[check_node()]] - `references` [EXTRACTED]
+- [[describe()_1]] - `references` [EXTRACTED]
+- [[error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_40

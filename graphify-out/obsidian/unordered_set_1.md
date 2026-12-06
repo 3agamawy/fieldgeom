@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Edge Tessellation"
+community: "Community 30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_30
 ---
 
 # unordered_set
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/concept #graphify/EXTRACTED #community/Community_30

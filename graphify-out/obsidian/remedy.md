@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 103"
+community: "Community 99"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_99
 ---
 
 # remedy
@@ -26,4 +26,4 @@ in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:60](vscode://file/C:
 ## Connections
 - [[Status]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_99

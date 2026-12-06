@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Community 64"
+community: "Community 67"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_67
 ---
 
 # TEST()
@@ -40,14 +40,14 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[JsonReader]] - `references` [EXTRACTED]
 - [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
 - [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
-- [[Shape_15]] - `references` [EXTRACTED]
+- [[Shape_14]] - `references` [EXTRACTED]
 - [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
 - [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
 - [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
 - [[bits()]] - `calls` [EXTRACTED]
-- [[block_with_hole()_2]] - `calls` [EXTRACTED]
+- [[block_with_hole()_1]] - `calls` [EXTRACTED]
 - [[edited()_1]] - `calls` [EXTRACTED]
 - [[one_of_everything()]] - `calls` [EXTRACTED]
 - [[points()]] - `calls` [EXTRACTED]
@@ -55,4 +55,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 - [[stored()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_67

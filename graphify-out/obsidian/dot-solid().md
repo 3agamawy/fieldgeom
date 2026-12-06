@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 10"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_10
 ---
 
 # .solid()
@@ -26,4 +26,4 @@ tags:
 - [[Readerbuild_part()]] - `calls` [EXTRACTED]
 - [[Readerloose_solids()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_10

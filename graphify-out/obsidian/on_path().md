@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Assembly Reader"
+community: "Community 21"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_21
 ---
 
 # on_path()
@@ -38,11 +38,11 @@ Tri on_path(const Path& p, const IVec3& x) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Path]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[both()]] - `calls` [INFERRED]
-- [[cross()_1]] - `calls` [INFERRED]
+- [[both()_1]] - `calls` [INFERRED]
+- [[cross()]] - `calls` [INFERRED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
+- [[dot()]] - `calls` [INFERRED]
 - [[positive()]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_21

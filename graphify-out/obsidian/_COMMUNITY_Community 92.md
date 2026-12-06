@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 92
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-at_end()]] - code - src/step/part21.cpp
-- [[dot-bump()]] - code - src/step/part21.cpp
-- [[dot-cur()]] - code - src/step/part21.cpp
-- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-fail_eof()]] - code - src/step/part21.cpp
-- [[dot-fail_expected()]] - code - src/step/part21.cpp
-- [[dot-parse_data_section()]] - code - src/step/part21.cpp
-- [[dot-parse_header()]] - code - src/step/part21.cpp
-- [[dot-parse_instance()]] - code - src/step/part21.cpp
-- [[dot-parse_list_body()]] - code - src/step/part21.cpp
-- [[dot-parse_record()]] - code - src/step/part21.cpp
-- [[dot-read_word()]] - code - src/step/part21.cpp
-- [[dot-report_failure()]] - code - src/step/part21.cpp
-- [[dot-resync()]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-shown()]] - code - src/step/part21.cpp
-- [[dot-skip_comment()]] - code - src/step/part21.cpp
-- [[dot-skip_section()]] - code - src/step/part21.cpp
-- [[dot-skip_signature()]] - code - src/step/part21.cpp
-- [[dot-skip_space()]] - code - src/step/part21.cpp
+- [[dot-Checker()]] - code - src/feature/check.cpp
+- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
+- [[FaceCheck]] - code - include/fieldgeom/feature/check.h
+- [[bound_only_1]] - code - include/fieldgeom/feature/check.h
+- [[checked]] - code - include/fieldgeom/feature/check.h
+- [[covered]] - code - include/fieldgeom/feature/check.h
+- [[expect_2]] - code - include/fieldgeom/feature/check.h
+- [[imported_samples]] - code - include/fieldgeom/feature/check.h
+- [[name_24]] - code - include/fieldgeom/feature/check.h
+- [[resolved_1]] - code - include/fieldgeom/feature/check.h
+- [[samples_3]] - code - include/fieldgeom/feature/check.h
+- [[samples_4]] - code - include/fieldgeom/feature/check.h
+- [[sectors]] - code - include/fieldgeom/feature/check.h
+- [[sectors_1]] - code - include/fieldgeom/feature/check.h
+- [[sectors_shown]] - code - include/fieldgeom/feature/check.h
+- [[seed]] - code - include/fieldgeom/feature/check.h
+- [[shown]] - code - include/fieldgeom/feature/check.h
 - [[uint32_t_37]] - code
+- [[uint64_t_32]] - code
+- [[unknown_4]] - code - include/fieldgeom/feature/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,14 +43,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 61 edges to [[_COMMUNITY_Community 91]]
-- 34 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 161]]
-- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 120]]
 
 ## Top bridge nodes
-- [[dot-run()]] - degree 20, connects to 3 communities
-- [[dot-read_word()]] - degree 12, connects to 3 communities
-- [[dot-skip_section()]] - degree 11, connects to 3 communities
-- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities
-- [[dot-fail_eof()]] - degree 10, connects to 3 communities
+- [[FaceCheck]] - degree 18, connects to 6 communities
+- [[CheckOptions]] - degree 11, connects to 3 communities
+- [[dot-Checker()]] - degree 4, connects to 3 communities

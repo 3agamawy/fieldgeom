@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 75"
+community: "Web Stack Licences"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Web_Stack_Licences
 ---
 
 # cut()
@@ -67,6 +67,6 @@ bool cut(const BSplineCurve& c, double s0, double s1, double tol, std::vector<do
 - [[point_at()_2]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

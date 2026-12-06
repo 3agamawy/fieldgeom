@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 75"
+community: "Web Stack Licences"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Web_Stack_Licences
 ---
 
 # usable()
@@ -33,4 +33,4 @@ bool usable(const BSplineCurve& c) {
 - [[point_at()_2]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

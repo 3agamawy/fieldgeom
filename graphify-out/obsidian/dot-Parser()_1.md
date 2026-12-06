@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 161"
+community: "STEP Attribute Names"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/STEP_Attribute_Names
 ---
 
 # .Parser()
@@ -29,6 +29,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:97](vscode://file/C:/Users/3agamawy/fi
 - [[JobContext]] - `references` [EXTRACTED]
 - [[ParseLimits]] - `references` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
-- [[string_view_14]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

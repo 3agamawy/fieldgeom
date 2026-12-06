@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Byte Sources"
+community: "Expected Face Loops"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Expected_Face_Loops
 ---
 
 # Counts
@@ -28,6 +28,6 @@ tags:
 - [[Diagnostics]] - `defines` [EXTRACTED]
 - [[kept_1]] - `defines` [EXTRACTED]
 - [[total_2]] - `defines` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[uint64_t_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

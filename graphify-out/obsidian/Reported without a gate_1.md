@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 112"
+community: "Expected Edge Data"
 location: "L155"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Expected_Edge_Data
 ---
 
 # Reported without a gate
@@ -32,4 +32,4 @@ Open in VS Code: [docs/reports/P2.md:155](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Part 2b fields without STEP, the shape file]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_112
+#graphify/document #graphify/EXTRACTED #community/Expected_Edge_Data

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 34"
 location: "L47"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_34
 ---
 
 # Third-party components in use and planned, with their licences
@@ -46,4 +46,4 @@ Open in VS Code: [docs/DECISIONS.md:50](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[nlohmannjson (MIT, planned for the service and the project file)]] - `references` [EXTRACTED]
 - [[pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_34

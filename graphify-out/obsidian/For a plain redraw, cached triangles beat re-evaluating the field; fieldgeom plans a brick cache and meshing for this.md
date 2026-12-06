@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w08-brep-vs-field.html"
 type: "rationale"
-community: "Community 5"
+community: "Community 7"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_5
+  - community/Community_7
 ---
 
 # For a plain redraw, cached triangles beat re-evaluating the field; fieldgeom plans a brick cache and meshing for this
@@ -26,4 +26,4 @@ const WHY={make:'Booleans in a B-rep are a chain of topology edits; in a field e
 - [[Mesh extraction dual contouring over boundary cells, with a patch id on every triangle]] - `references` [INFERRED]
 - [[interactivesw08-brep-vs-field.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_5
+#graphify/rationale #graphify/INFERRED #community/Community_7

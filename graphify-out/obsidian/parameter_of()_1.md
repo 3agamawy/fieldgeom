@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 75"
+community: "Web Stack Licences"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Web_Stack_Licences
 ---
 
 # parameter_of()
@@ -72,4 +72,4 @@ double parameter_of(const BSplineCurve& c, Vec3 p) noexcept {
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

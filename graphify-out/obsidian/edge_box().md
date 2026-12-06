@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 154"
+community: "Community 6"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_6
 ---
 
 # edge_box()
@@ -69,8 +69,8 @@ bool edge_box(const Model& m, const Edge& e, Box3& out) {
 - [[Box3]] - `references` [EXTRACTED]
 - [[Edge]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[box_of()]] - `calls` [INFERRED]
+- [[box_of()_1]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_6

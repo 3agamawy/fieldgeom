@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 137"
+community: "Community 133"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_133
 ---
 
 # XGeo
@@ -29,16 +29,16 @@ struct XGeo {
 ## Connections
 - [[XPart]] - `references` [EXTRACTED]
 - [[XV3]] - `references` [EXTRACTED]
-- [[array_1]] - `references` [EXTRACTED]
+- [[array_2]] - `references` [EXTRACTED]
 - [[expect_geometry()]] - `references` [EXTRACTED]
-- [[id_3]] - `defines` [EXTRACTED]
+- [[id_4]] - `defines` [EXTRACTED]
 - [[kind_4]] - `defines` [EXTRACTED]
 - [[o]] - `defines` [EXTRACTED]
-- [[params_1]] - `defines` [EXTRACTED]
+- [[params]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_34]] - `references` [EXTRACTED]
+- [[uint64_t_3]] - `references` [EXTRACTED]
 - [[x_1]] - `defines` [EXTRACTED]
-- [[y_1]] - `defines` [EXTRACTED]
-- [[z_1]] - `defines` [EXTRACTED]
+- [[y]] - `defines` [EXTRACTED]
+- [[z]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_133

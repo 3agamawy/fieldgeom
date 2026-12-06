@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 19"
+community: "Explainer Pages"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Explainer_Pages
 ---
 
 # ExchangeFile
@@ -92,26 +92,26 @@ class ExchangeFile {
 - [[Value]] - `references` [EXTRACTED]
 - [[append_value()]] - `references` [EXTRACTED]
 - [[cancelled_1]] - `defines` [EXTRACTED]
-- [[complete]] - `defines` [EXTRACTED]
+- [[complete_1]] - `defines` [EXTRACTED]
 - [[data_sections]] - `defines` [EXTRACTED]
 - [[dump()]] - `references` [EXTRACTED]
-- [[header_1]] - `defines` [EXTRACTED]
+- [[header_2]] - `defines` [EXTRACTED]
 - [[header_records]] - `defines` [EXTRACTED]
 - [[id_index]] - `defines` [EXTRACTED]
-- [[instances_1]] - `defines` [EXTRACTED]
+- [[instances_2]] - `defines` [EXTRACTED]
 - [[is_step]] - `defines` [EXTRACTED]
-- [[lines]] - `defines` [EXTRACTED]
+- [[lines_1]] - `defines` [EXTRACTED]
 - [[names]] - `defines` [EXTRACTED]
 - [[pair_2]] - `references` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[records]] - `defines` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[text_3]] - `defines` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
+- [[text]] - `defines` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[uint64_t_15]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_13]] - `references` [EXTRACTED]
 - [[values]] - `defines` [EXTRACTED]
 - [[vector_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Explainer_Pages

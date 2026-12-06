@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 156
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_6]] - code - include/fieldgeom/prim/primitive.h
-- [[Capsule_2]] - code - include/fieldgeom/prim/primitive.h
-- [[Cone_3]] - code - include/fieldgeom/prim/primitive.h
-- [[Cylinder_3]] - code - include/fieldgeom/prim/primitive.h
-- [[Plane_4]] - code - include/fieldgeom/prim/primitive.h
-- [[Shape_1]] - code - include/fieldgeom/prim/primitive.h
-- [[Sphere_3]] - code - include/fieldgeom/prim/primitive.h
-- [[Torus_3]] - code - include/fieldgeom/prim/primitive.h
+- [[XV3]] - code - tests/reader_test.cpp
+- [[expect_geometry()]] - code - tests/reader_test.cpp
+- [[expect_part()]] - code - tests/reader_test.cpp
+- [[expect_vec()]] - code - tests/reader_test.cpp
+- [[is_zero()]] - code - tests/reader_test.cpp
+- [[scale_of()]] - code - tests/reader_test.cpp
+- [[within_ulp()]] - code - tests/reader_test.cpp
+- [[x_2]] - code - tests/reader_test.cpp
+- [[y_1]] - code - tests/reader_test.cpp
+- [[z_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +33,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
-- [[Shape_1]] - degree 8, connects to 1 community
+- [[expect_part()]] - degree 10, connects to 6 communities
+- [[XV3]] - degree 10, connects to 4 communities
+- [[expect_geometry()]] - degree 8, connects to 3 communities
+- [[expect_vec()]] - degree 8, connects to 3 communities
+- [[within_ulp()]] - degree 4, connects to 1 community

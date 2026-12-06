@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v1.md"
 type: "concept"
-community: "View Page Builder"
+community: "Assembly Representation Mapping"
 location: "L77"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Assembly_Representation_Mapping
 ---
 
 # Question for the user: parametric feature history, API-first, or both?
@@ -25,4 +25,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v1.md:77](vscode://file/C:/Users/3a
 - [[U1 the CAD user model is API-first first; feature history comes later as a view over the same graph]] - `conceptually_related_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping

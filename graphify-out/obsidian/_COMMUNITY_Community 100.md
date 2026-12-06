@@ -14,25 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BSpline]] - code - include/fieldgeom/brep/model.h
-- [[BSpline_1]] - code - include/fieldgeom/brep/model.h
-- [[Circle]] - code - include/fieldgeom/brep/model.h
-- [[Cone]] - code - include/fieldgeom/brep/model.h
-- [[CurveKind]] - code - include/fieldgeom/brep/model.h
-- [[Cylinder]] - code - include/fieldgeom/brep/model.h
-- [[Ellipse]] - code - include/fieldgeom/brep/model.h
-- [[Extrusion]] - code - include/fieldgeom/brep/model.h
-- [[Line_2]] - code - include/fieldgeom/brep/model.h
-- [[Plane]] - code - include/fieldgeom/brep/model.h
-- [[Revolution]] - code - include/fieldgeom/brep/model.h
-- [[Sphere]] - code - include/fieldgeom/brep/model.h
-- [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
-- [[Torus]] - code - include/fieldgeom/brep/model.h
-- [[Unsupported]] - code - include/fieldgeom/brep/model.h
-- [[Unsupported_1]] - code - include/fieldgeom/brep/model.h
-- [[brepmodel.cpp]] - code - src/brep/model.cpp
-- [[is_exact()]] - code - include/fieldgeom/brep/model.h
-- [[to_string()]] - code - src/brep/model.cpp
+- [[Box_2]] - code - include/fieldgeom/graph/graph.h
+- [[Capsule]] - code - include/fieldgeom/graph/graph.h
+- [[Complement]] - code - include/fieldgeom/graph/graph.h
+- [[Cone]] - code - include/fieldgeom/graph/graph.h
+- [[Cylinder]] - code - include/fieldgeom/graph/graph.h
+- [[Difference]] - code - include/fieldgeom/graph/graph.h
+- [[FaceSet_2]] - code - include/fieldgeom/graph/graph.h
+- [[Intersection]] - code - include/fieldgeom/graph/graph.h
+- [[Kind_1]] - code - include/fieldgeom/graph/graph.h
+- [[Offset]] - code - include/fieldgeom/graph/graph.h
+- [[Plane]] - code - include/fieldgeom/graph/graph.h
+- [[Profile2D]] - code - include/fieldgeom/graph/graph.h
+- [[Revolve]] - code - include/fieldgeom/graph/graph.h
+- [[Scale]] - code - include/fieldgeom/graph/graph.h
+- [[Sphere]] - code - include/fieldgeom/graph/graph.h
+- [[Sweep_1]] - code - include/fieldgeom/graph/graph.h
+- [[Torus]] - code - include/fieldgeom/graph/graph.h
+- [[Transform]] - code - include/fieldgeom/graph/graph.h
+- [[Union]] - code - include/fieldgeom/graph/graph.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,16 +42,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 4 edges to [[_COMMUNITY_Edge Tessellation]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[CurveKind]] - degree 13, connects to 5 communities
-- [[SurfaceKind]] - degree 16, connects to 4 communities
-- [[brepmodel.cpp]] - degree 4, connects to 3 communities
-- [[is_exact()]] - degree 3, connects to 1 community
+- [[Kind_1]] - degree 20, connects to 2 communities

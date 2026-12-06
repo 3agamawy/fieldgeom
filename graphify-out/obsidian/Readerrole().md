@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 27"
+community: "Explainer Pages"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Explainer_Pages
 ---
 
 # Reader::role()
@@ -60,4 +60,4 @@ Role Reader::role(Inst i, std::string_view* label) const {
 - [[reader.cpp]] - `contains` [EXTRACTED]
 - [[string_view_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Explainer_Pages

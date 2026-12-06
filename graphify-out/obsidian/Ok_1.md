@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 182"
-location: "L189"
+community: "Community 99"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_182
+  - community/Community_99
 ---
 
 # Ok
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:189)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:31)
 
 ```cpp
-  enum class Placement : std::uint8_t { Ok, Unsupported, Failed };  // the last two: reported
+  Ok,          // every rule of its kind was checked and holds
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placement_1]] - `case_of` [EXTRACTED]
+- [[State]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_182
+#graphify/code #graphify/EXTRACTED #community/Community_99

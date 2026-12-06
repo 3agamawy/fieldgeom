@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Diagnostic Severity"
+community: "File Header"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/File_Header
 ---
 
 # inverse()
@@ -30,7 +30,7 @@ constexpr Frame3 inverse(const Frame3& f) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Readerplacement_from_mapped_item()]] - `calls` [INFERRED]
 - [[Readerplacement_from_relationship()]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [EXTRACTED]
+- [[dot()_1]] - `calls` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/File_Header

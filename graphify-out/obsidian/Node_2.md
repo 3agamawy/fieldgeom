@@ -1,22 +1,27 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 103"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_103
 ---
 
-# Node
+# node
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:39)
+
+```cpp
+  NodeId node;
+```
 <!-- context:end -->
 
 ## Connections
-- [[dot-node()]] - `references` [EXTRACTED]
+- [[FaceOrigin]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_103

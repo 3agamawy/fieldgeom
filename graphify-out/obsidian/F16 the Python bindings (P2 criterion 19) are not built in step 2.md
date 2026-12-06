@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Exchange-File Records"
+community: "Product Readiness and Identity"
 location: "L159"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Product_Readiness_and_Identity
 ---
 
 # F16: the Python bindings (P2 criterion 19) are not built in step 2
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:159](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[Slimmed P2 criteria 1 to 18 and 22, no Python bindings]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity

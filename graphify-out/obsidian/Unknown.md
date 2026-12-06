@@ -1,29 +1,30 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 102"
-location: "L49"
+community: "Brief, Phases and Plan"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Brief_Phases_and_Plan
 ---
 
-# unknown
+# Unknown
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:49)
+in [[schema.h]] · [src/step/schema.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:39)
 
 ```cpp
-  std::uint32_t shown = 0;       // of them, on the part and named as this face
-  std::uint32_t covered = 0;     // on the part, but another face that lies in the same place wins
-  std::uint32_t unknown = 0;     // the field gave no bound there
+  Unsupported,  // geometry that is not read
+  Ignored,      // not geometry: presentation, annotation, administration, property values
+  Unknown       // not in the table at all
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceCheck]] - `defines` [EXTRACTED]
+- [[Role]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

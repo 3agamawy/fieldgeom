@@ -17,25 +17,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[algorithm]] - concept
-- [[assembly_test.cpp]] - code - tests/assembly_test.cpp
-- [[brep_support.h]] - code - tests/brep_support.h
-- [[cmath]] - concept
-- [[compile_test.cpp]] - code - tests/compile_test.cpp
-- [[eval_test.cpp]] - code - tests/eval_test.cpp
-- [[face_set_build.cpp]] - code - src/brep/face_set_build.cpp
-- [[face_set_test.cpp]] - code - tests/face_set_test.cpp
-- [[functional]] - concept
-- [[graph_test.cpp]] - code - tests/graph_test.cpp
-- [[gtest]] - concept
-- [[iostream]] - concept
-- [[kernel_test.cpp]] - code - tests/kernel_test.cpp
-- [[oracle_test.cpp]] - code - tests/oracle_test.cpp
-- [[prim_support.h]] - code - tests/prim_support.h
-- [[prim_test.cpp]] - code - tests/prim_test.cpp
-- [[random]] - concept
-- [[scene_support.h]] - code - tests/scene_support.h
-- [[solid_leaf_test.cpp]] - code - tests/solid_leaf_test.cpp
+- [[BSpline]] - code - include/fieldgeom/brep/model.h
+- [[BSpline_1]] - code - include/fieldgeom/brep/model.h
+- [[Circle]] - code - include/fieldgeom/brep/model.h
+- [[Cone_3]] - code - include/fieldgeom/brep/model.h
+- [[CurveKind]] - code - include/fieldgeom/brep/model.h
+- [[Cylinder_3]] - code - include/fieldgeom/brep/model.h
+- [[Ellipse]] - code - include/fieldgeom/brep/model.h
+- [[Extrusion]] - code - include/fieldgeom/brep/model.h
+- [[Line_6]] - code - include/fieldgeom/brep/model.h
+- [[Plane_5]] - code - include/fieldgeom/brep/model.h
+- [[Revolution]] - code - include/fieldgeom/brep/model.h
+- [[Sphere_3]] - code - include/fieldgeom/brep/model.h
+- [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
+- [[Torus_3]] - code - include/fieldgeom/brep/model.h
+- [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
+- [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
+- [[brepmodel.cpp]] - code - src/brep/model.cpp
+- [[is_exact()_1]] - code - include/fieldgeom/brep/model.h
+- [[to_string()_5]] - code - src/brep/model.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,68 +45,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 51 edges to [[_COMMUNITY_Community 43]]
-- 32 edges to [[_COMMUNITY_Edge Tessellation]]
-- 19 edges to [[_COMMUNITY_Community 69]]
-- 18 edges to [[_COMMUNITY_Community 111]]
-- 16 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 13 edges to [[_COMMUNITY_Expected Shell Data]]
-- 12 edges to [[_COMMUNITY_Community 26]]
-- 12 edges to [[_COMMUNITY_Community 30]]
-- 12 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 11 edges to [[_COMMUNITY_Community 74]]
-- 10 edges to [[_COMMUNITY_Community 114]]
-- 10 edges to [[_COMMUNITY_Geometry Reader]]
-- 8 edges to [[_COMMUNITY_Community 61]]
-- 7 edges to [[_COMMUNITY_Community 93]]
-- 7 edges to [[_COMMUNITY_Community 128]]
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 135]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 119]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_JSON Writer]]
-- 2 edges to [[_COMMUNITY_Community 170]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 143]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Parser Tests]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
 
 ## Top bridge nodes
-- [[algorithm]] - degree 48, connects to 24 communities
-- [[cmath]] - degree 48, connects to 24 communities
-- [[brep_support.h]] - degree 39, connects to 10 communities
-- [[face_set_build.cpp]] - degree 18, connects to 10 communities
-- [[oracle_test.cpp]] - degree 27, connects to 9 communities
+- [[CurveKind]] - degree 13, connects to 6 communities
+- [[SurfaceKind]] - degree 16, connects to 5 communities
+- [[brepmodel.cpp]] - degree 4, connects to 3 communities
+- [[is_exact()_1]] - degree 3, connects to 1 community

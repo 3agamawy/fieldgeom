@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XDiag]] - code - tests/reader_test.cpp
-- [[code_3]] - code - tests/reader_test.cpp
-- [[id_6]] - code - tests/reader_test.cpp
-- [[line_4]] - code - tests/reader_test.cpp
-- [[n]] - code - tests/reader_test.cpp
+- [[Full]] - code - include/fieldgeom/brep/kernel.h
+- [[Half]] - code - include/fieldgeom/brep/kernel.h
+- [[Major]] - code - include/fieldgeom/brep/kernel.h
+- [[Minor]] - code - include/fieldgeom/brep/kernel.h
+- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[XDiag]] - degree 8, connects to 4 communities
+- [[Sweep]] - degree 6, connects to 2 communities

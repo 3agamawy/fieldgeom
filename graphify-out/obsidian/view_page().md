@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.cpp"
 type: "code"
-community: "Community 34"
+community: "Community 74"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_74
 ---
 
 # view_page()
@@ -47,10 +47,10 @@ std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, 
 - [[R8 fg view holds its data as JSON in inert script blocks and builds all text with textContent]] - `rationale_for` [INFERRED]
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `implements` [INFERRED]
 - [[ViewStats]] - `references` [EXTRACTED]
-- [[html_text()]] - `calls` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
+- [[html_text()_1]] - `calls` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_74

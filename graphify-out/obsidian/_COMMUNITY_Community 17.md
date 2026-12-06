@@ -14,53 +14,53 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-before_value()]] - code - include/fieldgeom/core/json.h
-- [[dot-begin_array()]] - code - include/fieldgeom/core/json.h
-- [[dot-begin_object()]] - code - include/fieldgeom/core/json.h
-- [[dot-close()]] - code - include/fieldgeom/core/json.h
-- [[dot-count()_1]] - code - include/fieldgeom/core/json.h
-- [[dot-end_array()]] - code - include/fieldgeom/core/json.h
-- [[dot-end_object()]] - code - include/fieldgeom/core/json.h
-- [[dot-exact()]] - code - include/fieldgeom/core/json.h
-- [[dot-flag()]] - code - include/fieldgeom/core/json.h
-- [[dot-integer()]] - code - include/fieldgeom/core/json.h
-- [[dot-key()]] - code - include/fieldgeom/core/json.h
-- [[dot-null()]] - code - include/fieldgeom/core/json.h
-- [[dot-number()]] - code - include/fieldgeom/core/json.h
-- [[dot-separate()]] - code - include/fieldgeom/core/json.h
-- [[dot-single()]] - code - include/fieldgeom/core/json.h
-- [[dot-take()]] - code - include/fieldgeom/core/json.h
-- [[dot-text()]] - code - include/fieldgeom/core/json.h
-- [[JsonWriter]] - code - include/fieldgeom/core/json.h
-- [[JsonWriterbefore_value()]] - code - src/core/json.cpp
-- [[JsonWriterbegin_array()]] - code - src/core/json.cpp
-- [[JsonWriterbegin_object()]] - code - src/core/json.cpp
-- [[JsonWriterclose()]] - code - src/core/json.cpp
-- [[JsonWritercount()]] - code - src/core/json.cpp
-- [[JsonWriterend_array()]] - code - src/core/json.cpp
-- [[JsonWriterend_object()]] - code - src/core/json.cpp
-- [[JsonWriterexact()]] - code - src/core/json.cpp
-- [[JsonWriterflag()]] - code - src/core/json.cpp
-- [[JsonWriterinteger()]] - code - src/core/json.cpp
-- [[JsonWriterkey()]] - code - src/core/json.cpp
-- [[JsonWriternull()]] - code - src/core/json.cpp
-- [[JsonWriternumber()]] - code - src/core/json.cpp
-- [[JsonWriterseparate()]] - code - src/core/json.cpp
-- [[JsonWritersingle()]] - code - src/core/json.cpp
-- [[JsonWritertake()]] - code - src/core/json.cpp
-- [[JsonWritertext()]] - code - src/core/json.cpp
-- [[after_key_]] - code - include/fieldgeom/core/json.h
-- [[append_string()_1]] - code - src/core/json.cpp
-- [[json.cpp]] - code - src/core/json.cpp
-- [[json_string()]] - code - src/core/json.cpp
-- [[levels_]] - code - include/fieldgeom/core/json.h
-- [[out_]] - code - include/fieldgeom/core/json.h
-- [[size_t_9]] - code
-- [[string_28]] - code
-- [[string_29]] - code
-- [[string_view_15]] - code
-- [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_25]] - code
+- [[A4 what the user's approved covers]] - concept - docs/OPEN_QUESTIONS.md
+- [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - concept - README.md
+- [[Building on Windows with toolsbuild.ps1]] - concept - README.md
+- [[CLAUDE]] - document - CLAUDE.md
+- [[End goal a CADCAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code)]] - concept - docs/PROJECT_BRIEF.md
+- [[Explain in plain language before asking for a confirmation]] - rationale - docs/PROJECT_BRIEF.md
+- [[First deliverable upload a STEP model, convert it to a signed-distance model on the GPU, see and probe it]] - concept - docs/PROJECT_BRIEF.md
+- [[GATE 0 stop after the section 9 documents; ARCHITECTURE is not approved until the user says so]] - concept - docs/PROJECT_BRIEF.md
+- [[How to build toolsbuild.ps1 (default and clang-cl presets, -Bench, -Format, -Clean)]] - concept - docs/ENVIRONMENT.md
+- [[Import-MsvcEnvironment()]] - code - tools/build.ps1
+- [[Invoke-Step()]] - code - tools/build.ps1
+- [[Keep DECISIONS, OPEN_QUESTIONS and TASKS current]] - rationale - docs/PROJECT_BRIEF.md
+- [[Kill criterion after M3 stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[M0 measured outcome (2026-12-03, commit 4cb9d66) 6 of 6 tests on MSVC and on clang-cl, no warnings]] - concept - docs/specs/M0.md
+- [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - concept - docs/specs/M0.md
+- [[Milestones M0 to M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Order of Q1 to Q5 a machining-first order would reach G-code sooner; the user chooses]] - concept - docs/PRODUCT_ROADMAP.md
+- [[P0 repo, build, test runner, benchmark harness (was M0)]] - concept - docs/PROJECT_BRIEF.md
+- [[P1 criterion 11 a clean build on MSVC and clang-cl]] - concept - docs/specs/P1.md
+- [[Phase 1 STEP in, SDF engine, see it]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 2 cuts (only after Phase 1 is approved)]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 3 deeper engine]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 4 the CADCAM product, built last]] - concept - docs/PROJECT_BRIEF.md
+- [[Plan first; ask about forks that are expensive to undo]] - rationale - docs/PROJECT_BRIEF.md
+- [[Plan Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5)]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1)]] - concept - docs/PRODUCT_ROADMAP.md
+- [[README]] - document - README.md
+- [[Reading list in priority A (read fully) and B (skim)]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Small commits, one concern each]] - rationale - docs/PROJECT_BRIEF.md
+- [[Status early development; P1 and fg are done; the engine does not produce a field yet]] - concept - README.md
+- [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[T8 toolsbuild.ps1 is the entry point on Windows]] - rationale - docs/DECISIONS.md
+- [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - rationale - docs/DECISIONS.md
+- [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Working agreements (brief section 8)]] - concept - docs/PROJECT_BRIEF.md
+- [[archivePROJECT_BRIEF_v1]] - document - docs/archive/PROJECT_BRIEF_v1.md
+- [[archivePROJECT_BRIEF_v2_step_first_draft]] - document - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[build.ps1]] - code - tools/build.ps1
+- [[docsARCHITECTURE]] - document - docs/ARCHITECTURE.md
+- [[docsPRODUCT_ROADMAP]] - document - docs/PRODUCT_ROADMAP.md
+- [[docsPROJECT_BRIEF]] - document - docs/PROJECT_BRIEF.md
+- [[docsTASKS]] - document - docs/TASKS.md
+- [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - concept - README.md
+- [[specsM0]] - document - docs/specs/M0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,20 +70,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_CLI Tests]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 19 edges to [[_COMMUNITY_JSON Writer]]
+- 15 edges to [[_COMMUNITY_Community 7]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Assembly Reader]]
+- 8 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 7 edges to [[_COMMUNITY_Exchange-File Records]]
+- 7 edges to [[_COMMUNITY_CLI Tests]]
+- 5 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[JsonWriter]] - degree 64, connects to 10 communities
-- [[json.cpp]] - degree 24, connects to 4 communities
+- [[docsARCHITECTURE]] - degree 20, connects to 8 communities
+- [[docsPROJECT_BRIEF]] - degree 18, connects to 6 communities
+- [[README]] - degree 11, connects to 6 communities
+- [[Phase 1 STEP in, SDF engine, see it]] - degree 13, connects to 5 communities
+- [[CLAUDE]] - degree 15, connects to 4 communities

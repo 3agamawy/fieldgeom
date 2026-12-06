@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 6"
+community: "Diagnostic Record"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Diagnostic_Record
 ---
 
 # .edge()
@@ -27,4 +27,4 @@ tags:
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readerbound()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

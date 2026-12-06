@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 5"
+community: "Assembly Reader"
 location: "L279"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_5
+  - community/Assembly_Reader
 ---
 
 # Every item keeps the id and type of its STEP entity (SourceRef)
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:279](vscode://file/C:/Users/3agamawy/fiel
 - [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `implements` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_5
+#graphify/rationale #graphify/INFERRED #community/Assembly_Reader

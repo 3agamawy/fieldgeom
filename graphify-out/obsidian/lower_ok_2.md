@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 68"
-location: "L52"
+community: "Community 55"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_55
 ---
 
 # lower_ok
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:52)
+in [[program.h]] · [include/fieldgeom/compile/program.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:99)
 
 ```cpp
-  bool lower_ok = false;
+  bool lower_ok = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[LeafSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_55

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 24
 ---
 
 # Community 79
 
-**Members:** 23 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - code
-- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
-- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
-- [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
-- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - code
-- [[AnOpenShellIsNeverCertified]] - code
-- [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
-- [[DistanceSignAndFaceAgreeWithTheReferences]] - code
-- [[EveryTestModelIsPreparedInFull]] - code
-- [[FaceSet_7]] - code
-- [[InTrimAgreesWithTheSlowTest]] - code
-- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
-- [[SpecialPositionsKeepEveryPromise]] - code
-- [[TEST()_21]] - code - tests/face_set_test.cpp
-- [[TheContentIdNamesTheSolidAndNothingElse]] - code
-- [[TheFoldOfTheWedgeFallsBackToRays]] - code
-- [[TheHierarchyChangesNothing]] - code
-- [[expect_honest()]] - code - tests/face_set_test.cpp
-- [[full_tier()]] - code - tests/brep_support.h
-- [[half_width()]] - code - tests/face_set_test.cpp
-- [[magnitude()]] - code - tests/face_set_test.cpp
-- [[uint64_t_29]] - code
-- [[vector_57]] - code
+- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
+- [[dot-edge()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-f64()]] - code - src/brep/face_set_build.cpp
+- [[dot-finish()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-first()]] - code - src/brep/face_set_build.cpp
+- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-flush()]] - code - src/brep/face_set_build.cpp
+- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-known()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-surface()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-u32()]] - code - src/brep/face_set_build.cpp
+- [[dot-u8()]] - code - src/brep/face_set_build.cpp
+- [[dot-vec()]] - code - src/brep/face_set_build.cpp
+- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
+- [[Dump]] - code - src/brep/face_set_build.cpp
+- [[Solid_7]] - code
+- [[bytes_]] - code - src/brep/face_set_build.cpp
+- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
+- [[hash_]] - code - src/brep/face_set_build.cpp
+- [[next_edge_]] - code - src/brep/face_set_build.cpp
+- [[next_vertex_]] - code - src/brep/face_set_build.cpp
+- [[uint8_t_4]] - code
+- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,23 +47,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Damage Records]]
-- 4 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 11 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Parser Tests]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[TEST()_21]] - degree 39, connects to 11 communities
-- [[expect_honest()]] - degree 11, connects to 5 communities
-- [[full_tier()]] - degree 5, connects to 3 communities
-- [[magnitude()]] - degree 4, connects to 2 communities
-- [[half_width()]] - degree 3, connects to 2 communities
+- [[Dump]] - degree 27, connects to 4 communities
+- [[dot-finish()_1]] - degree 4, connects to 2 communities
+- [[dot-edge()_2]] - degree 12, connects to 1 community
+- [[dot-solid()_1]] - degree 9, connects to 1 community
+- [[dot-surface()_1]] - degree 9, connects to 1 community

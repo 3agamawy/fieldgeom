@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 2"
-location: "L48"
+community: "Community 131"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_131
 ---
 
 # units
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:48)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:38)
 
 ```cpp
-  Attr rep_name, rep_items, context_of_items, units, uncertainty;
+  std::string name;   // the product's name. Empty when the file names none
+  brep::Model model;  // millimetres, in the part's own frame
+  Units units;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Attrs]] - `defines` [EXTRACTED]
+- [[Part]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_131

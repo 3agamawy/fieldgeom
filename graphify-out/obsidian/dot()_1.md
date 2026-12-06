@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 21"
-location: "L64"
+community: "Parser Tests"
+location: "L23"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_21
+  - community/Parser_Tests
 ---
 
 # dot()
@@ -14,21 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:64)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:23)
 
 ```cpp
-inline Interval dot(const IVec3& a, const IVec3& b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
+constexpr double dot(Vec3 a, Vec3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[cross_edge()]] - `calls` [INFERRED]
-- [[ivec.h]] - `contains` [EXTRACTED]
-- [[local()]] - `calls` [INFERRED]
-- [[on_path()]] - `calls` [INFERRED]
-- [[ray_hits()]] - `calls` [INFERRED]
-- [[to_frame()]] - `calls` [INFERRED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[check()_1]] - `calls` [INFERRED]
+- [[distance_to()]] - `calls` [INFERRED]
+- [[distance_to_segment()]] - `calls` [INFERRED]
+- [[inverse()_1]] - `calls` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [EXTRACTED]
+- [[orthonormality_error()]] - `calls` [INFERRED]
+- [[parameter_of()]] - `calls` [INFERRED]
+- [[planar_area()]] - `calls` [INFERRED]
+- [[to_local()]] - `calls` [EXTRACTED]
+- [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_21
+#graphify/code #graphify/INFERRED #community/Parser_Tests

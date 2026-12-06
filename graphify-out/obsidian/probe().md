@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/query.cpp"
 type: "code"
-community: "Community 122"
+community: "Community 116"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_116
 ---
 
 # probe()
@@ -29,9 +29,9 @@ eval::Sample probe(const compile::Program& program, const Vec3& p,
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[F10 queries take the compiled program, not a scene object]] - `rationale_for` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Sample_3]] - `references` [EXTRACTED]
+- [[Sample_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 - [[slice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_116

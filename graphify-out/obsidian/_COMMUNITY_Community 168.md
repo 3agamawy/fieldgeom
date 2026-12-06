@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Truth]] - code - tests/assembly_test.cpp
-- [[margin]] - code - tests/assembly_test.cpp
-- [[nearest_3]] - code - tests/assembly_test.cpp
-- [[second]] - code - tests/assembly_test.cpp
-- [[size_t_8]] - code
-- [[value_4]] - code - tests/assembly_test.cpp
+- [[AcceptsAStatedReasonForHavingNoAccuracy]] - code
+- [[BenchHarness]] - code
+- [[DocumentIsDeterministicAndEscapesText]] - code
+- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - code
+- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - code
+- [[TEST()_7]] - code - tests/bench_harness_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[Truth]] - degree 7, connects to 2 communities
+- [[TEST()_7]] - degree 6, connects to 1 community

@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval]] - code
-- [[OffsetsScaleAndComplement]] - code
-- [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_6]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
+- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
+- [[digest_of()]] - code - tests/determinism_test.cpp
+- [[face_5]] - code - include/fieldgeom/eval/evaluator.h
+- [[instance_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[node_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[points_around()]] - code - tests/determinism_test.cpp
+- [[put()]] - code - tests/determinism_test.cpp
+- [[string_12]] - code
+- [[uint32_t_8]] - code
+- [[uint64_t_8]] - code
+- [[uint64_t_9]] - code
+- [[vector_17]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,13 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 4 edges to [[_COMMUNITY_Community 171]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[TEST()_6]] - degree 21, connects to 7 communities
+- [[PatchId]] - degree 10, connects to 4 communities
+- [[put()]] - degree 9, connects to 4 communities
+- [[digest_of()]] - degree 7, connects to 3 communities
+- [[points_around()]] - degree 6, connects to 3 communities
+- [[uint32_t_8]] - degree 2, connects to 1 community

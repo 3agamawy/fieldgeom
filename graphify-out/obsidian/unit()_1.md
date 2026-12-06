@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Community 18"
-location: "L58"
+community: "Community 60"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_60
 ---
 
 # unit()
@@ -14,24 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:58](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:58)
+in [[interval_test.cpp]] · [tests/interval_test.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:21)
 
-```python
-def unit(a):
-    return div(a, norm(a))
+```cpp
+double unit(std::mt19937_64& rng) {
+  // 53 random bits: the same sequence on every compiler, unlike the standard distributions.
+  return static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_2]] - `calls` [EXTRACTED]
-- [[dot-seg()]] - `calls` [EXTRACTED]
-- [[bracket_solid()]] - `calls` [EXTRACTED]
-- [[check_solid()]] - `calls` [EXTRACTED]
-- [[curve_tangent()]] - `calls` [EXTRACTED]
-- [[div()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[norm()]] - `calls` [EXTRACTED]
-- [[surf_project()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[interval_test.cpp]] - `contains` [EXTRACTED]
+- [[mt19937_64_5]] - `references` [EXTRACTED]
+- [[pick()]] - `calls` [EXTRACTED]
+- [[random_value()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_60

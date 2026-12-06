@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 57"
-location: "L95"
+community: "B-spline Forms"
+location: "L683"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/B-spline_Forms
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:95)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:683](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:683)
 
 ```cpp
-  std::string name;  // without directories
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FileInfo]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Geometry Reader"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Geometry_Reader
 ---
 
 # ImportJob::result()
@@ -28,4 +28,4 @@ const io::ImportResult& ImportJob::result() const {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

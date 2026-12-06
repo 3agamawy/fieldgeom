@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Explainer Pages"
+community: "JSON Writer"
 location: "L19"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/JSON_Writer
 ---
 
 # No B-rep modeling kernel and no OpenCascade; ask before using any external reader
@@ -30,4 +30,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:19](vscode://file/C:/Users/3agamawy/fiel
 - [[STEP reading is our own and read-only parse STEP and convert it to fields]] - `references` [EXTRACTED]
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer

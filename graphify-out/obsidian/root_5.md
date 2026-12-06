@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Surface and Curve Kinds"
-location: "L45"
+community: "Diagnostic Severity"
+location: "L332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Diagnostic_Severity
 ---
 
 # root
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:45)
+in [[scene_support.h]] · [tests/scene_support.h:332](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:332)
 
 ```cpp
-struct SetRoot {  // "graph.set_root"
   NodeId root;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SetRoot]] - `defines` [EXTRACTED]
+- [[Scene_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

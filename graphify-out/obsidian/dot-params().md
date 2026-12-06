@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 51"
+community: "Edge Tessellation"
 location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_51
+  - community/Edge_Tessellation
 ---
 
 # .params()
@@ -28,7 +28,7 @@ tags:
 - [[edited()]] - `calls` [INFERRED]
 - [[span_9]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `calls` [INFERRED]
-- [[write_json()_1]] - `calls` [INFERRED]
-- [[write_text()_1]] - `calls` [INFERRED]
+- [[write_json()]] - `calls` [INFERRED]
+- [[write_text()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_51
+#graphify/code #graphify/INFERRED #community/Edge_Tessellation

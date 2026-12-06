@@ -16,27 +16,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AdjacentTo]] - code - include/fieldgeom/graph/feature.h
-- [[DependsOn]] - code - include/fieldgeom/graph/feature.h
-- [[Feature]] - code - include/fieldgeom/graph/feature.h
-- [[FeatureId]] - code - include/fieldgeom/graph/feature.h
-- [[Featuresfind()]] - code - src/graph/feature.cpp
-- [[Owns]] - code - include/fieldgeom/graph/feature.h
-- [[PatternOf]] - code - include/fieldgeom/graph/feature.h
-- [[Relation]] - code - include/fieldgeom/graph/feature.h
-- [[RelationKind]] - code - include/fieldgeom/graph/feature.h
-- [[faces_11]] - code - include/fieldgeom/graph/feature.h
-- [[id_14]] - code - include/fieldgeom/graph/feature.h
-- [[inputs_1]] - code - include/fieldgeom/graph/feature.h
-- [[kind_16]] - code - include/fieldgeom/graph/feature.h
-- [[kind_17]] - code - include/fieldgeom/graph/feature.h
-- [[makers]] - code - include/fieldgeom/graph/feature.h
-- [[name_23]] - code - include/fieldgeom/graph/feature.h
-- [[note_2]] - code - include/fieldgeom/graph/feature.h
-- [[relations]] - code - include/fieldgeom/graph/feature.h
-- [[suppressed_2]] - code - include/fieldgeom/graph/feature.h
-- [[to]] - code - include/fieldgeom/graph/feature.h
-- [[v_3]] - code - include/fieldgeom/graph/feature.h
+- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
+- [[Surface_9]] - code
+- [[cut()]] - code - src/brep/tessellate.cpp
+- [[degree_1]] - code - include/fieldgeom/brep/model.h
+- [[distance_to_chord()]] - code - src/brep/tessellate.cpp
+- [[edge_polyline()]] - code - src/brep/tessellate.cpp
+- [[high()_1]] - code - src/brep/tessellate.cpp
+- [[holds_apex()]] - code - src/brep/tessellate.cpp
+- [[is_closed()]] - code - src/brep/tessellate.cpp
+- [[knots_1]] - code - include/fieldgeom/brep/model.h
+- [[low()_1]] - code - src/brep/tessellate.cpp
+- [[parameter_of()_1]] - code - src/brep/tessellate.cpp
+- [[point_at()_2]] - code - src/brep/tessellate.cpp
+- [[points_7]] - code - include/fieldgeom/brep/model.h
+- [[reach_of()]] - code - src/brep/tessellate.cpp
+- [[spline_polyline()]] - code - src/brep/tessellate.cpp
+- [[stretch()]] - code - src/brep/tessellate.cpp
+- [[tessellate.cpp]] - code - src/brep/tessellate.cpp
+- [[usable()]] - code - src/brep/tessellate.cpp
+- [[vector_61]] - code
+- [[weights_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,22 +46,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 4 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 7 edges to [[_COMMUNITY_Community 77]]
+- 6 edges to [[_COMMUNITY_Community 75]]
+- 6 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 5 edges to [[_COMMUNITY_Parser Tests]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
 
 ## Top bridge nodes
-- [[Feature]] - degree 24, connects to 8 communities
-- [[FeatureId]] - degree 11, connects to 6 communities
-- [[RelationKind]] - degree 7, connects to 2 communities
-- [[Featuresfind()]] - degree 4, connects to 2 communities
-- [[Relation]] - degree 6, connects to 1 community
+- [[BSplineCurve]] - degree 28, connects to 7 communities
+- [[tessellate.cpp]] - degree 21, connects to 5 communities
+- [[edge_polyline()]] - degree 10, connects to 3 communities
+- [[holds_apex()]] - degree 7, connects to 3 communities
+- [[spline_polyline()]] - degree 10, connects to 2 communities

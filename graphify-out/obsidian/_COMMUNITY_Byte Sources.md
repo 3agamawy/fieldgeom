@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Byte Sources
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,37 +17,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add_once()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-by_code()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-count()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-has_errors()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-total()]] - code - include/fieldgeom/core/diagnostic.h
-- [[CodeCount]] - code - include/fieldgeom/core/diagnostic.h
-- [[Counts]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnostics]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnosticsby_code()]] - code - src/core/diagnostic.cpp
-- [[code_4]] - code - include/fieldgeom/core/diagnostic.h
-- [[code_5]] - code - include/fieldgeom/core/diagnostic.h
-- [[effect]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[kept]] - code - include/fieldgeom/core/diagnostic.h
-- [[kept_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[less]] - code
-- [[line_6]] - code - include/fieldgeom/core/diagnostic.h
-- [[map_2]] - code
-- [[max_per_code_]] - code - include/fieldgeom/core/diagnostic.h
-- [[message_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[size_t_11]] - code
-- [[string_42]] - code
-- [[total_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[total_2]] - code - include/fieldgeom/core/diagnostic.h
-- [[totals_]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint32_t_25]] - code
-- [[uint64_t_18]] - code
-- [[vector_40]] - code
+- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
+- [[ShellCheck]] - code - include/fieldgeom/brep/check.h
+- [[SolidCheck]] - code - include/fieldgeom/brep/check.h
+- [[boundary_edges]] - code - include/fieldgeom/brep/check.h
+- [[closed_1]] - code - include/fieldgeom/brep/check.h
+- [[edges_5]] - code - include/fieldgeom/brep/check.h
+- [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
+- [[extent_max]] - code - include/fieldgeom/brep/check.h
+- [[extent_min]] - code - include/fieldgeom/brep/check.h
+- [[faces_7]] - code - include/fieldgeom/brep/check.h
+- [[faces_by_kind_1]] - code - include/fieldgeom/brep/check.h
+- [[genus_1]] - code - include/fieldgeom/brep/check.h
+- [[has_extent]] - code - include/fieldgeom/brep/check.h
+- [[incomplete_faces]] - code - include/fieldgeom/brep/check.h
+- [[int32_t_3]] - code
+- [[loops_1]] - code - include/fieldgeom/brep/check.h
+- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
+- [[measured_tolerance_2]] - code - include/fieldgeom/brep/check.h
+- [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
+- [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
+- [[open_loops_1]] - code - include/fieldgeom/brep/check.h
+- [[pieces]] - code - include/fieldgeom/brep/check.h
+- [[shells_2]] - code - include/fieldgeom/brep/check.h
+- [[solids_6]] - code - include/fieldgeom/brep/check.h
+- [[uint32_t_23]] - code
+- [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
+- [[vector_42]] - code
+- [[vertices_4]] - code - include/fieldgeom/brep/check.h
+- [[write_shell()]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,47 +55,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 117]]
-- 8 edges to [[_COMMUNITY_Expected Face Loops]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_STEP Attribute Names]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 161]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Parser Tests]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_API Tests]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[Diagnostics]] - degree 56, connects to 25 communities
-- [[Diagnostic]] - degree 25, connects to 8 communities
-- [[dot-has_errors()]] - degree 8, connects to 6 communities
-- [[dot-total()]] - degree 7, connects to 3 communities
-- [[uint64_t_18]] - degree 6, connects to 1 community
+- [[ModelCheck]] - degree 11, connects to 4 communities
+- [[SolidCheck]] - degree 12, connects to 3 communities
+- [[write_shell()]] - degree 5, connects to 3 communities
+- [[ShellCheck]] - degree 18, connects to 2 communities

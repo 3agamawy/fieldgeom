@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 103"
+community: "Community 99"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_99
 ---
 
 # State
@@ -31,11 +31,11 @@ enum class State : std::uint8_t {
 ## Connections
 - [[Broken]] - `case_of` [EXTRACTED]
 - [[Changed]] - `case_of` [EXTRACTED]
-- [[Missing]] - `case_of` [EXTRACTED]
+- [[Missing_2]] - `case_of` [EXTRACTED]
 - [[NotChecked]] - `case_of` [EXTRACTED]
-- [[Ok]] - `case_of` [EXTRACTED]
+- [[Ok_1]] - `case_of` [EXTRACTED]
 - [[Status]] - `references` [EXTRACTED]
-- [[Waiting]] - `case_of` [EXTRACTED]
+- [[Waiting_2]] - `case_of` [EXTRACTED]
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_99

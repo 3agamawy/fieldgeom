@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 27"
+community: "Explainer Pages"
 location: "L103"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_27
+  - community/Explainer_Pages
 ---
 
 # .records_of()
@@ -38,4 +38,4 @@ tags:
 - [[span_5]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_27
+#graphify/code #graphify/INFERRED #community/Explainer_Pages

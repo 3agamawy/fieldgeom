@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w03-face-set.html"
 type: "concept"
-community: "Exchange-File Records"
+community: "Assembly Reader"
 location: "L69"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Exchange-File_Records
+  - community/Assembly_Reader
 ---
 
 # Every answer names the STEP face that produced it
@@ -41,4 +41,4 @@ Groups it belongs to:
 - [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - `references` [INFERRED]
 - [[interactivesw03-face-set.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Exchange-File_Records
+#graphify/concept #graphify/INFERRED #community/Assembly_Reader

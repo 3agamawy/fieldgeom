@@ -14,34 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
-- [[ShellCheck]] - code - include/fieldgeom/brep/check.h
-- [[SolidCheck]] - code - include/fieldgeom/brep/check.h
-- [[boundary_edges]] - code - include/fieldgeom/brep/check.h
-- [[closed_2]] - code - include/fieldgeom/brep/check.h
-- [[edges_6]] - code - include/fieldgeom/brep/check.h
-- [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
-- [[extent_max]] - code - include/fieldgeom/brep/check.h
-- [[extent_min]] - code - include/fieldgeom/brep/check.h
-- [[faces_9]] - code - include/fieldgeom/brep/check.h
-- [[faces_by_kind_1]] - code - include/fieldgeom/brep/check.h
-- [[genus_1]] - code - include/fieldgeom/brep/check.h
-- [[has_extent]] - code - include/fieldgeom/brep/check.h
-- [[incomplete_faces]] - code - include/fieldgeom/brep/check.h
-- [[int32_t_1]] - code
-- [[loops_1]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance_2]] - code - include/fieldgeom/brep/check.h
-- [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
-- [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
-- [[open_loops_1]] - code - include/fieldgeom/brep/check.h
-- [[pieces]] - code - include/fieldgeom/brep/check.h
-- [[shells_2]] - code - include/fieldgeom/brep/check.h
-- [[solids_7]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_28]] - code
-- [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_46]] - code
-- [[vertices_4]] - code - include/fieldgeom/brep/check.h
+- [[Instr]] - code - include/fieldgeom/compile/program.h
+- [[Leaf]] - code - include/fieldgeom/compile/program.h
+- [[LeafSample]] - code - include/fieldgeom/compile/program.h
+- [[Placement]] - code - include/fieldgeom/compile/program.h
+- [[a_2]] - code - include/fieldgeom/compile/program.h
+- [[b_1]] - code - include/fieldgeom/compile/program.h
+- [[back]] - code - include/fieldgeom/compile/program.h
+- [[bounds_1]] - code - include/fieldgeom/compile/program.h
+- [[c_1]] - code - include/fieldgeom/compile/program.h
+- [[closest_4]] - code - include/fieldgeom/compile/program.h
+- [[face_13]] - code - include/fieldgeom/compile/program.h
+- [[g_1]] - code - include/fieldgeom/compile/program.h
+- [[gradient_4]] - code - include/fieldgeom/compile/program.h
+- [[has_closest_2]] - code - include/fieldgeom/compile/program.h
+- [[identity]] - code - include/fieldgeom/compile/program.h
+- [[instance_2]] - code - include/fieldgeom/compile/program.h
+- [[kind_14]] - code - include/fieldgeom/compile/program.h
+- [[lower_ok_2]] - code - include/fieldgeom/compile/program.h
+- [[op_1]] - code - include/fieldgeom/compile/program.h
+- [[params_4]] - code - include/fieldgeom/compile/program.h
+- [[place]] - code - include/fieldgeom/compile/program.h
+- [[resource]] - code - include/fieldgeom/compile/program.h
+- [[source_9]] - code - include/fieldgeom/compile/program.h
+- [[stretch_1]] - code - include/fieldgeom/compile/program.h
+- [[to_local]] - code - include/fieldgeom/compile/program.h
+- [[uint32_t_25]] - code
+- [[upper_ok_2]] - code - include/fieldgeom/compile/program.h
+- [[value_10]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,14 +51,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[ShellCheck]] - degree 18, connects to 3 communities
-- [[SolidCheck]] - degree 12, connects to 3 communities
-- [[ModelCheck]] - degree 11, connects to 3 communities
+- [[Leaf]] - degree 15, connects to 6 communities
+- [[LeafSample]] - degree 14, connects to 6 communities
+- [[Instr]] - degree 9, connects to 4 communities
+- [[Placement]] - degree 9, connects to 3 communities

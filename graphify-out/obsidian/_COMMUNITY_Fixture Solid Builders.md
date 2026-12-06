@@ -20,51 +20,51 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-is_valid()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-is_valid()_1]] - code - include/fieldgeom/core/interval.h
-- [[ADirectionIsOnAStretchOrNot]] - code
-- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - code
-- [[Brute]] - code - tests/kernel_test.cpp
-- [[Case_2]] - code - tests/kernel_test.cpp
-- [[FootPointsAtSpecialPositions]] - code
-- [[FootPointsOfTheFiveSurfaces]] - code
-- [[Kernel]] - code
-- [[NearestPointAtSpecialPositions]] - code
-- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - code
-- [[NormalsAtSurfacePoints]] - code
-- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
-- [[RootsOfAPolynomialAreAllEnclosed]] - code
-- [[Surface_2]] - code
-- [[Surface_3]] - code
-- [[SurfaceGeom]] - code - include/fieldgeom/brep/kernel.h
-- [[Sweep_3]] - code
-- [[TEST()_12]] - code - tests/kernel_test.cpp
-- [[at()_1]] - code - tests/kernel_test.cpp
-- [[big]] - code - include/fieldgeom/brep/kernel.h
-- [[brute_nearest()]] - code - tests/kernel_test.cpp
-- [[cone_distance()]] - code - tests/kernel_test.cpp
-- [[distance_2]] - code - tests/kernel_test.cpp
-- [[expect_foot()]] - code - tests/kernel_test.cpp
-- [[expect_nearest()]] - code - tests/kernel_test.cpp
-- [[frame_1]] - code - include/fieldgeom/brep/kernel.h
-- [[implicit()]] - code - tests/kernel_test.cpp
-- [[k_1]] - code - include/fieldgeom/brep/kernel.h
-- [[kind_7]] - code - include/fieldgeom/brep/kernel.h
-- [[make_stretch()]] - code - tests/kernel_test.cpp
-- [[mt19937_64_4]] - code
-- [[poly()]] - code - tests/kernel_test.cpp
-- [[prepare()]] - code - src/brep/kernel.cpp
-- [[r]] - code - include/fieldgeom/brep/kernel.h
-- [[random_case()]] - code - tests/kernel_test.cpp
-- [[random_direction()]] - code - tests/kernel_test.cpp
-- [[random_frame()_1]] - code - tests/kernel_test.cpp
-- [[random_surface()]] - code - tests/kernel_test.cpp
-- [[span_14]] - code - tests/kernel_test.cpp
-- [[st]] - code - tests/kernel_test.cpp
-- [[sweep_of()]] - code - tests/kernel_test.cpp
-- [[t]] - code - tests/kernel_test.cpp
-- [[t0_2]] - code - tests/kernel_test.cpp
-- [[vector_26]] - code
+- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - code
+- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - code
+- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - code
+- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - code
+- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - code
+- [[ALineEdgeIsItsTwoEnds]] - code
+- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - code
+- [[ASplineEdgeStaysWithinTheChordTolerance]] - code
+- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - code
+- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - code
+- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - code
+- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - code
+- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - code
+- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
+- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
+- [[Form]] - code - tests/spline_test.cpp
+- [[IncludesASplineEdgeThatLeavesTheBox]] - code
+- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
+- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
+- [[Polyline]] - code
+- [[Spline]] - code
+- [[SplineReader]] - code
+- [[TEST()_9]] - code - tests/spline_test.cpp
+- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
+- [[basis()]] - code - tests/spline_test.cpp
+- [[by_definition()]] - code - tests/spline_test.cpp
+- [[cubic()]] - code - tests/spline_test.cpp
+- [[degree]] - code - tests/spline_test.cpp
+- [[distance_to_polyline()]] - code - tests/spline_test.cpp
+- [[high()]] - code - tests/spline_test.cpp
+- [[knots]] - code - tests/spline_test.cpp
+- [[length_of()]] - code - tests/spline_test.cpp
+- [[low()]] - code - tests/spline_test.cpp
+- [[name_16]] - code - tests/spline_test.cpp
+- [[points_2]] - code - tests/spline_test.cpp
+- [[quarter()]] - code - tests/spline_test.cpp
+- [[same_sense_1]] - code - tests/spline_test.cpp
+- [[size_t_6]] - code
+- [[t0_2]] - code - tests/spline_test.cpp
+- [[t1_2]] - code - tests/spline_test.cpp
+- [[uint32_t_15]] - code
+- [[uniform()]] - code - tests/spline_test.cpp
+- [[vector_29]] - code
+- [[weights]] - code - tests/spline_test.cpp
+- [[written]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,23 +74,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 24]]
-- 16 edges to [[_COMMUNITY_Damage Records]]
-- 9 edges to [[_COMMUNITY_Community 41]]
-- 8 edges to [[_COMMUNITY_Community 21]]
-- 6 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 11 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Web Stack Licences]]
+- 6 edges to [[_COMMUNITY_Parser Tests]]
+- 6 edges to [[_COMMUNITY_B-spline Forms]]
+- 5 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[SurfaceGeom]] - degree 18, connects to 7 communities
-- [[expect_nearest()]] - degree 13, connects to 6 communities
-- [[expect_foot()]] - degree 14, connects to 5 communities
-- [[random_frame()_1]] - degree 9, connects to 5 communities
-- [[TEST()_12]] - degree 28, connects to 4 communities
+- [[TEST()_9]] - degree 42, connects to 4 communities
+- [[by_definition()]] - degree 7, connects to 3 communities
+- [[distance_to_polyline()]] - degree 5, connects to 3 communities
+- [[length_of()]] - degree 5, connects to 3 communities
+- [[quarter()]] - degree 4, connects to 3 communities

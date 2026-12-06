@@ -14,19 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[box_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[capsule_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[cone_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[cylinder_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[extent()]] - code - src/brep/kernel.cpp
-- [[kernels.h]] - code - include/fieldgeom/prim/kernels.h
-- [[plane_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[rad()]] - code - include/fieldgeom/core/ivec.h
-- [[range()]] - code - src/prim/primitive.cpp
-- [[sphere_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[sqr()]] - code - include/fieldgeom/core/interval.h
-- [[sqrt()]] - code - include/fieldgeom/core/interval.h
-- [[torus_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[XGeo]] - code - tests/reader_test.cpp
+- [[XOcc]] - code - tests/reader_test.cpp
+- [[array_2]] - code
+- [[frame]] - code - tests/reader_test.cpp
+- [[id_4]] - code - tests/reader_test.cpp
+- [[kind_4]] - code - tests/reader_test.cpp
+- [[o]] - code - tests/reader_test.cpp
+- [[params]] - code - tests/reader_test.cpp
+- [[part_2]] - code - tests/reader_test.cpp
+- [[path_4]] - code - tests/reader_test.cpp
+- [[x_1]] - code - tests/reader_test.cpp
+- [[y]] - code - tests/reader_test.cpp
+- [[z]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,19 +36,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 21]]
-- 19 edges to [[_COMMUNITY_Community 24]]
-- 13 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Assembly Reader]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[sqr()]] - degree 33, connects to 6 communities
-- [[sqrt()]] - degree 30, connects to 6 communities
-- [[rad()]] - degree 7, connects to 4 communities
-- [[kernels.h]] - degree 12, connects to 3 communities
-- [[range()]] - degree 13, connects to 2 communities
+- [[XGeo]] - degree 13, connects to 4 communities
+- [[XOcc]] - degree 6, connects to 2 communities

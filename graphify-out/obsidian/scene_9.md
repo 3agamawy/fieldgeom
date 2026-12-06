@@ -1,22 +1,27 @@
 ---
-source_file: ""
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 51"
+community: "Community 35"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_35
 ---
 
-# Scene
+# scene
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[engine.cpp]] · [src/api/engine.cpp:156](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:156)
+
+```cpp
+  std::shared_ptr<const Scene> scene;
+```
 <!-- context:end -->
 
 ## Connections
-- [[Report]] - `references` [EXTRACTED]
+- [[LoadJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_35

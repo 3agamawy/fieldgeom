@@ -1,11 +1,11 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v1.md"
 type: "document"
-community: "Explainer Pages"
+community: "Community 17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_17
 ---
 
 # archive/PROJECT_BRIEF_v1.md
@@ -159,4 +159,4 @@ Groups it belongs to:
 - [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - `references` [EXTRACTED]
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/document #graphify/EXTRACTED #community/Community_17

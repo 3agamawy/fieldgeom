@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 102"
-location: "L43"
+community: "Community 126"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_126
 ---
 
 # expect
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:43)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:124)
 
 ```cpp
-  graph::Expect expect = graph::Expect::Some;
+  Expect expect;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceCheck]] - `defines` [EXTRACTED]
+- [[RoleRule]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_126

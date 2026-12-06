@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w09-gpu-generations.html"
 type: "concept"
-community: "Parser Tests"
+community: "Community 7"
 location: "L49"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Parser_Tests
+  - community/Community_7
 ---
 
 # Jobs: a 1080p frame, inspecting 1M points, building a 256^3 brick cache; certified bounds double the work
@@ -29,4 +29,4 @@ function job(){const F=facesN(),fl=30*(1+4*Math.log2(F))*(st.cert?2:1),b=st.prec
 - [[Step 4 GPU speed check at equal error bound]] - `conceptually_related_to` [INFERRED]
 - [[interactivesw09-gpu-generations.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Parser_Tests
+#graphify/concept #graphify/INFERRED #community/Community_7

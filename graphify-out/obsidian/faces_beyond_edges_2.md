@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 118"
-location: "L19"
+community: "Community 75"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_75
 ---
 
 # faces_beyond_edges
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:19)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:53)
 
 ```cpp
-  std::uint64_t faces_beyond_edges = 0, edges_not_measured = 0, unmeasured = 0;
+  std::uint32_t faces_beyond_edges = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Totals]] - `defines` [EXTRACTED]
+- [[Reach]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_75

@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/query/query.h"
+source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 122"
-location: "L42"
+community: "Community 160"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_160
 ---
 
-# plane
+# Plane
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:42)
+in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:19)
 
 ```cpp
-  Frame3 plane;
+enum class Shape : std::uint8_t { Plane, Sphere, Box, Cylinder, Capsule, Cone, Torus };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SliceRequest]] - `defines` [EXTRACTED]
+- [[Shape_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_160

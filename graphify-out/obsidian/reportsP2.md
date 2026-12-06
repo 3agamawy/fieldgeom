@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 112"
+community: "Expected Edge Data"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Expected_Edge_Data
 ---
 
 # reports/P2.md
@@ -349,4 +349,4 @@ plus the number of the part in the list.
 - [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - `references` [EXTRACTED]
 - [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_112
+#graphify/document #graphify/EXTRACTED #community/Expected_Edge_Data

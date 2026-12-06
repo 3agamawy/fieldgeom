@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Exchange-File Records"
+community: "Community 7"
 location: "L500"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Exchange-File_Records
+  - community/Community_7
 ---
 
 # Tolerance per part: stated by the file against measured (the largest gap between pieces the file joins)
@@ -50,4 +50,4 @@ function showSlice() {  // after a change of axis, position or layer
 - [[The tolerance of the file is measured on import and 2 x tau is part of every error bound]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Exchange-File_Records
+#graphify/concept #graphify/INFERRED #community/Community_7

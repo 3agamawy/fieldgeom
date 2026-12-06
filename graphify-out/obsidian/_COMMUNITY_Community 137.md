@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 137
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XGeo]] - code - tests/reader_test.cpp
-- [[XOcc]] - code - tests/reader_test.cpp
-- [[array_1]] - code
-- [[frame]] - code - tests/reader_test.cpp
-- [[id_3]] - code - tests/reader_test.cpp
-- [[kind_4]] - code - tests/reader_test.cpp
-- [[o]] - code - tests/reader_test.cpp
-- [[params_1]] - code - tests/reader_test.cpp
-- [[part_1]] - code - tests/reader_test.cpp
-- [[path_4]] - code - tests/reader_test.cpp
-- [[x_1]] - code - tests/reader_test.cpp
-- [[y_1]] - code - tests/reader_test.cpp
-- [[z_1]] - code - tests/reader_test.cpp
+- [[Leaf_2]] - code - include/fieldgeom/compile/program.h
+- [[Max]] - code - include/fieldgeom/compile/program.h
+- [[MaxRange]] - code - include/fieldgeom/compile/program.h
+- [[Min]] - code - include/fieldgeom/compile/program.h
+- [[MinRange]] - code - include/fieldgeom/compile/program.h
+- [[Neg]] - code - include/fieldgeom/compile/program.h
+- [[Offset_1]] - code - include/fieldgeom/compile/program.h
+- [[Op]] - code - include/fieldgeom/compile/program.h
+- [[codes()_1]] - code - tests/compile_test.cpp
+- [[ops()]] - code - tests/compile_test.cpp
+- [[string_11]] - code
+- [[vector_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,12 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[XGeo]] - degree 13, connects to 4 communities
-- [[XOcc]] - degree 6, connects to 2 communities
+- [[Op]] - degree 11, connects to 3 communities
+- [[codes()_1]] - degree 5, connects to 3 communities
+- [[ops()]] - degree 5, connects to 3 communities

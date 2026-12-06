@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Parser Tests"
+community: "Community 7"
 location: "L96"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Parser_Tests
+  - community/Community_7
 ---
 
 # N4: the CPU reference evaluates points as degenerate intervals
@@ -43,4 +43,4 @@ Open in VS Code: [docs/DECISIONS.md:96](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Floating point (section 6.4) float64, no fast-math, outward rounding with nextafter, degenerate intervals]] - `semantically_similar_to` [INFERRED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Parser_Tests
+#graphify/rationale #graphify/EXTRACTED #community/Community_7

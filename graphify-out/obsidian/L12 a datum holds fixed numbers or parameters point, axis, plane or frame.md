@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 111"
-location: "L191"
+community: "Community 30"
+location: "L192"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_111
+  - community/Community_30
 ---
 
 # L12: a datum holds fixed numbers or parameters: point, axis, plane or frame
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | L12 | **A datum holds fixed numbers or parameters**: point, axis, plane or frame, in world millimetres | Enough to carry reference geometry through a file. A datum taken from a face (the axis of a hole) needs derived geometry and comes with M7 | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:191](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:191)
+Open in VS Code: [docs/DECISIONS.md:192](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:192)
 <!-- context:end -->
 
 ## Connections
 - [[feature.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_111
+#graphify/rationale #graphify/INFERRED #community/Community_30

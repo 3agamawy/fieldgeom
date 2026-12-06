@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 107
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_1]] - code - tests/report_test.cpp
-- [[Occurrence]] - code - include/fieldgeom/io/importer.h
-- [[Placed]] - code - include/fieldgeom/io/importer.h
-- [[Transform_2]] - code - include/fieldgeom/core/vec.h
-- [[component_1]] - code - include/fieldgeom/io/importer.h
-- [[component_2]] - code - include/fieldgeom/io/importer.h
-- [[max_1]] - code - tests/report_test.cpp
-- [[min_1]] - code - tests/report_test.cpp
-- [[name_3]] - code - include/fieldgeom/io/importer.h
-- [[path_2]] - code - include/fieldgeom/io/importer.h
-- [[placed_2]] - code - tests/report_test.cpp
-- [[source_1]] - code - include/fieldgeom/io/importer.h
-- [[to_parent]] - code - include/fieldgeom/io/importer.h
-- [[to_root]] - code - include/fieldgeom/io/importer.h
-- [[uint32_t_5]] - code
-- [[uint32_t_6]] - code
-- [[uint64_t_4]] - code
-- [[walk()]] - code - tests/report_test.cpp
+- [[dot-Job()]] - code - include/fieldgeom/api/engine.h
+- [[dot-cancel()]] - code - include/fieldgeom/api/engine.h
+- [[dot-failure()]] - code - include/fieldgeom/api/engine.h
+- [[dot-operator=()]] - code - include/fieldgeom/api/engine.h
+- [[dot-progress()]] - code - include/fieldgeom/api/engine.h
+- [[dot-samples()]] - code - include/fieldgeom/api/engine.h
+- [[dot-scene()]] - code - include/fieldgeom/api/engine.h
+- [[As built in step 2 the facade is interface 0.2.0 and there is no Project yet]] - concept - docs/ARCHITECTURE.md
+- [[Core]] - code
+- [[EvalJob]] - code - include/fieldgeom/api/engine.h
+- [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - rationale - docs/DECISIONS.md
+- [[Job]] - code - include/fieldgeom/api/engine.h
+- [[Jobcancel()]] - code - src/api/engine.cpp
+- [[Jobfailure()]] - code - src/api/engine.cpp
+- [[LoadJob]] - code - include/fieldgeom/api/engine.h
+- [[core_]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,19 +39,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Edge Tessellation]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 140]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Geometry Reader]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[Occurrence]] - degree 14, connects to 6 communities
-- [[walk()]] - degree 8, connects to 3 communities
-- [[Placed]] - degree 8, connects to 2 communities
-- [[Box_1]] - degree 7, connects to 2 communities
-- [[uint32_t_5]] - degree 4, connects to 2 communities
+- [[LoadJob]] - degree 8, connects to 5 communities
+- [[Job]] - degree 17, connects to 4 communities
+- [[EvalJob]] - degree 6, connects to 2 communities
+- [[Jobfailure()]] - degree 3, connects to 2 communities
+- [[Jobcancel()]] - degree 2, connects to 1 community

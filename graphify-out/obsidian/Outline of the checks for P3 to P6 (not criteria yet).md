@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "View Page Builder"
+community: "JSON Writer"
 location: "L101"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/JSON_Writer
 ---
 
 # Outline of the checks for P3 to P6 (not criteria yet)
@@ -38,4 +38,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:101](vscode://file/C:/Users/3agamawy/f
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

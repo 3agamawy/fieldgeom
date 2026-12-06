@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 103"
+community: "Community 99"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_99
 ---
 
 # Status
@@ -32,14 +32,14 @@ struct Status {
 - [[FaceCheck]] - `references` [EXTRACTED]
 - [[FeatureId]] - `references` [EXTRACTED]
 - [[State]] - `references` [EXTRACTED]
-- [[faces]] - `defines` [EXTRACTED]
-- [[feature_1]] - `defines` [EXTRACTED]
+- [[faces_12]] - `defines` [EXTRACTED]
+- [[feature_6]] - `defines` [EXTRACTED]
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[remedy]] - `defines` [EXTRACTED]
-- [[state_2]] - `defines` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
-- [[vector_2]] - `references` [EXTRACTED]
+- [[state_4]] - `defines` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
+- [[vector_65]] - `references` [EXTRACTED]
 - [[what]] - `defines` [EXTRACTED]
-- [[where]] - `defines` [EXTRACTED]
+- [[where_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_99

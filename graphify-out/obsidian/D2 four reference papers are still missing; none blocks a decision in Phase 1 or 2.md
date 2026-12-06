@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "View Page Builder"
-location: "L155"
+community: "JSON Writer"
+location: "L176"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/JSON_Writer
 ---
 
 # D2: four reference papers are still missing; none blocks a decision in Phase 1 or 2
@@ -33,7 +33,7 @@ tags:
 > that is needed. Dekkers is paywalled. **None blocks a decision in Phase 1 or Phase 2.** Dekkers and
 > Farjana matter for M7. `refs/MISSING.md` has the links and file names.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:168](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:168)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:189](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:189)
 <!-- context:end -->
 
 ## Connections
@@ -41,4 +41,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:168](vscode://file/C:/Users/3agamawy/fi
 - [[M7 CAD modeling layer]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

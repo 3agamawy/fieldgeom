@@ -14,25 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
-- [[FaceCheck]] - code - include/fieldgeom/feature/check.h
-- [[bound_only]] - code - include/fieldgeom/feature/check.h
-- [[checked]] - code - include/fieldgeom/feature/check.h
-- [[covered]] - code - include/fieldgeom/feature/check.h
-- [[expect_1]] - code - include/fieldgeom/feature/check.h
-- [[imported_samples]] - code - include/fieldgeom/feature/check.h
-- [[name_1]] - code - include/fieldgeom/feature/check.h
-- [[resolved_1]] - code - include/fieldgeom/feature/check.h
-- [[samples]] - code - include/fieldgeom/feature/check.h
-- [[samples_1]] - code - include/fieldgeom/feature/check.h
-- [[sectors]] - code - include/fieldgeom/feature/check.h
-- [[sectors_1]] - code - include/fieldgeom/feature/check.h
-- [[sectors_shown]] - code - include/fieldgeom/feature/check.h
-- [[seed]] - code - include/fieldgeom/feature/check.h
-- [[shown]] - code - include/fieldgeom/feature/check.h
-- [[uint32_t_3]] - code
-- [[uint64_t_3]] - code
-- [[unknown]] - code - include/fieldgeom/feature/check.h
+- [[FaceSet_3]] - code
+- [[Pair]] - code - tests/solid_leaf_test.cpp
+- [[Solid_1]] - code - tests/solid_leaf_test.cpp
+- [[Wrap]] - code - tests/solid_leaf_test.cpp
+- [[both()]] - code - tests/solid_leaf_test.cpp
+- [[cloud_1]] - code - tests/solid_leaf_test.cpp
+- [[diagnostics_1]] - code - tests/solid_leaf_test.cpp
+- [[file]] - code - tests/solid_leaf_test.cpp
+- [[leaf_1]] - code - tests/solid_leaf_test.cpp
+- [[load()]] - code - tests/solid_leaf_test.cpp
+- [[model_2]] - code - tests/solid_leaf_test.cpp
+- [[only()]] - code - tests/solid_leaf_test.cpp
+- [[result_1]] - code - tests/solid_leaf_test.cpp
+- [[set_1]] - code - tests/solid_leaf_test.cpp
+- [[shared_ptr]] - code
+- [[solid_3]] - code - tests/solid_leaf_test.cpp
+- [[string_1]] - code
+- [[twin_1]] - code - tests/solid_leaf_test.cpp
+- [[unique_ptr]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,13 +42,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 3 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Parser Tests]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[FaceCheck]] - degree 18, connects to 6 communities
-- [[CheckOptions]] - degree 11, connects to 2 communities
+- [[Solid_1]] - degree 16, connects to 5 communities
+- [[load()]] - degree 8, connects to 5 communities
+- [[Pair]] - degree 9, connects to 4 communities
+- [[both()]] - degree 7, connects to 3 communities
+- [[only()]] - degree 6, connects to 3 communities

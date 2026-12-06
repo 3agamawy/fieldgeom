@@ -14,21 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_2]] - code - bench/harness.h
-- [[dot-metric()]] - code - bench/harness.h
-- [[dot-no_accuracy()]] - code - bench/harness.h
-- [[Context_3]] - code
-- [[append_key()]] - code - bench/harness.cpp
-- [[append_number()]] - code - bench/harness.cpp
-- [[append_string()]] - code - bench/harness.cpp
-- [[function]] - code
-- [[int64_t]] - code
-- [[main()]] - code - bench/main.cpp
-- [[probe_model()]] - code - bench/main.cpp
-- [[string_11]] - code
-- [[string_view_7]] - code
-- [[to_json()]] - code - bench/harness.cpp
-- [[vector_10]] - code
+- [[Node]] - code - include/fieldgeom/graph/graph.h
+- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
+- [[args]] - code - include/fieldgeom/graph/graph.h
+- [[array_1]] - code
+- [[hash]] - code - include/fieldgeom/graph/graph.h
+- [[hex_of()]] - code - src/graph/shape.cpp
+- [[id_1]] - code - include/fieldgeom/graph/graph.h
+- [[inputs]] - code - include/fieldgeom/graph/graph.h
+- [[kind_2]] - code - include/fieldgeom/graph/graph.h
+- [[name_3]] - code - include/fieldgeom/graph/graph.h
+- [[resources]] - code - include/fieldgeom/graph/graph.h
+- [[string_6]] - code
+- [[suppressed]] - code - include/fieldgeom/graph/graph.h
+- [[uint8_t]] - code
+- [[vector_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,18 +38,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 142]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 180]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 5 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[to_json()]] - degree 12, connects to 5 communities
-- [[probe_model()]] - degree 6, connects to 2 communities
-- [[dot-add()_2]] - degree 5, connects to 2 communities
-- [[dot-metric()]] - degree 4, connects to 2 communities
-- [[dot-no_accuracy()]] - degree 4, connects to 2 communities
+- [[Node]] - degree 16, connects to 5 communities
+- [[ResourceId]] - degree 8, connects to 3 communities
+- [[hex_of()]] - degree 4, connects to 3 communities
+- [[string_6]] - degree 2, connects to 1 community
+- [[vector_12]] - degree 2, connects to 1 community

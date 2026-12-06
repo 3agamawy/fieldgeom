@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Census State
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,24 +17,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Expect]] - code - include/fieldgeom/graph/feature.h
-- [[KindRule]] - code - include/fieldgeom/graph/feature.h
-- [[None]] - code - include/fieldgeom/graph/feature.h
-- [[Ring_1]] - code - include/fieldgeom/graph/feature.h
-- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
-- [[Some]] - code - include/fieldgeom/graph/feature.h
-- [[catalogue()]] - code - src/graph/feature.cpp
-- [[expect_2]] - code - include/fieldgeom/graph/feature.h
-- [[kind_3]] - code - include/fieldgeom/graph/feature.h
-- [[meaning]] - code - include/fieldgeom/graph/feature.h
-- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
-- [[needs_source]] - code - include/fieldgeom/graph/feature.h
-- [[required]] - code - include/fieldgeom/graph/feature.h
-- [[role_1]] - code - include/fieldgeom/graph/feature.h
-- [[roles]] - code - include/fieldgeom/graph/feature.h
-- [[span]] - code
-- [[span_1]] - code
-- [[string_view_2]] - code
+- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
+- [[DiagnosticsDiagnostics()]] - code - src/core/diagnostic.cpp
+- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
+- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
+- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
+- [[Error]] - code - include/fieldgeom/core/diagnostic.h
+- [[Info]] - code - include/fieldgeom/core/diagnostic.h
+- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
+- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
+- [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
+- [[size_t_3]] - code
+- [[string_3]] - code
+- [[string_view_3]] - code
+- [[to_string()]] - code - src/core/diagnostic.cpp
+- [[uint32_t_4]] - code
+- [[uint64_t_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,13 +42,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Expected Face Loops]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 165]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
 
 ## Top bridge nodes
-- [[Expect]] - degree 9, connects to 4 communities
-- [[KindRule]] - degree 10, connects to 2 communities
-- [[RoleRule]] - degree 8, connects to 1 community
-- [[catalogue()]] - degree 3, connects to 1 community
+- [[Severity]] - degree 10, connects to 4 communities
+- [[diagnostic.cpp]] - degree 9, connects to 4 communities
+- [[Diagnosticsadd()]] - degree 9, connects to 3 communities
+- [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
+- [[Diagnosticscount()]] - degree 4, connects to 1 community

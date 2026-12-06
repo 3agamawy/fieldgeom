@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 71"
+community: "Edge Tessellation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Edge_Tessellation
 ---
 
 # Features
@@ -17,9 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[count_references()]] - `references` [EXTRACTED]
-- [[owner_of()]] - `references` [EXTRACTED]
-- [[resolve()]] - `references` [EXTRACTED]
-- [[validate()]] - `references` [EXTRACTED]
+- [[feature_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

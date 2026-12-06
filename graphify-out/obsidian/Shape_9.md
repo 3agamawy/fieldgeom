@@ -1,25 +1,27 @@
 ---
-source_file: ""
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 162"
+community: "View Page Builder"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/View_Page_Builder
 ---
 
-# Shape
+# shape
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[scene_support.h]] · [tests/scene_support.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:98)
+
+```cpp
+  Shape shape;
+```
 <!-- context:end -->
 
 ## Connections
-- [[block_with_hole()]] - `references` [EXTRACTED]
-- [[compiled()]] - `references` [EXTRACTED]
-- [[must()]] - `references` [EXTRACTED]
-- [[plate_with_two_holes()]] - `references` [EXTRACTED]
+- [[Placed_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

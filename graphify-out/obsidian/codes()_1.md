@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "tests/compile_test.cpp"
 type: "code"
-community: "Expected Face Loops"
-location: "L53"
+community: "Community 137"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_137
 ---
 
 # codes()
@@ -14,23 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:53)
+in [[compile_test.cpp]] · [tests/compile_test.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:47)
 
 ```cpp
-std::vector<std::string> codes(const fg::Diagnostics& d) {
+std::vector<std::string> codes(const Compiled& c) {
   std::vector<std::string> out;
-  for (const auto& item : d.items()) out.push_back(item.code);
+  for (const fg::Diagnostic& d : c.diagnostics) {
+    out.push_back(d.code);
+  }
   return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-items()]] - `calls` [INFERRED]
-- [[Diagnostics]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `calls` [EXTRACTED]
-- [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[Compiled]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[compile_test.cpp]] - `contains` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_137
