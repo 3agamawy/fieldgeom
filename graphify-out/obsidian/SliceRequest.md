@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 101"
+community: "Community 122"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_122
 ---
 
 # SliceRequest
@@ -35,11 +35,11 @@ struct SliceRequest {
 - [[height]] - `defines` [EXTRACTED]
 - [[nx]] - `defines` [EXTRACTED]
 - [[ny]] - `defines` [EXTRACTED]
-- [[plane]] - `defines` [EXTRACTED]
+- [[plane_3]] - `defines` [EXTRACTED]
 - [[query.h]] - `contains` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[slice_points()]] - `references` [EXTRACTED]
-- [[uint32_t_1]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 - [[width]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_122

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Importer Registry Tests"
+community: "Community 138"
 location: "L519"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Registry_Tests
+  - community/Community_138
 ---
 
 # Form
@@ -32,17 +32,17 @@ struct Form {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[degree_1]] - `defines` [EXTRACTED]
-- [[knots_1]] - `defines` [EXTRACTED]
-- [[name_20]] - `defines` [EXTRACTED]
-- [[points_6]] - `defines` [EXTRACTED]
-- [[same_sense_2]] - `defines` [EXTRACTED]
+- [[degree]] - `defines` [EXTRACTED]
+- [[knots]] - `defines` [EXTRACTED]
+- [[name_9]] - `defines` [EXTRACTED]
+- [[points_1]] - `defines` [EXTRACTED]
+- [[same_sense]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[t0_3]] - `defines` [EXTRACTED]
-- [[t1_3]] - `defines` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
-- [[weights_1]] - `defines` [EXTRACTED]
+- [[t0]] - `defines` [EXTRACTED]
+- [[t1]] - `defines` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
+- [[weights]] - `defines` [EXTRACTED]
 - [[written_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Registry_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_138

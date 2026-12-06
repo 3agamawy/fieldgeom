@@ -1,12 +1,12 @@
 ---
 source_file: "research/references/README.md"
 type: "concept"
-community: "Community 10"
+community: "Community 0"
 location: "L16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Obtained: 53 documents, sorted by first author, each title linked to where it can be read
@@ -137,4 +137,4 @@ Open in VS Code: [research/references/README.md:16](vscode://file/C:/Users/3agam
 - [[referencesREADME]] - `references` [EXTRACTED]
 - [[von Dziegielewski, Erbes, Schömer 2010 Conservative Swept Volume Boundary Approximation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_0

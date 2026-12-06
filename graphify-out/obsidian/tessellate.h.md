@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 30"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_43
 ---
 
 # tessellate.h
@@ -18,9 +18,9 @@ File [include/fieldgeom/brep/tessellate.h](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
 
 Opening comment:
 
@@ -105,7 +105,7 @@ Opening comment:
 ## Connections
 - [[Extent]] - `contains` [EXTRACTED]
 - [[Reach]] - `contains` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_topology.cpp]] - `imports` [EXTRACTED]
@@ -115,7 +115,7 @@ Opening comment:
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[tessellate.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_43

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 33"
+community: "Community 36"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_36
 ---
 
 # Shell
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Shell` · in [[model.h]] · [include/fieldgeom/brep/model.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:136)
+`fg::brep::Shell` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:136)
 
 ```cpp
 struct Shell {
@@ -31,14 +31,14 @@ struct Shell {
 - [[Readermissing_face()]] - `references` [EXTRACTED]
 - [[Solid]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
+- [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[closed_2]] - `defines` [EXTRACTED]
-- [[faces_3]] - `defines` [EXTRACTED]
+- [[closed_1]] - `defines` [EXTRACTED]
+- [[faces_7]] - `defines` [EXTRACTED]
 - [[is_void_1]] - `defines` [EXTRACTED]
-- [[model.h]] - `contains` [EXTRACTED]
-- [[source_8]] - `defines` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[source_7]] - `defines` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_36

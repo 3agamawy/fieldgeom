@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 45"
 location: "L95"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_45
 ---
 
 # What an item's report contains
@@ -34,4 +34,4 @@ Groups it belongs to:
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_45

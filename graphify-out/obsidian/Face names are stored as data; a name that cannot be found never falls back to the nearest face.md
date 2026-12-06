@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 122"
+community: "Community 23"
 location: "L199"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_23
 ---
 
 # Face names are stored as data; a name that cannot be found never falls back to the nearest face
@@ -22,6 +22,7 @@ Open in VS Code: [docs/specs/P2.md:200](vscode://file/C:/Users/3agamawy/fieldgeo
 <!-- context:end -->
 
 ## Connections
+- [[L7 a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins]] - `references` [EXTRACTED]
 - [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_122
+#graphify/concept #graphify/EXTRACTED #community/Community_23

@@ -51,7 +51,7 @@ class Schema {
 - [[dot-attr()]] - `method` [EXTRACTED]
 - [[dot-attr_name()]] - `method` [EXTRACTED]
 - [[dot-classify()_1]] - `method` [EXTRACTED]
-- [[dot-find()_3]] - `method` [EXTRACTED]
+- [[dot-find()_4]] - `method` [EXTRACTED]
 - [[dot-get()_2]] - `method` [EXTRACTED]
 - [[dot-info()_4]] - `method` [EXTRACTED]
 - [[dot-is_a()]] - `method` [EXTRACTED]
@@ -64,8 +64,8 @@ class Schema {
 - [[by_name_]] - `defines` [EXTRACTED]
 - [[entities_]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
-- [[string_view_5]] - `references` [EXTRACTED]
-- [[unordered_map_1]] - `references` [EXTRACTED]
+- [[string_view_4]] - `references` [EXTRACTED]
+- [[unordered_map]] - `references` [EXTRACTED]
 - [[vector_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

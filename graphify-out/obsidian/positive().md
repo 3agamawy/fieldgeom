@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Assembly Reader"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Assembly_Reader
 ---
 
 # positive()
@@ -31,4 +31,4 @@ inline Tri positive(const Interval& v) {
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[on_path()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

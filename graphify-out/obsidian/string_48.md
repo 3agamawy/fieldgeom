@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Parameter Value Kinds"
+community: "Community 59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Parameter_Value_Kinds
+  - community/Community_59
 ---
 
 # string
@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `references` [EXTRACTED]
-- [[compare()]] - `references` [EXTRACTED]
-- [[load()_1]] - `references` [EXTRACTED]
+- [[data()_1]] - `references` [EXTRACTED]
+- [[report_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Parameter_Value_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_59

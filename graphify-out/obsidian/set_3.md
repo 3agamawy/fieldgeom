@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 30"
+source_file: "tests/solid_leaf_test.cpp"
+type: "code"
+community: "Geometry Reader"
+location: "L43"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Geometry_Reader
 ---
 
 # set
@@ -13,11 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`<set>`, a header or library from outside this repository, included by the files in the connections below.
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:43)
+
+```cpp
+  std::shared_ptr<const FaceSet> set;
+```
 <!-- context:end -->
 
 ## Connections
-- [[cli.cpp]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
+- [[Solid_1]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

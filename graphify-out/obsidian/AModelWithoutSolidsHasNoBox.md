@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Part Data"
+community: "Community 140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_140
 ---
 
 # AModelWithoutSolidsHasNoBox
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_18]] - `references` [EXTRACTED]
+- [[TEST()_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_140

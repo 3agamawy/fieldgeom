@@ -1,11 +1,11 @@
 ---
 source_file: "docs/TASKS.md"
 type: "document"
-community: "Exchange-File Records"
+community: "Explainer Pages"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Explainer_Pages
 ---
 
 # docs/TASKS.md
@@ -13,21 +13,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 128 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 134 lines
 
 Recent commits:
 
-- 2026-12-05 · `b718c76` · docs: step 2b as built, and its part of the report
-- 2026-12-05 · `04ba23d` · docs: step 2a as built, and its report
-- 2026-12-05 · `3d4ec6f` · docs: step 2 starts, with fields without STEP and the feature layer
-- 2026-12-04 · `f0e0731` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-04 · `ade89c4` · docs: two references retrieved in a third try; four still missing
-- 2026-12-04 · `a3f2621` · docs: the user's first two STEP files read at GATE S1; they are private
-- 2026-12-03 · `5cf8622` · docs: P1 report, step 1 done, stopped at GATE S1
-- 2026-12-03 · `c5e9514` · docs: cost plan with early edge view and hard gate after step 1
-- 2026-12-03 · `a617feb` · P1.2: exchange-file parser
-- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
-- and 4 earlier
+- 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
+- 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
+- 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
+- 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
+- 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
+- 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
+- 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
+- 2026-12-03 · `5cf86227` · docs: P1 report, step 1 done, stopped at GATE S1
+- 2026-12-03 · `c5e9514e` · docs: cost plan with early edge view and hard gate after step 1
+- 2026-12-03 · `a617feb5` · P1.2: exchange-file parser
+- and 5 earlier
 
 ### Full text
 
@@ -63,13 +63,19 @@ F6).
 
 **2026-12-05, later still: part 2b is done** (`reports/P2.md`, "Part 2b"). A shape can be written
 as a file without any STEP: `fg probe` and `fg view` take a shape file as they take a STEP file.
-Criteria 23 and 24 pass on both compilers. Part 2c, the feature layer, is next.
+Criteria 23 and 24 pass on both compilers.
+
+**2026-12-05, last: part 2c is done** (`reports/P2.md`, "Part 2c"). A shape file can say what its
+geometry is: features with named faces, datums, and a state for every feature that is worked out
+from the field after every edit. Edits are commands with undo. `fg features` shows it, and `--set`
+tries an edit by hand. Criteria 25 to 29 pass on both compilers. **Stopped here for your go on part
+2d**, the B-spline edge curves, which have their own gate (`DECISIONS.md`, U20).
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
 - [x] 2b. Fields without STEP (`reports/P2.md`, "Part 2b")
-- [ ] 2c. Feature layer
-- [ ] 2d. B-spline edge curves (own gate), then raise A5 again
+- [x] 2c. Feature layer (`reports/P2.md`, "Part 2c")
+- [!] 2d. B-spline edge curves (own gate: needs your go), then raise A5 again
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
@@ -133,7 +139,7 @@ None of these blocks P1 or P2.
     scene, jobs for loading and evaluating, `fg probe`, slices in `fg view`, determinism, real
     files. Report: `reports/P2.md`
   - [x] 2b. Fields without STEP: the shape file (criteria 23 and 24)
-  - [ ] 2c. Feature layer (criteria 25 to 29)
+  - [x] 2c. Feature layer (criteria 25 to 29)
   - [ ] Python bindings (criterion 19): deferred until you say go
 - [!] P3. GPU evaluation. Needs the CUDA install approved first
 - [!] P4. Upload and viewer. Needs the Node.js install approved first
@@ -172,4 +178,4 @@ Plan only, in `docs/PRODUCT_ROADMAP.md`, until you approve it after Phase 3.
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Explainer Pages"
-location: "L1041"
+community: "Community 8"
+location: "L1051"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Results of a job do not depend on scheduling or on the number of threads
@@ -46,10 +46,10 @@ tags:
 > }  // namespace fg::api
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:1042](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1042)
+Open in VS Code: [docs/ARCHITECTURE.md:1052](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1052)
 <!-- context:end -->
 
 ## Connections
 - [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

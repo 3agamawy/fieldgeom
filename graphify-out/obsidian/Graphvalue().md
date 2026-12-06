@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 18"
-location: "L309"
+community: "Community 30"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_30
 ---
 
 # Graph::value()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::value` · in [[graph.cpp]] · [src/graph/graph.cpp:309](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:309)
+`fg::graph::Graph::value` · in [[graph.cpp]] · [src/graph/graph.cpp:318](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:318)
 
 ```cpp
 double Graph::value(const Scalar& s) const {
@@ -33,4 +33,4 @@ double Graph::value(const Scalar& s) const {
 - [[Scalar]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_30

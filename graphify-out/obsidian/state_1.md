@@ -1,27 +1,31 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Fixture Shell Emission"
-location: "L43"
+community: "Community 178"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_178
 ---
 
-# state
+# State
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:43)
+`fg::step::Reader::State` · in [[reader_impl.h]] · [src/step/reader_impl.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:67)
 
 ```cpp
-  JobState state = JobState::Queued;
+  enum class State : std::uint8_t { Unseen, Used, Reported, Ignored };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JobProgress]] - `defines` [EXTRACTED]
+- [[Ignored_1]] - `case_of` [EXTRACTED]
+- [[Reader]] - `defines` [EXTRACTED]
+- [[Reported]] - `case_of` [EXTRACTED]
+- [[Unseen]] - `case_of` [EXTRACTED]
+- [[Used]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_178

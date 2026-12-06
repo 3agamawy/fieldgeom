@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[Nearest]] - code - include/fieldgeom/brep/kernel.h
-- [[distance_2]] - code - include/fieldgeom/brep/kernel.h
-- [[point_4]] - code - include/fieldgeom/brep/kernel.h
-- [[uint8_t_1]] - code
-- [[where]] - code - include/fieldgeom/brep/kernel.h
+- [[distance_1]] - code - include/fieldgeom/brep/kernel.h
+- [[point_2]] - code - include/fieldgeom/brep/kernel.h
+- [[uint8_t_2]] - code
+- [[where_1]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
 
 ## Top bridge nodes
 - [[Nearest]] - degree 7, connects to 3 communities

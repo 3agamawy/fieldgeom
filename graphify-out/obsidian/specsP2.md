@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "document"
-community: "JSON Writer"
+community: "Exchange-File Records"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # specs/P2.md
@@ -17,9 +17,9 @@ File [docs/specs/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.
 
 Recent commits:
 
-- 2026-12-05 · `3d4ec6f` · docs: step 2 starts, with fields without STEP and the feature layer
-- 2026-12-03 · `1d56650` · Update tasks, decisions and open questions for GATE 0
-- 2026-12-03 · `22a93d7` · Add the P1 and P2 specs and keep the M1 spec as C1
+- 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
+- 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
+- 2026-12-03 · `22a93d70` · Add the P1 and P2 specs and keep the M1 spec as C1
 
 ### Full text
 
@@ -271,4 +271,4 @@ on the two cone-band parts of known volume.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the tests must show before the face set is relied on (section 4.11)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/JSON_Writer
+#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 149
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Determinism]] - code
-- [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - rationale - docs/DECISIONS.md
-- [[Sha256Sha256()]] - code - src/core/sha256.cpp
-- [[TEST()_6]] - code - tests/determinism_test.cpp
-- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
-- [[bit]] - concept
-- [[determinism_test.cpp]] - code - tests/determinism_test.cpp
-- [[sha256.cpp]] - code - src/core/sha256.cpp
-- [[update_wanted()]] - code - tests/determinism_test.cpp
+- [[Options]] - code - bench/harness.h
+- [[ParseOutcome]] - code - bench/harness.cpp
+- [[commit]] - code - bench/harness.h
+- [[error_1]] - code - bench/harness.cpp
+- [[filter]] - code - bench/harness.h
+- [[help]] - code - bench/harness.cpp
+- [[list_2]] - code - bench/harness.h
+- [[options_1]] - code - bench/harness.cpp
+- [[out_path]] - code - bench/harness.h
+- [[parse_arguments()]] - code - bench/harness.cpp
+- [[repetitions_1]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 129]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[determinism_test.cpp]] - degree 23, connects to 6 communities
-- [[sha256.cpp]] - degree 9, connects to 3 communities
-- [[bit]] - degree 4, connects to 2 communities
-- [[TEST()_6]] - degree 5, connects to 1 community
+- [[Options]] - degree 11, connects to 4 communities
+- [[ParseOutcome]] - degree 7, connects to 2 communities
+- [[parse_arguments()]] - degree 3, connects to 2 communities

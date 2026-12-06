@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "View Page Builder"
-location: "L26"
+community: "Community 126"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_126
 ---
 
 # vertices
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.h]] · [include/fieldgeom/brep/check.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:26)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:84)
 
 ```cpp
-  std::uint32_t vertices = 0;
+  std::vector<XVertex> vertices;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShellCheck]] - `defines` [EXTRACTED]
+- [[XPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_126

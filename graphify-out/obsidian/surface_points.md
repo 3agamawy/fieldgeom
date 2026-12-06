@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "STEP Attribute Names"
+community: "Community 2"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/STEP_Attribute_Names
+  - community/Community_2
 ---
 
 # surface_points
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:41](vscode://file/C:/Users/3agam
 ## Connections
 - [[Attrs]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names
+#graphify/code #graphify/EXTRACTED #community/Community_2

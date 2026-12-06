@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 34"
-location: "L297"
+community: "Community 46"
+location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_46
 ---
 
 # Graph::find()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::find` · in [[graph.cpp]] · [src/graph/graph.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:297)
+`fg::graph::Graph::find` · in [[graph.cpp]] · [src/graph/graph.cpp:306](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:306)
 
 ```cpp
 const Node* Graph::find(NodeId id) const {
@@ -27,8 +27,8 @@ const Node* Graph::find(NodeId id) const {
 
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
-- [[Node_6]] - `references` [EXTRACTED]
+- [[Node_11]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_46

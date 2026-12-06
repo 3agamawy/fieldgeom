@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 23"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Edge_Tessellation
 ---
 
 # json_value.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/core/json_value.h](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
 
 Opening comment:
 
@@ -95,9 +95,9 @@ Opening comment:
 - [[json_value.cpp]] - `imports` [EXTRACTED]
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

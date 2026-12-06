@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Expected Face Loops"
-location: "L39"
+community: "Expected Edge Data"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Expected_Edge_Data
 ---
 
 # Sphere
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:39)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:66)
 
 ```cpp
   Sphere,
@@ -22,6 +22,6 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:39](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceKind]] - `case_of` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

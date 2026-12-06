@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Community 61"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_61
 ---
 
 # engine.cpp
@@ -18,9 +18,9 @@ File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engi
 
 Recent commits:
 
-- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 > [!abstract]- Full source (321 lines)
 > ```cpp
@@ -385,7 +385,7 @@ Recent commits:
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
-- [[to_string()_2]] - `contains` [EXTRACTED]
+- [[to_string()_3]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_61

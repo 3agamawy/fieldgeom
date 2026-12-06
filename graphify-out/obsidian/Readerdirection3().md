@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 7"
+community: "JSON Writer"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/JSON_Writer
 ---
 
 # Reader::direction3()
@@ -48,9 +48,9 @@ bool Reader::direction3(Inst d, Vec3& out) {
 - [[dot-number()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

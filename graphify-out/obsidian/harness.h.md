@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 23"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_43
 ---
 
 # harness.h
@@ -18,7 +18,7 @@ File [bench/harness.h](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h
 
 Recent commits:
 
-- 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 Opening comment:
 
@@ -151,8 +151,8 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[harness.cpp]] - `imports` [EXTRACTED]
 - [[optional_1]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_43

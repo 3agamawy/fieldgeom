@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Assembly Representation Mapping"
+community: "Community 45"
 location: "L116"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Assembly_Representation_Mapping
+  - community/Community_45
 ---
 
 # Process P5: each plan item gets a spec with pass criteria before it starts and a report with measured numbers when it ends
@@ -31,4 +31,4 @@ Groups it belongs to:
 - [[Tests before implementation; every claim comes from a test or benchmark that was run]] - `references` [INFERRED]
 - [[What an item's report contains]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Assembly_Representation_Mapping
+#graphify/rationale #graphify/INFERRED #community/Community_45

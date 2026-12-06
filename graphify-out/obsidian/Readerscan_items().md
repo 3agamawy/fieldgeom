@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Community 7"
+community: "JSON Writer"
 location: "L323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/JSON_Writer
 ---
 
 # Reader::scan_items()
@@ -66,4 +66,4 @@ void Reader::scan_items(RepInfo& rep) {
 - [[RepInfo]] - `references` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

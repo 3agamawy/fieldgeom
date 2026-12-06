@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 21"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Community_21
 ---
 
 # quadratic()
@@ -55,6 +55,6 @@ bool quadratic(const Interval& A, const Interval& B, const Interval& C, std::vec
 - [[ray_hits()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_21

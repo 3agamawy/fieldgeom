@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Fixture Part Writers"
+community: "Community 18"
 location: "L162"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_18
 ---
 
 # The surface point nearest to p and the surface normal there (away from the…
@@ -47,4 +47,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[surf_project()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/rationale #graphify/EXTRACTED #community/Community_18

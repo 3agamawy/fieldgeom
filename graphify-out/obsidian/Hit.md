@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Product Readiness and Identity"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Product_Readiness_and_Identity
 ---
 
 # Hit
@@ -37,12 +37,12 @@ struct Hit {
 - [[face_3]] - `defines` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[foot_3]] - `defines` [EXTRACTED]
-- [[hi]] - `defines` [EXTRACTED]
+- [[hi_1]] - `defines` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
 - [[in]] - `defines` [EXTRACTED]
 - [[interior]] - `defines` [EXTRACTED]
-- [[lo]] - `defines` [EXTRACTED]
+- [[lo_1]] - `defines` [EXTRACTED]
 - [[reach_1]] - `defines` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

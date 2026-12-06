@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w04-bvh.html"
 type: "document"
-community: "Reader Core"
+community: "Exchange-File Records"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Exchange-File_Records
 ---
 
 # interactives/w04-bvh.html
@@ -17,7 +17,7 @@ File [docs/interactives/w04-bvh.html](vscode://file/C:/Users/3agamawy/fieldgeom/
 
 Recent commits:
 
-- 2026-12-04 · `b0815fe` · docs: interactive explainers in the README
+- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
 
 > [!abstract]- Full source (56 lines)
 > ```html
@@ -93,4 +93,4 @@ Groups it belongs to:
 - [[imgbvh.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Reader_Core
+#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records

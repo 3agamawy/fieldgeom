@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 61"
+community: "Geometry Reader"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Geometry_Reader
 ---
 
 # shared_ptr
@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `references` [EXTRACTED]
-- [[SceneSolid]] - `references` [EXTRACTED]
+- [[Pair]] - `references` [EXTRACTED]
+- [[Solid_1]] - `references` [EXTRACTED]
+- [[only()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

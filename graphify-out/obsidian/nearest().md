@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Community 26"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_26
 ---
 
 # nearest()
@@ -32,4 +32,4 @@ inline double nearest(const SurfaceCloud& cloud, Vec3 p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Community_26

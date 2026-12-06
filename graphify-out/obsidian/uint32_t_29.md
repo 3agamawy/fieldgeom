@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 69"
+community: "Diagnostic Severity"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Diagnostic_Severity
 ---
 
 # uint32_t
@@ -17,6 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Sha256]] - `references` [EXTRACTED]
+- [[Readeradd_occurrence()]] - `references` [EXTRACTED]
+- [[Readeradopt()]] - `references` [EXTRACTED]
+- [[Readerbuild_part()]] - `references` [EXTRACTED]
+- [[Readercomponent_for_group()]] - `references` [EXTRACTED]
+- [[Readercomponent_for_product()]] - `references` [EXTRACTED]
+- [[Readerplacement_from_relationship()]] - `references` [EXTRACTED]
+- [[pair_key()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

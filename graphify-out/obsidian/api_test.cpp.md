@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_43
 ---
 
 # api_test.cpp
@@ -18,9 +18,9 @@ File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_te
 
 Recent commits:
 
-- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
 
@@ -480,7 +480,7 @@ Opening comment:
 ## Connections
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen]] - `contains` [EXTRACTED]
-- [[TEST()_13]] - `contains` [EXTRACTED]
+- [[TEST()_16]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
@@ -489,7 +489,7 @@ Opening comment:
 - [[data()_1]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[future]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
@@ -502,10 +502,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_12]] - `imports` [EXTRACTED]
+- [[span_15]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_43

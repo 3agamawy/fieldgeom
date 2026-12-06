@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 16"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_16
 ---
 
 # cylinder_foot()
@@ -46,4 +46,4 @@ Foot cylinder_foot(const Params& k, const IVec3& p) {
 - [[rho_of()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_16

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/real_files_test.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_43
 ---
 
 # real_files_test.cpp
@@ -18,9 +18,9 @@ File [tests/real_files_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests
 
 Recent commits:
 
-- 2026-12-05 · `002511f` · tests: real files, the sign against rays and the statuses measured
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
-- 2026-12-03 · `1041823` · P1: exchange-file test on the real sample files
+- 2026-12-05 · `002511fa` · tests: real files, the sign against rays and the statuses measured
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-03 · `10418231` · P1: exchange-file test on the real sample files
 
 Opening comment:
 
@@ -353,10 +353,10 @@ Opening comment:
 - [[P1.12 real files (37 public files and two of the user's)]] - `implements` [INFERRED]
 - [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - `references` [INFERRED]
 - [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - `references` [INFERRED]
-- [[TEST()_5]] - `contains` [EXTRACTED]
+- [[TEST()_10]] - `contains` [EXTRACTED]
 - [[The tests are told where samples and the test data live]] - `references` [INFERRED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[check.h]] - `imports` [EXTRACTED]
+- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
@@ -364,11 +364,11 @@ Opening comment:
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
-- [[map_3]] - `imports` [EXTRACTED]
+- [[map_5]] - `imports` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
@@ -376,10 +376,10 @@ Opening comment:
 - [[sample_files()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_43

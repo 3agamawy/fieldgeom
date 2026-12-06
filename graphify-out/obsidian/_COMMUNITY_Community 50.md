@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 50
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Box()]] - code - tests/spline_test.cpp
-- [[dot-Ring()]] - code - tests/spline_test.cpp
-- [[dot-with()]] - code - tests/spline_test.cpp
-- [[Box]] - code - tests/spline_test.cpp
-- [[Fault]] - code - tests/spline_test.cpp
-- [[Ring]] - code - tests/spline_test.cpp
-- [[a_3]] - code - tests/spline_test.cpp
-- [[all_diagnostics()]] - code - tests/spline_test.cpp
-- [[at_3]] - code - tests/spline_test.cpp
-- [[b_2]] - code - tests/spline_test.cpp
-- [[circle()]] - code - tests/spline_test.cpp
-- [[code_4]] - code - tests/spline_test.cpp
-- [[count_at()]] - code - tests/spline_test.cpp
-- [[curve_4]] - code - tests/spline_test.cpp
-- [[curve_5]] - code - tests/spline_test.cpp
-- [[find_curve()]] - code - tests/spline_test.cpp
-- [[import_text()]] - code - tests/spline_test.cpp
-- [[name_19]] - code - tests/spline_test.cpp
-- [[read_file()_3]] - code - tests/spline_test.cpp
-- [[replace_all()]] - code - tests/spline_test.cpp
-- [[string_36]] - code
-- [[text_2]] - code - tests/spline_test.cpp
-- [[text_3]] - code - tests/spline_test.cpp
-- [[uint64_t_12]] - code
-- [[vertex_2]] - code - tests/spline_test.cpp
-- [[was]] - code - tests/spline_test.cpp
-- [[written]] - code - tests/spline_test.cpp
+- [[Group]] - code - src/step/reader_impl.h
+- [[Mapped]] - code - src/step/reader_impl.h
+- [[RepInfo]] - code - src/step/reader_impl.h
+- [[Usage]] - code - src/step/reader_impl.h
+- [[built_]] - code - src/step/reader_impl.h
+- [[child_2]] - code - src/step/reader_impl.h
+- [[child_group]] - code - src/step/reader_impl.h
+- [[component_3]] - code - src/step/reader_impl.h
+- [[done]] - code - src/step/reader_impl.h
+- [[group_2]] - code - src/step/reader_impl.h
+- [[inst_1]] - code - src/step/reader_impl.h
+- [[int32_t]] - code
+- [[item]] - code - src/step/reader_impl.h
+- [[map_4]] - code - src/step/reader_impl.h
+- [[mapped_1]] - code - src/step/reader_impl.h
+- [[mapped_rep]] - code - src/step/reader_impl.h
+- [[origin_1]] - code - src/step/reader_impl.h
+- [[parent_2]] - code - src/step/reader_impl.h
+- [[parent_group]] - code - src/step/reader_impl.h
+- [[part_7]] - code - src/step/reader_impl.h
+- [[placed_3]] - code - src/step/reader_impl.h
+- [[products]] - code - src/step/reader_impl.h
+- [[rep]] - code - src/step/reader_impl.h
+- [[reps]] - code - src/step/reader_impl.h
+- [[solids_6]] - code - src/step/reader_impl.h
+- [[uint32_t_27]] - code
+- [[usage_1]] - code - src/step/reader_impl.h
+- [[usage_only]] - code - src/step/reader_impl.h
+- [[valid_1]] - code - src/step/reader_impl.h
+- [[vector_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,18 +53,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Importer Registry Tests]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_JSON Writer]]
 
 ## Top bridge nodes
-- [[count_at()]] - degree 6, connects to 4 communities
-- [[all_diagnostics()]] - degree 5, connects to 4 communities
-- [[find_curve()]] - degree 5, connects to 4 communities
-- [[Ring]] - degree 10, connects to 3 communities
-- [[circle()]] - degree 5, connects to 3 communities
+- [[RepInfo]] - degree 11, connects to 4 communities
+- [[Mapped]] - degree 12, connects to 3 communities
+- [[Group]] - degree 10, connects to 2 communities
+- [[uint32_t_27]] - degree 7, connects to 2 communities
+- [[built_]] - degree 3, connects to 2 communities

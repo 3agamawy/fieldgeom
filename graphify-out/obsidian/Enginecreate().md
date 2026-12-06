@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "CLI Tests"
+community: "Fixture Shell Emission"
 location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Fixture_Shell_Emission
 ---
 
 # Engine::create()
@@ -32,6 +32,6 @@ std::unique_ptr<Engine> Engine::create(const EngineConfig& config) {
 - [[EngineConfig]] - `references` [EXTRACTED]
 - [[ImporterRegistry]] - `references` [INFERRED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

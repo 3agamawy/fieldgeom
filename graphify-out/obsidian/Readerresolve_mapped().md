@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Community 74"
+community: "Diagnostic Severity"
 location: "L511"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Diagnostic_Severity
 ---
 
 # Reader::resolve_mapped()
@@ -47,9 +47,9 @@ void Reader::resolve_mapped(Inst item, const RepInfo& rep) {
 - [[dot-follow()]] - `calls` [EXTRACTED]
 - [[dot-not_a_representation()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[RepInfo]] - `references` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

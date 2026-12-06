@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json.cpp"
 type: "code"
-community: "Community 16"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_17
 ---
 
 # json.cpp
@@ -18,8 +18,8 @@ File [src/core/json.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json
 
 Recent commits:
 
-- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 > [!abstract]- Full source (221 lines)
 > ```cpp
@@ -273,4 +273,4 @@ Recent commits:
 - [[json_string()]] - `contains` [EXTRACTED]
 - [[utf8_length()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "JSON Writer"
+community: "Exchange-File Records"
 location: "L60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # P2: B-rep to field, CPU float64 reference
@@ -53,4 +53,4 @@ Groups it belongs to:
 - [[Zhang et al. 2025 B-Rep Distance Functions (BR-DF)]] - `conceptually_related_to` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

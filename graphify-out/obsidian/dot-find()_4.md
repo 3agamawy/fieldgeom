@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/check.cpp"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 142"
-location: "L36"
+community: "Community 11"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_11
 ---
 
 # .find()
@@ -14,21 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.cpp]] · [src/brep/check.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:36)
+`fg::step::Schema::find` · in [[schema.h]] · [src/step/schema.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:64)
 
 ```cpp
-  std::uint32_t find(std::uint32_t a) {
-    while (parent[a] != a) {
-      parent[a] = parent[parent[a]];
-      a = parent[a];
-    }
-    return a;
-  }
+  // Ent::None when the name is not an entity of the table.
+  Ent find(std::string_view name) const;
+```
+
+Defined at [src/step/schema.cpp:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.cpp:131):
+
+```cpp
+Ent Schema::find(std::string_view name) const {
+  const auto it = by_name_.find(name);
+  return it == by_name_.end() ? Ent::None : it->second;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scratch_1]] - `method` [EXTRACTED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[dot-classify()_1]] - `calls` [INFERRED]
+- [[Ent]] - `references` [EXTRACTED]
+- [[Schema]] - `method` [EXTRACTED]
+- [[schema.cpp]] - `contains` [EXTRACTED]
+- [[string_view_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_11

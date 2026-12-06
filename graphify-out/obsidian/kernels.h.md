@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 133"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Community_133
 ---
 
 # kernels.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/prim/kernels.h](vscode://file/C:/Users/3agamawy/fieldgeo
 
 Recent commits:
 
-- 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
+- 2026-12-05 · `1a50aae7` · prim: the seven primitives (P2 criterion 2)
 
 Opening comment:
 
@@ -158,4 +158,4 @@ Opening comment:
 - [[torus_value()]] - `contains` [EXTRACTED]
 - [[with_sign_of()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_133

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 100"
+community: "STEP Attribute Names"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/STEP_Attribute_Names
 ---
 
 # vector
@@ -17,7 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[run_benchmarks()]] - `references` [EXTRACTED]
-- [[to_json()]] - `references` [EXTRACTED]
+- [[dot-datum()]] - `references` [EXTRACTED]
+- [[dot-feature()]] - `references` [EXTRACTED]
+- [[dot-node()]] - `references` [EXTRACTED]
+- [[dot-param()]] - `references` [EXTRACTED]
+- [[dot-scalars()]] - `references` [EXTRACTED]
+- [[Reader_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

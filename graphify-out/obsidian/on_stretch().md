@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 24"
 location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_24
 ---
 
 # on_stretch()
@@ -47,7 +47,7 @@ Tri on_stretch(const Stretch& st, const Interval& c, const Interval& s) {
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_12]] - `calls` [INFERRED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]
@@ -55,4 +55,4 @@ Tri on_stretch(const Stretch& st, const Interval& c, const Interval& s) {
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_24

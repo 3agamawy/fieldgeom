@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 23"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Edge_Tessellation
 ---
 
 # schema.h
@@ -18,7 +18,7 @@ File [src/step/schema.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/sche
 
 Recent commits:
 
-- 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 Opening comment:
 
@@ -137,9 +137,9 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[schema.cpp]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
 - [[unordered_map_3]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

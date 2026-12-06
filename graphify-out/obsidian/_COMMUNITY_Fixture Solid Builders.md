@@ -1,65 +1,70 @@
 ---
 type: community
-members: 44
+members: 45
 ---
 
 # Fixture Solid Builders
 
-**Members:** 44 nodes
+**Members:** 45 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 37
+- [[trim.cpp|src/brep/trim.cpp]]: 19
+- [[face_set_data.h|src/brep/face_set_data.h]]: 18
+- [[kernel.h|include/fieldgeom/brep/kernel.h]]: 8
+- [[ivec.h|include/fieldgeom/core/ivec.h]]: 1
+- [[part21.cpp|src/step/part21.cpp]]: 1
 <!-- context:end -->
 
 ## Members
-- [[Arc_1]] - code - src/brep/trim.cpp
-- [[Data_1]] - code - src/step/part21.cpp
-- [[Kind]] - code - src/brep/trim.cpp
-- [[KnownPoint]] - code - src/brep/face_set_data.h
-- [[Maybe]] - code - include/fieldgeom/brep/kernel.h
-- [[No]] - code - include/fieldgeom/brep/kernel.h
-- [[PFace]] - code - src/brep/face_set_data.h
-- [[Path]] - code - src/brep/trim.cpp
-- [[Ray_1]] - code - src/brep/trim.cpp
-- [[Ruling]] - code - src/brep/trim.cpp
-- [[Tri]] - code - include/fieldgeom/brep/kernel.h
-- [[Yes]] - code - include/fieldgeom/brep/kernel.h
-- [[a_2]] - code - src/brep/trim.cpp
-- [[around]] - code - src/brep/face_set_data.h
-- [[both()]] - code - src/brep/face_set_data.h
-- [[box_5]] - code - src/brep/face_set_data.h
-- [[boxed]] - code - src/brep/face_set_data.h
-- [[cross()]] - code - include/fieldgeom/core/ivec.h
-- [[cross_edge()]] - code - src/brep/trim.cpp
-- [[d]] - code - src/brep/trim.cpp
-- [[dot()]] - code - include/fieldgeom/core/ivec.h
-- [[exact_3]] - code - src/brep/face_set_data.h
-- [[g_2]] - code - src/brep/face_set_data.h
-- [[in_plane()]] - code - src/brep/trim.cpp
-- [[in_ruled()]] - code - src/brep/trim.cpp
-- [[in_sphere()]] - code - src/brep/trim.cpp
-- [[in_torus()]] - code - src/brep/trim.cpp
-- [[in_trim()]] - code - src/brep/trim.cpp
-- [[inside]] - code - src/brep/face_set_data.h
-- [[known_1]] - code - src/brep/face_set_data.h
-- [[m_1]] - code - src/brep/trim.cpp
-- [[model_face]] - code - src/brep/face_set_data.h
-- [[o_1]] - code - src/brep/trim.cpp
-- [[odd()]] - code - src/brep/trim.cpp
-- [[on_path()]] - code - src/brep/trim.cpp
-- [[on_stretch()]] - code - src/brep/kernel.cpp
-- [[point_6]] - code - src/brep/face_set_data.h
-- [[q]] - code - src/brep/trim.cpp
-- [[sense]] - code - src/brep/face_set_data.h
-- [[to_frame()]] - code - src/brep/face_set_data.h
-- [[trim]] - code - src/brep/face_set_data.h
-- [[trim.cpp]] - code - src/brep/trim.cpp
-- [[tube]] - code - src/brep/face_set_data.h
-- [[u]] - code - src/brep/trim.cpp
+- [[dot-is_valid()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-is_valid()_1]] - code - include/fieldgeom/core/interval.h
+- [[ADirectionIsOnAStretchOrNot]] - code
+- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - code
+- [[Brute]] - code - tests/kernel_test.cpp
+- [[Case_2]] - code - tests/kernel_test.cpp
+- [[FootPointsAtSpecialPositions]] - code
+- [[FootPointsOfTheFiveSurfaces]] - code
+- [[Kernel]] - code
+- [[NearestPointAtSpecialPositions]] - code
+- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - code
+- [[NormalsAtSurfacePoints]] - code
+- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
+- [[RootsOfAPolynomialAreAllEnclosed]] - code
+- [[Surface_2]] - code
+- [[Surface_3]] - code
+- [[SurfaceGeom]] - code - include/fieldgeom/brep/kernel.h
+- [[Sweep_3]] - code
+- [[TEST()_12]] - code - tests/kernel_test.cpp
+- [[at()_1]] - code - tests/kernel_test.cpp
+- [[big]] - code - include/fieldgeom/brep/kernel.h
+- [[brute_nearest()]] - code - tests/kernel_test.cpp
+- [[cone_distance()]] - code - tests/kernel_test.cpp
+- [[distance_2]] - code - tests/kernel_test.cpp
+- [[expect_foot()]] - code - tests/kernel_test.cpp
+- [[expect_nearest()]] - code - tests/kernel_test.cpp
+- [[frame_1]] - code - include/fieldgeom/brep/kernel.h
+- [[implicit()]] - code - tests/kernel_test.cpp
+- [[k_1]] - code - include/fieldgeom/brep/kernel.h
+- [[kind_7]] - code - include/fieldgeom/brep/kernel.h
+- [[make_stretch()]] - code - tests/kernel_test.cpp
+- [[mt19937_64_4]] - code
+- [[poly()]] - code - tests/kernel_test.cpp
+- [[prepare()]] - code - src/brep/kernel.cpp
+- [[r]] - code - include/fieldgeom/brep/kernel.h
+- [[random_case()]] - code - tests/kernel_test.cpp
+- [[random_direction()]] - code - tests/kernel_test.cpp
+- [[random_frame()_1]] - code - tests/kernel_test.cpp
+- [[random_surface()]] - code - tests/kernel_test.cpp
+- [[span_14]] - code - tests/kernel_test.cpp
+- [[st]] - code - tests/kernel_test.cpp
+- [[sweep_of()]] - code - tests/kernel_test.cpp
+- [[t]] - code - tests/kernel_test.cpp
+- [[t0_2]] - code - tests/kernel_test.cpp
+- [[vector_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,24 +74,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 13 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 12 edges to [[_COMMUNITY_Community 19]]
-- 10 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 8 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_B-spline Forms]]
-- 3 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 24]]
+- 16 edges to [[_COMMUNITY_Damage Records]]
+- 9 edges to [[_COMMUNITY_Community 41]]
+- 8 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 114]]
+- 4 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[PFace]] - degree 28, connects to 6 communities
-- [[Data_1]] - degree 15, connects to 5 communities
-- [[cross_edge()]] - degree 18, connects to 4 communities
-- [[dot()]] - degree 8, connects to 4 communities
-- [[Tri]] - degree 18, connects to 3 communities
+- [[SurfaceGeom]] - degree 18, connects to 7 communities
+- [[expect_nearest()]] - degree 13, connects to 6 communities
+- [[expect_foot()]] - degree 14, connects to 5 communities
+- [[random_frame()_1]] - degree 9, connects to 5 communities
+- [[TEST()_12]] - degree 28, connects to 4 communities

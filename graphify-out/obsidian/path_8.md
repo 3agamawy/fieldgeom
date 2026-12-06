@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 90"
+community: "Diagnostics Counts"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Diagnostics_Counts
 ---
 
 # path
@@ -24,4 +24,4 @@ in [[assembly_test.cpp]] · [tests/assembly_test.cpp:56](vscode://file/C:/Users/
 ## Connections
 - [[RefPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

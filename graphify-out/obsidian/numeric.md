@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Expected Shell Data"
+community: "Community 41"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_41
 ---
 
 # numeric
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[check.cpp]] - `imports` [EXTRACTED]
+- [[brepcheck.cpp]] - `imports` [EXTRACTED]
 - [[reader_assembly.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/concept #graphify/EXTRACTED #community/Community_41

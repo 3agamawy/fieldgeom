@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 87"
+community: "Edge Tessellation"
 location: "L146"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_87
+  - community/Edge_Tessellation
 ---
 
 # F3: a solid names itself by a content id, the SHA-256 of a canonical dump of everything its answers depend on
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:146](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[face_set.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_87
+#graphify/rationale #graphify/INFERRED #community/Edge_Tessellation

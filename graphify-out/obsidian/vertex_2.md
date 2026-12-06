@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 50"
-location: "L789"
+community: "Community 36"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_36
 ---
 
 # vertex
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:789](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:789)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:124)
 
 ```cpp
-  Vec3 vertex;
+  std::uint32_t vertex = kNoIndex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ring]] - `defines` [EXTRACTED]
+- [[Loop]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_36

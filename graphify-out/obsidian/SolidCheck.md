@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 55"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_55
 ---
 
 # SolidCheck
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::SolidCheck` · in [[check.h]] · [include/fieldgeom/brep/check.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:44)
+`fg::brep::SolidCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:44)
 
 ```cpp
 struct SolidCheck {
@@ -34,14 +34,14 @@ struct SolidCheck {
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[N11 the tolerance of a file is measured at import and 2 x tau is part of every error bound]] - `implements` [INFERRED]
 - [[ShellCheck]] - `references` [EXTRACTED]
-- [[check.h]] - `contains` [EXTRACTED]
+- [[brepcheck.h]] - `contains` [EXTRACTED]
 - [[closed()]] - `references` [EXTRACTED]
-- [[edges_by_kind]] - `defines` [EXTRACTED]
-- [[faces_by_kind]] - `defines` [EXTRACTED]
-- [[measured_tolerance_1]] - `defines` [EXTRACTED]
+- [[edges_by_kind_1]] - `defines` [EXTRACTED]
+- [[faces_by_kind_1]] - `defines` [EXTRACTED]
+- [[measured_tolerance_2]] - `defines` [EXTRACTED]
 - [[shells_2]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[unmeasured]] - `defines` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[unmeasured_1]] - `defines` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_55

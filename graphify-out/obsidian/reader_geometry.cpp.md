@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 7"
+community: "JSON Writer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/JSON_Writer
 ---
 
 # reader_geometry.cpp
@@ -18,10 +18,10 @@ File [src/step/reader_geometry.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/sr
 
 Recent commits:
 
-- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `02b021f` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
-- 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `02b021ff` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
+- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 Opening comment:
 
@@ -647,4 +647,4 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

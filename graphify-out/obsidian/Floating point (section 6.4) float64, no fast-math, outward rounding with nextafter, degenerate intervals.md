@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L705"
+community: "Parser Tests"
+location: "L706"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/JSON_Writer
+  - community/Parser_Tests
 ---
 
 # Floating point (section 6.4): float64, no fast-math, outward rounding with nextafter, degenerate intervals
@@ -21,7 +21,7 @@ tags:
 > surface point, and the status is certified. If the check fails, nothing is claimed and the status
 > stays bound-only.
 
-Open in VS Code: [docs/ARCHITECTURE.md:706](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:706)
+Open in VS Code: [docs/ARCHITECTURE.md:707](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:707)
 
 Groups it belongs to:
 
@@ -37,4 +37,4 @@ Groups it belongs to:
 - [[N6 no fast-math and no fused multiply-add contraction, checked by a test]] - `references` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/JSON_Writer
+#graphify/concept #graphify/INFERRED #community/Parser_Tests

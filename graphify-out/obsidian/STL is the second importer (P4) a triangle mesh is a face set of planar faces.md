@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L1128"
+community: "Community 8"
+location: "L1138"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # STL is the second importer (P4): a triangle mesh is a face set of planar faces
@@ -18,11 +18,11 @@ tags:
 > - STEP is the first importer (P1). STL is the second (P4, for cross-checking): a triangle mesh is
 >   a face set whose faces are all planar, so it uses the same leaf.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1189](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1189)
+Open in VS Code: [docs/ARCHITECTURE.md:1208](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1208)
 <!-- context:end -->
 
 ## Connections
 - [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - `references` [EXTRACTED]
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

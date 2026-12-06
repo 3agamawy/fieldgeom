@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 124
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - concept - docs/OPEN_QUESTIONS.md
-- [[Layer 2 what the entities mean, a table of entity types and attribute orders]] - concept - docs/specs/P1.md
-- [[Process P1 reference papers only from the brief's links and legitimate open copies]] - rationale - docs/DECISIONS.md
-- [[Process P2 the git author identity is set for this repository only]] - rationale - docs/DECISIONS.md
-- [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - rationale - docs/DECISIONS.md
-- [[Process P7 the exchange-file syntax follows a publicly hosted committee draft of the format's third edition]] - rationale - docs/DECISIONS.md
-- [[Process P8 assembly placement follows the PDM Schema Usage Guide, release 4.3]] - rationale - docs/DECISIONS.md
-- [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - rationale - docs/DECISIONS.md
-- [[Process decisions (P1 to P9)]] - concept - docs/DECISIONS.md
-- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - concept - docs/specs/P1.md
-- [[The ISO STEP standards are paywalled do not copy their text]] - rationale - docs/PROJECT_BRIEF.md
-- [[entity_table.inc]] - code - src/step/entity_table.inc
+- [[dot-IVec3()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
+- [[IAffine]] - code - include/fieldgeom/core/ivec.h
+- [[Placement]] - code - include/fieldgeom/compile/program.h
+- [[back]] - code - include/fieldgeom/compile/program.h
+- [[c]] - code - include/fieldgeom/core/ivec.h
+- [[g]] - code - include/fieldgeom/compile/program.h
+- [[identity]] - code - include/fieldgeom/compile/program.h
+- [[m]] - code - include/fieldgeom/core/ivec.h
+- [[stretch_1]] - code - include/fieldgeom/compile/program.h
+- [[then()]] - code - include/fieldgeom/core/ivec.h
+- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
+- [[to_local]] - code - include/fieldgeom/compile/program.h
+- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,23 +38,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Fuzz Test]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 163]]
+- 7 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Edge Tessellation]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[Process decisions (P1 to P9)]] - degree 10, connects to 3 communities
-- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - degree 8, connects to 3 communities
-- [[Layer 2 what the entities mean, a table of entity types and attribute orders]] - degree 5, connects to 3 communities
-- [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - degree 7, connects to 2 communities
-- [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - degree 6, connects to 2 communities
+- [[IAffine]] - degree 14, connects to 4 communities
+- [[dot-IVec3()]] - degree 5, connects to 4 communities
+- [[Placement]] - degree 9, connects to 3 communities
+- [[world_to_frame()]] - degree 6, connects to 3 communities
+- [[dot-apply()_1]] - degree 5, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 41"
+community: "Community 18"
 location: "L816"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_18
 ---
 
 # emit_solid()
@@ -102,16 +102,16 @@ def emit_solid(w, s, u):
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `calls` [EXTRACTED]
+- [[dot-__init__()_5]] - `calls` [EXTRACTED]
 - [[Geo]] - `calls` [EXTRACTED]
 - [[Writes one solid. Returns (its instance, what the tests expect of it).]] - `rationale_for` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[edge_range()]] - `indirect_call` [INFERRED]
 - [[flag()]] - `calls` [EXTRACTED]
-- [[frame_of()_1]] - `contains` [EXTRACTED]
+- [[frame_of()]] - `contains` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[grow()]] - `contains` [EXTRACTED]
+- [[grow()_1]] - `contains` [EXTRACTED]
 - [[lengths()]] - `contains` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]
 - [[open_shell()]] - `calls` [EXTRACTED]
@@ -122,4 +122,4 @@ def emit_solid(w, s, u):
 - [[shell_stats()]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 72"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_72
 ---
 
 # inside
@@ -24,4 +24,4 @@ in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:18](vscode:/
 ## Connections
 - [[DistanceClass]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_72

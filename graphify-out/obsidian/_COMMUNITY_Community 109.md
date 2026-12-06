@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # Community 109
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-has_errors()]] - code - include/fieldgeom/core/diagnostic.h
-- [[10,000 corrupted copies no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s]] - concept - docs/reports/P1.md
-- [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - concept - docs/specs/P1.md
-- [[ReaderFuzz]] - code
-- [[TEST()_2]] - code - tests/reader_fuzz_test.cpp
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
-- [[below()]] - code - tests/reader_fuzz_test.cpp
-- [[corrupt()]] - code - tests/reader_fuzz_test.cpp
-- [[cstdlib]] - concept
-- [[mt19937_64]] - code
-- [[read_file()_1]] - code - tests/reader_fuzz_test.cpp
-- [[reader_fuzz_test.cpp]] - code - tests/reader_fuzz_test.cpp
-- [[size_t_1]] - code
+- [[A slice has four layers distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown)]] - concept - apps/fg/view_page.html
+- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - rationale - docs/DECISIONS.md
+- [[F13 slices in fg view 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model]] - rationale - docs/DECISIONS.md
+- [[Sample_2]] - code
+- [[Slice]] - code - apps/fg/view.h
+- [[Slices]] - code - apps/fg/view.h
+- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - concept - apps/fg/view_page.html
+- [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - concept - apps/fg/view_page.html
+- [[at_1]] - code - apps/fg/view.h
+- [[axis]] - code - apps/fg/view.h
+- [[list]] - code - apps/fg/view.h
+- [[note]] - code - apps/fg/view.h
+- [[plan_slices()]] - code - apps/fg/view_slices.cpp
+- [[request]] - code - apps/fg/view.h
+- [[samples_2]] - code - apps/fg/view.h
 - [[string_5]] - code
+- [[vector_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,24 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 163]]
+- 3 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[reader_fuzz_test.cpp]] - degree 23, connects to 6 communities
-- [[cstdlib]] - degree 7, connects to 6 communities
-- [[dot-has_errors()]] - degree 7, connects to 5 communities
-- [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - degree 4, connects to 1 community
-- [[10,000 corrupted copies no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s]] - degree 3, connects to 1 community
+- [[Slices]] - degree 10, connects to 3 communities
+- [[plan_slices()]] - degree 6, connects to 3 communities
+- [[Slice]] - degree 9, connects to 2 communities
+- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - degree 5, connects to 1 community
+- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - degree 2, connects to 1 community

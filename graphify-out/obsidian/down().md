@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 21"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Community_21
 ---
 
 # down()
@@ -27,4 +27,4 @@ inline double down(double x) { return std::nextafter(x, -std::numeric_limits<dou
 - [[sqr()]] - `calls` [EXTRACTED]
 - [[sqrt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_21

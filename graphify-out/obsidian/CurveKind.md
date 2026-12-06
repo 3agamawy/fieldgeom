@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 100"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_100
 ---
 
 # CurveKind
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::CurveKind` · in [[model.h]] · [include/fieldgeom/brep/model.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:48)
+`fg::brep::CurveKind` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:48)
 
 ```cpp
 enum class CurveKind : std::uint8_t {
@@ -32,14 +32,14 @@ enum class CurveKind : std::uint8_t {
 - [[Circle]] - `case_of` [EXTRACTED]
 - [[Curve]] - `references` [EXTRACTED]
 - [[Ellipse]] - `case_of` [EXTRACTED]
-- [[Line_6]] - `case_of` [EXTRACTED]
+- [[Line_2]] - `case_of` [EXTRACTED]
 - [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[Unsupported_3]] - `case_of` [EXTRACTED]
-- [[is_exact()_1]] - `references` [EXTRACTED]
-- [[make_stretch()_1]] - `references` [EXTRACTED]
-- [[model.h]] - `contains` [EXTRACTED]
+- [[Unsupported]] - `case_of` [EXTRACTED]
+- [[brepmodel.h]] - `contains` [EXTRACTED]
+- [[is_exact()]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
-- [[to_string()_4]] - `references` [EXTRACTED]
+- [[to_string()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_100

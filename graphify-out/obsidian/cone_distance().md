@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 67"
+community: "Fixture Solid Builders"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Fixture_Solid_Builders
 ---
 
 # cone_distance()
@@ -37,4 +37,4 @@ double cone_distance(const SurfaceGeom& g, const Vec3& p) {
 - [[expect_foot()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

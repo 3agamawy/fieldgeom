@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 18"
 location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_18
 ---
 
 # check_solid()
@@ -80,7 +80,7 @@ def check_solid(s, genus):
 ## Connections
 - [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - `rationale_for` [EXTRACTED]
 - [[add()]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [EXTRACTED]
+- [[cross()]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[curve_tangent()]] - `calls` [EXTRACTED]
 - [[edge_range()]] - `calls` [EXTRACTED]
@@ -93,7 +93,7 @@ def check_solid(s, genus):
 - [[sub()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 - [[write_assembly()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_18

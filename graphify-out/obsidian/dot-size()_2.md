@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "File Header"
-location: "L33"
+community: "Diagnostic Record"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Diagnostic_Record
 ---
 
 # .size()
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::MemorySource::size` · in [[source.h]] · [include/fieldgeom/io/source.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:33)
+`fg::io::FileSource::size` · in [[source.h]] · [include/fieldgeom/io/source.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:51)
 
 ```cpp
-  std::uint64_t size() const override { return bytes_.size(); }
+  std::uint64_t size() const override { return size_; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_1]] - `calls` [EXTRACTED]
-- [[MemorySource]] - `method` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[dot-size()_3]] - `calls` [EXTRACTED]
+- [[FileSource]] - `method` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

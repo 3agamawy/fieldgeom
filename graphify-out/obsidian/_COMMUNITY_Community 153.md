@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 153
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Damage]] - code - tests/part21_test.cpp
-- [[code_2]] - code - tests/part21_test.cpp
-- [[data]] - code - tests/part21_test.cpp
-- [[id_4]] - code - tests/part21_test.cpp
-- [[line_1]] - code - tests/part21_test.cpp
-- [[name_8]] - code - tests/part21_test.cpp
-- [[remain]] - code - tests/part21_test.cpp
-- [[uint32_t_10]] - code
-- [[uint64_t_5]] - code
+- [[dot-contains()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-contains()_2]] - code - include/fieldgeom/core/interval.h
+- [[ExchangeFileLayer]] - code
+- [[RealFiles]] - code
+- [[TEST()_10]] - code - tests/real_files_test.cpp
+- [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
+- [[WholeImport]] - code
+- [[path_6]] - code
+- [[sample_files()]] - code - tests/real_files_test.cpp
+- [[vector_20]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[Damage]] - degree 10, connects to 2 communities
+- [[TEST()_10]] - degree 8, connects to 2 communities
+- [[dot-contains()_1]] - degree 3, connects to 2 communities
+- [[sample_files()]] - degree 4, connects to 1 community
+- [[dot-contains()_2]] - degree 3, connects to 1 community

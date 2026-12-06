@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FileSourceFileSource()]] - code - src/io/source.cpp
-- [[MemorySourceMemorySource()]] - code - src/io/source.cpp
-- [[cstring]] - concept
-- [[source.cpp]] - code - src/io/source.cpp
-- [[string_19]] - code
-- [[tuple]] - concept
-- [[view_slices.cpp]] - code - apps/fg/view_slices.cpp
+- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
+- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
+- [[by_name]] - code - include/fieldgeom/graph/feature.h
+- [[missing_1]] - code - include/fieldgeom/graph/feature.h
+- [[not_found]] - code - include/fieldgeom/graph/feature.h
+- [[uint64_t_13]] - code
+- [[waiting_1]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,20 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 134]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Edge Tessellation]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
 
 ## Top bridge nodes
-- [[source.cpp]] - degree 12, connects to 7 communities
-- [[view_slices.cpp]] - degree 18, connects to 6 communities
-- [[cstring]] - degree 5, connects to 3 communities
-- [[string_19]] - degree 3, connects to 1 community
+- [[ReferenceCount]] - degree 9, connects to 3 communities
+- [[uint64_t_13]] - degree 5, connects to 2 communities
+- [[dot-total()_1]] - degree 3, connects to 1 community

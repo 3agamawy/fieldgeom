@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Inspect Report Writer"
+community: "Community 56"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Community_56
 ---
 
 # Assembly
@@ -31,13 +31,13 @@ struct Assembly {
 - [[Assemblies a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only]] - `conceptually_related_to` [INFERRED]
 - [[Component]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `references` [EXTRACTED]
-- [[components]] - `defines` [EXTRACTED]
+- [[TEST()_14]] - `references` [EXTRACTED]
+- [[components_1]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[roots]] - `defines` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[vector_26]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 - [[visit()]] - `references` [EXTRACTED]
 - [[write_assembly()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_56

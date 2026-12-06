@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 18"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_18
 ---
 
 # curve_point()
@@ -35,4 +35,4 @@ def curve_point(c, t):
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_18

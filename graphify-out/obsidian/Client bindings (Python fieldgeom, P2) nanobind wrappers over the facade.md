@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L103"
+community: "Community 8"
+location: "L104"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Client bindings (Python fieldgeom, P2): nanobind wrappers over the facade
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|---|
 > | client | bindings (P2) | Python `fieldgeom` | nanobind wrappers over the facade | api |
 
-Open in VS Code: [docs/ARCHITECTURE.md:103](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:103)
+Open in VS Code: [docs/ARCHITECTURE.md:104](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:104)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:103](vscode://file/C:/Users/3agamawy/fiel
 - [[P2 B-rep to field, CPU float64 reference]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

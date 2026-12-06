@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 131
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-TestImporter()]] - code - tests/api_test.cpp
-- [[dot-info()_2]] - code - tests/api_test.cpp
-- [[Seen]] - code - tests/api_test.cpp
-- [[TestImporter]] - code - tests/api_test.cpp
-- [[atomic]] - code
-- [[cancelled]] - code - tests/api_test.cpp
-- [[finished]] - code - tests/api_test.cpp
-- [[ioImporter]] - code
-- [[promise]] - code
-- [[seen_]] - code - tests/api_test.cpp
-- [[shared_ptr_2]] - code
-- [[started]] - code - tests/api_test.cpp
+- [[XShell]] - code - tests/reader_test.cpp
+- [[boundary]] - code - tests/reader_test.cpp
+- [[closed]] - code - tests/reader_test.cpp
+- [[e]] - code - tests/reader_test.cpp
+- [[f]] - code - tests/reader_test.cpp
+- [[faces_5]] - code - tests/reader_test.cpp
+- [[genus]] - code - tests/reader_test.cpp
+- [[id_1]] - code - tests/reader_test.cpp
+- [[is_void]] - code - tests/reader_test.cpp
+- [[l]] - code - tests/reader_test.cpp
+- [[misoriented]] - code - tests/reader_test.cpp
+- [[nonmanifold]] - code - tests/reader_test.cpp
+- [[open_loops]] - code - tests/reader_test.cpp
+- [[v]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
-- [[TestImporter]] - degree 9, connects to 3 communities
-- [[Seen]] - degree 8, connects to 1 community
-- [[dot-info()_2]] - degree 2, connects to 1 community
+- [[XShell]] - degree 18, connects to 3 communities
+- [[f]] - degree 2, connects to 1 community

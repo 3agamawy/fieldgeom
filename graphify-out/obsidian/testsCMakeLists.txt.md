@@ -13,21 +13,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 74 lines
+File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 76 lines
 
 Recent commits:
 
-- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
-- 2026-12-05 · `1d98107` · tests: the field is the same bits on every run, thread count and compiler
-- 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
-- 2026-12-05 · `50a34c5` · compile: an imported solid is a leaf of a program
-- 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
-- 2026-12-05 · `1e17a5f` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
-- 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
-- 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
-- 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
-- 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
-- and 9 earlier
+- 2026-12-05 · `985b8e19` · tests: the outside check, volumes of thirteen SolidCraft reference parts
+- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `1d981074` · tests: the field is the same bits on every run, thread count and compiler
+- 2026-12-05 · `83c345c0` · api: a scene, an import as one field with its assembly (P2 step 9)
+- 2026-12-05 · `50a34c56` · compile: an imported solid is a leaf of a program
+- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-05 · `1e17a5f8` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
+- 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
+- 2026-12-05 · `f6b0b014` · compile: the graph becomes leaves and a tape
+- and 11 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 # repository. See docs/DECISIONS.md, T3 and T9.
 ```
 
-> [!abstract]- Full source (74 lines)
+> [!abstract]- Full source (76 lines)
 > ```cmake
 > # GoogleTest is fetched at configure time and pinned by archive hash. Nothing is copied into the
 > # repository. See docs/DECISIONS.md, T3 and T9.
@@ -73,6 +73,8 @@ Opening comment:
 >   determinism_test.cpp
 >   report_test.cpp
 >   shape_test.cpp
+>   feature_test.cpp
+>   oracle_test.cpp
 >   cli_test.cpp)
 > target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)
 > target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)
@@ -122,6 +124,6 @@ Opening comment:
 - [[Test layering which module may include which]] - `references` [EXTRACTED]
 - [[The tests are told where samples and the test data live]] - `references` [EXTRACTED]
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Assembly_Representation_Mapping

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 154"
-location: "L96"
+community: "CLI Tests"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/CLI_Tests
 ---
 
 # occurrence
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:96](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:96)
+in [[probe.cpp]] · [apps/fg/probe.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:98)
 
 ```cpp
   std::string occurrence;
@@ -24,4 +24,4 @@ in [[probe.cpp]] · [apps/fg/probe.cpp:96](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

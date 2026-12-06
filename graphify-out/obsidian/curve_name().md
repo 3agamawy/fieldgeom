@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 58"
 location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_58
 ---
 
 # curve_name()
@@ -24,4 +24,4 @@ const char* curve_name(int k) { return brep::to_string(static_cast<brep::CurveKi
 ## Connections
 - [[report.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_58

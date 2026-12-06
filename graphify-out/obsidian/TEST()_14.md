@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Byte Sources"
-location: "L99"
+community: "Diagnostics Counts"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Diagnostics_Counts
 ---
 
 # TEST()
@@ -14,44 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:99)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:157](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:157)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`FloatingPoint.RoundsToNearestWithoutContractionOrReassociation`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:99)
-- [`Interval.PointOperationsEncloseTheExactResultWithinOneStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:116)
-- [`Interval.OperationsOnIntervalsEncloseEveryPointResult`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:137)
-- [`Interval.AWiderInputNeverGivesANarrowerResult`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:172)
-- [`Interval.MinMaxAbsNegationAndHullAreExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:190)
-- [`Interval.OperationsThatAreExactByNatureAddNoWidth`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:203)
-- [`Interval.ZeroAndInfinity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:222)
-- [`Interval.ComparisonsAreThreeValued`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:246)
+- [`Assembly.EachSolidIsStoredOnceAndPlacedByItsOccurrences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:157): ----------------------------------------------------------------------------- structure Three solids, nine placements: the file's parts are stored once and placed by Transform nodes, and the leaves of the program are the placed parts of the importer's own walk.
+- [`Assembly.ClearPointsAreCertifiedAndContactsAreBoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:194): ------------------------------------------------------------------- criteria 12 and 18 Where the nearest part's closest point is clear of the other parts the result is certified, equals the smallest part distance and names the right occurrence. Where that point lies on or in another part the result is bound-only. No result of any status says more than is true.
+- [`Scene.APartAloneIsItsSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:271): --------------------------------------------------------------------------- one part A file with one part and no assembly: the field is the solid itself, placed by nothing.
+- [`Scene.WhatASolidCannotAnswerIsInTheDiagnostics`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:310): ----------------------------------------------------------------- what cannot be answered The scene is built whatever the solids are like, and says what they cannot answer.
+- [`Scene.AnImportWithoutASolidHasNoProgram`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:333): An import without a solid has no field, and the scene says so.
+- [`Scene.AnAssemblyThatExpandsBeyondTheLimitIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:365): A file can place far more solids than it has lines. The solid is stored once whatever the number of placements, and beyond the limit no field is built and the scene says so.
+- [`Scene.AnAssemblyThatBreaksItsPromisesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:388): Importers promise an assembly without cycles and with every part in a component. A scene does not rely on it: what it cannot follow it leaves out, and it says so.
+- [`Scene.TheCycleFileGivesTheAssemblyWithoutTheCycle`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:421): The file with a component that uses itself: the reader reports the cycle and leaves the use out, and the field is the rest of the assembly.
+- [`Scene.ACancelledJobBuildsNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:431): A cancelled job publishes nothing.
+- [`Scene.BuildingTwiceGivesTheSameField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:440): The same file gives the same graph, the same program and the same answers every time.
 <!-- context:end -->
 
 ## Connections
-- [[AWiderInputNeverGivesANarrowerResult]] - `references` [EXTRACTED]
-- [[ComparisonsAreThreeValued]] - `references` [EXTRACTED]
-- [[FloatingPoint]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[MinMaxAbsNegationAndHullAreExact]] - `references` [EXTRACTED]
-- [[OperationsOnIntervalsEncloseEveryPointResult]] - `references` [EXTRACTED]
-- [[OperationsThatAreExactByNatureAddNoWidth]] - `references` [EXTRACTED]
-- [[PointOperationsEncloseTheExactResultWithinOneStep]] - `references` [EXTRACTED]
-- [[RoundsToNearestWithoutContractionOrReassociation]] - `references` [EXTRACTED]
-- [[ZeroAndInfinity]] - `references` [EXTRACTED]
-- [[certainly_less()]] - `calls` [INFERRED]
-- [[encloses()]] - `calls` [EXTRACTED]
-- [[exact_product()]] - `calls` [EXTRACTED]
-- [[exact_quotient()]] - `calls` [EXTRACTED]
-- [[exact_sqrt()]] - `calls` [EXTRACTED]
-- [[exact_sum()]] - `calls` [EXTRACTED]
-- [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[one_step_wide()]] - `calls` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
-- [[possibly_less()]] - `calls` [INFERRED]
-- [[random_interval()]] - `calls` [EXTRACTED]
-- [[random_value()]] - `calls` [EXTRACTED]
-- [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
+- [[dot-fail()_3]] - `calls` [INFERRED]
+- [[ACancelledJobBuildsNothing]] - `references` [EXTRACTED]
+- [[APartAloneIsItsSolid]] - `references` [EXTRACTED]
+- [[AnAssemblyThatBreaksItsPromisesIsReported]] - `references` [EXTRACTED]
+- [[AnAssemblyThatExpandsBeyondTheLimitIsRefused]] - `references` [EXTRACTED]
+- [[AnImportWithoutASolidHasNoProgram]] - `references` [EXTRACTED]
+- [[Assembly]] - `references` [EXTRACTED]
+- [[BuildingTwiceGivesTheSameField]] - `references` [EXTRACTED]
+- [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - `references` [EXTRACTED]
+- [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - `references` [EXTRACTED]
+- [[Scene_8]] - `references` [EXTRACTED]
+- [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - `references` [EXTRACTED]
+- [[WhatASolidCannotAnswerIsInTheDiagnostics]] - `references` [EXTRACTED]
+- [[assembly_points()]] - `calls` [EXTRACTED]
+- [[assembly_test.cpp]] - `contains` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[face_cloud()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[names()]] - `calls` [EXTRACTED]
+- [[reference()]] - `calls` [EXTRACTED]
+- [[scene_of()]] - `calls` [EXTRACTED]
+- [[solid_points()]] - `calls` [INFERRED]
+- [[to_string()_3]] - `calls` [INFERRED]
+- [[tower()]] - `calls` [EXTRACTED]
+- [[truth()]] - `calls` [EXTRACTED]
+- [[twin_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

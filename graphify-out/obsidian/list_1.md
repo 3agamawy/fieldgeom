@@ -1,28 +1,29 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 133"
-location: "L45"
+community: "Community 145"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_145
 ---
 
-# list
+# List
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:45)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:34)
 
 ```cpp
-  std::string note;  // when there are none: why
-  std::vector<Slice> list;
+  Binary,  // "1F": the characters between the quotation marks
+  Ref,     // #123
+  List,    // ( ... )
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slices]] - `defines` [EXTRACTED]
+- [[ValueKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_145

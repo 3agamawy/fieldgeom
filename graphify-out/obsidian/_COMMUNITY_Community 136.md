@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 136
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Options]] - code - bench/harness.h
-- [[ParseOutcome]] - code - bench/harness.cpp
-- [[commit]] - code - bench/harness.h
-- [[error]] - code - bench/harness.cpp
-- [[filter]] - code - bench/harness.h
-- [[help]] - code - bench/harness.cpp
-- [[list_2]] - code - bench/harness.h
-- [[options_1]] - code - bench/harness.cpp
-- [[out_path]] - code - bench/harness.h
-- [[parse_arguments()]] - code - bench/harness.cpp
-- [[repetitions_1]] - code - bench/harness.h
+- [[XV3]] - code - tests/reader_test.cpp
+- [[by_entity()]] - code - tests/reader_test.cpp
+- [[expect_geometry()]] - code - tests/reader_test.cpp
+- [[expect_part()]] - code - tests/reader_test.cpp
+- [[expect_vec()]] - code - tests/reader_test.cpp
+- [[is_zero()]] - code - tests/reader_test.cpp
+- [[map_1]] - code
+- [[scale_of()]] - code - tests/reader_test.cpp
+- [[uint32_t_12]] - code
+- [[within_ulp()]] - code - tests/reader_test.cpp
+- [[x]] - code - tests/reader_test.cpp
+- [[y]] - code - tests/reader_test.cpp
+- [[z]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +36,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[Options]] - degree 11, connects to 4 communities
-- [[ParseOutcome]] - degree 7, connects to 2 communities
-- [[parse_arguments()]] - degree 3, connects to 2 communities
+- [[expect_part()]] - degree 10, connects to 6 communities
+- [[XV3]] - degree 10, connects to 4 communities
+- [[expect_geometry()]] - degree 8, connects to 3 communities
+- [[expect_vec()]] - degree 8, connects to 3 communities
+- [[by_entity()]] - degree 7, connects to 2 communities

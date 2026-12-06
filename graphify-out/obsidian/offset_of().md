@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Fixture Part Writers"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Fixture_Part_Writers
 ---
 
 # offset_of()
@@ -36,6 +36,6 @@ Slot offset_of(const Slot& a, const Interval& r) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

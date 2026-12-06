@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 132"
-location: "L379"
+community: "Brief, Phases and Plan"
+location: "L477"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Brief_Phases_and_Plan
 ---
 
 # unbase64()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:379](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:379)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:477)
 
 ```cpp
 // ------------------------------------------------------------------------------ slices
@@ -44,9 +44,9 @@ std::vector<unsigned char> unbase64(std::string_view text) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[string_view_6]] - `references` [EXTRACTED]
-- [[vector_13]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

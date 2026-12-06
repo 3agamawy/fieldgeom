@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 2"
+community: "STEP Attribute Names"
 location: "L169"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # H5: a shape file is told by its content (it starts with a brace), not by its name
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:169](vscode://file/C:/Users/3agamawy/fieldge
 - [[Engineload()]] - `rationale_for` [INFERRED]
 - [[looks_like_shape()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_2
+#graphify/rationale #graphify/INFERRED #community/STEP_Attribute_Names

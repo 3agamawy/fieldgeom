@@ -2,8 +2,8 @@
 F cl CLAUDE.md 109
 F br docs/PROJECT_BRIEF.md 135
 F cp docs/COST_PLAN.md 117
-F ta docs/TASKS.md 128
-F de docs/DECISIONS.md 174
+F ta docs/TASKS.md 134
+F de docs/DECISIONS.md 194
 F oq docs/OPEN_QUESTIONS.md 176
 F pr docs/PRODUCT_ROADMAP.md 157
 F en docs/ENVIRONMENT.md 110
@@ -194,20 +194,20 @@ E cp:gate_s1 rel br:gate1 I65 cp
 # ---- TASKS.md
 N ta:current_state | Current state: step 1 is done, stopped at GATE S1 | c | @L6
 N ta:waiting_on_user | Waiting on the user: GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js | c | @L25
-N ta:p1_0 | P1.0: verify the public format sources and sample terms (entity table: 135 entities, no mismatch) | c | @L59
-N ta:p1_1 | P1.1: core additions, B-rep data model, byte sources | c | @L61
-N ta:p1_2 | P1.2: exchange-file parser, tests first | c | @L63
-N ta:p1_3 | P1.3: damaged-input and random-corruption tests | c | @L64
-N ta:p1_4 | P1.4: test-file generator and the 38 generated models | c | @L65
-N ta:p1_5 | P1.5: units and contexts | c | @L66
-N ta:p1_6 | P1.6: geometry and topology into brep::Model | c | @L67
-N ta:p1_7 | P1.7: validation and measured tolerance | c | @L69
-N ta:p1_8 | P1.8: assemblies | c | @L70
-N ta:p1_9 | P1.9: census, accounting, diagnostics | c | @L71
-N ta:p1_10 | P1.10: engine facade, importer registry, import as a job | c | @L72
-N ta:p1_11 | P1.11: fg inspect and its stored reports, with bounding boxes in mm | c | @L73
-N ta:p1_12 | P1.12: real files (37 public files and two of the user's) | c | @L74
-N ta:p1_13 | P1.13: fg view, a 3D edge outline beside the inspect report | c | @L75
+N ta:p1_0 | P1.0: verify the public format sources and sample terms (entity table: 135 entities, no mismatch) | c | @L65
+N ta:p1_1 | P1.1: core additions, B-rep data model, byte sources | c | @L67
+N ta:p1_2 | P1.2: exchange-file parser, tests first | c | @L69
+N ta:p1_3 | P1.3: damaged-input and random-corruption tests | c | @L70
+N ta:p1_4 | P1.4: test-file generator and the 38 generated models | c | @L71
+N ta:p1_5 | P1.5: units and contexts | c | @L72
+N ta:p1_6 | P1.6: geometry and topology into brep::Model | c | @L73
+N ta:p1_7 | P1.7: validation and measured tolerance | c | @L75
+N ta:p1_8 | P1.8: assemblies | c | @L76
+N ta:p1_9 | P1.9: census, accounting, diagnostics | c | @L77
+N ta:p1_10 | P1.10: engine facade, importer registry, import as a job | c | @L78
+N ta:p1_11 | P1.11: fg inspect and its stored reports, with bounding boxes in mm | c | @L79
+N ta:p1_12 | P1.12: real files (37 public files and two of the user's) | c | @L80
+N ta:p1_13 | P1.13: fg view, a 3D edge outline beside the inspect report | c | @L81
 G ref X ta ta: ta:current_state ta:waiting_on_user br: cp: br:phase1 br:phase2 br:phase3 br:phase4
 G ref X ta br:p1 ta:p1_0 ta:p1_1 ta:p1_2 ta:p1_3 ta:p1_4 ta:p1_5 ta:p1_6 ta:p1_7 ta:p1_8 ta:p1_9 ta:p1_10 ta:p1_11 ta:p1_12 ta:p1_13
 G ref X ta ta:current_state cp:gate_s1 de:u16 de:u17 cp:step1
@@ -612,7 +612,8 @@ H de:no_silent_loss | Nothing is dropped or guessed: S8, N12 and R1 keep every f
 N ta:step2_started | Step 2 started on 2026-12-05 (GATE S1 open): parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate | c | @L20
 N ta:part2a_done | Part 2a is done: an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed | c | @L25
 N ta:part2b_done | Part 2b is done: a shape can be written as a file without STEP; fg probe and fg view take a shape file | c | @L31
-N ta:part2c_next | Part 2c is next: the feature layer (criteria 25 to 29) | c | @L33
+N ta:part2c_done | Part 2c is done: a shape file says what its geometry is (features, named faces, datums), every feature has a state worked out from the field, edits are commands with undo; criteria 25 to 29 pass | c | @L35
+N ta:stop_before_2d | Stopped after part 2c for the user's go on part 2d, the B-spline edge curves, which have their own gate | c | @L38
 N de:u18 | U18: step 2 started on 2026-12-05, which opens GATE S1 | r | @L29
 N de:u19 | U19: step 2 also gets fields without STEP and a feature layer | r | @L30
 N de:u20 | U20: B-spline edge curves are their own step right after step 2, behind its own gate and before step 3 | r | @L31
@@ -643,12 +644,29 @@ N de:h7 | H7: an imported solid is named in a shape file by its content id, and 
 N de:h8 | H8: the shape file has no checksum; a changed digit gives another valid shape | r | @L172
 N de:h9 | H9: a shape file that cannot be read loads as a scene without a field | r | @L173
 N de:h10 | H10: fg view shows a shape file as slices only | r | @L174
+N de:l1 | L1: features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1 | r | @L180
+N de:l2 | L2: the kinds of feature are a fixed catalogue of 27, each with a rule for how its named faces must show: somewhere, all the way round, or nowhere | r | @L181
+N de:l3 | L3: the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do | r | @L182
+N de:l4 | L4: a face is looked at by sampling the field (20,000 seeded points per primitive, 72 sectors of 5 degrees); an opening narrower than 10 degrees can be missed | r | @L183
+N de:l5 | L5: "not checked" is a state of its own and is never reported as ok | r | @L184
+N de:l6 | L6: a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face | r | @L185
+N de:l7 | L7: a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins | r | @L186
+N de:l8 | L8: edits are eleven typed commands, applied all or none; their JSON form comes with the service (P4) | r | @L187
+N de:l9 | L9: undo and redo move along a list of whole shapes; an edit after an undo drops what was undone | r | @L188
+N de:l10 | L10: a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state "missing", not a file error | r | @L189
+N de:l11 | L11: every face of the shape is in a feature or listed as unrecognised; an import starts with every face unrecognised; recognition is not built | r | @L190
+N de:l12 | L12: a datum holds fixed numbers or parameters: point, axis, plane or frame | r | @L191
+N de:l13 | L13: fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file | r | @L192
+N de:l14 | L14: the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives | r | @L193
+N de:l15 | L15: a new module, feature (fg::feature), above eval and beside query in the layering | r | @L194
 N oq:a6 | A6: inside or outside by rays in a file with large gaps: a known limit, not a question for the user | c | @L68
 E ta:step2_started ref de:u18 X ta
 E ta:step2_started ref cp:gate_s1 X ta
 E ta:part2a_done ref r2: X ta
 E ta:part2b_done ref r2:part2b X ta
-E ta:part2c_next ref s2:part_2c X ta
+E ta:part2c_done ref s2:part_2c X ta
+E ta:part2c_done ref r2:part2c X ta
+E ta:stop_before_2d ref de:u20 X ta
 E de:u19 ref s2:additions X de
 E de:u20 ref oq:a3 I85 de
 E de:u21 ref s2:criteria_23_29 X de
@@ -692,3 +710,31 @@ E de:f16 ref cp:slimmed_p2 X de
 E de:f2 ref de:f1 I75 de
 E de:f4 why include_fieldgeom_api_scene_patchinfo I85 de
 E de:h2 ref s2:c23 I85 de
+E de:l1 why include_fieldgeom_graph_feature I95 de
+E de:l1 why src_graph_shape_reader I85 de
+E de:l1 ref de:u19 X de
+E de:l2 why src_graph_feature I95 de
+E de:l2 ref s2:feature_catalogue X de
+E de:l3 why include_fieldgeom_feature_check I95 de
+E de:l3 ref s2:feature_status X de
+E de:l4 why src_feature_check I95 de
+E de:l4 ref r2:narrow_breakout X de
+E de:l5 why src_feature_check I95 de
+E de:l6 why src_graph_feature I95 de
+E de:l6 ref s2:c27 X de
+E de:l7 why include_fieldgeom_graph_feature I95 de
+E de:l7 ref s2:face_names X de
+E de:l8 why include_fieldgeom_graph_history I95 de
+E de:l8 ref ar:commands_built X de
+E de:l9 why src_graph_history I95 de
+E de:l10 why src_graph_history I95 de
+E de:l11 why src_feature_check I95 de
+E de:l11 ref s2:c28 X de
+E de:l12 why include_fieldgeom_graph_feature I95 de
+E de:l13 why apps_fg_features_cpp_apps_fg_features I95 de
+E de:l13 why apps_fg_model_cpp_apps_fg_model I95 de
+E de:l14 why tests_oracle_test I95 de
+E de:l14 ref on:source X de
+E de:l14 ref de:u21 X de
+E de:l15 why include_fieldgeom_feature_check I95 de
+E de:l15 ref ar:mod_feature X de

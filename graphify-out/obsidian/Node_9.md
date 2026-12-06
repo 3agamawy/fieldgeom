@@ -1,27 +1,27 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 43"
+community: "Community 35"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_35
 ---
 
-# Node
+# node
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[scene.h]] · [include/fieldgeom/api/scene.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:43)
+
+```cpp
+  graph::NodeId node;
+```
 <!-- context:end -->
 
 ## Connections
-- [[dot-error()]] - `references` [EXTRACTED]
-- [[dot-face_set()]] - `references` [EXTRACTED]
-- [[dot-primitive()]] - `references` [EXTRACTED]
-- [[dot-sizes()]] - `references` [EXTRACTED]
-- [[dot-transform_of()]] - `references` [EXTRACTED]
-- [[describe()_2]] - `references` [EXTRACTED]
+- [[SceneOccurrence]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_35

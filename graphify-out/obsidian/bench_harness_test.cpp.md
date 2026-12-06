@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bench_harness_test.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_43
 ---
 
 # bench_harness_test.cpp
@@ -18,7 +18,7 @@ File [tests/bench_harness_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/te
 
 Recent commits:
 
-- 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 Opening comment:
 
@@ -120,12 +120,12 @@ Opening comment:
 
 ## Connections
 - [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - `implements` [INFERRED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_11]] - `contains` [EXTRACTED]
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[harness.h]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_43

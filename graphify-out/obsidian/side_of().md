@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Census State"
-location: "L84"
+community: "CLI Tests"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/CLI_Tests
 ---
 
 # side_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:84)
+in [[probe.cpp]] · [apps/fg/probe.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:86)
 
 ```cpp
 const char* side_of(const eval::Sample& s) {
@@ -26,9 +26,9 @@ const char* side_of(const eval::Sample& s) {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_3]] - `references` [EXTRACTED]
+- [[Sample_6]] - `references` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

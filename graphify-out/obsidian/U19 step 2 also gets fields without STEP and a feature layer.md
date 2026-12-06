@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 122"
+community: "Community 111"
 location: "L30"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_111
 ---
 
 # U19: step 2 also gets fields without STEP and a feature layer
@@ -24,5 +24,6 @@ Open in VS Code: [docs/DECISIONS.md:30](vscode://file/C:/Users/3agamawy/fieldgeo
 
 ## Connections
 - [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - `references` [EXTRACTED]
+- [[L1 features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_122
+#graphify/rationale #graphify/EXTRACTED #community/Community_111

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_43
 ---
 
 # cli.cpp
@@ -14,17 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 310 lines
+File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 315 lines
 
 Recent commits:
 
-- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-05 · `bd4f6be` · fg probe: the signed distance to a model at a point, or at a file of points
-- 2026-12-04 · `f0e0731` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
+- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `bd4f6beb` · fg probe: the signed distance to a model at a point, or at a file of points
+- 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (310 lines)
+> [!abstract]- Full source (315 lines)
 > ```cpp
 > #include "cli.h"
 >
@@ -37,6 +38,7 @@ Recent commits:
 > #include <system_error>
 > #include <thread>
 >
+> #include "features.h"
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/io/report.h"
 > #include "fieldgeom/version.h"
@@ -54,9 +56,12 @@ Recent commits:
 >     "  fg probe <file> <x> <y> <z>       the signed distance to a model at a point, in mm\n"
 >     "  fg probe <file> --points <file>   the same at every point of a text file\n"
 >     "                  [--json]\n"
+>     "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
+>     "                                    which surfaces belong to none\n"
 >     "  fg version\n"
->     "view and probe take a STEP file or a shape file (the engine's own JSON); inspect takes "
->     "STEP.\n";
+>     "view, probe and features take a STEP file or a shape file (the engine's own JSON); inspect\n"
+>     "takes STEP. probe and features also take --set <name>=<value>: a parameter of a shape file\n"
+>     "gets a new value before the field is built (the file is not written).\n";
 >
 > std::string html_text(std::string_view s) {
 >   std::string out;
@@ -331,6 +336,7 @@ Recent commits:
 >   if (args[0] == "inspect") return inspect(args, out, err);
 >   if (args[0] == "view") return view(args, out, err);
 >   if (args[0] == "probe") return probe(args, out, err);
+>   if (args[0] == "features") return features(args, out, err);
 >   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
 >   return 1;
 > }
@@ -340,26 +346,27 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
+- [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[Viewed]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
+- [[features.h]] - `imports` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
-- [[html_text()]] - `contains` [EXTRACTED]
+- [[html_text()_1]] - `contains` [EXTRACTED]
 - [[index_page()]] - `contains` [EXTRACTED]
 - [[inspect()]] - `contains` [EXTRACTED]
-- [[map_3]] - `imports` [EXTRACTED]
+- [[map_5]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
-- [[set_3]] - `imports` [EXTRACTED]
+- [[run()_3]] - `contains` [EXTRACTED]
+- [[set_4]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
 - [[version.h]] - `imports` [EXTRACTED]
 - [[view()]] - `contains` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_43

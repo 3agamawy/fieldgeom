@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 7"
+community: "JSON Writer"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/JSON_Writer
 ---
 
 # Reader::frame()
@@ -77,9 +77,9 @@ bool Reader::frame(Inst placement, const Context& c, Frame3& out) {
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[Context_5]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[make_frame()_1]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 2"
+community: "STEP Attribute Names"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # JsonValue::get()
@@ -31,6 +31,6 @@ const JsonValue* JsonValue::get(std::string_view name) const {
 ## Connections
 - [[JsonValue]] - `method` [EXTRACTED]
 - [[json_value.cpp]] - `contains` [EXTRACTED]
-- [[string_view_11]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

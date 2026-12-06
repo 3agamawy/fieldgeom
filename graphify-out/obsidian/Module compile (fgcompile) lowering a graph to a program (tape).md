@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 8"
 location: "L92"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Module compile (fg::compile): lowering a graph to a program (tape)
@@ -28,8 +28,8 @@ Open in VS Code: [docs/ARCHITECTURE.md:92](vscode://file/C:/Users/3agamawy/field
 - [[Module brep (fgbrep) neutral B-rep data, topology validation, the face-set kernel]] - `references` [EXTRACTED]
 - [[Module eval (fgeval) evaluator interface, CPU reference backend, certificates]] - `references` [EXTRACTED]
 - [[Module gpu (fggpu, P3) CUDA backend]] - `references` [EXTRACTED]
-- [[Module graph (fggraph) nodes, parameters, editing, validation, distance classes, serialization, diff]] - `references` [EXTRACTED]
+- [[Module graph (fggraph) nodes, parameters, editing, validation, distance classes, serialization, diff; from step 2c the feature records, the commands and their history]] - `references` [EXTRACTED]
 - [[Module prim (fgprim) one kernel per primitive]] - `references` [EXTRACTED]
 - [[Module sweep (fgsweep, Phase 2) tool profile, motion, sweep methods]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

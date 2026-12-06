@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "JSON Writer"
+community: "View Page Builder"
 location: "L31"
 tags:
   - graphify/rationale
-  - graphify/INFERRED
-  - community/JSON_Writer
+  - graphify/EXTRACTED
+  - community/View_Page_Builder
 ---
 
 # U20: B-spline edge curves are their own step right after step 2, behind its own gate and before step 3
@@ -24,5 +24,6 @@ Open in VS Code: [docs/DECISIONS.md:31](vscode://file/C:/Users/3agamawy/fieldgeo
 
 ## Connections
 - [[A3 should B-spline edge curves be handled before P5 Recommendation yes]] - `references` [INFERRED]
+- [[Stopped after part 2c for the user's go on part 2d, the B-spline edge curves, which have their own gate]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/JSON_Writer
+#graphify/rationale #graphify/EXTRACTED #community/View_Page_Builder

@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/cli.cpp"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Damage Records"
-location: "L88"
+community: "Community 55"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_55
 ---
 
 # solids
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:88)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:56)
 
 ```cpp
-  std::string note;    // what was left out, or why it failed
-  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
+  std::vector<SolidCheck> solids;  // in the order of Model::solids
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Viewed]] - `defines` [EXTRACTED]
+- [[ModelCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_55

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 21"
 location: "L67"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Generator_Geometry
+  - community/Community_21
 ---
 
 # width()
@@ -25,7 +25,7 @@ inline double width(const Interval& a) { return a.hi() - a.lo(); }
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [INFERRED]
+- [[TEST()_1]] - `calls` [INFERRED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/INFERRED #community/Community_21

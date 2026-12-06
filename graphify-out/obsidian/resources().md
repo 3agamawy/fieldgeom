@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Expected Geometry Data"
-location: "L247"
+community: "Expected Part Data"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Expected_Part_Data
 ---
 
 # resources()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:247](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:247)
+in [[scene.cpp]] · [src/api/scene.cpp:248](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:248)
 
 ```cpp
 compile::Resources resources(const Scene& scene) {
@@ -33,4 +33,4 @@ compile::Resources resources(const Scene& scene) {
 - [[Scene_10]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

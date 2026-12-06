@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 13"
-location: "L497"
+community: "Exchange-File Records"
+location: "L498"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Exchange-File_Records
 ---
 
 # Assemblies: a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only
@@ -19,7 +19,7 @@ tags:
 > union of `Transform` nodes over shared `FaceSet` nodes. All state is in the `Graph` value. There is
 > no global registry.
 
-Open in VS Code: [docs/ARCHITECTURE.md:166](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:166)
+Open in VS Code: [docs/ARCHITECTURE.md:167](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:167)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +32,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:166](vscode://file/C:/Users/3agamawy/fiel
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 - [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_13
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

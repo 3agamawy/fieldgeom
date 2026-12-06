@@ -1,12 +1,11 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: ""
 type: "code"
-community: "View Check Script"
-location: "L53"
+community: "Community 13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Check_Script
+  - community/Community_13
 ---
 
 # set
@@ -14,14 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:53)
-
-```cpp
-  std::shared_ptr<const FaceSet> set;
-```
+`std::set` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[nodes_under()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Check_Script
+#graphify/code #graphify/EXTRACTED #community/Community_13

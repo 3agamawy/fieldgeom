@@ -1,12 +1,12 @@
 ---
 source_file: "tools/check_view.sh"
 type: "code"
-community: "Community 184"
+community: "Community 185"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_185
 ---
 
 # check_view.sh
@@ -18,7 +18,7 @@ File [tools/check_view.sh](vscode://file/C:/Users/3agamawy/fieldgeom/tools/check
 
 Recent commits:
 
-- 2026-12-03 · `b3f32cb` · tools: headless check of view pages, census over a set of model files
+- 2026-12-03 · `b3f32cb1` · tools: headless check of view pages, census over a set of model files
 
 Opening comment:
 
@@ -66,4 +66,4 @@ Opening comment:
 ## Connections
 - [[check_view.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_185

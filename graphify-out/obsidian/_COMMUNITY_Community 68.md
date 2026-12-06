@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 26
 ---
 
 # Community 68
 
-**Members:** 22 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
-- [[Kind_12]] - code
-- [[LeafRange]] - code - include/fieldgeom/compile/program.h
-- [[Placement_2]] - code
-- [[Shape_12]] - code
-- [[Size]] - code - src/compile/compile.cpp
-- [[compile.cpp]] - code - src/compile/compile.cpp
-- [[finish_placement()]] - code - src/compile/compile.cpp
-- [[is_primitive()_1]] - code - src/compile/compile.cpp
-- [[leaf_eval()]] - code - src/compile/compile.cpp
-- [[leaf_range()]] - code - src/compile/compile.cpp
-- [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[name_21]] - code - src/compile/compile.cpp
-- [[shape_of()]] - code - src/compile/compile.cpp
-- [[sizes_of()]] - code - src/compile/compile.cpp
-- [[string_view_20]] - code
-- [[to_own()]] - code - src/compile/compile.cpp
-- [[to_world()_2]] - code - src/compile/compile.cpp
-- [[uint32_t_28]] - code
-- [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[value_8]] - code - include/fieldgeom/compile/program.h
-- [[zero_ok]] - code - src/compile/compile.cpp
+- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
+- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
+- [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
+- [[Features_6]] - code - include/fieldgeom/brep/face_set.h
+- [[None_3]] - code - include/fieldgeom/brep/face_set.h
+- [[Rays]] - code - include/fieldgeom/brep/face_set.h
+- [[SignBy]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_6]] - code - include/fieldgeom/brep/face_set.h
+- [[bound_only_2]] - code - include/fieldgeom/brep/face_set.h
+- [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
+- [[closed_3]] - code - include/fieldgeom/brep/face_set.h
+- [[closest_3]] - code - include/fieldgeom/brep/face_set.h
+- [[exact_4]] - code - include/fieldgeom/brep/face_set.h
+- [[face_10]] - code - include/fieldgeom/brep/face_set.h
+- [[faces_10]] - code - include/fieldgeom/brep/face_set.h
+- [[gradient_3]] - code - include/fieldgeom/brep/face_set.h
+- [[has_closest_1]] - code - include/fieldgeom/brep/face_set.h
+- [[id_13]] - code - include/fieldgeom/brep/face_set.h
+- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
+- [[lower_ok_2]] - code - include/fieldgeom/brep/face_set.h
+- [[sign_by]] - code - include/fieldgeom/brep/face_set.h
+- [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
+- [[uint32_t_31]] - code
+- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
+- [[upper_ok_2]] - code - include/fieldgeom/brep/face_set.h
+- [[value_9]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,29 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 43]]
-- 7 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 5 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Edge Tessellation]]
+- 3 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[compile.cpp]] - degree 23, connects to 7 communities
-- [[leaf_eval()]] - degree 13, connects to 5 communities
-- [[to_world()_2]] - degree 9, connects to 5 communities
-- [[leaf_range()]] - degree 12, connects to 4 communities
-- [[LeafRange]] - degree 6, connects to 2 communities
+- [[FaceSetSample]] - degree 15, connects to 5 communities
+- [[FaceSetInfo]] - degree 15, connects to 4 communities
+- [[SignBy]] - degree 6, connects to 1 community
+- [[FaceSetinfo()]] - degree 3, connects to 1 community

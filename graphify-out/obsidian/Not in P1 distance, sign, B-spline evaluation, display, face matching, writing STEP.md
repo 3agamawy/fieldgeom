@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Exchange-File Records"
+community: "Expected Geometry Data"
 location: "L137"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Expected_Geometry_Data
 ---
 
 # Not in P1: distance, sign, B-spline evaluation, display, face matching, writing STEP
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/P1.md:137](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/concept #graphify/EXTRACTED #community/Expected_Geometry_Data

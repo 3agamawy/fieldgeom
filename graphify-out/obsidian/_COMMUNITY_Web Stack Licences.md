@@ -1,36 +1,42 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Web Stack Licences
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
+
+- [[reportsP2|docs/reports/P2.md]]: 14
 <!-- context:end -->
 
 ## Members
-- [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - document - docs/reports/P2.md
-- [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - concept - docs/TASKS.md
-- [[Part 2b fields without STEP, the shape file]] - document - docs/reports/P2.md
-- [[Pass criteria]] - document - docs/reports/P2.md
-- [[Pass criteria_1]] - document - docs/reports/P2.md
-- [[Real files (criterion 22)]] - document - docs/reports/P2.md
-- [[Reported without a gate]] - document - docs/reports/P2.md
-- [[Reported without a gate_1]] - document - docs/reports/P2.md
-- [[Seeds]] - document - docs/reports/P2.md
-- [[Seeds_1]] - document - docs/reports/P2.md
-- [[Weaker than asked, and not built]] - document - docs/reports/P2.md
-- [[What exists]] - document - docs/reports/P2.md
-- [[What exists_1]] - document - docs/reports/P2.md
-- [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - concept - docs/reports/P2.md
-- [[Where the tests are weaker than the spec asked, and what is not built]] - document - docs/reports/P2.md
-- [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - concept - docs/reports/P2.md
-- [[reportsP2]] - document - docs/reports/P2.md
+- [[AdjacentTo]] - code - include/fieldgeom/graph/feature.h
+- [[DependsOn]] - code - include/fieldgeom/graph/feature.h
+- [[Feature]] - code - include/fieldgeom/graph/feature.h
+- [[FeatureId]] - code - include/fieldgeom/graph/feature.h
+- [[Featuresfind()]] - code - src/graph/feature.cpp
+- [[Owns]] - code - include/fieldgeom/graph/feature.h
+- [[PatternOf]] - code - include/fieldgeom/graph/feature.h
+- [[Relation]] - code - include/fieldgeom/graph/feature.h
+- [[RelationKind]] - code - include/fieldgeom/graph/feature.h
+- [[faces_11]] - code - include/fieldgeom/graph/feature.h
+- [[id_14]] - code - include/fieldgeom/graph/feature.h
+- [[inputs_1]] - code - include/fieldgeom/graph/feature.h
+- [[kind_16]] - code - include/fieldgeom/graph/feature.h
+- [[kind_17]] - code - include/fieldgeom/graph/feature.h
+- [[makers]] - code - include/fieldgeom/graph/feature.h
+- [[name_23]] - code - include/fieldgeom/graph/feature.h
+- [[note_2]] - code - include/fieldgeom/graph/feature.h
+- [[relations]] - code - include/fieldgeom/graph/feature.h
+- [[suppressed_2]] - code - include/fieldgeom/graph/feature.h
+- [[to]] - code - include/fieldgeom/graph/feature.h
+- [[v_3]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +46,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
+- 5 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[reportsP2]] - degree 6, connects to 1 community
+- [[Feature]] - degree 24, connects to 8 communities
+- [[FeatureId]] - degree 11, connects to 6 communities
+- [[RelationKind]] - degree 7, connects to 2 communities
+- [[Featuresfind()]] - degree 4, connects to 2 communities
+- [[Relation]] - degree 6, connects to 1 community

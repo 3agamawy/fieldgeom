@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Geometry Reader"
+community: "Community 50"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_50
 ---
 
 # done
@@ -24,4 +24,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:101](vscode://file/C:/Users/3aga
 ## Connections
 - [[Mapped]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_50

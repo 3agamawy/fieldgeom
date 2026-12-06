@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 7"
+community: "Diagnostic Severity"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Diagnostic_Severity
 ---
 
 # Reader::placeholder_surface()
@@ -29,10 +29,10 @@ std::uint32_t Reader::placeholder_surface(brep::SurfaceKind kind, Inst source) {
 
 ## Connections
 - [[dot-src()]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

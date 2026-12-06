@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Fixture Part Writers"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Fixture_Part_Writers
 ---
 
 # witness()
@@ -73,6 +73,6 @@ bool witness(const Program& program, Scratch& scratch, const IVec3& q) {
 - [[Scratch]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `calls` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

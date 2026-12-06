@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Fixture Part Writers"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Fixture_Part_Writers
 ---
 
 # evaluate_with()
@@ -95,9 +95,9 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
 - [[Scratch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[evaluate()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[witness()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

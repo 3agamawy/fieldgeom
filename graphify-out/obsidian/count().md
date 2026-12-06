@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 132"
+community: "Brief, Phases and Plan"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Brief_Phases_and_Plan
 ---
 
 # count()
@@ -29,9 +29,10 @@ std::size_t count(std::string_view text, std::string_view what) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_2]] - `references` [EXTRACTED]
+- [[size_t_4]] - `references` [EXTRACTED]
 - [[string_view_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

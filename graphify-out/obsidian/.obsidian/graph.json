@@ -22,13 +22,6 @@
       }
     },
     {
-      "query": "tag:#community/Reader_Core",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
       "query": "tag:#community/JSON_Writer",
       "color": {
         "a": 1,
@@ -64,24 +57,10 @@
       }
     },
     {
-      "query": "tag:#community/Fixture_Generator_Geometry",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
       "query": "tag:#community/Assembly_Representation_Mapping",
       "color": {
         "a": 1,
         "rgb": 14767961
-      }
-    },
-    {
-      "query": "tag:#community/Inspect_Report_Writer",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
       }
     },
     {
@@ -169,31 +148,10 @@
       }
     },
     {
-      "query": "tag:#community/Importer_Registry_Tests",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/Core_Unit_Tests",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
       "query": "tag:#community/Diagnostic_Severity",
       "color": {
         "a": 1,
         "rgb": 7780274
-      }
-    },
-    {
-      "query": "tag:#community/Report_Totals",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
       }
     },
     {
@@ -232,13 +190,6 @@
       }
     },
     {
-      "query": "tag:#community/Expected_Geometry_Checks",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
-      }
-    },
-    {
       "query": "tag:#community/Expected_Geometry_Data",
       "color": {
         "a": 1,
@@ -253,13 +204,6 @@
       }
     },
     {
-      "query": "tag:#community/Parameter_Value_Kinds",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
       "query": "tag:#community/Web_Stack_Licences",
       "color": {
         "a": 1,
@@ -271,13 +215,6 @@
       "color": {
         "a": 1,
         "rgb": 11565729
-      }
-    },
-    {
-      "query": "tag:#community/Fuzz_Test",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
       }
     },
     {
@@ -306,20 +243,6 @@
       "color": {
         "a": 1,
         "rgb": 10253663
-      }
-    },
-    {
-      "query": "tag:#community/View_Check_Script",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
-      "query": "tag:#community/Expected_Models_Include",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
       }
     }
   ]

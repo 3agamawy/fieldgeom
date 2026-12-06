@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "rationale"
-community: "Community 161"
+community: "Community 159"
 location: "L15"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/Community_159
 ---
 
 # One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which
@@ -31,6 +31,8 @@ add_library(
   src/core/json_value.cpp
   src/core/sha256.cpp
   src/graph/graph.cpp
+  src/graph/feature.cpp
+  src/graph/history.cpp
   src/graph/shape.cpp
   src/prim/primitive.cpp
   src/brep/model.cpp
@@ -42,13 +44,11 @@ add_library(
   src/brep/face_set.cpp
   src/compile/compile.cpp
   src/eval/reference.cpp
-  src/query/query.cpp
-  src/io/source.cpp
 ```
 
 Groups it belongs to:
 
-- How the build is wired: one library, the command library, the harness library, GoogleTest and the CMake-script tests: with [[The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]], [[The benchmark harness is a library so that it can be unit tested]], [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]], [[Test layering which module may include which]], [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]]
+- How the build is wired: one library, the command library, the harness library, GoogleTest and the CMake-script tests: with [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]], [[The benchmark harness is a library so that it can be unit tested]], [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]], [[Test layering which module may include which]], [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]]
 <!-- context:end -->
 
 ## Connections
@@ -56,13 +56,16 @@ Groups it belongs to:
 - [[Layers and modules (kernel, import, product, client) and their dependency order]] - `references` [INFERRED]
 - [[S2 modules and dependency order as in ARCHITECTURE section 2]] - `semantically_similar_to` [INFERRED]
 - [[Test layering which module may include which]] - `references` [EXTRACTED]
-- [[check.cpp]] - `references` [EXTRACTED]
+- [[brepcheck.cpp]] - `references` [EXTRACTED]
+- [[brepmodel.cpp]] - `references` [EXTRACTED]
 - [[diagnostic.cpp]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `references` [EXTRACTED]
+- [[feature.cpp]] - `references` [EXTRACTED]
+- [[featurecheck.cpp]] - `references` [EXTRACTED]
+- [[history.cpp]] - `references` [EXTRACTED]
 - [[importer.cpp]] - `references` [EXTRACTED]
 - [[job.cpp]] - `references` [EXTRACTED]
 - [[json.cpp]] - `references` [EXTRACTED]
-- [[model.cpp]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `references` [EXTRACTED]
 - [[reader_assembly.cpp]] - `references` [EXTRACTED]
@@ -76,4 +79,4 @@ Groups it belongs to:
 - [[vec.cpp]] - `references` [EXTRACTED]
 - [[version.cpp]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_161
+#graphify/rationale #graphify/EXTRACTED #community/Community_159

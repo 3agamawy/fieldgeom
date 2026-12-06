@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L294"
+community: "Exchange-File Records"
+location: "L295"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # Closed-form foot points on plane, sphere, cylinder, cone and torus
@@ -17,11 +17,11 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.2 Distance to one trimmed face
 > The foot points of the five analytic surfaces have closed forms:
 
-Open in VS Code: [docs/ARCHITECTURE.md:294](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:294)
+Open in VS Code: [docs/ARCHITECTURE.md:295](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:295)
 <!-- context:end -->
 
 ## Connections
 - [[Distance to one trimmed face the interior term (foot points) and the boundary term (edges)]] - `references` [EXTRACTED]
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

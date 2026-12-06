@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_fuzz_test.cpp"
 type: "code"
-community: "Community 109"
+community: "Community 143"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_143
 ---
 
 # reader_fuzz_test.cpp
@@ -18,8 +18,8 @@ File [tests/reader_fuzz_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/test
 
 Recent commits:
 
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `02b021f` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
+- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `02b021ff` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
 
 Opening comment:
 
@@ -166,24 +166,24 @@ Opening comment:
 - [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - `implements` [INFERRED]
 - [[P1.3 damaged-input and random-corruption tests]] - `implements` [INFERRED]
 - [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - `implements` [INFERRED]
-- [[TEST()_2]] - `contains` [EXTRACTED]
+- [[TEST()_9]] - `contains` [EXTRACTED]
 - [[below()]] - `contains` [EXTRACTED]
 - [[corrupt()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[read_file()_1]] - `contains` [EXTRACTED]
+- [[read_file()_4]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_143

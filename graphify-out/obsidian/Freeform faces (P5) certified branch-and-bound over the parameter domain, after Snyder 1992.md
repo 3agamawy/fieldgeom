@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 10"
-location: "L511"
+community: "Community 0"
+location: "L512"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Freeform faces (P5): certified branch-and-bound over the parameter domain, after Snyder 1992
@@ -19,7 +19,7 @@ tags:
 >   is `certified`, with an error bound made of rounding, the in-trim term `delta` and the tolerance
 >   term. No witness check is needed when the face set is the whole model.
 
-Open in VS Code: [docs/ARCHITECTURE.md:511](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:511)
+Open in VS Code: [docs/ARCHITECTURE.md:512](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:512)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:511](vscode://file/C:/Users/3agamawy/fiel
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_0

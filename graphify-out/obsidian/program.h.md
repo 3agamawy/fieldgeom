@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 87"
+community: "Community 111"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_111
 ---
 
 # program.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/compile/program.h](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
+- 2026-12-05 · `f6b0b014` · compile: the graph becomes leaves and a tape
 
 Opening comment:
 
@@ -174,7 +174,7 @@ Opening comment:
 - [[Op]] - `contains` [EXTRACTED]
 - [[Placement]] - `contains` [EXTRACTED]
 - [[Program]] - `contains` [EXTRACTED]
-- [[Resources_1]] - `contains` [EXTRACTED]
+- [[Resources]] - `contains` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
@@ -184,6 +184,8 @@ Opening comment:
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
+- [[featurecheck.h]] - `imports` [EXTRACTED]
+- [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
@@ -195,6 +197,6 @@ Opening comment:
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_111

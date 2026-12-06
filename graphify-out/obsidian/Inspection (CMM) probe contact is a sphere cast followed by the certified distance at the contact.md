@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Reader"
-location: "L1373"
+community: "Community 5"
+location: "L1392"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Assembly_Reader
+  - community/Community_5
 ---
 
 # Inspection (CMM): probe contact is a sphere cast followed by the certified distance at the contact
@@ -22,7 +22,7 @@ tags:
 > checked with the certified distance tier and not with the raw field value. Every triangle carries
 > its patch id into display and STL groups. P4 needs a first version for the viewer. M7 completes it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1373](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1373)
+Open in VS Code: [docs/ARCHITECTURE.md:1392](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1392)
 <!-- context:end -->
 
 ## Connections
@@ -33,4 +33,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1373](vscode://file/C:/Users/3agamawy/fie
 - [[Q5 CMM inspection]] - `references` [INFERRED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Assembly_Reader
+#graphify/concept #graphify/INFERRED #community/Community_5

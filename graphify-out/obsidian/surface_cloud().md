@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Expected Shell Data"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Expected_Shell_Data
 ---
 
 # surface_cloud()
@@ -69,7 +69,7 @@ inline SurfaceCloud surface_cloud(const Graph& g, NodeId root, int n, double pla
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[SurfaceCloud]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [INFERRED]
+- [[TEST()_6]] - `calls` [INFERRED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[has_kind()]] - `calls` [EXTRACTED]
 - [[patches()]] - `calls` [INFERRED]
@@ -79,6 +79,6 @@ inline SurfaceCloud surface_cloud(const Graph& g, NodeId root, int n, double pla
 - [[rect()]] - `calls` [INFERRED]
 - [[rotate()_1]] - `calls` [INFERRED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
-- [[to_world()_2]] - `calls` [INFERRED]
+- [[to_world()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

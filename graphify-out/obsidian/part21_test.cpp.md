@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Edge_Tessellation
 ---
 
 # part21_test.cpp
@@ -18,7 +18,7 @@ File [tests/part21_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/par
 
 Recent commits:
 
-- 2026-12-03 · `a617feb` · P1.2: exchange-file parser
+- 2026-12-03 · `a617feb5` · P1.2: exchange-file parser
 
 Opening comment:
 
@@ -815,15 +815,15 @@ Opening comment:
 - [[P1.2 exchange-file parser, tests first]] - `references` [INFERRED]
 - [[Parsed]] - `contains` [EXTRACTED]
 - [[RecordingJob]] - `contains` [EXTRACTED]
-- [[TEST()_12]] - `contains` [EXTRACTED]
+- [[TEST()_15]] - `contains` [EXTRACTED]
 - [[all_messages()]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[codes()]] - `contains` [EXTRACTED]
+- [[codes()_1]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[dump()]] - `contains` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[first()]] - `contains` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
@@ -831,9 +831,9 @@ Opening comment:
 - [[many_instances()]] - `contains` [EXTRACTED]
 - [[parse()]] - `contains` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[wrap()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

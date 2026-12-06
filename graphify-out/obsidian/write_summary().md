@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 58"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_58
 ---
 
 # write_summary()
@@ -56,10 +56,10 @@ void write_summary(JsonWriter& j, const ImportResult& r, const ModelExtent& x, c
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[ModelExtent]] - `references` [EXTRACTED]
 - [[Totals]] - `references` [EXTRACTED]
-- [[box()]] - `calls` [EXTRACTED]
+- [[box()_1]] - `calls` [EXTRACTED]
 - [[edges_by_kind()]] - `calls` [EXTRACTED]
 - [[faces_by_kind()]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_58

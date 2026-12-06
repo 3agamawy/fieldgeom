@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 11"
-location: "L37"
+community: "Community 100"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_100
 ---
 
 # Unsupported
@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.h]] · [src/step/schema.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:37)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:53)
 
 ```cpp
-  Known,        // read
-  Deferred,     // geometry that is read in P5. Today its faces are bound-only
-  Unsupported,  // geometry that is not read
+  Ellipse,  // exact
+  BSpline,  // recognized, read in P5
+  Unsupported
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Role]] - `case_of` [EXTRACTED]
+- [[CurveKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_100

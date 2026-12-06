@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Fuzz Test"
+community: "Community 99"
 location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Fuzz_Test
+  - community/Community_99
 ---
 
 # R1: a fault is reported at the instance where it is found; what depends on it reports step.unusable
@@ -43,4 +43,4 @@ Groups it belongs to:
 - [[Diagnostics]] - `rationale_for` [INFERRED]
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Fuzz_Test
+#graphify/rationale #graphify/EXTRACTED #community/Community_99

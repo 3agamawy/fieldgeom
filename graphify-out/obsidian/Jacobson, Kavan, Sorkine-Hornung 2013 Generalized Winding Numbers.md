@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 10"
+community: "Community 0"
 location: "L1274"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Jacobson, Kavan, Sorkine-Hornung 2013: Generalized Winding Numbers
@@ -42,4 +42,4 @@ Groups it belongs to:
 - [[Spainhour, Weiss 2025 Containment Queries over Trimmed NURBS via Generalized Winding Numbers]] - `semantically_similar_to` [INFERRED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_10
+#graphify/paper #graphify/EXTRACTED #community/Community_0

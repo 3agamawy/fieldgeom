@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_138
 ---
 
 # size_t
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-input()]] - `references` [EXTRACTED]
+- [[basis()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_138

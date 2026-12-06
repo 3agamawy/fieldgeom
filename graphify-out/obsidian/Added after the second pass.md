@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 10"
+community: "Community 0"
 location: "L1314"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Added after the second pass
@@ -42,4 +42,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1314](vscode://file/C:/Users/3agamaw
 - [[Barill et al. 2018 Fast Winding Numbers for Soups and Clouds]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_0

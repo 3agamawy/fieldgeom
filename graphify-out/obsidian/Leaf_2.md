@@ -1,22 +1,27 @@
 ---
-source_file: ""
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 43"
+community: "Geometry Reader"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Geometry_Reader
 ---
 
-# Leaf
+# leaf
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:70](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:70)
+
+```cpp
+  NodeId leaf;
+```
 <!-- context:end -->
 
 ## Connections
-- [[dot-push()_1]] - `references` [EXTRACTED]
+- [[Pair]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

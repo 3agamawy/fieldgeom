@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 58"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_58
 ---
 
 # report.cpp
@@ -18,7 +18,7 @@ File [src/io/report.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report
 
 Recent commits:
 
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 > [!abstract]- Full source (589 lines)
 > ```cpp
@@ -618,7 +618,7 @@ Recent commits:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[Totals]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[box()]] - `contains` [EXTRACTED]
+- [[box()_1]] - `contains` [EXTRACTED]
 - [[box_text()]] - `contains` [EXTRACTED]
 - [[closed()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
@@ -647,4 +647,4 @@ Recent commits:
 - [[write_shell()]] - `contains` [EXTRACTED]
 - [[write_summary()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_58

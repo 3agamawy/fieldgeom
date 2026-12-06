@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 10"
-location: "L787"
+community: "Community 0"
+location: "L788"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Stock update and provenance (Phase 2): first_cut_move is recorded at insertion time
@@ -42,7 +42,7 @@ tags:
 > }  // namespace fg::cache
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:788](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:788)
+Open in VS Code: [docs/ARCHITECTURE.md:789](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:789)
 
 Groups it belongs to:
 
@@ -56,4 +56,4 @@ Groups it belongs to:
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [EXTRACTED]
 - [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_0

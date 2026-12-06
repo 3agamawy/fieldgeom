@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 99"
+community: "Community 109"
 location: "L582"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_109
 ---
 
 # The read-out under the pointer: point, distance, error bound, status, and the part and face or the graph node that is nearest
@@ -52,4 +52,4 @@ function showProbe(hit) {
 - [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - `references` [INFERRED]
 - [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_99
+#graphify/concept #graphify/EXTRACTED #community/Community_109

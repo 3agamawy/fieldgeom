@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 16"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/B-rep_Topology_Types
+  - community/Community_16
 ---
 
 # .mid()
@@ -37,4 +37,4 @@ tags:
 - [[roots()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/B-rep_Topology_Types
+#graphify/code #graphify/INFERRED #community/Community_16

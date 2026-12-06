@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 68"
+community: "B-rep Topology Types"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/B-rep_Topology_Types
 ---
 
 # finish_placement()
@@ -59,4 +59,4 @@ bool finish_placement(Placement& place) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

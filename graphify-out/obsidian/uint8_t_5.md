@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 69"
+community: "B-spline Forms"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/B-spline_Forms
 ---
 
 # uint8_t
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Sha256block()]] - `references` [EXTRACTED]
-- [[Sha256update()]] - `references` [EXTRACTED]
-- [[sha256()]] - `references` [EXTRACTED]
+- [[bytes_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 55"
+community: "Diagnostics Test Helpers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Diagnostics_Test_Helpers
 ---
 
 # uint32_t
@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[RefPart]] - `references` [EXTRACTED]
-- [[tower()]] - `references` [EXTRACTED]
+- [[FaceSetData]] - `references` [EXTRACTED]
+- [[Node_1]] - `references` [EXTRACTED]
+- [[PEdge]] - `references` [EXTRACTED]
+- [[PFace]] - `references` [EXTRACTED]
+- [[TrimUse]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

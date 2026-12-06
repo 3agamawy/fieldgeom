@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 139
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_3]] - code - include/fieldgeom/compile/program.h
-- [[Capsule]] - code - include/fieldgeom/compile/program.h
-- [[Cone]] - code - include/fieldgeom/compile/program.h
-- [[Cylinder]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_3]] - code - include/fieldgeom/compile/program.h
-- [[LeafKind]] - code - include/fieldgeom/compile/program.h
-- [[Plane_1]] - code - include/fieldgeom/compile/program.h
-- [[Revolve]] - code - include/fieldgeom/compile/program.h
-- [[Sphere]] - code - include/fieldgeom/compile/program.h
-- [[Sweep_1]] - code - include/fieldgeom/compile/program.h
-- [[Torus]] - code - include/fieldgeom/compile/program.h
+- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
+- [[ACreaseIsNotClaimedExact]] - code
+- [[DeclaredClassesAreTrue]] - code
+- [[Eval]] - code
+- [[OffsetsScaleAndComplement]] - code
+- [[RangesContainTheFieldOverABox]] - code
+- [[TEST()_6]] - code - tests/eval_test.cpp
+- [[TheBlockWithAHole]] - code
+- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
+- [[TouchingPartsReportABoundOnly]] - code
+- [[UnionOfTwoSpheres]] - code
+- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
 
 ## Top bridge nodes
-- [[LeafKind]] - degree 14, connects to 3 communities
+- [[TEST()_6]] - degree 21, connects to 7 communities

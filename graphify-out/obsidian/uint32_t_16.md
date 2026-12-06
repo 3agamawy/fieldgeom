@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Inspect Report Writer"
+community: "B-rep Topology Types"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/B-rep_Topology_Types
 ---
 
 # uint32_t
@@ -17,9 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Assembly]] - `references` [EXTRACTED]
-- [[FileInfo]] - `references` [EXTRACTED]
-- [[Occurrence]] - `references` [EXTRACTED]
-- [[Placed]] - `references` [EXTRACTED]
+- [[dot-instance_of()]] - `references` [EXTRACTED]
+- [[Slot]] - `references` [EXTRACTED]
+- [[leaf_eval()]] - `references` [EXTRACTED]
+- [[leaf_range()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

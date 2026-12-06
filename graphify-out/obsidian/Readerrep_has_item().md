@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Community 7"
+community: "Community 27"
 location: "L649"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_27
 ---
 
 # Reader::rep_has_item()
@@ -33,8 +33,8 @@ bool Reader::rep_has_item(Inst rep, Inst item) {
 ## Connections
 - [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[dot-target()]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_27

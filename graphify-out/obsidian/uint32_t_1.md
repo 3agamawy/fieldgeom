@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 101"
+community: "STEP Attribute Names"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/STEP_Attribute_Names
 ---
 
 # uint32_t
@@ -17,6 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[SliceRequest]] - `references` [EXTRACTED]
+- [[dot-append_utf8()]] - `references` [EXTRACTED]
+- [[dot-array()]] - `references` [EXTRACTED]
+- [[dot-hex4()]] - `references` [EXTRACTED]
+- [[dot-object()]] - `references` [EXTRACTED]
+- [[dot-value()_1]] - `references` [EXTRACTED]
+- [[Parser]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

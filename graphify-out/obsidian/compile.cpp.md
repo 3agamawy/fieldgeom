@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 68"
+community: "B-rep Topology Types"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/B-rep_Topology_Types
 ---
 
 # compile.cpp
@@ -18,8 +18,8 @@ File [src/compile/compile.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/com
 
 Recent commits:
 
-- 2026-12-05 · `50a34c5` · compile: an imported solid is a leaf of a program
-- 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
+- 2026-12-05 · `50a34c56` · compile: an imported solid is a leaf of a program
+- 2026-12-05 · `f6b0b014` · compile: the graph becomes leaves and a tape
 
 Opening comment:
 
@@ -580,20 +580,20 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compile()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
-- [[describe()_2]] - `contains` [EXTRACTED]
+- [[describe()_1]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[finish_placement()]] - `contains` [EXTRACTED]
 - [[intersection()]] - `contains` [EXTRACTED]
 - [[is_primitive()_1]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `contains` [EXTRACTED]
-- [[number()_2]] - `contains` [EXTRACTED]
+- [[number()]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[shape_of()]] - `contains` [EXTRACTED]
+- [[shape_of()_1]] - `contains` [EXTRACTED]
 - [[sizes_of()]] - `contains` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
 - [[to_own()]] - `contains` [EXTRACTED]
-- [[to_world()_2]] - `contains` [EXTRACTED]
+- [[to_world()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

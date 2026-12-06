@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 16"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_16
 ---
 
 # offer_cap()
@@ -35,6 +35,6 @@ void offer_cap(Nearest& best, double r, double z_cap, std::uint32_t face, const 
 - [[cylinder_foot()]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_16

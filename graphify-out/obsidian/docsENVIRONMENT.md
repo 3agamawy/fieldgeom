@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "document"
-community: "Community 31"
+community: "Parser Tests"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Parser_Tests
 ---
 
 # docs/ENVIRONMENT.md
@@ -17,9 +17,9 @@ File [docs/ENVIRONMENT.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRO
 
 Recent commits:
 
-- 2026-12-03 · `0a26ec7` · Record that Node and npm are not installed
-- 2026-12-03 · `453721d` · Record M0 outcome and update the task list
-- 2026-12-03 · `91286d8` · Add environment survey
+- 2026-12-03 · `0a26ec7f` · Record that Node and npm are not installed
+- 2026-12-03 · `453721db` · Record M0 outcome and update the task list
+- 2026-12-03 · `91286d8d` · Add environment survey
 
 ### Full text
 
@@ -151,4 +151,4 @@ ctest --preset default
 - [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - `references` [EXTRACTED]
 - [[What an item's report contains]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_31
+#graphify/document #graphify/EXTRACTED #community/Parser_Tests

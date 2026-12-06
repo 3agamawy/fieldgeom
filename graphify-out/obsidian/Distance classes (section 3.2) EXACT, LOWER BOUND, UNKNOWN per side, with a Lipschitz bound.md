@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 17"
-location: "L174"
+community: "View Page Builder"
+location: "L175"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/View_Page_Builder
 ---
 
 # Distance classes (section 3.2): EXACT, LOWER BOUND, UNKNOWN per side, with a Lipschitz bound
@@ -78,7 +78,7 @@ tags:
 >
 > *… 1 more lines in the source.*
 
-Open in VS Code: [docs/ARCHITECTURE.md:174](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:174)
+Open in VS Code: [docs/ARCHITECTURE.md:175](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:175)
 <!-- context:end -->
 
 ## Connections
@@ -90,4 +90,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:174](vscode://file/C:/Users/3agamawy/fiel
 - [[N1 the distance class is tracked per side (outside, inside), with a Lipschitz bound]] - `references` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_17
+#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder

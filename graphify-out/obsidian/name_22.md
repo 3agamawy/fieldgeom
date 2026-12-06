@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 88"
-location: "L102"
+community: "Community 57"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_57
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:102](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:102)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:36)
 
 ```cpp
-  const char* name;
+  std::string name;   // the product's name. Empty when the file names none
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFile]] - `defines` [EXTRACTED]
+- [[Part]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_57

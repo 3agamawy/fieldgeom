@@ -1,11 +1,11 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Community 184
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[check_view.sh]] - code - tools/check_view.sh
-- [[check_view.sh script]] - code - tools/check_view.sh
+- [[Level]] - code - include/fieldgeom/core/json.h
+- [[empty]] - code - include/fieldgeom/core/json.h
+- [[one_line]] - code - include/fieldgeom/core/json.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +24,9 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_184
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 17]]
+
+## Top bridge nodes
+- [[Level]] - degree 3, connects to 1 community

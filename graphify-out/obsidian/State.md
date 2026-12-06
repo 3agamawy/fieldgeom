@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 176"
-location: "L67"
+community: "Community 103"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_103
 ---
 
 # State
@@ -14,18 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::State` · in [[reader_impl.h]] · [src/step/reader_impl.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:67)
+`fg::feature::State` · in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:30)
 
 ```cpp
-  enum class State : std::uint8_t { Unseen, Used, Reported, Ignored };
+enum class State : std::uint8_t {
+  Ok,          // every rule of its kind was checked and holds
+  Changed,     // it is there, but no longer what it was declared as
+  Broken,      // a face it needs is not on the part, or a name leads nowhere
+  NotChecked,  // nothing wrong was found, but not every rule could be checked
+  Waiting,     // its maker is suppressed
+  Missing,     // its maker was deleted
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ignored_1]] - `case_of` [EXTRACTED]
-- [[Reader]] - `defines` [EXTRACTED]
-- [[Reported]] - `case_of` [EXTRACTED]
-- [[Unseen]] - `case_of` [EXTRACTED]
-- [[Used]] - `case_of` [EXTRACTED]
+- [[Broken]] - `case_of` [EXTRACTED]
+- [[Changed]] - `case_of` [EXTRACTED]
+- [[Missing]] - `case_of` [EXTRACTED]
+- [[NotChecked]] - `case_of` [EXTRACTED]
+- [[Ok]] - `case_of` [EXTRACTED]
+- [[Status]] - `references` [EXTRACTED]
+- [[Waiting]] - `case_of` [EXTRACTED]
+- [[featurecheck.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_103

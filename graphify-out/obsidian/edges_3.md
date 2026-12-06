@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-spline Forms"
-location: "L97"
+community: "Community 33"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_33
 ---
 
 # edges
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:97)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:155](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:155)
 
 ```cpp
-  std::vector<PEdge> edges;
+  std::vector<Edge> edges;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_33

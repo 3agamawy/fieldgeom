@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 152"
-location: "L121"
+community: "Community 125"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_125
 ---
 
 # .apply()
@@ -14,17 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::IAffine::apply` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:121)
+`fg::graph::History::apply` · in [[history.h]] · [include/fieldgeom/graph/history.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:79)
 
 ```cpp
-  IVec3 apply(const IVec3& p) const { return linear(p) + c; }
+  // One entry: several commands that belong together are one step of undo.
+  bool apply(std::span<const Command> commands, std::string_view label, Diagnostics& found);
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-linear()]] - `calls` [EXTRACTED]
-- [[IAffine]] - `method` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[to_own()]] - `calls` [INFERRED]
+- [[History]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_125

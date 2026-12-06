@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Features]] - code - include/fieldgeom/brep/face_set.h
-- [[None_2]] - code - include/fieldgeom/brep/face_set.h
-- [[Rays]] - code - include/fieldgeom/brep/face_set.h
-- [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_5]] - code - include/fieldgeom/brep/face_set.h
+- [[Answer]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[Outcome]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[Q Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[Source Nodes]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +26,3 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_173
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-
-## Top bridge nodes
-- [[SignBy]] - degree 6, connects to 2 communities

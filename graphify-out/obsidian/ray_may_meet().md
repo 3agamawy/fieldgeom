@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Product Readiness and Identity"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Product_Readiness_and_Identity
 ---
 
 # ray_may_meet()
@@ -47,4 +47,4 @@ bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& way, double pad) {
 - [[by_rays()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

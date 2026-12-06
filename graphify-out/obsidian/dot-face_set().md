@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 43"
+community: "B-rep Topology Types"
 location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/B-rep_Topology_Types
 ---
 
 # .face_set()
@@ -80,10 +80,10 @@ in [[compile.cpp]] · [src/compile/compile.cpp:343](vscode://file/C:/Users/3agam
 - [[Context_1]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_9]] - `references` [EXTRACTED]
+- [[Node_4]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
-- [[describe()_2]] - `calls` [EXTRACTED]
+- [[describe()_1]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]
 - [[to_hex()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

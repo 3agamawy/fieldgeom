@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Parser Tests"
-location: "L421"
+community: "Brief, Phases and Plan"
+location: "L519"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Parser_Tests
+  - community/Brief_Phases_and_Plan
 ---
 
 # load_path()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:421](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:421)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:519](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:519)
 
 ```cpp
 Loaded load_path(const std::string& path, unsigned threads = 3) {
@@ -32,10 +32,10 @@ Loaded load_path(const std::string& path, unsigned threads = 3) {
 
 ## Connections
 - [[Loaded_1]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[load()]] - `calls` [EXTRACTED]
-- [[scene_5]] - `calls` [EXTRACTED]
-- [[string_26]] - `references` [EXTRACTED]
+- [[scene_3]] - `calls` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Parser_Tests
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

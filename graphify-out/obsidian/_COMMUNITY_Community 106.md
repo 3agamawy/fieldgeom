@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 106
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AMovedSphereAnswersInWorldCoordinates]] - code
-- [[AScaleAboveAnOffsetScalesItsDistance]] - code
-- [[Compile]] - code
-- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
-- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
-- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
-- [[RefusesAFrameThatIsNotRigid]] - code
-- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
-- [[SuppressedInputsOfABooleanAreLeftOut]] - code
-- [[TEST()_1]] - code - tests/compile_test.cpp
-- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
-- [[build()]] - code - tests/eval_test.cpp
-- [[compile()]] - code - src/compile/compile.cpp
-- [[shared_ptr]] - code
+- [[Extent]] - code - include/fieldgeom/brep/tessellate.h
+- [[Reach]] - code - include/fieldgeom/brep/tessellate.h
+- [[Solid_3]] - code
+- [[Transform_1]] - code
+- [[arcs]] - code - include/fieldgeom/brep/tessellate.h
+- [[edges_not_measured]] - code - include/fieldgeom/brep/tessellate.h
+- [[edges_not_measured_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[extent_of()]] - code - src/brep/tessellate.cpp
+- [[faces_beyond_edges]] - code - include/fieldgeom/brep/tessellate.h
+- [[faces_beyond_edges_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[grow()]] - code - src/brep/tessellate.cpp
+- [[max]] - code - include/fieldgeom/brep/tessellate.h
+- [[merge()]] - code - src/brep/tessellate.cpp
+- [[min]] - code - include/fieldgeom/brep/tessellate.h
+- [[points]] - code - include/fieldgeom/brep/tessellate.h
+- [[uint32_t_4]] - code
+- [[valid]] - code - include/fieldgeom/brep/tessellate.h
+- [[vector_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +41,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 6 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[TEST()_1]] - degree 19, connects to 5 communities
-- [[compile()]] - degree 7, connects to 5 communities
-- [[build()]] - degree 7, connects to 5 communities
+- [[Extent]] - degree 15, connects to 5 communities
+- [[extent_of()]] - degree 13, connects to 5 communities
+- [[Reach]] - degree 11, connects to 4 communities
+- [[grow()]] - degree 5, connects to 2 communities
+- [[merge()]] - degree 3, connects to 1 community

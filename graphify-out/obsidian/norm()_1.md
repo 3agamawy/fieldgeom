@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Importer Registry Tests"
-location: "L27"
+community: "Community 24"
+location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Importer_Registry_Tests
+  - community/Community_24
 ---
 
 # norm()
@@ -14,25 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:27)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:69)
 
 ```cpp
-inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
+inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Readerset_range()]] - `calls` [INFERRED]
-- [[TEST()_9]] - `calls` [INFERRED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[any_perpendicular()]] - `calls` [INFERRED]
-- [[check()_1]] - `calls` [INFERRED]
-- [[distance_to()]] - `calls` [INFERRED]
-- [[distance_to_segment()]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [EXTRACTED]
-- [[length_of()]] - `calls` [INFERRED]
-- [[make_frame()_1]] - `calls` [INFERRED]
-- [[orthonormality_error()]] - `calls` [INFERRED]
-- [[vec.h]] - `contains` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[TEST()_12]] - `calls` [INFERRED]
+- [[brute_nearest()]] - `calls` [INFERRED]
+- [[direction()]] - `calls` [EXTRACTED]
+- [[ends_of()]] - `calls` [INFERRED]
+- [[evaluate_with()]] - `calls` [INFERRED]
+- [[expect_foot()]] - `calls` [INFERRED]
+- [[expect_nearest()]] - `calls` [INFERRED]
+- [[foot()_1]] - `calls` [INFERRED]
+- [[implicit()]] - `calls` [INFERRED]
+- [[ivec.h]] - `contains` [EXTRACTED]
+- [[nearest_on_circle()]] - `calls` [INFERRED]
+- [[nearest_on_ellipse()]] - `calls` [INFERRED]
+- [[random_direction()]] - `calls` [INFERRED]
+- [[sqr_norm()]] - `calls` [EXTRACTED]
+- [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Importer_Registry_Tests
+#graphify/code #graphify/INFERRED #community/Community_24

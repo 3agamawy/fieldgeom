@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 88"
-location: "L106"
+community: "Community 120"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_120
 ---
 
 # parts
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:106](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:106)
+in [[cli.cpp]] · [apps/fg/cli.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:92)
 
 ```cpp
-  std::uint64_t instances;  // 0: the text itself is damaged, so the count is not fixed
-  std::vector<XPart> parts;
+  std::string note;    // what was left out, or why it failed
+  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFile]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_120

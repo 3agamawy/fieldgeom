@@ -1,11 +1,11 @@
 ---
 source_file: "bench/CMakeLists.txt"
 type: "document"
-community: "Community 135"
+community: "Community 148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_148
 ---
 
 # bench/CMakeLists.txt
@@ -17,8 +17,8 @@ File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMak
 
 Recent commits:
 
-- 2026-12-05 · `29f2f83` · bench: time per answer for the bracket and the assembly
-- 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-05 · `29f2f83e` · bench: time per answer for the bracket and the assembly
+- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 Opening comment:
 
@@ -61,4 +61,4 @@ Opening comment:
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 - [[The harness records the compiler and the build type with every run]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_135
+#graphify/document #graphify/EXTRACTED #community/Community_148

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w03-face-set.html"
 type: "document"
-community: "Reader Core"
+community: "Exchange-File Records"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Exchange-File_Records
 ---
 
 # interactives/w03-face-set.html
@@ -17,7 +17,7 @@ File [docs/interactives/w03-face-set.html](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-04 · `b0815fe` · docs: interactive explainers in the README
+- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
 
 > [!abstract]- Full source (80 lines)
 > ```html
@@ -118,4 +118,4 @@ Groups it belongs to:
 - [[imgface-set.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Reader_Core
+#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records

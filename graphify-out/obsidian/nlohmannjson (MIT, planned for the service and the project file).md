@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 144"
+community: "Assembly Representation Mapping"
 location: "L63"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Assembly_Representation_Mapping
 ---
 
 # nlohmann/json (MIT, planned for the service and the project file)
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:63](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - `references` [EXTRACTED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_144
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping

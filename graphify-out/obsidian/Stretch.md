@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 19"
+community: "Community 24"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_24
 ---
 
 # Stretch
@@ -34,7 +34,7 @@ struct Stretch {
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `references` [EXTRACTED]
+- [[Case_2]] - `references` [EXTRACTED]
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[Dir2]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
@@ -43,7 +43,7 @@ struct Stretch {
 - [[Sweep]] - `references` [EXTRACTED]
 - [[a_1]] - `defines` [EXTRACTED]
 - [[arc_between()]] - `references` [EXTRACTED]
-- [[at()_2]] - `references` [EXTRACTED]
+- [[at()_1]] - `references` [EXTRACTED]
 - [[b_1]] - `defines` [EXTRACTED]
 - [[box_of()]] - `references` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
@@ -51,11 +51,11 @@ struct Stretch {
 - [[d1]] - `defines` [EXTRACTED]
 - [[end_of()]] - `references` [EXTRACTED]
 - [[ends_of()]] - `references` [EXTRACTED]
-- [[frame_1]] - `defines` [EXTRACTED]
+- [[frame_2]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_5]] - `defines` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
+- [[kind_8]] - `defines` [EXTRACTED]
 - [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
 - [[nearest_on()]] - `references` [EXTRACTED]
 - [[nearest_on_circle()]] - `references` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `references` [EXTRACTED]
@@ -63,9 +63,9 @@ struct Stretch {
 - [[on_stretch()]] - `references` [EXTRACTED]
 - [[point_at()]] - `references` [EXTRACTED]
 - [[start_of()]] - `references` [EXTRACTED]
-- [[sweep_2]] - `defines` [EXTRACTED]
-- [[t0_2]] - `defines` [EXTRACTED]
+- [[sweep_4]] - `defines` [EXTRACTED]
+- [[t0_3]] - `defines` [EXTRACTED]
 - [[t1_2]] - `defines` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_24

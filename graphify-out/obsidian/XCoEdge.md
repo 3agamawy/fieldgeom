@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Diagnostic Record"
+community: "Community 97"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Record
+  - community/Community_97
 ---
 
 # XCoEdge
@@ -29,6 +29,6 @@ struct XCoEdge {
 - [[edge_4]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[reversed_1]] - `defines` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[uint64_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record
+#graphify/code #graphify/EXTRACTED #community/Community_97

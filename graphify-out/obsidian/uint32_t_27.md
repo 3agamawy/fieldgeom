@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-spline Forms"
+community: "Community 50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_50
 ---
 
 # uint32_t
@@ -17,10 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `references` [EXTRACTED]
-- [[Node_1]] - `references` [EXTRACTED]
-- [[PEdge]] - `references` [EXTRACTED]
-- [[PFace]] - `references` [EXTRACTED]
-- [[TrimUse]] - `references` [EXTRACTED]
+- [[dot-remember()]] - `references` [EXTRACTED]
+- [[Group]] - `references` [EXTRACTED]
+- [[Mapped]] - `references` [EXTRACTED]
+- [[Reader]] - `references` [EXTRACTED]
+- [[RepInfo]] - `references` [EXTRACTED]
+- [[Usage]] - `references` [EXTRACTED]
+- [[built_]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_50

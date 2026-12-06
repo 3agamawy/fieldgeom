@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L965"
+community: "Community 8"
+location: "L975"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Engine API (section 12): what product-ready from day one means in code
@@ -47,7 +47,7 @@ tags:
 > }  // namespace fg::query
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:966](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:966)
+Open in VS Code: [docs/ARCHITECTURE.md:976](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:976)
 <!-- context:end -->
 
 ## Connections
@@ -61,4 +61,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:966](vscode://file/C:/Users/3agamawy/fiel
 - [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

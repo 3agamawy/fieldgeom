@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 58"
+community: "Byte Sources"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Byte_Sources
 ---
 
 # Diagnostics
@@ -84,6 +84,7 @@ class Diagnostics {
 - [[Diagnosticsby_code()]] - `method` [EXTRACTED]
 - [[Diagnosticscount()]] - `method` [EXTRACTED]
 - [[FaceSetbuild()]] - `references` [EXTRACTED]
+- [[Historyapply()]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[Loaded]] - `references` [EXTRACTED]
 - [[P1.9 census, accounting, diagnostics]] - `implements` [INFERRED]
@@ -96,26 +97,27 @@ class Diagnostics {
 - [[Readerremove_cycles()]] - `references` [INFERRED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[Solid_1]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `references` [EXTRACTED]
-- [[TEST()]] - `references` [INFERRED]
+- [[TEST()_19]] - `references` [EXTRACTED]
+- [[TEST()_4]] - `references` [INFERRED]
 - [[all_messages()]] - `references` [EXTRACTED]
-- [[check()_1]] - `references` [EXTRACTED]
+- [[apply()]] - `references` [EXTRACTED]
+- [[check()_2]] - `references` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[codes()]] - `references` [EXTRACTED]
+- [[codes()_1]] - `references` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [INFERRED]
 - [[first()]] - `references` [EXTRACTED]
 - [[from_json()]] - `references` [EXTRACTED]
 - [[less]] - `references` [EXTRACTED]
-- [[map]] - `references` [EXTRACTED]
+- [[map_2]] - `references` [EXTRACTED]
 - [[max_per_code_]] - `defines` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [INFERRED]
-- [[size_t_8]] - `references` [EXTRACTED]
-- [[string_41]] - `references` [EXTRACTED]
+- [[size_t_11]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 - [[totals_]] - `defines` [EXTRACTED]
-- [[uint64_t_16]] - `references` [EXTRACTED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

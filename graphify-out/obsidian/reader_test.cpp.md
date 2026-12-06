@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 61"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_61
 ---
 
 # reader_test.cpp
@@ -18,9 +18,9 @@ File [tests/reader_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/rea
 
 Recent commits:
 
-- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `120dcd9` · P1: reader test against the generated STEP files
+- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `120dcd90` · P1: reader test against the generated STEP files
 
 Opening comment:
 
@@ -726,8 +726,8 @@ Opening comment:
 - [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - `implements` [INFERRED]
 - [[P1 criterion 8 the measured tolerance equals the constructed displacement]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
-- [[TEST()]] - `contains` [EXTRACTED]
-- [[TEST_P()_1]] - `contains` [EXTRACTED]
+- [[TEST()_4]] - `contains` [EXTRACTED]
+- [[TEST_P()]] - `contains` [EXTRACTED]
 - [[XCoEdge]] - `contains` [EXTRACTED]
 - [[XDiag]] - `contains` [EXTRACTED]
 - [[XEdge]] - `contains` [EXTRACTED]
@@ -743,6 +743,7 @@ Opening comment:
 - [[XVertex]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[array_6]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[by_entity()]] - `contains` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -754,7 +755,7 @@ Opening comment:
 - [[expect_part()]] - `contains` [EXTRACTED]
 - [[expect_vec()]] - `contains` [EXTRACTED]
 - [[expected_files()]] - `contains` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[file_label()]] - `contains` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
@@ -762,20 +763,19 @@ Opening comment:
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[is_zero()]] - `contains` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
-- [[map_3]] - `imports` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
-- [[read_file()]] - `contains` [EXTRACTED]
+- [[map_5]] - `imports` [EXTRACTED]
+- [[read_file()_2]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[same_cycle()]] - `contains` [EXTRACTED]
 - [[scale_of()]] - `contains` [EXTRACTED]
-- [[set_3]] - `imports` [EXTRACTED]
+- [[set_4]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[spline_surface()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[with_spline_surface()]] - `contains` [EXTRACTED]
 - [[within_ulp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_61

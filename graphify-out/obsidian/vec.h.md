@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 87"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Edge_Tessellation
 ---
 
 # vec.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/core/vec.h](vscode://file/C:/Users/3agamawy/fieldgeom/in
 
 Recent commits:
 
-- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
 
 Opening comment:
 
@@ -118,7 +118,8 @@ Opening comment:
 - [[P1.1 core additions, B-rep data model, byte sources]] - `implements` [INFERRED]
 - [[Transform_2]] - `contains` [EXTRACTED]
 - [[Vec3]] - `contains` [EXTRACTED]
-- [[check.h]] - `imports` [EXTRACTED]
+- [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compose()_1]] - `contains` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
@@ -133,9 +134,8 @@ Opening comment:
 - [[is_finite()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
-- [[norm()_1]] - `contains` [EXTRACTED]
-- [[operator+()]] - `contains` [EXTRACTED]
+- [[norm()_2]] - `contains` [EXTRACTED]
+- [[operator+()_1]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
@@ -145,8 +145,8 @@ Opening comment:
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_local()]] - `contains` [EXTRACTED]
-- [[to_world()_1]] - `contains` [EXTRACTED]
+- [[to_world()_2]] - `contains` [EXTRACTED]
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 33"
+community: "Community 36"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_36
 ---
 
 # Loop
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Loop` · in [[model.h]] · [include/fieldgeom/brep/model.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:122)
+`fg::brep::Loop` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:122)
 
 ```cpp
 // A loop is either a cycle of edges or, when `coedges` is empty, a single vertex (the pole of a
@@ -29,12 +29,12 @@ struct Loop {
 ## Connections
 - [[CoEdge]] - `references` [EXTRACTED]
 - [[Face]] - `references` [EXTRACTED]
+- [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[coedges]] - `defines` [EXTRACTED]
 - [[loop_points()]] - `references` [EXTRACTED]
-- [[model.h]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
-- [[vertex_1]] - `defines` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
+- [[vertex_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_36

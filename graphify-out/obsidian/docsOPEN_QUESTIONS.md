@@ -1,11 +1,11 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "document"
-community: "Community 13"
+community: "View Page Builder"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/View_Page_Builder
 ---
 
 # docs/OPEN_QUESTIONS.md
@@ -17,15 +17,15 @@ File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPE
 
 Recent commits:
 
-- 2026-12-05 · `04ba23d` · docs: step 2a as built, and its report
-- 2026-12-05 · `3d4ec6f` · docs: step 2 starts, with fields without STEP and the feature layer
-- 2026-12-04 · `ade89c4` · docs: two references retrieved in a third try; four still missing
-- 2026-12-04 · `a3f2621` · docs: the user's first two STEP files read at GATE S1; they are private
-- 2026-12-03 · `5cf8622` · docs: P1 report, step 1 done, stopped at GATE S1
-- 2026-12-03 · `9f2e69c` · P1.0: verify format sources, add checked entity table
-- 2026-12-03 · `1d56650` · Update tasks, decisions and open questions for GATE 0
-- 2026-12-03 · `453721d` · Record M0 outcome and update the task list
-- 2026-12-03 · `9d6c16e` · Add decisions and open questions
+- 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
+- 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
+- 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
+- 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
+- 2026-12-03 · `5cf86227` · docs: P1 report, step 1 done, stopped at GATE S1
+- 2026-12-03 · `9f2e69ce` · P1.0: verify format sources, add checked entity table
+- 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
+- 2026-12-03 · `453721db` · Record M0 outcome and update the task list
+- 2026-12-03 · `9d6c16e6` · Add decisions and open questions
 
 ### Full text
 
@@ -228,4 +228,4 @@ CAD side, at the latest before M7, as the brief says.
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_13
+#graphify/document #graphify/EXTRACTED #community/View_Page_Builder

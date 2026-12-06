@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 40"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_40
 ---
 
 # Job::progress()
@@ -29,4 +29,4 @@ JobProgress Job::progress() const {
 - [[JobProgress]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_40

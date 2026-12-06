@@ -1,12 +1,12 @@
 ---
 source_file: "tools/build.ps1"
 type: "code"
-community: "Exchange-File Records"
+community: "Parser Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Parser_Tests
 ---
 
 # build.ps1
@@ -18,9 +18,9 @@ File [tools/build.ps1](vscode://file/C:/Users/3agamawy/fieldgeom/tools/build.ps1
 
 Recent commits:
 
-- 2026-12-05 · `c54d192` · tools: build.ps1 can run only the tests that match a pattern
-- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
-- 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-05 · `c54d192e` · tools: build.ps1 can run only the tests that match a pattern
+- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 > [!abstract]- Full source (120 lines)
 > ```powershell
@@ -157,4 +157,4 @@ Recent commits:
 - [[P1 criterion 11 a clean build on MSVC and clang-cl]] - `implements` [INFERRED]
 - [[T8 toolsbuild.ps1 is the entry point on Windows]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

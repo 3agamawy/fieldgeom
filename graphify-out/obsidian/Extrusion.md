@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 100"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_100
 ---
 
 # Extrusion
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:43)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:43)
 
 ```cpp
   Extrusion,   // recognized, read in P5
@@ -24,4 +24,4 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:43](vscode://file/C:/Users/3ag
 ## Connections
 - [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_100

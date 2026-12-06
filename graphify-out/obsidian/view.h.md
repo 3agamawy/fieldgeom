@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 30"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_43
 ---
 
 # view.h
@@ -18,8 +18,8 @@ File [apps/fg/view.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h) 
 
 Recent commits:
 
-- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
 
@@ -113,9 +113,9 @@ Opening comment:
 - [[query.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_43

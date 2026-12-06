@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Part Data"
+community: "Community 51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_51
 ---
 
 # string
@@ -17,8 +17,18 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[model_names()]] - `references` [EXTRACTED]
-- [[read_file()_4]] - `references` [EXTRACTED]
-- [[read_model()]] - `references` [EXTRACTED]
+- [[Report]] - `references` [EXTRACTED]
+- [[count_of()]] - `references` [EXTRACTED]
+- [[face_text()_1]] - `references` [EXTRACTED]
+- [[feature_text()]] - `references` [EXTRACTED]
+- [[features()]] - `references` [EXTRACTED]
+- [[finding()]] - `references` [EXTRACTED]
+- [[joined()]] - `references` [EXTRACTED]
+- [[label()_1]] - `references` [EXTRACTED]
+- [[node_text()_1]] - `references` [EXTRACTED]
+- [[spaced()]] - `references` [EXTRACTED]
+- [[text_of()_2]] - `references` [EXTRACTED]
+- [[write_json()_1]] - `references` [EXTRACTED]
+- [[write_text()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_51

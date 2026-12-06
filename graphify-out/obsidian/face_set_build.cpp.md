@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 79"
+community: "Damage Records"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Damage_Records
 ---
 
 # face_set_build.cpp
@@ -18,10 +18,10 @@ File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src
 
 Recent commits:
 
-- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `dd8be2a` · brep: a face set carries the content id of its solid
-- 2026-12-05 · `e9e2cf0` · brep: a face on a B-spline surface is bounded by the surface's box
-- 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-05 · `dd8be2a6` · brep: a face set carries the content id of its solid
+- 2026-12-05 · `e9e2cf01` · brep: a face on a B-spline surface is bounded by the surface's box
+- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
 
@@ -906,12 +906,12 @@ Opening comment:
 - [[face_box()]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[grown()]] - `contains` [EXTRACTED]
-- [[make_stretch()]] - `contains` [EXTRACTED]
+- [[make_stretch()_1]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

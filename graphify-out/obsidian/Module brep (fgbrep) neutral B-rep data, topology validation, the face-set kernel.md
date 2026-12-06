@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 8"
 location: "L90"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Module brep (fg::brep): neutral B-rep data, topology validation, the face-set kernel
@@ -30,7 +30,7 @@ Open in VS Code: [docs/ARCHITECTURE.md:90](vscode://file/C:/Users/3agamawy/field
 - [[Module prim (fgprim) one kernel per primitive]] - `references` [EXTRACTED]
 - [[Module project (fgproject) project model, commands, revisions, stored resources]] - `references` [EXTRACTED]
 - [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - `references` [EXTRACTED]
-- [[check.h]] - `implements` [INFERRED]
-- [[model.h]] - `implements` [INFERRED]
+- [[brepcheck.h]] - `implements` [INFERRED]
+- [[brepmodel.h]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

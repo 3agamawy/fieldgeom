@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 164
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XSolid]] - code - tests/reader_test.cpp
-- [[box_max]] - code - tests/reader_test.cpp
-- [[box_min]] - code - tests/reader_test.cpp
-- [[has_box]] - code - tests/reader_test.cpp
-- [[id_6]] - code - tests/reader_test.cpp
-- [[name_9]] - code - tests/reader_test.cpp
-- [[shells]] - code - tests/reader_test.cpp
+- [[AcceptsAStatedReasonForHavingNoAccuracy]] - code
+- [[BenchHarness]] - code
+- [[DocumentIsDeterministicAndEscapesText]] - code
+- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - code
+- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - code
+- [[TEST()_11]] - code - tests/bench_harness_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Diagnostic Record]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[XSolid]] - degree 12, connects to 5 communities
+- [[TEST()_11]] - degree 6, connects to 1 community

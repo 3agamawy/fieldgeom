@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 153"
-location: "L451"
+community: "STEP Attribute Names"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/STEP_Attribute_Names
 ---
 
 # line
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:451](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:451)
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:28)
 
 ```cpp
-  const char* data;                   // goes between the standard head and tail
-  const char* code;                   // the diagnostic expected
-  std::uint32_t line;                 // its line
+  std::vector<JsonValue> items;  // Array
+  std::vector<std::pair<std::string, JsonValue>> members;  // Object, in the order of the text
+  std::uint32_t line = 0;                                  // where the value starts, from 1
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Damage]] - `defines` [EXTRACTED]
+- [[JsonValue]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

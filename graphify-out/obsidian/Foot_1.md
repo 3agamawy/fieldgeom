@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 16"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_16
 ---
 
 # Foot
@@ -38,14 +38,14 @@ struct Foot {
 - [[capsule_foot()]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
-- [[face_6]] - `defines` [EXTRACTED]
+- [[face_4]] - `defines` [EXTRACTED]
 - [[foot()]] - `references` [EXTRACTED]
-- [[normal_1]] - `defines` [EXTRACTED]
+- [[normal]] - `defines` [EXTRACTED]
 - [[plane_foot()]] - `references` [EXTRACTED]
-- [[point_1]] - `defines` [EXTRACTED]
+- [[point]] - `defines` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[sphere_foot()]] - `references` [EXTRACTED]
 - [[torus_foot()]] - `references` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_16

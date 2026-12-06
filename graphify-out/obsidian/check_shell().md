@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Expected Shell Data"
+community: "Community 41"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_41
 ---
 
 # check_shell()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.cpp]] · [src/brep/check.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:47)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:47)
 
 ```cpp
 ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
@@ -107,9 +107,9 @@ ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Shell]] - `references` [EXTRACTED]
 - [[ShellCheck]] - `references` [EXTRACTED]
-- [[check()_1]] - `calls` [EXTRACTED]
-- [[check.cpp]] - `contains` [EXTRACTED]
+- [[brepcheck.cpp]] - `contains` [EXTRACTED]
+- [[check()_2]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_41

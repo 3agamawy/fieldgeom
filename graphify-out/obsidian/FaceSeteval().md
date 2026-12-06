@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Product Readiness and Identity"
 location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Product_Readiness_and_Identity
 ---
 
 # FaceSet::eval()
@@ -122,4 +122,4 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
 - [[sign_of()]] - `calls` [EXTRACTED]
 - [[vertex_sign()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

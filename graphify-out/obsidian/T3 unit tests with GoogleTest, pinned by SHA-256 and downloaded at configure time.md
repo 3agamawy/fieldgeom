@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 123"
+community: "Assembly Representation Mapping"
 location: "L36"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Assembly_Representation_Mapping
 ---
 
 # T3: unit tests with GoogleTest, pinned by SHA-256 and downloaded at configure time
@@ -40,4 +40,4 @@ Open in VS Code: [docs/DECISIONS.md:36](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]] - `semantically_similar_to` [INFERRED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_123
+#graphify/rationale #graphify/EXTRACTED #community/Assembly_Representation_Mapping

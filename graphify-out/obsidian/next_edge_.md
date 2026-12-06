@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Report Totals"
+community: "Community 90"
 location: "L810"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Report_Totals
+  - community/Community_90
 ---
 
 # next_edge_
@@ -24,4 +24,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:810](vscode://file/C:/
 ## Connections
 - [[Dump]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Report_Totals
+#graphify/code #graphify/EXTRACTED #community/Community_90

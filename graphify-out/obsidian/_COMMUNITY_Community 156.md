@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Closest]] - code - include/fieldgeom/query/query.h
-- [[distance]] - code - include/fieldgeom/query/query.h
-- [[error_bound_1]] - code - include/fieldgeom/query/query.h
-- [[found_1]] - code - include/fieldgeom/query/query.h
-- [[patch_2]] - code - include/fieldgeom/query/query.h
-- [[point_2]] - code - include/fieldgeom/query/query.h
-- [[point_error]] - code - include/fieldgeom/query/query.h
-- [[status_2]] - code - include/fieldgeom/query/query.h
+- [[Box_6]] - code - include/fieldgeom/prim/primitive.h
+- [[Capsule_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Cone_3]] - code - include/fieldgeom/prim/primitive.h
+- [[Cylinder_3]] - code - include/fieldgeom/prim/primitive.h
+- [[Plane_4]] - code - include/fieldgeom/prim/primitive.h
+- [[Shape_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Sphere_3]] - code - include/fieldgeom/prim/primitive.h
+- [[Torus_3]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
 
 ## Top bridge nodes
-- [[Closest]] - degree 14, connects to 5 communities
+- [[Shape_1]] - degree 8, connects to 1 community

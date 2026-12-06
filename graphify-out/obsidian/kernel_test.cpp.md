@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 79"
+community: "Damage Records"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Damage_Records
 ---
 
 # kernel_test.cpp
@@ -18,8 +18,8 @@ File [tests/kernel_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ker
 
 Recent commits:
 
-- 2026-12-05 · `70277d3` · brep kernel: a ray may start on a surface when the caller asks
-- 2026-12-05 · `1e17a5f` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
+- 2026-12-05 · `70277d37` · brep kernel: a ray may start on a surface when the caller asks
+- 2026-12-05 · `1e17a5f8` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
 
 Opening comment:
 
@@ -673,12 +673,12 @@ Opening comment:
 
 ## Connections
 - [[Brute]] - `contains` [EXTRACTED]
-- [[Case_1]] - `contains` [EXTRACTED]
-- [[TEST()_10]] - `contains` [EXTRACTED]
+- [[Case_2]] - `contains` [EXTRACTED]
+- [[TEST()_12]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[at()_2]] - `contains` [EXTRACTED]
+- [[at()_1]] - `contains` [EXTRACTED]
+- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brute_nearest()]] - `contains` [EXTRACTED]
-- [[check.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cone_distance()]] - `contains` [EXTRACTED]
 - [[expect_foot()]] - `contains` [EXTRACTED]
@@ -687,15 +687,15 @@ Opening comment:
 - [[gtest]] - `imports` [EXTRACTED]
 - [[implicit()]] - `contains` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[make_stretch()_1]] - `contains` [EXTRACTED]
+- [[make_stretch()]] - `contains` [EXTRACTED]
 - [[poly()]] - `contains` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[random_case()]] - `contains` [EXTRACTED]
 - [[random_direction()]] - `contains` [EXTRACTED]
-- [[random_frame()]] - `contains` [EXTRACTED]
+- [[random_frame()_1]] - `contains` [EXTRACTED]
 - [[random_surface()]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `contains` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

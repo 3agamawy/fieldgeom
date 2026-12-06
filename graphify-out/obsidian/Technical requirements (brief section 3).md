@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "JSON Writer"
+community: "Community 5"
 location: "L30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_5
 ---
 
 # Technical requirements (brief section 3)
@@ -30,4 +30,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:30](vscode://file/C:/Users/3agamawy/fiel
 - [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_5

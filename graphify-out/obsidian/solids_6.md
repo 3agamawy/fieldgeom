@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 95"
-location: "L15"
+community: "Community 50"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_50
 ---
 
 # solids
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:15)
+in [[reader_impl.h]] · [src/step/reader_impl.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:80)
 
 ```cpp
-  std::uint64_t solids = 0, shells = 0, closed_solids = 0, open_shells = 0;
+    Inst usage = kNoInst;  // the usage of a product whose placement this representation carries
+    std::vector<Inst> solids;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Totals]] - `defines` [EXTRACTED]
+- [[RepInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_50

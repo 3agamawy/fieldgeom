@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 47
 ---
 
 # Community 18
 
-**Members:** 45 nodes
+**Members:** 47 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,51 +14,53 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-active_inputs()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-add_face_set()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-add_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-classify()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-params()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-restore()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-validate()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-value()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-with_node()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-with_param()]] - code - include/fieldgeom/graph/graph.h
-- [[Graph]] - code - include/fieldgeom/graph/graph.h
-- [[Graphfind_param()]] - code - src/graph/graph.cpp
-- [[Graphvalue()]] - code - src/graph/graph.cpp
-- [[Graphwith_param()]] - code - src/graph/graph.cpp
-- [[Node]] - code - include/fieldgeom/graph/graph.h
-- [[Param]] - code - include/fieldgeom/graph/graph.h
-- [[ParamId]] - code - include/fieldgeom/graph/graph.h
-- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
-- [[Scalar]] - code - include/fieldgeom/graph/graph.h
-- [[args]] - code - include/fieldgeom/graph/graph.h
-- [[array_2]] - code
-- [[hash]] - code - include/fieldgeom/graph/graph.h
-- [[hex_of()]] - code - src/graph/shape.cpp
-- [[id_8]] - code - include/fieldgeom/graph/graph.h
-- [[id_9]] - code - include/fieldgeom/graph/graph.h
-- [[inputs]] - code - include/fieldgeom/graph/graph.h
-- [[kind_4]] - code - include/fieldgeom/graph/graph.h
-- [[name_10]] - code - include/fieldgeom/graph/graph.h
-- [[name_11]] - code - include/fieldgeom/graph/graph.h
-- [[next_node_]] - code - include/fieldgeom/graph/graph.h
-- [[next_param_]] - code - include/fieldgeom/graph/graph.h
-- [[one_of_everything()]] - code - tests/shape_test.cpp
-- [[resources]] - code - include/fieldgeom/graph/graph.h
-- [[span_2]] - code
-- [[string_21]] - code
-- [[suppressed]] - code - include/fieldgeom/graph/graph.h
-- [[to_json()_1]] - code - src/graph/shape.cpp
-- [[uint64_t_6]] - code
-- [[v_1]] - code - include/fieldgeom/graph/graph.h
-- [[value_7]] - code - include/fieldgeom/graph/graph.h
-- [[vector_22]] - code
+- [[dot-__init__()_2]] - code - tools/gen_step_fixtures.py
+- [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
+- [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
+- [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
+- [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
+- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
+- [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
+- [[The transform first b, then a.]] - rationale - tools/gen_step_fixtures.py
+- [[What a reader holds after converting a written value (v  k)  k.]] - rationale - tools/gen_step_fixtures.py
+- [[Writes one solid. Returns (its instance, what the tests expect of it).]] - rationale - tools/gen_step_fixtures.py
+- [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - rationale - tools/gen_step_fixtures.py
+- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
+- [[check_solid()]] - code - tools/gen_step_fixtures.py
+- [[compose()]] - code - tools/gen_step_fixtures.py
+- [[cross()]] - code - tools/gen_step_fixtures.py
+- [[curve_param()]] - code - tools/gen_step_fixtures.py
+- [[curve_point()]] - code - tools/gen_step_fixtures.py
+- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
+- [[div()]] - code - tools/gen_step_fixtures.py
+- [[dot()]] - code - tools/gen_step_fixtures.py
+- [[edge_range()]] - code - tools/gen_step_fixtures.py
+- [[emit_solid()]] - code - tools/gen_step_fixtures.py
+- [[expand()]] - code - tools/gen_step_fixtures.py
+- [[find()]] - code - tools/gen_step_fixtures.py
+- [[flag()]] - code - tools/gen_step_fixtures.py
+- [[frame_of()]] - code - tools/gen_step_fixtures.py
+- [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
+- [[grow()_1]] - code - tools/gen_step_fixtures.py
+- [[inverse()]] - code - tools/gen_step_fixtures.py
+- [[lengths()]] - code - tools/gen_step_fixtures.py
+- [[make_frame()]] - code - tools/gen_step_fixtures.py
+- [[math]] - concept
+- [[mul()]] - code - tools/gen_step_fixtures.py
+- [[norm()]] - code - tools/gen_step_fixtures.py
+- [[open_shell()]] - code - tools/gen_step_fixtures.py
+- [[pcurve()]] - code - tools/gen_step_fixtures.py
+- [[place()]] - code - tools/gen_step_fixtures.py
+- [[point_line_distance()]] - code - tools/gen_step_fixtures.py
+- [[reversed_loop()]] - code - tools/gen_step_fixtures.py
+- [[rotate()]] - code - tools/gen_step_fixtures.py
+- [[scaled()]] - code - tools/gen_step_fixtures.py
+- [[shell_stats()]] - code - tools/gen_step_fixtures.py
+- [[sub()]] - code - tools/gen_step_fixtures.py
+- [[surf_project()]] - code - tools/gen_step_fixtures.py
+- [[to_world()_1]] - code - tools/gen_step_fixtures.py
+- [[tw()]] - code - tools/gen_step_fixtures.py
+- [[unit()_1]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,32 +70,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 34]]
-- 14 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Surface and Curve Kinds]]
-- 3 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Report Totals]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 47 edges to [[_COMMUNITY_Community 31]]
+- 21 edges to [[_COMMUNITY_File Header]]
+- 6 edges to [[_COMMUNITY_Community 163]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
 
 ## Top bridge nodes
-- [[Graph]] - degree 74, connects to 19 communities
-- [[to_json()_1]] - degree 10, connects to 5 communities
-- [[Scalar]] - degree 8, connects to 5 communities
-- [[ResourceId]] - degree 8, connects to 4 communities
-- [[Node]] - degree 16, connects to 3 communities
+- [[gen_step_fixtures.py]] - degree 65, connects to 8 communities
+- [[emit_solid()]] - degree 19, connects to 3 communities
+- [[mul()]] - degree 18, connects to 2 communities
+- [[check_solid()]] - degree 17, connects to 2 communities
+- [[math]] - degree 15, connects to 2 communities

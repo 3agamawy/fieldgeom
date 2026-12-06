@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 23"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Edge_Tessellation
 ---
 
 # part21.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/step/part21.h](vscode://file/C:/Users/3agamawy/fieldgeom
 
 Recent commits:
 
-- 2026-12-03 · `a617feb` · P1.2: exchange-file parser
+- 2026-12-03 · `a617feb5` · P1.2: exchange-file parser
 
 Opening comment:
 
@@ -209,10 +209,10 @@ Opening comment:
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[span_12]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
+- [[span_15]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Census State"
-location: "L99"
+community: "Community 16"
+location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_16
 ---
 
 # name()
@@ -14,36 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:99)
+in [[primitive.cpp]] · [src/prim/primitive.cpp:221](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:221)
 
 ```cpp
-Named name(const api::Scene& scene, const eval::Sample& s) {
-  Named out;
-  out.info = api::describe(scene, s.patch);
-  if (!out.info.known) {
-    out.node = scene.graph.find(graph::NodeId{s.patch.node});
-    return out;
+std::string_view name(Shape s) {
+  switch (s) {
+    case Shape::Plane:
+      return "plane";
+    case Shape::Sphere:
+      return "sphere";
+    case Shape::Box:
+      return "box";
+    case Shape::Cylinder:
+      return "cylinder";
+    case Shape::Capsule:
+      return "capsule";
+    case Shape::Cone:
+      return "cone";
+    case Shape::Torus:
+      return "torus";
   }
-  out.part = &scene.import.parts[out.info.part];
-  out.occurrence = api::path_text(scene, out.info);
-  if (out.info.has_face) {
-    out.face = &out.part->model.faces[out.info.face];
-    if (out.face->surface < out.part->model.surfaces.size()) {
-      out.surface = brep::to_string(out.part->model.surfaces[out.face->surface].kind);
-    }
-  }
-  return out;
+  return "?";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [INFERRED]
-- [[Named]] - `references` [EXTRACTED]
-- [[Sample_3]] - `references` [EXTRACTED]
-- [[Scene_2]] - `references` [EXTRACTED]
-- [[probe.cpp]] - `contains` [EXTRACTED]
-- [[write_json()]] - `calls` [EXTRACTED]
-- [[write_text()]] - `calls` [EXTRACTED]
+- [[Shape_8]] - `references` [EXTRACTED]
+- [[primitive.cpp]] - `contains` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_16

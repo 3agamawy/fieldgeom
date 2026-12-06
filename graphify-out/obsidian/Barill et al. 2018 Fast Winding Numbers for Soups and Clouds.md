@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 10"
+community: "Community 0"
 location: "L1319"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Barill et al. 2018: Fast Winding Numbers for Soups and Clouds
@@ -40,4 +40,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1319](vscode://file/C:/Users/3agamaw
 - [[Spainhour, Whitlock, Weiss 2026 Spatially Accelerated Winding Numbers for Curved Geometry]] - `semantically_similar_to` [INFERRED]
 - [[refsMISSING]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_10
+#graphify/paper #graphify/EXTRACTED #community/Community_0

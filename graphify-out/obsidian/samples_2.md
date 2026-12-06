@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L129"
+community: "Community 109"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_109
 ---
 
 # samples
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:129)
+in [[view.h]] · [apps/fg/view.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:41)
 
 ```cpp
-  std::vector<LeafSample> samples;
+  double at = 0.0;                    // where it cuts that axis, mm
+  query::SliceRequest request;        // the plane and its points
+  std::vector<eval::Sample> samples;  // one per point, row by row. Empty until evaluated
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scratch]] - `defines` [EXTRACTED]
+- [[Slice]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_109

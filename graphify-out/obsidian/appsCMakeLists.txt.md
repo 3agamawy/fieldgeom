@@ -1,11 +1,11 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "document"
-community: "Fuzz Test"
+community: "Community 34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fuzz_Test
+  - community/Community_34
 ---
 
 # apps/CMakeLists.txt
@@ -17,9 +17,10 @@ File [apps/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/apps/CMakeL
 
 Recent commits:
 
-- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-05 · `bd4f6be` · fg probe: the signed distance to a model at a point, or at a file of points
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
+- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `bd4f6beb` · fg probe: the signed distance to a model at a point, or at a file of points
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
 
@@ -44,8 +45,8 @@ Opening comment:
 >   COMMENT "Embedding the page of fg view"
 >   VERBATIM)
 >
-> add_library(fg_cli STATIC fg/cli.cpp fg/probe.cpp fg/view.cpp fg/view_slices.cpp
->                           ${FG_VIEW_INC})
+> add_library(fg_cli STATIC fg/cli.cpp fg/features.cpp fg/model.cpp fg/probe.cpp fg/view.cpp
+>                           fg/view_slices.cpp ${FG_VIEW_INC})
 > target_include_directories(
 >   fg_cli
 >   PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/fg
@@ -61,8 +62,8 @@ Opening comment:
 
 ## Connections
 - [[CMakeLists.txt]] - `references` [EXTRACTED]
-- [[The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
+- [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[The executable fg, from main.cpp, linked to the command library]] - `references` [EXTRACTED]
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fuzz_Test
+#graphify/document #graphify/EXTRACTED #community/Community_34

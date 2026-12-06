@@ -1,11 +1,11 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v1.md"
 type: "document"
-community: "Exchange-File Records"
+community: "Explainer Pages"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Explainer_Pages
 ---
 
 # archive/PROJECT_BRIEF_v1.md
@@ -17,7 +17,7 @@ File [docs/archive/PROJECT_BRIEF_v1.md](vscode://file/C:/Users/3agamawy/fieldgeo
 
 Recent commits:
 
-- 2026-12-03 · `ce9bb12` · Adopt project brief v2 (STEP first) and archive the earlier versions
+- 2026-12-03 · `ce9bb12c` · Adopt project brief v2 (STEP first) and archive the earlier versions
 
 ### Full text
 
@@ -159,4 +159,4 @@ Groups it belongs to:
 - [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - `references` [EXTRACTED]
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

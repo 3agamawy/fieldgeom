@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.h"
 type: "code"
-community: "Community 30"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_43
 ---
 
 # probe.h
@@ -18,7 +18,7 @@ File [apps/fg/probe.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.h
 
 Recent commits:
 
-- 2026-12-05 · `bd4f6be` · fg probe: the signed distance to a model at a point, or at a file of points
+- 2026-12-05 · `bd4f6beb` · fg probe: the signed distance to a model at a point, or at a file of points
 
 Opening comment:
 
@@ -51,7 +51,7 @@ Opening comment:
 ## Connections
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_43

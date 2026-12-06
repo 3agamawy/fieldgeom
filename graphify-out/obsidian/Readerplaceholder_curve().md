@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 7"
+community: "Diagnostic Severity"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Diagnostic_Severity
 ---
 
 # Reader::placeholder_curve()
@@ -30,9 +30,9 @@ std::uint32_t Reader::placeholder_curve(brep::CurveKind kind, Inst source) {
 ## Connections
 - [[dot-src()]] - `calls` [EXTRACTED]
 - [[CurveKind]] - `references` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

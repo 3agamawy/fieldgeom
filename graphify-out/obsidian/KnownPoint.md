@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 41"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_41
 ---
 
 # KnownPoint
@@ -32,4 +32,4 @@ struct KnownPoint {
 - [[inside]] - `defines` [EXTRACTED]
 - [[point_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_41

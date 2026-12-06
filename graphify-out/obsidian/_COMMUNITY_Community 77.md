@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 24
 ---
 
 # Community 77
 
-**Members:** 20 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
-- [[Smoke]] - code
-- [[TEST()_20]] - code - tests/smoke_test.cpp
-- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
-- [[Version]] - code - include/fieldgeom/version.h
-- [[VersionMatchesBuild]] - code
-- [[charconv]] - concept
-- [[harness.cpp]] - code - bench/harness.cpp
-- [[json_value.cpp]] - code - src/core/json_value.cpp
-- [[major_version]] - code - include/fieldgeom/version.h
-- [[minor_version]] - code - include/fieldgeom/version.h
-- [[optional_1]] - concept
-- [[patch_version]] - code - include/fieldgeom/version.h
-- [[probe.cpp]] - code - apps/fg/probe.cpp
-- [[psapi]] - concept
-- [[resource_1]] - concept
-- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
-- [[system_error]] - concept
-- [[version.h]] - code - include/fieldgeom/version.h
-- [[windows]] - concept
+- [[dot-import()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-import()_3]] - code - src/step/reader.cpp
+- [[dot-info()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-name()]] - code - include/fieldgeom/io/source.h
+- [[dot-probe()]] - code - include/fieldgeom/io/importer.h
+- [[dot-probe()_1]] - code - tests/api_test.cpp
+- [[dot-probe()_2]] - code - src/step/reader.cpp
+- [[dot-read()_1]] - code - src/api/engine.cpp
+- [[dot-read_at()]] - code - include/fieldgeom/io/source.h
+- [[dot-size()]] - code - include/fieldgeom/io/source.h
+- [[dot-~ByteSource()]] - code - include/fieldgeom/io/source.h
+- [[dot-~Importer()]] - code - include/fieldgeom/io/importer.h
+- [[ByteSource]] - code - include/fieldgeom/io/source.h
+- [[Engineimport()]] - code - src/api/engine.cpp
+- [[Engineload()]] - code - src/api/engine.cpp
+- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
+- [[Importer]] - code - include/fieldgeom/io/importer.h
+- [[ImporterRegistryadd()]] - code - src/api/engine.cpp
+- [[ImporterRegistryfind()]] - code - src/api/engine.cpp
+- [[StepImporter]] - code - src/step/reader.cpp
+- [[make_importer()]] - code - src/step/reader.cpp
+- [[max_bytes_1]] - code - include/fieldgeom/io/importer.h
+- [[read_all()]] - code - src/io/source.cpp
+- [[unique_ptr_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,27 +47,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 23]]
-- 9 edges to [[_COMMUNITY_Census State]]
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 100]]
-- 6 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 121]]
-- 4 edges to [[_COMMUNITY_Community 135]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 8 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 7 edges to [[_COMMUNITY_Community 88]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Diagnostic Record]]
+- 3 edges to [[_COMMUNITY_Edge Tessellation]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_API Tests]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
 
 ## Top bridge nodes
-- [[harness.cpp]] - degree 30, connects to 8 communities
-- [[probe.cpp]] - degree 22, connects to 7 communities
-- [[charconv]] - degree 7, connects to 4 communities
-- [[json_value.cpp]] - degree 7, connects to 3 communities
-- [[smoke_test.cpp]] - degree 6, connects to 3 communities
+- [[ByteSource]] - degree 20, connects to 6 communities
+- [[Engineload()]] - degree 12, connects to 6 communities
+- [[ImportOptions]] - degree 11, connects to 6 communities
+- [[dot-read()_1]] - degree 10, connects to 4 communities
+- [[dot-import()_3]] - degree 9, connects to 4 communities

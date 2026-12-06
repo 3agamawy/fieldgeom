@@ -1,35 +1,40 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Census State
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[reader_impl.h|src/step/reader_impl.h]]: 5
+- [[probe.cpp|apps/fg/probe.cpp]]: 7
+- names from outside the repository: 3
 <!-- context:end -->
 
 ## Members
-- [[Sample_3]] - code
-- [[Scene_2]] - code
-- [[name()]] - code - apps/fg/probe.cpp
-- [[number()]] - code - apps/fg/probe.cpp
-- [[probe()_1]] - code - apps/fg/probe.cpp
-- [[read_points()]] - code - apps/fg/probe.cpp
-- [[side_of()]] - code - apps/fg/probe.cpp
-- [[string_4]] - code
-- [[string_view_3]] - code
-- [[text_of()]] - code - apps/fg/probe.cpp
-- [[vector_4]] - code
-- [[vector()]] - code - apps/fg/probe.cpp
-- [[write_json()]] - code - apps/fg/probe.cpp
-- [[write_text()]] - code - apps/fg/probe.cpp
+- [[Expect]] - code - include/fieldgeom/graph/feature.h
+- [[KindRule]] - code - include/fieldgeom/graph/feature.h
+- [[None]] - code - include/fieldgeom/graph/feature.h
+- [[Ring_1]] - code - include/fieldgeom/graph/feature.h
+- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
+- [[Some]] - code - include/fieldgeom/graph/feature.h
+- [[catalogue()]] - code - src/graph/feature.cpp
+- [[expect_2]] - code - include/fieldgeom/graph/feature.h
+- [[kind_3]] - code - include/fieldgeom/graph/feature.h
+- [[meaning]] - code - include/fieldgeom/graph/feature.h
+- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
+- [[needs_source]] - code - include/fieldgeom/graph/feature.h
+- [[required]] - code - include/fieldgeom/graph/feature.h
+- [[role_1]] - code - include/fieldgeom/graph/feature.h
+- [[roles]] - code - include/fieldgeom/graph/feature.h
+- [[span]] - code
+- [[span_1]] - code
+- [[string_view_2]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,21 +44,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 156]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Expected Models Include]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[probe()_1]] - degree 12, connects to 6 communities
-- [[write_json()]] - degree 11, connects to 5 communities
-- [[write_text()]] - degree 11, connects to 4 communities
-- [[name()]] - degree 7, connects to 3 communities
-- [[vector()]] - degree 4, connects to 3 communities
+- [[Expect]] - degree 9, connects to 4 communities
+- [[KindRule]] - degree 10, connects to 2 communities
+- [[RoleRule]] - degree 8, connects to 1 community
+- [[catalogue()]] - degree 3, connects to 1 community

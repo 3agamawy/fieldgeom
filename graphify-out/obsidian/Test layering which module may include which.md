@@ -2,7 +2,7 @@
 source_file: "tests/CMakeLists.txt"
 type: "concept"
 community: "Assembly Representation Mapping"
-location: "L42"
+location: "L44"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:42)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:44)
 
 ```cmake
           FG_EXPECTED_VERSION_MINOR=${PROJECT_VERSION_MINOR}
@@ -22,7 +22,7 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:42](v
 
 Groups it belongs to:
 
-- How the build is wired: one library, the command library, the harness library, GoogleTest and the CMake-script tests: with [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]], [[The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]], [[The benchmark harness is a library so that it can be unit tested]], [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]], [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]]
+- How the build is wired: one library, the command library, the harness library, GoogleTest and the CMake-script tests: with [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]], [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]], [[The benchmark harness is a library so that it can be unit tested]], [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]], [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]]
 <!-- context:end -->
 
 ## Connections

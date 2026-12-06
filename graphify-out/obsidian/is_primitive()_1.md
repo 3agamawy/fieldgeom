@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 68"
+community: "B-rep Topology Types"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/B-rep_Topology_Types
 ---
 
 # is_primitive()
@@ -27,4 +27,4 @@ bool is_primitive(LeafKind k) { return static_cast<int>(k) <= static_cast<int>(L
 - [[leaf_eval()]] - `calls` [EXTRACTED]
 - [[leaf_range()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

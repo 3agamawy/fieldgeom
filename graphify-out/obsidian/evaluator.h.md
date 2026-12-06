@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 87"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_43
 ---
 
 # evaluator.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/eval/evaluator.h](vscode://file/C:/Users/3agamawy/fieldg
 
 Recent commits:
 
-- 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
+- 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
 
 Opening comment:
 
@@ -151,13 +151,14 @@ Opening comment:
 - [[PatchId]] - `contains` [EXTRACTED]
 - [[Range]] - `contains` [EXTRACTED]
 - [[Sample_1]] - `contains` [EXTRACTED]
-- [[Status]] - `contains` [EXTRACTED]
+- [[Status_1]] - `contains` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
+- [[featurecheck.cpp]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
@@ -167,9 +168,9 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
-- [[span_12]] - `imports` [EXTRACTED]
-- [[to_string()]] - `contains` [EXTRACTED]
+- [[span_15]] - `imports` [EXTRACTED]
+- [[to_string()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_43

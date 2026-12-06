@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 10"
+community: "Community 0"
 location: "L857"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Spainhour, Whitlock, Weiss 2026: Spatially Accelerated Winding Numbers for Curved Geometry
@@ -66,4 +66,4 @@ Groups it belongs to:
 - [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - `conceptually_related_to` [INFERRED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_10
+#graphify/paper #graphify/EXTRACTED #community/Community_0

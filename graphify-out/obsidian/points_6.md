@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Importer Registry Tests"
-location: "L524"
+community: "Community 75"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Registry_Tests
+  - community/Community_75
 ---
 
 # points
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:524](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:524)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:89)
 
 ```cpp
   std::vector<Vec3> points;
@@ -22,6 +22,6 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:524](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Form]] - `defines` [EXTRACTED]
+- [[BSplineCurve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Registry_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_75

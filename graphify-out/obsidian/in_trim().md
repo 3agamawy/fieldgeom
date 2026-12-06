@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Assembly Reader"
 location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Assembly_Reader
 ---
 
 # in_trim()
@@ -56,4 +56,4 @@ Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 - [[in_torus()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

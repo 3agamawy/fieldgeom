@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 2"
+community: "STEP Attribute Names"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # JsonValue
@@ -37,7 +37,9 @@ struct JsonValue {
 
 ## Connections
 - [[dot-array()]] - `references` [EXTRACTED]
+- [[dot-datum()]] - `references` [EXTRACTED]
 - [[dot-document()]] - `references` [EXTRACTED]
+- [[dot-feature()]] - `references` [EXTRACTED]
 - [[dot-get()]] - `method` [EXTRACTED]
 - [[dot-id()]] - `references` [EXTRACTED]
 - [[dot-known()]] - `references` [EXTRACTED]
@@ -47,6 +49,8 @@ struct JsonValue {
 - [[dot-object()]] - `references` [EXTRACTED]
 - [[dot-param()]] - `references` [EXTRACTED]
 - [[dot-read()]] - `references` [EXTRACTED]
+- [[dot-scalars()]] - `references` [EXTRACTED]
+- [[dot-small()]] - `references` [EXTRACTED]
 - [[dot-value()_1]] - `references` [EXTRACTED]
 - [[JsonValueget()]] - `method` [EXTRACTED]
 - [[Type]] - `defines` [EXTRACTED]
@@ -55,15 +59,15 @@ struct JsonValue {
 - [[is_count]] - `defines` [EXTRACTED]
 - [[items]] - `defines` [EXTRACTED]
 - [[json_value.h]] - `contains` [EXTRACTED]
-- [[line_4]] - `defines` [EXTRACTED]
+- [[line_1]] - `defines` [EXTRACTED]
 - [[members]] - `defines` [EXTRACTED]
 - [[number]] - `defines` [EXTRACTED]
 - [[pair_3]] - `references` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[string_22]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
 - [[text]] - `defines` [EXTRACTED]
-- [[uint32_t_13]] - `references` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
+- [[uint32_t]] - `references` [EXTRACTED]
+- [[uint64_t]] - `references` [EXTRACTED]
+- [[vector]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

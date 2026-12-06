@@ -1,12 +1,12 @@
 ---
 source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 61"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_61
 ---
 
 # report_test.cpp
@@ -18,7 +18,7 @@ File [tests/report_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/rep
 
 Recent commits:
 
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
 
@@ -333,14 +333,14 @@ Opening comment:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[StoredReport]] - `contains` [EXTRACTED]
-- [[TEST()_18]] - `contains` [EXTRACTED]
-- [[TEST_P()]] - `contains` [EXTRACTED]
+- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST_P()_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -348,15 +348,15 @@ Opening comment:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
 - [[model_names()]] - `contains` [EXTRACTED]
-- [[read_file()_4]] - `contains` [EXTRACTED]
+- [[read_file()_5]] - `contains` [EXTRACTED]
 - [[read_model()]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[update_wanted()_1]] - `contains` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[update_wanted()]] - `contains` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[walk()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_61

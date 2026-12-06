@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Fixture Part Writers"
+community: "Community 18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_18
 ---
 
 # math
@@ -33,4 +33,4 @@ tags:
 - [[write_assembly()_1]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/concept #graphify/EXTRACTED #community/Community_18

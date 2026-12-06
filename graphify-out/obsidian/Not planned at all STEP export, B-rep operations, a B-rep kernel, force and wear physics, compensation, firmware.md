@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 110"
+community: "Explainer Pages"
 location: "L89"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Explainer_Pages
 ---
 
 # Not planned at all: STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:89](vscode://file/C:/Users/3agamawy/fiel
 - [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - `conceptually_related_to` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_110
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

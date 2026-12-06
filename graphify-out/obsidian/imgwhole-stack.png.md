@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/img/whole-stack.png"
 type: "image"
-community: "Reader Core"
+community: "Community 7"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # img/whole-stack.png
@@ -26,4 +26,4 @@ Shown in: [[README|README.md]]
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 - [[interactivesw11-whole-stack.html]] - `references` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Reader_Core
+#graphify/image #graphify/EXTRACTED #community/Community_7

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 5"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_27
 ---
 
 # reader.cpp
@@ -18,11 +18,11 @@ File [src/step/reader.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/re
 
 Recent commits:
 
-- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `02b021f` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
-- 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `02b021ff` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
+- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 > [!abstract]- Full source (645 lines)
 > ```cpp
@@ -705,13 +705,13 @@ Recent commits:
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - `references` [INFERRED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[attrs()]] - `contains` [EXTRACTED]
-- [[check.h]] - `imports` [EXTRACTED]
+- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[make_importer()]] - `contains` [EXTRACTED]
-- [[map_3]] - `imports` [EXTRACTED]
+- [[map_5]] - `imports` [EXTRACTED]
 - [[read()]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_27

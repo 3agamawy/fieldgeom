@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 23"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_43
 ---
 
 # scene.h
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 95 lines
+File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 99 lines
 
 Recent commits:
 
-- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
+- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `83c345c0` · api: a scene, an import as one field with its assembly (P2 step 9)
 
 Opening comment:
 
@@ -38,7 +39,7 @@ Opening comment:
 // in the field with the status its face set gives it, and the diagnostics say why.
 ```
 
-> [!abstract]- Full source (95 lines)
+> [!abstract]- Full source (99 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -66,6 +67,7 @@ Opening comment:
 > #include "fieldgeom/core/diagnostic.h"
 > #include "fieldgeom/core/job.h"
 > #include "fieldgeom/eval/evaluator.h"
+> #include "fieldgeom/graph/feature.h"
 > #include "fieldgeom/graph/graph.h"
 > #include "fieldgeom/io/importer.h"
 >
@@ -89,7 +91,10 @@ Opening comment:
 > struct Scene {
 >   io::ImportResult import;
 >   graph::Graph graph;
->   graph::NodeId root;                     // v == 0: the import holds no solid
+>   graph::NodeId root;  // v == 0: the import holds no solid
+>   // What the graph's nodes are called as a design: features, their face names and datums. Only
+>   // a shape file holds any. An import starts with none, and every face of it is unrecognised.
+>   graph::Features features;
 >   std::vector<graph::NodeId> components;  // per component of the assembly. v == 0: holds no solid
 >   std::vector<SceneSolid> solids;         // in the order of the parts, then of their solids
 >   std::vector<SceneOccurrence> occurrences;
@@ -152,6 +157,9 @@ Opening comment:
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
+- [[feature.h]] - `imports` [EXTRACTED]
+- [[features.cpp]] - `imports` [EXTRACTED]
+- [[fgmodel.h]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
@@ -161,9 +169,9 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_43

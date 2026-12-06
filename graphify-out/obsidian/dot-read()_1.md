@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 77"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_77
 ---
 
 # .read()
@@ -49,4 +49,4 @@ tags:
 - [[JobContext]] - `references` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_77

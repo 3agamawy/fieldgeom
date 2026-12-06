@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 95"
-location: "L19"
+community: "Community 55"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_55
 ---
 
 # unmeasured
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:19)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:50)
 
 ```cpp
-  std::uint64_t faces_beyond_edges = 0, edges_not_measured = 0, unmeasured = 0;
+  std::uint32_t unmeasured = 0;  // uses of an edge whose curve or surface is not an exact kind
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Totals]] - `defines` [EXTRACTED]
+- [[SolidCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_55

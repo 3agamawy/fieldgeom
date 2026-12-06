@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json.cpp"
 type: "code"
-community: "Community 16"
+community: "Community 17"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_17
 ---
 
 # JsonWriter::number()
@@ -37,4 +37,4 @@ JsonWriter& JsonWriter::number(double value) {
 - [[JsonWriter]] - `method` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/main.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 128"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_128
 ---
 
 # fg/main.cpp
@@ -18,7 +18,7 @@ File [apps/fg/main.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/main.c
 
 Recent commits:
 
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
 
@@ -67,7 +67,7 @@ Opening comment:
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [INFERRED]
 - [[io]] - `imports` [EXTRACTED]
 - [[main()_2]] - `contains` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_128

@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/query/query.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 101"
-location: "L42"
+community: "Community 100"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_100
 ---
 
-# plane
+# Plane
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:42)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:36)
 
 ```cpp
-  Frame3 plane;
+  Plane,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SliceRequest]] - `defines` [EXTRACTED]
+- [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_100

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Expected Geometry Checks"
+community: "Assembly Representation Mapping"
 location: "L82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Assembly_Representation_Mapping
 ---
 
 # B3: Python packages for P2 go into the project's own .venv
@@ -30,4 +30,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:95](vscode://file/C:/Users/3agamawy/fie
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 68"
+community: "B-rep Topology Types"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/B-rep_Topology_Types
 ---
 
 # Size
@@ -27,9 +27,9 @@ struct Size {
 
 ## Connections
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[name_21]] - `defines` [EXTRACTED]
+- [[name_11]] - `defines` [EXTRACTED]
 - [[sizes_of()]] - `references` [EXTRACTED]
-- [[string_view_20]] - `references` [EXTRACTED]
+- [[string_view_11]] - `references` [EXTRACTED]
 - [[zero_ok]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

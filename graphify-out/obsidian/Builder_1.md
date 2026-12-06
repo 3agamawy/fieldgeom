@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Expected Geometry Data"
+community: "Expected Part Data"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Expected_Part_Data
 ---
 
 # Builder
@@ -120,8 +120,8 @@ class Builder {
 - [[placed_]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 - [[uint64_t_26]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 79"
+community: "Damage Records"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Damage_Records
 ---
 
 # prim_support.h
@@ -18,7 +18,7 @@ File [tests/prim_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim
 
 Recent commits:
 
-- 2026-12-05 · `4d5efea` · tests: the primitive test helpers move into a shared header
+- 2026-12-05 · `4d5efea3` · tests: the primitive test helpers move into a shared header
 
 Opening comment:
 
@@ -238,7 +238,7 @@ Opening comment:
 - [[Cloud]] - `contains` [EXTRACTED]
 - [[Patch]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[at()_1]] - `contains` [EXTRACTED]
+- [[at()_2]] - `contains` [EXTRACTED]
 - [[ball()]] - `contains` [EXTRACTED]
 - [[between()]] - `contains` [EXTRACTED]
 - [[cases()]] - `contains` [EXTRACTED]
@@ -259,10 +259,10 @@ Opening comment:
 - [[rect()]] - `contains` [EXTRACTED]
 - [[sample_surface()]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[turned()]] - `contains` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[turned()_1]] - `contains` [EXTRACTED]
 - [[unit()]] - `contains` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[width()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

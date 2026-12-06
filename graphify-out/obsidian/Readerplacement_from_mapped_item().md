@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Community 74"
+community: "Diagnostic Severity"
 location: "L628"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Diagnostic_Severity
 ---
 
 # Reader::placement_from_mapped_item()
@@ -48,9 +48,9 @@ bool Reader::placement_from_mapped_item(const Mapped& m, Transform& t) {
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[Mapped]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[Transform_1]] - `references` [EXTRACTED]
+- [[Transform_3]] - `references` [EXTRACTED]
 - [[compose()_1]] - `calls` [INFERRED]
 - [[inverse()_1]] - `calls` [INFERRED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

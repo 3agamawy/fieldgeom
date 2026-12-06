@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 19"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_24
 ---
 
 # kernel.cpp
@@ -18,8 +18,8 @@ File [src/brep/kernel.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/ke
 
 Recent commits:
 
-- 2026-12-05 · `70277d3` · brep kernel: a ray may start on a surface when the caller asks
-- 2026-12-05 · `1e17a5f` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
+- 2026-12-05 · `70277d37` · brep kernel: a ray may start on a surface when the caller asks
+- 2026-12-05 · `1e17a5f8` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
 
 Opening comment:
 
@@ -738,6 +738,6 @@ Opening comment:
 - [[ray_hits()]] - `contains` [EXTRACTED]
 - [[roots()]] - `contains` [EXTRACTED]
 - [[start_of()]] - `contains` [EXTRACTED]
-- [[turned()_1]] - `contains` [EXTRACTED]
+- [[turned()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 31
 ---
 
 # Community 46
 
-**Members:** 27 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_2]] - code - tools/gen_step_fixtures.py
-- [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
-- [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
-- [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
-- [[Json]] - code
-- [[Out]] - code - tools/gen_step_fixtures.py
-- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
-- [[argparse]] - concept
-- [[collections]] - concept
-- [[extract_ref_text.py]] - code - tools/extract_ref_text.py
-- [[fetch()]] - code - tools/fetch_refs.py
-- [[fetch_refs.py]] - code - tools/fetch_refs.py
-- [[main()_3]] - code - tools/extract_ref_text.py
-- [[main()_4]] - code - tools/fetch_refs.py
-- [[main()_5]] - code - tools/gen_step_fixtures.py
-- [[main()_6]] - code - tools/samples_census.py
-- [[os]] - concept
-- [[pathlib]] - concept
-- [[pypdf]] - concept
-- [[read_manifest()]] - code - tools/fetch_refs.py
-- [[samples_census.py]] - code - tools/samples_census.py
-- [[subprocess]] - concept
-- [[sys]] - concept
-- [[time]] - concept
-- [[urllib_error]] - concept
-- [[urllib_parse]] - concept
-- [[urllib_request]] - concept
+- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
+- [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
+- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
+- [[Graphadd()]] - code - src/graph/graph.cpp
+- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
+- [[Graphadd_param()]] - code - src/graph/graph.cpp
+- [[Graphfind()]] - code - src/graph/graph.cpp
+- [[Graphrestore()]] - code - src/graph/graph.cpp
+- [[Graphvalidate()]] - code - src/graph/graph.cpp
+- [[Graphwith_node()]] - code - src/graph/graph.cpp
+- [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
+- [[Kind_13]] - code
+- [[KindInfo]] - code - src/graph/graph.cpp
+- [[Node_11]] - code
+- [[args]] - code - src/graph/graph.cpp
+- [[check_node()]] - code - src/graph/graph.cpp
+- [[describe()_2]] - code - src/graph/graph.cpp
+- [[error()]] - code - src/graph/graph.cpp
+- [[graph.cpp]] - code - src/graph/graph.cpp
+- [[info()]] - code - src/graph/graph.cpp
+- [[initializer_list_2]] - code
+- [[is_boolean()]] - code - src/graph/graph.cpp
+- [[kind_name()]] - code - src/graph/graph.cpp
+- [[max_inputs]] - code - src/graph/graph.cpp
+- [[min_inputs]] - code - src/graph/graph.cpp
+- [[name_16]] - code - src/graph/graph.cpp
+- [[span_8]] - code
+- [[string_41]] - code
+- [[string_view_22]] - code
+- [[supported]] - code - src/graph/graph.cpp
+- [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,17 +54,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_API Tests]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 21 edges to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 72]]
+- 6 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Byte Sources]]
+- 3 edges to [[_COMMUNITY_STEP Attribute Names]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[main()_5]] - degree 7, connects to 2 communities
-- [[sys]] - degree 6, connects to 2 communities
-- [[fetch_refs.py]] - degree 12, connects to 1 community
-- [[extract_ref_text.py]] - degree 7, connects to 1 community
-- [[main()_4]] - degree 6, connects to 1 community
+- [[graph.cpp]] - degree 27, connects to 7 communities
+- [[Graphrestore()]] - degree 8, connects to 4 communities
+- [[check_node()]] - degree 10, connects to 3 communities
+- [[Graphvalidate()]] - degree 12, connects to 2 communities
+- [[Graphadd()]] - degree 9, connects to 2 communities

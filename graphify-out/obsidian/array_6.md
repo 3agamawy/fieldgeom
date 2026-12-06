@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 87"
+community: "Edge Tessellation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Edge_Tessellation
 ---
 
 # array
@@ -17,12 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[schema.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_87
+#graphify/concept #graphify/EXTRACTED #community/Edge_Tessellation

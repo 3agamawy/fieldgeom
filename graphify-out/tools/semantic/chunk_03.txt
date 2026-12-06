@@ -5,7 +5,7 @@ F sc docs/specs/C1.md 129
 F m0 docs/specs/M0.md 68
 F tp docs/specs/TEST_PLAN.md 126
 F rp docs/reports/P1.md 64
-F r2 docs/reports/P2.md 175
+F r2 docs/reports/P2.md 315
 
 # ---- specs/P1.md
 N s1:goal | P1 goal: read a STEP file into neutral B-rep data, check it, and say exactly what is in it | c | @L8
@@ -298,3 +298,34 @@ E r2:c23_result ref tests_shape_test I95 r2
 E r2:c24_result ref s2:c24 X r2
 E r2:damage_unnoticed ref tests_shape_test I95 r2
 E r2:weaker_2b ref de:h7 X r2
+N r2:part2c | Part 2c: the feature layer; 335 of 335 tests pass on both compilers at the quick tier | c | @L177
+N r2:exists_2c | What exists after part 2c: features and datums in the shape file, eleven commands with undo, a state for every feature, coverage, fg features and --set | c | @L183
+N r2:c25_result | Criterion 25 passes: on the wall at most 2.6e-15 mm before and 5.3e-15 mm after the edit, 17,300 far points with 0 differing in any bit, undo gives the first file back byte for byte | c | @L210
+N r2:c26_result | Criterion 26 passes: the 35 mm hole reports changed (open on 24 of 72 sides) with where and remedy; 60 mm reports broken | c | @L221
+N r2:c27_result | Criterion 27 passes: waiting, missing and not found as stated; "wall" still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess | c | @L228
+N r2:c28_result | Criterion 28 passes: on eight models every face is in a feature or unrecognised, none in both and none in neither | c | @L237
+N r2:c29_result | Criterion 29 passes: thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47 | c | @L255
+N r2:cone_band_sign | Sign on two public cone-band STEP files (local): 102.881 mm3 against the known 102.625, 1.14 standard errors off, every answer certified | c | @L285
+N r2:weaker_2c | Part 2c, weaker than asked and not built: no recognition in imports, no JSON commands, no branches, datums are fixed numbers, the view page shows no features, the true box was not measured | c | @L292
+N r2:narrow_breakout | A narrow break-out can be missed: holes of 30.01 and 30.05 mm in the 30 mm block are called ok, 30.2 mm is reported as changed | c | @L294
+N r2:outside_coarse | The outside check is coarse: a defect that moves a volume by less than 0.1 to 0.5 % could pass | c | @L299
+G ref X r2 r2:part2c r2:exists_2c r2:c25_result r2:c26_result r2:c27_result r2:c28_result r2:c29_result r2:cone_band_sign r2:weaker_2c
+G ref X r2 r2:weaker_2c r2:narrow_breakout r2:outside_coarse
+E r2:part2c ref s2:part_2c X r2
+E r2:c25_result ref s2:c25 X r2
+E r2:c25_result ref tests_feature_test I95 r2
+E r2:c26_result ref s2:c26 X r2
+E r2:c26_result ref tests_feature_test I95 r2
+E r2:c27_result ref s2:c27 X r2
+E r2:c27_result ref tests_feature_test I95 r2
+E r2:c28_result ref s2:c28 X r2
+E r2:c28_result ref tests_feature_test I95 r2
+E r2:c29_result ref s2:c29 X r2
+E r2:c29_result ref tests_oracle_test I95 r2
+E r2:c29_result ref on:source X r2
+E r2:narrow_breakout ref de:l4 X r2
+E r2:narrow_breakout ref tests_feature_test I95 r2
+E r2:outside_coarse ref r2:c29_result X r2
+E r2:weaker_2c ref de:l11 X r2
+E r2:weaker_2c ref de:l8 X r2
+E r2:exists_2c ref apps_fg_features_cpp_apps_fg_features I95 r2

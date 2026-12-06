@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Inspect Report Writer"
+community: "Community 56"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Community_56
 ---
 
 # children
@@ -25,4 +25,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:56](vscode://file/C:/Users
 ## Connections
 - [[Component]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_56

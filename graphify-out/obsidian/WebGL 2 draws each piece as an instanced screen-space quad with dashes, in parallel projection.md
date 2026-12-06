@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 86"
+community: "Community 34"
 location: "L250"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_34
 ---
 
 # WebGL 2 draws each piece as an instanced screen-space quad with dashes, in parallel projection
@@ -44,4 +44,4 @@ function toScreen(p, w, h) {  // CSS pixels, and depth towards the viewer
 ## Connections
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_86
+#graphify/concept #graphify/EXTRACTED #community/Community_34

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Assembly Reader"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Assembly_Reader
 ---
 
 # q
@@ -26,4 +26,4 @@ in [[trim.cpp]] · [src/brep/trim.cpp:21](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Path]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

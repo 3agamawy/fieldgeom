@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 21"
 location: "L181"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Generator_Geometry
+  - community/Community_21
 ---
 
 # certainly_less()
@@ -26,7 +26,7 @@ constexpr bool certainly_less(const Interval& a, const Interval& b) { return a.h
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [INFERRED]
+- [[TEST()_17]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/INFERRED #community/Community_21

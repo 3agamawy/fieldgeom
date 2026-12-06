@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 61"
-location: "L59"
+community: "Geometry Reader"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Geometry_Reader
 ---
 
 # diagnostics
@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:59)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:44)
 
 ```cpp
-  // What building the field found, after the import's own diagnostics: face_set.* for what a
-  // solid cannot answer, scene.empty for an import without a solid, scene.too_many_placements,
-  // scene.part_not_placed, scene.bad_occurrence.
-  Diagnostics diagnostics;
+  fg::Diagnostics diagnostics;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Solid_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

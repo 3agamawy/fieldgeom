@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 153"
+community: "Community 155"
 location: "L447"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_155
 ---
 
 # Damage
@@ -32,12 +32,12 @@ struct Damage {
 - [[code_2]] - `defines` [EXTRACTED]
 - [[data]] - `defines` [EXTRACTED]
 - [[id_4]] - `defines` [EXTRACTED]
-- [[line_1]] - `defines` [EXTRACTED]
-- [[name_8]] - `defines` [EXTRACTED]
+- [[line_3]] - `defines` [EXTRACTED]
+- [[name_13]] - `defines` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[remain]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
-- [[uint64_t_5]] - `references` [EXTRACTED]
-- [[vector_8]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_155

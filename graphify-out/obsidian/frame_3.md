@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 57"
-location: "L46"
+community: "Community 26"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_26
 ---
 
 # frame
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:46)
+in [[scene_support.h]] · [tests/scene_support.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:100)
 
 ```cpp
-  struct Arc {  // an edge on a circle or an ellipse: frame.origin + a cos t x + b sin t y
-    Frame3 frame;
+  Frame3 frame;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Arc]] - `defines` [EXTRACTED]
+- [[Placed_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_26

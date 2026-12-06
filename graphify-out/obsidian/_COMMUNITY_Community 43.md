@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 32
 ---
 
 # Community 43
 
-**Members:** 28 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,38 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Lowering()]] - code - src/compile/compile.cpp
-- [[dot-emit()]] - code - src/compile/compile.cpp
-- [[dot-error()]] - code - src/compile/compile.cpp
-- [[dot-everything()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-face_set()]] - code - src/compile/compile.cpp
-- [[dot-instance_of()]] - code - src/compile/compile.cpp
-- [[dot-lower()]] - code - src/compile/compile.cpp
-- [[dot-negate()]] - code - src/compile/compile.cpp
-- [[dot-primitive()]] - code - src/compile/compile.cpp
-- [[dot-push()_1]] - code - src/compile/compile.cpp
-- [[dot-sizes()]] - code - src/compile/compile.cpp
-- [[dot-transform_of()]] - code - src/compile/compile.cpp
-- [[dot-world_box()]] - code - src/compile/compile.cpp
-- [[Context_1]] - code - src/compile/compile.cpp
-- [[Leaf_2]] - code
-- [[Lowering]] - code - src/compile/compile.cpp
-- [[Node_9]] - code
-- [[Resources_1]] - code - include/fieldgeom/compile/program.h
-- [[Slot]] - code - src/compile/compile.cpp
-- [[at_2]] - code - src/compile/compile.cpp
-- [[box_6]] - code - src/compile/compile.cpp
-- [[describe()_2]] - code - src/compile/compile.cpp
-- [[identity_1]] - code - src/compile/compile.cpp
-- [[number()_2]] - code - src/compile/compile.cpp
-- [[path_5]] - code - src/compile/compile.cpp
-- [[scale_1]] - code - src/compile/compile.cpp
-- [[string_31]] - code
-- [[vector_37]] - code
+- [[P2 criterion 22 on real files the normal rule agrees with ray parity]] - concept - docs/specs/P2.md
+- [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - concept - docs/reports/P2.md
+- [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - rationale - apps/CMakeLists.txt
+- [[api_test.cpp]] - code - tests/api_test.cpp
+- [[benchmain.cpp]] - code - bench/main.cpp
+- [[bench_harness_test.cpp]] - code - tests/bench_harness_test.cpp
+- [[chrono]] - concept
+- [[cli.cpp]] - code - apps/fg/cli.cpp
+- [[cli.h]] - code - apps/fg/cli.h
+- [[cli_test.cpp]] - code - tests/cli_test.cpp
+- [[engine.h]] - code - include/fieldgeom/api/engine.h
+- [[evaluator.h]] - code - include/fieldgeom/eval/evaluator.h
+- [[features.h]] - code - apps/fg/features.h
+- [[fgmodel.h]] - code - apps/fg/model.h
+- [[filesystem]] - concept
+- [[future]] - concept
+- [[harness.h]] - code - bench/harness.h
+- [[json.h]] - code - include/fieldgeom/core/json.h
+- [[memory]] - concept
+- [[probe.h]] - code - apps/fg/probe.h
+- [[query.h]] - code - include/fieldgeom/query/query.h
+- [[real_files_test.cpp]] - code - tests/real_files_test.cpp
+- [[report.h]] - code - include/fieldgeom/io/report.h
+- [[scene.h]] - code - include/fieldgeom/api/scene.h
+- [[stdexcept]] - concept
+- [[string_64]] - concept
+- [[system_error]] - concept
+- [[tessellate.h]] - code - include/fieldgeom/brep/tessellate.h
+- [[thread_2]] - concept
+- [[vector_66]] - concept
+- [[view.cpp]] - code - apps/fg/view.cpp
+- [[view.h]] - code - apps/fg/view.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,28 +55,62 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 68]]
-- 5 edges to [[_COMMUNITY_Community 152]]
-- 5 edges to [[_COMMUNITY_Community 127]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 52]]
+- 60 edges to [[_COMMUNITY_Edge Tessellation]]
+- 51 edges to [[_COMMUNITY_Damage Records]]
+- 34 edges to [[_COMMUNITY_Community 111]]
+- 24 edges to [[_COMMUNITY_Community 69]]
+- 17 edges to [[_COMMUNITY_Community 61]]
+- 15 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 10 edges to [[_COMMUNITY_Community 128]]
+- 8 edges to [[_COMMUNITY_CLI Tests]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 141]]
+- 6 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 5 edges to [[_COMMUNITY_Community 83]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 4 edges to [[_COMMUNITY_Community 113]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 143]]
+- 3 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Importer Registry Tests]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Parameter Value Kinds]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Explainer Pages]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 180]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[dot-lower()]] - degree 16, connects to 5 communities
-- [[Lowering]] - degree 18, connects to 4 communities
-- [[Context_1]] - degree 12, connects to 4 communities
-- [[dot-everything()]] - degree 6, connects to 4 communities
-- [[dot-face_set()]] - degree 13, connects to 3 communities
+- [[engine.h]] - degree 34, connects to 11 communities
+- [[string_64]] - degree 53, connects to 10 communities
+- [[evaluator.h]] - degree 28, connects to 10 communities
+- [[harness.h]] - degree 17, connects to 10 communities
+- [[vector_66]] - degree 57, connects to 9 communities

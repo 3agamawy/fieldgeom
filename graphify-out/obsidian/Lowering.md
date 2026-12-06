@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 43"
+community: "B-rep Topology Types"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/B-rep_Topology_Types
 ---
 
 # Lowering
@@ -117,8 +117,8 @@ class Lowering {
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Resources_1]] - `references` [EXTRACTED]
+- [[Resources]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

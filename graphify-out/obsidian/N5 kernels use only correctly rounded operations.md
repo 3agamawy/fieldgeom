@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "JSON Writer"
+community: "Parser Tests"
 location: "L97"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Parser_Tests
 ---
 
 # N5: kernels use only correctly rounded operations
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:100](vscode://file/C:/Users/3agamawy/fieldge
 - [[N6 no fast-math and no fused multiply-add contraction, checked by a test]] - `references` [EXTRACTED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer
+#graphify/rationale #graphify/EXTRACTED #community/Parser_Tests

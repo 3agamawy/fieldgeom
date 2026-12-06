@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Expected Shell Data"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Expected_Shell_Data
 ---
 
 # rect()
@@ -30,4 +30,4 @@ inline Patch rect(Vec3 corner, Vec3 a, Vec3 b) {
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

@@ -17,12 +17,12 @@ File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 257 lin
 
 Recent commits:
 
-- 2026-12-04 · `f0e0731` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-04 · `0b0d626` · docs: research/references lists the reference papers with links
-- 2026-12-04 · `975a510` · docs: README shows interactives 7 and 8 under the GPU comparison
-- 2026-12-04 · `b0815fe` · docs: interactive explainers in the README
-- 2026-12-04 · `2e07f66` · docs: README brought up to date after step 1
-- 2026-12-03 · `c203fbe` · docs: add README with project description and phase plan
+- 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
+- 2026-12-04 · `0b0d6261` · docs: research/references lists the reference papers with links
+- 2026-12-04 · `975a5106` · docs: README shows interactives 7 and 8 under the GPU comparison
+- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
+- 2026-12-04 · `2e07f66c` · docs: README brought up to date after step 1
+- 2026-12-03 · `c203fbe5` · docs: add README with project description and phase plan
 
 ### Full text
 

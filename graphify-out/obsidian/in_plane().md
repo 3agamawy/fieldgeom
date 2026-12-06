@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Assembly Reader"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Assembly_Reader
 ---
 
 # in_plane()
@@ -47,4 +47,4 @@ Tri in_plane(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 - [[odd()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 126
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Leaf_1]] - code - include/fieldgeom/compile/program.h
-- [[Max]] - code - include/fieldgeom/compile/program.h
-- [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min]] - code - include/fieldgeom/compile/program.h
-- [[MinRange]] - code - include/fieldgeom/compile/program.h
-- [[Neg]] - code - include/fieldgeom/compile/program.h
-- [[Offset]] - code - include/fieldgeom/compile/program.h
-- [[Op]] - code - include/fieldgeom/compile/program.h
-- [[codes()_1]] - code - tests/compile_test.cpp
-- [[ops()]] - code - tests/compile_test.cpp
-- [[string_9]] - code
-- [[vector_10]] - code
+- [[XPart]] - code - tests/reader_test.cpp
+- [[XVertex]] - code - tests/reader_test.cpp
+- [[angle]] - code - tests/reader_test.cpp
+- [[curves]] - code - tests/reader_test.cpp
+- [[edges_2]] - code - tests/reader_test.cpp
+- [[faces_3]] - code - tests/reader_test.cpp
+- [[id]] - code - tests/reader_test.cpp
+- [[length]] - code - tests/reader_test.cpp
+- [[measured]] - code - tests/reader_test.cpp
+- [[name_6]] - code - tests/reader_test.cpp
+- [[p]] - code - tests/reader_test.cpp
+- [[solids_2]] - code - tests/reader_test.cpp
+- [[stated]] - code - tests/reader_test.cpp
+- [[surfaces]] - code - tests/reader_test.cpp
+- [[vertices_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,14 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 157]]
 
 ## Top bridge nodes
-- [[Op]] - degree 11, connects to 3 communities
-- [[codes()_1]] - degree 5, connects to 3 communities
-- [[ops()]] - degree 5, connects to 3 communities
+- [[XPart]] - degree 20, connects to 6 communities
+- [[XVertex]] - degree 6, connects to 3 communities

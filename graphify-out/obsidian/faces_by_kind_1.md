@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 95"
-location: "L17"
+community: "Community 55"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_55
 ---
 
 # faces_by_kind
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:17)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:51)
 
 ```cpp
-  std::uint64_t faces_by_kind[brep::kSurfaceKindCount] = {};
+  std::uint32_t unmeasured = 0;  // uses of an edge whose curve or surface is not an exact kind
+  std::uint32_t faces_by_kind[kSurfaceKindCount] = {};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Totals]] - `defines` [EXTRACTED]
+- [[SolidCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_55

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 27"
+community: "Community 75"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_75
 ---
 
 # BSplineCurve
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::BSplineCurve` · in [[model.h]] · [include/fieldgeom/brep/model.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:87)
+`fg::brep::BSplineCurve` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:87)
 
 ```cpp
 // A B-spline curve: `points.size() + degree + 1` knots, not decreasing. It runs over
@@ -33,29 +33,29 @@ struct BSplineCurve {
 - [[R4 B-spline curves of edges are read as data, for drawing and measuring only]] - `rationale_for` [INFERRED]
 - [[Unverified the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves]] - `references` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[by_definition()]] - `references` [EXTRACTED]
 - [[circle()]] - `references` [EXTRACTED]
 - [[cubic()]] - `references` [EXTRACTED]
 - [[cut()]] - `references` [EXTRACTED]
-- [[degree]] - `defines` [EXTRACTED]
+- [[degree_1]] - `defines` [EXTRACTED]
 - [[high()_1]] - `references` [EXTRACTED]
 - [[high()]] - `references` [EXTRACTED]
 - [[is_closed()]] - `references` [EXTRACTED]
-- [[knots]] - `defines` [EXTRACTED]
+- [[knots_1]] - `defines` [EXTRACTED]
 - [[low()_1]] - `references` [EXTRACTED]
 - [[low()]] - `references` [EXTRACTED]
-- [[model.h]] - `contains` [EXTRACTED]
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()_1]] - `references` [EXTRACTED]
 - [[point_at()_2]] - `references` [EXTRACTED]
-- [[points_4]] - `defines` [EXTRACTED]
+- [[points_6]] - `defines` [EXTRACTED]
 - [[quarter()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
-- [[uniform()]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[uniform()_1]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
-- [[weights]] - `defines` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
+- [[weights_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_75

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 143
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-accuracy()]] - code - bench/harness.h
-- [[dot-metrics()]] - code - bench/harness.h
-- [[dot-no_accuracy_reason()]] - code - bench/harness.h
-- [[Context]] - code - bench/harness.h
-- [[Metric]] - code - bench/harness.h
-- [[name_7]] - code - bench/harness.h
-- [[string_15]] - code
-- [[unit]] - code - bench/harness.h
-- [[value_3]] - code - bench/harness.h
-- [[vector_18]] - code
+- [[10,000 corrupted copies no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s]] - concept - docs/reports/P1.md
+- [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - concept - docs/specs/P1.md
+- [[ReaderFuzz]] - code
+- [[TEST()_9]] - code - tests/reader_fuzz_test.cpp
+- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
+- [[below()]] - code - tests/reader_fuzz_test.cpp
+- [[corrupt()]] - code - tests/reader_fuzz_test.cpp
+- [[mt19937_64_3]] - code
+- [[read_file()_4]] - code - tests/reader_fuzz_test.cpp
+- [[reader_fuzz_test.cpp]] - code - tests/reader_fuzz_test.cpp
+- [[size_t_7]] - code
+- [[string_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +35,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Expected Models Include]]
-- 5 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Edge Tessellation]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[string_15]] - degree 7, connects to 4 communities
-- [[Context]] - degree 12, connects to 3 communities
-- [[Metric]] - degree 8, connects to 2 communities
-- [[vector_18]] - degree 5, connects to 2 communities
-- [[dot-metrics()]] - degree 4, connects to 1 community
+- [[reader_fuzz_test.cpp]] - degree 23, connects to 9 communities
+- [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - degree 4, connects to 2 communities
+- [[TEST()_9]] - degree 6, connects to 1 community
+- [[10,000 corrupted copies no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s]] - degree 3, connects to 1 community

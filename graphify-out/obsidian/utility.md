@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 23"
+community: "Edge Tessellation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Edge_Tessellation
 ---
 
 # utility
@@ -19,7 +19,10 @@ tags:
 ## Connections
 - [[diagnostic.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
+- [[feature.cpp]] - `imports` [EXTRACTED]
+- [[featurecheck.cpp]] - `imports` [EXTRACTED]
 - [[harness.cpp]] - `imports` [EXTRACTED]
+- [[history.cpp]] - `imports` [EXTRACTED]
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
 - [[reader.cpp]] - `imports` [EXTRACTED]
@@ -28,4 +31,4 @@ tags:
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[source.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_23
+#graphify/concept #graphify/EXTRACTED #community/Edge_Tessellation

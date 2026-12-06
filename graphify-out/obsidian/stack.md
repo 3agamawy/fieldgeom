@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Product Readiness and Identity"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Product_Readiness_and_Identity
 ---
 
 # stack
@@ -24,4 +24,4 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:49](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[Scratch_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

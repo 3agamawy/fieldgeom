@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 61"
-location: "L51"
+community: "Community 56"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_56
 ---
 
 # components
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:51)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:64)
 
 ```cpp
-  graph::NodeId root;                     // v == 0: the import holds no solid
-  std::vector<graph::NodeId> components;  // per component of the assembly. v == 0: holds no solid
+  std::vector<Component> components;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Assembly]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_56

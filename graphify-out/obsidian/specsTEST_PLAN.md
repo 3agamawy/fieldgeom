@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "document"
-community: "Assembly Representation Mapping"
+community: "Community 45"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_45
 ---
 
 # specs/TEST_PLAN.md
@@ -17,8 +17,8 @@ File [docs/specs/TEST_PLAN.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/sp
 
 Recent commits:
 
-- 2026-12-03 · `22a93d7` · Add the P1 and P2 specs and keep the M1 spec as C1
-- 2026-12-03 · `2f62ad7` · Add M0 and M1 specifications and the test plan
+- 2026-12-03 · `22a93d70` · Add the P1 and P2 specs and keep the M1 spec as C1
+- 2026-12-03 · `2f62ad77` · Add M0 and M1 specifications and the test plan
 
 ### Full text
 
@@ -161,4 +161,4 @@ second evaluator without change, which is also how P3 compares the GPU with the 
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - `references` [EXTRACTED]
 - [[What an item's report contains]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/document #graphify/EXTRACTED #community/Community_45

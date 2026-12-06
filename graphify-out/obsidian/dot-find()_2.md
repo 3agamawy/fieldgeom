@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 5"
-location: "L127"
+community: "Community 46"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_46
 ---
 
 # .find()
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::ExchangeFile::find` · in [[part21.h]] · [include/fieldgeom/step/part21.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:127)
+`fg::graph::Graph::find` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:135](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:135)
 
 ```cpp
-  // Index into `instances` of the instance with this id, or -1 when the file defines none.
-  std::int64_t find(std::uint64_t id) const;
+  const Node* find(NodeId id) const;  // null when there is no such node
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `method` [EXTRACTED]
+- [[Graph]] - `method` [EXTRACTED]
+- [[Graphactive_inputs()]] - `calls` [EXTRACTED]
+- [[Graphvalidate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_46

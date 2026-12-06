@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 10"
-location: "L1390"
+community: "Community 0"
+location: "L1409"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Considered and not taken: converting a B-rep to a Boolean expression
@@ -21,7 +21,7 @@ tags:
 > |---|---|
 > | Snyder 1992, second pass | The plan for certified closest points on B-spline faces (section 4.10) |
 
-Open in VS Code: [docs/ARCHITECTURE.md:1456](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1456)
+Open in VS Code: [docs/ARCHITECTURE.md:1475](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1475)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1456](vscode://file/C:/Users/3agamawy/fie
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `conceptually_related_to` [INFERRED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_10
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 18"
+community: "Community 30"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_30
 ---
 
 # Graph
@@ -33,6 +33,8 @@ class Graph {
   // back an equal graph.
   Graph with_param(ParamId id, double value) const;
   Graph with_node(const Node& node) const;  // replaces the node that has node.id
+  // Without the node, and without every mention of it as an input. Its id is not given out again.
+  Graph without_node(NodeId id) const;
 
   // A graph from stored nodes and parameters, with the ids they were stored with
   // (graph/shape.h). False, with `out` untouched, unless the ids are above 0 and increasing and
@@ -79,18 +81,19 @@ class Graph {
 - [[dot-add_face_set()]] - `method` [EXTRACTED]
 - [[dot-add_param()]] - `method` [EXTRACTED]
 - [[dot-classify()]] - `method` [EXTRACTED]
-- [[dot-find()_1]] - `method` [EXTRACTED]
+- [[dot-find()_2]] - `method` [EXTRACTED]
 - [[dot-find_param()]] - `method` [EXTRACTED]
 - [[dot-next_node_id()]] - `method` [EXTRACTED]
 - [[dot-next_param_id()]] - `method` [EXTRACTED]
 - [[dot-nodes()]] - `method` [EXTRACTED]
 - [[dot-params()]] - `method` [EXTRACTED]
-- [[dot-read()]] - `references` [EXTRACTED]
+- [[dot-read()]] - `references` [INFERRED]
 - [[dot-restore()]] - `method` [EXTRACTED]
 - [[dot-validate()]] - `method` [EXTRACTED]
 - [[dot-value()]] - `method` [EXTRACTED]
 - [[dot-with_node()]] - `method` [EXTRACTED]
 - [[dot-with_param()]] - `method` [EXTRACTED]
+- [[dot-without_node()]] - `method` [EXTRACTED]
 - [[Block]] - `references` [EXTRACTED]
 - [[Classifier]] - `references` [EXTRACTED]
 - [[Graphactive_inputs()]] - `method` [EXTRACTED]
@@ -105,46 +108,63 @@ class Graph {
 - [[Graphvalue()]] - `method` [EXTRACTED]
 - [[Graphwith_node()]] - `method` [EXTRACTED]
 - [[Graphwith_param()]] - `method` [EXTRACTED]
+- [[Graphwithout_node()]] - `method` [EXTRACTED]
 - [[Lowering]] - `references` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[Scene_1]] - `references` [EXTRACTED]
 - [[Shape]] - `references` [EXTRACTED]
-- [[TEST()_19]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `references` [EXTRACTED]
 - [[Twin]] - `references` [EXTRACTED]
+- [[apply()]] - `references` [INFERRED]
 - [[block_with_hole()]] - `references` [INFERRED]
-- [[box()_1]] - `references` [EXTRACTED]
+- [[block_with_hole()_2]] - `references` [INFERRED]
+- [[box()_2]] - `references` [EXTRACTED]
+- [[box()]] - `references` [EXTRACTED]
 - [[box_between()]] - `references` [EXTRACTED]
 - [[build()]] - `references` [EXTRACTED]
 - [[changes_sign_near()]] - `references` [EXTRACTED]
 - [[check_node()]] - `references` [EXTRACTED]
 - [[codes()_2]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
+- [[combine()]] - `references` [EXTRACTED]
 - [[compile()]] - `references` [EXTRACTED]
+- [[cone()]] - `references` [EXTRACTED]
+- [[count_references()]] - `references` [EXTRACTED]
+- [[cylinder()]] - `references` [EXTRACTED]
 - [[cylinder_at()]] - `references` [EXTRACTED]
-- [[frame_of()]] - `references` [EXTRACTED]
+- [[face_text()_1]] - `references` [EXTRACTED]
+- [[frame_of()_1]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[half_space()]] - `references` [EXTRACTED]
 - [[has_kind()]] - `references` [EXTRACTED]
 - [[kernel_sizes()]] - `references` [EXTRACTED]
 - [[moved()]] - `references` [EXTRACTED]
-- [[name()]] - `references` [INFERRED]
+- [[name()_1]] - `references` [INFERRED]
 - [[next_node_]] - `defines` [EXTRACTED]
 - [[next_param_]] - `defines` [EXTRACTED]
+- [[node_text()_1]] - `references` [EXTRACTED]
+- [[node_text()]] - `references` [EXTRACTED]
+- [[nodes_under()]] - `references` [EXTRACTED]
 - [[one_of_everything()]] - `references` [INFERRED]
+- [[owner_of()]] - `references` [EXTRACTED]
 - [[part_twin()]] - `references` [EXTRACTED]
-- [[place()]] - `references` [EXTRACTED]
+- [[place()_1]] - `references` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
 - [[plain_field()]] - `references` [EXTRACTED]
 - [[random_part()]] - `references` [EXTRACTED]
 - [[random_tree()]] - `references` [EXTRACTED]
+- [[reaches()]] - `references` [EXTRACTED]
+- [[resolve()]] - `references` [EXTRACTED]
 - [[sides()]] - `references` [EXTRACTED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [INFERRED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
+- [[validate()]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
+- [[write_json()_1]] - `references` [INFERRED]
+- [[write_text()_1]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_30

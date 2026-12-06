@@ -1,11 +1,11 @@
 ---
 type: community
-members: 85
+members: 86
 ---
 
 # STEP Attribute Names
 
-**Members:** 85 nodes
+**Members:** 86 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,91 +16,92 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Attrs]] - code - src/step/reader_impl.h
-- [[axis]] - code - src/step/reader_impl.h
-- [[basis_curve]] - code - src/step/reader_impl.h
-- [[bound]] - code - src/step/reader_impl.h
-- [[bound_orientation]] - code - src/step/reader_impl.h
-- [[cfs_faces]] - code - src/step/reader_impl.h
-- [[circle_radius]] - code - src/step/reader_impl.h
-- [[closed_shell_element]] - code - src/step/reader_impl.h
-- [[cone_radius]] - code - src/step/reader_impl.h
-- [[cone_semi_angle]] - code - src/step/reader_impl.h
-- [[conic_position]] - code - src/step/reader_impl.h
-- [[context_of_items]] - code - src/step/reader_impl.h
-- [[control_points_list]] - code - src/step/reader_impl.h
-- [[conversion_factor]] - code - src/step/reader_impl.h
-- [[coordinates]] - code - src/step/reader_impl.h
-- [[curve_3d]] - code - src/step/reader_impl.h
-- [[cylinder_radius]] - code - src/step/reader_impl.h
-- [[dimensions]] - code - src/step/reader_impl.h
-- [[direction_ratios]] - code - src/step/reader_impl.h
-- [[edge_element]] - code - src/step/reader_impl.h
-- [[edge_end]] - code - src/step/reader_impl.h
-- [[edge_geometry]] - code - src/step/reader_impl.h
-- [[edge_list]] - code - src/step/reader_impl.h
-- [[edge_orientation]] - code - src/step/reader_impl.h
-- [[edge_same_sense]] - code - src/step/reader_impl.h
-- [[edge_start]] - code - src/step/reader_impl.h
-- [[face_bounds]] - code - src/step/reader_impl.h
-- [[face_geometry]] - code - src/step/reader_impl.h
-- [[face_same_sense]] - code - src/step/reader_impl.h
-- [[formation]] - code - src/step/reader_impl.h
-- [[item_name]] - code - src/step/reader_impl.h
-- [[knot_multiplicities]] - code - src/step/reader_impl.h
-- [[line_dir]] - code - src/step/reader_impl.h
-- [[line_pnt]] - code - src/step/reader_impl.h
-- [[location]] - code - src/step/reader_impl.h
-- [[loop_vertex]] - code - src/step/reader_impl.h
-- [[major_radius]] - code - src/step/reader_impl.h
-- [[mapped_representation]] - code - src/step/reader_impl.h
-- [[mapping_origin]] - code - src/step/reader_impl.h
-- [[mapping_source]] - code - src/step/reader_impl.h
-- [[mapping_target]] - code - src/step/reader_impl.h
-- [[minor_radius]] - code - src/step/reader_impl.h
-- [[of_product]] - code - src/step/reader_impl.h
-- [[outer]] - code - src/step/reader_impl.h
-- [[product_id]] - code - src/step/reader_impl.h
-- [[product_name]] - code - src/step/reader_impl.h
-- [[property_definition]] - code - src/step/reader_impl.h
-- [[ref_direction]] - code - src/step/reader_impl.h
-- [[related]] - code - src/step/reader_impl.h
-- [[relating]] - code - src/step/reader_impl.h
-- [[rep_1]] - code - src/step/reader_impl.h
-- [[rep_2]] - code - src/step/reader_impl.h
-- [[rep_items]] - code - src/step/reader_impl.h
-- [[rep_name]] - code - src/step/reader_impl.h
-- [[representation_definition]] - code - src/step/reader_impl.h
-- [[representation_relation]] - code - src/step/reader_impl.h
-- [[represented_product_relation]] - code - src/step/reader_impl.h
-- [[semi_axis_1]] - code - src/step/reader_impl.h
-- [[semi_axis_2]] - code - src/step/reader_impl.h
-- [[shell_orientation]] - code - src/step/reader_impl.h
-- [[si_name]] - code - src/step/reader_impl.h
-- [[si_prefix]] - code - src/step/reader_impl.h
-- [[sphere_radius]] - code - src/step/reader_impl.h
-- [[spline_degree]] - code - src/step/reader_impl.h
-- [[spline_knots]] - code - src/step/reader_impl.h
-- [[surface_points]] - code - src/step/reader_impl.h
-- [[surface_position]] - code - src/step/reader_impl.h
-- [[surface_u_degree]] - code - src/step/reader_impl.h
-- [[surface_v_degree]] - code - src/step/reader_impl.h
-- [[surface_weights]] - code - src/step/reader_impl.h
-- [[transform_item_1]] - code - src/step/reader_impl.h
-- [[transform_item_2]] - code - src/step/reader_impl.h
-- [[transformation_operator]] - code - src/step/reader_impl.h
-- [[uncertainty]] - code - src/step/reader_impl.h
-- [[unit_component]] - code - src/step/reader_impl.h
-- [[unit_name]] - code - src/step/reader_impl.h
-- [[units_2]] - code - src/step/reader_impl.h
-- [[usage_id]] - code - src/step/reader_impl.h
-- [[usage_name]] - code - src/step/reader_impl.h
-- [[used_representation]] - code - src/step/reader_impl.h
-- [[value_component]] - code - src/step/reader_impl.h
-- [[vector_orientation]] - code - src/step/reader_impl.h
-- [[vertex_geometry]] - code - src/step/reader_impl.h
-- [[voids]] - code - src/step/reader_impl.h
-- [[weights_data]] - code - src/step/reader_impl.h
+- [[dot-Parser()]] - code - src/core/json_value.cpp
+- [[dot-Reader()]] - code - src/graph/shape.cpp
+- [[dot-append_utf8()]] - code - src/core/json_value.cpp
+- [[dot-array()]] - code - src/core/json_value.cpp
+- [[dot-datum()]] - code - src/graph/shape.cpp
+- [[dot-document()]] - code - src/core/json_value.cpp
+- [[dot-fail()_1]] - code - src/graph/shape.cpp
+- [[dot-fail()_2]] - code - src/core/json_value.cpp
+- [[dot-feature()]] - code - src/graph/shape.cpp
+- [[dot-get()]] - code - include/fieldgeom/core/json_value.h
+- [[dot-hex4()]] - code - src/core/json_value.cpp
+- [[dot-id()]] - code - src/graph/shape.cpp
+- [[dot-known()]] - code - src/graph/shape.cpp
+- [[dot-member()]] - code - src/graph/shape.cpp
+- [[dot-more()]] - code - src/core/json_value.cpp
+- [[dot-node()]] - code - src/graph/shape.cpp
+- [[dot-number()_2]] - code - src/core/json_value.cpp
+- [[dot-object()]] - code - src/core/json_value.cpp
+- [[dot-param()]] - code - src/graph/shape.cpp
+- [[dot-peek()_1]] - code - src/core/json_value.cpp
+- [[dot-read()]] - code - src/graph/shape.cpp
+- [[dot-scalars()]] - code - src/graph/shape.cpp
+- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
+- [[dot-small()]] - code - src/graph/shape.cpp
+- [[dot-string()]] - code - src/core/json_value.cpp
+- [[dot-utf8()]] - code - src/core/json_value.cpp
+- [[dot-value()_1]] - code - src/core/json_value.cpp
+- [[dot-word()]] - code - src/core/json_value.cpp
+- [[Array_5]] - code - include/fieldgeom/core/json_value.h
+- [[Bool]] - code - include/fieldgeom/core/json_value.h
+- [[H3 the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used]] - rationale - docs/DECISIONS.md
+- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
+- [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - rationale - docs/DECISIONS.md
+- [[JsonError]] - code - include/fieldgeom/core/json_value.h
+- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValue]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValueget()]] - code - src/core/json_value.cpp
+- [[Node_2]] - code
+- [[Null]] - code - include/fieldgeom/core/json_value.h
+- [[Number_1]] - code - include/fieldgeom/core/json_value.h
+- [[Object]] - code - include/fieldgeom/core/json_value.h
+- [[Parser]] - code - src/core/json_value.cpp
+- [[Reader_1]] - code - src/graph/shape.cpp
+- [[Shape_3]] - code
+- [[String_62]] - code - include/fieldgeom/core/json_value.h
+- [[Type]] - code - include/fieldgeom/core/json_value.h
+- [[at_]] - code - src/core/json_value.cpp
+- [[column]] - code - include/fieldgeom/core/json_value.h
+- [[count]] - code - include/fieldgeom/core/json_value.h
+- [[flag]] - code - include/fieldgeom/core/json_value.h
+- [[from_json()]] - code - src/graph/shape.cpp
+- [[hex_to()]] - code - src/graph/shape.cpp
+- [[initializer_list]] - code
+- [[is_count]] - code - include/fieldgeom/core/json_value.h
+- [[items]] - code - include/fieldgeom/core/json_value.h
+- [[known_kinds()]] - code - src/graph/shape.cpp
+- [[line]] - code - include/fieldgeom/core/json_value.h
+- [[line_1]] - code - include/fieldgeom/core/json_value.h
+- [[line_]] - code - src/core/json_value.cpp
+- [[line_start_]] - code - src/core/json_value.cpp
+- [[looks_like_shape()]] - code - src/graph/shape.cpp
+- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
+- [[max_depth]] - code - include/fieldgeom/core/json_value.h
+- [[members]] - code - include/fieldgeom/core/json_value.h
+- [[message]] - code - include/fieldgeom/core/json_value.h
+- [[node_lines_]] - code - src/graph/shape.cpp
+- [[number]] - code - include/fieldgeom/core/json_value.h
+- [[ok_]] - code - src/graph/shape.cpp
+- [[parse_json()]] - code - src/core/json_value.cpp
+- [[size_t]] - code
+- [[size_t_1]] - code
+- [[string]] - code
+- [[string_1]] - code
+- [[string_2]] - code
+- [[string_view]] - code
+- [[string_view_1]] - code
+- [[text]] - code - include/fieldgeom/core/json_value.h
+- [[text_]] - code - src/core/json_value.cpp
+- [[type_name()]] - code - src/graph/shape.cpp
+- [[uint32_t]] - code
+- [[uint32_t_1]] - code
+- [[uint32_t_2]] - code
+- [[uint64_t]] - code
+- [[uint64_t_1]] - code
+- [[vector]] - code
+- [[vector_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -110,9 +111,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 9 edges to [[_COMMUNITY_Edge Tessellation]]
+- 5 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Byte Sources]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[Attrs]] - degree 87, connects to 3 communities
+- [[Reader_1]] - degree 20, connects to 3 communities
+- [[dot-read()]] - degree 13, connects to 3 communities
+- [[JsonValue]] - degree 33, connects to 2 communities
+- [[dot-datum()]] - degree 10, connects to 2 communities
+- [[dot-feature()]] - degree 10, connects to 2 communities

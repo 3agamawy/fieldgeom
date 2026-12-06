@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L639"
+community: "View Page Builder"
+location: "L640"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/View_Page_Builder
 ---
 
 # What each status promises: certified, bound-only, unknown
@@ -69,7 +69,7 @@ tags:
 > to NumPy and to a network request without copies or chatter.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:640](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:640)
+Open in VS Code: [docs/ARCHITECTURE.md:641](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:641)
 
 Groups it belongs to:
 
@@ -81,4 +81,4 @@ Groups it belongs to:
 - [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - `references` [EXTRACTED]
 - [[Pei 2026 Witnessed Boolean Contracts (preprint)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder

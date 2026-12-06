@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 144"
-location: "L1158"
+community: "Assembly Representation Mapping"
+location: "L1177"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_144
+  - community/Assembly_Representation_Mapping
 ---
 
 # Proposed web stack and licences: cpp-httplib, nlohmann/json, TypeScript, Vite, React, three.js; nothing copyleft
@@ -23,7 +23,7 @@ tags:
 > - The later blocks are sketched in `docs/PRODUCT_ROADMAP.md`. Nothing of them is built before its
 >   phase.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1158](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1158)
+Open in VS Code: [docs/ARCHITECTURE.md:1177](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1177)
 <!-- context:end -->
 
 ## Connections
@@ -40,4 +40,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1158](vscode://file/C:/Users/3agamawy/fie
 - [[cpp-httplib (MIT, planned for the service in P4)]] - `references` [INFERRED]
 - [[nlohmannjson (MIT, planned for the service and the project file)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_144
+#graphify/concept #graphify/INFERRED #community/Assembly_Representation_Mapping

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/extract_ref_text.py"
 type: "code"
-community: "Community 46"
+community: "Community 60"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_60
 ---
 
 # main()
@@ -52,4 +52,4 @@ def main() -> int:
 - [[argparse]] - `calls` [EXTRACTED]
 - [[extract_ref_text.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_60

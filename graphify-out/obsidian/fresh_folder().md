@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Parser Tests"
+community: "Brief, Phases and Plan"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Parser_Tests
+  - community/Brief_Phases_and_Plan
 ---
 
 # fresh_folder()
@@ -27,9 +27,9 @@ fs::path fresh_folder(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[path_4]] - `references` [EXTRACTED]
-- [[string_26]] - `references` [EXTRACTED]
+- [[path_3]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Parser_Tests
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Expected Shell Data"
+community: "Community 41"
 location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_41
 ---
 
 # distance_to()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.cpp]] · [src/brep/check.cpp:282](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:282)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:282](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:282)
 
 ```cpp
 double distance_to(const Surface& s, Vec3 p) noexcept {
@@ -50,10 +50,10 @@ double distance_to(const Surface& s, Vec3 p) noexcept {
 ## Connections
 - [[Surface]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[check()_1]] - `calls` [EXTRACTED]
-- [[check.cpp]] - `contains` [EXTRACTED]
+- [[brepcheck.cpp]] - `contains` [EXTRACTED]
+- [[check()_2]] - `calls` [EXTRACTED]
 - [[dot()_2]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 40"
+community: "Community 26"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_26
 ---
 
 # collect()
@@ -46,13 +46,13 @@ inline void collect(const Graph& g, NodeId id, const Frame3& frame, double scale
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Placed_1]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
-- [[frame_of()]] - `calls` [EXTRACTED]
-- [[is_primitive()]] - `calls` [EXTRACTED]
+- [[frame_of()_1]] - `calls` [EXTRACTED]
+- [[is_primitive()_2]] - `calls` [EXTRACTED]
 - [[kernel_sizes()]] - `calls` [EXTRACTED]
 - [[placed_primitives()]] - `calls` [EXTRACTED]
 - [[rotate()_1]] - `calls` [INFERRED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
-- [[to_world()_2]] - `calls` [INFERRED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[to_world()]] - `calls` [INFERRED]
+- [[vector_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_26

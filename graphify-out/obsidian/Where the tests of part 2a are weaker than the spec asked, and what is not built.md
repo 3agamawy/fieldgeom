@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Web Stack Licences"
+community: "Community 112"
 location: "L98"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_112
 ---
 
 # Where the tests of part 2a are weaker than the spec asked, and what is not built
@@ -38,4 +38,4 @@ Open in VS Code: [docs/reports/P2.md:98](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[reportsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/concept #graphify/EXTRACTED #community/Community_112

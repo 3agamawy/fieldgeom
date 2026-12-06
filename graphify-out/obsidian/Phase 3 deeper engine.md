@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Exchange-File Records"
+community: "Explainer Pages"
 location: "L74"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Explainer_Pages
 ---
 
 # Phase 3: deeper engine
@@ -36,4 +36,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:74](vscode://file/C:/Users/3agamawy/fiel
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

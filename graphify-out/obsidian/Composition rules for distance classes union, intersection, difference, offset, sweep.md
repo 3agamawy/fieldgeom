@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 17"
-location: "L193"
+community: "Community 0"
+location: "L194"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_0
 ---
 
 # Composition rules for distance classes: union, intersection, difference, offset, sweep
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 3. Field graph › 3.2 Distance classes
 > Composition rules ("weaker" picks the weaker of two kinds; E, L, U abbreviate the kinds):
 
-Open in VS Code: [docs/ARCHITECTURE.md:193](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:193)
+Open in VS Code: [docs/ARCHITECTURE.md:194](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:194)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:193](vscode://file/C:/Users/3agamawy/fiel
 - [[Stock = base minus the union of sweeps exact inside, lower bound outside]] - `references` [EXTRACTED]
 - [[Wang et al. 2024 Implicit Swept Volume SDF]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_17
+#graphify/concept #graphify/EXTRACTED #community/Community_0

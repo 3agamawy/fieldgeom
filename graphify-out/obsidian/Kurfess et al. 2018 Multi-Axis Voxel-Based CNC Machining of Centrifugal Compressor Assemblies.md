@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 10"
+community: "Community 0"
 location: "L548"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Kurfess et al. 2018: Multi-Axis Voxel-Based CNC Machining of Centrifugal Compressor Assemblies
@@ -52,4 +52,4 @@ Groups it belongs to:
 - [[Priority B papers]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_10
+#graphify/paper #graphify/EXTRACTED #community/Community_0

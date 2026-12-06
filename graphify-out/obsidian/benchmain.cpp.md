@@ -1,12 +1,12 @@
 ---
 source_file: "bench/main.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_43
 ---
 
 # bench/main.cpp
@@ -18,8 +18,8 @@ File [bench/main.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/main.cpp) 
 
 Recent commits:
 
-- 2026-12-05 · `29f2f83` · bench: time per answer for the bracket and the assembly
-- 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-05 · `29f2f83e` · bench: time per answer for the bracket and the assembly
+- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 > [!abstract]- Full source (84 lines)
 > ```cpp
@@ -122,9 +122,9 @@ Recent commits:
 - [[probe_model()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[span_12]] - `imports` [EXTRACTED]
+- [[span_15]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_43

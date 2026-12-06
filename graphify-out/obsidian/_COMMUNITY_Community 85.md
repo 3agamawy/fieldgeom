@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 85
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[Block]] - code - tests/eval_test.cpp
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval]] - code
-- [[OffsetsScaleAndComplement]] - code
-- [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_21]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[block_1]] - code - tests/eval_test.cpp
-- [[block_with_hole()_1]] - code - tests/eval_test.cpp
-- [[g_3]] - code - tests/eval_test.cpp
-- [[hole]] - code - tests/eval_test.cpp
-- [[part_6]] - code - tests/eval_test.cpp
+- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
+- [[dot-finish()]] - code - include/fieldgeom/core/sha256.h
+- [[dot-update()]] - code - include/fieldgeom/core/sha256.h
+- [[Digest]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256block()]] - code - src/core/sha256.cpp
+- [[Sha256finish()]] - code - src/core/sha256.cpp
+- [[Sha256update()]] - code - src/core/sha256.cpp
+- [[array_4]] - code
+- [[buffer_]] - code - include/fieldgeom/core/sha256.h
+- [[bytes_]] - code - include/fieldgeom/core/sha256.h
+- [[filled_]] - code - include/fieldgeom/core/sha256.h
+- [[sha256()]] - code - src/core/sha256.cpp
+- [[size_t_14]] - code
+- [[span_11]] - code
+- [[state_]] - code - include/fieldgeom/core/sha256.h
+- [[string_57]] - code
+- [[to_hex()]] - code - src/core/sha256.cpp
+- [[uint32_t_35]] - code
+- [[uint64_t_30]] - code
+- [[uint8_t_6]] - code
+- [[uint8_t_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,15 +45,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 177]]
 
 ## Top bridge nodes
-- [[TEST()_21]] - degree 21, connects to 6 communities
-- [[Block]] - degree 8, connects to 3 communities
-- [[block_with_hole()_1]] - degree 3, connects to 1 community
+- [[Sha256]] - degree 21, connects to 4 communities
+- [[Digest]] - degree 6, connects to 3 communities
+- [[to_hex()]] - degree 4, connects to 2 communities
+- [[Sha256update()]] - degree 5, connects to 1 community
+- [[sha256()]] - degree 5, connects to 1 community

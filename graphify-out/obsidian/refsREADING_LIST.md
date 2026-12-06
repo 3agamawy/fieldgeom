@@ -1,11 +1,11 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "document"
-community: "Community 17"
+community: "Community 0"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_0
 ---
 
 # refs/READING_LIST.md
@@ -17,9 +17,9 @@ File [docs/refs/READING_LIST.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/
 
 Recent commits:
 
-- 2026-12-04 · `ade89c4` · docs: two references retrieved in a third try; four still missing
-- 2026-12-03 · `a804584` · Record the second reading pass
-- 2026-12-03 · `c125a6c` · Add reading list and list of missing references
+- 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
+- 2026-12-03 · `a8045849` · Record the second reading pass
+- 2026-12-03 · `c125a6c1` · Add reading list and list of missing references
 
 ### Full text
 
@@ -1394,4 +1394,4 @@ Claims as worded in brief version 2.
 - [[referencesREADME]] - `references` [EXTRACTED]
 - [[refsMISSING]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_17
+#graphify/document #graphify/EXTRACTED #community/Community_0

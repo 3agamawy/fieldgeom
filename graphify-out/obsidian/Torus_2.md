@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Expected Face Loops"
-location: "L40"
+community: "Expected Edge Data"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Expected_Edge_Data
 ---
 
 # Torus
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:40)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:71)
 
 ```cpp
-  Torus,  // these five are exact
+  Torus,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceKind]] - `case_of` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

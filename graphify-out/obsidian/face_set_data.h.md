@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 87"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Edge_Tessellation
 ---
 
 # face_set_data.h
@@ -18,7 +18,7 @@ File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/br
 
 Recent commits:
 
-- 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
 
@@ -158,6 +158,7 @@ Opening comment:
 - [[PVertex]] - `contains` [EXTRACTED]
 - [[TrimUse]] - `contains` [EXTRACTED]
 - [[both()]] - `contains` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.cpp]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
@@ -166,12 +167,11 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
 - [[positive()]] - `contains` [EXTRACTED]
 - [[to_frame()]] - `contains` [EXTRACTED]
 - [[trim.cpp]] - `imports` [EXTRACTED]
 - [[turn()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

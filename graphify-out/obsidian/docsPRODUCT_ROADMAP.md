@@ -1,11 +1,11 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "document"
-community: "Community 110"
+community: "Explainer Pages"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Explainer_Pages
 ---
 
 # docs/PRODUCT_ROADMAP.md
@@ -17,8 +17,8 @@ File [docs/PRODUCT_ROADMAP.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PR
 
 Recent commits:
 
-- 2026-12-05 · `3d4ec6f` · docs: step 2 starts, with fields without STEP and the feature layer
-- 2026-12-03 · `f2f02f1` · Add the product roadmap proposal for Phase 4
+- 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
+- 2026-12-03 · `f2f02f1e` · Add the product roadmap proposal for Phase 4
 
 ### Full text
 
@@ -192,4 +192,4 @@ what lets a toolpath, a dimension or an inspection item say "my input changed" a
 - [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - `references` [EXTRACTED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_110
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

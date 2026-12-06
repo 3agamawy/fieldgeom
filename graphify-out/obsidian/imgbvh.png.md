@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/img/bvh.png"
 type: "image"
-community: "Reader Core"
+community: "Exchange-File Records"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Exchange-File_Records
 ---
 
 # img/bvh.png
@@ -26,4 +26,4 @@ Shown in: [[README|README.md]]
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - `references` [EXTRACTED]
 - [[interactivesw04-bvh.html]] - `references` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Reader_Core
+#graphify/image #graphify/EXTRACTED #community/Exchange-File_Records

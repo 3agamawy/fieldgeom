@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 18"
-location: "L127"
+community: "Community 30"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_30
 ---
 
 # .restore()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::restore` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:127)
+`fg::graph::Graph::restore` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:129)
 
 ```cpp
   // A graph from stored nodes and parameters, with the ids they were stored with
@@ -28,4 +28,4 @@ tags:
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_30

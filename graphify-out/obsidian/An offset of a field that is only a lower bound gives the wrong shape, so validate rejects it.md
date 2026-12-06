@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 17"
-location: "L220"
+community: "Community 0"
+location: "L221"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_0
 ---
 
 # An offset of a field that is only a lower bound gives the wrong shape, so validate rejects it
@@ -21,7 +21,7 @@ tags:
 >   rejects a node with `complete` = false as the input of any operation that needs a true shape,
 >   and names the faces responsible.
 
-Open in VS Code: [docs/ARCHITECTURE.md:220](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:220)
+Open in VS Code: [docs/ARCHITECTURE.md:221](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:221)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:220](vscode://file/C:/Users/3agamawy/fiel
 - [[Composition rules for distance classes union, intersection, difference, offset, sweep]] - `references` [EXTRACTED]
 - [[M7 CAD modeling layer]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_17
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

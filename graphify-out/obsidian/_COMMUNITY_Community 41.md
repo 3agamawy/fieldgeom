@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 33
 ---
 
 # Community 41
 
-**Members:** 29 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,35 +14,39 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-file()]] - code - tools/gen_step_fixtures.py
-- [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
-- [[The transform first b, then a.]] - rationale - tools/gen_step_fixtures.py
-- [[What a reader holds after converting a written value (v  k)  k.]] - rationale - tools/gen_step_fixtures.py
-- [[Writes one solid. Returns (its instance, what the tests expect of it).]] - rationale - tools/gen_step_fixtures.py
-- [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - rationale - tools/gen_step_fixtures.py
-- [[compose()]] - code - tools/gen_step_fixtures.py
-- [[cstr()]] - code - tools/gen_step_fixtures.py
-- [[dump_geo()]] - code - tools/gen_step_fixtures.py
-- [[dump_part()]] - code - tools/gen_step_fixtures.py
-- [[emit_solid()]] - code - tools/gen_step_fixtures.py
-- [[expand()]] - code - tools/gen_step_fixtures.py
-- [[find()]] - code - tools/gen_step_fixtures.py
-- [[flag()]] - code - tools/gen_step_fixtures.py
-- [[frame12()]] - code - tools/gen_step_fixtures.py
-- [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
-- [[grow()]] - code - tools/gen_step_fixtures.py
-- [[hx()]] - code - tools/gen_step_fixtures.py
-- [[inverse()]] - code - tools/gen_step_fixtures.py
-- [[lengths()]] - code - tools/gen_step_fixtures.py
-- [[open_shell()]] - code - tools/gen_step_fixtures.py
-- [[pcurve()]] - code - tools/gen_step_fixtures.py
-- [[place()_1]] - code - tools/gen_step_fixtures.py
-- [[reversed_loop()]] - code - tools/gen_step_fixtures.py
-- [[rotate()]] - code - tools/gen_step_fixtures.py
-- [[scaled()]] - code - tools/gen_step_fixtures.py
-- [[shell_stats()]] - code - tools/gen_step_fixtures.py
-- [[to_world()]] - code - tools/gen_step_fixtures.py
-- [[vec3()]] - code - tools/gen_step_fixtures.py
+- [[KnownPoint]] - code - src/brep/face_set_data.h
+- [[Vec3]] - code - include/fieldgeom/core/vec.h
+- [[any_perpendicular()]] - code - src/core/vec.cpp
+- [[brepcheck.cpp]] - code - src/brep/check.cpp
+- [[check()_2]] - code - src/brep/check.cpp
+- [[check_shell()]] - code - src/brep/check.cpp
+- [[cross()_2]] - code - include/fieldgeom/core/vec.h
+- [[distance_to()]] - code - src/brep/check.cpp
+- [[distance_to_polyline()]] - code - tests/spline_test.cpp
+- [[distance_to_segment()]] - code - tests/spline_test.cpp
+- [[dot()_2]] - code - include/fieldgeom/core/vec.h
+- [[inside]] - code - src/brep/face_set_data.h
+- [[is_exact()_1]] - code - src/brep/model.cpp
+- [[is_finite()]] - code - include/fieldgeom/core/vec.h
+- [[length_of()]] - code - tests/spline_test.cpp
+- [[make_frame()_1]] - code - src/core/vec.cpp
+- [[norm()_2]] - code - include/fieldgeom/core/vec.h
+- [[number()_3]] - code - src/brep/check.cpp
+- [[numeric]] - concept
+- [[operator+()_1]] - code - include/fieldgeom/core/vec.h
+- [[orthonormality_error()]] - code - src/core/vec.cpp
+- [[parameter_of()]] - code - src/brep/check.cpp
+- [[planar_area()]] - code - src/brep/check.cpp
+- [[point_6]] - code - src/brep/face_set_data.h
+- [[point_at()_1]] - code - src/brep/check.cpp
+- [[ref()_1]] - code - src/brep/check.cpp
+- [[string_38]] - code
+- [[valid()]] - code - src/brep/check.cpp
+- [[vec.cpp]] - code - src/core/vec.cpp
+- [[vector_37]] - code
+- [[x_5]] - code - include/fieldgeom/core/vec.h
+- [[y_4]] - code - include/fieldgeom/core/vec.h
+- [[z_4]] - code - include/fieldgeom/core/vec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,18 +56,68 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 17 edges to [[_COMMUNITY_Community 26]]
-- 11 edges to [[_COMMUNITY_API Tests]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 91]]
+- 12 edges to [[_COMMUNITY_Community 26]]
+- 12 edges to [[_COMMUNITY_Edge Tessellation]]
+- 9 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 9 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 8 edges to [[_COMMUNITY_Community 33]]
+- 8 edges to [[_COMMUNITY_Community 75]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Expected Shell Data]]
+- 7 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_CLI Tests]]
+- 6 edges to [[_COMMUNITY_Community 74]]
+- 5 edges to [[_COMMUNITY_JSON Writer]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Damage Records]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 138]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_B-spline Forms]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Geometry Reader]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Byte Sources]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
 - 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[gen_step_fixtures.py]] - degree 65, connects to 8 communities
-- [[emit_solid()]] - degree 19, connects to 4 communities
-- [[place()_1]] - degree 5, connects to 2 communities
-- [[open_shell()]] - degree 3, connects to 2 communities
-- [[scaled()]] - degree 6, connects to 1 community
+- [[Vec3]] - degree 131, connects to 46 communities
+- [[brepcheck.cpp]] - degree 17, connects to 6 communities
+- [[check()_2]] - degree 17, connects to 5 communities
+- [[check_shell()]] - degree 9, connects to 5 communities
+- [[any_perpendicular()]] - degree 8, connects to 4 communities

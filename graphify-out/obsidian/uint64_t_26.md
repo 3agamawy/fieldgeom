@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Geometry Data"
+community: "Expected Part Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Expected_Part_Data
 ---
 
 # uint64_t
@@ -20,4 +20,4 @@ tags:
 - [[Builder_1]] - `references` [EXTRACTED]
 - [[add_capped()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

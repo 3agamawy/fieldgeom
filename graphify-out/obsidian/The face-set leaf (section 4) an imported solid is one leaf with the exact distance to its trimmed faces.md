@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "JSON Writer"
-location: "L235"
+community: "Exchange-File Records"
+location: "L236"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # The face-set leaf (section 4): an imported solid is one leaf with the exact distance to its trimmed faces
@@ -80,7 +80,7 @@ tags:
 >
 > *… 283 more lines in the source.*
 
-Open in VS Code: [docs/ARCHITECTURE.md:235](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:235)
+Open in VS Code: [docs/ARCHITECTURE.md:236](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:236)
 
 Groups it belongs to:
 
@@ -108,4 +108,4 @@ Groups it belongs to:
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer
+#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records

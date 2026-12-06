@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 16"
 location: "L321"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_16
 ---
 
 # face_name()
@@ -41,10 +41,10 @@ std::string_view face_name(Shape s, std::uint32_t face) {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_5]] - `references` [EXTRACTED]
-- [[face_count()]] - `calls` [EXTRACTED]
+- [[Shape_8]] - `references` [EXTRACTED]
+- [[face_count()_1]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_16

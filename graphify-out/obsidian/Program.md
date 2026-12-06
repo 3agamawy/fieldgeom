@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 52"
+community: "Community 76"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_76
 ---
 
 # Program
@@ -29,9 +29,11 @@ struct Program {
 <!-- context:end -->
 
 ## Connections
+- [[dot-Checker()]] - `references` [EXTRACTED]
 - [[dot-Lowering()]] - `references` [EXTRACTED]
 - [[dot-Reference()]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
+- [[Checker]] - `references` [EXTRACTED]
 - [[Compiled]] - `references` [EXTRACTED]
 - [[DistanceClass]] - `references` [EXTRACTED]
 - [[FaceSet]] - `references` [EXTRACTED]
@@ -46,12 +48,16 @@ struct Program {
 - [[Scene]] - `references` [EXTRACTED]
 - [[bounds_2]] - `defines` [EXTRACTED]
 - [[build()]] - `references` [EXTRACTED]
+- [[check()]] - `references` [EXTRACTED]
 - [[closest_point()]] - `references` [EXTRACTED]
+- [[compiled()]] - `references` [EXTRACTED]
+- [[coverage()]] - `references` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
+- [[face_count()]] - `references` [EXTRACTED]
 - [[face_sets]] - `defines` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
-- [[instances_1]] - `defines` [EXTRACTED]
+- [[instances_4]] - `defines` [EXTRACTED]
 - [[leaf_eval()]] - `references` [EXTRACTED]
 - [[leaf_range()]] - `references` [EXTRACTED]
 - [[leaves]] - `defines` [EXTRACTED]
@@ -60,11 +66,12 @@ struct Program {
 - [[probe()]] - `references` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[root_class]] - `defines` [EXTRACTED]
-- [[run()_3]] - `references` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
+- [[run()_2]] - `references` [EXTRACTED]
+- [[sample_leaf()]] - `references` [EXTRACTED]
+- [[shared_ptr_11]] - `references` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[tape]] - `defines` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_76

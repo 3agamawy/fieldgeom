@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 111"
-location: "L71"
+community: "Community 10"
+location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_10
 ---
 
 # b
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:71)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:436](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:436)
 
 ```cpp
-  std::uint32_t b = 0;
+  std::uint64_t curve = 0;  // the id of that curve
+  std::string a, b;         // the ids of the points at the edge's two ends
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Instr]] - `defines` [EXTRACTED]
+- [[Box]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_10

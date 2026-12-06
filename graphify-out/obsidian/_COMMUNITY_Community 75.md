@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Community 75
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_1]] - code - tests/report_test.cpp
-- [[ImportResult]] - code - include/fieldgeom/io/importer.h
-- [[Transform_2]] - code - include/fieldgeom/core/vec.h
-- [[accounting_1]] - code - include/fieldgeom/io/importer.h
-- [[assembly_1]] - code - include/fieldgeom/io/importer.h
-- [[cancelled_3]] - code - include/fieldgeom/io/importer.h
-- [[census]] - code - include/fieldgeom/io/importer.h
-- [[diagnostics_4]] - code - include/fieldgeom/io/importer.h
-- [[file_2]] - code - include/fieldgeom/io/importer.h
-- [[function_3]] - code
-- [[importer.cpp]] - code - src/io/importer.cpp
-- [[max_2]] - code - tests/report_test.cpp
-- [[measure()]] - code - src/io/report.cpp
-- [[min_2]] - code - tests/report_test.cpp
-- [[parts]] - code - include/fieldgeom/io/importer.h
-- [[placed_3]] - code - tests/report_test.cpp
-- [[uint32_t_33]] - code
-- [[uint64_t_21]] - code
-- [[uint64_t_22]] - code
-- [[visit()]] - code - src/io/importer.cpp
-- [[walk()]] - code - tests/report_test.cpp
+- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
+- [[Surface_8]] - code
+- [[cubic()]] - code - tests/spline_test.cpp
+- [[cut()]] - code - src/brep/tessellate.cpp
+- [[degree_1]] - code - include/fieldgeom/brep/model.h
+- [[distance_to_chord()]] - code - src/brep/tessellate.cpp
+- [[edge_polyline()]] - code - src/brep/tessellate.cpp
+- [[high()_1]] - code - src/brep/tessellate.cpp
+- [[holds_apex()]] - code - src/brep/tessellate.cpp
+- [[is_closed()]] - code - src/brep/tessellate.cpp
+- [[knots_1]] - code - include/fieldgeom/brep/model.h
+- [[low()_1]] - code - src/brep/tessellate.cpp
+- [[parameter_of()_1]] - code - src/brep/tessellate.cpp
+- [[point_at()_2]] - code - src/brep/tessellate.cpp
+- [[points_6]] - code - include/fieldgeom/brep/model.h
+- [[quarter()]] - code - tests/spline_test.cpp
+- [[reach_of()]] - code - src/brep/tessellate.cpp
+- [[spline_polyline()]] - code - src/brep/tessellate.cpp
+- [[stretch()]] - code - src/brep/tessellate.cpp
+- [[tessellate.cpp]] - code - src/brep/tessellate.cpp
+- [[uniform()_1]] - code - tests/spline_test.cpp
+- [[usable()]] - code - src/brep/tessellate.cpp
+- [[vector_55]] - code
+- [[weights_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,40 +47,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Edge Tessellation]]
-- 6 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Real Files Tests]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Expected Part Data]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_View Check Script]]
-- 1 edge to [[_COMMUNITY_Parameter Value Kinds]]
+- 8 edges to [[_COMMUNITY_Community 41]]
+- 7 edges to [[_COMMUNITY_Community 33]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 106]]
+- 5 edges to [[_COMMUNITY_Edge Tessellation]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
 - 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[ImportResult]] - degree 53, connects to 25 communities
-- [[visit()]] - degree 7, connects to 3 communities
-- [[importer.cpp]] - degree 4, connects to 3 communities
-- [[walk()]] - degree 8, connects to 2 communities
-- [[Box_1]] - degree 7, connects to 2 communities
+- [[BSplineCurve]] - degree 28, connects to 6 communities
+- [[tessellate.cpp]] - degree 21, connects to 5 communities
+- [[holds_apex()]] - degree 7, connects to 3 communities
+- [[quarter()]] - degree 4, connects to 3 communities
+- [[edge_polyline()]] - degree 10, connects to 2 communities

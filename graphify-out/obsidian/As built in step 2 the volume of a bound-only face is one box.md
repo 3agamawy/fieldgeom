@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 137"
-location: "L476"
+community: "Community 183"
+location: "L477"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_137
+  - community/Community_183
 ---
 
 # As built in step 2: the volume of a bound-only face is one box
@@ -22,10 +22,10 @@ tags:
 > so. The other diagnostics of this kind are `face_set.bound_only`, `face_set.open` (a shell that is
 > not closed: never certified) and `face_set.inside_out`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:476](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:476)
+Open in VS Code: [docs/ARCHITECTURE.md:477](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:477)
 <!-- context:end -->
 
 ## Connections
 - [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_137
+#graphify/concept #graphify/INFERRED #community/Community_183

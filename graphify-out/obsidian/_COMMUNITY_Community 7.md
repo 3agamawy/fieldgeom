@@ -1,11 +1,11 @@
 ---
 type: community
-members: 64
+members: 58
 ---
 
 # Community 7
 
-**Members:** 64 nodes
+**Members:** 58 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,70 +14,64 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-diag()]] - code - src/step/reader_impl.h
-- [[dot-direction3()]] - code - src/step/reader_impl.h
-- [[dot-flag()_1]] - code - src/step/reader_impl.h
-- [[dot-follow()]] - code - src/step/reader_impl.h
-- [[dot-follow_item()]] - code - src/step/reader_impl.h
-- [[dot-frame()]] - code - src/step/reader_impl.h
-- [[dot-get()_1]] - code - src/step/reader_impl.h
-- [[dot-is()]] - code - src/step/reader_impl.h
-- [[dot-label()]] - code - src/step/reader_impl.h
-- [[dot-missing_face()]] - code - src/step/reader_impl.h
-- [[dot-number()_1]] - code - src/step/reader_impl.h
-- [[dot-point3()]] - code - src/step/reader_impl.h
-- [[dot-remember()]] - code - src/step/reader_impl.h
-- [[dot-reported()]] - code - src/step/reader_impl.h
-- [[dot-role()]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-src()]] - code - src/step/reader_impl.h
-- [[dot-stopped()]] - code - src/step/reader_impl.h
-- [[dot-target()]] - code - src/step/reader_impl.h
-- [[dot-unit_factor()]] - code - src/step/reader_impl.h
-- [[dot-unusable()]] - code - src/step/reader_impl.h
-- [[dot-use()]] - code - src/step/reader_impl.h
-- [[dot-vertex()]] - code - src/step/reader_impl.h
-- [[Context_4]] - code
-- [[Context_5]] - code
-- [[Context_6]] - code
-- [[Inst_1]] - code - src/step/reader_impl.h
-- [[P1.6 geometry and topology into brepModel]] - concept - docs/TASKS.md
-- [[Placement_3]] - code
-- [[Readerbound()]] - code - src/step/reader_topology.cpp
-- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
-- [[Readercontext_of()]] - code - src/step/reader_units.cpp
-- [[Readercurve()]] - code - src/step/reader_geometry.cpp
-- [[Readerdirection3()]] - code - src/step/reader_geometry.cpp
-- [[Readeredge()]] - code - src/step/reader_topology.cpp
-- [[Readerface()]] - code - src/step/reader_topology.cpp
-- [[Readerfollow_optional()]] - code - src/step/reader.cpp
-- [[Readerframe()]] - code - src/step/reader_geometry.cpp
-- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
-- [[Readernot_a_representation()]] - code - src/step/reader_assembly.cpp
-- [[Readerplaceholder_curve()]] - code - src/step/reader_geometry.cpp
-- [[Readerplaceholder_surface()]] - code - src/step/reader_geometry.cpp
-- [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
-- [[Readerpoint3()]] - code - src/step/reader_geometry.cpp
-- [[Readerrep_has_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_usage()]] - code - src/step/reader_assembly.cpp
-- [[Readerscan_items()]] - code - src/step/reader_assembly.cpp
-- [[Readerset_range()]] - code - src/step/reader_topology.cpp
-- [[Readershell()]] - code - src/step/reader_topology.cpp
-- [[Readersolid()]] - code - src/step/reader_topology.cpp
-- [[Readerspline()]] - code - src/step/reader_geometry.cpp
-- [[Readersurface()]] - code - src/step/reader_geometry.cpp
-- [[Readersurface_box()]] - code - src/step/reader_geometry.cpp
-- [[Readerunit_factor()]] - code - src/step/reader_units.cpp
-- [[Readervertex()]] - code - src/step/reader_topology.cpp
-- [[Solid_6]] - code
-- [[int32_t_3]] - code
-- [[reader_geometry.cpp]] - code - src/step/reader_geometry.cpp
-- [[reader_topology.cpp]] - code - src/step/reader_topology.cpp
-- [[string_view_21]] - code
-- [[string_view_22]] - code
-- [[uint32_t_30]] - code
-- [[uint32_t_31]] - code
-- [[vector_47]] - code
+- [[An edit passes three converters on the translated side and none on the field side]] - rationale - docs/interactives/w11-whole-stack.html
+- [[B-rep in 3D 6 faces and 12 edges, 7 and 14 with the hole inside, 8 and 18 when it breaks through]] - concept - docs/interactives/w05-plate-3d.html
+- [[B-rep kernel column (Open CASCADE, Parasolid) editable B-rep, topology and NURBS, case-by-case surface intersection, Booleans rebuild topology, mostly serial CPU with healing, tessellate then render]] - concept - docs/interactives/w01-stack.html
+- [[Each hole cuts the result of the one before, so B-rep Booleans run one after another]] - rationale - docs/interactives/w07-brep-pipeline.html
+- [[Each page sits in an iframe whose height follows a message (fgH) posted through shim.js]] - concept - docs/interactives/index.html
+- [[Eleven explainer pages, one line each on what it shows]] - concept - docs/interactives/README.md
+- [[Every scan point is an independent query, the kind of work a GPU is built for]] - rationale - docs/interactives/w08-brep-vs-field.html
+- [[Field graph nodes primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets]] - concept - docs/PROJECT_BRIEF.md
+- [[Field in 3D see-through shells at d = 0.12, 0.24 and 0.36, ray-marched in WebGL]] - concept - docs/interactives/w05-plate-3d.html
+- [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - concept - docs/interactives/w11-whole-stack.html
+- [[Five devices compared i7-8700K, GTX 1080, RX 9070 XT (HIP, not CUDA), RTX 5090, H200; peak specs at 40% GPU and 50% CPU efficiency]] - concept - docs/interactives/w09-gpu-generations.html
+- [[For 1M points the copy over PCIe is a large share of GPU time, so keeping data on the GPU matters as much as the chip]] - rationale - docs/interactives/w09-gpu-generations.html
+- [[Four jobs raced, B-rep kernel on CPU against field on GPU build the part, edit every hole, measure 1M scan points, redraw one frame]] - concept - docs/interactives/w08-brep-vs-field.html
+- [[GPU figures from AMD (RX 9070 XT), TechPowerUp (RTX 5090) and the NVIDIA H200 datasheet; all illustrative until step 4 measures them]] - rationale - docs/interactives/index.html
+- [[GPU launch and copy overhead decides small jobs]] - concept - docs/interactives/w06-cpu-gpu-fields.html
+- [[In a field a Boolean is one more max() and an edit changes one number; there is no topology to rebuild]] - rationale - docs/interactives/w08-brep-vs-field.html
+- [[Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs]] - concept - docs/interactives/w06-cpu-gpu-fields.html
+- [[Moving a B-rep kernel onto the GPU does not shorten the chain of Booleans and adds copies]] - rationale - docs/interactives/w07-brep-pipeline.html
+- [[Never state a number you did not measure; say what could not be verified]] - rationale - docs/PROJECT_BRIEF.md
+- [[Node kinds primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep]] - concept - docs/ARCHITECTURE.md
+- [[One kernel serves CAD, CAM, CNC and CMM through the same field graph]] - rationale - docs/PROJECT_BRIEF.md
+- [[Part one B-rep versus field (w01 to w05)]] - concept - docs/interactives/index.html
+- [[Part three fields through the whole stack (w11)]] - concept - docs/interactives/index.html
+- [[Part two CPU versus GPU (w06 to w10)]] - concept - docs/interactives/index.html
+- [[Race any two of five chips on the same field, with precision, resolution and face count]] - concept - docs/interactives/w10-two-chip-race.html
+- [[Rule 5 a number in a document comes from a test or benchmark that was run]] - rationale - docs/specs/TEST_PLAN.md
+- [[Served by GitHub Pages from docs on main (docs.nojekyll)]] - concept - docs/interactives/README.md
+- [[The API is batch-first arrays in, arrays out]] - rationale - docs/ARCHITECTURE.md
+- [[The B-rep side changes topology as the hole moves a second loop inside, or split edge, trimmed arc and six vertices when it crosses the edge]] - concept - docs/interactives/w02-plate-2d.html
+- [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - concept - docs/interactives/w02-plate-2d.html
+- [[The pages are modelled illustrations, not measurements]] - rationale - docs/interactives/README.md
+- [[The pictures in img are what the top README shows, taken from the pages in a headless browser]] - concept - docs/interactives/README.md
+- [[Three timelines for drilling holes, tessellating and drawing all on CPU, the usual split, and the kernel pushed onto the GPU]] - concept - docs/interactives/w07-brep-pipeline.html
+- [[Too little work leaves most warp slots of a big chip idle]] - concept - docs/interactives/w10-two-chip-race.html
+- [[Translated stack design B-rep, display triangles, CAM mesh, inspection mesh; three conversions, ids lost, errors add up]] - concept - docs/interactives/w11-whole-stack.html
+- [[Warps of 32 points move in lockstep, so lanes wait for the slowest ray]] - concept - docs/interactives/w06-cpu-gpu-fields.html
+- [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - concept - README.md
+- [[imgbrep-pipeline.png]] - image - docs/interactives/img/brep-pipeline.png
+- [[imgbrep-vs-field.png]] - image - docs/interactives/img/brep-vs-field.png
+- [[imgcpu-gpu.png]] - image - docs/interactives/img/cpu-gpu.png
+- [[imgplate-2d.png]] - image - docs/interactives/img/plate-2d.png
+- [[imgplate-3d.png]] - image - docs/interactives/img/plate-3d.png
+- [[imgtwo-chip-race.png]] - image - docs/interactives/img/two-chip-race.png
+- [[imgwhole-stack.png]] - image - docs/interactives/img/whole-stack.png
+- [[interactivesREADME]] - document - docs/interactives/README.md
+- [[interactivesindex.html]] - document - docs/interactives/index.html
+- [[interactivesw01-stack.html]] - document - docs/interactives/w01-stack.html
+- [[interactivesw02-plate-2d.html]] - document - docs/interactives/w02-plate-2d.html
+- [[interactivesw05-plate-3d.html]] - document - docs/interactives/w05-plate-3d.html
+- [[interactivesw06-cpu-gpu-fields.html]] - document - docs/interactives/w06-cpu-gpu-fields.html
+- [[interactivesw07-brep-pipeline.html]] - document - docs/interactives/w07-brep-pipeline.html
+- [[interactivesw08-brep-vs-field.html]] - document - docs/interactives/w08-brep-vs-field.html
+- [[interactivesw09-gpu-generations.html]] - document - docs/interactives/w09-gpu-generations.html
+- [[interactivesw10-two-chip-race.html]] - document - docs/interactives/w10-two-chip-race.html
+- [[interactivesw11-whole-stack.html]] - document - docs/interactives/w11-whole-stack.html
+- [[post()]] - code - docs/interactives/shim.js
+- [[ramp()]] - code - docs/interactives/shim.js
+- [[shim.js]] - code - docs/interactives/shim.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,30 +81,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 75 edges to [[_COMMUNITY_Community 8]]
-- 38 edges to [[_COMMUNITY_Community 74]]
-- 21 edges to [[_COMMUNITY_Community 5]]
-- 12 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 161]]
-- 6 edges to [[_COMMUNITY_Geometry Reader]]
-- 3 edges to [[_COMMUNITY_Importer Registry Tests]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 15 edges to [[_COMMUNITY_Community 5]]
+- 13 edges to [[_COMMUNITY_Exchange-File Records]]
+- 4 edges to [[_COMMUNITY_Parser Tests]]
+- 3 edges to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[Inst_1]] - degree 52, connects to 6 communities
-- [[reader_topology.cpp]] - degree 15, connects to 6 communities
-- [[dot-diag()]] - degree 30, connects to 4 communities
-- [[dot-label()]] - degree 28, connects to 4 communities
-- [[dot-reported()]] - degree 26, connects to 4 communities
+- [[interactivesw09-gpu-generations.html]] - degree 7, connects to 2 communities
+- [[Field graph nodes primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets]] - degree 4, connects to 2 communities
+- [[One kernel serves CAD, CAM, CNC and CMM through the same field graph]] - degree 3, connects to 2 communities
+- [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - degree 17, connects to 1 community
+- [[shim.js]] - degree 14, connects to 1 community

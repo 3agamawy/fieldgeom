@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w06-cpu-gpu-fields.html"
 type: "document"
-community: "Reader Core"
+community: "Community 7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # interactives/w06-cpu-gpu-fields.html
@@ -17,7 +17,7 @@ File [docs/interactives/w06-cpu-gpu-fields.html](vscode://file/C:/Users/3agamawy
 
 Recent commits:
 
-- 2026-12-04 · `b0815fe` · docs: interactive explainers in the README
+- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
 
 > [!abstract]- Full source (97 lines)
 > ```html
@@ -136,4 +136,4 @@ Groups it belongs to:
 - [[imgcpu-gpu.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Reader_Core
+#graphify/document #graphify/EXTRACTED #community/Community_7

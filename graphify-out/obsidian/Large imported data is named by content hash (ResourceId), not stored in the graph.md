@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Explainer Pages"
-location: "L170"
+community: "Community 8"
+location: "L171"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Large imported data is named by content hash (ResourceId), not stored in the graph
@@ -21,7 +21,7 @@ tags:
 > hash, and the project keeps the blob (section 12.4). The graph stays small and readable as text, and
 > two revisions that use the same solid share one copy.
 
-Open in VS Code: [docs/ARCHITECTURE.md:170](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:170)
+Open in VS Code: [docs/ARCHITECTURE.md:171](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:171)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:170](vscode://file/C:/Users/3agamawy/fiel
 - [[S9 imported data is stored beside the project by content hash, not inside the graph]] - `semantically_similar_to` [INFERRED]
 - [[Serialization one canonical JSON document that always produces the same bytes]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Explainer_Pages
+#graphify/rationale #graphify/INFERRED #community/Community_8

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 28"
+community: "Fixture Solid Builders"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Fixture_Solid_Builders
 ---
 
 # random_case()
@@ -32,13 +32,13 @@ Case random_case(std::mt19937_64& rng, CurveKind kind) {
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `references` [EXTRACTED]
+- [[Case_2]] - `references` [EXTRACTED]
 - [[CurveKind]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [EXTRACTED]
+- [[TEST()_12]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[make_stretch()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_2]] - `references` [EXTRACTED]
-- [[random_frame()]] - `calls` [EXTRACTED]
+- [[make_stretch()]] - `calls` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[random_frame()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

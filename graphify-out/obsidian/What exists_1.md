@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Web Stack Licences"
+community: "Community 112"
 location: "L124"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_112
 ---
 
 # What exists
@@ -33,4 +33,4 @@ Open in VS Code: [docs/reports/P2.md:124](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Part 2b fields without STEP, the shape file]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/document #graphify/EXTRACTED #community/Community_112

@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Fixture Part Writers"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Fixture_Part_Writers
 ---
 
 # reference.cpp
@@ -18,7 +18,7 @@ File [src/eval/reference.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval
 
 Recent commits:
 
-- 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
+- 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
 
 Opening comment:
 
@@ -376,9 +376,9 @@ Opening comment:
 - [[min_of()]] - `contains` [EXTRACTED]
 - [[neg_of()]] - `contains` [EXTRACTED]
 - [[offset_of()]] - `contains` [EXTRACTED]
-- [[run()_3]] - `contains` [EXTRACTED]
+- [[run()_2]] - `contains` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[witness()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 95
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Totals]] - code - src/io/report.cpp
-- [[closed_solids]] - code - src/io/report.cpp
-- [[edges_5]] - code - src/io/report.cpp
-- [[edges_by_kind_1]] - code - src/io/report.cpp
-- [[edges_not_measured_2]] - code - src/io/report.cpp
-- [[faces_7]] - code - src/io/report.cpp
-- [[faces_beyond_edges_2]] - code - src/io/report.cpp
-- [[faces_by_kind_1]] - code - src/io/report.cpp
-- [[faces_not_exact]] - code - src/io/report.cpp
-- [[measured_tolerance_2]] - code - src/io/report.cpp
-- [[open_shells]] - code - src/io/report.cpp
-- [[shells_3]] - code - src/io/report.cpp
-- [[solids_6]] - code - src/io/report.cpp
-- [[uint64_t_28]] - code
-- [[unmeasured_1]] - code - src/io/report.cpp
-- [[vertices_4]] - code - src/io/report.cpp
+- [[dot-empty()]] - code - include/fieldgeom/graph/feature.h
+- [[dot-find()_1]] - code - include/fieldgeom/graph/feature.h
+- [[dot-find_datum()]] - code - include/fieldgeom/graph/feature.h
+- [[Datum]] - code - include/fieldgeom/graph/feature.h
+- [[DatumId]] - code - include/fieldgeom/graph/feature.h
+- [[Features]] - code - include/fieldgeom/graph/feature.h
+- [[Featuresfind_datum()]] - code - src/graph/feature.cpp
+- [[Resolved]] - code - include/fieldgeom/graph/feature.h
+- [[args_2]] - code - include/fieldgeom/graph/feature.h
+- [[datums]] - code - include/fieldgeom/graph/feature.h
+- [[faces_12]] - code - include/fieldgeom/graph/feature.h
+- [[how]] - code - include/fieldgeom/graph/feature.h
+- [[id_15]] - code - include/fieldgeom/graph/feature.h
+- [[kind_18]] - code - include/fieldgeom/graph/feature.h
+- [[list_3]] - code - include/fieldgeom/graph/feature.h
+- [[name_24]] - code - include/fieldgeom/graph/feature.h
+- [[next_datum]] - code - include/fieldgeom/graph/feature.h
+- [[next_feature]] - code - include/fieldgeom/graph/feature.h
+- [[v_4]] - code - include/fieldgeom/graph/feature.h
+- [[vector_64]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,8 +43,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Edge Tessellation]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Web Stack Licences]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 2 edges to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[Totals]] - degree 18, connects to 1 community
-- [[uint64_t_28]] - degree 2, connects to 1 community
+- [[Features]] - degree 18, connects to 6 communities
+- [[Datum]] - degree 14, connects to 6 communities
+- [[Resolved]] - degree 7, connects to 4 communities
+- [[DatumId]] - degree 6, connects to 3 communities
+- [[Featuresfind_datum()]] - degree 4, connects to 1 community

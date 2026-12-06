@@ -1,0 +1,74 @@
+---
+source_file: "apps/fg/model.h"
+type: "code"
+community: "Community 43"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_43
+---
+
+# fg/model.h
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [apps/fg/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h) · 29 lines
+
+Recent commits:
+
+- 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
+
+Opening comment:
+
+```cpp
+// Loading a model for a command, with the edits the command line asks for.
+```
+
+> [!abstract]- Full source (29 lines)
+> ```cpp
+> // Loading a model for a command, with the edits the command line asks for.
+> #pragma once
+>
+> #include <memory>
+> #include <string>
+> #include <vector>
+>
+> #include "fieldgeom/api/engine.h"
+> #include "fieldgeom/api/scene.h"
+>
+> namespace fg::cli {
+>
+> // What `--set` takes, for the usage texts.
+> inline constexpr const char* kSetUsage =
+>     "--set <name>=<value> gives a parameter of a shape file a new value before the field is "
+>     "built\n";
+>
+> struct Model {
+>   std::shared_ptr<const api::Scene> scene;  // null: not loaded, and `err` says why
+>   std::vector<std::string> edits;           // what was set, one line each
+> };
+>
+> // Loads `file`. `sets` are "name=value" texts: each gives one parameter of a shape file a new
+> // value. They are applied as one command, all or none, and the file itself is not written.
+> // Nothing is loaded when one of them cannot be applied.
+> Model load_model(api::Engine& engine, const std::string& file, const std::vector<std::string>& sets,
+>                  const std::string& command, std::string& err);
+>
+> }  // namespace fg::cli
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Model_1]] - `contains` [EXTRACTED]
+- [[engine.h]] - `imports` [EXTRACTED]
+- [[features.cpp]] - `imports` [EXTRACTED]
+- [[fgmodel.cpp]] - `imports` [EXTRACTED]
+- [[memory]] - `imports` [EXTRACTED]
+- [[probe.cpp]] - `imports` [EXTRACTED]
+- [[scene.h]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_43

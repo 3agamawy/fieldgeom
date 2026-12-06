@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/source.cpp"
 type: "code"
-community: "File Header"
+community: "Diagnostic Record"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Diagnostic_Record
 ---
 
 # MemorySource::read_at()
@@ -29,9 +29,9 @@ std::size_t MemorySource::read_at(std::uint64_t offset, std::span<char> out) {
 
 ## Connections
 - [[MemorySource]] - `method` [EXTRACTED]
-- [[size_t_10]] - `references` [EXTRACTED]
+- [[size_t_15]] - `references` [EXTRACTED]
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[span_10]] - `references` [EXTRACTED]
-- [[uint64_t_24]] - `references` [EXTRACTED]
+- [[span_13]] - `references` [EXTRACTED]
+- [[uint64_t_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

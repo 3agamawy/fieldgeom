@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 10"
-location: "L811"
+community: "Community 0"
+location: "L812"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Sweeps (section 8, Phase 2): ToolProfile, Motion and SweepMethod behind an interface
@@ -19,7 +19,7 @@ tags:
 > results without because nothing that could affect a result is ever removed.** The tests still check
 > it bit for bit, in P3 for face sets and in C2 for sweeps.
 
-Open in VS Code: [docs/ARCHITECTURE.md:811](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:811)
+Open in VS Code: [docs/ARCHITECTURE.md:812](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:812)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:811](vscode://file/C:/Users/3agamawy/fiel
 - [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - `references` [INFERRED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_0

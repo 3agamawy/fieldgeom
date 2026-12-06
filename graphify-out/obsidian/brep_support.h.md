@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 79"
+community: "Damage Records"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Damage_Records
 ---
 
 # brep_support.h
@@ -18,8 +18,8 @@ File [tests/brep_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep
 
 Recent commits:
 
-- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
 
@@ -488,8 +488,9 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[box_between()]] - `contains` [EXTRACTED]
+- [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[chart()]] - `contains` [EXTRACTED]
-- [[check.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -503,21 +504,21 @@ Opening comment:
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[loop_points()]] - `contains` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
 - [[moved()]] - `contains` [EXTRACTED]
 - [[nearest_face()]] - `contains` [EXTRACTED]
 - [[on_twin_surface()]] - `contains` [EXTRACTED]
+- [[oracle_test.cpp]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_points()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
 - [[surface_point()]] - `contains` [EXTRACTED]
 - [[to_boundary()]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `contains` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[winding()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

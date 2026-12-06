@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Product Readiness and Identity"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Product_Readiness_and_Identity
 ---
 
 # .in_trim()
@@ -26,4 +26,4 @@ tags:
 ## Connections
 - [[FaceSet_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

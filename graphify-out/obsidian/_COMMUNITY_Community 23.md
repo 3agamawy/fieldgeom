@@ -1,11 +1,11 @@
 ---
 type: community
-members: 39
+members: 43
 ---
 
 # Community 23
 
-**Members:** 39 nodes
+**Members:** 43 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,45 +14,49 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[P1 criterion 12 every real file under samples loads]] - concept - docs/specs/P1.md
-- [[P2 criterion 22 on real files the normal rule agrees with ray parity]] - concept - docs/specs/P2.md
-- [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - concept - docs/reports/P2.md
-- [[The tests are told where samples and the test data live]] - concept - tests/CMakeLists.txt
-- [[api_test.cpp]] - code - tests/api_test.cpp
-- [[benchmain.cpp]] - code - bench/main.cpp
-- [[bench_harness_test.cpp]] - code - tests/bench_harness_test.cpp
-- [[chrono]] - concept
-- [[compare]] - concept
-- [[cstddef]] - concept
-- [[diagnostic.h]] - code - include/fieldgeom/core/diagnostic.h
-- [[engine.h]] - code - include/fieldgeom/api/engine.h
-- [[future]] - concept
-- [[graph.h]] - code - include/fieldgeom/graph/graph.h
-- [[harness.h]] - code - bench/harness.h
-- [[importer.h]] - code - include/fieldgeom/io/importer.h
-- [[job.h]] - code - include/fieldgeom/core/job.h
-- [[json_value.h]] - code - include/fieldgeom/core/json_value.h
-- [[map_3]] - concept
-- [[memory]] - concept
-- [[part21.h]] - code - include/fieldgeom/step/part21.h
-- [[reader.h]] - code - include/fieldgeom/step/reader.h
-- [[reader_impl.h]] - code - src/step/reader_impl.h
-- [[real_files_test.cpp]] - code - tests/real_files_test.cpp
-- [[scene.cpp]] - code - src/api/scene.cpp
-- [[scene.h]] - code - include/fieldgeom/api/scene.h
-- [[schema.h]] - code - src/step/schema.h
-- [[shape.cpp]] - code - src/graph/shape.cpp
-- [[shape.h]] - code - include/fieldgeom/graph/shape.h
-- [[source.h]] - code - include/fieldgeom/io/source.h
-- [[span_12]] - concept
-- [[stdexcept]] - concept
-- [[string_53]] - concept
-- [[string_view_26]] - concept
-- [[thread_2]] - concept
-- [[unordered_map_3]] - concept
-- [[unordered_set_1]] - concept
-- [[utility]] - concept
-- [[variant]] - concept
+- [[A narrow break-out can be missed holes of 30.01 and 30.05 mm in the 30 mm block are called ok, 30.2 mm is reported as changed]] - concept - docs/reports/P2.md
+- [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - concept - docs/specs/P2.md
+- [[Changed on 2026-12-05 GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate]] - concept - docs/COST_PLAN.md
+- [[Criterion 24 passes 9,348 and 7,503 slice samples of the two example shapes equal their probes in every bit]] - concept - docs/reports/P2.md
+- [[Criterion 25 passes on the wall at most 2.6e-15 mm before and 5.3e-15 mm after the edit, 17,300 far points with 0 differing in any bit, undo gives the first file back byte for byte]] - concept - docs/reports/P2.md
+- [[Criterion 26 passes the 35 mm hole reports changed (open on 24 of 72 sides) with where and remedy; 60 mm reports broken]] - concept - docs/reports/P2.md
+- [[Criterion 27 passes waiting, missing and not found as stated; wall still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess]] - concept - docs/reports/P2.md
+- [[Criterion 28 passes on eight models every face is in a feature or unrecognised, none in both and none in neither]] - concept - docs/reports/P2.md
+- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - concept - docs/reports/P2.md
+- [[Declaring, not designing a feature is declared on nodes or faces that exist; building and recognising features are later steps]] - concept - docs/specs/P2.md
+- [[Every feature has a status after every edit ok, changed, broken, not checked, waiting or missing]] - concept - docs/specs/P2.md
+- [[Face names are stored as data; a name that cannot be found never falls back to the nearest face]] - concept - docs/specs/P2.md
+- [[L11 every face of the shape is in a feature or listed as unrecognised; an import starts with every face unrecognised; recognition is not built]] - rationale - docs/DECISIONS.md
+- [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - rationale - docs/DECISIONS.md
+- [[L2 the kinds of feature are a fixed catalogue of 27, each with a rule for how its named faces must show somewhere, all the way round, or nowhere]] - rationale - docs/DECISIONS.md
+- [[L3 the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do]] - rationale - docs/DECISIONS.md
+- [[L4 a face is looked at by sampling the field (20,000 seeded points per primitive, 72 sectors of 5 degrees); an opening narrower than 10 degrees can be missed]] - rationale - docs/DECISIONS.md
+- [[L6 a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face]] - rationale - docs/DECISIONS.md
+- [[L7 a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins]] - rationale - docs/DECISIONS.md
+- [[Later, as their own steps commands that design features, recognising features on imported parts, fillets, shells, patterns, drafts and threads]] - concept - docs/COST_PLAN.md
+- [[NOTICE]] - document - tests/data/oracle/NOTICE.md
+- [[Not taken from SolidCraft its recipe format, its code and its other data; the shape files are written by fieldgeom from parts built again out of its own primitives]] - concept - tests/data/oracle/NOTICE.md
+- [[P2 criterion 24 every sampled slice value equals the probe at the same point, bit for bit]] - concept - docs/specs/P2.md
+- [[P2 criterion 25, the hole test a 40 x 30 x 12 block minus a 10 mm through hole; the feature layer survives an edit]] - concept - docs/specs/P2.md
+- [[P2 criterion 26 a hole that is too wide is noticed]] - concept - docs/specs/P2.md
+- [[P2 criterion 27 names and status; a reference is never silently moved to something else]] - concept - docs/specs/P2.md
+- [[P2 criterion 28 coverage, every surface leads somewhere]] - concept - docs/specs/P2.md
+- [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - concept - docs/specs/P2.md
+- [[Part 2c is done a shape file says what its geometry is (features, named faces, datums), every feature has a state worked out from the field, edits are commands with undo; criteria 25 to 29 pass]] - concept - docs/TASKS.md
+- [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - concept - docs/specs/P2.md
+- [[Part 2c, weaker than asked and not built no recognition in imports, no JSON commands, no branches, datums are fixed numbers, the view page shows no features, the true box was not measured]] - concept - docs/reports/P2.md
+- [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - concept - docs/reports/P2.md
+- [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - concept - docs/specs/P2.md
+- [[Sign on two public cone-band STEP files (local) 102.881 mm3 against the known 102.625, 1.14 standard errors off, every answer certified]] - concept - docs/reports/P2.md
+- [[SolidCraft is licensed MIT OR Apache-2.0 and is used here under the MIT licence; its name and artwork are not covered]] - concept - tests/data/oracle/NOTICE.md
+- [[Step 2 started on 2026-12-05 (GATE S1 open) parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate]] - concept - docs/TASKS.md
+- [[The feature catalogue holes, pockets, slots, steps, bosses, ribs, chamfers, fillets, patterns, shells, drafts, threads and more]] - concept - docs/specs/P2.md
+- [[The outside check is coarse a defect that moves a volume by less than 0.1 to 0.5 % could pass]] - concept - docs/reports/P2.md
+- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - concept - tests/data/oracle/NOTICE.md
+- [[U18 step 2 started on 2026-12-05, which opens GATE S1]] - rationale - docs/DECISIONS.md
+- [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - rationale - docs/DECISIONS.md
+- [[What exists after part 2c features and datums in the shape file, eleven commands with undo, a state for every feature, coverage, fg features and --set]] - concept - docs/reports/P2.md
+- [[Where these reference parts come from]] - document - tests/data/oracle/NOTICE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,75 +66,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 62 edges to [[_COMMUNITY_Community 30]]
-- 53 edges to [[_COMMUNITY_Community 87]]
-- 36 edges to [[_COMMUNITY_Community 79]]
-- 13 edges to [[_COMMUNITY_Community 77]]
-- 10 edges to [[_COMMUNITY_Community 5]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 18]]
-- 7 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 7 edges to [[_COMMUNITY_CLI Tests]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Explainer Pages]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 149]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 160]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Expected Models Include]]
-- 2 edges to [[_COMMUNITY_Community 143]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 2 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
-- 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 9 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Damage Records]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
 
 ## Top bridge nodes
-- [[importer.h]] - degree 39, connects to 10 communities
-- [[graph.h]] - degree 26, connects to 10 communities
-- [[string_53]] - degree 46, connects to 9 communities
-- [[real_files_test.cpp]] - degree 33, connects to 9 communities
-- [[engine.h]] - degree 30, connects to 9 communities
+- [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - degree 4, connects to 2 communities
+- [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - degree 8, connects to 1 community
+- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - degree 5, connects to 1 community
+- [[Part 2c, weaker than asked and not built no recognition in imports, no JSON commands, no branches, datums are fixed numbers, the view page shows no features, the true box was not measured]] - degree 5, connects to 1 community
+- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - degree 5, connects to 1 community

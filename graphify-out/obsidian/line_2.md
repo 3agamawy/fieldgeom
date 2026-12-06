@@ -1,28 +1,27 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 170"
-location: "L98"
+community: "Community 100"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_100
 ---
 
-# line
+# Line
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:98)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:49)
 
 ```cpp
-  std::uint64_t id;    // 0: any instance
-  std::uint32_t line;  // 0: any line
+  Line,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XDiag]] - `defines` [EXTRACTED]
+- [[CurveKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_100

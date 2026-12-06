@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 150
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,14 +15,16 @@ Where its members come from:
 
 ## Members
 - [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - concept - docs/ARCHITECTURE.md
+- [[Features_1]] - code
 - [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - rationale - docs/DECISIONS.md
 - [[Part 2b is done a shape can be written as a file without STEP; fg probe and fg view take a shape file]] - concept - docs/TASKS.md
 - [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - concept - docs/specs/P2.md
 - [[Part 2b fields without STEP, the shape file; 321 of 321 tests pass on both compilers]] - concept - docs/reports/P2.md
 - [[Serialization one canonical JSON document that always produces the same bytes]] - concept - docs/ARCHITECTURE.md
 - [[Shape]] - code - include/fieldgeom/graph/shape.h
+- [[features_2]] - code - include/fieldgeom/graph/shape.h
 - [[graph_1]] - code - include/fieldgeom/graph/shape.h
-- [[root_2]] - code - include/fieldgeom/graph/shape.h
+- [[root_1]] - code - include/fieldgeom/graph/shape.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Explainer Pages]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[Shape]] - degree 7, connects to 3 communities
-- [[Serialization one canonical JSON document that always produces the same bytes]] - degree 6, connects to 1 community
+- [[Shape]] - degree 9, connects to 2 communities
+- [[Serialization one canonical JSON document that always produces the same bytes]] - degree 6, connects to 2 communities
 - [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - degree 4, connects to 1 community
 - [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Census State"
-location: "L117"
+community: "CLI Tests"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/CLI_Tests
 ---
 
 # write_text()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:117](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:117)
+in [[probe.cpp]] · [apps/fg/probe.cpp:124](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:124)
 
 ```cpp
 void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
@@ -43,6 +43,15 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
     if (!n.node->name.empty()) out += " \"" + n.node->name + "\"";
     out += ", face " + std::to_string(s.patch.face) + "\n";
   }
+  if (n.feature != nullptr) {
+    out += "  feature      #" + std::to_string(n.feature->id.v) +
+           (n.feature->name.empty() ? "" : " \"" + n.feature->name + "\"") + ", " + n.feature->kind;
+    if (!n.owner.role.empty()) {
+      out += ", face \"" + n.owner.role + "\"" +
+             (n.owner.number > 1 ? " " + std::to_string(n.owner.number) : "");
+    }
+    out += "\n";
+  }
   if (closest && closest->found) out += "  closest      " + text_of(closest->point) + "\n";
 }
 ```
@@ -50,15 +59,15 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 
 ## Connections
 - [[Closest]] - `references` [EXTRACTED]
-- [[Sample_3]] - `references` [EXTRACTED]
-- [[Scene_2]] - `references` [EXTRACTED]
+- [[Sample_6]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[name()]] - `calls` [EXTRACTED]
+- [[name()_1]] - `calls` [EXTRACTED]
 - [[optional]] - `references` [EXTRACTED]
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[side_of()]] - `calls` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
-- [[text_of()]] - `calls` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[text_of()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/version.h"
 type: "code"
-community: "Community 77"
+community: "Community 141"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_141
 ---
 
 # version.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/version.h](vscode://file/C:/Users/3agamawy/fieldgeom/inc
 
 Recent commits:
 
-- 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 Opening comment:
 
@@ -60,4 +60,4 @@ Opening comment:
 - [[smoke_test.cpp]] - `imports` [EXTRACTED]
 - [[version.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_141

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Assembly Reader"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Assembly_Reader
 ---
 
 # trim.cpp
@@ -18,7 +18,7 @@ File [src/brep/trim.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim
 
 Recent commits:
 
-- 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
 
@@ -383,4 +383,4 @@ Opening comment:
 - [[odd()]] - `contains` [EXTRACTED]
 - [[on_path()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

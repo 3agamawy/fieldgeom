@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 159"
+community: "Community 157"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_157
 ---
 
 # XEdge
@@ -33,8 +33,8 @@ struct XEdge {
 - [[same]] - `defines` [EXTRACTED]
 - [[t0_1]] - `defines` [EXTRACTED]
 - [[t1_1]] - `defines` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
-- [[v0_2]] - `defines` [EXTRACTED]
-- [[v1_2]] - `defines` [EXTRACTED]
+- [[uint64_t_34]] - `references` [EXTRACTED]
+- [[v0]] - `defines` [EXTRACTED]
+- [[v1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_157

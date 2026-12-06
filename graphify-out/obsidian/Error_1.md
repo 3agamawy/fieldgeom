@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/core/diagnostic.h"
+source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 93"
-location: "L16"
+community: "Community 149"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_149
 ---
 
-# Error
+# error
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:16](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:16)
+in [[harness.cpp]] · [bench/harness.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:93)
 
 ```cpp
-enum class Severity : std::uint8_t { Info, Warning, Error };
+  std::string error;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Severity]] - `case_of` [EXTRACTED]
+- [[ParseOutcome]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_149

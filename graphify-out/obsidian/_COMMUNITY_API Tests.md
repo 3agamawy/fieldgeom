@@ -1,45 +1,47 @@
 ---
 type: community
-members: 23
+members: 26
 ---
 
 # API Tests
 
-**Members:** 23 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 23
-- [[api_test.cpp|tests/api_test.cpp]]: 4
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 23
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
-- [[dot-close()_1]] - code - tools/gen_step_fixtures.py
-- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
-- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
-- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
-- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_2]] - code - tools/gen_step_fixtures.py
-- [[Units_1]] - code - tools/gen_step_fixtures.py
-- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
-- [[drop_context()]] - code - tools/gen_step_fixtures.py
-- [[end_patch()]] - code - tools/gen_step_fixtures.py
-- [[no_part()]] - code - tools/gen_step_fixtures.py
-- [[revolution()]] - code - tools/gen_step_fixtures.py
-- [[saved_views()]] - code - tools/gen_step_fixtures.py
-- [[single()]] - code - tools/gen_step_fixtures.py
-- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
-- [[truncate()]] - code - tools/gen_step_fixtures.py
-- [[unbalance()]] - code - tools/gen_step_fixtures.py
-- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
-- [[unknown()]] - code - tools/gen_step_fixtures.py
-- [[write_assembly()_1]] - code - tools/gen_step_fixtures.py
-- [[write_parts()_1]] - code - tools/gen_step_fixtures.py
+- [[Accounting]] - code - include/fieldgeom/io/importer.h
+- [[CensusEntry]] - code - include/fieldgeom/io/importer.h
+- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
+- [[Ignored_4]] - code - include/fieldgeom/io/importer.h
+- [[Never fail silently is enforced by construction an importer produces data or a Diagnostic for every entity]] - rationale - docs/ARCHITECTURE.md
+- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not converted deferred, unsupported and unknown entity types, each with its count]] - concept - apps/fg/view_page.html
+- [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - concept - docs/specs/P1.md
+- [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
+- [[Read]] - code - include/fieldgeom/io/importer.h
+- [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - rationale - docs/DECISIONS.md
+- [[Treatment]] - code - include/fieldgeom/io/importer.h
+- [[Unknown_4]] - code - include/fieldgeom/io/importer.h
+- [[Unsupported_4]] - code - include/fieldgeom/io/importer.h
+- [[count_3]] - code - include/fieldgeom/io/importer.h
+- [[ignored_2]] - code - include/fieldgeom/io/importer.h
+- [[ignored_3]] - code - include/fieldgeom/io/importer.h
+- [[instances_3]] - code - include/fieldgeom/io/importer.h
+- [[kind_15]] - code - include/fieldgeom/io/importer.h
+- [[reported_1]] - code - include/fieldgeom/io/importer.h
+- [[reported_2]] - code - include/fieldgeom/io/importer.h
+- [[treatment_1]] - code - include/fieldgeom/io/importer.h
+- [[type_2]] - code - include/fieldgeom/io/importer.h
+- [[uint64_t_25]] - code
+- [[used_1]] - code - include/fieldgeom/io/importer.h
+- [[used_2]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,15 +51,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 26]]
-- 11 edges to [[_COMMUNITY_Community 41]]
-- 11 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 7 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Edge Tessellation]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Explainer Pages]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[write_parts()_1]] - degree 40, connects to 5 communities
-- [[write_assembly()_1]] - degree 14, connects to 5 communities
-- [[single()]] - degree 9, connects to 3 communities
-- [[Shape_2]] - degree 8, connects to 1 community
-- [[single_unbalanced()]] - degree 8, connects to 1 community
+- [[CensusEntry]] - degree 14, connects to 3 communities
+- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - degree 7, connects to 3 communities
+- [[Accounting]] - degree 9, connects to 2 communities
+- [[Treatment]] - degree 8, connects to 2 communities
+- [[uint64_t_25]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 87"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Edge_Tessellation
 ---
 
 # primitive.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/prim/primitive.h](vscode://file/C:/Users/3agamawy/fieldg
 
 Recent commits:
 
-- 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
+- 2026-12-05 · `1a50aae7` · prim: the seven primitives (P2 criterion 2)
 
 Opening comment:
 
@@ -101,14 +101,15 @@ Opening comment:
 - [[Shape_1]] - `contains` [EXTRACTED]
 - [[array_6]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[featurecheck.cpp]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[prim_test.cpp]] - `imports` [EXTRACTED]
 - [[primitive.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

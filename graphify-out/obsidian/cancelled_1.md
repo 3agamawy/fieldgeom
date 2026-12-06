@@ -1,27 +1,29 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Fixture Shell Emission"
-location: "L39"
+community: "Community 19"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_19
 ---
 
-# Cancelled
+# cancelled
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:39)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:101)
 
 ```cpp
-enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
+  bool is_step = false;    // the file began with the format's opening marker
+  bool complete = false;   // the closing marker was reached
+  bool cancelled = false;  // the job was cancelled while reading
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JobState]] - `case_of` [EXTRACTED]
+- [[ExchangeFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_19

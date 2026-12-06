@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # Community 112
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Leaf]] - code - include/fieldgeom/compile/program.h
-- [[Placement]] - code - include/fieldgeom/compile/program.h
-- [[back]] - code - include/fieldgeom/compile/program.h
-- [[bounds]] - code - include/fieldgeom/compile/program.h
-- [[g_1]] - code - include/fieldgeom/compile/program.h
-- [[identity]] - code - include/fieldgeom/compile/program.h
-- [[instance_1]] - code - include/fieldgeom/compile/program.h
-- [[kind_2]] - code - include/fieldgeom/compile/program.h
-- [[params]] - code - include/fieldgeom/compile/program.h
-- [[place]] - code - include/fieldgeom/compile/program.h
-- [[resource]] - code - include/fieldgeom/compile/program.h
-- [[source]] - code - include/fieldgeom/compile/program.h
-- [[stretch_1]] - code - include/fieldgeom/compile/program.h
-- [[to_local]] - code - include/fieldgeom/compile/program.h
+- [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - document - docs/reports/P2.md
+- [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - concept - docs/TASKS.md
+- [[Part 2b fields without STEP, the shape file]] - document - docs/reports/P2.md
+- [[Pass criteria]] - document - docs/reports/P2.md
+- [[Pass criteria_1]] - document - docs/reports/P2.md
+- [[Real files (criterion 22)]] - document - docs/reports/P2.md
+- [[Reported without a gate]] - document - docs/reports/P2.md
+- [[Reported without a gate_1]] - document - docs/reports/P2.md
+- [[Seeds]] - document - docs/reports/P2.md
+- [[Seeds_1]] - document - docs/reports/P2.md
+- [[Weaker than asked, and not built]] - document - docs/reports/P2.md
+- [[What exists]] - document - docs/reports/P2.md
+- [[What exists_1]] - document - docs/reports/P2.md
+- [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - concept - docs/reports/P2.md
+- [[Where the tests are weaker than the spec asked, and what is not built]] - document - docs/reports/P2.md
+- [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - concept - docs/reports/P2.md
+- [[reportsP2]] - document - docs/reports/P2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +40,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
 
 ## Top bridge nodes
-- [[Leaf]] - degree 15, connects to 7 communities
-- [[Placement]] - degree 9, connects to 3 communities
+- [[reportsP2]] - degree 6, connects to 1 community

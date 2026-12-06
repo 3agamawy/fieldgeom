@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 21"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Community_21
 ---
 
 # operator-()
@@ -32,4 +32,4 @@ constexpr Interval operator-(const Interval& a) { return {-a.hi(), -a.lo()}; }
 - [[product()]] - `calls` [EXTRACTED]
 - [[up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_21

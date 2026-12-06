@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 94"
+community: "Community 75"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_75
 ---
 
 # tessellate.cpp
@@ -18,9 +18,9 @@ File [src/brep/tessellate.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/bre
 
 Recent commits:
 
-- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
 
 > [!abstract]- Full source (367 lines)
 > ```cpp
@@ -397,13 +397,13 @@ Recent commits:
 ## Connections
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[check.h]] - `imports` [EXTRACTED]
+- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cut()]] - `contains` [EXTRACTED]
 - [[distance_to_chord()]] - `contains` [EXTRACTED]
 - [[edge_polyline()]] - `contains` [EXTRACTED]
 - [[extent_of()]] - `contains` [EXTRACTED]
-- [[grow()_1]] - `contains` [EXTRACTED]
+- [[grow()]] - `contains` [EXTRACTED]
 - [[high()_1]] - `contains` [EXTRACTED]
 - [[holds_apex()]] - `contains` [EXTRACTED]
 - [[is_closed()]] - `contains` [EXTRACTED]
@@ -417,4 +417,4 @@ Recent commits:
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[usable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_75

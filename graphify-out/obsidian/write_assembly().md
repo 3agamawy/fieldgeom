@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Edge Tessellation"
+community: "Community 58"
 location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Edge_Tessellation
+  - community/Community_58
 ---
 
 # write_assembly()
@@ -68,4 +68,4 @@ void write_assembly(JsonWriter& j, const Assembly& a) {
 - [[source()]] - `calls` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation
+#graphify/code #graphify/EXTRACTED #community/Community_58

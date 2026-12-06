@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Hand]] - code - tests/prim_test.cpp
-- [[Shape_6]] - code
-- [[k_1]] - code - tests/prim_test.cpp
-- [[p_1]] - code - tests/prim_test.cpp
-- [[shape_7]] - code - tests/prim_test.cpp
-- [[value_6]] - code - tests/prim_test.cpp
+- [[digest_of()]] - code - tests/determinism_test.cpp
+- [[points_around()]] - code - tests/determinism_test.cpp
+- [[put()_1]] - code - tests/determinism_test.cpp
+- [[string_27]] - code
+- [[uint64_t_14]] - code
+- [[vector_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 113]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[Hand]] - degree 8, connects to 3 communities
+- [[put()_1]] - degree 9, connects to 4 communities
+- [[digest_of()]] - degree 7, connects to 3 communities
+- [[points_around()]] - degree 6, connects to 3 communities

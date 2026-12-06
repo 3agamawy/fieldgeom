@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 2"
+community: "STEP Attribute Names"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # known_kinds()
@@ -32,6 +32,6 @@ std::string known_kinds() {
 - [[dot-node()]] - `calls` [EXTRACTED]
 - [[kind_name()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Brief, Phases and Plan"
+community: "Product Readiness and Identity"
 location: "L149"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Product_Readiness_and_Identity
 ---
 
 # F6: inside or outside by rays: six fixed directions; a ray is given up within 4 x tau of a face's edges
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:149](vscode://file/C:/Users/3agamawy/fieldge
 - [[Two defects were found by the check on real files and fixed, each with a test of its own]] - `references` [EXTRACTED]
 - [[by_rays()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity

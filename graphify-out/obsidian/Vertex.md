@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 33"
+community: "Community 36"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_36
 ---
 
 # Vertex
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Vertex` · in [[model.h]] · [include/fieldgeom/brep/model.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:94)
+`fg::brep::Vertex` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:94)
 
 ```cpp
 struct Vertex {
@@ -28,8 +28,8 @@ struct Vertex {
 - [[Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[model.h]] - `contains` [EXTRACTED]
-- [[point_7]] - `defines` [EXTRACTED]
-- [[source_10]] - `defines` [EXTRACTED]
+- [[brepmodel.h]] - `contains` [EXTRACTED]
+- [[point_4]] - `defines` [EXTRACTED]
+- [[source_5]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_36

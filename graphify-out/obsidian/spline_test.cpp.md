@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Edge_Tessellation
 ---
 
 # spline_test.cpp
@@ -18,7 +18,7 @@ File [tests/spline_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spl
 
 Recent commits:
 
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
 
 Opening comment:
 
@@ -1005,12 +1005,13 @@ Opening comment:
 - [[Form]] - `contains` [EXTRACTED]
 - [[Found]] - `contains` [EXTRACTED]
 - [[Ring]] - `contains` [EXTRACTED]
-- [[TEST()_9]] - `contains` [EXTRACTED]
+- [[TEST()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[all_diagnostics()]] - `contains` [EXTRACTED]
 - [[basis()]] - `contains` [EXTRACTED]
+- [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[by_definition()]] - `contains` [EXTRACTED]
-- [[check.h]] - `imports` [EXTRACTED]
 - [[circle()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[count_at()]] - `contains` [EXTRACTED]
@@ -1019,7 +1020,7 @@ Opening comment:
 - [[cubic()]] - `contains` [EXTRACTED]
 - [[distance_to_polyline()]] - `contains` [EXTRACTED]
 - [[distance_to_segment()]] - `contains` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[find_curve()]] - `contains` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
@@ -1029,17 +1030,16 @@ Opening comment:
 - [[job.h]] - `imports` [EXTRACTED]
 - [[length_of()]] - `contains` [EXTRACTED]
 - [[low()]] - `contains` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
 - [[one_edge()]] - `contains` [EXTRACTED]
 - [[one_spline_edge()]] - `contains` [EXTRACTED]
 - [[quarter()]] - `contains` [EXTRACTED]
-- [[read_file()_3]] - `contains` [EXTRACTED]
+- [[read_file()]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[replace_all()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[uniform()]] - `contains` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[uniform()_1]] - `contains` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 2"
-location: "L204"
+community: "STEP Attribute Names"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # .fail()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:204](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:204)
+in [[shape.cpp]] · [src/graph/shape.cpp:231](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:231)
 
 ```cpp
   void fail(std::string_view code, std::uint32_t line, std::string message) {
@@ -26,15 +26,19 @@ in [[shape.cpp]] · [src/graph/shape.cpp:204](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
+- [[dot-datum()]] - `calls` [EXTRACTED]
+- [[dot-feature()]] - `calls` [EXTRACTED]
 - [[dot-id()]] - `calls` [EXTRACTED]
 - [[dot-known()]] - `calls` [EXTRACTED]
 - [[dot-member()]] - `calls` [EXTRACTED]
 - [[dot-node()]] - `calls` [EXTRACTED]
 - [[dot-param()]] - `calls` [EXTRACTED]
 - [[dot-read()]] - `calls` [EXTRACTED]
+- [[dot-scalars()]] - `calls` [EXTRACTED]
+- [[dot-small()]] - `calls` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
+- [[string_view_1]] - `references` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

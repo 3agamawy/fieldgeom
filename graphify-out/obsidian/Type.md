@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 2"
+community: "STEP Attribute Names"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # Type
@@ -29,7 +29,7 @@ tags:
 - [[Null]] - `case_of` [EXTRACTED]
 - [[Number_1]] - `case_of` [EXTRACTED]
 - [[Object]] - `case_of` [EXTRACTED]
-- [[String_52]] - `case_of` [EXTRACTED]
+- [[String_62]] - `case_of` [EXTRACTED]
 - [[type_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

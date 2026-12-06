@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bench_harness_test.cpp"
+source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 165"
-location: "L17"
+community: "Community 140"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_165
+  - community/Community_140
 ---
 
 # TEST()
@@ -14,22 +14,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bench_harness_test.cpp]] · [tests/bench_harness_test.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:17)
+in [[report_test.cpp]] · [tests/report_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:67)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`BenchHarness.RunsSelectedBenchmarksAndKeepsTheirReports`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:17)
-- [`BenchHarness.AcceptsAStatedReasonForHavingNoAccuracy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:46)
-- [`BenchHarness.RejectsABenchmarkThatSaysNothingAboutAccuracy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:56)
-- [`BenchHarness.DocumentIsDeterministicAndEscapesText`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:63)
+- [`Json.StringsAreEscaped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:67): ------------------------------------------------------------------------------------ the writer
+- [`Json.NothingInAStringCanEndAScriptBlock`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:75)
+- [`Json.TextThatIsNotUtf8IsReplaced`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:83)
+- [`Json.NumbersAreShortAndReadBackExactly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:94)
+- [`Json.TheLayoutIsFixed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:120)
+- [`StoredReport.IsWhatInspectPrints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:149): `fg inspect --json` gives, byte for byte, the report that is stored for the file. To store the reports again after a deliberate change, run the tests once with FG_UPDATE_REPORTS=1 and read the differences before committing them.
+- [`Report.EveryModelHasAStoredReportAndNoReportIsLeftOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:193)
+- [`Report.NamesTheFileWithoutItsFolders`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:206)
+- [`Report.TheTextFormSaysTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:216)
+- [`Report.TheTotalBoxHoldsEveryPlacedPart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:262)
+- [`Report.AModelWithoutSolidsHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:287)
 <!-- context:end -->
 
 ## Connections
-- [[AcceptsAStatedReasonForHavingNoAccuracy]] - `references` [EXTRACTED]
-- [[BenchHarness]] - `references` [EXTRACTED]
-- [[DocumentIsDeterministicAndEscapesText]] - `references` [EXTRACTED]
-- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - `references` [EXTRACTED]
-- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - `references` [EXTRACTED]
-- [[bench_harness_test.cpp]] - `contains` [EXTRACTED]
+- [[AModelWithoutSolidsHasNoBox]] - `references` [EXTRACTED]
+- [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - `references` [EXTRACTED]
+- [[Json]] - `references` [EXTRACTED]
+- [[NamesTheFileWithoutItsFolders]] - `references` [EXTRACTED]
+- [[NothingInAStringCanEndAScriptBlock]] - `references` [EXTRACTED]
+- [[NumbersAreShortAndReadBackExactly]] - `references` [EXTRACTED]
+- [[Report_1]] - `references` [EXTRACTED]
+- [[StringsAreEscaped]] - `references` [EXTRACTED]
+- [[TextThatIsNotUtf8IsReplaced]] - `references` [EXTRACTED]
+- [[TheLayoutIsFixed]] - `references` [EXTRACTED]
+- [[TheTextFormSaysTheSame]] - `references` [EXTRACTED]
+- [[TheTotalBoxHoldsEveryPlacedPart]] - `references` [EXTRACTED]
+- [[model_names()]] - `calls` [EXTRACTED]
+- [[read_model()]] - `calls` [EXTRACTED]
+- [[report_test.cpp]] - `contains` [EXTRACTED]
+- [[walk()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_165
+#graphify/code #graphify/EXTRACTED #community/Community_140

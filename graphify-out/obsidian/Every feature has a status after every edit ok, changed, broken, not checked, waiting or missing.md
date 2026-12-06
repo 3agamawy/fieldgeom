@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 122"
+community: "Community 23"
 location: "L201"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_23
 ---
 
 # Every feature has a status after every edit: ok, changed, broken, not checked, waiting or missing
@@ -37,6 +37,7 @@ Open in VS Code: [docs/specs/P2.md:201](vscode://file/C:/Users/3agamawy/fieldgeo
 <!-- context:end -->
 
 ## Connections
+- [[L3 the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do]] - `references` [EXTRACTED]
 - [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_122
+#graphify/concept #graphify/EXTRACTED #community/Community_23

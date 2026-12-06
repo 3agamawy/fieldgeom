@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 179"
+community: "Diagnostics Test Helpers"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/Diagnostics_Test_Helpers
 ---
 
 # point
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:42](vscode://file/C:/Users/3
 ## Connections
 - [[PVertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

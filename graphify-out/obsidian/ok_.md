@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 2"
-location: "L374"
+community: "STEP Attribute Names"
+location: "L595"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # ok_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:374](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:374)
+in [[shape.cpp]] · [src/graph/shape.cpp:595](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:595)
 
 ```cpp
   bool ok_ = true;
@@ -24,4 +24,4 @@ in [[shape.cpp]] · [src/graph/shape.cpp:374](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Reader_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

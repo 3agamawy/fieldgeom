@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 23"
+type: "code"
+community: "Community 72"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_72
 ---
 
 # map
@@ -17,14 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[cli.cpp]] - `imports` [EXTRACTED]
-- [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[face_set_test.cpp]] - `imports` [EXTRACTED]
-- [[graph.cpp]] - `imports` [EXTRACTED]
-- [[reader.cpp]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
-- [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[scene.cpp]] - `imports` [EXTRACTED]
-- [[view_slices.cpp]] - `imports` [EXTRACTED]
+- [[Classifier]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_72

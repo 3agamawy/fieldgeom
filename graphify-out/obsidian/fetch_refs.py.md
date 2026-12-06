@@ -1,12 +1,12 @@
 ---
 source_file: "tools/fetch_refs.py"
 type: "code"
-community: "Community 46"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_60
 ---
 
 # fetch_refs.py
@@ -18,7 +18,7 @@ File [tools/fetch_refs.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/fetch
 
 Recent commits:
 
-- 2026-12-03 · `5b00f69` · Add reference download and text-extraction helpers
+- 2026-12-03 · `5b00f698` · Add reference download and text-extraction helpers
 
 Opening comment:
 
@@ -149,4 +149,4 @@ Rules it follows:
 - [[urllib_parse]] - `imports` [EXTRACTED]
 - [[urllib_request]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_60

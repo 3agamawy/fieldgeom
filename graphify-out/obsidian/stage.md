@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 40"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_40
 ---
 
 # stage
@@ -24,4 +24,4 @@ in [[engine.h]] · [include/fieldgeom/api/engine.h:44](vscode://file/C:/Users/3a
 ## Connections
 - [[JobProgress]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_40

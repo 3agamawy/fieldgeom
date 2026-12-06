@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 8"
+community: "Community 6"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_6
 ---
 
 # .spline()
@@ -27,4 +27,4 @@ tags:
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readercurve()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_6

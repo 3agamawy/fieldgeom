@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_fuzz_test.cpp"
+source_file: "tests/compile_test.cpp"
 type: "code"
-community: "Community 109"
-location: "L72"
+community: "Community 119"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_119
 ---
 
 # TEST()
@@ -14,19 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_fuzz_test.cpp]] · [tests/reader_fuzz_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
+in [[compile_test.cpp]] · [tests/compile_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ReaderFuzz.TenThousandCorruptedCopiesNeitherCrashNorHang`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
+- [`Compile.TheBlockWithAHoleBecomesTwoLeavesAndAShortTape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
+- [`Compile.RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:89)
+- [`Compile.RefusesAFrameThatIsNotRigid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:118)
+- [`Compile.AMovedSphereAnswersInWorldCoordinates`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:132)
+- [`Compile.LeavesUnderTheSameTransformsShareAnInstance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:150)
+- [`Compile.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:169)
+- [`Compile.AScaleAboveAnOffsetScalesItsDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:182)
+- [`Compile.PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:198): One randomly placed and scaled part per scene, so that leaf 0 is the whole shape.
+- [`Compile.LeafRangesContainEveryValueAndNarrowWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:235)
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ReaderFuzz]] - `references` [EXTRACTED]
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - `references` [EXTRACTED]
-- [[corrupt()]] - `calls` [EXTRACTED]
-- [[read_file()_1]] - `calls` [EXTRACTED]
-- [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
+- [[AMovedSphereAnswersInWorldCoordinates]] - `references` [EXTRACTED]
+- [[AScaleAboveAnOffsetScalesItsDistance]] - `references` [EXTRACTED]
+- [[Compile]] - `references` [EXTRACTED]
+- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - `references` [EXTRACTED]
+- [[LeavesUnderTheSameTransformsShareAnInstance]] - `references` [EXTRACTED]
+- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
+- [[RefusesAFrameThatIsNotRigid]] - `references` [EXTRACTED]
+- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - `references` [EXTRACTED]
+- [[Scalar]] - `calls` [INFERRED]
+- [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
+- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[codes()]] - `calls` [EXTRACTED]
+- [[compile()]] - `calls` [INFERRED]
+- [[compile_test.cpp]] - `contains` [EXTRACTED]
+- [[ops()]] - `calls` [EXTRACTED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[random_part()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_119

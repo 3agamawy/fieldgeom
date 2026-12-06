@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 2"
+community: "STEP Attribute Names"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # type_name()
@@ -39,8 +39,8 @@ const char* type_name(Type t) {
 
 ## Connections
 - [[dot-member()]] - `calls` [EXTRACTED]
-- [[dot-node()]] - `calls` [EXTRACTED]
+- [[dot-scalars()]] - `calls` [EXTRACTED]
 - [[Type]] - `references` [EXTRACTED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

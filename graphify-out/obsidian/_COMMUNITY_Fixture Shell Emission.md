@@ -1,48 +1,53 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Fixture Shell Emission
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 29
+- [[engine.cpp|src/api/engine.cpp]]: 14
+- [[engine.h|include/fieldgeom/api/engine.h]]: 7
+- names from outside the repository: 3
 <!-- context:end -->
 
 ## Members
-- [[dot-cancelled()_4]] - code - src/api/engine.cpp
-- [[dot-finish()_2]] - code - src/api/engine.cpp
-- [[dot-report()_1]] - code - src/api/engine.cpp
-- [[dot-report()_4]] - code - src/api/engine.cpp
-- [[dot-run()_4]] - code - src/api/engine.cpp
-- [[dot-start()]] - code - src/api/engine.cpp
-- [[Cancelled_1]] - code - include/fieldgeom/api/engine.h
-- [[Failed]] - code - include/fieldgeom/api/engine.h
-- [[JobCore]] - code - src/api/engine.cpp
-- [[Jobprogress()]] - code - src/api/engine.cpp
-- [[JobProgress]] - code - include/fieldgeom/api/engine.h
-- [[JobState]] - code - include/fieldgeom/api/engine.h
-- [[Queued]] - code - include/fieldgeom/api/engine.h
-- [[Running]] - code - include/fieldgeom/api/engine.h
-- [[Succeeded]] - code - include/fieldgeom/api/engine.h
-- [[atomic_1]] - code
-- [[failure]] - code - src/api/engine.cpp
-- [[fraction]] - code - include/fieldgeom/api/engine.h
-- [[mutex]] - code
-- [[mutex_1]] - code - src/api/engine.cpp
-- [[stage]] - code - include/fieldgeom/api/engine.h
-- [[state_1]] - code - include/fieldgeom/api/engine.h
-- [[string_34]] - code
-- [[string_view_16]] - code
-- [[thread]] - code
-- [[thread_1]] - code - src/api/engine.cpp
-- [[to_string()_2]] - code - src/api/engine.cpp
+- [[dot-Engine()]] - code - include/fieldgeom/api/engine.h
+- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
+- [[dot-create()]] - code - include/fieldgeom/api/engine.h
+- [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
+- [[dot-find()]] - code - include/fieldgeom/api/engine.h
+- [[dot-import()]] - code - include/fieldgeom/api/engine.h
+- [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
+- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
+- [[dot-list()]] - code - include/fieldgeom/api/engine.h
+- [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
+- [[dot-result()]] - code - include/fieldgeom/api/engine.h
+- [[dot-version()]] - code - include/fieldgeom/api/engine.h
+- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
+- [[Engine]] - code - include/fieldgeom/api/engine.h
+- [[Enginecreate()]] - code - src/api/engine.cpp
+- [[Engineimport_file()]] - code - src/api/engine.cpp
+- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
+- [[ImportJob]] - code - include/fieldgeom/api/engine.h
+- [[ImportJobresult()]] - code - src/api/engine.cpp
+- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
+- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
+- [[config_]] - code - include/fieldgeom/api/engine.h
+- [[importers_]] - code - include/fieldgeom/api/engine.h
+- [[major_1]] - code - include/fieldgeom/api/engine.h
+- [[minor_1]] - code - include/fieldgeom/api/engine.h
+- [[patch_3]] - code - include/fieldgeom/api/engine.h
+- [[threads]] - code - include/fieldgeom/api/engine.h
+- [[uint16_t_1]] - code
+- [[unique_ptr_3]] - code
+- [[vector_41]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,23 +57,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_CLI Tests]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Core Unit Tests]]
-- 1 edge to [[_COMMUNITY_Parameter Value Kinds]]
+- 8 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
 
 ## Top bridge nodes
-- [[to_string()_2]] - degree 9, connects to 7 communities
-- [[JobCore]] - degree 18, connects to 4 communities
-- [[JobState]] - degree 12, connects to 3 communities
-- [[JobProgress]] - degree 9, connects to 2 communities
-- [[dot-run()_4]] - degree 5, connects to 2 communities
+- [[Engine]] - degree 30, connects to 12 communities
+- [[ImportJob]] - degree 9, connects to 5 communities
+- [[Engineimport_file()]] - degree 8, connects to 4 communities
+- [[ImporterRegistry]] - degree 16, connects to 3 communities
+- [[ApiVersion]] - degree 7, connects to 2 communities

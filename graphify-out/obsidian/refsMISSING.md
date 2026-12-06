@@ -1,11 +1,11 @@
 ---
 source_file: "docs/refs/MISSING.md"
 type: "paper"
-community: "Community 17"
+community: "Community 0"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_0
 ---
 
 # refs/MISSING.md
@@ -17,9 +17,9 @@ File [docs/refs/MISSING.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/refs/
 
 Recent commits:
 
-- 2026-12-04 · `ade89c4` · docs: two references retrieved in a third try; four still missing
-- 2026-12-03 · `a804584` · Record the second reading pass
-- 2026-12-03 · `c125a6c` · Add reading list and list of missing references
+- 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
+- 2026-12-03 · `a8045849` · Record the second reading pass
+- 2026-12-03 · `c125a6c1` · Add reading list and list of missing references
 
 ### Full text
 
@@ -75,4 +75,4 @@ has an entry in `READING_LIST.md`. The other is still open and is not in `READIN
 - [[referencesREADME]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_17
+#graphify/paper #graphify/EXTRACTED #community/Community_0

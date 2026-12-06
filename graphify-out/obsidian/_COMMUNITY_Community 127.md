@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 127
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-contains()]] - code - include/fieldgeom/core/ivec.h
-- [[Box3]] - code - include/fieldgeom/core/ivec.h
-- [[FaceCloud]] - code - tests/brep_support.h
-- [[cover]] - code - tests/brep_support.h
-- [[hi_1]] - code - include/fieldgeom/core/ivec.h
-- [[intersection()]] - code - src/compile/compile.cpp
-- [[lo_1]] - code - include/fieldgeom/core/ivec.h
-- [[loop_points()]] - code - tests/brep_support.h
-- [[mt19937_64_1]] - code
-- [[points]] - code - tests/brep_support.h
-- [[solid_points()]] - code - tests/brep_support.h
-- [[vector_11]] - code
+- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - code
+- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
+- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
+- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
+- [[Surface_1]] - code
+- [[TEST()_4]] - code - tests/reader_test.cpp
+- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
+- [[UnitVariantsAreTheSamePart]] - code
+- [[import()]] - code - tests/reader_test.cpp
+- [[near]] - code - src/brep/face_set.cpp
+- [[read_file()_2]] - code - tests/reader_test.cpp
+- [[spline_surface()]] - code - tests/reader_test.cpp
+- [[string_13]] - code
+- [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,39 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Core Unit Tests]]
-- 4 edges to [[_COMMUNITY_Community 140]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_View Check Script]]
-- 2 edges to [[_COMMUNITY_Expected Shell Data]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Parameter Value Kinds]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Real Files Tests]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
 
 ## Top bridge nodes
-- [[Box3]] - degree 34, connects to 19 communities
-- [[solid_points()]] - degree 13, connects to 7 communities
-- [[loop_points()]] - degree 9, connects to 6 communities
-- [[FaceCloud]] - degree 10, connects to 5 communities
-- [[intersection()]] - degree 3, connects to 2 communities
+- [[TEST()_4]] - degree 15, connects to 4 communities
+- [[import()]] - degree 6, connects to 3 communities
+- [[string_13]] - degree 6, connects to 2 communities
+- [[spline_surface()]] - degree 4, connects to 2 communities
+- [[read_file()_2]] - degree 5, connects to 1 community

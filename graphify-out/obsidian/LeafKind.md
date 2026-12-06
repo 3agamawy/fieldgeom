@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 139"
+community: "Community 101"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_101
 ---
 
 # LeafKind
@@ -33,19 +33,22 @@ enum class LeafKind : std::uint8_t {
 <!-- context:end -->
 
 ## Connections
-- [[Box_3]] - `case_of` [EXTRACTED]
+- [[Box_2]] - `case_of` [EXTRACTED]
 - [[Capsule]] - `case_of` [EXTRACTED]
-- [[Cone]] - `case_of` [EXTRACTED]
-- [[Cylinder]] - `case_of` [EXTRACTED]
-- [[FaceSet_3]] - `case_of` [EXTRACTED]
+- [[Cone_1]] - `case_of` [EXTRACTED]
+- [[Cylinder_1]] - `case_of` [EXTRACTED]
+- [[FaceSet_2]] - `case_of` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[Plane_1]] - `case_of` [EXTRACTED]
 - [[Revolve]] - `case_of` [EXTRACTED]
-- [[Sphere]] - `case_of` [EXTRACTED]
+- [[Sphere_1]] - `case_of` [EXTRACTED]
 - [[Sweep_1]] - `case_of` [EXTRACTED]
-- [[Torus]] - `case_of` [EXTRACTED]
+- [[Torus_1]] - `case_of` [EXTRACTED]
+- [[has_axis()]] - `references` [EXTRACTED]
 - [[is_primitive()_1]] - `references` [EXTRACTED]
+- [[is_primitive()]] - `references` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
+- [[shape_of()_1]] - `references` [EXTRACTED]
 - [[shape_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_101

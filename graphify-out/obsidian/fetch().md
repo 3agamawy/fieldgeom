@@ -1,12 +1,12 @@
 ---
 source_file: "tools/fetch_refs.py"
 type: "code"
-community: "Community 46"
+community: "Community 60"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_60
 ---
 
 # fetch()
@@ -28,4 +28,4 @@ def fetch(url: str) -> tuple[bytes, str, str]:
 - [[fetch_refs.py]] - `contains` [EXTRACTED]
 - [[main()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_60

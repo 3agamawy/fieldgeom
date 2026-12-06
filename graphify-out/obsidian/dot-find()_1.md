@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 34"
-location: "L133"
+community: "Community 95"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_95
 ---
 
 # .find()
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::find` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:133](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:133)
+`fg::graph::Features::find` · in [[feature.h]] · [include/fieldgeom/graph/feature.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:108)
 
 ```cpp
-  const Node* find(NodeId id) const;  // null when there is no such node
+  const Feature* find(FeatureId id) const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `method` [EXTRACTED]
-- [[Graphactive_inputs()]] - `calls` [EXTRACTED]
-- [[Graphvalidate()]] - `calls` [EXTRACTED]
+- [[Features]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_95

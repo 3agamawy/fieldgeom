@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 102
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()]] - code - tools/express_attrs.py
-- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
-- [[Entity]] - code - tools/express_attrs.py
-- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
-- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - concept - docs/TASKS.md
-- [[cmd_check()]] - code - tools/express_attrs.py
-- [[cmd_show()]] - code - tools/express_attrs.py
-- [[describe()]] - code - tools/express_attrs.py
-- [[express_attrs.py]] - code - tools/express_attrs.py
-- [[full_order()]] - code - tools/express_attrs.py
-- [[main()_1]] - code - tools/express_attrs.py
-- [[parse_schema()]] - code - tools/express_attrs.py
-- [[re]] - concept
-- [[strip_comments()]] - code - tools/express_attrs.py
-- [[table_full()]] - code - tools/express_attrs.py
+- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
+- [[FaceCheck]] - code - include/fieldgeom/feature/check.h
+- [[bound_only]] - code - include/fieldgeom/feature/check.h
+- [[checked]] - code - include/fieldgeom/feature/check.h
+- [[covered]] - code - include/fieldgeom/feature/check.h
+- [[expect_1]] - code - include/fieldgeom/feature/check.h
+- [[imported_samples]] - code - include/fieldgeom/feature/check.h
+- [[name_1]] - code - include/fieldgeom/feature/check.h
+- [[resolved_1]] - code - include/fieldgeom/feature/check.h
+- [[samples]] - code - include/fieldgeom/feature/check.h
+- [[samples_1]] - code - include/fieldgeom/feature/check.h
+- [[sectors]] - code - include/fieldgeom/feature/check.h
+- [[sectors_1]] - code - include/fieldgeom/feature/check.h
+- [[sectors_shown]] - code - include/fieldgeom/feature/check.h
+- [[seed]] - code - include/fieldgeom/feature/check.h
+- [[shown]] - code - include/fieldgeom/feature/check.h
+- [[uint32_t_3]] - code
+- [[uint64_t_3]] - code
+- [[unknown]] - code - include/fieldgeom/feature/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,10 +42,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[express_attrs.py]] - degree 14, connects to 2 communities
-- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - degree 2, connects to 1 community
+- [[FaceCheck]] - degree 18, connects to 6 communities
+- [[CheckOptions]] - degree 11, connects to 2 communities

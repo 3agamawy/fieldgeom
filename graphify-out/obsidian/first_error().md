@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 16"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_16
 ---
 
 # first_error()
@@ -29,9 +29,9 @@ std::string first_error(std::initializer_list<std::string> errors) {
 <!-- context:end -->
 
 ## Connections
-- [[check()]] - `calls` [EXTRACTED]
-- [[initializer_list]] - `references` [EXTRACTED]
+- [[check()_1]] - `calls` [EXTRACTED]
+- [[initializer_list_1]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_16

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 141"
-location: "L26"
+community: "Community 103"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_103
 ---
 
 # Status
@@ -14,21 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::Status` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:26)
+`fg::feature::Status` · in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:55)
 
 ```cpp
-enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
+struct Status {
+  graph::FeatureId feature;
+  State state = State::NotChecked;
+  std::string what;    // what failed; empty when ok
+  std::string where;   // on which node or face
+  std::string remedy;  // what to do about it
+  std::vector<FaceCheck> faces;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BoundOnly]] - `case_of` [EXTRACTED]
-- [[Certified]] - `case_of` [EXTRACTED]
-- [[Closest]] - `references` [EXTRACTED]
-- [[Sample_1]] - `references` [EXTRACTED]
-- [[Unknown_1]] - `case_of` [EXTRACTED]
-- [[evaluator.h]] - `contains` [EXTRACTED]
-- [[put()]] - `references` [EXTRACTED]
-- [[to_string()]] - `references` [EXTRACTED]
+- [[FaceCheck]] - `references` [EXTRACTED]
+- [[FeatureId]] - `references` [EXTRACTED]
+- [[State]] - `references` [EXTRACTED]
+- [[faces]] - `defines` [EXTRACTED]
+- [[feature_1]] - `defines` [EXTRACTED]
+- [[featurecheck.h]] - `contains` [EXTRACTED]
+- [[remedy]] - `defines` [EXTRACTED]
+- [[state_2]] - `defines` [EXTRACTED]
+- [[string_4]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
+- [[what]] - `defines` [EXTRACTED]
+- [[where]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_103

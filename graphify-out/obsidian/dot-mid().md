@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 16"
 location: "L51"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/B-rep_Topology_Types
+  - community/Community_16
 ---
 
 # .mid()
@@ -36,6 +36,7 @@ tags:
 - [[leaf_eval()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
+- [[sample_leaf()]] - `calls` [INFERRED]
 - [[sphere_foot()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/B-rep_Topology_Types
+#graphify/code #graphify/INFERRED #community/Community_16

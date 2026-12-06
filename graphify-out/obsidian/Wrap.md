@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Parameter Value Kinds"
+community: "Geometry Reader"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Parameter_Value_Kinds
+  - community/Geometry_Reader
 ---
 
 # Wrap
@@ -26,4 +26,4 @@ using Wrap = std::function<NodeId(Graph&, NodeId)>;
 - [[both()_1]] - `references` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Parameter_Value_Kinds
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

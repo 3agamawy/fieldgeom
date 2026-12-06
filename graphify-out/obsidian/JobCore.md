@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 40"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_40
 ---
 
 # Job::Core
@@ -103,8 +103,8 @@ struct Job::Core : JobContext {
 - [[mutex_1]] - `defines` [EXTRACTED]
 - [[mutex]] - `references` [EXTRACTED]
 - [[progress]] - `defines` [EXTRACTED]
-- [[string_27]] - `references` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
 - [[thread_1]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,48 +1,52 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Fixture Part Writers
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 17
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 26
+- names from outside the repository: 1
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_3]] - code - tools/gen_step_fixtures.py
-- [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
-- [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
-- [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
-- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
-- [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
-- [[add()]] - code - tools/gen_step_fixtures.py
-- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
-- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
-- [[check_solid()]] - code - tools/gen_step_fixtures.py
-- [[cross()_1]] - code - tools/gen_step_fixtures.py
-- [[curve_param()]] - code - tools/gen_step_fixtures.py
-- [[curve_point()]] - code - tools/gen_step_fixtures.py
-- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
-- [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()_1]] - code - tools/gen_step_fixtures.py
-- [[edge_range()]] - code - tools/gen_step_fixtures.py
-- [[frame_of()_1]] - code - tools/gen_step_fixtures.py
-- [[make_frame()]] - code - tools/gen_step_fixtures.py
-- [[math]] - concept
-- [[mul()]] - code - tools/gen_step_fixtures.py
-- [[norm()]] - code - tools/gen_step_fixtures.py
-- [[point_line_distance()]] - code - tools/gen_step_fixtures.py
-- [[sub()]] - code - tools/gen_step_fixtures.py
-- [[surf_project()]] - code - tools/gen_step_fixtures.py
-- [[tw()]] - code - tools/gen_step_fixtures.py
-- [[unit()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-entire()]] - code - include/fieldgeom/core/interval.h
+- [[Detail]] - code - include/fieldgeom/eval/evaluator.h
+- [[Scratch]] - code - src/eval/reference.cpp
+- [[Slot_1]] - code - src/eval/reference.cpp
+- [[at_point]] - code - src/eval/reference.cpp
+- [[closest_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[distance_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[evaluate()]] - code - src/eval/reference.cpp
+- [[evaluate_with()]] - code - src/eval/reference.cpp
+- [[f_1]] - code - src/eval/reference.cpp
+- [[field]] - code - include/fieldgeom/eval/evaluator.h
+- [[field_range()]] - code - src/eval/reference.cpp
+- [[flipped]] - code - src/eval/reference.cpp
+- [[has_closest]] - code - include/fieldgeom/eval/evaluator.h
+- [[lower_ok_1]] - code - src/eval/reference.cpp
+- [[max_of()]] - code - src/eval/reference.cpp
+- [[min_of()]] - code - src/eval/reference.cpp
+- [[neg_of()]] - code - src/eval/reference.cpp
+- [[offset_of()]] - code - src/eval/reference.cpp
+- [[over_box]] - code - src/eval/reference.cpp
+- [[reference.cpp]] - code - src/eval/reference.cpp
+- [[run()_2]] - code - src/eval/reference.cpp
+- [[sample_7]] - code - include/fieldgeom/eval/evaluator.h
+- [[samples_4]] - code - src/eval/reference.cpp
+- [[took_b]] - code - src/eval/reference.cpp
+- [[uint32_t_26]] - code
+- [[upper_ok_1]] - code - src/eval/reference.cpp
+- [[vector_42]] - code
+- [[winner]] - code - src/eval/reference.cpp
+- [[witness()]] - code - src/eval/reference.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,13 +56,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 26]]
-- 27 edges to [[_COMMUNITY_Community 41]]
-- 11 edges to [[_COMMUNITY_API Tests]]
+- 8 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 76]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
 
 ## Top bridge nodes
-- [[check_solid()]] - degree 17, connects to 3 communities
-- [[add()]] - degree 16, connects to 3 communities
-- [[math]] - degree 15, connects to 3 communities
-- [[sub()]] - degree 12, connects to 3 communities
-- [[unit()_2]] - degree 10, connects to 3 communities
+- [[evaluate_with()]] - degree 14, connects to 5 communities
+- [[reference.cpp]] - degree 19, connects to 4 communities
+- [[Detail]] - degree 11, connects to 4 communities
+- [[evaluate()]] - degree 7, connects to 4 communities
+- [[dot-entire()]] - degree 8, connects to 3 communities

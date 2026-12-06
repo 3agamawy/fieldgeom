@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 125
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Edge]] - code - include/fieldgeom/brep/model.h
-- [[Found]] - code - tests/spline_test.cpp
-- [[curve_1]] - code - include/fieldgeom/brep/model.h
-- [[curve_2]] - code - tests/spline_test.cpp
-- [[edge_1]] - code - tests/spline_test.cpp
-- [[model_3]] - code - tests/spline_test.cpp
-- [[same_sense]] - code - include/fieldgeom/brep/model.h
-- [[source_2]] - code - include/fieldgeom/brep/model.h
-- [[t0]] - code - include/fieldgeom/brep/model.h
-- [[t1]] - code - include/fieldgeom/brep/model.h
-- [[v0]] - code - include/fieldgeom/brep/model.h
-- [[v1]] - code - include/fieldgeom/brep/model.h
+- [[dot-apply()]] - code - include/fieldgeom/graph/history.h
+- [[dot-at()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-head()]] - code - include/fieldgeom/graph/history.h
+- [[dot-label()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-redo()]] - code - include/fieldgeom/graph/history.h
+- [[dot-size()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-undo()]] - code - include/fieldgeom/graph/history.h
+- [[History]] - code - include/fieldgeom/graph/history.h
+- [[Shape_4]] - code
+- [[labels_]] - code - include/fieldgeom/graph/history.h
+- [[revisions_]] - code - include/fieldgeom/graph/history.h
+- [[size_t_5]] - code
+- [[string_12]] - code
+- [[string_view_8]] - code
+- [[vector_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +38,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Expected Shell Data]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[Edge]] - degree 17, connects to 7 communities
-- [[Found]] - degree 8, connects to 4 communities
+- [[History]] - degree 18, connects to 3 communities
+- [[dot-head()]] - degree 3, connects to 1 community

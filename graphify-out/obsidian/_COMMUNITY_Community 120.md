@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # Community 120
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AShearedPlacementIsRefused]] - code
-- [[ASolidThatIsNotExactMustSaySo]] - code
-- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - code
-- [[AloneItAnswersAsItsFaceSet]] - code
-- [[AnOpenOrUnboundedSolidPromisesNothing]] - code
-- [[CompileSaysWhatIsWrongWithAResource]] - code
-- [[InsideBooleansItBehavesLikeItsTwin]] - code
-- [[PlacedAndScaledItAnswersLikeItsTwin]] - code
-- [[SolidLeaf]] - code
-- [[TEST()_3]] - code - tests/solid_leaf_test.cpp
-- [[place()]] - code - tests/solid_leaf_test.cpp
-- [[placed()]] - code - tests/solid_leaf_test.cpp
+- [[Viewed]] - code - apps/fg/cli.cpp
+- [[edges_1]] - code - apps/fg/cli.cpp
+- [[errors]] - code - apps/fg/cli.cpp
+- [[faces_2]] - code - apps/fg/cli.cpp
+- [[faces_not_exact_1]] - code - apps/fg/cli.cpp
+- [[file]] - code - apps/fg/cli.cpp
+- [[not_drawn]] - code - apps/fg/cli.cpp
+- [[note_1]] - code - apps/fg/cli.cpp
+- [[page]] - code - apps/fg/cli.cpp
+- [[parts_1]] - code - apps/fg/cli.cpp
+- [[solids_1]] - code - apps/fg/cli.cpp
+- [[spline_edges]] - code - apps/fg/cli.cpp
+- [[status_3]] - code - apps/fg/cli.cpp
+- [[uint64_t_9]] - code
+- [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,19 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Parameter Value Kinds]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Core Unit Tests]]
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[TEST()_3]] - degree 24, connects to 8 communities
-- [[place()]] - degree 5, connects to 4 communities
-- [[placed()]] - degree 4, connects to 3 communities
+- [[Viewed]] - degree 17, connects to 2 communities

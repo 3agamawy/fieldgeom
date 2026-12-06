@@ -1,27 +1,27 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 40"
-location: "L101"
+community: "Expected Edge Data"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Expected_Edge_Data
 ---
 
-# scale
+# Scale
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:101)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:76)
 
 ```cpp
-  double scale = 1.0;
+  Scale,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placed_1]] - `defines` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

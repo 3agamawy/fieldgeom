@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 8"
 location: "L83"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Layers and modules (kernel, import, product, client) and their dependency order
@@ -20,7 +20,7 @@ tags:
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
 > | kernel | core | `fg` | vectors, boxes, rigid transforms, `Interval`, ids, status enums, seeded RNG, diagnostics, the progress and cancellation context | nothing |
-> | kernel | graph | `fg::graph` | nodes, parameters, editing, validation, distance-class inference, serialization, diff | core |
+> | kernel | graph | `fg::graph` | nodes, parameters, editing, validation, distance-class inference, serialization, diff; from step 2c the feature records, the commands and their history | core |
 > | kernel | prim | `fg::prim` | one kernel per primitive: value, range, gradient, closest point | core |
 > | kernel | brep (new) | `fg::brep` | neutral B-rep data, topology validation, the face-set kernel: closest point on trimmed faces, in-trim test, sign, face hierarchy | core, prim |
 > | kernel | sweep (Phase 2) | `fg::sweep` | tool profile, motion, sweep methods | core, prim |
@@ -28,6 +28,7 @@ tags:
 > | kernel | eval | `fg::eval` | evaluator interface, CPU reference backend, certificates | compile |
 > | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 > | kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties | cache |
+> | kernel | feature (new, step 2c) | `fg::feature` | the state of every feature and the coverage of the surfaces, worked out from the field. The feature records themselves are in graph | eval |
 > | kernel | mesh (first version in P4) | `fg::mesh` | feature-preserving extraction | query |
 > | kernel | gpu (P3) | `fg::gpu` | CUDA backend | compile, eval, cache interfaces |
 > | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
@@ -63,8 +64,9 @@ Open in VS Code: [docs/ARCHITECTURE.md:83](vscode://file/C:/Users/3agamawy/field
 - [[Module compile (fgcompile) lowering a graph to a program (tape)]] - `references` [EXTRACTED]
 - [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - `references` [EXTRACTED]
 - [[Module eval (fgeval) evaluator interface, CPU reference backend, certificates]] - `references` [EXTRACTED]
+- [[Module feature (fgfeature, new in step 2c) the state of every feature and the coverage of the surfaces, worked out from the field; the feature records themselves are in graph]] - `references` [EXTRACTED]
 - [[Module gpu (fggpu, P3) CUDA backend]] - `references` [EXTRACTED]
-- [[Module graph (fggraph) nodes, parameters, editing, validation, distance classes, serialization, diff]] - `references` [EXTRACTED]
+- [[Module graph (fggraph) nodes, parameters, editing, validation, distance classes, serialization, diff; from step 2c the feature records, the commands and their history]] - `references` [EXTRACTED]
 - [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - `references` [EXTRACTED]
 - [[Module mesh (fgmesh, first version in P4) feature-preserving extraction]] - `references` [EXTRACTED]
 - [[Module prim (fgprim) one kernel per primitive]] - `references` [EXTRACTED]
@@ -79,4 +81,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:83](vscode://file/C:/Users/3agamawy/field
 - [[Test layering which module may include which]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

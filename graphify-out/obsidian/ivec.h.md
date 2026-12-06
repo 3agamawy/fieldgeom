@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 87"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Edge_Tessellation
 ---
 
 # ivec.h
@@ -18,8 +18,8 @@ File [include/fieldgeom/core/ivec.h](vscode://file/C:/Users/3agamawy/fieldgeom/i
 
 Recent commits:
 
-- 2026-12-05 · `0ab36f3` · core: cross product of interval vectors
-- 2026-12-05 · `f3657fa` · core: boxes, interval vectors and interval affine maps
+- 2026-12-05 · `0ab36f31` · core: cross product of interval vectors
+- 2026-12-05 · `f3657fad` · core: boxes, interval vectors and interval affine maps
 
 Opening comment:
 
@@ -202,23 +202,23 @@ Opening comment:
 - [[IAffine]] - `contains` [EXTRACTED]
 - [[IVec3]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[clamp()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[cross()]] - `contains` [EXTRACTED]
+- [[cross()_1]] - `contains` [EXTRACTED]
 - [[direction()]] - `contains` [EXTRACTED]
-- [[dot()]] - `contains` [EXTRACTED]
+- [[dot()_1]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
-- [[hull()]] - `contains` [EXTRACTED]
+- [[hull()_1]] - `contains` [EXTRACTED]
 - [[inflate()]] - `contains` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
-- [[operator+()_1]] - `contains` [EXTRACTED]
+- [[norm()_1]] - `contains` [EXTRACTED]
+- [[operator+()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[query.cpp]] - `imports` [EXTRACTED]
@@ -229,4 +229,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[world_to_frame()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

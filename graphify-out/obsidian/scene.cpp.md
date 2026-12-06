@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 128"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_128
 ---
 
 # scene.cpp
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 307 lines
+File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 308 lines
 
 Recent commits:
 
-- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
+- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `83c345c0` · api: a scene, an import as one field with its assembly (P2 step 9)
 
-> [!abstract]- Full source (307 lines)
+> [!abstract]- Full source (308 lines)
 > ```cpp
 > #include "fieldgeom/api/scene.h"
 >
@@ -261,6 +262,7 @@ Recent commits:
 >   scene->import.file.complete = true;
 >   scene->graph = std::move(shape.graph);
 >   scene->root = shape.root;
+>   scene->features = std::move(shape.features);
 >   if (job.cancelled()) return nullptr;
 >   job.report("compiling the field", 0.5);
 >   compile::Compiled compiled = compile::compile(scene->graph, scene->root);
@@ -339,14 +341,14 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[build_scene()]] - `contains` [EXTRACTED]
 - [[describe()_3]] - `contains` [EXTRACTED]
-- [[map_3]] - `imports` [EXTRACTED]
+- [[map_5]] - `imports` [EXTRACTED]
 - [[occurrence()]] - `contains` [EXTRACTED]
 - [[path_text()]] - `contains` [EXTRACTED]
 - [[resources()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[shape_scene()]] - `contains` [EXTRACTED]
-- [[span_12]] - `imports` [EXTRACTED]
+- [[span_15]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_128

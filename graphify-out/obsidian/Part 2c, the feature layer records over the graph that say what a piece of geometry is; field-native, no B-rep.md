@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 122"
+community: "Community 23"
 location: "L188"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_23
 ---
 
 # Part 2c, the feature layer: records over the graph that say what a piece of geometry is; field-native, no B-rep
@@ -26,7 +26,8 @@ Open in VS Code: [docs/specs/P2.md:188](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Declaring, not designing a feature is declared on nodes or faces that exist; building and recognising features are later steps]] - `references` [EXTRACTED]
 - [[Every feature has a status after every edit ok, changed, broken, not checked, waiting or missing]] - `references` [EXTRACTED]
 - [[Face names are stored as data; a name that cannot be found never falls back to the nearest face]] - `references` [EXTRACTED]
-- [[Part 2c is next the feature layer (criteria 25 to 29)]] - `references` [EXTRACTED]
+- [[Part 2c is done a shape file says what its geometry is (features, named faces, datums), every feature has a state worked out from the field, edits are commands with undo; criteria 25 to 29 pass]] - `references` [EXTRACTED]
+- [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 - [[The feature catalogue holes, pockets, slots, steps, bosses, ribs, chamfers, fillets, patterns, shells, drafts, threads and more]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_122
+#graphify/concept #graphify/EXTRACTED #community/Community_23

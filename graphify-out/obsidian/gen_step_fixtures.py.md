@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 41"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_18
 ---
 
 # gen_step_fixtures.py
@@ -18,13 +18,13 @@ File [tools/gen_step_fixtures.py](vscode://file/C:/Users/3agamawy/fieldgeom/tool
 
 Recent commits:
 
-- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-05 · `dbad6b5` · test fixtures: a wedge with a fold edge and a sphere cap
-- 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `120dcd9` · P1: reader test against the generated STEP files
-- 2026-12-03 · `2bbdd73` · P1 (in progress): test-file generator and generated STEP test files
+- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-05 · `dbad6b5d` · test fixtures: a wedge with a fold edge and a sphere cap
+- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `120dcd90` · P1: reader test against the generated STEP files
+- 2026-12-03 · `2bbdd733` · P1 (in progress): test-file generator and generated STEP test files
 
 Opening comment:
 
@@ -1613,7 +1613,7 @@ converting that file to millimetres.
 - [[compose()]] - `contains` [EXTRACTED]
 - [[cone_apex_solid()]] - `contains` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `contains` [EXTRACTED]
-- [[cross()_1]] - `contains` [EXTRACTED]
+- [[cross()]] - `contains` [EXTRACTED]
 - [[cstr()]] - `contains` [EXTRACTED]
 - [[curve_param()]] - `contains` [EXTRACTED]
 - [[curve_point()]] - `contains` [EXTRACTED]
@@ -1621,7 +1621,7 @@ converting that file to millimetres.
 - [[cut_cylinder_solid()]] - `contains` [EXTRACTED]
 - [[cylinder_solid()]] - `contains` [EXTRACTED]
 - [[div()]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `contains` [EXTRACTED]
+- [[dot()]] - `contains` [EXTRACTED]
 - [[dump_geo()]] - `contains` [EXTRACTED]
 - [[dump_part()]] - `contains` [EXTRACTED]
 - [[edge_range()]] - `contains` [EXTRACTED]
@@ -1651,13 +1651,13 @@ converting that file to millimetres.
 - [[sub()]] - `contains` [EXTRACTED]
 - [[surf_project()]] - `contains` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
-- [[to_world()]] - `contains` [EXTRACTED]
+- [[to_world()_1]] - `contains` [EXTRACTED]
 - [[torus_solid()]] - `contains` [EXTRACTED]
 - [[tw()]] - `contains` [EXTRACTED]
-- [[unit()_2]] - `contains` [EXTRACTED]
+- [[unit()_1]] - `contains` [EXTRACTED]
 - [[vec3()]] - `contains` [EXTRACTED]
 - [[wedge_solid()]] - `contains` [EXTRACTED]
 - [[write_assembly()_1]] - `contains` [EXTRACTED]
 - [[write_parts()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_18

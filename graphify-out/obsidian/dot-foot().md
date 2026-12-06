@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 16"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_16
 ---
 
 # .foot()
@@ -25,4 +25,4 @@ in [[primitive.cpp]] · [src/prim/primitive.cpp:36](vscode://file/C:/Users/3agam
 - [[Foot_1]] - `references` [EXTRACTED]
 - [[Nearest_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_16

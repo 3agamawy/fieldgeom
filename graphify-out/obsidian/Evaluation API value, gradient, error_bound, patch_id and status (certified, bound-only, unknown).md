@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "JSON Writer"
+community: "Community 5"
 location: "L33"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_5
 ---
 
 # Evaluation API: value, gradient, error_bound, patch_id and status (certified, bound-only, unknown)
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:33](vscode://file/C:/Users/3agamawy/fiel
 - [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - `references` [EXTRACTED]
 - [[Technical requirements (brief section 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_5

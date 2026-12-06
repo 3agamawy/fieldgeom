@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/part21.cpp"
+source_file: "src/graph/history.cpp"
 type: "code"
-community: "Community 0"
-location: "L44"
+community: "Surface and Curve Kinds"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Surface_and_Curve_Kinds
 ---
 
 # .operator()()
@@ -14,15 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:44)
+in [[history.cpp]] · [src/graph/history.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/history.cpp:15)
 
 ```cpp
-  bool operator()(std::string_view a, std::string_view b) const noexcept { return a == b; }
+  std::string operator()(const SetParam& c) const {
+    if (shape.graph.find_param(c.id) == nullptr) {
+      return "there is no parameter #" + std::to_string(c.id.v);
+    }
+    if (!std::isfinite(c.value)) {
+      return "the new value is not a finite number";
+    }
+    shape.graph = shape.graph.with_param(c.id, c.value);
+    return {};
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NameEq]] - `method` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[AddDatum]] - `references` [EXTRACTED]
+- [[AddNode]] - `references` [EXTRACTED]
+- [[Apply]] - `method` [EXTRACTED]
+- [[DeclareFeature]] - `references` [EXTRACTED]
+- [[RemoveDatum]] - `references` [EXTRACTED]
+- [[RemoveFeature]] - `references` [EXTRACTED]
+- [[RemoveNode]] - `references` [EXTRACTED]
+- [[SetFeature]] - `references` [EXTRACTED]
+- [[SetNode]] - `references` [EXTRACTED]
+- [[SetParam]] - `references` [EXTRACTED]
+- [[SetRoot]] - `references` [EXTRACTED]
+- [[SetSuppressed]] - `references` [EXTRACTED]
+- [[string_45]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 35"
+community: "Fixture Shell Emission"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Fixture_Shell_Emission
 ---
 
 # ImporterRegistry
@@ -47,6 +47,6 @@ class ImporterRegistry {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[importers_]] - `defines` [EXTRACTED]
 - [[unique_ptr_3]] - `references` [EXTRACTED]
-- [[vector_31]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

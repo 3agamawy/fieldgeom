@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 19"
+community: "Community 24"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_24
 ---
 
 # nearest_on_ellipse()
@@ -93,7 +93,7 @@ Nearest nearest_on_ellipse(const Stretch& st, const IVec3& p) {
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Nearest_3]] - `references` [EXTRACTED]
+- [[Nearest_4]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[ends_of()]] - `calls` [EXTRACTED]
 - [[from_frame()]] - `calls` [EXTRACTED]
@@ -102,7 +102,7 @@ Nearest nearest_on_ellipse(const Stretch& st, const IVec3& p) {
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[local()]] - `calls` [EXTRACTED]
 - [[nearest_on()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[offer_ends()]] - `calls` [EXTRACTED]
 - [[on_stretch()]] - `calls` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]
@@ -110,4 +110,4 @@ Nearest nearest_on_ellipse(const Stretch& st, const IVec3& p) {
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_24

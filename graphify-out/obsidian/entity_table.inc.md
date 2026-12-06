@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/entity_table.inc"
 type: "code"
-community: "Community 124"
+community: "Expected Geometry Data"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Expected_Geometry_Data
 ---
 
 # entity_table.inc
@@ -18,7 +18,7 @@ File [src/step/entity_table.inc](vscode://file/C:/Users/3agamawy/fieldgeom/src/s
 
 Recent commits:
 
-- 2026-12-03 · `9f2e69c` · P1.0: verify format sources, add checked entity table
+- 2026-12-03 · `9f2e69ce` · P1.0: verify format sources, add checked entity table
 
 Opening comment:
 
@@ -346,4 +346,4 @@ Opening comment:
 - [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - `rationale_for` [EXTRACTED]
 - [[schema.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

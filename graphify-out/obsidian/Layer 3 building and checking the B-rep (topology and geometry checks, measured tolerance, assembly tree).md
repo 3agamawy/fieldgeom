@@ -40,7 +40,7 @@ Groups it belongs to:
 ## Connections
 - [[Reader]] - `implements` [INFERRED]
 - [[The tolerance of the file is measured on import and 2 x tau is part of every error bound]] - `references` [INFERRED]
-- [[check()_1]] - `implements` [INFERRED]
+- [[check()_2]] - `implements` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/INFERRED #community/Exchange-File_Records

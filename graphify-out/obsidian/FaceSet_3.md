@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 139"
-location: "L37"
+community: "Expected Edge Data"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Expected_Edge_Data
 ---
 
 # FaceSet
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:37)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:74)
 
 ```cpp
   FaceSet,
@@ -22,6 +22,6 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:37](vscode://file/C:/Us
 <!-- context:end -->
 
 ## Connections
-- [[LeafKind]] - `case_of` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

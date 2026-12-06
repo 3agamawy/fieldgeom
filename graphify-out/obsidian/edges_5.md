@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 95"
-location: "L16"
+community: "Diagnostics Test Helpers"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Diagnostics_Test_Helpers
 ---
 
 # edges
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:16)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:97)
 
 ```cpp
-  std::uint64_t faces = 0, edges = 0, vertices = 0, faces_not_exact = 0;
+  std::vector<PEdge> edges;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Totals]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

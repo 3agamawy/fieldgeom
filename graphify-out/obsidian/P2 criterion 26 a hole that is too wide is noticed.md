@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 99"
+community: "Community 23"
 location: "L221"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_23
 ---
 
 # P2 criterion 26: a hole that is too wide is noticed
@@ -23,6 +23,7 @@ Open in VS Code: [docs/specs/P2.md:221](vscode://file/C:/Users/3agamawy/fieldgeo
 <!-- context:end -->
 
 ## Connections
+- [[Criterion 26 passes the 35 mm hole reports changed (open on 24 of 72 sides) with where and remedy; 60 mm reports broken]] - `references` [EXTRACTED]
 - [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_99
+#graphify/concept #graphify/EXTRACTED #community/Community_23

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w11-whole-stack.html"
 type: "concept"
-community: "Reader Core"
+community: "Community 7"
 location: "L48"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # Translated stack: design B-rep, display triangles, CAM mesh, inspection mesh; three conversions, ids lost, errors add up
@@ -49,4 +49,4 @@ async function edit(){if(busy)return;lock(true);build();$('verdict').innerHTML='
 - [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - `conceptually_related_to` [EXTRACTED]
 - [[interactivesw11-whole-stack.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_Core
+#graphify/concept #graphify/EXTRACTED #community/Community_7

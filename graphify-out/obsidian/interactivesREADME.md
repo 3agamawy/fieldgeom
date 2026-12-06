@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/README.md"
 type: "document"
-community: "Reader Core"
+community: "Community 7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # interactives/README.md
@@ -17,7 +17,7 @@ File [docs/interactives/README.md](vscode://file/C:/Users/3agamawy/fieldgeom/doc
 
 Recent commits:
 
-- 2026-12-04 · `b0815fe` · docs: interactive explainers in the README
+- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
 
 ### Full text
 
@@ -57,4 +57,4 @@ They were taken from these pages in a headless browser at their default settings
 - [[The pages are modelled illustrations, not measurements]] - `references` [EXTRACTED]
 - [[The pictures in img are what the top README shows, taken from the pages in a headless browser]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Reader_Core
+#graphify/document #graphify/EXTRACTED #community/Community_7

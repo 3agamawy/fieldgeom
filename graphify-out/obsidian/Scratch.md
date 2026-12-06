@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Fixture Part Writers"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Fixture_Part_Writers
 ---
 
 # Scratch
@@ -33,8 +33,8 @@ struct Scratch {
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[over_box]] - `defines` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[samples_2]] - `defines` [EXTRACTED]
-- [[vector_33]] - `references` [EXTRACTED]
+- [[samples_4]] - `defines` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

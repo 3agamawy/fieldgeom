@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 178
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BuildInfo]] - code - bench/harness.h
-- [[build_type]] - code - bench/harness.h
-- [[compiler]] - code - bench/harness.h
-- [[library_version]] - code - bench/harness.h
+- [[Ignored_1]] - code - src/step/reader_impl.h
+- [[Reported]] - code - src/step/reader_impl.h
+- [[State_1]] - code - src/step/reader_impl.h
+- [[Unseen]] - code - src/step/reader_impl.h
+- [[Used]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[BuildInfo]] - degree 6, connects to 3 communities
+- [[State_1]] - degree 5, connects to 1 community

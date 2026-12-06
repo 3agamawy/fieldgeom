@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 8"
 location: "L87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Module core (fg): vectors, transforms, Interval, ids, diagnostics, job context
@@ -25,7 +25,7 @@ Open in VS Code: [docs/ARCHITECTURE.md:87](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[Layers and modules (kernel, import, product, client) and their dependency order]] - `references` [EXTRACTED]
 - [[Module brep (fgbrep) neutral B-rep data, topology validation, the face-set kernel]] - `references` [EXTRACTED]
-- [[Module graph (fggraph) nodes, parameters, editing, validation, distance classes, serialization, diff]] - `references` [EXTRACTED]
+- [[Module graph (fggraph) nodes, parameters, editing, validation, distance classes, serialization, diff; from step 2c the feature records, the commands and their history]] - `references` [EXTRACTED]
 - [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - `references` [EXTRACTED]
 - [[Module prim (fgprim) one kernel per primitive]] - `references` [EXTRACTED]
 - [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - `references` [EXTRACTED]
@@ -34,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:87](vscode://file/C:/Users/3agamawy/field
 - [[job.h]] - `implements` [INFERRED]
 - [[vec.h]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

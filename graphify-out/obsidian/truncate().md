@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "API Tests"
+community: "File Header"
 location: "L1250"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/API_Tests
+  - community/File_Header
 ---
 
 # truncate()
@@ -29,4 +29,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1250](vscode://file/C
 ## Connections
 - [[write_parts()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/API_Tests
+#graphify/code #graphify/INFERRED #community/File_Header

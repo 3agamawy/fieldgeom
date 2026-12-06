@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 87"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Edge_Tessellation
 ---
 
 # core_test.cpp
@@ -18,11 +18,11 @@ File [tests/core_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_
 
 Recent commits:
 
-- 2026-12-05 · `ebc8d37` · core: SHA-256, the content hash that names stored blobs
-- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-05 · `0ab36f3` · core: cross product of interval vectors
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-05 · `ebc8d379` · core: SHA-256, the content hash that names stored blobs
+- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-05 · `0ab36f31` · core: cross product of interval vectors
+- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
 
 Opening comment:
 
@@ -408,24 +408,24 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_15]] - `contains` [EXTRACTED]
+- [[TEST()_19]] - `contains` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bytes_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[random_vec()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_12]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[uniform()_1]] - `contains` [EXTRACTED]
+- [[span_15]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[uniform()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 100"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_100
 ---
 
 # Revolution
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:42)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:42)
 
 ```cpp
   Revolution,
@@ -24,4 +24,4 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:42](vscode://file/C:/Users/3ag
 ## Connections
 - [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_100

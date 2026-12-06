@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "apps/fg/model.cpp"
 type: "code"
-community: "Census State"
-location: "L33"
+community: "Community 165"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_165
 ---
 
 # text_of()
@@ -14,14 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:33)
+in [[fgmodel.cpp]] · [apps/fg/model.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.cpp:17)
 
 ```cpp
 // The shortest text that reads back as the same number.
 std::string text_of(double v) {
-  if (std::isnan(v)) return "not a number";
-  if (std::isinf(v)) return v > 0 ? "infinite" : "-infinite";
-  if (v == 0.0) return "0";  // also for the zero that carries a minus sign
   char buffer[40];
   const auto end = std::to_chars(buffer, buffer + sizeof buffer, v).ptr;
   return std::string(buffer, end);
@@ -30,10 +27,8 @@ std::string text_of(double v) {
 <!-- context:end -->
 
 ## Connections
-- [[Vec3]] - `references` [EXTRACTED]
-- [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
-- [[text_of()]] - `calls` [EXTRACTED]
-- [[write_text()]] - `calls` [EXTRACTED]
+- [[edited()]] - `calls` [EXTRACTED]
+- [[fgmodel.cpp]] - `contains` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_165

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 179
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[PVertex]] - code - src/brep/face_set_data.h
-- [[decided]] - code - src/brep/face_set_data.h
-- [[normal_3]] - code - src/brep/face_set_data.h
-- [[point_5]] - code - src/brep/face_set_data.h
+- [[XDiag]] - code - tests/reader_test.cpp
+- [[code_3]] - code - tests/reader_test.cpp
+- [[id_6]] - code - tests/reader_test.cpp
+- [[line_4]] - code - tests/reader_test.cpp
+- [[n]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[PVertex]] - degree 7, connects to 4 communities
+- [[XDiag]] - degree 8, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 23"
+community: "Expected Geometry Data"
 location: "L34"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_23
+  - community/Expected_Geometry_Data
 ---
 
 # The tests are told where samples/ and the test data live
@@ -14,11 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:34-51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:34)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:34-53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:34)
 
 ```cmake
   report_test.cpp
   shape_test.cpp
+  feature_test.cpp
+  oracle_test.cpp
   cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)
 target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)
@@ -44,4 +46,4 @@ endif()
 - [[real_files_test.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_23
+#graphify/concept #graphify/INFERRED #community/Expected_Geometry_Data

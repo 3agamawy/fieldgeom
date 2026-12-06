@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Fuzz Test"
+community: "Community 99"
 location: "L150"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Fuzz_Test
+  - community/Community_99
 ---
 
 # Unverified: the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves
@@ -28,4 +28,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:164](vscode://file/C:/Users/3agamawy/fi
 - [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - `references` [EXTRACTED]
 - [[Not verified, and known limits no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Fuzz_Test
+#graphify/concept #graphify/INFERRED #community/Community_99

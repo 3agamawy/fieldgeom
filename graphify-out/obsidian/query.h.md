@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 87"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_43
 ---
 
 # query.h
@@ -18,8 +18,8 @@ File [include/fieldgeom/query/query.h](vscode://file/C:/Users/3agamawy/fieldgeom
 
 Recent commits:
 
-- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
+- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
 
 Opening comment:
 
@@ -104,12 +104,13 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[determinism_test.cpp]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
+- [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[query.cpp]] - `imports` [EXTRACTED]
-- [[span_12]] - `imports` [EXTRACTED]
+- [[span_15]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_43

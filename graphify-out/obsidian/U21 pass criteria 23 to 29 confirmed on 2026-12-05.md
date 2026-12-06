@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 99"
+community: "Community 23"
 location: "L32"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_23
 ---
 
 # U21: pass criteria 23 to 29 confirmed on 2026-12-05
@@ -23,6 +23,7 @@ Open in VS Code: [docs/DECISIONS.md:32](vscode://file/C:/Users/3agamawy/fieldgeo
 <!-- context:end -->
 
 ## Connections
+- [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - `references` [EXTRACTED]
 - [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_99
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

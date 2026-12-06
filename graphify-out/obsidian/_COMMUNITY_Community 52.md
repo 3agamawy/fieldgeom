@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 52
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,32 +14,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Reference()]] - code - src/eval/reference.cpp
-- [[dot-eval()_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[dot-range()]] - code - include/fieldgeom/eval/evaluator.h
-- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
-- [[Compiled]] - code - include/fieldgeom/compile/program.h
-- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
-- [[FaceSet]] - code - include/fieldgeom/compile/program.h
-- [[InstanceInfo]] - code - include/fieldgeom/compile/program.h
-- [[Program]] - code - include/fieldgeom/compile/program.h
-- [[Reference]] - code - src/eval/reference.cpp
-- [[bounds_2]] - code - include/fieldgeom/compile/program.h
-- [[diagnostics_2]] - code - include/fieldgeom/compile/program.h
-- [[face_sets]] - code - include/fieldgeom/compile/program.h
-- [[instances_1]] - code - include/fieldgeom/compile/program.h
-- [[leaves]] - code - include/fieldgeom/compile/program.h
-- [[make_reference_evaluator()]] - code - src/eval/reference.cpp
-- [[path_6]] - code - include/fieldgeom/compile/program.h
-- [[program_2]] - code - include/fieldgeom/compile/program.h
-- [[program_]] - code - src/eval/reference.cpp
-- [[root_class]] - code - include/fieldgeom/compile/program.h
-- [[shared_ptr_7]] - code
-- [[shared_ptr_8]] - code
-- [[tape]] - code - include/fieldgeom/compile/program.h
-- [[threads_]] - code - src/eval/reference.cpp
-- [[unique_ptr_4]] - code
-- [[vector_39]] - code
+- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
+- [[Graphfind_param()]] - code - src/graph/graph.cpp
+- [[Graphwith_param()]] - code - src/graph/graph.cpp
+- [[Node]] - code - include/fieldgeom/graph/graph.h
+- [[Param]] - code - include/fieldgeom/graph/graph.h
+- [[ParamId]] - code - include/fieldgeom/graph/graph.h
+- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
+- [[args_1]] - code - include/fieldgeom/graph/graph.h
+- [[array_3]] - code
+- [[hash]] - code - include/fieldgeom/graph/graph.h
+- [[hex_of()]] - code - src/graph/shape.cpp
+- [[id_8]] - code - include/fieldgeom/graph/graph.h
+- [[id_9]] - code - include/fieldgeom/graph/graph.h
+- [[inputs]] - code - include/fieldgeom/graph/graph.h
+- [[kind_14]] - code - include/fieldgeom/graph/graph.h
+- [[name_17]] - code - include/fieldgeom/graph/graph.h
+- [[name_18]] - code - include/fieldgeom/graph/graph.h
+- [[resources_1]] - code - include/fieldgeom/graph/graph.h
+- [[span_9]] - code
+- [[string_44]] - code
+- [[suppressed]] - code - include/fieldgeom/graph/graph.h
+- [[to_json()_1]] - code - src/graph/shape.cpp
+- [[uint64_t_19]] - code
+- [[uint8_t_4]] - code
+- [[v_2]] - code - include/fieldgeom/graph/graph.h
+- [[value_7]] - code - include/fieldgeom/graph/graph.h
+- [[vector_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,31 +52,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Parameter Value Kinds]]
+- 11 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_STEP Attribute Names]]
+- 4 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Edge Tessellation]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_View Check Script]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
-- [[Program]] - degree 37, connects to 16 communities
-- [[Compiled]] - degree 9, connects to 4 communities
-- [[Reference]] - degree 9, connects to 3 communities
-- [[InstanceInfo]] - degree 5, connects to 2 communities
-- [[Evaluator]] - degree 6, connects to 1 community
+- [[to_json()_1]] - degree 13, connects to 7 communities
+- [[Param]] - degree 11, connects to 5 communities
+- [[Node]] - degree 16, connects to 4 communities
+- [[ResourceId]] - degree 8, connects to 3 communities
+- [[ParamId]] - degree 8, connects to 3 communities

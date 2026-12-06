@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 118
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
-- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
-- [[RecordingJob]] - code - tests/part21_test.cpp
-- [[all_messages()]] - code - tests/part21_test.cpp
-- [[cancel_after_]] - code - tests/part21_test.cpp
-- [[codes()]] - code - tests/part21_test.cpp
-- [[dump()]] - code - tests/part21_test.cpp
-- [[fractions]] - code - tests/part21_test.cpp
-- [[many_instances()]] - code - tests/part21_test.cpp
-- [[polls_]] - code - tests/part21_test.cpp
-- [[stages]] - code - tests/part21_test.cpp
-- [[string_8]] - code
-- [[vector_8]] - code
+- [[Totals]] - code - src/io/report.cpp
+- [[closed_solids]] - code - src/io/report.cpp
+- [[edges]] - code - src/io/report.cpp
+- [[edges_by_kind]] - code - src/io/report.cpp
+- [[edges_not_measured_2]] - code - src/io/report.cpp
+- [[faces_1]] - code - src/io/report.cpp
+- [[faces_beyond_edges_2]] - code - src/io/report.cpp
+- [[faces_by_kind]] - code - src/io/report.cpp
+- [[faces_not_exact]] - code - src/io/report.cpp
+- [[measured_tolerance]] - code - src/io/report.cpp
+- [[open_shells]] - code - src/io/report.cpp
+- [[shells]] - code - src/io/report.cpp
+- [[solids]] - code - src/io/report.cpp
+- [[uint64_t_8]] - code
+- [[unmeasured]] - code - src/io/report.cpp
+- [[vertices]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +39,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 30]]
 - 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 153]]
 
 ## Top bridge nodes
-- [[RecordingJob]] - degree 11, connects to 3 communities
-- [[codes()]] - degree 6, connects to 3 communities
-- [[all_messages()]] - degree 5, connects to 3 communities
-- [[dump()]] - degree 4, connects to 3 communities
-- [[many_instances()]] - degree 3, connects to 2 communities
+- [[Totals]] - degree 18, connects to 1 community
+- [[uint64_t_8]] - degree 2, connects to 1 community

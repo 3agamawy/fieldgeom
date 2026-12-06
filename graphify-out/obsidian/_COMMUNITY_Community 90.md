@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 90
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[RefPart]] - code - tests/assembly_test.cpp
-- [[Truth]] - code - tests/assembly_test.cpp
-- [[assembly_points()]] - code - tests/assembly_test.cpp
-- [[box_of()_1]] - code - tests/assembly_test.cpp
-- [[margin]] - code - tests/assembly_test.cpp
-- [[mt19937_64_7]] - code
-- [[nearest_4]] - code - tests/assembly_test.cpp
-- [[part_7]] - code - tests/assembly_test.cpp
-- [[path_8]] - code - tests/assembly_test.cpp
-- [[program_4]] - code - tests/assembly_test.cpp
-- [[reference()]] - code - tests/assembly_test.cpp
-- [[second]] - code - tests/assembly_test.cpp
-- [[shared_ptr_12]] - code
-- [[size_t_12]] - code
-- [[truth()]] - code - tests/assembly_test.cpp
-- [[value_9]] - code - tests/assembly_test.cpp
-- [[vector_52]] - code
+- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
+- [[dot-edge()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-f64()]] - code - src/brep/face_set_build.cpp
+- [[dot-first()]] - code - src/brep/face_set_build.cpp
+- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-known()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-surface()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-u32()]] - code - src/brep/face_set_build.cpp
+- [[dot-u8()]] - code - src/brep/face_set_build.cpp
+- [[dot-vec()]] - code - src/brep/face_set_build.cpp
+- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
+- [[Dump]] - code - src/brep/face_set_build.cpp
+- [[Solid_8]] - code
+- [[bytes__1]] - code - src/brep/face_set_build.cpp
+- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
+- [[hash_]] - code - src/brep/face_set_build.cpp
+- [[next_edge_]] - code - src/brep/face_set_build.cpp
+- [[next_vertex_]] - code - src/brep/face_set_build.cpp
+- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,19 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 116]]
+- 5 edges to [[_COMMUNITY_Community 177]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
 
 ## Top bridge nodes
-- [[RefPart]] - degree 13, connects to 4 communities
-- [[assembly_points()]] - degree 8, connects to 4 communities
-- [[reference()]] - degree 6, connects to 4 communities
-- [[truth()]] - degree 6, connects to 3 communities
-- [[box_of()_1]] - degree 5, connects to 2 communities
+- [[Dump]] - degree 27, connects to 6 communities
+- [[dot-u8()]] - degree 9, connects to 2 communities
+- [[dot-edge()_2]] - degree 12, connects to 1 community
+- [[dot-solid()_1]] - degree 9, connects to 1 community
+- [[dot-surface()_1]] - degree 9, connects to 1 community

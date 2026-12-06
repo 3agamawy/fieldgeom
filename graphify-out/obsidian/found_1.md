@@ -1,30 +1,39 @@
 ---
-source_file: "include/fieldgeom/query/query.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 156"
-location: "L29"
+community: "Community 176"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_176
 ---
 
-# found
+# Found
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:29)
+`fg::graph::Found` · in [[feature.h]] · [include/fieldgeom/graph/feature.h:159](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:159)
 
 ```cpp
-  // True where the result is certified: the witness check found the nearest surface point
-  // (docs/ARCHITECTURE.md, section 6.2). The search that finds it everywhere else is not built
-  // yet, so elsewhere no point is given.
-  bool found = false;
+// How a reference was resolved. There is no "nearest face" and no other guess: a name that is
+// not found is reported as not found.
+enum class Found : std::uint8_t {
+  ByName,    // the feature has the face, and its node is in the graph
+  Waiting,   // found, but the feature or the face's node is suppressed
+  Missing,   // the feature names the face, and its node was deleted
+  NotFound,  // no such feature, or it has no face of that role and number
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Closest]] - `defines` [EXTRACTED]
+- [[ByName]] - `case_of` [EXTRACTED]
+- [[Missing_2]] - `case_of` [EXTRACTED]
+- [[NotFound]] - `case_of` [EXTRACTED]
+- [[Resolved]] - `references` [EXTRACTED]
+- [[Waiting_2]] - `case_of` [EXTRACTED]
+- [[feature.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_176

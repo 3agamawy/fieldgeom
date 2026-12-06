@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 141"
-location: "L27"
+community: "Community 100"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_100
 ---
 
 # to_string()
@@ -14,25 +14,38 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:27)
+in [[brepmodel.cpp]] · [src/brep/model.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:5)
 
 ```cpp
-constexpr const char* to_string(Status s) {
-  switch (s) {
-    case Status::Certified:
-      return "certified";
-    case Status::BoundOnly:
-      return "bound-only";
-    case Status::Unknown:
-      return "unknown";
+const char* to_string(SurfaceKind k) noexcept {
+  switch (k) {
+    case SurfaceKind::Plane:
+      return "plane";
+    case SurfaceKind::Cylinder:
+      return "cylinder";
+    case SurfaceKind::Cone:
+      return "cone";
+    case SurfaceKind::Sphere:
+      return "sphere";
+    case SurfaceKind::Torus:
+      return "torus";
+    case SurfaceKind::BSpline:
+      return "b_spline";
+    case SurfaceKind::Revolution:
+      return "revolution";
+    case SurfaceKind::Extrusion:
+      return "extrusion";
+    case SurfaceKind::Unsupported:
+      return "unsupported";
   }
-  return "?";
+  return "unknown";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Status]] - `references` [EXTRACTED]
-- [[evaluator.h]] - `contains` [EXTRACTED]
+- [[CurveKind]] - `references` [EXTRACTED]
+- [[SurfaceKind]] - `references` [EXTRACTED]
+- [[brepmodel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_100

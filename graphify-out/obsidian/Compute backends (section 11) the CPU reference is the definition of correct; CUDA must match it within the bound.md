@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "JSON Writer"
-location: "L941"
+community: "Community 5"
+location: "L951"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_5
 ---
 
 # Compute backends (section 11): the CPU reference is the definition of correct; CUDA must match it within the bound
@@ -18,7 +18,7 @@ tags:
 > - The CUDA backend must return results within the stated bound of the reference's. The same test
 >   suites run against both backends through this interface.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1011](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1011)
+Open in VS Code: [docs/ARCHITECTURE.md:1021](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1021)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1011](vscode://file/C:/Users/3agamawy/fie
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer
+#graphify/rationale #graphify/EXTRACTED #community/Community_5

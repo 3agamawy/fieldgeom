@@ -1,12 +1,12 @@
 ---
 source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 79"
+community: "Damage Records"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Damage_Records
 ---
 
 # eval_test.cpp
@@ -18,7 +18,7 @@ File [tests/eval_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_
 
 Recent commits:
 
-- 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
+- 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
 
 Opening comment:
 
@@ -479,7 +479,7 @@ Opening comment:
 
 ## Connections
 - [[Block]] - `contains` [EXTRACTED]
-- [[TEST()_21]] - `contains` [EXTRACTED]
+- [[TEST()_6]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[block_with_hole()_1]] - `contains` [EXTRACTED]
 - [[build()]] - `contains` [EXTRACTED]
@@ -490,7 +490,7 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

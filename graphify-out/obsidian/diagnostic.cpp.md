@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/diagnostic.cpp"
 type: "code"
-community: "Community 93"
+community: "Community 117"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_117
 ---
 
 # diagnostic.cpp
@@ -18,8 +18,8 @@ File [src/core/diagnostic.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/cor
 
 Recent commits:
 
-- 2026-12-03 · `a617feb` · P1.2: exchange-file parser
-- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `a617feb5` · P1.2: exchange-file parser
+- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
 
 > [!abstract]- Full source (67 lines)
 > ```cpp
@@ -101,7 +101,7 @@ Recent commits:
 - [[Diagnosticscount()]] - `contains` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[to_string()_5]] - `contains` [EXTRACTED]
+- [[to_string()_2]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_117

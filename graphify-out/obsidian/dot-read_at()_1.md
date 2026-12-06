@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "File Header"
+community: "Diagnostic Record"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Diagnostic_Record
 ---
 
 # .read_at()
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[FileSource]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

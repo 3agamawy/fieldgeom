@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Assembly Representation Mapping"
+community: "Explainer Pages"
 location: "L98"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Explainer_Pages
 ---
 
 # Keep DECISIONS, OPEN_QUESTIONS and TASKS current
@@ -23,4 +23,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:98](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages

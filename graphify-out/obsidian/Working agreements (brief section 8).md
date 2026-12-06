@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Explainer Pages"
 location: "L94"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Explainer_Pages
 ---
 
 # Working agreements (brief section 8)
@@ -30,4 +30,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:94](vscode://file/C:/Users/3agamawy/fiel
 - [[Tests before implementation; every claim comes from a test or benchmark that was run]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

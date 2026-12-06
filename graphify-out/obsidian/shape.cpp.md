@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 23"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Edge_Tessellation
 ---
 
 # shape.cpp
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/graph/shape.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp) · 473 lines
+File [src/graph/shape.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp) · 783 lines
 
 Recent commits:
 
-- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
 
 Opening comment:
 
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (473 lines)
+> [!abstract]- Full source (783 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/graph/shape.h"
@@ -124,7 +125,9 @@ Opening comment:
 >                ", and this program reads up to version " + std::to_string(kShapeVersion));
 >       return false;
 >     }
->     known(doc, "the file", {"fieldgeom_shape", "units", "root", "next_ids", "params", "nodes"});
+>     known(
+>         doc, "the file",
+>         {"fieldgeom_shape", "units", "root", "next_ids", "params", "nodes", "datums", "features"});
 >     if (const JsonValue* units = doc.get("units")) {
 >       if (units->type != Type::String || units->text != "mm") {
 >         fail("shape.units", units->line, "\"units\" must be \"mm\": a shape is in millimetres");
@@ -148,23 +151,45 @@ Opening comment:
 >     if (root_at != nullptr && !id(*root_at, "\"root\"", root)) {
 >       root_at = nullptr;
 >     }
->     std::uint64_t next_node = nodes.empty() ? 1 : nodes.back().id.v + 1;
->     std::uint64_t next_param = params.empty() ? 1 : params.back().id.v + 1;
->     if (const JsonValue* next = member(doc, "the file", "next_ids", Type::Array, false)) {
->       std::uint64_t n = 0;
->       std::uint64_t p = 0;
->       if (next->items.size() != 2 || !id(next->items[0], "\"next_ids\"", n) ||
->           !id(next->items[1], "\"next_ids\"", p)) {
->         fail("shape.value", next->line,
->              "\"next_ids\" must be two whole numbers: the next node id and the next parameter id");
->       } else if (n < next_node || p < next_param) {
->         fail("shape.ids", next->line,
->              "\"next_ids\" names an id that is already in use: ids are never given out twice");
->       } else {
->         next_node = n;
->         next_param = p;
+>     Features features;
+>     if (const JsonValue* list = member(doc, "the file", "datums", Type::Array, false)) {
+>       for (const JsonValue& item : list->items) {
+>         datum(item, features.datums);
 >       }
 >     }
+>     if (const JsonValue* list = member(doc, "the file", "features", Type::Array, false)) {
+>       for (const JsonValue& item : list->items) {
+>         feature(item, features.list);
+>       }
+>     }
+>     // The next id of each kind: the one after the last in the file, unless the file says more.
+>     std::uint64_t next[4] = {nodes.empty() ? 1 : nodes.back().id.v + 1,
+>                              params.empty() ? 1 : params.back().id.v + 1,
+>                              features.list.empty() ? 1 : features.list.back().id.v + 1,
+>                              features.datums.empty() ? 1 : features.datums.back().id.v + 1};
+>     if (const JsonValue* stated = member(doc, "the file", "next_ids", Type::Array, false)) {
+>       const std::size_t count = stated->items.size();
+>       std::uint64_t given[4] = {next[0], next[1], next[2], next[3]};
+>       bool whole = count == 2 || count == 4;
+>       for (std::size_t i = 0; whole && i < count; ++i) {
+>         whole = id(stated->items[i], "\"next_ids\"", given[i]);
+>       }
+>       if (!whole) {
+>         fail("shape.value", stated->line,
+>              "\"next_ids\" must be two or four whole numbers: the next id of a node and of a "
+>              "parameter, then of a feature and of a datum");
+>       } else if (given[0] < next[0] || given[1] < next[1] || given[2] < next[2] ||
+>                  given[3] < next[3]) {
+>         fail("shape.ids", stated->line,
+>              "\"next_ids\" names an id that is already in use: ids are never given out twice");
+>       } else {
+>         std::copy(given, given + 4, next);
+>       }
+>     }
+>     features.next_feature = next[2];
+>     features.next_datum = next[3];
+>     const std::uint64_t next_node = next[0];
+>     const std::uint64_t next_param = next[1];
 >     if (!ok_) {
 >       return false;
 >     }
@@ -218,10 +243,13 @@ Opening comment:
 >       fail("shape.ids", doc.line, "the ids of the file cannot be those of one graph");
 >       return false;
 >     }
->     const std::vector<Diagnostic> wrong = shape.graph.validate(shape.root);
->     for (const Diagnostic& d : wrong) {
->       found_.add(d);
+>     shape.features = std::move(features);
+>     std::vector<Diagnostic> wrong = shape.graph.validate(shape.root);
+>     const std::vector<Diagnostic> records = validate(shape.features, shape.graph);
+>     wrong.insert(wrong.end(), records.begin(), records.end());
+>     for (Diagnostic& d : wrong) {
 >       ok_ = ok_ && d.severity != Severity::Error;
+>       found_.add(std::move(d));
 >     }
 >     if (!ok_) {
 >       return false;
@@ -361,22 +389,7 @@ Opening comment:
 >       }
 >     }
 >     if (const JsonValue* args = member(item, who, "args", Type::Array, false)) {
->       for (const JsonValue& arg : args->items) {
->         if (arg.type == Type::Number) {
->           n.args.emplace_back(arg.number);
->           continue;
->         }
->         std::uint64_t to = 0;
->         if (arg.type == Type::Object && arg.members.size() == 1 && arg.get("param") != nullptr &&
->             id(*arg.get("param"), "a parameter used by " + who, to)) {
->           n.args.emplace_back(ParamId{to});
->           continue;
->         }
->         fail("shape.value", arg.line,
->              "a number of " + who + " must be a number or {\"param\": id}, but is " +
->                  type_name(arg.type));
->         good = false;
->       }
+>       good = scalars(*args, who, n.args) && good;
 >     }
 >     if (const JsonValue* resources = member(item, who, "resources", Type::Array, false)) {
 >       for (const JsonValue& r : resources->items) {
@@ -400,6 +413,215 @@ Opening comment:
 >     }
 >   }
 >
+>   // A list of numbers, each a number or {"param": id}.
+>   bool scalars(const JsonValue& list, const std::string& who, std::vector<Scalar>& out) {
+>     bool good = true;
+>     for (const JsonValue& arg : list.items) {
+>       if (arg.type == Type::Number) {
+>         out.emplace_back(arg.number);
+>         continue;
+>       }
+>       std::uint64_t to = 0;
+>       if (arg.type == Type::Object && arg.members.size() == 1 && arg.get("param") != nullptr &&
+>           id(*arg.get("param"), "a parameter used by " + who, to)) {
+>         out.emplace_back(ParamId{to});
+>         continue;
+>       }
+>       fail("shape.value", arg.line,
+>            "a number of " + who + " must be a number or {\"param\": id}, but is " +
+>                type_name(arg.type));
+>       good = false;
+>     }
+>     return good;
+>   }
+>
+>   // A whole number that fits 32 bits: the number of a face.
+>   bool small(const JsonValue& v, const std::string& what, std::uint32_t& out) {
+>     if (v.type != Type::Number || !v.is_count || v.count > 0xffffffffULL) {
+>       fail("shape.value", v.line, what + " must be a whole number from 0");
+>       return false;
+>     }
+>     out = static_cast<std::uint32_t>(v.count);
+>     return true;
+>   }
+>
+>   void datum(const JsonValue& item, std::vector<Datum>& datums) {
+>     if (item.type != Type::Object) {
+>       fail("shape.value", item.line, "a datum must be an object");
+>       return;
+>     }
+>     known(item, "a datum", {"id", "kind", "name", "args"});
+>     Datum d;
+>     const JsonValue* at = member(item, "a datum", "id", Type::Number, true);
+>     if (at == nullptr || !id(*at, "the \"id\" of a datum", d.id.v)) {
+>       return;
+>     }
+>     const std::string who = "datum #" + std::to_string(d.id.v);
+>     if (!datums.empty() && d.id.v <= datums.back().id.v) {
+>       fail("shape.ids", at->line,
+>            who + " comes after #" + std::to_string(datums.back().id.v) +
+>                ": datums are listed by increasing id, each id once");
+>       return;
+>     }
+>     bool good = false;
+>     if (const JsonValue* kind = member(item, who, "kind", Type::String, true)) {
+>       for (const DatumKind k :
+>            {DatumKind::Point, DatumKind::Axis, DatumKind::Plane, DatumKind::Frame}) {
+>         if (datum_name(k) == kind->text) {
+>           d.kind = k;
+>           good = true;
+>         }
+>       }
+>       if (!good) {
+>         fail("shape.kind", kind->line,
+>              who + " is of kind \"" + kind->text +
+>                  "\", which is no kind of datum (the kinds: point, axis, plane, frame)");
+>       }
+>     }
+>     if (const JsonValue* name = member(item, who, "name", Type::String, false)) {
+>       d.name = name->text;
+>     }
+>     if (const JsonValue* args = member(item, who, "args", Type::Array, true)) {
+>       good = scalars(*args, who, d.args) && good;
+>     } else {
+>       good = false;
+>     }
+>     if (good) {
+>       datums.push_back(std::move(d));
+>     }
+>   }
+>
+>   void feature(const JsonValue& item, std::vector<Feature>& features) {
+>     if (item.type != Type::Object) {
+>       fail("shape.value", item.line, "a feature must be an object");
+>       return;
+>     }
+>     known(item, "a feature",
+>           {"id", "kind", "name", "makers", "faces", "inputs", "relations", "note", "suppressed"});
+>     Feature f;
+>     const JsonValue* at = member(item, "a feature", "id", Type::Number, true);
+>     if (at == nullptr || !id(*at, "the \"id\" of a feature", f.id.v)) {
+>       return;
+>     }
+>     const std::string who = "feature #" + std::to_string(f.id.v);
+>     if (!features.empty() && f.id.v <= features.back().id.v) {
+>       fail("shape.ids", at->line,
+>            who + " comes after #" + std::to_string(features.back().id.v) +
+>                ": features are listed by increasing id, each id once");
+>       return;
+>     }
+>     bool good = true;
+>     if (const JsonValue* kind = member(item, who, "kind", Type::String, true)) {
+>       f.kind = kind->text;  // whether the catalogue has it is checked with the other records
+>     } else {
+>       good = false;
+>     }
+>     if (const JsonValue* name = member(item, who, "name", Type::String, false)) {
+>       f.name = name->text;
+>     }
+>     if (const JsonValue* makers = member(item, who, "makers", Type::Array, false)) {
+>       for (const JsonValue& maker : makers->items) {
+>         std::uint64_t to = 0;
+>         if (id(maker, "a maker of " + who, to)) {
+>           f.makers.push_back(NodeId{to});
+>         } else {
+>           good = false;
+>         }
+>       }
+>     }
+>     if (const JsonValue* faces = member(item, who, "faces", Type::Array, false)) {
+>       for (const JsonValue& face : faces->items) {
+>         FaceName n;
+>         if (face.type != Type::Object) {
+>           fail("shape.value", face.line, "a face of " + who + " must be an object");
+>           good = false;
+>           continue;
+>         }
+>         known(face, "a face of " + who, {"role", "number", "node", "face"});
+>         const JsonValue* role = member(face, "a face of " + who, "role", Type::String, true);
+>         const JsonValue* node = member(face, "a face of " + who, "node", Type::Number, true);
+>         const JsonValue* index = member(face, "a face of " + who, "face", Type::Number, true);
+>         const JsonValue* number = member(face, "a face of " + who, "number", Type::Number, false);
+>         if (role == nullptr || node == nullptr || index == nullptr ||
+>             !id(*node, "the node of a face of " + who, n.origin.node.v) ||
+>             !small(*index, "the face number of a face of " + who, n.origin.face) ||
+>             (number != nullptr && !small(*number, "the number of a face of " + who, n.number))) {
+>           good = false;
+>           continue;
+>         }
+>         n.role = role->text;
+>         f.faces.push_back(std::move(n));
+>       }
+>     }
+>     if (const JsonValue* inputs = member(item, who, "inputs", Type::Array, false)) {
+>       for (const JsonValue& input : inputs->items) {
+>         FaceRef r;
+>         if (input.type != Type::Object) {
+>           fail("shape.value", input.line, "an input of " + who + " must be an object");
+>           good = false;
+>           continue;
+>         }
+>         known(input, "an input of " + who, {"feature", "role", "number"});
+>         const JsonValue* to = member(input, "an input of " + who, "feature", Type::Number, true);
+>         const JsonValue* role = member(input, "an input of " + who, "role", Type::String, true);
+>         const JsonValue* number =
+>             member(input, "an input of " + who, "number", Type::Number, false);
+>         if (to == nullptr || role == nullptr ||
+>             !id(*to, "the feature of an input of " + who, r.feature.v) ||
+>             (number != nullptr && !small(*number, "the number of an input of " + who, r.number))) {
+>           good = false;
+>           continue;
+>         }
+>         r.role = role->text;
+>         f.inputs.push_back(std::move(r));
+>       }
+>     }
+>     if (const JsonValue* relations = member(item, who, "relations", Type::Array, false)) {
+>       for (const JsonValue& relation : relations->items) {
+>         Relation r;
+>         if (relation.type != Type::Object) {
+>           fail("shape.value", relation.line, "a relation of " + who + " must be an object");
+>           good = false;
+>           continue;
+>         }
+>         known(relation, "a relation of " + who, {"kind", "to"});
+>         const JsonValue* kind =
+>             member(relation, "a relation of " + who, "kind", Type::String, true);
+>         const JsonValue* to = member(relation, "a relation of " + who, "to", Type::Number, true);
+>         if (kind == nullptr || to == nullptr ||
+>             !id(*to, "the feature a relation of " + who + " leads to", r.to.v)) {
+>           good = false;
+>           continue;
+>         }
+>         bool named = false;
+>         for (const RelationKind k : {RelationKind::Owns, RelationKind::DependsOn,
+>                                      RelationKind::AdjacentTo, RelationKind::PatternOf}) {
+>           if (relation_name(k) == kind->text) {
+>             r.kind = k;
+>             named = true;
+>           }
+>         }
+>         if (!named) {
+>           fail("shape.kind", kind->line,
+>                who + " has a relation of kind \"" + kind->text +
+>                    "\" (the kinds: owns, depends_on, adjacent_to, pattern_of)");
+>           good = false;
+>           continue;
+>         }
+>         f.relations.push_back(r);
+>       }
+>     }
+>     if (const JsonValue* note = member(item, who, "note", Type::String, false)) {
+>       f.note = note->text;
+>     }
+>     if (const JsonValue* suppressed = member(item, who, "suppressed", Type::Bool, false)) {
+>       f.suppressed = suppressed->flag;
+>     }
+>     if (good) {
+>       features.push_back(std::move(f));
+>     }
+>   }
+>
 >   Diagnostics& found_;
 >   bool ok_ = true;
 >   std::vector<std::uint32_t> node_lines_;  // of each node kept, in the same order
@@ -414,13 +636,33 @@ Opening comment:
 >   j.key("fieldgeom_shape").count(kShapeVersion);
 >   j.key("units").text("mm");
 >   j.key("root").count(shape.root.v);
+>   const Features& fs = shape.features;
 >   const std::uint64_t node_after = g.nodes().empty() ? 1 : g.nodes().back().id.v + 1;
 >   const std::uint64_t param_after = g.params().empty() ? 1 : g.params().back().id.v + 1;
->   if (g.next_node_id() != node_after || g.next_param_id() != param_after) {
+>   const std::uint64_t feature_after = fs.list.empty() ? 1 : fs.list.back().id.v + 1;
+>   const std::uint64_t datum_after = fs.datums.empty() ? 1 : fs.datums.back().id.v + 1;
+>   const bool records_ahead = fs.next_feature != feature_after || fs.next_datum != datum_after;
+>   if (g.next_node_id() != node_after || g.next_param_id() != param_after || records_ahead) {
 >     j.key("next_ids").begin_array(true);
 >     j.count(g.next_node_id()).count(g.next_param_id());
+>     if (records_ahead) {
+>       j.count(fs.next_feature).count(fs.next_datum);
+>     }
 >     j.end_array();
 >   }
+>   const auto scalars = [&](const std::vector<Scalar>& list) {
+>     j.begin_array();
+>     for (const Scalar& s : list) {
+>       if (const double* number = std::get_if<double>(&s)) {
+>         j.exact(*number);
+>       } else {
+>         j.begin_object();
+>         j.key("param").count(std::get<ParamId>(s).v);
+>         j.end_object();
+>       }
+>     }
+>     j.end_array();
+>   };
 >   j.key("params").begin_array();
 >   for (const Param& p : g.params()) {
 >     j.begin_object(true);
@@ -446,17 +688,8 @@ Opening comment:
 >       j.end_array();
 >     }
 >     if (!n.args.empty()) {
->       j.key("args").begin_array();
->       for (const Scalar& s : n.args) {
->         if (const double* number = std::get_if<double>(&s)) {
->           j.exact(*number);
->         } else {
->           j.begin_object();
->           j.key("param").count(std::get<ParamId>(s).v);
->           j.end_object();
->         }
->       }
->       j.end_array();
+>       j.key("args");
+>       scalars(n.args);
 >     }
 >     if (!n.resources.empty()) {
 >       j.key("resources").begin_array();
@@ -471,6 +704,84 @@ Opening comment:
 >     j.end_object();
 >   }
 >   j.end_array();
+>   if (!fs.datums.empty()) {
+>     j.key("datums").begin_array();
+>     for (const Datum& d : fs.datums) {
+>       j.begin_object(true);
+>       j.key("id").count(d.id.v);
+>       j.key("kind").text(datum_name(d.kind));
+>       if (!d.name.empty()) {
+>         j.key("name").text(d.name);
+>       }
+>       j.key("args");
+>       scalars(d.args);
+>       j.end_object();
+>     }
+>     j.end_array();
+>   }
+>   if (!fs.list.empty()) {
+>     j.key("features").begin_array();
+>     for (const Feature& f : fs.list) {
+>       j.begin_object(true);
+>       j.key("id").count(f.id.v);
+>       j.key("kind").text(f.kind);
+>       if (!f.name.empty()) {
+>         j.key("name").text(f.name);
+>       }
+>       if (!f.makers.empty()) {
+>         j.key("makers").begin_array();
+>         for (const NodeId maker : f.makers) {
+>           j.count(maker.v);
+>         }
+>         j.end_array();
+>       }
+>       if (!f.faces.empty()) {
+>         j.key("faces").begin_array();
+>         for (const FaceName& n : f.faces) {
+>           j.begin_object();
+>           j.key("role").text(n.role);
+>           if (n.number != 1) {
+>             j.key("number").count(n.number);
+>           }
+>           j.key("node").count(n.origin.node.v);
+>           j.key("face").count(n.origin.face);
+>           j.end_object();
+>         }
+>         j.end_array();
+>       }
+>       if (!f.inputs.empty()) {
+>         j.key("inputs").begin_array();
+>         for (const FaceRef& r : f.inputs) {
+>           j.begin_object();
+>           j.key("feature").count(r.feature.v);
+>           j.key("role").text(r.role);
+>           if (r.number != 1) {
+>             j.key("number").count(r.number);
+>           }
+>           j.end_object();
+>         }
+>         j.end_array();
+>       }
+>       if (!f.relations.empty()) {
+>         j.key("relations").begin_array();
+>         for (const Relation& r : f.relations) {
+>           j.begin_object();
+>           j.key("kind").text(relation_name(r.kind));
+>           j.key("to").count(r.to.v);
+>           j.end_object();
+>         }
+>         j.end_array();
+>       }
+>       if (!f.note.empty()) {
+>         j.key("note").text(f.note);
+>       }
+>       if (f.suppressed) {
+>         j.key("suppressed").flag(true);
+>       }
+>       j.end_object();
+>     }
+>     j.end_array();
+>   }
 >   j.end_object();
 >   return j.take();
 > }
@@ -518,6 +829,6 @@ Opening comment:
 - [[to_json()_1]] - `contains` [EXTRACTED]
 - [[type_name()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

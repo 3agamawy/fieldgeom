@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 77"
+community: "CLI Tests"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/CLI_Tests
 ---
 
 # optional
@@ -20,4 +20,4 @@ tags:
 - [[harness.h]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_77
+#graphify/concept #graphify/EXTRACTED #community/CLI_Tests

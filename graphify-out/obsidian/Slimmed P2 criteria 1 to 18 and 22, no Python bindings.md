@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Expected Geometry Checks"
+community: "Exchange-File Records"
 location: "L48"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Exchange-File_Records
 ---
 
 # Slimmed P2: criteria 1 to 18 and 22, no Python bindings
@@ -37,4 +37,4 @@ Open in VS Code: [docs/COST_PLAN.md:65](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[Step 2 P2 slimmed, with slices (fg probe)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

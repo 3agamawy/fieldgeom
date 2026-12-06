@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Part Writers"
-location: "L105"
+community: "Community 31"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_31
 ---
 
 # .__init__()
@@ -14,24 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:105](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:105)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:218](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:218)
 
 ```python
-    def __init__(self, kind, o, axis, ref, params=()):
-        self.kind, self.o, self.axis, self.ref = kind, o, axis, ref
-        self.params = tuple(float(p) for p in params)
-        self.written = None
-        self.omit = ''
-        if kind == 'line':
-            self.frame = (o, unit(axis), None, None)
-        else:
-            self.frame = make_frame(o, axis, ref)
+    def __init__(self, name, twin):
+        self.name, self.twin = name, twin
+        self.verts, self.curves, self.surfs = [], [], []
+        self.edges = []   # [curve, v0, v1, same_sense]
+        self.faces = []   # [surface, same_sense, loops]; a loop: [(edge, forward)...] or ('v', vertex)
+        self.shells = []  # (faces, is_void). Empty: one outer shell with every face
+        self.wrap = {}    # edge -> how its curve is wrapped in the file
+        self.bound_reversed = set()  # (face, loop): written the other way round with orientation .F.
+        self.dangling_face = None    # this face's surface reference is written as #99999
+        self.tips = []    # points a face reaches with no vertex or edge there: they count for the box
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Geo]] - `method` [EXTRACTED]
-- [[make_frame()]] - `calls` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[Solid_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_31

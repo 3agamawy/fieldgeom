@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 110"
+community: "Explainer Pages"
 location: "L119"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Explainer_Pages
 ---
 
 # C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath
@@ -30,4 +30,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:133](vscode://file/C:/Users/3agamawy/fi
 - [[Q1 CAD application]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_110
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

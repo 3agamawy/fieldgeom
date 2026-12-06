@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AcceptsAStatedReasonForHavingNoAccuracy]] - code
-- [[BenchHarness]] - code
-- [[DocumentIsDeterministicAndEscapesText]] - code
-- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - code
-- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - code
-- [[TEST()_7]] - code - tests/bench_harness_test.cpp
+- [[Model_3]] - code
+- [[edited()]] - code - apps/fg/model.cpp
+- [[load_model()]] - code - apps/fg/model.cpp
+- [[string_26]] - code
+- [[text_of()]] - code - apps/fg/model.cpp
+- [[vector_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
 
 ## Top bridge nodes
-- [[TEST()_7]] - degree 6, connects to 1 community
+- [[load_model()]] - degree 9, connects to 5 communities
+- [[edited()]] - degree 7, connects to 3 communities
+- [[text_of()]] - degree 3, connects to 1 community

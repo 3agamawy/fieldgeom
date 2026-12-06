@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[PEdge]] - code - src/brep/face_set_data.h
-- [[face_8]] - code - src/brep/face_set_data.h
-- [[seam]] - code - src/brep/face_set_data.h
-- [[st]] - code - src/brep/face_set_data.h
-- [[uint8_t]] - code
-- [[uses_1]] - code - src/brep/face_set_data.h
-- [[v0_1]] - code - src/brep/face_set_data.h
-- [[v1_1]] - code - src/brep/face_set_data.h
+- [[XEdge]] - code - tests/reader_test.cpp
+- [[curve_3]] - code - tests/reader_test.cpp
+- [[id_5]] - code - tests/reader_test.cpp
+- [[same]] - code - tests/reader_test.cpp
+- [[t0_1]] - code - tests/reader_test.cpp
+- [[t1_1]] - code - tests/reader_test.cpp
+- [[v0]] - code - tests/reader_test.cpp
+- [[v1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[PEdge]] - degree 13, connects to 5 communities
+- [[XEdge]] - degree 10, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 149"
+community: "Community 69"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_69
 ---
 
 # determinism_test.cpp
@@ -18,7 +18,7 @@ File [tests/determinism_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/test
 
 Recent commits:
 
-- 2026-12-05 · `1d98107` · tests: the field is the same bits on every run, thread count and compiler
+- 2026-12-05 · `1d981074` · tests: the field is the same bits on every run, thread count and compiler
 
 Opening comment:
 
@@ -253,7 +253,7 @@ Opening comment:
 
 ## Connections
 - [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - `rationale_for` [INFERRED]
-- [[TEST()_6]] - `contains` [EXTRACTED]
+- [[TEST()_20]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -265,15 +265,15 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[points_around()]] - `contains` [EXTRACTED]
-- [[put()]] - `contains` [EXTRACTED]
+- [[put()_1]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[span_12]] - `imports` [EXTRACTED]
+- [[span_15]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[update_wanted()]] - `contains` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[update_wanted()_1]] - `contains` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_69

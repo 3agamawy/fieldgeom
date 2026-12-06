@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 124"
+community: "Expected Geometry Data"
 location: "L118"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Expected_Geometry_Data
 ---
 
 # Process P7: the exchange-file syntax follows a publicly hosted committee draft of the format's third edition
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:121](vscode://file/C:/Users/3agamawy/fieldge
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_124
+#graphify/rationale #graphify/EXTRACTED #community/Expected_Geometry_Data

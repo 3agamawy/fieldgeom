@@ -1,96 +1,98 @@
 ---
 type: community
-members: 75
+members: 79
 ---
 
 # Explainer Pages
 
-**Members:** 75 nodes
+**Members:** 79 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
-
-- [[shim.js|docs/interactives/shim.js]]: 3
 <!-- context:end -->
 
 ## Members
-- [[A project is saved as canonical JSON plus resources named by content hash]] - concept - docs/ARCHITECTURE.md
-- [[B2 Node.js with npm install, before P4]] - concept - docs/OPEN_QUESTIONS.md
-- [[Client bindings (Python fieldgeom, P2) nanobind wrappers over the facade]] - concept - docs/ARCHITECTURE.md
-- [[Client cli (fg executable, P1)]] - concept - docs/ARCHITECTURE.md
-- [[Client service (fg_service executable, P4) HTTP and event stream over the facade]] - concept - docs/ARCHITECTURE.md
-- [[Client web (TypeScript browser UI, P4) uses the service protocol only]] - concept - docs/ARCHITECTURE.md
-- [[Commands, revisions, undo and redo every change is a command that produces a new immutable revision]] - rationale - docs/ARCHITECTURE.md
-- [[Data-model sketches of later records Selection, Sketch, Feature, Stock, Setup, Tool, Operation, Toolpath, Post, Machine, Drawing, InspectionPlan]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Drawing generation views from patch-id changes, sections as 2D fields, dimensions attached by PatchId]] - concept - docs/ARCHITECTURE.md
-- [[Edits are commands on the field graph (undo, redo, history)]] - concept - docs/PROJECT_BRIEF.md
-- [[Engine API (section 12) what product-ready from day one means in code]] - concept - docs/ARCHITECTURE.md
-- [[Every answer names the STEP face that produced it]] - concept - docs/interactives/w03-face-set.html
-- [[Every record refers to geometry by node id or PatchId, never by a copy]] - rationale - docs/PRODUCT_ROADMAP.md
-- [[Face table of an imported solid STEP entity id, name, surface kind and geometric signature]] - concept - docs/ARCHITECTURE.md
-- [[Field graph (section 3) nodes, parameters and ids]] - concept - docs/ARCHITECTURE.md
-- [[H7 an imported solid is named in a shape file by its content id, and its data is not stored yet]] - rationale - docs/DECISIONS.md
-- [[Hook P2 every result carries a PatchId; a face table with a geometric signature; a canonical text form of the graph]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook P4 a versioned service protocol; picking returns PatchId and ElementRef; the UI keeps no model state]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Identity and provenance (section 9) PatchId is (node, face, instance), from ids that are never reused]] - rationale - docs/ARCHITECTURE.md
-- [[Importers and exporters are plugins behind interfaces]] - concept - docs/PROJECT_BRIEF.md
-- [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - concept - docs/ARCHITECTURE.md
-- [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - concept - docs/ARCHITECTURE.md
-- [[Large imported data is named by content hash (ResourceId), not stored in the graph]] - rationale - docs/ARCHITECTURE.md
-- [[Layers and modules (kernel, import, product, client) and their dependency order]] - concept - docs/ARCHITECTURE.md
-- [[Long-running work runs as cancellable jobs with progress]] - concept - docs/PROJECT_BRIEF.md
-- [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - concept - docs/ARCHITECTURE.md
-- [[Module brep (fgbrep) neutral B-rep data, topology validation, the face-set kernel]] - concept - docs/ARCHITECTURE.md
-- [[Module cache (fgcache) spatial index interface and implementations]] - concept - docs/ARCHITECTURE.md
-- [[Module compile (fgcompile) lowering a graph to a program (tape)]] - concept - docs/ARCHITECTURE.md
-- [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - concept - docs/ARCHITECTURE.md
-- [[Module eval (fgeval) evaluator interface, CPU reference backend, certificates]] - concept - docs/ARCHITECTURE.md
-- [[Module gpu (fggpu, P3) CUDA backend]] - concept - docs/ARCHITECTURE.md
-- [[Module graph (fggraph) nodes, parameters, editing, validation, distance classes, serialization, diff]] - concept - docs/ARCHITECTURE.md
-- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - concept - docs/ARCHITECTURE.md
-- [[Module mesh (fgmesh, first version in P4) feature-preserving extraction]] - concept - docs/ARCHITECTURE.md
-- [[Module prim (fgprim) one kernel per primitive]] - concept - docs/ARCHITECTURE.md
-- [[Module project (fgproject) project model, commands, revisions, stored resources]] - concept - docs/ARCHITECTURE.md
-- [[Module query (fgquery) probe, closest point, casts, slices, clearance, deviation, mass properties]] - concept - docs/ARCHITECTURE.md
-- [[Module rules graph is pure data; step knows nothing about fields; clients contain no geometry code]] - rationale - docs/ARCHITECTURE.md
-- [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - concept - docs/ARCHITECTURE.md
-- [[Module sweep (fgsweep, Phase 2) tool profile, motion, sweep methods]] - concept - docs/ARCHITECTURE.md
-- [[Node.js and npm are not installed; needed for P4]] - concept - docs/ENVIRONMENT.md
-- [[One kernel serves CAD, CAM, CNC and CMM through the same field graph]] - rationale - docs/PROJECT_BRIEF.md
-- [[P2 criterion 12 face and instance identity equals the brute-force nearest face]] - concept - docs/specs/P2.md
-- [[P4 upload and viewer, the first client of the engine API]] - concept - docs/PROJECT_BRIEF.md
-- [[Part 2b, weaker than asked and not built no store for imported data, empty model tables in the page, fg inspect takes STEP only, no diff]] - concept - docs/reports/P2.md
-- [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - rationale - docs/PROJECT_BRIEF.md
-- [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - concept - docs/ARCHITECTURE.md
-- [[Product-ready from day one the engine and the app are separate]] - rationale - docs/PROJECT_BRIEF.md
-- [[Project model (section 12.4) Project, Part, Assembly, Resources, Graph now; Stock, Setup, Tool, Operation, Toolpath, Post later]] - concept - docs/ARCHITECTURE.md
-- [[Project model Project, Parts and assemblies, Stock, Setups, Tools, Operations, Toolpaths, Post-processors]] - concept - docs/PROJECT_BRIEF.md
-- [[Q4.1 Views and sections]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.2 Dimensions and annotations]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.3 Drawing output (DXF and PDF)]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.4 DXF, DWG and PDF import]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4 drawings and 2D import]] - concept - docs/PROJECT_BRIEF.md
-- [[Q5.1 Inspection plan]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Results of a job do not depend on scheduling or on the number of threads]] - rationale - docs/ARCHITECTURE.md
-- [[S1 the project lives in its own folder fieldgeom with namespace fg]] - rationale - docs/DECISIONS.md
-- [[S2 modules and dependency order as in ARCHITECTURE section 2]] - rationale - docs/DECISIONS.md
-- [[S3 the graph is an immutable value; an edit returns a new version]] - rationale - docs/DECISIONS.md
-- [[S4 line endings are LF, enforced by .gitattributes]] - rationale - docs/DECISIONS.md
-- [[S5 one facade fgapi with three faces (C++, Python, HTTP service); clients contain no geometry code]] - rationale - docs/DECISIONS.md
-- [[S6 every change to a project is a command that produces a new immutable revision]] - rationale - docs/DECISIONS.md
-- [[S7 the STEP reader produces neutral B-rep data (fgbrep) and knows nothing about fields]] - rationale - docs/DECISIONS.md
-- [[S9 imported data is stored beside the project by content hash, not inside the graph]] - rationale - docs/DECISIONS.md
-- [[STL is the second importer (P4) a triangle mesh is a face set of planar faces]] - concept - docs/ARCHITECTURE.md
-- [[Service interface (section 12.6) versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash]] - concept - docs/ARCHITECTURE.md
-- [[Stable, versioned engine API (C++, Python, service interface)]] - concept - docs/PROJECT_BRIEF.md
-- [[Structure decisions (S1 to S9)]] - concept - docs/DECISIONS.md
-- [[The Graph is a value an edit returns a new version and old versions stay valid]] - rationale - docs/ARCHITECTURE.md
-- [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - rationale - docs/ARCHITECTURE.md
-- [[The field graph is the design model parametric, editable, serializable, diffable]] - rationale - docs/PROJECT_BRIEF.md
-- [[What a result from a face set promises certified, with rounding, in-trim and tolerance terms]] - concept - docs/ARCHITECTURE.md
-- [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - concept - docs/PRODUCT_ROADMAP.md
+- [[A design made in Q1 cannot be exported as STEP]] - concept - docs/PRODUCT_ROADMAP.md
+- [[A stop report of at most 12 lines after each step]] - concept - docs/COST_PLAN.md
+- [[A1 one more real STEP file is wanted, a part with freeform surfaces]] - concept - docs/OPEN_QUESTIONS.md
+- [[A4 what the user's approved covers]] - concept - docs/OPEN_QUESTIONS.md
+- [[A5 an independent check against Open CASCADE, in tests only Recommendation yes]] - concept - docs/OPEN_QUESTIONS.md
+- [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - concept - README.md
+- [[An honest limit generated files prove agreement with my reading of the format, not with real CAD systems]] - rationale - docs/specs/P1.md
+- [[An independent check against Open CASCADE in tests only discussed and deferred]] - concept - docs/COST_PLAN.md
+- [[Ask the user for three real files prismatic, with fillets and chamfers, with freeform surfaces]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - concept - docs/OPEN_QUESTIONS.md
+- [[CLAUDE]] - document - CLAUDE.md
+- [[Cost habits short specs and reports, short build output, warn before an overrun]] - rationale - docs/COST_PLAN.md
+- [[Current state step 1 is done, stopped at GATE S1]] - concept - docs/TASKS.md
+- [[Deferred until the user says go P4, P5, P6 and the Python bindings]] - concept - docs/COST_PLAN.md
+- [[End goal a CADCAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code)]] - concept - docs/PROJECT_BRIEF.md
+- [[Estimated total of the four steps 14.5 to 26 hours, about $377 to $676 (estimates, not measurements)]] - concept - docs/COST_PLAN.md
+- [[Explain in plain language before asking for a confirmation]] - rationale - docs/PROJECT_BRIEF.md
+- [[F15 the test on real files prints one line per folder under samples, never a line per file]] - rationale - docs/DECISIONS.md
+- [[First deliverable upload a STEP model, convert it to a signed-distance model on the GPU, see and probe it]] - concept - docs/PROJECT_BRIEF.md
+- [[GATE 0 stop after the section 9 documents; ARCHITECTURE is not approved until the user says so]] - concept - docs/PROJECT_BRIEF.md
+- [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - concept - docs/COST_PLAN.md
+- [[Hook P1 the importer returns diagnostics, census, units, the assembly tree and the source entity of every face]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Keep DECISIONS, OPEN_QUESTIONS and TASKS current]] - rationale - docs/PROJECT_BRIEF.md
+- [[Kill criterion after M3 stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Local edits of imported geometry are not available]] - concept - docs/PRODUCT_ROADMAP.md
+- [[M0 measured outcome (2026-12-03, commit 4cb9d66) 6 of 6 tests on MSVC and on clang-cl, no warnings]] - concept - docs/specs/M0.md
+- [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - concept - docs/specs/M0.md
+- [[Milestones M0 to M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - concept - docs/PROJECT_BRIEF.md
+- [[Order of Q1 to Q5 a machining-first order would reach G-code sooner; the user chooses]] - concept - docs/PRODUCT_ROADMAP.md
+- [[P0 repo, build, test runner, benchmark harness (was M0)]] - concept - docs/PROJECT_BRIEF.md
+- [[P1.12 real files (37 public files and two of the user's)]] - concept - docs/TASKS.md
+- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - concept - docs/TASKS.md
+- [[P1.1 core additions, B-rep data model, byte sources]] - concept - docs/TASKS.md
+- [[P1.2 exchange-file parser, tests first]] - concept - docs/TASKS.md
+- [[P1.3 damaged-input and random-corruption tests]] - concept - docs/TASKS.md
+- [[P1.4 test-file generator and the 38 generated models]] - concept - docs/TASKS.md
+- [[P1.7 validation and measured tolerance]] - concept - docs/TASKS.md
+- [[P1.8 assemblies]] - concept - docs/TASKS.md
+- [[P1 STEP reader (own, read-only)]] - concept - docs/PROJECT_BRIEF.md
+- [[P2 test models the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts]] - concept - docs/specs/P2.md
+- [[P4 as drafted orbit view of GPU meshes, sections, click-to-probe, error-bound heat map, deviation against an uploaded STL, a runbook]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - concept - README.md
+- [[Phase 1 STEP in, SDF engine, see it]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 2 cuts (only after Phase 1 is approved)]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 3 deeper engine]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 4 the CADCAM product, built last]] - concept - docs/PROJECT_BRIEF.md
+- [[Plan first; ask about forks that are expensive to undo]] - rationale - docs/PROJECT_BRIEF.md
+- [[Plan Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5)]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Q1.1 Feature tree]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1)]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.4 Assemblies parts placed by transforms, then by mates]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.5 Imported parts as a base feature]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1 CAD application]] - concept - docs/PROJECT_BRIEF.md
+- [[Reading list in priority A (read fully) and B (skim)]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Small commits, one concern each]] - rationale - docs/PROJECT_BRIEF.md
+- [[Step 1 finish P1, with the edge view (fg inspect and fg view)]] - concept - docs/COST_PLAN.md
+- [[Step 3 finish the view]] - concept - docs/COST_PLAN.md
+- [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - concept - docs/specs/P1.md
+- [[The cost plan decides the order of work where it conflicts with the brief]] - rationale - docs/COST_PLAN.md
+- [[The view (fg view) one self-contained offline HTML page per model under outview]] - concept - docs/COST_PLAN.md
+- [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - rationale - docs/DECISIONS.md
+- [[U16 the user's own STEP files are private and secret and stay on this computer only]] - rationale - docs/DECISIONS.md
+- [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - concept - docs/TASKS.md
+- [[Working agreements (brief section 8)]] - concept - docs/PROJECT_BRIEF.md
+- [[archivePROJECT_BRIEF_v1]] - document - docs/archive/PROJECT_BRIEF_v1.md
+- [[archivePROJECT_BRIEF_v2_step_first_draft]] - document - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[docsCOST_PLAN]] - document - docs/COST_PLAN.md
+- [[docsPRODUCT_ROADMAP]] - document - docs/PRODUCT_ROADMAP.md
+- [[docsPROJECT_BRIEF]] - document - docs/PROJECT_BRIEF.md
+- [[docsTASKS]] - document - docs/TASKS.md
+- [[specsM0]] - document - docs/specs/M0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -100,39 +102,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Exchange-File Records]]
-- 13 edges to [[_COMMUNITY_JSON Writer]]
-- 11 edges to [[_COMMUNITY_Assembly Reader]]
-- 9 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Reader Core]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 150]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 161]]
-- 2 edges to [[_COMMUNITY_Assembly Representation Mapping]]
-- 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 18 edges to [[_COMMUNITY_View Page Builder]]
+- 16 edges to [[_COMMUNITY_Community 5]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Exchange-File Records]]
+- 10 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Parser Tests]]
+- 7 edges to [[_COMMUNITY_Community 67]]
+- 7 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 6 edges to [[_COMMUNITY_Community 83]]
+- 6 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Edge Tessellation]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_API Tests]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 - 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Fuzz Test]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
 
 ## Top bridge nodes
-- [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - degree 19, connects to 6 communities
-- [[P4 upload and viewer, the first client of the engine API]] - degree 23, connects to 5 communities
-- [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - degree 13, connects to 5 communities
-- [[Layers and modules (kernel, import, product, client) and their dependency order]] - degree 25, connects to 4 communities
-- [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - degree 9, connects to 4 communities
+- [[P1 STEP reader (own, read-only)]] - degree 29, connects to 12 communities
+- [[Phase 1 STEP in, SDF engine, see it]] - degree 13, connects to 5 communities
+- [[Phase 2 cuts (only after Phase 1 is approved)]] - degree 10, connects to 5 communities
+- [[docsPROJECT_BRIEF]] - degree 18, connects to 4 communities
+- [[CLAUDE]] - degree 15, connects to 4 communities

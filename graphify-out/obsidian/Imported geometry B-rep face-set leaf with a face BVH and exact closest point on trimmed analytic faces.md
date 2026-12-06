@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "JSON Writer"
+community: "Exchange-File Records"
 location: "L34"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # Imported geometry: B-rep face-set leaf with a face BVH and exact closest point on trimmed analytic faces
@@ -33,4 +33,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:34](vscode://file/C:/Users/3agamawy/fiel
 - [[The probe measures its distance to all five faces (four planes, one cylinder) and the smallest wins]] - `references` [INFERRED]
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

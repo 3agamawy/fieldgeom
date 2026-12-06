@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L97"
+community: "Community 8"
+location: "L98"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Module gpu (fg::gpu, P3): CUDA backend
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|---|
 > | kernel | gpu (P3) | `fg::gpu` | CUDA backend | compile, eval, cache interfaces |
 
-Open in VS Code: [docs/ARCHITECTURE.md:97](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:97)
+Open in VS Code: [docs/ARCHITECTURE.md:98](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:98)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:97](vscode://file/C:/Users/3agamawy/field
 - [[Module eval (fgeval) evaluator interface, CPU reference backend, certificates]] - `references` [EXTRACTED]
 - [[P3 GPU evaluation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

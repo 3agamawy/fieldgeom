@@ -2,7 +2,7 @@
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
 community: "Community 150"
-location: "L1356"
+location: "L1375"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -21,7 +21,7 @@ tags:
 > its content, so `fg probe` and `fg view` take either. Not built yet: `diff`, and the store for
 > imported data (a file that names an imported solid loads without a field and says so).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1356](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1356)
+Open in VS Code: [docs/ARCHITECTURE.md:1375](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1375)
 <!-- context:end -->
 
 ## Connections

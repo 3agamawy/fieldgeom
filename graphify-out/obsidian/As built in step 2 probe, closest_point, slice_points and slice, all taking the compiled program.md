@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 101"
-location: "L943"
+community: "Community 122"
+location: "L953"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_101
+  - community/Community_122
 ---
 
 # As built in step 2: probe, closest_point, slice_points and slice, all taking the compiled program
@@ -21,11 +21,11 @@ tags:
 > certifies it (`found`), because the search behind the rest is not built yet. `fg probe` and the
 > slices of `fg view` are clients of these, and a slice sample is bit for bit the probe at its point.
 
-Open in VS Code: [docs/ARCHITECTURE.md:943](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:943)
+Open in VS Code: [docs/ARCHITECTURE.md:953](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:953)
 <!-- context:end -->
 
 ## Connections
 - [[F10 queries take the compiled program, not a scene object]] - `references` [INFERRED]
 - [[probe()]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_101
+#graphify/concept #graphify/INFERRED #community/Community_122

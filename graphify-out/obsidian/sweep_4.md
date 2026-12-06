@@ -1,27 +1,29 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 83"
-location: "L82"
+community: "Community 24"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_24
 ---
 
-# Sweep
+# sweep
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:82)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:46)
 
 ```cpp
-  Sweep,
+  Dir2 d0;                           // circle, ellipse: where the stretch starts
+  Dir2 d1;                           // circle, ellipse: where it ends
+  Sweep sweep = Sweep::Full;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[Stretch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_24

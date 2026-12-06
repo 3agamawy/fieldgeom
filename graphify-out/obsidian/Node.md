@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 18"
+community: "Community 52"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_52
 ---
 
 # Node
@@ -39,15 +39,15 @@ struct Node {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
-- [[args]] - `defines` [EXTRACTED]
+- [[args_1]] - `defines` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
-- [[id_8]] - `defines` [EXTRACTED]
+- [[id_9]] - `defines` [EXTRACTED]
 - [[inputs]] - `defines` [EXTRACTED]
-- [[kind_4]] - `defines` [EXTRACTED]
-- [[name_10]] - `defines` [EXTRACTED]
-- [[resources]] - `defines` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[kind_14]] - `defines` [EXTRACTED]
+- [[name_18]] - `defines` [EXTRACTED]
+- [[resources_1]] - `defines` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
 - [[suppressed]] - `defines` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_52

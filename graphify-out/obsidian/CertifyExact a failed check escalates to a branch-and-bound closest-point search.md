@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L681"
+community: "Community 5"
+location: "L682"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_5
 ---
 
 # Certify::Exact: a failed check escalates to a branch-and-bound closest-point search
@@ -21,11 +21,11 @@ tags:
 > | bound-only | `d` has the sign of `value`, and `abs(d) >= abs(value) - error_bound`. Nothing is promised about how much larger `abs(d)` is |
 > | unknown | no distance is promised. The sign of `value` is meaningful only when `abs(value) > error_bound`. An infinite `error_bound` means that not even the sign is known, which is what a point near a bound-only face returns (section 4.6) |
 
-Open in VS Code: [docs/ARCHITECTURE.md:681](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:681)
+Open in VS Code: [docs/ARCHITECTURE.md:682](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:682)
 <!-- context:end -->
 
 ## Connections
 - [[Snyder 1992 Interval Analysis for Computer Graphics]] - `cites` [EXTRACTED]
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_5

@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/importer.cpp"
 type: "code"
-community: "Community 75"
+community: "Community 56"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_56
 ---
 
 # importer.cpp
@@ -18,7 +18,7 @@ File [src/io/importer.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/impo
 
 Recent commits:
 
-- 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 > [!abstract]- Full source (68 lines)
 > ```cpp
@@ -96,7 +96,7 @@ Recent commits:
 ## Connections
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[to_string()_1]] - `contains` [EXTRACTED]
+- [[to_string()_4]] - `contains` [EXTRACTED]
 - [[visit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_56

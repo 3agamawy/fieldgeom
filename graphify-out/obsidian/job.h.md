@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/job.h"
 type: "code"
-community: "Community 23"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Edge_Tessellation
 ---
 
 # job.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/core/job.h](vscode://file/C:/Users/3agamawy/fieldgeom/in
 
 Recent commits:
 
-- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
 
 Opening comment:
 
@@ -78,6 +78,6 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

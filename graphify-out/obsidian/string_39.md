@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 55"
+community: "Diagnostics Counts"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Diagnostics_Counts
 ---
 
 # string
@@ -21,4 +21,4 @@ tags:
 - [[part_twin()]] - `references` [EXTRACTED]
 - [[scene_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

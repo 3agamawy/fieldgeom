@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "JSON Writer"
-location: "L431"
+community: "View Page Builder"
+location: "L432"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/View_Page_Builder
 ---
 
 # Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume
@@ -24,7 +24,7 @@ tags:
 > analytic surface with a B-spline edge it comes from the surface's own extent and the edge's control
 > points.
 
-Open in VS Code: [docs/ARCHITECTURE.md:452](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:452)
+Open in VS Code: [docs/ARCHITECTURE.md:453](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:453)
 <!-- context:end -->
 
 ## Connections
@@ -38,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:452](vscode://file/C:/Users/3agamawy/fiel
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer
+#graphify/rationale #graphify/EXTRACTED #community/View_Page_Builder

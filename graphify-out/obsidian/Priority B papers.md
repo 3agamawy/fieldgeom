@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 10"
+community: "Community 0"
 location: "L383"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Priority B papers
@@ -110,4 +110,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:383](vscode://file/C:/Users/3agamawy
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 - [[von Dziegielewski, Erbes, Schömer 2010 Conservative Swept Volume Boundary Approximation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_0

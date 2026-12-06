@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 2"
-location: "L211"
+community: "STEP Attribute Names"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # .known()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:211](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:211)
+in [[shape.cpp]] · [src/graph/shape.cpp:238](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:238)
 
 ```cpp
   // Refuses every member whose name is not in `names`.
@@ -35,14 +35,16 @@ in [[shape.cpp]] · [src/graph/shape.cpp:211](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
+- [[dot-datum()]] - `calls` [EXTRACTED]
 - [[dot-fail()_1]] - `calls` [EXTRACTED]
+- [[dot-feature()]] - `calls` [EXTRACTED]
 - [[dot-node()]] - `calls` [EXTRACTED]
 - [[dot-param()]] - `calls` [EXTRACTED]
 - [[dot-read()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
-- [[initializer_list_1]] - `references` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
+- [[initializer_list]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
+- [[string_view_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

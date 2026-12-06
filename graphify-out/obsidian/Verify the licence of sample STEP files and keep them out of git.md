@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 123"
+community: "Expected Geometry Data"
 location: "L92"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Expected_Geometry_Data
 ---
 
 # Verify the licence of sample STEP files and keep them out of git
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:92](vscode://file/C:/Users/3agamawy/fiel
 - [[Legal and licensing rules (brief section 7)]] - `references` [EXTRACTED]
 - [[Process P4 sample CAD files from outside our generator stay in samples, which git ignores]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_123
+#graphify/rationale #graphify/EXTRACTED #community/Expected_Geometry_Data

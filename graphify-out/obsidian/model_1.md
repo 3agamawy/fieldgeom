@@ -1,27 +1,36 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "apps/fg/model.h"
 type: "code"
-community: "View Check Script"
-location: "L51"
+community: "Community 158"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Check_Script
+  - community/Community_158
 ---
 
-# model
+# Model
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:51)
+`fg::cli::Model` · in [[fgmodel.h]] · [apps/fg/model.h:18](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h:18)
 
 ```cpp
-  const fg::brep::Model* model = nullptr;
+struct Model {
+  std::shared_ptr<const api::Scene> scene;  // null: not loaded, and `err` says why
+  std::vector<std::string> edits;           // what was set, one line each
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[Scene_5]] - `references` [EXTRACTED]
+- [[edits]] - `defines` [EXTRACTED]
+- [[fgmodel.h]] - `contains` [EXTRACTED]
+- [[scene_6]] - `defines` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Check_Script
+#graphify/code #graphify/EXTRACTED #community/Community_158

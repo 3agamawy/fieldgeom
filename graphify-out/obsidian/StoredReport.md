@@ -1,12 +1,12 @@
 ---
 source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 166"
+community: "Community 99"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_166
+  - community/Community_99
 ---
 
 # StoredReport
@@ -25,8 +25,8 @@ class StoredReport : public testing::TestWithParam<std::string> {};
 ## Connections
 - [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - `references` [INFERRED]
 - [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - `references` [INFERRED]
-- [[TEST_P()]] - `references` [EXTRACTED]
+- [[TEST_P()_1]] - `references` [EXTRACTED]
 - [[TestWithParamstdstring]] - `inherits` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_166
+#graphify/code #graphify/EXTRACTED #community/Community_99

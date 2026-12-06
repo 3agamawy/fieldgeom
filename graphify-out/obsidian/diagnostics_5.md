@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Parameter Value Kinds"
-location: "L44"
+community: "Community 76"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Parameter_Value_Kinds
+  - community/Community_76
 ---
 
 # diagnostics
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:44)
+in [[program.h]] · [include/fieldgeom/compile/program.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:120)
 
 ```cpp
-  fg::Diagnostics diagnostics;
+  std::shared_ptr<const Program> program;  // null when there are errors
+  std::vector<Diagnostic> diagnostics;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `defines` [EXTRACTED]
+- [[Compiled]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Parameter_Value_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_76

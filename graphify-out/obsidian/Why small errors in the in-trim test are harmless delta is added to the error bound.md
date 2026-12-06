@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "JSON Writer"
-location: "L353"
+community: "Exchange-File Records"
+location: "L354"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # Why small errors in the in-trim test are harmless: delta is added to the error bound
@@ -23,7 +23,7 @@ tags:
 > the boundary has to be exact. `delta` is the computed width of the undecided band, plus the file's
 > tolerance where the boundary itself is uncertain (section 4.5).
 
-Open in VS Code: [docs/ARCHITECTURE.md:353](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:353)
+Open in VS Code: [docs/ARCHITECTURE.md:354](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:354)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:353](vscode://file/C:/Users/3agamawy/fiel
 - [[In-trim test is a surface point inside the face Three-valued, decided along the surface's coordinate curves]] - `references` [EXTRACTED]
 - [[The error bound of a face-set result rounding + in-trim + file tolerance (2 x tau)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer
+#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records

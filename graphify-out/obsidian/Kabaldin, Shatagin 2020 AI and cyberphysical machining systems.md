@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 17"
+community: "Community 0"
 location: "L970"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_0
 ---
 
 # Kabaldin, Shatagin 2020: AI and cyberphysical machining systems
@@ -43,4 +43,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:970](vscode://file/C:/Users/3agamawy
 - [[Reference documents and reading rules (brief section 11)]] - `cites` [EXTRACTED]
 - [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_17
+#graphify/paper #graphify/EXTRACTED #community/Community_0

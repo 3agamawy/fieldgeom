@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 47
 ---
 
 # Community 17
 
-**Members:** 45 nodes
+**Members:** 47 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,51 +14,53 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Added by Claude (first pass)]] - concept - docs/refs/READING_LIST.md
-- [[An offset of a field that is only a lower bound gives the wrong shape, so validate rejects it]] - rationale - docs/ARCHITECTURE.md
-- [[Barbier et al. 2025 Lipschitz Pruning of primitive-based SDFs]] - paper - docs/refs/READING_LIST.md
-- [[Brief section 4, claim by claim confirmed, confirmed in part, or narrowed]] - concept - docs/refs/READING_LIST.md
-- [[Bálint, Valasek, Gergó 2019 Operations on Signed Distance Functions]] - paper - docs/refs/READING_LIST.md
-- [[Composition rules for distance classes union, intersection, difference, offset, sweep]] - concept - docs/ARCHITECTURE.md
-- [[D2 four reference papers are still missing; none blocks a decision in Phase 1 or 2]] - concept - docs/OPEN_QUESTIONS.md
-- [[D3 the review of libfive and nTop is still owed before M7]] - concept - docs/OPEN_QUESTIONS.md
-- [[Dekkers et al. 2004 CSG with soft blending using Lipschitz-based implicit surfaces (not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[Distance classes (section 3.2) EXACT, LOWER BOUND, UNKNOWN per side, with a Lipschitz bound]] - concept - docs/ARCHITECTURE.md
-- [[Download rules open sources only, no paywall bypass, no shadow libraries]] - rationale - docs/PROJECT_BRIEF.md
-- [[Farjana, Han 2018 Persistent Identification of Topological Entities in CAD (not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[Four reference documents are still missing on 2026-12-04; none blocks a Phase 1 or Phase 2 decision]] - concept - docs/refs/MISSING.md
-- [[Frisken, Perry 2006 Designing with Distance Fields]] - paper - docs/refs/READING_LIST.md
-- [[Galin et al. 2020 Segment Tracing Using Local Lipschitz Bounds]] - paper - docs/refs/READING_LIST.md
-- [[Hart 1996 Sphere Tracing]] - paper - docs/refs/READING_LIST.md
-- [[Ju et al. 2002 Dual Contouring of Hermite Data]] - paper - docs/refs/READING_LIST.md
-- [[Kabaldin, Shatagin 2020 AI and cyberphysical machining systems]] - paper - docs/refs/READING_LIST.md
-- [[Keeter 2018 Implicit kernels for solid modeling (libfive talk slides)]] - paper - docs/refs/READING_LIST.md
-- [[Kobbelt et al. 2001 Feature Sensitive Surface Extraction from Volume Data]] - paper - docs/refs/READING_LIST.md
-- [[Kurfess et al. Converting Multi-Axis Machine Tools into Subtractive 3D Printers (slide deck, not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[M7 CAD modeling layer]] - concept - docs/PROJECT_BRIEF.md
-- [[Mass properties as enclosures computed from ranges]] - concept - docs/ARCHITECTURE.md
-- [[Mesh extraction dual contouring over boundary cells, with a patch id on every triangle]] - concept - docs/ARCHITECTURE.md
-- [[N14 on the GPU, ranges may come from the value at the cell centre and the rate bound alone]] - rationale - docs/DECISIONS.md
-- [[Never copy text or figures from a paper into code or docs]] - rationale - docs/PROJECT_BRIEF.md
-- [[Not adopted for values replacing far-away parts of the tree by a constant]] - rationale - docs/ARCHITECTURE.md
-- [[Not given yet a stable face name across re-imports, and names for the pieces of a split face]] - concept - docs/ARCHITECTURE.md
-- [[Not obtained yet four documents]] - concept - research/references/README.md
-- [[Papers the brief expected to be local already]] - concept - docs/refs/READING_LIST.md
-- [[Ranges (section 6.3) the leaf's own range intersected with the centre value plus or minus the rate bound]] - concept - docs/ARCHITECTURE.md
-- [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[Reading-list rules own words only, the sign convention of each paper, read status, phase it matters for]] - rationale - docs/refs/READING_LIST.md
-- [[Reference documents and reading rules (brief section 11)]] - concept - docs/PROJECT_BRIEF.md
-- [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - concept - docs/refs/MISSING.md
-- [[Saye 2015 High-Order Quadrature for Implicitly Defined Surfaces and Volumes]] - paper - docs/refs/READING_LIST.md
-- [[Second pass (brief version 2) what was asked and what was done]] - concept - docs/refs/READING_LIST.md
-- [[The PDF files stay on the project's computer and git ignores them]] - rationale - research/references/README.md
-- [[Three of the four are free to read and refuse only automated clients; Dekkers is paywalled]] - concept - docs/refs/MISSING.md
-- [[U12 naming of faces that an edit splits or merges is done in M7]] - rationale - docs/DECISIONS.md
-- [[Van Hook 1986 Real-time shaded NC milling display (not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - concept - docs/refs/READING_LIST.md
-- [[referencesREADME]] - document - research/references/README.md
-- [[refsMISSING]] - paper - docs/refs/MISSING.md
-- [[refsREADING_LIST]] - document - docs/refs/READING_LIST.md
+- [[dot-before_value()]] - code - include/fieldgeom/core/json.h
+- [[dot-begin_array()]] - code - include/fieldgeom/core/json.h
+- [[dot-begin_object()]] - code - include/fieldgeom/core/json.h
+- [[dot-close()]] - code - include/fieldgeom/core/json.h
+- [[dot-count()_1]] - code - include/fieldgeom/core/json.h
+- [[dot-end_array()]] - code - include/fieldgeom/core/json.h
+- [[dot-end_object()]] - code - include/fieldgeom/core/json.h
+- [[dot-exact()]] - code - include/fieldgeom/core/json.h
+- [[dot-flag()]] - code - include/fieldgeom/core/json.h
+- [[dot-integer()]] - code - include/fieldgeom/core/json.h
+- [[dot-key()]] - code - include/fieldgeom/core/json.h
+- [[dot-null()]] - code - include/fieldgeom/core/json.h
+- [[dot-number()]] - code - include/fieldgeom/core/json.h
+- [[dot-separate()]] - code - include/fieldgeom/core/json.h
+- [[dot-single()]] - code - include/fieldgeom/core/json.h
+- [[dot-take()]] - code - include/fieldgeom/core/json.h
+- [[dot-text()]] - code - include/fieldgeom/core/json.h
+- [[JsonWriter]] - code - include/fieldgeom/core/json.h
+- [[JsonWriterbefore_value()]] - code - src/core/json.cpp
+- [[JsonWriterbegin_array()]] - code - src/core/json.cpp
+- [[JsonWriterbegin_object()]] - code - src/core/json.cpp
+- [[JsonWriterclose()]] - code - src/core/json.cpp
+- [[JsonWritercount()]] - code - src/core/json.cpp
+- [[JsonWriterend_array()]] - code - src/core/json.cpp
+- [[JsonWriterend_object()]] - code - src/core/json.cpp
+- [[JsonWriterexact()]] - code - src/core/json.cpp
+- [[JsonWriterflag()]] - code - src/core/json.cpp
+- [[JsonWriterinteger()]] - code - src/core/json.cpp
+- [[JsonWriterkey()]] - code - src/core/json.cpp
+- [[JsonWriternull()]] - code - src/core/json.cpp
+- [[JsonWriternumber()]] - code - src/core/json.cpp
+- [[JsonWriterseparate()]] - code - src/core/json.cpp
+- [[JsonWritersingle()]] - code - src/core/json.cpp
+- [[JsonWritertake()]] - code - src/core/json.cpp
+- [[JsonWritertext()]] - code - src/core/json.cpp
+- [[after_key_]] - code - include/fieldgeom/core/json.h
+- [[append_string()_1]] - code - src/core/json.cpp
+- [[json.cpp]] - code - src/core/json.cpp
+- [[json_string()]] - code - src/core/json.cpp
+- [[levels_]] - code - include/fieldgeom/core/json.h
+- [[out_]] - code - include/fieldgeom/core/json.h
+- [[size_t_9]] - code
+- [[string_28]] - code
+- [[string_29]] - code
+- [[string_view_15]] - code
+- [[utf8_length()]] - code - src/core/json.cpp
+- [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,21 +70,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Explainer Pages]]
-- 9 edges to [[_COMMUNITY_Community 31]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_JSON Writer]]
-- 7 edges to [[_COMMUNITY_Exchange-File Records]]
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 12 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_CLI Tests]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[M7 CAD modeling layer]] - degree 19, connects to 6 communities
-- [[Composition rules for distance classes union, intersection, difference, offset, sweep]] - degree 8, connects to 3 communities
-- [[referencesREADME]] - degree 7, connects to 3 communities
-- [[Reference documents and reading rules (brief section 11)]] - degree 20, connects to 2 communities
-- [[refsREADING_LIST]] - degree 14, connects to 2 communities
+- [[JsonWriter]] - degree 64, connects to 10 communities
+- [[json.cpp]] - degree 24, connects to 4 communities

@@ -1,27 +1,27 @@
 ---
-source_file: "src/step/part21.cpp"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 0"
-location: "L110"
+community: "Community 19"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_19
 ---
 
-# Header
+# header
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:110)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:90)
 
 ```cpp
-  enum class Mode { Header, Data };
+  Header header;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Mode]] - `case_of` [EXTRACTED]
+- [[ExchangeFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 34"
+community: "Community 46"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_46
 ---
 
 # graph.cpp
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/graph/graph.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp) · 430 lines
+File [src/graph/graph.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp) · 439 lines
 
 Recent commits:
 
-- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
-- 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
+- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `563f9c52` · graph: the field graph with distance classes and validation
 
 Opening comment:
 
@@ -27,7 +28,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (430 lines)
+> [!abstract]- Full source (439 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/graph/graph.h"
@@ -325,6 +326,15 @@ Opening comment:
 >   return out;
 > }
 >
+> Graph Graph::without_node(NodeId id) const {
+>   Graph out = *this;
+>   std::erase_if(out.nodes_, [&](const Node& n) { return n.id == id; });
+>   for (Node& n : out.nodes_) {
+>     std::erase(n.inputs, id);
+>   }
+>   return out;
+> }
+>
 > const Node* Graph::find(NodeId id) const {
 >   const auto it = std::lower_bound(nodes_.begin(), nodes_.end(), id,
 >                                    [](const Node& n, NodeId want) { return n.id < want; });
@@ -476,18 +486,19 @@ Opening comment:
 - [[Graphvalue()]] - `contains` [EXTRACTED]
 - [[Graphwith_node()]] - `contains` [EXTRACTED]
 - [[Graphwith_param()]] - `contains` [EXTRACTED]
+- [[Graphwithout_node()]] - `contains` [EXTRACTED]
 - [[KindInfo]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[check_node()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[describe()_1]] - `contains` [EXTRACTED]
+- [[describe()_2]] - `contains` [EXTRACTED]
 - [[error()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[info()]] - `contains` [EXTRACTED]
 - [[is_boolean()]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `contains` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
-- [[map_3]] - `imports` [EXTRACTED]
+- [[map_5]] - `imports` [EXTRACTED]
 - [[no_promise()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_46

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 10"
-location: "L393"
+community: "Community 0"
+location: "L394"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Fallback and independent check: ray crossing parity; the generalized winding number is the replacement
@@ -24,7 +24,7 @@ tags:
 > approximate and slow: one accelerated example in Spainhour 2026 takes about two seconds for 125,000
 > points on 14 CPU threads.
 
-Open in VS Code: [docs/ARCHITECTURE.md:406](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:406)
+Open in VS Code: [docs/ARCHITECTURE.md:407](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:407)
 <!-- context:end -->
 
 ## Connections
@@ -37,4 +37,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:406](vscode://file/C:/Users/3agamawy/fiel
 - [[Spainhour, Whitlock, Weiss 2026 Spatially Accelerated Winding Numbers for Curved Geometry]] - `cites` [EXTRACTED]
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_0

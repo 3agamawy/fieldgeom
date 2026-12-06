@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 61"
-location: "L55"
+community: "Diagnostics Counts"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Diagnostics_Counts
 ---
 
 # program
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:55)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:57)
 
 ```cpp
-  // The compiled field. Null when there is nothing to evaluate: the diagnostics say why.
-  std::shared_ptr<const compile::Program> program;
+  std::shared_ptr<const Program> program;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[RefPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

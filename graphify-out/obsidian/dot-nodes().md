@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 18"
-location: "L135"
+community: "Community 52"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_52
 ---
 
 # .nodes()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::nodes` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:135](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:135)
+`fg::graph::Graph::nodes` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:137)
 
 ```cpp
   std::span<const Node> nodes() const { return nodes_; }     // in id order
@@ -24,7 +24,7 @@ tags:
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
-- [[span_2]] - `references` [EXTRACTED]
+- [[span_9]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_52

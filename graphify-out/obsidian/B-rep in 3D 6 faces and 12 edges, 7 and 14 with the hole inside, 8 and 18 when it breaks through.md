@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w05-plate-3d.html"
 type: "concept"
-community: "Reader Core"
+community: "Community 7"
 location: "L102"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # B-rep in 3D: 6 faces and 12 edges, 7 and 14 with the hole inside, 8 and 18 when it breaks through
@@ -30,4 +30,4 @@ function readB(){const X1=1.6;let topo,txt;
 - [[The B-rep side changes topology as the hole moves a second loop inside, or split edge, trimmed arc and six vertices when it crosses the edge]] - `semantically_similar_to` [INFERRED]
 - [[interactivesw05-plate-3d.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_Core
+#graphify/concept #graphify/EXTRACTED #community/Community_7

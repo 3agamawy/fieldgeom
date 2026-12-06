@@ -1,11 +1,11 @@
 ---
 source_file: "research/references/README.md"
 type: "document"
-community: "Community 17"
+community: "Exchange-File Records"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Exchange-File_Records
 ---
 
 # references/README.md
@@ -17,7 +17,7 @@ File [research/references/README.md](vscode://file/C:/Users/3agamawy/fieldgeom/r
 
 Recent commits:
 
-- 2026-12-04 · `0b0d626` · docs: research/references lists the reference papers with links
+- 2026-12-04 · `0b0d6261` · docs: research/references lists the reference papers with links
 
 ### Full text
 
@@ -116,4 +116,4 @@ Sorted by first author. Row 6 has two files: the paper and the slides of its tal
 - [[refsMISSING]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_17
+#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records

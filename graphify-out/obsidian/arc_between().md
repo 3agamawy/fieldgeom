@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 21"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - community/Community_21
 ---
 
 # arc_between()
@@ -45,4 +45,4 @@ bool arc_between(const Dir2& from, const Dir2& to, Stretch& out) {
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/EXTRACTED #community/Community_21

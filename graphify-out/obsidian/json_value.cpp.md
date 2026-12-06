@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 77"
+community: "Community 69"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_69
 ---
 
 # json_value.cpp
@@ -18,7 +18,7 @@ File [src/core/json_value.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/cor
 
 Recent commits:
 
-- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
 
 Opening comment:
 
@@ -476,4 +476,4 @@ Opening comment:
 - [[parse_json()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_69

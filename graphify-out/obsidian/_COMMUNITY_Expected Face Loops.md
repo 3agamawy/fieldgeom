@@ -1,41 +1,45 @@
 ---
 type: community
-members: 19
+members: 23
 ---
 
 # Expected Face Loops
 
-**Members:** 19 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[reader_test.cpp|tests/reader_test.cpp]]: 18
-- names from outside the repository: 2
+- [[brepmodel.h|include/fieldgeom/brep/model.h]]: 17
+- [[brepmodel.cpp|src/brep/model.cpp]]: 2
 <!-- context:end -->
 
 ## Members
-- [[BSpline]] - code - include/fieldgeom/brep/model.h
-- [[BSpline_1]] - code - include/fieldgeom/brep/model.h
-- [[Circle]] - code - include/fieldgeom/brep/model.h
-- [[Cone_2]] - code - include/fieldgeom/brep/model.h
-- [[CurveKind]] - code - include/fieldgeom/brep/model.h
-- [[Cylinder_2]] - code - include/fieldgeom/brep/model.h
-- [[Ellipse]] - code - include/fieldgeom/brep/model.h
-- [[Extrusion]] - code - include/fieldgeom/brep/model.h
-- [[Line_6]] - code - include/fieldgeom/brep/model.h
-- [[Plane_3]] - code - include/fieldgeom/brep/model.h
-- [[Revolution]] - code - include/fieldgeom/brep/model.h
-- [[Sphere_2]] - code - include/fieldgeom/brep/model.h
-- [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
-- [[Torus_2]] - code - include/fieldgeom/brep/model.h
-- [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
-- [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
-- [[is_exact()_1]] - code - include/fieldgeom/brep/model.h
-- [[model.cpp]] - code - src/brep/model.cpp
-- [[to_string()_4]] - code - src/brep/model.cpp
+- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
+- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
+- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-report()_2]] - code - tests/part21_test.cpp
+- [[Parsed]] - code - tests/part21_test.cpp
+- [[RecordingJob]] - code - tests/part21_test.cpp
+- [[all_messages()]] - code - tests/part21_test.cpp
+- [[cancel_after_]] - code - tests/part21_test.cpp
+- [[codes()_1]] - code - tests/part21_test.cpp
+- [[diags_1]] - code - tests/part21_test.cpp
+- [[dump()]] - code - tests/part21_test.cpp
+- [[file_4]] - code - tests/part21_test.cpp
+- [[first()]] - code - tests/part21_test.cpp
+- [[fractions]] - code - tests/part21_test.cpp
+- [[many_instances()]] - code - tests/part21_test.cpp
+- [[parse()]] - code - tests/part21_test.cpp
+- [[polls_]] - code - tests/part21_test.cpp
+- [[stages]] - code - tests/part21_test.cpp
+- [[string_55]] - code
+- [[string_view_26]] - code
+- [[vector_59]] - code
+- [[vector_60]] - code
+- [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,17 +49,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 161]]
+- 9 edges to [[_COMMUNITY_Edge Tessellation]]
+- 8 edges to [[_COMMUNITY_Byte Sources]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
 
 ## Top bridge nodes
-- [[SurfaceKind]] - degree 16, connects to 5 communities
-- [[CurveKind]] - degree 13, connects to 5 communities
-- [[model.cpp]] - degree 4, connects to 3 communities
-- [[is_exact()_1]] - degree 3, connects to 1 community
+- [[dot-items()]] - degree 18, connects to 11 communities
+- [[Parsed]] - degree 6, connects to 3 communities
+- [[first()]] - degree 6, connects to 3 communities
+- [[codes()_1]] - degree 6, connects to 3 communities
+- [[all_messages()]] - degree 5, connects to 3 communities

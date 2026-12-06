@@ -14,8 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-ends()]] - code - tools/gen_step_fixtures.py
-- [[Start and end vertex of one use of an edge.]] - rationale - tools/gen_step_fixtures.py
+- [[check_view.sh]] - code - tools/check_view.sh
+- [[check_view.sh script]] - code - tools/check_view.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +23,3 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_185
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 26]]
-
-## Top bridge nodes
-- [[dot-ends()]] - degree 2, connects to 1 community

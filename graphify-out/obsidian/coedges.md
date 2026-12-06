@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 33"
+community: "Community 36"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_36
 ---
 
 # coedges
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:123)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:123)
 
 ```cpp
   std::vector<CoEdge> coedges;
@@ -24,4 +24,4 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:123](vscode://file/C:/Users/3a
 ## Connections
 - [[Loop]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_36

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Diagnostic Record"
+community: "Community 97"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Record
+  - community/Community_97
 ---
 
 # vertex
@@ -24,4 +24,4 @@ in [[reader_test.cpp]] · [tests/reader_test.cpp:57](vscode://file/C:/Users/3aga
 ## Connections
 - [[XLoop]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record
+#graphify/code #graphify/EXTRACTED #community/Community_97

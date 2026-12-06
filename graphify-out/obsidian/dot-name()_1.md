@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "File Header"
+community: "Diagnostic Record"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Diagnostic_Record
 ---
 
 # .name()
@@ -23,6 +23,6 @@ tags:
 
 ## Connections
 - [[FileSource]] - `method` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

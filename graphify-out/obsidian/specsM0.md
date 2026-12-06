@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/M0.md"
 type: "document"
-community: "Exchange-File Records"
+community: "Explainer Pages"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Explainer_Pages
 ---
 
 # specs/M0.md
@@ -17,8 +17,8 @@ File [docs/specs/M0.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/M0.
 
 Recent commits:
 
-- 2026-12-03 · `453721d` · Record M0 outcome and update the task list
-- 2026-12-03 · `2f62ad7` · Add M0 and M1 specifications and the test plan
+- 2026-12-03 · `453721db` · Record M0 outcome and update the task list
+- 2026-12-03 · `2f62ad77` · Add M0 and M1 specifications and the test plan
 
 ### Full text
 
@@ -100,4 +100,4 @@ harness. All five pass criteria are met. The first configure downloads the Googl
 - [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - `references` [EXTRACTED]
 - [[P0 repo, build, test runner, benchmark harness (was M0)]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

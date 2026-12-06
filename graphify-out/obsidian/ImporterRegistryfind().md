@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 77"
 location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_77
 ---
 
 # ImporterRegistry::find()
@@ -42,4 +42,4 @@ const io::Importer* ImporterRegistry::find(io::ByteSource& source) const {
 - [[ImporterRegistry]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_77

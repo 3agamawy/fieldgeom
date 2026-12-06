@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L104"
+community: "Community 8"
+location: "L105"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Client cli (fg executable, P1)
@@ -19,14 +19,14 @@ tags:
 > |---|---|---|---|---|
 > | client | cli (P1) | `fg` executable | inspect a STEP file, run test cases and benchmarks | api |
 
-Open in VS Code: [docs/ARCHITECTURE.md:104](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:104)
+Open in VS Code: [docs/ARCHITECTURE.md:105](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:105)
 <!-- context:end -->
 
 ## Connections
 - [[Layers and modules (kernel, import, product, client) and their dependency order]] - `references` [EXTRACTED]
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - `references` [EXTRACTED]
 - [[P1 STEP reader (own, read-only)]] - `references` [EXTRACTED]
-- [[The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [INFERRED]
+- [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [INFERRED]
 - [[fgmain.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

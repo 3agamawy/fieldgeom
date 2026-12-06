@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Community 88
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[GeneratedFile]] - code - tests/reader_test.cpp
-- [[ReadsAsWritten]] - code
-- [[TEST_P()_1]] - code - tests/reader_test.cpp
-- [[TestParamInfo]] - code
-- [[XFile]] - code - tests/reader_test.cpp
-- [[diags_1]] - code - tests/reader_test.cpp
-- [[exact_codes]] - code - tests/reader_test.cpp
-- [[expect_accounting()]] - code - tests/reader_test.cpp
-- [[expect_assembly()]] - code - tests/reader_test.cpp
-- [[expected_files()]] - code - tests/reader_test.cpp
-- [[file_label()]] - code - tests/reader_test.cpp
-- [[group_2]] - code - tests/reader_test.cpp
-- [[instances_4]] - code - tests/reader_test.cpp
-- [[name_22]] - code - tests/reader_test.cpp
-- [[occurrences_1]] - code - tests/reader_test.cpp
-- [[parts_1]] - code - tests/reader_test.cpp
-- [[size_t_11]] - code
-- [[testingTestWithParamstdsize_t]] - code
+- [[dot-Share()]] - code - src/api/engine.cpp
+- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
+- [[dot-cancelled()_1]] - code - src/api/engine.cpp
+- [[dot-cancelled()_3]] - code - src/core/job.cpp
+- [[dot-import()_2]] - code - tests/api_test.cpp
+- [[dot-report()]] - code - include/fieldgeom/core/job.h
+- [[dot-report()_3]] - code - src/core/job.cpp
+- [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
+- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
+- [[JobContext]] - code - include/fieldgeom/core/job.h
+- [[NullJobContext]] - code - src/core/job.cpp
+- [[Share]] - code - src/api/engine.cpp
+- [[build_scene()]] - code - src/api/scene.cpp
+- [[from_]] - code - src/api/engine.cpp
+- [[job.cpp]] - code - src/core/job.cpp
+- [[null_job_context()]] - code - src/core/job.cpp
+- [[shape_scene()]] - code - src/api/scene.cpp
+- [[shared_ptr_14]] - code
+- [[string_view_28]] - code
+- [[string_view_29]] - code
+- [[to_]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,19 +44,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Diagnostic Record]]
-- 3 edges to [[_COMMUNITY_Real Files Tests]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 7 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Expected Part Data]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Edge Tessellation]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[XFile]] - degree 16, connects to 6 communities
-- [[TEST_P()_1]] - degree 9, connects to 4 communities
-- [[expect_accounting()]] - degree 4, connects to 3 communities
-- [[expected_files()]] - degree 5, connects to 2 communities
-- [[file_label()]] - degree 5, connects to 2 communities
+- [[JobContext]] - degree 27, connects to 13 communities
+- [[dot-import()_2]] - degree 9, connects to 4 communities
+- [[build_scene()]] - degree 6, connects to 4 communities
+- [[shape_scene()]] - degree 10, connects to 3 communities
+- [[Share]] - degree 7, connects to 2 communities

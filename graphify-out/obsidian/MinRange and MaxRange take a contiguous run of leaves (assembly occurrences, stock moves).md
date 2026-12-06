@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 13"
-location: "L589"
+community: "Exchange-File Records"
+location: "L590"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Exchange-File_Records
 ---
 
 # MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves)
@@ -52,7 +52,7 @@ tags:
 > }  // namespace fg::compile
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:589](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:589)
+Open in VS Code: [docs/ARCHITECTURE.md:590](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:590)
 <!-- context:end -->
 
 ## Connections
@@ -60,4 +60,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:589](vscode://file/C:/Users/3agamawy/fiel
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_13
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

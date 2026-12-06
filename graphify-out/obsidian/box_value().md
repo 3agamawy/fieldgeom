@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 133"
 location: "L50"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Generator_Geometry
+  - community/Community_133
 ---
 
 # box_value()
@@ -35,4 +35,4 @@ S box_value(double hx, double hy, double hz, const S& x, const S& y, const S& z)
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/INFERRED #community/Community_133

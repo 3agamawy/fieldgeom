@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "rationale"
-community: "Community 10"
+community: "Community 0"
 location: "L41"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # Measured by a certified branch-and-bound height search over ranges, not by sampling
@@ -33,4 +33,4 @@ Open in VS Code: [docs/specs/C1.md:41](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `cites` [EXTRACTED]
 - [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_10
+#graphify/rationale #graphify/EXTRACTED #community/Community_0

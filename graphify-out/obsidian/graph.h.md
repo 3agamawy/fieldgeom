@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 23"
+community: "Community 111"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_111
 ---
 
 # graph.h
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/graph/graph.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h) · 159 lines
+File [include/fieldgeom/graph/graph.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h) · 161 lines
 
 Recent commits:
 
-- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
-- 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
+- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `563f9c52` · graph: the field graph with distance classes and validation
 
 Opening comment:
 
@@ -55,7 +56,7 @@ Opening comment:
 // Profile2D, Revolve and Sweep are reserved and not accepted yet.
 ```
 
-> [!abstract]- Full source (159 lines)
+> [!abstract]- Full source (161 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -179,6 +180,8 @@ Opening comment:
 >   // back an equal graph.
 >   Graph with_param(ParamId id, double value) const;
 >   Graph with_node(const Node& node) const;  // replaces the node that has node.id
+>   // Without the node, and without every mention of it as an input. Its id is not given out again.
+>   Graph without_node(NodeId id) const;
 >
 >   // A graph from stored nodes and parameters, with the ids they were stored with
 >   // (graph/shape.h). False, with `out` untouched, unless the ids are above 0 and increasing and
@@ -233,6 +236,7 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[distance_class.h]] - `imports` [EXTRACTED]
+- [[feature.h]] - `imports` [EXTRACTED]
 - [[graph.cpp]] - `imports` [EXTRACTED]
 - [[graph_test.cpp]] - `imports` [EXTRACTED]
 - [[initializer_list_3]] - `imports` [EXTRACTED]
@@ -240,11 +244,11 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_12]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
+- [[span_15]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_111

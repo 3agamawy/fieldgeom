@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "JSON Writer"
-location: "L580"
+community: "Parser Tests"
+location: "L581"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Parser_Tests
 ---
 
 # Leaf-level instructions: the tape is made of whole leaves, not arithmetic
@@ -21,7 +21,7 @@ tags:
 >   arbitrary formulas. Ours are made of whole leaves, because the things the brief requires per
 >   result (identity, closest point, distance class, error bound) are properties of leaves.
 
-Open in VS Code: [docs/ARCHITECTURE.md:619](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:619)
+Open in VS Code: [docs/ARCHITECTURE.md:620](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:620)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:619](vscode://file/C:/Users/3agamawy/fiel
 - [[N2 tape instructions are whole primitives, not arithmetic operations]] - `semantically_similar_to` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer
+#graphify/rationale #graphify/EXTRACTED #community/Parser_Tests

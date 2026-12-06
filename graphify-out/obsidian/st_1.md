@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 67"
-location: "L123"
+community: "Diagnostics Test Helpers"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Diagnostics_Test_Helpers
 ---
 
 # st
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:123)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:51)
 
 ```cpp
   Stretch st;
@@ -22,6 +22,6 @@ in [[kernel_test.cpp]] · [tests/kernel_test.cpp:123](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `defines` [EXTRACTED]
+- [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 91
+members: 97
 ---
 
 # Community 0
 
-**Members:** 91 nodes
+**Members:** 97 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,97 +14,103 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()_1]] - code - src/step/part21.cpp
-- [[dot-at_end()]] - code - src/step/part21.cpp
-- [[dot-bump()]] - code - src/step/part21.cpp
-- [[dot-cur()]] - code - src/step/part21.cpp
-- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-fail()]] - code - src/step/part21.cpp
-- [[dot-fail_eof()]] - code - src/step/part21.cpp
-- [[dot-fail_expected()]] - code - src/step/part21.cpp
-- [[dot-intern()]] - code - src/step/part21.cpp
-- [[dot-interpret_header()]] - code - src/step/part21.cpp
-- [[dot-lenient()]] - code - src/step/part21.cpp
-- [[dot-link()]] - code - src/step/part21.cpp
-- [[dot-list_param()]] - code - src/step/part21.cpp
-- [[dot-looking_at()]] - code - src/step/part21.cpp
-- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
-- [[dot-operator()()]] - code - src/step/part21.cpp
-- [[dot-operator()()_1]] - code - src/step/part21.cpp
-- [[dot-parse_binary()]] - code - src/step/part21.cpp
-- [[dot-parse_data_section()]] - code - src/step/part21.cpp
-- [[dot-parse_enum()]] - code - src/step/part21.cpp
-- [[dot-parse_header()]] - code - src/step/part21.cpp
-- [[dot-parse_instance()]] - code - src/step/part21.cpp
-- [[dot-parse_list_body()]] - code - src/step/part21.cpp
-- [[dot-parse_number()]] - code - src/step/part21.cpp
-- [[dot-parse_param()]] - code - src/step/part21.cpp
-- [[dot-parse_record()]] - code - src/step/part21.cpp
-- [[dot-parse_string()]] - code - src/step/part21.cpp
-- [[dot-peek()]] - code - src/step/part21.cpp
-- [[dot-push()]] - code - src/step/part21.cpp
-- [[dot-read_keyword()]] - code - src/step/part21.cpp
-- [[dot-read_uint()]] - code - src/step/part21.cpp
-- [[dot-read_word()]] - code - src/step/part21.cpp
-- [[dot-report_failure()]] - code - src/step/part21.cpp
-- [[dot-resync()]] - code - src/step/part21.cpp
-- [[dot-rollback()]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-settle()]] - code - src/step/part21.cpp
-- [[dot-shown()]] - code - src/step/part21.cpp
-- [[dot-skip_comment()]] - code - src/step/part21.cpp
-- [[dot-skip_section()]] - code - src/step/part21.cpp
-- [[dot-skip_signature()]] - code - src/step/part21.cpp
-- [[dot-skip_space()]] - code - src/step/part21.cpp
-- [[dot-string_param()]] - code - src/step/part21.cpp
-- [[ExchangeFilefind()]] - code - src/step/part21.cpp
-- [[Header_1]] - code - src/step/part21.cpp
-- [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - concept - docs/specs/P1.md
-- [[Mode]] - code - src/step/part21.cpp
-- [[NameEq]] - code - src/step/part21.cpp
-- [[NameHash]] - code - src/step/part21.cpp
-- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
-- [[Parser_1]] - code - src/step/part21.cpp
-- [[R9 the reader stops after a fixed amount of work per file and says so]] - rationale - docs/DECISIONS.md
-- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - rationale - docs/specs/P1.md
-- [[append_real()]] - code - src/step/part21.cpp
-- [[append_utf8()]] - code - src/step/part21.cpp
-- [[begin_]] - code - src/step/part21.cpp
-- [[end_]] - code - src/step/part21.cpp
-- [[eof_]] - code - src/step/part21.cpp
-- [[error_]] - code - src/step/part21.cpp
-- [[error_line_]] - code - src/step/part21.cpp
-- [[failed_]] - code - src/step/part21.cpp
-- [[hex_value()]] - code - src/step/part21.cpp
-- [[int64_t]] - code
-- [[is_digit()]] - code - src/step/part21.cpp
-- [[is_ignored()]] - code - src/step/part21.cpp
-- [[is_letter()]] - code - src/step/part21.cpp
-- [[is_lower()]] - code - src/step/part21.cpp
-- [[is_upper()]] - code - src/step/part21.cpp
-- [[limits_]] - code - src/step/part21.cpp
-- [[line_]] - code - src/step/part21.cpp
-- [[line_start_]] - code - src/step/part21.cpp
-- [[max_nesting]] - code - include/fieldgeom/step/part21.h
-- [[name_index_]] - code - src/step/part21.cpp
-- [[p_]] - code - src/step/part21.cpp
-- [[parse_exchange_file()]] - code - src/step/part21.cpp
-- [[part21.cpp]] - code - src/step/part21.cpp
-- [[pending_line_]] - code - src/step/part21.cpp
-- [[pending_word_]] - code - src/step/part21.cpp
-- [[prev_line_]] - code - src/step/part21.cpp
-- [[size_t]] - code
-- [[stack_]] - code - src/step/part21.cpp
-- [[string]] - code
-- [[string_view]] - code
-- [[to_upper()]] - code - src/step/part21.cpp
-- [[token_]] - code - src/step/part21.cpp
-- [[truncation_reported_]] - code - src/step/part21.cpp
-- [[uint32_t]] - code
-- [[uint64_t]] - code
-- [[unordered_map]] - code
-- [[utf8_sequence()]] - code - src/step/part21.cpp
-- [[vector]] - code
+- [[A 2011 paper on GPU minimum distance and clearance queries (no open copy found)]] - paper - docs/refs/MISSING.md
+- [[Abdel-Malek, Blackmore, Joy 2006 Swept Volumes review]] - paper - docs/refs/READING_LIST.md
+- [[Added after the second pass]] - concept - docs/refs/READING_LIST.md
+- [[Added by Claude (first pass)]] - concept - docs/refs/READING_LIST.md
+- [[Added by Claude, second pass (nine papers for the STEP-first plan)]] - concept - docs/refs/READING_LIST.md
+- [[An offset of a field that is only a lower bound gives the wrong shape, so validate rejects it]] - rationale - docs/ARCHITECTURE.md
+- [[Bank, Bugdayci 2026 FusionCut, B-rep cutter-workpiece engagement]] - paper - docs/refs/READING_LIST.md
+- [[Barill et al. 2018 Fast Winding Numbers for Soups and Clouds]] - paper - docs/refs/READING_LIST.md
+- [[Behandish et al. 2019 Automated Process Planning for Turning]] - paper - docs/refs/READING_LIST.md
+- [[Behandish, Nelaturi, de Kleer 2018 Automated Process Planning for Hybrid Manufacturing]] - paper - docs/refs/READING_LIST.md
+- [[Brief section 4, claim by claim confirmed, confirmed in part, or narrowed]] - concept - docs/refs/READING_LIST.md
+- [[Bálint, Valasek, Gergó 2019 Operations on Signed Distance Functions]] - paper - docs/refs/READING_LIST.md
+- [[Chen, Zheng, Zhu 2026 review of machining process-route planning]] - paper - docs/refs/READING_LIST.md
+- [[Composition rules for distance classes union, intersection, difference, offset, sweep]] - concept - docs/ARCHITECTURE.md
+- [[Considered and not taken converting a B-rep to a Boolean expression]] - rationale - docs/ARCHITECTURE.md
+- [[Dekkers et al. 2004 CSG with soft blending using Lipschitz-based implicit surfaces (not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[Differentiator analytic fields + certified bounds + provenance, not GPU alone]] - rationale - docs/PROJECT_BRIEF.md
+- [[Download rules open sources only, no paywall bypass, no shadow libraries]] - rationale - docs/PROJECT_BRIEF.md
+- [[Dutta et al. 2025 Implicit Neural Field-Based Process Planning for Multi-Axis Manufacturing]] - paper - docs/refs/READING_LIST.md
+- [[Equal accuracy needs a definition before the voxel baseline is built]] - concept - docs/refs/READING_LIST.md
+- [[Fallback and independent check ray crossing parity; the generalized winding number is the replacement]] - concept - docs/ARCHITECTURE.md
+- [[Farjana, Han 2018 Persistent Identification of Topological Entities in CAD (not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[Four reference documents are still missing on 2026-12-04; none blocks a Phase 1 or Phase 2 decision]] - concept - docs/refs/MISSING.md
+- [[Freeform faces (P5) certified branch-and-bound over the parameter domain, after Snyder 1992]] - concept - docs/ARCHITECTURE.md
+- [[Frisken et al. 2000 Adaptively Sampled Distance Fields]] - paper - docs/refs/READING_LIST.md
+- [[Frisken, Perry 2006 Designing with Distance Fields]] - paper - docs/refs/READING_LIST.md
+- [[GATE G1 thesis check, the GPU engine about 10x the CPU reference at equal error]] - concept - docs/PROJECT_BRIEF.md
+- [[Galin et al. 2020 Segment Tracing Using Local Lipschitz Bounds]] - paper - docs/refs/READING_LIST.md
+- [[Harabin et al. 2024 Deep Neural Implicit Representation of Accessibility]] - paper - docs/refs/READING_LIST.md
+- [[Harabin, Behandish 2022 Hybrid Manufacturing Process Planning for Arbitrary Part and Tool Shapes]] - paper - docs/refs/READING_LIST.md
+- [[Hart 1996 Sphere Tracing]] - paper - docs/refs/READING_LIST.md
+- [[Hasegawa, Rosso, Tsuzuki 2018 Interactive CNC simulation using distance fields]] - paper - docs/refs/READING_LIST.md
+- [[Ibaraki et al. 2004 Constant Engagement Tool Path Generation for 2D End Milling]] - paper - docs/refs/READING_LIST.md
+- [[Inverted trajectory the swept field is the smallest tool distance over the motion]] - concept - docs/ARCHITECTURE.md
+- [[Jacobson, Kavan, Sorkine-Hornung 2013 Generalized Winding Numbers]] - paper - docs/refs/READING_LIST.md
+- [[Jacso et al. 2019 The fast constant engagement offsetting method]] - paper - docs/refs/READING_LIST.md
+- [[Johnson, Cohen 2005 Distance Extrema for Spline Models Using Tangent Cones]] - paper - docs/refs/READING_LIST.md
+- [[Ju et al. 2002 Dual Contouring of Hermite Data]] - paper - docs/refs/READING_LIST.md
+- [[Kabaldin, Shatagin 2020 AI and cyberphysical machining systems]] - paper - docs/refs/READING_LIST.md
+- [[Karakoç 2024 SDF toolpath generator for additive manufacturing]] - paper - docs/refs/READING_LIST.md
+- [[Kobbelt et al. 2001 Feature Sensitive Surface Extraction from Volume Data]] - paper - docs/refs/READING_LIST.md
+- [[Krishnamurthy et al. 2009 NURBS modeling operations on the GPU]] - paper - docs/refs/READING_LIST.md
+- [[Kurfess et al. 2018 Multi-Axis Voxel-Based CNC Machining of Centrifugal Compressor Assemblies]] - paper - docs/refs/READING_LIST.md
+- [[Kurfess et al. Converting Multi-Axis Machine Tools into Subtractive 3D Printers (slide deck, not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[Literature context, as verified against the papers (brief section 4)]] - concept - docs/PROJECT_BRIEF.md
+- [[Liu et al. 2020 Optimal Path Planning for Automated Dimensional Inspection]] - paper - docs/refs/READING_LIST.md
+- [[M4 continuous 5-axis swept volumes]] - concept - docs/PROJECT_BRIEF.md
+- [[M5 curve tracing and 3D constant engagement (research risk)]] - concept - docs/PROJECT_BRIEF.md
+- [[M6 accessibility and sequencing against the PARC baseline]] - concept - docs/PROJECT_BRIEF.md
+- [[Measured by a certified branch-and-bound height search over ranges, not by sampling]] - rationale - docs/specs/C1.md
+- [[Mesh extraction dual contouring over boundary cells, with a patch id on every triangle]] - concept - docs/ARCHITECTURE.md
+- [[Miers et al. 2021 Voxel-Based Modeling of Transient Material Removal]] - paper - docs/refs/READING_LIST.md
+- [[Museth 2021 NanoVDB]] - paper - docs/refs/READING_LIST.md
+- [[Never copy text or figures from a paper into code or docs]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not obtained yet four documents]] - concept - research/references/README.md
+- [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - concept - research/references/README.md
+- [[OpenVDB with NanoVDB (Apache-2.0, a candidate compared with a hash grid at gate G1)]] - concept - docs/DECISIONS.md
+- [[Papers the brief expected to be local already]] - concept - docs/refs/READING_LIST.md
+- [[Pei 2026 Witnessed Boolean Contracts (preprint)]] - paper - docs/refs/READING_LIST.md
+- [[Peternell et al. 2005 Swept Volumes]] - paper - docs/refs/READING_LIST.md
+- [[Priority A papers]] - concept - docs/refs/READING_LIST.md
+- [[Priority B papers]] - concept - docs/refs/READING_LIST.md
+- [[Process P1 reference papers only from the brief's links and legitimate open copies]] - rationale - docs/DECISIONS.md
+- [[Pujol, Chica 2023 Triangle Influence Supersets]] - paper - docs/refs/READING_LIST.md
+- [[Q2.3 Operations roughing, finishing, 3+2 and continuous 5-axis]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Qu et al. 2025 INF-3DP, Implicit Neural Fields for Collision-Free Multi-Axis 3D Printing]] - paper - docs/refs/READING_LIST.md
+- [[Reading-list rules own words only, the sign convention of each paper, read status, phase it matters for]] - rationale - docs/refs/READING_LIST.md
+- [[Reference documents and reading rules (brief section 11)]] - concept - docs/PROJECT_BRIEF.md
+- [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - concept - docs/refs/MISSING.md
+- [[Saye 2015 High-Order Quadrature for Implicitly Defined Surfaces and Volumes]] - paper - docs/refs/READING_LIST.md
+- [[Schnös et al. 2021 GPU accelerated voxel-based machining simulation]] - paper - docs/refs/READING_LIST.md
+- [[Second pass (brief version 2) what was asked and what was done]] - concept - docs/refs/READING_LIST.md
+- [[Sellán, Aigerman, Jacobson 2021 Swept Volumes via Spacetime Numerical Continuation]] - paper - docs/refs/READING_LIST.md
+- [[Shapiro 2007 Semi-Analytic Geometry with R-Functions]] - paper - docs/refs/READING_LIST.md
+- [[Shen et al. 2025 Spiral Toolpaths by Scalar Field Optimization]] - paper - docs/refs/READING_LIST.md
+- [[Sifakis et al. 2026 Dynamic GPU Sparse Grids in NanoVDB]] - paper - docs/refs/READING_LIST.md
+- [[Snyder 1992 Interval Analysis for Computer Graphics]] - paper - docs/refs/READING_LIST.md
+- [[Spainhour, Weiss 2025 Containment Queries over Trimmed NURBS via Generalized Winding Numbers]] - paper - docs/refs/READING_LIST.md
+- [[Spainhour, Whitlock, Weiss 2026 Spatially Accelerated Winding Numbers for Curved Geometry]] - paper - docs/refs/READING_LIST.md
+- [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - concept - docs/ARCHITECTURE.md
+- [[Stock = base minus the union of sweeps exact inside, lower bound outside]] - concept - docs/ARCHITECTURE.md
+- [[Stock update and provenance (Phase 2) first_cut_move is recorded at insertion time]] - concept - docs/ARCHITECTURE.md
+- [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - paper - docs/refs/READING_LIST.md
+- [[Sweep methods LinearMoveSweep (C1), InvertedTrajectorySweep (C3, M4), alternatives in M4]] - concept - docs/ARCHITECTURE.md
+- [[Sweeps (section 8, Phase 2) ToolProfile, Motion and SweepMethod behind an interface]] - concept - docs/ARCHITECTURE.md
+- [[The PDF files stay on the project's computer and git ignores them]] - rationale - research/references/README.md
+- [[Three of the four are free to read and refuse only automated clients; Dekkers is paywalled]] - concept - docs/refs/MISSING.md
+- [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - concept - docs/PROJECT_BRIEF.md
+- [[U11 the three thesis-check definitions are settled before gate G1]] - rationale - docs/DECISIONS.md
+- [[Van Hook 1986 Real-time shaded NC milling display (not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[Wang et al. 2024 Implicit Swept Volume SDF]] - paper - docs/refs/READING_LIST.md
+- [[Wang et al. 2025 Swept Volume Computation with Enhanced Geometric Detail Preservation]] - paper - docs/refs/READING_LIST.md
+- [[What the reading changed, and what each source contributed (section 15)]] - concept - docs/ARCHITECTURE.md
+- [[Zhang et al. 2025 B-Rep Distance Functions (BR-DF)]] - paper - docs/refs/READING_LIST.md
+- [[refsMISSING]] - paper - docs/refs/MISSING.md
+- [[refsREADING_LIST]] - document - docs/refs/READING_LIST.md
+- [[von Dziegielewski, Erbes, Schömer 2010 Conservative Swept Volume Boundary Approximation]] - paper - docs/refs/READING_LIST.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -114,25 +120,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Fuzz Test]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 25 edges to [[_COMMUNITY_Community 5]]
+- 25 edges to [[_COMMUNITY_Parser Tests]]
+- 24 edges to [[_COMMUNITY_Exchange-File Records]]
+- 22 edges to [[_COMMUNITY_View Page Builder]]
+- 13 edges to [[_COMMUNITY_Explainer Pages]]
+- 10 edges to [[_COMMUNITY_Community 67]]
+- 8 edges to [[_COMMUNITY_Community 45]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 6 communities
-- [[Parser_1]] - degree 74, connects to 5 communities
-- [[parse_exchange_file()]] - degree 8, connects to 3 communities
-- [[dot-Parser()_1]] - degree 6, connects to 3 communities
-- [[ParseLimits]] - degree 6, connects to 2 communities
+- [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - degree 54, connects to 4 communities
+- [[GATE G1 thesis check, the GPU engine about 10x the CPU reference at equal error]] - degree 16, connects to 4 communities
+- [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - degree 11, connects to 4 communities
+- [[What the reading changed, and what each source contributed (section 15)]] - degree 34, connects to 3 communities
+- [[refsREADING_LIST]] - degree 14, connects to 3 communities

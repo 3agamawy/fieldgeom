@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/part21.cpp"
+source_file: "src/graph/history.cpp"
 type: "code"
-community: "Community 0"
-location: "L38"
+community: "Surface and Curve Kinds"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Surface_and_Curve_Kinds
 ---
 
 # .operator()()
@@ -14,18 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:38)
+in [[history.cpp]] · [src/graph/history.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/history.cpp:115)
 
 ```cpp
-  std::size_t operator()(std::string_view s) const noexcept {
-    return std::hash<std::string_view>{}(s);
-  }
+  std::string_view operator()(const SetParam&) const { return "graph.set_param"; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NameHash]] - `method` [EXTRACTED]
-- [[size_t]] - `references` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[AddDatum]] - `references` [EXTRACTED]
+- [[AddNode]] - `references` [EXTRACTED]
+- [[DeclareFeature]] - `references` [EXTRACTED]
+- [[RemoveDatum]] - `references` [EXTRACTED]
+- [[RemoveFeature]] - `references` [EXTRACTED]
+- [[RemoveNode]] - `references` [EXTRACTED]
+- [[SetFeature]] - `references` [EXTRACTED]
+- [[SetNode]] - `references` [EXTRACTED]
+- [[SetParam]] - `references` [EXTRACTED]
+- [[SetRoot]] - `references` [EXTRACTED]
+- [[SetSuppressed]] - `references` [EXTRACTED]
+- [[TypeOf]] - `method` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_units.cpp"
 type: "code"
-community: "Community 161"
+community: "Community 159"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/Community_159
 ---
 
 # reader_units.cpp
@@ -18,7 +18,7 @@ File [src/step/reader_units.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/s
 
 Recent commits:
 
-- 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 Opening comment:
 
@@ -220,4 +220,4 @@ Opening comment:
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[si_exponent()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/Community_159

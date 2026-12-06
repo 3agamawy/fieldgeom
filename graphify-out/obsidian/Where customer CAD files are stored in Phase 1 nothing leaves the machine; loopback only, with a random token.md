@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 13"
-location: "L1237"
+community: "Community 5"
+location: "L1256"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_5
 ---
 
 # Where customer CAD files are stored: in Phase 1 nothing leaves the machine; loopback only, with a random token
@@ -19,11 +19,11 @@ tags:
 > assemblies.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1297](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1297)
+Open in VS Code: [docs/ARCHITECTURE.md:1316](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1316)
 <!-- context:end -->
 
 ## Connections
 - [[The web application (section 13)]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_13
+#graphify/concept #graphify/EXTRACTED #community/Community_5

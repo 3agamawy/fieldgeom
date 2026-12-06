@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Expected Geometry Checks"
+community: "Exchange-File Records"
 location: "L150"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Exchange-File_Records
 ---
 
 # P2 criterion 10: the largest error bound on the test models is at most 1 nm (a target until measured)
@@ -25,4 +25,4 @@ Open in VS Code: [docs/specs/P2.md:150](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

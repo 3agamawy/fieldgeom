@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 8"
-location: "L189"
+community: "Community 11"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_11
 ---
 
 # Unsupported
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:189)
+in [[schema.h]] · [src/step/schema.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:37)
 
 ```cpp
-  enum class Placement : std::uint8_t { Ok, Unsupported, Failed };  // the last two: reported
+  Known,        // read
+  Deferred,     // geometry that is read in P5. Today its faces are bound-only
+  Unsupported,  // geometry that is not read
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placement_1]] - `case_of` [EXTRACTED]
+- [[Role]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_11

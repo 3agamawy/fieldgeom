@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Web Stack Licences"
+community: "Community 112"
 location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_112
 ---
 
 # Part 2b: fields without STEP, the shape file
@@ -72,6 +72,7 @@ tags:
 > **Seeds**
 >
 > Numbers `0x5eed2b23`, probe points `0x5eed2b24`, damaged copies `0x5eed2b25`.
+>
 
 Open in VS Code: [docs/reports/P2.md:119](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:119)
 <!-- context:end -->
@@ -84,4 +85,4 @@ Open in VS Code: [docs/reports/P2.md:119](vscode://file/C:/Users/3agamawy/fieldg
 - [[What exists_1]] - `contains` [EXTRACTED]
 - [[reportsP2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/document #graphify/EXTRACTED #community/Community_112

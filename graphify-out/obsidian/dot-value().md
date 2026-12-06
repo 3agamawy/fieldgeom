@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 18"
-location: "L139"
+community: "Community 30"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_30
 ---
 
 # .value()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::value` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:139)
+`fg::graph::Graph::value` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:141](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:141)
 
 ```cpp
   // The number a scalar stands for now. NaN for a parameter that does not exist.
@@ -26,4 +26,4 @@ tags:
 - [[Graph]] - `method` [EXTRACTED]
 - [[Graphvalidate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_30

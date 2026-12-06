@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 57"
+community: "Community 106"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_106
 ---
 
 # Extent
@@ -31,19 +31,19 @@ struct Extent {
 
 ## Connections
 - [[ModelExtent]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `references` [EXTRACTED]
+- [[TEST()]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[box()]] - `references` [EXTRACTED]
+- [[box()_1]] - `references` [EXTRACTED]
 - [[box_text()]] - `references` [EXTRACTED]
 - [[edges_not_measured]] - `defines` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[faces_beyond_edges]] - `defines` [EXTRACTED]
-- [[grow()_1]] - `references` [EXTRACTED]
-- [[max_1]] - `defines` [EXTRACTED]
+- [[grow()]] - `references` [EXTRACTED]
+- [[max]] - `defines` [EXTRACTED]
 - [[merge()]] - `references` [EXTRACTED]
-- [[min_1]] - `defines` [EXTRACTED]
+- [[min]] - `defines` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[valid_1]] - `defines` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[valid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_106

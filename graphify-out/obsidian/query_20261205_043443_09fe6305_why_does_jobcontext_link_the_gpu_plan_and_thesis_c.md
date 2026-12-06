@@ -1,12 +1,12 @@
 ---
 source_file: "graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md"
 type: "document"
-community: "Community 172"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_173
 ---
 
 # query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
@@ -18,7 +18,7 @@ File [graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_lin
 
 Recent commits:
 
-- 2026-12-04 · `b2e2b30` · graphify: commit the knowledge graph, its Obsidian vault and the refresh scripts
+- 2026-12-04 · `b2e2b30f` · graphify: commit the knowledge graph, its Obsidian vault and the refresh scripts
 
 ### Full text
 
@@ -57,4 +57,4 @@ Bypass check: no code reimplements cancel or progress; cli.cpp L63, L149 and rep
 ## Connections
 - [[Q Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_172
+#graphify/document #graphify/EXTRACTED #community/Community_173

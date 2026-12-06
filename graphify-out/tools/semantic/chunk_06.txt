@@ -1,9 +1,10 @@
 # Chunk 6: the page of fg view, the four CMake files, the two archived briefs
 F vp apps/fg/view_page.html 1000
-F cm CMakeLists.txt 69
+F cm CMakeLists.txt 72
 F cma apps/CMakeLists.txt 26
 F cmb bench/CMakeLists.txt 24
-F cmt tests/CMakeLists.txt 74
+F cmt tests/CMakeLists.txt 76
+F on tests/data/oracle/NOTICE.md 47
 F b1 docs/archive/PROJECT_BRIEF_v1.md 121
 F b2 docs/archive/PROJECT_BRIEF_v2_step_first_draft.md 154
 
@@ -22,11 +23,11 @@ N vp:check_hooks | The page writes its counts and status into data attributes of
 
 N cm:one_library | One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which | r | @L15 | One target keeps the build simple while the rule is still enforced
 N cm:options | C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH | c | @L5
-N cm:version_defs | Project version 0.0.1, passed to the library as definitions | c | @L40
-N cm:bench_before_tests | The bench folder comes before the tests, because the harness has unit tests of its own | c | @L52
+N cm:version_defs | Project version 0.0.1, passed to the library as definitions | c | @L43
+N cm:bench_before_tests | The bench folder comes before the tests, because the harness has unit tests of its own | c | @L55
 
 N cma:embed_page | The page of fg view is embedded in the tool as bytes at build time | c | @L4
-N cma:cli_library | The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade | r | @L1 | A command the user runs is the same code the tests run
+N cma:cli_library | The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade | r | @L1 | A command the user runs is the same code the tests run
 N cma:fg_exe | The executable fg, from main.cpp, linked to the command library | c | @L23
 
 N cmb:harness_library | The benchmark harness is a library so that it can be unit tested | r | @L1
@@ -34,11 +35,11 @@ N cmb:records_build | The harness records the compiler and the build type with e
 N cmb:empty_harness_test | Test bench.empty_harness: with a filter that matches nothing the harness still writes a valid document | c | @L15
 
 N cmt:googletest_fetch | GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository | r | @L1
-N cmt:test_sources | fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism and shape tests | c | @L14
+N cmt:test_sources | fg_tests: smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, shape, feature and outside-check tests | c | @L14
 N cmt:samples_dir | The tests are told where samples/ and the test data live | c | @L34
-N cmt:layering_test | Test layering: which module may include which | c | @L42
-N cmt:inspect_tests | fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors | c | @L47
-N cmt:discovered | GoogleTest cases are discovered by CTest and labelled unit | c | @L62
+N cmt:layering_test | Test layering: which module may include which | c | @L44
+N cmt:inspect_tests | fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors | c | @L49
+N cmt:discovered | GoogleTest cases are discovered by CTest and labelled unit | c | @L64
 
 N b1:original_scope | Version 1: a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7 | c | @L10
 N b1:milestones | Milestones M0 to M7 | c | @L46
@@ -97,6 +98,16 @@ E cma:embed_page ref vp: X cma
 E cma:embed_page ref de:r8 I75 cma
 E cma:embed_page ref cp:the_view I85 cma
 G ref X cma cma:cli_library apps_fg_cli_cpp_apps_fg_cli apps_fg_view_cpp_apps_fg_view tests_cli_test
+G ref X cma cma:cli_library apps_fg_features_cpp_apps_fg_features apps_fg_model_cpp_apps_fg_model
+G ref X cm cm:one_library src_graph_feature src_graph_history src_feature_check
+G ref X cmt cmt:test_sources tests_feature_test tests_oracle_test
+N on:source | The thirteen reference parts and their expected volumes and boxes come from SolidCraft's tests/oracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there | c | @L3
+N on:not_taken | Not taken from SolidCraft: its recipe format, its code and its other data; the shape files are written by fieldgeom from parts built again out of its own primitives | c | @L15
+N on:licence | SolidCraft is licensed MIT OR Apache-2.0 and is used here under the MIT licence; its name and artwork are not covered | c | @L20
+G ref X on on: on:source on:not_taken on:licence
+E on:source ref tests_oracle_test X on
+E on:source ref s2:c29 X on
+E on:licence ref de:l14 X on
 E cma:cli_library ref ar:mod_cli I85 cma
 E cma:cli_library ref de:s5 I75 cma
 E cma:fg_exe ref apps_fg_main X cma

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 127"
+community: "B-rep Topology Types"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/B-rep_Topology_Types
 ---
 
 # intersection()
@@ -29,4 +29,4 @@ Box3 intersection(const Box3& a, const Box3& b) {
 - [[Box3]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 27"
-location: "L88"
+community: "Community 138"
+location: "L523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_138
 ---
 
 # degree
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:88)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:523](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:523)
 
 ```cpp
-  std::uint32_t degree = 1;
+  std::uint32_t degree;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `defines` [EXTRACTED]
+- [[Form]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_138

@@ -1,36 +1,40 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Expected Edge Data
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[reader_test.cpp|tests/reader_test.cpp]]: 8
+- [[reader_test.cpp|tests/reader_test.cpp]]: 15
 <!-- context:end -->
 
 ## Members
-- [[XPart]] - code - tests/reader_test.cpp
-- [[XVertex]] - code - tests/reader_test.cpp
-- [[angle]] - code - tests/reader_test.cpp
-- [[curves]] - code - tests/reader_test.cpp
-- [[edges]] - code - tests/reader_test.cpp
-- [[faces]] - code - tests/reader_test.cpp
-- [[id]] - code - tests/reader_test.cpp
-- [[length]] - code - tests/reader_test.cpp
-- [[measured]] - code - tests/reader_test.cpp
-- [[name]] - code - tests/reader_test.cpp
-- [[p]] - code - tests/reader_test.cpp
-- [[solids]] - code - tests/reader_test.cpp
-- [[stated]] - code - tests/reader_test.cpp
-- [[surfaces]] - code - tests/reader_test.cpp
-- [[vertices]] - code - tests/reader_test.cpp
+- [[Box_3]] - code - include/fieldgeom/graph/graph.h
+- [[Capsule_1]] - code - include/fieldgeom/graph/graph.h
+- [[Complement]] - code - include/fieldgeom/graph/graph.h
+- [[Cone_2]] - code - include/fieldgeom/graph/graph.h
+- [[Cylinder_2]] - code - include/fieldgeom/graph/graph.h
+- [[Difference]] - code - include/fieldgeom/graph/graph.h
+- [[FaceSet_3]] - code - include/fieldgeom/graph/graph.h
+- [[Intersection]] - code - include/fieldgeom/graph/graph.h
+- [[Kind_1]] - code - include/fieldgeom/graph/graph.h
+- [[Offset]] - code - include/fieldgeom/graph/graph.h
+- [[Plane_2]] - code - include/fieldgeom/graph/graph.h
+- [[Profile2D]] - code - include/fieldgeom/graph/graph.h
+- [[Revolve_1]] - code - include/fieldgeom/graph/graph.h
+- [[Scale]] - code - include/fieldgeom/graph/graph.h
+- [[Sphere_2]] - code - include/fieldgeom/graph/graph.h
+- [[Sweep_2]] - code - include/fieldgeom/graph/graph.h
+- [[Torus_2]] - code - include/fieldgeom/graph/graph.h
+- [[Transform]] - code - include/fieldgeom/graph/graph.h
+- [[Union]] - code - include/fieldgeom/graph/graph.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +44,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Diagnostic Record]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[XPart]] - degree 20, connects to 7 communities
-- [[XVertex]] - degree 6, connects to 3 communities
+- [[Kind_1]] - degree 20, connects to 2 communities

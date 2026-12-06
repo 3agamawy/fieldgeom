@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Explainer Pages"
-location: "L1047"
+community: "Community 8"
+location: "L1057"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Commands, revisions, undo and redo: every change is a command that produces a new immutable revision
@@ -48,7 +48,7 @@ tags:
 > }  // namespace fg::api
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:1047](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1047)
+Open in VS Code: [docs/ARCHITECTURE.md:1057](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1057)
 
 Groups it belongs to:
 
@@ -56,10 +56,11 @@ Groups it belongs to:
 <!-- context:end -->
 
 ## Connections
+- [[Commands as built in step 2c eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4)]] - `references` [EXTRACTED]
 - [[Edits are commands on the field graph (undo, redo, history)]] - `references` [INFERRED]
 - [[Engine API (section 12) what product-ready from day one means in code]] - `references` [EXTRACTED]
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[S6 every change to a project is a command that produces a new immutable revision]] - `semantically_similar_to` [INFERRED]
 - [[The Graph is a value an edit returns a new version and old versions stay valid]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

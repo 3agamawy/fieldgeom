@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/source.cpp"
 type: "code"
-community: "Community 160"
+community: "Community 128"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/Community_128
 ---
 
 # source.cpp
@@ -18,7 +18,7 @@ File [src/io/source.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/source
 
 Recent commits:
 
-- 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
 
 > [!abstract]- Full source (89 lines)
 > ```cpp
@@ -128,4 +128,4 @@ Recent commits:
 - [[source.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_160
+#graphify/code #graphify/EXTRACTED #community/Community_128

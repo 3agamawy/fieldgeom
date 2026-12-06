@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 74"
+community: "Diagnostic Severity"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Diagnostic_Severity
 ---
 
 # .context_of()
@@ -28,4 +28,4 @@ tags:
 - [[Readerplacement_from_mapped_item()]] - `calls` [EXTRACTED]
 - [[Readerplacement_from_relationship()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/query.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "CLI Tests"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/CLI_Tests
 ---
 
 # closest_point()
@@ -42,4 +42,4 @@ Closest closest_point(const compile::Program& program, const Vec3& p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

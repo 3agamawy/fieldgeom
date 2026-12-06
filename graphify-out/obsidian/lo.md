@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L35"
+community: "Community 135"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_135
 ---
 
 # lo
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:35)
+in [[oracle_test.cpp]] · [tests/oracle_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:58)
 
 ```cpp
-  std::uint32_t face = 0;  // index into Data::faces
-  double reach = 0.0;      // a lower bound of the distance to the face's box
-  double lo = kInf;        // the distance to the face lies in [lo, hi]
+  const char* id;           // SolidCraft's name of the case
+  double volume;            // their volume_mm3
+  double lo[3], hi[3];      // their bbox
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_135

@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 16"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_16
 ---
 
 # rho_of()
@@ -31,4 +31,4 @@ Interval rho_of(const IVec3& p) { return sqrt(sqr(p.x) + sqr(p.y)); }
 - [[sqrt()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_16

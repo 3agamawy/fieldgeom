@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Damage Records"
-location: "L83"
+community: "Community 120"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_120
 ---
 
 # Viewed
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:83)
+in [[cli.cpp]] · [apps/fg/cli.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:87)
 
 ```cpp
 // One line of the index of a `fg view` run.
@@ -31,21 +31,21 @@ struct Viewed {
 
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[edges_6]] - `defines` [EXTRACTED]
+- [[edges_1]] - `defines` [EXTRACTED]
 - [[errors]] - `defines` [EXTRACTED]
-- [[faces_8]] - `defines` [EXTRACTED]
+- [[faces_2]] - `defines` [EXTRACTED]
 - [[faces_not_exact_1]] - `defines` [EXTRACTED]
-- [[file_4]] - `defines` [EXTRACTED]
+- [[file]] - `defines` [EXTRACTED]
 - [[index_page()]] - `references` [EXTRACTED]
 - [[not_drawn]] - `defines` [EXTRACTED]
 - [[note_1]] - `defines` [EXTRACTED]
 - [[page]] - `defines` [EXTRACTED]
-- [[parts_2]] - `defines` [EXTRACTED]
-- [[solids_7]] - `defines` [EXTRACTED]
+- [[parts_1]] - `defines` [EXTRACTED]
+- [[solids_1]] - `defines` [EXTRACTED]
 - [[spline_edges]] - `defines` [EXTRACTED]
 - [[status_3]] - `defines` [EXTRACTED]
-- [[string_3]] - `references` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
+- [[string_56]] - `references` [EXTRACTED]
+- [[uint64_t_9]] - `references` [EXTRACTED]
 - [[warnings]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_120

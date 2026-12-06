@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 133"
 location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Generator_Geometry
+  - community/Community_133
 ---
 
 # sqr()
@@ -37,7 +37,7 @@ inline Interval sqr(const Interval& a) {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [INFERRED]
+- [[TEST()_17]] - `calls` [INFERRED]
 - [[box_foot()]] - `calls` [INFERRED]
 - [[box_of()]] - `calls` [INFERRED]
 - [[box_value()]] - `calls` [INFERRED]
@@ -70,4 +70,4 @@ inline Interval sqr(const Interval& a) {
 - [[torus_value()]] - `calls` [INFERRED]
 - [[up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/INFERRED #community/Community_133

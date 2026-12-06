@@ -1,11 +1,11 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "document"
-community: "Community 86"
+community: "Community 34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_34
 ---
 
 # fg/view_page.html
@@ -17,11 +17,11 @@ File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/
 
 Recent commits:
 
-- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-05 · `165530e` · fg view: the file's header line reads "File exported by"
-- 2026-12-03 · `903588c` · fg view: keep words whole in the report panel
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `165530e1` · fg view: the file's header line reads "File exported by"
+- 2026-12-03 · `903588cb` · fg view: keep words whole in the report panel
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 > [!abstract]- Full source (1,000 lines)
 > ```html
@@ -1044,4 +1044,4 @@ Recent commits:
 - [[Two layers of edge pieces drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends]] - `references` [EXTRACTED]
 - [[WebGL 2 draws each piece as an instanced screen-space quad with dashes, in parallel projection]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_86
+#graphify/document #graphify/EXTRACTED #community/Community_34

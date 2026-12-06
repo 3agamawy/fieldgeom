@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "B-spline Forms"
+community: "Diagnostics Test Helpers"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Diagnostics_Test_Helpers
 ---
 
 # TrimUse
@@ -31,6 +31,6 @@ struct TrimUse {
 - [[along]] - `defines` [EXTRACTED]
 - [[edge_3]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

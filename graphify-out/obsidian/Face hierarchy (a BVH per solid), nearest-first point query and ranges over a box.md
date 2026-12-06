@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L458"
+community: "Exchange-File Records"
+location: "L459"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box
@@ -18,7 +18,7 @@ tags:
 > For a query at `p`, let `u` be the distance to the nearest exact-kind face and `l` the smallest
 > distance from `p` to the bounding volume of any bound-only face.
 
-Open in VS Code: [docs/ARCHITECTURE.md:458](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:458)
+Open in VS Code: [docs/ARCHITECTURE.md:459](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:459)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:458](vscode://file/C:/Users/3agamawy/fiel
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 68"
+community: "B-rep Topology Types"
 location: "L422"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/B-rep_Topology_Types
 ---
 
 # to_own()
@@ -25,11 +25,11 @@ IVec3 to_own(const Placement& place, const IVec3& world) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-apply()]] - `calls` [INFERRED]
+- [[dot-apply()_1]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Placement_2]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [EXTRACTED]
 - [[leaf_range()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

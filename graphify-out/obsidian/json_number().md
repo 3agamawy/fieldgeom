@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Parser Tests"
+community: "Brief, Phases and Plan"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Parser_Tests
+  - community/Brief_Phases_and_Plan
 ---
 
 # json_number()
@@ -30,8 +30,8 @@ std::string json_number(double v) {
 
 ## Connections
 - [[JsonWriter]] - `references` [INFERRED]
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_26]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Parser_Tests
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

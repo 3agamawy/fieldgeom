@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "API Tests"
+community: "File Header"
 location: "L999"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/API_Tests
+  - community/File_Header
 ---
 
 # A product with a shape: its representation and what is placed in it.
@@ -24,4 +24,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[Shape_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/API_Tests
+#graphify/rationale #graphify/EXTRACTED #community/File_Header

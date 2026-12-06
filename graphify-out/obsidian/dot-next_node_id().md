@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 18"
-location: "L130"
+community: "Community 52"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_52
 ---
 
 # .next_node_id()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::next_node_id` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:130)
+`fg::graph::Graph::next_node_id` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:132)
 
 ```cpp
   // The ids the next node and the next parameter will get.
@@ -24,6 +24,7 @@ tags:
 
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `calls` [INFERRED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_52

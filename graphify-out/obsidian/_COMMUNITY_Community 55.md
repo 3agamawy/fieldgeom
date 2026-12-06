@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 28
 ---
 
 # Community 55
 
-**Members:** 25 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ACancelledJobBuildsNothing]] - code
-- [[APartAloneIsItsSolid]] - code
-- [[AnAssemblyThatBreaksItsPromisesIsReported]] - code
-- [[AnAssemblyThatExpandsBeyondTheLimitIsRefused]] - code
-- [[AnImportWithoutASolidHasNoProgram]] - code
-- [[BuildingTwiceGivesTheSameField]] - code
-- [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - code
-- [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - code
-- [[Scene_9]] - code
-- [[ScenePtr]] - code - tests/assembly_test.cpp
-- [[TEST()_16]] - code - tests/assembly_test.cpp
-- [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - code
-- [[WhatASolidCannotAnswerIsInTheDiagnostics]] - code
-- [[half_space()]] - code - tests/brep_support.h
-- [[import_step()]] - code - tests/brep_support.h
-- [[load()_1]] - code - tests/solid_leaf_test.cpp
-- [[loaded()]] - code - tests/face_set_test.cpp
-- [[names()]] - code - tests/assembly_test.cpp
-- [[scene_of()]] - code - tests/assembly_test.cpp
-- [[string_38]] - code
-- [[string_39]] - code
-- [[tower()]] - code - tests/assembly_test.cpp
-- [[twin_of()]] - code - tests/brep_support.h
-- [[uint32_t_23]] - code
-- [[unique_ptr_5]] - code
+- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
+- [[ShellCheck]] - code - include/fieldgeom/brep/check.h
+- [[SolidCheck]] - code - include/fieldgeom/brep/check.h
+- [[boundary_edges]] - code - include/fieldgeom/brep/check.h
+- [[closed_2]] - code - include/fieldgeom/brep/check.h
+- [[edges_6]] - code - include/fieldgeom/brep/check.h
+- [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
+- [[extent_max]] - code - include/fieldgeom/brep/check.h
+- [[extent_min]] - code - include/fieldgeom/brep/check.h
+- [[faces_9]] - code - include/fieldgeom/brep/check.h
+- [[faces_by_kind_1]] - code - include/fieldgeom/brep/check.h
+- [[genus_1]] - code - include/fieldgeom/brep/check.h
+- [[has_extent]] - code - include/fieldgeom/brep/check.h
+- [[incomplete_faces]] - code - include/fieldgeom/brep/check.h
+- [[int32_t_1]] - code
+- [[loops_1]] - code - include/fieldgeom/brep/check.h
+- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
+- [[measured_tolerance_2]] - code - include/fieldgeom/brep/check.h
+- [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
+- [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
+- [[open_loops_1]] - code - include/fieldgeom/brep/check.h
+- [[pieces]] - code - include/fieldgeom/brep/check.h
+- [[shells_2]] - code - include/fieldgeom/brep/check.h
+- [[solids_7]] - code - include/fieldgeom/brep/check.h
+- [[uint32_t_28]] - code
+- [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
+- [[vector_46]] - code
+- [[vertices_4]] - code - include/fieldgeom/brep/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,26 +51,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Core Unit Tests]]
-- 3 edges to [[_COMMUNITY_Parameter Value Kinds]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_View Check Script]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
 
 ## Top bridge nodes
-- [[TEST()_16]] - degree 27, connects to 9 communities
-- [[twin_of()]] - degree 12, connects to 5 communities
-- [[import_step()]] - degree 10, connects to 4 communities
-- [[load()_1]] - degree 8, connects to 4 communities
-- [[loaded()]] - degree 6, connects to 4 communities
+- [[ShellCheck]] - degree 18, connects to 3 communities
+- [[SolidCheck]] - degree 12, connects to 3 communities
+- [[ModelCheck]] - degree 11, connects to 3 communities

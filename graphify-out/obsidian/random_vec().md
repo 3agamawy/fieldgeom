@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 51"
+community: "B-spline Forms"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/B-spline_Forms
 ---
 
 # random_vec()
@@ -25,10 +25,10 @@ Vec3 random_vec(std::mt19937_64& rng, double extent) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_6]] - `references` [EXTRACTED]
-- [[uniform()_1]] - `calls` [EXTRACTED]
+- [[mt19937_64_7]] - `references` [EXTRACTED]
+- [[uniform()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

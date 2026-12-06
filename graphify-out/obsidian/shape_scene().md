@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 71"
+community: "Community 88"
 location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_88
 ---
 
 # shape_scene()
@@ -30,6 +30,7 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
   scene->import.file.complete = true;
   scene->graph = std::move(shape.graph);
   scene->root = shape.root;
+  scene->features = std::move(shape.features);
   if (job.cancelled()) return nullptr;
   job.report("compiling the field", 0.5);
   compile::Compiled compiled = compile::compile(scene->graph, scene->root);
@@ -48,8 +49,8 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Scene_10]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
-- [[string_49]] - `references` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[shared_ptr_14]] - `references` [EXTRACTED]
+- [[string_53]] - `references` [EXTRACTED]
+- [[string_view_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_88

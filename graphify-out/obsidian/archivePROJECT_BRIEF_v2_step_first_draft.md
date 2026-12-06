@@ -1,11 +1,11 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v2_step_first_draft.md"
 type: "document"
-community: "Exchange-File Records"
+community: "Explainer Pages"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Explainer_Pages
 ---
 
 # archive/PROJECT_BRIEF_v2_step_first_draft.md
@@ -17,7 +17,7 @@ File [docs/archive/PROJECT_BRIEF_v2_step_first_draft.md](vscode://file/C:/Users/
 
 Recent commits:
 
-- 2026-12-03 · `ce9bb12` · Adopt project brief v2 (STEP first) and archive the earlier versions
+- 2026-12-03 · `ce9bb12c` · Adopt project brief v2 (STEP first) and archive the earlier versions
 
 ### Full text
 
@@ -191,4 +191,4 @@ Groups it belongs to:
 - [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - `references` [EXTRACTED]
 - [[archivePROJECT_BRIEF_v1]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

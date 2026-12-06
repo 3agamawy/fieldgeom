@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 39
 ---
 
 # Community 28
 
-**Members:** 36 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,42 +14,45 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ADirectionIsOnAStretchOrNot]] - code
-- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - code
-- [[FootPointsAtSpecialPositions]] - code
-- [[FootPointsOfTheFiveSurfaces]] - code
-- [[Kernel]] - code
-- [[NearestPointAtSpecialPositions]] - code
-- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - code
-- [[NormalsAtSurfacePoints]] - code
-- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
-- [[RootsOfAPolynomialAreAllEnclosed]] - code
-- [[SceneOptions]] - code - tests/scene_support.h
-- [[Surface_6]] - code
-- [[Sweep_3]] - code
-- [[TEST()_10]] - code - tests/kernel_test.cpp
-- [[between()]] - code - tests/prim_support.h
-- [[complements]] - code - tests/scene_support.h
-- [[make_stretch()_1]] - code - tests/kernel_test.cpp
-- [[mt19937_64_2]] - code
-- [[mt19937_64_3]] - code
-- [[mt19937_64_4]] - code
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[poly()]] - code - tests/kernel_test.cpp
-- [[random_case()]] - code - tests/kernel_test.cpp
-- [[random_direction()]] - code - tests/kernel_test.cpp
-- [[random_frame()]] - code - tests/kernel_test.cpp
-- [[random_frame()_1]] - code - tests/scene_support.h
-- [[random_part()]] - code - tests/scene_support.h
-- [[random_point()]] - code - tests/prim_support.h
-- [[random_scene()]] - code - tests/scene_support.h
-- [[random_surface()]] - code - tests/kernel_test.cpp
-- [[random_tree()]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
-- [[sweep_of()]] - code - tests/kernel_test.cpp
-- [[unit()]] - code - tests/prim_support.h
-- [[vector_27]] - code
+- [[dot-interpret_header()]] - code - src/step/part21.cpp
+- [[dot-link()]] - code - src/step/part21.cpp
+- [[dot-list_param()]] - code - src/step/part21.cpp
+- [[dot-looking_at()]] - code - src/step/part21.cpp
+- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
+- [[dot-operator()()_2]] - code - src/step/part21.cpp
+- [[dot-peek()]] - code - src/step/part21.cpp
+- [[dot-rollback()]] - code - src/step/part21.cpp
+- [[dot-settle()]] - code - src/step/part21.cpp
+- [[dot-string_param()]] - code - src/step/part21.cpp
+- [[Header_2]] - code - src/step/part21.cpp
+- [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - concept - docs/specs/P1.md
+- [[Mode]] - code - src/step/part21.cpp
+- [[NameHash]] - code - src/step/part21.cpp
+- [[Parser_1]] - code - src/step/part21.cpp
+- [[R9 the reader stops after a fixed amount of work per file and says so]] - rationale - docs/DECISIONS.md
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - rationale - docs/specs/P1.md
+- [[begin_]] - code - src/step/part21.cpp
+- [[end_]] - code - src/step/part21.cpp
+- [[eof_]] - code - src/step/part21.cpp
+- [[error_]] - code - src/step/part21.cpp
+- [[error_line_]] - code - src/step/part21.cpp
+- [[failed_]] - code - src/step/part21.cpp
+- [[is_ignored()]] - code - src/step/part21.cpp
+- [[limits_]] - code - src/step/part21.cpp
+- [[line__1]] - code - src/step/part21.cpp
+- [[line_start__1]] - code - src/step/part21.cpp
+- [[name_index_]] - code - src/step/part21.cpp
+- [[p_]] - code - src/step/part21.cpp
+- [[pending_line_]] - code - src/step/part21.cpp
+- [[pending_word_]] - code - src/step/part21.cpp
+- [[prev_line_]] - code - src/step/part21.cpp
+- [[size_t_10]] - code
+- [[stack_]] - code - src/step/part21.cpp
+- [[token_]] - code - src/step/part21.cpp
+- [[truncation_reported_]] - code - src/step/part21.cpp
+- [[unordered_map_1]] - code
+- [[utf8_sequence()]] - code - src/step/part21.cpp
+- [[vector_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,30 +62,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 79]]
-- 8 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Expected Face Loops]]
-- 3 edges to [[_COMMUNITY_Community 106]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 2 edges to [[_COMMUNITY_Core Unit Tests]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
-- 1 edge to [[_COMMUNITY_Importer Registry Tests]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 34 edges to [[_COMMUNITY_Community 92]]
+- 24 edges to [[_COMMUNITY_Community 91]]
+- 8 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[between()]] - degree 20, connects to 9 communities
-- [[random_point()]] - degree 14, connects to 8 communities
-- [[TEST()_10]] - degree 28, connects to 6 communities
-- [[random_part()]] - degree 10, connects to 4 communities
-- [[random_frame()]] - degree 9, connects to 4 communities
+- [[Parser_1]] - degree 74, connects to 8 communities
+- [[dot-looking_at()]] - degree 6, connects to 3 communities
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - degree 5, connects to 3 communities
+- [[dot-list_param()]] - degree 7, connects to 2 communities
+- [[dot-string_param()]] - degree 6, connects to 2 communities

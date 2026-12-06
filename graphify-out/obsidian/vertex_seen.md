@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 142"
+community: "Community 146"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_146
 ---
 
 # vertex_seen
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.cpp]] · [src/brep/check.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:31)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:31)
 
 ```cpp
   std::vector<std::uint32_t> forward;     // per edge: uses in the edge's own direction
@@ -26,4 +26,4 @@ in [[check.cpp]] · [src/brep/check.cpp:31](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Scratch_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_146

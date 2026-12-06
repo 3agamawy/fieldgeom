@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 132"
+community: "Brief, Phases and Plan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Brief_Phases_and_Plan
 ---
 
 # string_view
@@ -21,4 +21,4 @@ tags:
 - [[next_text()]] - `references` [EXTRACTED]
 - [[unbase64()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

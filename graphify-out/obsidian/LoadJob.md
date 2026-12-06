@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 60"
+community: "Community 87"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_87
 ---
 
 # LoadJob
@@ -40,5 +40,6 @@ class LoadJob final : public Job {
 - [[Job]] - `inherits` [EXTRACTED]
 - [[LoadJobscene()]] - `method` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
+- [[load_model()]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_87

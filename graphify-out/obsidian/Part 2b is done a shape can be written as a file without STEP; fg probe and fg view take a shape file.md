@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsTASKS|docs/TASKS.md]] › Task list
 > **2026-12-05, later still: part 2b is done** (`reports/P2.md`, "Part 2b"). A shape can be written
 > as a file without any STEP: `fg probe` and `fg view` take a shape file as they take a STEP file.
-> Criteria 23 and 24 pass on both compilers. Part 2c, the feature layer, is next.
+> Criteria 23 and 24 pass on both compilers.
 
 Open in VS Code: [docs/TASKS.md:31](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md:31)
 <!-- context:end -->

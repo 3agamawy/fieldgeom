@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/shape.h"
 type: "code"
-community: "Community 23"
+community: "Community 111"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_111
 ---
 
 # shape.h
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/graph/shape.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h) · 58 lines
+File [include/fieldgeom/graph/shape.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h) · 77 lines
 
 Recent commits:
 
-- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
 
 Opening comment:
 
@@ -48,11 +49,14 @@ Opening comment:
 // content id) and "suppressed": true. "next_ids": [node, parameter] is written only when an id
 // was given out and is no longer in the graph, so that it is never given out again.
 //
-// Writing leaves out what is empty. Reading accepts the members of an object in any order, and
-// refuses everything it does not know: a file is never half understood.
+// The features and datums of the shape (fieldgeom/graph/feature.h) follow the nodes, when there
+// are any, each by increasing id:
+//
+//     "datums": [
+//       {"id": 1, "kind": "axis", "name": "hole axis", "args": [20, 15, 0, 0, 0, 1]}
 ```
 
-> [!abstract]- Full source (58 lines)
+> [!abstract]- Full source (77 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -79,6 +83,23 @@ Opening comment:
 > // content id) and "suppressed": true. "next_ids": [node, parameter] is written only when an id
 > // was given out and is no longer in the graph, so that it is never given out again.
 > //
+> // The features and datums of the shape (fieldgeom/graph/feature.h) follow the nodes, when there
+> // are any, each by increasing id:
+> //
+> //     "datums": [
+> //       {"id": 1, "kind": "axis", "name": "hole axis", "args": [20, 15, 0, 0, 0, 1]}
+> //     ],
+> //     "features": [
+> //       {"id": 1, "kind": "hole", "name": "H1", "makers": [2],
+> //        "faces": [{"role": "wall", "node": 2, "face": 0}],        "number" when it is not 1
+> //        "inputs": [{"feature": 2, "role": "top"}],
+> //        "relations": [{"kind": "depends_on", "to": 2}], "note": "...", "suppressed": true}
+> //     ]
+> //
+> // "next_ids" then has four numbers when a feature or datum id was given out and is gone: node,
+> // parameter, feature, datum. A maker or a face whose node is no longer in the graph is read as it
+> // is: that is the feature's state (missing), not damage.
+> //
 > // Writing leaves out what is empty. Reading accepts the members of an object in any order, and
 > // refuses everything it does not know: a file is never half understood.
 > #pragma once
@@ -88,6 +109,7 @@ Opening comment:
 > #include <string_view>
 >
 > #include "fieldgeom/core/diagnostic.h"
+> #include "fieldgeom/graph/feature.h"
 > #include "fieldgeom/graph/graph.h"
 >
 > namespace fg::graph {
@@ -97,6 +119,7 @@ Opening comment:
 > struct Shape {
 >   Graph graph;
 >   NodeId root;
+>   Features features;  // what the pieces of the graph are (fieldgeom/graph/feature.h)
 >   friend bool operator==(const Shape&, const Shape&) = default;
 > };
 >
@@ -120,11 +143,18 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
+- [[feature.h]] - `imports` [EXTRACTED]
+- [[featurecheck.h]] - `imports` [EXTRACTED]
+- [[feature_test.cpp]] - `imports` [EXTRACTED]
+- [[features.cpp]] - `imports` [EXTRACTED]
+- [[fgmodel.cpp]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
+- [[history.h]] - `imports` [EXTRACTED]
+- [[oracle_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[string_view_26]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[string_view_32]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_111

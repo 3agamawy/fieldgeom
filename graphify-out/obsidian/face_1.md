@@ -1,28 +1,34 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 103"
-location: "L248"
+community: "Community 94"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_94
 ---
 
-# face
+# Face
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:248](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:248)
+`fg::feature::Coverage::Face` · in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:79)
 
 ```cpp
-  Vec3 normal;         // of the surface there
-  std::uint32_t face;  // index into Model::faces
+  struct Face {
+    graph::FaceOrigin face;
+    graph::Owner owner;  // feature id 0 in `unrecognised`
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FacePoint]] - `defines` [EXTRACTED]
+- [[Coverage]] - `contains` [EXTRACTED]
+- [[FaceOrigin]] - `references` [EXTRACTED]
+- [[Owner]] - `references` [EXTRACTED]
+- [[face_14]] - `defines` [EXTRACTED]
+- [[owner_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_94

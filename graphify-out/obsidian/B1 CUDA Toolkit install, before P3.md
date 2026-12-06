@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 31"
+community: "Parser Tests"
 location: "L69"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Parser_Tests
 ---
 
 # B1: CUDA Toolkit install, before P3
@@ -29,4 +29,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:82](vscode://file/C:/Users/3agamawy/fie
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_31
+#graphify/concept #graphify/EXTRACTED #community/Parser_Tests

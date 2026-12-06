@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_72
 ---
 
 # distance_class.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/core/distance_class.h](vscode://file/C:/Users/3agamawy/f
 
 Recent commits:
 
-- 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
+- 2026-12-05 · `563f9c52` · graph: the field graph with distance classes and validation
 
 Opening comment:
 
@@ -86,7 +86,7 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[to_string()_3]] - `contains` [EXTRACTED]
+- [[to_string()_5]] - `contains` [EXTRACTED]
 - [[weaker()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_72

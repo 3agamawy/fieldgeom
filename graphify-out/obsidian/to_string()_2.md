@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/core/diagnostic.cpp"
 type: "code"
-community: "Fixture Shell Emission"
-location: "L17"
+community: "Community 117"
+location: "L7"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Fixture_Shell_Emission
+  - graphify/EXTRACTED
+  - community/Community_117
 ---
 
 # to_string()
@@ -14,21 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:17)
+in [[diagnostic.cpp]] · [src/core/diagnostic.cpp:7](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/diagnostic.cpp:7)
 
 ```cpp
-const char* to_string(JobState s) noexcept {
+const char* to_string(Severity s) noexcept {
   switch (s) {
-    case JobState::Queued:
-      return "queued";
-    case JobState::Running:
-      return "running";
-    case JobState::Succeeded:
-      return "succeeded";
-    case JobState::Failed:
-      return "failed";
-    case JobState::Cancelled:
-      return "cancelled";
+    case Severity::Info:
+      return "info";
+    case Severity::Warning:
+      return "warning";
+    case Severity::Error:
+      return "error";
   }
   return "unknown";
 }
@@ -36,14 +32,7 @@ const char* to_string(JobState s) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[Graphvalidate()]] - `calls` [INFERRED]
-- [[JobState]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [INFERRED]
-- [[TEST()_17]] - `calls` [INFERRED]
-- [[compare()]] - `calls` [INFERRED]
-- [[engine.cpp]] - `contains` [EXTRACTED]
-- [[probe()_1]] - `calls` [INFERRED]
-- [[view_slices_json()]] - `calls` [INFERRED]
+- [[Severity]] - `references` [EXTRACTED]
+- [[diagnostic.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_117

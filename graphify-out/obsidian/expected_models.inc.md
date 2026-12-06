@@ -1,12 +1,12 @@
 ---
 source_file: "tests/data/step/expected_models.inc"
 type: "code"
-community: "Community 186"
+community: "Community 187"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_186
+  - community/Community_187
 ---
 
 # expected_models.inc
@@ -18,13 +18,13 @@ File [tests/data/step/expected_models.inc](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-05 · `dbad6b5` · test fixtures: a wedge with a fold edge and a sphere cap
-- 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `120dcd9` · P1: reader test against the generated STEP files
-- 2026-12-03 · `2bbdd73` · P1 (in progress): test-file generator and generated STEP test files
+- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-05 · `dbad6b5d` · test fixtures: a wedge with a fold edge and a sphere cap
+- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `120dcd90` · P1: reader test against the generated STEP files
+- 2026-12-03 · `2bbdd733` · P1 (in progress): test-file generator and generated STEP test files
 
 Opening comment:
 
@@ -1392,4 +1392,4 @@ Opening comment:
 > ```
 <!-- context:end -->
 
-#graphify/code #graphify/EXTRACTED #community/Community_186
+#graphify/code #graphify/EXTRACTED #community/Community_187

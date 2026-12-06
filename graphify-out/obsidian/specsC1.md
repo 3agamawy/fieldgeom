@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "document"
-community: "Assembly Representation Mapping"
+community: "Community 45"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_45
 ---
 
 # specs/C1.md
@@ -17,7 +17,7 @@ File [docs/specs/C1.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/C1.
 
 Recent commits:
 
-- 2026-12-03 · `22a93d7` · Add the P1 and P2 specs and keep the M1 spec as C1
+- 2026-12-03 · `22a93d70` · Add the P1 and P2 specs and keep the M1 spec as C1
 
 ### Full text
 
@@ -162,4 +162,4 @@ number of boxes, the scene and point counts, and the seeds.
 - [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - `references` [EXTRACTED]
 - [[What C1 builds tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/document #graphify/EXTRACTED #community/Community_45

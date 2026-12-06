@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 120"
-location: "L160"
+community: "Brief, Phases and Plan"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Brief_Phases_and_Plan
 ---
 
 # TEST()
@@ -14,44 +14,71 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:68)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`SolidLeaf.AloneItAnswersAsItsFaceSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160): ------------------------------------------------------------------------------- alone A graph that is one imported solid gives the face set's own answer, with its status.
-- [`SolidLeaf.PlacedAndScaledItAnswersLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:204): ------------------------------------------------------------------------------ placed Turned, moved and scaled, the solid answers in world coordinates like its twin.
-- [`SolidLeaf.AShearedPlacementIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:268): A placement that is not a rotation with a uniform scale is refused, as for a primitive.
-- [`SolidLeaf.InsideBooleansItBehavesLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:283): ------------------------------------------------------------------------- in Booleans The imported box with a hole drilled by a primitive cylinder and a primitive ball added at a corner: the solid takes part in min, max and the witness check like any other leaf.
-- [`SolidLeaf.ASolidUsedTwiceIsSharedAndKeepsItsPlacements`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:330): One solid used twice is one resource, two leaves and two placements.
-- [`SolidLeaf.CompileSaysWhatIsWrongWithAResource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:357): ------------------------------------------------------------------- what is refused
-- [`SolidLeaf.ASolidThatIsNotExactMustSaySo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:383): A node may not claim more than its solid can give: "exact" needs every face evaluated and a closed shell. Stated as not exact, the same solid compiles and never certifies a wrong answer.
-- [`SolidLeaf.AnOpenOrUnboundedSolidPromisesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:438): An open shell and a solid with a face that has no box compile when they say what they are, and then promise nothing anywhere.
+- [`Cli.SaysHowItIsUsed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:68)
+- [`Cli.WrongUsageIsAnErrorWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:82)
+- [`Cli.InspectSaysWhatIsInAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:99)
+- [`Cli.TheExitCodeSaysWhetherTheModelHasErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:111)
+- [`Cli.ProbeSaysWhatTheFieldIsAtAPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:130)
+- [`Cli.ProbeNamesTheOccurrenceAndWritesJson`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:151)
+- [`Cli.ProbeReadsManyPointsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:171)
+- [`Cli.ProbeRefusesWhatItCannotAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:208)
+- [`Cli.ProbeAnswersForAShapeFileAndNamesTheNode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:238): A shape file is probed like a STEP file. It has no part and no face of a file to name: the answer names the node of the graph whose surface is nearest.
+- [`Cli.ViewCutsAShapeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:280): `fg view` cuts a shape file like any other model. There are no edges to draw, and that is not called "no solid": the shape has a field.
+- [`Cli.FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:311): `fg features`: what the shape is as a design. Every feature with its state, every surface accounted for, every reference counted by how it was resolved.
+- [`Cli.FeaturesSaysWhatAnEditDidToAFeature`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:357): An edit from the command line: a parameter is set by a command before the field is built. The hole that is too wide (criterion 26) says what happened, where, and what to do.
+- [`Cli.ViewWritesOnePagePerModelAndAnIndex`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:407)
+- [`Cli.ViewCallsAFileWithoutASolidNoSolidAndNotFailed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:446)
+- [`Slices.ThePlanesCutAcrossEachAxisAndReachBeyondTheModel`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:534): The planes cut the box of the field across each axis and reach beyond it on every side.
+- [`Slices.EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:578): What the picture shows is what the probe says: every sample of every slice is the probe at its point, bit for bit, and the page carries those very bits. The same holds for a shape file, which has no imported solid at all.
+- [`Slices.AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:625)
+- [`Cli.ViewTakesTheNumberOfSlices`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:645)
+- [`View.ThePageHoldsTheReportAndTheEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:668)
+- [`View.AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:699)
+- [`View.NamesFromAFileCannotBreakThePage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:718)
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_3]] - `calls` [INFERRED]
-- [[AShearedPlacementIsRefused]] - `references` [EXTRACTED]
-- [[ASolidThatIsNotExactMustSaySo]] - `references` [EXTRACTED]
-- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - `references` [EXTRACTED]
-- [[AloneItAnswersAsItsFaceSet]] - `references` [EXTRACTED]
-- [[AnOpenOrUnboundedSolidPromisesNothing]] - `references` [EXTRACTED]
-- [[CompileSaysWhatIsWrongWithAResource]] - `references` [EXTRACTED]
-- [[InsideBooleansItBehavesLikeItsTwin]] - `references` [EXTRACTED]
-- [[PlacedAndScaledItAnswersLikeItsTwin]] - `references` [EXTRACTED]
-- [[SolidLeaf]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[both()_1]] - `calls` [EXTRACTED]
-- [[compare()]] - `calls` [EXTRACTED]
-- [[cylinder_at()]] - `calls` [INFERRED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[load()_1]] - `calls` [EXTRACTED]
-- [[moved()]] - `calls` [INFERRED]
-- [[only()]] - `calls` [EXTRACTED]
-- [[place()]] - `calls` [EXTRACTED]
-- [[placed()]] - `calls` [EXTRACTED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[solid_points()]] - `calls` [INFERRED]
+- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - `references` [EXTRACTED]
+- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - `references` [EXTRACTED]
+- [[Cli]] - `references` [EXTRACTED]
+- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - `references` [EXTRACTED]
+- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - `references` [EXTRACTED]
+- [[FeaturesSaysWhatAnEditDidToAFeature]] - `references` [EXTRACTED]
+- [[InspectSaysWhatIsInAFile]] - `references` [EXTRACTED]
+- [[NamesFromAFileCannotBreakThePage]] - `references` [EXTRACTED]
+- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - `references` [EXTRACTED]
+- [[ProbeNamesTheOccurrenceAndWritesJson]] - `references` [EXTRACTED]
+- [[ProbeReadsManyPointsFromAFile]] - `references` [EXTRACTED]
+- [[ProbeRefusesWhatItCannotAnswer]] - `references` [EXTRACTED]
+- [[ProbeSaysWhatTheFieldIsAtAPoint]] - `references` [EXTRACTED]
+- [[SaysHowItIsUsed]] - `references` [EXTRACTED]
+- [[Slices]] - `references` [EXTRACTED]
+- [[TheExitCodeSaysWhetherTheModelHasErrors]] - `references` [EXTRACTED]
+- [[ThePageHoldsTheReportAndTheEdges]] - `references` [EXTRACTED]
+- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - `references` [EXTRACTED]
+- [[View]] - `references` [EXTRACTED]
+- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - `references` [EXTRACTED]
+- [[ViewCutsAShapeFile]] - `references` [EXTRACTED]
+- [[ViewTakesTheNumberOfSlices]] - `references` [EXTRACTED]
+- [[ViewWritesOnePagePerModelAndAnIndex]] - `references` [EXTRACTED]
+- [[WrongUsageIsAnErrorWithAReason]] - `references` [EXTRACTED]
+- [[cli_test.cpp]] - `contains` [EXTRACTED]
+- [[count()]] - `calls` [EXTRACTED]
+- [[data()]] - `calls` [EXTRACTED]
+- [[fresh_folder()]] - `calls` [EXTRACTED]
+- [[json_number()]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
+- [[load_path()]] - `calls` [EXTRACTED]
+- [[next_text()]] - `calls` [EXTRACTED]
+- [[number_at()]] - `calls` [EXTRACTED]
+- [[read_file()_1]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
+- [[scene_3]] - `calls` [EXTRACTED]
+- [[shape()]] - `calls` [EXTRACTED]
+- [[unbase64()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

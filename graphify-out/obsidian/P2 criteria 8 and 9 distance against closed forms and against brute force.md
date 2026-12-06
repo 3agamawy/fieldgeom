@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Expected Geometry Checks"
+community: "Exchange-File Records"
 location: "L148"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Exchange-File_Records
 ---
 
 # P2 criteria 8 and 9: distance against closed forms and against brute force
@@ -40,4 +40,4 @@ Groups it belongs to:
 ## Connections
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

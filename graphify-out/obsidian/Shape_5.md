@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_129
 ---
 
 # Shape
@@ -17,14 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[bounds()]] - `references` [EXTRACTED]
-- [[check()]] - `references` [EXTRACTED]
-- [[eval()]] - `references` [EXTRACTED]
-- [[face_count()]] - `references` [EXTRACTED]
-- [[face_name()]] - `references` [EXTRACTED]
-- [[foot()]] - `references` [EXTRACTED]
-- [[name()_1]] - `references` [EXTRACTED]
-- [[param_count()]] - `references` [EXTRACTED]
-- [[range()]] - `references` [EXTRACTED]
+- [[Apply]] - `references` [EXTRACTED]
+- [[HistoryHistory()]] - `references` [EXTRACTED]
+- [[apply()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_129

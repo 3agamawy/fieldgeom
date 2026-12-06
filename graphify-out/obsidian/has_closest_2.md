@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L89"
+community: "Community 84"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_84
 ---
 
 # has_closest
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:89)
+in [[program.h]] · [include/fieldgeom/compile/program.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:102)
 
 ```cpp
-  // When true, `closest` is a box that contains a point of the surface of the whole shape, and
-  // no surface point is nearer than distance's bounds allow: the witness check passed.
-  bool has_closest = false;
+  bool has_closest = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Detail]] - `defines` [EXTRACTED]
+- [[LeafSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_84

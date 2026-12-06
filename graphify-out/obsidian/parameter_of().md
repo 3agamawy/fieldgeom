@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Importer Registry Tests"
+community: "Community 41"
 location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Registry_Tests
+  - community/Community_41
 ---
 
 # parameter_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.cpp]] · [src/brep/check.cpp:246](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:246)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:246](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:246)
 
 ```cpp
 double parameter_of(const Curve& c, Vec3 p) noexcept {
@@ -58,7 +58,7 @@ double parameter_of(const Curve& c, Vec3 p) noexcept {
 ## Connections
 - [[Curve]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[check.cpp]] - `contains` [EXTRACTED]
+- [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[dot()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Registry_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_41

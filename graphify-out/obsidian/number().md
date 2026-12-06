@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Census State"
-location: "L25"
+community: "B-rep Topology Types"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/B-rep_Topology_Types
 ---
 
 # number()
@@ -14,23 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:25)
+in [[compile.cpp]] · [src/compile/compile.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:29)
 
 ```cpp
-// A finite number that is the whole of `text`.
-bool number(std::string_view text, double& out) {
-  if (!text.empty() && text.front() == '+') text.remove_prefix(1);
-  if (text.empty()) return false;
-  const auto r = std::from_chars(text.data(), text.data() + text.size(), out);
-  return r.ec == std::errc() && r.ptr == text.data() + text.size() && std::isfinite(out);
+std::string number(double x) {
+  char buffer[40];
+  std::snprintf(buffer, sizeof buffer, "%.17g", x);
+  return buffer;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[probe()_1]] - `calls` [EXTRACTED]
-- [[probe.cpp]] - `contains` [EXTRACTED]
-- [[read_points()]] - `calls` [EXTRACTED]
-- [[string_view_3]] - `references` [EXTRACTED]
+- [[dot-sizes()]] - `calls` [EXTRACTED]
+- [[dot-transform_of()]] - `calls` [EXTRACTED]
+- [[compile.cpp]] - `contains` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 26"
-location: "L218"
+community: "Community 123"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_123
 ---
 
 # .__init__()
@@ -14,23 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:218](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:218)
+in [[express_attrs.py]] · [tools/express_attrs.py:56](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:56)
 
 ```python
-    def __init__(self, name, twin):
-        self.name, self.twin = name, twin
-        self.verts, self.curves, self.surfs = [], [], []
-        self.edges = []   # [curve, v0, v1, same_sense]
-        self.faces = []   # [surface, same_sense, loops]; a loop: [(edge, forward)...] or ('v', vertex)
-        self.shells = []  # (faces, is_void). Empty: one outer shell with every face
-        self.wrap = {}    # edge -> how its curve is wrapped in the file
-        self.bound_reversed = set()  # (face, loop): written the other way round with orientation .F.
-        self.dangling_face = None    # this face's surface reference is written as #99999
-        self.tips = []    # points a face reaches with no vertex or edge there: they count for the box
+    def __init__(self, name):
+        self.name = name
+        self.supertypes = []
+        self.own = []        # (attribute name, optional flag, type text)
+        self.derived = []    # (supertype, attribute) redeclared as derived: written as "*"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid_2]] - `method` [EXTRACTED]
+- [[Entity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_123

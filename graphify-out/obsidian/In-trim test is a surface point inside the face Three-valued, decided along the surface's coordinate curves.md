@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L326"
+community: "Exchange-File Records"
+location: "L327"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # In-trim test: is a surface point inside the face? Three-valued, decided along the surface's coordinate curves
@@ -69,7 +69,7 @@ tags:
 > `cone_bare_apex.stp`).
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:326](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:326)
+Open in VS Code: [docs/ARCHITECTURE.md:327](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:327)
 <!-- context:end -->
 
 ## Connections
@@ -82,4 +82,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:326](vscode://file/C:/Users/3agamawy/fiel
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 - [[Why small errors in the in-trim test are harmless delta is added to the error bound]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

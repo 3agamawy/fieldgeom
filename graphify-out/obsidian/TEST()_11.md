@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_test.cpp"
+source_file: "tests/bench_harness_test.cpp"
 type: "code"
-community: "Community 36"
-location: "L35"
+community: "Community 164"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_164
 ---
 
 # TEST()
@@ -14,45 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
+in [[bench_harness_test.cpp]] · [tests/bench_harness_test.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:17)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
-- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
-- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
-- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
-- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
-- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
-- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
-- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
-- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
-- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
-- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
+- [`BenchHarness.RunsSelectedBenchmarksAndKeepsTheirReports`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:17)
+- [`BenchHarness.AcceptsAStatedReasonForHavingNoAccuracy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:46)
+- [`BenchHarness.RejectsABenchmarkThatSaysNothingAboutAccuracy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:56)
+- [`BenchHarness.DocumentIsDeterministicAndEscapesText`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:63)
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
-- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
-- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
-- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
-- [[JsonReader]] - `references` [EXTRACTED]
-- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
-- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
-- [[Shape_9]] - `references` [EXTRACTED]
-- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
-- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
-- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
-- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
-- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
-- [[bits()]] - `calls` [EXTRACTED]
-- [[block_with_hole()]] - `calls` [EXTRACTED]
-- [[edited()]] - `calls` [EXTRACTED]
-- [[one_of_everything()]] - `calls` [EXTRACTED]
-- [[points()]] - `calls` [EXTRACTED]
-- [[same_bits()]] - `calls` [EXTRACTED]
-- [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[stored()]] - `calls` [EXTRACTED]
+- [[AcceptsAStatedReasonForHavingNoAccuracy]] - `references` [EXTRACTED]
+- [[BenchHarness]] - `references` [EXTRACTED]
+- [[DocumentIsDeterministicAndEscapesText]] - `references` [EXTRACTED]
+- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - `references` [EXTRACTED]
+- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - `references` [EXTRACTED]
+- [[bench_harness_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_164

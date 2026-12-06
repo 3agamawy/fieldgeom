@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Fixture Part Writers"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Fixture_Part_Writers
 ---
 
 # Slot
@@ -33,16 +33,16 @@ struct Slot {
 - [[Scratch]] - `references` [EXTRACTED]
 - [[f_1]] - `defines` [EXTRACTED]
 - [[flipped]] - `defines` [EXTRACTED]
-- [[lower_ok_2]] - `defines` [EXTRACTED]
+- [[lower_ok_1]] - `defines` [EXTRACTED]
 - [[max_of()]] - `references` [EXTRACTED]
 - [[min_of()]] - `references` [EXTRACTED]
 - [[neg_of()]] - `references` [EXTRACTED]
 - [[offset_of()]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_3]] - `references` [EXTRACTED]
+- [[run()_2]] - `references` [EXTRACTED]
 - [[took_b]] - `defines` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
-- [[upper_ok_2]] - `defines` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[upper_ok_1]] - `defines` [EXTRACTED]
 - [[winner]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

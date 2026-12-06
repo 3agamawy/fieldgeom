@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Explainer Pages"
+community: "Community 5"
 location: "L20"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Community_5
 ---
 
 # The field graph is the design model: parametric, editable, serializable, diffable
@@ -29,4 +29,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:20](vscode://file/C:/Users/3agamawy/fiel
 - [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - `conceptually_related_to` [INFERRED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Explainer_Pages
+#graphify/rationale #graphify/INFERRED #community/Community_5

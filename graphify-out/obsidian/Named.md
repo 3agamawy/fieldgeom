@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 154"
-location: "L91"
+community: "CLI Tests"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/CLI_Tests
 ---
 
 # Named
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:91)
+in [[probe.cpp]] · [apps/fg/probe.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:93)
 
 ```cpp
 // What a sample's patch is, in the words of the file.
@@ -25,23 +25,29 @@ struct Named {
   const char* surface = "";
   std::string occurrence;
   const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
+  const graph::Feature* feature = nullptr;  // the feature the surface belongs to, if any
+  graph::Owner owner;                       // and under which face name
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Face]] - `references` [EXTRACTED]
-- [[Node_3]] - `references` [EXTRACTED]
+- [[Face_7]] - `references` [EXTRACTED]
+- [[Feature]] - `references` [EXTRACTED]
+- [[Node_7]] - `references` [EXTRACTED]
+- [[Owner]] - `references` [EXTRACTED]
 - [[Part]] - `references` [EXTRACTED]
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[face_7]] - `defines` [EXTRACTED]
-- [[info]] - `defines` [EXTRACTED]
-- [[name()]] - `references` [EXTRACTED]
-- [[node_4]] - `defines` [EXTRACTED]
+- [[face_6]] - `defines` [EXTRACTED]
+- [[feature_2]] - `defines` [EXTRACTED]
+- [[info_1]] - `defines` [EXTRACTED]
+- [[name()_1]] - `references` [EXTRACTED]
+- [[node_8]] - `defines` [EXTRACTED]
 - [[occurrence_1]] - `defines` [EXTRACTED]
-- [[part_2]] - `defines` [EXTRACTED]
+- [[owner_2]] - `defines` [EXTRACTED]
+- [[part_3]] - `defines` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
 - [[surface_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

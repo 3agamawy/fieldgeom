@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 13"
+community: "Explainer Pages"
 location: "L158"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Explainer_Pages
 ---
 
 # F15: the test on real files prints one line per folder under samples/, never a line per file
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:158](vscode://file/C:/Users/3agamawy/fieldge
 - [[U16 the user's own STEP files are private and secret and stay on this computer only]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_13
+#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages

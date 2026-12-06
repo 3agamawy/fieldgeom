@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 33"
+community: "Community 36"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_36
 ---
 
 # Face
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Face` · in [[model.h]] · [include/fieldgeom/brep/model.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:127)
+`fg::brep::Face` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:127)
 
 ```cpp
 struct Face {
@@ -34,24 +34,23 @@ struct Face {
 - [[dot-read_loops()]] - `references` [EXTRACTED]
 - [[Loop]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[Named]] - `references` [EXTRACTED]
 - [[Readerbound()]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[complete_1]] - `defines` [EXTRACTED]
+- [[brepmodel.h]] - `contains` [EXTRACTED]
+- [[complete_2]] - `defines` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[holds_apex()]] - `references` [EXTRACTED]
-- [[is_exact()]] - `references` [EXTRACTED]
+- [[is_exact()_1]] - `references` [EXTRACTED]
 - [[loops]] - `defines` [EXTRACTED]
-- [[model.h]] - `contains` [EXTRACTED]
-- [[name_16]] - `defines` [EXTRACTED]
+- [[name_14]] - `defines` [EXTRACTED]
 - [[planar_area()]] - `references` [EXTRACTED]
-- [[same_sense_1]] - `defines` [EXTRACTED]
-- [[source_7]] - `defines` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
-- [[surface_7]] - `defines` [EXTRACTED]
+- [[same_sense_2]] - `defines` [EXTRACTED]
+- [[source_6]] - `defines` [EXTRACTED]
+- [[string_34]] - `references` [EXTRACTED]
+- [[surface_5]] - `defines` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_36

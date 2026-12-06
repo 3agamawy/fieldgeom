@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 2"
-location: "L255"
+community: "STEP Attribute Names"
+location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/STEP_Attribute_Names
 ---
 
 # .param()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:255](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:255)
+in [[shape.cpp]] · [src/graph/shape.cpp:282](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:282)
 
 ```cpp
   void param(const JsonValue& item, std::vector<Param>& params) {
@@ -56,6 +56,6 @@ in [[shape.cpp]] · [src/graph/shape.cpp:255](vscode://file/C:/Users/3agamawy/fi
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

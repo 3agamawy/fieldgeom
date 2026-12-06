@@ -14,53 +14,53 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-before_value()]] - code - include/fieldgeom/core/json.h
-- [[dot-begin_array()]] - code - include/fieldgeom/core/json.h
-- [[dot-begin_object()]] - code - include/fieldgeom/core/json.h
-- [[dot-close()]] - code - include/fieldgeom/core/json.h
-- [[dot-count()_1]] - code - include/fieldgeom/core/json.h
-- [[dot-end_array()]] - code - include/fieldgeom/core/json.h
-- [[dot-end_object()]] - code - include/fieldgeom/core/json.h
-- [[dot-exact()]] - code - include/fieldgeom/core/json.h
-- [[dot-flag()]] - code - include/fieldgeom/core/json.h
-- [[dot-integer()]] - code - include/fieldgeom/core/json.h
-- [[dot-key()]] - code - include/fieldgeom/core/json.h
-- [[dot-null()]] - code - include/fieldgeom/core/json.h
-- [[dot-number()]] - code - include/fieldgeom/core/json.h
-- [[dot-separate()]] - code - include/fieldgeom/core/json.h
-- [[dot-single()]] - code - include/fieldgeom/core/json.h
-- [[dot-take()]] - code - include/fieldgeom/core/json.h
-- [[dot-text()]] - code - include/fieldgeom/core/json.h
-- [[JsonWriter]] - code - include/fieldgeom/core/json.h
-- [[JsonWriterbefore_value()]] - code - src/core/json.cpp
-- [[JsonWriterbegin_array()]] - code - src/core/json.cpp
-- [[JsonWriterbegin_object()]] - code - src/core/json.cpp
-- [[JsonWriterclose()]] - code - src/core/json.cpp
-- [[JsonWritercount()]] - code - src/core/json.cpp
-- [[JsonWriterend_array()]] - code - src/core/json.cpp
-- [[JsonWriterend_object()]] - code - src/core/json.cpp
-- [[JsonWriterexact()]] - code - src/core/json.cpp
-- [[JsonWriterflag()]] - code - src/core/json.cpp
-- [[JsonWriterinteger()]] - code - src/core/json.cpp
-- [[JsonWriterkey()]] - code - src/core/json.cpp
-- [[JsonWriternull()]] - code - src/core/json.cpp
-- [[JsonWriternumber()]] - code - src/core/json.cpp
-- [[JsonWriterseparate()]] - code - src/core/json.cpp
-- [[JsonWritersingle()]] - code - src/core/json.cpp
-- [[JsonWritertake()]] - code - src/core/json.cpp
-- [[JsonWritertext()]] - code - src/core/json.cpp
-- [[after_key_]] - code - include/fieldgeom/core/json.h
-- [[append_string()_1]] - code - src/core/json.cpp
-- [[json.cpp]] - code - src/core/json.cpp
-- [[json_string()]] - code - src/core/json.cpp
-- [[levels_]] - code - include/fieldgeom/core/json.h
-- [[out_]] - code - include/fieldgeom/core/json.h
-- [[size_t_3]] - code
-- [[string_17]] - code
-- [[string_18]] - code
-- [[string_view_9]] - code
-- [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_21]] - code
+- [[dot-foot()]] - code - src/prim/primitive.cpp
+- [[dot-mid()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-mid()_1]] - code - include/fieldgeom/core/interval.h
+- [[dot-rad()]] - code - include/fieldgeom/core/interval.h
+- [[Foot_1]] - code - src/prim/primitive.cpp
+- [[IVec3]] - code - include/fieldgeom/core/ivec.h
+- [[Nearest_1]] - code - src/prim/primitive.cpp
+- [[Params_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Sample_5]] - code
+- [[Shape_8]] - code
+- [[any_]] - code - src/prim/primitive.cpp
+- [[bounds()]] - code - src/prim/primitive.cpp
+- [[box_foot()]] - code - src/prim/primitive.cpp
+- [[capsule_foot()]] - code - src/prim/primitive.cpp
+- [[check()_1]] - code - src/prim/primitive.cpp
+- [[clamp()]] - code - include/fieldgeom/core/ivec.h
+- [[cone_foot()]] - code - src/prim/primitive.cpp
+- [[cylinder_foot()]] - code - src/prim/primitive.cpp
+- [[direction()]] - code - include/fieldgeom/core/ivec.h
+- [[eval()]] - code - src/prim/primitive.cpp
+- [[face_4]] - code - src/prim/primitive.cpp
+- [[face_count()_1]] - code - src/prim/primitive.cpp
+- [[face_name()]] - code - src/prim/primitive.cpp
+- [[first_error()]] - code - src/prim/primitive.cpp
+- [[foot()]] - code - src/prim/primitive.cpp
+- [[initializer_list_1]] - code
+- [[initializer_list_3]] - concept
+- [[key_]] - code - src/prim/primitive.cpp
+- [[name()]] - code - src/prim/primitive.cpp
+- [[normal]] - code - src/prim/primitive.cpp
+- [[number()_1]] - code - src/prim/primitive.cpp
+- [[offer_cap()]] - code - src/prim/primitive.cpp
+- [[param_count()]] - code - src/prim/primitive.cpp
+- [[plane_foot()]] - code - src/prim/primitive.cpp
+- [[point]] - code - src/prim/primitive.cpp
+- [[primitive.cpp]] - code - src/prim/primitive.cpp
+- [[radial()]] - code - src/prim/primitive.cpp
+- [[rho_of()]] - code - src/prim/primitive.cpp
+- [[size_error()]] - code - src/prim/primitive.cpp
+- [[sphere_foot()]] - code - src/prim/primitive.cpp
+- [[string_25]] - code
+- [[string_view_13]] - code
+- [[torus_foot()]] - code - src/prim/primitive.cpp
+- [[uint32_t_18]] - code
+- [[x_2]] - code - include/fieldgeom/core/ivec.h
+- [[y_2]] - code - include/fieldgeom/core/ivec.h
+- [[z_2]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,19 +70,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Edge Tessellation]]
-- 3 edges to [[_COMMUNITY_Census State]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 182]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Parser Tests]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 161]]
+- 24 edges to [[_COMMUNITY_Community 24]]
+- 17 edges to [[_COMMUNITY_Community 21]]
+- 13 edges to [[_COMMUNITY_Community 133]]
+- 10 edges to [[_COMMUNITY_Assembly Reader]]
+- 9 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 5 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 5 edges to [[_COMMUNITY_Edge Tessellation]]
+- 4 edges to [[_COMMUNITY_Community 124]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 3 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[JsonWriter]] - degree 63, connects to 9 communities
-- [[json.cpp]] - degree 24, connects to 4 communities
+- [[IVec3]] - degree 75, connects to 20 communities
+- [[Params_2]] - degree 20, connects to 7 communities
+- [[dot-mid()]] - degree 16, connects to 7 communities
+- [[direction()]] - degree 16, connects to 5 communities
+- [[primitive.cpp]] - degree 30, connects to 4 communities

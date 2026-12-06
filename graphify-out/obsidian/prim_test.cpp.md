@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_test.cpp"
 type: "code"
-community: "Community 79"
+community: "Damage Records"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Damage_Records
 ---
 
 # prim_test.cpp
@@ -18,8 +18,8 @@ File [tests/prim_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_
 
 Recent commits:
 
-- 2026-12-05 · `4d5efea` · tests: the primitive test helpers move into a shared header
-- 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
+- 2026-12-05 · `4d5efea3` · tests: the primitive test helpers move into a shared header
+- 2026-12-05 · `1a50aae7` · prim: the seven primitives (P2 criterion 2)
 
 Opening comment:
 
@@ -439,7 +439,7 @@ Opening comment:
 
 ## Connections
 - [[Hand]] - `contains` [EXTRACTED]
-- [[TEST()_4]] - `contains` [EXTRACTED]
+- [[TEST()_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -449,7 +449,7 @@ Opening comment:
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

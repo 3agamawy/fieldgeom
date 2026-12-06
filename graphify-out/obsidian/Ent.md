@@ -32,17 +32,17 @@ enum class Ent : std::uint16_t {
 ## Connections
 - [[dot-attr()]] - `references` [EXTRACTED]
 - [[dot-ent()]] - `references` [EXTRACTED]
-- [[dot-find()_3]] - `references` [EXTRACTED]
+- [[dot-find()_4]] - `references` [EXTRACTED]
 - [[dot-is_a()]] - `references` [EXTRACTED]
 - [[dot-offset()]] - `references` [EXTRACTED]
 - [[dot-principal()]] - `references` [EXTRACTED]
 - [[Attr]] - `references` [EXTRACTED]
 - [[EntityInfo]] - `references` [EXTRACTED]
-- [[None]] - `case_of` [EXTRACTED]
+- [[None_1]] - `case_of` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
 - [[Readeris()]] - `references` [EXTRACTED]
 - [[Schema]] - `references` [EXTRACTED]
-- [[role_1]] - `case_of` [EXTRACTED]
+- [[role_2]] - `case_of` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

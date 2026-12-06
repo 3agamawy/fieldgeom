@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Product Readiness and Identity"
+community: "Expected Shell Data"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Expected_Shell_Data
 ---
 
 # size
@@ -24,4 +24,4 @@ in [[prim_support.h]] · [tests/prim_support.h:32](vscode://file/C:/Users/3agama
 ## Connections
 - [[Case]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

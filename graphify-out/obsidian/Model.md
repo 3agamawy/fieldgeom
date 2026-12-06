@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Expected Shell Data"
+community: "Community 33"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_33
 ---
 
 # Model
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Model` · in [[model.h]] · [include/fieldgeom/brep/model.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:150)
+`fg::brep::Model` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:150)
 
 ```cpp
 // One part.
@@ -49,22 +49,22 @@ struct Model {
 - [[Solid]] - `references` [EXTRACTED]
 - [[Surface]] - `references` [EXTRACTED]
 - [[Vertex]] - `references` [EXTRACTED]
-- [[check()_1]] - `references` [EXTRACTED]
+- [[brepmodel.h]] - `contains` [EXTRACTED]
+- [[check()_2]] - `references` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
 - [[curves_1]] - `defines` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `references` [EXTRACTED]
-- [[edges_4]] - `defines` [EXTRACTED]
+- [[edges_3]] - `defines` [EXTRACTED]
 - [[expect_honest()]] - `references` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
 - [[faces_6]] - `defines` [EXTRACTED]
 - [[holds_apex()]] - `references` [EXTRACTED]
-- [[is_exact()]] - `references` [EXTRACTED]
+- [[is_exact()_1]] - `references` [EXTRACTED]
 - [[loop_points()]] - `references` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
-- [[model.h]] - `contains` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[one_edge()]] - `references` [EXTRACTED]
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[planar_area()]] - `references` [EXTRACTED]
@@ -72,13 +72,13 @@ struct Model {
 - [[refit_edges()]] - `references` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
-- [[solids_5]] - `defines` [EXTRACTED]
+- [[solids_3]] - `defines` [EXTRACTED]
 - [[splines]] - `defines` [EXTRACTED]
 - [[surfaces_1]] - `defines` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
-- [[vertices_3]] - `defines` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
+- [[vertices_2]] - `defines` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_33

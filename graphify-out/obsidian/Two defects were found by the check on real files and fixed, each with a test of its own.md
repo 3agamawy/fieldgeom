@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 145"
+community: "Community 116"
 location: "L73"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_116
 ---
 
 # Two defects were found by the check on real files and fixed, each with a test of its own
@@ -25,4 +25,4 @@ Open in VS Code: [docs/reports/P2.md:73](vscode://file/C:/Users/3agamawy/fieldge
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `references` [EXTRACTED]
 - [[F6 inside or outside by rays six fixed directions; a ray is given up within 4 x tau of a face's edges]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_145
+#graphify/concept #graphify/EXTRACTED #community/Community_116

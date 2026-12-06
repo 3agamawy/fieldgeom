@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/query.cpp"
 type: "code"
-community: "Community 87"
+community: "Edge Tessellation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Edge_Tessellation
 ---
 
 # query.cpp
@@ -18,8 +18,8 @@ File [src/query/query.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/q
 
 Recent commits:
 
-- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
+- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
 
 > [!abstract]- Full source (51 lines)
 > ```cpp
@@ -86,4 +86,4 @@ Recent commits:
 - [[slice()]] - `contains` [EXTRACTED]
 - [[slice_points()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

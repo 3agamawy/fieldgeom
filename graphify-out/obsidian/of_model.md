@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "B-spline Forms"
+community: "Diagnostics Test Helpers"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Diagnostics_Test_Helpers
 ---
 
 # of_model
@@ -25,4 +25,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:99](vscode://file/C:/Users/3
 ## Connections
 - [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

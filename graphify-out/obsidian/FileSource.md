@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "File Header"
+community: "Diagnostic Record"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Diagnostic_Record
 ---
 
 # FileSource
@@ -44,13 +44,13 @@ class FileSource final : public ByteSource {
 - [[dot-ok()]] - `method` [EXTRACTED]
 - [[dot-operator=()_2]] - `method` [EXTRACTED]
 - [[dot-read_at()_1]] - `method` [EXTRACTED]
-- [[dot-size()_1]] - `method` [EXTRACTED]
+- [[dot-size()_2]] - `method` [EXTRACTED]
 - [[ByteSource]] - `inherits` [EXTRACTED]
 - [[FileSourceread_at()]] - `method` [EXTRACTED]
-- [[TEST()_15]] - `references` [EXTRACTED]
+- [[TEST()_19]] - `references` [EXTRACTED]
 - [[file_]] - `defines` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

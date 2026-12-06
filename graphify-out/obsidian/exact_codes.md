@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 88"
+community: "Real Files Tests"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Real_Files_Tests
 ---
 
 # exact_codes
@@ -24,4 +24,4 @@ in [[reader_test.cpp]] · [tests/reader_test.cpp:104](vscode://file/C:/Users/3ag
 ## Connections
 - [[XFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

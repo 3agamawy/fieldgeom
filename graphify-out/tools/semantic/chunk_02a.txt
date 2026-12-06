@@ -1,13 +1,13 @@
 # Chunk 2, part a: ARCHITECTURE.md sections 1 to 4.7 (lines 1 to 480)
-F ar docs/ARCHITECTURE.md 1483
+F ar docs/ARCHITECTURE.md 1502
 
 N ar:design_one_page | The design in one page: every solid is a field, and the graph of fields is the model | r | @L19 | Everything else is derived from the graph and can be thrown away and rebuilt
 N ar:pipeline | Pipeline: importers, project, graph, compile to a program (flat tape), evaluator, spatial cache, queries | c | @L26
 N ar:positions | The fourteen positions that needed approval | c | @L43
 N ar:layers_modules | Layers and modules (kernel, import, product, client) and their dependency order | c | @L83
-N ar:module_rules | Module rules: graph is pure data; step knows nothing about fields; clients contain no geometry code | r | @L107
+N ar:module_rules | Module rules: graph is pure data; step knows nothing about fields; clients contain no geometry code | r | @L108
 N ar:mod_core | Module core (fg): vectors, transforms, Interval, ids, diagnostics, job context | c | @L87
-N ar:mod_graph | Module graph (fg::graph): nodes, parameters, editing, validation, distance classes, serialization, diff | c | @L88
+N ar:mod_graph | Module graph (fg::graph): nodes, parameters, editing, validation, distance classes, serialization, diff; from step 2c the feature records, the commands and their history | c | @L88
 N ar:mod_prim | Module prim (fg::prim): one kernel per primitive | c | @L89
 N ar:mod_brep | Module brep (fg::brep): neutral B-rep data, topology validation, the face-set kernel | c | @L90
 N ar:mod_sweep | Module sweep (fg::sweep, Phase 2): tool profile, motion, sweep methods | c | @L91
@@ -15,39 +15,42 @@ N ar:mod_compile | Module compile (fg::compile): lowering a graph to a program (
 N ar:mod_eval | Module eval (fg::eval): evaluator interface, CPU reference backend, certificates | c | @L93
 N ar:mod_cache | Module cache (fg::cache): spatial index interface and implementations | c | @L94
 N ar:mod_query | Module query (fg::query): probe, closest point, casts, slices, clearance, deviation, mass properties | c | @L95
-N ar:mod_mesh | Module mesh (fg::mesh, first version in P4): feature-preserving extraction | c | @L96
-N ar:mod_gpu | Module gpu (fg::gpu, P3): CUDA backend | c | @L97
-N ar:mod_io | Module io (fg::io, P1): importer and exporter interfaces, byte sources, import results, entity census | c | @L98
-N ar:mod_step | Module step (fg::step, P1): ISO 10303-21 parser, entity mapping, units, assembly tree | c | @L99
-N ar:mod_project | Module project (fg::project): project model, commands, revisions, stored resources | c | @L100
-N ar:mod_api | Module api (fg::api): engine facade, job system, importer and exporter registry | c | @L101
-N ar:mod_service | Client service (fg_service executable, P4): HTTP and event stream over the facade | c | @L102
-N ar:mod_bindings | Client bindings (Python fieldgeom, P2): nanobind wrappers over the facade | c | @L103
-N ar:mod_cli | Client cli (fg executable, P1) | c | @L104
-N ar:mod_web | Client web (TypeScript browser UI, P4): uses the service protocol only | c | @L105
-N ar:field_graph | Field graph (section 3): nodes, parameters and ids | c | @L116
-N ar:node_kinds | Node kinds: primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep | c | @L128
-N ar:graph_value | The Graph is a value: an edit returns a new version and old versions stay valid | r | @L148
-N ar:resource_by_hash | Large imported data is named by content hash (ResourceId), not stored in the graph | r | @L170 | The graph stays small and readable as text, and revisions share one copy
-N ar:distance_classes | Distance classes (section 3.2): EXACT, LOWER BOUND, UNKNOWN per side, with a Lipschitz bound | c | @L174
-N ar:composition_rules | Composition rules for distance classes: union, intersection, difference, offset, sweep | c | @L193
-N ar:offset_validation | An offset of a field that is only a lower bound gives the wrong shape, so validate rejects it | r | @L220
-N ar:stock_class | Stock = base minus the union of sweeps: exact inside, lower bound outside | c | @L225
-N ar:face_set_leaf | The face-set leaf (section 4): an imported solid is one leaf with the exact distance to its trimmed faces | r | @L235 | An imported solid is EXACT on both sides, unlike a Boolean expression of primitives
-N ar:brep_data | Neutral, read-only B-rep data (fg::brep): Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model | c | @L244
-N ar:source_ref | Every item keeps the id and type of its STEP entity (SourceRef) | r | @L278 | A diagnostic or a picked face can always be traced to a line of the file
-N ar:face_distance | Distance to one trimmed face: the interior term (foot points) and the boundary term (edges) | c | @L281
-N ar:foot_points | Closed-form foot points on plane, sphere, cylinder, cone and torus | c | @L294
-N ar:edge_closest_point | Closest point on an edge curve: line and circle in closed form, ellipse by an interval-isolated quartic | c | @L312
-N ar:in_trim_test | In-trim test: is a surface point inside the face? Three-valued, decided along the surface's coordinate curves | c | @L326
-N ar:delta_argument | Why small errors in the in-trim test are harmless: delta is added to the error bound | r | @L353
-N ar:sign_rule | Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals) | c | @L369 | STEP states which faces share each edge and vertex, so nothing has to be searched for or inferred
-N ar:sign_fallback | Fallback and independent check: ray crossing parity; the generalized winding number is the replacement | c | @L393
-N ar:import_checks | Checks at import: every edge used twice, Euler characteristic, outward normals | c | @L402
-N ar:file_tolerance | The tolerance of the file is measured on import and 2 x tau is part of every error bound | r | @L408 | A STEP file describes each boundary curve three times, and the three agree only to the exporter's tolerance
-N ar:bound_only_faces | Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume | r | @L431 | A model with a few unsupported faces loads and says unknown only near them
-N ar:face_hierarchy | Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box | c | @L458
-N ar:per_cell_face_list | Per-cell face lists: a face is dropped only when it can never be the nearest one in the cell | c | @L472
+N ar:mod_feature | Module feature (fg::feature, new in step 2c): the state of every feature and the coverage of the surfaces, worked out from the field; the feature records themselves are in graph | c | @L96
+N ar:features_built | Features as built in step 2c: Feature, FaceName, FaceRef, Datum and a catalogue of 27 kinds in fg::graph, stored in the shape file; owner_of and resolve by name only; not built: recognition, datums from faces, names for split faces, the feature tree in the view | c | @L939
+N ar:commands_built | Commands as built in step 2c: eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4) | c | @L1143
+N ar:mod_mesh | Module mesh (fg::mesh, first version in P4): feature-preserving extraction | c | @L97
+N ar:mod_gpu | Module gpu (fg::gpu, P3): CUDA backend | c | @L98
+N ar:mod_io | Module io (fg::io, P1): importer and exporter interfaces, byte sources, import results, entity census | c | @L99
+N ar:mod_step | Module step (fg::step, P1): ISO 10303-21 parser, entity mapping, units, assembly tree | c | @L100
+N ar:mod_project | Module project (fg::project): project model, commands, revisions, stored resources | c | @L101
+N ar:mod_api | Module api (fg::api): engine facade, job system, importer and exporter registry | c | @L102
+N ar:mod_service | Client service (fg_service executable, P4): HTTP and event stream over the facade | c | @L103
+N ar:mod_bindings | Client bindings (Python fieldgeom, P2): nanobind wrappers over the facade | c | @L104
+N ar:mod_cli | Client cli (fg executable, P1) | c | @L105
+N ar:mod_web | Client web (TypeScript browser UI, P4): uses the service protocol only | c | @L106
+N ar:field_graph | Field graph (section 3): nodes, parameters and ids | c | @L117
+N ar:node_kinds | Node kinds: primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep | c | @L129
+N ar:graph_value | The Graph is a value: an edit returns a new version and old versions stay valid | r | @L149
+N ar:resource_by_hash | Large imported data is named by content hash (ResourceId), not stored in the graph | r | @L171 | The graph stays small and readable as text, and revisions share one copy
+N ar:distance_classes | Distance classes (section 3.2): EXACT, LOWER BOUND, UNKNOWN per side, with a Lipschitz bound | c | @L175
+N ar:composition_rules | Composition rules for distance classes: union, intersection, difference, offset, sweep | c | @L194
+N ar:offset_validation | An offset of a field that is only a lower bound gives the wrong shape, so validate rejects it | r | @L221
+N ar:stock_class | Stock = base minus the union of sweeps: exact inside, lower bound outside | c | @L226
+N ar:face_set_leaf | The face-set leaf (section 4): an imported solid is one leaf with the exact distance to its trimmed faces | r | @L236 | An imported solid is EXACT on both sides, unlike a Boolean expression of primitives
+N ar:brep_data | Neutral, read-only B-rep data (fg::brep): Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model | c | @L245
+N ar:source_ref | Every item keeps the id and type of its STEP entity (SourceRef) | r | @L279 | A diagnostic or a picked face can always be traced to a line of the file
+N ar:face_distance | Distance to one trimmed face: the interior term (foot points) and the boundary term (edges) | c | @L282
+N ar:foot_points | Closed-form foot points on plane, sphere, cylinder, cone and torus | c | @L295
+N ar:edge_closest_point | Closest point on an edge curve: line and circle in closed form, ellipse by an interval-isolated quartic | c | @L313
+N ar:in_trim_test | In-trim test: is a surface point inside the face? Three-valued, decided along the surface's coordinate curves | c | @L327
+N ar:delta_argument | Why small errors in the in-trim test are harmless: delta is added to the error bound | r | @L354
+N ar:sign_rule | Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals) | c | @L370 | STEP states which faces share each edge and vertex, so nothing has to be searched for or inferred
+N ar:sign_fallback | Fallback and independent check: ray crossing parity; the generalized winding number is the replacement | c | @L394
+N ar:import_checks | Checks at import: every edge used twice, Euler characteristic, outward normals | c | @L403
+N ar:file_tolerance | The tolerance of the file is measured on import and 2 x tau is part of every error bound | r | @L409 | A STEP file describes each boundary curve three times, and the three agree only to the exporter's tolerance
+N ar:bound_only_faces | Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume | r | @L432 | A model with a few unsupported faces loads and says unknown only near them
+N ar:face_hierarchy | Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box | c | @L459
+N ar:per_cell_face_list | Per-cell face lists: a face is dropped only when it can never be the nearest one in the cell | c | @L473
 
 G ref X ar ar:design_one_page ar:pipeline ar:positions
 G ref X ar ar:layers_modules ar:module_rules ar:mod_core ar:mod_graph ar:mod_prim ar:mod_brep ar:mod_sweep ar:mod_compile ar:mod_eval ar:mod_cache ar:mod_query ar:mod_mesh ar:mod_gpu ar:mod_io ar:mod_step ar:mod_project ar:mod_api ar:mod_service ar:mod_bindings ar:mod_cli ar:mod_web
@@ -60,6 +63,14 @@ E ar:mod_eval ref ar:mod_compile X ar
 E ar:mod_cache ref ar:mod_eval X ar
 E ar:mod_query ref ar:mod_cache X ar
 E ar:mod_mesh ref ar:mod_query X ar
+E ar:mod_feature ref ar:mod_eval X ar
+E ar:mod_feature ref ar:layers_modules X ar
+E ar:mod_feature why include_fieldgeom_feature_check I95 ar
+E ar:features_built ref de:l1 X ar
+E ar:features_built why include_fieldgeom_graph_feature I95 ar
+E ar:commands_built ref ar:commands X ar
+E ar:commands_built ref de:l8 X ar
+E ar:commands_built why include_fieldgeom_graph_history I95 ar
 G ref X ar ar:mod_gpu ar:mod_compile ar:mod_eval ar:mod_cache
 G ref X ar ar:mod_io ar:mod_core ar:mod_brep
 G ref X ar ar:mod_step ar:mod_core ar:mod_brep ar:mod_io

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 43"
+community: "B-rep Topology Types"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/B-rep_Topology_Types
 ---
 
 # Context
@@ -40,6 +40,6 @@ struct Context {
 - [[path_5]] - `defines` [EXTRACTED]
 - [[scale_1]] - `defines` [EXTRACTED]
 - [[to_local_1]] - `defines` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

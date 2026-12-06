@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 27"
-location: "L91"
+community: "Community 138"
+location: "L526"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_138
 ---
 
 # knots
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:91)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:526](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:526)
 
 ```cpp
   std::vector<double> knots;
@@ -22,6 +22,6 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:91](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `defines` [EXTRACTED]
+- [[Form]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_138

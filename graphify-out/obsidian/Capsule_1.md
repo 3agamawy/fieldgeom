@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/primitive.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 155"
-location: "L19"
+community: "Expected Edge Data"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Expected_Edge_Data
 ---
 
 # Capsule
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:19)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:69)
 
 ```cpp
-enum class Shape : std::uint8_t { Plane, Sphere, Box, Cylinder, Capsule, Cone, Torus };
+  Capsule,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `case_of` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

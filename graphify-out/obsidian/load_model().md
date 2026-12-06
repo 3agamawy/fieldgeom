@@ -1,0 +1,54 @@
+---
+source_file: "apps/fg/model.cpp"
+type: "code"
+community: "Community 165"
+location: "L83"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_165
+---
+
+# load_model()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[fgmodel.cpp]] · [apps/fg/model.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.cpp:83)
+
+```cpp
+Model load_model(api::Engine& engine, const std::string& file, const std::vector<std::string>& sets,
+                 const std::string& command, std::string& err) {
+  Model out;
+  std::unique_ptr<api::LoadJob> job;
+  if (sets.empty()) {
+    job = engine.load_file(file);
+  } else {
+    std::string text;
+    if (!edited(file, sets, command, text, out.edits, err)) return out;
+    job = engine.load(std::make_unique<io::MemorySource>(file, std::move(text)));
+  }
+  const api::JobState state = job->wait();
+  if (state != api::JobState::Succeeded) {
+    err += command + ": " +
+           (state == api::JobState::Failed ? job->failure() : std::string("cancelled")) + "\n";
+    return out;
+  }
+  out.scene = job->scene();
+  return out;
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[Engine]] - `references` [EXTRACTED]
+- [[LoadJob]] - `references` [INFERRED]
+- [[Model_3]] - `references` [EXTRACTED]
+- [[edited()]] - `calls` [EXTRACTED]
+- [[features()]] - `calls` [INFERRED]
+- [[fgmodel.cpp]] - `contains` [EXTRACTED]
+- [[probe()_1]] - `calls` [INFERRED]
+- [[string_26]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_165

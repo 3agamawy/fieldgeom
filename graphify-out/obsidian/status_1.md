@@ -1,29 +1,34 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 141"
-location: "L53"
+community: "Community 113"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_113
 ---
 
-# status
+# Status
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:53)
+`fg::eval::Status` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:26)
 
 ```cpp
-  Vec3 gradient;             // gradient of the winning leaf, in world axes
-  PatchId patch;             // the winning leaf and which of its faces
-  Status status = Status::Unknown;
+enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_1]] - `defines` [EXTRACTED]
+- [[BoundOnly]] - `case_of` [EXTRACTED]
+- [[Certified]] - `case_of` [EXTRACTED]
+- [[Closest]] - `references` [EXTRACTED]
+- [[Sample_1]] - `references` [EXTRACTED]
+- [[Unknown_2]] - `case_of` [EXTRACTED]
+- [[evaluator.h]] - `contains` [EXTRACTED]
+- [[put()_1]] - `references` [EXTRACTED]
+- [[to_string()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_113

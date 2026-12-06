@@ -1,52 +1,58 @@
 ---
 type: community
-members: 30
+members: 35
 ---
 
 # Diagnostics Test Helpers
 
-**Members:** 30 nodes
+**Members:** 35 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[part21_test.cpp|tests/part21_test.cpp]]: 11
+- [[reference.cpp|src/eval/reference.cpp]]: 20
+- [[evaluator.h|include/fieldgeom/eval/evaluator.h]]: 6
 - names from outside the repository: 2
 <!-- context:end -->
 
 ## Members
-- [[dot-entire()]] - code - include/fieldgeom/core/interval.h
-- [[Detail]] - code - include/fieldgeom/eval/evaluator.h
-- [[Scratch]] - code - src/eval/reference.cpp
-- [[Slot_1]] - code - src/eval/reference.cpp
-- [[at_point]] - code - src/eval/reference.cpp
-- [[closest_4]] - code - include/fieldgeom/eval/evaluator.h
-- [[distance_4]] - code - include/fieldgeom/eval/evaluator.h
-- [[evaluate()]] - code - src/eval/reference.cpp
-- [[evaluate_with()]] - code - src/eval/reference.cpp
-- [[f_1]] - code - src/eval/reference.cpp
-- [[field]] - code - include/fieldgeom/eval/evaluator.h
-- [[field_range()]] - code - src/eval/reference.cpp
-- [[flipped]] - code - src/eval/reference.cpp
-- [[has_closest_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[lower_ok_2]] - code - src/eval/reference.cpp
-- [[max_of()]] - code - src/eval/reference.cpp
-- [[min_of()]] - code - src/eval/reference.cpp
-- [[neg_of()]] - code - src/eval/reference.cpp
-- [[offset_of()]] - code - src/eval/reference.cpp
-- [[over_box]] - code - src/eval/reference.cpp
-- [[reference.cpp]] - code - src/eval/reference.cpp
-- [[run()_3]] - code - src/eval/reference.cpp
-- [[sample_9]] - code - include/fieldgeom/eval/evaluator.h
-- [[samples_2]] - code - src/eval/reference.cpp
-- [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_18]] - code
-- [[upper_ok_2]] - code - src/eval/reference.cpp
-- [[vector_33]] - code
-- [[winner]] - code - src/eval/reference.cpp
-- [[witness()]] - code - src/eval/reference.cpp
+- [[FaceSetData]] - code - src/brep/face_set_data.h
+- [[Node_1]] - code - src/brep/face_set_data.h
+- [[PEdge]] - code - src/brep/face_set_data.h
+- [[PVertex]] - code - src/brep/face_set_data.h
+- [[TrimUse]] - code - src/brep/face_set_data.h
+- [[along]] - code - src/brep/face_set_data.h
+- [[box_9]] - code - src/brep/face_set_data.h
+- [[boxes]] - code - src/brep/face_set_data.h
+- [[child_1]] - code - src/brep/face_set_data.h
+- [[count_2]] - code - src/brep/face_set_data.h
+- [[decided]] - code - src/brep/face_set_data.h
+- [[edge_3]] - code - src/brep/face_set_data.h
+- [[edges_5]] - code - src/brep/face_set_data.h
+- [[exact_3]] - code - src/brep/face_set_data.h
+- [[face_9]] - code - src/brep/face_set_data.h
+- [[faces_8]] - code - src/brep/face_set_data.h
+- [[first_1]] - code - src/brep/face_set_data.h
+- [[flip]] - code - src/brep/face_set_data.h
+- [[info_2]] - code - src/brep/face_set_data.h
+- [[nodes]] - code - src/brep/face_set_data.h
+- [[normal_2]] - code - src/brep/face_set_data.h
+- [[of_model]] - code - src/brep/face_set_data.h
+- [[order]] - code - src/brep/face_set_data.h
+- [[point_5]] - code - src/brep/face_set_data.h
+- [[reach_2]] - code - src/brep/face_set_data.h
+- [[seam]] - code - src/brep/face_set_data.h
+- [[slack]] - code - src/brep/face_set_data.h
+- [[st_1]] - code - src/brep/face_set_data.h
+- [[uint32_t_23]] - code
+- [[uint8_t_3]] - code
+- [[uses_1]] - code - src/brep/face_set_data.h
+- [[v0_2]] - code - src/brep/face_set_data.h
+- [[v1_2]] - code - src/brep/face_set_data.h
+- [[vector_35]] - code
+- [[vertices_3]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,24 +62,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 7 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 3 edges to [[_COMMUNITY_Community 128]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Edge Tessellation]]
+- 4 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
 
 ## Top bridge nodes
-- [[reference.cpp]] - degree 19, connects to 5 communities
-- [[evaluate_with()]] - degree 14, connects to 5 communities
-- [[Detail]] - degree 11, connects to 4 communities
-- [[evaluate()]] - degree 7, connects to 4 communities
-- [[dot-entire()]] - degree 8, connects to 3 communities
+- [[FaceSetData]] - degree 20, connects to 3 communities
+- [[PEdge]] - degree 13, connects to 3 communities
+- [[PVertex]] - degree 7, connects to 3 communities
+- [[TrimUse]] - degree 6, connects to 3 communities
+- [[Node_1]] - degree 8, connects to 2 communities

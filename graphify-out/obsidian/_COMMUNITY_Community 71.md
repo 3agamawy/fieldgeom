@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Community 71
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Share()]] - code - src/api/engine.cpp
-- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
-- [[dot-cancelled()_1]] - code - src/api/engine.cpp
-- [[dot-cancelled()_3]] - code - src/core/job.cpp
-- [[dot-import()_2]] - code - tests/api_test.cpp
-- [[dot-report()]] - code - include/fieldgeom/core/job.h
-- [[dot-report()_3]] - code - src/core/job.cpp
-- [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
-- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
-- [[JobContext]] - code - include/fieldgeom/core/job.h
-- [[NullJobContext]] - code - src/core/job.cpp
-- [[Share]] - code - src/api/engine.cpp
-- [[build_scene()]] - code - src/api/scene.cpp
-- [[from_]] - code - src/api/engine.cpp
-- [[job.cpp]] - code - src/core/job.cpp
-- [[null_job_context()]] - code - src/core/job.cpp
-- [[shape_scene()]] - code - src/api/scene.cpp
-- [[shared_ptr_10]] - code
-- [[string_view_23]] - code
-- [[string_view_24]] - code
-- [[to_]] - code - src/api/engine.cpp
+- [[Axis_2]] - code - include/fieldgeom/graph/feature.h
+- [[DatumKind]] - code - include/fieldgeom/graph/feature.h
+- [[Features_7]] - code
+- [[Found_3]] - code
+- [[Frame_7]] - code - include/fieldgeom/graph/feature.h
+- [[Plane_5]] - code - include/fieldgeom/graph/feature.h
+- [[Point_7]] - code - include/fieldgeom/graph/feature.h
+- [[count_references()]] - code - src/graph/feature.cpp
+- [[datum_arg_count()]] - code - src/graph/feature.cpp
+- [[datum_name()]] - code - src/graph/feature.cpp
+- [[error()_1]] - code - src/graph/feature.cpp
+- [[expect_name()]] - code - src/graph/feature.cpp
+- [[expect_of()]] - code - src/graph/feature.cpp
+- [[feature.cpp]] - code - src/graph/feature.cpp
+- [[found_name()]] - code - src/graph/feature.cpp
+- [[kind_rule()]] - code - src/graph/feature.cpp
+- [[owner_of()]] - code - src/graph/feature.cpp
+- [[reaches()]] - code - src/graph/feature.cpp
+- [[relation_name()]] - code - src/graph/feature.cpp
+- [[resolve()]] - code - src/graph/feature.cpp
+- [[string_54]] - code
+- [[string_view_25]] - code
+- [[uint64_t_27]] - code
+- [[validate()]] - code - src/graph/feature.cpp
+- [[vector_52]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,29 +48,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 161]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Census State]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_STEP Attribute Names]]
+- 2 edges to [[_COMMUNITY_Byte Sources]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Web Stack Licences]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 27, connects to 13 communities
-- [[dot-import()_2]] - degree 9, connects to 4 communities
-- [[build_scene()]] - degree 6, connects to 4 communities
-- [[shape_scene()]] - degree 10, connects to 3 communities
-- [[Share]] - degree 7, connects to 2 communities
+- [[feature.cpp]] - degree 24, connects to 9 communities
+- [[validate()]] - degree 13, connects to 5 communities
+- [[resolve()]] - degree 7, connects to 3 communities
+- [[relation_name()]] - degree 6, connects to 3 communities
+- [[DatumKind]] - degree 8, connects to 2 communities

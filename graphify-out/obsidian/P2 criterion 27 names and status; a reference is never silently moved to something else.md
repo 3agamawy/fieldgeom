@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 99"
+community: "Community 23"
 location: "L222"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_23
 ---
 
 # P2 criterion 27: names and status; a reference is never silently moved to something else
@@ -23,6 +23,8 @@ Open in VS Code: [docs/specs/P2.md:222](vscode://file/C:/Users/3agamawy/fieldgeo
 <!-- context:end -->
 
 ## Connections
+- [[Criterion 27 passes waiting, missing and not found as stated; wall still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess]] - `references` [EXTRACTED]
+- [[L6 a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face]] - `references` [EXTRACTED]
 - [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_99
+#graphify/concept #graphify/EXTRACTED #community/Community_23

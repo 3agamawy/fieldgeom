@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 133"
 location: "L76"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Generator_Geometry
+  - community/Community_133
 ---
 
 # cone_value()
@@ -45,4 +45,4 @@ S cone_value(double r1, double r2, double h, const S& x, const S& y, const S& z)
 - [[sqrt()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/INFERRED #community/Community_133

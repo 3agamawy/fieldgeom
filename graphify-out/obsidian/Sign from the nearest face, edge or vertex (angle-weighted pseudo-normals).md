@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L369"
+community: "Exchange-File Records"
+location: "L370"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)
@@ -27,7 +27,7 @@ tags:
 > around the axis an odd number of times. The check against real files found this case (fixture
 > `cone_bare_apex.stp`).
 
-Open in VS Code: [docs/ARCHITECTURE.md:369](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:369)
+Open in VS Code: [docs/ARCHITECTURE.md:370](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:370)
 
 Groups it belongs to:
 
@@ -46,4 +46,4 @@ Groups it belongs to:
 - [[The outward normal at the closest point decides inside or outside; at a corner the two faces' normals are added]] - `semantically_similar_to` [INFERRED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

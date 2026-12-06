@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 41"
+community: "Community 18"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_18
 ---
 
 # compose()
@@ -27,8 +27,8 @@ def compose(a, b):
 - [[The transform first b, then a.]] - `rationale_for` [EXTRACTED]
 - [[expand()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
+- [[place()]] - `calls` [EXTRACTED]
 - [[rotate()]] - `calls` [EXTRACTED]
-- [[to_world()]] - `calls` [EXTRACTED]
+- [[to_world()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_18

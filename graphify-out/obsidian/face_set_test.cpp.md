@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 79"
+community: "Damage Records"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Damage_Records
 ---
 
 # face_set_test.cpp
@@ -18,11 +18,11 @@ File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/f
 
 Recent commits:
 
-- 2026-12-05 · `f36c6c3` · brep: a ray is given up beside a face's edge as well as on it
-- 2026-12-05 · `4b9f580` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `dd8be2a` · brep: a face set carries the content id of its solid
-- 2026-12-05 · `e9e2cf0` · brep: a face on a B-spline surface is bounded by the surface's box
-- 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-05 · `f36c6c37` · brep: a ray is given up beside a face's edge as well as on it
+- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-05 · `dd8be2a6` · brep: a face set carries the content id of its solid
+- 2026-12-05 · `e9e2cf01` · brep: a face on a B-spline surface is bounded by the surface's box
+- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
 
@@ -1032,11 +1032,11 @@ Opening comment:
 
 ## Connections
 - [[Loaded]] - `contains` [EXTRACTED]
-- [[TEST()_17]] - `contains` [EXTRACTED]
+- [[TEST()_21]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[at()]] - `contains` [EXTRACTED]
+- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
-- [[check.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -1048,13 +1048,13 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[loaded()]] - `contains` [EXTRACTED]
 - [[magnitude()]] - `contains` [EXTRACTED]
-- [[map_3]] - `imports` [EXTRACTED]
+- [[map_5]] - `imports` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[refit_edges()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

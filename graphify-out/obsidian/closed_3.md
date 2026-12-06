@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "View Page Builder"
-location: "L36"
+community: "Community 68"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_68
 ---
 
 # closed
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.h]] · [include/fieldgeom/brep/check.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:36)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:29)
 
 ```cpp
-  std::uint32_t misoriented_edges = 0;  // used twice in the same direction
-  std::uint32_t incomplete_faces = 0;   // faces whose boundary could not be read in full
-  bool closed = false;                  // none of the defects above
+  std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
+  std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
+  bool closed = false;           // every shell is closed, so inside and outside exist
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShellCheck]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_68

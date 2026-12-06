@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 133"
-location: "L39"
+community: "Community 10"
+location: "L686"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_10
 ---
 
 # at
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:39)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:686](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:686)
 
 ```cpp
-  char axis = 'x';                    // the model axis the plane is at right angles to
-  double at = 0.0;                    // where it cuts that axis, mm
+  std::uint64_t at;  // the instance that reports it. 0: the curve
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slice]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_10

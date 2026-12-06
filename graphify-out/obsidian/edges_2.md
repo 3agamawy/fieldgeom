@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 56"
-location: "L25"
+community: "Community 126"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_126
 ---
 
 # edges
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:25)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:86)
 
 ```cpp
-  double chord_tolerance = 0.0;       // mm: curved edges are drawn within this of the curve
-  std::uint64_t edges = 0;            // of all parts, each counted once
+  std::vector<XEdge> edges;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ViewStats]] - `defines` [EXTRACTED]
+- [[XPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_126

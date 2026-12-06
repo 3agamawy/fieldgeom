@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w09-gpu-generations.html"
 type: "rationale"
-community: "Reader Core"
+community: "Community 7"
 location: "L76"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # For 1M points the copy over PCIe is a large share of GPU time, so keeping data on the GPU matters as much as the chip
@@ -33,4 +33,4 @@ draw();
 - [[The API is batch-first arrays in, arrays out]] - `conceptually_related_to` [INFERRED]
 - [[interactivesw09-gpu-generations.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Reader_Core
+#graphify/rationale #graphify/INFERRED #community/Community_7

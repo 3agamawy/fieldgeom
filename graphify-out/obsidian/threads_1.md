@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 35"
-location: "L36"
+community: "Community 80"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_80
 ---
 
 # threads
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:36)
+in [[engine.cpp]] · [src/api/engine.cpp:170](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:170)
 
 ```cpp
-  // Threads a batch of points is split over. No result depends on this number. The backend, the
-  // memory limit and the seed arrive with their phases.
   unsigned threads = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EngineConfig]] - `defines` [EXTRACTED]
+- [[EvalJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_80

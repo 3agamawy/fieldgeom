@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[NearestFace]] - code - tests/brep_support.h
-- [[distance_3]] - code - tests/brep_support.h
-- [[face_10]] - code - tests/brep_support.h
-- [[nearest_face()]] - code - tests/brep_support.h
-- [[other_1]] - code - tests/brep_support.h
+- [[dot-finish()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-flush()]] - code - src/brep/face_set_build.cpp
+- [[FaceSet_4]] - code
+- [[FaceSetbuild()]] - code - src/brep/face_set_build.cpp
+- [[shared_ptr_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Core Unit Tests]]
+- 5 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
 
 ## Top bridge nodes
-- [[nearest_face()]] - degree 5, connects to 4 communities
-- [[NearestFace]] - degree 6, connects to 2 communities
+- [[FaceSetbuild()]] - degree 12, connects to 7 communities
+- [[dot-finish()_1]] - degree 4, connects to 2 communities
+- [[dot-flush()]] - degree 3, connects to 1 community

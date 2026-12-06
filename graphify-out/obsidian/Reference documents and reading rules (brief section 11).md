@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 17"
+community: "Community 0"
 location: "L129"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_0
 ---
 
 # Reference documents and reading rules (brief section 11)
@@ -48,4 +48,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:129](vscode://file/C:/Users/3agamawy/fie
 - [[Van Hook 1986 Real-time shaded NC milling display (not retrieved)]] - `cites` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_17
+#graphify/concept #graphify/EXTRACTED #community/Community_0

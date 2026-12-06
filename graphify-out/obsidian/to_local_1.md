@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 40"
+community: "B-rep Topology Types"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/B-rep_Topology_Types
 ---
 
 # to_local
@@ -25,4 +25,4 @@ in [[compile.cpp]] · [src/compile/compile.cpp:77](vscode://file/C:/Users/3agama
 - [[Context_1]] - `defines` [EXTRACTED]
 - [[plain_field()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

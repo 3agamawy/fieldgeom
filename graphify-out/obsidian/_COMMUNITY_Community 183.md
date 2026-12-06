@@ -14,9 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Range]] - code - include/fieldgeom/eval/evaluator.h
-- [[hi_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[lo_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[As built in step 2 the volume of a bound-only face is one box]] - concept - docs/ARCHITECTURE.md
+- [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - rationale - docs/DECISIONS.md
+- [[F2 a face on a surface of revolution or extrusion gets no box; its solid has no answer and face_set.unbounded says so]] - rationale - docs/DECISIONS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[Range]] - degree 4, connects to 2 communities
+- [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - degree 3, connects to 1 community

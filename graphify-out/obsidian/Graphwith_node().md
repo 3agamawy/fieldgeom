@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 34"
+community: "Community 46"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_46
 ---
 
 # Graph::with_node()
@@ -31,7 +31,7 @@ Graph Graph::with_node(const Node& node) const {
 
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
-- [[Node_6]] - `references` [EXTRACTED]
+- [[Node_11]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_46

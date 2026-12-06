@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 31"
+community: "Community 5"
 location: "L24"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_31
+  - community/Community_5
 ---
 
 # CPU float64 reference first; the GPU must match it within the stated bound
@@ -34,4 +34,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:24](vscode://file/C:/Users/3agamawy/fiel
 - [[Step 4 GPU speed check at equal error bound]] - `references` [INFERRED]
 - [[float64 runs at 132 of the float32 rate on the GTX 1080]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_31
+#graphify/rationale #graphify/INFERRED #community/Community_5

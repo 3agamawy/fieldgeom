@@ -18,7 +18,7 @@ File [src/step/schema.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/sc
 
 Recent commits:
 
-- 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 > [!abstract]- Full source (166 lines)
 > ```cpp
@@ -194,7 +194,7 @@ Recent commits:
 ## Connections
 - [[dot-attr()]] - `contains` [EXTRACTED]
 - [[dot-classify()_1]] - `contains` [EXTRACTED]
-- [[dot-find()_3]] - `contains` [EXTRACTED]
+- [[dot-find()_4]] - `contains` [EXTRACTED]
 - [[dot-offset()]] - `contains` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[RawClass]] - `contains` [EXTRACTED]

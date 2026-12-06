@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 172
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Answer]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[Outcome]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[Q Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[Source Nodes]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[Tally_1]] - code - tests/solid_leaf_test.cpp
+- [[certified_1]] - code - tests/solid_leaf_test.cpp
+- [[failures]] - code - tests/solid_leaf_test.cpp
+- [[points_2]] - code - tests/solid_leaf_test.cpp
+- [[twin_certified]] - code - tests/solid_leaf_test.cpp
+- [[widest]] - code - tests/solid_leaf_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +27,10 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_172
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+
+## Top bridge nodes
+- [[Tally_1]] - degree 7, connects to 2 communities

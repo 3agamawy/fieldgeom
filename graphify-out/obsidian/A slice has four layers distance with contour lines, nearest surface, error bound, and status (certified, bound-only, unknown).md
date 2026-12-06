@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 99"
+community: "Community 109"
 location: "L419"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_109
 ---
 
 # A slice has four layers: distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown)
@@ -48,4 +48,4 @@ function paintSlice(s, layer) {
 ## Connections
 - [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_99
+#graphify/concept #graphify/EXTRACTED #community/Community_109

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Importer Registry Tests"
-location: "L522"
+community: "Community 36"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Importer_Registry_Tests
+  - community/Community_36
 ---
 
 # same_sense
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:522](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:522)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:129)
 
 ```cpp
-  bool same_sense;
+  bool same_sense = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Form]] - `defines` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Importer_Registry_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_36

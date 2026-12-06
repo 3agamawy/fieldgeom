@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 138
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
-- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
-- [[bound_only]] - code - include/fieldgeom/brep/face_set.h
-- [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
-- [[closed_1]] - code - include/fieldgeom/brep/face_set.h
-- [[exact_2]] - code - include/fieldgeom/brep/face_set.h
-- [[faces_2]] - code - include/fieldgeom/brep/face_set.h
-- [[id_3]] - code - include/fieldgeom/brep/face_set.h
-- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
-- [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
-- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
+- [[Form]] - code - tests/spline_test.cpp
+- [[basis()]] - code - tests/spline_test.cpp
+- [[degree]] - code - tests/spline_test.cpp
+- [[knots]] - code - tests/spline_test.cpp
+- [[name_9]] - code - tests/spline_test.cpp
+- [[points_1]] - code - tests/spline_test.cpp
+- [[same_sense]] - code - tests/spline_test.cpp
+- [[size_t_6]] - code
+- [[t0]] - code - tests/spline_test.cpp
+- [[t1]] - code - tests/spline_test.cpp
+- [[uint32_t_13]] - code
+- [[weights]] - code - tests/spline_test.cpp
+- [[written_1]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Edge Tessellation]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[FaceSetInfo]] - degree 15, connects to 5 communities
-- [[FaceSetinfo()]] - degree 3, connects to 1 community
+- [[basis()]] - degree 7, connects to 3 communities
+- [[Form]] - degree 13, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
+community: "Community 30"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - community/Community_30
 ---
 
 # .Classifier()
@@ -26,4 +26,4 @@ in [[graph.cpp]] · [src/graph/graph.cpp:112](vscode://file/C:/Users/3agamawy/fi
 - [[Graph]] - `references` [EXTRACTED]
 - [[Graphclassify()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,56 +1,59 @@
 ---
 type: community
-members: 34
+members: 37
 ---
 
 # CLI Tests
 
-**Members:** 34 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 29
-- [[cli_test.cpp|tests/cli_test.cpp]]: 20
+- [[engine.cpp|src/api/engine.cpp]]: 18
+- names from outside the repository: 5
 <!-- context:end -->
 
 ## Members
-- [[dot-fail()_3]] - code - src/api/engine.cpp
-- [[Core]] - code
-- [[Enginecreate()]] - code - src/api/engine.cpp
-- [[Engineevaluate()]] - code - src/api/engine.cpp
-- [[Engineimport_file()]] - code - src/api/engine.cpp
-- [[Engineload_file()]] - code - src/api/engine.cpp
-- [[EvalJobEvalJob()]] - code - src/api/engine.cpp
-- [[EvalJobImpl]] - code - src/api/engine.cpp
-- [[ImportJobImpl]] - code - src/api/engine.cpp
-- [[ImportJobImportJob()]] - code - src/api/engine.cpp
-- [[ImporterRegistryadd()]] - code - src/api/engine.cpp
-- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
-- [[Jobfailure()]] - code - src/api/engine.cpp
-- [[LoadJobImpl]] - code - src/api/engine.cpp
-- [[LoadJobLoadJob()]] - code - src/api/engine.cpp
-- [[LoadJobscene()]] - code - src/api/engine.cpp
-- [[Scene_6]] - code
-- [[atomic_2]] - concept
-- [[engine.cpp]] - code - src/api/engine.cpp
-- [[exception]] - concept
-- [[mutex_2]] - concept
-- [[options_2]] - code - src/api/engine.cpp
-- [[points_5]] - code - src/api/engine.cpp
-- [[result_2]] - code - src/api/engine.cpp
-- [[samples_1]] - code - src/api/engine.cpp
-- [[scene_7]] - code - src/api/engine.cpp
-- [[scene_8]] - code - src/api/engine.cpp
-- [[shared_ptr_6]] - code
-- [[source_5]] - code - src/api/engine.cpp
-- [[source_6]] - code - src/api/engine.cpp
-- [[string_27]] - code
-- [[threads]] - code - src/api/engine.cpp
-- [[unique_ptr_2]] - code
-- [[vector_28]] - code
+- [[Closest]] - code - include/fieldgeom/query/query.h
+- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
+- [[Face_7]] - code
+- [[Named]] - code - apps/fg/probe.cpp
+- [[Node_7]] - code
+- [[Sample_6]] - code
+- [[Scene_7]] - code
+- [[closest_point()]] - code - src/query/query.cpp
+- [[distance_3]] - code - include/fieldgeom/query/query.h
+- [[error_bound_1]] - code - include/fieldgeom/query/query.h
+- [[face_6]] - code - apps/fg/probe.cpp
+- [[feature_2]] - code - apps/fg/probe.cpp
+- [[found_2]] - code - include/fieldgeom/query/query.h
+- [[info_1]] - code - apps/fg/probe.cpp
+- [[name()_1]] - code - apps/fg/probe.cpp
+- [[node_8]] - code - apps/fg/probe.cpp
+- [[number()_2]] - code - apps/fg/probe.cpp
+- [[occurrence_1]] - code - apps/fg/probe.cpp
+- [[optional_1]] - concept
+- [[owner_2]] - code - apps/fg/probe.cpp
+- [[part_3]] - code - apps/fg/probe.cpp
+- [[patch_2]] - code - include/fieldgeom/query/query.h
+- [[point_3]] - code - include/fieldgeom/query/query.h
+- [[point_error]] - code - include/fieldgeom/query/query.h
+- [[probe()_1]] - code - apps/fg/probe.cpp
+- [[probe.cpp]] - code - apps/fg/probe.cpp
+- [[read_points()]] - code - apps/fg/probe.cpp
+- [[side_of()]] - code - apps/fg/probe.cpp
+- [[status_5]] - code - include/fieldgeom/query/query.h
+- [[string_32]] - code
+- [[string_view_18]] - code
+- [[surface_4]] - code - apps/fg/probe.cpp
+- [[text_of()_1]] - code - apps/fg/probe.cpp
+- [[vector_31]] - code
+- [[vector()_1]] - code - apps/fg/probe.cpp
+- [[write_json()]] - code - apps/fg/probe.cpp
+- [[write_text()]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,26 +63,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 35]]
-- 10 edges to [[_COMMUNITY_Community 60]]
-- 10 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 7 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Core Unit Tests]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 8 edges to [[_COMMUNITY_Community 43]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Edge Tessellation]]
+- 2 edges to [[_COMMUNITY_Community 113]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
-- [[engine.cpp]] - degree 38, connects to 9 communities
-- [[EvalJobImpl]] - degree 14, connects to 4 communities
-- [[Engineevaluate()]] - degree 9, connects to 4 communities
-- [[dot-fail()_3]] - degree 8, connects to 4 communities
-- [[Engineload_file()]] - degree 8, connects to 3 communities
+- [[probe.cpp]] - degree 24, connects to 6 communities
+- [[probe()_1]] - degree 12, connects to 5 communities
+- [[Named]] - degree 17, connects to 4 communities
+- [[closest_point()]] - degree 6, connects to 4 communities
+- [[Closest]] - degree 14, connects to 3 communities

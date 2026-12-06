@@ -1,29 +1,27 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "B-spline Forms"
-location: "L100"
+community: "Community 72"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_72
 ---
 
-# exact
+# Exact
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:100)
+in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:14](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:14)
 
 ```cpp
-  std::vector<PFace> faces;             // in the order of the solid's shells
-  std::vector<std::uint32_t> of_model;  // Model::faces index -> faces index, or kNoIndex
-  std::vector<std::uint32_t> exact;     // the faces that are evaluated
+enum class DistanceKind : std::uint8_t { Exact, LowerBound, Unknown };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[DistanceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_72

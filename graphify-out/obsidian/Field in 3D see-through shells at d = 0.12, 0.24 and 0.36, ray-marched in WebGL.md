@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w05-plate-3d.html"
 type: "concept"
-community: "Reader Core"
+community: "Community 7"
 location: "L42"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # Field in 3D: see-through shells at d = 0.12, 0.24 and 0.36, ray-marched in WebGL
@@ -29,4 +29,4 @@ void shell(inout vec4 acc,vec3 p,vec3 rd,float dp,float d,float lv,float k){
 - [[imgplate-3d.png]] - `references` [EXTRACTED]
 - [[interactivesw05-plate-3d.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_Core
+#graphify/concept #graphify/EXTRACTED #community/Community_7

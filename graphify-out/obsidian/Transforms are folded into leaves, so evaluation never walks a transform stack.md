@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 13"
-location: "L587"
+community: "Exchange-File Records"
+location: "L588"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Exchange-File_Records
 ---
 
 # Transforms are folded into leaves, so evaluation never walks a transform stack
@@ -52,10 +52,10 @@ tags:
 > }  // namespace fg::compile
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:588](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:588)
+Open in VS Code: [docs/ARCHITECTURE.md:589](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:589)
 <!-- context:end -->
 
 ## Connections
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_13
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

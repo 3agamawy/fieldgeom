@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Assembly Reader"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Assembly_Reader
 ---
 
 # Tri
@@ -42,4 +42,4 @@ enum class Tri : std::uint8_t { No, Yes, Maybe };
 - [[on_stretch()]] - `references` [EXTRACTED]
 - [[positive()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

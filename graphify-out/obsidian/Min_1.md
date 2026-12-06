@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 57"
-location: "L34"
+community: "Community 107"
+location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_107
 ---
 
 # min
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:34)
+in [[report_test.cpp]] · [tests/report_test.cpp:235](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:235)
 
 ```cpp
-  Vec3 min;
+  fg::Vec3 min{1e300, 1e300, 1e300};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `defines` [EXTRACTED]
+- [[Box_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_107

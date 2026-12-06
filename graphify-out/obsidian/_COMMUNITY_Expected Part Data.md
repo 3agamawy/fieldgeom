@@ -1,42 +1,47 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Expected Part Data
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[reader_test.cpp|tests/reader_test.cpp]]: 15
+- names from outside the repository: 15
+- [[report_test.cpp|tests/report_test.cpp]]: 6
 <!-- context:end -->
 
 ## Members
-- [[AModelWithoutSolidsHasNoBox]] - code
-- [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - code
-- [[IsWhatInspectPrints]] - code
-- [[NamesTheFileWithoutItsFolders]] - code
-- [[NothingInAStringCanEndAScriptBlock]] - code
-- [[NumbersAreShortAndReadBackExactly]] - code
-- [[Report]] - code
-- [[StringsAreEscaped]] - code
-- [[TEST()_18]] - code - tests/report_test.cpp
-- [[TEST_P()]] - code - tests/report_test.cpp
-- [[TextThatIsNotUtf8IsReplaced]] - code
-- [[TheLayoutIsFixed]] - code
-- [[TheTextFormSaysTheSame]] - code
-- [[TheTotalBoxHoldsEveryPlacedPart]] - code
-- [[model_names()]] - code - tests/report_test.cpp
-- [[path_7]] - code
-- [[read_file()_4]] - code - tests/report_test.cpp
-- [[read_model()]] - code - tests/report_test.cpp
-- [[string_43]] - code
-- [[update_wanted()_1]] - code - tests/report_test.cpp
-- [[vector_48]] - code
+- [[dot-Builder()]] - code - src/api/scene.cpp
+- [[dot-at()]] - code - src/api/scene.cpp
+- [[dot-component()]] - code - src/api/scene.cpp
+- [[dot-count()_2]] - code - src/api/scene.cpp
+- [[dot-order()]] - code - src/api/scene.cpp
+- [[dot-run()_3]] - code - src/api/scene.cpp
+- [[dot-solids()]] - code - src/api/scene.cpp
+- [[dot-unite()]] - code - src/api/scene.cpp
+- [[dot-usable()]] - code - src/api/scene.cpp
+- [[Builder_1]] - code - src/api/scene.cpp
+- [[F8 what an assembly gets wrong is reported, not dropped in silence]] - rationale - docs/DECISIONS.md
+- [[Scene_10]] - code
+- [[add_capped()]] - code - src/api/scene.cpp
+- [[describe()_3]] - code - src/api/scene.cpp
+- [[occurrence()]] - code - src/api/scene.cpp
+- [[part_nodes_]] - code - src/api/scene.cpp
+- [[part_used_]] - code - src/api/scene.cpp
+- [[path_text()]] - code - src/api/scene.cpp
+- [[placed_]] - code - src/api/scene.cpp
+- [[rank_]] - code - src/api/scene.cpp
+- [[resources()]] - code - src/api/scene.cpp
+- [[string_53]] - code
+- [[uint32_t_32]] - code
+- [[uint64_t_26]] - code
+- [[vector_51]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,15 +51,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 166]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 6 edges to [[_COMMUNITY_Community 128]]
+- 5 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[TEST()_18]] - degree 16, connects to 3 communities
-- [[TEST_P()]] - degree 7, connects to 3 communities
-- [[read_model()]] - degree 6, connects to 2 communities
-- [[read_file()_4]] - degree 5, connects to 1 community
-- [[model_names()]] - degree 4, connects to 1 community
+- [[Builder_1]] - degree 21, connects to 3 communities
+- [[describe()_3]] - degree 4, connects to 3 communities
+- [[dot-at()]] - degree 6, connects to 2 communities
+- [[path_text()]] - degree 5, connects to 2 communities
+- [[dot-unite()]] - degree 7, connects to 1 community

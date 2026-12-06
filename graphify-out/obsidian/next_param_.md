@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 18"
-location: "L156"
+community: "Community 30"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_30
 ---
 
 # next_param_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:156)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:158](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:158)
 
 ```cpp
   std::uint64_t next_param_ = 1;
@@ -24,4 +24,4 @@ in [[graph.h]] · [include/fieldgeom/graph/graph.h:156](vscode://file/C:/Users/3
 ## Connections
 - [[Graph]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Community 51"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_51
 ---
 
 # Report
@@ -13,10 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[features.cpp]] · [apps/fg/features.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:98)
+
+```cpp
+struct Report {
+  const api::Scene& scene;
+  const graph::Shape& shape;
+  const std::vector<std::string>& edits;
+  std::vector<feature::Status> states;
+  bool counted = false;  // the surfaces: only a shape with a field has any to count
+  feature::Coverage coverage;
+  graph::ReferenceCount references;
+};
+```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_18]] - `references` [EXTRACTED]
+- [[Coverage]] - `references` [EXTRACTED]
+- [[ReferenceCount]] - `references` [EXTRACTED]
+- [[Scene_9]] - `references` [EXTRACTED]
+- [[Shape_14]] - `references` [EXTRACTED]
+- [[Status_6]] - `references` [EXTRACTED]
+- [[counted]] - `defines` [EXTRACTED]
+- [[coverage_1]] - `defines` [EXTRACTED]
+- [[features.cpp]] - `contains` [EXTRACTED]
+- [[references]] - `defines` [EXTRACTED]
+- [[states]] - `defines` [EXTRACTED]
+- [[string_43]] - `references` [EXTRACTED]
+- [[vector_44]] - `references` [EXTRACTED]
+- [[write_json()_1]] - `references` [EXTRACTED]
+- [[write_text()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_51

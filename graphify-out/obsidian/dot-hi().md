@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 21"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Generator_Geometry
+  - community/Community_21
 ---
 
 # .hi()
@@ -29,7 +29,7 @@ tags:
 - [[FaceSetbuild()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
-- [[TEST()_5]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
 - [[above()]] - `calls` [INFERRED]
 - [[arc_between()]] - `calls` [INFERRED]
 - [[certainly_less()]] - `calls` [INFERRED]
@@ -40,12 +40,12 @@ tags:
 - [[face_box()]] - `calls` [INFERRED]
 - [[foot()_1]] - `calls` [INFERRED]
 - [[hit_face()]] - `calls` [INFERRED]
-- [[hull()_1]] - `calls` [INFERRED]
+- [[hull()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
-- [[make_stretch()]] - `calls` [INFERRED]
+- [[make_stretch()_1]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
@@ -57,8 +57,9 @@ tags:
 - [[rad()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[roots()]] - `calls` [INFERRED]
+- [[sample_leaf()]] - `calls` [INFERRED]
 - [[sign_of()]] - `calls` [INFERRED]
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/INFERRED #community/Community_21

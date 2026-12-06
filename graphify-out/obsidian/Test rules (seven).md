@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 45"
 location: "L10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_45
 ---
 
 # Test rules (seven)
@@ -47,4 +47,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:10](vscode://file/C:/Users/3agamawy/fi
 - [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_45

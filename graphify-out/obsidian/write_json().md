@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Census State"
-location: "L150"
+community: "CLI Tests"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/CLI_Tests
 ---
 
 # write_json()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:150](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:150)
+in [[probe.cpp]] · [apps/fg/probe.cpp:166](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:166)
 
 ```cpp
 void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
@@ -52,6 +52,15 @@ void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
     w.key("face").count(s.patch.face);
     w.end_object();
   }
+  if (n.feature != nullptr) {
+    w.key("feature").begin_object(true);
+    w.key("id").count(n.feature->id.v);
+    w.key("name").text(n.feature->name);
+    w.key("kind").text(n.feature->kind);
+    w.key("role").text(n.owner.role);  // empty: under the feature's maker, without a name
+    w.key("number").count(n.owner.number);
+    w.end_object();
+  }
   if (closest && closest->found) {
     w.key("closest");
     vector(w, closest->point);
@@ -64,14 +73,14 @@ void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 ## Connections
 - [[Closest]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
-- [[Sample_3]] - `references` [EXTRACTED]
-- [[Scene_2]] - `references` [EXTRACTED]
+- [[Sample_6]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[name()]] - `calls` [EXTRACTED]
+- [[name()_1]] - `calls` [EXTRACTED]
 - [[optional]] - `references` [EXTRACTED]
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[side_of()]] - `calls` [EXTRACTED]
-- [[vector()]] - `calls` [EXTRACTED]
+- [[vector()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

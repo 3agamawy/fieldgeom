@@ -1,12 +1,12 @@
 ---
 source_file: "tools/build.ps1"
 type: "code"
-community: "Exchange-File Records"
+community: "Parser Tests"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Parser_Tests
 ---
 
 # Invoke-Step()
@@ -28,4 +28,4 @@ function Invoke-Step([string]$Name, [scriptblock]$Body) {
 ## Connections
 - [[build.ps1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Parser_Tests

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 18"
-location: "L145"
+community: "Community 30"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_30
 ---
 
 # .classify()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::classify` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:145)
+`fg::graph::Graph::classify` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:147)
 
 ```cpp
   // What the field under `id` promises, by the rules of docs/ARCHITECTURE.md, section 3.2.
@@ -26,4 +26,4 @@ tags:
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_30

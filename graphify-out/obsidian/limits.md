@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 87"
+community: "Edge Tessellation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Edge_Tessellation
 ---
 
 # limits
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[graph.cpp]] - `imports` [EXTRACTED]
@@ -25,7 +26,6 @@ tags:
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.cpp]] - `imports` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[reference.cpp]] - `imports` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_87
+#graphify/concept #graphify/EXTRACTED #community/Edge_Tessellation

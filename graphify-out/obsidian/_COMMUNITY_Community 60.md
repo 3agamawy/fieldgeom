@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # Community 60
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Job()]] - code - include/fieldgeom/api/engine.h
-- [[dot-cancel()]] - code - include/fieldgeom/api/engine.h
-- [[dot-failure()]] - code - include/fieldgeom/api/engine.h
-- [[dot-operator=()]] - code - include/fieldgeom/api/engine.h
-- [[dot-progress()]] - code - include/fieldgeom/api/engine.h
-- [[dot-samples()]] - code - include/fieldgeom/api/engine.h
-- [[dot-scene()]] - code - include/fieldgeom/api/engine.h
-- [[dot-wait()]] - code - include/fieldgeom/api/engine.h
-- [[As built in step 2 the facade is interface 0.2.0 and there is no Project yet]] - concept - docs/ARCHITECTURE.md
-- [[Core_1]] - code
-- [[EvalJob]] - code - include/fieldgeom/api/engine.h
-- [[EvalJobsamples()]] - code - src/api/engine.cpp
-- [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - rationale - docs/DECISIONS.md
-- [[Job]] - code - include/fieldgeom/api/engine.h
-- [[JobJob()]] - code - src/api/engine.cpp
-- [[Jobcancel()]] - code - src/api/engine.cpp
-- [[Jobwait()]] - code - src/api/engine.cpp
-- [[LoadJob]] - code - include/fieldgeom/api/engine.h
-- [[Sample_10]] - code
-- [[cancel]] - code - src/api/engine.cpp
-- [[core_]] - code - include/fieldgeom/api/engine.h
-- [[progress]] - code - src/api/engine.cpp
-- [[span_8]] - code
+- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
+- [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
+- [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
+- [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
+- [[Json]] - code
+- [[Out]] - code - tools/gen_step_fixtures.py
+- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
+- [[argparse]] - concept
+- [[collections]] - concept
+- [[extract_ref_text.py]] - code - tools/extract_ref_text.py
+- [[fetch()]] - code - tools/fetch_refs.py
+- [[fetch_refs.py]] - code - tools/fetch_refs.py
+- [[main()_3]] - code - tools/extract_ref_text.py
+- [[main()_4]] - code - tools/fetch_refs.py
+- [[main()_5]] - code - tools/gen_step_fixtures.py
+- [[main()_6]] - code - tools/samples_census.py
+- [[os]] - concept
+- [[pathlib]] - concept
+- [[pypdf]] - concept
+- [[read_manifest()]] - code - tools/fetch_refs.py
+- [[samples_census.py]] - code - tools/samples_census.py
+- [[subprocess]] - concept
+- [[sys]] - concept
+- [[time]] - concept
+- [[urllib_error]] - concept
+- [[urllib_parse]] - concept
+- [[urllib_request]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,15 +50,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_CLI Tests]]
-- 4 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 163]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
 
 ## Top bridge nodes
-- [[Job]] - degree 17, connects to 4 communities
-- [[LoadJob]] - degree 7, connects to 3 communities
-- [[EvalJob]] - degree 6, connects to 2 communities
-- [[Jobwait()]] - degree 4, connects to 2 communities
-- [[EvalJobsamples()]] - degree 4, connects to 1 community
+- [[main()_5]] - degree 7, connects to 2 communities
+- [[sys]] - degree 6, connects to 2 communities
+- [[Out]] - degree 5, connects to 2 communities
+- [[fetch_refs.py]] - degree 12, connects to 1 community
+- [[extract_ref_text.py]] - degree 7, connects to 1 community

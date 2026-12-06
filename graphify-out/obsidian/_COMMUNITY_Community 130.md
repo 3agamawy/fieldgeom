@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 130
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Binary]] - code - include/fieldgeom/step/part21.h
-- [[Derived]] - code - include/fieldgeom/step/part21.h
-- [[Enum]] - code - include/fieldgeom/step/part21.h
-- [[Integer]] - code - include/fieldgeom/step/part21.h
-- [[List]] - code - include/fieldgeom/step/part21.h
-- [[Omitted]] - code - include/fieldgeom/step/part21.h
-- [[Other]] - code - include/fieldgeom/step/part21.h
-- [[Real]] - code - include/fieldgeom/step/part21.h
-- [[Ref]] - code - include/fieldgeom/step/part21.h
-- [[String_51]] - code - include/fieldgeom/step/part21.h
-- [[Typed]] - code - include/fieldgeom/step/part21.h
-- [[ValueKind]] - code - include/fieldgeom/step/part21.h
+- [[Loaded]] - code - tests/face_set_test.cpp
+- [[at()]] - code - tests/face_set_test.cpp
+- [[box_4]] - code - tests/face_set_test.cpp
+- [[cloud_1]] - code - tests/face_set_test.cpp
+- [[diagnostics_1]] - code - tests/face_set_test.cpp
+- [[file_1]] - code - tests/face_set_test.cpp
+- [[model_2]] - code - tests/face_set_test.cpp
+- [[program_1]] - code - tests/face_set_test.cpp
+- [[result_1]] - code - tests/face_set_test.cpp
+- [[set_1]] - code - tests/face_set_test.cpp
+- [[shared_ptr_1]] - code
+- [[string_16]] - code
+- [[tolerance]] - code - tests/face_set_test.cpp
+- [[twin_1]] - code - tests/face_set_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,8 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[ValueKind]] - degree 13, connects to 2 communities
+- [[Loaded]] - degree 24, connects to 9 communities
+- [[at()]] - degree 5, connects to 3 communities

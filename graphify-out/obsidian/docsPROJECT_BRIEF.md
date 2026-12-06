@@ -1,11 +1,11 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "document"
-community: "Exchange-File Records"
+community: "Explainer Pages"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Explainer_Pages
 ---
 
 # docs/PROJECT_BRIEF.md
@@ -17,8 +17,8 @@ File [docs/PROJECT_BRIEF.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PROJ
 
 Recent commits:
 
-- 2026-12-03 · `ce9bb12` · Adopt project brief v2 (STEP first) and archive the earlier versions
-- 2026-12-03 · `a54bf79` · Add project brief, CLAUDE.md and task list
+- 2026-12-03 · `ce9bb12c` · Adopt project brief v2 (STEP first) and archive the earlier versions
+- 2026-12-03 · `a54bf796` · Add project brief, CLAUDE.md and task list
 
 ### Full text
 
@@ -183,4 +183,4 @@ Groups it belongs to:
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/document #graphify/EXTRACTED #community/Explainer_Pages

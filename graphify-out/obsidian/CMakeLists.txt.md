@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Community 135"
+community: "Community 148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_148
 ---
 
 # CMakeLists.txt
@@ -13,23 +13,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 69 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 72 lines
 
 Recent commits:
 
-- 2026-12-05 · `bd78b52` · graph: the shape file, a graph saved as JSON and read back strictly
-- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
-- 2026-12-05 · `83c345c` · api: a scene, an import as one field with its assembly (P2 step 9)
-- 2026-12-05 · `ebc8d37` · core: SHA-256, the content hash that names stored blobs
-- 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
-- 2026-12-05 · `1e17a5f` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
-- 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
-- 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
-- 2026-12-05 · `563f9c5` · graph: the field graph with distance classes and validation
-- 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
-- and 6 earlier
+- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
+- 2026-12-05 · `83c345c0` · api: a scene, an import as one field with its assembly (P2 step 9)
+- 2026-12-05 · `ebc8d379` · core: SHA-256, the content hash that names stored blobs
+- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-05 · `1e17a5f8` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
+- 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
+- 2026-12-05 · `f6b0b014` · compile: the graph becomes leaves and a tape
+- 2026-12-05 · `563f9c52` · graph: the field graph with distance classes and validation
+- and 7 earlier
 
-> [!abstract]- Full source (69 lines)
+> [!abstract]- Full source (72 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -57,6 +57,8 @@ Recent commits:
 >   src/core/json_value.cpp
 >   src/core/sha256.cpp
 >   src/graph/graph.cpp
+>   src/graph/feature.cpp
+>   src/graph/history.cpp
 >   src/graph/shape.cpp
 >   src/prim/primitive.cpp
 >   src/brep/model.cpp
@@ -69,6 +71,7 @@ Recent commits:
 >   src/compile/compile.cpp
 >   src/eval/reference.cpp
 >   src/query/query.cpp
+>   src/feature/check.cpp
 >   src/io/source.cpp
 >   src/io/importer.cpp
 >   src/io/report.cpp
@@ -112,4 +115,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_135
+#graphify/document #graphify/EXTRACTED #community/Community_148

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 86"
-location: "L1130"
+community: "API Tests"
+location: "L1140"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_86
+  - community/API_Tests
 ---
 
 # Never fail silently is enforced by construction: an importer produces data or a Diagnostic for every entity
@@ -20,7 +20,7 @@ tags:
 >   type seen, so "what is in my files and what is unsupported" (P6) is a report, not an
 >   investigation.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1191](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1191)
+Open in VS Code: [docs/ARCHITECTURE.md:1210](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1210)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1191](vscode://file/C:/Users/3agamawy/fie
 - [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - `references` [INFERRED]
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_86
+#graphify/rationale #graphify/INFERRED #community/API_Tests

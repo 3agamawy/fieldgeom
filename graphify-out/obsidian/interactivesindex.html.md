@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/index.html"
 type: "document"
-community: "Reader Core"
+community: "Community 7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # interactives/index.html
@@ -17,7 +17,7 @@ File [docs/interactives/index.html](vscode://file/C:/Users/3agamawy/fieldgeom/do
 
 Recent commits:
 
-- 2026-12-04 · `b0815fe` · docs: interactive explainers in the README
+- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
 
 > [!abstract]- Full source (70 lines)
 > ```html
@@ -103,4 +103,4 @@ Recent commits:
 - [[Served by GitHub Pages from docs on main (docs.nojekyll)]] - `references` [EXTRACTED]
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Reader_Core
+#graphify/document #graphify/EXTRACTED #community/Community_7

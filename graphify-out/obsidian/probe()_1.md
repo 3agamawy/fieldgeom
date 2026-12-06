@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Census State"
-location: "L194"
+community: "CLI Tests"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/CLI_Tests
 ---
 
 # probe()
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:194)
+in [[probe.cpp]] · [apps/fg/probe.cpp:219](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:219)
 
 ```cpp
 int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
   const auto usage = [&](const std::string& why) {
-    err += "fg probe: " + why + "\n" + kProbeUsage;
+    err += "fg probe: " + why + "\n" + kProbeUsage + kSetUsage;
     return 1;
   };
   std::string file;
@@ -27,9 +27,13 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   bool from_file = false;
   bool json = false;
   std::vector<std::string> numbers;
+  std::vector<std::string> sets;
   for (std::size_t i = 1; i < args.size(); ++i) {
     if (args[i] == "--json") {
       json = true;
+    } else if (args[i] == "--set") {
+      if (i + 1 == args.size()) return usage("--set takes name=value");
+      sets.push_back(args[++i]);
     } else if (args[i] == "--points") {
       if (from_file || i + 1 == args.size()) return usage("--points needs one file");
       from_file = true;
@@ -59,14 +63,9 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   }
 
   const auto engine = api::Engine::create();
-  const auto load = engine->load_file(file);
-  const api::JobState loaded = load->wait();
-  if (loaded != api::JobState::Succeeded) {
-    err += "fg probe: " +
-           (loaded == api::JobState::Failed ? load->failure() : std::string("cancelled")) + "\n";
-    return 1;
-  }
-  const std::shared_ptr<const api::Scene> scene = load->scene();
+  const std::shared_ptr<const api::Scene> scene =
+      load_model(*engine, file, sets, "fg probe", err).scene;
+  if (scene == nullptr) return 1;
   // What the field cannot answer, said once, before the answers.
   for (const Diagnostic& d : scene->diagnostics.items()) {
     if (d.severity != Severity::Info) {
@@ -97,22 +96,23 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     w.begin_object();
     w.key("file").text(scene->import.file.name);
     w.key("units").text("mm");
+    w.key("sign").text("negative inside");
 ```
-*… 15 more lines: [apps/fg/probe.cpp:194-288](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:194)*
+*… 14 more lines: [apps/fg/probe.cpp:219-312](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:219)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-has_errors()]] - `calls` [INFERRED]
 - [[dot-items()]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
-- [[number()]] - `calls` [EXTRACTED]
+- [[load_model()]] - `calls` [INFERRED]
+- [[number()_2]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
-- [[string_4]] - `references` [EXTRACTED]
-- [[to_string()_2]] - `calls` [INFERRED]
-- [[vector_4]] - `references` [EXTRACTED]
+- [[run()_3]] - `calls` [INFERRED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/CLI_Tests

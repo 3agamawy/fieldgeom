@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 16"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_16
 ---
 
 # primitive.cpp
@@ -18,7 +18,7 @@ File [src/prim/primitive.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim
 
 Recent commits:
 
-- 2026-12-05 · `1a50aae` · prim: the seven primitives (P2 criterion 2)
+- 2026-12-05 · `1a50aae7` · prim: the seven primitives (P2 criterion 2)
 
 Opening comment:
 
@@ -442,19 +442,19 @@ Opening comment:
 - [[bounds()]] - `contains` [EXTRACTED]
 - [[box_foot()]] - `contains` [EXTRACTED]
 - [[capsule_foot()]] - `contains` [EXTRACTED]
-- [[check()]] - `contains` [EXTRACTED]
+- [[check()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cone_foot()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cylinder_foot()]] - `contains` [EXTRACTED]
 - [[eval()]] - `contains` [EXTRACTED]
-- [[face_count()]] - `contains` [EXTRACTED]
+- [[face_count()_1]] - `contains` [EXTRACTED]
 - [[face_name()]] - `contains` [EXTRACTED]
 - [[first_error()]] - `contains` [EXTRACTED]
 - [[foot()]] - `contains` [EXTRACTED]
 - [[initializer_list_3]] - `imports` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
-- [[name()_1]] - `contains` [EXTRACTED]
+- [[name()]] - `contains` [EXTRACTED]
 - [[number()_1]] - `contains` [EXTRACTED]
 - [[offer_cap()]] - `contains` [EXTRACTED]
 - [[param_count()]] - `contains` [EXTRACTED]
@@ -467,4 +467,4 @@ Opening comment:
 - [[sphere_foot()]] - `contains` [EXTRACTED]
 - [[torus_foot()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_16

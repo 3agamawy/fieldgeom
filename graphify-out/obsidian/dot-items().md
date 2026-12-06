@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 58"
+community: "Expected Face Loops"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_58
+  - community/Expected_Face_Loops
 ---
 
 # .items()
@@ -25,18 +25,21 @@ tags:
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
-- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[all_diagnostics()]] - `calls` [INFERRED]
 - [[all_messages()]] - `calls` [INFERRED]
-- [[codes()]] - `calls` [INFERRED]
+- [[codes()_1]] - `calls` [INFERRED]
 - [[count_at()]] - `calls` [INFERRED]
+- [[edited()]] - `calls` [INFERRED]
 - [[expect_diagnostics()]] - `calls` [INFERRED]
+- [[features()]] - `calls` [INFERRED]
 - [[first()]] - `calls` [INFERRED]
+- [[must()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 - [[write_diagnostics()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_58
+#graphify/code #graphify/INFERRED #community/Expected_Face_Loops

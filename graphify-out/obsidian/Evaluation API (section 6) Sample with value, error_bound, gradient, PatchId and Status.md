@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L599"
+community: "Community 5"
+location: "L600"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_5
 ---
 
 # Evaluation API (section 6): Sample with value, error_bound, gradient, PatchId and Status
@@ -52,7 +52,7 @@ tags:
 > }  // namespace fg::compile
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:599](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:599)
+Open in VS Code: [docs/ARCHITECTURE.md:600](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:600)
 <!-- context:end -->
 
 ## Connections
@@ -66,4 +66,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:599](vscode://file/C:/Users/3agamawy/fiel
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_5

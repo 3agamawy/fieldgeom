@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 18"
-location: "L136"
+community: "Community 51"
+location: "L138"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_18
+  - graphify/INFERRED
+  - community/Community_51
 ---
 
 # .params()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Graph::params` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:136)
+`fg::graph::Graph::params` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:138)
 
 ```cpp
   std::span<const Node> nodes() const { return nodes_; }     // in id order
@@ -25,7 +25,10 @@ tags:
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
-- [[span_2]] - `references` [EXTRACTED]
+- [[edited()]] - `calls` [INFERRED]
+- [[span_9]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `calls` [INFERRED]
+- [[write_json()_1]] - `calls` [INFERRED]
+- [[write_text()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/INFERRED #community/Community_51

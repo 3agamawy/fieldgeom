@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 45"
 location: "L68"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Assembly_Representation_Mapping
+  - community/Community_45
 ---
 
 # Expected cusp height 0.6251 um for R = 2 mm and s = 100 um
@@ -30,4 +30,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:68](vscode://file/C:/Users/3agamawy/fiel
 - [[Expected cusp height R - sqrt(R2 - (s2)2) = 0.000625097686779504 mm]] - `semantically_similar_to` [INFERRED]
 - [[M1 was the closed-form cusp test, 0.6251 um]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/INFERRED #community/Community_45

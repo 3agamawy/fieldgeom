@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L402"
+community: "Exchange-File Records"
+location: "L403"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # Checks at import: every edge used twice, Euler characteristic, outward normals
@@ -24,13 +24,13 @@ tags:
 > approximate and slow: one accelerated example in Spainhour 2026 takes about two seconds for 125,000
 > points on 14 CPU threads.
 
-Open in VS Code: [docs/ARCHITECTURE.md:403](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:403)
+Open in VS Code: [docs/ARCHITECTURE.md:404](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:404)
 <!-- context:end -->
 
 ## Connections
 - [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - `references` [EXTRACTED]
 - [[Spainhour, Whitlock, Weiss 2026 Spatially Accelerated Winding Numbers for Curved Geometry]] - `conceptually_related_to` [EXTRACTED]
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
-- [[check()_1]] - `implements` [INFERRED]
+- [[check()_2]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

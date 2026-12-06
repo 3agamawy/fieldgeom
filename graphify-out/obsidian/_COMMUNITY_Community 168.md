@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample]] - code - include/fieldgeom/prim/primitive.h
-- [[closest_3]] - code - include/fieldgeom/prim/primitive.h
-- [[face_9]] - code - include/fieldgeom/prim/primitive.h
-- [[gradient_4]] - code - include/fieldgeom/prim/primitive.h
-- [[uint32_t_11]] - code
-- [[value_5]] - code - include/fieldgeom/prim/primitive.h
+- [[Truth]] - code - tests/assembly_test.cpp
+- [[margin]] - code - tests/assembly_test.cpp
+- [[nearest_3]] - code - tests/assembly_test.cpp
+- [[second]] - code - tests/assembly_test.cpp
+- [[size_t_8]] - code
+- [[value_4]] - code - tests/assembly_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
 
 ## Top bridge nodes
-- [[Sample]] - degree 9, connects to 4 communities
+- [[Truth]] - degree 7, connects to 2 communities

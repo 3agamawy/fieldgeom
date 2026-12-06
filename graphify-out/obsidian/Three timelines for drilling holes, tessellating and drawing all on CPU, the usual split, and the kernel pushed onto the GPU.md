@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w07-brep-pipeline.html"
 type: "concept"
-community: "Reader Core"
+community: "Community 7"
 location: "L50"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # Three timelines for drilling holes, tessellating and drawing: all on CPU, the usual split, and the kernel pushed onto the GPU
@@ -26,4 +26,4 @@ const NAMES={A:['All on CPU','kernel and software rendering on the CPU'],B:['The
 - [[imgbrep-pipeline.png]] - `references` [EXTRACTED]
 - [[interactivesw07-brep-pipeline.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_Core
+#graphify/concept #graphify/EXTRACTED #community/Community_7

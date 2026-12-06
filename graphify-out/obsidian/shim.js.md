@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/shim.js"
 type: "code"
-community: "Reader Core"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # shim.js
@@ -18,7 +18,7 @@ File [docs/interactives/shim.js](vscode://file/C:/Users/3agamawy/fieldgeom/docs/
 
 Recent commits:
 
-- 2026-12-04 · `b0815fe` · docs: interactive explainers in the README
+- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
 
 > [!abstract]- Full source (19 lines)
 > ```javascript
@@ -60,4 +60,4 @@ Recent commits:
 - [[post()]] - `indirect_call` [INFERRED]
 - [[ramp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Core
+#graphify/code #graphify/EXTRACTED #community/Community_7

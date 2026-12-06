@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "JSON Writer"
+community: "Parser Tests"
 location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Parser_Tests
 ---
 
 # Interval arithmetic for bounds and culling, not sampled culling
@@ -32,4 +32,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:22](vscode://file/C:/Users/3agamawy/fiel
 - [[Snyder 1992 Interval Analysis for Computer Graphics]] - `conceptually_related_to` [EXTRACTED]
 - [[Spatial cache behind an interface (uniform octree or hash grid first)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer
+#graphify/rationale #graphify/EXTRACTED #community/Parser_Tests

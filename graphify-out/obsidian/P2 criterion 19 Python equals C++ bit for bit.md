@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Expected Geometry Checks"
+community: "Exchange-File Records"
 location: "L164"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Checks
+  - community/Exchange-File_Records
 ---
 
 # P2 criterion 19: Python equals C++ bit for bit
@@ -30,4 +30,4 @@ Open in VS Code: [docs/specs/P2.md:164](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Slimmed P2 criteria 1 to 18 and 22, no Python bindings]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Expected_Geometry_Checks
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

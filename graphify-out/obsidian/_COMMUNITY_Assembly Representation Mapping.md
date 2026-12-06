@@ -1,62 +1,61 @@
 ---
 type: community
-members: 41
+members: 43
 ---
 
 # Assembly Representation Mapping
 
-**Members:** 41 nodes
+**Members:** 43 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
-
-- [[reader_impl.h|src/step/reader_impl.h]]: 27
-- names from outside the repository: 3
 <!-- context:end -->
 
 ## Members
-- [[Brute-force reference sizes spacing 0.02 mm, 100 scenes of 200 points, 100,000 points per imported model]] - concept - docs/specs/TEST_PLAN.md
-- [[Brute-force reference surface samples are kept only where the composite field changes sign]] - concept - docs/specs/C1.md
-- [[C1 proposed pass criteria the enclosure contains the closed form, half-width 50 nm (1 nm target on the CPU), zero violations, determinism]] - concept - docs/specs/C1.md
-- [[C1 status a proposal, not approved and not due until Phase 2; the old M1 spec kept as written]] - concept - docs/specs/C1.md
-- [[C1 tests kept from the first plan]] - concept - docs/specs/TEST_PLAN.md
-- [[C1 cusp test and sweep tests]] - concept - docs/PROJECT_BRIEF.md
-- [[Expected cusp height 0.6251 um for R = 2 mm and s = 100 um]] - concept - docs/PROJECT_BRIEF.md
-- [[Expected cusp height R - sqrt(R2 - (s2)2) = 0.000625097686779504 mm]] - concept - docs/specs/C1.md
-- [[Explain in plain language before asking for a confirmation]] - rationale - docs/PROJECT_BRIEF.md
-- [[Five independent references Boolean twin, closed forms, brute force, slow in-trim, ray parity]] - rationale - docs/specs/P2.md
+- [[A C++ service, not a Python one]] - rationale - docs/ARCHITECTURE.md
+- [[A project-local .venv holding pypdf, ignored by git]] - concept - docs/ENVIRONMENT.md
+- [[Around it the facade grows to import, compile, evaluate; Python bindings; fg probe]] - concept - docs/specs/P2.md
+- [[Ask before copying third-party code or adopting a constraining licence; prefer permissive ones]] - rationale - docs/PROJECT_BRIEF.md
+- [[B3 Python packages for P2 go into the project's own .venv]] - concept - docs/OPEN_QUESTIONS.md
+- [[C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH]] - concept - CMakeLists.txt
+- [[Compiler settings C++20, warnings as errors (W4 WX permissive-), fpprecise, no fast-math]] - concept - docs/specs/M0.md
+- [[Decisions made by the user (U1 to U17)]] - concept - docs/DECISIONS.md
+- [[GoogleTest 1.18.0 (BSD-3-Clause, tests only)]] - concept - docs/DECISIONS.md
+- [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]] - rationale - tests/CMakeLists.txt
 - [[GoogleTest cases are discovered by CTest and labelled unit]] - concept - tests/CMakeLists.txt
-- [[Keep DECISIONS, OPEN_QUESTIONS and TASKS current]] - rationale - docs/PROJECT_BRIEF.md
-- [[M1 was the closed-form cusp test, 0.6251 um]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[P2 criterion 7 the sign equals the Boolean twin's at 100,000 points per model]] - concept - docs/specs/P2.md
-- [[P2 foundation Interval, primitives, graph, compile, the CPU evaluator with the witness check, probe and closest point]] - concept - docs/specs/P2.md
-- [[P2 tests by module]] - concept - docs/specs/TEST_PLAN.md
-- [[Plan first; ask about forks that are expensive to undo]] - rationale - docs/PROJECT_BRIEF.md
-- [[Process P5 each plan item gets a spec with pass criteria before it starts and a report with measured numbers when it ends]] - rationale - docs/DECISIONS.md
-- [[Property tests on random scenes of two to eight primitives]] - concept - docs/specs/C1.md
-- [[Rule 1 tests before implementation]] - rationale - docs/specs/TEST_PLAN.md
-- [[Rule 2 every tolerance is derived, not chosen]] - rationale - docs/specs/TEST_PLAN.md
-- [[Rule 3 references are independent, never the same code path]] - rationale - docs/specs/TEST_PLAN.md
-- [[Rule 4 everything random is seeded]] - rationale - docs/specs/TEST_PLAN.md
-- [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - rationale - docs/specs/TEST_PLAN.md
-- [[Small commits, one concern each]] - rationale - docs/PROJECT_BRIEF.md
-- [[Stock = base minus the union of sweeps exact inside, lower bound outside]] - concept - docs/ARCHITECTURE.md
+- [[Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Mongoose was checked and excluded (GPL version 2 or commercial)]] - concept - docs/DECISIONS.md
+- [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - concept - docs/ARCHITECTURE.md
+- [[Server-sent events, not WebSockets]] - rationale - docs/ARCHITECTURE.md
+- [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - rationale - docs/DECISIONS.md
+- [[T12 a licence report of the whole dependency tree before any npm package is adopted]] - rationale - docs/DECISIONS.md
+- [[T1 CMake 3.24 or later, Ninja, CMake presets]] - rationale - docs/DECISIONS.md
+- [[T2 MSVC is the primary compiler, clang-cl the second]] - rationale - docs/DECISIONS.md
+- [[T3 unit tests with GoogleTest, pinned by SHA-256 and downloaded at configure time]] - rationale - docs/DECISIONS.md
 - [[T4 property tests use a small in-house seeded generator]] - rationale - docs/DECISIONS.md
+- [[T6 Python bindings with nanobind]] - rationale - docs/DECISIONS.md
+- [[T7 clang-format 16 with a committed .clang-format]] - rationale - docs/DECISIONS.md
+- [[T9 dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in]] - rationale - docs/DECISIONS.md
 - [[Test layering which module may include which]] - concept - tests/CMakeLists.txt
-- [[Test rules (seven)]] - concept - docs/specs/TEST_PLAN.md
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - concept - docs/specs/TEST_PLAN.md
-- [[Tests before implementation; every claim comes from a test or benchmark that was run]] - rationale - docs/PROJECT_BRIEF.md
-- [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - concept - docs/specs/C1.md
-- [[The revolved 2D profile moves out of P2 and is built with C1 or P5, whichever comes first]] - rationale - docs/specs/P2.md
-- [[The witness check moves into P2]] - rationale - docs/specs/P2.md
-- [[U14 the C1 pass criteria are explained and confirmed before C1 starts]] - rationale - docs/DECISIONS.md
-- [[What C1 builds tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark]] - concept - docs/specs/C1.md
-- [[What an item's report contains]] - concept - docs/specs/TEST_PLAN.md
-- [[Working agreements (brief section 8)]] - concept - docs/PROJECT_BRIEF.md
-- [[specsC1]] - document - docs/specs/C1.md
-- [[specsTEST_PLAN]] - document - docs/specs/TEST_PLAN.md
+- [[Third-party components in use and planned, with their licences]] - concept - docs/DECISIONS.md
+- [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - concept - docs/ENVIRONMENT.md
+- [[Tooling decisions (T1 to T12)]] - concept - docs/DECISIONS.md
+- [[TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4)]] - concept - docs/DECISIONS.md
+- [[U13 the project's own code has no licence yet]] - rationale - docs/DECISIONS.md
+- [[U2 the names fieldgeom and fg are kept]] - rationale - docs/DECISIONS.md
+- [[U3 GoogleTest and nanobind are acceptable]] - rationale - docs/DECISIONS.md
+- [[U5 the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM]] - rationale - docs/DECISIONS.md
+- [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
+- [[U8 named parameters only; expressions in M7; angles in radians]] - rationale - docs/DECISIONS.md
+- [[U9 the platform is a web application]] - rationale - docs/DECISIONS.md
+- [[cpp-httplib (MIT, planned for the service in P4)]] - concept - docs/DECISIONS.md
+- [[docsDECISIONS]] - document - docs/DECISIONS.md
+- [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - concept - docs/DECISIONS.md
+- [[nlohmannjson (MIT, planned for the service and the project file)]] - concept - docs/DECISIONS.md
+- [[pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs)]] - concept - docs/DECISIONS.md
 - [[testsCMakeLists.txt]] - document - tests/CMakeLists.txt
 
 ## Live Query (requires Dataview plugin)
@@ -67,29 +66,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_JSON Writer]]
+- 8 edges to [[_COMMUNITY_Parser Tests]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Explainer Pages]]
+- 4 edges to [[_COMMUNITY_Community 5]]
 - 4 edges to [[_COMMUNITY_Exchange-File Records]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Reader Core]]
-- 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
-- 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 166]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 3 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[testsCMakeLists.txt]] - degree 7, connects to 5 communities
-- [[C1 cusp test and sweep tests]] - degree 9, connects to 3 communities
-- [[specsTEST_PLAN]] - degree 9, connects to 2 communities
-- [[Working agreements (brief section 8)]] - degree 8, connects to 2 communities
-- [[Test rules (seven)]] - degree 8, connects to 2 communities
+- [[Decisions made by the user (U1 to U17)]] - degree 18, connects to 7 communities
+- [[docsDECISIONS]] - degree 7, connects to 4 communities
+- [[testsCMakeLists.txt]] - degree 7, connects to 4 communities
+- [[Tooling decisions (T1 to T12)]] - degree 13, connects to 3 communities
+- [[Test layering which module may include which]] - degree 4, connects to 3 communities

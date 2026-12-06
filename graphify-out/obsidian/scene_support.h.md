@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 79"
+community: "Damage Records"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Damage_Records
 ---
 
 # scene_support.h
@@ -18,7 +18,7 @@ File [tests/scene_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/sce
 
 Recent commits:
 
-- 2026-12-05 · `f6b0b01` · compile: the graph becomes leaves and a tape
+- 2026-12-05 · `f6b0b014` · compile: the graph becomes leaves and a tape
 
 Opening comment:
 
@@ -385,10 +385,10 @@ Opening comment:
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
-- [[frame_of()]] - `contains` [EXTRACTED]
+- [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[has_kind()]] - `contains` [EXTRACTED]
-- [[is_primitive()]] - `contains` [EXTRACTED]
+- [[is_primitive()_2]] - `contains` [EXTRACTED]
 - [[kernel_sizes()]] - `contains` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
 - [[nearest()]] - `contains` [EXTRACTED]
@@ -397,12 +397,12 @@ Opening comment:
 - [[plain_value()]] - `contains` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[random_frame()_1]] - `contains` [EXTRACTED]
+- [[random_frame()]] - `contains` [EXTRACTED]
 - [[random_part()]] - `contains` [EXTRACTED]
 - [[random_scene()]] - `contains` [EXTRACTED]
 - [[random_tree()]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

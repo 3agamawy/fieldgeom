@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Expected Shell Data"
+community: "Community 41"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_41
 ---
 
 # planar_area()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.cpp]] · [src/brep/check.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:191)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:191)
 
 ```cpp
 // Twice the area enclosed by the loops of a planar face, seen from the side its normal points to.
@@ -62,11 +62,11 @@ bool planar_area(const Model& m, const Face& face, double& twice_area) {
 ## Connections
 - [[Face]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[check()_1]] - `calls` [EXTRACTED]
-- [[check.cpp]] - `contains` [EXTRACTED]
+- [[brepcheck.cpp]] - `contains` [EXTRACTED]
+- [[check()_2]] - `calls` [EXTRACTED]
 - [[dot()_2]] - `calls` [INFERRED]
-- [[is_exact()]] - `calls` [INFERRED]
+- [[is_exact()_1]] - `calls` [INFERRED]
 - [[point_at()_1]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_41

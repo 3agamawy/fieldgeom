@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L1013"
+community: "Community 8"
+location: "L1023"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Jobs: anything longer than a frame runs as a cancellable job with progress; JobContext lives in core
@@ -21,7 +21,7 @@ tags:
 > Anything that can take longer than a frame runs as a job: importing a file, building a cache,
 > extracting a mesh, a large batch of probes.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1067](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1067)
+Open in VS Code: [docs/ARCHITECTURE.md:1077](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1077)
 
 Groups it belongs to:
 
@@ -38,4 +38,4 @@ Groups it belongs to:
 - [[Results of a job do not depend on scheduling or on the number of threads]] - `references` [EXTRACTED]
 - [[Service interface (section 12.6) versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

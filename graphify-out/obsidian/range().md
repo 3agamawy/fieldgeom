@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Fixture Generator Geometry"
+community: "Community 133"
 location: "L367"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Generator_Geometry
+  - community/Community_133
 ---
 
 # range()
@@ -44,7 +44,7 @@ Interval range(Shape s, const Params& k, const IVec3& b) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Params_2]] - `references` [EXTRACTED]
-- [[Shape_5]] - `references` [EXTRACTED]
+- [[Shape_8]] - `references` [EXTRACTED]
 - [[box_value()]] - `calls` [INFERRED]
 - [[capsule_value()]] - `calls` [INFERRED]
 - [[cone_value()]] - `calls` [INFERRED]
@@ -54,4 +54,4 @@ Interval range(Shape s, const Params& k, const IVec3& b) {
 - [[sphere_value()]] - `calls` [INFERRED]
 - [[torus_value()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/INFERRED #community/Community_133

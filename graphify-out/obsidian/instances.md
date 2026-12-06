@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 5"
-location: "L92"
+community: "Real Files Tests"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Real_Files_Tests
 ---
 
 # instances
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:92)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:105)
 
 ```cpp
-  std::vector<Record> header_records;  // every entity of the header section, as written
-  std::vector<Instance> instances;     // in file order
+  std::uint64_t instances;  // 0: the text itself is damaged, so the count is not fixed
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `defines` [EXTRACTED]
+- [[XFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

@@ -2,7 +2,7 @@
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
 community: "Community 150"
-location: "L1289"
+location: "L1308"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -23,7 +23,7 @@ tags:
 > same bytes, so files can be compared as text and `diff` can report added, removed and changed nodes
 > by id. Imported data is referenced by hash and stored beside it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1349](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1349)
+Open in VS Code: [docs/ARCHITECTURE.md:1368](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1368)
 <!-- context:end -->
 
 ## Connections

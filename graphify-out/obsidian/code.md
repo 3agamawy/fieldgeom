@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 132"
-location: "L59"
+community: "Community 10"
+location: "L685"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_10
 ---
 
 # code
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:59)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:685](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:685)
 
 ```cpp
-  int code = 0;
+  const char* code;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ran]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_10

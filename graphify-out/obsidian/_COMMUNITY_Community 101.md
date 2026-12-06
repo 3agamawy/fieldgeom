@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 19
 ---
 
 # Community 101
 
-**Members:** 15 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - concept - docs/ARCHITECTURE.md
-- [[F10 queries take the compiled program, not a scene object]] - rationale - docs/DECISIONS.md
-- [[Sample_2]] - code
-- [[SliceRequest]] - code - include/fieldgeom/query/query.h
-- [[height]] - code - include/fieldgeom/query/query.h
-- [[nx]] - code - include/fieldgeom/query/query.h
-- [[ny]] - code - include/fieldgeom/query/query.h
-- [[plane]] - code - include/fieldgeom/query/query.h
-- [[probe()]] - code - src/query/query.cpp
-- [[slice()]] - code - src/query/query.cpp
-- [[slice_points()]] - code - src/query/query.cpp
-- [[span]] - code
-- [[uint32_t_1]] - code
-- [[vector_2]] - code
-- [[width]] - code - include/fieldgeom/query/query.h
+- [[Box_2]] - code - include/fieldgeom/compile/program.h
+- [[Capsule]] - code - include/fieldgeom/compile/program.h
+- [[Cone_1]] - code - include/fieldgeom/compile/program.h
+- [[Cylinder_1]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_2]] - code - include/fieldgeom/compile/program.h
+- [[Leaf]] - code - include/fieldgeom/compile/program.h
+- [[LeafKind]] - code - include/fieldgeom/compile/program.h
+- [[Plane_1]] - code - include/fieldgeom/compile/program.h
+- [[Revolve]] - code - include/fieldgeom/compile/program.h
+- [[Sphere_1]] - code - include/fieldgeom/compile/program.h
+- [[Sweep_1]] - code - include/fieldgeom/compile/program.h
+- [[Torus_1]] - code - include/fieldgeom/compile/program.h
+- [[bounds]] - code - include/fieldgeom/compile/program.h
+- [[instance_1]] - code - include/fieldgeom/compile/program.h
+- [[kind_2]] - code - include/fieldgeom/compile/program.h
+- [[params]] - code - include/fieldgeom/compile/program.h
+- [[place]] - code - include/fieldgeom/compile/program.h
+- [[resource]] - code - include/fieldgeom/compile/program.h
+- [[source]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,15 +42,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[probe()]] - degree 8, connects to 4 communities
-- [[SliceRequest]] - degree 11, connects to 3 communities
-- [[slice()]] - degree 7, connects to 2 communities
-- [[slice_points()]] - degree 5, connects to 2 communities
+- [[Leaf]] - degree 15, connects to 7 communities
+- [[LeafKind]] - degree 17, connects to 3 communities

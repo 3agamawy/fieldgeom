@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Reader"
-location: "L1334"
+community: "Community 67"
+location: "L1353"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_67
 ---
 
 # Post-processors: one per target controller behind one interface; the G-code reader is the inverse
@@ -21,7 +21,7 @@ tags:
 >
 > **Post-processors.** One per target controller, behind one interface:
 
-Open in VS Code: [docs/ARCHITECTURE.md:1400](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1400)
+Open in VS Code: [docs/ARCHITECTURE.md:1419](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1419)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1400](vscode://file/C:/Users/3agamawy/fie
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[Q3 output, post-processors and G-code for our own controllers]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_67

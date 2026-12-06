@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Explainer Pages"
-location: "L107"
+community: "Community 5"
+location: "L108"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Community_5
 ---
 
 # Module rules: graph is pure data; step knows nothing about fields; clients contain no geometry code
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > Rules:
 
-Open in VS Code: [docs/ARCHITECTURE.md:107](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:107)
+Open in VS Code: [docs/ARCHITECTURE.md:108](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:108)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:107](vscode://file/C:/Users/3agamawy/fiel
 - [[Test layering which module may include which]] - `references` [INFERRED]
 - [[The browser draws and does not compute geometry picking and probing are ray casts in the engine]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Explainer_Pages
+#graphify/rationale #graphify/INFERRED #community/Community_5

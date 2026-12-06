@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 13"
-location: "L1411"
+community: "View Page Builder"
+location: "L1430"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/View_Page_Builder
 ---
 
 # Deliberately left open (section 16)
@@ -32,7 +32,7 @@ tags:
 > | Shapiro 2007 | R-function blends for M7 |
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1477](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1477)
+Open in VS Code: [docs/ARCHITECTURE.md:1496](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1496)
 <!-- context:end -->
 
 ## Connections
@@ -47,4 +47,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1477](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_13
+#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder

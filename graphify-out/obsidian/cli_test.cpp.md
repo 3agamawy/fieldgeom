@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_43
 ---
 
 # cli_test.cpp
@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 646 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 744 lines
 
 Recent commits:
 
-- 2026-12-05 · `bfdd356` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `7974c24` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-05 · `bd4f6be` · fg probe: the signed distance to a model at a point, or at a file of points
-- 2026-12-05 · `814fc2a` · api, query: load and evaluation jobs, probe and closest point
-- 2026-12-04 · `f0e0731` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
+- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `bd4f6beb` · fg probe: the signed distance to a model at a point, or at a file of points
+- 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
+- 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
+- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
 
@@ -31,7 +32,7 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (646 lines)
+> [!abstract]- Full source (744 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
@@ -339,6 +340,104 @@ Opening comment:
 >   EXPECT_NE(r.out.find("shape.units"), std::string::npos) << r.out;
 >   EXPECT_FALSE(fs::exists(dir / "broken.shape.json.html"));
 >   fs::remove_all(dir);
+> }
+>
+> // `fg features`: what the shape is as a design. Every feature with its state, every surface
+> // accounted for, every reference counted by how it was resolved.
+> TEST(Cli, FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface) {
+>   Ran r = run({"features", shape("block_with_hole_feature.shape.json")});
+>   EXPECT_EQ(r.code, 0) << r.err << r.out;
+>   EXPECT_NE(r.out.find("2 features, 1 datum, 1 parameter"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("#1 \"block\", base: ok"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("#2 \"H1\", hole: ok"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("wall     face 0 of cylinder #2 \"drill\": all the way round"),
+>             std::string::npos)
+>       << r.out;
+>   EXPECT_NE(r.out.find("exit     face 1 of cylinder #2 \"drill\": an opening"), std::string::npos)
+>       << r.out;
+>   EXPECT_NE(r.out.find("placed on \"top\" of #1 \"block\": found by name"), std::string::npos)
+>       << r.out;
+>   EXPECT_NE(r.out.find("#1 \"hole axis\", axis: 0 0 0 0 0 1"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("surfaces: 9, 9 in a feature, 0 unrecognised"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("references: 1, 1 by name, 0 waiting, 0 missing, 0 not found"),
+>             std::string::npos)
+>       << r.out;
+>
+>   // The same as JSON.
+>   r = run({"features", shape("block_with_hole_feature.shape.json"), "--json"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("\"id\": 2, \"name\": \"H1\", \"kind\": \"hole\", \"state\": \"ok\""),
+>             std::string::npos)
+>       << r.out;
+>   EXPECT_NE(r.out.find("\"surfaces\": {\"total\": 9, \"in_features\": 9, \"unrecognised\": []}"),
+>             std::string::npos)
+>       << r.out;
+>   EXPECT_NE(r.out.find("\"references\": {\"total\": 1, \"by_name\": 1, \"waiting\": 0, "
+>                        "\"missing\": 0, \"not_found\": 0}"),
+>             std::string::npos)
+>       << r.out;
+>
+>   // A shape without features, and an imported model: no features, and every surface is listed
+>   // as unrecognised. That is no error.
+>   r = run({"features", shape("block_with_hole.shape.json")});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("0 features"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("surfaces: 9, 0 in a feature, 9 unrecognised"), std::string::npos) << r.out;
+>   r = run({"features", data("box.stp")});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("surfaces: 6, 0 in a feature, 6 unrecognised"), std::string::npos) << r.out;
+> }
+>
+> // An edit from the command line: a parameter is set by a command before the field is built. The
+> // hole that is too wide (criterion 26) says what happened, where, and what to do.
+> TEST(Cli, FeaturesSaysWhatAnEditDidToAFeature) {
+>   const std::string file = shape("block_with_hole_feature.shape.json");
+>   Ran r = run({"features", file, "--set", "hole_diameter=20"});
+>   EXPECT_EQ(r.code, 0) << r.err << r.out;
+>   EXPECT_NE(r.out.find("parameter \"hole_diameter\": 10 -> 20"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("#2 \"H1\", hole: ok"), std::string::npos) << r.out;
+>
+>   r = run({"features", file, "--set", "hole_diameter=35"});
+>   EXPECT_EQ(r.code, 2) << "a feature that is no longer what it was declared as";
+>   EXPECT_NE(r.out.find("#2 \"H1\", hole: changed"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("no longer goes all the way round"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("where    face 0 of cylinder #2 \"drill\""), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("remedy   "), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("#1 \"block\", base: ok"), std::string::npos) << r.out;
+>
+>   // The edit is the same for probe: in the middle of the wider hole the wall is 10 away.
+>   r = run({"probe", file, "0", "0", "0", "--set", "hole_diameter=20"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("value        10 mm, outside"), std::string::npos) << r.out;
+>   // And the answer names the feature and its face.
+>   EXPECT_NE(r.out.find("feature      #2 \"H1\", hole, face \"wall\""), std::string::npos) << r.out;
+>   r = run({"probe", file, "25", "0", "0", "--json"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("\"feature\": {\"id\": 1, \"name\": \"block\", \"kind\": \"base\", "
+>                        "\"role\": \"\", \"number\": 0}"),
+>             std::string::npos)
+>       << r.out;
+>
+>   // What cannot be set is refused, and nothing is reported for a shape that was not asked for.
+>   const struct {
+>     std::vector<std::string> args;
+>     const char* why;
+>   } refused[] = {
+>       {{"features", file, "--set", "width=3"}, "no parameter \"width\""},
+>       {{"features", file, "--set", "hole_diameter"}, "name=value"},
+>       {{"features", file, "--set", "hole_diameter=wide"}, "is not a number"},
+>       {{"features", file, "--set"}, "name=value"},
+>       {{"features", data("box.stp"), "--set", "hole_diameter=3"}, "not a shape file"},
+>       {{"probe", file, "0", "0", "0", "--set", "width=3"}, "no parameter \"width\""},
+>       {{"features"}, "no file given"},
+>       {{"features", file, "--colour"}, "unexpected \"--colour\""},
+>   };
+>   for (const auto& c : refused) {
+>     r = run(c.args);
+>     EXPECT_EQ(r.code, 1) << c.why;
+>     EXPECT_TRUE(r.out.empty()) << r.out;
+>     EXPECT_NE(r.err.find(c.why), std::string::npos) << r.err;
+>   }
 > }
 >
 > TEST(Cli, ViewWritesOnePagePerModelAndAnIndex) {
@@ -687,15 +786,15 @@ Opening comment:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
-- [[TEST()_8]] - `contains` [EXTRACTED]
-- [[The commands of fg are a library (cli, probe, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `contains` [EXTRACTED]
+- [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[count()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[data()]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism an_f504711e]] - `references` [EXTRACTED]
+- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fresh_folder()]] - `contains` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
@@ -709,15 +808,15 @@ Opening comment:
 - [[next_text()]] - `contains` [EXTRACTED]
 - [[number_at()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
-- [[read_file()_2]] - `contains` [EXTRACTED]
+- [[read_file()_1]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_2]] - `contains` [EXTRACTED]
+- [[run()]] - `contains` [EXTRACTED]
 - [[shape()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_53]] - `imports` [EXTRACTED]
+- [[string_64]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_56]] - `imports` [EXTRACTED]
+- [[vector_66]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_43

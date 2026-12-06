@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Ignored_1]] - code - src/step/reader_impl.h
-- [[Reported]] - code - src/step/reader_impl.h
-- [[State]] - code - src/step/reader_impl.h
-- [[Unseen]] - code - src/step/reader_impl.h
-- [[Used]] - code - src/step/reader_impl.h
+- [[ByName]] - code - include/fieldgeom/graph/feature.h
+- [[Found_1]] - code - include/fieldgeom/graph/feature.h
+- [[Missing_2]] - code - include/fieldgeom/graph/feature.h
+- [[NotFound]] - code - include/fieldgeom/graph/feature.h
+- [[Waiting_2]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[State]] - degree 5, connects to 1 community
+- [[Found_1]] - degree 6, connects to 2 communities

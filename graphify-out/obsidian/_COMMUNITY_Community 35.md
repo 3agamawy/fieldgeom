@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 35
 ---
 
 # Community 35
 
-**Members:** 31 nodes
+**Members:** 35 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,37 +14,41 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Engine()]] - code - include/fieldgeom/api/engine.h
-- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-create()]] - code - include/fieldgeom/api/engine.h
-- [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
-- [[dot-find()]] - code - include/fieldgeom/api/engine.h
-- [[dot-import()]] - code - include/fieldgeom/api/engine.h
-- [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
-- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
-- [[dot-list()]] - code - include/fieldgeom/api/engine.h
-- [[dot-load()]] - code - include/fieldgeom/api/engine.h
-- [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
-- [[dot-result()]] - code - include/fieldgeom/api/engine.h
-- [[dot-version()]] - code - include/fieldgeom/api/engine.h
-- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
-- [[Engine]] - code - include/fieldgeom/api/engine.h
-- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
-- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - concept - docs/PRODUCT_ROADMAP.md
-- [[ImportJob]] - code - include/fieldgeom/api/engine.h
-- [[ImportJobresult()]] - code - src/api/engine.cpp
-- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
-- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
-- [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - rationale - docs/DECISIONS.md
-- [[config_]] - code - include/fieldgeom/api/engine.h
-- [[importers_]] - code - include/fieldgeom/api/engine.h
-- [[major_1]] - code - include/fieldgeom/api/engine.h
-- [[minor_1]] - code - include/fieldgeom/api/engine.h
-- [[patch_3]] - code - include/fieldgeom/api/engine.h
-- [[threads_1]] - code - include/fieldgeom/api/engine.h
-- [[uint16_t_1]] - code
-- [[unique_ptr_3]] - code
-- [[vector_31]] - code
+- [[As built in step 2 an import becomes one field, apiScene]] - concept - docs/ARCHITECTURE.md
+- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
+- [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - rationale - docs/DECISIONS.md
+- [[FaceSet_5]] - code
+- [[Features_3]] - code
+- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
+- [[Scene]] - code - include/fieldgeom/api/scene.h
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child]] - code - include/fieldgeom/api/scene.h
+- [[components]] - code - include/fieldgeom/api/scene.h
+- [[diagnostics_2]] - code - include/fieldgeom/api/scene.h
+- [[face_8]] - code - include/fieldgeom/api/scene.h
+- [[features_4]] - code - include/fieldgeom/api/scene.h
+- [[graph_3]] - code - include/fieldgeom/api/scene.h
+- [[has_face]] - code - include/fieldgeom/api/scene.h
+- [[import]] - code - include/fieldgeom/api/scene.h
+- [[known_2]] - code - include/fieldgeom/api/scene.h
+- [[node_9]] - code - include/fieldgeom/api/scene.h
+- [[node_10]] - code - include/fieldgeom/api/scene.h
+- [[occurrences_1]] - code - include/fieldgeom/api/scene.h
+- [[parent_1]] - code - include/fieldgeom/api/scene.h
+- [[part_4]] - code - include/fieldgeom/api/scene.h
+- [[part_5]] - code - include/fieldgeom/api/scene.h
+- [[path_7]] - code - include/fieldgeom/api/scene.h
+- [[program_2]] - code - include/fieldgeom/api/scene.h
+- [[root_3]] - code - include/fieldgeom/api/scene.h
+- [[root_4]] - code - include/fieldgeom/api/scene.h
+- [[set_2]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_8]] - code
+- [[solid_4]] - code - include/fieldgeom/api/scene.h
+- [[solid_5]] - code - include/fieldgeom/api/scene.h
+- [[solids_5]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_21]] - code
+- [[vector_33]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,25 +58,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_CLI Tests]]
-- 6 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Explainer Pages]]
-- 3 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Parser Tests]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Fuzz Test]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_CLI Tests]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 29, connects to 9 communities
-- [[ImportJob]] - degree 9, connects to 5 communities
-- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - degree 5, connects to 4 communities
-- [[ImporterRegistry]] - degree 16, connects to 3 communities
-- [[ApiVersion]] - degree 7, connects to 2 communities
+- [[Scene]] - degree 22, connects to 5 communities
+- [[PatchInfo]] - degree 14, connects to 3 communities
+- [[SceneSolid]] - degree 10, connects to 2 communities
+- [[SceneOccurrence]] - degree 7, connects to 2 communities

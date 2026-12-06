@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 10"
+community: "Community 0"
 location: "L75"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # M4: continuous 5-axis swept volumes
@@ -35,4 +35,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:75](vscode://file/C:/Users/3agamawy/fiel
 - [[Wang et al. 2025 Swept Volume Computation with Enhanced Geometric Detail Preservation]] - `conceptually_related_to` [EXTRACTED]
 - [[von Dziegielewski, Erbes, Schömer 2010 Conservative Swept Volume Boundary Approximation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_0

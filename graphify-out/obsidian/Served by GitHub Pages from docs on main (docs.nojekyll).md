@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/README.md"
 type: "concept"
-community: "Reader Core"
+community: "Community 7"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_7
 ---
 
 # Served by GitHub Pages from docs/ on main (docs/.nojekyll)
@@ -25,4 +25,4 @@ Open in VS Code: [docs/interactives/README.md:25](vscode://file/C:/Users/3agamaw
 - [[interactivesREADME]] - `references` [EXTRACTED]
 - [[interactivesindex.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_Core
+#graphify/concept #graphify/EXTRACTED #community/Community_7

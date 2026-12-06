@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "JSON Writer"
-location: "L312"
+community: "Exchange-File Records"
+location: "L313"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Exchange-File_Records
 ---
 
 # Closest point on an edge curve: line and circle in closed form, ellipse by an interval-isolated quartic
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.2 Distance to one trimmed face
 > The boundary term needs the closest point on each edge curve:
 
-Open in VS Code: [docs/ARCHITECTURE.md:312](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:312)
+Open in VS Code: [docs/ARCHITECTURE.md:313](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:313)
 <!-- context:end -->
 
 ## Connections
@@ -25,4 +25,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:312](vscode://file/C:/Users/3agamawy/fiel
 - [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - `references` [EXTRACTED]
 - [[The face-set leaf is built in ten steps, each with its tests first]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

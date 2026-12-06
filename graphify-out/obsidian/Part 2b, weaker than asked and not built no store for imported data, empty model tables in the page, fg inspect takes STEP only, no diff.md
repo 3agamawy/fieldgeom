@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 8"
 location: "L165"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # Part 2b, weaker than asked and not built: no store for imported data, empty model tables in the page, fg inspect takes STEP only, no diff
@@ -30,4 +30,4 @@ Open in VS Code: [docs/reports/P2.md:165](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[H7 an imported solid is named in a shape file by its content id, and its data is not stored yet]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_8

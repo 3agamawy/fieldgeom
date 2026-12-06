@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Explainer Pages"
-location: "L148"
+community: "Community 8"
+location: "L149"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_8
 ---
 
 # The Graph is a value: an edit returns a new version and old versions stay valid
@@ -61,7 +61,7 @@ tags:
 > }  // namespace fg::graph
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:148](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:148)
+Open in VS Code: [docs/ARCHITECTURE.md:149](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:149)
 <!-- context:end -->
 
 ## Connections
@@ -69,4 +69,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:148](vscode://file/C:/Users/3agamawy/fiel
 - [[Field graph (section 3) nodes, parameters and ids]] - `references` [EXTRACTED]
 - [[S3 the graph is an immutable value; an edit returns a new version]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

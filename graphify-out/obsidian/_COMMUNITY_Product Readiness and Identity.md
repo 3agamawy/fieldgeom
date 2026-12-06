@@ -11,57 +11,62 @@ members: 48
 ## Context
 
 Where its members come from:
+
+- [[prim_support.h|tests/prim_support.h]]: 24
+- names from outside the repository: 20
+- [[prim_test.cpp|tests/prim_test.cpp]]: 1
+- [[scene_support.h|tests/scene_support.h]]: 1
 <!-- context:end -->
 
 ## Members
-- [[BoundsContainTheSurface]] - code
-- [[Case]] - code - tests/prim_support.h
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
-- [[Cloud]] - code - tests/prim_support.h
-- [[ConeTipAgainstBruteForce]] - code
-- [[FaceNumbers]] - code
-- [[GradientMatchesCentralDifferences]] - code
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
-- [[HandComputedValues]] - code
-- [[Patch]] - code - tests/prim_support.h
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
-- [[Prim]] - code
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
-- [[Sample_6]] - code
-- [[Shape_4]] - code
-- [[SignAgreesWithTheDefinitionOfEachShape]] - code
-- [[SizesAreChecked]] - code
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
-- [[SurfaceCloud]] - code - tests/scene_support.h
-- [[TEST()_4]] - code - tests/prim_test.cpp
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
-- [[at_1]] - code - tests/prim_support.h
-- [[at()_1]] - code - tests/prim_support.h
-- [[ball()]] - code - tests/prim_support.h
-- [[cases()]] - code - tests/prim_support.h
-- [[cover_1]] - code - tests/scene_support.h
-- [[cover_2]] - code - tests/prim_support.h
-- [[function_2]] - code
-- [[grown]] - code - tests/scene_support.h
-- [[inside()]] - code - tests/prim_support.h
-- [[k]] - code - tests/prim_support.h
-- [[label()]] - code - tests/prim_support.h
-- [[lu]] - code - tests/prim_support.h
-- [[lv]] - code - tests/prim_support.h
-- [[nearest()]] - code - tests/scene_support.h
-- [[nearest()_1]] - code - tests/prim_support.h
-- [[patches()]] - code - tests/prim_support.h
-- [[points_1]] - code - tests/scene_support.h
-- [[points_2]] - code - tests/prim_support.h
-- [[query_points()]] - code - tests/prim_support.h
-- [[rect()]] - code - tests/prim_support.h
-- [[sample_surface()]] - code - tests/prim_support.h
-- [[shape_3]] - code - tests/prim_support.h
-- [[size_1]] - code - tests/prim_support.h
-- [[string_14]] - code
-- [[surface_cloud()]] - code - tests/scene_support.h
-- [[turned()]] - code - tests/prim_support.h
-- [[vector_16]] - code
+- [[dot-FaceSet()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-build()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-eval()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-in_trim()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-info()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-inside_by_rays()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-operator=()_1]] - code - include/fieldgeom/brep/face_set.h
+- [[A6 inside or outside by rays in a file with large gaps a known limit, not a question for the user]] - concept - docs/OPEN_QUESTIONS.md
+- [[F6 inside or outside by rays six fixed directions; a ray is given up within 4 x tau of a face's edges]] - rationale - docs/DECISIONS.md
+- [[FaceSet_1]] - code - include/fieldgeom/brep/face_set.h
+- [[FaceSetFaceSet()]] - code - src/brep/face_set.cpp
+- [[FaceSeteval()]] - code - src/brep/face_set.cpp
+- [[FaceSetin_trim()]] - code - src/brep/face_set.cpp
+- [[FaceSetinside_by_rays()]] - code - src/brep/face_set.cpp
+- [[FaceSetQuery]] - code - include/fieldgeom/brep/face_set.h
+- [[Foot_2]] - code
+- [[Hit]] - code - src/brep/face_set.cpp
+- [[Nearest_2]] - code
+- [[Scratch_2]] - code - src/brep/face_set.cpp
+- [[box_distance()]] - code - src/brep/face_set.cpp
+- [[by_rays()]] - code - src/brep/face_set.cpp
+- [[data_]] - code - include/fieldgeom/brep/face_set.h
+- [[edge_sign()]] - code - src/brep/face_set.cpp
+- [[face_3]] - code - src/brep/face_set.cpp
+- [[face_set.cpp]] - code - src/brep/face_set.cpp
+- [[foot_3]] - code - src/brep/face_set.cpp
+- [[hi_1]] - code - src/brep/face_set.cpp
+- [[hierarchy]] - code - include/fieldgeom/brep/face_set.h
+- [[hit_face()]] - code - src/brep/face_set.cpp
+- [[hits]] - code - src/brep/face_set.cpp
+- [[in]] - code - src/brep/face_set.cpp
+- [[interior]] - code - src/brep/face_set.cpp
+- [[lo_1]] - code - src/brep/face_set.cpp
+- [[near_of()]] - code - src/brep/face_set.cpp
+- [[near_stamp]] - code - src/brep/face_set.cpp
+- [[ray]] - code - src/brep/face_set.cpp
+- [[ray_may_meet()]] - code - src/brep/face_set.cpp
+- [[rays_only]] - code - include/fieldgeom/brep/face_set.h
+- [[reach_1]] - code - src/brep/face_set.cpp
+- [[scratch_for()]] - code - src/brep/face_set.cpp
+- [[sign_of()]] - code - src/brep/face_set.cpp
+- [[sign_stamp]] - code - src/brep/face_set.cpp
+- [[stack]] - code - src/brep/face_set.cpp
+- [[stamp]] - code - src/brep/face_set.cpp
+- [[uint32_t_14]] - code
+- [[unique_ptr_1]] - code
+- [[vector_15]] - code
+- [[vertex_sign()]] - code - src/brep/face_set.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,22 +76,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 79]]
-- 9 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Importer Registry Tests]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 9 edges to [[_COMMUNITY_Community 41]]
+- 9 edges to [[_COMMUNITY_Assembly Reader]]
+- 4 edges to [[_COMMUNITY_Edge Tessellation]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[surface_cloud()]] - degree 14, connects to 7 communities
-- [[TEST()_4]] - degree 25, connects to 5 communities
-- [[SurfaceCloud]] - degree 8, connects to 3 communities
-- [[query_points()]] - degree 8, connects to 3 communities
-- [[Case]] - degree 13, connects to 2 communities
+- [[FaceSeteval()]] - degree 19, connects to 7 communities
+- [[FaceSet_1]] - degree 18, connects to 6 communities
+- [[by_rays()]] - degree 15, connects to 5 communities
+- [[edge_sign()]] - degree 8, connects to 5 communities
+- [[face_set.cpp]] - degree 21, connects to 4 communities
