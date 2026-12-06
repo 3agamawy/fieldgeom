@@ -85,7 +85,7 @@ New in this version:
 | Layer | Module | Namespace | Contents | Depends on |
 |---|---|---|---|---|
 | kernel | core | `fg` | vectors, boxes, rigid transforms, `Interval`, ids, status enums, seeded RNG, diagnostics, the progress and cancellation context | nothing |
-| kernel | graph | `fg::graph` | nodes, parameters, editing, validation, distance-class inference, serialization, diff | core |
+| kernel | graph | `fg::graph` | nodes, parameters, editing, validation, distance-class inference, serialization, diff; from step 2c the feature records, the commands and their history | core |
 | kernel | prim | `fg::prim` | one kernel per primitive: value, range, gradient, closest point | core |
 | kernel | brep (new) | `fg::brep` | neutral B-rep data, topology validation, the face-set kernel: closest point on trimmed faces, in-trim test, sign, face hierarchy | core, prim |
 | kernel | sweep (Phase 2) | `fg::sweep` | tool profile, motion, sweep methods | core, prim |
@@ -93,6 +93,7 @@ New in this version:
 | kernel | eval | `fg::eval` | evaluator interface, CPU reference backend, certificates | compile |
 | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 | kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties | cache |
+| kernel | feature (new, step 2c) | `fg::feature` | the state of every feature and the coverage of the surfaces, worked out from the field. The feature records themselves are in graph | eval |
 | kernel | mesh (first version in P4) | `fg::mesh` | feature-preserving extraction | query |
 | kernel | gpu (P3) | `fg::gpu` | CUDA backend | compile, eval, cache interfaces |
 | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
@@ -935,6 +936,15 @@ lost is reported and never replaced by the nearest face. The layer is records ov
 adds no evaluation code. "Feature" means a design feature everywhere; the part of a patch that a
 point lies on (face interior, edge or vertex) is an `ElementRef`.
 
+*As built in step 2c* (`DECISIONS.md`, L1 to L15). The records are in `fg::graph`
+(`graph/feature.h`): `Feature`, `FaceName` (role, number, and the node and face it comes from now),
+`FaceRef`, `Datum`, and a catalogue of 27 kinds with a rule per role. They are stored in the shape
+file. `owner_of` turns a `PatchId` into the feature and face name, and `resolve` turns a reference
+into faces, by name only. What state a feature is in is worked out in a module of its own,
+`fg::feature` (`feature/check.h`), which needs the compiled field: it samples the field on each
+named face. Not built: recognising features in an import, datums taken from faces, names for the
+pieces of a face that is cut in two, and the tree of features in the view page.
+
 ## 10. Queries
 
 All queries take a **scene** (program, spatial index, evaluator) and return an enclosure or a
@@ -1129,6 +1139,15 @@ Open CASCADE's application framework and FreeCAD, read as public documentation o
 transactions with recorded changes for undo and a dependency graph for recomputation. Immutable
 revisions give the same behaviour with less to get wrong, and the field graph already is the
 dependency graph.
+
+*As built in step 2c* (`graph/history.h`; `DECISIONS.md`, L8 to L10). Eleven commands exist as
+typed values, under the names their JSON form will have: `graph.set_param`, `graph.add_node`,
+`graph.set_node`, `graph.suppress`, `graph.remove_node`, `graph.set_root`, `feature.declare`,
+`feature.set`, `feature.remove`, `datum.add` and `datum.remove`. Several applied together are one
+history entry and are all applied or none. `History` holds whole shapes, so a revision does not
+yet share what it did not change with the one before, and an edit after an undo drops what was
+undone instead of starting a branch. The command record with `type`, `version` and JSON `args`
+comes with the service (P4).
 
 ### 12.4 Project model
 
