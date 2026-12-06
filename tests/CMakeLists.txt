@@ -30,6 +30,7 @@ add_executable(
   real_files_test.cpp
   spline_test.cpp
   api_test.cpp
+  determinism_test.cpp
   report_test.cpp
   cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)
