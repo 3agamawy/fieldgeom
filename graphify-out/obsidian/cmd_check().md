@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "EXPRESS Attribute Tool"
+community: "Community 43"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EXPRESS_Attribute_Tool
+  - community/Community_43
 ---
 
 # cmd_check()
@@ -81,9 +81,9 @@ def cmd_check(argv):
 ## Connections
 - [[express_attrs.py]] - `contains` [EXTRACTED]
 - [[full_order()]] - `calls` [EXTRACTED]
-- [[main()_2]] - `calls` [EXTRACTED]
+- [[main()_1]] - `calls` [EXTRACTED]
 - [[parse_schema()]] - `calls` [EXTRACTED]
 - [[re]] - `calls` [EXTRACTED]
 - [[table_full()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EXPRESS_Attribute_Tool
+#graphify/code #graphify/EXTRACTED #community/Community_43

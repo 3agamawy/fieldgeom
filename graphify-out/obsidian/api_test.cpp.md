@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Reader and CLI Tests"
+community: "Core Headers and Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_and_CLI_Tests
+  - community/Core_Headers_and_Tests
 ---
 
 # api_test.cpp
@@ -259,7 +259,7 @@ Opening comment:
 - [[report.h]] - `imports` [EXTRACTED]
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_39]] - `imports` [EXTRACTED]
+- [[string_42]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_and_CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

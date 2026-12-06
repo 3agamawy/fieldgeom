@@ -35,6 +35,6 @@ Recent commits:
 ## Connections
 - [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - `references` [INFERRED]
 - [[harness.h]] - `imports` [EXTRACTED]
-- [[main()_1]] - `contains` [EXTRACTED]
+- [[main()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

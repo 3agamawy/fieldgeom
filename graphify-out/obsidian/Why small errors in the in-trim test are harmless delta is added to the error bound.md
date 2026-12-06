@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Face-Set Leaf and Numerics"
+community: "Community 2"
 location: "L353"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_2
 ---
 
 # Why small errors in the in-trim test are harmless: delta is added to the error bound
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:353](vscode://file/C:/Users/3agamawy/fiel
 - [[In-trim test is a surface point inside the face Three-valued, decided along the surface's coordinate curves]] - `references` [EXTRACTED]
 - [[The error bound of a face-set result rounding + in-trim + file tolerance (2 x tau)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

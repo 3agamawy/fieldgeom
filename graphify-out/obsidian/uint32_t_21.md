@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_56
 ---
 
 # uint32_t
@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Diagnosticsadd()]] - `references` [EXTRACTED]
-- [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
+- [[FaceSetin_trim()]] - `references` [EXTRACTED]
+- [[Hit]] - `references` [EXTRACTED]
+- [[Scratch_2]] - `references` [EXTRACTED]
+- [[hit_face()]] - `references` [EXTRACTED]
+- [[vertex_sign()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_56

@@ -42,7 +42,6 @@ int edge_sign(const FaceSet::Data& d, const PEdge& e, const IVec3& x, const Vec3
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[sign_of()]] - `calls` [EXTRACTED]

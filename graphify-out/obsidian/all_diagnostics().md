@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Spline and Edge Tests"
 location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Spline_and_Edge_Tests
 ---
 
 # all_diagnostics()
@@ -31,8 +31,8 @@ std::string all_diagnostics(const fg::io::ImportResult& r) {
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_23]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests

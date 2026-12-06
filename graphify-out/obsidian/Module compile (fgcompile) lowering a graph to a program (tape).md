@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 18"
+community: "Product Readiness and Identity"
 location: "L92"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Product_Readiness_and_Identity
 ---
 
 # Module compile (fg::compile): lowering a graph to a program (tape)
@@ -32,4 +32,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:92](vscode://file/C:/Users/3agamawy/field
 - [[Module prim (fgprim) one kernel per primitive]] - `references` [EXTRACTED]
 - [[Module sweep (fgsweep, Phase 2) tool profile, motion, sweep methods]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

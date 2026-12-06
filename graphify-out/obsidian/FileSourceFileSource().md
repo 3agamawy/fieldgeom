@@ -50,6 +50,6 @@ FileSource::FileSource(const std::string& path) : name_(path) {
 
 ## Connections
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

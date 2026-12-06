@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Assembly Representation Mapping"
-location: "L78"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:78)
+in [[reader_impl.h]] · [src/step/reader_impl.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:79)
 
 ```cpp
     Inst usage = kNoInst;  // the usage of a product whose placement this representation carries

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "B-rep Topology Types"
-location: "L109"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::CoEdge` · in [[model.h]] · [include/fieldgeom/brep/model.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:109)
+`fg::brep::CoEdge` · in [[model.h]] · [include/fieldgeom/brep/model.h:115](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:115)
 
 ```cpp
 // One use of an edge by a loop.
@@ -30,7 +30,7 @@ struct CoEdge {
 - [[edge_2]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[reversed]] - `defines` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

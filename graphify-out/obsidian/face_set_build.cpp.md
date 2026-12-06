@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 134"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_134
 ---
 
 # face_set_build.cpp
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 640 lines
+File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 828 lines
 
 Recent commits:
 
+- 2026-12-05 · `dd8be2a` · brep: a face set carries the content id of its solid
+- 2026-12-05 · `e9e2cf0` · brep: a face on a B-spline surface is bounded by the surface's box
 - 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
@@ -28,14 +30,16 @@ Opening comment:
 // Preparing a solid: everything a query needs that does not depend on the query point.
 ```
 
-> [!abstract]- Full source (640 lines)
+> [!abstract]- Full source (828 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
 > // Preparing a solid: everything a query needs that does not depend on the query point.
 > #include <algorithm>
+> #include <bit>
 > #include <cmath>
 > #include <string>
+> #include <string_view>
 >
 > #include "face_set_data.h"
 >
@@ -173,6 +177,12 @@ Opening comment:
 >   if (geom && (g.kind == SurfaceKind::Sphere || g.kind == SurfaceKind::Torus)) {
 >     out = box_of(g, 0.0, 0.0);
 >     return out.is_finite();
+>   }
+>   if (!geom && face.surface < m.surfaces.size() && m.surfaces[face.surface].boxed) {
+>     // A surface that is not evaluated, with the importer's box around all of it (a B-spline
+>     // surface: the box of its control points).
+>     out = m.surfaces[face.surface].box;
+>     return out.is_finite() && out.lo.x <= out.hi.x && out.lo.y <= out.hi.y && out.lo.z <= out.hi.z;
 >   }
 >   if (!geom || !face.complete) {
 >     return false;
@@ -632,6 +642,178 @@ Opening comment:
 >   }
 > };
 >
+> // The bytes the content id is the hash of: every number and flag an answer depends on, in the
+> // order of the solid's shells, faces and loops. Numbers go in as their 64 bits, lowest byte
+> // first. Vertices and edges are numbered as they are first met, so the id does not depend on
+> // where they sit in the model. Changing what is written here changes every id: the tag at the
+> // start is then counted up.
+> class Dump {
+>  public:
+>   explicit Dump(const Model& m) : m_(m) {
+>     for (const char c : std::string_view("fieldgeom.face_set.1")) {
+>       u8(static_cast<std::uint8_t>(c));
+>     }
+>   }
+>   Digest finish() {
+>     flush();
+>     return hash_.finish();
+>   }
+>
+>   void u8(std::uint8_t v) {
+>     bytes_.push_back(v);
+>     if (bytes_.size() >= 65536) {
+>       flush();
+>     }
+>   }
+>   void flag(bool v) { u8(v ? 1 : 0); }
+>   void u32(std::uint32_t v) {
+>     for (int i = 0; i < 4; ++i) {
+>       u8(static_cast<std::uint8_t>(v >> (8 * i)));
+>     }
+>   }
+>   void f64(double v) {
+>     const auto bits = std::bit_cast<std::uint64_t>(v);
+>     for (int i = 0; i < 8; ++i) {
+>       u8(static_cast<std::uint8_t>(bits >> (8 * i)));
+>     }
+>   }
+>   void vec(const Vec3& v) {
+>     f64(v.x);
+>     f64(v.y);
+>     f64(v.z);
+>   }
+>   void frame(const Frame3& f) {
+>     vec(f.origin);
+>     vec(f.x);
+>     vec(f.y);
+>     vec(f.z);
+>   }
+>
+>   void solid(const Solid& s) {
+>     u32(static_cast<std::uint32_t>(s.shells.size()));
+>     for (const Shell& shell : s.shells) {
+>       flag(shell.closed);
+>       u32(static_cast<std::uint32_t>(shell.faces.size()));
+>       for (const std::uint32_t fi : shell.faces) {
+>         u32(fi);  // the number an answer reports for this face
+>         if (!known(fi < m_.faces.size())) {
+>           continue;
+>         }
+>         const Face& f = m_.faces[fi];
+>         flag(f.same_sense);
+>         flag(f.complete);
+>         surface(f.surface);
+>         u32(static_cast<std::uint32_t>(f.loops.size()));
+>         for (const Loop& loop : f.loops) {
+>           u32(static_cast<std::uint32_t>(loop.coedges.size()));
+>           if (loop.coedges.empty()) {
+>             vertex(loop.vertex);
+>           }
+>           for (const CoEdge& ce : loop.coedges) {
+>             flag(ce.reversed);
+>             edge(ce.edge);
+>           }
+>         }
+>       }
+>     }
+>   }
+>
+>  private:
+>   // Writes whether the thing is there at all, and says so.
+>   bool known(bool there) {
+>     flag(there);
+>     return there;
+>   }
+>   // The number given to an item when it was first met. True when this is that first time.
+>   bool first(std::vector<std::uint32_t>& numbers, std::uint32_t& next, std::uint32_t index) {
+>     if (numbers.size() <= index) {
+>       numbers.resize(static_cast<std::size_t>(index) + 1, kNoIndex);
+>     }
+>     const bool fresh = numbers[index] == kNoIndex;
+>     if (fresh) {
+>       numbers[index] = next++;
+>     }
+>     u32(numbers[index]);
+>     flag(fresh);
+>     return fresh;
+>   }
+>   void surface(std::uint32_t index) {
+>     if (!known(index < m_.surfaces.size())) {
+>       return;
+>     }
+>     const Surface& s = m_.surfaces[index];
+>     u8(static_cast<std::uint8_t>(s.kind));
+>     frame(s.frame);
+>     for (const double p : s.params) {
+>       f64(p);
+>     }
+>     flag(s.boxed);
+>     if (s.boxed) {
+>       vec(s.box.lo);
+>       vec(s.box.hi);
+>     }
+>   }
+>   void vertex(std::uint32_t index) {
+>     if (!known(index < m_.vertices.size())) {
+>       return;
+>     }
+>     if (first(vertex_numbers_, next_vertex_, index)) {
+>       vec(m_.vertices[index].point);
+>     }
+>   }
+>   void edge(std::uint32_t index) {
+>     if (!known(index < m_.edges.size())) {
+>       return;
+>     }
+>     if (!first(edge_numbers_, next_edge_, index)) {
+>       return;
+>     }
+>     const Edge& e = m_.edges[index];
+>     vertex(e.v0);
+>     vertex(e.v1);
+>     f64(e.t0);
+>     f64(e.t1);
+>     flag(e.same_sense);
+>     if (!known(e.curve < m_.curves.size())) {
+>       return;
+>     }
+>     const Curve& c = m_.curves[e.curve];
+>     u8(static_cast<std::uint8_t>(c.kind));
+>     frame(c.frame);
+>     f64(c.params[0]);
+>     f64(c.params[1]);
+>     if (!known(c.spline < m_.splines.size())) {
+>       return;
+>     }
+>     const BSplineCurve& spline = m_.splines[c.spline];
+>     u32(spline.degree);
+>     u32(static_cast<std::uint32_t>(spline.points.size()));
+>     for (const Vec3& p : spline.points) {
+>       vec(p);
+>     }
+>     u32(static_cast<std::uint32_t>(spline.weights.size()));
+>     for (const double w : spline.weights) {
+>       f64(w);
+>     }
+>     u32(static_cast<std::uint32_t>(spline.knots.size()));
+>     for (const double k : spline.knots) {
+>       f64(k);
+>     }
+>   }
+>   void flush() {
+>     hash_.update(bytes_);
+>     bytes_.clear();
+>   }
+>
+>   const Model& m_;
+>   Sha256 hash_;
+>   std::vector<std::uint8_t> bytes_;
+>   std::vector<std::uint32_t> vertex_numbers_;
+>   std::vector<std::uint32_t> edge_numbers_;
+>   std::uint32_t next_vertex_ = 0;
+>   std::uint32_t next_edge_ = 0;
+> };
+>
 > }  // namespace
 >
 > std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t solid,
@@ -642,6 +824,14 @@ Opening comment:
 >   d.info.tolerance = std::isfinite(tolerance) && tolerance > 0.0 ? tolerance : 0.0;
 >   Builder builder{model, d, diagnostics, {}, {}, {}};
 >   builder.run(solid);
+>   {
+>     Dump dump(model);
+>     dump.f64(d.info.tolerance);
+>     if (solid < model.solids.size()) {
+>       dump.solid(model.solids[solid]);
+>     }
+>     d.info.id = dump.finish();
+>   }
 >
 >   // Which way round is the solid? A point outside the box of a solid is outside the solid. If
 >   // the faces say it is inside, they point into the material, and every sign is turned.
@@ -675,9 +865,11 @@ Opening comment:
 
 ## Connections
 - [[Builder]] - `contains` [EXTRACTED]
+- [[Dump]] - `contains` [EXTRACTED]
 - [[FaceSetbuild()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[arc_between()]] - `contains` [EXTRACTED]
+- [[bit]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[edge_box()]] - `contains` [EXTRACTED]
 - [[face_box()]] - `contains` [EXTRACTED]
@@ -687,7 +879,8 @@ Opening comment:
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]
-- [[string_39]] - `imports` [EXTRACTED]
+- [[string_42]] - `imports` [EXTRACTED]
+- [[string_view_22]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_134

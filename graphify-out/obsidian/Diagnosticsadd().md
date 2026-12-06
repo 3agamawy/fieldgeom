@@ -36,8 +36,8 @@ void Diagnostics::add(Diagnostic d) {
 - [[Severity]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[string_26]] - `references` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
-- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
+- [[string_view_16]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

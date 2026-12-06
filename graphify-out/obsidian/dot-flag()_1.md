@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Geometry Reader"
-location: "L117"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::flag` · in [[reader_impl.h]] · [src/step/reader_impl.h:117](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:117)
+`fg::step::Reader::flag` · in [[reader_impl.h]] · [src/step/reader_impl.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:118)
 
 ```cpp
   bool flag(const Value* v, bool& out) const;

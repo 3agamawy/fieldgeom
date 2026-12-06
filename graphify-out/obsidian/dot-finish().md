@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/core/sha256.h"
 type: "code"
-community: "Import Job Internals"
-location: "L40"
+community: "Community 103"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Import_Job_Internals
+  - community/Community_103
 ---
 
 # .finish()
@@ -14,23 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::ImportJob::Impl::finish` · in [[engine.cpp]] · [src/api/engine.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:40)
+`fg::Sha256::finish` · in [[sha256.h]] · [include/fieldgeom/core/sha256.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/sha256.h:21)
 
 ```cpp
-  void finish(JobState state, std::string_view stage) {
-    const std::lock_guard<std::mutex> lock(mutex);
-    progress.state = state;
-    progress.stage = stage;
-    if (state == JobState::Succeeded) progress.fraction = 1.0;
-  }
+  // The digest of everything given so far. The object is spent afterwards.
+  Digest finish();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_3]] - `calls` [EXTRACTED]
-- [[Engineimport_file()]] - `calls` [EXTRACTED]
-- [[ImportJobImpl]] - `method` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[Sha256]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Import_Job_Internals
+#graphify/code #graphify/EXTRACTED #community/Community_103

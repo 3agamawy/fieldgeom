@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Reader Test Helpers"
+community: "Community 40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Test_Helpers
+  - community/Community_40
 ---
 
 # string
@@ -17,13 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-with()]] - `references` [EXTRACTED]
-- [[Box]] - `references` [EXTRACTED]
-- [[Ring]] - `references` [EXTRACTED]
-- [[all_diagnostics()]] - `references` [EXTRACTED]
-- [[count_at()]] - `references` [EXTRACTED]
-- [[import_text()]] - `references` [EXTRACTED]
-- [[read_file()_2]] - `references` [EXTRACTED]
-- [[replace_all()]] - `references` [EXTRACTED]
+- [[FileSourceFileSource()]] - `references` [EXTRACTED]
+- [[MemorySourceMemorySource()]] - `references` [EXTRACTED]
+- [[read_all()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_40

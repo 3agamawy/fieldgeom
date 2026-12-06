@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 30"
-location: "L75"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:75)
+in [[model.h]] · [include/fieldgeom/brep/model.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:81)
 
 ```cpp
   // BSpline: index into Model::splines, or kNoIndex when its data could not be read.

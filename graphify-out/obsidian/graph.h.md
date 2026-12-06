@@ -218,7 +218,7 @@ Opening comment:
 - [[ParamId]] - `contains` [EXTRACTED]
 - [[ResourceId]] - `contains` [EXTRACTED]
 - [[Scalar]] - `contains` [EXTRACTED]
-- [[array_4]] - `imports` [EXTRACTED]
+- [[array_5]] - `imports` [EXTRACTED]
 - [[compare]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
@@ -228,10 +228,10 @@ Opening comment:
 - [[initializer_list_2]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[span_9]] - `imports` [EXTRACTED]
-- [[string_39]] - `imports` [EXTRACTED]
-- [[string_view_21]] - `imports` [EXTRACTED]
+- [[span_11]] - `imports` [EXTRACTED]
+- [[string_42]] - `imports` [EXTRACTED]
+- [[string_view_22]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_42]] - `imports` [EXTRACTED]
+- [[vector_44]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L137"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:137)
+in [[compile.cpp]] · [src/compile/compile.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:140)
 
 ```cpp
   Lowering(const Graph& g, const Resources& resources, Program& out, std::vector<Diagnostic>& d)
@@ -30,6 +30,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:137](vscode://file/C:/Users/3agam
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Resources_1]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

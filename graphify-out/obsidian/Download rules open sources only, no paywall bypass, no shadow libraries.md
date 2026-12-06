@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Reference Rules and Papers"
+community: "Reading List Papers"
 location: "L130"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Reference_Rules_and_Papers
+  - community/Reading_List_Papers
 ---
 
 # Download rules: open sources only, no paywall bypass, no shadow libraries
@@ -33,4 +33,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:130](vscode://file/C:/Users/3agamawy/fie
 - [[The PDF files stay on the project's computer and git ignores them]] - `references` [INFERRED]
 - [[refsMISSING]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Reference_Rules_and_Papers
+#graphify/rationale #graphify/EXTRACTED #community/Reading_List_Papers

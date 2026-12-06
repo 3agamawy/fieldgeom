@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 99"
+community: "JSON Writer"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/JSON_Writer
 ---
 
 # vector
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Form]] - `references` [EXTRACTED]
-- [[basis()]] - `references` [EXTRACTED]
-- [[distance_to_polyline()]] - `references` [EXTRACTED]
-- [[length_of()]] - `references` [EXTRACTED]
+- [[JsonWriter]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

@@ -22,13 +22,13 @@ Where its members come from:
 - [[XLoop]] - code - tests/reader_test.cpp
 - [[coedges_1]] - code - tests/reader_test.cpp
 - [[edge_4]] - code - tests/reader_test.cpp
-- [[id_9]] - code - tests/reader_test.cpp
+- [[id_10]] - code - tests/reader_test.cpp
 - [[loops_2]] - code - tests/reader_test.cpp
 - [[reversed_1]] - code - tests/reader_test.cpp
 - [[same_1]] - code - tests/reader_test.cpp
 - [[same_cycle()]] - code - tests/reader_test.cpp
 - [[surface_6]] - code - tests/reader_test.cpp
-- [[uint64_t_20]] - code
+- [[uint64_t_22]] - code
 - [[vertex_3]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -40,7 +40,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Expected Geometry Checks]]
-- 4 edges to [[_COMMUNITY_Reader and CLI Tests]]
+- 4 edges to [[_COMMUNITY_Community 55]]
 - 2 edges to [[_COMMUNITY_Expected Part Data]]
 - 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Community 30]]
@@ -48,11 +48,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Expected Solid Data]]
 - 1 edge to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 128]]
 - 1 edge to [[_COMMUNITY_Expected Geometry Data]]
 
 ## Top bridge nodes
-- [[uint64_t_20]] - degree 11, connects to 8 communities
+- [[uint64_t_22]] - degree 11, connects to 8 communities
 - [[same_cycle()]] - degree 5, connects to 4 communities
 - [[XFace]] - degree 9, connects to 3 communities
 - [[XLoop]] - degree 8, connects to 2 communities

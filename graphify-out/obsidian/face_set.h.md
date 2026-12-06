@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 60"
+community: "Community 94"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_94
 ---
 
 # face_set.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h) · 95 lines
+File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h) · 100 lines
 
 Recent commits:
 
+- 2026-12-05 · `dd8be2a` · brep: a face set carries the content id of its solid
 - 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
@@ -33,7 +34,7 @@ Opening comment:
 // A FaceSet never changes after it is built, and any number of threads may query it at once.
 ```
 
-> [!abstract]- Full source (95 lines)
+> [!abstract]- Full source (100 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -53,6 +54,7 @@ Opening comment:
 > #include "fieldgeom/core/diagnostic.h"
 > #include "fieldgeom/core/interval.h"
 > #include "fieldgeom/core/ivec.h"
+> #include "fieldgeom/core/sha256.h"
 > #include "fieldgeom/core/vec.h"
 >
 > namespace fg::brep {
@@ -66,6 +68,10 @@ Opening comment:
 >   bool inside_out = false;       // the faces point into the material: read the other way round
 >   double tolerance = 0.0;        // the largest gap measured in the solid, in mm
 >   Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
+>   // The content hash of everything the answers depend on: the geometry of the solid, the
+>   // numbers of its faces and the tolerance. Not the names or where a file kept its entities.
+>   // A FaceSet node of a graph names its solid by this.
+>   Digest id{};
 > };
 >
 > // How the sign of a result was found.
@@ -139,6 +145,7 @@ Opening comment:
 - [[FaceSetQuery]] - `contains` [EXTRACTED]
 - [[FaceSetSample]] - `contains` [EXTRACTED]
 - [[SignBy]] - `contains` [EXTRACTED]
+- [[compile.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[face_set.cpp]] - `imports` [EXTRACTED]
@@ -149,6 +156,8 @@ Opening comment:
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[model.h]] - `imports` [EXTRACTED]
+- [[sha256.h]] - `imports` [EXTRACTED]
+- [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_94

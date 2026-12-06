@@ -21,10 +21,10 @@ Where its members come from:
 - [[append_number()]] - code - bench/harness.cpp
 - [[append_string()]] - code - bench/harness.cpp
 - [[function_1]] - code
-- [[int64_t_1]] - code
+- [[int64_t]] - code
 - [[peak_memory_bytes()]] - code - bench/harness.cpp
-- [[string_6]] - code
-- [[string_view_2]] - code
+- [[string_8]] - code
+- [[string_view_1]] - code
 - [[to_json()]] - code - bench/harness.cpp
 - [[uint64_t_2]] - code
 
@@ -36,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 57]]
+- 8 edges to [[_COMMUNITY_Community 13]]
 - 3 edges to [[_COMMUNITY_Community 136]]
 - 2 edges to [[_COMMUNITY_Community 11]]
 - 2 edges to [[_COMMUNITY_Community 137]]

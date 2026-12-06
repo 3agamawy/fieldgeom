@@ -45,7 +45,7 @@ struct Scratch {
 - [[sign_stamp]] - `defines` [EXTRACTED]
 - [[stack]] - `defines` [EXTRACTED]
 - [[stamp]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_31]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

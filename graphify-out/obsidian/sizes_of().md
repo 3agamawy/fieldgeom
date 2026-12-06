@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 133"
-location: "L51"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:51)
+in [[compile.cpp]] · [src/compile/compile.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:54)
 
 ```cpp
 std::span<const Size> sizes_of(Kind k) {
@@ -40,7 +40,7 @@ std::span<const Size> sizes_of(Kind k) {
 
 ## Connections
 - [[dot-sizes()]] - `calls` [EXTRACTED]
-- [[Kind_1]] - `references` [EXTRACTED]
+- [[Kind_5]] - `references` [EXTRACTED]
 - [[Size]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[span_1]] - `references` [EXTRACTED]

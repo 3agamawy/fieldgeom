@@ -1,11 +1,11 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "document"
-community: "Reference Rules and Papers"
+community: "Reading List Papers"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Reference_Rules_and_Papers
+  - community/Reading_List_Papers
 ---
 
 # refs/READING_LIST.md
@@ -1394,4 +1394,4 @@ Claims as worded in brief version 2.
 - [[referencesREADME]] - `references` [EXTRACTED]
 - [[refsMISSING]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Reference_Rules_and_Papers
+#graphify/document #graphify/EXTRACTED #community/Reading_List_Papers

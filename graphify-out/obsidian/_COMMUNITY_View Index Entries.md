@@ -27,10 +27,10 @@ Where its members come from:
 - [[note]] - code - apps/fg/cli.cpp
 - [[page]] - code - apps/fg/cli.cpp
 - [[parts_2]] - code - apps/fg/cli.cpp
-- [[solids_4]] - code - apps/fg/cli.cpp
+- [[solids_5]] - code - apps/fg/cli.cpp
 - [[spline_edges]] - code - apps/fg/cli.cpp
 - [[status_2]] - code - apps/fg/cli.cpp
-- [[uint64_t_16]] - code
+- [[uint64_t_18]] - code
 - [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -42,7 +42,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Step 1 Commands and Report]]
-- 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
 - [[Viewed]] - degree 17, connects to 2 communities

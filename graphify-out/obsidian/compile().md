@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 144"
-location: "L367"
+location: "L428"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:367](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:367)
+in [[compile.cpp]] · [src/compile/compile.cpp:428](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:428)
 
 ```cpp
 Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {

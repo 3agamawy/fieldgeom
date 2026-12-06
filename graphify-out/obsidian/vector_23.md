@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Geometry Reader"
+community: "Community 36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_36
 ---
 
 # vector
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerloose_solids()]] - `references` [EXTRACTED]
+- [[Compiled]] - `references` [EXTRACTED]
+- [[InstanceInfo]] - `references` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_36

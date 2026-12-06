@@ -14,9 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:40-52](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:40)
+From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:40-53](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:40)
 
 ```cmake
+  src/step/schema.cpp
   src/step/reader.cpp
   src/step/reader_units.cpp
   src/step/reader_geometry.cpp

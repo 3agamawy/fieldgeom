@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 51"
+community: "Community 2"
 location: "L20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_2
 ---
 
 # P2 foundation: Interval, primitives, graph, compile, the CPU evaluator with the witness check, probe and closest point
@@ -72,4 +72,4 @@ Open in VS Code: [docs/specs/P2.md:20](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[specsC1]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_51
+#graphify/concept #graphify/EXTRACTED #community/Community_2

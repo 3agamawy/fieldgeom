@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L144"
+community: "Community 18"
+location: "L145"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Exchange-File_Records
+  - community/Community_18
 ---
 
 # .for_each_ref()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::for_each_ref` · in [[reader_impl.h]] · [src/step/reader_impl.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:144)
+`fg::step::Reader::for_each_ref` · in [[reader_impl.h]] · [src/step/reader_impl.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:145)
 
 ```cpp
   // Calls fn(target) for every reference the instance holds.
@@ -34,4 +34,4 @@ tags:
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_impl.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Exchange-File_Records
+#graphify/code #graphify/INFERRED #community/Community_18

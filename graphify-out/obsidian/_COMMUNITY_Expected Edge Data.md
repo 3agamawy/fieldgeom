@@ -35,7 +35,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Expected Part Data]]
 - 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
 - [[XEdge]] - degree 10, connects to 3 communities

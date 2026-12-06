@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 11"
-location: "L21"
+community: "Community 101"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_101
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:21)
+in [[graph.cpp]] · [src/graph/graph.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:13)
 
 ```cpp
-  std::string name;
+  std::string_view name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Metric]] - `defines` [EXTRACTED]
+- [[KindInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_101

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 103"
-location: "L330"
+location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:330](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:330)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:338](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:338)
 
 ```cpp
 struct Builder {
@@ -98,7 +98,7 @@ struct Builder {
         const PEdge& pout = d.edges[edge_of[out.edge]];
         const bool along_in = e_in.same_sense != in.reversed;
 ```
-*… 192 more lines: [src/brep/face_set_build.cpp:330-601](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:330)*
+*… 192 more lines: [src/brep/face_set_build.cpp:338-609](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:338)*
 <!-- context:end -->
 
 ## Connections

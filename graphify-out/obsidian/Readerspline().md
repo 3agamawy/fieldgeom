@@ -2,7 +2,7 @@
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
 community: "Geometry Reader"
-location: "L253"
+location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::spline` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:253](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:253)
+`fg::step::Reader::spline` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:257](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:257)
 
 ```cpp
 std::uint32_t Reader::spline(Inst c) {
@@ -98,7 +98,7 @@ std::uint32_t Reader::spline(Inst c) {
     if ((n - 1) % out.degree != 0) {
       return wrong("has " + size_text + ": that is not a whole number of Bezier pieces");
 ```
-*… 58 more lines: [src/step/reader_geometry.cpp:253-390](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:253)*
+*… 58 more lines: [src/step/reader_geometry.cpp:257-394](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:257)*
 <!-- context:end -->
 
 ## Connections

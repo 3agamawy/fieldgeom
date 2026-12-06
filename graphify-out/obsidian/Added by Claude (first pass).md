@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Reference Rules and Papers"
+community: "Reading List Papers"
 location: "L987"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reference_Rules_and_Papers
+  - community/Reading_List_Papers
 ---
 
 # Added by Claude (first pass)
@@ -93,4 +93,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:987](vscode://file/C:/Users/3agamawy
 - [[Saye 2015 High-Order Quadrature for Implicitly Defined Surfaces and Volumes]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reference_Rules_and_Papers
+#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers

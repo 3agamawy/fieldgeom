@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Community 87
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Scene]] - code - tests/scene_support.h
-- [[SceneOptions]] - code - tests/scene_support.h
-- [[complements]] - code - tests/scene_support.h
-- [[graph_1]] - code - tests/scene_support.h
+- [[FaceCloud]] - code - tests/brep_support.h
+- [[Surface_7]] - code
+- [[Twin]] - code - tests/brep_support.h
+- [[chart()]] - code - tests/brep_support.h
+- [[cover_2]] - code - tests/brep_support.h
+- [[face_cloud()]] - code - tests/brep_support.h
+- [[g_2]] - code - tests/brep_support.h
+- [[loop_points()]] - code - tests/brep_support.h
 - [[mt19937_64_4]] - code
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[random_frame()_1]] - code - tests/scene_support.h
-- [[random_part()]] - code - tests/scene_support.h
-- [[random_scene()]] - code - tests/scene_support.h
-- [[random_tree()]] - code - tests/scene_support.h
-- [[root_2]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
+- [[on_twin_surface()]] - code - tests/brep_support.h
+- [[points_6]] - code - tests/brep_support.h
+- [[root_2]] - code - tests/brep_support.h
+- [[solid_points()]] - code - tests/brep_support.h
+- [[surface_point()]] - code - tests/brep_support.h
+- [[vector_40]] - code
+- [[winding()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,18 +39,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 144]]
-- 3 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 140]]
+- 9 edges to [[_COMMUNITY_Community 60]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 141]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[random_part()]] - degree 10, connects to 6 communities
-- [[random_tree()]] - degree 10, connects to 4 communities
-- [[random_frame()_1]] - degree 6, connects to 4 communities
-- [[Scene]] - degree 6, connects to 3 communities
-- [[random_scene()]] - degree 5, connects to 2 communities
+- [[solid_points()]] - degree 12, connects to 7 communities
+- [[face_cloud()]] - degree 13, connects to 6 communities
+- [[loop_points()]] - degree 9, connects to 6 communities
+- [[winding()]] - degree 8, connects to 5 communities
+- [[FaceCloud]] - degree 10, connects to 4 communities

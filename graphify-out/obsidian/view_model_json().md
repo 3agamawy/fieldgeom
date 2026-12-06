@@ -109,7 +109,7 @@ std::string view_model_json(const io::ImportResult& r, const io::ModelExtent& ex
 - [[ViewStats]] - `references` [EXTRACTED]
 - [[matrix()]] - `calls` [EXTRACTED]
 - [[norm()_2]] - `calls` [INFERRED]
-- [[string_19]] - `references` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_page()]] - `calls` [EXTRACTED]
 

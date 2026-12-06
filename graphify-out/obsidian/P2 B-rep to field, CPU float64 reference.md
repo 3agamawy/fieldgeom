@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Community 2"
 location: "L60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_2
 ---
 
 # P2: B-rep to field, CPU float64 reference
@@ -53,4 +53,4 @@ Groups it belongs to:
 - [[Zhang et al. 2025 B-Rep Distance Functions (BR-DF)]] - `conceptually_related_to` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/EXTRACTED #community/Community_2

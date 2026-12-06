@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 10"
+community: "Community 2"
 location: "L589"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_2
 ---
 
 # MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves)
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:589](vscode://file/C:/Users/3agamawy/fiel
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_2

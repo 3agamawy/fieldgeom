@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Community 33"
 location: "L28"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_33
 ---
 
 # Where the GPU runs for customers is not decided
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:28](vscode://file/C:/Users/3agamawy/fiel
 - [[Platform a web application; the service runs locally in Phase 1]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Community_33

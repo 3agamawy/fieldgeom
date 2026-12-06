@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v2_step_first_draft.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Community 33"
 location: "L38"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Brief_Phases_and_Plan
+  - community/Community_33
 ---
 
 # Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE
@@ -25,4 +25,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v2_step_first_draft.md:38](vscode:/
 - [[U9 the platform is a web application]] - `conceptually_related_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/INFERRED #community/Community_33

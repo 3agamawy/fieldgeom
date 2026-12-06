@@ -33,7 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Reader and CLI Tests]]
+- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes

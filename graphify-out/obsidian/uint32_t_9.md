@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_141
 ---
 
 # uint32_t
@@ -17,12 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `references` [EXTRACTED]
-- [[CoEdge]] - `references` [EXTRACTED]
-- [[Curve]] - `references` [EXTRACTED]
-- [[Edge]] - `references` [EXTRACTED]
-- [[Face]] - `references` [EXTRACTED]
-- [[Loop]] - `references` [EXTRACTED]
-- [[Shell]] - `references` [EXTRACTED]
+- [[FacePoint]] - `references` [EXTRACTED]
+- [[NearestFace]] - `references` [EXTRACTED]
+- [[face_cloud()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_141

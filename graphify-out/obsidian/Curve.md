@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 30"
-location: "L69"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Curve` · in [[model.h]] · [include/fieldgeom/brep/model.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:69)
+`fg::brep::Curve` · in [[model.h]] · [include/fieldgeom/brep/model.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:75)
 
 ```cpp
 struct Curve {
@@ -36,16 +36,16 @@ struct Curve {
 - [[Model]] - `references` [EXTRACTED]
 - [[Ring]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[array_1]] - `references` [EXTRACTED]
-- [[frame_2]] - `defines` [EXTRACTED]
-- [[kind_6]] - `defines` [EXTRACTED]
+- [[array_3]] - `references` [EXTRACTED]
+- [[frame_4]] - `defines` [EXTRACTED]
+- [[kind_7]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[one_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()_1]] - `references` [EXTRACTED]
 - [[params_1]] - `defines` [EXTRACTED]
 - [[point_at()_2]] - `references` [EXTRACTED]
-- [[source_6]] - `defines` [EXTRACTED]
+- [[source_7]] - `defines` [EXTRACTED]
 - [[spline]] - `defines` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

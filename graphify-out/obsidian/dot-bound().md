@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Reader Core"
-location: "L167"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::bound` · in [[reader_impl.h]] · [src/step/reader_impl.h:167](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:167)
+`fg::step::Reader::bound` · in [[reader_impl.h]] · [src/step/reader_impl.h:171](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:171)
 
 ```cpp
   bool bound(Inst b, Inst face_inst, bool flip, brep::Face& face, std::uint32_t& lost);

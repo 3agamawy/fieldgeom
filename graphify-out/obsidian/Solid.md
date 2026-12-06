@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "B-rep Topology Types"
-location: "L137"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Solid` · in [[model.h]] · [include/fieldgeom/brep/model.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:137)
+`fg::brep::Solid` · in [[model.h]] · [include/fieldgeom/brep/model.h:143](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:143)
 
 ```cpp
 struct Solid {
@@ -30,10 +30,10 @@ struct Solid {
 - [[Shell]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[name_10]] - `defines` [EXTRACTED]
-- [[shells_1]] - `defines` [EXTRACTED]
-- [[source_4]] - `defines` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[name_12]] - `defines` [EXTRACTED]
+- [[shells_2]] - `defines` [EXTRACTED]
+- [[source_5]] - `defines` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

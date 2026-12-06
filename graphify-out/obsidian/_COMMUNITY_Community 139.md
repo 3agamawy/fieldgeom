@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 35
 ---
 
 # Community 139
 
-**Members:** 12 nodes
+**Members:** 35 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,41 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[FaceSetData]] - code - src/brep/face_set_data.h
+- [[Node_1]] - code - src/brep/face_set_data.h
 - [[PEdge]] - code - src/brep/face_set_data.h
+- [[PVertex]] - code - src/brep/face_set_data.h
 - [[TrimUse]] - code - src/brep/face_set_data.h
 - [[along]] - code - src/brep/face_set_data.h
+- [[box_5]] - code - src/brep/face_set_data.h
+- [[boxes]] - code - src/brep/face_set_data.h
+- [[child]] - code - src/brep/face_set_data.h
+- [[count_1]] - code - src/brep/face_set_data.h
+- [[decided]] - code - src/brep/face_set_data.h
 - [[edge_1]] - code - src/brep/face_set_data.h
+- [[edges]] - code - src/brep/face_set_data.h
+- [[exact_2]] - code - src/brep/face_set_data.h
 - [[face_4]] - code - src/brep/face_set_data.h
+- [[faces]] - code - src/brep/face_set_data.h
+- [[first]] - code - src/brep/face_set_data.h
+- [[flip]] - code - src/brep/face_set_data.h
+- [[info]] - code - src/brep/face_set_data.h
+- [[nodes]] - code - src/brep/face_set_data.h
+- [[normal]] - code - src/brep/face_set_data.h
+- [[of_model]] - code - src/brep/face_set_data.h
+- [[order]] - code - src/brep/face_set_data.h
+- [[point]] - code - src/brep/face_set_data.h
+- [[reach_1]] - code - src/brep/face_set_data.h
 - [[seam]] - code - src/brep/face_set_data.h
+- [[slack]] - code - src/brep/face_set_data.h
 - [[st_1]] - code - src/brep/face_set_data.h
 - [[uint32_t_8]] - code
-- [[uint8_t_1]] - code
+- [[uint8_t_4]] - code
 - [[uses]] - code - src/brep/face_set_data.h
 - [[v0_1]] - code - src/brep/face_set_data.h
 - [[v1_1]] - code - src/brep/face_set_data.h
+- [[vector_12]] - code
+- [[vertices]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,14 +58,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[PEdge]] - degree 13, connects to 5 communities
+- [[PEdge]] - degree 13, connects to 4 communities
+- [[FaceSetData]] - degree 20, connects to 3 communities
+- [[PVertex]] - degree 7, connects to 3 communities
 - [[TrimUse]] - degree 6, connects to 3 communities
-- [[uint32_t_8]] - degree 5, connects to 2 communities
+- [[Node_1]] - degree 8, connects to 2 communities

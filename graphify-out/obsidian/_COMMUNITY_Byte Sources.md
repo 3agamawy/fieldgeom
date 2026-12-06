@@ -28,10 +28,10 @@ Where its members come from:
 - [[dot-size()_2]] - code - include/fieldgeom/io/source.h
 - [[FileSource]] - code - include/fieldgeom/io/source.h
 - [[MemorySource]] - code - include/fieldgeom/io/source.h
-- [[bytes_]] - code - include/fieldgeom/io/source.h
+- [[bytes__2]] - code - include/fieldgeom/io/source.h
 - [[file_]] - code - include/fieldgeom/io/source.h
 - [[string_24]] - code
-- [[uint64_t_12]] - code
+- [[uint64_t_14]] - code
 
 ## Live Query (requires Dataview plugin)
 

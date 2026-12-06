@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Exchange-File Records"
+community: "Spline and Edge Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Spline_and_Edge_Tests
 ---
 
 # uint64_t
@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `references` [EXTRACTED]
-- [[Instance]] - `references` [EXTRACTED]
+- [[Box]] - `references` [EXTRACTED]
+- [[Fault]] - `references` [EXTRACTED]
+- [[Ring]] - `references` [EXTRACTED]
+- [[count_at()]] - `references` [EXTRACTED]
+- [[find_curve()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests

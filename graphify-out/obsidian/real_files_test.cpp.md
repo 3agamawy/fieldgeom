@@ -1,12 +1,12 @@
 ---
 source_file: "tests/real_files_test.cpp"
 type: "code"
-community: "Reader and CLI Tests"
+community: "Core Headers and Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_and_CLI_Tests
+  - community/Core_Headers_and_Tests
 ---
 
 # real_files_test.cpp
@@ -225,9 +225,9 @@ Opening comment:
 - [[report.h]] - `imports` [EXTRACTED]
 - [[sample_files()]] - `contains` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_39]] - `imports` [EXTRACTED]
+- [[string_42]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_42]] - `imports` [EXTRACTED]
+- [[vector_44]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_and_CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

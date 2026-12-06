@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 25
 ---
 
 # Community 127
 
-**Members:** 14 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Accounting]] - code - include/fieldgeom/io/importer.h
 - [[CensusEntry]] - code - include/fieldgeom/io/importer.h
 - [[Deferred]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_2]] - code - include/fieldgeom/io/importer.h
+- [[Ignored_3]] - code - include/fieldgeom/io/importer.h
+- [[Never fail silently is enforced by construction an importer produces data or a Diagnostic for every entity]] - rationale - docs/ARCHITECTURE.md
+- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not converted deferred, unsupported and unknown entity types, each with its count]] - concept - apps/fg/view_page.html
+- [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - concept - docs/specs/P1.md
+- [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
 - [[Read]] - code - include/fieldgeom/io/importer.h
+- [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - rationale - docs/DECISIONS.md
 - [[Treatment]] - code - include/fieldgeom/io/importer.h
 - [[Unknown_1]] - code - include/fieldgeom/io/importer.h
 - [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
 - [[count]] - code - include/fieldgeom/io/importer.h
 - [[ignored_1]] - code - include/fieldgeom/io/importer.h
-- [[kind_5]] - code - include/fieldgeom/io/importer.h
+- [[ignored_2]] - code - include/fieldgeom/io/importer.h
+- [[instances]] - code - include/fieldgeom/io/importer.h
+- [[kind_4]] - code - include/fieldgeom/io/importer.h
 - [[reported_1]] - code - include/fieldgeom/io/importer.h
+- [[reported_2]] - code - include/fieldgeom/io/importer.h
 - [[treatment_1]] - code - include/fieldgeom/io/importer.h
 - [[type]] - code - include/fieldgeom/io/importer.h
 - [[used_1]] - code - include/fieldgeom/io/importer.h
+- [[used_2]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,13 +48,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Assembly Data Model]]
-- 1 edge to [[_COMMUNITY_Part Record]]
-- 1 edge to [[_COMMUNITY_Engine Facade]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
+- 3 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 2 edges to [[_COMMUNITY_Job Context]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[CensusEntry]] - degree 14, connects to 5 communities
+- [[CensusEntry]] - degree 14, connects to 4 communities
+- [[Accounting]] - degree 9, connects to 3 communities
+- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - degree 7, connects to 3 communities
 - [[Treatment]] - degree 8, connects to 2 communities
+- [[Not converted deferred, unsupported and unknown entity types, each with its count]] - degree 4, connects to 2 communities

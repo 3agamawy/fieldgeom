@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 119"
-location: "L77"
+community: "Community 127"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_127
 ---
 
 # kind
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:77)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:87)
 
 ```cpp
-  SurfaceKind kind = SurfaceKind::Plane;
+  std::string type;  // for an instance written with several type names: the names joined by '+'
+  Treatment treatment = Treatment::Unknown;  // what the importer does with this type as a rule
+  std::string kind;  // what the type is, in a few words: "tessellated geometry". May be empty
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceGeom]] - `defines` [EXTRACTED]
+- [[CensusEntry]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_127

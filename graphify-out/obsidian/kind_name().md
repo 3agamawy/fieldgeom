@@ -27,6 +27,6 @@ std::string_view kind_name(Kind k) { return info(k).name; }
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `calls` [EXTRACTED]
-- [[string_view_1]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

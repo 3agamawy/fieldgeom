@@ -30,7 +30,7 @@ BSplineCurve cubic(bool rational) {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

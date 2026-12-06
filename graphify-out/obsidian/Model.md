@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 30"
-location: "L144"
+location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Model` · in [[model.h]] · [include/fieldgeom/brep/model.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:144)
+`fg::brep::Model` · in [[model.h]] · [include/fieldgeom/brep/model.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:150)
 
 ```cpp
 // One part.
@@ -31,9 +31,11 @@ struct Model {
 <!-- context:end -->
 
 ## Connections
+- [[dot-Dump()]] - `references` [EXTRACTED]
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[Builder]] - `references` [EXTRACTED]
 - [[Curve]] - `references` [EXTRACTED]
+- [[Dump]] - `references` [EXTRACTED]
 - [[Edge]] - `references` [EXTRACTED]
 - [[Face]] - `references` [EXTRACTED]
 - [[FaceSetbuild()]] - `references` [EXTRACTED]
@@ -43,6 +45,7 @@ struct Model {
 - [[P1.1 core additions, B-rep data model, byte sources]] - `implements` [INFERRED]
 - [[Part]] - `references` [EXTRACTED]
 - [[S7 the STEP reader produces neutral B-rep data (fgbrep) and knows nothing about fields]] - `rationale_for` [INFERRED]
+- [[Solid_1]] - `references` [EXTRACTED]
 - [[Solid]] - `references` [EXTRACTED]
 - [[Surface]] - `references` [EXTRACTED]
 - [[Vertex]] - `references` [EXTRACTED]
@@ -51,11 +54,12 @@ struct Model {
 - [[curves]] - `defines` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `references` [EXTRACTED]
-- [[edges_1]] - `defines` [EXTRACTED]
+- [[edges_2]] - `defines` [EXTRACTED]
+- [[expect_honest()]] - `references` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
-- [[faces_2]] - `defines` [EXTRACTED]
+- [[faces_3]] - `defines` [EXTRACTED]
 - [[is_exact()_1]] - `references` [EXTRACTED]
 - [[loop_points()]] - `references` [EXTRACTED]
 - [[make_stretch()_1]] - `references` [EXTRACTED]
@@ -72,8 +76,8 @@ struct Model {
 - [[surfaces]] - `defines` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
-- [[vertices_1]] - `defines` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
+- [[vertices_2]] - `defines` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

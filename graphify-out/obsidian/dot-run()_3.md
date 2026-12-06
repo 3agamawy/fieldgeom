@@ -51,7 +51,7 @@ tags:
 
 ## Connections
 - [[dot-cancelled()_3]] - `calls` [EXTRACTED]
-- [[dot-finish()]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
 - [[dot-import()_1]] - `calls` [INFERRED]
 - [[dot-name()]] - `calls` [INFERRED]
 - [[ByteSource]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v2_step_first_draft.md"
 type: "concept"
-community: "Reference Rules and Papers"
+community: "Brief, Phases and Plan"
 location: "L115"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Reference_Rules_and_Papers
+  - community/Brief_Phases_and_Plan
 ---
 
 # Reading split by phase: Phase 1 papers read now, the rest when their phase begins
@@ -29,4 +29,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v2_step_first_draft.md:115](vscode:
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Reference_Rules_and_Papers
+#graphify/concept #graphify/INFERRED #community/Brief_Phases_and_Plan

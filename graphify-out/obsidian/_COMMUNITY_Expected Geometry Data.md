@@ -1,32 +1,26 @@
 ---
 type: community
-members: 13
+members: 8
 ---
 
 # Expected Geometry Data
 
-**Members:** 13 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[reader_test.cpp|tests/reader_test.cpp]]: 12
-- names from outside the repository: 1
+- [[reader_test.cpp|tests/reader_test.cpp]]: 8
 <!-- context:end -->
 
 ## Members
 - [[XGeo]] - code - tests/reader_test.cpp
-- [[XOcc]] - code - tests/reader_test.cpp
-- [[array_3]] - code
-- [[frame_5]] - code - tests/reader_test.cpp
-- [[id_8]] - code - tests/reader_test.cpp
-- [[kind_9]] - code - tests/reader_test.cpp
+- [[id_9]] - code - tests/reader_test.cpp
+- [[kind_10]] - code - tests/reader_test.cpp
 - [[o_1]] - code - tests/reader_test.cpp
 - [[params_4]] - code - tests/reader_test.cpp
-- [[part_4]] - code - tests/reader_test.cpp
-- [[path_7]] - code - tests/reader_test.cpp
 - [[x_3]] - code - tests/reader_test.cpp
 - [[y_3]] - code - tests/reader_test.cpp
 - [[z_3]] - code - tests/reader_test.cpp
@@ -39,12 +33,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Reader and CLI Tests]]
 - 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
 - 1 edge to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[XGeo]] - degree 13, connects to 4 communities
-- [[XOcc]] - degree 6, connects to 2 communities
+- [[XGeo]] - degree 13, connects to 5 communities

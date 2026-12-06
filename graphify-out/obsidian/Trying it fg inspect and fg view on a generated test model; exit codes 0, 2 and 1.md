@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 10"
+community: "Brief, Phases and Plan"
 location: "L224"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_10
+  - community/Brief_Phases_and_Plan
 ---
 
 # Trying it: fg inspect and fg view on a generated test model; exit codes 0, 2 and 1
@@ -37,4 +37,4 @@ Open in VS Code: [README.md:224](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[gen_step_fixtures.py]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_10
+#graphify/concept #graphify/INFERRED #community/Brief_Phases_and_Plan

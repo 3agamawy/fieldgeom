@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Job Context"
+community: "Step 1 Commands and Report"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Job_Context
+  - community/Step_1_Commands_and_Report
 ---
 
 # string_view
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-report()_2]] - `references` [EXTRACTED]
+- [[html_text()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Job_Context
+#graphify/code #graphify/EXTRACTED #community/Step_1_Commands_and_Report

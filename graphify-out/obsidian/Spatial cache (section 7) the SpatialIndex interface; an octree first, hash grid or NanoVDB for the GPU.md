@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "GPU Plan and Thesis Check"
+community: "Reading List Papers"
 location: "L721"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPU_Plan_and_Thesis_Check
+  - community/Reading_List_Papers
 ---
 
 # Spatial cache (section 7): the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU
@@ -94,4 +94,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:721](vscode://file/C:/Users/3agamawy/fiel
 - [[Subdivision a cell is split when its pruned program has too many leaves; the hierarchy is wide and shallow]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check
+#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers

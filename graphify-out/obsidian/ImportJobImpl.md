@@ -76,7 +76,7 @@ struct ImportJob::Impl final : JobContext {
 
 ## Connections
 - [[dot-cancelled()_3]] - `method` [EXTRACTED]
-- [[dot-finish()]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `method` [EXTRACTED]
 - [[dot-report()_3]] - `method` [EXTRACTED]
 - [[dot-run()_3]] - `method` [EXTRACTED]
 - [[ByteSource]] - `references` [EXTRACTED]
@@ -90,11 +90,11 @@ struct ImportJob::Impl final : JobContext {
 - [[mutex_1]] - `defines` [EXTRACTED]
 - [[mutex]] - `references` [EXTRACTED]
 - [[progress]] - `defines` [EXTRACTED]
-- [[result_2]] - `defines` [EXTRACTED]
+- [[result_3]] - `defines` [EXTRACTED]
 - [[source_11]] - `defines` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 - [[thread_1]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
-- [[unique_ptr_3]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Import_Job_Internals

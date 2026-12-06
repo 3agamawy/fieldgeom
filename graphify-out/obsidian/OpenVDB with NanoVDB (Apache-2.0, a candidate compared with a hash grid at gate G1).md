@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "GPU Plan and Thesis Check"
+community: "Reading List Papers"
 location: "L70"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPU_Plan_and_Thesis_Check
+  - community/Reading_List_Papers
 ---
 
 # OpenVDB with NanoVDB (Apache-2.0, a candidate compared with a hash grid at gate G1)
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:73](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [INFERRED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check
+#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers

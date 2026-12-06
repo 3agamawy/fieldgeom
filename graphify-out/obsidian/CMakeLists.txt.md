@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 64 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 65 lines
 
 Recent commits:
 
+- 2026-12-05 · `ebc8d37` · core: SHA-256, the content hash that names stored blobs
 - 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 - 2026-12-05 · `1e17a5f` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
 - 2026-12-05 · `2a11531` · eval: the reference evaluator (P2 criteria 3 to 6)
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-03 · `1f4a21e` · P1: inspection report, engine facade, fg inspect and fg view
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
-- 2026-12-03 · `a617feb` · P1.2: exchange-file parser
-- and 2 earlier
+- and 3 earlier
 
-> [!abstract]- Full source (64 lines)
+> [!abstract]- Full source (65 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -54,6 +54,7 @@ Recent commits:
 >   src/core/diagnostic.cpp
 >   src/core/job.cpp
 >   src/core/json.cpp
+>   src/core/sha256.cpp
 >   src/graph/graph.cpp
 >   src/prim/primitive.cpp
 >   src/brep/model.cpp

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Face Loops"
+community: "Job Context"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Job_Context
 ---
 
 # uint64_t
@@ -17,16 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[XCoEdge]] - `references` [EXTRACTED]
-- [[XDiag]] - `references` [EXTRACTED]
-- [[XEdge]] - `references` [EXTRACTED]
-- [[XFace]] - `references` [EXTRACTED]
-- [[XFile]] - `references` [EXTRACTED]
-- [[XGeo]] - `references` [EXTRACTED]
-- [[XLoop]] - `references` [EXTRACTED]
-- [[XShell]] - `references` [EXTRACTED]
-- [[XSolid]] - `references` [EXTRACTED]
-- [[XVertex]] - `references` [EXTRACTED]
-- [[by_entity()]] - `references` [EXTRACTED]
+- [[Accounting]] - `references` [EXTRACTED]
+- [[CensusEntry]] - `references` [EXTRACTED]
+- [[FileInfo]] - `references` [EXTRACTED]
+- [[ImportOptions]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Job_Context

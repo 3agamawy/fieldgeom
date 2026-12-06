@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Reader Core"
-location: "L178"
+community: "Assembly Reader"
+location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Assembly_Reader
 ---
 
 # .component_for_product()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::component_for_product` · in [[reader_impl.h]] · [src/step/reader_impl.h:178](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:178)
+`fg::step::Reader::component_for_product` · in [[reader_impl.h]] · [src/step/reader_impl.h:182](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:182)
 
 ```cpp
   std::uint32_t component_for_product(Inst pd);
@@ -27,4 +27,4 @@ tags:
 - [[Readercomponent_for_group()]] - `calls` [EXTRACTED]
 - [[Readerresolve_usage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Core
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

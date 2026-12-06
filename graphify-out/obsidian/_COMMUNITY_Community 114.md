@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 17
 ---
 
 # Community 114
 
-**Members:** 20 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -23,17 +23,14 @@ Where its members come from:
 - [[IdsGoUpAndAreNeverReused]] - code
 - [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
 - [[SuppressedInputsOfABooleanAreLeftOut]] - code
-- [[TEST()_3]] - code - tests/graph_test.cpp
+- [[TEST()_2]] - code - tests/graph_test.cpp
 - [[ValidateNamesWhatCannotBeBuilt]] - code
 - [[box()]] - code - tests/graph_test.cpp
 - [[codes()]] - code - tests/graph_test.cpp
 - [[has()]] - code - tests/graph_test.cpp
-- [[kinds()]] - code - tests/graph_test.cpp
-- [[pair]] - code
-- [[sides()]] - code - tests/graph_test.cpp
 - [[sphere()]] - code - tests/graph_test.cpp
-- [[string_5]] - code
-- [[vector_8]] - code
+- [[string_6]] - code
+- [[vector_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,14 +40,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 60]]
-- 6 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 144]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 144]]
 - 2 edges to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[sides()]] - degree 6, connects to 4 communities
+- [[TEST()_2]] - degree 19, connects to 3 communities
 - [[codes()]] - degree 6, connects to 3 communities
 - [[box()]] - degree 4, connects to 3 communities
 - [[sphere()]] - degree 4, connects to 3 communities
-- [[TEST()_3]] - degree 19, connects to 2 communities
+- [[has()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "CAM, CMM and Queries"
+community: "Community 33"
 location: "L100"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CAM_CMM_and_Queries
+  - community/Community_33
 ---
 
 # Hook P1: the importer returns diagnostics, census, units, the assembly tree and the source entity of every face
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:100](vscode://file/C:/Users/3agamawy/f
 - [[ImportResult]] - `implements` [INFERRED]
 - [[P1 STEP reader (own, read-only)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries
+#graphify/concept #graphify/EXTRACTED #community/Community_33

@@ -29,9 +29,9 @@ std::vector<std::string> model_names() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[TEST()_16]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[string_35]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Python_Tools_and_Fixtures

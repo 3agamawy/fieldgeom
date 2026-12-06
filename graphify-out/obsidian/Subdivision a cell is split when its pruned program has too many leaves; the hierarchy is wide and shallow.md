@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Reading List Papers"
 location: "L779"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Reading_List_Papers
 ---
 
 # Subdivision: a cell is split when its pruned program has too many leaves; the hierarchy is wide and shallow
@@ -32,4 +32,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:779](vscode://file/C:/Users/3agamawy/fiel
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [EXTRACTED]
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers

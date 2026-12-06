@@ -2,7 +2,7 @@
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
 community: "Geometry Reader"
-location: "L392"
+location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::surface` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:392](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:392)
+`fg::step::Reader::surface` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:488](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:488)
 
 ```cpp
 std::uint32_t Reader::surface(Inst face) {
@@ -35,10 +35,18 @@ std::uint32_t Reader::surface(Inst face) {
     out.kind = is(s, Ent::SURFACE_OF_REVOLUTION)         ? brep::SurfaceKind::Revolution
                : is(s, Ent::SURFACE_OF_LINEAR_EXTRUSION) ? brep::SurfaceKind::Extrusion
                                                          : brep::SurfaceKind::BSpline;
+    // A B-spline surface lies inside the box of its control points, so its face can be bounded.
+    // For a swept surface nothing as simple is known before P5.
+    const bool spline = out.kind == brep::SurfaceKind::BSpline;
     diag(Severity::Warning, "step.deferred_surface", s,
          label(s) + " (" + std::string(what) + ") is the surface of " + face_text,
-         "the face is kept and is not evaluated exactly: results near it are bounds only");
+         spline ? "the face is kept and is not evaluated exactly: results near it are bounds only"
+                : "the face is kept and is not evaluated: nothing says how far it reaches, so no "
+                  "distance to its solid is given");
     reported(s);
+    if (spline) {
+      out.boxed = surface_box(s, face_text, out.box);
+    }
   } else if (r != Role::Known || !is(s, Ent::ELEMENTARY_SURFACE)) {
     const bool recognized = r == Role::Unsupported;
     diag(recognized ? Severity::Warning : Severity::Error,
@@ -89,16 +97,8 @@ std::uint32_t Reader::surface(Inst face) {
       } else {
         p0 *= k;
         p1 *= k;
-        if (!(p0 > 0.0) || !(p1 > 0.0) || !std::isfinite(p0) || !std::isfinite(p1)) {
-          invalid(" has a radius that is not a positive number");
-        } else if (!(p1 < p0)) {
-          diag(Severity::Warning, "step.unsupported_surface", s,
-               label(s) +
-                   " is a torus whose tube is as wide as its ring or wider, the surface of " +
-                   face_text,
-               std::string(kNoSurface));
 ```
-*… 21 more lines: [src/step/reader_geometry.cpp:392-492](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:392)*
+*… 29 more lines: [src/step/reader_geometry.cpp:488-596](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:488)*
 <!-- context:end -->
 
 ## Connections
@@ -114,6 +114,7 @@ std::uint32_t Reader::surface(Inst face) {
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-role()]] - `calls` [EXTRACTED]
 - [[dot-src()]] - `calls` [EXTRACTED]
+- [[dot-surface_box()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]

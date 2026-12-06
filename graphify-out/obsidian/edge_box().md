@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 103"
-location: "L95"
+community: "Community 134"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_134
 ---
 
 # edge_box()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:95](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:95)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:97)
 
 ```cpp
 // A box around one edge, whatever its curve. False when nothing bounds it.
@@ -72,6 +72,5 @@ bool edge_box(const Model& m, const Edge& e, Box3& out) {
 - [[box_of()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[hull()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_134

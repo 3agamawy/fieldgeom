@@ -35,7 +35,7 @@ std::vector<std::string_view> words(std::string_view text) {
 ## Connections
 - [[SchemaSchema()]] - `calls` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[string_view_14]] - `references` [EXTRACTED]
+- [[vector_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

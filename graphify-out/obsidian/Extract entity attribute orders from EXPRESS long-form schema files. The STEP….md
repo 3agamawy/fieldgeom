@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "rationale"
-community: "EXPRESS Attribute Tool"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EXPRESS_Attribute_Tool
+  - community/Community_43
 ---
 
 # Extract entity attribute orders from EXPRESS long-form schema files. The STEP…
@@ -24,4 +24,4 @@ From [[express_attrs.py|tools/express_attrs.py]] · [tools/express_attrs.py:1](v
 ## Connections
 - [[express_attrs.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EXPRESS_Attribute_Tool
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

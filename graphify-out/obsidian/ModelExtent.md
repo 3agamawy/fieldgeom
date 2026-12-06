@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Model Extent"
+community: "View Page Builder"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Extent
+  - community/View_Page_Builder
 ---
 
 # ModelExtent
@@ -39,21 +39,21 @@ struct ModelExtent {
 ## Connections
 - [[Extent]] - `references` [EXTRACTED]
 - [[chord_tolerance_1]] - `defines` [EXTRACTED]
-- [[complete_3]] - `defines` [EXTRACTED]
+- [[complete_2]] - `defines` [EXTRACTED]
 - [[measure()]] - `references` [EXTRACTED]
 - [[placed_parts]] - `defines` [EXTRACTED]
 - [[report.h]] - `contains` [EXTRACTED]
 - [[report_json()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [EXTRACTED]
-- [[solids_6]] - `defines` [EXTRACTED]
+- [[solids_3]] - `defines` [EXTRACTED]
 - [[tight]] - `defines` [EXTRACTED]
-- [[total_2]] - `defines` [EXTRACTED]
+- [[total_1]] - `defines` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
 - [[write_parts()]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Extent
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

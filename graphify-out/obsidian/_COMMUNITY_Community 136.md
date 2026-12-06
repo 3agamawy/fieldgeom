@@ -20,9 +20,9 @@ Where its members come from:
 - [[benchmarks_]] - code - bench/harness.h
 - [[body]] - code - bench/harness.h
 - [[function_2]] - code
-- [[name_7]] - code - bench/harness.h
+- [[name_9]] - code - bench/harness.h
 - [[run()]] - code - bench/harness.cpp
-- [[vector_9]] - code
+- [[vector_10]] - code
 - [[version()]] - code - src/version.cpp
 - [[version.cpp]] - code - src/version.cpp
 - [[version_string()]] - code - src/version.cpp
@@ -38,16 +38,16 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 143]]
 - 3 edges to [[_COMMUNITY_Community 11]]
 - 3 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 2 edges to [[_COMMUNITY_Community 137]]
 - 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_Step 1 Commands and Report]]
-- 1 edge to [[_COMMUNITY_Job Context]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
 - [[run()]] - degree 8, connects to 4 communities
 - [[Registry]] - degree 8, connects to 3 communities
 - [[Benchmark]] - degree 8, connects to 3 communities
 - [[version.cpp]] - degree 5, connects to 3 communities
-- [[vector_9]] - degree 5, connects to 2 communities
+- [[vector_10]] - degree 5, connects to 2 communities

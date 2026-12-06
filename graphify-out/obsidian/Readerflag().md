@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
-location: "L185"
+community: "Reader Core"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Reader_Core
 ---
 
 # Reader::flag()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::flag` · in [[reader.cpp]] · [src/step/reader.cpp:185](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:185)
+`fg::step::Reader::flag` · in [[reader.cpp]] · [src/step/reader.cpp:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:189)
 
 ```cpp
 bool Reader::flag(const Value* v, bool& out) const {
@@ -38,4 +38,4 @@ bool Reader::flag(const Value* v, bool& out) const {
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Reader_Core

@@ -38,7 +38,7 @@ Where its members come from:
 - [[tessellate.cpp]] - code - src/brep/tessellate.cpp
 - [[uniform()]] - code - tests/spline_test.cpp
 - [[usable()]] - code - src/brep/tessellate.cpp
-- [[vector_27]] - code
+- [[vector_29]] - code
 - [[weights]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
@@ -50,19 +50,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 99]]
-- 7 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Spline and Edge Tests]]
+- 7 edges to [[_COMMUNITY_Spline and Edge Tests]]
+- 6 edges to [[_COMMUNITY_Community 34]]
 - 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Reader and CLI Tests]]
+- 4 edges to [[_COMMUNITY_Core Headers and Tests]]
 - 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Reader Test Helpers]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Job Context]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[BSplineCurve]] - degree 28, connects to 8 communities
-- [[tessellate.cpp]] - degree 20, connects to 4 communities
+- [[BSplineCurve]] - degree 28, connects to 6 communities
+- [[tessellate.cpp]] - degree 20, connects to 5 communities
 - [[spline_polyline()]] - degree 11, connects to 3 communities
 - [[edge_polyline()]] - degree 9, connects to 3 communities
 - [[quarter()]] - degree 4, connects to 3 communities

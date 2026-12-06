@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 145
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
-- [[TEST()_6]] - code - tests/reader_test.cpp
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
-- [[UnitVariantsAreTheSamePart]] - code
-- [[expect_accounting()]] - code - tests/reader_test.cpp
-- [[import()]] - code - tests/reader_test.cpp
-- [[read_file()]] - code - tests/reader_test.cpp
-- [[string_9]] - code
+- [[dot-Parser()]] - code - src/step/part21.cpp
+- [[dot-operator()()]] - code - src/step/part21.cpp
+- [[dot-operator()()_1]] - code - src/step/part21.cpp
+- [[NameEq]] - code - src/step/part21.cpp
+- [[NameHash]] - code - src/step/part21.cpp
+- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
+- [[max_nesting]] - code - include/fieldgeom/step/part21.h
+- [[parse_exchange_file()]] - code - src/step/part21.cpp
+- [[string_view_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +32,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Reader and CLI Tests]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Assembly Data Model]]
-- 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
-- 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Exchange-File Records]]
+- 2 edges to [[_COMMUNITY_Job Context]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[TEST()_6]] - degree 9, connects to 3 communities
-- [[import()]] - degree 6, connects to 3 communities
-- [[expect_accounting()]] - degree 4, connects to 3 communities
-- [[string_9]] - degree 5, connects to 2 communities
-- [[read_file()]] - degree 4, connects to 1 community
+- [[parse_exchange_file()]] - degree 8, connects to 6 communities
+- [[dot-Parser()]] - degree 6, connects to 4 communities
+- [[string_view_3]] - degree 10, connects to 3 communities
+- [[ParseLimits]] - degree 6, connects to 3 communities
+- [[NameEq]] - degree 3, connects to 2 communities

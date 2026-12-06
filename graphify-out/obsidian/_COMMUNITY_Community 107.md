@@ -31,8 +31,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Expected Shell Data]]
 - 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 128]]
 - 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
 - 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
 
 ## Top bridge nodes

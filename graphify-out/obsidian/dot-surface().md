@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Reader Core"
-location: "L156"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::surface` · in [[reader_impl.h]] · [src/step/reader_impl.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:156)
+`fg::step::Reader::surface` · in [[reader_impl.h]] · [src/step/reader_impl.h:157](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:157)
 
 ```cpp
   std::uint32_t curve(Inst edge);    // the curve of an edge: always an index into model.curves

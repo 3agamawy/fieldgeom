@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Community 7"
 location: "L1366"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_7
 ---
 
 # Drawing generation: views from patch-id changes, sections as 2D fields, dimensions attached by PatchId
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1374](vscode://file/C:/Users/3agamawy/fie
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[Q4 drawings and 2D import]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Community_7

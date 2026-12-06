@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L197"
+community: "Community 18"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_18
 ---
 
 # .read_header()
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::read_header` · in [[reader_impl.h]] · [src/step/reader_impl.h:197](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:197)
+`fg::step::Reader::read_header` · in [[reader_impl.h]] · [src/step/reader_impl.h:201](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:201)
 
 ```cpp
   void read_header();
 ```
 
-Defined at [src/step/reader.cpp:363](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:363):
+Defined at [src/step/reader.cpp:367](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:367):
 
 ```cpp
 void Reader::read_header() {
@@ -62,4 +62,4 @@ void Reader::read_header() {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_18

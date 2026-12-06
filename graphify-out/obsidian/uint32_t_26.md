@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostic Record"
+community: "Topology Scratch State"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Record
+  - community/Topology_Scratch_State
 ---
 
 # uint32_t
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Diagnostic]] - `references` [EXTRACTED]
+- [[dot-find()_4]] - `references` [EXTRACTED]
+- [[Scratch_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Record
+#graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State

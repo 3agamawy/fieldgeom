@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 418 lines
+File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 424 lines
 
 Recent commits:
 
+- 2026-12-05 · `50a34c5` · compile: an imported solid is a leaf of a program
 - 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
@@ -34,7 +35,7 @@ Opening comment:
 // its faces, and the sign comes from the feature the nearest point lies on.
 ```
 
-> [!abstract]- Full source (418 lines)
+> [!abstract]- Full source (424 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -434,7 +435,8 @@ Opening comment:
 >   }
 >   const bool shadowed = other <= b;
 >   out.lower_ok = out.upper_ok = d.info.closed && !shadowed;
->   out.has_closest = !shadowed;
+>   // Without an inside there is no solid whose surface the point could be the nearest of.
+>   out.has_closest = d.info.closed && !shadowed;
 >
 >   // The distance grows straight away from the nearest point. On the surface that direction is
 >   // lost, and the normal of the face stands in.
@@ -449,6 +451,11 @@ Opening comment:
 >     } else if (winning_edge == kNoIndex) {
 >       out.gradient = (d.flip * face.sense) * winner->foot.normal.mid();
 >     }
+>   }
+>   // The file's curves lie within the tolerance of its surfaces, so a point of the surface as
+>   // the file states it is that near to the point found.
+>   if (d.info.tolerance > 0.0) {
+>     out.closest = inflate(out.closest, d.info.tolerance);
 >   }
 >   return out;
 > }
@@ -477,7 +484,7 @@ Opening comment:
 - [[ray_may_meet()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
 - [[sign_of()]] - `contains` [EXTRACTED]
-- [[vector_42]] - `imports` [EXTRACTED]
+- [[vector_44]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

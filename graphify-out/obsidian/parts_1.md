@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 55"
-location: "L106"
+community: "Inspect Report Writer"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Inspect_Report_Writer
 ---
 
 # parts
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:106](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:106)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:117](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:117)
 
 ```cpp
-  std::uint64_t instances;  // 0: the text itself is damaged, so the count is not fixed
-  std::vector<XPart> parts;
+  std::vector<Part> parts;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFile]] - `defines` [EXTRACTED]
+- [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

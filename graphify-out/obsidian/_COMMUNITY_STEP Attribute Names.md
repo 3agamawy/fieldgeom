@@ -1,18 +1,18 @@
 ---
 type: community
-members: 81
+members: 85
 ---
 
 # STEP Attribute Names
 
-**Members:** 81 nodes
+**Members:** 85 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[reader_impl.h|src/step/reader_impl.h]]: 81
+- [[reader_impl.h|src/step/reader_impl.h]]: 85
 <!-- context:end -->
 
 ## Members
@@ -81,7 +81,11 @@ Where its members come from:
 - [[sphere_radius]] - code - src/step/reader_impl.h
 - [[spline_degree]] - code - src/step/reader_impl.h
 - [[spline_knots]] - code - src/step/reader_impl.h
+- [[surface_points]] - code - src/step/reader_impl.h
 - [[surface_position]] - code - src/step/reader_impl.h
+- [[surface_u_degree]] - code - src/step/reader_impl.h
+- [[surface_v_degree]] - code - src/step/reader_impl.h
+- [[surface_weights]] - code - src/step/reader_impl.h
 - [[transform_item_1]] - code - src/step/reader_impl.h
 - [[transform_item_2]] - code - src/step/reader_impl.h
 - [[transformation_operator]] - code - src/step/reader_impl.h
@@ -107,8 +111,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Core Headers and Tests]]
 
 ## Top bridge nodes
-- [[Attrs]] - degree 83, connects to 3 communities
+- [[Attrs]] - degree 87, connects to 3 communities

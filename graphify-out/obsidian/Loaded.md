@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 16"
-location: "L54"
+community: "Community 126"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_126
 ---
 
 # Loaded
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:54)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:56)
 
 ```cpp
 // One test model with everything the tests compare it against. Built once.
@@ -43,9 +43,10 @@ struct Loaded {
 - [[Program]] - `references` [EXTRACTED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[at()_2]] - `references` [EXTRACTED]
-- [[box_5]] - `defines` [EXTRACTED]
+- [[box_4]] - `defines` [EXTRACTED]
 - [[cloud_1]] - `defines` [EXTRACTED]
 - [[diagnostics_1]] - `defines` [EXTRACTED]
+- [[expect_honest()]] - `references` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[file]] - `defines` [EXTRACTED]
 - [[loaded()]] - `references` [EXTRACTED]
@@ -53,9 +54,9 @@ struct Loaded {
 - [[program_1]] - `defines` [EXTRACTED]
 - [[result_1]] - `defines` [EXTRACTED]
 - [[set]] - `defines` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[shared_ptr_1]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 - [[tolerance]] - `defines` [EXTRACTED]
 - [[twin_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_126

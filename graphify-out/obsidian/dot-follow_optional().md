@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Reader Core"
-location: "L138"
+community: "Geometry Reader"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Geometry_Reader
 ---
 
 # .follow_optional()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::follow_optional` · in [[reader_impl.h]] · [src/step/reader_impl.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:138)
+`fg::step::Reader::follow_optional` · in [[reader_impl.h]] · [src/step/reader_impl.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:139)
 
 ```cpp
   // The same for an attribute that may be left out: no report then.
@@ -27,4 +27,4 @@ tags:
 - [[Readerfollow()]] - `calls` [EXTRACTED]
 - [[Readerframe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Core
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

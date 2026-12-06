@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Geometry Reader"
-location: "L128"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::diag` · in [[reader_impl.h]] · [src/step/reader_impl.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:128)
+`fg::step::Reader::diag` · in [[reader_impl.h]] · [src/step/reader_impl.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:129)
 
 ```cpp
   std::string label(Inst i) const;      // "ADVANCED_FACE #12"
@@ -50,6 +50,7 @@ tags:
 - [[Readershell()]] - `calls` [EXTRACTED]
 - [[Readerspline()]] - `calls` [EXTRACTED]
 - [[Readersurface()]] - `calls` [EXTRACTED]
+- [[Readersurface_box()]] - `calls` [EXTRACTED]
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[Readerunusable()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]

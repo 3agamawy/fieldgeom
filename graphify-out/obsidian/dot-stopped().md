@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Geometry Reader"
-location: "L145"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::stopped` · in [[reader_impl.h]] · [src/step/reader_impl.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:145)
+`fg::step::Reader::stopped` · in [[reader_impl.h]] · [src/step/reader_impl.h:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:146)
 
 ```cpp
   bool stopped();
 ```
 
-Defined at [src/step/reader.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:349):
+Defined at [src/step/reader.cpp:353](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:353):
 
 ```cpp
 bool Reader::stopped() {
@@ -48,6 +48,7 @@ bool Reader::stopped() {
 - [[Readershell()]] - `calls` [EXTRACTED]
 - [[Readersolid()]] - `calls` [EXTRACTED]
 - [[Readerspline()]] - `calls` [EXTRACTED]
+- [[Readersurface_box()]] - `calls` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Geometry_Reader

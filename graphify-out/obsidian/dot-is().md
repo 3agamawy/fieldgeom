@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Geometry Reader"
-location: "L113"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::is` · in [[reader_impl.h]] · [src/step/reader_impl.h:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:113)
+`fg::step::Reader::is` · in [[reader_impl.h]] · [src/step/reader_impl.h:114](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:114)
 
 ```cpp
   bool is(Inst i, Ent e) const;
@@ -40,6 +40,7 @@ tags:
 - [[Readersolid()]] - `calls` [EXTRACTED]
 - [[Readerspline()]] - `calls` [EXTRACTED]
 - [[Readersurface()]] - `calls` [EXTRACTED]
+- [[Readersurface_box()]] - `calls` [EXTRACTED]
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
 

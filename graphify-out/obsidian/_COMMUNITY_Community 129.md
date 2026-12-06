@@ -32,7 +32,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
 - [[Sample]] - degree 9, connects to 4 communities

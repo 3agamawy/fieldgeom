@@ -30,7 +30,7 @@ struct BuildInfo {
 - [[compiler]] - `defines` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
 - [[library_version]] - `defines` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 - [[to_json()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
-location: "L270"
+community: "Community 18"
+location: "L274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_18
 ---
 
 # Reader::label()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::label` · in [[reader.cpp]] · [src/step/reader.cpp:270](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:270)
+`fg::step::Reader::label` · in [[reader.cpp]] · [src/step/reader.cpp:274](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:274)
 
 ```cpp
 std::string Reader::label(Inst i) const {
@@ -33,6 +33,6 @@ std::string Reader::label(Inst i) const {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_18

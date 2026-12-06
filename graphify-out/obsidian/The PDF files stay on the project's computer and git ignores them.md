@@ -1,12 +1,12 @@
 ---
 source_file: "research/references/README.md"
 type: "rationale"
-community: "Reference Rules and Papers"
+community: "Reading List Papers"
 location: "L6"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Reference_Rules_and_Papers
+  - community/Reading_List_Papers
 ---
 
 # The PDF files stay on the project's computer and git ignores them
@@ -27,4 +27,4 @@ Open in VS Code: [research/references/README.md:6](vscode://file/C:/Users/3agama
 - [[Never copy text or figures from a paper into code or docs]] - `references` [INFERRED]
 - [[referencesREADME]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Reference_Rules_and_Papers
+#graphify/rationale #graphify/INFERRED #community/Reading_List_Papers

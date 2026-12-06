@@ -65,6 +65,7 @@ using Inst = std::uint32_t;  // index into ExchangeFile::instances
 - [[Readerspline()]] - `references` [EXTRACTED]
 - [[Readersrc()]] - `references` [EXTRACTED]
 - [[Readersurface()]] - `references` [EXTRACTED]
+- [[Readersurface_box()]] - `references` [EXTRACTED]
 - [[Readertarget()]] - `references` [EXTRACTED]
 - [[Readertype_text()]] - `references` [EXTRACTED]
 - [[Readerunit_factor()]] - `references` [EXTRACTED]

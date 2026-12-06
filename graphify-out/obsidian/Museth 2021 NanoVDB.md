@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "GPU Plan and Thesis Check"
+community: "Reading List Papers"
 location: "L508"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/GPU_Plan_and_Thesis_Check
+  - community/Reading_List_Papers
 ---
 
 # Museth 2021: NanoVDB
@@ -43,4 +43,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:508](vscode://file/C:/Users/3agamawy
 - [[Reference documents and reading rules (brief section 11)]] - `cites` [EXTRACTED]
 - [[Sifakis et al. 2026 Dynamic GPU Sparse Grids in NanoVDB]] - `semantically_similar_to` [INFERRED]
 
-#graphify/paper #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check
+#graphify/paper #graphify/EXTRACTED #community/Reading_List_Papers

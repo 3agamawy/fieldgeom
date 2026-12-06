@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "View Page Builder"
-location: "L19"
+community: "Community 30"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_30
 ---
 
 # edges
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:19)
+in [[model.h]] · [include/fieldgeom/brep/model.h:155](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:155)
 
 ```cpp
-  double chord_tolerance = 0.0;       // mm: curved edges are drawn within this of the curve
-  std::uint64_t edges = 0;            // of all parts, each counted once
+  std::vector<Edge> edges;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ViewStats]] - `defines` [EXTRACTED]
+- [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_30

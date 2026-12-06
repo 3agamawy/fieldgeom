@@ -28,7 +28,7 @@ def scaled(v, k):
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[lengths()]] - `calls` [EXTRACTED]
-- [[place()]] - `calls` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Format Sources and Process"
+community: "Community 43"
 location: "L49"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Format_Sources_and_Process
+  - community/Community_43
 ---
 
 # Layer 2: what the entities mean, a table of entity types and attribute orders
@@ -48,4 +48,4 @@ Groups it belongs to:
 - [[entity_table.inc]] - `implements` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Format_Sources_and_Process
+#graphify/concept #graphify/INFERRED #community/Community_43

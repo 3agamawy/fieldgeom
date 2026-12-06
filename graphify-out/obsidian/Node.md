@@ -33,13 +33,9 @@ struct Node {
 <!-- context:end -->
 
 ## Connections
-- [[dot-error()]] - `references` [EXTRACTED]
 - [[dot-input()]] - `references` [EXTRACTED]
 - [[dot-nodes()]] - `references` [EXTRACTED]
-- [[dot-primitive()]] - `references` [EXTRACTED]
 - [[dot-rule()]] - `references` [EXTRACTED]
-- [[dot-sizes()]] - `references` [EXTRACTED]
-- [[dot-transform_of()]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Graphactive_inputs()]] - `references` [EXTRACTED]
 - [[Graphfind()]] - `references` [EXTRACTED]
@@ -50,7 +46,6 @@ struct Node {
 - [[Scalar]] - `references` [EXTRACTED]
 - [[args]] - `defines` [EXTRACTED]
 - [[check_node()]] - `references` [EXTRACTED]
-- [[describe()_1]] - `references` [EXTRACTED]
 - [[describe()]] - `references` [EXTRACTED]
 - [[error()]] - `references` [EXTRACTED]
 - [[frame_of()]] - `references` [EXTRACTED]
@@ -58,10 +53,10 @@ struct Node {
 - [[id]] - `defines` [EXTRACTED]
 - [[inputs]] - `defines` [EXTRACTED]
 - [[kernel_sizes()]] - `references` [EXTRACTED]
-- [[kind_3]] - `defines` [EXTRACTED]
-- [[name]] - `defines` [EXTRACTED]
+- [[kind_2]] - `defines` [EXTRACTED]
+- [[name_2]] - `defines` [EXTRACTED]
 - [[resources]] - `defines` [EXTRACTED]
-- [[string_29]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
 - [[suppressed]] - `defines` [EXTRACTED]
 - [[vector_1]] - `references` [EXTRACTED]
 

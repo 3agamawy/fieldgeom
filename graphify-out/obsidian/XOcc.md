@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Geometry Data"
+community: "Community 128"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_128
 ---
 
 # XOcc
@@ -27,10 +27,10 @@ struct XOcc {
 
 ## Connections
 - [[XFile]] - `references` [EXTRACTED]
-- [[array_3]] - `references` [EXTRACTED]
-- [[frame_5]] - `defines` [EXTRACTED]
-- [[part_4]] - `defines` [EXTRACTED]
-- [[path_7]] - `defines` [EXTRACTED]
+- [[array_2]] - `references` [EXTRACTED]
+- [[frame_3]] - `defines` [EXTRACTED]
+- [[part_3]] - `defines` [EXTRACTED]
+- [[path_2]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_128

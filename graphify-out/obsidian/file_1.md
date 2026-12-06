@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Assembly Data Model"
+community: "Inspect Report Writer"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Data_Model
+  - community/Inspect_Report_Writer
 ---
 
 # file
@@ -24,4 +24,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:116](vscode://file/C:/User
 ## Connections
 - [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

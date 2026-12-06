@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Format Sources and Process"
+community: "Community 43"
 location: "L92"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Format_Sources_and_Process
+  - community/Community_43
 ---
 
 # The ISO STEP standards are paywalled: do not copy their text
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:92](vscode://file/C:/Users/3agamawy/fiel
 - [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Format_Sources_and_Process
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

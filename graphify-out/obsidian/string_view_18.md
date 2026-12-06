@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[lower()]] - `references` [EXTRACTED]
-- [[si_exponent()]] - `references` [EXTRACTED]
+- [[dot-report()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Job_Context

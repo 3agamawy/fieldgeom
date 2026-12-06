@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L63"
+community: "Community 18"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_18
 ---
 
 # .run()
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::run` · in [[reader_impl.h]] · [src/step/reader_impl.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:63)
+`fg::step::Reader::run` · in [[reader_impl.h]] · [src/step/reader_impl.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:64)
 
 ```cpp
   void run();
 ```
 
-Defined at [src/step/reader.cpp:394](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:394):
+Defined at [src/step/reader.cpp:398](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:398):
 
 ```cpp
 void Reader::run() {
@@ -51,4 +51,4 @@ void Reader::run() {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Face-Set Leaf and Numerics"
+community: "Community 2"
 location: "L235"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_2
 ---
 
 # The face-set leaf (section 4): an imported solid is one leaf with the exact distance to its trimmed faces
@@ -108,4 +108,4 @@ Groups it belongs to:
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

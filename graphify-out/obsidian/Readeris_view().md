@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
-location: "L244"
+community: "Community 18"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_18
 ---
 
 # Reader::is_view()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::is_view` · in [[reader.cpp]] · [src/step/reader.cpp:244](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:244)
+`fg::step::Reader::is_view` · in [[reader.cpp]] · [src/step/reader.cpp:248](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:248)
 
 ```cpp
 bool Reader::is_view(Inst i) const {
@@ -40,4 +40,4 @@ bool Reader::is_view(Inst i) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_18

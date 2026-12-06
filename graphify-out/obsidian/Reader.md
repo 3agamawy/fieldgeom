@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Reader Core"
-location: "L60"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader` · in [[reader_impl.h]] · [src/step/reader_impl.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:60)
+`fg::step::Reader` · in [[reader_impl.h]] · [src/step/reader_impl.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:61)
 
 ```cpp
 class Reader {
@@ -98,7 +98,7 @@ class Reader {
   Inst follow_optional(Inst from, Attr a, std::string_view effect);
   // The same for one element of a list attribute.
 ```
-*… 115 more lines: [src/step/reader_impl.h:60-254](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:60)*
+*… 118 more lines: [src/step/reader_impl.h:61-258](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:61)*
 <!-- context:end -->
 
 ## Connections
@@ -159,6 +159,7 @@ class Reader {
 - [[dot-src()]] - `method` [EXTRACTED]
 - [[dot-stopped()]] - `method` [EXTRACTED]
 - [[dot-surface()]] - `method` [EXTRACTED]
+- [[dot-surface_box()]] - `method` [EXTRACTED]
 - [[dot-target()]] - `method` [EXTRACTED]
 - [[dot-text()_1]] - `method` [EXTRACTED]
 - [[dot-type_text()]] - `method` [EXTRACTED]
@@ -226,6 +227,7 @@ class Reader {
 - [[Readerspline()]] - `method` [EXTRACTED]
 - [[Readersrc()]] - `method` [EXTRACTED]
 - [[Readersurface()]] - `method` [EXTRACTED]
+- [[Readersurface_box()]] - `method` [EXTRACTED]
 - [[Readertarget()]] - `method` [EXTRACTED]
 - [[Readertext()]] - `method` [EXTRACTED]
 - [[Readertype_text()]] - `method` [EXTRACTED]
@@ -236,7 +238,7 @@ class Reader {
 - [[S7 the STEP reader produces neutral B-rep data (fgbrep) and knows nothing about fields]] - `rationale_for` [INFERRED]
 - [[Schema]] - `references` [EXTRACTED]
 - [[State]] - `defines` [EXTRACTED]
-- [[TEST()_6]] - `references` [EXTRACTED]
+- [[TEST()_10]] - `references` [EXTRACTED]
 - [[Usage]] - `contains` [EXTRACTED]
 - [[built_]] - `method` [EXTRACTED]
 - [[built_as_]] - `defines` [EXTRACTED]
@@ -260,13 +262,13 @@ class Reader {
 - [[reps_]] - `defines` [EXTRACTED]
 - [[solids_read_]] - `defines` [EXTRACTED]
 - [[stamp_]] - `defines` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
-- [[uint64_t_13]] - `references` [EXTRACTED]
+- [[uint32_t_12]] - `references` [EXTRACTED]
+- [[uint64_t_15]] - `references` [EXTRACTED]
 - [[unordered_map_2]] - `references` [EXTRACTED]
 - [[unordered_set]] - `references` [EXTRACTED]
 - [[usage_of_mapped_]] - `defines` [EXTRACTED]
 - [[usages_]] - `defines` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 - [[without_context_]] - `defines` [EXTRACTED]
 - [[work_]] - `defines` [EXTRACTED]
 - [[work_limit_]] - `defines` [EXTRACTED]

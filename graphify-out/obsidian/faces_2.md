@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 30"
-location: "L150"
+community: "Community 28"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_28
 ---
 
 # faces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:150)
+in [[check.h]] · [include/fieldgeom/brep/check.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:28)
 
 ```cpp
-  std::vector<Face> faces;
+  std::uint32_t faces = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model]] - `defines` [EXTRACTED]
+- [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_28

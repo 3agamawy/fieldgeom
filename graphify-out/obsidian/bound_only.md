@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 52"
-location: "L26"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:26)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:27)
 
 ```cpp
   std::uint32_t faces = 0;       // faces of the solid

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Reader and CLI Tests"
+community: "Python Tools and Fixtures"
 location: "L170"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reader_and_CLI_Tests
+  - community/Python_Tools_and_Fixtures
 ---
 
 # P1 criterion 10: determinism across runs, thread counts and compilers
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P1.md:170](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[report_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_and_CLI_Tests
+#graphify/concept #graphify/EXTRACTED #community/Python_Tools_and_Fixtures

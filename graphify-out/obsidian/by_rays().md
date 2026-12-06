@@ -83,6 +83,7 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-in_trim()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[Data]] - `references` [EXTRACTED]
@@ -93,7 +94,6 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[foot_3]] - `calls` [EXTRACTED]
-- [[in_trim()]] - `calls` [INFERRED]
 - [[nearest_on()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[ray_may_meet()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Model Check Results"
+community: "Community 121"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Check_Results
+  - community/Community_121
 ---
 
 # ModelCheck
@@ -37,7 +37,7 @@ struct ModelCheck {
 - [[extent_min]] - `defines` [EXTRACTED]
 - [[has_extent]] - `defines` [EXTRACTED]
 - [[measured_tolerance]] - `defines` [EXTRACTED]
-- [[solids_1]] - `defines` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[solids]] - `defines` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Check_Results
+#graphify/code #graphify/EXTRACTED #community/Community_121

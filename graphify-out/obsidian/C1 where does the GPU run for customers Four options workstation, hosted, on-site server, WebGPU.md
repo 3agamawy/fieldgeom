@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Community 33"
 location: "L96"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_33
 ---
 
 # C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU
@@ -30,4 +30,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:97](vscode://file/C:/Users/3agamawy/fie
 - [[Where the GPU runs for customers is not decided]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Community_33

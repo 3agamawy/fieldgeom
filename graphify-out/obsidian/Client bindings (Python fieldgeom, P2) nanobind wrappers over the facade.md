@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 18"
+community: "Product Readiness and Identity"
 location: "L103"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Product_Readiness_and_Identity
 ---
 
 # Client bindings (Python fieldgeom, P2): nanobind wrappers over the facade
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:103](vscode://file/C:/Users/3agamawy/fiel
 - [[P2 B-rep to field, CPU float64 reference]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

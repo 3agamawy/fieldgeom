@@ -47,7 +47,7 @@ struct LeafSample {
 - [[leaf_eval()]] - `references` [EXTRACTED]
 - [[lower_ok]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 - [[upper_ok]] - `defines` [EXTRACTED]
 - [[value_3]] - `defines` [EXTRACTED]
 

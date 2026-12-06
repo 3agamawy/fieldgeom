@@ -80,7 +80,7 @@ def check_solid(s, genus):
 ## Connections
 - [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - `rationale_for` [EXTRACTED]
 - [[add()]] - `calls` [EXTRACTED]
-- [[cross()]] - `calls` [EXTRACTED]
+- [[cross()_1]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[curve_tangent()]] - `calls` [EXTRACTED]
 - [[edge_range()]] - `calls` [EXTRACTED]

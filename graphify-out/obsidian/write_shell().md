@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Inspect Report Writer"
+community: "B-rep Topology Types"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/B-rep_Topology_Types
 ---
 
 # write_shell()
@@ -45,4 +45,4 @@ void write_shell(JsonWriter& j, const brep::Shell& shell, const brep::ShellCheck
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 16"
-location: "L373"
+community: "Community 151"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_151
 ---
 
 # distance
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:373](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:373)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:68)
 
 ```cpp
-  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
+  Interval distance;       // contains the distance from p to the stretch
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NearestFace]] - `defines` [EXTRACTED]
+- [[Nearest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_151

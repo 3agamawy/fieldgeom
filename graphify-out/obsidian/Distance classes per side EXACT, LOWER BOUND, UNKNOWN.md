@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Community 2"
 location: "L32"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_2
 ---
 
 # Distance classes per side: EXACT, LOWER BOUND, UNKNOWN
@@ -30,4 +30,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:32](vscode://file/C:/Users/3agamawy/fiel
 - [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - `conceptually_related_to` [EXTRACTED]
 - [[Technical requirements (brief section 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/INFERRED #community/Community_2

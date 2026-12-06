@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Core Headers and Tests"
+type: "code"
+community: "JSON Writer"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Headers_and_Tests
+  - community/JSON_Writer
 ---
 
 # string_view
@@ -17,18 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[graph.h]] - `imports` [EXTRACTED]
-- [[harness.h]] - `imports` [EXTRACTED]
-- [[importer.h]] - `imports` [EXTRACTED]
-- [[job.h]] - `imports` [EXTRACTED]
-- [[json.h]] - `imports` [EXTRACTED]
-- [[part21.h]] - `imports` [EXTRACTED]
-- [[part21_test.cpp]] - `imports` [EXTRACTED]
-- [[primitive.h]] - `imports` [EXTRACTED]
-- [[reader.h]] - `imports` [EXTRACTED]
-- [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[schema.h]] - `imports` [EXTRACTED]
-- [[source.h]] - `imports` [EXTRACTED]
+- [[append_string()_1]] - `references` [EXTRACTED]
+- [[json_string()]] - `references` [EXTRACTED]
+- [[utf8_length()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests
+#graphify/code #graphify/EXTRACTED #community/JSON_Writer

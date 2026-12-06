@@ -24,10 +24,10 @@ Where its members come from:
 - [[name_17]] - code - tests/spline_test.cpp
 - [[points_5]] - code - tests/spline_test.cpp
 - [[same_sense_2]] - code - tests/spline_test.cpp
-- [[size_t_6]] - code
+- [[size_t_7]] - code
 - [[t0_4]] - code - tests/spline_test.cpp
 - [[t1_3]] - code - tests/spline_test.cpp
-- [[uint32_t_22]] - code
+- [[uint32_t_23]] - code
 - [[weights_1]] - code - tests/spline_test.cpp
 - [[written_1]] - code - tests/spline_test.cpp
 
@@ -40,7 +40,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Reader and CLI Tests]]
+- 2 edges to [[_COMMUNITY_Core Headers and Tests]]
 - 1 edge to [[_COMMUNITY_Spline and Edge Tests]]
 
 ## Top bridge nodes

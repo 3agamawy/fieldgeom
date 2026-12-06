@@ -24,8 +24,8 @@ Where its members come from:
 - [[Op]] - code - include/fieldgeom/compile/program.h
 - [[codes()_1]] - code - tests/compile_test.cpp
 - [[ops()]] - code - tests/compile_test.cpp
-- [[string_7]] - code
-- [[vector_10]] - code
+- [[string_9]] - code
+- [[vector_11]] - code
 
 ## Live Query (requires Dataview plugin)
 

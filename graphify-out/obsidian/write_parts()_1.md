@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 61"
 location: "L1142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_61
 ---
 
 # write_parts()
@@ -98,7 +98,7 @@ def write_parts(out):
                ('brep.boundary_edge', sh.solids[0][1]['ids']['edge'][gone], 0, 1),
                ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
 ```
-*… 180 more lines: [tools/gen_step_fixtures.py:1142-1401](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1142)*
+*… 197 more lines: [tools/gen_step_fixtures.py:1142-1418](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1142)*
 <!-- context:end -->
 
 ## Connections
@@ -110,11 +110,12 @@ def write_parts(out):
 - [[bspline_curve()]] - `indirect_call` [INFERRED]
 - [[bspline_surface()]] - `indirect_call` [INFERRED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
-- [[cross()]] - `calls` [EXTRACTED]
+- [[cross()_1]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
 - [[cylinder_solid()]] - `calls` [EXTRACTED]
 - [[drop_context()]] - `indirect_call` [INFERRED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
+- [[end_patch()]] - `indirect_call` [INFERRED]
 - [[extrusion()]] - `indirect_call` [INFERRED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
@@ -141,4 +142,4 @@ def write_parts(out):
 - [[unknown()]] - `indirect_call` [INFERRED]
 - [[wedge_solid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_61

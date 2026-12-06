@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 60"
+type: "code"
+community: "Community 45"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_45
 ---
 
 # array
@@ -17,10 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[graph.h]] - `imports` [EXTRACTED]
-- [[model.h]] - `imports` [EXTRACTED]
-- [[primitive.h]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
-- [[schema.h]] - `imports` [EXTRACTED]
+- [[EntityInfo]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_45

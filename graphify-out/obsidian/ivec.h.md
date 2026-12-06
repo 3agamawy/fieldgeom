@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 60"
+community: "Community 94"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_94
 ---
 
 # ivec.h
@@ -205,7 +205,7 @@ Opening comment:
 - [[clamp()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[cross()_1]] - `contains` [EXTRACTED]
+- [[cross()_2]] - `contains` [EXTRACTED]
 - [[direction()]] - `contains` [EXTRACTED]
 - [[dot()_1]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -216,6 +216,7 @@ Opening comment:
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
+- [[model.h]] - `imports` [EXTRACTED]
 - [[norm()]] - `contains` [EXTRACTED]
 - [[operator+()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
@@ -227,4 +228,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[world_to_frame()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_94

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 52"
-location: "L97"
+community: "View Page Builder"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/View_Page_Builder
 ---
 
 # edges
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:97)
+in [[view.h]] · [apps/fg/view.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:19)
 
 ```cpp
-  std::vector<PEdge> edges;
+  double chord_tolerance = 0.0;       // mm: curved edges are drawn within this of the curve
+  std::uint64_t edges = 0;            // of all parts, each counted once
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[ViewStats]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

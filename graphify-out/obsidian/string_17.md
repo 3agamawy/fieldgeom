@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 35"
+community: "Spline and Edge Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Spline_and_Edge_Tests
 ---
 
 # string
@@ -17,9 +17,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[check()]] - `references` [EXTRACTED]
-- [[first_error()]] - `references` [EXTRACTED]
-- [[number()_1]] - `references` [EXTRACTED]
-- [[size_error()]] - `references` [EXTRACTED]
+- [[dot-with()]] - `references` [EXTRACTED]
+- [[Box]] - `references` [EXTRACTED]
+- [[Ring]] - `references` [EXTRACTED]
+- [[all_diagnostics()]] - `references` [EXTRACTED]
+- [[count_at()]] - `references` [EXTRACTED]
+- [[import_text()]] - `references` [EXTRACTED]
+- [[read_file()]] - `references` [EXTRACTED]
+- [[replace_all()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests

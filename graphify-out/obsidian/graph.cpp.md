@@ -454,7 +454,7 @@ Opening comment:
 - [[is_boolean()]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `contains` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
-- [[map_4]] - `imports` [EXTRACTED]
+- [[map_3]] - `imports` [EXTRACTED]
 - [[no_promise()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L264"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:264](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:264)
+in [[compile.cpp]] · [src/compile/compile.cpp:265](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:265)
 
 ```cpp
   std::uint32_t instance_of(const std::vector<NodeId>& path) {
@@ -30,10 +30,11 @@ in [[compile.cpp]] · [src/compile/compile.cpp:264](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
+- [[dot-face_set()]] - `calls` [EXTRACTED]
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[uint32_t_7]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

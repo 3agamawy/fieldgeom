@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/step/reader_geometry.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp) · 494 lines
+File [src/step/reader_geometry.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp) · 598 lines
 
 Recent commits:
 
+- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `02b021f` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
 - 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
@@ -28,7 +29,7 @@ Opening comment:
 // Points, directions, placements, curves and surfaces.
 ```
 
-> [!abstract]- Full source (494 lines)
+> [!abstract]- Full source (598 lines)
 > ```cpp
 > // Points, directions, placements, curves and surfaces.
 > #include <cmath>
@@ -41,11 +42,15 @@ Opening comment:
 > constexpr double kHalfPi = 1.5707963267948966192313216916398;
 > constexpr std::string_view kBelow = "what refers to it cannot be used";
 > constexpr std::string_view kNoCurve =
->     "the edge is kept without its curve: results near it are bounds only";
+>     "the edge is kept without its curve: its faces are not evaluated, and where nothing else "
+>     "bounds them no distance to their solid is given";
 > constexpr std::string_view kNoSurface =
->     "the face is kept without its surface: results near it are bounds only";
+>     "the face is kept without its surface: nothing says how far it reaches, so no distance to "
+>     "its solid is given";
 > constexpr std::string_view kNoData =
 >     "the edge is kept and cannot be drawn or measured: only its two ends are known";
+> constexpr std::string_view kNoBox =
+>     "nothing says how far the face reaches, so no distance to its solid is given";
 > constexpr std::int64_t kMaxSplineDegree = 32;  // what brep::point_at evaluates
 >
 > }  // namespace
@@ -421,6 +426,98 @@ Opening comment:
 >   return static_cast<std::uint32_t>(part_->model.splines.size() - 1);
 > }
 >
+> // A B-spline surface is a weighted mean of its control points, with weights that are never
+> // negative as long as the surface's own weights are positive. So it lies inside their box. The
+> // knots do not matter for that and are read in P5 with the rest.
+> bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
+>   const auto fail = [&](std::string_view code, const std::string& what) {
+>     diag(Severity::Error, code, s,
+>          label(s) + " " + what + ": it is the surface of " + std::string(face_text),
+>          std::string(kNoBox));
+>     return false;
+>   };
+>   const auto missing = [&](const std::string& what) { return fail("step.invalid_instance", what); };
+>   const auto wrong = [&](const std::string& what) { return fail("step.invalid_geometry", what); };
+>
+>   std::size_t least[2] = {0, 0};
+>   const Attr degree_attr[2] = {a_.surface_u_degree, a_.surface_v_degree};
+>   for (int k = 0; k < 2; ++k) {
+>     const Value* degree = get(s, degree_attr[k]);
+>     if (degree == nullptr || degree->kind != ValueKind::Integer) {
+>       return missing("does not state its two degrees");
+>     }
+>     if (degree->integer < 1) {
+>       return wrong("has degree " + std::to_string(degree->integer) + ": 1 is the least");
+>     }
+>     // A degree beyond any real surface: more points than that are never asked for.
+>     least[k] = static_cast<std::size_t>(std::min<std::int64_t>(degree->integer, 1 << 20)) + 1;
+>   }
+>
+>   const Value* grid = get(s, a_.surface_points);
+>   const auto rows = list(grid);
+>   if (rows.empty()) return missing("has no grid of control points");
+>   if (rows.size() < least[0]) {
+>     return wrong("has " + std::to_string(rows.size()) + " row(s) of control points: its degree " +
+>                  "needs " + std::to_string(least[0]));
+>   }
+>   std::size_t columns = 0;
+>   bool first = true;
+>   Box3 box{};
+>   for (const Value& row : rows) {
+>     if (row.kind != ValueKind::List) return missing("has control points that are not in rows");
+>     const auto points = list(&row);
+>     if (first) {
+>       columns = points.size();
+>       if (columns < least[1]) {
+>         return wrong("has " + std::to_string(columns) + " control point(s) in a row: its " +
+>                      "degree needs " + std::to_string(least[1]));
+>       }
+>     } else if (points.size() != columns) {
+>       return wrong("has rows of control points of different lengths");
+>     }
+>     for (const Value& v : points) {
+>       if (stopped()) return false;
+>       const Inst p = follow_item(s, a_.surface_points, v, kNoBox);
+>       if (p == kNoInst) return false;
+>       Vec3 q;
+>       if (!point3(p, *ctx_, q)) {
+>         unusable(s, a_.surface_points, p, kNoBox);
+>         return false;
+>       }
+>       box = first ? Box3{q, q} : hull(box, Box3{q, q});
+>       first = false;
+>     }
+>   }
+>
+>   if (is(s, Ent::RATIONAL_B_SPLINE_SURFACE)) {
+>     const Value* weight_value = get(s, a_.surface_weights);
+>     if (weight_value == nullptr || weight_value->kind != ValueKind::List) {
+>       return missing("lacks its weights");
+>     }
+>     const auto weight_rows = list(weight_value);
+>     if (weight_rows.size() != rows.size()) {
+>       return wrong("has " + std::to_string(weight_rows.size()) + " row(s) of weights for " +
+>                    std::to_string(rows.size()) + " row(s) of control points");
+>     }
+>     for (const Value& row : weight_rows) {
+>       if (row.kind != ValueKind::List) return missing("has weights that are not in rows");
+>       const auto weights = list(&row);
+>       if (weights.size() != columns) {
+>         return wrong("has a row of " + std::to_string(weights.size()) + " weight(s) for " +
+>                      std::to_string(columns) + " control point(s)");
+>       }
+>       for (const Value& v : weights) {
+>         double w = 0.0;
+>         if (!number(&v, w)) return missing("has a weight that is not a number");
+>         // With a weight of zero or below, the surface can leave the box of its points.
+>         if (!(w > 0.0) || !std::isfinite(w)) return wrong("has a weight that is not positive");
+>       }
+>     }
+>   }
+>   out = box;
+>   return true;
+> }
+>
 > std::uint32_t Reader::surface(Inst face) {
 >   const Inst s = follow(face, a_.face_geometry, kNoSurface);
 >   if (s == kNoInst) return placeholder_surface(brep::SurfaceKind::Unsupported, kNoInst);
@@ -439,10 +536,18 @@ Opening comment:
 >     out.kind = is(s, Ent::SURFACE_OF_REVOLUTION)         ? brep::SurfaceKind::Revolution
 >                : is(s, Ent::SURFACE_OF_LINEAR_EXTRUSION) ? brep::SurfaceKind::Extrusion
 >                                                          : brep::SurfaceKind::BSpline;
+>     // A B-spline surface lies inside the box of its control points, so its face can be bounded.
+>     // For a swept surface nothing as simple is known before P5.
+>     const bool spline = out.kind == brep::SurfaceKind::BSpline;
 >     diag(Severity::Warning, "step.deferred_surface", s,
 >          label(s) + " (" + std::string(what) + ") is the surface of " + face_text,
->          "the face is kept and is not evaluated exactly: results near it are bounds only");
+>          spline ? "the face is kept and is not evaluated exactly: results near it are bounds only"
+>                 : "the face is kept and is not evaluated: nothing says how far it reaches, so no "
+>                   "distance to its solid is given");
 >     reported(s);
+>     if (spline) {
+>       out.boxed = surface_box(s, face_text, out.box);
+>     }
 >   } else if (r != Role::Known || !is(s, Ent::ELEMENTARY_SURFACE)) {
 >     const bool recognized = r == Role::Unsupported;
 >     diag(recognized ? Severity::Warning : Severity::Error,
@@ -538,6 +643,7 @@ Opening comment:
 - [[Readerpoint3()]] - `contains` [EXTRACTED]
 - [[Readerspline()]] - `contains` [EXTRACTED]
 - [[Readersurface()]] - `contains` [EXTRACTED]
+- [[Readersurface_box()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 

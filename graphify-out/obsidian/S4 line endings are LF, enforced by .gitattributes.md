@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 147"
+community: "Product Readiness and Identity"
 location: "L82"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Product_Readiness_and_Identity
 ---
 
 # S4: line endings are LF, enforced by .gitattributes
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:82](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_147
+#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity

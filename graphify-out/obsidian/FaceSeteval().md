@@ -98,13 +98,12 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   }
   if (winner == nullptr) {
 ```
-*… 92 more lines: [src/brep/face_set.cpp:245-416](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:245)*
+*… 98 more lines: [src/brep/face_set.cpp:245-422](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:245)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-entire()]] - `calls` [EXTRACTED]
 - [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-is_finite()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[FaceSet_1]] - `method` [EXTRACTED]
@@ -116,8 +115,8 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
 - [[edge_sign()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `calls` [EXTRACTED]
+- [[inflate()]] - `calls` [INFERRED]
 - [[near_of()]] - `calls` [EXTRACTED]
-- [[norm()]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[scratch_for()]] - `calls` [EXTRACTED]
 - [[sign_of()]] - `calls` [EXTRACTED]

@@ -36,7 +36,7 @@ Where its members come from:
 - [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - rationale - tools/gen_step_fixtures.py
 - [[A straight edge from v0 to v1.]] - rationale - tools/gen_step_fixtures.py
 - [[Geo]] - code - tools/gen_step_fixtures.py
-- [[Solid_1]] - code - tools/gen_step_fixtures.py
+- [[Solid_2]] - code - tools/gen_step_fixtures.py
 - [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
 - [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
 - [[box_solid()]] - code - tools/gen_step_fixtures.py
@@ -61,14 +61,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 43 edges to [[_COMMUNITY_Fixture Generator Geometry]]
-- 15 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 11 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
 - 2 edges to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 155]]
 
 ## Top bridge nodes
-- [[box_solid()]] - degree 11, connects to 3 communities
-- [[Solid_1]] - degree 29, connects to 2 communities
+- [[box_solid()]] - degree 11, connects to 4 communities
+- [[frustum_solid()]] - degree 15, connects to 3 communities
+- [[cylinder_solid()]] - degree 13, connects to 3 communities
+- [[Solid_2]] - degree 29, connects to 2 communities
 - [[bracket_solid()]] - degree 15, connects to 2 communities
-- [[cut_cylinder_solid()]] - degree 15, connects to 2 communities
-- [[frustum_solid()]] - degree 15, connects to 2 communities

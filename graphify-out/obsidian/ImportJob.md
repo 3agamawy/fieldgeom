@@ -64,6 +64,6 @@ class ImportJob {
 - [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - `rationale_for` [INFERRED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[impl_]] - `defines` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
+- [[unique_ptr_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Engine_Import_Jobs

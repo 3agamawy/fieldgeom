@@ -66,7 +66,7 @@ Reach reach_of(const Model& m, const Solid& s, double chord_tolerance) {
 ## Connections
 - [[Model]] - `references` [EXTRACTED]
 - [[Reach]] - `references` [EXTRACTED]
-- [[Solid_2]] - `references` [EXTRACTED]
+- [[Solid_4]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[extent_of()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]

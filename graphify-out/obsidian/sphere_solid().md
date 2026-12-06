@@ -37,7 +37,7 @@ def sphere_solid(name, c, r, vertex_loop=False):
 - [[dot-f()]] - `calls` [INFERRED]
 - [[dot-sphere()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
-- [[Solid_1]] - `calls` [EXTRACTED]
+- [[Solid_2]] - `calls` [EXTRACTED]
 - [[add()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]

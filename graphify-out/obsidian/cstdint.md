@@ -43,6 +43,7 @@ tags:
 - [[report.h]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[schema.h]] - `imports` [EXTRACTED]
+- [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]

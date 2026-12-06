@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "GPU Plan and Thesis Check"
+community: "Community 51"
 location: "L16"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GPU_Plan_and_Thesis_Check
+  - community/Community_51
 ---
 
 # U5: the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:16](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - `references` [EXTRACTED]
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check
+#graphify/rationale #graphify/EXTRACTED #community/Community_51

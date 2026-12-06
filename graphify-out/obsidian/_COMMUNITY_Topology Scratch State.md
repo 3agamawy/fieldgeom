@@ -24,9 +24,9 @@ Where its members come from:
 - [[parent_1]] - code - src/brep/check.cpp
 - [[touched_edges]] - code - src/brep/check.cpp
 - [[touched_vertices]] - code - src/brep/check.cpp
-- [[uint32_t_25]] - code
+- [[uint32_t_26]] - code
 - [[uses_1]] - code - src/brep/check.cpp
-- [[vector_38]] - code
+- [[vector_39]] - code
 - [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,7 +38,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
 - [[Scratch_1]] - degree 13, connects to 2 communities

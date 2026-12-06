@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 103"
+community: "Community 134"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_103
+  - community/Community_134
 ---
 
 # .is_finite()
@@ -25,10 +25,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-primitive()]] - `calls` [INFERRED]
+- [[dot-world_box()]] - `calls` [INFERRED]
 - [[Box3]] - `method` [EXTRACTED]
-- [[FaceSeteval()]] - `calls` [INFERRED]
 - [[edge_box()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_103
+#graphify/code #graphify/INFERRED #community/Community_134

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/step/reader_impl.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h) · 281 lines
+File [src/step/reader_impl.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h) · 285 lines
 
 Recent commits:
 
+- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `02b021f` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
@@ -38,7 +39,7 @@ Opening comment:
 // part of its boundary reports "step.incomplete_face". Nothing is dropped without one of these.
 ```
 
-> [!abstract]- Full source (281 lines)
+> [!abstract]- Full source (285 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -80,6 +81,7 @@ Opening comment:
 >   Attr line_pnt, line_dir, conic_position, circle_radius, semi_axis_1, semi_axis_2;
 >   Attr basis_curve, curve_3d;
 >   Attr spline_degree, control_points_list, knot_multiplicities, spline_knots, weights_data;
+>   Attr surface_u_degree, surface_v_degree, surface_points, surface_weights;
 >   Attr surface_position, cylinder_radius, cone_radius, cone_semi_angle, sphere_radius;
 >   Attr major_radius, minor_radius;
 >   Attr vertex_geometry, edge_start, edge_end, edge_geometry, edge_same_sense;
@@ -199,6 +201,9 @@ Opening comment:
 >   // The data of a B-spline curve: an index into model.splines, or brep::kNoIndex after
 >   // reporting why they cannot be used.
 >   std::uint32_t spline(Inst curve);
+>   // The box of the control points of a B-spline surface, which holds the surface. False after
+>   // reporting why there is none.
+>   bool surface_box(Inst surface, std::string_view face_text, Box3& out);
 >   std::uint32_t placeholder_curve(brep::CurveKind kind, Inst source);
 >   std::uint32_t placeholder_surface(brep::SurfaceKind kind, Inst source);
 >
@@ -341,12 +346,12 @@ Opening comment:
 - [[reader_topology.cpp]] - `imports` [EXTRACTED]
 - [[reader_units.cpp]] - `imports` [EXTRACTED]
 - [[schema.h]] - `imports` [EXTRACTED]
-- [[span_9]] - `imports` [EXTRACTED]
-- [[string_39]] - `imports` [EXTRACTED]
-- [[string_view_21]] - `imports` [EXTRACTED]
+- [[span_11]] - `imports` [EXTRACTED]
+- [[string_42]] - `imports` [EXTRACTED]
+- [[string_view_22]] - `imports` [EXTRACTED]
 - [[unordered_map_3]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_42]] - `imports` [EXTRACTED]
+- [[vector_44]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

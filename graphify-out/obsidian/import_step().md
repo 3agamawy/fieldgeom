@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 16"
+community: "Community 77"
 location: "L40"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_16
+  - graphify/INFERRED
+  - community/Community_77
 ---
 
 # import_step()
@@ -28,9 +28,11 @@ inline fg::io::ImportResult import_step(const std::string& name) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
+- [[load()]] - `calls` [INFERRED]
 - [[loaded()]] - `calls` [INFERRED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/INFERRED #community/Community_77

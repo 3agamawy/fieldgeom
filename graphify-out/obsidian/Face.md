@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "B-rep Topology Types"
-location: "L121"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Face` · in [[model.h]] · [include/fieldgeom/brep/model.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:121)
+`fg::brep::Face` · in [[model.h]] · [include/fieldgeom/brep/model.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:127)
 
 ```cpp
 struct Face {
@@ -41,15 +41,15 @@ struct Face {
 - [[is_exact()_1]] - `references` [EXTRACTED]
 - [[loops]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[name_9]] - `defines` [EXTRACTED]
+- [[name_11]] - `defines` [EXTRACTED]
 - [[planar_area()]] - `references` [EXTRACTED]
 - [[same_sense]] - `defines` [EXTRACTED]
-- [[source_2]] - `defines` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[source_3]] - `defines` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 - [[surface_3]] - `defines` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Geometry Reader"
-location: "L228"
+community: "Assembly Representation Mapping"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Assembly_Representation_Mapping
 ---
 
 # .remember()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::remember` · in [[reader_impl.h]] · [src/step/reader_impl.h:228](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:228)
+`fg::step::Reader::remember` · in [[reader_impl.h]] · [src/step/reader_impl.h:232](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:232)
 
 ```cpp
   void remember(Inst i, char as, std::uint32_t index) {
@@ -32,6 +32,6 @@ tags:
 - [[Readeredge()]] - `calls` [EXTRACTED]
 - [[Readersurface()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[uint32_t_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

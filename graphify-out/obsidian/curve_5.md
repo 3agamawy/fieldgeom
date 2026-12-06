@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Reader Test Helpers"
+community: "Spline and Edge Tests"
 location: "L787"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Test_Helpers
+  - community/Spline_and_Edge_Tests
 ---
 
 # curve
@@ -24,4 +24,4 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:787](vscode://file/C:/Users/3ag
 ## Connections
 - [[Ring]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 56"
-location: "L63"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:63)
+`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:68)
 
 ```cpp
 class FaceSet {
@@ -55,6 +55,7 @@ class FaceSet {
 - [[dot-FaceSet()]] - `method` [EXTRACTED]
 - [[dot-build()]] - `method` [EXTRACTED]
 - [[dot-eval()]] - `method` [EXTRACTED]
+- [[dot-face_set()]] - `references` [INFERRED]
 - [[dot-in_trim()]] - `method` [EXTRACTED]
 - [[dot-info()]] - `method` [EXTRACTED]
 - [[dot-inside_by_rays()]] - `method` [EXTRACTED]
@@ -67,6 +68,6 @@ class FaceSet {
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
 - [[data_]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

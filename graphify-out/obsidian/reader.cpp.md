@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_18
 ---
 
 # reader.cpp
@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/step/reader.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp) · 641 lines
+File [src/step/reader.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp) · 645 lines
 
 Recent commits:
 
+- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `936aa5b` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `02b021f` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
 - 2026-12-03 · `db82070` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
-> [!abstract]- Full source (641 lines)
+> [!abstract]- Full source (645 lines)
 > ```cpp
 > #include "fieldgeom/step/reader.h"
 >
@@ -59,6 +60,10 @@ Recent commits:
 >   knot_multiplicities = s.attr(Ent::B_SPLINE_CURVE_WITH_KNOTS, "knot_multiplicities");
 >   spline_knots = s.attr(Ent::B_SPLINE_CURVE_WITH_KNOTS, "knots");
 >   weights_data = s.attr(Ent::RATIONAL_B_SPLINE_CURVE, "weights_data");
+>   surface_u_degree = s.attr(Ent::B_SPLINE_SURFACE, "u_degree");
+>   surface_v_degree = s.attr(Ent::B_SPLINE_SURFACE, "v_degree");
+>   surface_points = s.attr(Ent::B_SPLINE_SURFACE, "control_points_list");
+>   surface_weights = s.attr(Ent::RATIONAL_B_SPLINE_SURFACE, "weights_data");
 >   surface_position = s.attr(Ent::ELEMENTARY_SURFACE, "position");
 >   cylinder_radius = s.attr(Ent::CYLINDRICAL_SURFACE, "radius");
 >   cone_radius = s.attr(Ent::CONICAL_SURFACE, "radius");
@@ -702,11 +707,11 @@ Recent commits:
 - [[attrs()]] - `contains` [EXTRACTED]
 - [[check.h]] - `imports` [EXTRACTED]
 - [[make_importer()]] - `contains` [EXTRACTED]
-- [[map_4]] - `imports` [EXTRACTED]
+- [[map_3]] - `imports` [EXTRACTED]
 - [[read()]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_18

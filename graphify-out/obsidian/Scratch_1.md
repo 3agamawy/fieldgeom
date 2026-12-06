@@ -48,10 +48,10 @@ struct Scratch {
 - [[parent_1]] - `defines` [EXTRACTED]
 - [[touched_edges]] - `defines` [EXTRACTED]
 - [[touched_vertices]] - `defines` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 - [[uint8_t]] - `references` [EXTRACTED]
 - [[uses_1]] - `defines` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 - [[vertex_seen]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State

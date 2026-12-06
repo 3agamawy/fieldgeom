@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 52"
+community: "Community 139"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_139
 ---
 
 # FaceSet::Data
@@ -41,10 +41,10 @@ struct FaceSet::Data {
 - [[PFace]] - `references` [EXTRACTED]
 - [[PVertex]] - `references` [EXTRACTED]
 - [[boxes]] - `defines` [EXTRACTED]
-- [[edges_3]] - `defines` [EXTRACTED]
-- [[exact_3]] - `defines` [EXTRACTED]
+- [[edges]] - `defines` [EXTRACTED]
+- [[exact_2]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[faces_4]] - `defines` [EXTRACTED]
+- [[faces]] - `defines` [EXTRACTED]
 - [[flip]] - `defines` [EXTRACTED]
 - [[info]] - `defines` [EXTRACTED]
 - [[nodes]] - `defines` [EXTRACTED]
@@ -53,7 +53,7 @@ struct FaceSet::Data {
 - [[reach_1]] - `defines` [EXTRACTED]
 - [[slack]] - `defines` [EXTRACTED]
 - [[uint32_t_8]] - `references` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
-- [[vertices_2]] - `defines` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
+- [[vertices]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_139

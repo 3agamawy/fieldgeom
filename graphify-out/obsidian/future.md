@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Reader and CLI Tests"
+community: "Core Headers and Tests"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reader_and_CLI_Tests
+  - community/Core_Headers_and_Tests
 ---
 
 # future
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_and_CLI_Tests
+#graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests

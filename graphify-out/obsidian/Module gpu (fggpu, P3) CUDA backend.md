@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 18"
+community: "Product Readiness and Identity"
 location: "L97"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Product_Readiness_and_Identity
 ---
 
 # Module gpu (fg::gpu, P3): CUDA backend
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:97](vscode://file/C:/Users/3agamawy/field
 - [[Module eval (fgeval) evaluator interface, CPU reference backend, certificates]] - `references` [EXTRACTED]
 - [[P3 GPU evaluation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Expected Part Data"
-location: "L88"
+community: "View Index Entries"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/View_Index_Entries
 ---
 
 # solids
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:88)
+in [[cli.cpp]] · [apps/fg/cli.cpp:78](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:78)
 
 ```cpp
-  std::vector<XSolid> solids;
+  std::string note;    // what was left out, or why it failed
+  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XPart]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/View_Index_Entries

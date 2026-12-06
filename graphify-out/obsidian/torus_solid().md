@@ -33,7 +33,7 @@ def torus_solid(name, c, big, small):
 - [[dot-f()]] - `calls` [INFERRED]
 - [[dot-torus()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
-- [[Solid_1]] - `calls` [EXTRACTED]
+- [[Solid_2]] - `calls` [EXTRACTED]
 - [[add()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Format Sources and Process"
+community: "Community 43"
 location: "L108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Format_Sources_and_Process
+  - community/Community_43
 ---
 
 # Process decisions (P1 to P9)
@@ -34,4 +34,4 @@ Open in VS Code: [docs/DECISIONS.md:108](vscode://file/C:/Users/3agamawy/fieldge
 - [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Format_Sources_and_Process
+#graphify/concept #graphify/EXTRACTED #community/Community_43

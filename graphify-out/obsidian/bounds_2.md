@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 52"
-location: "L31"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:31)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:32)
 
 ```cpp
   bool inside_out = false;       // the faces point into the material: read the other way round

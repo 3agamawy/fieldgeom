@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Engine Facade"
+community: "Diagnostics Test Helpers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Engine_Facade
+  - community/Diagnostics_Test_Helpers
 ---
 
 # vector
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ImporterRegistry]] - `references` [EXTRACTED]
+- [[Damage]] - `references` [EXTRACTED]
+- [[RecordingJob]] - `references` [EXTRACTED]
+- [[codes()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Engine_Facade
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

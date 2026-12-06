@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 30"
-location: "L98"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Edge` · in [[model.h]] · [include/fieldgeom/brep/model.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:98)
+`fg::brep::Edge` · in [[model.h]] · [include/fieldgeom/brep/model.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:104)
 
 ```cpp
 // An edge runs from v0 to v1. On its curve it runs from parameter t0 to t1: upwards when
@@ -45,11 +45,11 @@ struct Edge {
 - [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[same_sense_1]] - `defines` [EXTRACTED]
-- [[source_7]] - `defines` [EXTRACTED]
+- [[source_8]] - `defines` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
-- [[t0_2]] - `defines` [EXTRACTED]
-- [[t1_1]] - `defines` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[t0_3]] - `defines` [EXTRACTED]
+- [[t1_2]] - `defines` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 - [[v0_2]] - `defines` [EXTRACTED]
 - [[v1_2]] - `defines` [EXTRACTED]
 

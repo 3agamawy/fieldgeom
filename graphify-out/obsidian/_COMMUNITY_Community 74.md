@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 16
 ---
 
 # Community 74
 
-**Members:** 20 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Interval()]] - code - include/fieldgeom/core/interval.h
 - [[dot-invalid()]] - code - include/fieldgeom/core/interval.h
 - [[box_value()]] - code - include/fieldgeom/prim/kernels.h
 - [[capsule_value()]] - code - include/fieldgeom/prim/kernels.h
@@ -22,11 +21,8 @@ Where its members come from:
 - [[cylinder_value()]] - code - include/fieldgeom/prim/kernels.h
 - [[down()]] - code - include/fieldgeom/core/interval.h
 - [[extent()]] - code - src/brep/kernel.cpp
-- [[finish_placement()]] - code - src/compile/compile.cpp
 - [[kernels.h]] - code - include/fieldgeom/prim/kernels.h
-- [[operator-()]] - code - include/fieldgeom/core/interval.h
 - [[plane_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[product()]] - code - include/fieldgeom/core/interval.h
 - [[rad()]] - code - include/fieldgeom/core/ivec.h
 - [[range()]] - code - src/prim/primitive.cpp
 - [[sphere_value()]] - code - include/fieldgeom/prim/kernels.h
@@ -43,22 +39,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 90]]
+- 19 edges to [[_COMMUNITY_Community 90]]
+- 16 edges to [[_COMMUNITY_Community 83]]
 - 13 edges to [[_COMMUNITY_Community 35]]
-- 13 edges to [[_COMMUNITY_Community 83]]
-- 9 edges to [[_COMMUNITY_Community 60]]
 - 4 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 119]]
 - 2 edges to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[sqrt()]] - degree 30, connects to 8 communities
 - [[sqr()]] - degree 33, connects to 7 communities
+- [[sqrt()]] - degree 30, connects to 7 communities
 - [[kernels.h]] - degree 12, connects to 4 communities
 - [[rad()]] - degree 7, connects to 4 communities
-- [[operator-()]] - degree 9, connects to 3 communities
+- [[range()]] - degree 13, connects to 2 communities

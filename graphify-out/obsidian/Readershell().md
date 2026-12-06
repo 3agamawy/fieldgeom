@@ -81,7 +81,7 @@ bool Reader::shell(Inst s, bool is_void, brep::Solid& solid) {
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[Solid_3]] - `references` [EXTRACTED]
+- [[Solid_5]] - `references` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Geometry_Reader

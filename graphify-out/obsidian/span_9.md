@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Core Headers and Tests"
+type: "code"
+community: "Community 90"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Headers_and_Tests
+  - community/Community_90
 ---
 
 # span
@@ -17,11 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[evaluator.h]] - `imports` [EXTRACTED]
-- [[graph.h]] - `imports` [EXTRACTED]
-- [[kernel.h]] - `imports` [EXTRACTED]
-- [[part21.h]] - `imports` [EXTRACTED]
-- [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[source.h]] - `imports` [EXTRACTED]
+- [[horner()]] - `references` [EXTRACTED]
+- [[horner_slope()]] - `references` [EXTRACTED]
+- [[roots()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_90

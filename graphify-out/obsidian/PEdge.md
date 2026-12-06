@@ -38,7 +38,7 @@ struct PEdge {
 - [[seam]] - `defines` [EXTRACTED]
 - [[st_1]] - `defines` [EXTRACTED]
 - [[uint32_t_8]] - `references` [EXTRACTED]
-- [[uint8_t_1]] - `references` [EXTRACTED]
+- [[uint8_t_4]] - `references` [EXTRACTED]
 - [[uses]] - `defines` [EXTRACTED]
 - [[v0_1]] - `defines` [EXTRACTED]
 - [[v1_1]] - `defines` [EXTRACTED]

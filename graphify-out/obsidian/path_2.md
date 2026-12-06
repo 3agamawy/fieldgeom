@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 123"
-location: "L73"
+community: "Community 128"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_128
 ---
 
 # path
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:73)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:91)
 
 ```cpp
-  std::vector<const Occurrence*> path;
+  const char* path;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placed]] - `defines` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_128

@@ -38,6 +38,6 @@ struct Instance {
 - [[record_count]] - `defines` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
 - [[uint32_t_18]] - `references` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[uint64_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

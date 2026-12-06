@@ -29,7 +29,7 @@ Where its members come from:
 - [[fraction]] - code - include/fieldgeom/api/engine.h
 - [[stage]] - code - include/fieldgeom/api/engine.h
 - [[state_1]] - code - include/fieldgeom/api/engine.h
-- [[string_25]] - code
+- [[string_27]] - code
 - [[to_string()_3]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)

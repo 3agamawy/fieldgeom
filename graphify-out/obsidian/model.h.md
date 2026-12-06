@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 60"
+community: "Community 94"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_94
 ---
 
 # model.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h) · 158 lines
+File [include/fieldgeom/brep/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h) · 164 lines
 
 Recent commits:
 
+- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
 
@@ -44,7 +45,7 @@ Opening comment:
 //     Torus     origin + (R + r cos(v)) (c x + s y) + r sin(v) z   R > r > 0
 ```
 
-> [!abstract]- Full source (158 lines)
+> [!abstract]- Full source (164 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -73,6 +74,7 @@ Opening comment:
 > #include <vector>
 >
 > #include "fieldgeom/core/diagnostic.h"
+> #include "fieldgeom/core/ivec.h"
 > #include "fieldgeom/core/vec.h"
 >
 > namespace fg::brep {
@@ -112,6 +114,11 @@ Opening comment:
 >   // Cylinder, sphere: {r}. Cone: {r, half angle}. Torus: {R, r}.
 >   std::array<double, 4> params{};
 >   SourceRef source;
+>   // For a surface that is not evaluated: a box that holds the whole surface, when the importer
+>   // could establish one. A B-spline surface lies inside the box of its control points as long
+>   // as every weight is positive. Without a box nothing says how far the surface reaches.
+>   bool boxed = false;
+>   Box3 box;
 > };
 >
 > struct Curve {
@@ -222,7 +229,7 @@ Opening comment:
 - [[Surface]] - `contains` [EXTRACTED]
 - [[SurfaceKind]] - `contains` [EXTRACTED]
 - [[Vertex]] - `contains` [EXTRACTED]
-- [[array_4]] - `imports` [EXTRACTED]
+- [[array_5]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check.h]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
@@ -232,15 +239,16 @@ Opening comment:
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[is_exact()]] - `contains` [EXTRACTED]
+- [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
 - [[model.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_39]] - `imports` [EXTRACTED]
+- [[string_42]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_42]] - `imports` [EXTRACTED]
+- [[vector_44]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_94

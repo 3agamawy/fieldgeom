@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Assembly Representation Mapping"
-location: "L102"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::Usage` · in [[reader_impl.h]] · [src/step/reader_impl.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:102)
+`fg::step::Reader::Usage` · in [[reader_impl.h]] · [src/step/reader_impl.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:103)
 
 ```cpp
   struct Usage {
@@ -28,10 +28,10 @@ tags:
 
 ## Connections
 - [[Reader]] - `contains` [EXTRACTED]
-- [[child]] - `defines` [EXTRACTED]
+- [[child_1]] - `defines` [EXTRACTED]
 - [[parent]] - `defines` [EXTRACTED]
 - [[placed_2]] - `defines` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[uint32_t_12]] - `references` [EXTRACTED]
 - [[valid]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Edge Tessellation"
-location: "L81"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::BSplineCurve` · in [[model.h]] · [include/fieldgeom/brep/model.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:81)
+`fg::brep::BSplineCurve` · in [[model.h]] · [include/fieldgeom/brep/model.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:87)
 
 ```cpp
 // A B-spline curve: `points.size() + degree + 1` knots, not decreasing. It runs over
@@ -52,10 +52,10 @@ struct BSplineCurve {
 - [[quarter()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 - [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 - [[weights]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

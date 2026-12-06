@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Nearest]] - code - include/fieldgeom/brep/kernel.h
-- [[distance_3]] - code - include/fieldgeom/brep/kernel.h
-- [[point_1]] - code - include/fieldgeom/brep/kernel.h
-- [[uint8_t_2]] - code
+- [[distance_4]] - code - include/fieldgeom/brep/kernel.h
+- [[point_4]] - code - include/fieldgeom/brep/kernel.h
+- [[uint8_t_5]] - code
 - [[where]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
@@ -30,7 +30,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
 - [[Nearest]] - degree 7, connects to 3 communities

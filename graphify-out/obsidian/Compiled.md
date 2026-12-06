@@ -32,7 +32,7 @@ struct Compiled {
 - [[diagnostics_3]] - `defines` [EXTRACTED]
 - [[program_2]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_36

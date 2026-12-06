@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Fixture Shell Emission"
-location: "L984"
+community: "Community 43"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_43
 ---
 
 # .__init__()
@@ -14,32 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:984](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:984)
+in [[express_attrs.py]] · [tools/express_attrs.py:56](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:56)
 
 ```python
-    def __init__(self, w, name, u, solids=(), indirect=False, uncertainty=1e-6):
-        self.w, self.name, self.u = w, name, u
-        self.pd, self.pds = w.product(name)
-        self.ctx = w.context(u, uncertainty)
-        self.origin = w.placement((0.0, 0.0, 0.0), Z, X)
-        self.items = [self.origin]
-        self.rep = w.reserve()
-        w.add("SHAPE_DEFINITION_REPRESENTATION(#%d,#%d)" % (self.pds, self.rep))
-        self.solids = []
-        self.extra_absr_items = []
-        self.absr = None
-        self.indirect = indirect
-        self.stated = uncertainty * u.len
-        for s in solids:
-            self.solids.append(emit_solid(w, s, u))
-        if solids and indirect:
-            self.absr = w.reserve()
-            w.add("SHAPE_REPRESENTATION_RELATIONSHIP('','',#%d,#%d)" % (self.rep, self.absr))
+    def __init__(self, name):
+        self.name = name
+        self.supertypes = []
+        self.own = []        # (attribute name, optional flag, type text)
+        self.derived = []    # (supertype, attribute) redeclared as derived: written as "*"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `method` [EXTRACTED]
-- [[emit_solid()]] - `calls` [EXTRACTED]
+- [[Entity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_43

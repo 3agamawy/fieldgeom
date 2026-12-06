@@ -27,7 +27,7 @@ tags:
 ## Connections
 - [[Diagnostics]] - `defines` [EXTRACTED]
 - [[kept_1]] - `defines` [EXTRACTED]
-- [[total_1]] - `defines` [EXTRACTED]
-- [[uint64_t_9]] - `references` [EXTRACTED]
+- [[total_2]] - `defines` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

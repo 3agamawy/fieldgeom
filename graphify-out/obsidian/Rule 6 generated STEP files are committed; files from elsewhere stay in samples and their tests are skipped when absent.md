@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "rationale"
-community: "Format Sources and Process"
+community: "Community 10"
 location: "L22"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Format_Sources_and_Process
+  - community/Community_10
 ---
 
 # Rule 6: generated STEP files are committed; files from elsewhere stay in samples/ and their tests are skipped when absent
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:22](vscode://file/C:/Users/3agamawy/fi
 - [[Test rules (seven)]] - `references` [EXTRACTED]
 - [[The tests are told where samples and the test data live]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Format_Sources_and_Process
+#graphify/rationale #graphify/INFERRED #community/Community_10

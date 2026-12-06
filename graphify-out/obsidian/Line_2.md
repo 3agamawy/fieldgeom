@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Surface and Curve Kinds"
-location: "L48"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:48)
+in [[model.h]] · [include/fieldgeom/brep/model.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:49)
 
 ```cpp
   Line,

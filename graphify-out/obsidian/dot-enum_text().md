@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Job Context"
-location: "L119"
+community: "Reader Core"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Job_Context
+  - community/Reader_Core
 ---
 
 # .enum_text()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::enum_text` · in [[reader_impl.h]] · [src/step/reader_impl.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:119)
+`fg::step::Reader::enum_text` · in [[reader_impl.h]] · [src/step/reader_impl.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:120)
 
 ```cpp
   std::string_view enum_text(const Value* v) const;
@@ -26,4 +26,4 @@ tags:
 - [[Readerflag()]] - `calls` [EXTRACTED]
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Job_Context
+#graphify/code #graphify/EXTRACTED #community/Reader_Core

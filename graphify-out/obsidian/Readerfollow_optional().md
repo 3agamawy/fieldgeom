@@ -2,7 +2,7 @@
 source_file: "src/step/reader.cpp"
 type: "code"
 community: "Geometry Reader"
-location: "L311"
+location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::follow_optional` · in [[reader.cpp]] · [src/step/reader.cpp:311](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:311)
+`fg::step::Reader::follow_optional` · in [[reader.cpp]] · [src/step/reader.cpp:315](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:315)
 
 ```cpp
 // kNoInst: the attribute is left out. kFailed: it is there and leads nowhere (reported).
@@ -44,6 +44,6 @@ Inst Reader::follow_optional(Inst from, Attr a, std::string_view effect) {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
+- [[string_view_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Geometry_Reader

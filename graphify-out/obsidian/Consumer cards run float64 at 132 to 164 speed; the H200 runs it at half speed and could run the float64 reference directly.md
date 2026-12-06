@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w09-gpu-generations.html"
 type: "rationale"
-community: "Brief, Phases and Plan"
+community: "Community 33"
 location: "L75"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Brief_Phases_and_Plan
+  - community/Community_33
 ---
 
 # Consumer cards run float64 at 1/32 to 1/64 speed; the H200 runs it at half speed and could run the float64 reference directly
@@ -35,4 +35,4 @@ draw();
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `conceptually_related_to` [INFERRED]
 - [[interactivesw09-gpu-generations.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Brief_Phases_and_Plan
+#graphify/rationale #graphify/INFERRED #community/Community_33

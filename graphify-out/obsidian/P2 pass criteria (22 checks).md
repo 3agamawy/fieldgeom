@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 51"
+community: "Community 2"
 location: "L123"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_2
 ---
 
 # P2 pass criteria (22 checks)
@@ -42,4 +42,4 @@ Open in VS Code: [docs/specs/P2.md:3](vscode://file/C:/Users/3agamawy/fieldgeom/
 - [[Slimmed P2 criteria 1 to 18 and 22, no Python bindings]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_51
+#graphify/concept #graphify/EXTRACTED #community/Community_2

@@ -21,7 +21,7 @@ Where its members come from:
 - [[Status]] - code - include/fieldgeom/eval/evaluator.h
 - [[Unknown]] - code - include/fieldgeom/eval/evaluator.h
 - [[closest]] - code - include/fieldgeom/eval/evaluator.h
-- [[distance_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[distance]] - code - include/fieldgeom/eval/evaluator.h
 - [[error_bound]] - code - include/fieldgeom/eval/evaluator.h
 - [[field]] - code - include/fieldgeom/eval/evaluator.h
 - [[gradient]] - code - include/fieldgeom/eval/evaluator.h

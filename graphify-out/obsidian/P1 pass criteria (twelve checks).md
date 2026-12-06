@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Reader and CLI Tests"
+community: "Community 55"
 location: "L152"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reader_and_CLI_Tests
+  - community/Community_55
 ---
 
 # P1 pass criteria (twelve checks)
@@ -62,4 +62,4 @@ Open in VS Code: [docs/specs/P1.md:152](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 tests by module]] - `references` [EXTRACTED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reader_and_CLI_Tests
+#graphify/concept #graphify/EXTRACTED #community/Community_55

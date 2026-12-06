@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 103"
-location: "L140"
+community: "Community 134"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_134
 ---
 
 # face_box()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:140)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:142](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:142)
 
 ```cpp
 // A box that certainly contains the face. `geom`: the surface is one of the five kinds.
@@ -22,6 +22,12 @@ bool face_box(const Model& m, const Face& face, bool geom, const SurfaceGeom& g,
   if (geom && (g.kind == SurfaceKind::Sphere || g.kind == SurfaceKind::Torus)) {
     out = box_of(g, 0.0, 0.0);
     return out.is_finite();
+  }
+  if (!geom && face.surface < m.surfaces.size() && m.surfaces[face.surface].boxed) {
+    // A surface that is not evaluated, with the importer's box around all of it (a B-spline
+    // surface: the box of its control points).
+    out = m.surfaces[face.surface].box;
+    return out.is_finite() && out.lo.x <= out.hi.x && out.lo.y <= out.hi.y && out.lo.z <= out.hi.z;
   }
   if (!geom || !face.complete) {
     return false;
@@ -79,9 +85,7 @@ bool face_box(const Model& m, const Face& face, bool geom, const SurfaceGeom& g,
 - [[Model]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[box_of()]] - `calls` [INFERRED]
-- [[dot()_1]] - `calls` [INFERRED]
 - [[edge_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[hull()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_134

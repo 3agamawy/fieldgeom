@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Report Totals"
-location: "L15"
+community: "View Page Builder"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Report_Totals
+  - community/View_Page_Builder
 ---
 
 # solids
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:15)
+in [[report.h]] · [include/fieldgeom/io/report.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:27)
 
 ```cpp
-  std::uint64_t solids = 0, shells = 0, closed_solids = 0, open_shells = 0;
+  std::vector<std::vector<brep::Extent>> solids;  // [part][solid], in the part's own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Totals]] - `defines` [EXTRACTED]
+- [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Report_Totals
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

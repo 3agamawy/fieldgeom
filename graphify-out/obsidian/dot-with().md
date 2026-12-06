@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Reader Test Helpers"
+community: "Spline and Edge Tests"
 location: "L455"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Test_Helpers
+  - community/Spline_and_Edge_Tests
 ---
 
 # .with()
@@ -42,6 +42,6 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:455](vscode://file/C:/Users/3ag
 ## Connections
 - [[Box]] - `method` [EXTRACTED]
 - [[replace_all()]] - `calls` [EXTRACTED]
-- [[string_23]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests

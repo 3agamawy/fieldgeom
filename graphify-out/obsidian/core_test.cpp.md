@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 60"
+community: "Core Headers and Tests"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Core_Headers_and_Tests
 ---
 
 # core_test.cpp
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/core_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp) · 327 lines
+File [tests/core_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp) · 371 lines
 
 Recent commits:
 
+- 2026-12-05 · `ebc8d37` · core: SHA-256, the content hash that names stored blobs
+- 2026-12-05 · `83f8c78` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-05 · `0ab36f3` · core: cross product of interval vectors
 - 2026-12-03 · `2e072c1` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
@@ -29,7 +31,7 @@ Opening comment:
 // byte sources of the io module.
 ```
 
-> [!abstract]- Full source (327 lines)
+> [!abstract]- Full source (371 lines)
 > ```cpp
 > // Tests for the core types added in P1: vectors, frames, diagnostics, the job context, and the
 > // byte sources of the io module.
@@ -39,12 +41,14 @@ Opening comment:
 > #include <cstdio>
 > #include <limits>
 > #include <random>
+> #include <span>
 > #include <string>
 >
 > #include "fieldgeom/brep/model.h"
 > #include "fieldgeom/core/diagnostic.h"
 > #include "fieldgeom/core/ivec.h"
 > #include "fieldgeom/core/job.h"
+> #include "fieldgeom/core/sha256.h"
 > #include "fieldgeom/core/vec.h"
 > #include "fieldgeom/io/source.h"
 >
@@ -337,8 +341,8 @@ Opening comment:
 >   EXPECT_FALSE(fg::brep::is_exact(CurveKind::BSpline));
 >
 >   fg::brep::Model m;
->   m.surfaces.push_back({SurfaceKind::Plane, {}, {}, {}});
->   m.surfaces.push_back({SurfaceKind::BSpline, {}, {}, {}});
+>   m.surfaces.push_back({SurfaceKind::Plane, {}, {}, {}, false, {}});
+>   m.surfaces.push_back({SurfaceKind::BSpline, {}, {}, {}, false, {}});
 >   m.curves.push_back({CurveKind::Line, {}, {}, fg::brep::kNoIndex, {}});
 >   m.curves.push_back({CurveKind::BSpline, {}, {}, fg::brep::kNoIndex, {}});
 >   m.edges.push_back({0, 0, 1, 0.0, 1.0, true, {}});
@@ -357,12 +361,55 @@ Opening comment:
 >   EXPECT_FALSE(fg::brep::is_exact(m, f));
 > }
 >
+> // The content hash that names a blob kept outside the graph. The expected values are the
+> // examples of the standard (FIPS 180-4) and digests made with Python's hashlib.
+> std::span<const std::uint8_t> bytes_of(const std::string& s) {
+>   return {reinterpret_cast<const std::uint8_t*>(s.data()), s.size()};
+> }
+>
+> TEST(Sha256, StandardExamples) {
+>   EXPECT_EQ(fg::to_hex(fg::sha256(bytes_of(""))),
+>             "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855");
+>   EXPECT_EQ(fg::to_hex(fg::sha256(bytes_of("abc"))),
+>             "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad");
+>   EXPECT_EQ(
+>       fg::to_hex(fg::sha256(bytes_of("abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq"))),
+>       "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1");
+>   EXPECT_EQ(fg::to_hex(fg::sha256(bytes_of(std::string(1000000, 'a')))),
+>             "cdc76e5c9914fb9281a1c7e284d73e67f1809a48a497200e046d39ccc7112cd0");
+> }
+>
+> TEST(Sha256, EveryLengthAroundABlockAndEveryWayOfFeedingIt) {
+>   std::string data(1000, '\0');
+>   for (std::size_t i = 0; i < data.size(); ++i) {
+>     data[i] = static_cast<char>((i * 131 + 89) % 251);
+>   }
+>   // Lengths where the padding changes shape: 55 fits with its length in one block, 56 does not.
+>   EXPECT_EQ(fg::to_hex(fg::sha256(bytes_of(data.substr(0, 55)))),
+>             "e8296aebb70900b1ef7938f8df63253deb7ccc0f66cca2016a6259b5e75e55a5");
+>   EXPECT_EQ(fg::to_hex(fg::sha256(bytes_of(data.substr(0, 56)))),
+>             "2d79d37c54f983d58660e4f733e1cb63c01112fb2c06ecf39a4b169462552b80");
+>   EXPECT_EQ(fg::to_hex(fg::sha256(bytes_of(data.substr(0, 64)))),
+>             "0a2facf8ddb502368710385a0f4ea853e906798b46449c8340fcb438938691b7");
+>   const std::string whole = "8549331a358f99ce4f1d3749f3626beba27304b650ae1d0391f59e366961b41a";
+>   EXPECT_EQ(fg::to_hex(fg::sha256(bytes_of(data))), whole);
+>   // Fed in pieces of any size, the digest is the same.
+>   for (const std::size_t piece : {1U, 3U, 63U, 64U, 65U, 127U, 999U}) {
+>     fg::Sha256 h;
+>     for (std::size_t at = 0; at < data.size(); at += piece) {
+>       h.update(bytes_of(data.substr(at, piece)));
+>     }
+>     EXPECT_EQ(fg::to_hex(h.finish()), whole) << "pieces of " << piece;
+>   }
+> }
+>
 > }  // namespace
 > ```
 <!-- context:end -->
 
 ## Connections
 - [[TEST()_13]] - `contains` [EXTRACTED]
+- [[bytes_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
@@ -374,9 +421,11 @@ Opening comment:
 - [[model.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[random_vec()]] - `contains` [EXTRACTED]
+- [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_39]] - `imports` [EXTRACTED]
+- [[span_11]] - `imports` [EXTRACTED]
+- [[string_42]] - `imports` [EXTRACTED]
 - [[uniform()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests

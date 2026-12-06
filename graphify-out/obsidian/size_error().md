@@ -32,7 +32,7 @@ std::string size_error(std::string_view shape, std::string_view what, double x, 
 - [[check()]] - `calls` [EXTRACTED]
 - [[number()_1]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
+- [[string_view_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

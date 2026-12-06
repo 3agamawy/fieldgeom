@@ -27,6 +27,6 @@ def inverse(f):
 ## Connections
 - [[dot()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[place()]] - `calls` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Community 154
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetQuery]] - code - include/fieldgeom/brep/face_set.h
-- [[hierarchy]] - code - include/fieldgeom/brep/face_set.h
-- [[rays_only]] - code - include/fieldgeom/brep/face_set.h
+- [[Units]] - code - include/fieldgeom/io/importer.h
+- [[angle_name]] - code - include/fieldgeom/io/importer.h
+- [[angle_to_rad]] - code - include/fieldgeom/io/importer.h
+- [[length_name]] - code - include/fieldgeom/io/importer.h
+- [[length_to_mm]] - code - include/fieldgeom/io/importer.h
+- [[stated_1]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
 
 ## Top bridge nodes
-- [[FaceSetQuery]] - degree 4, connects to 2 communities
+- [[Units]] - degree 8, connects to 3 communities

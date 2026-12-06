@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bench_harness_test.cpp"
 type: "code"
-community: "Community 50"
+community: "Community 57"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_57
 ---
 
 # TEST()
@@ -32,4 +32,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[RunsSelectedBenchmarksAndKeepsTheirReports]] - `references` [EXTRACTED]
 - [[bench_harness_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_57

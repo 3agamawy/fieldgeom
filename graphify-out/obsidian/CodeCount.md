@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 147"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_147
 ---
 
 # CodeCount
@@ -28,10 +28,10 @@ tags:
 ## Connections
 - [[Diagnostics]] - `contains` [EXTRACTED]
 - [[Diagnosticsby_code()]] - `references` [EXTRACTED]
-- [[code_2]] - `defines` [EXTRACTED]
+- [[code_1]] - `defines` [EXTRACTED]
 - [[kept]] - `defines` [EXTRACTED]
-- [[string_22]] - `references` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 - [[total]] - `defines` [EXTRACTED]
-- [[uint64_t_9]] - `references` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_147

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 58"
-location: "L263"
+location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:263](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:263)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:271](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:271)
 
 ```cpp
 // Torus: reads the face as a rectangle in the two angles. Its edges must then be circles about
@@ -95,8 +95,8 @@ bool prepare_torus(const FaceSet::Data& d, PFace& f) {
 - [[Data]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[arc_between()]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[rotate()]] - `calls` [INFERRED]
+- [[to_local]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_58

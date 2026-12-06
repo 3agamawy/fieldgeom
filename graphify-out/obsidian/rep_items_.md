@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Reader Core"
-location: "L241"
+location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:241](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:241)
+in [[reader_impl.h]] · [src/step/reader_impl.h:245](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:245)
 
 ```cpp
   std::vector<std::uint32_t> component_group_;  // per component: its group, or kNoGroup

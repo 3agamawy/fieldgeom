@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "B-rep Topology Types"
-location: "L122"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:122)
+in [[model.h]] · [include/fieldgeom/brep/model.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:128)
 
 ```cpp
   std::uint32_t surface = kNoIndex;

@@ -1,12 +1,12 @@
 ---
 source_file: "research/references/README.md"
 type: "concept"
-community: "Reference Rules and Papers"
+community: "Community 7"
 location: "L77"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Reference_Rules_and_Papers
+  - community/Community_7
 ---
 
 # Not obtained yet: four documents
@@ -34,4 +34,4 @@ Open in VS Code: [research/references/README.md:77](vscode://file/C:/Users/3agam
 - [[Van Hook 1986 Real-time shaded NC milling display (not retrieved)]] - `references` [EXTRACTED]
 - [[referencesREADME]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Reference_Rules_and_Papers
+#graphify/concept #graphify/EXTRACTED #community/Community_7

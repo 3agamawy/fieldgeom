@@ -26,7 +26,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:279](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `method` [EXTRACTED]
+- [[Solid_2]] - `method` [EXTRACTED]
 - [[Start and end vertex of one use of an edge.]] - `rationale_for` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

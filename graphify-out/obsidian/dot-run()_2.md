@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 103"
-location: "L465"
+location: "L473"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:465](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:465)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:473](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:473)
 
 ```cpp
   void run(std::uint32_t solid_index) {
@@ -98,7 +98,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:465](vscode://file/C:/
       if (f.boxed) {
         const Vec3 far{std::max(std::fabs(f.box.lo.x), std::fabs(f.box.hi.x)),
 ```
-*… 56 more lines: [src/brep/face_set_build.cpp:465-600](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:465)*
+*… 56 more lines: [src/brep/face_set_build.cpp:473-608](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:473)*
 <!-- context:end -->
 
 ## Connections
@@ -110,9 +110,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:465](vscode://file/C:/
 - [[Builder]] - `method` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[grown()]] - `calls` [EXTRACTED]
-- [[hull()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
-- [[norm()]] - `calls` [INFERRED]
 - [[prepare()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]

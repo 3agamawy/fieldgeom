@@ -1,35 +1,30 @@
 ---
 type: community
-members: 24
+members: 20
 ---
 
 # Diagnostics Test Helpers
 
-**Members:** 24 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[part21_test.cpp|tests/part21_test.cpp]]: 18
-- names from outside the repository: 4
-- [[diagnostic.h|include/fieldgeom/core/diagnostic.h]]: 1
-- [[spline_test.cpp|tests/spline_test.cpp]]: 1
+- [[part21_test.cpp|tests/part21_test.cpp]]: 17
+- names from outside the repository: 3
 <!-- context:end -->
 
 ## Members
 - [[dot-RecordingJob()]] - code - tests/part21_test.cpp
 - [[dot-cancelled()_1]] - code - tests/part21_test.cpp
-- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
 - [[dot-report()_1]] - code - tests/part21_test.cpp
 - [[Parsed]] - code - tests/part21_test.cpp
 - [[RecordingJob]] - code - tests/part21_test.cpp
-- [[all_diagnostics()]] - code - tests/spline_test.cpp
-- [[all_messages()]] - code - tests/part21_test.cpp
 - [[cancel_after_]] - code - tests/part21_test.cpp
 - [[codes()_2]] - code - tests/part21_test.cpp
-- [[diags]] - code - tests/part21_test.cpp
+- [[diags_1]] - code - tests/part21_test.cpp
 - [[dump()]] - code - tests/part21_test.cpp
 - [[file_2]] - code - tests/part21_test.cpp
 - [[first()]] - code - tests/part21_test.cpp
@@ -38,10 +33,9 @@ Where its members come from:
 - [[parse()]] - code - tests/part21_test.cpp
 - [[polls_]] - code - tests/part21_test.cpp
 - [[stages]] - code - tests/part21_test.cpp
-- [[string_18]] - code
-- [[string_view_8]] - code
-- [[vector_21]] - code
-- [[vector_22]] - code
+- [[string_20]] - code
+- [[string_view_9]] - code
+- [[vector_24]] - code
 - [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -52,23 +46,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 8 edges to [[_COMMUNITY_Parser Tests]]
+- 8 edges to [[_COMMUNITY_Core Headers and Tests]]
 - 6 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 6 edges to [[_COMMUNITY_Parser Tests]]
 - 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Diagnostic Record]]
-- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 2 edges to [[_COMMUNITY_Reader Test Helpers]]
-- 1 edge to [[_COMMUNITY_Assembly Data Model]]
+- 1 edge to [[_COMMUNITY_Diagnostic Record]]
 - 1 edge to [[_COMMUNITY_Job Context]]
 - 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Spline and Edge Tests]]
-- 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
 
 ## Top bridge nodes
-- [[dot-items()]] - degree 12, connects to 6 communities
 - [[first()]] - degree 6, connects to 4 communities
-- [[all_diagnostics()]] - degree 5, connects to 4 communities
 - [[Parsed]] - degree 6, connects to 3 communities
 - [[codes()_2]] - degree 6, connects to 3 communities
+- [[dump()]] - degree 4, connects to 3 communities
+- [[RecordingJob]] - degree 11, connects to 2 communities

@@ -27,7 +27,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:268](vscode://file/C:
 - [[dot-e()]] - `calls` [EXTRACTED]
 - [[dot-line()]] - `calls` [EXTRACTED]
 - [[A straight edge from v0 to v1.]] - `rationale_for` [EXTRACTED]
-- [[Solid_1]] - `method` [EXTRACTED]
+- [[Solid_2]] - `method` [EXTRACTED]
 - [[bracket_solid()]] - `calls` [INFERRED]
 - [[cone_apex_solid()]] - `calls` [INFERRED]
 - [[cut_cylinder_solid()]] - `calls` [INFERRED]

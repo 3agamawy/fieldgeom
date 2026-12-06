@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "STEP Attribute Names"
-location: "L43"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:43)
+in [[reader_impl.h]] · [src/step/reader_impl.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:44)
 
 ```cpp
   Attr vertex_geometry, edge_start, edge_end, edge_geometry, edge_same_sense;

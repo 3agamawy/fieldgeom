@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L26"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:26)
+in [[compile.cpp]] · [src/compile/compile.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:29)
 
 ```cpp
 std::string number(double x) {
@@ -29,6 +29,6 @@ std::string number(double x) {
 - [[dot-sizes()]] - `calls` [EXTRACTED]
 - [[dot-transform_of()]] - `calls` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

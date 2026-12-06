@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Geometry Reader"
-location: "L164"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::vertex` · in [[reader_impl.h]] · [src/step/reader_impl.h:164](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:164)
+`fg::step::Reader::vertex` · in [[reader_impl.h]] · [src/step/reader_impl.h:168](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:168)
 
 ```cpp
   // --- topology (reader_topology.cpp) ----------------------------------------------------------

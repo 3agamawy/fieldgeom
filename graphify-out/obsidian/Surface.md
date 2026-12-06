@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 30"
-location: "L61"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Surface` · in [[model.h]] · [include/fieldgeom/brep/model.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:61)
+`fg::brep::Surface` · in [[model.h]] · [include/fieldgeom/brep/model.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:62)
 
 ```cpp
 struct Surface {
@@ -23,21 +23,29 @@ struct Surface {
   // Cylinder, sphere: {r}. Cone: {r, half angle}. Torus: {R, r}.
   std::array<double, 4> params{};
   SourceRef source;
+  // For a surface that is not evaluated: a box that holds the whole surface, when the importer
+  // could establish one. A B-spline surface lies inside the box of its control points as long
+  // as every weight is positive. Without a box nothing says how far the surface reaches.
+  bool boxed = false;
+  Box3 box;
 };
 ```
 <!-- context:end -->
 
 ## Connections
+- [[Box3]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[array_1]] - `references` [EXTRACTED]
+- [[array_3]] - `references` [EXTRACTED]
+- [[box_8]] - `defines` [EXTRACTED]
+- [[boxed]] - `defines` [EXTRACTED]
 - [[distance_to()]] - `references` [EXTRACTED]
-- [[frame_3]] - `defines` [EXTRACTED]
-- [[kind_7]] - `defines` [EXTRACTED]
+- [[frame_5]] - `defines` [EXTRACTED]
+- [[kind_8]] - `defines` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[params_2]] - `defines` [EXTRACTED]
-- [[source_8]] - `defines` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

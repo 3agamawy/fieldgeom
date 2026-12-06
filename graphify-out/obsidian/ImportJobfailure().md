@@ -24,6 +24,6 @@ const std::string& ImportJob::failure() const { return impl_->failure; }
 ## Connections
 - [[ImportJob]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Engine_Import_Jobs

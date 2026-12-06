@@ -31,14 +31,14 @@ def make_frame(o, axis, ref):
 ## Connections
 - [[dot-__init__()_1]] - `calls` [EXTRACTED]
 - [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - `rationale_for` [EXTRACTED]
-- [[cross()]] - `calls` [EXTRACTED]
+- [[cross()_1]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[dot()]] - `calls` [EXTRACTED]
 - [[frame_of()_1]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[norm()_1]] - `calls` [EXTRACTED]
-- [[place()]] - `calls` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry

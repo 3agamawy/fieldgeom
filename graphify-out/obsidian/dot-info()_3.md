@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
-location: "L603"
+community: "Community 18"
+location: "L607"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_18
 ---
 
 # .info()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:603](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:603)
+in [[reader.cpp]] · [src/step/reader.cpp:607](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:607)
 
 ```cpp
   io::ImporterInfo info() const override { return {"STEP", {"stp", "step", "p21"}, "1"}; }
@@ -28,4 +28,4 @@ in [[reader.cpp]] · [src/step/reader.cpp:603](vscode://file/C:/Users/3agamawy/f
 - [[Readersrc()]] - `calls` [EXTRACTED]
 - [[StepImporter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_18

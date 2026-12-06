@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 147"
+community: "Product Readiness and Identity"
 location: "L75"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Product_Readiness_and_Identity
 ---
 
 # Structure decisions (S1 to S9)
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[S9 imported data is stored beside the project by content hash, not inside the graph]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_147
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

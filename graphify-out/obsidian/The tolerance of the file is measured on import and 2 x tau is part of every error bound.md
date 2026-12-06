@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Face-Set Leaf and Numerics"
+community: "Community 2"
 location: "L408"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_2
 ---
 
 # The tolerance of the file is measured on import and 2 x tau is part of every error bound
@@ -57,4 +57,4 @@ Groups it belongs to:
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[Tolerance per part stated by the file against measured (the largest gap between pieces the file joins)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

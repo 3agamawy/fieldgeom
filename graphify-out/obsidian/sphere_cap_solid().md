@@ -38,7 +38,7 @@ def sphere_cap_solid(name):
 - [[dot-plane()]] - `calls` [INFERRED]
 - [[dot-sphere()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
-- [[Solid_1]] - `calls` [EXTRACTED]
+- [[Solid_2]] - `calls` [EXTRACTED]
 - [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - `rationale_for` [EXTRACTED]
 - [[add()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]

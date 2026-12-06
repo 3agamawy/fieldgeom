@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Brief, Phases and Plan"
+community: "Community 33"
 location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_33
 ---
 
 # Sign convention: negative inside (union = min)
@@ -30,4 +30,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:26](vscode://file/C:/Users/3agamawy/fiel
 - [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - `references` [INFERRED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/rationale #graphify/EXTRACTED #community/Community_33

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 90"
-location: "L75"
+community: "Community 83"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_83
 ---
 
 # arc_between()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:75)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:77)
 
 ```cpp
 // The part of a turn from one direction to another, the way the angle grows.
@@ -45,4 +45,4 @@ bool arc_between(const Dir2& from, const Dir2& to, Stretch& out) {
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_83

@@ -25,7 +25,7 @@ Where its members come from:
 - [[is_zero()]] - code - tests/reader_test.cpp
 - [[map_1]] - code
 - [[scale_of()]] - code - tests/reader_test.cpp
-- [[vector_37]] - code
+- [[vector_38]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
 - [[x_2]] - code - tests/reader_test.cpp
 - [[y_2]] - code - tests/reader_test.cpp
@@ -39,21 +39,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Reader and CLI Tests]]
+- 12 edges to [[_COMMUNITY_Community 55]]
 - 4 edges to [[_COMMUNITY_Expected Face Loops]]
 - 3 edges to [[_COMMUNITY_Expected Part Data]]
-- 3 edges to [[_COMMUNITY_Community 55]]
 - 2 edges to [[_COMMUNITY_Expected Solid Data]]
 - 2 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 2 edges to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Part Record]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 - 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 - 1 edge to [[_COMMUNITY_Community 107]]
 
 ## Top bridge nodes
-- [[expect_part()]] - degree 10, connects to 6 communities
-- [[vector_37]] - degree 9, connects to 5 communities
+- [[vector_38]] - degree 9, connects to 6 communities
 - [[XV3]] - degree 10, connects to 4 communities
-- [[expect_vec()]] - degree 8, connects to 3 communities
+- [[expect_part()]] - degree 10, connects to 4 communities
 - [[by_entity()]] - degree 7, connects to 3 communities
+- [[expect_geometry()]] - degree 8, connects to 2 communities

@@ -30,7 +30,6 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
 
 ## Top bridge nodes
-- [[Placement_1]] - degree 5, connects to 2 communities
+- [[Placement_1]] - degree 4, connects to 1 community

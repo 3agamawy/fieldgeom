@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Engine Facade"
+community: "Engine Import Jobs"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Engine_Facade
+  - community/Engine_Import_Jobs
 ---
 
 # ImporterRegistry::add()
@@ -27,6 +27,6 @@ void ImporterRegistry::add(std::unique_ptr<io::Importer> importer) {
 - [[Importer]] - `references` [EXTRACTED]
 - [[ImporterRegistry]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_3]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Engine_Facade
+#graphify/code #graphify/EXTRACTED #community/Engine_Import_Jobs

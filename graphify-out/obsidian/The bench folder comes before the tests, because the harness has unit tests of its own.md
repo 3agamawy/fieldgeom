@@ -17,7 +17,7 @@ tags:
 From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:52](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:52)
 
 ```cmake
-fg_set_compiler_flags(fieldgeom)
+          FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
 ```
 <!-- context:end -->
 

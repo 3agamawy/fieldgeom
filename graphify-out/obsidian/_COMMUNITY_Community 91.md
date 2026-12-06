@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
-- [[dot-finish()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
 - [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
 - [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
 - [[Json]] - code
@@ -52,15 +52,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Fixture Generator Geometry]]
 - 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Model Dump Functions]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Python Tools and Fixtures]]
-- 1 edge to [[_COMMUNITY_EXPRESS Attribute Tool]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Reference Rules and Papers]]
+- 1 edge to [[_COMMUNITY_Reading List Papers]]
 
 ## Top bridge nodes
-- [[main()_5]] - degree 7, connects to 2 communities
+- [[main()_5]] - degree 7, connects to 3 communities
 - [[sys]] - degree 6, connects to 2 communities
 - [[Out]] - degree 5, connects to 2 communities
 - [[fetch_refs.py]] - degree 12, connects to 1 community

@@ -40,6 +40,7 @@ struct NodeId {
 - [[InstanceInfo]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
+- [[Pair]] - `references` [EXTRACTED]
 - [[Placed_1]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[Twin]] - `references` [EXTRACTED]
@@ -55,6 +56,7 @@ struct NodeId {
 - [[half_space()]] - `references` [EXTRACTED]
 - [[has_kind()]] - `references` [EXTRACTED]
 - [[moved()]] - `references` [EXTRACTED]
+- [[place()]] - `references` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
 - [[plain_field()]] - `references` [EXTRACTED]
 - [[random_part()]] - `references` [EXTRACTED]
@@ -62,7 +64,7 @@ struct NodeId {
 - [[sides()]] - `references` [EXTRACTED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
 - [[v]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_144

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Brief, Phases and Plan"
+community: "Community 33"
 location: "L1252"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_33
 ---
 
 # Where the GPU runs for customers (not decided): workstation, hosted, customer server, WebGPU
@@ -34,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1259](vscode://file/C:/Users/3agamawy/fie
 - [[Where customer CAD files are stored in Phase 1 nothing leaves the machine; loopback only, with a random token]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers is not decided]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/concept #graphify/EXTRACTED #community/Community_33

@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Assembly Representation Mapping"
-location: "L75"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::RepInfo` · in [[reader_impl.h]] · [src/step/reader_impl.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:75)
+`fg::step::Reader::RepInfo` · in [[reader_impl.h]] · [src/step/reader_impl.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:76)
 
 ```cpp
   struct RepInfo {
@@ -32,12 +32,12 @@ tags:
 - [[Reader]] - `contains` [EXTRACTED]
 - [[Readerresolve_mapped()]] - `references` [EXTRACTED]
 - [[Readerscan_items()]] - `references` [EXTRACTED]
-- [[group_1]] - `defines` [EXTRACTED]
+- [[group_2]] - `defines` [EXTRACTED]
 - [[inst]] - `defines` [EXTRACTED]
 - [[mapped_1]] - `defines` [EXTRACTED]
-- [[solids]] - `defines` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[solids_1]] - `defines` [EXTRACTED]
+- [[uint32_t_12]] - `references` [EXTRACTED]
 - [[usage_1]] - `defines` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

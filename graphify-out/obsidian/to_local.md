@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 100"
-location: "L48"
+community: "Community 58"
+location: "L77"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_100
+  - graphify/INFERRED
+  - community/Community_58
 ---
 
 # to_local
@@ -14,15 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:48)
+in [[compile.cpp]] · [src/compile/compile.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:77)
 
 ```cpp
-  bool identity = true;   // no transform above the leaf: the two frames are the same
-  IAffine to_local;       // world -> the leaf's own frame
+  IAffine to_local;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placement]] - `defines` [EXTRACTED]
+- [[Context_1]] - `defines` [EXTRACTED]
+- [[TEST()_6]] - `calls` [INFERRED]
+- [[make_stretch()_1]] - `calls` [INFERRED]
+- [[prepare_torus()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/INFERRED #community/Community_58

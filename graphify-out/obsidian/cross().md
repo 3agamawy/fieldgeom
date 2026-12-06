@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Fixture Generator Geometry"
-location: "L50"
+community: "Community 111"
+location: "L24"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Fixture_Generator_Geometry
+  - graphify/INFERRED
+  - community/Community_111
 ---
 
 # cross()
@@ -14,19 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:50](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:50)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:24)
 
-```python
-def cross(a, b):
-    return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
+```cpp
+constexpr Vec3 cross(Vec3 a, Vec3 b) {
+  return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[bracket_solid()]] - `calls` [EXTRACTED]
-- [[check_solid()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()]] - `calls` [EXTRACTED]
-- [[write_parts()_1]] - `calls` [EXTRACTED]
+- [[dot-Ring()]] - `calls` [INFERRED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[any_perpendicular()]] - `calls` [INFERRED]
+- [[make_frame()_1]] - `calls` [INFERRED]
+- [[surface_cloud()]] - `calls` [INFERRED]
+- [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Generator_Geometry
+#graphify/code #graphify/INFERRED #community/Community_111

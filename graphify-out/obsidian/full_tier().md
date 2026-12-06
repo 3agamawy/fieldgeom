@@ -5,7 +5,7 @@ community: "Community 16"
 location: "L28"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_16
 ---
 
@@ -34,7 +34,9 @@ inline bool full_tier() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
+- [[expect_honest()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/INFERRED #community/Community_16

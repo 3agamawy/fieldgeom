@@ -23,7 +23,7 @@ Where its members come from:
 - [[f]] - code - tests/reader_test.cpp
 - [[faces_8]] - code - tests/reader_test.cpp
 - [[genus_1]] - code - tests/reader_test.cpp
-- [[id_7]] - code - tests/reader_test.cpp
+- [[id_8]] - code - tests/reader_test.cpp
 - [[is_void_1]] - code - tests/reader_test.cpp
 - [[l]] - code - tests/reader_test.cpp
 - [[misoriented]] - code - tests/reader_test.cpp
@@ -43,7 +43,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Expected Geometry Checks]]
 - 1 edge to [[_COMMUNITY_Expected Solid Data]]
-- 1 edge to [[_COMMUNITY_Reader and CLI Tests]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 
 ## Top bridge nodes

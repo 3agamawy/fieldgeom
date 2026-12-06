@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Fixture Part Writers"
-location: "L1405"
+location: "L1422"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1405](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1405)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1422](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1422)
 
 ```python
 # ------------------------------------------------------------------------------------ assemblies
@@ -98,7 +98,7 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
         occurrences.append((path, shape.name if shape.solids else '', to_root))
         for (name, child, t) in tree.get(shape.name, []):
 ```
-*… 7 more lines: [tools/gen_step_fixtures.py:1404-1490](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1404)*
+*… 7 more lines: [tools/gen_step_fixtures.py:1421-1507](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1421)*
 <!-- context:end -->
 
 ## Connections
@@ -115,6 +115,6 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
 - [[main()_5]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[place()]] - `contains` [EXTRACTED]
+- [[place()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/report_test.cpp"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Python Tools and Fixtures"
-location: "L67"
+community: "Community 77"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Python_Tools_and_Fixtures
+  - community/Community_77
 ---
 
 # TEST()
@@ -14,39 +14,44 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report_test.cpp]] · [tests/report_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:67)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:159](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:159)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Json.StringsAreEscaped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:67): ------------------------------------------------------------------------------------ the writer
-- [`Json.NothingInAStringCanEndAScriptBlock`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:75)
-- [`Json.TextThatIsNotUtf8IsReplaced`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:83)
-- [`Json.NumbersAreShortAndReadBackExactly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:94)
-- [`Json.TheLayoutIsFixed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:120)
-- [`StoredReport.IsWhatInspectPrints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:149): `fg inspect --json` gives, byte for byte, the report that is stored for the file. To store the reports again after a deliberate change, run the tests once with FG_UPDATE_REPORTS=1 and read the differences before committing them.
-- [`Report.EveryModelHasAStoredReportAndNoReportIsLeftOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:193)
-- [`Report.NamesTheFileWithoutItsFolders`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:206)
-- [`Report.TheTextFormSaysTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:216)
-- [`Report.TheTotalBoxHoldsEveryPlacedPart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:262)
-- [`Report.AModelWithoutSolidsHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:287)
+- [`SolidLeaf.AloneItAnswersAsItsFaceSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:159): ------------------------------------------------------------------------------- alone A graph that is one imported solid gives the face set's own answer, with its status.
+- [`SolidLeaf.PlacedAndScaledItAnswersLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:203): ------------------------------------------------------------------------------ placed Turned, moved and scaled, the solid answers in world coordinates like its twin.
+- [`SolidLeaf.AShearedPlacementIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:267): A placement that is not a rotation with a uniform scale is refused, as for a primitive.
+- [`SolidLeaf.InsideBooleansItBehavesLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:282): ------------------------------------------------------------------------- in Booleans The imported box with a hole drilled by a primitive cylinder and a primitive ball added at a corner: the solid takes part in min, max and the witness check like any other leaf.
+- [`SolidLeaf.ASolidUsedTwiceIsSharedAndKeepsItsPlacements`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:329): One solid used twice is one resource, two leaves and two placements.
+- [`SolidLeaf.CompileSaysWhatIsWrongWithAResource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:356): ------------------------------------------------------------------- what is refused
+- [`SolidLeaf.ASolidThatIsNotExactMustSaySo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:382): A node may not claim more than its solid can give: "exact" needs every face evaluated and a closed shell. Stated as not exact, the same solid compiles and never certifies a wrong answer.
+- [`SolidLeaf.AnOpenOrUnboundedSolidPromisesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:437): An open shell and a solid with a face that has no box compile when they say what they are, and then promise nothing anywhere.
 <!-- context:end -->
 
 ## Connections
-- [[AModelWithoutSolidsHasNoBox]] - `references` [EXTRACTED]
-- [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - `references` [EXTRACTED]
-- [[Json]] - `references` [EXTRACTED]
-- [[NamesTheFileWithoutItsFolders]] - `references` [EXTRACTED]
-- [[NothingInAStringCanEndAScriptBlock]] - `references` [EXTRACTED]
-- [[NumbersAreShortAndReadBackExactly]] - `references` [EXTRACTED]
-- [[Report]] - `references` [EXTRACTED]
-- [[StringsAreEscaped]] - `references` [EXTRACTED]
-- [[TextThatIsNotUtf8IsReplaced]] - `references` [EXTRACTED]
-- [[TheLayoutIsFixed]] - `references` [EXTRACTED]
-- [[TheTextFormSaysTheSame]] - `references` [EXTRACTED]
-- [[TheTotalBoxHoldsEveryPlacedPart]] - `references` [EXTRACTED]
-- [[model_names()]] - `calls` [EXTRACTED]
-- [[read_model()]] - `calls` [EXTRACTED]
-- [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[walk()]] - `calls` [EXTRACTED]
+- [[dot-fail()]] - `calls` [INFERRED]
+- [[AShearedPlacementIsRefused]] - `references` [EXTRACTED]
+- [[ASolidThatIsNotExactMustSaySo]] - `references` [EXTRACTED]
+- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - `references` [EXTRACTED]
+- [[AloneItAnswersAsItsFaceSet]] - `references` [EXTRACTED]
+- [[AnOpenOrUnboundedSolidPromisesNothing]] - `references` [EXTRACTED]
+- [[CompileSaysWhatIsWrongWithAResource]] - `references` [EXTRACTED]
+- [[InsideBooleansItBehavesLikeItsTwin]] - `references` [EXTRACTED]
+- [[PlacedAndScaledItAnswersLikeItsTwin]] - `references` [EXTRACTED]
+- [[SolidLeaf]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[both()_1]] - `calls` [EXTRACTED]
+- [[compare()]] - `calls` [EXTRACTED]
+- [[cylinder_at()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[load()]] - `calls` [EXTRACTED]
+- [[moved()]] - `calls` [INFERRED]
+- [[only()]] - `calls` [EXTRACTED]
+- [[place()]] - `calls` [EXTRACTED]
+- [[placed()]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[solid_points()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Python_Tools_and_Fixtures
+#graphify/code #graphify/EXTRACTED #community/Community_77

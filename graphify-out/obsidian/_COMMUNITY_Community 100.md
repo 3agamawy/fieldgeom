@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 100
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Leaf]] - code - include/fieldgeom/compile/program.h
-- [[Placement]] - code - include/fieldgeom/compile/program.h
-- [[back]] - code - include/fieldgeom/compile/program.h
-- [[bounds]] - code - include/fieldgeom/compile/program.h
-- [[g]] - code - include/fieldgeom/compile/program.h
-- [[identity]] - code - include/fieldgeom/compile/program.h
-- [[instance_1]] - code - include/fieldgeom/compile/program.h
-- [[kind_2]] - code - include/fieldgeom/compile/program.h
-- [[params]] - code - include/fieldgeom/compile/program.h
-- [[place]] - code - include/fieldgeom/compile/program.h
-- [[resource]] - code - include/fieldgeom/compile/program.h
-- [[source]] - code - include/fieldgeom/compile/program.h
-- [[stretch_1]] - code - include/fieldgeom/compile/program.h
-- [[to_local]] - code - include/fieldgeom/compile/program.h
+- [[Component]] - code - include/fieldgeom/io/importer.h
+- [[Occurrence]] - code - include/fieldgeom/io/importer.h
+- [[Probe]] - code - include/fieldgeom/io/importer.h
+- [[children]] - code - include/fieldgeom/io/importer.h
+- [[component_1]] - code - include/fieldgeom/io/importer.h
+- [[detail_1]] - code - include/fieldgeom/io/importer.h
+- [[int32_t]] - code
+- [[name]] - code - include/fieldgeom/io/importer.h
+- [[name_1]] - code - include/fieldgeom/io/importer.h
+- [[part_1]] - code - include/fieldgeom/io/importer.h
+- [[recognized]] - code - include/fieldgeom/io/importer.h
+- [[source]] - code - include/fieldgeom/io/importer.h
+- [[source_1]] - code - include/fieldgeom/io/importer.h
+- [[string]] - code
+- [[to_parent]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +38,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[Leaf]] - degree 15, connects to 7 communities
-- [[Placement]] - degree 9, connects to 3 communities
+- [[string]] - degree 8, connects to 5 communities
+- [[Occurrence]] - degree 11, connects to 4 communities
+- [[Component]] - degree 11, connects to 3 communities
+- [[Probe]] - degree 6, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 18"
+community: "Product Readiness and Identity"
 location: "L93"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Product_Readiness_and_Identity
 ---
 
 # Module eval (fg::eval): evaluator interface, CPU reference backend, certificates
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:93](vscode://file/C:/Users/3agamawy/field
 - [[Module compile (fgcompile) lowering a graph to a program (tape)]] - `references` [EXTRACTED]
 - [[Module gpu (fggpu, P3) CUDA backend]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

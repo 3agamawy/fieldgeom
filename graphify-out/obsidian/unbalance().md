@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 61"
 location: "L1240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_61
 ---
 
 # unbalance()
@@ -32,4 +32,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1240](vscode://file/C
 - [[single_unbalanced()]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_61

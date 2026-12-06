@@ -45,17 +45,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 112]]
+- 4 edges to [[_COMMUNITY_Community 94]]
 - 2 edges to [[_COMMUNITY_Community 30]]
 - 2 edges to [[_COMMUNITY_Geometry Reader]]
+- 2 edges to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Job Context]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
+- [[CurveKind]] - degree 13, connects to 6 communities
 - [[SurfaceKind]] - degree 16, connects to 5 communities
-- [[CurveKind]] - degree 13, connects to 5 communities
 - [[model.cpp]] - degree 4, connects to 3 communities
-- [[is_exact()]] - degree 3, connects to 1 community
+- [[is_exact()]] - degree 4, connects to 2 communities

@@ -31,13 +31,13 @@ struct Damage {
 ## Connections
 - [[code_5]] - `defines` [EXTRACTED]
 - [[data_1]] - `defines` [EXTRACTED]
-- [[id_10]] - `defines` [EXTRACTED]
+- [[id_11]] - `defines` [EXTRACTED]
 - [[line_4]] - `defines` [EXTRACTED]
 - [[name_22]] - `defines` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[remain]] - `defines` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Damage_Records

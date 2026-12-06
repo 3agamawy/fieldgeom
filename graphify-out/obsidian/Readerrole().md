@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Exchange-File Records"
-location: "L213"
+community: "Community 45"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_45
 ---
 
 # Reader::role()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::role` · in [[reader.cpp]] · [src/step/reader.cpp:213](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:213)
+`fg::step::Reader::role` · in [[reader.cpp]] · [src/step/reader.cpp:217](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:217)
 
 ```cpp
 Role Reader::role(Inst i, std::string_view* label) const {
@@ -58,6 +58,6 @@ Role Reader::role(Inst i, std::string_view* label) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[Role]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
+- [[string_view_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_45

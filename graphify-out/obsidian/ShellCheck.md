@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Model Check Results"
+community: "Community 28"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Check_Results
+  - community/Community_28
 ---
 
 # ShellCheck
@@ -44,18 +44,18 @@ struct ShellCheck {
 - [[check.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
 - [[closed_1]] - `defines` [EXTRACTED]
-- [[edges]] - `defines` [EXTRACTED]
-- [[faces_1]] - `defines` [EXTRACTED]
+- [[edges_1]] - `defines` [EXTRACTED]
+- [[faces_2]] - `defines` [EXTRACTED]
 - [[genus]] - `defines` [EXTRACTED]
 - [[incomplete_faces]] - `defines` [EXTRACTED]
-- [[int32_t_2]] - `references` [EXTRACTED]
+- [[int32_t_3]] - `references` [EXTRACTED]
 - [[loops_1]] - `defines` [EXTRACTED]
 - [[misoriented_edges]] - `defines` [EXTRACTED]
 - [[nonmanifold_edges]] - `defines` [EXTRACTED]
 - [[open_loops]] - `defines` [EXTRACTED]
 - [[pieces]] - `defines` [EXTRACTED]
-- [[uint32_t_12]] - `references` [EXTRACTED]
-- [[vertices]] - `defines` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[vertices_1]] - `defines` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Check_Results
+#graphify/code #graphify/EXTRACTED #community/Community_28

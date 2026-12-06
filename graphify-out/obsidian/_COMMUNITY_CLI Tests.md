@@ -23,26 +23,26 @@ Where its members come from:
 - [[NamesFromAFileCannotBreakThePage]] - code
 - [[Ran]] - code - tests/cli_test.cpp
 - [[SaysHowItIsUsed]] - code
-- [[TEST()_10]] - code - tests/cli_test.cpp
+- [[TEST()_9]] - code - tests/cli_test.cpp
 - [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
 - [[ThePageHoldsTheReportAndTheEdges]] - code
 - [[View]] - code
 - [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
 - [[ViewWritesOnePagePerModelAndAnIndex]] - code
 - [[WrongUsageIsAnErrorWithAReason]] - code
-- [[code_1]] - code - tests/cli_test.cpp
+- [[code_2]] - code - tests/cli_test.cpp
 - [[count()]] - code - tests/cli_test.cpp
 - [[data()]] - code - tests/cli_test.cpp
 - [[err]] - code - tests/cli_test.cpp
 - [[fresh_folder()]] - code - tests/cli_test.cpp
 - [[out_1]] - code - tests/cli_test.cpp
-- [[path_4]] - code
+- [[path_5]] - code
 - [[read_file()_1]] - code - tests/cli_test.cpp
 - [[run()_1]] - code - tests/cli_test.cpp
-- [[size_t_1]] - code
-- [[string_16]] - code
-- [[string_view_6]] - code
-- [[vector_18]] - code
+- [[size_t_2]] - code
+- [[string_18]] - code
+- [[string_view_7]] - code
+- [[vector_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,10 +52,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Reader and CLI Tests]]
+- 7 edges to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[TEST()_10]] - degree 17, connects to 1 community
+- [[TEST()_9]] - degree 17, connects to 1 community
 - [[Ran]] - degree 6, connects to 1 community
 - [[run()_1]] - degree 5, connects to 1 community
 - [[count()]] - degree 4, connects to 1 community

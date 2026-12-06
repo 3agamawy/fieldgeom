@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 103"
-location: "L432"
+location: "L440"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:432](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:432)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:440](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:440)
 
 ```cpp
   std::uint32_t grow(std::uint32_t first, std::uint32_t count) {
@@ -56,7 +56,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:432](vscode://file/C:/
 - [[dot-grow()]] - `calls` [EXTRACTED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[hull()]] - `calls` [INFERRED]
 - [[uint32_t_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_103

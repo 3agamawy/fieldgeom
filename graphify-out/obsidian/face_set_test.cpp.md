@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 775 lines
+File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 939 lines
 
 Recent commits:
 
+- 2026-12-05 · `dd8be2a` · brep: a face set carries the content id of its solid
+- 2026-12-05 · `e9e2cf0` · brep: a face on a B-spline surface is bounded by the surface's box
 - 2026-12-05 · `72ee32b` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
@@ -28,7 +30,7 @@ Opening comment:
 // sampled faces, a slow in-trim test by winding numbers, and counting crossings along rays.
 ```
 
-> [!abstract]- Full source (775 lines)
+> [!abstract]- Full source (939 lines)
 > ```cpp
 > // Tests for imported solids (P2 criteria 7 to 17, docs/specs/P2.md). A test never compares the
 > // code with itself: the references are the Boolean twin of each model, a brute-force search over
@@ -38,6 +40,7 @@ Opening comment:
 > #include <algorithm>
 > #include <cmath>
 > #include <cstring>
+> #include <functional>
 > #include <iostream>
 > #include <map>
 > #include <memory>
@@ -49,6 +52,7 @@ Opening comment:
 > #include "fieldgeom/brep/check.h"
 > #include "fieldgeom/brep/face_set.h"
 > #include "fieldgeom/compile/program.h"
+> #include "fieldgeom/core/sha256.h"
 > #include "fieldgeom/eval/evaluator.h"
 >
 > namespace {
@@ -615,6 +619,69 @@ Opening comment:
 > }
 >
 > // ----------------------------------------------------------------------------- criterion 16
+> // What is asked of a solid some of whose faces are known only as boxes, against the same solid
+> // with every face evaluated. `boxes` are the boxes of those faces as the test knows them.
+> void expect_honest(const Loaded& full, const FaceSet& set, const fg::brep::Model& m,
+>                    const std::vector<Box3>& boxes, std::uint64_t seed, const char* label) {
+>   const auto to_boxes = [&](Vec3 p) {
+>     double best = 1e300;
+>     for (const Box3& b : boxes) {
+>       const Vec3 d{std::max({b.lo.x - p.x, p.x - b.hi.x, 0.0}),
+>                    std::max({b.lo.y - p.y, p.y - b.hi.y, 0.0}),
+>                    std::max({b.lo.z - p.z, p.z - b.hi.z, 0.0})};
+>       best = std::min(best, norm(d));
+>     }
+>     return best;
+>   };
+>   std::mt19937_64 rng(seed);
+>   const int count = full_tier() ? 100000 : 5000;
+>   const std::vector<Vec3> points = solid_points(m, full.cloud, full.box, rng, count);
+>   int certified = 0;
+>   int unknown = 0;
+>   int failures = 0;
+>   for (const Vec3& p : points) {
+>     const FaceSetSample whole = full.set->eval(p);
+>     const FaceSetSample part = set.eval(p);
+>     const double distance = magnitude(whole.value).hi();
+>     const double reach = to_boxes(p);
+>     const bool sure = part.lower_ok && part.upper_ok;
+>     certified += sure ? 1 : 0;
+>     unknown += sure ? 0 : 1;
+>     const auto fail = [&](const char* what) {
+>       if (++failures <= 5) {
+>         ADD_FAILURE() << label << ": " << what << " at (" << p.x << ", " << p.y << ", " << p.z
+>                       << ")";
+>       }
+>     };
+>     if (sure) {
+>       // No certified result differs from the full model beyond its bound.
+>       if (part.value.hi() < whole.value.lo() || part.value.lo() > whole.value.hi()) {
+>         fail("a certified result differs from the full model");
+>       }
+>       if (!part.has_closest) {
+>         fail("a certified result has no closest point");
+>       }
+>     }
+>     // Far from those faces: certified, and the same numbers as the full model.
+>     if (reach > distance + 1e-6) {
+>       if (!sure) {
+>         fail("unknown far from the faces that are not evaluated");
+>       } else if (!(part.value == whole.value)) {
+>         fail("far from the faces that are not evaluated the value changed");
+>       }
+>     }
+>     // Where one of them is the nearest face: nothing is promised.
+>     if (reach < magnitude(whole.value).lo() - 1e-6 && sure) {
+>       fail("certified where a face that is not evaluated is nearer");
+>     }
+>   }
+>   EXPECT_EQ(failures, 0) << label;
+>   EXPECT_GT(certified, count / 10) << label;
+>   EXPECT_GT(unknown, count / 100) << label;
+>   std::cout << "[   info   ] " << label << ": " << certified << " certified, " << unknown
+>             << " unknown\n";
+> }
+>
 > // The bracket with one straight edge given a curve the kernel does not evaluate. The two faces
 > // that use the edge are then known only as boxes.
 > TEST(FaceSet, AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer) {
@@ -680,83 +747,81 @@ Opening comment:
 >     }
 >   }
 >   ASSERT_EQ(boxes.size(), 2U);
->   const auto to_boxes = [&](Vec3 p) {
->     double best = 1e300;
->     for (const Box3& b : boxes) {
->       const Vec3 d{std::max({b.lo.x - p.x, p.x - b.hi.x, 0.0}),
->                    std::max({b.lo.y - p.y, p.y - b.hi.y, 0.0}),
->                    std::max({b.lo.z - p.z, p.z - b.hi.z, 0.0})};
->       best = std::min(best, norm(d));
->     }
->     return best;
->   };
+>   expect_honest(full, *set, m, boxes, kSeed + 16, "bracket with two faces as boxes");
+> }
 >
->   std::mt19937_64 rng(kSeed + 16);
->   const int count = full_tier() ? 100000 : 5000;
->   const std::vector<Vec3> points = solid_points(m, full.cloud, full.box, rng, count);
->   int certified = 0;
->   int unknown = 0;
->   int failures = 0;
->   for (const Vec3& p : points) {
->     const FaceSetSample whole = full.set->eval(p);
->     const FaceSetSample part = set->eval(p);
->     const double distance = magnitude(whole.value).hi();
->     const double reach = to_boxes(p);
->     const bool sure = part.lower_ok && part.upper_ok;
->     certified += sure ? 1 : 0;
->     unknown += sure ? 0 : 1;
->     const auto fail = [&](const char* what) {
->       if (++failures <= 5) {
->         ADD_FAILURE() << what << " at (" << p.x << ", " << p.y << ", " << p.z << ")";
->       }
->     };
->     if (sure) {
->       // No certified result differs from the full model beyond its bound.
->       if (part.value.hi() < whole.value.lo() || part.value.lo() > whole.value.hi()) {
->         fail("a certified result differs from the full model");
->       }
->       if (!part.has_closest) {
->         fail("a certified result has no closest point");
->       }
->     }
->     // Far from the two faces: certified, and the same numbers as the full model.
->     if (reach > distance + 1e-6) {
->       if (!sure) {
->         fail("unknown far from the faces that are not evaluated");
->       } else if (!(part.value == whole.value)) {
->         fail("far from the faces that are not evaluated the value changed");
->       }
->     }
->     // Where one of them is the nearest face: nothing is promised.
->     if (reach < magnitude(whole.value).lo() - 1e-6 && sure) {
->       fail("certified where a face that is not evaluated is nearer");
->     }
->   }
->   EXPECT_EQ(failures, 0);
->   EXPECT_GT(certified, count / 10);
->   EXPECT_GT(unknown, count / 100);
->   std::cout << "[   info   ] bracket with two faces as boxes: " << certified << " certified, "
->             << unknown << " unknown\n";
+> // The same from a file: the bracket with the end face of one leg on a B-spline surface. The
+> // reader keeps the box of the surface's control points, which the test knows from the fixture
+> // (tools/gen_step_fixtures.py).
+> TEST(FaceSet, ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints) {
+>   const Loaded& full = loaded("bracket.stp");
+>   const fg::io::ImportResult r = import_step("bracket_bspline.stp");
+>   ASSERT_EQ(r.parts.size(), 1U);
+>   const fg::brep::Model& m = r.parts[0].model;
+>   // The same tolerance as the full model, so that the numbers can be compared bit for bit.
+>   EXPECT_LE(r.parts[0].check.solids.at(0).measured_tolerance, full.tolerance);
+>   fg::Diagnostics diagnostics;
+>   const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, full.tolerance, diagnostics);
+>   EXPECT_EQ(set->info().bound_only, 1U);
+>   EXPECT_EQ(set->info().unbounded, 0U);
+>   EXPECT_EQ(set->info().exact + 1U, set->info().faces);
+>   EXPECT_TRUE(set->info().bounds.is_finite());
+>   EXPECT_TRUE(set->info().closed);
+>   EXPECT_EQ(diagnostics.count("face_set.bound_only"), 1U);
+>   EXPECT_FALSE(diagnostics.has_errors());
+>   const std::vector<Box3> boxes = {Box3{{40.0, -1.0, -1.0}, {40.0, 25.0, 5.0}}};
+>   expect_honest(full, *set, m, boxes, kSeed + 17, "bracket with a B-spline face");
+> }
+>
+> // The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational:
+> // every face still has a box, so the solid can be asked.
+> TEST(FaceSet, BSplineEdgesAndSurfacesAllGetBoxes) {
+>   const fg::io::ImportResult r = import_step("box_bspline.stp");
+>   ASSERT_EQ(r.parts.size(), 1U);
+>   fg::Diagnostics diagnostics;
+>   const std::shared_ptr<const FaceSet> set = FaceSet::build(
+>       r.parts[0].model, 0, r.parts[0].check.solids.at(0).measured_tolerance, diagnostics);
+>   EXPECT_EQ(set->info().faces, 6U);
+>   EXPECT_EQ(set->info().unbounded, 0U);
+>   EXPECT_GE(set->info().bound_only, 3U);
+>   EXPECT_EQ(set->info().exact + set->info().bound_only, 6U);
+>   EXPECT_TRUE(set->info().bounds.is_finite());
+>   EXPECT_FALSE(diagnostics.has_errors());
+>   // The top face is known as the 100 x 100 patch of its control points, at z = 12.7.
+>   EXPECT_LE(set->info().bounds.lo.x, -50.0);
+>   EXPECT_GE(set->info().bounds.hi.x, 50.0);
+>   EXPECT_LE(set->info().bounds.hi.z, 12.7 + 1e-6);
+>   // Beside the box, level with it, the patch is nearer than any face that is evaluated.
+>   const FaceSetSample s = set->eval({-30.0, 15.0, 6.0});
+>   EXPECT_FALSE(s.lower_ok && s.upper_ok);
 > }
 >
 > // A face whose surface is of a kind that gives no box leaves nothing to say about the solid.
 > TEST(FaceSet, AFaceWithoutABoxMakesTheWholeSolidUnknown) {
 >   const Loaded& full = loaded("bracket.stp");
->   fg::brep::Model m = *full.model;
->   m.surfaces[m.faces[m.solids[0].shells[0].faces[2]].surface].kind =
->       fg::brep::SurfaceKind::Unsupported;
->   fg::Diagnostics diagnostics;
->   const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, full.tolerance, diagnostics);
->   EXPECT_EQ(set->info().unbounded, 1U);
->   EXPECT_FALSE(set->info().bounds.is_finite());
->   EXPECT_EQ(diagnostics.count("face_set.unbounded"), 1U);
->   EXPECT_TRUE(diagnostics.has_errors());
->   std::mt19937_64 rng(kSeed + 18);
->   for (int i = 0; i < 200; ++i) {
->     const FaceSetSample s = set->eval(random_point(rng, 60.0));
->     EXPECT_FALSE(s.lower_ok);
->     EXPECT_FALSE(s.upper_ok);
->     EXPECT_FALSE(s.has_closest);
+>   // A kind the reader could not use at all, and a B-spline surface whose box it could not
+>   // establish (a weight that is not positive, say).
+>   for (const fg::brep::SurfaceKind kind :
+>        {fg::brep::SurfaceKind::Unsupported, fg::brep::SurfaceKind::BSpline,
+>         fg::brep::SurfaceKind::Revolution, fg::brep::SurfaceKind::Extrusion}) {
+>     SCOPED_TRACE(to_string(kind));
+>     fg::brep::Model m = *full.model;
+>     fg::brep::Surface& surface = m.surfaces[m.faces[m.solids[0].shells[0].faces[2]].surface];
+>     surface.kind = kind;
+>     surface.boxed = false;
+>     fg::Diagnostics diagnostics;
+>     const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, full.tolerance, diagnostics);
+>     EXPECT_EQ(set->info().unbounded, 1U);
+>     EXPECT_FALSE(set->info().bounds.is_finite());
+>     EXPECT_EQ(diagnostics.count("face_set.unbounded"), 1U);
+>     EXPECT_TRUE(diagnostics.has_errors());
+>     std::mt19937_64 rng(kSeed + 18);
+>     for (int i = 0; i < 200; ++i) {
+>       const FaceSetSample s = set->eval(random_point(rng, 60.0));
+>       EXPECT_FALSE(s.lower_ok);
+>       EXPECT_FALSE(s.upper_ok);
+>       EXPECT_FALSE(s.has_closest);
+>     }
 >   }
 > }
 >
@@ -804,13 +869,114 @@ Opening comment:
 >   }
 > }
 >
+> // ------------------------------------------------------------------------- the content id
+> // The id names what the answers depend on: the solid's geometry, its face numbers and the
+> // tolerance. Where the file kept its entities does not matter.
+> TEST(FaceSet, TheContentIdNamesTheSolidAndNothingElse) {
+>   std::map<std::string, std::string> seen;
+>   for (const char* file : kModels) {
+>     const Loaded& l = loaded(file);
+>     const std::string id = fg::to_hex(l.set->info().id);
+>     EXPECT_EQ(id.size(), 64U);
+>     for (const auto& [other, other_id] : seen) {
+>       EXPECT_NE(id, other_id) << file << " and " << other;
+>     }
+>     seen[file] = id;
+>     // Read again, it is the same solid.
+>     const fg::io::ImportResult again = import_step(file);
+>     fg::Diagnostics diagnostics;
+>     EXPECT_EQ(FaceSet::build(again.parts[0].model, 0, l.tolerance, diagnostics)->info().id,
+>               l.set->info().id)
+>         << file;
+>   }
+>   // The two cylinders differ in how the side is cut into faces, and so do their ids. The two
+>   // spheres differ in a loop that is a single vertex.
+>   EXPECT_NE(seen["cylinder_seam.stp"], seen["cylinder_seamless.stp"]);
+>   EXPECT_NE(seen["sphere_seam.stp"], seen["sphere_vertex_loop.stp"]);
+>
+>   const Loaded& l = loaded("bracket.stp");
+>   const auto id_of = [&](const fg::brep::Model& m, double tolerance) {
+>     fg::Diagnostics diagnostics;
+>     return FaceSet::build(m, 0, tolerance, diagnostics)->info().id;
+>   };
+>   const fg::Digest base = l.set->info().id;
+>   EXPECT_EQ(id_of(*l.model, l.tolerance), base);
+>   // What does not matter: where the entities were in the file, and names.
+>   {
+>     fg::brep::Model m = *l.model;
+>     for (fg::brep::Face& f : m.faces) {
+>       f.source.entity_id += 1000;
+>       f.name = "renamed";
+>     }
+>     for (fg::brep::Edge& e : m.edges) {
+>       e.source.entity_id += 1000;
+>     }
+>     m.solids[0].name = "another name";
+>     EXPECT_EQ(id_of(m, l.tolerance), base);
+>   }
+>   // What matters: every number and every flag the answers depend on.
+>   const auto changed = [&](const char* what, const std::function<void(fg::brep::Model&)>& edit) {
+>     fg::brep::Model m = *l.model;
+>     edit(m);
+>     EXPECT_NE(id_of(m, l.tolerance), base) << what;
+>   };
+>   EXPECT_NE(id_of(*l.model, l.tolerance + 1e-9), base) << "the tolerance";
+>   changed("a vertex", [](fg::brep::Model& m) { m.vertices[3].point.y += 1e-9; });
+>   changed("a surface radius", [](fg::brep::Model& m) {
+>     for (fg::brep::Surface& s : m.surfaces) {
+>       if (s.kind == fg::brep::SurfaceKind::Cylinder) {
+>         s.params[0] = std::nextafter(s.params[0], 1e9);
+>         return;
+>       }
+>     }
+>   });
+>   changed("a surface frame", [](fg::brep::Model& m) { m.surfaces[0].frame.origin.z += 1e-9; });
+>   changed("a curve frame", [](fg::brep::Model& m) { m.curves[0].frame.origin.x += 1e-9; });
+>   changed("the sense of a face",
+>           [](fg::brep::Model& m) { m.faces[4].same_sense = !m.faces[4].same_sense; });
+>   changed("the sense of an edge",
+>           [](fg::brep::Model& m) { m.edges[2].same_sense = !m.edges[2].same_sense; });
+>   changed("the direction of an edge in a loop", [](fg::brep::Model& m) {
+>     m.faces[0].loops[0].coedges[0].reversed = !m.faces[0].loops[0].coedges[0].reversed;
+>   });
+>   changed("an edge's range", [](fg::brep::Model& m) { m.edges[5].t1 += 1e-9; });
+>   changed("the order of the faces", [](fg::brep::Model& m) {
+>     std::swap(m.solids[0].shells[0].faces[0], m.solids[0].shells[0].faces[1]);
+>   });
+>   changed("a face that is not complete", [](fg::brep::Model& m) { m.faces[1].complete = false; });
+>   changed("the box of a surface that is not evaluated", [](fg::brep::Model& m) {
+>     m.surfaces[0].kind = fg::brep::SurfaceKind::BSpline;
+>     m.surfaces[0].boxed = true;
+>     m.surfaces[0].box = Box3{{0.0, 0.0, 0.0}, {1.0, 1.0, 1.0}};
+>   });
+>   // Another solid of the same part is another id, even with the same geometry.
+>   {
+>     fg::brep::Model m = *l.model;
+>     const std::uint32_t first = static_cast<std::uint32_t>(m.faces.size());
+>     for (std::uint32_t i = 0; i < first; ++i) {
+>       m.faces.push_back(m.faces[i]);
+>     }
+>     fg::brep::Solid copy = m.solids[0];
+>     for (fg::brep::Shell& shell : copy.shells) {
+>       for (std::uint32_t& f : shell.faces) {
+>         f += first;
+>       }
+>     }
+>     m.solids.push_back(copy);
+>     fg::Diagnostics diagnostics;
+>     EXPECT_EQ(FaceSet::build(m, 0, l.tolerance, diagnostics)->info().id, base);
+>     EXPECT_NE(FaceSet::build(m, 1, l.tolerance, diagnostics)->info().id, base)
+>         << "its faces carry other numbers";
+>   }
+> }
+>
 > }  // namespace
 > ```
 <!-- context:end -->
 
 ## Connections
 - [[Loaded]] - `contains` [EXTRACTED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_6]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[at()_2]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -818,18 +984,21 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
+- [[expect_honest()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
+- [[functional]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[half_width()]] - `contains` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
 - [[loaded()]] - `contains` [EXTRACTED]
 - [[magnitude()]] - `contains` [EXTRACTED]
-- [[map_4]] - `imports` [EXTRACTED]
+- [[map_3]] - `imports` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[refit_edges()]] - `contains` [EXTRACTED]
-- [[string_39]] - `imports` [EXTRACTED]
-- [[vector_42]] - `imports` [EXTRACTED]
+- [[sha256.h]] - `imports` [EXTRACTED]
+- [[string_42]] - `imports` [EXTRACTED]
+- [[vector_44]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

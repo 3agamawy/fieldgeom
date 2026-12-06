@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 26
 ---
 
 # Community 18
 
-**Members:** 18 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Client bindings (Python fieldgeom, P2) nanobind wrappers over the facade]] - concept - docs/ARCHITECTURE.md
-- [[Layers and modules (kernel, import, product, client) and their dependency order]] - concept - docs/ARCHITECTURE.md
-- [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - concept - docs/ARCHITECTURE.md
-- [[Module brep (fgbrep) neutral B-rep data, topology validation, the face-set kernel]] - concept - docs/ARCHITECTURE.md
-- [[Module cache (fgcache) spatial index interface and implementations]] - concept - docs/ARCHITECTURE.md
-- [[Module compile (fgcompile) lowering a graph to a program (tape)]] - concept - docs/ARCHITECTURE.md
-- [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - concept - docs/ARCHITECTURE.md
-- [[Module eval (fgeval) evaluator interface, CPU reference backend, certificates]] - concept - docs/ARCHITECTURE.md
-- [[Module gpu (fggpu, P3) CUDA backend]] - concept - docs/ARCHITECTURE.md
-- [[Module graph (fggraph) nodes, parameters, editing, validation, distance classes, serialization, diff]] - concept - docs/ARCHITECTURE.md
-- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - concept - docs/ARCHITECTURE.md
-- [[Module mesh (fgmesh, first version in P4) feature-preserving extraction]] - concept - docs/ARCHITECTURE.md
-- [[Module prim (fgprim) one kernel per primitive]] - concept - docs/ARCHITECTURE.md
-- [[Module project (fgproject) project model, commands, revisions, stored resources]] - concept - docs/ARCHITECTURE.md
-- [[Module query (fgquery) probe, closest point, casts, slices, clearance, deviation, mass properties]] - concept - docs/ARCHITECTURE.md
-- [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - concept - docs/ARCHITECTURE.md
-- [[Module sweep (fgsweep, Phase 2) tool profile, motion, sweep methods]] - concept - docs/ARCHITECTURE.md
-- [[Pipeline importers, project, graph, compile to a program (flat tape), evaluator, spatial cache, queries]] - concept - docs/ARCHITECTURE.md
+- [[dot-account()]] - code - src/step/reader_impl.h
+- [[dot-for_each_ref()]] - code - src/step/reader_impl.h
+- [[dot-info()_3]] - code - src/step/reader.cpp
+- [[dot-read_header()]] - code - src/step/reader_impl.h
+- [[dot-records_of()]] - code - include/fieldgeom/step/part21.h
+- [[dot-role()]] - code - src/step/reader_impl.h
+- [[dot-run()_1]] - code - src/step/reader_impl.h
+- [[dot-target()_1]] - code - include/fieldgeom/step/part21.h
+- [[dot-type_text()]] - code - src/step/reader_impl.h
+- [[ReaderReader()]] - code - src/step/reader.cpp
+- [[Readerdiag()]] - code - src/step/reader.cpp
+- [[Readerenum_text()]] - code - src/step/reader.cpp
+- [[Readeris()]] - code - src/step/reader.cpp
+- [[Readeris_view()]] - code - src/step/reader.cpp
+- [[Readerlabel()]] - code - src/step/reader.cpp
+- [[Readersrc()]] - code - src/step/reader.cpp
+- [[Readertarget()]] - code - src/step/reader.cpp
+- [[Readertext()]] - code - src/step/reader.cpp
+- [[Readertype_text()]] - code - src/step/reader.cpp
+- [[StepImporter]] - code - src/step/reader.cpp
+- [[attrs()]] - code - src/step/reader.cpp
+- [[int64_t_1]] - code
+- [[read()]] - code - src/step/reader.cpp
+- [[reader.cpp]] - code - src/step/reader.cpp
+- [[string_12]] - code
+- [[string_view_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,24 +49,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 6 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 4 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 3 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Reader and CLI Tests]]
-- 2 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Job Context]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_CAM, CMM and Queries]]
-- 1 edge to [[_COMMUNITY_Reading List Papers]]
+- 23 edges to [[_COMMUNITY_Geometry Reader]]
+- 20 edges to [[_COMMUNITY_Exchange-File Records]]
+- 18 edges to [[_COMMUNITY_Reader Core]]
+- 12 edges to [[_COMMUNITY_Community 45]]
+- 5 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 3 edges to [[_COMMUNITY_Job Context]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Step 1 Commands and Report]]
 
 ## Top bridge nodes
-- [[Layers and modules (kernel, import, product, client) and their dependency order]] - degree 25, connects to 5 communities
-- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - degree 10, connects to 3 communities
-- [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - degree 9, connects to 3 communities
-- [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - degree 7, connects to 3 communities
-- [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - degree 10, connects to 2 communities
+- [[reader.cpp]] - degree 38, connects to 11 communities
+- [[dot-for_each_ref()]] - degree 9, connects to 4 communities
+- [[Readerdiag()]] - degree 8, connects to 4 communities
+- [[ReaderReader()]] - degree 7, connects to 4 communities
+- [[Readeris_view()]] - degree 7, connects to 4 communities

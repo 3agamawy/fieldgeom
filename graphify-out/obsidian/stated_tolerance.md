@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Part Record"
+community: "Community 72"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Part_Record
+  - community/Community_72
 ---
 
 # stated_tolerance
@@ -24,4 +24,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:39](vscode://file/C:/Users
 ## Connections
 - [[Part]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Part_Record
+#graphify/code #graphify/EXTRACTED #community/Community_72

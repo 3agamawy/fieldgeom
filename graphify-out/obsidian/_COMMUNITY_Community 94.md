@@ -14,21 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Ask before copying third-party code or adopting a constraining licence; prefer permissive ones]] - rationale - docs/PROJECT_BRIEF.md
-- [[C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH]] - concept - CMakeLists.txt
-- [[Compiler settings C++20, warnings as errors (W4 WX permissive-), fpprecise, no fast-math]] - concept - docs/specs/M0.md
-- [[GoogleTest 1.18.0 (BSD-3-Clause, tests only)]] - concept - docs/DECISIONS.md
-- [[GoogleTest 1.18.0 is fetched at configure time and pinned by SHA-256; nothing is copied into the repository]] - rationale - tests/CMakeLists.txt
-- [[GoogleTest cases are discovered by CTest and labelled unit]] - concept - tests/CMakeLists.txt
-- [[T1 CMake 3.24 or later, Ninja, CMake presets]] - rationale - docs/DECISIONS.md
-- [[T2 MSVC is the primary compiler, clang-cl the second]] - rationale - docs/DECISIONS.md
-- [[T3 unit tests with GoogleTest, pinned by SHA-256 and downloaded at configure time]] - rationale - docs/DECISIONS.md
-- [[T4 property tests use a small in-house seeded generator]] - rationale - docs/DECISIONS.md
-- [[T7 clang-format 16 with a committed .clang-format]] - rationale - docs/DECISIONS.md
-- [[T9 dependencies are declared in CMake and pinned by content hash; nothing third-party is copied in]] - rationale - docs/DECISIONS.md
-- [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - concept - docs/specs/TEST_PLAN.md
-- [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - concept - docs/ENVIRONMENT.md
-- [[Tooling decisions (T1 to T12)]] - concept - docs/DECISIONS.md
+- [[Transform_2]] - code - include/fieldgeom/core/vec.h
+- [[array_5]] - concept
+- [[face_set.h]] - code - include/fieldgeom/brep/face_set.h
+- [[face_set_data.h]] - code - src/brep/face_set_data.h
+- [[ivec.h]] - code - include/fieldgeom/core/ivec.h
+- [[kernel.h]] - code - include/fieldgeom/brep/kernel.h
+- [[limits]] - concept
+- [[matrix()]] - code - apps/fg/view.cpp
+- [[model.h]] - code - include/fieldgeom/brep/model.h
+- [[primitive.h]] - code - include/fieldgeom/prim/primitive.h
+- [[schema.h]] - code - src/step/schema.h
+- [[tessellate.h]] - code - include/fieldgeom/brep/tessellate.h
+- [[unordered_map_3]] - concept
+- [[vec.h]] - code - include/fieldgeom/core/vec.h
+- [[view.cpp]] - code - apps/fg/view.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,21 +38,55 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Web Stack Licences]]
-- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Reader and CLI Tests]]
-- 2 edges to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Face-Set Leaf and Numerics]]
-- 1 edge to [[_COMMUNITY_Fixture Generator Geometry]]
-- 1 edge to [[_COMMUNITY_GPU Plan and Thesis Check]]
-- 1 edge to [[_COMMUNITY_Format Sources and Process]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 35 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 23 edges to [[_COMMUNITY_Community 60]]
+- 9 edges to [[_COMMUNITY_Community 90]]
+- 7 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 45]]
+- 6 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 6 edges to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 83]]
+- 5 edges to [[_COMMUNITY_Community 139]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 112]]
+- 4 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 4 edges to [[_COMMUNITY_View Page Builder]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 134]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Python Tools and Fixtures]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Edge Tessellation]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Fuzz Test]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Tooling decisions (T1 to T12)]] - degree 13, connects to 5 communities
-- [[Ask before copying third-party code or adopting a constraining licence; prefer permissive ones]] - degree 4, connects to 3 communities
-- [[GoogleTest 1.18.0 (BSD-3-Clause, tests only)]] - degree 5, connects to 2 communities
-- [[Compiler settings C++20, warnings as errors (W4 WX permissive-), fpprecise, no fast-math]] - degree 4, connects to 2 communities
-- [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - degree 4, connects to 1 community
+- [[vec.h]] - degree 33, connects to 10 communities
+- [[ivec.h]] - degree 29, connects to 10 communities
+- [[face_set_data.h]] - degree 23, connects to 9 communities
+- [[kernel.h]] - degree 19, connects to 9 communities
+- [[limits]] - degree 13, connects to 9 communities

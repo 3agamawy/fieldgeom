@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 61"
 location: "L1003"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Fixture_Part_Writers
+  - community/Community_61
 ---
 
 # .close()
@@ -38,4 +38,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1003](vscode://file/C
 - [[single()]] - `calls` [INFERRED]
 - [[single_unbalanced()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Fixture_Part_Writers
+#graphify/code #graphify/INFERRED #community/Community_61

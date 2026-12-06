@@ -17,11 +17,13 @@ tags:
 in [[model.h]] · [include/fieldgeom/brep/model.h:140](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:140)
 
 ```cpp
+  bool closed = false;   // set by the topology check
+  bool is_void = false;  // bounds a cavity inside the solid
   SourceRef source;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid]] - `defines` [EXTRACTED]
+- [[Shell]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

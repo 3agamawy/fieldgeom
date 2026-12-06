@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Community 2"
 location: "L705"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_2
 ---
 
 # Floating point (section 6.4): float64, no fast-math, outward rounding with nextafter, degenerate intervals
@@ -48,4 +48,4 @@ Groups it belongs to:
 - [[N6 no fast-math and no fused multiply-add contraction, checked by a test]] - `references` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/INFERRED #community/Community_2

@@ -20,6 +20,7 @@ tags:
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
+- [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Core_Headers_and_Tests

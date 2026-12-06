@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 103"
-location: "L605"
+location: "L785"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::build` · in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:605](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:605)
+`fg::brep::FaceSet::build` · in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:785](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:785)
 
 ```cpp
 std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t solid,
@@ -25,6 +25,14 @@ std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t 
   d.info.tolerance = std::isfinite(tolerance) && tolerance > 0.0 ? tolerance : 0.0;
   Builder builder{model, d, diagnostics, {}, {}, {}};
   builder.run(solid);
+  {
+    Dump dump(model);
+    dump.f64(d.info.tolerance);
+    if (solid < model.solids.size()) {
+      dump.solid(model.solids[solid]);
+    }
+    d.info.id = dump.finish();
+  }
 
   // Which way round is the solid? A point outside the box of a solid is outside the solid. If
   // the faces say it is inside, they point into the material, and every sign is turned.
@@ -55,13 +63,15 @@ std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t 
 <!-- context:end -->
 
 ## Connections
+- [[dot-f64()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
 - [[dot-hi()]] - `calls` [INFERRED]
+- [[dot-solid()_1]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[FaceSet_2]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Model]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[norm()]] - `calls` [INFERRED]
 - [[ref()]] - `calls` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[uint32_t_1]] - `references` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "B-rep Topology Types"
-location: "L123"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:123)
+in [[model.h]] · [include/fieldgeom/brep/model.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:129)
 
 ```cpp
   bool same_sense = true;

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 52"
-location: "L42"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSetSample` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:42)
+`fg::brep::FaceSetSample` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:47)
 
 ```cpp
 struct FaceSetSample {
@@ -47,7 +47,7 @@ struct FaceSetSample {
 - [[has_closest_2]] - `defines` [EXTRACTED]
 - [[lower_ok_2]] - `defines` [EXTRACTED]
 - [[sign_by]] - `defines` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 - [[upper_ok_2]] - `defines` [EXTRACTED]
 - [[value_7]] - `defines` [EXTRACTED]
 

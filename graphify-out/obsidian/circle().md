@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Reader Test Helpers"
+community: "Spline and Edge Tests"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Test_Helpers
+  - community/Spline_and_Edge_Tests
 ---
 
 # circle()
@@ -38,8 +38,8 @@ BSplineCurve circle(Vec3 centre, Vec3 x, Vec3 y, double r, int start) {
 ## Connections
 - [[dot-Ring()]] - `calls` [EXTRACTED]
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Spline_and_Edge_Tests

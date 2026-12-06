@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Reader Core"
-location: "L123"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::is_view` · in [[reader_impl.h]] · [src/step/reader_impl.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:123)
+`fg::step::Reader::is_view` · in [[reader_impl.h]] · [src/step/reader_impl.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:124)
 
 ```cpp
   // A drawing, a saved view or a set of annotations: it shows shapes and is none itself.

@@ -8,13 +8,6 @@
       }
     },
     {
-      "query": "tag:#community/Face-Set_Leaf_and_Numerics",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
-      }
-    },
-    {
       "query": "tag:#community/Explainer_Pages",
       "color": {
         "a": 1,
@@ -43,13 +36,6 @@
       }
     },
     {
-      "query": "tag:#community/Reference_Rules_and_Papers",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
       "query": "tag:#community/Python_Tools_and_Fixtures",
       "color": {
         "a": 1,
@@ -71,13 +57,6 @@
       }
     },
     {
-      "query": "tag:#community/Reader_and_CLI_Tests",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
       "query": "tag:#community/Product_Readiness_and_Identity",
       "color": {
         "a": 1,
@@ -96,13 +75,6 @@
       "color": {
         "a": 1,
         "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/Assembly_Data_Model",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
       }
     },
     {
@@ -155,13 +127,6 @@
       }
     },
     {
-      "query": "tag:#community/Model_Check_Results",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
       "query": "tag:#community/Assembly_Reader",
       "color": {
         "a": 1,
@@ -180,13 +145,6 @@
       "color": {
         "a": 1,
         "rgb": 14767961
-      }
-    },
-    {
-      "query": "tag:#community/GPU_Plan_and_Thesis_Check",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
       }
     },
     {
@@ -225,24 +183,10 @@
       }
     },
     {
-      "query": "tag:#community/Format_Sources_and_Process",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
       "query": "tag:#community/Edge_Tessellation",
       "color": {
         "a": 1,
         "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/Reader_Test_Helpers",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
       }
     },
     {
@@ -337,24 +281,10 @@
       }
     },
     {
-      "query": "tag:#community/EXPRESS_Attribute_Tool",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
       "query": "tag:#community/Expected_Part_Data",
       "color": {
         "a": 1,
         "rgb": 5142951
-      }
-    },
-    {
-      "query": "tag:#community/Part_Record",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
       }
     },
     {
@@ -369,13 +299,6 @@
       "color": {
         "a": 1,
         "rgb": 11565729
-      }
-    },
-    {
-      "query": "tag:#community/Model_Extent",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
       }
     },
     {

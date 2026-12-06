@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Geometry Reader"
+community: "Assembly Reader"
 location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Assembly_Reader
 ---
 
 # Reader::resolve_usage()
@@ -55,4 +55,4 @@ void Reader::resolve_usage(Inst usage) {
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

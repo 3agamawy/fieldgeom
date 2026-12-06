@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Reader Core"
-location: "L193"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::remove_cycles` · in [[reader_impl.h]] · [src/step/reader_impl.h:193](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:193)
+`fg::step::Reader::remove_cycles` · in [[reader_impl.h]] · [src/step/reader_impl.h:197](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:197)
 
 ```cpp
   void remove_cycles();

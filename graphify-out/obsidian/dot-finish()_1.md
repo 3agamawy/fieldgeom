@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L1102"
+community: "Community 103"
+location: "L623"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_103
 ---
 
 # .finish()
@@ -14,23 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1102](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1102)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:623](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:623)
 
-```python
-    def finish(self):
-        with open(os.path.join(self.directory, 'expected_models.inc'), 'w', newline='\n',
-                  encoding='ascii') as f:
-            f.write('// Written by tools/gen_step_fixtures.py. Do not edit: change the generator '
-                    'and run it again.\n// One entry per test file: what a correct reader holds '
-                    'after reading it. Numbers are\n// hexadecimal so that nothing is lost in '
-                    'writing them.\n')
-            f.write('\n'.join(self.blocks))
-            f.write('\n')
+```cpp
+  Digest finish() {
+    flush();
+    return hash_.finish();
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Out]] - `method` [EXTRACTED]
-- [[main()_5]] - `calls` [INFERRED]
+- [[dot-flush()]] - `calls` [EXTRACTED]
+- [[Digest]] - `references` [EXTRACTED]
+- [[Dump]] - `method` [EXTRACTED]
+- [[FaceSetbuild()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_103

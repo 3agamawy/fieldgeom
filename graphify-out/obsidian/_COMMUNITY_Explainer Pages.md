@@ -118,19 +118,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_GPU Plan and Thesis Check]]
-- 6 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 6 edges to [[_COMMUNITY_Face-Set Leaf and Numerics]]
-- 5 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 4 edges to [[_COMMUNITY_Community 10]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 4 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 10]]
 - 2 edges to [[_COMMUNITY_CAM, CMM and Queries]]
-- 2 edges to [[_COMMUNITY_Reading List Papers]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Reference Rules and Papers]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Reading List Papers]]
 
 ## Top bridge nodes
-- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 3 communities
 - [[interactivesw03-face-set.html]] - degree 8, connects to 2 communities
-- [[interactivesw09-gpu-generations.html]] - degree 7, connects to 2 communities
+- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 2 communities
 - [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - degree 6, connects to 2 communities
 - [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - degree 5, connects to 2 communities
+- [[One kernel serves CAD, CAM, CNC and CMM through the same field graph]] - degree 3, connects to 2 communities

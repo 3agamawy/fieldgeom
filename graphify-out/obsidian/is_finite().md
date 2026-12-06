@@ -24,7 +24,6 @@ inline bool is_finite(Vec3 a) {
 <!-- context:end -->
 
 ## Connections
-- [[Readerpoint3()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[grow()]] - `calls` [INFERRED]
 - [[make_frame()_1]] - `calls` [INFERRED]

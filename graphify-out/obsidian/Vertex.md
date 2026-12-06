@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 30"
-location: "L88"
+community: "B-rep Topology Types"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/B-rep_Topology_Types
 ---
 
 # Vertex
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Vertex` · in [[model.h]] · [include/fieldgeom/brep/model.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:88)
+`fg::brep::Vertex` · in [[model.h]] · [include/fieldgeom/brep/model.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:94)
 
 ```cpp
 struct Vertex {
@@ -30,6 +30,6 @@ struct Vertex {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[point_3]] - `defines` [EXTRACTED]
-- [[source_9]] - `defines` [EXTRACTED]
+- [[source_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -24,7 +24,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:272](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `method` [EXTRACTED]
+- [[Solid_2]] - `method` [EXTRACTED]
 - [[box_solid()]] - `calls` [INFERRED]
 - [[bracket_solid()]] - `calls` [INFERRED]
 - [[cone_apex_solid()]] - `calls` [INFERRED]

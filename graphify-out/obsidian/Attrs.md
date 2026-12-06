@@ -23,6 +23,7 @@ struct Attrs {
   Attr line_pnt, line_dir, conic_position, circle_radius, semi_axis_1, semi_axis_2;
   Attr basis_curve, curve_3d;
   Attr spline_degree, control_points_list, knot_multiplicities, spline_knots, weights_data;
+  Attr surface_u_degree, surface_v_degree, surface_points, surface_weights;
   Attr surface_position, cylinder_radius, cone_radius, cone_semi_angle, sphere_radius;
   Attr major_radius, minor_radius;
   Attr vertex_geometry, edge_start, edge_end, edge_geometry, edge_same_sense;
@@ -111,7 +112,11 @@ struct Attrs {
 - [[sphere_radius]] - `defines` [EXTRACTED]
 - [[spline_degree]] - `defines` [EXTRACTED]
 - [[spline_knots]] - `defines` [EXTRACTED]
+- [[surface_points]] - `defines` [EXTRACTED]
 - [[surface_position]] - `defines` [EXTRACTED]
+- [[surface_u_degree]] - `defines` [EXTRACTED]
+- [[surface_v_degree]] - `defines` [EXTRACTED]
+- [[surface_weights]] - `defines` [EXTRACTED]
 - [[transform_item_1]] - `defines` [EXTRACTED]
 - [[transform_item_2]] - `defines` [EXTRACTED]
 - [[transformation_operator]] - `defines` [EXTRACTED]

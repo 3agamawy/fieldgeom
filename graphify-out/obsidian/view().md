@@ -110,8 +110,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[index_page()]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Step_1_Commands_and_Report

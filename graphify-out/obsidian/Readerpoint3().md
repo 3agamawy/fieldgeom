@@ -2,7 +2,7 @@
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
 community: "Geometry Reader"
-location: "L21"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::point3` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:21)
+`fg::step::Reader::point3` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:25)
 
 ```cpp
 bool Reader::point3(Inst p, const Context& c, Vec3& out) {
@@ -59,7 +59,6 @@ bool Reader::point3(Inst p, const Context& c, Vec3& out) {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[is_finite()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Geometry_Reader

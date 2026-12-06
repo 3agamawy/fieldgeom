@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 145"
-location: "L454"
+community: "Community 16"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_16
 ---
 
 # TEST()
@@ -14,25 +14,64 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:454](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:105)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:419)
-- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
-- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:505): A file may refer to the same face a hundred thousand times. The reader stops at a budget that an honest file of the same size cannot reach, and says so once.
-- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:528)
+- [`FaceSet.EveryTestModelIsPreparedInFull`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:105): ------------------------------------------------------------------------- preparation
+- [`FaceSet.DistanceSignAndFaceAgreeWithTheReferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:130): ---------------------------------------------------- criteria 7, 8, 9, 10 and 12, in one sweep
+- [`FaceSet.InTrimAgreesWithTheSlowTest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:239): ----------------------------------------------------------------------------- criterion 11
+- [`FaceSet.SpecialPositionsKeepEveryPromise`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:322): ----------------------------------------------------------------------------- criterion 13 Points where a formula could divide by zero or a rule could fail to choose: every vertex, the middle of every edge, points of every face, and the centres, axes and apexes of the surfaces and curves.
+- [`FaceSet.RaysAgreeWithTheNearestFeatureAndWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:419): ----------------------------------------------------------------------------- criterion 14
+- [`FaceSet.TheFoldOfTheWedgeFallsBackToRays`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:460): Where two faces fold onto each other the nearest edge has no side of its own. The wedge has such an edge along the y axis, and the points here are the ones nearest to it.
+- [`FaceSet.AFileWithGapsGetsAWiderBoundThatHolds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:516): Every edge curve is moved 3 microns off its place. The surfaces and the vertices stay. The solid the file then states is each surface trimmed by its own, displaced, curves.
+- [`FaceSet.AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:653): The bracket with one straight edge given a curve the kernel does not evaluate. The two faces that use the edge are then known only as boxes.
+- [`FaceSet.ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:722): The same from a file: the bracket with the end face of one leg on a B-spline surface. The reader keeps the box of the surface's control points, which the test knows from the fixture (tools/gen_step_fixtures.py).
+- [`FaceSet.BSplineEdgesAndSurfacesAllGetBoxes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:744): The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational: every face still has a box, so the solid can be asked.
+- [`FaceSet.AFaceWithoutABoxMakesTheWholeSolidUnknown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:766): A face whose surface is of a kind that gives no box leaves nothing to say about the solid.
+- [`FaceSet.AnOpenShellIsNeverCertified`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:795): An open shell has no inside: distances are given without a promise.
+- [`FaceSet.TheHierarchyChangesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:813): ----------------------------------------------------------------------------- criterion 17
+- [`FaceSet.TheContentIdNamesTheSolidAndNothingElse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:841): ------------------------------------------------------------------------- the content id The id names what the answers depend on: the solid's geometry, its face numbers and the tolerance. Where the file kept its entities does not matter.
 <!-- context:end -->
 
 ## Connections
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [INFERRED]
-- [[Reader]] - `references` [EXTRACTED]
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - `references` [EXTRACTED]
-- [[UnitVariantsAreTheSamePart]] - `references` [EXTRACTED]
-- [[expect_accounting()]] - `calls` [EXTRACTED]
-- [[import()]] - `calls` [EXTRACTED]
-- [[read_file()]] - `calls` [EXTRACTED]
-- [[reader_test.cpp]] - `contains` [EXTRACTED]
+- [[dot-fail()]] - `calls` [INFERRED]
+- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
+- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - `references` [EXTRACTED]
+- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - `references` [EXTRACTED]
+- [[AFileWithGapsGetsAWiderBoundThatHolds]] - `references` [EXTRACTED]
+- [[AnOpenShellIsNeverCertified]] - `references` [EXTRACTED]
+- [[BSplineEdgesAndSurfacesAllGetBoxes]] - `references` [EXTRACTED]
+- [[DistanceSignAndFaceAgreeWithTheReferences]] - `references` [EXTRACTED]
+- [[EveryTestModelIsPreparedInFull]] - `references` [EXTRACTED]
+- [[FaceSet_5]] - `references` [EXTRACTED]
+- [[InTrimAgreesWithTheSlowTest]] - `references` [EXTRACTED]
+- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - `references` [EXTRACTED]
+- [[SpecialPositionsKeepEveryPromise]] - `references` [EXTRACTED]
+- [[TheContentIdNamesTheSolidAndNothingElse]] - `references` [EXTRACTED]
+- [[TheFoldOfTheWedgeFallsBackToRays]] - `references` [EXTRACTED]
+- [[TheHierarchyChangesNothing]] - `references` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[expect_honest()]] - `calls` [EXTRACTED]
+- [[face_cloud()]] - `calls` [INFERRED]
+- [[face_set_test.cpp]] - `contains` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[half_width()]] - `calls` [EXTRACTED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[loaded()]] - `calls` [EXTRACTED]
+- [[loop_points()]] - `calls` [INFERRED]
+- [[magnitude()]] - `calls` [EXTRACTED]
+- [[nearest_face()]] - `calls` [INFERRED]
+- [[on_twin_surface()]] - `calls` [INFERRED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[refit_edges()]] - `calls` [EXTRACTED]
+- [[solid_points()]] - `calls` [INFERRED]
+- [[surface_point()]] - `calls` [INFERRED]
+- [[to_boundary()]] - `calls` [INFERRED]
+- [[to_local]] - `calls` [INFERRED]
+- [[twin_of()]] - `calls` [INFERRED]
+- [[winding()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_16

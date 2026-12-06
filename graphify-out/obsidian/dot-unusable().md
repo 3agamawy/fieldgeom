@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Geometry Reader"
-location: "L141"
+community: "Assembly Reader"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Assembly_Reader
 ---
 
 # .unusable()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::unusable` · in [[reader_impl.h]] · [src/step/reader_impl.h:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:141)
+`fg::step::Reader::unusable` · in [[reader_impl.h]] · [src/step/reader_impl.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:142)
 
 ```cpp
   void unusable(Inst i, Attr a, Inst because, std::string_view effect);
@@ -34,7 +34,8 @@ tags:
 - [[Readersolid()]] - `calls` [EXTRACTED]
 - [[Readerspline()]] - `calls` [EXTRACTED]
 - [[Readersurface()]] - `calls` [EXTRACTED]
+- [[Readersurface_box()]] - `calls` [EXTRACTED]
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 133"
-location: "L23"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:23)
+in [[compile.cpp]] · [src/compile/compile.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:26)
 
 ```cpp
 prim::Shape shape_of(LeafKind k) { return static_cast<prim::Shape>(k); }

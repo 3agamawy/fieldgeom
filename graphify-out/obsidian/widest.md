@@ -1,0 +1,27 @@
+---
+source_file: "tests/solid_leaf_test.cpp"
+type: "code"
+community: "Community 156"
+location: "L93"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_156
+---
+
+# widest
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:93)
+
+```cpp
+  double widest = 0.0;
+```
+<!-- context:end -->
+
+## Connections
+- [[Tally]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_156

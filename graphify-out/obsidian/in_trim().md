@@ -50,8 +50,6 @@ Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[by_rays()]] - `calls` [INFERRED]
-- [[hit_face()]] - `calls` [INFERRED]
 - [[in_plane()]] - `calls` [EXTRACTED]
 - [[in_ruled()]] - `calls` [EXTRACTED]
 - [[in_sphere()]] - `calls` [EXTRACTED]

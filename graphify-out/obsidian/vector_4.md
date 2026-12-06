@@ -18,7 +18,9 @@ tags:
 
 ## Connections
 - [[dot-corners()]] - `references` [EXTRACTED]
+- [[dot-first()]] - `references` [EXTRACTED]
 - [[dot-read_loops()]] - `references` [EXTRACTED]
 - [[Builder]] - `references` [EXTRACTED]
+- [[Dump]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_103

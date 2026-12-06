@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L135"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:135)
+in [[compile.cpp]] · [src/compile/compile.cpp:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:138)
 
 ```cpp
 class Lowering {
@@ -36,9 +36,7 @@ class Lowering {
       case Kind::Torus:
         return primitive(n, ctx);
       case Kind::FaceSet:
-        error(n, "compile.face_set", describe(n) + ": imported solids cannot be evaluated yet",
-              "The shape cannot be built.");
-        return {};
+        return face_set(n, ctx);
       case Kind::Transform: {
         Context inner = ctx;
         inner.identity = false;
@@ -97,25 +95,30 @@ class Lowering {
     }
     return {};
   }
+
+ private:
 ```
-*… 144 more lines: [src/compile/compile.cpp:135-358](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:135)*
+*… 202 more lines: [src/compile/compile.cpp:138-419](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:138)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Lowering()]] - `method` [EXTRACTED]
 - [[dot-emit()]] - `method` [EXTRACTED]
 - [[dot-error()]] - `method` [EXTRACTED]
+- [[dot-face_set()]] - `method` [EXTRACTED]
 - [[dot-instance_of()]] - `method` [EXTRACTED]
 - [[dot-lower()]] - `method` [EXTRACTED]
 - [[dot-negate()]] - `method` [EXTRACTED]
 - [[dot-primitive()]] - `method` [EXTRACTED]
+- [[dot-push()_1]] - `method` [EXTRACTED]
 - [[dot-sizes()]] - `method` [EXTRACTED]
 - [[dot-transform_of()]] - `method` [EXTRACTED]
+- [[dot-world_box()]] - `method` [EXTRACTED]
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Resources_1]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

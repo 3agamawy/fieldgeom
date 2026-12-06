@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Face-Set Leaf and Numerics"
+community: "Community 2"
 location: "L539"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Face-Set_Leaf_and_Numerics
+  - community/Community_2
 ---
 
 # From graph to program (section 5): compile gives an immutable program of leaves and a tape
@@ -88,4 +88,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:539](vscode://file/C:/Users/3agamawy/fiel
 - [[Transforms are folded into leaves, so evaluation never walks a transform stack]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Face-Set_Leaf_and_Numerics
+#graphify/concept #graphify/EXTRACTED #community/Community_2

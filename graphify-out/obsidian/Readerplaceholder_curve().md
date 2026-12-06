@@ -2,7 +2,7 @@
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
 community: "Geometry Reader"
-location: "L115"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::placeholder_curve` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:115)
+`fg::step::Reader::placeholder_curve` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:119)
 
 ```cpp
 std::uint32_t Reader::placeholder_curve(brep::CurveKind kind, Inst source) {

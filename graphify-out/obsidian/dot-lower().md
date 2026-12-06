@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L142"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:142](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:142)
+in [[compile.cpp]] · [src/compile/compile.cpp:145](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:145)
 
 ```cpp
   Slot lower(NodeId id, const Context& ctx) {
@@ -29,9 +29,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:142](vscode://file/C:/Users/3agam
       case Kind::Torus:
         return primitive(n, ctx);
       case Kind::FaceSet:
-        error(n, "compile.face_set", describe(n) + ": imported solids cannot be evaluated yet",
-              "The shape cannot be built.");
-        return {};
+        return face_set(n, ctx);
       case Kind::Transform: {
         Context inner = ctx;
         inner.identity = false;
@@ -95,7 +93,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:142](vscode://file/C:/Users/3agam
 
 ## Connections
 - [[dot-emit()]] - `calls` [EXTRACTED]
-- [[dot-error()]] - `calls` [EXTRACTED]
+- [[dot-face_set()]] - `calls` [EXTRACTED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lower()]] - `calls` [EXTRACTED]
 - [[dot-negate()]] - `calls` [EXTRACTED]
@@ -105,7 +103,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:142](vscode://file/C:/Users/3agam
 - [[Lowering]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
-- [[describe()_1]] - `calls` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[intersection()]] - `calls` [EXTRACTED]
 - [[then()]] - `calls` [INFERRED]

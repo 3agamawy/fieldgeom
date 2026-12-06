@@ -19,7 +19,7 @@ Where its members come from:
 - [[dot-~Importer()]] - code - include/fieldgeom/io/importer.h
 - [[Importer]] - code - include/fieldgeom/io/importer.h
 - [[make_importer()]] - code - src/step/reader.cpp
-- [[unique_ptr_1]] - code
+- [[unique_ptr]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Engine Facade]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Engine Facade]]
+- 1 edge to [[_COMMUNITY_Engine Import Jobs]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Core Headers and Tests]]
 - 1 edge to [[_COMMUNITY_Import Job Internals]]
 - 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
 
 ## Top bridge nodes
-- [[Importer]] - degree 11, connects to 6 communities
+- [[Importer]] - degree 11, connects to 7 communities
 - [[make_importer()]] - degree 3, connects to 1 community

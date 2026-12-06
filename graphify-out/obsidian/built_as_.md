@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Reader Core"
-location: "L222"
+location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:222](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:222)
+in [[reader_impl.h]] · [src/step/reader_impl.h:226](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:226)
 
 ```cpp
   // What the entry was built as: 'v'ertex, 'e'dge, 'c'urve or 's'urface. A damaged file can use

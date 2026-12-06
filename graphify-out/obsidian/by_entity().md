@@ -32,7 +32,7 @@ std::map<std::uint64_t, std::uint32_t> by_entity(const std::vector<T>& items) {
 - [[map_1]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_2]] - `references` [EXTRACTED]
-- [[uint64_t_20]] - `references` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Checks

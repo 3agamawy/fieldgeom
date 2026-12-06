@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Geometry Reader"
+community: "Assembly Reader"
 location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Assembly_Reader
 ---
 
 # Reader::build_part()
@@ -76,4 +76,4 @@ void Reader::build_part(std::uint32_t g) {
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

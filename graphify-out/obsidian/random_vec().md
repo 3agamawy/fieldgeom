@@ -2,7 +2,7 @@
 source_file: "tests/core_test.cpp"
 type: "code"
 community: "Core Unit Tests"
-location: "L29"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[core_test.cpp]] · [tests/core_test.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:29)
+in [[core_test.cpp]] · [tests/core_test.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:31)
 
 ```cpp
 Vec3 random_vec(std::mt19937_64& rng, double extent) {

@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Geometry Reader"
-location: "L153"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::direction3` · in [[reader_impl.h]] · [src/step/reader_impl.h:153](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:153)
+`fg::step::Reader::direction3` · in [[reader_impl.h]] · [src/step/reader_impl.h:154](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:154)
 
 ```cpp
   bool direction3(Inst d, Vec3& out);

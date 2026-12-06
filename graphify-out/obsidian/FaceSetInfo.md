@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 52"
-location: "L23"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSetInfo` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:23)
+`fg::brep::FaceSetInfo` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:24)
 
 ```cpp
 struct FaceSetInfo {
@@ -26,23 +26,29 @@ struct FaceSetInfo {
   bool inside_out = false;       // the faces point into the material: read the other way round
   double tolerance = 0.0;        // the largest gap measured in the solid, in mm
   Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
+  // The content hash of everything the answers depend on: the geometry of the solid, the
+  // numbers of its faces and the tolerance. Not the names or where a file kept its entities.
+  // A FaceSet node of a graph names its solid by this.
+  Digest id{};
 };
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
+- [[Digest]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[FaceSetinfo()]] - `references` [EXTRACTED]
 - [[bound_only]] - `defines` [EXTRACTED]
 - [[bounds_2]] - `defines` [EXTRACTED]
 - [[closed_2]] - `defines` [EXTRACTED]
-- [[exact_2]] - `defines` [EXTRACTED]
+- [[exact_3]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[faces_3]] - `defines` [EXTRACTED]
+- [[faces_4]] - `defines` [EXTRACTED]
+- [[id_5]] - `defines` [EXTRACTED]
 - [[inside_out]] - `defines` [EXTRACTED]
 - [[tolerance_1]] - `defines` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 - [[unbounded]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

@@ -31,7 +31,7 @@ Where its members come from:
 - [[TEST()_14]] - code - tests/api_test.cpp
 - [[data()_1]] - code - tests/api_test.cpp
 - [[report_of()]] - code - tests/api_test.cpp
-- [[string_27]] - code
+- [[string_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,8 +41,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Reader and CLI Tests]]
-- 1 edge to [[_COMMUNITY_Assembly Data Model]]
+- 3 edges to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
 - 1 edge to [[_COMMUNITY_Engine Facade]]
 - 1 edge to [[_COMMUNITY_Job Context]]
 

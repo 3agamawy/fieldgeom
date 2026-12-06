@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Reader Core"
-location: "L174"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::read_structure` · in [[reader_impl.h]] · [src/step/reader_impl.h:174](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:174)
+`fg::step::Reader::read_structure` · in [[reader_impl.h]] · [src/step/reader_impl.h:178](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:178)
 
 ```cpp
   // --- products, representations, assemblies (reader_assembly.cpp) -----------------------------

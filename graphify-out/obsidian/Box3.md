@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 103"
+community: "Community 134"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_134
 ---
 
 # Box3
@@ -46,18 +46,22 @@ struct Box3 {
 - [[dot-everything()]] - `method` [EXTRACTED]
 - [[dot-is_finite()]] - `method` [EXTRACTED]
 - [[dot-range()_1]] - `references` [EXTRACTED]
+- [[dot-world_box()]] - `references` [EXTRACTED]
 - [[FaceSetInfo]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[Loaded]] - `references` [EXTRACTED]
 - [[Node_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
+- [[Readersurface_box()]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
+- [[Surface]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bounds()]] - `references` [EXTRACTED]
 - [[box_distance()]] - `references` [EXTRACTED]
 - [[box_of()]] - `references` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
+- [[expect_honest()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[grown()]] - `references` [EXTRACTED]
 - [[hi]] - `defines` [EXTRACTED]
@@ -68,4 +72,4 @@ struct Box3 {
 - [[ray_may_meet()]] - `references` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_134

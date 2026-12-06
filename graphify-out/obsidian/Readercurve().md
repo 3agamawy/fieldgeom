@@ -2,7 +2,7 @@
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
 community: "Geometry Reader"
-location: "L131"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::curve` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:131)
+`fg::step::Reader::curve` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:135)
 
 ```cpp
 std::uint32_t Reader::curve(Inst edge) {
@@ -98,7 +98,7 @@ std::uint32_t Reader::curve(Inst edge) {
   }
   if (!done) {
 ```
-*… 41 more lines: [src/step/reader_geometry.cpp:131-251](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:131)*
+*… 41 more lines: [src/step/reader_geometry.cpp:135-255](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:135)*
 <!-- context:end -->
 
 ## Connections
@@ -122,8 +122,6 @@ std::uint32_t Reader::curve(Inst edge) {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
-- [[cross()_2]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_16]] - `references` [EXTRACTED]
 

@@ -309,7 +309,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_3]] - `contains` [EXTRACTED]
+- [[TEST()_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[box()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -317,11 +317,11 @@ Opening comment:
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[has()]] - `contains` [EXTRACTED]
-- [[kinds()]] - `contains` [EXTRACTED]
+- [[kinds()_1]] - `contains` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
 - [[sides()]] - `contains` [EXTRACTED]
 - [[sphere()]] - `contains` [EXTRACTED]
-- [[string_39]] - `imports` [EXTRACTED]
-- [[vector_42]] - `imports` [EXTRACTED]
+- [[string_42]] - `imports` [EXTRACTED]
+- [[vector_44]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

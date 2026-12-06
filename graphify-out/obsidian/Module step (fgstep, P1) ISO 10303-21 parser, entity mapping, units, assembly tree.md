@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 18"
+community: "Product Readiness and Identity"
 location: "L99"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Product_Readiness_and_Identity
 ---
 
 # Module step (fg::step, P1): ISO 10303-21 parser, entity mapping, units, assembly tree
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:99](vscode://file/C:/Users/3agamawy/field
 - [[part21.h]] - `implements` [INFERRED]
 - [[reader.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

@@ -44,7 +44,7 @@ def cut_cylinder_solid(name, c0, r, h, phi):
 - [[dot-plane()]] - `calls` [INFERRED]
 - [[dot-seg()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
-- [[Solid_1]] - `calls` [EXTRACTED]
+- [[Solid_2]] - `calls` [EXTRACTED]
 - [[add()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]

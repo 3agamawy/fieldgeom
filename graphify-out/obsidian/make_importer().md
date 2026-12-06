@@ -2,7 +2,7 @@
 source_file: "src/step/reader.cpp"
 type: "code"
 community: "Community 150"
-location: "L639"
+location: "L643"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:639](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:639)
+in [[reader.cpp]] · [src/step/reader.cpp:643](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:643)
 
 ```cpp
 std::unique_ptr<io::Importer> make_importer() { return std::make_unique<StepImporter>(); }
@@ -24,6 +24,6 @@ std::unique_ptr<io::Importer> make_importer() { return std::make_unique<StepImpo
 ## Connections
 - [[Importer]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_1]] - `references` [EXTRACTED]
+- [[unique_ptr]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

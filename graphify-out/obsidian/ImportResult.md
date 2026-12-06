@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Assembly Data Model"
+community: "Inspect Report Writer"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Data_Model
+  - community/Inspect_Report_Writer
 ---
 
 # ImportResult
@@ -45,6 +45,7 @@ struct ImportResult {
 - [[Part]] - `references` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
 - [[ReaderReader()]] - `references` [EXTRACTED]
+- [[Solid_1]] - `references` [EXTRACTED]
 - [[accounting_1]] - `defines` [EXTRACTED]
 - [[all_diagnostics()]] - `references` [EXTRACTED]
 - [[assembly_1]] - `defines` [EXTRACTED]
@@ -62,14 +63,15 @@ struct ImportResult {
 - [[import_text()]] - `references` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[measure()]] - `references` [EXTRACTED]
-- [[parts]] - `defines` [EXTRACTED]
+- [[parts_1]] - `defines` [EXTRACTED]
 - [[read()]] - `references` [EXTRACTED]
 - [[read_model()]] - `references` [EXTRACTED]
 - [[report_json()]] - `references` [EXTRACTED]
 - [[report_of()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [EXTRACTED]
+- [[spline_surface()]] - `references` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
-- [[vector_14]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
 - [[walk()]] - `references` [EXTRACTED]
@@ -77,4 +79,4 @@ struct ImportResult {
 - [[write_parts()]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Data_Model
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

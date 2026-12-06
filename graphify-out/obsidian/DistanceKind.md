@@ -28,7 +28,7 @@ enum class DistanceKind : std::uint8_t { Exact, LowerBound, Unknown };
 - [[Unknown_3]] - `case_of` [EXTRACTED]
 - [[bound_at_best()]] - `references` [EXTRACTED]
 - [[distance_class.h]] - `contains` [EXTRACTED]
-- [[kinds()]] - `references` [EXTRACTED]
+- [[kinds()_1]] - `references` [EXTRACTED]
 - [[sides()]] - `references` [EXTRACTED]
 - [[to_string()_5]] - `references` [EXTRACTED]
 - [[weaker()]] - `references` [EXTRACTED]

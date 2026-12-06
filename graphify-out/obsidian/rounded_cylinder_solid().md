@@ -46,7 +46,7 @@ def rounded_cylinder_solid(name, rc, h, rho):
 - [[dot-seg()]] - `calls` [INFERRED]
 - [[dot-torus()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
-- [[Solid_1]] - `calls` [EXTRACTED]
+- [[Solid_2]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]

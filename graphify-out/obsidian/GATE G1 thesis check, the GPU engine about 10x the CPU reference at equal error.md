@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "GPU Plan and Thesis Check"
+community: "Reading List Papers"
 location: "L72"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPU_Plan_and_Thesis_Check
+  - community/Reading_List_Papers
 ---
 
 # GATE G1: thesis check, the GPU engine about 10x the CPU reference at equal error
@@ -47,4 +47,4 @@ Groups it belongs to:
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [EXTRACTED]
 - [[U11 the three thesis-check definitions are settled before gate G1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPU_Plan_and_Thesis_Check
+#graphify/concept #graphify/EXTRACTED #community/Reading_List_Papers
