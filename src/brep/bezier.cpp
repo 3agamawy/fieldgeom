@@ -568,7 +568,7 @@ const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out) {
     case CurveKind::BSpline:
       break;
     default:
-      return "has a curve of a kind that is not evaluated";
+      return "has no curve that could be read, or one of a kind that is not evaluated";
   }
   if (c.spline >= m.splines.size()) {
     return "is a B-spline curve whose numbers could not be read";
