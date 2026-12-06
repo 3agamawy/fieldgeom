@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Assembly Reader"
+community: "Community 28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_28
 ---
 
 # vector
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerloose_solids()]] - `references` [EXTRACTED]
+- [[ModelCheck]] - `references` [EXTRACTED]
+- [[SolidCheck]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_28

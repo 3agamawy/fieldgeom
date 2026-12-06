@@ -30,7 +30,7 @@ struct SceneOccurrence {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[child_1]] - `defines` [EXTRACTED]
-- [[node_4]] - `defines` [EXTRACTED]
+- [[node_6]] - `defines` [EXTRACTED]
 - [[parent]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
 - [[uint32_t_13]] - `references` [EXTRACTED]

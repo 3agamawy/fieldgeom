@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 55"
+community: "View Page Builder"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/View_Page_Builder
 ---
 
 # string
@@ -17,11 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[expect_part()]] - `references` [EXTRACTED]
-- [[expect_vec()]] - `references` [EXTRACTED]
-- [[file_label()]] - `references` [EXTRACTED]
-- [[import()]] - `references` [EXTRACTED]
-- [[read_file()_1]] - `references` [EXTRACTED]
-- [[with_spline_surface()]] - `references` [EXTRACTED]
+- [[html_text()]] - `references` [EXTRACTED]
+- [[view_model_json()]] - `references` [EXTRACTED]
+- [[view_page()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

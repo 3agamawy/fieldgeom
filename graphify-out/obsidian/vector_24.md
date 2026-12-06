@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Inspect Report Writer"
+community: "Assembly Representation Mapping"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Assembly_Representation_Mapping
 ---
 
 # vector
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `references` [EXTRACTED]
+- [[Group]] - `references` [EXTRACTED]
+- [[Reader]] - `references` [EXTRACTED]
+- [[RepInfo]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping

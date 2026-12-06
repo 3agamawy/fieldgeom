@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 162"
-location: "L88"
+community: "Community 16"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_16
 ---
 
 # box
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:88)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:58)
 
 ```cpp
   Box3 box;
@@ -22,6 +22,6 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:88](vscode://file/C:/Users/3
 <!-- context:end -->
 
 ## Connections
-- [[Node_1]] - `defines` [EXTRACTED]
+- [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_16

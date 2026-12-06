@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 101"
+community: "Community 71"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_71
 ---
 
 # error()
@@ -37,7 +37,7 @@ Diagnostic error(const Node& n, std::string_view code, std::string message, std:
 - [[check_node()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `calls` [EXTRACTED]
-- [[string_1]] - `references` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
+- [[string_view_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_71

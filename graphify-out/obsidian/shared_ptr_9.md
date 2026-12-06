@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 36"
+community: "Importer Registry Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Importer_Registry_Tests
 ---
 
 # shared_ptr
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Compiled]] - `references` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
+- [[dot-TestImporter()]] - `references` [EXTRACTED]
+- [[TestImporter]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Importer_Registry_Tests

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 69"
-location: "L16"
+community: "Community 67"
+location: "L27"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_69
+  - graphify/EXTRACTED
+  - community/Community_67
 ---
 
 # to_string()
@@ -14,35 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:16)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:27)
 
 ```cpp
-const char* to_string(JobState s) noexcept {
+constexpr const char* to_string(Status s) {
   switch (s) {
-    case JobState::Queued:
-      return "queued";
-    case JobState::Running:
-      return "running";
-    case JobState::Succeeded:
-      return "succeeded";
-    case JobState::Failed:
-      return "failed";
-    case JobState::Cancelled:
-      return "cancelled";
+    case Status::Certified:
+      return "certified";
+    case Status::BoundOnly:
+      return "bound-only";
+    case Status::Unknown:
+      return "unknown";
   }
-  return "unknown";
+  return "?";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `calls` [INFERRED]
-- [[TEST()_6]] - `calls` [INFERRED]
-- [[compare()]] - `calls` [INFERRED]
-- [[engine.cpp]] - `contains` [EXTRACTED]
-- [[probe()]] - `calls` [INFERRED]
-- [[view_slices_json()]] - `calls` [INFERRED]
+- [[Status]] - `references` [EXTRACTED]
+- [[evaluator.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_67

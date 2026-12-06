@@ -45,7 +45,7 @@ Groups it belongs to:
 
 ## Connections
 - [[ExchangeFile]] - `implements` [INFERRED]
-- [[Parser]] - `implements` [INFERRED]
+- [[Parser_1]] - `implements` [INFERRED]
 - [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - `references` [EXTRACTED]
 - [[specsP1]] - `references` [EXTRACTED]
 

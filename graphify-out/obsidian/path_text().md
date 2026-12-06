@@ -31,9 +31,9 @@ std::string path_text(const Scene& scene, const PatchInfo& info) {
 
 ## Connections
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[Scene_7]] - `references` [EXTRACTED]
+- [[Scene_6]] - `references` [EXTRACTED]
 - [[occurrence()]] - `calls` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

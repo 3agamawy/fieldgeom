@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-spline Forms"
+community: "Community 52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_52
 ---
 
 # uint32_t
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Form]] - `references` [EXTRACTED]
-- [[basis()]] - `references` [EXTRACTED]
+- [[FaceSetInfo]] - `references` [EXTRACTED]
+- [[FaceSetSample]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -56,7 +56,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:366](vscode://file/C:/
 - [[Builder]] - `method` [EXTRACTED]
 - [[Face]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

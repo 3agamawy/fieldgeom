@@ -27,6 +27,6 @@ std::shared_ptr<const Scene> LoadJob::scene() const {
 - [[LoadJob]] - `method` [EXTRACTED]
 - [[Scene_2]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr]] - `references` [EXTRACTED]
+- [[shared_ptr_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_120

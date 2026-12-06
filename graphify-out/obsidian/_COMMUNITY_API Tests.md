@@ -34,14 +34,14 @@ Where its members come from:
 - [[Query]] - code
 - [[ReadsFromMemoryAsFromAFile]] - code
 - [[StatesHaveNames]] - code
-- [[TEST()_13]] - code - tests/api_test.cpp
+- [[TEST()_16]] - code - tests/api_test.cpp
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
 - [[data()_1]] - code - tests/api_test.cpp
 - [[report_of()]] - code - tests/api_test.cpp
 - [[some_points()]] - code - tests/api_test.cpp
-- [[string_31]] - code
-- [[uint64_t_21]] - code
-- [[vector_39]] - code
+- [[string_37]] - code
+- [[uint64_t_24]] - code
+- [[vector_42]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,7 +58,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Job Context]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 24, connects to 3 communities
+- [[TEST()_16]] - degree 24, connects to 3 communities
 - [[some_points()]] - degree 5, connects to 2 communities
 - [[report_of()]] - degree 4, connects to 2 communities
 - [[data()_1]] - degree 3, connects to 1 community

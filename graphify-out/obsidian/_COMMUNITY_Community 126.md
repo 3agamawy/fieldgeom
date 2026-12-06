@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Community 126
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Loaded]] - code - tests/face_set_test.cpp
-- [[at()_1]] - code - tests/face_set_test.cpp
-- [[box_4]] - code - tests/face_set_test.cpp
-- [[cloud_1]] - code - tests/face_set_test.cpp
-- [[diagnostics_1]] - code - tests/face_set_test.cpp
-- [[file]] - code - tests/face_set_test.cpp
-- [[model_1]] - code - tests/face_set_test.cpp
-- [[program_1]] - code - tests/face_set_test.cpp
-- [[result_2]] - code - tests/face_set_test.cpp
-- [[set]] - code - tests/face_set_test.cpp
-- [[shared_ptr_1]] - code
-- [[string_7]] - code
-- [[tolerance]] - code - tests/face_set_test.cpp
-- [[twin_1]] - code - tests/face_set_test.cpp
+- [[Box_1]] - code - tests/report_test.cpp
+- [[Transform_1]] - code - include/fieldgeom/core/vec.h
+- [[max]] - code - tests/report_test.cpp
+- [[min]] - code - tests/report_test.cpp
+- [[placed_2]] - code - tests/report_test.cpp
+- [[uint32_t_5]] - code
+- [[uint64_t_6]] - code
+- [[walk()]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Python Tools and Fixtures]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Loaded]] - degree 24, connects to 9 communities
-- [[at()_1]] - degree 5, connects to 3 communities
+- [[walk()]] - degree 8, connects to 3 communities
+- [[Box_1]] - degree 7, connects to 2 communities
+- [[Transform_1]] - degree 4, connects to 2 communities

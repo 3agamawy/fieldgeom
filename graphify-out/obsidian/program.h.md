@@ -192,8 +192,9 @@ Opening comment:
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
+- [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_52]] - `imports` [EXTRACTED]
+- [[vector_56]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

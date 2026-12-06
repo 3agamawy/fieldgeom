@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 30"
-location: "L64"
+community: "Expected Geometry Data"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Expected_Geometry_Data
 ---
 
 # frame
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:64)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:93)
 
 ```cpp
-  Frame3 frame;
+  std::array<double, 12> frame;  // origin, x, y, z
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

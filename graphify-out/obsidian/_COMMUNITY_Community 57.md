@@ -19,7 +19,7 @@ Where its members come from:
 - [[DocumentIsDeterministicAndEscapesText]] - code
 - [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - code
 - [[RunsSelectedBenchmarksAndKeepsTheirReports]] - code
-- [[TEST()_11]] - code - tests/bench_harness_test.cpp
+- [[TEST()_14]] - code - tests/bench_harness_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[TEST()_11]] - degree 6, connects to 1 community
+- [[TEST()_14]] - degree 6, connects to 1 community

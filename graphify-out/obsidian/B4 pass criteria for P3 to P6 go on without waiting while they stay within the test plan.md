@@ -15,10 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › B. Needed before a later item can start
-> **B4. Pass criteria for P3 to P6.** The brief says both "confirm pass criteria with me before each
-> item starts" and "do P1 to P6 in order without waiting for me between items".
+> - Proposal: before each item I write its spec with criteria in plain language and commit it. I go
+>   on without waiting if the criteria stay within the outline in `specs/TEST_PLAN.md`. I stop if
+>   they have to depart from it. You can change any criterion at any time.
+> - If you prefer to confirm each one: say so, and I stop before every item with its spec.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:87](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:87)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:104](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:104)
 <!-- context:end -->
 
 ## Connections

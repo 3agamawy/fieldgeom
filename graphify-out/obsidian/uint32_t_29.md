@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Topology Scratch State"
+community: "B-spline Forms"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Scratch_State
+  - community/B-spline_Forms
 ---
 
 # uint32_t
@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-find()_4]] - `references` [EXTRACTED]
-- [[Scratch_1]] - `references` [EXTRACTED]
+- [[Form]] - `references` [EXTRACTED]
+- [[basis()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

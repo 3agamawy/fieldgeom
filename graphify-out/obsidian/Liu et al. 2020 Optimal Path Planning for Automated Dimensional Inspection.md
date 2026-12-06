@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "CAM, CMM and Queries"
+community: "Community 5"
 location: "L736"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/CAM_CMM_and_Queries
+  - community/Community_5
 ---
 
 # Liu et al. 2020: Optimal Path Planning for Automated Dimensional Inspection
@@ -43,4 +43,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:736](vscode://file/C:/Users/3agamawy
 - [[Priority B papers]] - `references` [EXTRACTED]
 - [[Q5 CMM inspection]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/CAM_CMM_and_Queries
+#graphify/paper #graphify/EXTRACTED #community/Community_5

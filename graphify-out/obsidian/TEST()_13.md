@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "API Tests"
-location: "L79"
+community: "Community 55"
+location: "L454"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/API_Tests
+  - community/Community_55
 ---
 
 # TEST()
@@ -14,53 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:454](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Engine.HasAVersionAndReadsStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
-- [`Engine.AnImportGivesWhatTheReaderGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:88)
-- [`Engine.ReadsFromMemoryAsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:108)
-- [`Engine.AFileThatIsNotThereFailsWithAMessage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:120)
-- [`Engine.ContentThatNoImporterKnowsFails`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:129)
-- [`Engine.ADamagedFileIsReadAndSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:141)
-- [`Engine.AJobReportsProgressAndCanBeCancelled`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:152)
-- [`Engine.DestroyingAJobCancelsItAndWaits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:173)
-- [`Engine.AnImporterThatThrowsFailsItsJobOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:184)
-- [`Engine.JobsRunSideBySide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:197)
-- [`Engine.LoadingGivesTheFieldOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:221)
-- [`Engine.ALoadThatFailsOrIsCancelledPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:241)
-- [`Engine.ADamagedFileLoadsAsASceneWithoutAField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:263)
-- [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:282)
-- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:316)
-- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:336): ----------------------------------------------------------------------------- queries
-- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:367)
+- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:419)
+- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
+- [`Reader.ABSplineSurfaceKeepsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:525)
+- [`Reader.ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:580)
+- [`Reader.ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:597): Whatever keeps the box from being known is said, and then there is no box: a face without one leaves nothing to say about its solid, which is better than a box that might not hold it.
+- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:632)
+- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:655)
 <!-- context:end -->
 
 ## Connections
-- [[dot-import()_2]] - `calls` [EXTRACTED]
-- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - `references` [EXTRACTED]
-- [[ADamagedFileIsReadAndSaysSo]] - `references` [EXTRACTED]
-- [[ADamagedFileLoadsAsASceneWithoutAField]] - `references` [EXTRACTED]
-- [[AFileThatIsNotThereFailsWithAMessage]] - `references` [EXTRACTED]
-- [[AJobReportsProgressAndCanBeCancelled]] - `references` [EXTRACTED]
-- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - `references` [EXTRACTED]
-- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - `references` [EXTRACTED]
-- [[AnImportGivesWhatTheReaderGives]] - `references` [EXTRACTED]
-- [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
-- [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
-- [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
-- [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
-- [[JobsRunSideBySide]] - `references` [EXTRACTED]
-- [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
-- [[Query]] - `references` [EXTRACTED]
-- [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
-- [[StatesHaveNames]] - `references` [EXTRACTED]
-- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
-- [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[data()_1]] - `calls` [EXTRACTED]
-- [[report_of()]] - `calls` [EXTRACTED]
-- [[some_points()]] - `calls` [EXTRACTED]
+- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
+- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - `references` [EXTRACTED]
+- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - `references` [EXTRACTED]
+- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [INFERRED]
+- [[Reader]] - `references` [EXTRACTED]
+- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - `references` [EXTRACTED]
+- [[UnitVariantsAreTheSamePart]] - `references` [EXTRACTED]
+- [[expect_accounting()]] - `calls` [EXTRACTED]
+- [[import()]] - `calls` [EXTRACTED]
+- [[near]] - `calls` [INFERRED]
+- [[read_file()_2]] - `calls` [EXTRACTED]
+- [[reader_test.cpp]] - `contains` [EXTRACTED]
+- [[spline_surface()]] - `calls` [EXTRACTED]
+- [[with_spline_surface()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/API_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_55

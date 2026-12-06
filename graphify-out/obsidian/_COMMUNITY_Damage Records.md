@@ -21,11 +21,11 @@ Where its members come from:
 - [[code_5]] - code - tests/part21_test.cpp
 - [[data_1]] - code - tests/part21_test.cpp
 - [[id_11]] - code - tests/part21_test.cpp
-- [[line_4]] - code - tests/part21_test.cpp
+- [[line_6]] - code - tests/part21_test.cpp
 - [[name_22]] - code - tests/part21_test.cpp
 - [[remain]] - code - tests/part21_test.cpp
-- [[uint32_t_32]] - code
-- [[uint64_t_26]] - code
+- [[uint32_t_35]] - code
+- [[uint64_t_30]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[JsonValue]] - `references` [EXTRACTED]
 - [[kinds()]] - `references` [EXTRACTED]
 - [[sides()]] - `references` [EXTRACTED]
 

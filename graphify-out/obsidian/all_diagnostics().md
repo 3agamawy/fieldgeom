@@ -31,8 +31,8 @@ std::string all_diagnostics(const fg::io::ImportResult& r) {
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

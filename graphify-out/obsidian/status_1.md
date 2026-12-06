@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
 community: "Community 118"
-location: "L53"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:53)
+in [[query.h]] · [include/fieldgeom/query/query.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:35)
 
 ```cpp
-  Vec3 gradient;             // gradient of the winning leaf, in world axes
-  PatchId patch;             // the winning leaf and which of its faces
-  Status status = Status::Unknown;
+  double error_bound = 0.0;  // of the distance, with the meaning the status gives it
+  eval::PatchId patch;       // the surface the point lies on
+  eval::Status status = eval::Status::Unknown;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_1]] - `defines` [EXTRACTED]
+- [[Closest]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_118

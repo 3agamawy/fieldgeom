@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "Community 74"
+community: "Community 90"
 location: "L50"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_74
+  - community/Community_90
 ---
 
 # box_value()
@@ -35,4 +35,4 @@ S box_value(double hx, double hy, double hz, const S& x, const S& y, const S& z)
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_74
+#graphify/code #graphify/INFERRED #community/Community_90

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 136"
+community: "Community 11"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_11
 ---
 
 # run_benchmarks()
@@ -68,6 +68,6 @@ std::vector<Result> run_benchmarks(const Registry& registry, const Options& opti
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[is_selected()]] - `calls` [EXTRACTED]
 - [[run()]] - `calls` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[vector_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_11

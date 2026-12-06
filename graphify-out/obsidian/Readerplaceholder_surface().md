@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Assembly Reader"
+community: "Geometry Reader"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Geometry_Reader
 ---
 
 # Reader::placeholder_surface()
@@ -29,10 +29,10 @@ std::uint32_t Reader::placeholder_surface(brep::SurfaceKind kind, Inst source) {
 
 ## Connections
 - [[dot-src()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

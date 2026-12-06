@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/part21.cpp"
+source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 145"
-location: "L97"
+community: "Community 43"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_43
 ---
 
 # .Parser()
@@ -14,21 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:97)
-
-```cpp
-  Parser(std::string_view bytes, ExchangeFile& file, Diagnostics& diags, JobContext& job,
-         const ParseLimits& limits)
-      : begin_(bytes.data()),
-```
+`src/core/json_value.cpp` is not tracked by git, so nothing is copied from it.
 <!-- context:end -->
 
 ## Connections
-- [[Diagnostics]] - `references` [EXTRACTED]
-- [[ExchangeFile]] - `references` [EXTRACTED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[ParseLimits]] - `references` [EXTRACTED]
+- [[JsonError]] - `references` [EXTRACTED]
+- [[JsonLimits]] - `references` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[string_view_4]] - `references` [EXTRACTED]
+- [[string_view_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_43

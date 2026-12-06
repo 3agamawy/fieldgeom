@@ -22,10 +22,10 @@ Where its members come from:
 - [[Integer]] - code - include/fieldgeom/step/part21.h
 - [[List_2]] - code - include/fieldgeom/step/part21.h
 - [[Omitted]] - code - include/fieldgeom/step/part21.h
-- [[Other]] - code - include/fieldgeom/step/part21.h
+- [[Other_1]] - code - include/fieldgeom/step/part21.h
 - [[Real]] - code - include/fieldgeom/step/part21.h
 - [[Ref]] - code - include/fieldgeom/step/part21.h
-- [[String_46]] - code - include/fieldgeom/step/part21.h
+- [[String_52]] - code - include/fieldgeom/step/part21.h
 - [[Typed]] - code - include/fieldgeom/step/part21.h
 - [[ValueKind]] - code - include/fieldgeom/step/part21.h
 
@@ -38,7 +38,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
 - [[ValueKind]] - degree 13, connects to 2 communities

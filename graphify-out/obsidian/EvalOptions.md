@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 120"
+community: "Community 118"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_118
 ---
 
 # EvalOptions
@@ -37,8 +37,8 @@ struct EvalOptions {
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[exact_budget]] - `defines` [EXTRACTED]
 - [[exact_tolerance_mm]] - `defines` [EXTRACTED]
-- [[gradient_1]] - `defines` [EXTRACTED]
+- [[gradient]] - `defines` [EXTRACTED]
 - [[probe()_1]] - `references` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_118

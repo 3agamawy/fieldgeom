@@ -39,7 +39,7 @@ inline double to_boundary(const brep::Model& m, const brep::Face& face, Vec3 q,
 ## Connections
 - [[Face]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[loop_points()]] - `calls` [EXTRACTED]

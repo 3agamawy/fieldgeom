@@ -19,7 +19,7 @@ Where its members come from:
 - [[Cone_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Cylinder_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Plane_1]] - code - include/fieldgeom/prim/primitive.h
-- [[Shape]] - code - include/fieldgeom/prim/primitive.h
+- [[Shape_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Sphere_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Torus_1]] - code - include/fieldgeom/prim/primitive.h
 
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Shape]] - degree 8, connects to 1 community
+- [[Shape_1]] - degree 8, connects to 1 community

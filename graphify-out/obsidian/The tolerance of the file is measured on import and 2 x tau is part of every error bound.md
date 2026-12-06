@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Product Readiness and Identity"
+community: "Community 33"
 location: "L408"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_33
 ---
 
 # The tolerance of the file is measured on import and 2 x tau is part of every error bound
@@ -16,32 +16,25 @@ tags:
 
 **Why:** A STEP file describes each boundary curve three times, and the three agree only to the exporter's tolerance
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf
-> **4.5 The tolerance of the file, and the error bound**
->
-> A STEP file describes each boundary curve three times: as vertex points, as an edge curve, and as
-> the edges of the two surfaces that meet there. The three agree only to the tolerance of the system
-> that wrote the file. The file therefore defines the solid only up to that tolerance, and no reader
-> can do better.
->
-> - The importer **measures** the tolerance of each solid: the largest gap between a vertex and the
->   ends of its edge curves, and between an edge curve and each of its two surfaces. For analytic
->   pairs these gaps are bounded in closed form. The measured value `tau` is compared with the
->   uncertainty the file itself states, and a disagreement is reported.
-> - `tau` is stored with the leaf. Every sample's `error_bound` includes `2 x tau`: once because the
->   file's edge curves may be that far off the surface, and once because two neighbouring faces may
->   disagree by that much about where their common boundary runs. This is my own derivation
->   (`docs/specs/P2.md`, section 3), checked by tests that perturb a file by a known amount.
-> - The bound is relative to the file as stated: each face is its surface trimmed by its own edge
->   curves. If a file's curves are wrong in a way that still lies on its surfaces, no reader can
->   know.
-> - Within about `tau` of the boundary the sign is not certified. The result contract already says
->   this: a sign is promised only when `abs(value) > error_bound`.
-> - A solid whose measured tolerance is unusually large loads anyway, with a warning and a
->   correspondingly large bound.
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 1. The design in one page
+> 8. **An imported solid is one leaf, a "face set".** Its value is the exact distance to the nearest
+>    point of its faces, found directly on the trimmed analytic surfaces. It is not converted to a
+>    Boolean expression and not tessellated (section 4).
+> 9. **The sign comes from the nearest face, edge or vertex**, using the topology that STEP states
+>    explicitly. A second, independent method checks it in the tests and takes over at the few
+>    features where the first cannot decide (section 4.4).
+> 10. **The tolerance of the file is measured on import and is part of every error bound**
+>     (section 4.5).
+> 11. **A face the engine cannot evaluate exactly yet is kept as a "bound-only" face. Nothing is
+>     dropped.** Results that could depend on such a face say so (section 4.6).
+> 12. **One engine facade with three faces (C++, Python, HTTP service).** Every change to a project
+>     is a command, and undo is a walk back through immutable revisions (section 12).
+> 13. **Web stack:** a small C++ service in front of the engine, and a browser UI in TypeScript with
+>     React and three.js. All proposed dependencies are permissively licensed (section 13).
+> 14. **Where the GPU runs for customers stays open.** Four options are laid out and the engine does
+>     not depend on the choice (section 13.5).
 
-Open in VS Code: [docs/ARCHITECTURE.md:408](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:408)
+Open in VS Code: [docs/ARCHITECTURE.md:71](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:71)
 
 Groups it belongs to:
 
@@ -57,4 +50,4 @@ Groups it belongs to:
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[Tolerance per part stated by the file against measured (the largest gap between pieces the file joins)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/rationale #graphify/EXTRACTED #community/Community_33

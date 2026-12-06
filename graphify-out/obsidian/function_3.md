@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Inspect Report Writer"
+community: "Community 11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Inspect_Report_Writer
+  - community/Community_11
 ---
 
 # function
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[visit()]] - `references` [EXTRACTED]
+- [[Benchmark]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_11

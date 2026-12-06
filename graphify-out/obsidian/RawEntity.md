@@ -27,7 +27,7 @@ struct RawEntity {
 
 ## Connections
 - [[attrs_2]] - `defines` [EXTRACTED]
-- [[name_14]] - `defines` [EXTRACTED]
+- [[name_12]] - `defines` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
 - [[supers_1]] - `defines` [EXTRACTED]
 

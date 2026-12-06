@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Solid Data"
+community: "Expected Face Loops"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Solid_Data
+  - community/Expected_Face_Loops
 ---
 
 # XSolid
@@ -36,11 +36,11 @@ struct XSolid {
 - [[box_max]] - `defines` [EXTRACTED]
 - [[box_min]] - `defines` [EXTRACTED]
 - [[has_box]] - `defines` [EXTRACTED]
-- [[id_1]] - `defines` [EXTRACTED]
-- [[name_5]] - `defines` [EXTRACTED]
+- [[id_10]] - `defines` [EXTRACTED]
+- [[name_20]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[shells]] - `defines` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[shells_3]] - `defines` [EXTRACTED]
+- [[uint64_t_27]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Solid_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

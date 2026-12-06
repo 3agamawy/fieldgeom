@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Reader Core"
-location: "L111"
+community: "Community 43"
+location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Reader_Core
+  - community/Community_43
 ---
 
 # .id()
@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::id` · in [[reader_impl.h]] · [src/step/reader_impl.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:111)
-
-```cpp
-  // --- instances and values (reader.cpp) -------------------------------------------------------
-  std::uint64_t id(Inst i) const { return file_.instances[i].id; }
-```
+`src/graph/shape.cpp` is not tracked by git, so nothing is copied from it.
 <!-- context:end -->
 
 ## Connections
-- [[Inst]] - `references` [EXTRACTED]
-- [[Reader]] - `method` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[dot-fail()_1]] - `calls` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
+- [[Reader_1]] - `method` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
+- [[uint64_t_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Reader_Core
+#graphify/code #graphify/EXTRACTED #community/Community_43

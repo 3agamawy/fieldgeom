@@ -22,10 +22,10 @@ Where its members come from:
 - [[curves_1]] - code - tests/reader_test.cpp
 - [[edges_6]] - code - tests/reader_test.cpp
 - [[faces_7]] - code - tests/reader_test.cpp
-- [[id_5]] - code - tests/reader_test.cpp
+- [[id_4]] - code - tests/reader_test.cpp
 - [[length]] - code - tests/reader_test.cpp
 - [[measured]] - code - tests/reader_test.cpp
-- [[name_16]] - code - tests/reader_test.cpp
+- [[name_14]] - code - tests/reader_test.cpp
 - [[p_1]] - code - tests/reader_test.cpp
 - [[solids_7]] - code - tests/reader_test.cpp
 - [[stated_1]] - code - tests/reader_test.cpp
@@ -40,14 +40,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Expected Face Loops]]
+- 4 edges to [[_COMMUNITY_Expected Face Loops]]
 - 2 edges to [[_COMMUNITY_Expected Geometry Checks]]
 - 2 edges to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 128]]
 - 1 edge to [[_COMMUNITY_Expected Geometry Data]]
 - 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Expected Solid Data]]
 
 ## Top bridge nodes
-- [[XPart]] - degree 20, connects to 7 communities
+- [[XPart]] - degree 20, connects to 6 communities
 - [[XVertex]] - degree 6, connects to 3 communities

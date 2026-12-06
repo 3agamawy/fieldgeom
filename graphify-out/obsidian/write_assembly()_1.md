@@ -103,7 +103,7 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
 
 ## Connections
 - [[dot-text()_2]] - `calls` [INFERRED]
-- [[Shape_1]] - `calls` [EXTRACTED]
+- [[Shape_2]] - `calls` [EXTRACTED]
 - [[Units_1]] - `calls` [EXTRACTED]
 - [[Writer]] - `calls` [EXTRACTED]
 - [[box_solid()]] - `calls` [EXTRACTED]

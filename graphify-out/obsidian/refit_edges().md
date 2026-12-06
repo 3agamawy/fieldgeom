@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 30"
+community: "B-rep Topology Types"
 location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/B-rep_Topology_Types
 ---
 
 # refit_edges()
@@ -41,7 +41,7 @@ void refit_edges(fg::brep::Model& m) {
 
 ## Connections
 - [[Model]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

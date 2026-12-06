@@ -23,7 +23,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:210](vscode://file/C:/Users/3agamawy/f
 
 ## Connections
 - [[dot-resync()]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
 - [[is_digit()]] - `calls` [EXTRACTED]
 - [[is_ignored()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Core Unit Tests"
+community: "Diagnostics Counts"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Unit_Tests
+  - community/Diagnostics_Counts
 ---
 
 # string
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[bytes_of()]] - `references` [EXTRACTED]
+- [[CodeCount]] - `references` [EXTRACTED]
+- [[Diagnostic]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Core_Unit_Tests
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

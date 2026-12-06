@@ -48,9 +48,9 @@ bool prepare(const Surface& s, SurfaceGeom& out) {
 
 ## Connections
 - [[dot-run()_2]] - `calls` [INFERRED]
-- [[Surface_3]] - `references` [EXTRACTED]
+- [[Surface_4]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

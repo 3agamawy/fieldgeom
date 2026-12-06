@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 18"
+community: "Geometry Reader"
 location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Geometry_Reader
 ---
 
 # Reader::follow_optional()
@@ -36,14 +36,14 @@ Inst Reader::follow_optional(Inst from, Attr a, std::string_view effect) {
 ## Connections
 - [[dot-attr_name()]] - `calls` [INFERRED]
 - [[dot-diag()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
+- [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-target()]] - `calls` [EXTRACTED]
 - [[Attr]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
+- [[string_view_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Geometry_Reader

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 51"
+community: "Community 46"
 location: "L114"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_46
 ---
 
 # Hook M7: feature history as a view, sketch profiles, blends, mass properties, meshing, names for split faces
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:114](vscode://file/C:/Users/3agamawy/f
 - [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - `references` [EXTRACTED]
 - [[M7 CAD modeling layer]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_51
+#graphify/concept #graphify/EXTRACTED #community/Community_46

@@ -29,6 +29,6 @@ std::span<const Value> Reader::list(const Value* v) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[span_7]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

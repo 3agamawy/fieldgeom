@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 7"
+community: "Community 2"
 location: "L45"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_2
 ---
 
 # Differentiator: analytic fields + certified bounds + provenance, not GPU alone
@@ -31,4 +31,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:45](vscode://file/C:/Users/3agamawy/fiel
 - [[Schnös et al. 2021 GPU accelerated voxel-based machining simulation]] - `cites` [EXTRACTED]
 - [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

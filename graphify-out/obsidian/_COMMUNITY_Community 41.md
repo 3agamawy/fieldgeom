@@ -18,7 +18,7 @@ Where its members come from:
 - [[ApiVersion]] - code - include/fieldgeom/api/engine.h
 - [[major_1]] - code - include/fieldgeom/api/engine.h
 - [[minor_1]] - code - include/fieldgeom/api/engine.h
-- [[patch_3]] - code - include/fieldgeom/api/engine.h
+- [[patch_2]] - code - include/fieldgeom/api/engine.h
 - [[uint16_t]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
 - 1 edge to [[_COMMUNITY_Community 23]]
 

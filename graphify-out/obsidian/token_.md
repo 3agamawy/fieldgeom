@@ -22,6 +22,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:242](vscode://file/C:/Users/3agamawy/f
 <!-- context:end -->
 
 ## Connections
-- [[Parser]] - `defines` [EXTRACTED]
+- [[Parser_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

@@ -19,7 +19,9 @@ tags:
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
+- [[benchmain.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
+- [[determinism_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]

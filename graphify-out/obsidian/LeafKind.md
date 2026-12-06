@@ -42,7 +42,7 @@ enum class LeafKind : std::uint8_t {
 - [[Plane_2]] - `case_of` [EXTRACTED]
 - [[Revolve_1]] - `case_of` [EXTRACTED]
 - [[Sphere_2]] - `case_of` [EXTRACTED]
-- [[Sweep_3]] - `case_of` [EXTRACTED]
+- [[Sweep_2]] - `case_of` [EXTRACTED]
 - [[Torus_2]] - `case_of` [EXTRACTED]
 - [[is_primitive()_1]] - `references` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]

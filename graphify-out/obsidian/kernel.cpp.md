@@ -732,7 +732,7 @@ Opening comment:
 - [[normal_at()]] - `contains` [EXTRACTED]
 - [[offer_ends()]] - `contains` [EXTRACTED]
 - [[on_stretch()]] - `contains` [EXTRACTED]
-- [[point_at()_1]] - `contains` [EXTRACTED]
+- [[point_at()_2]] - `contains` [EXTRACTED]
 - [[prepare()]] - `contains` [EXTRACTED]
 - [[quadratic()]] - `contains` [EXTRACTED]
 - [[ray_hits()]] - `contains` [EXTRACTED]

@@ -30,7 +30,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:134](vscode://file/C:/Users/3agamawy/f
 - [[dot-parse_param()]] - `calls` [EXTRACTED]
 - [[dot-resync()]] - `calls` [EXTRACTED]
 - [[dot-skip_space()]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
 - [[is_ignored()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

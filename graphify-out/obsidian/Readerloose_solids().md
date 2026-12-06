@@ -49,10 +49,10 @@ std::int32_t Reader::loose_solids(const std::vector<Inst>& solids) {
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-role()]] - `calls` [EXTRACTED]
 - [[dot-solid()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[int32_t_3]] - `references` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Reader

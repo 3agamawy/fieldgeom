@@ -25,7 +25,7 @@ tags:
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
-- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_9]] - `calls` [INFERRED]
 - [[all_diagnostics()]] - `calls` [INFERRED]
 - [[all_messages()]] - `calls` [INFERRED]
 - [[codes()_2]] - `calls` [INFERRED]
@@ -34,7 +34,7 @@ tags:
 - [[first()]] - `calls` [INFERRED]
 - [[probe()]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[vector_33]] - `references` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 - [[write_diagnostics()]] - `calls` [INFERRED]
 

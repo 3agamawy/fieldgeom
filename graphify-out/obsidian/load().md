@@ -32,10 +32,10 @@ Loaded load(const std::string& file, unsigned threads = 3) {
 
 ## Connections
 - [[Loaded_1]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[data()]] - `calls` [EXTRACTED]
-- [[scene_9]] - `calls` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
+- [[scene_8]] - `calls` [EXTRACTED]
+- [[string_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CLI_Tests

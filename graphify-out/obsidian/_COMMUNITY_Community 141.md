@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 11
 ---
 
 # Community 141
 
-**Members:** 18 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,22 +16,15 @@ Where its members come from:
 ## Members
 - [[P1 criterion 12 every real file under samples loads]] - concept - docs/specs/P1.md
 - [[The tests are told where samples and the test data live]] - concept - tests/CMakeLists.txt
-- [[atomic_2]] - concept
-- [[cctype]] - concept
-- [[core_test.cpp]] - code - tests/core_test.cpp
-- [[cstddef]] - concept
-- [[engine.cpp]] - code - src/api/engine.cpp
-- [[engine.h]] - code - include/fieldgeom/api/engine.h
-- [[exception]] - concept
-- [[map_3]] - concept
-- [[mutex_2]] - concept
+- [[charconv]] - concept
+- [[chrono]] - concept
+- [[cli.cpp]] - code - apps/fg/cli.cpp
+- [[filesystem]] - concept
+- [[json_value.cpp]] - code - src/core/json_value.cpp
 - [[real_files_test.cpp]] - code - tests/real_files_test.cpp
-- [[scene.cpp]] - code - src/api/scene.cpp
-- [[sha256.h]] - code - include/fieldgeom/core/sha256.h
-- [[source.h]] - code - include/fieldgeom/io/source.h
-- [[span_13]] - concept
+- [[set_3]] - concept
+- [[system_error]] - concept
 - [[thread_2]] - concept
-- [[utility]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,38 +34,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 30 edges to [[_COMMUNITY_Community 60]]
-- 13 edges to [[_COMMUNITY_Community 23]]
-- 9 edges to [[_COMMUNITY_Community 62]]
-- 8 edges to [[_COMMUNITY_Community 120]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 94]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Core Unit Tests]]
-- 4 edges to [[_COMMUNITY_Community 157]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Byte Sources]]
+- 23 edges to [[_COMMUNITY_Community 60]]
+- 10 edges to [[_COMMUNITY_Community 94]]
+- 8 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 10]]
 - 2 edges to [[_COMMUNITY_Real Files Tests]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Job Context]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
 
 ## Top bridge nodes
-- [[engine.cpp]] - degree 37, connects to 9 communities
-- [[engine.h]] - degree 28, connects to 9 communities
-- [[real_files_test.cpp]] - degree 31, connects to 8 communities
-- [[source.h]] - degree 16, connects to 7 communities
-- [[map_3]] - degree 9, connects to 7 communities
+- [[real_files_test.cpp]] - degree 31, connects to 6 communities
+- [[cli.cpp]] - degree 21, connects to 5 communities
+- [[charconv]] - degree 7, connects to 5 communities
+- [[json_value.cpp]] - degree 7, connects to 3 communities
+- [[chrono]] - degree 5, connects to 3 communities

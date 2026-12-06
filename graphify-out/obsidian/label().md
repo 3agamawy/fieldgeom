@@ -29,7 +29,7 @@ inline std::string label(const Case& c) {
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[TEST()_5]] - `calls` [INFERRED]
+- [[TEST()]] - `calls` [INFERRED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[string_2]] - `references` [EXTRACTED]
 

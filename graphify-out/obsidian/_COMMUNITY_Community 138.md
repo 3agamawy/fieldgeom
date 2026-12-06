@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Community 138
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,10 +22,6 @@ Where its members come from:
 - [[Neg]] - code - include/fieldgeom/compile/program.h
 - [[Offset_1]] - code - include/fieldgeom/compile/program.h
 - [[Op]] - code - include/fieldgeom/compile/program.h
-- [[codes()_1]] - code - tests/compile_test.cpp
-- [[ops()]] - code - tests/compile_test.cpp
-- [[string_9]] - code
-- [[vector_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,13 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[Op]] - degree 11, connects to 3 communities
-- [[codes()_1]] - degree 5, connects to 3 communities
-- [[ops()]] - degree 5, connects to 3 communities
+- [[Op]] - degree 11, connects to 4 communities

@@ -15,34 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.5 Importers, exporters and diagnostics
-> ```cpp
-> class Importer {
->  public:
->   virtual ImporterInfo info() const = 0;                       // name, file extensions, version
->   virtual Probe probe(ByteSource&) const = 0;                  // cheap: is it mine, which schema, how big
->   virtual ImportResult import(ByteSource&, const ImportOptions&, JobContext&) const = 0;
->   virtual ~Importer() = default;
-> };
->
-> struct Diagnostic {
->   Severity severity;                 // info, warning, error
->   std::string code;                  // stable, e.g. "step.unsupported_surface"
->   brep::SourceRef where;             // entity id and type in the file
->   std::string message;               // plain language
->   std::string effect;                // what it does to results, e.g. "face treated as bound-only"
-> };
->
-> struct ImportResult {
->   std::vector<brep::Model> parts;
->   AssemblyTree assembly;             // occurrences and transforms
->   Units units;                       // as found in the file, converted to mm
->   double stated_tolerance, measured_tolerance;
->   std::vector<Diagnostic> diagnostics;
->   EntityCensus census;               // how many of each entity type the file contains
-> };
-> ```
+> - **Never fail silently** is enforced by construction. An importer has no way to skip an entity
+>   without either producing data for it or adding a `Diagnostic`. The census counts every entity
+>   type seen, so "what is in my files and what is unsupported" (P6) is a report, not an
+>   investigation.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1130](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1130)
+Open in VS Code: [docs/ARCHITECTURE.md:1191](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1191)
 <!-- context:end -->
 
 ## Connections

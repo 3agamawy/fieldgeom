@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 168"
+community: "Community 124"
 location: "L150"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_168
+  - community/Community_124
 ---
 
 # Unverified: the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves
@@ -20,7 +20,7 @@ tags:
 >   follows my understanding of it. 31 such curves occur in the public samples, all in one file,
 >   and its view looks right.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:151](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:151)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:164](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:164)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:151](vscode://file/C:/Users/3agamawy/fi
 - [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - `references` [EXTRACTED]
 - [[Not verified, and known limits no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_168
+#graphify/concept #graphify/INFERRED #community/Community_124

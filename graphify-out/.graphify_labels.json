@@ -8,7 +8,6 @@
   "12": "Brief, Phases and Plan",
   "14": "Product Readiness and Identity",
   "15": "B-rep Topology Types",
-  "17": "Core Headers and Tests",
   "20": "Fixture Solid Builders",
   "21": "Fixture Generator Geometry",
   "22": "Assembly Representation Mapping",
@@ -33,8 +32,6 @@
   "64": "Report Totals",
   "65": "B-spline Forms",
   "66": "API Tests",
-  "67": "Step 1 Commands and Report",
-  "68": "View Index Entries",
   "70": "Expected Part Data",
   "73": "Expected Shell Data",
   "76": "Job Context",
@@ -50,10 +47,7 @@
   "98": "Damage Records",
   "104": "Expected Edge Data",
   "105": "Real Files Tests",
-  "106": "Expected Solid Data",
   "108": "Census State",
-  "109": "Units Context",
-  "110": "Placement Result",
   "113": "View Check Script",
   "115": "Expected Models Include"
 }

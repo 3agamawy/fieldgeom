@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 136"
-location: "L49"
+community: "B-rep Topology Types"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/B-rep_Topology_Types
 ---
 
 # name
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:49)
+in [[model.h]] · [include/fieldgeom/brep/model.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:145)
 
 ```cpp
+  std::vector<Shell> shells;  // the outer shell first
   std::string name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Benchmark]] - `defines` [EXTRACTED]
+- [[Solid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

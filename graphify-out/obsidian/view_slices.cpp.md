@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 148"
+community: "Community 68"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_68
 ---
 
 # view_slices.cpp
@@ -267,7 +267,7 @@ Opening comment:
 - [[map_3]] - `imports` [EXTRACTED]
 - [[model.h]] - `imports` [EXTRACTED]
 - [[plan_slices()]] - `contains` [EXTRACTED]
-- [[put()]] - `contains` [EXTRACTED]
+- [[put()_1]] - `contains` [EXTRACTED]
 - [[put_f32_up()]] - `contains` [EXTRACTED]
 - [[put_f64()]] - `contains` [EXTRACTED]
 - [[tuple]] - `imports` [EXTRACTED]
@@ -275,4 +275,4 @@ Opening comment:
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_slices_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_68

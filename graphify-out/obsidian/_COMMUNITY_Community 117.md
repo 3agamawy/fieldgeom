@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 32
 ---
 
 # Community 117
 
-**Members:** 18 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,22 +16,36 @@ Where its members come from:
 ## Members
 - [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
 - [[ACreaseIsNotClaimedExact]] - code
-- [[Block]] - code - tests/eval_test.cpp
 - [[DeclaredClassesAreTrue]] - code
 - [[Eval]] - code
 - [[OffsetsScaleAndComplement]] - code
 - [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_2]] - code - tests/eval_test.cpp
+- [[SceneOptions]] - code - tests/scene_support.h
+- [[TEST()_3]] - code - tests/eval_test.cpp
 - [[TheBlockWithAHole]] - code
 - [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
 - [[TouchingPartsReportABoundOnly]] - code
 - [[UnionOfTwoSpheres]] - code
 - [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[block_1]] - code - tests/eval_test.cpp
-- [[block_with_hole()]] - code - tests/eval_test.cpp
-- [[g]] - code - tests/eval_test.cpp
-- [[hole]] - code - tests/eval_test.cpp
-- [[part_2]] - code - tests/eval_test.cpp
+- [[between()]] - code - tests/prim_support.h
+- [[complements]] - code - tests/scene_support.h
+- [[mt19937_64]] - code
+- [[mt19937_64_1]] - code
+- [[mt19937_64_2]] - code
+- [[offsets]] - code - tests/scene_support.h
+- [[planes]] - code - tests/scene_support.h
+- [[query_points()]] - code - tests/prim_support.h
+- [[random_case()]] - code - tests/kernel_test.cpp
+- [[random_direction()]] - code - tests/kernel_test.cpp
+- [[random_frame()]] - code - tests/kernel_test.cpp
+- [[random_frame()_1]] - code - tests/scene_support.h
+- [[random_part()]] - code - tests/scene_support.h
+- [[random_point()]] - code - tests/prim_support.h
+- [[random_scene()]] - code - tests/scene_support.h
+- [[random_surface()]] - code - tests/kernel_test.cpp
+- [[random_tree()]] - code - tests/scene_support.h
+- [[scales]] - code - tests/scene_support.h
+- [[unit()]] - code - tests/prim_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,15 +55,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 14 edges to [[_COMMUNITY_Community 60]]
+- 7 edges to [[_COMMUNITY_Community 111]]
+- 7 edges to [[_COMMUNITY_Community 102]]
+- 7 edges to [[_COMMUNITY_Community 150]]
+- 6 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Surface and Curve Kinds]]
+- 3 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[TEST()_2]] - degree 21, connects to 6 communities
-- [[Block]] - degree 8, connects to 3 communities
-- [[block_with_hole()]] - degree 3, connects to 1 community
+- [[between()]] - degree 20, connects to 7 communities
+- [[random_point()]] - degree 14, connects to 7 communities
+- [[TEST()_3]] - degree 21, connects to 4 communities
+- [[random_part()]] - degree 10, connects to 4 communities
+- [[random_direction()]] - degree 7, connects to 4 communities

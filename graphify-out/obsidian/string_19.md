@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "CLI Tests"
+community: "Community 23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CLI_Tests
+  - community/Community_23
 ---
 
 # string
@@ -17,12 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Ran]] - `references` [EXTRACTED]
-- [[data()]] - `references` [EXTRACTED]
-- [[fresh_folder()]] - `references` [EXTRACTED]
-- [[json_number()]] - `references` [EXTRACTED]
-- [[load()]] - `references` [EXTRACTED]
-- [[read_file()]] - `references` [EXTRACTED]
-- [[run()_1]] - `references` [EXTRACTED]
+- [[dot-fail()_3]] - `references` [EXTRACTED]
+- [[Engineimport_file()]] - `references` [EXTRACTED]
+- [[Engineload_file()]] - `references` [EXTRACTED]
+- [[JobCore]] - `references` [EXTRACTED]
+- [[Jobfailure()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CLI_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_23

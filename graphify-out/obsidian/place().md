@@ -63,7 +63,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1457](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[compose()_1]] - `calls` [EXTRACTED]
+- [[compose()]] - `calls` [EXTRACTED]
 - [[inverse()_1]] - `calls` [EXTRACTED]
 - [[make_frame()]] - `calls` [EXTRACTED]
 - [[scaled()]] - `calls` [EXTRACTED]

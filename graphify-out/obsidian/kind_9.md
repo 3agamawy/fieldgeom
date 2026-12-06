@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L46"
+community: "Community 71"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_71
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:46)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:89)
 
 ```cpp
-  ValueKind kind = ValueKind::Omitted;
+  Kind kind = Kind::Union;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Value]] - `defines` [EXTRACTED]
+- [[Node]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_71

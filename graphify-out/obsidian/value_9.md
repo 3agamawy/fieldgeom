@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 71"
-location: "L103"
+community: "Community 77"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_77
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:103)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:81](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:81)
 
 ```cpp
-  double value = 0.0;
+  double value = 0.0;       // the smallest part distance
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Param]] - `defines` [EXTRACTED]
+- [[Truth]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_77

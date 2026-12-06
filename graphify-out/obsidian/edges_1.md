@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 28"
-location: "L27"
+community: "B-rep Topology Types"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/B-rep_Topology_Types
 ---
 
 # edges
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[check.h]] · [include/fieldgeom/brep/check.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:27)
+in [[model.h]] · [include/fieldgeom/brep/model.h:155](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:155)
 
 ```cpp
-  std::uint32_t edges = 0;
+  std::vector<Edge> edges;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShellCheck]] - `defines` [EXTRACTED]
+- [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

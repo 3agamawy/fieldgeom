@@ -19,7 +19,7 @@ tags:
 > assemblies.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1244](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1244)
+Open in VS Code: [docs/ARCHITECTURE.md:1297](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1297)
 <!-- context:end -->
 
 ## Connections

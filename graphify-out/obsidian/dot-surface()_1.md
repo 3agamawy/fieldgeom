@@ -40,11 +40,11 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:736](vscode://file/C:/
 - [[dot-f64()]] - `calls` [EXTRACTED]
 - [[dot-flag()_2]] - `calls` [EXTRACTED]
 - [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-known()]] - `calls` [EXTRACTED]
+- [[dot-known()_1]] - `calls` [EXTRACTED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[dot-vec()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_121

@@ -56,7 +56,7 @@ Extent extent_of(const Reach& r, const Transform& placement) {
 - [[Reach]] - `references` [EXTRACTED]
 - [[Solid_6]] - `references` [EXTRACTED]
 - [[Transform_3]] - `references` [EXTRACTED]
-- [[compose()]] - `calls` [INFERRED]
+- [[compose()_1]] - `calls` [INFERRED]
 - [[extent_of()]] - `calls` [EXTRACTED]
 - [[grow()]] - `calls` [EXTRACTED]
 - [[reach_of()]] - `calls` [EXTRACTED]

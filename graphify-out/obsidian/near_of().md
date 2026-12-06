@@ -29,7 +29,7 @@ const Nearest& near_of(const FaceSet::Data& d, Scratch& s, std::uint32_t edge, c
 
 ## Connections
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
-- [[Nearest_3]] - `references` [EXTRACTED]
+- [[Nearest_2]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `calls` [EXTRACTED]
 - [[nearest_on()]] - `calls` [INFERRED]

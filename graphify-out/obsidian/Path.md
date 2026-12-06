@@ -33,7 +33,7 @@ struct Path {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Kind]] - `defines` [EXTRACTED]
-- [[a_3]] - `defines` [EXTRACTED]
+- [[a_2]] - `defines` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[d]] - `defines` [EXTRACTED]
 - [[m]] - `defines` [EXTRACTED]

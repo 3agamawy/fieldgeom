@@ -45,7 +45,7 @@ class RecordingJob final : public fg::JobContext {
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[polls_]] - `defines` [EXTRACTED]
 - [[stages]] - `defines` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
-- [[vector_31]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

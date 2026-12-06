@@ -30,8 +30,8 @@ Where its members come from:
 - [[ProbeSaysWhatTheFieldIsAtAPoint]] - code
 - [[Ran]] - code - tests/cli_test.cpp
 - [[SaysHowItIsUsed]] - code
-- [[Scene_8]] - code
-- [[TEST()_9]] - code - tests/cli_test.cpp
+- [[Scene_7]] - code
+- [[TEST()_11]] - code - tests/cli_test.cpp
 - [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
 - [[ThePageHoldsTheReportAndTheEdges]] - code
 - [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
@@ -52,16 +52,16 @@ Where its members come from:
 - [[number_at()]] - code - tests/cli_test.cpp
 - [[out_1]] - code - tests/cli_test.cpp
 - [[path_6]] - code
-- [[read_file()]] - code - tests/cli_test.cpp
+- [[read_file()_1]] - code - tests/cli_test.cpp
 - [[run()_1]] - code - tests/cli_test.cpp
-- [[scene_9]] - code - tests/cli_test.cpp
-- [[shared_ptr_8]] - code
-- [[size_t_4]] - code
-- [[string_19]] - code
-- [[string_view_9]] - code
+- [[scene_8]] - code - tests/cli_test.cpp
+- [[shared_ptr_7]] - code
+- [[size_t_3]] - code
+- [[string_23]] - code
+- [[string_view_8]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
-- [[unique_ptr_1]] - code
-- [[vector_28]] - code
+- [[unique_ptr_2]] - code
+- [[vector_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,13 +71,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Community 160]]
+- 13 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[TEST()_9]] - degree 32, connects to 2 communities
+- [[TEST()_11]] - degree 32, connects to 2 communities
 - [[Loaded_1]] - degree 8, connects to 2 communities
 - [[json_number()]] - degree 4, connects to 2 communities
 - [[Ran]] - degree 6, connects to 1 community

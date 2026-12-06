@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Core Headers and Tests"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Headers_and_Tests
+  - community/Community_60
 ---
 
 # cli_test.cpp
@@ -603,7 +603,7 @@ Opening comment:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
-- [[TEST()_9]] - `contains` [EXTRACTED]
+- [[TEST()_11]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
@@ -624,14 +624,14 @@ Opening comment:
 - [[next_text()]] - `contains` [EXTRACTED]
 - [[number_at()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
-- [[read_file()]] - `contains` [EXTRACTED]
+- [[read_file()_1]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[run()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_47]] - `imports` [EXTRACTED]
+- [[string_53]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_52]] - `imports` [EXTRACTED]
+- [[vector_56]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Core_Headers_and_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_60

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 30"
-location: "L67"
+community: "Community 72"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_72
 ---
 
 # source
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.h]] · [include/fieldgeom/brep/model.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:67)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:41)
 
 ```cpp
-  SourceRef source;
+  double stated_tolerance = -1.0;  // millimetres. Negative: the file states none
+  brep::ModelCheck check;          // topology and measured tolerance of each solid
+  SourceRef source;                // the representation that holds the solids
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[Part]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_72

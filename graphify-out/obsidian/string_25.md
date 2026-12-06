@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Byte Sources"
+community: "Diagnostics Test Helpers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Diagnostics_Test_Helpers
 ---
 
 # string
@@ -17,9 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-name()_1]] - `references` [EXTRACTED]
-- [[dot-name()_2]] - `references` [EXTRACTED]
-- [[FileSource]] - `references` [EXTRACTED]
-- [[MemorySource]] - `references` [EXTRACTED]
+- [[RecordingJob]] - `references` [EXTRACTED]
+- [[all_messages()]] - `references` [EXTRACTED]
+- [[codes()_2]] - `references` [EXTRACTED]
+- [[dump()]] - `references` [EXTRACTED]
+- [[many_instances()]] - `references` [EXTRACTED]
+- [[wrap()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Byte_Sources
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

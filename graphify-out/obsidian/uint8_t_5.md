@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Topology Scratch State"
+community: "Core Unit Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Topology_Scratch_State
+  - community/Core_Unit_Tests
 ---
 
 # uint8_t
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-u8()]] - `references` [EXTRACTED]
-- [[Dump]] - `references` [EXTRACTED]
-- [[ResourceId]] - `references` [EXTRACTED]
-- [[Scratch_1]] - `references` [EXTRACTED]
+- [[bytes_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Topology_Scratch_State
+#graphify/code #graphify/EXTRACTED #community/Core_Unit_Tests

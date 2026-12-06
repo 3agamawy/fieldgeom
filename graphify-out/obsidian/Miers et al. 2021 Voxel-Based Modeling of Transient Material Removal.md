@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "CAM, CMM and Queries"
+community: "Community 5"
 location: "L574"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/CAM_CMM_and_Queries
+  - community/Community_5
 ---
 
 # Miers et al. 2021: Voxel-Based Modeling of Transient Material Removal
@@ -49,4 +49,4 @@ Groups it belongs to:
 - [[Priority B papers]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/CAM_CMM_and_Queries
+#graphify/paper #graphify/EXTRACTED #community/Community_5

@@ -30,7 +30,7 @@ bool usable(const BSplineCurve& c) {
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[is_closed()]] - `calls` [EXTRACTED]
 - [[parameter_of()]] - `calls` [EXTRACTED]
-- [[point_at()]] - `calls` [EXTRACTED]
+- [[point_at()_1]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

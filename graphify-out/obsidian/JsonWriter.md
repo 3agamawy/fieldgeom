@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "JSON Writer"
+community: "Inspect Report Writer"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Inspect_Report_Writer
 ---
 
 # JsonWriter
@@ -101,9 +101,10 @@ class JsonWriter {
 - [[probe()]] - `references` [INFERRED]
 - [[report_json()]] - `references` [INFERRED]
 - [[source()]] - `references` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `references` [INFERRED]
 - [[vec()]] - `references` [EXTRACTED]
-- [[vector_49]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 - [[vector()]] - `references` [EXTRACTED]
 - [[vector()_1]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [INFERRED]
@@ -117,4 +118,4 @@ class JsonWriter {
 - [[write_shell()]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

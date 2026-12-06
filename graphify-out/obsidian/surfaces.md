@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 30"
+community: "B-rep Topology Types"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/B-rep_Topology_Types
 ---
 
 # surfaces
@@ -24,4 +24,4 @@ in [[model.h]] · [include/fieldgeom/brep/model.h:151](vscode://file/C:/Users/3a
 ## Connections
 - [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

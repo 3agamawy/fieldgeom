@@ -33,16 +33,16 @@ struct PatchInfo {
 ## Connections
 - [[Named]] - `references` [EXTRACTED]
 - [[describe()_2]] - `references` [EXTRACTED]
-- [[face_7]] - `defines` [EXTRACTED]
+- [[face_8]] - `defines` [EXTRACTED]
 - [[has_face]] - `defines` [EXTRACTED]
 - [[known]] - `defines` [EXTRACTED]
-- [[part_5]] - `defines` [EXTRACTED]
-- [[path_4]] - `defines` [EXTRACTED]
+- [[part_4]] - `defines` [EXTRACTED]
+- [[path_5]] - `defines` [EXTRACTED]
 - [[path_text()]] - `references` [EXTRACTED]
-- [[root_2]] - `defines` [EXTRACTED]
+- [[root_4]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
 - [[solid_4]] - `defines` [EXTRACTED]
 - [[uint32_t_13]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

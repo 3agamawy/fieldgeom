@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 74"
+community: "Community 90"
 location: "L79"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_74
+  - community/Community_90
 ---
 
 # rad()
@@ -35,4 +35,4 @@ inline double rad(const IVec3& a) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_74
+#graphify/code #graphify/INFERRED #community/Community_90

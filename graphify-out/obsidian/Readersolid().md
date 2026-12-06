@@ -50,7 +50,7 @@ void Reader::solid(Inst s) {
 ## Connections
 - [[dot-follow()]] - `calls` [EXTRACTED]
 - [[dot-follow_item()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
+- [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
 - [[dot-shell()]] - `calls` [EXTRACTED]
 - [[dot-src()]] - `calls` [EXTRACTED]
@@ -58,7 +58,7 @@ void Reader::solid(Inst s) {
 - [[dot-text()_1]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 

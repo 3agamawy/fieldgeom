@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 46"
+community: "Community 0"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_0
 ---
 
 # .parse_enum()
@@ -30,11 +30,11 @@ in [[part21.cpp]] · [src/step/part21.cpp:195](vscode://file/C:/Users/3agamawy/f
 - [[dot-lenient()]] - `calls` [EXTRACTED]
 - [[dot-parse_param()]] - `calls` [EXTRACTED]
 - [[dot-push()]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
 - [[is_digit()]] - `calls` [EXTRACTED]
 - [[is_letter()]] - `calls` [EXTRACTED]
 - [[is_lower()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[to_upper()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_0

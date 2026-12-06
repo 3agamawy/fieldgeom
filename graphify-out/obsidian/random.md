@@ -19,9 +19,11 @@ tags:
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
+- [[benchmain.cpp]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
+- [[determinism_test.cpp]] - `imports` [EXTRACTED]
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
@@ -31,6 +33,7 @@ tags:
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
+- [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_60

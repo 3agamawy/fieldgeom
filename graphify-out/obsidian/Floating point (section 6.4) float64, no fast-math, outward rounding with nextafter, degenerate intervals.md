@@ -14,25 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API
-> **6.4 Floating point**
->
-> - The reference backend computes in IEEE float64, compiled without fast-math and without fused
->   multiply-add contraction. A unit test detects either.
-> - `Interval` rounds outward by stepping each computed bound to the next representable number
->   (`std::nextafter`). Basic operations and square root are correctly rounded by IEEE 754, so one
->   step encloses the exact result. No rounding mode is changed, so there is no hidden global state
->   and the code is safe under threads and optimization.
-> - **The reference backend evaluates point values as degenerate intervals.** The half-width of the
->   result is the rounding error, reported in `error_bound`. It costs a small constant factor, which
->   is acceptable for a reference whose job is to be right.
-> - Kernels are written once as templates over the scalar type and instantiated for `double` (the
->   later fast path) and `Interval` (reference values and ranges).
-> - Kernels use only correctly rounded operations. Angles on a surface are compared through sines and
->   cosines obtained from coordinates, not through inverse trigonometric functions.
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.2 The witness check
+> If the check passes, then near `q` the composite field equals the field of `w`, so `q` is on the
+> composite surface. The true distance is then at most `|p - q|`, which is `|value|`. Because the
+> value is also a lower bound, the two are equal: the value is the exact distance, `q` is the closest
+> surface point, and the status is certified. If the check fails, nothing is claimed and the status
+> stays bound-only.
 
-Open in VS Code: [docs/ARCHITECTURE.md:705](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:705)
+Open in VS Code: [docs/ARCHITECTURE.md:706](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:706)
 
 Groups it belongs to:
 

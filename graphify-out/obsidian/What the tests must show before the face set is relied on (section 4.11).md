@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 51"
+community: "Community 33"
 location: "L523"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_33
 ---
 
 # What the tests must show before the face set is relied on (section 4.11)
@@ -15,24 +15,34 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf
-> **4.11 What the tests must show before any of this is relied on**
+> **4.9 Assemblies**
 >
-> Details and pass criteria are in `docs/specs/P2.md`. In outline:
+> A STEP assembly is a tree of occurrences, each placing a part or a sub-assembly with a rigid
+> transform. It becomes a union of `Transform` nodes over shared `FaceSet` nodes, and each occurrence
+> gets an entry in the instance table (section 9).
 >
-> - Hand-written STEP files of a box, a cylinder, a sphere, a torus and a bracket are also built as
->   Boolean expressions of primitives. The **sign** of the face-set leaf must equal the sign of the
->   expression at every test point outside the error band. This reference is fully independent of
->   the B-rep code.
-> - The **distance** must agree with the primitive's closed form where one exists, and elsewhere must
->   never exceed a brute-force upper bound from dense samples of the faces, and must be within the
->   sampling step of it.
-> - The **in-trim test** is compared with the slow winding-number method on random surface points.
-> - The **face identity** of each result must be the face that the brute-force search finds nearest.
-> - The **tolerance term** is tested by perturbing edge curves of a file by a known amount.
-> - Results **with the face hierarchy and without it** must be identical.
+> - Outside all parts, the union's value is the smallest part distance, which is the true distance
+>   to the assembly. It is certified wherever the witness check passes.
+> - Where two parts touch face to face, which is normal in an assembly, the closest point of one part
+>   lies on the other. The witness check fails there by design and the result is bound-only. These
+>   places are listed in the P6 report, as the brief decides.
+> - Every occurrence is also a node of its own, so the viewer can evaluate, mesh and show one part
+>   without its neighbours.
+>
+> As built in step 2 (`api::Scene`, `include/fieldgeom/api/scene.h`): an import becomes one field.
+> Each solid is one `FaceSet` node, stored once. A part is the union of its solids, a component is
+> the union of its part and one `Transform` node per child occurrence over the child's shared
+> node, and the root is the union of the root components. `describe(scene, patch)` turns a `PatchId`
+> back into part, solid, face and the path of occurrences. Nothing is dropped in silence:
+>
+> - a use that closes a cycle or names a missing component is left out and reported
+>   (`scene.bad_occurrence`), and a part that no component uses is kept at the root
+>   (`scene.part_not_placed`);
+> - an assembly that expands to more than 200,000 placed solids is refused
+>   (`scene.too_many_placements`), and an import without a solid has no field (`scene.empty`).
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:523](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:523)
+Open in VS Code: [docs/ARCHITECTURE.md:524](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:524)
 <!-- context:end -->
 
 ## Connections
@@ -40,4 +50,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:523](vscode://file/C:/Users/3agamawy/fiel
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_51
+#graphify/concept #graphify/EXTRACTED #community/Community_33

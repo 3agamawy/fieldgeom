@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Assembly Representation Mapping"
-location: "L88"
+community: "Community 77"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_77
 ---
 
 # part
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:88)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:55)
 
 ```cpp
-    std::vector<std::uint32_t> reps;  // indices into reps_, in file order
-    std::vector<Inst> products;       // the product definitions whose shape this is
-    std::int32_t part = -1;
+  std::uint32_t part = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Group]] - `defines` [EXTRACTED]
+- [[RefPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Community_77

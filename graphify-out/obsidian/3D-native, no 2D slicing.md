@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Product Readiness and Identity"
+community: "Community 33"
 location: "L18"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_33
 ---
 
 # 3D-native, no 2D slicing
@@ -23,4 +23,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:18](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Decisions already made (brief section 2)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/rationale #graphify/EXTRACTED #community/Community_33

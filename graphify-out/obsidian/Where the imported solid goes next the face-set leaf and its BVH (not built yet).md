@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 2"
+community: "Explainer Pages"
 location: "L110"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Explainer_Pages
 ---
 
 # Where the imported solid goes next: the face-set leaf and its BVH (not built yet)
@@ -46,4 +46,4 @@ Open in VS Code: [README.md:110](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[interactivesw03-face-set.html]] - `references` [EXTRACTED]
 - [[interactivesw04-bvh.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

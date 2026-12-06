@@ -14,14 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 9. Identity and provenance
-> **Features, from step 2** (`specs/P2.md`, section 9; `DECISIONS.md`, U19). The feature layer is the
-> `Feature` record of `PRODUCT_ROADMAP.md`, section 4, built early, with datums beside it. A feature
-> names its faces by role, and a reference is stored as data (feature, role, origin, number) that
-> resolves to a `PatchId`, so it survives a feature being rebuilt from other nodes. A name that is
-> lost is reported and never replaced by the nearest face. The layer is records over the graph: it
-> adds no evaluation code. "Feature" means a design feature everywhere; the part of a patch that a
-> point lies on (face interior, edge or vertex) is an `ElementRef`.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 8. Sweeps (Phase 2)
+> A tool is a revolved profile. The distance to a surface of revolution is attained in the plane
+> through the point and the axis, so an exact 2D profile distance gives an exact 3D tool distance.
 
 Open in VS Code: [docs/ARCHITECTURE.md:891](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:891)
 <!-- context:end -->

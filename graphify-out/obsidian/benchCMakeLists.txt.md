@@ -1,11 +1,11 @@
 ---
 source_file: "bench/CMakeLists.txt"
 type: "document"
-community: "Community 143"
+community: "Community 11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_11
 ---
 
 # bench/CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 23 lines
+File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 24 lines
 
 Recent commits:
 
+- 2026-12-05 · `29f2f83` · bench: time per answer for the bracket and the assembly
 - 2026-12-03 · `f643d8e` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 Opening comment:
@@ -25,7 +26,7 @@ Opening comment:
 # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 ```
 
-> [!abstract]- Full source (23 lines)
+> [!abstract]- Full source (24 lines)
 > ```cmake
 > # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 > add_library(fg_bench_harness STATIC harness.cpp)
@@ -39,6 +40,7 @@ Opening comment:
 >
 > add_executable(fg_bench main.cpp)
 > target_link_libraries(fg_bench PRIVATE fg_bench_harness)
+> target_compile_definitions(fg_bench PRIVATE FG_BENCH_DATA_DIR="${PROJECT_SOURCE_DIR}/tests/data")
 > fg_set_compiler_flags(fg_bench)
 >
 > # The harness itself is tested: with a filter that matches nothing it must still write a valid
@@ -59,4 +61,4 @@ Opening comment:
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 - [[The harness records the compiler and the build type with every run]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_143
+#graphify/document #graphify/EXTRACTED #community/Community_11

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 10"
+community: "Community 2"
 location: "L6"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_2
 ---
 
 # Decisions made by the user (U1 to U17)
@@ -67,4 +67,4 @@ Open in VS Code: [docs/DECISIONS.md:6](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[U9 the platform is a web application]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_2

@@ -23,7 +23,7 @@ enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancell
 
 ## Connections
 - [[dot-finish()_2]] - `references` [EXTRACTED]
-- [[dot-read()]] - `references` [EXTRACTED]
+- [[dot-read()_1]] - `references` [EXTRACTED]
 - [[dot-run()_4]] - `references` [EXTRACTED]
 - [[Cancelled_3]] - `case_of` [EXTRACTED]
 - [[Failed_1]] - `case_of` [EXTRACTED]
@@ -33,6 +33,6 @@ enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancell
 - [[Running]] - `case_of` [EXTRACTED]
 - [[Succeeded]] - `case_of` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[to_string()_4]] - `references` [EXTRACTED]
+- [[to_string()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_62

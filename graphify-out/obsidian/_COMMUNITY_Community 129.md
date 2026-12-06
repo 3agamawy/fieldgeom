@@ -17,9 +17,9 @@ Where its members come from:
 - [[Sample]] - code - include/fieldgeom/prim/primitive.h
 - [[closest_2]] - code - include/fieldgeom/prim/primitive.h
 - [[face_4]] - code - include/fieldgeom/prim/primitive.h
-- [[gradient_3]] - code - include/fieldgeom/prim/primitive.h
+- [[gradient_2]] - code - include/fieldgeom/prim/primitive.h
 - [[uint32_t_6]] - code
-- [[value_4]] - code - include/fieldgeom/prim/primitive.h
+- [[value_3]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +32,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
 - [[Sample]] - degree 9, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 33"
+community: "CAM, CMM and Queries"
 location: "L654"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/CAM_CMM_and_Queries
 ---
 
 # The witness check: a bound becomes a certified distance when the siblings are tested at the closest point
@@ -16,41 +16,42 @@ tags:
 
 **Why:** If the check fails nothing is claimed and the status stays bound-only
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API
-> **6.2 The witness check**
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.1 Results
+> ```cpp
+> namespace fg::eval {
 >
-> This is the step that turns a bound into a certified distance. The idea of a per-query certificate
-> that may answer "unknown" is from Pei 2026. That paper proves it for hard union and for shapes
-> without sharp edges. The version below is my own derivation. It covers any min/max tree and needs
-> only exact leaves.
+> enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
 >
-> Let `p` be the query point and let the winning leaf at `p` be `w`, with an EXACT class on the side
-> `p` is on. Let `q` be a closest point to `p` on the surface of `w`, which every leaf returns. Walk
-> from `w` up to the root. At each min node on the way, every other child must be positive at `q` by
-> more than a margin. At each max node, every other child must be negative at `q` by more than the
-> margin. The margin is the position error of `q` plus the error bounds of the sibling values.
+> struct PatchId { std::uint64_t node; std::uint32_t face; std::uint32_t instance; };
 >
-> If the check passes, then near `q` the composite field equals the field of `w`, so `q` is on the
-> composite surface. The true distance is then at most `|p - q|`, which is `|value|`. Because the
-> value is also a lower bound, the two are equal: the value is the exact distance, `q` is the closest
-> surface point, and the status is certified. If the check fails, nothing is claimed and the status
-> stays bound-only.
+> struct Sample {
+>   double value;         // field value in mm, negative inside
+>   double error_bound;   // >= 0, mm; meaning depends on status, below
+>   Vec3 gradient;        // gradient of the winning leaf, in world axes
+>   PatchId patch;        // the winning leaf and which of its faces
+>   Status status;
+> };
 >
-> Details the implementation must respect:
+> struct Range { double lo, hi; };    // guaranteed: lo <= f(x) <= hi for every x in the box
 >
-> - The siblings are evaluated at `q` with the expression that is valid **at `q`**, not the pruned
->   expression of the region that contains `p`.
-> - A tie at `q` fails the check. Coincident and tangent surfaces therefore report bound-only. Parts
->   of an assembly that touch are the common case (section 4.9).
-> - For a face-set leaf the position error of `q` includes the leaf's tolerance term.
+> enum class Certify : std::uint8_t { None, Witness, Exact };
+> struct EvalOptions {
+>   bool gradient = true;
+>   Certify certify = Certify::Witness;
+>   double exact_tolerance_mm = 0.0;      // for Certify::Exact
+>   std::uint32_t exact_budget = 0;       // maximum branch-and-bound steps for Certify::Exact
+> };
 >
-> With `Certify::Exact` a failed check escalates to a branch-and-bound closest-point search over the
-> cache (Snyder 1992 is the template), which either returns a certified distance within the requested
-> tolerance or stops at its budget and returns the best bound.
+> class Evaluator {
+>  public:
+>   virtual void eval(std::span<const Vec3> points, const EvalOptions&,
+>                     std::span<Sample> out) const = 0;
+>   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
+>   virtual ~Evaluator() = default;
+> };
 >
-> Tests: P2 compares certified results with brute-force distances on random scenes. A certified
-> result that disagrees beyond its bound is a hard failure.
->
+> }  // namespace fg::eval
+> ```
 
 Open in VS Code: [docs/ARCHITECTURE.md:654](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:654)
 
@@ -71,4 +72,4 @@ Groups it belongs to:
 - [[The witness check moves into P2]] - `references` [INFERRED]
 - [[What a result from a face set promises certified, with rounding, in-trim and tolerance terms]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries

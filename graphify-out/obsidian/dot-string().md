@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Exchange-File Records"
-location: "L122"
+community: "Community 43"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_43
 ---
 
 # .string()
@@ -14,21 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::ExchangeFile::string` · in [[part21.h]] · [include/fieldgeom/step/part21.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:122)
-
-```cpp
-  // For a String, Binary or Other value: its content.
-  std::string_view string(const Value& v) const {
-    return std::string_view(text).substr(v.span.first, v.span.count);
-  }
-```
+`src/core/json_value.cpp` is not tracked by git, so nothing is copied from it.
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `method` [EXTRACTED]
-- [[Readertext()]] - `calls` [INFERRED]
-- [[Value]] - `references` [EXTRACTED]
-- [[append_value()]] - `calls` [INFERRED]
-- [[string_view_14]] - `references` [EXTRACTED]
+- [[dot-append_utf8()]] - `calls` [EXTRACTED]
+- [[dot-fail()_2]] - `calls` [EXTRACTED]
+- [[dot-hex4()]] - `calls` [EXTRACTED]
+- [[dot-more()]] - `calls` [EXTRACTED]
+- [[dot-object()]] - `calls` [EXTRACTED]
+- [[dot-peek()_1]] - `calls` [EXTRACTED]
+- [[dot-utf8()]] - `calls` [EXTRACTED]
+- [[dot-value()_1]] - `calls` [EXTRACTED]
+- [[Parser]] - `method` [EXTRACTED]
+- [[string_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_43

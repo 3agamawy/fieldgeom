@@ -17,6 +17,7 @@ Where its members come from:
 - [[dot-Engine()]] - code - include/fieldgeom/api/engine.h
 - [[dot-create()]] - code - include/fieldgeom/api/engine.h
 - [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
+- [[dot-fail()_3]] - code - src/api/engine.cpp
 - [[dot-import()]] - code - include/fieldgeom/api/engine.h
 - [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
 - [[dot-load()]] - code - include/fieldgeom/api/engine.h
@@ -30,18 +31,17 @@ Where its members come from:
 - [[Engineload()]] - code - src/api/engine.cpp
 - [[Engineload_file()]] - code - src/api/engine.cpp
 - [[EngineConfig]] - code - include/fieldgeom/api/engine.h
-- [[EvalJobEvalJob()]] - code - src/api/engine.cpp
 - [[ImportJob]] - code - include/fieldgeom/api/engine.h
-- [[ImportJobImportJob()]] - code - src/api/engine.cpp
 - [[ImportJobresult()]] - code - src/api/engine.cpp
 - [[ImportOptions]] - code - include/fieldgeom/io/importer.h
 - [[LoadJob]] - code - include/fieldgeom/api/engine.h
-- [[LoadJobLoadJob()]] - code - src/api/engine.cpp
 - [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
+- [[build_scene()]] - code - src/api/scene.cpp
 - [[config_]] - code - include/fieldgeom/api/engine.h
 - [[max_bytes]] - code - include/fieldgeom/io/importer.h
+- [[shared_ptr_6]] - code
+- [[string_19]] - code
 - [[threads_1]] - code - include/fieldgeom/api/engine.h
-- [[unique_ptr]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,29 +51,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 141]]
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 120]]
+- 13 edges to [[_COMMUNITY_Community 120]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Job Context]]
 - 3 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 2 edges to [[_COMMUNITY_Job Context]]
-- 2 edges to [[_COMMUNITY_Step 1 Commands and Report]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_API Tests]]
 - 1 edge to [[_COMMUNITY_CLI Tests]]
-- 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 29, connects to 11 communities
-- [[ImportOptions]] - degree 11, connects to 5 communities
+- [[Engine]] - degree 29, connects to 10 communities
+- [[ImportOptions]] - degree 11, connects to 6 communities
 - [[ImportJob]] - degree 9, connects to 4 communities
-- [[unique_ptr]] - degree 13, connects to 3 communities
-- [[Engineload()]] - degree 7, connects to 3 communities
+- [[dot-fail()_3]] - degree 8, connects to 4 communities
+- [[build_scene()]] - degree 6, connects to 4 communities

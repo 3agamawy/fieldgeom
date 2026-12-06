@@ -59,12 +59,10 @@ enum class Kind : std::uint8_t {
 - [[Sphere]] - `case_of` [EXTRACTED]
 - [[Sweep_1]] - `case_of` [EXTRACTED]
 - [[Torus]] - `case_of` [EXTRACTED]
-- [[Transform_1]] - `case_of` [EXTRACTED]
+- [[Transform]] - `case_of` [EXTRACTED]
 - [[Union]] - `case_of` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
-- [[has_kind()]] - `references` [EXTRACTED]
 - [[is_boolean()]] - `references` [EXTRACTED]
-- [[is_primitive()]] - `references` [EXTRACTED]
 - [[kind_name()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

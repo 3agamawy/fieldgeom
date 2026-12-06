@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L68"
+community: "Community 52"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_52
 ---
 
 # id
@@ -14,14 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:68)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:36)
 
 ```cpp
-  std::uint64_t id = 0;
+  // The content hash of everything the answers depend on: the geometry of the solid, the
+  // numbers of its faces and the tolerance. Not the names or where a file kept its entities.
+  // A FaceSet node of a graph names its solid by this.
+  Digest id{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Instance]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_52

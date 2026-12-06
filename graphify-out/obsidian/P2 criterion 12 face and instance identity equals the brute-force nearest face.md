@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "CAM, CMM and Queries"
 location: "L152"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/CAM_CMM_and_Queries
 ---
 
 # P2 criterion 12: face and instance identity equals the brute-force nearest face
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:152](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries

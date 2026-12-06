@@ -45,9 +45,9 @@ bool spline_polyline(const BSplineCurve& s, const Edge& e, double tol, std::vect
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[high()_1]] - `calls` [EXTRACTED]
 - [[low()_1]] - `calls` [EXTRACTED]
-- [[point_at()]] - `calls` [EXTRACTED]
+- [[point_at()_1]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

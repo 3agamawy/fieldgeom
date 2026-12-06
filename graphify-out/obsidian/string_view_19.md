@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Step 1 Commands and Report"
+community: "Diagnostic Severity"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Step_1_Commands_and_Report
+  - community/Diagnostic_Severity
 ---
 
 # string_view
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[html_text()_1]] - `references` [EXTRACTED]
+- [[Diagnosticsadd()]] - `references` [EXTRACTED]
+- [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
+- [[Diagnosticscount()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Step_1_Commands_and_Report
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

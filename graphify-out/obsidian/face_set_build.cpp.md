@@ -909,9 +909,9 @@ Opening comment:
 - [[make_stretch()_1]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `contains` [EXTRACTED]
-- [[ref()]] - `contains` [EXTRACTED]
-- [[string_47]] - `imports` [EXTRACTED]
-- [[string_view_23]] - `imports` [EXTRACTED]
+- [[ref()_1]] - `contains` [EXTRACTED]
+- [[string_53]] - `imports` [EXTRACTED]
+- [[string_view_25]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

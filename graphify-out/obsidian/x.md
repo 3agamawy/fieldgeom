@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 112"
-location: "L36"
+community: "Expected Geometry Checks"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Expected_Geometry_Checks
 ---
 
 # x
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:36)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:35)
 
 ```cpp
-  Vec3 x{1.0, 0.0, 0.0};
+  double x, y, z;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `defines` [EXTRACTED]
+- [[XV3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Checks

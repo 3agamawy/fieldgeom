@@ -18,6 +18,6 @@ tags:
 
 ## Connections
 - [[dot-list_param()]] - `references` [EXTRACTED]
-- [[Parser]] - `references` [EXTRACTED]
+- [[Parser_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

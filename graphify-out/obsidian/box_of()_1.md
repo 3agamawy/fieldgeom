@@ -43,7 +43,7 @@ Box3 box_of(const Stretch& st) {
 - [[hull()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]

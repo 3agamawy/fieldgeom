@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 102"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_60
 ---
 
 # prim_support.h
@@ -259,10 +259,10 @@ Opening comment:
 - [[rect()]] - `contains` [EXTRACTED]
 - [[sample_surface()]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_47]] - `imports` [EXTRACTED]
+- [[string_53]] - `imports` [EXTRACTED]
 - [[turned()]] - `contains` [EXTRACTED]
 - [[unit()]] - `contains` [EXTRACTED]
-- [[vector_52]] - `imports` [EXTRACTED]
+- [[vector_56]] - `imports` [EXTRACTED]
 - [[width()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_60

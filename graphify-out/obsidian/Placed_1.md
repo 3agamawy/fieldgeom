@@ -31,15 +31,15 @@ struct Placed {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_4]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
+- [[Shape_5]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
 - [[frame]] - `defines` [EXTRACTED]
 - [[k_1]] - `defines` [EXTRACTED]
-- [[node_2]] - `defines` [EXTRACTED]
+- [[node_3]] - `defines` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
 - [[scale]] - `defines` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
-- [[shape_5]] - `defines` [EXTRACTED]
+- [[shape_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

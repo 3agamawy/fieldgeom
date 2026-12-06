@@ -1,11 +1,11 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "document"
-community: "Community 10"
+community: "Community 79"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_79
 ---
 
 # docs/COST_PLAN.md
@@ -156,4 +156,4 @@ What to watch for:
 - [[The cost plan decides the order of work where it conflicts with the brief]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_10
+#graphify/document #graphify/EXTRACTED #community/Community_79

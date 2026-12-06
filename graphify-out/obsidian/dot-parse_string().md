@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 46"
+community: "Community 0"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_0
 ---
 
 # .parse_string()
@@ -29,10 +29,10 @@ in [[part21.cpp]] · [src/step/part21.cpp:193](vscode://file/C:/Users/3agamawy/f
 - [[dot-lenient()]] - `calls` [EXTRACTED]
 - [[dot-parse_param()]] - `calls` [EXTRACTED]
 - [[dot-push()]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
 - [[append_utf8()]] - `calls` [EXTRACTED]
 - [[hex_value()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[utf8_sequence()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 99"
+community: "Community 110"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_110
 ---
 
 # planar_area()
@@ -62,11 +62,11 @@ bool planar_area(const Model& m, const Face& face, double& twice_area) {
 ## Connections
 - [[Face]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[check()_1]] - `calls` [EXTRACTED]
+- [[check()]] - `calls` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
 - [[dot()_2]] - `calls` [INFERRED]
-- [[is_exact()_1]] - `calls` [INFERRED]
-- [[point_at()_2]] - `calls` [EXTRACTED]
+- [[is_exact()]] - `calls` [INFERRED]
+- [[point_at()]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_110

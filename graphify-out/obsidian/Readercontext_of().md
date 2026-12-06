@@ -89,14 +89,14 @@ const Reader::Context& Reader::context_of(Inst representation) {
 
 ## Connections
 - [[dot-diag()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
+- [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[dot-number()_1]] - `calls` [EXTRACTED]
 - [[dot-target()]] - `calls` [EXTRACTED]
 - [[dot-unit_factor()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Context_5]] - `references` [EXTRACTED]
+- [[Context_6]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_units.cpp]] - `contains` [EXTRACTED]
 

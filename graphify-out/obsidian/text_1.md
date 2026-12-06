@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 85"
-location: "L434"
+community: "Community 43"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_43
 ---
 
 # text
@@ -14,14 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:434](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:434)
-
-```cpp
-  std::string text;
-```
+`include/fieldgeom/core/json_value.h` is not tracked by git, so nothing is copied from it.
 <!-- context:end -->
 
 ## Connections
-- [[Box]] - `defines` [EXTRACTED]
+- [[JsonValue]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_43

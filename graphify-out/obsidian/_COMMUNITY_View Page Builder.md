@@ -39,9 +39,9 @@ Where its members come from:
 - [[matrix()]] - code - apps/fg/view.cpp
 - [[parts_1]] - code - include/fieldgeom/io/importer.h
 - [[segments]] - code - apps/fg/view.h
-- [[string_22]] - code
-- [[string_view_13]] - code
-- [[uint64_t_11]] - code
+- [[string_26]] - code
+- [[string_view_12]] - code
+- [[uint64_t_13]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
 
@@ -53,36 +53,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 6 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 4 edges to [[_COMMUNITY_Community 100]]
+- 8 edges to [[_COMMUNITY_Inspect Report Writer]]
 - 4 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 128]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 18]]
 - 3 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 19]]
 - 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 23]]
 - 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_JSON Writer]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 - 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_API Tests]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Job Context]]
-- 1 edge to [[_COMMUNITY_Python Tools and Fixtures]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Step 1 Commands and Report]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[ImportResult]] - degree 53, connects to 23 communities
+- [[ImportResult]] - degree 53, connects to 25 communities
 - [[view_page()]] - degree 11, connects to 5 communities
 - [[view_model_json()]] - degree 9, connects to 3 communities
 - [[ViewStats]] - degree 11, connects to 2 communities

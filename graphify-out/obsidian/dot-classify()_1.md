@@ -50,6 +50,6 @@ Role Schema::classify(std::string_view name, std::string_view* label) const {
 - [[Schema]] - `method` [EXTRACTED]
 - [[matches()]] - `calls` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[string_view_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

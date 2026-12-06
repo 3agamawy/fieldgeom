@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 146"
+community: "Community 77"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_77
 ---
 
 # box_of()
@@ -30,6 +30,6 @@ Box3 box_of(const std::vector<RefPart>& parts) {
 - [[RefPart]] - `references` [EXTRACTED]
 - [[assembly_points()]] - `calls` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_14]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_77

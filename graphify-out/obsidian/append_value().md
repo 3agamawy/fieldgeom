@@ -83,14 +83,14 @@ void append_value(const ExchangeFile& file, const Value& v, std::string& out, in
 - [[dot-enum_name()]] - `calls` [INFERRED]
 - [[dot-inner()]] - `calls` [INFERRED]
 - [[dot-items()_1]] - `calls` [INFERRED]
-- [[dot-string()]] - `calls` [INFERRED]
+- [[dot-string()_1]] - `calls` [INFERRED]
 - [[dot-type_name()]] - `calls` [INFERRED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[append_real()]] - `calls` [EXTRACTED]
 - [[append_value()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string_23]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

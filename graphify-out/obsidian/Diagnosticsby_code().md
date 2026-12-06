@@ -30,6 +30,6 @@ std::vector<Diagnostics::CodeCount> Diagnostics::by_code() const {
 - [[CodeCount]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

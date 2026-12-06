@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 143"
+community: "Community 13"
 location: "L40"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_143
+  - community/Community_13
 ---
 
 # Project version 0.0.1, passed to the library as definitions
@@ -41,4 +41,4 @@ fg_set_compiler_flags(fieldgeom)
 - [[version.cpp]] - `references` [INFERRED]
 - [[version.h]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_143
+#graphify/concept #graphify/INFERRED #community/Community_13

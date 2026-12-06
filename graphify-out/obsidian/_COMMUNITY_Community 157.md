@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 157
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-probe()_1]] - code - tests/api_test.cpp
+- [[dot-probe()_2]] - code - src/step/reader.cpp
+- [[dot-read_at()]] - code - include/fieldgeom/io/source.h
+- [[dot-size()]] - code - include/fieldgeom/io/source.h
+- [[dot-~ByteSource()]] - code - include/fieldgeom/io/source.h
+- [[ByteSource]] - code - include/fieldgeom/io/source.h
 - [[FileSourceFileSource()]] - code - src/io/source.cpp
 - [[MemorySourceMemorySource()]] - code - src/io/source.cpp
-- [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]] - rationale - apps/CMakeLists.txt
-- [[The executable fg, from main.cpp, linked to the command library]] - concept - apps/CMakeLists.txt
-- [[appsCMakeLists.txt]] - document - apps/CMakeLists.txt
-- [[cstdio]] - concept
-- [[cstring]] - concept
-- [[fcntl]] - concept
-- [[fgmain.cpp]] - code - apps/fg/main.cpp
-- [[io]] - concept
-- [[main()_2]] - code - apps/fg/main.cpp
-- [[source.cpp]] - code - src/io/source.cpp
-- [[string_13]] - code
+- [[P1.1 core additions, B-rep data model, byte sources]] - concept - docs/TASKS.md
+- [[read_all()]] - code - src/io/source.cpp
+- [[string_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,29 +34,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 4 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Byte Sources]]
-- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Byte Sources]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Job Context]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Core Unit Tests]]
+- 1 edge to [[_COMMUNITY_Importer Registry Tests]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[cstdio]] - degree 12, connects to 8 communities
-- [[source.cpp]] - degree 12, connects to 6 communities
-- [[fgmain.cpp]] - degree 11, connects to 4 communities
-- [[The commands of fg are a library (cli, view and the embedded page), so the tests can run them; both are clients of the facade]] - degree 6, connects to 4 communities
-- [[cstring]] - degree 5, connects to 4 communities
+- [[ByteSource]] - degree 20, connects to 8 communities
+- [[P1.1 core additions, B-rep data model, byte sources]] - degree 4, connects to 3 communities
+- [[read_all()]] - degree 6, connects to 2 communities
+- [[dot-size()]] - degree 4, connects to 2 communities
+- [[dot-probe()_1]] - degree 4, connects to 2 communities

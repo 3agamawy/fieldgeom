@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "CAM, CMM and Queries"
 location: "L599"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/CAM_CMM_and_Queries
 ---
 
 # Evaluation API (section 6): Sample with value, error_bound, gradient, PatchId and Status
@@ -14,69 +14,43 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture
-> **6. Evaluation API**
->
-> **6.1 Results**
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 5. From graph to program
 > ```cpp
-> namespace fg::eval {
+> namespace fg::compile {
 >
-> enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
+> enum class LeafKind : std::uint8_t { Plane, Sphere, Box, Cylinder, Capsule, Cone, Torus,
+>                                      Revolve, FaceSet, Sweep };
 >
-> struct PatchId { std::uint64_t node; std::uint32_t face; std::uint32_t instance; };
->
-> struct Sample {
->   double value;         // field value in mm, negative inside
->   double error_bound;   // >= 0, mm; meaning depends on status, below
->   Vec3 gradient;        // gradient of the winning leaf, in world axes
->   PatchId patch;        // the winning leaf and which of its faces
->   Status status;
+> struct Leaf {                 // one primitive, one imported solid or one sweep, ready to evaluate
+>   LeafKind kind;
+>   RigidTransform world_to_local;      // every transform above the leaf, composed in float64
+>   double scale;                       // uniform scale above the leaf, 1 if none
+>   std::array<double, 8> params;       // primitives: in the leaf's own frame
+>   std::uint32_t resource;             // FaceSet: index into Program::face_sets
+>   graph::NodeId source;               // for identity
+>   std::uint32_t instance;             // index into Program::instances (section 9)
+>   Box3 bounds;                        // where the leaf's surface can be
 > };
 >
-> struct Range { double lo, hi; };    // guaranteed: lo <= f(x) <= hi for every x in the box
+> enum class Op : std::uint8_t { Leaf, Min, Max, Neg, Offset, MinRange, MaxRange };
+> struct Instr { Op op; std::uint32_t a, b; double c; };   // operands index earlier results or leaves
 >
-> enum class Certify : std::uint8_t { None, Witness, Exact };
-> struct EvalOptions {
->   bool gradient = true;
->   Certify certify = Certify::Witness;
->   double exact_tolerance_mm = 0.0;      // for Certify::Exact
->   std::uint32_t exact_budget = 0;       // maximum branch-and-bound steps for Certify::Exact
+> struct Program {
+>   std::vector<Leaf> leaves;
+>   std::vector<Instr> tape;            // postfix order, last instruction is the root
+>   std::vector<std::shared_ptr<const brep::FaceSet>> face_sets;   // shared between instances
+>   std::vector<InstanceInfo> instances;
+>   DistanceClass root_class;
 > };
+> struct ProgramRef { std::uint32_t id; };   // a pruned sub-program stored in the cache
 >
-> class Evaluator {
->  public:
->   virtual void eval(std::span<const Vec3> points, const EvalOptions&,
->                     std::span<Sample> out) const = 0;
->   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
->   virtual ~Evaluator() = default;
-> };
+> // The whole leaf interface. Every leaf kind provides exactly these two functions.
+> struct LeafSample { Interval value; Vec3 gradient; Vec3 closest; std::uint32_t face; };
+> LeafSample leaf_eval(const Program&, std::uint32_t leaf, const Vec3& p);
+> Interval   leaf_range(const Program&, std::uint32_t leaf, const Box3& box);
 >
-> }  // namespace fg::eval
+> }  // namespace fg::compile
 > ```
->
-> What a result promises, with `d` the true signed distance:
->
-> | Status | Promise |
-> |---|---|
-> | certified | `abs(value - d) <= error_bound` |
-> | bound-only | `d` has the sign of `value`, and `abs(d) >= abs(value) - error_bound`. Nothing is promised about how much larger `abs(d)` is |
-> | unknown | no distance is promised. The sign of `value` is meaningful only when `abs(value) > error_bound`. An infinite `error_bound` means that not even the sign is known, which is what a point near a bound-only face returns (section 4.6) |
->
-> In every status the point is certainly inside when `value < -error_bound` and certainly outside
-> when `value > error_bound`. Values from nodes with a `lipschitz` above 1 are divided by it before
-> they are returned, so a bound-only value is always a bound in millimetres.
->
-> The API is batch-first (arrays in, arrays out) because that is the only shape that maps to a GPU,
-> to NumPy and to a network request without copies or chatter.
->
-> **6.2 The witness check**
->
-> This is the step that turns a bound into a certified distance. The idea of a per-query certificate
-> that may answer "unknown" is from Pei 2026. That paper proves it for hard union and for shapes
-> without sharp edges. The version below is my own derivation. It covers any min/max tree and needs
->
-> *… 62 more lines in the source.*
 
 Open in VS Code: [docs/ARCHITECTURE.md:599](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:599)
 <!-- context:end -->
@@ -92,4 +66,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:599](vscode://file/C:/Users/3agamawy/fiel
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries

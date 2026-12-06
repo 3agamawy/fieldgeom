@@ -21,7 +21,7 @@ Where its members come from:
 - [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
 - [[dot-text()_2]] - code - tools/gen_step_fixtures.py
 - [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_1]] - code - tools/gen_step_fixtures.py
+- [[Shape_2]] - code - tools/gen_step_fixtures.py
 - [[Units_1]] - code - tools/gen_step_fixtures.py
 - [[bspline_curve()]] - code - tools/gen_step_fixtures.py
 - [[drop_context()]] - code - tools/gen_step_fixtures.py
@@ -56,5 +56,5 @@ SORT file.name ASC
 - [[write_parts()_1]] - degree 40, connects to 5 communities
 - [[write_assembly()_1]] - degree 14, connects to 5 communities
 - [[single()]] - degree 9, connects to 3 communities
-- [[Shape_1]] - degree 8, connects to 1 community
+- [[Shape_2]] - degree 8, connects to 1 community
 - [[single_unbalanced()]] - degree 8, connects to 1 community

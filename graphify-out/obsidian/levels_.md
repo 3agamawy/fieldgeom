@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "JSON Writer"
+community: "Inspect Report Writer"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Inspect_Report_Writer
 ---
 
 # levels_
@@ -24,4 +24,4 @@ in [[json.h]] · [include/fieldgeom/core/json.h:48](vscode://file/C:/Users/3agam
 ## Connections
 - [[JsonWriter]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

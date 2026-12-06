@@ -17,8 +17,41 @@ tags:
 **Why:** The only shape that maps to a GPU, to NumPy and to a network request without copies
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.1 Results
-> The API is batch-first (arrays in, arrays out) because that is the only shape that maps to a GPU,
-> to NumPy and to a network request without copies or chatter.
+> ```cpp
+> namespace fg::eval {
+>
+> enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
+>
+> struct PatchId { std::uint64_t node; std::uint32_t face; std::uint32_t instance; };
+>
+> struct Sample {
+>   double value;         // field value in mm, negative inside
+>   double error_bound;   // >= 0, mm; meaning depends on status, below
+>   Vec3 gradient;        // gradient of the winning leaf, in world axes
+>   PatchId patch;        // the winning leaf and which of its faces
+>   Status status;
+> };
+>
+> struct Range { double lo, hi; };    // guaranteed: lo <= f(x) <= hi for every x in the box
+>
+> enum class Certify : std::uint8_t { None, Witness, Exact };
+> struct EvalOptions {
+>   bool gradient = true;
+>   Certify certify = Certify::Witness;
+>   double exact_tolerance_mm = 0.0;      // for Certify::Exact
+>   std::uint32_t exact_budget = 0;       // maximum branch-and-bound steps for Certify::Exact
+> };
+>
+> class Evaluator {
+>  public:
+>   virtual void eval(std::span<const Vec3> points, const EvalOptions&,
+>                     std::span<Sample> out) const = 0;
+>   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
+>   virtual ~Evaluator() = default;
+> };
+>
+> }  // namespace fg::eval
+> ```
 
 Open in VS Code: [docs/ARCHITECTURE.md:651](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:651)
 <!-- context:end -->

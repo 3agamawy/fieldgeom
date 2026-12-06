@@ -47,11 +47,11 @@ struct Diagnostic {
 - [[entity_type_1]] - `defines` [EXTRACTED]
 - [[error()]] - `references` [EXTRACTED]
 - [[first()]] - `references` [EXTRACTED]
-- [[line_3]] - `defines` [EXTRACTED]
-- [[message]] - `defines` [EXTRACTED]
+- [[line_5]] - `defines` [EXTRACTED]
+- [[message_1]] - `defines` [EXTRACTED]
 - [[severity_1]] - `defines` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
-- [[uint64_t_13]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint64_t_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Record

@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 36"
+community: "Community 106"
 location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_106
 ---
 
 # Reference
@@ -67,7 +67,7 @@ class Reference final : public Evaluator {
 - [[Program]] - `references` [EXTRACTED]
 - [[program_]] - `defines` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
+- [[shared_ptr]] - `references` [EXTRACTED]
 - [[threads_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_106

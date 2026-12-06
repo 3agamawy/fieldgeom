@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 121"
-location: "L719"
+community: "Community 43"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_43
 ---
 
 # .known()
@@ -14,23 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:719](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:719)
-
-```cpp
-  // Writes whether the thing is there at all, and says so.
-  bool known(bool there) {
-    flag(there);
-    return there;
-  }
-```
+`src/graph/shape.cpp` is not tracked by git, so nothing is copied from it.
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
-- [[dot-flag()_2]] - `calls` [EXTRACTED]
-- [[dot-solid()_1]] - `calls` [EXTRACTED]
-- [[dot-surface()_1]] - `calls` [EXTRACTED]
-- [[dot-vertex()_1]] - `calls` [EXTRACTED]
-- [[Dump]] - `method` [EXTRACTED]
+- [[dot-fail()_1]] - `calls` [EXTRACTED]
+- [[dot-node()]] - `calls` [EXTRACTED]
+- [[dot-param()]] - `calls` [EXTRACTED]
+- [[dot-read()]] - `calls` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
+- [[Reader_1]] - `method` [EXTRACTED]
+- [[initializer_list_1]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
+- [[string_view_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_43

@@ -14,20 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache
-> **7.4 Stock update and provenance (Phase 2)**
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.1 Interface
+> ```cpp
+> namespace fg::cache {
 >
-> Adding move `i` inserts one sweep leaf. Only cells that meet the leaf's bounds are touched: the
-> leaf's range over the cell decides whether it joins the cell's list, and the list is pruned again
-> because a new cut can make older ones irrelevant.
+> enum class CellClass : std::uint8_t { Inside, Outside, Boundary };
 >
-> `first_cut_move` is recorded at insertion time and cannot be derived later, because pruning drops
-> early moves that a later, deeper move has overtaken. Its meaning is conservative: the smallest move
-> index whose swept volume may reach material in the cell. The exact first-cut index at a point is a
-> query over the unpruned leaves near that point.
+> struct CellView {
+>   Box3 box;
+>   CellClass cls;
+>   eval::Range range;              // of the full field over the cell
+>   compile::ProgramRef pruned;     // the leaves, and inside face sets the faces, that matter here
+>   std::uint32_t first_cut_move;   // Phase 2: smallest move index that may have removed material here
+> };
 >
+> class SpatialIndex {
+>  public:
+>   virtual void build(const compile::Program&, const Box3& domain, const BuildPolicy&,
+>                      JobContext&) = 0;                                   // reports progress, can be cancelled
+>   virtual void insert(std::span<const std::uint32_t> new_leaves) = 0;    // incremental stock update
+>   virtual CellView locate(const Vec3& p) const = 0;
+>   virtual void visit(const Box3& region, CellVisitor&) const = 0;
+>   virtual CacheStats stats() const = 0;                                  // cells, bytes, depth
+>   virtual ~SpatialIndex() = default;
+> };
+>
+> }  // namespace fg::cache
+> ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:787](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:787)
+Open in VS Code: [docs/ARCHITECTURE.md:788](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:788)
 
 Groups it belongs to:
 

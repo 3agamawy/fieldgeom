@@ -67,6 +67,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:403](vscode://file/C:/
 - [[Vec3]] - `references` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

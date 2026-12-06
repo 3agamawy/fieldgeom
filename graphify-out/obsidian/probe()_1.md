@@ -27,7 +27,7 @@ eval::Sample probe(const compile::Program& program, const Vec3& p,
 ## Connections
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Sample_5]] - `references` [EXTRACTED]
+- [[Sample_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 - [[slice()]] - `calls` [EXTRACTED]

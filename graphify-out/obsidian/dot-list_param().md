@@ -23,11 +23,11 @@ in [[part21.cpp]] · [src/step/part21.cpp:221](vscode://file/C:/Users/3agamawy/f
 
 ## Connections
 - [[dot-interpret_header()]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
 - [[Record]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[size_t]] - `references` [EXTRACTED]
-- [[string_23]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
 - [[vector]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

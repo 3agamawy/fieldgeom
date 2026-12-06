@@ -29,12 +29,12 @@ struct Placed {
 
 ## Connections
 - [[Occurrence]] - `references` [EXTRACTED]
-- [[Transform]] - `references` [EXTRACTED]
+- [[Transform_1]] - `references` [EXTRACTED]
 - [[component_2]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[path_1]] - `defines` [EXTRACTED]
 - [[to_root]] - `defines` [EXTRACTED]
-- [[uint32_t]] - `references` [EXTRACTED]
+- [[uint32_t_1]] - `references` [EXTRACTED]
 - [[vector_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

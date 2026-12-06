@@ -23,7 +23,7 @@ constexpr double dot(Vec3 a, Vec3 b) { return a.x * b.x + a.y * b.y + a.z * b.z;
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[check()_1]] - `calls` [INFERRED]
+- [[check()]] - `calls` [INFERRED]
 - [[distance_to()]] - `calls` [INFERRED]
 - [[distance_to_segment()]] - `calls` [INFERRED]
 - [[inverse()]] - `calls` [EXTRACTED]

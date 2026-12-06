@@ -32,12 +32,12 @@ struct Damage {
 - [[code_5]] - `defines` [EXTRACTED]
 - [[data_1]] - `defines` [EXTRACTED]
 - [[id_11]] - `defines` [EXTRACTED]
-- [[line_4]] - `defines` [EXTRACTED]
+- [[line_6]] - `defines` [EXTRACTED]
 - [[name_22]] - `defines` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[remain]] - `defines` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
-- [[uint64_t_26]] - `references` [EXTRACTED]
-- [[vector_31]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[uint64_t_30]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Damage_Records

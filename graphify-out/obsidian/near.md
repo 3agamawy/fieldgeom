@@ -23,6 +23,6 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:44](vscode://file/C:/Users/3agamaw
 
 ## Connections
 - [[Scratch_2]] - `defines` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

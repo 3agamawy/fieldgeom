@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 50"
+community: "Community 0"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_0
 ---
 
 # .skip_section()
@@ -28,10 +28,10 @@ in [[part21.cpp]] · [src/step/part21.cpp:206](vscode://file/C:/Users/3agamawy/f
 - [[dot-expect_semicolon()]] - `calls` [EXTRACTED]
 - [[dot-read_word()]] - `calls` [EXTRACTED]
 - [[dot-run()]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
 - [[is_letter()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string_view_4]] - `references` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
+- [[uint32_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Step 1 Commands and Report"
+community: "Community 68"
 location: "L88"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Step_1_Commands_and_Report
+  - community/Community_68
 ---
 
 # Step 1 done: fg inspect, fg view and the engine API
@@ -66,4 +66,4 @@ Open in VS Code: [README.md:88](vscode://file/C:/Users/3agamawy/fieldgeom/README
 - [[reportsP1]] - `references` [EXTRACTED]
 - [[view()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Step_1_Commands_and_Report
+#graphify/concept #graphify/EXTRACTED #community/Community_68

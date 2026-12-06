@@ -42,8 +42,8 @@ Foot foot(Shape s, const Params& k, const IVec3& p) {
 ## Connections
 - [[Foot_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_9]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
+- [[Shape_10]] - `references` [EXTRACTED]
 - [[box_foot()]] - `calls` [EXTRACTED]
 - [[capsule_foot()]] - `calls` [EXTRACTED]
 - [[cone_foot()]] - `calls` [EXTRACTED]

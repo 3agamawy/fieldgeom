@@ -114,7 +114,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:474](vscode://file/C:/
 - [[prepare()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
-- [[ref()]] - `calls` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[ref()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

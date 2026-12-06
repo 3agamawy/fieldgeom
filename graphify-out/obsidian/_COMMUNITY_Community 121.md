@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 121
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,7 +20,7 @@ Where its members come from:
 - [[dot-first()]] - code - src/brep/face_set_build.cpp
 - [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
 - [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-known()]] - code - src/brep/face_set_build.cpp
+- [[dot-known()_1]] - code - src/brep/face_set_build.cpp
 - [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
 - [[dot-surface()_1]] - code - src/brep/face_set_build.cpp
 - [[dot-u32()]] - code - src/brep/face_set_build.cpp
@@ -34,6 +34,7 @@ Where its members come from:
 - [[hash_]] - code - src/brep/face_set_build.cpp
 - [[next_edge_]] - code - src/brep/face_set_build.cpp
 - [[next_vertex_]] - code - src/brep/face_set_build.cpp
+- [[uint8_t_2]] - code
 - [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -46,16 +47,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 154]]
 - 5 edges to [[_COMMUNITY_Community 167]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Topology Scratch State]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Topology Scratch State]]
 
 ## Top bridge nodes
-- [[Dump]] - degree 27, connects to 6 communities
-- [[dot-u8()]] - degree 9, connects to 2 communities
+- [[Dump]] - degree 27, connects to 5 communities
+- [[uint8_t_2]] - degree 4, connects to 2 communities
 - [[dot-edge()_2]] - degree 12, connects to 1 community
+- [[dot-u8()]] - degree 9, connects to 1 community
 - [[dot-solid()_1]] - degree 9, connects to 1 community
-- [[dot-surface()_1]] - degree 9, connects to 1 community

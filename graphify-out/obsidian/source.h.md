@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Community 141"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_17
 ---
 
 # source.h
@@ -115,8 +115,8 @@ Opening comment:
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[source.cpp]] - `imports` [EXTRACTED]
-- [[span_13]] - `imports` [EXTRACTED]
-- [[string_47]] - `imports` [EXTRACTED]
-- [[string_view_23]] - `imports` [EXTRACTED]
+- [[span_12]] - `imports` [EXTRACTED]
+- [[string_53]] - `imports` [EXTRACTED]
+- [[string_view_25]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_17

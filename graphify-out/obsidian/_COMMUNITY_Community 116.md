@@ -31,7 +31,7 @@ Where its members come from:
 - [[Sphere]] - code - include/fieldgeom/graph/graph.h
 - [[Sweep_1]] - code - include/fieldgeom/graph/graph.h
 - [[Torus]] - code - include/fieldgeom/graph/graph.h
-- [[Transform_1]] - code - include/fieldgeom/graph/graph.h
+- [[Transform]] - code - include/fieldgeom/graph/graph.h
 - [[Union]] - code - include/fieldgeom/graph/graph.h
 
 ## Live Query (requires Dataview plugin)
@@ -42,11 +42,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Kind_1]] - degree 25, connects to 5 communities
+- [[Kind_1]] - degree 23, connects to 2 communities

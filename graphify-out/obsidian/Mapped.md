@@ -32,7 +32,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `defines` [EXTRACTED]
 - [[Readerplacement_from_mapped_item()]] - `references` [EXTRACTED]
 - [[child_group]] - `defines` [EXTRACTED]
@@ -40,7 +40,7 @@ tags:
 - [[item]] - `defines` [EXTRACTED]
 - [[map_2]] - `defines` [EXTRACTED]
 - [[mapped_rep]] - `defines` [EXTRACTED]
-- [[origin_1]] - `defines` [EXTRACTED]
+- [[origin]] - `defines` [EXTRACTED]
 - [[parent_group]] - `defines` [EXTRACTED]
 - [[rep]] - `defines` [EXTRACTED]
 - [[uint32_t_15]] - `references` [EXTRACTED]

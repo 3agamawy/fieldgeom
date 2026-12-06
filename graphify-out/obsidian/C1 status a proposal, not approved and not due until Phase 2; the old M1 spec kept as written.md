@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "concept"
-community: "Community 51"
+community: "Community 46"
 location: "L3"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_46
 ---
 
 # C1 status: a proposal, not approved and not due until Phase 2; the old M1 spec kept as written
@@ -25,4 +25,4 @@ Open in VS Code: [docs/specs/C1.md:3](vscode://file/C:/Users/3agamawy/fieldgeom/
 - [[specsC1]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_51
+#graphify/concept #graphify/EXTRACTED #community/Community_46

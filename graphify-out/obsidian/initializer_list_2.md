@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 35"
+type: "code"
+community: "Community 71"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_71
 ---
 
 # initializer_list
@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[graph.h]] - `imports` [EXTRACTED]
-- [[primitive.cpp]] - `imports` [EXTRACTED]
+- [[Graphadd()]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_71

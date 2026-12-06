@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 90"
 location: "L367"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_74
+  - community/Community_90
 ---
 
 # range()
@@ -43,8 +43,8 @@ Interval range(Shape s, const Params& k, const IVec3& b) {
 - [[dot-invalid()]] - `calls` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_9]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
+- [[Shape_10]] - `references` [EXTRACTED]
 - [[box_value()]] - `calls` [INFERRED]
 - [[capsule_value()]] - `calls` [INFERRED]
 - [[cone_value()]] - `calls` [INFERRED]
@@ -54,4 +54,4 @@ Interval range(Shape s, const Params& k, const IVec3& b) {
 - [[sphere_value()]] - `calls` [INFERRED]
 - [[torus_value()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_74
+#graphify/code #graphify/INFERRED #community/Community_90

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Exchange-File Records"
+community: "Community 43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_43
 ---
 
 # string_view
@@ -17,8 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-enum_name()]] - `references` [EXTRACTED]
-- [[dot-string()]] - `references` [EXTRACTED]
-- [[dot-type_name()]] - `references` [EXTRACTED]
+- [[dot-Parser()]] - `references` [EXTRACTED]
+- [[dot-word()]] - `references` [EXTRACTED]
+- [[JsonValueget()]] - `references` [EXTRACTED]
+- [[Parser]] - `references` [EXTRACTED]
+- [[parse_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_43

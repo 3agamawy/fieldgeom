@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Python Tools and Fixtures"
+community: "Community 77"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Python_Tools_and_Fixtures
+  - community/Community_77
 ---
 
 # path
@@ -13,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:56)
+
+```cpp
+  std::vector<const fg::io::Occurrence*> path;
+```
 <!-- context:end -->
 
 ## Connections
-- [[read_file()_2]] - `references` [EXTRACTED]
+- [[RefPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Python_Tools_and_Fixtures
+#graphify/code #graphify/EXTRACTED #community/Community_77

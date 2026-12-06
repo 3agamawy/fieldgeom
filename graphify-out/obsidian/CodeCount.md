@@ -30,8 +30,8 @@ tags:
 - [[Diagnosticsby_code()]] - `references` [EXTRACTED]
 - [[code_2]] - `defines` [EXTRACTED]
 - [[kept]] - `defines` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
 - [[total_1]] - `defines` [EXTRACTED]
-- [[uint64_t_13]] - `references` [EXTRACTED]
+- [[uint64_t_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

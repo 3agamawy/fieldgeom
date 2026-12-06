@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 7"
+community: "Community 5"
 location: "L1133"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_5
 ---
 
 # Saye 2015: High-Order Quadrature for Implicitly Defined Surfaces and Volumes
@@ -40,4 +40,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1133](vscode://file/C:/Users/3agamaw
 - [[Reference documents and reading rules (brief section 11)]] - `cites` [EXTRACTED]
 - [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_7
+#graphify/paper #graphify/EXTRACTED #community/Community_5

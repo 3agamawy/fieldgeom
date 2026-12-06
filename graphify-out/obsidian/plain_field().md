@@ -55,9 +55,9 @@ inline double plain_field(const Graph& g, NodeId id, Vec3 p, double scale = 1.0)
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [INFERRED]
-- [[TEST()_2]] - `calls` [INFERRED]
-- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_5]] - `calls` [INFERRED]
+- [[TEST()_3]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[changes_sign_near()]] - `calls` [EXTRACTED]
 - [[frame_of()]] - `calls` [EXTRACTED]
@@ -68,5 +68,6 @@ inline double plain_field(const Graph& g, NodeId id, Vec3 p, double scale = 1.0)
 - [[plain_value()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `calls` [EXTRACTED]
+- [[to_local]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

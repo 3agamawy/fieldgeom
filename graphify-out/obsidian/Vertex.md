@@ -29,7 +29,7 @@ struct Vertex {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
-- [[point_2]] - `defines` [EXTRACTED]
-- [[source_8]] - `defines` [EXTRACTED]
+- [[point_3]] - `defines` [EXTRACTED]
+- [[source_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

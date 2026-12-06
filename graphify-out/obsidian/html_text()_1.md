@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Step 1 Commands and Report"
+community: "Community 68"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Step_1_Commands_and_Report
+  - community/Community_68
 ---
 
 # html_text()
@@ -40,7 +40,7 @@ std::string html_text(std::string_view s) {
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[index_page()]] - `calls` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
+- [[string_view_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Step_1_Commands_and_Report
+#graphify/code #graphify/EXTRACTED #community/Community_68

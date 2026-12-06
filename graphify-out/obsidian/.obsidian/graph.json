@@ -64,13 +64,6 @@
       }
     },
     {
-      "query": "tag:#community/Core_Headers_and_Tests",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
       "query": "tag:#community/Fixture_Solid_Builders",
       "color": {
         "a": 1,
@@ -239,20 +232,6 @@
       }
     },
     {
-      "query": "tag:#community/Step_1_Commands_and_Report",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/View_Index_Entries",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
       "query": "tag:#community/Expected_Part_Data",
       "color": {
         "a": 1,
@@ -358,31 +337,10 @@
       }
     },
     {
-      "query": "tag:#community/Expected_Solid_Data",
-      "color": {
-        "a": 1,
-        "rgb": 11565729
-      }
-    },
-    {
       "query": "tag:#community/Census_State",
       "color": {
         "a": 1,
         "rgb": 10253663
-      }
-    },
-    {
-      "query": "tag:#community/Units_Context",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
-      "query": "tag:#community/Placement_Result",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
       }
     },
     {

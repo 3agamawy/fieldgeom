@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 2"
+community: "Community 33"
 location: "L326"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_33
 ---
 
 # In-trim test: is a surface point inside the face? Three-valued, decided along the surface's coordinate curves
@@ -29,7 +29,7 @@ tags:
 > |---|---|---|
 > | Plane | a straight ray in the plane | an odd number of crossings means inside |
 > | Cylinder, cone | the straight line of the surface through the point (away from the apex for a cone) | an odd number of crossings means inside, because the face is bounded and the line is not |
-> | Sphere | a great circle through the point. There is no far end to count from | STEP orients every edge so that the face lies on its left. If the path leaves the face at its first crossing, the point is inside. If the circle does not meet the boundary, another great circle through the point is used, chosen to pass through a known boundary point |
+> | Sphere | an arc of a great circle from the point to a place whose side is known. There is no far end to count from | the known places are found once, when the solid is prepared. An odd number of crossings on the way means the point is on the other side from the known place (as built in step 2; the first design read the side off the direction of the first edge crossed) |
 > | Torus (P2: faces bounded by the torus's own coordinate circles) | none needed | the face is a rectangle in the torus's two angles, so the test is two interval checks |
 >
 > The classic failure of such tests is a path that passes through a vertex or runs along an edge.
@@ -58,6 +58,16 @@ tags:
 > and ellipses. On tori, faces bounded by the torus's own coordinate circles, which is the usual
 > fillet patch. Anything else is not guessed at. The face becomes bound-only and is listed.
 >
+> **A cone face that holds its apex with nothing there.** Some exporters write the side of a cone
+> with the base circle as its only boundary: the face runs to the tip, and no vertex or edge marks
+> it. Plane, cylinder and cone faces otherwise stay within the hull of their edges, and this is the
+> one exception. At the apex every straight line of the cone starts, so the in-trim test follows one
+> of three fixed ones and takes the first that can be decided. The face's box takes in the apex
+> unless that test says for certain that the
+> apex is outside, and the box that `fg inspect` reports adds the apex when the face's loops go
+> around the axis an odd number of times. The check against real files found this case (fixture
+> `cone_bare_apex.stp`).
+>
 
 Open in VS Code: [docs/ARCHITECTURE.md:326](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:326)
 <!-- context:end -->
@@ -72,4 +82,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:326](vscode://file/C:/Users/3agamawy/fiel
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 - [[Why small errors in the in-trim test are harmless delta is added to the error bound]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_33

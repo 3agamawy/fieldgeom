@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 169"
-location: "L42"
+community: "Community 151"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_151
 ---
 
 # point
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:42)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:69)
 
 ```cpp
-  Vec3 point;
+  Interval distance;       // contains the distance from p to the stretch
+  IVec3 point;             // contains a point of the stretch no farther from p than distance.hi()
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PVertex]] - `defines` [EXTRACTED]
+- [[Nearest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_151

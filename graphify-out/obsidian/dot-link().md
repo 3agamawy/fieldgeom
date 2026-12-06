@@ -23,7 +23,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:218](vscode://file/C:/Users/3agamawy/f
 
 ## Connections
 - [[dot-run()]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

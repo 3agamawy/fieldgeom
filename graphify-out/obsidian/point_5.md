@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 170"
-location: "L67"
+community: "Community 16"
+location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_16
 ---
 
 # point
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:67)
+in [[brep_support.h]] · [tests/brep_support.h:246](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:246)
 
 ```cpp
   Vec3 point;
@@ -22,6 +22,6 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:67](vscode://file/C:/Users/3
 <!-- context:end -->
 
 ## Connections
-- [[KnownPoint]] - `defines` [EXTRACTED]
+- [[FacePoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_16

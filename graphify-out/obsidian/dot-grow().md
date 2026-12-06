@@ -56,6 +56,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:441](vscode://file/C:/
 - [[dot-grow()]] - `calls` [EXTRACTED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

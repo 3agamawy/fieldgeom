@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 9
 ---
 
 # Community 112
 
-**Members:** 16 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc]] - code - include/fieldgeom/brep/tessellate.h
-- [[Frame3]] - code - include/fieldgeom/core/vec.h
-- [[a]] - code - include/fieldgeom/brep/tessellate.h
-- [[b]] - code - include/fieldgeom/brep/tessellate.h
-- [[compose()]] - code - include/fieldgeom/core/vec.h
-- [[frame_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[origin]] - code - include/fieldgeom/core/vec.h
-- [[rotate()]] - code - include/fieldgeom/core/vec.h
-- [[t0_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[t1_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[to_local()]] - code - include/fieldgeom/core/vec.h
-- [[to_world()]] - code - include/fieldgeom/core/vec.h
-- [[turn()]] - code - src/brep/face_set_data.h
-- [[x]] - code - include/fieldgeom/core/vec.h
-- [[y]] - code - include/fieldgeom/core/vec.h
-- [[z]] - code - include/fieldgeom/core/vec.h
+- [[IsWhatInspectPrints]] - code
+- [[TEST_P()]] - code - tests/report_test.cpp
+- [[model_names()]] - code - tests/report_test.cpp
+- [[path_3]] - code
+- [[read_file()]] - code - tests/report_test.cpp
+- [[read_model()]] - code - tests/report_test.cpp
+- [[string_7]] - code
+- [[update_wanted()]] - code - tests/report_test.cpp
+- [[vector_8]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,29 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 99]]
-- 6 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 111]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Assembly Reader]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Core Unit Tests]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
+- 5 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Python Tools and Fixtures]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Fuzz Test]]
 
 ## Top bridge nodes
-- [[Frame3]] - degree 37, connects to 17 communities
-- [[compose()]] - degree 8, connects to 4 communities
-- [[rotate()]] - degree 7, connects to 4 communities
-- [[to_local()]] - degree 4, connects to 2 communities
-- [[to_world()]] - degree 4, connects to 2 communities
+- [[TEST_P()]] - degree 7, connects to 3 communities
+- [[read_model()]] - degree 6, connects to 3 communities
+- [[model_names()]] - degree 4, connects to 2 communities
+- [[read_file()]] - degree 5, connects to 1 community
+- [[update_wanted()]] - degree 2, connects to 1 community

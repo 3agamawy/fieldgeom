@@ -28,12 +28,12 @@ struct XFace {
 ## Connections
 - [[XLoop]] - `references` [EXTRACTED]
 - [[XPart]] - `references` [EXTRACTED]
-- [[id_10]] - `defines` [EXTRACTED]
+- [[id_9]] - `defines` [EXTRACTED]
 - [[loops_2]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_1]] - `defines` [EXTRACTED]
-- [[surface_8]] - `defines` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[surface_9]] - `defines` [EXTRACTED]
+- [[uint64_t_27]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

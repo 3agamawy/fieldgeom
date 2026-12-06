@@ -28,7 +28,6 @@ constexpr Vec3 cross(Vec3 a, Vec3 b) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[make_frame()_1]] - `calls` [INFERRED]
-- [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_99

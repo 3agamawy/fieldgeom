@@ -52,6 +52,6 @@ void write_diagnostics(JsonWriter& j, const Diagnostics& d) {
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_json()]] - `calls` [EXTRACTED]
-- [[to_string()_1]] - `calls` [INFERRED]
+- [[to_string()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Inspect_Report_Writer

@@ -52,7 +52,7 @@ struct FaceSet::Data {
 - [[order]] - `defines` [EXTRACTED]
 - [[reach_1]] - `defines` [EXTRACTED]
 - [[slack]] - `defines` [EXTRACTED]
-- [[uint32_t_12]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
 - [[vector_13]] - `references` [EXTRACTED]
 - [[vertices]] - `defines` [EXTRACTED]
 

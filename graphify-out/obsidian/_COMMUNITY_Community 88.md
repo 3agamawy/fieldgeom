@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 88
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-text()_1]] - code - src/step/reader_impl.h
-- [[dot-unit_factor()]] - code - src/step/reader_impl.h
+- [[dot-cancelled()_3]] - code - src/core/job.cpp
+- [[dot-report()_3]] - code - src/core/job.cpp
+- [[NullJobContext]] - code - src/core/job.cpp
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - rationale - CMakeLists.txt
-- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
-- [[Readerunit_factor()]] - code - src/step/reader_units.cpp
+- [[job.cpp]] - code - src/core/job.cpp
 - [[lower()]] - code - src/step/reader_units.cpp
+- [[null_job_context()]] - code - src/core/job.cpp
 - [[reader_units.cpp]] - code - src/step/reader_units.cpp
 - [[si_exponent()]] - code - src/step/reader_units.cpp
-- [[string_40]] - code
-- [[string_41]] - code
-- [[string_view_21]] - code
+- [[string_48]] - code
+- [[string_view_22]] - code
+- [[string_view_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,30 +35,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Geometry Reader]]
-- 6 edges to [[_COMMUNITY_Reader Core]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Assembly Reader]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Inspect Report Writer]]
-- 2 edges to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 7 edges to [[_COMMUNITY_Geometry Reader]]
+- 3 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 2 edges to [[_COMMUNITY_Job Context]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Surface and Curve Kinds]]
 - 1 edge to [[_COMMUNITY_Edge Tessellation]]
 - 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Job Context]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 23, connects to 17 communities
-- [[Readerproduct_name()]] - degree 8, connects to 4 communities
 - [[reader_units.cpp]] - degree 8, connects to 4 communities
-- [[Readerunit_factor()]] - degree 19, connects to 3 communities
-- [[dot-text()_1]] - degree 6, connects to 2 communities
+- [[NullJobContext]] - degree 4, connects to 1 community
+- [[lower()]] - degree 4, connects to 1 community
+- [[job.cpp]] - degree 4, connects to 1 community

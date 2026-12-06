@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 50"
+community: "Community 0"
 location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_0
 ---
 
 # .resync()
@@ -32,9 +32,9 @@ in [[part21.cpp]] · [src/step/part21.cpp:209](vscode://file/C:/Users/3agamawy/f
 - [[dot-skip_comment()]] - `calls` [EXTRACTED]
 - [[dot-skip_space()]] - `calls` [EXTRACTED]
 - [[Mode]] - `references` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
 - [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - `implements` [INFERRED]
 - [[is_letter()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_0

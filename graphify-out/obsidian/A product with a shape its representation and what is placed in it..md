@@ -22,6 +22,6 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `rationale_for` [EXTRACTED]
+- [[Shape_2]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Community_61

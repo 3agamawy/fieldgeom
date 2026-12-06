@@ -1,11 +1,11 @@
 ---
 source_file: "docs/reports/P1.md"
 type: "document"
-community: "Step 1 Commands and Report"
+community: "Community 68"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Step_1_Commands_and_Report
+  - community/Community_68
 ---
 
 # reports/P1.md
@@ -101,4 +101,4 @@ whole program (best of 5) and 24.1 MB peak memory.
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - `references` [EXTRACTED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Step_1_Commands_and_Report
+#graphify/document #graphify/EXTRACTED #community/Community_68

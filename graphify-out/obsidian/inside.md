@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 170"
-location: "L68"
+community: "Community 93"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_93
 ---
 
 # inside
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:68)
+in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:18](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:18)
 
 ```cpp
-  bool inside = false;
+  DistanceKind inside = DistanceKind::Exact;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[KnownPoint]] - `defines` [EXTRACTED]
+- [[DistanceClass]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_93

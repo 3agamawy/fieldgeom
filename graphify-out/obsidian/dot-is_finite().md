@@ -27,7 +27,9 @@ tags:
 ## Connections
 - [[dot-world_box()]] - `calls` [INFERRED]
 - [[Box3]] - `method` [EXTRACTED]
+- [[digest_of()]] - `calls` [INFERRED]
 - [[edge_box()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
+- [[probe_model()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_134

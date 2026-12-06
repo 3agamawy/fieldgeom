@@ -18,7 +18,7 @@ tags:
 > - The CUDA backend must return results within the stated bound of the reference's. The same test
 >   suites run against both backends through this interface.
 
-Open in VS Code: [docs/ARCHITECTURE.md:966](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:966)
+Open in VS Code: [docs/ARCHITECTURE.md:1011](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1011)
 <!-- context:end -->
 
 ## Connections

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/bench_harness_test.cpp"
 type: "code"
-community: "Community 69"
-location: "L160"
+community: "Community 57"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_57
 ---
 
 # TEST()
@@ -14,44 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160)
+in [[bench_harness_test.cpp]] · [tests/bench_harness_test.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:17)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`SolidLeaf.AloneItAnswersAsItsFaceSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160): ------------------------------------------------------------------------------- alone A graph that is one imported solid gives the face set's own answer, with its status.
-- [`SolidLeaf.PlacedAndScaledItAnswersLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:204): ------------------------------------------------------------------------------ placed Turned, moved and scaled, the solid answers in world coordinates like its twin.
-- [`SolidLeaf.AShearedPlacementIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:268): A placement that is not a rotation with a uniform scale is refused, as for a primitive.
-- [`SolidLeaf.InsideBooleansItBehavesLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:283): ------------------------------------------------------------------------- in Booleans The imported box with a hole drilled by a primitive cylinder and a primitive ball added at a corner: the solid takes part in min, max and the witness check like any other leaf.
-- [`SolidLeaf.ASolidUsedTwiceIsSharedAndKeepsItsPlacements`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:330): One solid used twice is one resource, two leaves and two placements.
-- [`SolidLeaf.CompileSaysWhatIsWrongWithAResource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:357): ------------------------------------------------------------------- what is refused
-- [`SolidLeaf.ASolidThatIsNotExactMustSaySo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:383): A node may not claim more than its solid can give: "exact" needs every face evaluated and a closed shell. Stated as not exact, the same solid compiles and never certifies a wrong answer.
-- [`SolidLeaf.AnOpenOrUnboundedSolidPromisesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:438): An open shell and a solid with a face that has no box compile when they say what they are, and then promise nothing anywhere.
+- [`BenchHarness.RunsSelectedBenchmarksAndKeepsTheirReports`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:17)
+- [`BenchHarness.AcceptsAStatedReasonForHavingNoAccuracy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:46)
+- [`BenchHarness.RejectsABenchmarkThatSaysNothingAboutAccuracy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:56)
+- [`BenchHarness.DocumentIsDeterministicAndEscapesText`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:63)
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_1]] - `calls` [INFERRED]
-- [[AShearedPlacementIsRefused]] - `references` [EXTRACTED]
-- [[ASolidThatIsNotExactMustSaySo]] - `references` [EXTRACTED]
-- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - `references` [EXTRACTED]
-- [[AloneItAnswersAsItsFaceSet]] - `references` [EXTRACTED]
-- [[AnOpenOrUnboundedSolidPromisesNothing]] - `references` [EXTRACTED]
-- [[CompileSaysWhatIsWrongWithAResource]] - `references` [EXTRACTED]
-- [[InsideBooleansItBehavesLikeItsTwin]] - `references` [EXTRACTED]
-- [[PlacedAndScaledItAnswersLikeItsTwin]] - `references` [EXTRACTED]
-- [[SolidLeaf]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[both()_1]] - `calls` [EXTRACTED]
-- [[compare()]] - `calls` [EXTRACTED]
-- [[cylinder_at()]] - `calls` [INFERRED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[load()_1]] - `calls` [EXTRACTED]
-- [[moved()]] - `calls` [INFERRED]
-- [[only()]] - `calls` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
-- [[placed()]] - `calls` [EXTRACTED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[solid_points()]] - `calls` [INFERRED]
+- [[AcceptsAStatedReasonForHavingNoAccuracy]] - `references` [EXTRACTED]
+- [[BenchHarness]] - `references` [EXTRACTED]
+- [[DocumentIsDeterministicAndEscapesText]] - `references` [EXTRACTED]
+- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - `references` [EXTRACTED]
+- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - `references` [EXTRACTED]
+- [[bench_harness_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_57

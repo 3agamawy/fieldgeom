@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/model.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Surface and Curve Kinds"
-location: "L5"
+community: "Community 62"
+location: "L16"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Surface_and_Curve_Kinds
+  - graphify/INFERRED
+  - community/Community_62
 ---
 
 # to_string()
@@ -14,29 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[model.cpp]] · [src/brep/model.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:5)
+in [[engine.cpp]] · [src/api/engine.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:16)
 
 ```cpp
-const char* to_string(SurfaceKind k) noexcept {
-  switch (k) {
-    case SurfaceKind::Plane:
-      return "plane";
-    case SurfaceKind::Cylinder:
-      return "cylinder";
-    case SurfaceKind::Cone:
-      return "cone";
-    case SurfaceKind::Sphere:
-      return "sphere";
-    case SurfaceKind::Torus:
-      return "torus";
-    case SurfaceKind::BSpline:
-      return "b_spline";
-    case SurfaceKind::Revolution:
-      return "revolution";
-    case SurfaceKind::Extrusion:
-      return "extrusion";
-    case SurfaceKind::Unsupported:
-      return "unsupported";
+const char* to_string(JobState s) noexcept {
+  switch (s) {
+    case JobState::Queued:
+      return "queued";
+    case JobState::Running:
+      return "running";
+    case JobState::Succeeded:
+      return "succeeded";
+    case JobState::Failed:
+      return "failed";
+    case JobState::Cancelled:
+      return "cancelled";
   }
   return "unknown";
 }
@@ -44,8 +36,13 @@ const char* to_string(SurfaceKind k) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[CurveKind]] - `references` [EXTRACTED]
-- [[SurfaceKind]] - `references` [EXTRACTED]
-- [[model.cpp]] - `contains` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[JobState]] - `references` [EXTRACTED]
+- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [INFERRED]
+- [[compare()]] - `calls` [INFERRED]
+- [[engine.cpp]] - `contains` [EXTRACTED]
+- [[probe()]] - `calls` [INFERRED]
+- [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds
+#graphify/code #graphify/INFERRED #community/Community_62

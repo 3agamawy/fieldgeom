@@ -25,7 +25,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:219](vscode://file/C:/Users/3agamawy/f
 - [[dot-list_param()]] - `calls` [EXTRACTED]
 - [[dot-run()]] - `calls` [EXTRACTED]
 - [[dot-string_param()]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

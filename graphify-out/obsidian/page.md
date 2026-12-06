@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "View Index Entries"
+community: "Community 68"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Index_Entries
+  - community/Community_68
 ---
 
 # page
@@ -25,4 +25,4 @@ in [[cli.cpp]] · [apps/fg/cli.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom
 ## Connections
 - [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Index_Entries
+#graphify/code #graphify/EXTRACTED #community/Community_68

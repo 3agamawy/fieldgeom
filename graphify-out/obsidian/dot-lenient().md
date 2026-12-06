@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 46"
+community: "Community 0"
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_0
 ---
 
 # .lenient()
@@ -30,8 +30,8 @@ in [[part21.cpp]] · [src/step/part21.cpp:176](vscode://file/C:/Users/3agamawy/f
 - [[dot-parse_string()]] - `calls` [EXTRACTED]
 - [[dot-read_keyword()]] - `calls` [EXTRACTED]
 - [[dot-run()]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
-- [[string_23]] - `references` [EXTRACTED]
-- [[string_view_4]] - `references` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_0

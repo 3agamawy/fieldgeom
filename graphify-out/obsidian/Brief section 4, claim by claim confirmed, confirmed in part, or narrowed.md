@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 2"
+community: "Community 7"
 location: "L1333"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_7
 ---
 
 # Brief section 4, claim by claim: confirmed, confirmed in part, or narrowed
@@ -44,4 +44,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1333](vscode://file/C:/Users/3agamaw
 - [[Literature context, as verified against the papers (brief section 4)]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_7

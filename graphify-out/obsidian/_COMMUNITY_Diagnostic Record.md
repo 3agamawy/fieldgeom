@@ -22,10 +22,10 @@ Where its members come from:
 - [[effect]] - code - include/fieldgeom/core/diagnostic.h
 - [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[line_3]] - code - include/fieldgeom/core/diagnostic.h
-- [[message]] - code - include/fieldgeom/core/diagnostic.h
+- [[line_5]] - code - include/fieldgeom/core/diagnostic.h
+- [[message_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint32_t_31]] - code
+- [[uint32_t_34]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,13 +36,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 3 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 71]]
 - 2 edges to [[_COMMUNITY_Diagnostic Severity]]
 - 2 edges to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 165]]
-- 1 edge to [[_COMMUNITY_Core Headers and Tests]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
 
 ## Top bridge nodes
 - [[Diagnostic]] - degree 23, connects to 8 communities

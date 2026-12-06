@@ -24,7 +24,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:664](vscode://file/C:/
 ## Connections
 - [[dot-edge()_2]] - `calls` [EXTRACTED]
 - [[dot-first()]] - `calls` [EXTRACTED]
-- [[dot-known()]] - `calls` [EXTRACTED]
+- [[dot-known()_1]] - `calls` [EXTRACTED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
 - [[dot-surface()_1]] - `calls` [EXTRACTED]
 - [[dot-u8()]] - `calls` [EXTRACTED]

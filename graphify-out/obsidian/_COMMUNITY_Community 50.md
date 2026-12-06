@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 50
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-at_end()]] - code - src/step/part21.cpp
-- [[dot-bump()]] - code - src/step/part21.cpp
-- [[dot-cur()]] - code - src/step/part21.cpp
-- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-fail_eof()]] - code - src/step/part21.cpp
-- [[dot-fail_expected()]] - code - src/step/part21.cpp
-- [[dot-parse_data_section()]] - code - src/step/part21.cpp
-- [[dot-parse_header()]] - code - src/step/part21.cpp
-- [[dot-parse_instance()]] - code - src/step/part21.cpp
-- [[dot-parse_list_body()]] - code - src/step/part21.cpp
-- [[dot-parse_record()]] - code - src/step/part21.cpp
-- [[dot-read_word()]] - code - src/step/part21.cpp
-- [[dot-report_failure()]] - code - src/step/part21.cpp
-- [[dot-resync()]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-shown()]] - code - src/step/part21.cpp
-- [[dot-skip_comment()]] - code - src/step/part21.cpp
-- [[dot-skip_section()]] - code - src/step/part21.cpp
-- [[dot-skip_signature()]] - code - src/step/part21.cpp
-- [[dot-skip_space()]] - code - src/step/part21.cpp
-- [[uint32_t_23]] - code
+- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - code
+- [[ANumberReadsBackToTheSameBits]] - code
+- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - code
+- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - code
+- [[JsonReader]] - code
+- [[ReadsEveryKindOfValue]] - code
+- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
+- [[Scalar]] - code - include/fieldgeom/graph/graph.h
+- [[Shape_12]] - code
+- [[TEST()_12]] - code - tests/shape_test.cpp
+- [[TextReadsBackAsItWasWritten]] - code
+- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
+- [[TheStoredFilesAreTheShapesBuiltInCode]] - code
+- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
+- [[WhatIsNotJsonIsRefusedWithThePlace]] - code
+- [[block_with_hole()_1]] - code - tests/shape_test.cpp
+- [[edited()]] - code - tests/shape_test.cpp
+- [[one_of_everything()]] - code - tests/shape_test.cpp
+- [[stored()]] - code - tests/shape_test.cpp
+- [[string_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,14 +43,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 61 edges to [[_COMMUNITY_Community 46]]
-- 34 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 145]]
-- 4 edges to [[_COMMUNITY_Exchange-File Records]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Fuzz Test]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[dot-run()]] - degree 20, connects to 3 communities
-- [[dot-read_word()]] - degree 12, connects to 3 communities
-- [[dot-skip_section()]] - degree 11, connects to 3 communities
-- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities
-- [[dot-fail_eof()]] - degree 10, connects to 3 communities
+- [[Scalar]] - degree 8, connects to 4 communities
+- [[TEST()_12]] - degree 22, connects to 3 communities
+- [[block_with_hole()_1]] - degree 6, connects to 2 communities
+- [[one_of_everything()]] - degree 5, connects to 2 communities
+- [[edited()]] - degree 4, connects to 1 community

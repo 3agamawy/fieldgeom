@@ -24,9 +24,8 @@ inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [INFERRED]
 - [[brute_nearest()]] - `calls` [INFERRED]
-- [[changes_sign_near()]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [EXTRACTED]
 - [[ends_of()]] - `calls` [INFERRED]
 - [[evaluate_with()]] - `calls` [INFERRED]
@@ -40,6 +39,5 @@ inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 - [[random_direction()]] - `calls` [INFERRED]
 - [[sqr_norm()]] - `calls` [EXTRACTED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[surface_cloud()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_83

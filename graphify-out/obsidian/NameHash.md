@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 145"
+community: "Community 0"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_0
 ---
 
 # NameHash
@@ -28,7 +28,7 @@ struct NameHash {
 
 ## Connections
 - [[dot-operator()()]] - `method` [EXTRACTED]
-- [[Parser]] - `references` [EXTRACTED]
+- [[Parser_1]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 7"
+community: "CAM, CMM and Queries"
 location: "L1301"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/CAM_CMM_and_Queries
 ---
 
 # Mass properties as enclosures computed from ranges
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | Engagement | volume enclosure and the engaged region of the tool surface | interval subdivision of space and of the tool surface (the surface map because force models consume it, Bank 2026) | C3 |
 
-Open in VS Code: [docs/ARCHITECTURE.md:946](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:946)
+Open in VS Code: [docs/ARCHITECTURE.md:991](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:991)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:946](vscode://file/C:/Users/3agamawy/fiel
 - [[Ranges (section 6.3) the leaf's own range intersected with the centre value plus or minus the rate bound]] - `references` [EXTRACTED]
 - [[Saye 2015 High-Order Quadrature for Implicitly Defined Surfaces and Volumes]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_7
+#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries

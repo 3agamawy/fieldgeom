@@ -25,7 +25,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1517](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[compose()_1]] - `calls` [EXTRACTED]
+- [[compose()]] - `calls` [EXTRACTED]
 - [[expand()]] - `calls` [EXTRACTED]
 - [[write_assembly()_1]] - `contains` [EXTRACTED]
 

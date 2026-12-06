@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 99"
+community: "Community 110"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_110
 ---
 
 # check_shell()
@@ -107,9 +107,9 @@ ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Shell]] - `references` [EXTRACTED]
 - [[ShellCheck]] - `references` [EXTRACTED]
-- [[check()_1]] - `calls` [EXTRACTED]
+- [[check()]] - `calls` [EXTRACTED]
 - [[check.cpp]] - `contains` [EXTRACTED]
-- [[ref()_1]] - `calls` [EXTRACTED]
+- [[ref()]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_110

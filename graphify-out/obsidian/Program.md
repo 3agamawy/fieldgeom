@@ -44,7 +44,7 @@ struct Program {
 - [[RefPart]] - `references` [EXTRACTED]
 - [[Reference]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
-- [[bounds_1]] - `defines` [EXTRACTED]
+- [[bounds]] - `defines` [EXTRACTED]
 - [[build()]] - `references` [EXTRACTED]
 - [[closest_point()]] - `references` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
@@ -61,10 +61,10 @@ struct Program {
 - [[program.h]] - `contains` [EXTRACTED]
 - [[root_class]] - `defines` [EXTRACTED]
 - [[run()_3]] - `references` [EXTRACTED]
-- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[shared_ptr_8]] - `references` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[tape]] - `defines` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_36

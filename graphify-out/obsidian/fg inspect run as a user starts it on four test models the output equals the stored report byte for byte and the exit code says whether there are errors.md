@@ -17,7 +17,7 @@ tags:
 From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:47)
 
 ```cmake
-  target_sources(fg_tests PRIVATE bench_harness_test.cpp)
+if(TARGET fg_bench_harness)
 ```
 
 Groups it belongs to:

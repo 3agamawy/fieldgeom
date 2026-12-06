@@ -27,8 +27,8 @@ Where its members come from:
 - [[many_instances()]] - code - tests/part21_test.cpp
 - [[polls_]] - code - tests/part21_test.cpp
 - [[stages]] - code - tests/part21_test.cpp
-- [[string_21]] - code
-- [[vector_31]] - code
+- [[string_25]] - code
+- [[vector_32]] - code
 - [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)

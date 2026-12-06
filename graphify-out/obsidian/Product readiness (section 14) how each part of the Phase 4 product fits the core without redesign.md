@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "CAM, CMM and Queries"
 location: "L1271"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/CAM_CMM_and_Queries
 ---
 
 # Product readiness (section 14): how each part of the Phase 4 product fits the core without redesign
@@ -14,11 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.5 Where the GPU runs for customers (not decided)
-> What is not known: how many customers one hosted GPU can serve, because no job has been timed yet.
-> P3 and P4 produce the measurements that turn the hourly prices into a cost per customer.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
+>
+> How each part of the Phase 4 product fits the core above without redesign. Interfaces only. Nothing
+> here is built before its phase. The breakdown of Phase 4 and the hooks each earlier phase must
+> leave are in `docs/PRODUCT_ROADMAP.md`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1272](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1272)
+Open in VS Code: [docs/ARCHITECTURE.md:1333](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1333)
 <!-- context:end -->
 
 ## Connections
@@ -36,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1272](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/CAM_CMM_and_Queries

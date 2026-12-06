@@ -23,7 +23,7 @@ Where its members come from:
 - [[dot-contains()_2]] - code - include/fieldgeom/core/interval.h
 - [[ExchangeFileLayer]] - code
 - [[RealFiles]] - code
-- [[TEST()]] - code - tests/real_files_test.cpp
+- [[TEST()_1]] - code - tests/real_files_test.cpp
 - [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
 - [[WholeImport]] - code
 - [[path_2]] - code
@@ -44,7 +44,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[TEST()]] - degree 8, connects to 2 communities
+- [[TEST()_1]] - degree 8, connects to 2 communities
 - [[dot-contains()_1]] - degree 3, connects to 2 communities
 - [[sample_files()]] - degree 4, connects to 1 community
 - [[dot-contains()_2]] - degree 3, connects to 1 community

@@ -25,6 +25,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:110](vscode://file/C:/Users/3agamawy/f
 - [[dot-resync()]] - `references` [EXTRACTED]
 - [[Data]] - `case_of` [EXTRACTED]
 - [[Header_1]] - `case_of` [EXTRACTED]
-- [[Parser]] - `contains` [EXTRACTED]
+- [[Parser_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

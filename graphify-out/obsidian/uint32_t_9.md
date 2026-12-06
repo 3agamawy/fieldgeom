@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 154"
+community: "B-rep Topology Types"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/B-rep_Topology_Types
 ---
 
 # uint32_t
@@ -17,17 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_1]] - `references` [EXTRACTED]
-- [[dot-edge()_2]] - `references` [EXTRACTED]
-- [[dot-first()]] - `references` [EXTRACTED]
-- [[dot-grow()]] - `references` [EXTRACTED]
-- [[dot-read_loops()]] - `references` [EXTRACTED]
-- [[dot-run()_2]] - `references` [EXTRACTED]
-- [[dot-surface()_1]] - `references` [EXTRACTED]
-- [[dot-u32()]] - `references` [EXTRACTED]
-- [[dot-vertex()_1]] - `references` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
-- [[Dump]] - `references` [EXTRACTED]
-- [[FaceSetbuild()]] - `references` [EXTRACTED]
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[CoEdge]] - `references` [EXTRACTED]
+- [[Curve]] - `references` [EXTRACTED]
+- [[Edge]] - `references` [EXTRACTED]
+- [[Face]] - `references` [EXTRACTED]
+- [[Loop]] - `references` [EXTRACTED]
+- [[Shell]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

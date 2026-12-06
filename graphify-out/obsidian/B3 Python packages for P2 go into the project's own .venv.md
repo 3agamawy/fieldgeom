@@ -15,11 +15,13 @@ tags:
 ## Context
 
 > [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › B. Needed before a later item can start
+> - Yes: installed when P3 is done. No answer: I stop after P3 and ask.
+>
 > **B3. Python packages for P2.** nanobind, NumPy and pytest go into the project's own `.venv`, as
 > `ENVIRONMENT.md` has said since the first gate. Nothing system-wide. I will do this at the start of
 > the bindings work unless you object.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:83](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:83)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:95](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:95)
 <!-- context:end -->
 
 ## Connections

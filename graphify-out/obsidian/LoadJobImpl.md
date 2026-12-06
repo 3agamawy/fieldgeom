@@ -31,8 +31,8 @@ struct LoadJob::Impl final : Job::Core {
 - [[Scene_2]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[scene_4]] - `defines` [EXTRACTED]
-- [[shared_ptr]] - `references` [EXTRACTED]
+- [[shared_ptr_2]] - `references` [EXTRACTED]
 - [[source_3]] - `defines` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_120

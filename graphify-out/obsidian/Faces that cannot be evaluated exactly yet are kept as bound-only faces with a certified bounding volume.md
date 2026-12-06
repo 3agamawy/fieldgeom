@@ -16,36 +16,15 @@ tags:
 
 **Why:** A model with a few unsupported faces loads and says unknown only near them
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf
-> **4.6 Faces that cannot be evaluated exactly yet**
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.6 Faces that cannot be evaluated exactly yet
 > A face is **exact-kind** when its surface, every one of its edge curves and its loop structure are
 > of kinds the kernel evaluates exactly. In P2 that means the surfaces and curves of sections 4.2 and
 > 4.3. Every other face is kept as a **bound-only face**: a certified bounding volume that contains
 > the face, and nothing else. For a B-spline surface the volume comes from its control points. For an
 > analytic surface with a B-spline edge it comes from the surface's own extent and the edge's control
 > points.
->
-> For a query at `p`, let `u` be the distance to the nearest exact-kind face and `l` the smallest
-> distance from `p` to the bounding volume of any bound-only face.
->
-> - If `l > u`, no bound-only face can be the nearest one. The result is the normal certified one.
-> - Otherwise the magnitude returned is the smaller of `u` and `l`, which is still a lower bound on
->   the true distance. The sign cannot be certified, so the status is `unknown` and the error bound
->   is infinite.
->
-> So a model with a few unsupported faces loads, is exact and certified everywhere those faces
-> cannot matter, and says "unknown" in the regions near them. The API reports every such face with
-> its STEP entity id and type, and the UI lists them and can show the affected regions. Nothing is
-> dropped and nothing is guessed. P5 turns B-spline faces from bound-only into evaluated faces
-> (section 4.10).
->
-> Expect this on real parts before P5. A hole drilled across a cylinder, or a blend between two
-> fillets, is usually exported with B-spline curves or surfaces. How often this occurs in your files
-> is the first thing the P1 inspection tool will report.
->
 
-Open in VS Code: [docs/ARCHITECTURE.md:431](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:431)
+Open in VS Code: [docs/ARCHITECTURE.md:452](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:452)
 <!-- context:end -->
 
 ## Connections

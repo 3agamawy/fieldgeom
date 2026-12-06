@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 10"
+community: "Community 7"
 location: "L880"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_7
 ---
 
 # Not given yet: a stable face name across re-imports, and names for the pieces of a split face
@@ -15,9 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 9. Identity and provenance
-> What this does **not** give yet:
+> - A stable name for a face **across re-imports**. When a customer edits the part in their CAD
+>   system and exports again, entity ids change. Matching old faces to new ones needs the names some
+>   systems write into the file, or the geometric signature. The table holds both. The matching
+>   itself is not planned before P6 shows what your files contain.
 
-Open in VS Code: [docs/ARCHITECTURE.md:880](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:880)
+Open in VS Code: [docs/ARCHITECTURE.md:921](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:921)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:880](vscode://file/C:/Users/3agamawy/fiel
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[U12 naming of faces that an edit splits or merges is done in M7]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_7

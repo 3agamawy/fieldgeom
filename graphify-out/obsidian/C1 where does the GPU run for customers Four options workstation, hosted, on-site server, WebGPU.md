@@ -17,9 +17,10 @@ tags:
 **Why:** Recommendation: keep all four possible and decide after GATE 1 with measurements
 
 > [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › C. Product questions that do not block Phase 1
+>
 > **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:97](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:97)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:109)
 <!-- context:end -->
 
 ## Connections

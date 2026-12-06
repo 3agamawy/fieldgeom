@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 149"
-location: "L88"
+community: "Community 139"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_139
 ---
 
 # point
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:88)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:42)
 
 ```cpp
-  Interval distance;  // contains the distance from p to the whole, untrimmed surface
-  IVec3 point;        // contains a point of the surface no farther from p than distance.hi()
+  Vec3 point;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot]] - `defines` [EXTRACTED]
+- [[PVertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_139

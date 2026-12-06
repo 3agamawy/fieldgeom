@@ -69,14 +69,14 @@ class ExchangeFile {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Parser()]] - `references` [EXTRACTED]
+- [[dot-Parser()_1]] - `references` [EXTRACTED]
 - [[dot-enum_name()]] - `method` [EXTRACTED]
 - [[dot-find()_2]] - `method` [EXTRACTED]
 - [[dot-inner()]] - `method` [EXTRACTED]
 - [[dot-items()_1]] - `method` [EXTRACTED]
 - [[dot-params()_1]] - `method` [EXTRACTED]
 - [[dot-records_of()]] - `method` [EXTRACTED]
-- [[dot-string()]] - `method` [EXTRACTED]
+- [[dot-string()_1]] - `method` [EXTRACTED]
 - [[dot-target()_1]] - `method` [EXTRACTED]
 - [[dot-type_name()]] - `method` [EXTRACTED]
 - [[ExchangeFilefind()]] - `method` [EXTRACTED]
@@ -84,7 +84,7 @@ class ExchangeFile {
 - [[Instance]] - `references` [EXTRACTED]
 - [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - `implements` [INFERRED]
 - [[Parsed]] - `references` [EXTRACTED]
-- [[Parser]] - `references` [EXTRACTED]
+- [[Parser_1]] - `references` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
 - [[ReaderReader()]] - `references` [EXTRACTED]
 - [[Readerremove_cycles()]] - `references` [INFERRED]
@@ -106,12 +106,12 @@ class ExchangeFile {
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[records]] - `defines` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
 - [[text]] - `defines` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
 - [[uint32_t_22]] - `references` [EXTRACTED]
-- [[uint64_t_12]] - `references` [EXTRACTED]
+- [[uint64_t_14]] - `references` [EXTRACTED]
 - [[values]] - `defines` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

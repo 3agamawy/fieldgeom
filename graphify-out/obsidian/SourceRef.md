@@ -44,10 +44,10 @@ struct SourceRef {
 - [[diagnostic.h]] - `contains` [EXTRACTED]
 - [[entity_id]] - `defines` [EXTRACTED]
 - [[entity_type]] - `defines` [EXTRACTED]
-- [[ref()_1]] - `references` [EXTRACTED]
 - [[ref()]] - `references` [EXTRACTED]
+- [[ref()_1]] - `references` [EXTRACTED]
 - [[source()]] - `references` [EXTRACTED]
-- [[string_view_5]] - `references` [EXTRACTED]
-- [[uint64_t_13]] - `references` [EXTRACTED]
+- [[string_view_4]] - `references` [EXTRACTED]
+- [[uint64_t_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

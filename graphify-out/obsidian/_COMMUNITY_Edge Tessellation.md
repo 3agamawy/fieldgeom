@@ -32,8 +32,8 @@ Where its members come from:
 - [[knots]] - code - include/fieldgeom/brep/model.h
 - [[low()_1]] - code - src/brep/tessellate.cpp
 - [[parameter_of()]] - code - src/brep/tessellate.cpp
-- [[point_at()]] - code - src/brep/tessellate.cpp
-- [[points_5]] - code - include/fieldgeom/brep/model.h
+- [[point_at()_1]] - code - src/brep/tessellate.cpp
+- [[points_4]] - code - include/fieldgeom/brep/model.h
 - [[quarter()]] - code - tests/spline_test.cpp
 - [[reach_of()]] - code - src/brep/tessellate.cpp
 - [[spline_polyline()]] - code - src/brep/tessellate.cpp
@@ -41,7 +41,7 @@ Where its members come from:
 - [[tessellate.cpp]] - code - src/brep/tessellate.cpp
 - [[uniform()]] - code - tests/spline_test.cpp
 - [[usable()]] - code - src/brep/tessellate.cpp
-- [[vector_35]] - code
+- [[vector_38]] - code
 - [[weights]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
@@ -53,21 +53,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 99]]
+- 7 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 7 edges to [[_COMMUNITY_Spline and Edge Tests]]
 - 6 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Spline and Edge Tests]]
-- 6 edges to [[_COMMUNITY_Core Headers and Tests]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 4 edges to [[_COMMUNITY_Community 94]]
 - 2 edges to [[_COMMUNITY_Community 163]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 124]]
 - 2 edges to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[BSplineCurve]] - degree 28, connects to 8 communities
-- [[tessellate.cpp]] - degree 21, connects to 4 communities
+- [[BSplineCurve]] - degree 28, connects to 6 communities
+- [[tessellate.cpp]] - degree 21, connects to 5 communities
 - [[edge_polyline()]] - degree 10, connects to 3 communities
 - [[quarter()]] - degree 4, connects to 3 communities
 - [[spline_polyline()]] - degree 10, connects to 2 communities

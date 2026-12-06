@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 15
 ---
 
 # Community 74
 
-**Members:** 19 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Interval()]] - code - include/fieldgeom/core/interval.h
-- [[dot-invalid()]] - code - include/fieldgeom/core/interval.h
-- [[box_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[capsule_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[cone_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[cylinder_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[down()]] - code - include/fieldgeom/core/interval.h
-- [[extent()]] - code - src/brep/kernel.cpp
-- [[kernels.h]] - code - include/fieldgeom/prim/kernels.h
-- [[operator-()]] - code - include/fieldgeom/core/interval.h
-- [[plane_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[product()]] - code - include/fieldgeom/core/interval.h
-- [[rad()]] - code - include/fieldgeom/core/ivec.h
-- [[range()]] - code - src/prim/primitive.cpp
-- [[sphere_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[sqr()]] - code - include/fieldgeom/core/interval.h
-- [[sqrt()]] - code - include/fieldgeom/core/interval.h
-- [[torus_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[up()]] - code - include/fieldgeom/core/interval.h
+- [[dot-Job()]] - code - include/fieldgeom/api/engine.h
+- [[dot-cancel()]] - code - include/fieldgeom/api/engine.h
+- [[dot-failure()]] - code - include/fieldgeom/api/engine.h
+- [[dot-operator=()]] - code - include/fieldgeom/api/engine.h
+- [[dot-progress()]] - code - include/fieldgeom/api/engine.h
+- [[dot-samples()]] - code - include/fieldgeom/api/engine.h
+- [[Core_1]] - code
+- [[EvalJob]] - code - include/fieldgeom/api/engine.h
+- [[EvalJobsamples()]] - code - src/api/engine.cpp
+- [[Job]] - code - include/fieldgeom/api/engine.h
+- [[Jobcancel()]] - code - src/api/engine.cpp
+- [[Jobfailure()]] - code - src/api/engine.cpp
+- [[Sample_10]] - code
+- [[core_]] - code - include/fieldgeom/api/engine.h
+- [[span_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,19 +38,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 83]]
-- 16 edges to [[_COMMUNITY_Community 90]]
-- 11 edges to [[_COMMUNITY_Community 35]]
-- 9 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 6 edges to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[sqr()]] - degree 33, connects to 7 communities
-- [[sqrt()]] - degree 30, connects to 7 communities
-- [[rad()]] - degree 7, connects to 5 communities
-- [[kernels.h]] - degree 12, connects to 4 communities
-- [[range()]] - degree 13, connects to 3 communities
+- [[Job]] - degree 17, connects to 5 communities
+- [[EvalJob]] - degree 5, connects to 2 communities
+- [[Jobfailure()]] - degree 3, connects to 2 communities
+- [[EvalJobsamples()]] - degree 4, connects to 1 community
+- [[Jobcancel()]] - degree 2, connects to 1 community

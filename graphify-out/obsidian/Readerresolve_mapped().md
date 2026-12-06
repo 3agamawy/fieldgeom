@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Assembly Representation Mapping"
+community: "Assembly Reader"
 location: "L511"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Assembly_Reader
 ---
 
 # Reader::resolve_mapped()
@@ -47,9 +47,9 @@ void Reader::resolve_mapped(Inst item, const RepInfo& rep) {
 - [[dot-follow()]] - `calls` [EXTRACTED]
 - [[dot-not_a_representation()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[RepInfo]] - `references` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

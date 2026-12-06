@@ -16,17 +16,12 @@ tags:
 
 **Why:** The engine never blocks its caller, and a cancelled job publishes nothing
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.1 The facade
-> - **No global state.** Two `Engine` objects in one process do not know about each other. The seed
->   for anything random is in `EngineConfig`.
-> - **One facade, three faces.** The C++ API is this facade. The Python module wraps it. The service
->   exposes it over HTTP. A feature that exists in one exists in all three, because there is one
->   implementation.
-> - **Versioned.** The facade, the service protocol and the file format each carry a version number.
->   A client states the version it was built for and is refused clearly when it is too old or too
->   new.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
+>
+> Anything that can take longer than a frame runs as a job: importing a file, building a cache,
+> extracting a mesh, a large batch of probes.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1013](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1013)
+Open in VS Code: [docs/ARCHITECTURE.md:1067](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1067)
 
 Groups it belongs to:
 

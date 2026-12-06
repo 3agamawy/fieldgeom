@@ -16,7 +16,45 @@ tags:
 
 **Why:** Results with culling are identical to results without, because nothing that could affect a result is removed
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture
+> **7. Spatial cache**
+>
+> **7.1 Interface**
+>
+> ```cpp
+> namespace fg::cache {
+>
+> enum class CellClass : std::uint8_t { Inside, Outside, Boundary };
+>
+> struct CellView {
+>   Box3 box;
+>   CellClass cls;
+>   eval::Range range;              // of the full field over the cell
+>   compile::ProgramRef pruned;     // the leaves, and inside face sets the faces, that matter here
+>   std::uint32_t first_cut_move;   // Phase 2: smallest move index that may have removed material here
+> };
+>
+> class SpatialIndex {
+>  public:
+>   virtual void build(const compile::Program&, const Box3& domain, const BuildPolicy&,
+>                      JobContext&) = 0;                                   // reports progress, can be cancelled
+>   virtual void insert(std::span<const std::uint32_t> new_leaves) = 0;    // incremental stock update
+>   virtual CellView locate(const Vec3& p) const = 0;
+>   virtual void visit(const Box3& region, CellVisitor&) const = 0;
+>   virtual CacheStats stats() const = 0;                                  // cells, bytes, depth
+>   virtual ~SpatialIndex() = default;
+> };
+>
+> }  // namespace fg::cache
+> ```
+>
+> Queries see only this interface. The first implementation is an octree on the CPU. A hash grid of
+> bricks and a NanoVDB index grid are the candidates for the GPU. NanoVDB can now change its tree on
+> the GPU (Sifakis 2026), which a growing stock needs, and we would use it as an index and not as the
+> field itself. Its licence was checked as the brief asks: the OpenVDB repository, which contains
+> NanoVDB, carries the Apache License 2.0 (read from the repository on 2026-12-03). Nothing is built
+> on it before you say so, and gate G1 compares it with the hash grid.
+>
 > **7.2 Pruning rule**
 >
 > For a min node over a region, child `j` is dropped when its lower bound over the region is strictly
@@ -37,8 +75,12 @@ tags:
 > constant. That keeps a lower bound, not the same value. It may be used to classify cells and to
 > step rays, never to answer a query that is reported as certified.
 >
+> **7.3 Subdivision**
+>
+>
+> *… 30 more lines in the source.*
 
-Open in VS Code: [docs/ARCHITECTURE.md:759](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:759)
+Open in VS Code: [docs/ARCHITECTURE.md:760](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:760)
 
 Groups it belongs to:
 

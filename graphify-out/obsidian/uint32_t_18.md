@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Assembly Reader"
+community: "Community 34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_34
 ---
 
 # uint32_t
@@ -17,10 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readercurve()]] - `references` [EXTRACTED]
-- [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
-- [[Readerplaceholder_surface()]] - `references` [EXTRACTED]
-- [[Readerspline()]] - `references` [EXTRACTED]
-- [[Readersurface()]] - `references` [EXTRACTED]
+- [[Extent]] - `references` [EXTRACTED]
+- [[Reach]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_34

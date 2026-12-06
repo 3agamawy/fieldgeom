@@ -27,11 +27,8 @@ inline Interval dot(const IVec3& a, const IVec3& b) { return a.x * b.x + a.y * b
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[local()]] - `calls` [INFERRED]
-- [[nearest()_1]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [INFERRED]
-- [[plane_foot()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
-- [[surface_cloud()]] - `calls` [INFERRED]
 - [[to_frame()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_58

@@ -27,10 +27,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_1]] - `calls` [EXTRACTED]
+- [[dot-fail()_3]] - `calls` [EXTRACTED]
 - [[dot-start()]] - `calls` [EXTRACTED]
 - [[JobCore]] - `method` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
-- [[to_string()_4]] - `calls` [EXTRACTED]
+- [[to_string()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_62

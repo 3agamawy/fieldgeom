@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 50"
+community: "Community 0"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_0
 ---
 
 # .run()
@@ -39,8 +39,8 @@ in [[part21.cpp]] · [src/step/part21.cpp:107](vscode://file/C:/Users/3agamawy/f
 - [[dot-skip_section()]] - `calls` [EXTRACTED]
 - [[dot-skip_signature()]] - `calls` [EXTRACTED]
 - [[dot-skip_space()]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
 - [[parse_exchange_file()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_0

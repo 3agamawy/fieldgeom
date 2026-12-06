@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 142"
-location: "L59"
+community: "B-rep Topology Types"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/B-rep_Topology_Types
 ---
 
 # source
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:59)
+in [[model.h]] · [include/fieldgeom/brep/model.h:133](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:133)
 
 ```cpp
-  prim::Params params{};       // primitives: the sizes, in the leaf's own frame
-  std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets
-  graph::NodeId source;        // the node this leaf came from, for identity
+  SourceRef source;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf]] - `defines` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

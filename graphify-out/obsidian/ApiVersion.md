@@ -31,7 +31,7 @@ struct ApiVersion {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[major_1]] - `defines` [EXTRACTED]
 - [[minor_1]] - `defines` [EXTRACTED]
-- [[patch_3]] - `defines` [EXTRACTED]
+- [[patch_2]] - `defines` [EXTRACTED]
 - [[uint16_t]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

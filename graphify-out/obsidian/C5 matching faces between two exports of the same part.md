@@ -15,11 +15,15 @@ tags:
 ## Context
 
 > [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › C. Product questions that do not block Phase 1
+> **C4. The Mazak machine (for Q3, later).** Which control options the VARIAXIS 630-5X with the M640M
+> has, and two or three programs that run on it today, will be needed when the post-processor is
+> planned. Nothing is needed now.
+>
 > **C5. Matching faces between two exports of the same part.** When a customer revises a part and
 > exports again, entity ids change. Whether faces can be matched by names in the file depends on the
 > exporting system (question A2). I will report what your files contain after P6.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:135](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:135)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:147](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:147)
 <!-- context:end -->
 
 ## Connections

@@ -24,7 +24,7 @@ tags:
 
 ## Connections
 - [[dot-import()_3]] - `calls` [INFERRED]
-- [[dot-read()]] - `calls` [INFERRED]
+- [[dot-read()_1]] - `calls` [INFERRED]
 - [[ByteSource]] - `method` [EXTRACTED]
 - [[ImporterRegistryfind()]] - `calls` [INFERRED]
 

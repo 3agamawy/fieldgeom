@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 79"
+community: "Product Readiness and Identity"
 location: "L42"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Product_Readiness_and_Identity
 ---
 
 # Test layering: which module may include which
@@ -14,17 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:42-49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:42)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:42)
 
 ```cmake
-          FG_EXPECTED_VERSION_STRING="${PROJECT_VERSION}"
-          FG_SAMPLES_DIR="${PROJECT_SOURCE_DIR}/samples"
-          FG_TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data")
-fg_set_compiler_flags(fg_tests)
-if(TARGET fg_bench_harness)
-  target_sources(fg_tests PRIVATE bench_harness_test.cpp)
-  target_link_libraries(fg_tests PRIVATE fg_bench_harness)
-endif()
+          FG_EXPECTED_VERSION_PATCH=${PROJECT_VERSION_PATCH}
 ```
 
 Groups it belongs to:
@@ -38,4 +31,4 @@ Groups it belongs to:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_79
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

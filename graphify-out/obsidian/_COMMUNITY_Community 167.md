@@ -18,7 +18,7 @@ Where its members come from:
 - [[dot-flush()]] - code - src/brep/face_set_build.cpp
 - [[FaceSet_5]] - code
 - [[FaceSetbuild()]] - code - src/brep/face_set_build.cpp
-- [[shared_ptr_5]] - code
+- [[shared_ptr_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 121]]
 - 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 103]]

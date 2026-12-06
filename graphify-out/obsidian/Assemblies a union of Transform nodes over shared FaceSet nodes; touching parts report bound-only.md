@@ -14,23 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf
-> **4.9 Assemblies**
->
-> A STEP assembly is a tree of occurrences, each placing a part or a sub-assembly with a rigid
-> transform. It becomes a union of `Transform` nodes over shared `FaceSet` nodes, and each occurrence
-> gets an entry in the instance table (section 9).
->
-> - Outside all parts, the union's value is the smallest part distance, which is the true distance
->   to the assembly. It is certified wherever the witness check passes.
-> - Where two parts touch face to face, which is normal in an assembly, the closest point of one part
->   lies on the other. The witness check fails there by design and the result is bound-only. These
->   places are listed in the P6 report, as the brief decides.
-> - Every occurrence is also a node of its own, so the viewer can evaluate, mesh and show one part
->   without its neighbours.
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 3. Field graph › 3.1 Nodes, parameters and ids
+> The graph is a directed acyclic graph, so a sub-shape can be used more than once. An assembly is a
+> union of `Transform` nodes over shared `FaceSet` nodes. All state is in the `Graph` value. There is
+> no global registry.
 
-Open in VS Code: [docs/ARCHITECTURE.md:497](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:497)
+Open in VS Code: [docs/ARCHITECTURE.md:166](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:166)
 <!-- context:end -->
 
 ## Connections

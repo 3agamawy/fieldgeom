@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/MISSING.md"
 type: "paper"
-community: "Community 2"
+community: "Community 5"
 location: "L40"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_5
 ---
 
 # A 2011 paper on GPU minimum distance and clearance queries (no open copy found)
@@ -26,4 +26,4 @@ Open in VS Code: [docs/refs/MISSING.md:40](vscode://file/C:/Users/3agamawy/field
 - [[Krishnamurthy et al. 2009 NURBS modeling operations on the GPU]] - `conceptually_related_to` [EXTRACTED]
 - [[refsMISSING]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_2
+#graphify/paper #graphify/EXTRACTED #community/Community_5

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 5"
+community: "Community 33"
 location: "L779"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_33
 ---
 
 # Subdivision: a cell is split when its pruned program has too many leaves; the hierarchy is wide and shallow
@@ -14,15 +14,33 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache
-> **7.3 Subdivision**
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.1 Interface
+> ```cpp
+> namespace fg::cache {
 >
-> A cell is split when its pruned program has more than a set number of leaves or faces and it is not
-> at the maximum depth. Sullivan 2012 found 4 to work well for milling. The number is a tunable and
-> the benchmarks will sweep it. The hierarchy is wide and shallow (several levels of 4 x 4 x 4 or
-> 8 x 8 x 8) because that is what maps to a GPU (Keeter 2020, Barbier 2025). Cells that are certainly
-> inside or certainly outside keep only their range.
+> enum class CellClass : std::uint8_t { Inside, Outside, Boundary };
 >
+> struct CellView {
+>   Box3 box;
+>   CellClass cls;
+>   eval::Range range;              // of the full field over the cell
+>   compile::ProgramRef pruned;     // the leaves, and inside face sets the faces, that matter here
+>   std::uint32_t first_cut_move;   // Phase 2: smallest move index that may have removed material here
+> };
+>
+> class SpatialIndex {
+>  public:
+>   virtual void build(const compile::Program&, const Box3& domain, const BuildPolicy&,
+>                      JobContext&) = 0;                                   // reports progress, can be cancelled
+>   virtual void insert(std::span<const std::uint32_t> new_leaves) = 0;    // incremental stock update
+>   virtual CellView locate(const Vec3& p) const = 0;
+>   virtual void visit(const Box3& region, CellVisitor&) const = 0;
+>   virtual CacheStats stats() const = 0;                                  // cells, bytes, depth
+>   virtual ~SpatialIndex() = default;
+> };
+>
+> }  // namespace fg::cache
+> ```
 
 Open in VS Code: [docs/ARCHITECTURE.md:779](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:779)
 <!-- context:end -->
@@ -32,4 +50,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:779](vscode://file/C:/Users/3agamawy/fiel
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [EXTRACTED]
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_33

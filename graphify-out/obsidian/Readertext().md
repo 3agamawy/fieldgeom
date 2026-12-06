@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 18"
+community: "Exchange-File Records"
 location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Exchange-File_Records
 ---
 
 # Reader::text()
@@ -25,10 +25,10 @@ std::string_view Reader::text(const Value* v) const {
 <!-- context:end -->
 
 ## Connections
-- [[dot-string()]] - `calls` [INFERRED]
+- [[dot-string()_1]] - `calls` [INFERRED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
+- [[string_view_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

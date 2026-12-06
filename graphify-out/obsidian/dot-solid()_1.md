@@ -51,7 +51,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:688](vscode://file/C:/
 ## Connections
 - [[dot-edge()_2]] - `calls` [EXTRACTED]
 - [[dot-flag()_2]] - `calls` [EXTRACTED]
-- [[dot-known()]] - `calls` [EXTRACTED]
+- [[dot-known()_1]] - `calls` [EXTRACTED]
 - [[dot-surface()_1]] - `calls` [EXTRACTED]
 - [[dot-u32()]] - `calls` [EXTRACTED]
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]

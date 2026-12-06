@@ -20,7 +20,7 @@ Where its members come from:
 - [[file_1]] - code - tests/part21_test.cpp
 - [[first()]] - code - tests/part21_test.cpp
 - [[parse()]] - code - tests/part21_test.cpp
-- [[string_view_6]] - code
+- [[string_view_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,5 +41,5 @@ SORT file.name ASC
 - [[first()]] - degree 6, connects to 4 communities
 - [[Parsed]] - degree 6, connects to 3 communities
 - [[parse()]] - degree 4, connects to 2 communities
-- [[string_view_6]] - degree 4, connects to 1 community
+- [[string_view_5]] - degree 4, connects to 1 community
 - [[dot-report()_2]] - degree 2, connects to 1 community

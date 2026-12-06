@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 112 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 124 lines
 
 Recent commits:
 
+- 2026-12-05 · `04ba23d` · docs: step 2a as built, and its report
 - 2026-12-05 · `3d4ec6f` · docs: step 2 starts, with fields without STEP and the feature layer
 - 2026-12-04 · `f0e0731` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-04 · `ade89c4` · docs: two references retrieved in a third try; four still missing
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-03 · `a617feb` · P1.2: exchange-file parser
 - 2026-12-03 · `d081c52` · P1.1: core types, B-rep data model, byte sources
 - 2026-12-03 · `9f2e69c` · P1.0: verify format sources, add checked entity table
-- 2026-12-03 · `1d56650` · Update tasks, decisions and open questions for GATE 0
-- and 2 earlier
+- and 3 earlier
 
 ### Full text
 
@@ -53,10 +53,16 @@ test: all 184 tests pass with both compilers. Still stopped at GATE S1.
 
 **Current state (2026-12-05): GATE S1 is open and step 2 has started** (`DECISIONS.md`, U18 to
 U20). The agreed scope is in `specs/P2.md`, and you confirmed pass criteria 23 to 29 the same day
-(U21). Part 2a is in progress. The paragraphs above that say "stopped at GATE S1" are history.
+(U21). The paragraphs above that say "stopped at GATE S1" are history.
+
+**2026-12-05, later: part 2a is done** (`reports/P2.md`). An imported file is now a field: `fg
+probe` answers at a point, `fg view` shows slices through the field, and assemblies are placed.
+Criteria 1 to 18 and 20 to 22 pass. The Python bindings (19) are not built, as `COST_PLAN.md` says.
+The check against real files found two defects, both fixed with a test (`DECISIONS.md`, F5 and
+F6). Part 2b is next.
 
 - [x] Confirm pass criteria 23 to 29
-- [~] 2a. P2 slimmed, with slices
+- [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
 - [ ] 2b. Fields without STEP
 - [ ] 2c. Feature layer
 - [ ] 2d. B-spline edge curves (own gate), then raise A5 again
@@ -117,8 +123,14 @@ None of these blocks P1 or P2.
   - [x] P1.12 Real files: the 37 public files and, since 2026-12-04, two of yours
   - [x] P1.13 `fg view`: 3D edge outline beside the inspect report (`COST_PLAN.md`, "The view")
 - [!] GATE S1 (hard). You check the views and `samples/step/`. Step 2 starts only when you say so
-- [ ] P2. B-rep to field, CPU float64 reference (`specs/P2.md`), slimmed per `COST_PLAN.md`, with
+- [~] P2. B-rep to field, CPU float64 reference (`specs/P2.md`), slimmed per `COST_PLAN.md`, with
   the slice layers of the view
+  - [x] 2a. Kernels, face sets, sign, tolerance, bound-only faces, hierarchy, assemblies as one
+    scene, jobs for loading and evaluating, `fg probe`, slices in `fg view`, determinism, real
+    files. Report: `reports/P2.md`
+  - [ ] 2b. Fields without STEP: the shape file (criteria 23 and 24)
+  - [ ] 2c. Feature layer (criteria 25 to 29)
+  - [ ] Python bindings (criterion 19): deferred until you say go
 - [!] P3. GPU evaluation. Needs the CUDA install approved first
 - [!] P4. Upload and viewer. Needs the Node.js install approved first
 - [ ] P5. Freeform faces

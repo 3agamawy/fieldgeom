@@ -23,6 +23,6 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 <!-- context:end -->
 
 ## Connections
-- [[compose()_1]] - `rationale_for` [EXTRACTED]
+- [[compose()]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Fixture_Shell_Emission

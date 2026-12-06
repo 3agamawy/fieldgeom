@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 85
 ---
 
 # Community 43
 
-**Members:** 24 nodes
+**Members:** 85 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,91 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[1,478 faces (18.5%) are not exact yet on a B-spline surface or bounded by a B-spline edge]] - concept - docs/reports/P1.md
-- [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - concept - docs/OPEN_QUESTIONS.md
-- [[Faces 46.8% cylinder, 30.3% plane, 11.6% cone, 4.6% torus, 3.9% sphere, 2.9% B-spline. Edges 50.9% line, 38.7% circle, 9.2% B-spline]] - concept - docs/reports/P1.md
-- [[Layer 2 what the entities mean, a table of entity types and attribute orders]] - concept - docs/specs/P1.md
-- [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - concept - docs/specs/P1.md
-- [[Legal and licensing rules (brief section 7)]] - concept - docs/PROJECT_BRIEF.md
-- [[Legal and patent concerns do not steer design and stay out of the repo]] - rationale - docs/PROJECT_BRIEF.md
-- [[Measured on the 37 public files 9.2% of the edges are B-splines and 1,478 of 7,987 faces (18.5%) are not exact yet]] - concept - docs/OPEN_QUESTIONS.md
-- [[Not in P1 distance, sign, B-spline evaluation, display, face matching, writing STEP]] - concept - docs/specs/P1.md
-- [[Process P1 reference papers only from the brief's links and legitimate open copies]] - rationale - docs/DECISIONS.md
-- [[Process P2 the git author identity is set for this repository only]] - rationale - docs/DECISIONS.md
-- [[Process P3 legal and patent observations are reported in chat only]] - rationale - docs/DECISIONS.md
-- [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - rationale - docs/DECISIONS.md
-- [[Process P7 the exchange-file syntax follows a publicly hosted committee draft of the format's third edition]] - rationale - docs/DECISIONS.md
-- [[Process P8 assembly placement follows the PDM Schema Usage Guide, release 4.3]] - rationale - docs/DECISIONS.md
-- [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - rationale - docs/DECISIONS.md
-- [[Process decisions (P1 to P9)]] - concept - docs/DECISIONS.md
-- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - concept - docs/specs/P1.md
-- [[The ISO STEP standards are paywalled do not copy their text]] - rationale - docs/PROJECT_BRIEF.md
-- [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - concept - docs/reports/P1.md
-- [[Verify the licence of sample STEP files and keep them out of git]] - rationale - docs/PROJECT_BRIEF.md
-- [[docsDECISIONS]] - document - docs/DECISIONS.md
-- [[entity_table.inc]] - code - src/step/entity_table.inc
-- [[specsP1]] - document - docs/specs/P1.md
+- [[dot-Parser()]] - code - src/core/json_value.cpp
+- [[dot-Reader()]] - code - src/graph/shape.cpp
+- [[dot-append_utf8()]] - code - src/core/json_value.cpp
+- [[dot-array()]] - code - src/core/json_value.cpp
+- [[dot-document()]] - code - src/core/json_value.cpp
+- [[dot-fail()_1]] - code - src/graph/shape.cpp
+- [[dot-fail()_2]] - code - src/core/json_value.cpp
+- [[dot-get()]] - code - include/fieldgeom/core/json_value.h
+- [[dot-hex4()]] - code - src/core/json_value.cpp
+- [[dot-id()]] - code - src/graph/shape.cpp
+- [[dot-known()]] - code - src/graph/shape.cpp
+- [[dot-member()]] - code - src/graph/shape.cpp
+- [[dot-more()]] - code - src/core/json_value.cpp
+- [[dot-node()]] - code - src/graph/shape.cpp
+- [[dot-number()_2]] - code - src/core/json_value.cpp
+- [[dot-object()]] - code - src/core/json_value.cpp
+- [[dot-param()]] - code - src/graph/shape.cpp
+- [[dot-peek()_1]] - code - src/core/json_value.cpp
+- [[dot-read()]] - code - src/graph/shape.cpp
+- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
+- [[dot-string()]] - code - src/core/json_value.cpp
+- [[dot-utf8()]] - code - src/core/json_value.cpp
+- [[dot-value()_1]] - code - src/core/json_value.cpp
+- [[dot-word()]] - code - src/core/json_value.cpp
+- [[Array_5]] - code - include/fieldgeom/core/json_value.h
+- [[Bool]] - code - include/fieldgeom/core/json_value.h
+- [[JsonError]] - code - include/fieldgeom/core/json_value.h
+- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValue]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValueget()]] - code - src/core/json_value.cpp
+- [[Node_8]] - code
+- [[Null]] - code - include/fieldgeom/core/json_value.h
+- [[Number_1]] - code - include/fieldgeom/core/json_value.h
+- [[Object]] - code - include/fieldgeom/core/json_value.h
+- [[Parser]] - code - src/core/json_value.cpp
+- [[Reader_1]] - code - src/graph/shape.cpp
+- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
+- [[Shape_11]] - code
+- [[String_51]] - code - include/fieldgeom/core/json_value.h
+- [[Type]] - code - include/fieldgeom/core/json_value.h
+- [[array_2]] - code
+- [[at_]] - code - src/core/json_value.cpp
+- [[column]] - code - include/fieldgeom/core/json_value.h
+- [[count_3]] - code - include/fieldgeom/core/json_value.h
+- [[flag]] - code - include/fieldgeom/core/json_value.h
+- [[from_json()]] - code - src/graph/shape.cpp
+- [[hash]] - code - include/fieldgeom/graph/graph.h
+- [[hex_of()]] - code - src/graph/shape.cpp
+- [[hex_to()]] - code - src/graph/shape.cpp
+- [[initializer_list_1]] - code
+- [[is_count]] - code - include/fieldgeom/core/json_value.h
+- [[items]] - code - include/fieldgeom/core/json_value.h
+- [[known_kinds()]] - code - src/graph/shape.cpp
+- [[line_2]] - code - include/fieldgeom/core/json_value.h
+- [[line_3]] - code - include/fieldgeom/core/json_value.h
+- [[line__1]] - code - src/core/json_value.cpp
+- [[line_start__1]] - code - src/core/json_value.cpp
+- [[looks_like_shape()]] - code - src/graph/shape.cpp
+- [[max_bytes_1]] - code - include/fieldgeom/core/json_value.h
+- [[max_depth]] - code - include/fieldgeom/core/json_value.h
+- [[members]] - code - include/fieldgeom/core/json_value.h
+- [[message]] - code - include/fieldgeom/core/json_value.h
+- [[node_lines_]] - code - src/graph/shape.cpp
+- [[number]] - code - include/fieldgeom/core/json_value.h
+- [[ok_]] - code - src/graph/shape.cpp
+- [[parse_json()]] - code - src/core/json_value.cpp
+- [[shape.cpp]] - code - src/graph/shape.cpp
+- [[size_t_5]] - code
+- [[size_t_6]] - code
+- [[string_28]] - code
+- [[string_29]] - code
+- [[string_30]] - code
+- [[string_view_14]] - code
+- [[string_view_15]] - code
+- [[text_1]] - code - include/fieldgeom/core/json_value.h
+- [[text_]] - code - src/core/json_value.cpp
+- [[to_json()_1]] - code - src/graph/shape.cpp
+- [[type_name()]] - code - src/graph/shape.cpp
+- [[uint32_t_23]] - code
+- [[uint32_t_24]] - code
+- [[uint32_t_25]] - code
+- [[uint64_t_16]] - code
+- [[uint64_t_17]] - code
+- [[vector_36]] - code
+- [[vector_37]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,30 +108,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 3 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Web Stack Licences]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Step 1 Commands and Report]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Reader Core]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 10 edges to [[_COMMUNITY_Community 71]]
+- 8 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 141]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Inspect Report Writer]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 121]]
 
 ## Top bridge nodes
-- [[specsP1]] - degree 13, connects to 9 communities
-- [[docsDECISIONS]] - degree 7, connects to 5 communities
-- [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - degree 7, connects to 4 communities
-- [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - degree 4, connects to 3 communities
-- [[Process decisions (P1 to P9)]] - degree 10, connects to 2 communities
+- [[ResourceId]] - degree 8, connects to 3 communities
+- [[JsonValue]] - degree 29, connects to 2 communities
+- [[shape.cpp]] - degree 14, connects to 2 communities
+- [[to_json()_1]] - degree 9, connects to 2 communities
+- [[Parser]] - degree 25, connects to 1 community

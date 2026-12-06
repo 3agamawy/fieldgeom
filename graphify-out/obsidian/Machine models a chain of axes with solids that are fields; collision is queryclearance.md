@@ -15,16 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> ```cpp
-> class PostProcessor {
->  public:
->   virtual PostInfo info() const = 0;                 // controller, supported axes and cycles
->   virtual PostResult emit(const Toolpath&, const MachineModel&, const PostOptions&) const = 0;
-> };
-> struct PostResult { std::string program; std::vector<LineMap> move_to_lines; std::vector<Diagnostic> diagnostics; };
-> ```
+>
+> The solids are fields, so machine, fixture and holder collision is `query::clearance`, which needs
+> only outside lower bounds and is certified when it reports a positive clearance.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1350](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1350)
+Open in VS Code: [docs/ARCHITECTURE.md:1423](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1423)
 <!-- context:end -->
 
 ## Connections

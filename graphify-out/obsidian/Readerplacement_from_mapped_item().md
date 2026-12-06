@@ -49,7 +49,7 @@ bool Reader::placement_from_mapped_item(const Mapped& m, Transform& t) {
 - [[Mapped]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Transform_2]] - `references` [EXTRACTED]
-- [[compose()]] - `calls` [INFERRED]
+- [[compose()_1]] - `calls` [INFERRED]
 - [[inverse()]] - `calls` [INFERRED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 

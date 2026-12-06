@@ -1,12 +1,12 @@
 ---
-source_file: "tests/report_test.cpp"
+source_file: "tests/api_test.cpp"
 type: "code"
-community: "Python Tools and Fixtures"
-location: "L67"
+community: "API Tests"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Python_Tools_and_Fixtures
+  - community/API_Tests
 ---
 
 # TEST()
@@ -14,39 +14,53 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report_test.cpp]] · [tests/report_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:67)
+in [[api_test.cpp]] · [tests/api_test.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Json.StringsAreEscaped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:67): ------------------------------------------------------------------------------------ the writer
-- [`Json.NothingInAStringCanEndAScriptBlock`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:75)
-- [`Json.TextThatIsNotUtf8IsReplaced`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:83)
-- [`Json.NumbersAreShortAndReadBackExactly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:94)
-- [`Json.TheLayoutIsFixed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:120)
-- [`StoredReport.IsWhatInspectPrints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:149): `fg inspect --json` gives, byte for byte, the report that is stored for the file. To store the reports again after a deliberate change, run the tests once with FG_UPDATE_REPORTS=1 and read the differences before committing them.
-- [`Report.EveryModelHasAStoredReportAndNoReportIsLeftOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:193)
-- [`Report.NamesTheFileWithoutItsFolders`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:206)
-- [`Report.TheTextFormSaysTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:216)
-- [`Report.TheTotalBoxHoldsEveryPlacedPart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:262)
-- [`Report.AModelWithoutSolidsHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:287)
+- [`Engine.HasAVersionAndReadsStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
+- [`Engine.AnImportGivesWhatTheReaderGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:88)
+- [`Engine.ReadsFromMemoryAsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:108)
+- [`Engine.AFileThatIsNotThereFailsWithAMessage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:120)
+- [`Engine.ContentThatNoImporterKnowsFails`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:129)
+- [`Engine.ADamagedFileIsReadAndSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:141)
+- [`Engine.AJobReportsProgressAndCanBeCancelled`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:152)
+- [`Engine.DestroyingAJobCancelsItAndWaits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:173)
+- [`Engine.AnImporterThatThrowsFailsItsJobOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:184)
+- [`Engine.JobsRunSideBySide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:197)
+- [`Engine.LoadingGivesTheFieldOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:221)
+- [`Engine.ALoadThatFailsOrIsCancelledPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:241)
+- [`Engine.ADamagedFileLoadsAsASceneWithoutAField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:263)
+- [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:282)
+- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:316)
+- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:336): ----------------------------------------------------------------------------- queries
+- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:367)
 <!-- context:end -->
 
 ## Connections
-- [[AModelWithoutSolidsHasNoBox]] - `references` [EXTRACTED]
-- [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - `references` [EXTRACTED]
-- [[Json]] - `references` [EXTRACTED]
-- [[NamesTheFileWithoutItsFolders]] - `references` [EXTRACTED]
-- [[NothingInAStringCanEndAScriptBlock]] - `references` [EXTRACTED]
-- [[NumbersAreShortAndReadBackExactly]] - `references` [EXTRACTED]
-- [[Report]] - `references` [EXTRACTED]
-- [[StringsAreEscaped]] - `references` [EXTRACTED]
-- [[TextThatIsNotUtf8IsReplaced]] - `references` [EXTRACTED]
-- [[TheLayoutIsFixed]] - `references` [EXTRACTED]
-- [[TheTextFormSaysTheSame]] - `references` [EXTRACTED]
-- [[TheTotalBoxHoldsEveryPlacedPart]] - `references` [EXTRACTED]
-- [[model_names()]] - `calls` [EXTRACTED]
-- [[read_model()]] - `calls` [EXTRACTED]
-- [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[walk()]] - `calls` [EXTRACTED]
+- [[dot-import()_2]] - `calls` [EXTRACTED]
+- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - `references` [EXTRACTED]
+- [[ADamagedFileIsReadAndSaysSo]] - `references` [EXTRACTED]
+- [[ADamagedFileLoadsAsASceneWithoutAField]] - `references` [EXTRACTED]
+- [[AFileThatIsNotThereFailsWithAMessage]] - `references` [EXTRACTED]
+- [[AJobReportsProgressAndCanBeCancelled]] - `references` [EXTRACTED]
+- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - `references` [EXTRACTED]
+- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - `references` [EXTRACTED]
+- [[AnImportGivesWhatTheReaderGives]] - `references` [EXTRACTED]
+- [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
+- [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
+- [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
+- [[Engine]] - `references` [EXTRACTED]
+- [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
+- [[JobsRunSideBySide]] - `references` [EXTRACTED]
+- [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
+- [[Query]] - `references` [EXTRACTED]
+- [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
+- [[StatesHaveNames]] - `references` [EXTRACTED]
+- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
+- [[api_test.cpp]] - `contains` [EXTRACTED]
+- [[data()_1]] - `calls` [EXTRACTED]
+- [[report_of()]] - `calls` [EXTRACTED]
+- [[some_points()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Python_Tools_and_Fixtures
+#graphify/code #graphify/EXTRACTED #community/API_Tests

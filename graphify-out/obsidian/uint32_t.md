@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 100"
+community: "Community 0"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_0
 ---
 
 # uint32_t
@@ -17,9 +17,14 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Assembly]] - `references` [EXTRACTED]
-- [[FileInfo]] - `references` [EXTRACTED]
-- [[Occurrence]] - `references` [EXTRACTED]
-- [[Placed]] - `references` [EXTRACTED]
+- [[dot-intern()]] - `references` [EXTRACTED]
+- [[dot-parse_list_body()]] - `references` [EXTRACTED]
+- [[dot-parse_param()]] - `references` [EXTRACTED]
+- [[dot-read_keyword()]] - `references` [EXTRACTED]
+- [[dot-report_failure()]] - `references` [EXTRACTED]
+- [[dot-skip_section()]] - `references` [EXTRACTED]
+- [[dot-skip_signature()]] - `references` [EXTRACTED]
+- [[Parser_1]] - `references` [EXTRACTED]
+- [[append_utf8()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_0

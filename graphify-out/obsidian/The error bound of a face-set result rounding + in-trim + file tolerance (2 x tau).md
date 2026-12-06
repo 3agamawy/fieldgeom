@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Product Readiness and Identity"
+community: "Community 33"
 location: "L65"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/Community_33
 ---
 
 # The error bound of a face-set result: rounding + in-trim + file tolerance (2 x tau)
@@ -27,4 +27,4 @@ Open in VS Code: [docs/specs/P2.md:65](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[Why small errors in the in-trim test are harmless delta is added to the error bound]] - `references` [INFERRED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/Community_33

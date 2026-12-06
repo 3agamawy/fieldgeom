@@ -24,6 +24,7 @@ tags:
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
-- [[span_10]] - `references` [EXTRACTED]
+- [[span_7]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_71

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 40"
+community: "Product Readiness and Identity"
 location: "L1099"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Product_Readiness_and_Identity
 ---
 
 # Importers, exporters and diagnostics (section 12.5): Importer, Diagnostic, ImportResult
@@ -24,7 +24,7 @@ tags:
 >   phase.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1106](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1106)
+Open in VS Code: [docs/ARCHITECTURE.md:1159](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1159)
 
 Groups it belongs to:
 
@@ -42,4 +42,4 @@ Groups it belongs to:
 - [[STL is the second importer (P4) a triangle mesh is a face set of planar faces]] - `references` [EXTRACTED]
 - [[StepImporter]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

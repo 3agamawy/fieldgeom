@@ -39,7 +39,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1001](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[Shape_1]] - `method` [EXTRACTED]
+- [[Shape_2]] - `method` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_61

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 11
 ---
 
 # Community 142
 
-**Members:** 19 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,20 +19,12 @@ Where its members come from:
 - [[Cone_2]] - code - include/fieldgeom/compile/program.h
 - [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
 - [[FaceSet_3]] - code - include/fieldgeom/compile/program.h
-- [[Leaf]] - code - include/fieldgeom/compile/program.h
 - [[LeafKind]] - code - include/fieldgeom/compile/program.h
 - [[Plane_2]] - code - include/fieldgeom/compile/program.h
 - [[Revolve_1]] - code - include/fieldgeom/compile/program.h
 - [[Sphere_2]] - code - include/fieldgeom/compile/program.h
-- [[Sweep_3]] - code - include/fieldgeom/compile/program.h
+- [[Sweep_2]] - code - include/fieldgeom/compile/program.h
 - [[Torus_2]] - code - include/fieldgeom/compile/program.h
-- [[bounds]] - code - include/fieldgeom/compile/program.h
-- [[instance_2]] - code - include/fieldgeom/compile/program.h
-- [[kind_4]] - code - include/fieldgeom/compile/program.h
-- [[params]] - code - include/fieldgeom/compile/program.h
-- [[place]] - code - include/fieldgeom/compile/program.h
-- [[resource]] - code - include/fieldgeom/compile/program.h
-- [[source_4]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,15 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[Leaf]] - degree 15, connects to 7 communities
-- [[LeafKind]] - degree 14, connects to 2 communities
+- [[LeafKind]] - degree 14, connects to 3 communities

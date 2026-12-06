@@ -44,9 +44,9 @@ enum class SurfaceKind : std::uint8_t {
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[Torus_3]] - `case_of` [EXTRACTED]
 - [[Unsupported_4]] - `case_of` [EXTRACTED]
-- [[is_exact()]] - `references` [EXTRACTED]
+- [[is_exact()_1]] - `references` [EXTRACTED]
 - [[model.h]] - `contains` [EXTRACTED]
 - [[random_surface()]] - `references` [EXTRACTED]
-- [[to_string()_2]] - `references` [EXTRACTED]
+- [[to_string()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Surface_and_Curve_Kinds

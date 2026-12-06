@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Assembly Representation Mapping"
+community: "Assembly Reader"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Assembly_Reader
 ---
 
 # .not_a_representation()
@@ -26,4 +26,4 @@ tags:
 - [[Readerplacement_from_relationship()]] - `calls` [EXTRACTED]
 - [[Readerresolve_mapped()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

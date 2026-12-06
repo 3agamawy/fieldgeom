@@ -115,7 +115,7 @@ void Reader::read_structure() {
 - [[dot-component_for_product()]] - `calls` [EXTRACTED]
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-follow()]] - `calls` [EXTRACTED]
-- [[dot-get()]] - `calls` [EXTRACTED]
+- [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
 - [[dot-is_view()]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]

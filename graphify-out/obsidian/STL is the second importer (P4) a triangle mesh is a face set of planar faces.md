@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 40"
+community: "Product Readiness and Identity"
 location: "L1128"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Product_Readiness_and_Identity
 ---
 
 # STL is the second importer (P4): a triangle mesh is a face set of planar faces
@@ -15,38 +15,14 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.5 Importers, exporters and diagnostics
-> ```cpp
-> class Importer {
->  public:
->   virtual ImporterInfo info() const = 0;                       // name, file extensions, version
->   virtual Probe probe(ByteSource&) const = 0;                  // cheap: is it mine, which schema, how big
->   virtual ImportResult import(ByteSource&, const ImportOptions&, JobContext&) const = 0;
->   virtual ~Importer() = default;
-> };
->
-> struct Diagnostic {
->   Severity severity;                 // info, warning, error
->   std::string code;                  // stable, e.g. "step.unsupported_surface"
->   brep::SourceRef where;             // entity id and type in the file
->   std::string message;               // plain language
->   std::string effect;                // what it does to results, e.g. "face treated as bound-only"
-> };
->
-> struct ImportResult {
->   std::vector<brep::Model> parts;
->   AssemblyTree assembly;             // occurrences and transforms
->   Units units;                       // as found in the file, converted to mm
->   double stated_tolerance, measured_tolerance;
->   std::vector<Diagnostic> diagnostics;
->   EntityCensus census;               // how many of each entity type the file contains
-> };
-> ```
+> - STEP is the first importer (P1). STL is the second (P4, for cross-checking): a triangle mesh is
+>   a face set whose faces are all planar, so it uses the same leaf.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1128](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1128)
+Open in VS Code: [docs/ARCHITECTURE.md:1189](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1189)
 <!-- context:end -->
 
 ## Connections
 - [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - `references` [EXTRACTED]
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity

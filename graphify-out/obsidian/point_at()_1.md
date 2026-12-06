@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/kernel.cpp"
+source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 83"
-location: "L268"
+community: "Edge Tessellation"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Edge_Tessellation
 ---
 
 # point_at()
@@ -14,29 +14,55 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:268)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:124](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:124)
 
 ```cpp
-IVec3 point_at(const Stretch& st, const Interval& t) {
-  return IVec3(st.frame.origin) + t * IVec3(st.frame.x);
+Vec3 point_at(const BSplineCurve& c, double t) noexcept {
+  if (!usable(c)) return {};
+  const std::uint32_t p = c.degree;
+  t = std::clamp(t, low(c), high(c));
+  // The stretch between two knots that holds t: the last k in [p, points - 1] with
+  // knots[k] <= t.
+  const auto from = c.knots.begin() + p;
+  const auto to = c.knots.begin() + static_cast<std::ptrdiff_t>(c.points.size());
+  std::size_t k = static_cast<std::size_t>(std::upper_bound(from, to, t) - c.knots.begin());
+  k = std::clamp<std::size_t>(k, p + 1, c.points.size()) - 1;
+  // At the curve's last parameter that stretch can be empty: the one before it ends there.
+  while (k > p && !(c.knots[k + 1] > c.knots[k])) --k;
+  // De Boor's scheme on the points times their weights, and on the weights.
+  Vec3 d[kMaxDegree + 1];
+  double w[kMaxDegree + 1];
+  for (std::uint32_t j = 0; j <= p; ++j) {
+    const std::size_t i = k - p + j;
+    w[j] = c.weights.empty() ? 1.0 : c.weights[i];
+    d[j] = w[j] * c.points[i];
+  }
+  for (std::uint32_t r = 1; r <= p; ++r) {
+    for (std::uint32_t j = p; j >= r; --j) {
+      const std::size_t i = k - p + j;
+      const double span = c.knots[i + p - r + 1] - c.knots[i];
+      const double a = span > 0.0 ? (t - c.knots[i]) / span : 0.0;
+      d[j] = (1.0 - a) * d[j - 1] + a * d[j];
+      w[j] = (1.0 - a) * w[j - 1] + a * w[j];
+    }
+  }
+  return w[p] != 0.0 ? d[p] / w[p] : d[p];
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-lo()]] - `calls` [INFERRED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[Stretch]] - `references` [EXTRACTED]
-- [[box_of()_1]] - `calls` [EXTRACTED]
-- [[cross_edge()]] - `calls` [INFERRED]
-- [[end_of()]] - `calls` [EXTRACTED]
-- [[from_frame()]] - `calls` [EXTRACTED]
-- [[intersect()]] - `calls` [EXTRACTED]
-- [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[nearest_on_line()]] - `calls` [EXTRACTED]
-- [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
-- [[start_of()]] - `calls` [EXTRACTED]
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[cut()]] - `calls` [EXTRACTED]
+- [[edge_polyline()]] - `calls` [EXTRACTED]
+- [[high()_1]] - `calls` [EXTRACTED]
+- [[is_closed()]] - `calls` [EXTRACTED]
+- [[low()_1]] - `calls` [EXTRACTED]
+- [[parameter_of()]] - `calls` [EXTRACTED]
+- [[spline_polyline()]] - `calls` [EXTRACTED]
+- [[stretch()]] - `calls` [EXTRACTED]
+- [[tessellate.cpp]] - `contains` [EXTRACTED]
+- [[usable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Edge_Tessellation

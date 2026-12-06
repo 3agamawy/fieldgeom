@@ -50,9 +50,8 @@ inline bool changes_sign_near(const Graph& g, NodeId root, Vec3 q, double radius
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
+- [[TEST()_3]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_1]] - `calls` [INFERRED]
 - [[plain_field()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 

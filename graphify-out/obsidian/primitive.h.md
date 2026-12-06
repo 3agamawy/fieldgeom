@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 60"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_17
 ---
 
 # primitive.h
@@ -96,10 +96,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Params_3]] - `contains` [EXTRACTED]
+- [[Params_2]] - `contains` [EXTRACTED]
 - [[Sample]] - `contains` [EXTRACTED]
-- [[Shape]] - `contains` [EXTRACTED]
-- [[array_5]] - `imports` [EXTRACTED]
+- [[Shape_1]] - `contains` [EXTRACTED]
+- [[array_6]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
@@ -107,8 +107,8 @@ Opening comment:
 - [[prim_test.cpp]] - `imports` [EXTRACTED]
 - [[primitive.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[string_47]] - `imports` [EXTRACTED]
-- [[string_view_23]] - `imports` [EXTRACTED]
+- [[string_53]] - `imports` [EXTRACTED]
+- [[string_view_25]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_17

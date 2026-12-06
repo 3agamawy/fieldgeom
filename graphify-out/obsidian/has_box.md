@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Expected Solid Data"
+community: "Expected Face Loops"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Solid_Data
+  - community/Expected_Face_Loops
 ---
 
 # has_box
@@ -26,4 +26,4 @@ in [[reader_test.cpp]] · [tests/reader_test.cpp:77](vscode://file/C:/Users/3aga
 ## Connections
 - [[XSolid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Solid_Data
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

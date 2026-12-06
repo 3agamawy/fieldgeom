@@ -35,8 +35,9 @@ struct PatchId {
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[face_1]] - `defines` [EXTRACTED]
 - [[instance_1]] - `defines` [EXTRACTED]
-- [[node_3]] - `defines` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
-- [[uint64_t_3]] - `references` [EXTRACTED]
+- [[node_4]] - `defines` [EXTRACTED]
+- [[put()]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint64_t_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_118

@@ -56,7 +56,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Python Tools and Fixtures]]
 - 1 edge to [[_COMMUNITY_Community 153]]
 - 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
 - [[main()_5]] - degree 7, connects to 2 communities

@@ -52,7 +52,7 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 - [[probe()]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[side_of()]] - `calls` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[text_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_123
