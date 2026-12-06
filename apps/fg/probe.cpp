@@ -1,0 +1,272 @@
+#include "probe.h"
+
+#include <charconv>
+#include <cmath>
+#include <fstream>
+#include <optional>
+#include <string_view>
+
+#include "fieldgeom/api/engine.h"
+#include "fieldgeom/api/scene.h"
+#include "fieldgeom/brep/model.h"
+#include "fieldgeom/core/json.h"
+#include "fieldgeom/query/query.h"
+
+namespace fg::cli {
+namespace {
+
+const char* const kProbeUsage =
+    "usage:\n"
+    "  fg probe <file> <x> <y> <z> [--json]\n"
+    "  fg probe <file> --points <file> [--json]\n"
+    "coordinates are in millimetres; a points file holds three numbers per line\n";
+
+// A finite number that is the whole of `text`.
+bool number(std::string_view text, double& out) {
+  if (!text.empty() && text.front() == '+') text.remove_prefix(1);
+  if (text.empty()) return false;
+  const auto r = std::from_chars(text.data(), text.data() + text.size(), out);
+  return r.ec == std::errc() && r.ptr == text.data() + text.size() && std::isfinite(out);
+}
+
+// The shortest text that reads back as the same number.
+std::string text_of(double v) {
+  if (std::isnan(v)) return "not a number";
+  if (std::isinf(v)) return v > 0 ? "infinite" : "-infinite";
+  if (v == 0.0) return "0";  // also for the zero that carries a minus sign
+  char buffer[40];
+  const auto end = std::to_chars(buffer, buffer + sizeof buffer, v).ptr;
+  return std::string(buffer, end);
+}
+std::string text_of(const Vec3& v) {
+  return "(" + text_of(v.x) + ", " + text_of(v.y) + ", " + text_of(v.z) + ")";
+}
+
+// One point per line. False, with `why`, at the first line that is not one.
+bool read_points(const std::string& path, std::vector<Vec3>& out, std::string& why) {
+  std::ifstream in(path, std::ios::binary);
+  if (!in) {
+    why = "cannot open \"" + path + "\"";
+    return false;
+  }
+  std::string line;
+  for (std::size_t n = 1; std::getline(in, line); ++n) {
+    double v[3] = {};
+    int found = 0;
+    bool bad = false;
+    std::size_t at = 0;
+    const auto is_gap = [](char c) {
+      return c == ' ' || c == '\t' || c == ',' || c == ';' || c == '\r';
+    };
+    while (at < line.size() && !bad) {
+      if (is_gap(line[at])) {
+        ++at;
+        continue;
+      }
+      if (found == 0 && line[at] == '#') break;
+      std::size_t end = at;
+      while (end < line.size() && !is_gap(line[end])) ++end;
+      bad = found == 3 || !number(std::string_view(line).substr(at, end - at), v[found]);
+      ++found;
+      at = end;
+    }
+    if (found == 0 && !bad) continue;
+    if (bad || found != 3) {
+      why = "\"" + path + "\", line " + std::to_string(n) +
+            ": expected three numbers, a point in millimetres";
+      return false;
+    }
+    out.push_back({v[0], v[1], v[2]});
+  }
+  return true;
+}
+
+const char* side_of(const eval::Sample& s) {
+  if (s.value > s.error_bound) return "outside";
+  if (s.value < -s.error_bound) return "inside";
+  return std::isfinite(s.error_bound) ? "on the surface, within the bound" : "not known";
+}
+
+// What a sample's patch is, in the words of the file.
+struct Named {
+  api::PatchInfo info;
+  const io::Part* part = nullptr;
+  const brep::Face* face = nullptr;
+  const char* surface = "";
+  std::string occurrence;
+};
+Named name(const api::Scene& scene, const eval::Sample& s) {
+  Named out;
+  out.info = api::describe(scene, s.patch);
+  if (!out.info.known) return out;
+  out.part = &scene.import.parts[out.info.part];
+  out.occurrence = api::path_text(scene, out.info);
+  if (out.info.has_face) {
+    out.face = &out.part->model.faces[out.info.face];
+    if (out.face->surface < out.part->model.surfaces.size()) {
+      out.surface = brep::to_string(out.part->model.surfaces[out.face->surface].kind);
+    }
+  }
+  return out;
+}
+
+void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
+                const std::optional<query::Closest>& closest, std::string& out) {
+  const Named n = name(scene, s);
+  out += "point " + text_of(p) + " mm\n";
+  out += "  value        " + text_of(s.value) + " mm, " + side_of(s) + "\n";
+  out += "  error bound  " + text_of(s.error_bound) + " mm\n";
+  out += std::string("  status       ") + eval::to_string(s.status) + "\n";
+  out += "  gradient     " + text_of(s.gradient) + "\n";
+  if (n.part != nullptr) {
+    out += "  part         \"" + n.part->name + "\"";
+    if (n.part->model.solids.size() > 1) out += ", solid " + std::to_string(n.info.solid + 1);
+    out += "\n";
+  }
+  if (n.face != nullptr) {
+    out += "  face         #" + std::to_string(n.face->source.entity_id) + " " +
+           std::string(n.face->source.entity_type) + ", " + n.surface;
+    if (!n.face->name.empty()) out += ", \"" + n.face->name + "\"";
+    out += "\n";
+  }
+  if (!n.occurrence.empty()) out += "  occurrence   " + n.occurrence + "\n";
+  if (closest && closest->found) out += "  closest      " + text_of(closest->point) + "\n";
+}
+
+void vector(JsonWriter& w, const Vec3& v) {
+  w.begin_array(true).number(v.x).number(v.y).number(v.z).end_array();
+}
+
+void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
+                const std::optional<query::Closest>& closest, JsonWriter& w) {
+  const Named n = name(scene, s);
+  w.begin_object();
+  w.key("point");
+  vector(w, p);
+  w.key("value").number(s.value);
+  w.key("error_bound").number(s.error_bound);
+  w.key("status").text(eval::to_string(s.status));
+  w.key("side").text(side_of(s));
+  w.key("gradient");
+  vector(w, s.gradient);
+  if (n.part != nullptr) {
+    w.key("part").text(n.part->name);
+    w.key("part_index").count(n.info.part);
+    w.key("solid").count(n.info.solid);
+    w.key("occurrence").text(n.occurrence);
+  }
+  if (n.face != nullptr) {
+    w.key("face").begin_object(true);
+    w.key("index").count(n.info.face);
+    w.key("entity").count(n.face->source.entity_id);
+    w.key("type").text(n.face->source.entity_type);
+    w.key("surface").text(n.surface);
+    w.key("name").text(n.face->name);
+    w.end_object();
+  }
+  if (closest && closest->found) {
+    w.key("closest");
+    vector(w, closest->point);
+  }
+  w.end_object();
+}
+
+}  // namespace
+
+int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
+  const auto usage = [&](const std::string& why) {
+    err += "fg probe: " + why + "\n" + kProbeUsage;
+    return 1;
+  };
+  std::string file;
+  std::string points_file;
+  bool from_file = false;
+  bool json = false;
+  std::vector<std::string> numbers;
+  for (std::size_t i = 1; i < args.size(); ++i) {
+    if (args[i] == "--json") {
+      json = true;
+    } else if (args[i] == "--points") {
+      if (from_file || i + 1 == args.size()) return usage("--points needs one file");
+      from_file = true;
+      points_file = args[++i];
+    } else if (file.empty()) {
+      file = args[i];
+    } else {
+      numbers.push_back(args[i]);
+    }
+  }
+  if (file.empty()) return usage("no file given");
+  std::vector<Vec3> points;
+  if (from_file) {
+    if (!numbers.empty()) return usage("give a point or a points file, not both");
+    std::string why;
+    if (!read_points(points_file, points, why)) {
+      err += "fg probe: " + why + "\n";
+      return 1;
+    }
+  } else {
+    double v[3] = {};
+    if (numbers.size() != 3) return usage("a point is three numbers: x y z");
+    for (std::size_t k = 0; k < 3; ++k) {
+      if (!number(numbers[k], v[k])) return usage("\"" + numbers[k] + "\" is not a number");
+    }
+    points.push_back({v[0], v[1], v[2]});
+  }
+
+  const auto engine = api::Engine::create();
+  const auto load = engine->load_file(file);
+  const api::JobState loaded = load->wait();
+  if (loaded != api::JobState::Succeeded) {
+    err += "fg probe: " +
+           (loaded == api::JobState::Failed ? load->failure() : std::string("cancelled")) + "\n";
+    return 1;
+  }
+  const std::shared_ptr<const api::Scene> scene = load->scene();
+  // What the field cannot answer, said once, before the answers.
+  for (const Diagnostic& d : scene->diagnostics.items()) {
+    if (d.severity != Severity::Info) {
+      err += std::string("fg probe: ") + to_string(d.severity) + " " + d.code + ": " + d.message +
+             (d.effect.empty() ? "" : " (" + d.effect + ")") + "\n";
+    }
+  }
+  const bool errors = scene->import.diagnostics.has_errors() || scene->diagnostics.has_errors();
+  if (scene->program == nullptr) {
+    err += "fg probe: \"" + file + "\" has no field: there is nothing to evaluate\n";
+    return 2;
+  }
+
+  const auto job = engine->evaluate(scene, points);
+  const api::JobState evaluated = job->wait();
+  if (evaluated != api::JobState::Succeeded) {
+    err += "fg probe: " +
+           (evaluated == api::JobState::Failed ? job->failure() : std::string("cancelled")) + "\n";
+    return 1;
+  }
+  const std::span<const eval::Sample> samples = job->samples();
+  // The nearest surface point is given for a single point only: it costs a second evaluation.
+  std::optional<query::Closest> closest;
+  if (!from_file) closest = query::closest_point(*scene->program, points[0]);
+
+  if (json) {
+    JsonWriter w;
+    w.begin_object();
+    w.key("file").text(scene->import.file.name);
+    w.key("units").text("mm");
+    w.key("sign").text("negative inside");
+    w.key("points").begin_array();
+    for (std::size_t i = 0; i < points.size(); ++i) {
+      write_json(*scene, points[i], samples[i], closest, w);
+    }
+    w.end_array();
+    w.end_object();
+    out += w.take();
+  } else {
+    for (std::size_t i = 0; i < points.size(); ++i) {
+      write_text(*scene, points[i], samples[i], closest, out);
+    }
+  }
+  return errors ? 2 : 0;
+}
+
+}  // namespace fg::cli

@@ -8,7 +8,10 @@
 #include <vector>
 
 #include "cli.h"
+#include "fieldgeom/api/engine.h"
+#include "fieldgeom/core/json.h"
 #include "fieldgeom/io/report.h"
+#include "fieldgeom/query/query.h"
 #include "fieldgeom/step/reader.h"
 #include "view.h"
 
@@ -61,6 +64,7 @@ TEST(Cli, SaysHowItIsUsed) {
   r = run({"help"});
   EXPECT_EQ(r.code, 0);
   EXPECT_NE(r.out.find("fg view <file>"), std::string::npos);
+  EXPECT_NE(r.out.find("fg probe <file>"), std::string::npos);
   r = run({"version"});
   EXPECT_EQ(r.code, 0);
   EXPECT_NE(r.out.find(FG_EXPECTED_VERSION_STRING), std::string::npos) << r.out;
@@ -104,6 +108,121 @@ TEST(Cli, TheExitCodeSaysWhetherTheModelHasErrors) {
   EXPECT_EQ(r.code, 1);
   EXPECT_TRUE(r.out.empty());
   EXPECT_NE(r.err.find("cannot open"), std::string::npos) << r.err;
+}
+
+// A number as the tool's JSON writes it.
+std::string json_number(double v) {
+  fg::JsonWriter w;
+  w.number(v);
+  std::string text = w.take();
+  while (!text.empty() && (text.back() == '\n' || text.back() == '\r')) text.pop_back();
+  return text;
+}
+
+TEST(Cli, ProbeSaysWhatTheFieldIsAtAPoint) {
+  // box.stp is the box from (0, 0, 0) to (40, 30.5, 12.7): this point is 3 mm off its face x = 0.
+  Ran r = run({"probe", data("box.stp"), "-3", "10", "5"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  // The value is the middle of an enclosure, so its last digits need not be those of 3.
+  EXPECT_NE(r.out.find("value        3"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find(" mm, outside"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("status       certified"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("part         \"box\""), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("ADVANCED_FACE"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("plane"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("closest      (0, 10, 5)"), std::string::npos) << r.out;
+  EXPECT_EQ(r.out.find("occurrence"), std::string::npos) << "the box is placed by nothing";
+
+  r = run({"probe", data("box.stp"), "20", "15", "6"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_NE(r.out.find("value        -6"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find(" mm, inside"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("gradient     (0, 0, -1)"), std::string::npos) << r.out;
+}
+
+TEST(Cli, ProbeNamesTheOccurrenceAndWritesJson) {
+  // 3 mm above the top of pin_1 of pinset_1, which stands on the plate at (40, 25, 8).
+  const Ran r = run({"probe", data("assembly_nauo.stp"), "40", "25", "23", "--json"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_NE(r.out.find("\"status\": \"certified\""), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("\"part\": \"pin\""), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("\"occurrence\": \"pinset_1/pin_1\""), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("\"side\": \"outside\""), std::string::npos) << r.out;
+
+  // The numbers are the engine's own, digit for digit.
+  const auto engine = fg::api::Engine::create();
+  const auto load = engine->load_file(data("assembly_nauo.stp"));
+  ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded);
+  const fg::eval::Sample s = fg::query::probe(*load->scene()->program, {40.0, 25.0, 23.0});
+  EXPECT_NEAR(s.value, 3.0, 1e-9);
+  EXPECT_NE(r.out.find("\"value\": " + json_number(s.value) + ","), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("\"error_bound\": " + json_number(s.error_bound) + ","), std::string::npos)
+      << r.out;
+}
+
+TEST(Cli, ProbeReadsManyPointsFromAFile) {
+  const fs::path dir = fresh_folder("probe");
+  fs::create_directories(dir);
+  const fs::path points = dir / "points.txt";
+  {
+    std::ofstream out(points, std::ios::binary);
+    out << "# three points, in millimetres\n-3 10 5\n\n20, 15, 6\r\n1e3\t0\t0\n";
+  }
+  Ran r = run({"probe", data("box.stp"), "--points", points.string(), "--json"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_EQ(count(r.out, "\"status\": \"certified\""), 3u) << r.out;
+  EXPECT_NE(r.out.find("\"point\": [-3, 10, 5]"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("\"point\": [20, 15, 6]"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("\"point\": [1000, 0, 0]"), std::string::npos) << r.out;
+  const auto engine = fg::api::Engine::create();
+  const auto load = engine->load_file(data("box.stp"));
+  ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded);
+  const fg::eval::Sample far = fg::query::probe(*load->scene()->program, {1000.0, 0.0, 0.0});
+  EXPECT_NEAR(far.value, 960.0, 1e-9);
+  EXPECT_NE(r.out.find("\"value\": " + json_number(far.value) + ","), std::string::npos) << r.out;
+
+  r = run({"probe", data("box.stp"), "--points", points.string()});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_EQ(count(r.out, "status       certified"), 3u) << r.out;
+
+  // A line that is not a point stops the command and is named.
+  {
+    std::ofstream out(points, std::ios::binary);
+    out << "1 2 3\n4 5\n";
+  }
+  r = run({"probe", data("box.stp"), "--points", points.string()});
+  EXPECT_EQ(r.code, 1);
+  EXPECT_NE(r.err.find("line 2"), std::string::npos) << r.err;
+  EXPECT_TRUE(r.out.empty());
+  fs::remove_all(dir);
+}
+
+TEST(Cli, ProbeRefusesWhatItCannotAnswer) {
+  for (const std::vector<std::string>& args : std::vector<std::vector<std::string>>{
+           {"probe"},
+           {"probe", data("box.stp")},
+           {"probe", data("box.stp"), "1", "2"},
+           {"probe", data("box.stp"), "1", "2", "three"},
+           {"probe", data("box.stp"), "1", "2", "3", "4"},
+           {"probe", data("box.stp"), "1", "2", "inf"},
+           {"probe", data("box.stp"), "--points"},
+           {"probe", data("box.stp"), "--points", data("no_such_points.txt")},
+           {"probe", data("box.stp"), "1", "2", "3", "--points", "p.txt"},
+           {"probe", data("no_such_file.stp"), "1", "2", "3"}}) {
+    const Ran r = run(args);
+    EXPECT_EQ(r.code, 1) << args.size();
+    EXPECT_NE(r.err.find("fg probe: "), std::string::npos) << r.err;
+    EXPECT_TRUE(r.out.empty()) << r.out;
+  }
+  // A model that has errors is still probed, and the exit code says that it has them.
+  Ran r = run({"probe", data("box_missing_face.stp"), "-3", "10", "5"});
+  EXPECT_EQ(r.code, 2) << r.err;
+  EXPECT_NE(r.out.find("status       unknown"), std::string::npos) << r.out;
+  EXPECT_NE(r.err.find("face_set.open"), std::string::npos) << r.err;
+  // A model without a solid has no field.
+  r = run({"probe", data("box_truncated.stp"), "1", "2", "3"});
+  EXPECT_EQ(r.code, 2);
+  EXPECT_NE(r.err.find("nothing to evaluate"), std::string::npos) << r.err;
 }
 
 TEST(Cli, ViewWritesOnePagePerModelAndAnIndex) {

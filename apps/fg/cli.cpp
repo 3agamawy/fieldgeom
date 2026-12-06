@@ -9,6 +9,7 @@
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/io/report.h"
 #include "fieldgeom/version.h"
+#include "probe.h"
 #include "view.h"
 
 namespace fg::cli {
@@ -18,6 +19,9 @@ const char* const kUsage =
     "usage:\n"
     "  fg inspect <file> [--json]        report what is in a model file\n"
     "  fg view <file>... [--out <dir>]   write one web page per model (default: out/view)\n"
+    "  fg probe <file> <x> <y> <z>       the signed distance to a model at a point, in mm\n"
+    "  fg probe <file> --points <file>   the same at every point of a text file\n"
+    "                  [--json]\n"
     "  fg version\n";
 
 std::string html_text(std::string_view s) {
@@ -255,6 +259,7 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
   }
   if (args[0] == "inspect") return inspect(args, out, err);
   if (args[0] == "view") return view(args, out, err);
+  if (args[0] == "probe") return probe(args, out, err);
   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
   return 1;
 }
