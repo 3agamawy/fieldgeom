@@ -2,7 +2,7 @@
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
 community: "Community 19"
-location: "L172"
+location: "L175"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -20,7 +20,7 @@ tags:
 > 2026-12-03. That is permissive. Nothing is built on it. Gate G1 compares it with a hash grid, and
 > the choice is yours then.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:186](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:186)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:189](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:189)
 <!-- context:end -->
 
 ## Connections

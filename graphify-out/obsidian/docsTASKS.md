@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 136 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 137 lines
 
 Recent commits:
 
+- 2026-12-05 · `32f17693` · docs: hyperbola and parabola edges join part 2d; meshes, sheets and wireframe wait
 - 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
 - 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
 - 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
 - 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
 - 2026-12-03 · `5cf86227` · docs: P1 report, step 1 done, stopped at GATE S1
-- 2026-12-03 · `c5e9514e` · docs: cost plan with early edge view and hard gate after step 1
-- and 6 earlier
+- and 7 earlier
 
 ### Full text
 
@@ -75,7 +75,8 @@ tries an edit by hand. Criteria 25 to 29 pass on both compilers. **Stopped here 
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
 - [x] 2b. Fields without STEP (`reports/P2.md`, "Part 2b")
 - [x] 2c. Feature layer (`reports/P2.md`, "Part 2c")
-- [!] 2d. B-spline edge curves (own gate: needs your go), then raise A5 again
+- [!] 2d. B-spline edge curves and, by your word of 2026-12-06, hyperbola and parabola edges (own
+  gate: needs your go), then raise A5 again
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs

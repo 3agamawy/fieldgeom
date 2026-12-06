@@ -2,7 +2,7 @@
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
 community: "Community 18"
-location: "L208"
+location: "L211"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -24,7 +24,7 @@ tags:
 > **D3. Review of libfive and nTop.** Still owed before any external claim of a differentiator on the
 > CAD side, at the latest before M7, as the brief says.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:221](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:221)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:224](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:224)
 <!-- context:end -->
 
 ## Connections

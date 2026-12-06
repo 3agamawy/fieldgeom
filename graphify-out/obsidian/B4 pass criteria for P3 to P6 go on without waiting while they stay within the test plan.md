@@ -2,7 +2,7 @@
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
 community: "Community 19"
-location: "L133"
+location: "L136"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -20,7 +20,7 @@ tags:
 >   they have to depart from it. You can change any criterion at any time.
 > - If you prefer to confirm each one: say so, and I stop before every item with its spec.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:151](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:151)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:154](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:154)
 <!-- context:end -->
 
 ## Connections

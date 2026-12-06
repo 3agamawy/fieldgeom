@@ -2,9 +2,9 @@
 F cl CLAUDE.md 109
 F br docs/PROJECT_BRIEF.md 135
 F cp docs/COST_PLAN.md 117
-F ta docs/TASKS.md 136
+F ta docs/TASKS.md 137
 F de docs/DECISIONS.md 196
-F oq docs/OPEN_QUESTIONS.md 223
+F oq docs/OPEN_QUESTIONS.md 226
 F pr docs/PRODUCT_ROADMAP.md 157
 F en docs/ENVIRONMENT.md 110
 
@@ -194,20 +194,20 @@ E cp:gate_s1 rel br:gate1 I65 cp
 # ---- TASKS.md
 N ta:current_state | Current state: step 1 is done, stopped at GATE S1 | c | @L6
 N ta:waiting_on_user | Waiting on the user: GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js | c | @L25
-N ta:p1_0 | P1.0: verify the public format sources and sample terms (entity table: 135 entities, no mismatch) | c | @L67
-N ta:p1_1 | P1.1: core additions, B-rep data model, byte sources | c | @L69
-N ta:p1_2 | P1.2: exchange-file parser, tests first | c | @L71
-N ta:p1_3 | P1.3: damaged-input and random-corruption tests | c | @L72
-N ta:p1_4 | P1.4: test-file generator and the 38 generated models | c | @L73
-N ta:p1_5 | P1.5: units and contexts | c | @L74
-N ta:p1_6 | P1.6: geometry and topology into brep::Model | c | @L75
-N ta:p1_7 | P1.7: validation and measured tolerance | c | @L77
-N ta:p1_8 | P1.8: assemblies | c | @L78
-N ta:p1_9 | P1.9: census, accounting, diagnostics | c | @L79
-N ta:p1_10 | P1.10: engine facade, importer registry, import as a job | c | @L80
-N ta:p1_11 | P1.11: fg inspect and its stored reports, with bounding boxes in mm | c | @L81
-N ta:p1_12 | P1.12: real files (37 public files and two of the user's) | c | @L82
-N ta:p1_13 | P1.13: fg view, a 3D edge outline beside the inspect report | c | @L83
+N ta:p1_0 | P1.0: verify the public format sources and sample terms (entity table: 135 entities, no mismatch) | c | @L68
+N ta:p1_1 | P1.1: core additions, B-rep data model, byte sources | c | @L70
+N ta:p1_2 | P1.2: exchange-file parser, tests first | c | @L72
+N ta:p1_3 | P1.3: damaged-input and random-corruption tests | c | @L73
+N ta:p1_4 | P1.4: test-file generator and the 38 generated models | c | @L74
+N ta:p1_5 | P1.5: units and contexts | c | @L75
+N ta:p1_6 | P1.6: geometry and topology into brep::Model | c | @L76
+N ta:p1_7 | P1.7: validation and measured tolerance | c | @L78
+N ta:p1_8 | P1.8: assemblies | c | @L79
+N ta:p1_9 | P1.9: census, accounting, diagnostics | c | @L80
+N ta:p1_10 | P1.10: engine facade, importer registry, import as a job | c | @L81
+N ta:p1_11 | P1.11: fg inspect and its stored reports, with bounding boxes in mm | c | @L82
+N ta:p1_12 | P1.12: real files (37 public files and two of the user's) | c | @L83
+N ta:p1_13 | P1.13: fg view, a 3D edge outline beside the inspect report | c | @L84
 G ref X ta ta: ta:current_state ta:waiting_on_user br: cp: br:phase1 br:phase2 br:phase3 br:phase4
 G ref X ta br:p1 ta:p1_0 ta:p1_1 ta:p1_2 ta:p1_3 ta:p1_4 ta:p1_5 ta:p1_6 ta:p1_7 ta:p1_8 ta:p1_9 ta:p1_10 ta:p1_11 ta:p1_12 ta:p1_13
 G ref X ta ta:current_state cp:gate_s1 de:u16 de:u17 cp:step1
@@ -420,17 +420,17 @@ N oq:a4 | A4: what the user's "approved" covers | c | @L47
 N oq:a5 | A5: an independent check against Open CASCADE, in tests only? Recommendation: yes | c | @L52 | A reader that only its author has checked is the largest risk left in P1
 N oq:b1 | B1: CUDA Toolkit install, before P3 | c | @L74
 N oq:b2 | B2: Node.js with npm install, before P4 | c | @L82
-N oq:b3 | B3: Python packages for P2 go into the project's own .venv | c | @L129
-N oq:b4 | B4: pass criteria for P3 to P6: go on without waiting while they stay within the test plan | c | @L133
-N oq:c1 | C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU | c | @L143 | Recommendation: keep all four possible and decide after GATE 1 with measurements
-N oq:c2 | C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath | c | @L166
-N oq:c3 | C3: the NanoVDB licence is Apache 2.0; nothing is built on it | c | @L172
-N oq:c4 | C4: the Mazak machine: control options and sample programs are needed for Q3 | c | @L177
-N oq:c5 | C5: matching faces between two exports of the same part | c | @L181
-N oq:d1 | D1: the text of the ISO STEP standards was not obtained; what could not be verified | c | @L187
-N oq:knot_rule | Unverified: the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves | c | @L197
-N oq:d2 | D2: four reference papers are still missing; none blocks a decision in Phase 1 or 2 | c | @L202
-N oq:d3 | D3: the review of libfive and nTop is still owed before M7 | c | @L208
+N oq:b3 | B3: Python packages for P2 go into the project's own .venv | c | @L132
+N oq:b4 | B4: pass criteria for P3 to P6: go on without waiting while they stay within the test plan | c | @L136
+N oq:c1 | C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU | c | @L146 | Recommendation: keep all four possible and decide after GATE 1 with measurements
+N oq:c2 | C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath | c | @L169
+N oq:c3 | C3: the NanoVDB licence is Apache 2.0; nothing is built on it | c | @L175
+N oq:c4 | C4: the Mazak machine: control options and sample programs are needed for Q3 | c | @L180
+N oq:c5 | C5: matching faces between two exports of the same part | c | @L184
+N oq:d1 | D1: the text of the ISO STEP standards was not obtained; what could not be verified | c | @L190
+N oq:knot_rule | Unverified: the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves | c | @L200
+N oq:d2 | D2: four reference papers are still missing; none blocks a decision in Phase 1 or 2 | c | @L205
+N oq:d3 | D3: the review of libfive and nTop is still owed before M7 | c | @L211
 G ref X oq oq: oq:a1 oq:a2 oq:a3 oq:a4 oq:a5 oq:b1 oq:b2 oq:b3 oq:b4 oq:c1 oq:c2 oq:c3 oq:c4 oq:c5 oq:d1 oq:d2 oq:d3
 E oq:a1 ref br:p5 X oq
 E oq:a1 ref de:u16 X oq

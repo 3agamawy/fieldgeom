@@ -2,7 +2,7 @@
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
 community: "Community 56"
-location: "L197"
+location: "L200"
 tags:
   - graphify/concept
   - graphify/INFERRED
@@ -20,7 +20,7 @@ tags:
 >   follows my understanding of it. 31 such curves occur in the public samples, all in one file,
 >   and its view looks right.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:211](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:211)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:214](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:214)
 <!-- context:end -->
 
 ## Connections

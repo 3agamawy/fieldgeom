@@ -2,7 +2,7 @@
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
 community: "Community 40"
-location: "L187"
+location: "L190"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -18,7 +18,7 @@ tags:
 > **D1. The text of the ISO STEP standards.** Paywalled and not used. What was obtained instead is in
 > `DECISIONS.md`, P6 to P9. What could not be obtained or verified:
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:201](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:201)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:204](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:204)
 <!-- context:end -->
 
 ## Connections

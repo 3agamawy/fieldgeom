@@ -2,7 +2,7 @@
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
 community: "Community 6"
-location: "L166"
+location: "L169"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -21,7 +21,7 @@ tags:
 > from decisions already made. Recorded here so they are a choice and not a surprise. No action
 > needed now.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:180](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:180)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:183](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:183)
 <!-- context:end -->
 
 ## Connections

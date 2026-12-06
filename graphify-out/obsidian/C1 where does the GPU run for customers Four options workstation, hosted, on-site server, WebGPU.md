@@ -2,7 +2,7 @@
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
 community: "Community 19"
-location: "L143"
+location: "L146"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -20,7 +20,7 @@ tags:
 >
 > **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:156](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:156)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:159](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:159)
 <!-- context:end -->
 
 ## Connections

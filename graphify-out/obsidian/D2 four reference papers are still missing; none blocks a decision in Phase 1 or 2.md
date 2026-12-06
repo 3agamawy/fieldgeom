@@ -2,7 +2,7 @@
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
 community: "Community 18"
-location: "L202"
+location: "L205"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
@@ -33,7 +33,7 @@ tags:
 > that is needed. Dekkers is paywalled. **None blocks a decision in Phase 1 or Phase 2.** Dekkers and
 > Farjana matter for M7. `refs/MISSING.md` has the links and file names.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:215](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:215)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:218](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:218)
 <!-- context:end -->
 
 ## Connections
