@@ -65,6 +65,19 @@ right, but no second program has confirmed a number in them (`reports/P1.md`).
 - **Still open, by your choice on 2026-12-05.** To be raised again after the B-spline edge-curve
   step and before step 3.
 
+**A6. Inside or outside by rays, in a file with large gaps.** Not a question for you: a known limit.
+Where the nearest edge has no side of its own, the sign comes from counting how often a ray passes
+through the surface (`ARCHITECTURE.md`, section 4.4). In a file whose pieces are apart by `tau`, a
+ray is given up when it crosses a face's surface within `4 x tau` of that face's edges.
+
+- What is not covered: a ray that runs almost along a face can cross its surface farther from the
+  edge than that and still pass through the gap. It needs both a large gap and a ray within a few
+  degrees of a face. No test and no real file has shown it.
+- What would close it: measuring how close the ray itself comes to each edge, or the generalized
+  winding number. To be decided with P6 (hardening on real files).
+- Found while checking real files in step 2: a public test file with a 0.3 mm step gave a wrong
+  side at 1 of 6,222 points before the present rule, and none after.
+
 ## B. Needed before a later item can start
 
 **B1. CUDA Toolkit, before P3.** The brief says to ask again when P3 is next. Asking now only so

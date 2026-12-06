@@ -337,7 +337,7 @@ ellipse edges.
 |---|---|---|
 | Plane | a straight ray in the plane | an odd number of crossings means inside |
 | Cylinder, cone | the straight line of the surface through the point (away from the apex for a cone) | an odd number of crossings means inside, because the face is bounded and the line is not |
-| Sphere | a great circle through the point. There is no far end to count from | STEP orients every edge so that the face lies on its left. If the path leaves the face at its first crossing, the point is inside. If the circle does not meet the boundary, another great circle through the point is used, chosen to pass through a known boundary point |
+| Sphere | an arc of a great circle from the point to a place whose side is known. There is no far end to count from | the known places are found once, when the solid is prepared. An odd number of crossings on the way means the point is on the other side from the known place (as built in step 2; the first design read the side off the direction of the first edge crossed) |
 | Torus (P2: faces bounded by the torus's own coordinate circles) | none needed | the face is a rectangle in the torus's two angles, so the test is two interval checks |
 
 The classic failure of such tests is a path that passes through a vertex or runs along an edge.
@@ -365,6 +365,16 @@ independent method the P2 tests compare this one with.
 What P2 supports: on planes, cylinders, cones and spheres, any loops whose edges are lines, circles
 and ellipses. On tori, faces bounded by the torus's own coordinate circles, which is the usual
 fillet patch. Anything else is not guessed at. The face becomes bound-only and is listed.
+
+**A cone face that holds its apex with nothing there.** Some exporters write the side of a cone
+with the base circle as its only boundary: the face runs to the tip, and no vertex or edge marks
+it. Plane, cylinder and cone faces otherwise stay within the hull of their edges, and this is the
+one exception. At the apex every straight line of the cone starts, so the in-trim test follows one
+of three fixed ones and takes the first that can be decided. The face's box takes in the apex
+unless that test says for certain that the
+apex is outside, and the box that `fg inspect` reports adds the apex when the face's loops go
+around the axis an odd number of times. The check against real files found this case (fixture
+`cone_bare_apex.stp`).
 
 ### 4.4 Sign
 
@@ -398,6 +408,14 @@ counting cannot tolerate, the generalized winding number is the replacement (Jac
 Spainhour and Weiss 2025 for curved faces). It is not the primary method because it is global,
 approximate and slow: one accelerated example in Spainhour 2026 takes about two seconds for 125,000
 points on 14 CPU threads.
+
+As built: six fixed directions are tried in turn, and a ray is given up when it touches a surface,
+when the in-trim test cannot decide, or when it crosses a face's surface within `4 x tau` of that
+face's edges (section 4.5), on the face or just beside it. In a file with gaps two faces may
+disagree about where their common edge runs, so a ray that close to it may go through both or
+through neither. When all six are given up there is no answer from rays. What is not covered: a
+ray that runs almost along a face of a file with large gaps can cross the surface farther from the
+edge than `4 x tau` and still pass through the gap (`OPEN_QUESTIONS.md`).
 
 **Checks at import.** A shell is accepted as closed and oriented when every edge is used exactly
 twice, once in each direction. The Euler characteristic is computed and reported. Whether the
@@ -455,6 +473,13 @@ Expect this on real parts before P5. A hole drilled across a cylinder, or a blen
 fillets, is usually exported with B-spline curves or surfaces. How often this occurs in your files
 is the first thing the P1 inspection tool will report.
 
+As built in step 2: the volume of a bound-only face is one box. For a B-spline surface it is the
+box of its control points, whose numbers are not validated before P5. A face on a surface of
+revolution or of linear extrusion gets no box yet. Such a face is counted as unbounded, the whole
+solid then has no answer anywhere (status `unknown`), and the diagnostic `face_set.unbounded` says
+so. The other diagnostics of this kind are `face_set.bound_only`, `face_set.open` (a shell that is
+not closed: never certified) and `face_set.inside_out`.
+
 ### 4.7 Ranges, the face hierarchy and per-cell face lists
 
 This is how culling works for a face set. It uses the rule the architecture already had.
@@ -490,9 +515,11 @@ expensive test. P3 starts with the rule above and measures whether the tighter o
   returns its closest point, which is what the witness check of section 6.2 asks of every leaf.
 - The gradient is the unit vector from the closest point to `p`, with the sign applied. On the
   surface itself it is the normal used in section 4.4.
-- Identity: `PatchId.face` is the index of the face in the face set. A table kept with the leaf
-  maps the index to the STEP entity id, the face's name if the file gives one, and its surface
-  kind (section 9).
+- Identity: `PatchId.face` is the index of the face in the part's model (`brep::Model::faces`),
+  the same number for every solid and every use of the part. The model maps it to the STEP entity
+  id, the face's name if the file gives one, and its surface kind (section 9).
+- A face set names itself by a content id: the SHA-256 of a canonical dump of everything its
+  answers depend on. A `FaceSet` node of the graph refers to its solid by this id.
 
 ### 4.9 Assemblies
 
@@ -507,6 +534,18 @@ gets an entry in the instance table (section 9).
   places are listed in the P6 report, as the brief decides.
 - Every occurrence is also a node of its own, so the viewer can evaluate, mesh and show one part
   without its neighbours.
+
+As built in step 2 (`api::Scene`, `include/fieldgeom/api/scene.h`): an import becomes one field.
+Each solid is one `FaceSet` node, stored once. A part is the union of its solids, a component is
+the union of its part and one `Transform` node per child occurrence over the child's shared
+node, and the root is the union of the root components. `describe(scene, patch)` turns a `PatchId`
+back into part, solid, face and the path of occurrences. Nothing is dropped in silence:
+
+- a use that closes a cycle or names a missing component is left out and reported
+  (`scene.bad_occurrence`), and a part that no component uses is kept at the root
+  (`scene.part_not_placed`);
+- an assembly that expands to more than 200,000 placed solids is refused
+  (`scene.too_many_placements`), and an import without a solid has no field (`scene.empty`).
 
 ### 4.10 Freeform faces (P5)
 
@@ -862,8 +901,8 @@ puts its effort.
 - `node` is the `NodeId` of the primitive, imported solid or sweep that owns the surface at that
   point.
 - `face` is the leaf's own face number. A box has six, a cylinder has a side and two caps, a tool
-  has one per profile segment, and an imported solid has one per STEP face, in the order of the
-  file.
+  has one per profile segment, and an imported solid has one per STEP face: the index of the face
+  in the part's model, in the order of the file.
 - `instance` is an index into the program's instance table. An entry holds whichever of these
   apply: the path of assembly occurrences from the root, the move index of a sweep, the copy index
   of a pattern.
@@ -900,6 +939,12 @@ point lies on (face interior, edge or vertex) is an `ElementRef`.
 
 All queries take a **scene** (program, spatial index, evaluator) and return an enclosure or a
 status with every number.
+
+As built in step 2 (`include/fieldgeom/query/query.h`): `probe`, `closest_point`, `slice_points`
+and `slice` exist, and they take the compiled `compile::Program`. The `Scene` of the sketch below
+arrives with the spatial index in P3. `closest_point` gives a point only where the witness check
+certifies it (`found`), because the search behind the rest is not built yet. `fg probe` and the
+slices of `fg view` are clients of these, and a slice sample is bit for bit the probe at its point.
 
 ```cpp
 namespace fg::query {
@@ -1051,6 +1096,14 @@ class JobContext {                   // what the running code sees. It lives in 
   number of threads or on what else is running.
 - **Outputs are stored by content hash** (meshes, slices, reports). A repeated request is answered
   from the store, and a large output can be fetched in pieces.
+
+As built in step 2 (interface 0.2.0, `include/fieldgeom/api/engine.h`): there is no `Project` yet.
+`Engine::load` and `load_file` start a `LoadJob` (read the file, then build the scene),
+`Engine::evaluate` starts an `EvalJob` over a batch of points, and `ImportJob` reads without
+building a field. Each job class gives its own typed result (`result()`, `scene()`, `samples()`)
+only after it succeeded; `wait()` returns the final state and `failure()` the reason in words. A
+batch is evaluated in pieces by `EngineConfig::threads` workers, cancelled between pieces, and the
+samples are the same bits for any number of threads (tested with 1, 2, 4 and 5).
 
 ### 12.3 Commands, revisions, undo and redo
 
