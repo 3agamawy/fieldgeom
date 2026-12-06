@@ -26,7 +26,9 @@ const char* const kUsage =
     "  fg probe <file> <x> <y> <z>       the signed distance to a model at a point, in mm\n"
     "  fg probe <file> --points <file>   the same at every point of a text file\n"
     "                  [--json]\n"
-    "  fg version\n";
+    "  fg version\n"
+    "view and probe take a STEP file or a shape file (the engine's own JSON); inspect takes "
+    "STEP.\n";
 
 std::string html_text(std::string_view s) {
   std::string out;
@@ -173,6 +175,22 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     }
     const std::shared_ptr<const api::Scene> scene = job->scene();
     const io::ImportResult& r = scene->import;
+    // A shape file is the graph itself: nothing is imported, so there is no edge to draw and
+    // no solid to count. What it has is its field, and one that cannot be read has nothing.
+    const bool shape = r.file.format == "fieldgeom shape";
+    if (shape && scene->program == nullptr) {
+      v.status = "failed";
+      for (const Diagnostic& d : scene->diagnostics.items()) {
+        if (d.severity != Severity::Error) continue;
+        v.note = d.code + ": " + d.message;
+        break;
+      }
+      if (v.note.empty()) v.note = "the shape has no field";
+      out += file + ": failed: " + v.note + "\n";
+      rows.push_back(v);
+      code = 1;
+      continue;
+    }
     const io::ModelExtent extent = io::measure(r);
     Slices slices = plan_slices(*scene, per_axis, 81);
     std::string why;
@@ -233,8 +251,9 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     const auto add = [&](const std::string& what) {
       v.note += (v.note.empty() ? "" : "; ") + what;
     };
-    if (v.solids == 0) add("no solid was read");
-    if (v.solids != 0 && per_axis != 0 && slices.list.empty()) add("no slices: " + slices.note);
+    const bool has_shape = v.solids != 0 || shape;
+    if (!has_shape) add("no solid was read");
+    if (has_shape && per_axis != 0 && slices.list.empty()) add("no slices: " + slices.note);
     if (v.not_drawn != 0) add(std::to_string(v.not_drawn) + " edge(s) not drawn");
     if (v.errors != 0) add(std::to_string(v.errors) + " error(s): see the page");
     if (!not_converted.empty()) {
@@ -247,9 +266,9 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     if (!stats.instances_complete) add("more placed parts than the page holds");
     if (!r.file.complete) add("the file is not complete");
     // A file without a solid was read: that is not a failure of the reader, and is not called one.
-    v.status = v.solids == 0 ? "no solid" : v.note.empty() ? "loaded" : "partly";
+    v.status = !has_shape ? "no solid" : v.note.empty() ? "loaded" : "partly";
     if (v.errors != 0 && code == 0) code = 2;
-    if (v.solids == 0) code = 1;
+    if (!has_shape) code = 1;
     out += file + ": " + v.status + " -> " + target.generic_string() + "  (" +
            std::to_string(v.edges) + " edges, " + std::to_string(v.not_drawn) + " not drawn, " +
            std::to_string(slices.list.size()) + " slices, " + std::to_string(v.errors) +

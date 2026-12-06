@@ -16,6 +16,7 @@
 #include <limits>
 #include <memory>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #include "fieldgeom/brep/face_set.h"
@@ -65,6 +66,11 @@ inline constexpr std::uint32_t kNoComponent = std::numeric_limits<std::uint32_t>
 
 // Builds the field of an import. Null only when the job was cancelled.
 std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& job);
+
+// The field of a shape file (fieldgeom/graph/shape.h): the graph as the file holds it, with
+// nothing imported. A file that cannot be read gives a scene without a program, and the scene's
+// diagnostics say why. Null only when the job was cancelled.
+std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job);
 
 // Where the scene's imported solids are found by the compiler.
 compile::Resources resources(const Scene& scene);

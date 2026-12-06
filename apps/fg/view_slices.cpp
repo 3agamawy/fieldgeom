@@ -8,6 +8,7 @@
 
 #include "fieldgeom/brep/model.h"
 #include "fieldgeom/core/json.h"
+#include "fieldgeom/graph/graph.h"
 #include "view.h"
 
 namespace fg::cli {
@@ -199,7 +200,18 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices) {
   for (const eval::PatchId& p : patches) {
     const api::PatchInfo info = api::describe(scene, p);
     if (!info.known) {
-      j.null();
+      // Not an imported solid: a primitive of the graph, named by its node.
+      const graph::Node* node = scene.graph.find(graph::NodeId{p.node});
+      if (node == nullptr) {
+        j.null();
+        continue;
+      }
+      j.begin_object(true);
+      j.key("node").count(node->id.v);
+      j.key("kind").text(graph::kind_name(node->kind));
+      j.key("name").text(node->name);
+      j.key("face").count(p.face);
+      j.end_object();
       continue;
     }
     const io::Part& part = scene.import.parts[info.part];

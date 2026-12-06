@@ -9,6 +9,7 @@
 #include <utility>
 
 #include "fieldgeom/core/job.h"
+#include "fieldgeom/graph/shape.h"
 #include "fieldgeom/step/reader.h"
 
 namespace fg::api {
@@ -266,6 +267,19 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
   job->source = std::move(source);
   const ImporterRegistry* importers = &importers_;
   job->start("load", [job, importers, options] {
+    // A shape file is the engine's own format, not an import: it is read here.
+    if (io::ByteSource* from = job->source.get(); from != nullptr) {
+      char head[64] = {};
+      const std::size_t n = from->read_at(0, head);
+      if (graph::looks_like_shape(std::string_view(head, n))) {
+        std::string text(static_cast<std::size_t>(from->size()), '\0');
+        text.resize(from->read_at(0, text));
+        std::shared_ptr<const Scene> scene = shape_scene(text, from->name(), *job);
+        if (scene == nullptr || job->cancelled()) return JobState::Cancelled;
+        job->scene = std::move(scene);
+        return JobState::Succeeded;
+      }
+    }
     // Reading is the smaller share of the work, preparing the solids the larger.
     Share reading(*job, 0.0, 0.4);
     io::ImportResult result;

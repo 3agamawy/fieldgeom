@@ -5,6 +5,8 @@
 #include <span>
 #include <utility>
 
+#include "fieldgeom/graph/shape.h"
+
 namespace fg::api {
 
 namespace {
@@ -218,6 +220,27 @@ std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& jo
   scene->import = std::move(import);
   Builder builder(*scene, job);
   if (!builder.run()) return nullptr;
+  return scene;
+}
+
+std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job) {
+  auto scene = std::make_shared<Scene>();
+  scene->import.file.name = std::move(name);
+  scene->import.file.format = "fieldgeom shape";
+  scene->import.file.bytes = text.size();
+  job.report("reading the shape", 0.0);
+  graph::Shape shape;
+  if (!graph::from_json(text, shape, scene->diagnostics)) {
+    return scene;  // no field, and the diagnostics say why
+  }
+  scene->import.file.complete = true;
+  scene->graph = std::move(shape.graph);
+  scene->root = shape.root;
+  if (job.cancelled()) return nullptr;
+  job.report("compiling the field", 0.5);
+  compile::Compiled compiled = compile::compile(scene->graph, scene->root);
+  for (Diagnostic& d : compiled.diagnostics) scene->diagnostics.add(std::move(d));
+  scene->program = std::move(compiled.program);
   return scene;
 }
 

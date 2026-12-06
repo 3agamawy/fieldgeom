@@ -215,6 +215,19 @@ function bounds() {
       }
     }
   }
+  if (lo[0] > hi[0]) {  // nothing is drawn (a shape file has no edges): the slices give the size
+    for (const s of sliceData.list) {
+      for (const a of [-0.5, 0.5]) {
+        for (const b of [-0.5, 0.5]) {
+          for (let c = 0; c < 3; ++c) {
+            const v = s.origin[c] + a * s.width * s.u[c] + b * s.height * s.v[c];
+            if (v < lo[c]) lo[c] = v;
+            if (v > hi[c]) hi[c] = v;
+          }
+        }
+      }
+    }
+  }
   return lo[0] <= hi[0] ? { lo, hi } : null;
 }
 function norm3(v) { const l = Math.hypot(v[0], v[1], v[2]) || 1; return [v[0] / l, v[1] / l, v[2] / l]; }
@@ -584,7 +597,9 @@ function showProbe(hit) {
   row('Distance', String(v) + ' mm' + (v > b ? ', outside' : v < -b ? ', inside' : Number.isFinite(b) ? ', on the surface within the bound' : ''), 'mono');
   row('Error bound', Number.isFinite(b) ? b.toExponential(2) + ' mm' : 'none');
   row('Status', STATUS[st], st === 0 ? 'good' : st === 1 ? 'warn' : 'dim');
-  if (patch) {
+  if (patch && patch.kind) {  // a primitive of the graph, not an imported solid
+    row('Nearest surface', patch.kind + (patch.name ? ' "' + patch.name + '"' : '') + ' (node ' + patch.node + ', face ' + patch.face + ')');
+  } else if (patch) {
     row('Part', (patch.part || '(unnamed)') + (patch.path ? ',  placed by ' + patch.path : ''));
     if (patch.id !== undefined) row('Nearest face', 'face ' + patch.face + ' (#' + patch.id + ' ' + patch.type + ', ' + patch.surface + ')');
   }

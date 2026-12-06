@@ -27,6 +27,10 @@ std::string data(const std::string& name) {
   return std::string(FG_TEST_DATA_DIR) + "/step/" + name;
 }
 
+std::string shape(const std::string& name) {
+  return std::string(FG_TEST_DATA_DIR) + "/shape/" + name;
+}
+
 std::string read_file(const fs::path& path) {
   std::ifstream in(path, std::ios::binary);
   std::ostringstream all;
@@ -229,6 +233,79 @@ TEST(Cli, ProbeRefusesWhatItCannotAnswer) {
   EXPECT_NE(r.err.find("nothing to evaluate"), std::string::npos) << r.err;
 }
 
+// A shape file is probed like a STEP file. It has no part and no face of a file to name: the
+// answer names the node of the graph whose surface is nearest.
+TEST(Cli, ProbeAnswersForAShapeFileAndNamesTheNode) {
+  // The block is 40 x 30 x 12 about the origin, with a hole 10 across along z.
+  Ran r = run({"probe", shape("block_with_hole.shape.json"), "25", "0", "0"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_NE(r.out.find("value        5 mm, outside"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("status       certified"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("node         #1 box \"block\", face "), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("closest      (20, 0, 0)"), std::string::npos) << r.out;
+  EXPECT_EQ(r.out.find("part   "), std::string::npos) << "a shape has no parts";
+
+  // In the middle of the hole: outside, 5 mm from the wall the drill made.
+  r = run({"probe", shape("block_with_hole.shape.json"), "0", "0", "0", "--json"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_NE(r.out.find("\"value\": 5,"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("\"side\": \"outside\""), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("\"node\": {\"id\": 2, \"kind\": \"cylinder\", \"name\": \"drill\", "),
+            std::string::npos)
+      << r.out;
+  EXPECT_EQ(r.out.find("\"part\""), std::string::npos) << r.out;
+
+  // A shape file that cannot be read has no field, and the reason is given.
+  const fs::path dir = fresh_folder("probe_shape");
+  fs::create_directories(dir);
+  const fs::path broken = dir / "broken.shape.json";
+  {
+    std::string text = read_file(shape("block_with_hole.shape.json"));
+    const std::size_t at = text.find("\"inputs\": [1, 2]");
+    ASSERT_NE(at, std::string::npos);
+    text.replace(at, 16, "\"inputs\": [1, 7]");
+    std::ofstream out(broken, std::ios::binary);
+    out << text;
+  }
+  r = run({"probe", broken.string(), "0", "0", "0"});
+  EXPECT_EQ(r.code, 2);
+  EXPECT_TRUE(r.out.empty()) << r.out;
+  EXPECT_NE(r.err.find("shape.reference"), std::string::npos) << r.err;
+  EXPECT_NE(r.err.find("nothing to evaluate"), std::string::npos) << r.err;
+  fs::remove_all(dir);
+}
+
+// `fg view` cuts a shape file like any other model. There are no edges to draw, and that is not
+// called "no solid": the shape has a field.
+TEST(Cli, ViewCutsAShapeFile) {
+  const fs::path dir = fresh_folder("view_shape");
+  Ran r =
+      run({"view", shape("block_with_hole.shape.json"), "--out", dir.string(), "--slices", "3"});
+  EXPECT_EQ(r.code, 0) << r.err << r.out;
+  EXPECT_NE(r.out.find("block_with_hole.shape.json: loaded -> "), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("(0 edges, 0 not drawn, 9 slices, 0 errors, 0 warnings)"), std::string::npos)
+      << r.out;
+  EXPECT_EQ(r.out.find("no solid"), std::string::npos) << r.out;
+  const std::string page = read_file(dir / "block_with_hole.shape.json.html");
+  EXPECT_EQ(count(page, "\"axis\": "), 9u);
+  // The surfaces the samples name are nodes of the graph, by kind and name.
+  EXPECT_NE(page.find("\"kind\": \"box\", \"name\": \"block\""), std::string::npos);
+  EXPECT_NE(page.find("\"kind\": \"cylinder\", \"name\": \"drill\""), std::string::npos);
+
+  // One that cannot be read is a failure with its reason, and no page is written for it.
+  const fs::path broken = dir / "broken.shape.json";
+  {
+    std::ofstream out(broken, std::ios::binary);
+    out << "{\"fieldgeom_shape\": 1, \"units\": \"inch\", \"root\": 1, \"nodes\": []}";
+  }
+  r = run({"view", broken.string(), "--out", dir.string()});
+  EXPECT_EQ(r.code, 1);
+  EXPECT_NE(r.out.find("broken.shape.json: failed: "), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("shape.units"), std::string::npos) << r.out;
+  EXPECT_FALSE(fs::exists(dir / "broken.shape.json.html"));
+  fs::remove_all(dir);
+}
+
 TEST(Cli, ViewWritesOnePagePerModelAndAnIndex) {
   const fs::path dir = fresh_folder("view");
   // Two files of one name, from two folders, must not write over each other.
@@ -341,15 +418,18 @@ struct Loaded {
   std::unique_ptr<fg::api::Engine> engine;
   std::shared_ptr<const fg::api::Scene> scene;
 };
-Loaded load(const std::string& file, unsigned threads = 3) {
+Loaded load_path(const std::string& path, unsigned threads = 3) {
   Loaded out;
   fg::api::EngineConfig config;
   config.threads = threads;
   out.engine = fg::api::Engine::create(config);
-  const auto job = out.engine->load_file(data(file));
+  const auto job = out.engine->load_file(path);
   EXPECT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
   out.scene = job->scene();
   return out;
+}
+Loaded load(const std::string& file, unsigned threads = 3) {
+  return load_path(data(file), threads);
 }
 
 // The planes cut the box of the field across each axis and reach beyond it on every side.
@@ -395,11 +475,14 @@ TEST(Slices, ThePlanesCutAcrossEachAxisAndReachBeyondTheModel) {
 }
 
 // What the picture shows is what the probe says: every sample of every slice is the probe at
-// its point, bit for bit, and the page carries those very bits.
+// its point, bit for bit, and the page carries those very bits. The same holds for a shape file,
+// which has no imported solid at all.
 TEST(Slices, EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits) {
-  for (const char* file : {"assembly_nauo.stp", "bracket_bspline.stp"}) {
+  for (const std::string& file :
+       {data("assembly_nauo.stp"), data("bracket_bspline.stp"), shape("block_with_hole.shape.json"),
+        shape("one_of_everything.shape.json")}) {
     SCOPED_TRACE(file);
-    const Loaded m = load(file);
+    const Loaded m = load_path(file);
     ASSERT_NE(m.scene->program, nullptr);
     fg::cli::Slices slices = fg::cli::plan_slices(*m.scene, 3, 41);
     ASSERT_EQ(slices.list.size(), 9u);
@@ -435,7 +518,7 @@ TEST(Slices, EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits) {
       }
     }
     EXPECT_EQ(named, samples) << "every sample names a surface of the table";
-    std::cout << "[ slices   ] " << file << ": " << samples
+    std::cout << "[ slices   ] " << fs::path(file).filename().string() << ": " << samples
               << " samples in 9 slices, each equal to its probe; " << json.size()
               << " bytes in the page\n";
   }

@@ -279,6 +279,74 @@ TEST(Engine, ADamagedFileLoadsAsASceneWithoutAField) {
   EXPECT_FALSE(none->failure().empty());
 }
 
+// A shape file is the engine's own format: it loads through the same call as a STEP file, with
+// no importer, and its field is the field of the graph it holds.
+TEST(Engine, AShapeFileLoadsAsTheFieldOfItsGraph) {
+  const std::string file = std::string(FG_TEST_DATA_DIR) + "/shape/block_with_hole.shape.json";
+  const auto engine = Engine::create();
+  const auto job = engine->load_file(file);
+  ASSERT_EQ(job->wait(), JobState::Succeeded) << job->failure();
+  const std::shared_ptr<const fg::api::Scene> scene = job->scene();
+  ASSERT_NE(scene, nullptr);
+  ASSERT_NE(scene->program, nullptr);
+  EXPECT_TRUE(scene->diagnostics.items().empty());
+  EXPECT_TRUE(scene->solids.empty()) << "nothing is imported";
+  EXPECT_EQ(scene->import.file.format, "fieldgeom shape");
+  EXPECT_EQ(scene->root, fg::graph::NodeId{3});
+  ASSERT_NE(scene->graph.find(scene->root), nullptr);
+  EXPECT_EQ(scene->graph.find(scene->root)->name, "block with hole");
+
+  // The block is 40 x 30 x 12 about the origin, and the hole is 10 across, along z.
+  const fg::eval::Sample beside = fg::query::probe(*scene->program, {25.0, 0.0, 0.0});
+  EXPECT_EQ(beside.value, 5.0);
+  EXPECT_EQ(beside.patch.node, 1U) << "the block";
+  const fg::eval::Sample in_hole = fg::query::probe(*scene->program, {0.0, 0.0, 0.0});
+  EXPECT_EQ(in_hole.value, 5.0);
+  EXPECT_EQ(in_hole.patch.node, 2U) << "the drill";
+  const fg::eval::Sample in_metal = fg::query::probe(*scene->program, {15.0, 0.0, 0.0});
+  EXPECT_EQ(in_metal.value, -5.0);
+
+  // The same bytes from memory, whatever the name says.
+  std::string text;
+  {
+    fg::io::FileSource source(file);
+    ASSERT_TRUE(source.ok());
+    text.resize(static_cast<std::size_t>(source.size()));
+    ASSERT_EQ(source.read_at(0, text), text.size());
+  }
+  const auto again = engine->load(std::make_unique<fg::io::MemorySource>("part.stp", text));
+  ASSERT_EQ(again->wait(), JobState::Succeeded) << again->failure();
+  ASSERT_NE(again->scene()->program, nullptr);
+  EXPECT_EQ(again->scene()->graph, scene->graph);
+
+  // It is evaluated as a job like any other scene.
+  const std::vector<fg::Vec3> points = some_points(500, 7);
+  const auto eval = engine->evaluate(scene, points);
+  ASSERT_EQ(eval->wait(), JobState::Succeeded) << eval->failure();
+  ASSERT_EQ(eval->samples().size(), points.size());
+  for (std::size_t k = 0; k < points.size(); ++k) {
+    ASSERT_EQ(eval->samples()[k], fg::query::probe(*scene->program, points[k])) << k;
+  }
+}
+
+// A shape file that cannot be read is a scene without a field whose diagnostics say why, as for
+// a damaged STEP file. No part of it is used.
+TEST(Engine, ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy) {
+  const auto engine = Engine::create();
+  const auto job = engine->load(std::make_unique<fg::io::MemorySource>(
+      "broken.shape.json",
+      "{\"fieldgeom_shape\": 1, \"units\": \"mm\", \"root\": 9,\n"
+      " \"nodes\": [{\"id\": 1, \"kind\": \"sphere\", \"args\": [2]}]}"));
+  ASSERT_EQ(job->wait(), JobState::Succeeded) << job->failure();
+  ASSERT_NE(job->scene(), nullptr);
+  EXPECT_EQ(job->scene()->program, nullptr);
+  EXPECT_TRUE(job->scene()->diagnostics.has_errors());
+  EXPECT_EQ(job->scene()->diagnostics.count("shape.root"), 1U);
+  EXPECT_EQ(job->scene()->graph.nodes().size(), 0U);
+  const auto eval = engine->evaluate(job->scene(), some_points(10, 1));
+  EXPECT_EQ(eval->wait(), JobState::Failed);
+}
+
 TEST(Engine, ABatchIsEvaluatedAsAJobAndThreadsChangeNothing) {
   const std::vector<fg::Vec3> points = some_points(6000, 0x5eed'0b17);
   std::vector<fg::eval::Sample> first;

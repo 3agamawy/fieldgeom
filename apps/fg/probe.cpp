@@ -94,11 +94,15 @@ struct Named {
   const brep::Face* face = nullptr;
   const char* surface = "";
   std::string occurrence;
+  const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
 };
 Named name(const api::Scene& scene, const eval::Sample& s) {
   Named out;
   out.info = api::describe(scene, s.patch);
-  if (!out.info.known) return out;
+  if (!out.info.known) {
+    out.node = scene.graph.find(graph::NodeId{s.patch.node});
+    return out;
+  }
   out.part = &scene.import.parts[out.info.part];
   out.occurrence = api::path_text(scene, out.info);
   if (out.info.has_face) {
@@ -130,6 +134,12 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
     out += "\n";
   }
   if (!n.occurrence.empty()) out += "  occurrence   " + n.occurrence + "\n";
+  if (n.node != nullptr) {
+    out += "  node         #" + std::to_string(n.node->id.v) + " " +
+           std::string(graph::kind_name(n.node->kind));
+    if (!n.node->name.empty()) out += " \"" + n.node->name + "\"";
+    out += ", face " + std::to_string(s.patch.face) + "\n";
+  }
   if (closest && closest->found) out += "  closest      " + text_of(closest->point) + "\n";
 }
 
@@ -162,6 +172,14 @@ void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
     w.key("type").text(n.face->source.entity_type);
     w.key("surface").text(n.surface);
     w.key("name").text(n.face->name);
+    w.end_object();
+  }
+  if (n.node != nullptr) {
+    w.key("node").begin_object(true);
+    w.key("id").count(n.node->id.v);
+    w.key("kind").text(graph::kind_name(n.node->kind));
+    w.key("name").text(n.node->name);
+    w.key("face").count(s.patch.face);
     w.end_object();
   }
   if (closest && closest->found) {
