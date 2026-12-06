@@ -1,5 +1,8 @@
 // Real STEP files. Everything under samples/ is read, whatever it is. The folder is never
 // committed (docs/DECISIONS.md, P9), so these tests skip themselves when it holds no STEP file.
+//
+// The quick tier reads at most 100 files of each top folder, evenly spaced through its sorted
+// names, so that a large set of files does not slow every run. FG_TEST_TIER=full reads them all.
 #include <algorithm>
 #include <chrono>
 #include <cmath>
@@ -9,6 +12,7 @@
 #include <map>
 #include <memory>
 #include <random>
+#include <sstream>
 #include <string>
 #include <system_error>
 #include <thread>
@@ -27,9 +31,18 @@
 #include "fieldgeom/io/source.h"
 #include "fieldgeom/step/part21.h"
 
+#include "brep_support.h"
+
 namespace {
 
 namespace fs = std::filesystem;
+
+constexpr std::size_t kQuickFiles = 100;
+
+std::string top_folder(const fs::path& path) {
+  const fs::path relative = path.lexically_relative(FG_SAMPLES_DIR);
+  return relative.has_parent_path() ? relative.begin()->string() : "(top)";
+}
 
 std::vector<fs::path> sample_files() {
   std::vector<fs::path> files;
@@ -41,6 +54,17 @@ std::vector<fs::path> sample_files() {
     std::string ext = it->path().extension().string();
     for (char& c : ext) c = (c >= 'A' && c <= 'Z') ? static_cast<char>(c - 'A' + 'a') : c;
     if (ext == ".stp" || ext == ".step" || ext == ".p21") files.push_back(it->path());
+  }
+  std::sort(files.begin(), files.end());
+  if (fg::test::full_tier()) return files;
+  std::map<std::string, std::vector<fs::path>> folders;
+  for (const fs::path& path : files) folders[top_folder(path)].push_back(path);
+  files.clear();
+  for (const auto& [name, all] : folders) {
+    const std::size_t n = all.size();
+    for (std::size_t k = 0; k < std::min(n, kQuickFiles); ++k) {
+      files.push_back(all[n <= kQuickFiles ? k : k * n / kQuickFiles]);
+    }
   }
   std::sort(files.begin(), files.end());
   return files;
@@ -184,17 +208,7 @@ TEST(RealFiles, WholeImport) {
 TEST(RealFiles, TheSignAgreesWithRaysAndTheStatusesAreMeasured) {
   const auto files = sample_files();
   if (files.empty()) GTEST_SKIP() << "no STEP files under samples/";
-  const bool full = [] {
-#ifdef _MSC_VER
-#pragma warning(push)
-#pragma warning(disable : 4996)  // getenv: read here only, never written
-#endif
-    const char* tier = std::getenv("FG_TEST_TIER");
-#ifdef _MSC_VER
-#pragma warning(pop)
-#endif
-    return tier != nullptr && std::string(tier) == "full";
-  }();
+  const bool full = fg::test::full_tier();
   const int per_solid = full ? 2000 : 150;
   const int per_field = full ? 4000 : 300;
   constexpr std::uint64_t kSeed = 0x5eed'f11e;
@@ -207,16 +221,15 @@ TEST(RealFiles, TheSignAgreesWithRaysAndTheStatusesAreMeasured) {
     double seconds = 0.0;
   };
   std::map<std::string, Folder> folders;
-  const fs::path root = FG_SAMPLES_DIR;
   fg::api::EngineConfig config;
   config.threads = std::max(1U, std::thread::hardware_concurrency());
   const auto engine = fg::api::Engine::create(config);
   std::uint64_t disagreements = 0;
+  int files_shown = 0;
 
   for (const fs::path& path : files) {
     SCOPED_TRACE(path.string());
-    const fs::path relative = fs::relative(path, root);
-    Folder& f = folders[relative.has_parent_path() ? relative.begin()->string() : "(top)"];
+    Folder& f = folders[top_folder(path)];
     ++f.files;
     const auto t0 = std::chrono::steady_clock::now();
     const auto job = engine->load_file(path.string());
@@ -225,6 +238,8 @@ TEST(RealFiles, TheSignAgreesWithRaysAndTheStatusesAreMeasured) {
     ASSERT_NE(scene, nullptr);
 
     // Each solid by itself: the two ways of finding the sign.
+    const std::uint64_t disagree_before = f.disagree;
+    std::string first;
     std::mt19937_64 rng(kSeed);
     std::uniform_real_distribution<double> unit(-1.0, 1.0);
     for (const fg::api::SceneSolid& solid : scene->solids) {
@@ -250,14 +265,21 @@ TEST(RealFiles, TheSignAgreesWithRaysAndTheStatusesAreMeasured) {
         ++f.compared;
         const bool inside = s.value.hi() < 0.0;
         if (inside != (rays == fg::brep::Tri::Yes)) {
-          ++f.disagree;
-          if (++disagreements <= 10) {
-            ADD_FAILURE() << "solid " << solid.solid << " of part " << solid.part << " at (" << p.x
-                          << ", " << p.y << ", " << p.z << "): the nearest feature says "
-                          << (inside ? "inside" : "outside") << ", the rays say the opposite";
+          ++disagreements;
+          if (++f.disagree == disagree_before + 1) {
+            std::ostringstream text;
+            text << "solid " << solid.solid << " of part " << solid.part << " at (" << p.x << ", "
+                 << p.y << ", " << p.z << "): the nearest feature says "
+                 << (inside ? "inside" : "outside") << ", the rays say the opposite";
+            first = text.str();
           }
         }
       }
+    }
+    // One failure for each file, with its count, so that one bad file does not hide the others.
+    // It is a failure and not a measured line: no line is printed for a file that passes (F15).
+    if (f.disagree != disagree_before && ++files_shown <= 25) {
+      ADD_FAILURE() << (f.disagree - disagree_before) << " points disagree. The first: " << first;
     }
 
     // The whole model: how much of its field is certified.
@@ -306,6 +328,9 @@ TEST(RealFiles, TheSignAgreesWithRaysAndTheStatusesAreMeasured) {
         static_cast<unsigned long long>(f.rays_undecided),
         static_cast<unsigned long long>(f.by_rays), share(f.certified), share(f.bound_only),
         share(f.unknown), total, f.widest, static_cast<unsigned long long>(f.no_field), f.seconds);
+  }
+  if (!full) {
+    std::printf("[ measured ] quick tier: at most %zu files of each folder\n", kQuickFiles);
   }
   EXPECT_EQ(disagreements, 0u);
 }
