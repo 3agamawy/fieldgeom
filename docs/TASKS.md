@@ -42,7 +42,8 @@ tries an edit by hand. Criteria 25 to 29 pass on both compilers. **Stopped here 
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
 - [x] 2b. Fields without STEP (`reports/P2.md`, "Part 2b")
 - [x] 2c. Feature layer (`reports/P2.md`, "Part 2c")
-- [!] 2d. B-spline edge curves (own gate: needs your go), then raise A5 again
+- [!] 2d. B-spline edge curves and, by your word of 2026-12-06, hyperbola and parabola edges (own
+  gate: needs your go), then raise A5 again
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
