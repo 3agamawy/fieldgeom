@@ -4,15 +4,22 @@
 #include <chrono>
 #include <cmath>
 #include <cstdio>
+#include <cstdlib>
 #include <filesystem>
+#include <map>
+#include <memory>
+#include <random>
 #include <string>
 #include <system_error>
+#include <thread>
 #include <vector>
 
 #include <gtest/gtest.h>
 
 #include "fieldgeom/api/engine.h"
+#include "fieldgeom/api/scene.h"
 #include "fieldgeom/brep/check.h"
+#include "fieldgeom/brep/face_set.h"
 #include "fieldgeom/brep/tessellate.h"
 #include "fieldgeom/core/diagnostic.h"
 #include "fieldgeom/core/job.h"
@@ -166,6 +173,141 @@ TEST(RealFiles, WholeImport) {
       files.size(), static_cast<unsigned long long>(solids),
       static_cast<unsigned long long>(closed), static_cast<unsigned long long>(edges),
       static_cast<unsigned long long>(not_drawn), static_cast<unsigned long long>(errors), slowest);
+}
+
+// P2 criterion 22: on real exporter output the sign found from the nearest face, edge or vertex
+// agrees with the sign found by counting crossings along rays, which uses no face normal. The
+// shares of certified, bound-only and unknown results are measured over each model's field.
+//
+// One line is printed per folder under samples/, never per file: the folder of the user's own
+// files is private (docs/DECISIONS.md, U16), and a line of totals says nothing about a part.
+TEST(RealFiles, TheSignAgreesWithRaysAndTheStatusesAreMeasured) {
+  const auto files = sample_files();
+  if (files.empty()) GTEST_SKIP() << "no STEP files under samples/";
+  const bool full = [] {
+#ifdef _MSC_VER
+#pragma warning(push)
+#pragma warning(disable : 4996)  // getenv: read here only, never written
+#endif
+    const char* tier = std::getenv("FG_TEST_TIER");
+#ifdef _MSC_VER
+#pragma warning(pop)
+#endif
+    return tier != nullptr && std::string(tier) == "full";
+  }();
+  const int per_solid = full ? 2000 : 150;
+  const int per_field = full ? 4000 : 300;
+  constexpr std::uint64_t kSeed = 0x5eed'f11e;
+
+  struct Folder {
+    std::uint64_t files = 0, solids = 0, answerable = 0, exact = 0;
+    std::uint64_t compared = 0, disagree = 0, rays_undecided = 0, by_rays = 0;
+    std::uint64_t certified = 0, bound_only = 0, unknown = 0, no_field = 0;
+    double widest = 0.0;
+    double seconds = 0.0;
+  };
+  std::map<std::string, Folder> folders;
+  const fs::path root = FG_SAMPLES_DIR;
+  fg::api::EngineConfig config;
+  config.threads = std::max(1U, std::thread::hardware_concurrency());
+  const auto engine = fg::api::Engine::create(config);
+  std::uint64_t disagreements = 0;
+
+  for (const fs::path& path : files) {
+    SCOPED_TRACE(path.string());
+    const fs::path relative = fs::relative(path, root);
+    Folder& f = folders[relative.has_parent_path() ? relative.begin()->string() : "(top)"];
+    ++f.files;
+    const auto t0 = std::chrono::steady_clock::now();
+    const auto job = engine->load_file(path.string());
+    ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
+    const std::shared_ptr<const fg::api::Scene> scene = job->scene();
+    ASSERT_NE(scene, nullptr);
+
+    // Each solid by itself: the two ways of finding the sign.
+    std::mt19937_64 rng(kSeed);
+    std::uniform_real_distribution<double> unit(-1.0, 1.0);
+    for (const fg::api::SceneSolid& solid : scene->solids) {
+      ++f.solids;
+      const fg::brep::FaceSetInfo& info = solid.set->info();
+      if (!info.closed || info.unbounded != 0) continue;
+      ++f.answerable;
+      f.exact += info.bound_only == 0 ? 1 : 0;
+      const fg::Vec3 centre = 0.5 * (info.bounds.lo + info.bounds.hi);
+      const fg::Vec3 half = info.bounds.hi - centre;
+      for (int i = 0; i < per_solid; ++i) {
+        const fg::Vec3 p = centre + fg::Vec3{1.2 * half.x * unit(rng), 1.2 * half.y * unit(rng),
+                                             1.2 * half.z * unit(rng)};
+        const fg::brep::FaceSetSample s = solid.set->eval(p);
+        // Away from faces that are not evaluated, and off the surface.
+        if (!s.lower_ok || !s.upper_ok || s.value.contains(0.0)) continue;
+        f.by_rays += s.sign_by == fg::brep::SignBy::Rays ? 1 : 0;
+        const fg::brep::Tri rays = solid.set->inside_by_rays(p);
+        if (rays == fg::brep::Tri::Maybe) {
+          ++f.rays_undecided;
+          continue;
+        }
+        ++f.compared;
+        const bool inside = s.value.hi() < 0.0;
+        if (inside != (rays == fg::brep::Tri::Yes)) {
+          ++f.disagree;
+          if (++disagreements <= 10) {
+            ADD_FAILURE() << "solid " << solid.solid << " of part " << solid.part << " at (" << p.x
+                          << ", " << p.y << ", " << p.z << "): the nearest feature says "
+                          << (inside ? "inside" : "outside") << ", the rays say the opposite";
+          }
+        }
+      }
+    }
+
+    // The whole model: how much of its field is certified.
+    const fg::compile::Program* program = scene->program.get();
+    const bool has_box = program != nullptr && std::isfinite(program->bounds.lo.x) &&
+                         std::isfinite(program->bounds.hi.x);
+    if (!has_box) {
+      ++f.no_field;
+    } else {
+      const fg::Vec3 centre = 0.5 * (program->bounds.lo + program->bounds.hi);
+      const fg::Vec3 half = program->bounds.hi - centre;
+      std::vector<fg::Vec3> points;
+      for (int i = 0; i < per_field; ++i) {
+        points.push_back(centre + fg::Vec3{2 * half.x * unit(rng), 2 * half.y * unit(rng),
+                                           2 * half.z * unit(rng)});
+      }
+      const auto eval = engine->evaluate(scene, points);
+      ASSERT_EQ(eval->wait(), fg::api::JobState::Succeeded) << eval->failure();
+      for (const fg::eval::Sample& s : eval->samples()) {
+        if (s.status == fg::eval::Status::Certified) {
+          ++f.certified;
+          f.widest = std::max(f.widest, s.error_bound);
+          EXPECT_TRUE(std::isfinite(s.error_bound));
+        } else if (s.status == fg::eval::Status::BoundOnly) {
+          ++f.bound_only;
+        } else {
+          ++f.unknown;
+        }
+      }
+    }
+    f.seconds += std::chrono::duration<double>(std::chrono::steady_clock::now() - t0).count();
+  }
+
+  for (const auto& [name, f] : folders) {
+    const double total = static_cast<double>(f.certified + f.bound_only + f.unknown);
+    const auto share = [&](std::uint64_t n) { return total > 0 ? 100.0 * n / total : 0.0; };
+    std::printf(
+        "[ measured ] folder %s: %llu files, %llu solids (%llu answerable, %llu of them exact); "
+        "sign: %llu points compared, %llu disagree, %llu rays undecided, %llu signed by rays; "
+        "field: %.1f%% certified, %.1f%% bound-only, %.1f%% unknown of %.0f points, widest "
+        "certified bound %.3g mm, %llu files without a field box; %.1f s\n",
+        name.c_str(), static_cast<unsigned long long>(f.files),
+        static_cast<unsigned long long>(f.solids), static_cast<unsigned long long>(f.answerable),
+        static_cast<unsigned long long>(f.exact), static_cast<unsigned long long>(f.compared),
+        static_cast<unsigned long long>(f.disagree),
+        static_cast<unsigned long long>(f.rays_undecided),
+        static_cast<unsigned long long>(f.by_rays), share(f.certified), share(f.bound_only),
+        share(f.unknown), total, f.widest, static_cast<unsigned long long>(f.no_field), f.seconds);
+  }
+  EXPECT_EQ(disagreements, 0u);
 }
 
 }  // namespace
