@@ -162,6 +162,15 @@ JsonWriter& JsonWriter::number(double value) {
   return *this;
 }
 
+JsonWriter& JsonWriter::exact(double value) {
+  if (value == 0.0 && std::signbit(value)) {
+    before_value();
+    out_ += "-0";
+    return *this;
+  }
+  return number(value);
+}
+
 JsonWriter& JsonWriter::single(double value) {
   before_value();
   float narrow = static_cast<float>(value);

@@ -1,0 +1,26 @@
+{
+  "fieldgeom_shape": 1,
+  "units": "mm",
+  "root": 15,
+  "params": [
+    {"id": 1, "name": "ball \"Ø\" \u003cmm>", "value": 0.30000000000000004},
+    {"id": 2, "name": "", "value": 1e-300}
+  ],
+  "nodes": [
+    {"id": 1, "kind": "sphere", "name": "ball", "args": [{"param": 1}]},
+    {"id": 2, "kind": "box", "args": [4, 5.5, 123456789.12345679]},
+    {"id": 3, "kind": "cylinder", "args": [2, 9]},
+    {"id": 4, "kind": "capsule", "args": [1.5, 4]},
+    {"id": 5, "kind": "cone", "args": [3, 0, 2]},
+    {"id": 6, "kind": "torus", "args": [6, 1], "suppressed": true},
+    {"id": 7, "kind": "plane", "args": [0, 0, 1, -0.25]},
+    {"id": 8, "kind": "transform", "inputs": [3], "args": [-0, 2, 3]},
+    {"id": 9, "kind": "transform", "inputs": [4], "args": [1, 2, 3, 0, 1, 0, -1, 0, 0, 0, 0, 1]},
+    {"id": 10, "kind": "scale", "inputs": [5], "args": [2.5]},
+    {"id": 11, "kind": "offset", "inputs": [1], "args": [0.5]},
+    {"id": 12, "kind": "union", "inputs": [2, 8, 9, 10, 6]},
+    {"id": 13, "kind": "intersection", "inputs": [12, 7]},
+    {"id": 14, "kind": "complement", "inputs": [11]},
+    {"id": 15, "kind": "intersection", "name": "everything", "inputs": [13, 14]}
+  ]
+}

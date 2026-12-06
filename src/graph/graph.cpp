@@ -243,6 +243,37 @@ ParamId Graph::add_param(std::string_view name, double value) {
   return params_.back().id;
 }
 
+bool Graph::restore(std::vector<Node> nodes, std::vector<Param> params, std::uint64_t next_node,
+                    std::uint64_t next_param, Graph& out) {
+  std::uint64_t last = 0;
+  for (const Node& n : nodes) {
+    if (n.id.v <= last) {
+      return false;
+    }
+    last = n.id.v;
+  }
+  if (next_node <= last) {
+    return false;
+  }
+  last = 0;
+  for (const Param& p : params) {
+    if (p.id.v <= last) {
+      return false;
+    }
+    last = p.id.v;
+  }
+  if (next_param <= last) {
+    return false;
+  }
+  Graph g;
+  g.nodes_ = std::move(nodes);
+  g.params_ = std::move(params);
+  g.next_node_ = next_node;
+  g.next_param_ = next_param;
+  out = std::move(g);
+  return true;
+}
+
 Graph Graph::with_param(ParamId id, double value) const {
   Graph out = *this;
   for (Param& p : out.params_) {

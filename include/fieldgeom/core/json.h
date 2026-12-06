@@ -25,6 +25,8 @@ class JsonWriter {
 
   JsonWriter& text(std::string_view value);
   JsonWriter& number(double value);  // null when it is not finite
+  // Like number, and minus zero keeps its sign ("-0"): for data that must read back bit for bit.
+  JsonWriter& exact(double value);
   // A number of which only the precision of a 32-bit float is kept: for data that is drawn.
   JsonWriter& single(double value);
   JsonWriter& integer(std::int64_t value);
