@@ -9,6 +9,7 @@
 #include <system_error>
 #include <thread>
 
+#include "features.h"
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/io/report.h"
 #include "fieldgeom/version.h"
@@ -26,9 +27,12 @@ const char* const kUsage =
     "  fg probe <file> <x> <y> <z>       the signed distance to a model at a point, in mm\n"
     "  fg probe <file> --points <file>   the same at every point of a text file\n"
     "                  [--json]\n"
+    "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
+    "                                    which surfaces belong to none\n"
     "  fg version\n"
-    "view and probe take a STEP file or a shape file (the engine's own JSON); inspect takes "
-    "STEP.\n";
+    "view, probe and features take a STEP file or a shape file (the engine's own JSON); inspect\n"
+    "takes STEP. probe and features also take --set <name>=<value>: a parameter of a shape file\n"
+    "gets a new value before the field is built (the file is not written).\n";
 
 std::string html_text(std::string_view s) {
   std::string out;
@@ -303,6 +307,7 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
   if (args[0] == "inspect") return inspect(args, out, err);
   if (args[0] == "view") return view(args, out, err);
   if (args[0] == "probe") return probe(args, out, err);
+  if (args[0] == "features") return features(args, out, err);
   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
   return 1;
 }

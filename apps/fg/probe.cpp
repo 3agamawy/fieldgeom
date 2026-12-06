@@ -10,15 +10,17 @@
 #include "fieldgeom/api/scene.h"
 #include "fieldgeom/brep/model.h"
 #include "fieldgeom/core/json.h"
+#include "fieldgeom/graph/feature.h"
 #include "fieldgeom/query/query.h"
+#include "model.h"
 
 namespace fg::cli {
 namespace {
 
 const char* const kProbeUsage =
     "usage:\n"
-    "  fg probe <file> <x> <y> <z> [--json]\n"
-    "  fg probe <file> --points <file> [--json]\n"
+    "  fg probe <file> <x> <y> <z> [--set <name>=<value>]... [--json]\n"
+    "  fg probe <file> --points <file> [--set <name>=<value>]... [--json]\n"
     "coordinates are in millimetres; a points file holds three numbers per line\n";
 
 // A finite number that is the whole of `text`.
@@ -95,9 +97,14 @@ struct Named {
   const char* surface = "";
   std::string occurrence;
   const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
+  const graph::Feature* feature = nullptr;  // the feature the surface belongs to, if any
+  graph::Owner owner;                       // and under which face name
 };
 Named name(const api::Scene& scene, const eval::Sample& s) {
   Named out;
+  out.owner =
+      graph::owner_of(scene.features, scene.graph, {graph::NodeId{s.patch.node}, s.patch.face});
+  out.feature = scene.features.find(out.owner.feature);
   out.info = api::describe(scene, s.patch);
   if (!out.info.known) {
     out.node = scene.graph.find(graph::NodeId{s.patch.node});
@@ -139,6 +146,15 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
            std::string(graph::kind_name(n.node->kind));
     if (!n.node->name.empty()) out += " \"" + n.node->name + "\"";
     out += ", face " + std::to_string(s.patch.face) + "\n";
+  }
+  if (n.feature != nullptr) {
+    out += "  feature      #" + std::to_string(n.feature->id.v) +
+           (n.feature->name.empty() ? "" : " \"" + n.feature->name + "\"") + ", " + n.feature->kind;
+    if (!n.owner.role.empty()) {
+      out += ", face \"" + n.owner.role + "\"" +
+             (n.owner.number > 1 ? " " + std::to_string(n.owner.number) : "");
+    }
+    out += "\n";
   }
   if (closest && closest->found) out += "  closest      " + text_of(closest->point) + "\n";
 }
@@ -182,6 +198,15 @@ void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
     w.key("face").count(s.patch.face);
     w.end_object();
   }
+  if (n.feature != nullptr) {
+    w.key("feature").begin_object(true);
+    w.key("id").count(n.feature->id.v);
+    w.key("name").text(n.feature->name);
+    w.key("kind").text(n.feature->kind);
+    w.key("role").text(n.owner.role);  // empty: under the feature's maker, without a name
+    w.key("number").count(n.owner.number);
+    w.end_object();
+  }
   if (closest && closest->found) {
     w.key("closest");
     vector(w, closest->point);
@@ -193,7 +218,7 @@ void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 
 int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
   const auto usage = [&](const std::string& why) {
-    err += "fg probe: " + why + "\n" + kProbeUsage;
+    err += "fg probe: " + why + "\n" + kProbeUsage + kSetUsage;
     return 1;
   };
   std::string file;
@@ -201,9 +226,13 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   bool from_file = false;
   bool json = false;
   std::vector<std::string> numbers;
+  std::vector<std::string> sets;
   for (std::size_t i = 1; i < args.size(); ++i) {
     if (args[i] == "--json") {
       json = true;
+    } else if (args[i] == "--set") {
+      if (i + 1 == args.size()) return usage("--set takes name=value");
+      sets.push_back(args[++i]);
     } else if (args[i] == "--points") {
       if (from_file || i + 1 == args.size()) return usage("--points needs one file");
       from_file = true;
@@ -233,14 +262,9 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   }
 
   const auto engine = api::Engine::create();
-  const auto load = engine->load_file(file);
-  const api::JobState loaded = load->wait();
-  if (loaded != api::JobState::Succeeded) {
-    err += "fg probe: " +
-           (loaded == api::JobState::Failed ? load->failure() : std::string("cancelled")) + "\n";
-    return 1;
-  }
-  const std::shared_ptr<const api::Scene> scene = load->scene();
+  const std::shared_ptr<const api::Scene> scene =
+      load_model(*engine, file, sets, "fg probe", err).scene;
+  if (scene == nullptr) return 1;
   // What the field cannot answer, said once, before the answers.
   for (const Diagnostic& d : scene->diagnostics.items()) {
     if (d.severity != Severity::Info) {
