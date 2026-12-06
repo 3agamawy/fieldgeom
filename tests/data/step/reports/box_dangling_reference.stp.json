@@ -114,7 +114,7 @@
     ],
     "items": [
       {"severity": "info", "code": "step.undefined_references", "id": 0, "type": "", "line": 0, "message": "1 reference(s) name an instance that the file does not define, the first being #99999", "effect": "each one that the reader needs is reported again where it is used"},
-      {"severity": "error", "code": "step.dangling_reference", "id": 170, "type": "ADVANCED_FACE", "line": 168, "message": "ADVANCED_FACE #170: its face_geometry refers to #99999, which the file does not define or which could not be read", "effect": "the face is kept without its surface: results near it are bounds only"}
+      {"severity": "error", "code": "step.dangling_reference", "id": 170, "type": "ADVANCED_FACE", "line": 168, "message": "ADVANCED_FACE #170: its face_geometry refers to #99999, which the file does not define or which could not be read", "effect": "the face is kept without its surface: nothing says how far it reaches, so no distance to its solid is given"}
     ]
   }
 }

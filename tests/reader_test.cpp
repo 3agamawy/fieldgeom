@@ -502,6 +502,133 @@ TEST(Reader, UnitVariantsAreTheSamePart) {
 
 // A file may refer to the same face a hundred thousand times. The reader stops at a budget
 // that an honest file of the same size cannot reach, and says so once.
+// ---------------------------------------------------------------- B-spline surfaces
+// A B-spline surface is not evaluated before P5. What the reader keeps of it is a box: the
+// surface lies inside the box of its control points as long as every weight is positive.
+const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
+  const fg::brep::Surface* found = nullptr;
+  int count = 0;
+  for (const fg::io::Part& part : r.parts) {
+    for (const fg::brep::Surface& s : part.model.surfaces) {
+      if (s.kind == fg::brep::SurfaceKind::BSpline) {
+        found = &s;
+        ++count;
+      } else {
+        EXPECT_FALSE(s.boxed) << "only a surface that is not evaluated carries a box";
+      }
+    }
+  }
+  EXPECT_EQ(count, 1);
+  return count == 1 ? found : nullptr;
+}
+
+TEST(Reader, ABSplineSurfaceKeepsTheBoxOfItsControlPoints) {
+  struct Case {
+    const char* file;
+    fg::Vec3 lo, hi;
+  };
+  for (const Case& c : {Case{"box_bspline.stp", {-50.0, -50.0, 12.7}, {50.0, 50.0, 12.7}},
+                        Case{"bracket_bspline.stp", {40.0, -1.0, -1.0}, {40.0, 25.0, 5.0}}}) {
+    SCOPED_TRACE(c.file);
+    const fg::io::ImportResult r = import(c.file);
+    const fg::brep::Surface* s = spline_surface(r);
+    ASSERT_NE(s, nullptr);
+    EXPECT_TRUE(s->boxed);
+    EXPECT_EQ(s->box.lo, c.lo);
+    EXPECT_EQ(s->box.hi, c.hi);
+    expect_accounting(r);
+  }
+  // The box is in millimetres like everything else: the same numbers read as metres.
+  std::string text = read_file("bracket_bspline.stp");
+  const std::string milli = "SI_UNIT(.MILLI.,.METRE.)";
+  const std::size_t at = text.find(milli);
+  ASSERT_NE(at, std::string::npos);
+  text.replace(at, milli.size(), "SI_UNIT($,.METRE.)");
+  const fg::io::ImportResult metres = fg::step::read(text, "metres.stp", fg::null_job_context());
+  const fg::brep::Surface* s = spline_surface(metres);
+  ASSERT_NE(s, nullptr);
+  ASSERT_TRUE(s->boxed);
+  const fg::Vec3 lo{40000.0, -1000.0, -1000.0};
+  const fg::Vec3 hi{40000.0, 25000.0, 5000.0};
+  EXPECT_LE(fg::norm(s->box.lo - lo), 1e-9);
+  EXPECT_LE(fg::norm(s->box.hi - hi), 1e-9);
+}
+
+// The surface of bracket_bspline.stp, written again with other data. `points` and `weights` are
+// the texts of the two lists; without weights the surface is not rational.
+std::string with_spline_surface(const std::string& points, const std::string& weights) {
+  std::string text = read_file("bracket_bspline.stp");
+  const std::size_t at = text.find("=B_SPLINE_SURFACE_WITH_KNOTS(");
+  const std::size_t end = text.find(";", at);
+  EXPECT_TRUE(at != std::string::npos && end != std::string::npos);
+  if (at == std::string::npos || end == std::string::npos) return text;
+  const std::string knots = "(2,2),(2,2),(0.,1.),(0.,1.),.UNSPECIFIED.";
+  std::string entity;
+  if (weights.empty()) {
+    entity = "=B_SPLINE_SURFACE_WITH_KNOTS('',1,1," + points + ",.PLANE_SURF.,.F.,.F.,.F.," +
+             knots + ")";
+  } else {
+    entity = "=(BOUNDED_SURFACE()B_SPLINE_SURFACE(1,1," + points +
+             ",.PLANE_SURF.,.F.,.F.,.F.)B_SPLINE_SURFACE_WITH_KNOTS(" + knots +
+             ")GEOMETRIC_REPRESENTATION_ITEM()RATIONAL_B_SPLINE_SURFACE(" + weights +
+             ")REPRESENTATION_ITEM('')SURFACE())";
+  }
+  text.replace(at, end - at, entity);
+  return text;
+}
+
+TEST(Reader, ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox) {
+  const std::string grid = "((#35,#36),(#37,#38))";
+  ASSERT_NE(read_file("bracket_bspline.stp").find(grid), std::string::npos);
+  const fg::io::ImportResult r = fg::step::read(with_spline_surface(grid, "((1.,1.),(1.,0.5))"),
+                                                "rational.stp", fg::null_job_context());
+  const fg::brep::Surface* s = spline_surface(r);
+  ASSERT_NE(s, nullptr);
+  EXPECT_TRUE(s->boxed);
+  EXPECT_EQ(s->box.lo, (fg::Vec3{40.0, -1.0, -1.0}));
+  EXPECT_EQ(s->box.hi, (fg::Vec3{40.0, 25.0, 5.0}));
+  EXPECT_FALSE(r.diagnostics.has_errors());
+  EXPECT_EQ(r.diagnostics.count("step.deferred_surface"), 1u);
+  expect_accounting(r);
+}
+
+// Whatever keeps the box from being known is said, and then there is no box: a face without one
+// leaves nothing to say about its solid, which is better than a box that might not hold it.
+TEST(Reader, ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox) {
+  const std::string grid = "((#35,#36),(#37,#38))";
+  struct Case {
+    const char* what;
+    std::string points, weights;
+    const char* code;
+  };
+  const Case cases[] = {
+      {"a weight of zero", grid, "((1.,1.),(1.,0.))", "step.invalid_geometry"},
+      {"a negative weight", grid, "((1.,1.),(-2.,1.))", "step.invalid_geometry"},
+      {"too few weights", grid, "((1.,1.))", "step.invalid_geometry"},
+      {"weights in rows of other lengths", grid, "((1.,1.),(1.,1.,1.))", "step.invalid_geometry"},
+      {"a weight that is not a number", grid, "((1.,1.),(1.,.T.))", "step.invalid_instance"},
+      {"rows of different lengths", "((#35,#36),(#37))", "", "step.invalid_geometry"},
+      {"a single row", "((#35,#36))", "", "step.invalid_geometry"},
+      {"no points", "()", "", "step.invalid_instance"},
+      {"a list that is not a grid", "(#35,#36)", "", "step.invalid_instance"},
+      {"something that is not a point", "((#35,#36),(#37,#19))", "", "step.unexpected_type"},
+  };
+  for (const Case& c : cases) {
+    SCOPED_TRACE(c.what);
+    const fg::io::ImportResult r = fg::step::read(with_spline_surface(c.points, c.weights),
+                                                  "unusable.stp", fg::null_job_context());
+    const fg::brep::Surface* s = spline_surface(r);
+    ASSERT_NE(s, nullptr);
+    EXPECT_FALSE(s->boxed);
+    EXPECT_GE(r.diagnostics.count(c.code), 1u);
+    EXPECT_TRUE(r.diagnostics.has_errors());
+    // The face is still there, with everything else of the part.
+    ASSERT_EQ(r.parts.size(), 1u);
+    EXPECT_EQ(r.parts[0].model.faces.size(), 13u);
+    expect_accounting(r);
+  }
+}
+
 TEST(Reader, AFileThatRepeatsOneFaceHitsTheWorkLimit) {
   std::string text = read_file("box.stp");
   const std::size_t at = text.find("=CLOSED_SHELL('',(");

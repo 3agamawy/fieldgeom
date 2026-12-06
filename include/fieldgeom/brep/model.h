@@ -25,6 +25,7 @@
 #include <vector>
 
 #include "fieldgeom/core/diagnostic.h"
+#include "fieldgeom/core/ivec.h"
 #include "fieldgeom/core/vec.h"
 
 namespace fg::brep {
@@ -64,6 +65,11 @@ struct Surface {
   // Cylinder, sphere: {r}. Cone: {r, half angle}. Torus: {R, r}.
   std::array<double, 4> params{};
   SourceRef source;
+  // For a surface that is not evaluated: a box that holds the whole surface, when the importer
+  // could establish one. A B-spline surface lies inside the box of its control points as long
+  // as every weight is positive. Without a box nothing says how far the surface reaches.
+  bool boxed = false;
+  Box3 box;
 };
 
 struct Curve {

@@ -38,6 +38,7 @@ struct Attrs {
   Attr line_pnt, line_dir, conic_position, circle_radius, semi_axis_1, semi_axis_2;
   Attr basis_curve, curve_3d;
   Attr spline_degree, control_points_list, knot_multiplicities, spline_knots, weights_data;
+  Attr surface_u_degree, surface_v_degree, surface_points, surface_weights;
   Attr surface_position, cylinder_radius, cone_radius, cone_semi_angle, sphere_radius;
   Attr major_radius, minor_radius;
   Attr vertex_geometry, edge_start, edge_end, edge_geometry, edge_same_sense;
@@ -157,6 +158,9 @@ class Reader {
   // The data of a B-spline curve: an index into model.splines, or brep::kNoIndex after
   // reporting why they cannot be used.
   std::uint32_t spline(Inst curve);
+  // The box of the control points of a B-spline surface, which holds the surface. False after
+  // reporting why there is none.
+  bool surface_box(Inst surface, std::string_view face_text, Box3& out);
   std::uint32_t placeholder_curve(brep::CurveKind kind, Inst source);
   std::uint32_t placeholder_surface(brep::SurfaceKind kind, Inst source);
 

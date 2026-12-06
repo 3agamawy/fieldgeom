@@ -83,7 +83,7 @@
     {"type": "BOUNDED_CURVE+B_SPLINE_CURVE+B_SPLINE_CURVE_WITH_KNOTS+CURVE+GEOMETRIC_REPRESENTATION_ITEM+RATIONAL_B_SPLINE_CURVE+REPRESENTATION_ITEM", "treatment": "deferred", "kind": "B-spline geometry, read in P5", "count": 1, "used": 0, "ignored": 0, "reported": 1},
     {"type": "B_SPLINE_CURVE_WITH_KNOTS", "treatment": "deferred", "kind": "B-spline geometry, read in P5", "count": 1, "used": 0, "ignored": 0, "reported": 1},
     {"type": "B_SPLINE_SURFACE_WITH_KNOTS", "treatment": "deferred", "kind": "B-spline geometry, read in P5", "count": 1, "used": 0, "ignored": 0, "reported": 1},
-    {"type": "CARTESIAN_POINT", "treatment": "read", "kind": "", "count": 33, "used": 28, "ignored": 1, "reported": 4},
+    {"type": "CARTESIAN_POINT", "treatment": "read", "kind": "", "count": 33, "used": 32, "ignored": 1, "reported": 0},
     {"type": "CLOSED_SHELL", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
     {"type": "DIRECTION", "treatment": "read", "kind": "", "count": 22, "used": 20, "ignored": 2, "reported": 0},
     {"type": "EDGE_CURVE", "treatment": "read", "kind": "", "count": 12, "used": 12, "ignored": 0, "reported": 0},
@@ -109,7 +109,7 @@
     {"type": "VECTOR", "treatment": "read", "kind": "", "count": 10, "used": 10, "ignored": 0, "reported": 0},
     {"type": "VERTEX_POINT", "treatment": "read", "kind": "", "count": 8, "used": 8, "ignored": 0, "reported": 0}
   ],
-  "accounting": {"instances": 169, "used": 153, "ignored": 9, "reported": 7},
+  "accounting": {"instances": 169, "used": 157, "ignored": 9, "reported": 3},
   "diagnostics": {
     "by_code": [
       {"code": "step.deferred_curve", "count": 2, "listed": 2},

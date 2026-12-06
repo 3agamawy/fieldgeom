@@ -32,6 +32,10 @@ Attrs::Attrs() {
   knot_multiplicities = s.attr(Ent::B_SPLINE_CURVE_WITH_KNOTS, "knot_multiplicities");
   spline_knots = s.attr(Ent::B_SPLINE_CURVE_WITH_KNOTS, "knots");
   weights_data = s.attr(Ent::RATIONAL_B_SPLINE_CURVE, "weights_data");
+  surface_u_degree = s.attr(Ent::B_SPLINE_SURFACE, "u_degree");
+  surface_v_degree = s.attr(Ent::B_SPLINE_SURFACE, "v_degree");
+  surface_points = s.attr(Ent::B_SPLINE_SURFACE, "control_points_list");
+  surface_weights = s.attr(Ent::RATIONAL_B_SPLINE_SURFACE, "weights_data");
   surface_position = s.attr(Ent::ELEMENTARY_SURFACE, "position");
   cylinder_radius = s.attr(Ent::CYLINDRICAL_SURFACE, "radius");
   cone_radius = s.attr(Ent::CONICAL_SURFACE, "radius");

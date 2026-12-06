@@ -132,8 +132,8 @@
       {"code": "step.deferred_surface", "count": 2, "listed": 2}
     ],
     "items": [
-      {"severity": "warning", "code": "step.deferred_surface", "id": 42, "type": "SURFACE_OF_REVOLUTION", "line": 40, "message": "SURFACE_OF_REVOLUTION #42 (surface of revolution, read in P5) is the surface of face #79", "effect": "the face is kept and is not evaluated exactly: results near it are bounds only"},
-      {"severity": "warning", "code": "step.deferred_surface", "id": 98, "type": "SURFACE_OF_LINEAR_EXTRUSION", "line": 96, "message": "SURFACE_OF_LINEAR_EXTRUSION #98 (extrusion surface, read in P5) is the surface of face #135", "effect": "the face is kept and is not evaluated exactly: results near it are bounds only"}
+      {"severity": "warning", "code": "step.deferred_surface", "id": 42, "type": "SURFACE_OF_REVOLUTION", "line": 40, "message": "SURFACE_OF_REVOLUTION #42 (surface of revolution, read in P5) is the surface of face #79", "effect": "the face is kept and is not evaluated: nothing says how far it reaches, so no distance to its solid is given"},
+      {"severity": "warning", "code": "step.deferred_surface", "id": 98, "type": "SURFACE_OF_LINEAR_EXTRUSION", "line": 96, "message": "SURFACE_OF_LINEAR_EXTRUSION #98 (extrusion surface, read in P5) is the surface of face #135", "effect": "the face is kept and is not evaluated: nothing says how far it reaches, so no distance to its solid is given"}
     ]
   }
 }

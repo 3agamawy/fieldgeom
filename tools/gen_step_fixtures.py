@@ -1310,6 +1310,23 @@ def write_parts(out):
                ('step.deferred_curve', sh.solids[0][1]['ids']['curve'][edge3[0]],
                 w.line_of(sh.solids[0][1]['ids']['curve'][edge3[0]]), 1)])
 
+    # The bracket with the end face of its horizontal leg (the plane x = 40) written as a
+    # B-spline surface: one flat patch that covers the face with 1 mm to spare on every side.
+    # The face is then known only as the box of the four control points.
+    s = bracket_solid('bracket')
+    end = s.faces[1][0]
+
+    def end_patch(w, k):
+        pts = [[w.point((40.0, y, z), k) for z in (-1.0, 5.0)] for y in (-1.0, 25.0)]
+        return w.add("B_SPLINE_SURFACE_WITH_KNOTS('',1,1,((#%d,#%d),(#%d,#%d)),.PLANE_SURF.,.F.,"
+                     ".F.,.F.,(2,2),(2,2),(0.,1.),(0.,1.),.UNSPECIFIED.)" %
+                     (pts[0][0], pts[0][1], pts[1][0], pts[1][1])), 'b_spline'
+    s.surfs[end].written = end_patch
+    single(out, 'bracket_bspline.stp', 'unsupported', [s], genus=2, indirect=True,
+           diags=lambda w, sh, m: [
+               ('step.deferred_surface', sh.solids[0][1]['ids']['surface'][end],
+                w.line_of(sh.solids[0][1]['ids']['surface'][end]), 1)])
+
     s1 = cylinder_solid('revolved', (0.0, 0.0, 0.0), 6.0, 10.0)
     s2 = cylinder_solid('extruded', (30.0, 0.0, 0.0), 6.0, 10.0)
 
