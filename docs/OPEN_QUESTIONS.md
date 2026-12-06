@@ -104,6 +104,27 @@ meaning, and the engine still answers "certified".
 - Until one of them exists, the three files are kept apart on this computer and the tests do not
   read them.
 
+**A8. What is not evaluated yet, besides B-splines.** Measured on 2026-12-06 on the 1,588 public
+files: what the reader reported, and the status of the field at 200 seeded points a file, in a box
+1.2 times the part's own.
+
+- Where nothing is unread and no shell fault is reported, every point was certified: 1,195 of 1,195
+  files. One more file of that group is a test file with an edge that has no curve.
+- **Hyperbola and parabola edges** (a plane cutting a cone): 36 files. `specs/P1.md` lists them as
+  unsupported and no plan item reads them. **A question for you at the gate of part 2d:** read
+  them together with the B-spline edge curves?
+- Surfaces of revolution: 18 files. They come with P5, like surfaces of extrusion (`DECISIONS.md`,
+  F2).
+- Shells reported as faulty (not closed, more than two faces on an edge, faces that disagree about
+  the outside, loops that do not close): 66 files, 64 of them in the BenchCAD set. Not examined
+  yet: which are faults of the file and which of our reading. For P6.
+- Not solids, and not converted by design: wireframe in 20 files, meshes in 16, surface models and
+  open shells in 14.
+- Share of points certified, by the first cause that applies to a file: a shell fault or a gap
+  warning 38.8% (103 files), a kind that is not supported 21.4% (118), B-spline surfaces 32.8%
+  (64), B-spline edge curves and nothing else 14.0% (104). All files together: 81.8% certified,
+  18.0% unknown, 0.2% bound-only.
+
 ## B. Needed before a later item can start
 
 **B1. CUDA Toolkit, before P3.** The brief says to ask again when P3 is next. Asking now only so
