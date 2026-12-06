@@ -6,6 +6,9 @@
 #include <cstdio>
 #include <string>
 
+#include "fieldgeom/brep/face_set.h"
+#include "fieldgeom/core/sha256.h"
+
 namespace fg::compile {
 namespace {
 
@@ -151,9 +154,7 @@ class Lowering {
       case Kind::Torus:
         return primitive(n, ctx);
       case Kind::FaceSet:
-        error(n, "compile.face_set", describe(n) + ": imported solids cannot be evaluated yet",
-              "The shape cannot be built.");
-        return {};
+        return face_set(n, ctx);
       case Kind::Transform: {
         Context inner = ctx;
         inner.identity = false;
@@ -334,17 +335,77 @@ class Lowering {
     if (!sized) {
       return {};
     }
-    const Box3 own = prim::bounds(shape_of(leaf.kind), leaf.params);
-    leaf.bounds = Box3::everything();
+    leaf.bounds = world_box(leaf.place, prim::bounds(shape_of(leaf.kind), leaf.params));
+    return push(leaf);
+  }
+
+  // An imported solid: the node names it by its content hash, and `resources_` supplies it.
+  Slot face_set(const Node& n, const Context& ctx) {
+    Leaf leaf;
+    leaf.kind = LeafKind::FaceSet;
+    leaf.source = n.id;
+    leaf.instance = instance_of(ctx.path);
+    leaf.place.identity = ctx.identity;
+    leaf.place.to_local = ctx.to_local;
+    if (!finish_placement(leaf.place)) {
+      error(n, "compile.placement",
+            describe(n) +
+                ": the transforms above it do not add up to a rotation, a move and a "
+                "uniform scale",
+            "The shape cannot be built.");
+      return {};
+    }
+    const graph::ResourceId& id = n.resources[0];
+    const std::string name = to_hex(id.hash).substr(0, 12);
+    std::shared_ptr<const brep::FaceSet> set = resources_ ? resources_(id) : nullptr;
+    if (set == nullptr) {
+      error(n, "compile.resource",
+            describe(n) + ": the imported solid it names (" + name + "...) was not supplied",
+            "The shape cannot be built. Import the file the solid came from again.");
+      return {};
+    }
+    const brep::FaceSetInfo& info = set->info();
+    if (info.id != id.hash) {
+      error(n, "compile.resource",
+            describe(n) + ": the solid supplied for " + name + "... is another one (" +
+                to_hex(info.id).substr(0, 12) + "...)",
+            "The shape cannot be built.");
+      return {};
+    }
+    if (g_.value(n.args[0]) != 0.0 &&
+        (info.bound_only != 0 || info.unbounded != 0 || !info.closed)) {
+      error(n, "compile.face_set",
+            describe(n) + ": it is stated to be exact, but " +
+                (info.closed ? std::to_string(info.bound_only + info.unbounded) + " of its " +
+                                   std::to_string(info.faces) + " faces are not evaluated"
+                             : std::string("its solid is not closed")),
+            "The shape cannot be built. State the solid as not exact.");
+      return {};
+    }
+    const auto known = std::find(out_.face_sets.begin(), out_.face_sets.end(), set);
+    leaf.resource = static_cast<std::uint32_t>(known - out_.face_sets.begin());
+    if (known == out_.face_sets.end()) {
+      out_.face_sets.push_back(std::move(set));
+    }
+    leaf.bounds = world_box(leaf.place, info.bounds);
+    return push(leaf);
+  }
+
+  // A world box around a box of the leaf's own frame.
+  static Box3 world_box(const Placement& place, const Box3& own) {
+    Box3 out = Box3::everything();
     if (own.is_finite()) {
       for (int corner = 0; corner < 8; ++corner) {
         const Vec3 q{(corner & 1) != 0 ? own.hi.x : own.lo.x,
                      (corner & 2) != 0 ? own.hi.y : own.lo.y,
                      (corner & 4) != 0 ? own.hi.z : own.lo.z};
-        const Box3 at = to_world(leaf.place, IVec3(q)).box();
-        leaf.bounds = corner == 0 ? at : hull(leaf.bounds, at);
+        const Box3 at = to_world(place, IVec3(q)).box();
+        out = corner == 0 ? at : hull(out, at);
       }
     }
+    return out;
+  }
+  Slot push(const Leaf& leaf) {
     out_.leaves.push_back(leaf);
     out_.tape.push_back(
         {Op::Leaf, static_cast<std::uint32_t>(out_.leaves.size() - 1), 0, Interval(0.0)});
@@ -352,7 +413,7 @@ class Lowering {
   }
 
   const Graph& g_;
-  [[maybe_unused]] const Resources& resources_;
+  const Resources& resources_;
   Program& out_;
   std::vector<Diagnostic>& diagnostics_;
 };
@@ -385,12 +446,36 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
 LeafSample leaf_eval(const Program& program, std::uint32_t index, const Vec3& p) {
   const Leaf& leaf = program.leaves[index];
   LeafSample out;
+  const Placement& place = leaf.place;
+  if (leaf.kind == LeafKind::FaceSet) {
+    // The solid is asked at one point of its own frame: the middle of the box the world point
+    // maps into. A distance changes by at most 1 per mm, so the rest of that box (the rounding
+    // of the placement) widens the value by its radius.
+    const IVec3 own = to_own(place, IVec3(p));
+    const brep::FaceSetSample s = program.face_sets[leaf.resource]->eval(own.mid());
+    out.face = s.face;
+    out.lower_ok = s.lower_ok;
+    out.upper_ok = s.upper_ok;
+    out.has_closest = s.has_closest;
+    if (place.identity) {
+      out.value = s.value;
+      out.closest = s.closest;
+      out.gradient = s.gradient;
+      return out;
+    }
+    const double spread = rad(own);
+    out.value = (s.value + Interval(-spread, spread)) * place.stretch;
+    out.closest = to_world(place, s.closest);
+    const IVec3 turned = place.to_local.transposed(IVec3(s.gradient));
+    IVec3 unit;
+    out.gradient = direction(turned, unit) ? unit.mid() : s.gradient;
+    return out;
+  }
   if (!is_primitive(leaf.kind)) {
     out.value = Interval::entire();
     out.lower_ok = out.upper_ok = out.has_closest = false;
     return out;
   }
-  const Placement& place = leaf.place;
   const prim::Sample s = prim::eval(shape_of(leaf.kind), leaf.params, to_own(place, IVec3(p)));
   out.face = s.face;
   if (place.identity) {
@@ -411,12 +496,30 @@ LeafSample leaf_eval(const Program& program, std::uint32_t index, const Vec3& p)
 LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& box) {
   const Leaf& leaf = program.leaves[index];
   LeafRange out;
+  const Placement& place = leaf.place;
+  if (leaf.kind == LeafKind::FaceSet) {
+    // The distance at the middle of the box, give or take the way to its farthest point. That
+    // holds for the true distance whatever the solid is made of, but only when the middle has a
+    // certified answer: otherwise nothing is said about the box.
+    out.value = Interval::entire();
+    out.lower_ok = out.upper_ok = false;
+    const IVec3 own = to_own(place, box);
+    const double reach = rad(own);
+    if (!std::isfinite(reach)) {
+      return out;
+    }
+    const brep::FaceSetSample s = program.face_sets[leaf.resource]->eval(own.mid());
+    if (s.lower_ok && s.upper_ok) {
+      out.value = (s.value + Interval(-reach, reach)) * place.stretch;
+      out.lower_ok = out.upper_ok = true;
+    }
+    return out;
+  }
   if (!is_primitive(leaf.kind)) {
     out.value = Interval::entire();
     out.lower_ok = out.upper_ok = false;
     return out;
   }
-  const Placement& place = leaf.place;
   const prim::Shape shape = shape_of(leaf.kind);
   // First enclosure: the formula evaluated on the box.
   out.value = prim::range(shape, leaf.params, to_own(place, box)) * place.stretch;

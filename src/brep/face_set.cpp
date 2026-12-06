@@ -396,7 +396,8 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   }
   const bool shadowed = other <= b;
   out.lower_ok = out.upper_ok = d.info.closed && !shadowed;
-  out.has_closest = !shadowed;
+  // Without an inside there is no solid whose surface the point could be the nearest of.
+  out.has_closest = d.info.closed && !shadowed;
 
   // The distance grows straight away from the nearest point. On the surface that direction is
   // lost, and the normal of the face stands in.
@@ -411,6 +412,11 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
     } else if (winning_edge == kNoIndex) {
       out.gradient = (d.flip * face.sense) * winner->foot.normal.mid();
     }
+  }
+  // The file's curves lie within the tolerance of its surfaces, so a point of the surface as
+  // the file states it is that near to the point found.
+  if (d.info.tolerance > 0.0) {
+    out.closest = inflate(out.closest, d.info.tolerance);
   }
   return out;
 }
