@@ -650,6 +650,8 @@ TEST(Cli, ViewTakesTheNumberOfSlices) {
   const std::string page = read_file(dir / "box.stp.html");
   EXPECT_EQ(count(page, "\"axis\": "), 6u);
   EXPECT_EQ(page.find("FG_SLICES"), std::string::npos);
+  // The page draws a distance only where the engine certified one (DECISIONS F18).
+  EXPECT_NE(page.find("not certified, so no distance is drawn"), std::string::npos);
 
   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0"});
   EXPECT_EQ(r.code, 0) << r.err;
