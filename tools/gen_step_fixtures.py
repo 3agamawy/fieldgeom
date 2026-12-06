@@ -856,20 +856,34 @@ def cut_cone_solid(name, r0, height, d, zc):
     return s
 
 
-def sphere_bands_solid(name, c, r, z0, z1, elevate=0):
+def sphere_bands_solid(name, c, r, z0, z1, elevate=0, split=False):
     """A ball in three faces of one sphere: below a level circle, between two, and above the
-    second. The upper circle is written as a B-spline curve."""
+    second. The upper circle is written as a B-spline curve. With `split` it is two edges that
+    meet in two vertices just before the place where the curve starts and ends: one edge is the
+    short stretch between them, and the other runs on past that place around the rest."""
     s = Solid(name, ('sphere', c, r))
     c0, c1 = add(c, mul(Z, z0)), add(c, mul(Z, z1))
     r0, r1 = math.sqrt(r * r - z0 * z0), math.sqrt(r * r - z1 * z1)
-    v0, v1 = s.v(add(c0, mul(X, r0))), s.v(add(c1, mul(X, r1)))
+    v0 = s.v(add(c0, mul(X, r0)))
     e0 = s.e(s.circle(c0, Z, X, r0), v0, v0)
-    e1 = s.e(s.spline(*circle_as_spline(c1, r1, elevate)), v1, v1)
-    s.ranges[e1] = (0.0, 4.0)
+    data = circle_as_spline(c1, r1, elevate)
+    upper = s.spline(*data)
+    if split:
+        ta, tb = 4.0 - 3e-4, 4.0 - 1e-4
+        va, vb = s.v(spline_point(data, ta)), s.v(spline_point(data, tb))
+        short, rest = s.e(upper, va, vb), s.e(upper, vb, va)
+        s.ranges[short] = (ta, tb)
+        s.ranges[rest] = (tb, ta + 4.0)
+        along, back = [(short, True), (rest, True)], [(rest, False), (short, False)]
+    else:
+        v1 = s.v(add(c1, mul(X, r1)))
+        e1 = s.e(upper, v1, v1)
+        s.ranges[e1] = (0.0, 4.0)
+        along, back = [(e1, True)], [(e1, False)]
     ball = s.sphere(c, Z, X, r)
     s.f(ball, True, [[(e0, False)]])
-    s.f(ball, True, [[(e0, True)], [(e1, False)]])
-    s.f(ball, True, [[(e1, True)]])
+    s.f(ball, True, [[(e0, True)], back])
+    s.f(ball, True, [along])
     return s
 
 
@@ -1680,9 +1694,12 @@ def write_parts(out):
     single(out, 'cylinder_cross_hole.stp', 'fitted',
            [cross_hole_solid('cross hole', 8.0, 10.0, 3.0)], genus=1, uncertainty=1e-4)
     single(out, 'cone_two_cuts.stp', 'valid', [cut_cone_solid('cut cone', 12.0, 15.0, 5.0, 9.0)])
-    bands = lambda elevate=0: sphere_bands_solid('bands', (1.0, -2.0, 3.0), 12.0, -4.0, 5.0,
-                                                 elevate)
+    bands = lambda elevate=0, split=False: sphere_bands_solid('bands', (1.0, -2.0, 3.0), 12.0, -4.0,
+                                                              5.0, elevate, split)
     single(out, 'sphere_bands.stp', 'valid', [bands()], ap='AP242')
+    # Two vertices just before the place where the closed curve starts: each is nearest to the
+    # curve just before its end, and one of the two edges runs on past that place.
+    single(out, 'sphere_bands_split_at_seam.stp', 'valid', [bands(split=True)])
 
     # --- the same ball with its upper circle written so that it cannot be evaluated --------------
     curve_of = lambda sh: sh.solids[0][1]['ids']['curve'][1]

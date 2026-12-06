@@ -33,8 +33,14 @@ constexpr int kPoints = 1500;
 constexpr std::uint64_t kSeed = 0x5eed'2d20;
 
 // Every kind of surface, a void, an inside edge, a fold, faces known only as boxes, gaps, inches,
-// and assemblies placed both ways.
+// assemblies placed both ways, and edges on B-spline curves, a hyperbola and a parabola, one of
+// them refused (criterion 35).
 const char* const kFiles[] = {
+    "cylinder_cross_hole.stp",
+    "cone_two_cuts.stp",
+    "sphere_bands.stp",
+    "sphere_bands_split_at_seam.stp",
+    "sphere_bands_degree_18.stp",
     "box.stp",
     "cylinder_seam.stp",
     "cylinder_seamless.stp",

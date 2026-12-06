@@ -1,0 +1,115 @@
+{
+  "report_version": 2,
+  "file": {
+    "name": "sphere_bands_split_at_seam.stp",
+    "format": "STEP",
+    "bytes": 3868,
+    "lines": 78,
+    "schemas": ["AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }"],
+    "application_protocol": "AP214",
+    "originating_system": "fieldgeom test generator",
+    "preprocessor": "gen_step_fixtures.py 1",
+    "time_stamp": "2026-12-03T00:00:00",
+    "complete": true
+  },
+  "summary": {
+    "parts": 1,
+    "solids": 1,
+    "solids_closed": 1,
+    "faces": 3,
+    "edges": 3,
+    "vertices": 3,
+    "faces_by_kind": {"plane": 0, "cylinder": 0, "cone": 0, "sphere": 3, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
+    "edges_by_kind": {"line": 0, "circle": 1, "ellipse": 0, "hyperbola": 0, "parabola": 0, "b_spline": 2, "unsupported": 0},
+    "faces_not_exact": 0,
+    "measured_tolerance_mm": 1.1373180153600393e-12,
+    "edge_uses_not_measured_for_tolerance": 0,
+    "box_mm": {"min": [-10.313708498984761, -13.313708498984761, -1], "max": [12.313708498984761, 9.313708498984761, 8], "size": [22.627416997969522, 22.627416997969522, 9]},
+    "box": {
+      "spline_tolerance_mm": 0.001,
+      "faces_beyond_edges": 3,
+      "edges_not_measured": 0,
+      "placed_parts": 1,
+      "tight": true,
+      "complete": true
+    },
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0
+  },
+  "parts": [
+    {
+      "name": "sphere_bands_split_at_seam",
+      "id": 28,
+      "type": "ADVANCED_BREP_SHAPE_REPRESENTATION",
+      "units": {"length": "millimetre", "length_to_mm": 1, "angle": "radian", "angle_to_rad": 1, "stated": true},
+      "stated_tolerance_mm": 1e-06,
+      "measured_tolerance_mm": 1.1373180153600393e-12,
+      "faces": 3,
+      "edges": 3,
+      "vertices": 3,
+      "solids": [
+        {
+          "name": "bands",
+          "id": 77,
+          "type": "MANIFOLD_SOLID_BREP",
+          "closed": true,
+          "box_mm": {"min": [-10.313708498984761, -13.313708498984761, -1], "max": [12.313708498984761, 9.313708498984761, 8], "size": [22.627416997969522, 22.627416997969522, 9]},
+          "faces_beyond_edges": 3,
+          "edges_not_measured": 0,
+          "measured_tolerance_mm": 1.1373180153600393e-12,
+          "edge_uses_not_measured_for_tolerance": 0,
+          "faces_by_kind": {"plane": 0, "cylinder": 0, "cone": 0, "sphere": 3, "torus": 0, "b_spline": 0, "revolution": 0, "extrusion": 0, "unsupported": 0},
+          "edges_by_kind": {"line": 0, "circle": 1, "ellipse": 0, "hyperbola": 0, "parabola": 0, "b_spline": 2, "unsupported": 0},
+          "shells": [
+            {"id": 76, "void": false, "closed": true, "genus": 0, "vertices": 3, "edges": 3, "faces": 3, "loops": 4, "pieces": 1, "open_loops": 0, "boundary_edges": 0, "nonmanifold_edges": 0, "misoriented_edges": 0, "incomplete_faces": 0}
+          ]
+        }
+      ]
+    }
+  ],
+  "assembly": {
+    "roots": [0],
+    "components": [
+      {"name": "sphere_bands_split_at_seam", "id": 16, "type": "PRODUCT_DEFINITION", "part": 0, "children": []}
+    ]
+  },
+  "census": [
+    {"type": "ADVANCED_BREP_SHAPE_REPRESENTATION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "ADVANCED_FACE", "treatment": "read", "kind": "", "count": 3, "used": 3, "ignored": 0, "reported": 0},
+    {"type": "APPLICATION_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "APPLICATION_PROTOCOL_DEFINITION", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "AXIS2_PLACEMENT_3D", "treatment": "read", "kind": "", "count": 3, "used": 2, "ignored": 1, "reported": 0},
+    {"type": "BOUNDED_CURVE+B_SPLINE_CURVE+B_SPLINE_CURVE_WITH_KNOTS+CURVE+GEOMETRIC_REPRESENTATION_ITEM+RATIONAL_B_SPLINE_CURVE+REPRESENTATION_ITEM", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "CARTESIAN_POINT", "treatment": "read", "kind": "", "count": 15, "used": 14, "ignored": 1, "reported": 0},
+    {"type": "CIRCLE", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "CLOSED_SHELL", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "DIRECTION", "treatment": "read", "kind": "", "count": 6, "used": 4, "ignored": 2, "reported": 0},
+    {"type": "EDGE_CURVE", "treatment": "read", "kind": "", "count": 3, "used": 3, "ignored": 0, "reported": 0},
+    {"type": "EDGE_LOOP", "treatment": "read", "kind": "", "count": 4, "used": 4, "ignored": 0, "reported": 0},
+    {"type": "FACE_BOUND", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "FACE_OUTER_BOUND", "treatment": "read", "kind": "", "count": 3, "used": 3, "ignored": 0, "reported": 0},
+    {"type": "GEOMETRIC_REPRESENTATION_CONTEXT+GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT+GLOBAL_UNIT_ASSIGNED_CONTEXT+REPRESENTATION_CONTEXT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "LENGTH_UNIT+NAMED_UNIT+SI_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "MANIFOLD_SOLID_BREP", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "NAMED_UNIT+PLANE_ANGLE_UNIT+SI_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "NAMED_UNIT+SI_UNIT+SOLID_ANGLE_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "ORIENTED_EDGE", "treatment": "read", "kind": "", "count": 6, "used": 6, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "PRODUCT_DEFINITION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_FORMATION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_DEFINITION_SHAPE", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "PRODUCT_RELATED_PRODUCT_CATEGORY", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
+    {"type": "SHAPE_DEFINITION_REPRESENTATION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "SPHERICAL_SURFACE", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "UNCERTAINTY_MEASURE_WITH_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "VERTEX_POINT", "treatment": "read", "kind": "", "count": 3, "used": 3, "ignored": 0, "reported": 0}
+  ],
+  "accounting": {"instances": 68, "used": 59, "ignored": 9, "reported": 0},
+  "diagnostics": {
+    "by_code": [],
+    "items": []
+  }
+}

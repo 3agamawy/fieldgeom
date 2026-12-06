@@ -7,6 +7,7 @@
 #include <limits>
 #include <vector>
 
+#include "fieldgeom/brep/bezier.h"
 #include "fieldgeom/brep/face_set.h"
 #include "fieldgeom/brep/kernel.h"
 #include "fieldgeom/brep/model.h"
@@ -48,7 +49,10 @@ struct PVertex {
 };
 
 struct PEdge {
-  Stretch st;
+  Stretch st;  // of a line, a circle or an ellipse
+  // An edge on a B-spline curve, a hyperbola or a parabola: its pieces in Data::curves. Then
+  // `st` says nothing.
+  std::uint32_t pieces = kNoIndex;
   std::uint32_t v0 = kNoIndex;                   // the vertex where the stretch starts
   std::uint32_t v1 = kNoIndex;                   // and where it ends
   std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
@@ -62,10 +66,11 @@ struct TrimUse {
   bool along = true;  // the loop runs the edge in the direction of its stretch
 };
 
-// A direction from the centre of a sphere whose side of the face is known.
+// A point of a sphere or of a torus whose side of the face is known.
 struct KnownPoint {
   Vec3 point;
   bool inside = false;
+  std::uint8_t ring = 0;  // torus: the ring the point lies on (trim.cpp)
 };
 
 struct PFace {
@@ -76,8 +81,10 @@ struct PFace {
   double sense = 1.0;  // +1: the face's normal is its surface's normal. -1: the opposite
   // The edges that bound the face, seams left out. Empty: the face is the whole surface.
   std::vector<TrimUse> trim;
-  std::vector<KnownPoint> known;  // sphere: where the arcs of the trim test end
-  // Torus: the face is a rectangle in the two angles. `around` is its part of the turn about
+  // Sphere: where the arcs of the trim test end. Torus: the same, for a face that is no
+  // rectangle in the two angles. Empty on a torus: the face is that rectangle.
+  std::vector<KnownPoint> known;
+  // Torus: the face as a rectangle in the two angles. `around` is its part of the turn about
   // the axis, `tube` its part of the turn about the tube's centre circle.
   Stretch around;
   Stretch tube;
@@ -95,6 +102,7 @@ struct FaceSet::Data {
   FaceSetInfo info;
   std::vector<PVertex> vertices;
   std::vector<PEdge> edges;
+  std::vector<PieceCurve> curves;       // the edges that are no line, circle or ellipse
   std::vector<PFace> faces;             // in the order of the solid's shells
   std::vector<std::uint32_t> of_model;  // Model::faces index -> faces index, or kNoIndex
   std::vector<std::uint32_t> exact;     // the faces that are evaluated
@@ -106,8 +114,28 @@ struct FaceSet::Data {
   double reach = 0.0;  // the largest coordinate of the solid, for that rounding
 };
 
+// The point of an edge nearest to p, whatever the edge's curve.
+inline Nearest nearest_on(const FaceSet::Data& d, const PEdge& e, const Vec3& p) {
+  return e.pieces == kNoIndex ? nearest_on(e.st, p) : nearest_on(d.curves[e.pieces], p);
+}
+
 // Is the point of the face's surface that q encloses inside the face? q is a thin box.
 Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q);
+
+// A torus face that is no rectangle in its two angles is asked along two ways on the torus:
+// from the point along its own turn about the tube to a ring, which is a circle about the axis
+// at a fixed place of the tube, and along that ring to a point whose side is known. There are
+// kRings rings to choose from.
+inline constexpr int kRings = 3;
+// The point of a ring that lies on the same turn about the tube as p, after p is turned about
+// the axis by `sixths` sixths of a turn.
+Vec3 ring_point(const SurfaceGeom& g, const Vec3& p, int ring, int sixths);
+// Does the way from q to the ring cross the face's boundary an odd number of times?
+Tri torus_to_ring(const FaceSet::Data& d, const PFace& f, const IVec3& q, int ring);
+// The same for the way along the ring, from the turn about the tube that a lies on to the one
+// b lies on. Maybe as well when the two are close together or opposite each other.
+Tri torus_along_ring(const FaceSet::Data& d, const PFace& f, const IVec3& a, const IVec3& b,
+                     int ring);
 
 // A lower bound of the distance from p to anything in the box. Never above the value it gives
 // for a box inside this one.

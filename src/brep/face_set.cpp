@@ -68,7 +68,7 @@ Scratch& scratch_for(const FaceSet::Data& d) {
 
 const Nearest& near_of(const FaceSet::Data& d, Scratch& s, std::uint32_t edge, const Vec3& p) {
   if (s.near_stamp[edge] != s.stamp) {
-    s.near[edge] = nearest_on(d.edges[edge].st, p);
+    s.near[edge] = nearest_on(d, d.edges[edge], p);
     s.near_stamp[edge] = s.stamp;
   }
   return s.near[edge];
@@ -201,7 +201,7 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
         if (margin > 0.0) {
           const Vec3 at = x.mid();
           for (const TrimUse& use : f.trim) {
-            if (nearest_on(d.edges[use.edge].st, at).distance.lo() <= margin) {
+            if (nearest_on(d, d.edges[use.edge], at).distance.lo() <= margin) {
               ok = false;
               break;
             }

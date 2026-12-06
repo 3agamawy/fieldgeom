@@ -50,6 +50,9 @@ const char* add_hyperbola(const Frame3& f, double a, double b, double s0, double
 const char* add_parabola(const Frame3& f, double focal, double u0, double u1, PieceCurve& out);
 // The stretch that an edge of a model covers on its B-spline, hyperbola or parabola.
 const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out);
+// Do the curve's numbers describe a curve, whatever its degree? Such a curve stays inside the
+// hull of its control points, also when its degree is above the highest that is evaluated.
+bool inside_its_points(const BSplineCurve& c);
 
 // The point of piece number `piece` at t in [0, 1], for every t in the interval.
 IVec3 point_at(const PieceCurve& c, std::uint32_t piece, const Interval& t);

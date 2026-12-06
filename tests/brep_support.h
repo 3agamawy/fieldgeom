@@ -16,6 +16,7 @@
 
 #include "fieldgeom/brep/check.h"
 #include "fieldgeom/brep/model.h"
+#include "fieldgeom/brep/tessellate.h"
 #include "fieldgeom/core/job.h"
 #include "fieldgeom/io/importer.h"
 #include "fieldgeom/step/reader.h"
@@ -143,6 +144,22 @@ inline Twin twin_of(const std::string& file) {
                    {moved(g, g.add(Kind::Sphere, {}, {20.0}), {3.0, -2.0, 1.0}),
                     half_space(g, {3.0, -2.0, 7.0}, -Z)},
                    {});
+  } else if (file == "cylinder_cross_hole.stp") {
+    t.root = g.add(Kind::Difference,
+                   {cylinder_at(g, {0, 0, 0}, Z, 8.0, -10.0, 10.0),
+                    cylinder_at(g, {0, 0, 0}, X, 3.0, -1000.0, 1000.0)},
+                   {});
+  } else if (file == "cone_two_cuts.stp") {
+    // A cone cut by a plane along its axis (a hyperbola) and by a plane along one of its
+    // straight lines (a parabola): see tools/gen_step_fixtures.py, cut_cone_solid.
+    const double len = std::sqrt(369.0);
+    t.root = g.add(Kind::Intersection,
+                   {moved(g, g.add(Kind::Cone, {}, {24.0, 0.0, 15.0}), {0.0, 0.0, 7.5}),
+                    half_space(g, {5.0, 0.0, 0.0}, X),
+                    half_space(g, {0.0, 0.0, 9.0}, {-15.0 / len, 0.0, 12.0 / len})},
+                   {});
+  } else if (file.rfind("sphere_bands", 0) == 0) {
+    t.root = moved(g, g.add(Kind::Sphere, {}, {24.0}), {1.0, -2.0, 3.0});
   }
   return t;
 }
@@ -153,11 +170,13 @@ inline std::vector<Vec3> loop_points(const brep::Model& m, const brep::Loop& loo
   std::vector<Vec3> out;
   for (const brep::CoEdge& ce : loop.coedges) {
     const brep::Edge& e = m.edges[ce.edge];
-    const brep::Curve& c = m.curves[e.curve];
     for (int i = 0; i < per_edge; ++i) {
       const double u = (i + 0.0) / per_edge;
       const double t = ce.reversed ? e.t1 + (e.t0 - e.t1) * u : e.t0 + (e.t1 - e.t0) * u;
-      out.push_back(brep::point_at(c, t));
+      Vec3 p;
+      if (brep::point_on(m, e, t, p)) {
+        out.push_back(p);
+      }
     }
   }
   return out;
@@ -190,15 +209,23 @@ inline bool chart(const brep::Surface& s, Vec3 p, double& u, double& v) {
   }
 }
 
+// Every loop of a face as points, for the two slow tests below when they are asked many times.
+using LoopPoints = std::vector<std::vector<Vec3>>;
+inline LoopPoints face_loops(const brep::Model& m, const brep::Face& face, int per_edge) {
+  LoopPoints out;
+  for (const brep::Loop& loop : face.loops) {
+    out.push_back(loop_points(m, loop, per_edge));
+  }
+  return out;
+}
+
 // How many times the face's loops go around the point, in the chart. Not 0: inside.
-inline int winding(const brep::Model& m, const brep::Face& face, Vec3 q, int per_edge = 400) {
-  const brep::Surface& s = m.surfaces[face.surface];
+inline int winding(const brep::Surface& s, const LoopPoints& loops, Vec3 q) {
   double qu = 0;
   double qv = 0;
   chart(s, q, qu, qv);
   double total = 0.0;
-  for (const brep::Loop& loop : face.loops) {
-    const std::vector<Vec3> pts = loop_points(m, loop, per_edge);
+  for (const std::vector<Vec3>& pts : loops) {
     for (std::size_t i = 0; i < pts.size(); ++i) {
       double au = 0;
       double av = 0;
@@ -215,6 +242,9 @@ inline int winding(const brep::Model& m, const brep::Face& face, Vec3 q, int per
   }
   return static_cast<int>(std::lround(total / (2 * kPi)));
 }
+inline int winding(const brep::Model& m, const brep::Face& face, Vec3 q, int per_edge = 400) {
+  return winding(m.surfaces[face.surface], face_loops(m, face, per_edge), q);
+}
 
 // Is the plain field of the twin on both sides of zero next to q? Then q is on the solid's
 // surface. This is the slow test for sphere and torus faces.
@@ -225,11 +255,9 @@ inline bool on_twin_surface(const Twin& t, Vec3 q, Vec3 normal, double step = 1e
 }
 
 // The distance from q to the face's own loops, taken as chains of straight pieces.
-inline double to_boundary(const brep::Model& m, const brep::Face& face, Vec3 q,
-                          int per_edge = 400) {
+inline double to_boundary(const LoopPoints& loops, Vec3 q) {
   double best = std::numeric_limits<double>::infinity();
-  for (const brep::Loop& loop : face.loops) {
-    const std::vector<Vec3> pts = loop_points(m, loop, per_edge);
+  for (const std::vector<Vec3>& pts : loops) {
     for (std::size_t i = 0; i < pts.size(); ++i) {
       const Vec3 a = pts[i];
       const Vec3 ab = pts[(i + 1) % pts.size()] - a;
@@ -239,6 +267,10 @@ inline double to_boundary(const brep::Model& m, const brep::Face& face, Vec3 q,
     }
   }
   return best;
+}
+inline double to_boundary(const brep::Model& m, const brep::Face& face, Vec3 q,
+                          int per_edge = 400) {
+  return to_boundary(face_loops(m, face, per_edge), q);
 }
 
 // ---------------------------------------------------------------------- the faces as clouds

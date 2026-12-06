@@ -702,8 +702,9 @@ void expect_honest(const Loaded& full, const FaceSet& set, const fg::brep::Model
             << " unknown\n";
 }
 
-// The bracket with one straight edge given a curve the kernel does not evaluate. The two faces
-// that use the edge are then known only as boxes.
+// The bracket with one straight edge given a curve the kernel does not evaluate: the same
+// straight stretch as a B-spline curve of degree 17, one above the highest that is. The two
+// faces that use the edge are then known only as boxes.
 TEST(FaceSet, AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer) {
   const Loaded& full = loaded("bracket.stp");
   fg::brep::Model m = *full.model;
@@ -729,9 +730,14 @@ TEST(FaceSet, AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer) {
   }
   ASSERT_NE(changed, fg::brep::kNoIndex);
   fg::brep::BSplineCurve spline;
-  spline.degree = 1;
-  spline.points = {m.vertices[m.edges[changed].v0].point, m.vertices[m.edges[changed].v1].point};
-  spline.knots = {0.0, 0.0, 1.0, 1.0};
+  spline.degree = fg::brep::kMaxCurveDegree + 1;
+  const Vec3 from = m.vertices[m.edges[changed].v0].point;
+  const Vec3 to = m.vertices[m.edges[changed].v1].point;
+  for (std::uint32_t i = 0; i <= spline.degree; ++i) {
+    spline.points.push_back(from + (static_cast<double>(i) / spline.degree) * (to - from));
+  }
+  spline.knots.assign(spline.degree + 1, 0.0);
+  spline.knots.insert(spline.knots.end(), spline.degree + 1, 1.0);
   m.splines.push_back(spline);
   fg::brep::Curve curve;
   curve.kind = fg::brep::CurveKind::BSpline;

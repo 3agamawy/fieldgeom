@@ -361,13 +361,13 @@ void add_box(PieceCurve& out, Piece& piece) {
   out.box = out.pieces.empty() ? piece.box : hull(out.box, piece.box);
 }
 
-// Why a B-spline curve's numbers describe no curve, or nullptr.
-const char* refuse(const BSplineCurve& c) {
+// Why a B-spline curve's numbers describe no curve that is evaluated, or nullptr.
+const char* refuse(const BSplineCurve& c, bool any_degree = false) {
   const std::size_t n = c.points.size();
   if (c.degree < 1) {
     return "is a B-spline curve of degree 0";
   }
-  if (c.degree > kMaxCurveDegree) {
+  if (c.degree > kMaxCurveDegree && !any_degree) {
     return "is a B-spline curve of a degree above 16, the highest that is evaluated";
   }
   if (n <= c.degree || c.knots.size() != n + c.degree + 1) {
@@ -568,7 +568,7 @@ const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out) {
     case CurveKind::BSpline:
       break;
     default:
-      return "has a curve that is not a B-spline curve, a hyperbola or a parabola";
+      return "has a curve of a kind that is not evaluated";
   }
   if (c.spline >= m.splines.size()) {
     return "is a B-spline curve whose numbers could not be read";
@@ -605,6 +605,8 @@ const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out) {
   }
   return nullptr;
 }
+
+bool inside_its_points(const BSplineCurve& c) { return refuse(c, true) == nullptr; }
 
 IVec3 point_at(const PieceCurve& c, std::uint32_t index, const Interval& t) {
   const Piece& piece = c.pieces[index];
