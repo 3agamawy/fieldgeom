@@ -1,0 +1,13 @@
+{
+  "fieldgeom_shape": 1,
+  "units": "mm",
+  "root": 5,
+  "params": [],
+  "nodes": [
+    {"id": 1, "kind": "cylinder", "args": [20, 30]},
+    {"id": 2, "kind": "transform", "inputs": [1], "args": [0, 0, 15]},
+    {"id": 3, "kind": "cylinder", "args": [20, 30]},
+    {"id": 4, "kind": "transform", "inputs": [3], "args": [0, 0, 35]},
+    {"id": 5, "kind": "union", "name": "38-coincident-cylinders", "inputs": [2, 4]}
+  ]
+}

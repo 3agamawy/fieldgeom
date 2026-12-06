@@ -1,0 +1,10 @@
+{
+  "fieldgeom_shape": 1,
+  "units": "mm",
+  "root": 2,
+  "params": [],
+  "nodes": [
+    {"id": 1, "kind": "cylinder", "args": [30, 50]},
+    {"id": 2, "kind": "transform", "name": "02-cylinder", "inputs": [1], "args": [0, 0, 25]}
+  ]
+}

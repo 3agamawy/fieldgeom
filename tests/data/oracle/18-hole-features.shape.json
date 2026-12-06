@@ -1,0 +1,23 @@
+{
+  "fieldgeom_shape": 1,
+  "units": "mm",
+  "root": 15,
+  "params": [],
+  "nodes": [
+    {"id": 1, "kind": "box", "args": [60, 40, 15]},
+    {"id": 2, "kind": "transform", "inputs": [1], "args": [30, 20, 7.5]},
+    {"id": 3, "kind": "cylinder", "args": [14, 6]},
+    {"id": 4, "kind": "transform", "inputs": [3], "args": [15, 20, 13]},
+    {"id": 5, "kind": "cylinder", "args": [8, 17]},
+    {"id": 6, "kind": "transform", "inputs": [5], "args": [15, 20, 7.5]},
+    {"id": 7, "kind": "cone", "args": [6, 14, 4]},
+    {"id": 8, "kind": "transform", "inputs": [7], "args": [35, 20, 14]},
+    {"id": 9, "kind": "cylinder", "args": [6, 17]},
+    {"id": 10, "kind": "transform", "inputs": [9], "args": [35, 20, 7.5]},
+    {"id": 11, "kind": "cylinder", "args": [6, 11]},
+    {"id": 12, "kind": "transform", "inputs": [11], "args": [50, 20, 10.5]},
+    {"id": 13, "kind": "cone", "args": [0, 6, 1.8025818570826821]},
+    {"id": 14, "kind": "transform", "inputs": [13], "args": [50, 20, 4.098709071458659]},
+    {"id": 15, "kind": "difference", "name": "18-hole-features", "inputs": [2, 4, 6, 8, 10, 12, 14]}
+  ]
+}

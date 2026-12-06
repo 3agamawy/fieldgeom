@@ -1,0 +1,10 @@
+{
+  "fieldgeom_shape": 1,
+  "units": "mm",
+  "root": 2,
+  "params": [],
+  "nodes": [
+    {"id": 1, "kind": "box", "args": [40, 30, 20]},
+    {"id": 2, "kind": "transform", "name": "01-box", "inputs": [1], "args": [20, 15, 10]}
+  ]
+}

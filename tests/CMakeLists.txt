@@ -34,6 +34,7 @@ add_executable(
   report_test.cpp
   shape_test.cpp
   feature_test.cpp
+  oracle_test.cpp
   cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)
 target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)
