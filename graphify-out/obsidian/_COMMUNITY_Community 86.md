@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # Community 86
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Job()]] - code - include/fieldgeom/api/engine.h
-- [[dot-cancel()]] - code - include/fieldgeom/api/engine.h
-- [[dot-failure()]] - code - include/fieldgeom/api/engine.h
-- [[dot-operator=()]] - code - include/fieldgeom/api/engine.h
-- [[dot-progress()]] - code - include/fieldgeom/api/engine.h
-- [[dot-samples()]] - code - include/fieldgeom/api/engine.h
-- [[dot-scene()]] - code - include/fieldgeom/api/engine.h
-- [[As built in step 2 the facade is interface 0.2.0 and there is no Project yet]] - concept - docs/ARCHITECTURE.md
-- [[Core_1]] - code
-- [[EvalJob]] - code - include/fieldgeom/api/engine.h
-- [[EvalJobsamples()]] - code - src/api/engine.cpp
-- [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - rationale - docs/DECISIONS.md
-- [[Job]] - code - include/fieldgeom/api/engine.h
-- [[Jobcancel()]] - code - src/api/engine.cpp
-- [[Jobfailure()]] - code - src/api/engine.cpp
-- [[LoadJob]] - code - include/fieldgeom/api/engine.h
-- [[Sample_11]] - code
-- [[core_]] - code - include/fieldgeom/api/engine.h
-- [[span_13]] - code
-- [[unique_ptr_5]] - code
+- [[dot-fail()]] - code - src/step/part21.cpp
+- [[dot-intern()]] - code - src/step/part21.cpp
+- [[dot-lenient()]] - code - src/step/part21.cpp
+- [[dot-parse_binary()]] - code - src/step/part21.cpp
+- [[dot-parse_enum()]] - code - src/step/part21.cpp
+- [[dot-parse_number()]] - code - src/step/part21.cpp
+- [[dot-parse_param()]] - code - src/step/part21.cpp
+- [[dot-parse_string()]] - code - src/step/part21.cpp
+- [[dot-push()]] - code - src/step/part21.cpp
+- [[dot-read_keyword()]] - code - src/step/part21.cpp
+- [[dot-read_uint()]] - code - src/step/part21.cpp
+- [[ExchangeFilefind()]] - code - src/step/part21.cpp
+- [[hex_value()]] - code - src/step/part21.cpp
+- [[int64_t_2]] - code
+- [[is_digit()]] - code - src/step/part21.cpp
+- [[is_letter()]] - code - src/step/part21.cpp
+- [[is_lower()]] - code - src/step/part21.cpp
+- [[is_upper()]] - code - src/step/part21.cpp
+- [[part21.cpp]] - code - src/step/part21.cpp
+- [[to_upper()]] - code - src/step/part21.cpp
+- [[uint64_t_30]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,18 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 3 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 172]]
+- 61 edges to [[_COMMUNITY_Community 87]]
+- 24 edges to [[_COMMUNITY_Community 26]]
+- 9 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 178]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[LoadJob]] - degree 8, connects to 5 communities
-- [[Job]] - degree 17, connects to 4 communities
-- [[EvalJob]] - degree 6, connects to 2 communities
-- [[Jobfailure()]] - degree 3, connects to 2 communities
-- [[EvalJobsamples()]] - degree 4, connects to 1 community
+- [[part21.cpp]] - degree 52, connects to 8 communities
+- [[dot-lenient()]] - degree 8, connects to 4 communities
+- [[dot-parse_string()]] - degree 12, connects to 3 communities
+- [[dot-fail()]] - degree 12, connects to 3 communities
+- [[dot-intern()]] - degree 6, connects to 3 communities

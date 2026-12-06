@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 55"
+community: "Fixture Part Writers"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Fixture_Part_Writers
 ---
 
 # faces_beyond_edges
@@ -26,4 +26,4 @@ in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:38](vscode://file/C:
 ## Connections
 - [[Extent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

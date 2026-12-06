@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Binary]] - code - include/fieldgeom/step/part21.h
-- [[Derived]] - code - include/fieldgeom/step/part21.h
-- [[Enum]] - code - include/fieldgeom/step/part21.h
-- [[Integer]] - code - include/fieldgeom/step/part21.h
-- [[List]] - code - include/fieldgeom/step/part21.h
-- [[Omitted]] - code - include/fieldgeom/step/part21.h
-- [[Other_1]] - code - include/fieldgeom/step/part21.h
-- [[Real]] - code - include/fieldgeom/step/part21.h
-- [[Ref]] - code - include/fieldgeom/step/part21.h
-- [[String_62]] - code - include/fieldgeom/step/part21.h
-- [[Typed]] - code - include/fieldgeom/step/part21.h
-- [[ValueKind]] - code - include/fieldgeom/step/part21.h
+- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
+- [[ACreaseIsNotClaimedExact]] - code
+- [[DeclaredClassesAreTrue]] - code
+- [[Eval]] - code
+- [[OffsetsScaleAndComplement]] - code
+- [[RangesContainTheFieldOverABox]] - code
+- [[TEST()_5]] - code - tests/eval_test.cpp
+- [[TheBlockWithAHole]] - code
+- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
+- [[TouchingPartsReportABoundOnly]] - code
+- [[UnionOfTwoSpheres]] - code
+- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,8 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_API Tests]]
+- 3 edges to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[ValueKind]] - degree 13, connects to 2 communities
+- [[TEST()_5]] - degree 21, connects to 6 communities

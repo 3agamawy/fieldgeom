@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[build()]] - `references` [EXTRACTED]
+- [[compiled()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

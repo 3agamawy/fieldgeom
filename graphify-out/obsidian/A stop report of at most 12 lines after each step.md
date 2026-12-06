@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 5"
+community: "Geometry Reader"
 location: "L80"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Geometry_Reader
 ---
 
 # A stop report of at most 12 lines after each step
@@ -26,4 +26,4 @@ Open in VS Code: [docs/COST_PLAN.md:80](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Geometry_Reader

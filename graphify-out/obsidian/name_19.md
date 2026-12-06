@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Geometry Reader"
-location: "L54"
+community: "Community 40"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_40
 ---
 
 # name
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:54)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:95)
 
 ```cpp
   std::string name;
@@ -22,6 +22,6 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:54](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Component]] - `defines` [EXTRACTED]
+- [[Datum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_40

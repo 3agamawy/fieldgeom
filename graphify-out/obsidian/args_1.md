@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 71"
-location: "L92"
+community: "Community 40"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_40
 ---
 
 # args
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:92)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:97)
 
 ```cpp
   std::vector<Scalar> args;
@@ -22,6 +22,6 @@ in [[graph.h]] · [include/fieldgeom/graph/graph.h:92](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[Node]] - `defines` [EXTRACTED]
+- [[Datum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_40

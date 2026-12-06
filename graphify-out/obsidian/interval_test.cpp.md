@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 58"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_58
 ---
 
 # interval_test.cpp
@@ -295,7 +295,7 @@ Opening comment:
 
 ## Connections
 - [[Exact]] - `contains` [EXTRACTED]
-- [[TEST()_18]] - `contains` [EXTRACTED]
+- [[TEST()_17]] - `contains` [EXTRACTED]
 - [[cfenv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -315,4 +315,4 @@ Opening comment:
 - [[sign()]] - `contains` [EXTRACTED]
 - [[unit()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_58

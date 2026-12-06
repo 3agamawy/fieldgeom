@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Assembly Reader"
+community: "Community 56"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_56
 ---
 
 # cstring
@@ -24,4 +24,4 @@ tags:
 - [[source.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_56

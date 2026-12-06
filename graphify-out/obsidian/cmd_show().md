@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 118"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_118
 ---
 
 # cmd_show()
@@ -50,7 +50,7 @@ def cmd_show(argv):
 ## Connections
 - [[describe()_1]] - `calls` [EXTRACTED]
 - [[express_attrs.py]] - `contains` [EXTRACTED]
-- [[main()_2]] - `calls` [EXTRACTED]
+- [[main()]] - `calls` [EXTRACTED]
 - [[parse_schema()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_118

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 26"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_26
 ---
 
 # .peek()
@@ -33,4 +33,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:134](vscode://file/C:/Users/3agamawy/f
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[is_ignored()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_26

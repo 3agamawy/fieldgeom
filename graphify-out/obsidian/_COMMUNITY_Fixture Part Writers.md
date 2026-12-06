@@ -18,34 +18,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Lowering()]] - code - src/compile/compile.cpp
-- [[dot-emit()]] - code - src/compile/compile.cpp
-- [[dot-error()]] - code - src/compile/compile.cpp
-- [[dot-face_set()]] - code - src/compile/compile.cpp
-- [[dot-instance_of()]] - code - src/compile/compile.cpp
-- [[dot-lower()]] - code - src/compile/compile.cpp
-- [[dot-negate()]] - code - src/compile/compile.cpp
-- [[dot-primitive()]] - code - src/compile/compile.cpp
-- [[dot-push()_1]] - code - src/compile/compile.cpp
-- [[dot-sizes()]] - code - src/compile/compile.cpp
-- [[dot-transform_of()]] - code - src/compile/compile.cpp
-- [[dot-world_box()]] - code - src/compile/compile.cpp
-- [[Context_1]] - code - src/compile/compile.cpp
-- [[Lowering]] - code - src/compile/compile.cpp
-- [[Node_10]] - code
-- [[Resources]] - code - include/fieldgeom/compile/program.h
-- [[Slot]] - code - src/compile/compile.cpp
-- [[at_3]] - code - src/compile/compile.cpp
-- [[box_7]] - code - src/compile/compile.cpp
-- [[describe()_2]] - code - src/compile/compile.cpp
-- [[identity_1]] - code - src/compile/compile.cpp
-- [[intersection()]] - code - src/compile/compile.cpp
-- [[number()_2]] - code - src/compile/compile.cpp
-- [[path_8]] - code - src/compile/compile.cpp
-- [[scale_1]] - code - src/compile/compile.cpp
-- [[string_38]] - code
-- [[to_local_1]] - code - src/compile/compile.cpp
-- [[vector_46]] - code
+- [[Arc]] - code - include/fieldgeom/brep/tessellate.h
+- [[Extent]] - code - include/fieldgeom/brep/tessellate.h
+- [[Not verified, and known limits no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only]] - concept - docs/reports/P1.md
+- [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - rationale - docs/DECISIONS.md
+- [[Reach]] - code - include/fieldgeom/brep/tessellate.h
+- [[Solid_7]] - code
+- [[The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges]] - concept - apps/fg/view_page.html
+- [[Transform_2]] - code
+- [[Unverified the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves]] - concept - docs/OPEN_QUESTIONS.md
+- [[a_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[arcs]] - code - include/fieldgeom/brep/tessellate.h
+- [[b_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[edges_not_measured_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[edges_not_measured_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[extent_of()]] - code - src/brep/tessellate.cpp
+- [[faces_beyond_edges_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[faces_beyond_edges_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[frame_5]] - code - include/fieldgeom/brep/tessellate.h
+- [[grow()_1]] - code - src/brep/tessellate.cpp
+- [[max_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[merge()]] - code - src/brep/tessellate.cpp
+- [[min_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[points_3]] - code - include/fieldgeom/brep/tessellate.h
+- [[t0_5]] - code - include/fieldgeom/brep/tessellate.h
+- [[t1_4]] - code - include/fieldgeom/brep/tessellate.h
+- [[uint32_t_26]] - code
+- [[valid_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[vector_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,27 +55,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 84]]
-- 8 edges to [[_COMMUNITY_Community 83]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 161]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 7 edges to [[_COMMUNITY_Community 69]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[Lowering]] - degree 18, connects to 4 communities
-- [[dot-lower()]] - degree 16, connects to 4 communities
-- [[Context_1]] - degree 12, connects to 4 communities
-- [[dot-face_set()]] - degree 13, connects to 3 communities
-- [[dot-Lowering()]] - degree 6, connects to 3 communities
+- [[Extent]] - degree 15, connects to 4 communities
+- [[extent_of()]] - degree 13, connects to 4 communities
+- [[Reach]] - degree 11, connects to 3 communities
+- [[grow()_1]] - degree 5, connects to 2 communities
+- [[Not verified, and known limits no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only]] - degree 4, connects to 2 communities

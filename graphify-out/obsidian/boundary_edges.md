@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 58"
+community: "Community 53"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_53
 ---
 
 # boundary_edges
@@ -26,4 +26,4 @@ in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:32](vscode://file/C:/Users
 ## Connections
 - [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_53

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 53"
-location: "L190"
+community: "Community 7"
+location: "L191"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_53
+  - community/Community_7
 ---
 
 # L10: a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state "missing", not a file error
@@ -17,12 +17,12 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › The feature layer, as built in step 2c
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | L9 | **Undo and redo move along a list of whole shapes. An edit after an undo drops what was undone** | A shape is a value, so there is no inverse operation to get wrong. The architecture's branches are not needed before there is a UI that shows them | Cheap |
+> | L10 | **A node whose removal would leave a Boolean with too few inputs cannot be removed alone.** A feature whose maker or face node is gone is not an error in a file: it is the state "missing" | The graph's rules are not relaxed for the feature layer. A file must be able to hold a model that waits for a repair | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:190](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:190)
+Open in VS Code: [docs/DECISIONS.md:191](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:191)
 <!-- context:end -->
 
 ## Connections
 - [[history.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_53
+#graphify/rationale #graphify/INFERRED #community/Community_7

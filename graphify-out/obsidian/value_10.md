@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 84"
-location: "L108"
+community: "File Header"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/File_Header
 ---
 
 # value
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:108)
+in [[program.h]] · [include/fieldgeom/compile/program.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:98)
 
 ```cpp
   Interval value;
@@ -22,6 +22,6 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:108](vscode://file/C:/U
 <!-- context:end -->
 
 ## Connections
-- [[LeafRange]] - `defines` [EXTRACTED]
+- [[LeafSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/File_Header

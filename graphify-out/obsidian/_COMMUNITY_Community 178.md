@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 178
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XDiag]] - code - tests/reader_test.cpp
-- [[code_2]] - code - tests/reader_test.cpp
-- [[id_8]] - code - tests/reader_test.cpp
-- [[line_2]] - code - tests/reader_test.cpp
-- [[n]] - code - tests/reader_test.cpp
-- [[uint32_t_17]] - code
+- [[dot-Parser()_1]] - code - src/step/part21.cpp
+- [[dot-operator()()_3]] - code - src/step/part21.cpp
+- [[NameEq]] - code - src/step/part21.cpp
+- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
+- [[max_nesting]] - code - include/fieldgeom/step/part21.h
+- [[parse_exchange_file()]] - code - src/step/part21.cpp
+- [[string_view_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[XDiag]] - degree 8, connects to 3 communities
-- [[uint32_t_17]] - degree 3, connects to 2 communities
+- [[parse_exchange_file()]] - degree 8, connects to 5 communities
+- [[dot-Parser()_1]] - degree 6, connects to 4 communities
+- [[string_view_12]] - degree 10, connects to 3 communities
+- [[ParseLimits]] - degree 6, connects to 3 communities
+- [[NameEq]] - degree 3, connects to 2 communities

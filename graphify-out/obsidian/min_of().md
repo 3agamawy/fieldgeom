@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 46"
+community: "Community 71"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_71
 ---
 
 # min_of()
@@ -38,6 +38,6 @@ Slot min_of(const Slot& a, const Slot& b) {
 ## Connections
 - [[Slot_1]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_71

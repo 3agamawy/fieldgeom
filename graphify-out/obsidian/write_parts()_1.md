@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Expected Geometry Data"
+community: "Community 75"
 location: "L1159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_75
 ---
 
 # write_parts()
@@ -143,4 +143,4 @@ def write_parts(out):
 - [[unknown()]] - `indirect_call` [INFERRED]
 - [[wedge_solid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_75

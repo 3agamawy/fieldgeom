@@ -14,21 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_2]] - code - bench/harness.h
-- [[dot-metric()]] - code - bench/harness.h
-- [[dot-no_accuracy()]] - code - bench/harness.h
-- [[Context_3]] - code
-- [[append_key()]] - code - bench/harness.cpp
-- [[append_number()]] - code - bench/harness.cpp
-- [[append_string()]] - code - bench/harness.cpp
-- [[function]] - code
-- [[int64_t]] - code
-- [[main()]] - code - bench/main.cpp
-- [[probe_model()]] - code - bench/main.cpp
-- [[string_5]] - code
-- [[string_view_2]] - code
-- [[to_json()]] - code - bench/harness.cpp
-- [[vector_4]] - code
+- [[BoundsContainTheSurface]] - code
+- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
+- [[ConeTipAgainstBruteForce]] - code
+- [[FaceNumbers]] - code
+- [[GradientMatchesCentralDifferences]] - code
+- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
+- [[HandComputedValues]] - code
+- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
+- [[Prim]] - code
+- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
+- [[SignAgreesWithTheDefinitionOfEachShape]] - code
+- [[SizesAreChecked]] - code
+- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
+- [[TEST()_1]] - code - tests/prim_test.cpp
+- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,18 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Assembly Reader]]
-- 4 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 
 ## Top bridge nodes
-- [[to_json()]] - degree 12, connects to 5 communities
-- [[probe_model()]] - degree 6, connects to 2 communities
-- [[dot-add()_2]] - degree 5, connects to 2 communities
-- [[dot-metric()]] - degree 4, connects to 2 communities
-- [[dot-no_accuracy()]] - degree 4, connects to 2 communities
+- [[TEST()_1]] - degree 25, connects to 7 communities

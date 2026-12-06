@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 50"
+community: "Community 45"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_45
 ---
 
 # SetSuppressed
@@ -29,7 +29,7 @@ struct SetSuppressed {  // "graph.suppress"
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[node_15]] - `defines` [EXTRACTED]
+- [[node_14]] - `defines` [EXTRACTED]
 - [[suppressed_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_45

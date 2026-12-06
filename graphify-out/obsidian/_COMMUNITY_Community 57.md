@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 57
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AdjacentTo]] - code - include/fieldgeom/graph/feature.h
-- [[Axis_2]] - code - include/fieldgeom/graph/feature.h
-- [[DatumKind]] - code - include/fieldgeom/graph/feature.h
-- [[DependsOn]] - code - include/fieldgeom/graph/feature.h
-- [[Expect]] - code - include/fieldgeom/graph/feature.h
-- [[Found_3]] - code
-- [[Frame_4]] - code - include/fieldgeom/graph/feature.h
-- [[None_3]] - code - include/fieldgeom/graph/feature.h
-- [[Owns]] - code - include/fieldgeom/graph/feature.h
-- [[PatternOf]] - code - include/fieldgeom/graph/feature.h
-- [[Plane_3]] - code - include/fieldgeom/graph/feature.h
-- [[Point_7]] - code - include/fieldgeom/graph/feature.h
-- [[RelationKind]] - code - include/fieldgeom/graph/feature.h
-- [[Ring_1]] - code - include/fieldgeom/graph/feature.h
-- [[Some]] - code - include/fieldgeom/graph/feature.h
-- [[datum_arg_count()]] - code - src/graph/feature.cpp
-- [[datum_name()]] - code - src/graph/feature.cpp
-- [[error()_1]] - code - src/graph/feature.cpp
-- [[expect_name()]] - code - src/graph/feature.cpp
-- [[expect_of()]] - code - src/graph/feature.cpp
-- [[found_name()]] - code - src/graph/feature.cpp
-- [[kind_rule()]] - code - src/graph/feature.cpp
-- [[relation_name()]] - code - src/graph/feature.cpp
-- [[string_42]] - code
-- [[string_view_27]] - code
-- [[uint64_t_19]] - code
-- [[validate()]] - code - src/graph/feature.cpp
-- [[vector_50]] - code
+- [[dot-__init__()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
+- [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
+- [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
+- [[Json]] - code
+- [[Out]] - code - tools/gen_step_fixtures.py
+- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
+- [[argparse]] - concept
+- [[collections]] - concept
+- [[extract_ref_text.py]] - code - tools/extract_ref_text.py
+- [[fetch()]] - code - tools/fetch_refs.py
+- [[fetch_refs.py]] - code - tools/fetch_refs.py
+- [[main()_3]] - code - tools/extract_ref_text.py
+- [[main()_4]] - code - tools/fetch_refs.py
+- [[main()_5]] - code - tools/gen_step_fixtures.py
+- [[main()_6]] - code - tools/samples_census.py
+- [[os]] - concept
+- [[pathlib]] - concept
+- [[pypdf]] - concept
+- [[read_manifest()]] - code - tools/fetch_refs.py
+- [[samples_census.py]] - code - tools/samples_census.py
+- [[subprocess]] - concept
+- [[sys]] - concept
+- [[time]] - concept
+- [[urllib_error]] - concept
+- [[urllib_parse]] - concept
+- [[urllib_request]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,22 +50,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Expected Face Loops]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 156]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[validate()]] - degree 13, connects to 6 communities
-- [[Expect]] - degree 9, connects to 4 communities
-- [[datum_name()]] - degree 6, connects to 3 communities
-- [[relation_name()]] - degree 6, connects to 3 communities
-- [[DatumKind]] - degree 8, connects to 2 communities
+- [[main()_5]] - degree 7, connects to 2 communities
+- [[sys]] - degree 6, connects to 2 communities
+- [[fetch_refs.py]] - degree 12, connects to 1 community
+- [[extract_ref_text.py]] - degree 7, connects to 1 community
+- [[main()_4]] - degree 6, connects to 1 community

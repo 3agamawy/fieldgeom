@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "File Header"
+community: "Community 30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Community_30
 ---
 
 # string
@@ -71,4 +71,4 @@ tags:
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/File_Header
+#graphify/concept #graphify/EXTRACTED #community/Community_30

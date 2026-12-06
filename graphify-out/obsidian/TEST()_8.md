@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_test.cpp"
+source_file: "tests/real_files_test.cpp"
 type: "code"
-community: "Community 24"
-location: "L38"
+community: "Community 154"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_154
 ---
 
 # TEST()
@@ -14,50 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_test.cpp]] · [tests/prim_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
+in [[real_files_test.cpp]] · [tests/real_files_test.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:49)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Prim.HandComputedValues`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
-- [`Prim.SignAgreesWithTheDefinitionOfEachShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:87)
-- [`Prim.ValueIsTheDistanceToTheNearestSurfacePoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:104)
-- [`Prim.ConeTipAgainstBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:120)
-- [`Prim.ClosestPointIsOnTheSurfaceAtTheStatedDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:148)
-- [`Prim.BoundsContainTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:171)
-- [`Prim.GradientMatchesCentralDifferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:195)
-- [`Prim.GradientOnTheSurfaceIsTheFaceNormal`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:222)
-- [`Prim.FaceNumbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:232)
-- [`Prim.RangeContainsEveryValueAndNarrowsWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:276)
-- [`Prim.SpecialPositionsGiveAValidAndRepeatableAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:300)
-- [`Prim.PlainDoubleKernelsAgreeWithTheIntervalOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:338)
-- [`Prim.SizesAreChecked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:375)
+- [`RealFiles.ExchangeFileLayer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:73)
+- [`RealFiles.WholeImport`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:112): P1 criterion 12: every file is read to the end through the engine, as a client reads it, without a crash or a hang, and every instance in it is accounted for (criterion 7). What the reader made of each file is printed: the P1 report quotes these lines.
+- [`RealFiles.TheSignAgreesWithRaysAndTheStatusesAreMeasured`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:208): P2 criterion 22: on real exporter output the sign found from the nearest face, edge or vertex agrees with the sign found by counting crossings along rays, which uses no face normal. The shares of certified, bound-only and unknown results are measured over each model's field.  One line is printed per folder under samples/, never per file: the folder of the user's own files is private (docs/DECISIONS.md, U16), and a line of totals says nothing about a part.
 <!-- context:end -->
 
 ## Connections
-- [[BoundsContainTheSurface]] - `references` [EXTRACTED]
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - `references` [EXTRACTED]
-- [[ConeTipAgainstBruteForce]] - `references` [EXTRACTED]
-- [[FaceNumbers]] - `references` [EXTRACTED]
-- [[GradientMatchesCentralDifferences]] - `references` [EXTRACTED]
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - `references` [EXTRACTED]
-- [[HandComputedValues]] - `references` [EXTRACTED]
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - `references` [EXTRACTED]
-- [[Prim]] - `references` [EXTRACTED]
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - `references` [EXTRACTED]
-- [[SignAgreesWithTheDefinitionOfEachShape]] - `references` [EXTRACTED]
-- [[SizesAreChecked]] - `references` [EXTRACTED]
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - `references` [EXTRACTED]
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[cases()]] - `calls` [INFERRED]
-- [[check()_1]] - `calls` [INFERRED]
-- [[f]] - `calls` [INFERRED]
-- [[inside()]] - `calls` [INFERRED]
-- [[label()]] - `calls` [INFERRED]
-- [[prim_test.cpp]] - `contains` [EXTRACTED]
-- [[query_points()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[sample_surface()]] - `calls` [INFERRED]
-- [[width()]] - `calls` [INFERRED]
+- [[dot-contains()_2]] - `calls` [INFERRED]
+- [[dot-hi()]] - `calls` [INFERRED]
+- [[ExchangeFileLayer]] - `references` [EXTRACTED]
+- [[RealFiles]] - `references` [EXTRACTED]
+- [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - `references` [EXTRACTED]
+- [[WholeImport]] - `references` [EXTRACTED]
+- [[real_files_test.cpp]] - `contains` [EXTRACTED]
+- [[sample_files()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_154

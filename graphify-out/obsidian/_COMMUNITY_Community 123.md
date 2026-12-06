@@ -14,20 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Loaded]] - code - tests/face_set_test.cpp
-- [[at()]] - code - tests/face_set_test.cpp
-- [[box_2]] - code - tests/face_set_test.cpp
-- [[cloud_1]] - code - tests/face_set_test.cpp
-- [[diagnostics_1]] - code - tests/face_set_test.cpp
-- [[file_1]] - code - tests/face_set_test.cpp
-- [[model_3]] - code - tests/face_set_test.cpp
-- [[program_1]] - code - tests/face_set_test.cpp
-- [[result_1]] - code - tests/face_set_test.cpp
-- [[set_1]] - code - tests/face_set_test.cpp
-- [[shared_ptr]] - code
-- [[string_8]] - code
-- [[tolerance]] - code - tests/face_set_test.cpp
-- [[twin_1]] - code - tests/face_set_test.cpp
+- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - code
+- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
+- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
+- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
+- [[Surface_2]] - code
+- [[TEST()_2]] - code - tests/reader_test.cpp
+- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
+- [[UnitVariantsAreTheSamePart]] - code
+- [[import()]] - code - tests/reader_test.cpp
+- [[near]] - code - src/brep/face_set.cpp
+- [[read_file()]] - code - tests/reader_test.cpp
+- [[spline_surface()]] - code - tests/reader_test.cpp
+- [[string_5]] - code
+- [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Loaded]] - degree 24, connects to 8 communities
-- [[at()]] - degree 5, connects to 3 communities
+- [[TEST()_2]] - degree 15, connects to 4 communities
+- [[import()]] - degree 6, connects to 3 communities
+- [[string_5]] - degree 6, connects to 2 communities
+- [[spline_surface()]] - degree 4, connects to 2 communities
+- [[read_file()]] - degree 5, connects to 1 community

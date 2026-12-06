@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "JSON Writer"
+community: "Community 23"
 location: "L42"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/JSON_Writer
+  - community/Community_23
 ---
 
 # Later, as their own steps: commands that design features, recognising features on imported parts, fillets, shells, patterns, drafts and threads
@@ -25,4 +25,4 @@ Open in VS Code: [docs/COST_PLAN.md:42](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Declaring, not designing a feature is declared on nodes or faces that exist; building and recognising features are later steps]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/JSON_Writer
+#graphify/concept #graphify/INFERRED #community/Community_23

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 44"
+community: "View Page Builder"
 location: "L595"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/View_Page_Builder
 ---
 
 # ok_
@@ -24,4 +24,4 @@ in [[shape.cpp]] · [src/graph/shape.cpp:595](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Reader_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

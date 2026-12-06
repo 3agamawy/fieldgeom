@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 18"
+community: "Community 50"
 location: "L83"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_50
 ---
 
 # First post-processor target: Mazak ISO on a VARIAXIS 630-5X with an M640M
@@ -33,4 +33,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:83](vscode://file/C:/Users/3agamawy/fiel
 - [[Q3.2 Mazak ISO post]] - `references` [EXTRACTED]
 - [[Q3 output, post-processors and G-code for our own controllers]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Community_50

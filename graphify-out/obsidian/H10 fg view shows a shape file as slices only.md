@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 132"
-location: "L175"
+community: "Community 124"
+location: "L176"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_132
+  - community/Community_124
 ---
 
 # H10: fg view shows a shape file as slices only
@@ -17,13 +17,13 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › The shape file, as built in step 2b
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | H9 | **A shape file that cannot be read loads as a scene without a field**, as a damaged STEP file does. `fg probe` then ends with code 2, and `fg view` calls it failed and writes no page | One rule for every kind of file: the load succeeds and the diagnostics say what is wrong | Cheap |
+> | H10 | **`fg view` shows a shape file as slices only, and the page's model tables stay empty** | Agreed in `specs/P2.md` (2b): a shaded picture needs meshing (P4). The tree of the shape comes with the feature layer (2c) | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:175](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:175)
+Open in VS Code: [docs/DECISIONS.md:176](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:176)
 <!-- context:end -->
 
 ## Connections
 - [[A shape file has no edges to draw the slices then give the size of the view]] - `references` [INFERRED]
 - [[view()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_132
+#graphify/rationale #graphify/INFERRED #community/Community_124

@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 21"
+community: "Community 19"
 location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_19
 ---
 
 # torus_foot()
@@ -38,9 +38,9 @@ Foot torus_foot(const Params& k, const IVec3& p) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Params_2]] - `references` [EXTRACTED]
 - [[direction()]] - `calls` [INFERRED]
-- [[foot()]] - `calls` [EXTRACTED]
+- [[foot()_1]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[radial()]] - `calls` [EXTRACTED]
 - [[rho_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_19

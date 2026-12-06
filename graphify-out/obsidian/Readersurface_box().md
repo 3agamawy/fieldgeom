@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 16"
+community: "Community 10"
 location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_10
 ---
 
 # Reader::surface_box()
@@ -115,6 +115,6 @@ bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
+- [[string_view_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w02-plate-2d.html"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 6"
 location: "L50"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number
@@ -28,4 +28,4 @@ function sd(x,y,cx,r){const b=sdBox(x,y),h=r-Math.hypot(x-cx,y-CY);return {d:Mat
 - [[imgplate-2d.png]] - `references` [EXTRACTED]
 - [[interactivesw02-plate-2d.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Explainer_Pages
+#graphify/concept #graphify/INFERRED #community/Community_6

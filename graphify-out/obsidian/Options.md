@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 145"
+community: "Community 146"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_146
 ---
 
 # Options
@@ -35,9 +35,9 @@ struct Options {
 - [[is_selected()]] - `references` [EXTRACTED]
 - [[list_2]] - `defines` [EXTRACTED]
 - [[out_path]] - `defines` [EXTRACTED]
-- [[repetitions_1]] - `defines` [EXTRACTED]
+- [[repetitions]] - `defines` [EXTRACTED]
 - [[run_benchmarks()]] - `references` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[to_json()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_146

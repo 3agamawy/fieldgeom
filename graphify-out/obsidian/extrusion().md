@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 106"
+community: "Census State"
 location: "L1358"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Census_State
 ---
 
 # extrusion()
@@ -28,4 +28,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1358](vscode://file/C
 - [[real()]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Census_State

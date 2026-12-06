@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 69"
-location: "L72"
+community: "Community 74"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_74
 ---
 
-# box
+# Box
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:72)
+in [[program.h]] · [include/fieldgeom/compile/program.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:31)
 
 ```cpp
-  Box3 box;
+  Box,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[LeafKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_74

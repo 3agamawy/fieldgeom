@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 58"
+community: "Community 53"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_53
 ---
 
 # SolidCheck
@@ -39,9 +39,9 @@ struct SolidCheck {
 - [[edges_by_kind_1]] - `defines` [EXTRACTED]
 - [[faces_by_kind_1]] - `defines` [EXTRACTED]
 - [[measured_tolerance_2]] - `defines` [EXTRACTED]
-- [[shells_3]] - `defines` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[shells_2]] - `defines` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 - [[unmeasured_1]] - `defines` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[vector_43]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_53

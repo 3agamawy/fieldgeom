@@ -1,12 +1,12 @@
 ---
-source_file: "tests/compile_test.cpp"
+source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Community 54"
-location: "L55"
+community: "Fixture Shell Emission"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Fixture_Shell_Emission
 ---
 
 # TEST()
@@ -14,40 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile_test.cpp]] · [tests/compile_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
+in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Compile.TheBlockWithAHoleBecomesTwoLeavesAndAShortTape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
-- [`Compile.RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:89)
-- [`Compile.RefusesAFrameThatIsNotRigid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:118)
-- [`Compile.AMovedSphereAnswersInWorldCoordinates`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:132)
-- [`Compile.LeavesUnderTheSameTransformsShareAnInstance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:150)
-- [`Compile.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:169)
-- [`Compile.AScaleAboveAnOffsetScalesItsDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:182)
-- [`Compile.PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:198): One randomly placed and scaled part per scene, so that leaf 0 is the whole shape.
-- [`Compile.LeafRangesContainEveryValueAndNarrowWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:235)
+- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
+- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
+- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
+- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
+- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
+- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
+- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
+- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
+- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
+- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
+- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
 <!-- context:end -->
 
 ## Connections
-- [[AMovedSphereAnswersInWorldCoordinates]] - `references` [EXTRACTED]
-- [[AScaleAboveAnOffsetScalesItsDistance]] - `references` [EXTRACTED]
-- [[Compile]] - `references` [EXTRACTED]
-- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - `references` [EXTRACTED]
-- [[LeavesUnderTheSameTransformsShareAnInstance]] - `references` [EXTRACTED]
-- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
-- [[RefusesAFrameThatIsNotRigid]] - `references` [EXTRACTED]
-- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
-- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[codes()]] - `calls` [EXTRACTED]
-- [[compile()]] - `calls` [INFERRED]
-- [[compile_test.cpp]] - `contains` [EXTRACTED]
-- [[ops()]] - `calls` [EXTRACTED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[random_part()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
+- [[dot-has_errors()]] - `calls` [INFERRED]
+- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
+- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
+- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
+- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
+- [[JsonReader]] - `references` [EXTRACTED]
+- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
+- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
+- [[Shape_11]] - `references` [EXTRACTED]
+- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
+- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
+- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
+- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
+- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
+- [[bits()]] - `calls` [EXTRACTED]
+- [[block_with_hole()_1]] - `calls` [EXTRACTED]
+- [[edited()_1]] - `calls` [EXTRACTED]
+- [[one_of_everything()]] - `calls` [EXTRACTED]
+- [[points()]] - `calls` [EXTRACTED]
+- [[same_bits()]] - `calls` [EXTRACTED]
+- [[shape_test.cpp]] - `contains` [EXTRACTED]
+- [[stored()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

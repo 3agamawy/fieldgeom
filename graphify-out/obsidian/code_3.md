@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 183"
-location: "L685"
+community: "Community 188"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_188
 ---
 
 # code
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:685](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:685)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:96](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:96)
 
 ```cpp
   const char* code;
@@ -22,6 +22,6 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:685](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Fault]] - `defines` [EXTRACTED]
+- [[XDiag]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_188

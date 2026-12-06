@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 88"
+community: "Community 21"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_21
 ---
 
 # append_utf8()
@@ -41,7 +41,7 @@ void append_utf8(std::string& out, std::uint32_t cp) {
 ## Connections
 - [[dot-parse_string()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[string_29]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_21

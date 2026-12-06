@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Expected Face Loops"
+community: "B-rep Topology Types"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/B-rep_Topology_Types
 ---
 
 # brep_support.h
@@ -521,4 +521,4 @@ Opening comment:
 - [[vector_66]] - `imports` [EXTRACTED]
 - [[winding()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

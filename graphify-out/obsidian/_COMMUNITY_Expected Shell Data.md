@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 23
 ---
 
 # Expected Shell Data
 
-**Members:** 25 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,35 +14,32 @@ Where its members come from:
 
 - [[scene.cpp|src/api/scene.cpp]]: 19
 - names from outside the repository: 5
-- [[docsDECISIONS|docs/DECISIONS.md]]: 1
 <!-- context:end -->
 
 ## Members
-- [[dot-Builder()]] - code - src/api/scene.cpp
-- [[dot-at()]] - code - src/api/scene.cpp
-- [[dot-component()]] - code - src/api/scene.cpp
-- [[dot-count()_2]] - code - src/api/scene.cpp
-- [[dot-order()]] - code - src/api/scene.cpp
-- [[dot-run()_3]] - code - src/api/scene.cpp
-- [[dot-solids()]] - code - src/api/scene.cpp
-- [[dot-unite()]] - code - src/api/scene.cpp
-- [[dot-usable()]] - code - src/api/scene.cpp
-- [[Builder_1]] - code - src/api/scene.cpp
-- [[F8 what an assembly gets wrong is reported, not dropped in silence]] - rationale - docs/DECISIONS.md
-- [[Scene_11]] - code
-- [[add_capped()]] - code - src/api/scene.cpp
-- [[describe()_3]] - code - src/api/scene.cpp
-- [[occurrence()]] - code - src/api/scene.cpp
-- [[part_nodes_]] - code - src/api/scene.cpp
-- [[part_used_]] - code - src/api/scene.cpp
-- [[path_text()]] - code - src/api/scene.cpp
-- [[placed_]] - code - src/api/scene.cpp
-- [[rank_]] - code - src/api/scene.cpp
-- [[resources()]] - code - src/api/scene.cpp
-- [[string_51]] - code
-- [[uint32_t_31]] - code
-- [[uint64_t_26]] - code
-- [[vector_56]] - code
+- [[Core]] - code
+- [[Engineevaluate()]] - code - src/api/engine.cpp
+- [[EvalJobEvalJob()]] - code - src/api/engine.cpp
+- [[EvalJobImpl]] - code - src/api/engine.cpp
+- [[ImportJobImpl]] - code - src/api/engine.cpp
+- [[ImportJobImportJob()]] - code - src/api/engine.cpp
+- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
+- [[LoadJobImpl]] - code - src/api/engine.cpp
+- [[LoadJobLoadJob()]] - code - src/api/engine.cpp
+- [[LoadJobscene()]] - code - src/api/engine.cpp
+- [[Scene_10]] - code
+- [[options_2]] - code - src/api/engine.cpp
+- [[points_7]] - code - src/api/engine.cpp
+- [[result_3]] - code - src/api/engine.cpp
+- [[samples_2]] - code - src/api/engine.cpp
+- [[scene_11]] - code - src/api/engine.cpp
+- [[scene_12]] - code - src/api/engine.cpp
+- [[shared_ptr_13]] - code
+- [[source_10]] - code - src/api/engine.cpp
+- [[source_11]] - code - src/api/engine.cpp
+- [[threads_1]] - code - src/api/engine.cpp
+- [[unique_ptr_5]] - code
+- [[vector_54]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,19 +49,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_File Header]]
-- 5 edges to [[_COMMUNITY_Community 158]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 9 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 170]]
 
 ## Top bridge nodes
-- [[Builder_1]] - degree 21, connects to 3 communities
-- [[describe()_3]] - degree 4, connects to 3 communities
-- [[dot-at()]] - degree 6, connects to 2 communities
-- [[path_text()]] - degree 5, connects to 2 communities
-- [[dot-unite()]] - degree 7, connects to 1 community
+- [[EvalJobImpl]] - degree 14, connects to 5 communities
+- [[Engineevaluate()]] - degree 9, connects to 5 communities
+- [[unique_ptr_5]] - degree 13, connects to 4 communities
+- [[ImportJobImpl]] - degree 7, connects to 3 communities
+- [[ImporterRegistrylist()]] - degree 4, connects to 3 communities

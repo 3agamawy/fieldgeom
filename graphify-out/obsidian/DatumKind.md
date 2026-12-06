@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 57"
+community: "Community 52"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_52
 ---
 
 # DatumKind
@@ -30,11 +30,11 @@ enum class DatumKind : std::uint8_t { Point, Axis, Plane, Frame };
 ## Connections
 - [[Axis_2]] - `case_of` [EXTRACTED]
 - [[Datum]] - `references` [EXTRACTED]
-- [[Frame_4]] - `case_of` [EXTRACTED]
+- [[Frame_6]] - `case_of` [EXTRACTED]
 - [[Plane_3]] - `case_of` [EXTRACTED]
-- [[Point_7]] - `case_of` [EXTRACTED]
+- [[Point_6]] - `case_of` [EXTRACTED]
 - [[datum_arg_count()]] - `references` [EXTRACTED]
 - [[datum_name()]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_52

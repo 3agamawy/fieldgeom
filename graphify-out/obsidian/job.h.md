@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/job.h"
 type: "code"
-community: "Community 41"
+community: "B-rep Topology Types"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/B-rep_Topology_Types
 ---
 
 # job.h
@@ -80,4 +80,4 @@ Opening comment:
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

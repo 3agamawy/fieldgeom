@@ -14,33 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - code
-- [[ADamagedFileIsReadAndSaysSo]] - code
-- [[ADamagedFileLoadsAsASceneWithoutAField]] - code
-- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - code
-- [[AFileThatIsNotThereFailsWithAMessage]] - code
-- [[AJobReportsProgressAndCanBeCancelled]] - code
-- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - code
-- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - code
-- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - code
-- [[AnImportGivesWhatTheReaderGives]] - code
-- [[AnImporterThatThrowsFailsItsJobOnly]] - code
-- [[ContentThatNoImporterKnowsFails]] - code
-- [[DestroyingAJobCancelsItAndWaits]] - code
-- [[HasAVersionAndReadsStep]] - code
-- [[JobsRunSideBySide]] - code
-- [[LoadingGivesTheFieldOfTheFile]] - code
-- [[Query]] - code
-- [[ReadsFromMemoryAsFromAFile]] - code
-- [[StatesHaveNames]] - code
-- [[TEST()_17]] - code - tests/api_test.cpp
-- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
-- [[data()_1]] - code - tests/api_test.cpp
-- [[report_of()]] - code - tests/api_test.cpp
-- [[some_points()]] - code - tests/api_test.cpp
-- [[string_44]] - code
-- [[uint64_t_20]] - code
-- [[vector_53]] - code
+- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
+- [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
+- [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
+- [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
+- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
+- [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
+- [[add()]] - code - tools/gen_step_fixtures.py
+- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
+- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
+- [[check_solid()]] - code - tools/gen_step_fixtures.py
+- [[cross()_2]] - code - tools/gen_step_fixtures.py
+- [[curve_param()]] - code - tools/gen_step_fixtures.py
+- [[curve_point()]] - code - tools/gen_step_fixtures.py
+- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
+- [[div()]] - code - tools/gen_step_fixtures.py
+- [[dot()_2]] - code - tools/gen_step_fixtures.py
+- [[edge_range()]] - code - tools/gen_step_fixtures.py
+- [[frame_of()]] - code - tools/gen_step_fixtures.py
+- [[make_frame()_1]] - code - tools/gen_step_fixtures.py
+- [[math]] - concept
+- [[mul()]] - code - tools/gen_step_fixtures.py
+- [[norm()_2]] - code - tools/gen_step_fixtures.py
+- [[point_line_distance()]] - code - tools/gen_step_fixtures.py
+- [[sub()]] - code - tools/gen_step_fixtures.py
+- [[surf_project()]] - code - tools/gen_step_fixtures.py
+- [[tw()]] - code - tools/gen_step_fixtures.py
+- [[unit()_2]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,14 +50,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 32 edges to [[_COMMUNITY_Assembly Reader]]
+- 27 edges to [[_COMMUNITY_Community 46]]
+- 11 edges to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[TEST()_17]] - degree 26, connects to 3 communities
-- [[some_points()]] - degree 5, connects to 2 communities
-- [[report_of()]] - degree 4, connects to 2 communities
-- [[data()_1]] - degree 3, connects to 1 community
+- [[check_solid()]] - degree 17, connects to 3 communities
+- [[add()]] - degree 16, connects to 3 communities
+- [[math]] - degree 15, connects to 3 communities
+- [[sub()]] - degree 12, connects to 3 communities
+- [[unit()_2]] - degree 10, connects to 3 communities

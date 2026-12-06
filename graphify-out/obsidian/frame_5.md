@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 69"
-location: "L77"
+community: "Fixture Part Writers"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Fixture_Part_Writers
 ---
 
 # frame
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:77)
+in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:46)
 
 ```cpp
-  Frame3 frame;
+  struct Arc {  // an edge on a circle or an ellipse: frame.origin + a cos t x + b sin t y
+    Frame3 frame;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curve]] - `defines` [EXTRACTED]
+- [[Arc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 28
 ---
 
 # Community 54
 
-**Members:** 26 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,32 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AMovedSphereAnswersInWorldCoordinates]] - code
-- [[AScaleAboveAnOffsetScalesItsDistance]] - code
-- [[Compile]] - code
-- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
-- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
-- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
-- [[RefusesAFrameThatIsNotRigid]] - code
-- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
-- [[SceneOptions]] - code - tests/scene_support.h
-- [[SuppressedInputsOfABooleanAreLeftOut]] - code
-- [[TEST()_15]] - code - tests/compile_test.cpp
-- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
-- [[between()]] - code - tests/prim_support.h
-- [[complements]] - code - tests/scene_support.h
-- [[mt19937_64_4]] - code
+- [[FaceCloud]] - code - tests/brep_support.h
+- [[FacePoint]] - code - tests/brep_support.h
+- [[NearestFace]] - code - tests/brep_support.h
+- [[Surface_7]] - code
+- [[Twin]] - code - tests/brep_support.h
+- [[chart()]] - code - tests/brep_support.h
+- [[cover_1]] - code - tests/brep_support.h
+- [[distance_4]] - code - tests/brep_support.h
+- [[face_11]] - code - tests/brep_support.h
+- [[face_12]] - code - tests/brep_support.h
+- [[face_cloud()]] - code - tests/brep_support.h
+- [[g_3]] - code - tests/brep_support.h
+- [[loop_points()]] - code - tests/brep_support.h
 - [[mt19937_64_5]] - code
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[query_points()]] - code - tests/prim_support.h
-- [[random_frame()_1]] - code - tests/scene_support.h
-- [[random_part()]] - code - tests/scene_support.h
-- [[random_point()]] - code - tests/prim_support.h
-- [[random_scene()]] - code - tests/scene_support.h
-- [[random_tree()]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
-- [[unit()]] - code - tests/prim_support.h
+- [[nearest_face()]] - code - tests/brep_support.h
+- [[normal_3]] - code - tests/brep_support.h
+- [[on_edge]] - code - tests/brep_support.h
+- [[on_twin_surface()]] - code - tests/brep_support.h
+- [[other_1]] - code - tests/brep_support.h
+- [[point_7]] - code - tests/brep_support.h
+- [[points_4]] - code - tests/brep_support.h
+- [[root_6]] - code - tests/brep_support.h
+- [[solid_points()]] - code - tests/brep_support.h
+- [[surface_point()]] - code - tests/brep_support.h
+- [[to_boundary()]] - code - tests/brep_support.h
+- [[uint32_t_28]] - code
+- [[vector_44]] - code
+- [[winding()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,23 +51,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Expected Face Loops]]
-- 7 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 13 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 9 edges to [[_COMMUNITY_Community 72]]
+- 8 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Web Stack Licences]]
+- 3 edges to [[_COMMUNITY_B-spline Forms]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_API Tests]]
 
 ## Top bridge nodes
-- [[between()]] - degree 20, connects to 8 communities
-- [[random_point()]] - degree 14, connects to 8 communities
-- [[TEST()_15]] - degree 19, connects to 5 communities
-- [[query_points()]] - degree 8, connects to 3 communities
-- [[random_scene()]] - degree 5, connects to 3 communities
+- [[solid_points()]] - degree 13, connects to 8 communities
+- [[face_cloud()]] - degree 13, connects to 5 communities
+- [[loop_points()]] - degree 9, connects to 5 communities
+- [[winding()]] - degree 8, connects to 5 communities
+- [[to_boundary()]] - degree 6, connects to 5 communities

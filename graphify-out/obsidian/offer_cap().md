@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 21"
+community: "Community 19"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_19
 ---
 
 # offer_cap()
@@ -35,6 +35,6 @@ void offer_cap(Nearest& best, double r, double z_cap, std::uint32_t face, const 
 - [[cylinder_foot()]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_19

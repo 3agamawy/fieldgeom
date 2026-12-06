@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 46"
-location: "L89"
+community: "Community 155"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_155
 ---
 
 # has_closest
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:89)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:55)
 
 ```cpp
-  // When true, `closest` is a box that contains a point of the surface of the whole shape, and
-  // no surface point is nearer than distance's bounds allow: the witness check passed.
+  // A box that contains a point of the surface, a nearest one up to the width of `value`.
   bool has_closest = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Detail]] - `defines` [EXTRACTED]
+- [[FaceSetSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_155

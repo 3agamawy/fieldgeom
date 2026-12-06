@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 31"
+community: "Product Readiness and Identity"
 location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Product_Readiness_and_Identity
 ---
 
 # on_stretch()
@@ -47,7 +47,7 @@ Tri on_stretch(const Stretch& st, const Interval& c, const Interval& s) {
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_12]] - `calls` [INFERRED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]
@@ -55,4 +55,4 @@ Tri on_stretch(const Stretch& st, const Interval& c, const Interval& s) {
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

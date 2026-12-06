@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 56"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_56
 ---
 
 # feature_test.cpp
@@ -834,14 +834,14 @@ Opening comment:
 - [[Criterion 27 passes waiting, missing and not found as stated; wall still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess]] - `references` [INFERRED]
 - [[Criterion 28 passes on eight models every face is in a feature or unrecognised, none in both and none in neither]] - `references` [INFERRED]
 - [[Numbers]] - `imports` [EXTRACTED]
-- [[TEST()_14]] - `contains` [EXTRACTED]
+- [[TEST()_20]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[block_with_hole()_1]] - `contains` [EXTRACTED]
+- [[block_with_hole()_2]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compiled()]] - `contains` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[data()]] - `contains` [EXTRACTED]
+- [[data()_2]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
 - [[featurecheck.h]] - `imports` [EXTRACTED]
@@ -863,7 +863,7 @@ Opening comment:
 - [[status_of()]] - `contains` [EXTRACTED]
 - [[stored()_1]] - `contains` [EXTRACTED]
 - [[string_64]] - `imports` [EXTRACTED]
-- [[text_of()_3]] - `contains` [EXTRACTED]
+- [[text_of()_2]] - `contains` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_56

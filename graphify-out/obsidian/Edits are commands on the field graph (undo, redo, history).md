@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 6"
+community: "Exchange-File Records"
 location: "L21"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_6
+  - community/Exchange-File_Records
 ---
 
 # Edits are commands on the field graph (undo, redo, history)
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:21](vscode://file/C:/Users/3agamawy/fiel
 - [[S6 every change to a project is a command that produces a new immutable revision]] - `references` [INFERRED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_6
+#graphify/concept #graphify/INFERRED #community/Exchange-File_Records

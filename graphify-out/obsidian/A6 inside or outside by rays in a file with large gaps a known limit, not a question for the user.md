@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "B-rep Topology Types"
+community: "Community 17"
 location: "L73"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_17
 ---
 
 # A6: inside or outside by rays in a file with large gaps: a known limit, not a question for the user
@@ -27,4 +27,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:73](vscode://file/C:/Users/3agamawy/fie
 - [[F6 inside or outside by rays six fixed directions; a ray is given up within 4 x tau of a face's edges]] - `references` [EXTRACTED]
 - [[by_rays()]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/concept #graphify/EXTRACTED #community/Community_17

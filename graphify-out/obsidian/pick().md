@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 58"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_58
 ---
 
 # pick()
@@ -34,9 +34,9 @@ double pick(std::mt19937_64& rng, const Interval& a) {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 - [[mt19937_64_6]] - `references` [EXTRACTED]
 - [[unit()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_58

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 95"
+community: "Community 27"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_27
 ---
 
 # .vertex()
@@ -27,4 +27,4 @@ tags:
 - [[Readerbound()]] - `calls` [EXTRACTED]
 - [[Readeredge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_27

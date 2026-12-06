@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 28"
-location: "L42"
+community: "Community 85"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_85
 ---
 
 # model
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:42)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:37)
 
 ```cpp
-  const fg::brep::Model* model = nullptr;
+  std::string name;   // the product's name. Empty when the file names none
+  brep::Model model;  // millimetres, in the part's own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `defines` [EXTRACTED]
+- [[Part]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_85

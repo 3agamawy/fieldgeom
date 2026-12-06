@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 55"
+community: "Fixture Part Writers"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Fixture_Part_Writers
 ---
 
 # grow()
@@ -37,4 +37,4 @@ void grow(Extent& e, Vec3 p) {
 - [[merge()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

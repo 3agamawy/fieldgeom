@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w11-whole-stack.html"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 6"
 location: "L56"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # Field throughout: view, machining and inspection all query the one field graph, which keeps face ids and the error bound
@@ -29,4 +29,4 @@ const RS=[{id:'v',nm:'View',s:'ray-march + brick cache',q:'renders f = 0'},{id:'
 - [[imgwhole-stack.png]] - `references` [EXTRACTED]
 - [[interactivesw11-whole-stack.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_6

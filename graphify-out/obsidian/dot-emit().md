@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 2"
 location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_2
 ---
 
 # .emit()
@@ -31,4 +31,4 @@ in [[compile.cpp]] · [src/compile/compile.cpp:229](vscode://file/C:/Users/3agam
 - [[Op]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 26"
-location: "L84"
+community: "Community 2"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_2
 ---
 
 # box
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:84)
+in [[compile.cpp]] · [src/compile/compile.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:135)
 
 ```cpp
-  Box3 box;
+  Box3 box = Box3::everything();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[Slot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_2

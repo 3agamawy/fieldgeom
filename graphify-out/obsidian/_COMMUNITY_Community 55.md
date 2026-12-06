@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 27
 ---
 
 # Community 55
 
-**Members:** 25 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc]] - code - include/fieldgeom/brep/tessellate.h
-- [[Extent]] - code - include/fieldgeom/brep/tessellate.h
-- [[Reach]] - code - include/fieldgeom/brep/tessellate.h
-- [[Solid_6]] - code
-- [[Transform_1]] - code
-- [[a_3]] - code - include/fieldgeom/brep/tessellate.h
-- [[arcs]] - code - include/fieldgeom/brep/tessellate.h
-- [[b_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[edges_not_measured_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[edges_not_measured_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[extent_of()]] - code - src/brep/tessellate.cpp
-- [[faces_beyond_edges_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[faces_beyond_edges_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[frame_3]] - code - include/fieldgeom/brep/tessellate.h
-- [[grow()_1]] - code - src/brep/tessellate.cpp
-- [[max_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[merge()]] - code - src/brep/tessellate.cpp
-- [[min_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_6]] - code - include/fieldgeom/brep/tessellate.h
-- [[reach_of()]] - code - src/brep/tessellate.cpp
-- [[t0_5]] - code - include/fieldgeom/brep/tessellate.h
-- [[t1_4]] - code - include/fieldgeom/brep/tessellate.h
-- [[uint32_t_28]] - code
-- [[valid_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[vector_49]] - code
+- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - code
+- [[ADamagedFileIsReadAndSaysSo]] - code
+- [[ADamagedFileLoadsAsASceneWithoutAField]] - code
+- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - code
+- [[AFileThatIsNotThereFailsWithAMessage]] - code
+- [[AJobReportsProgressAndCanBeCancelled]] - code
+- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - code
+- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - code
+- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - code
+- [[AnImportGivesWhatTheReaderGives]] - code
+- [[AnImporterThatThrowsFailsItsJobOnly]] - code
+- [[ContentThatNoImporterKnowsFails]] - code
+- [[DestroyingAJobCancelsItAndWaits]] - code
+- [[HasAVersionAndReadsStep]] - code
+- [[JobsRunSideBySide]] - code
+- [[LoadingGivesTheFieldOfTheFile]] - code
+- [[Query]] - code
+- [[ReadsFromMemoryAsFromAFile]] - code
+- [[StatesHaveNames]] - code
+- [[TEST()_16]] - code - tests/api_test.cpp
+- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
+- [[data()_1]] - code - tests/api_test.cpp
+- [[report_of()]] - code - tests/api_test.cpp
+- [[some_points()]] - code - tests/api_test.cpp
+- [[string_42]] - code
+- [[uint64_t_23]] - code
+- [[vector_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,19 +50,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 193]]
+- 4 edges to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[extent_of()]] - degree 13, connects to 5 communities
-- [[Extent]] - degree 15, connects to 4 communities
-- [[Reach]] - degree 11, connects to 2 communities
-- [[reach_of()]] - degree 7, connects to 2 communities
-- [[grow()_1]] - degree 5, connects to 2 communities
+- [[TEST()_16]] - degree 26, connects to 3 communities
+- [[some_points()]] - degree 5, connects to 2 communities
+- [[report_of()]] - degree 4, connects to 2 communities
+- [[data()_1]] - degree 3, connects to 1 community

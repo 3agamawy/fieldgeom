@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 16"
+community: "Community 10"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_10
 ---
 
 # Reader::spline()
@@ -114,6 +114,6 @@ std::uint32_t Reader::spline(Inst c) {
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_13]] - `references` [EXTRACTED]
+- [[uint32_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_10

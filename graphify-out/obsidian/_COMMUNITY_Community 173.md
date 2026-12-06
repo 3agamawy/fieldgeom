@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 173
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A slice has four layers distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown)]] - concept - apps/fg/view_page.html
-- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - rationale - docs/DECISIONS.md
-- [[F13 slices in fg view 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model]] - rationale - docs/DECISIONS.md
-- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - concept - apps/fg/view_page.html
-- [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - concept - apps/fg/view_page.html
-- [[plan_slices()]] - code - apps/fg/view_slices.cpp
+- [[XEdge]] - code - tests/reader_test.cpp
+- [[curve_1]] - code - tests/reader_test.cpp
+- [[id_9]] - code - tests/reader_test.cpp
+- [[same_1]] - code - tests/reader_test.cpp
+- [[t0_3]] - code - tests/reader_test.cpp
+- [[t1_2]] - code - tests/reader_test.cpp
+- [[v0_1]] - code - tests/reader_test.cpp
+- [[v1_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[plan_slices()]] - degree 6, connects to 4 communities
-- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - degree 5, connects to 1 community
-- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - degree 2, connects to 1 community
+- [[XEdge]] - degree 10, connects to 3 communities

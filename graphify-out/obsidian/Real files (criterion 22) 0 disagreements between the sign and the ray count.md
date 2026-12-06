@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Assembly Reader"
+community: "B-rep Topology Types"
 location: "L53"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/B-rep_Topology_Types
 ---
 
 # Real files (criterion 22): 0 disagreements between the sign and the ray count
@@ -52,4 +52,4 @@ Open in VS Code: [docs/reports/P2.md:53](vscode://file/C:/Users/3agamawy/fieldge
 - [[P2 criterion 22 on real files the normal rule agrees with ray parity]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/concept #graphify/EXTRACTED #community/B-rep_Topology_Types

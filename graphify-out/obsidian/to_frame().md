@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 26"
+community: "Community 24"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_24
 ---
 
 # to_frame()
@@ -34,4 +34,4 @@ inline IVec3 to_frame(const Frame3& f, const IVec3& p) {
 - [[in_ruled()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_24

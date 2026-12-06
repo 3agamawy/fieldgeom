@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 24
 ---
 
 # Community 69
 
-**Members:** 22 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve]] - code - include/fieldgeom/brep/model.h
-- [[SourceRef]] - code - include/fieldgeom/core/diagnostic.h
-- [[Surface]] - code - include/fieldgeom/brep/model.h
-- [[Vertex]] - code - include/fieldgeom/brep/model.h
-- [[array_2]] - code
-- [[box_8]] - code - include/fieldgeom/brep/model.h
-- [[boxed_1]] - code - include/fieldgeom/brep/model.h
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[frame_5]] - code - include/fieldgeom/brep/model.h
-- [[frame_6]] - code - include/fieldgeom/brep/model.h
-- [[kind_11]] - code - include/fieldgeom/brep/model.h
-- [[kind_12]] - code - include/fieldgeom/brep/model.h
-- [[parameter_of()]] - code - src/brep/check.cpp
-- [[params_3]] - code - include/fieldgeom/brep/model.h
-- [[params_4]] - code - include/fieldgeom/brep/model.h
-- [[point_8]] - code - include/fieldgeom/brep/model.h
-- [[source_10]] - code - include/fieldgeom/brep/model.h
-- [[source_11]] - code - include/fieldgeom/brep/model.h
-- [[source_12]] - code - include/fieldgeom/brep/model.h
-- [[spline_1]] - code - include/fieldgeom/brep/model.h
-- [[string_view_28]] - code
+- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
+- [[Surface_9]] - code
+- [[cubic()]] - code - tests/spline_test.cpp
+- [[cut()]] - code - src/brep/tessellate.cpp
+- [[degree_1]] - code - include/fieldgeom/brep/model.h
+- [[distance_to_chord()]] - code - src/brep/tessellate.cpp
+- [[edge_polyline()]] - code - src/brep/tessellate.cpp
+- [[high()_1]] - code - src/brep/tessellate.cpp
+- [[holds_apex()]] - code - src/brep/tessellate.cpp
+- [[is_closed()]] - code - src/brep/tessellate.cpp
+- [[knots_1]] - code - include/fieldgeom/brep/model.h
+- [[low()_1]] - code - src/brep/tessellate.cpp
+- [[parameter_of()_1]] - code - src/brep/tessellate.cpp
+- [[point_at()_1]] - code - src/brep/tessellate.cpp
+- [[points_6]] - code - include/fieldgeom/brep/model.h
+- [[quarter()]] - code - tests/spline_test.cpp
+- [[reach_of()]] - code - src/brep/tessellate.cpp
+- [[spline_polyline()]] - code - src/brep/tessellate.cpp
+- [[stretch()]] - code - src/brep/tessellate.cpp
+- [[tessellate.cpp]] - code - src/brep/tessellate.cpp
+- [[uniform()_1]] - code - tests/spline_test.cpp
+- [[usable()]] - code - src/brep/tessellate.cpp
+- [[vector_49]] - code
+- [[weights_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,29 +47,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 8 edges to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 7 edges to [[_COMMUNITY_Byte Sources]]
+- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 4 edges to [[_COMMUNITY_Web Stack Licences]]
+- 3 edges to [[_COMMUNITY_B-spline Forms]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[SourceRef]] - degree 22, connects to 13 communities
-- [[Curve]] - degree 17, connects to 9 communities
-- [[Surface]] - degree 14, connects to 6 communities
-- [[Vertex]] - degree 6, connects to 3 communities
-- [[parameter_of()]] - degree 4, connects to 2 communities
+- [[BSplineCurve]] - degree 28, connects to 8 communities
+- [[tessellate.cpp]] - degree 21, connects to 4 communities
+- [[edge_polyline()]] - degree 10, connects to 3 communities
+- [[holds_apex()]] - degree 7, connects to 3 communities
+- [[quarter()]] - degree 4, connects to 3 communities

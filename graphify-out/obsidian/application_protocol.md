@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Geometry Reader"
+community: "Community 18"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_18
 ---
 
 # application_protocol
@@ -25,4 +25,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:100](vscode://file/C:/User
 ## Connections
 - [[FileInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_18

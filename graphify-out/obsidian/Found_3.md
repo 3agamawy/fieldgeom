@@ -1,22 +1,30 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 57"
+community: "Community 76"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_76
 ---
 
-# Found
+# found
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[query.h]] · [include/fieldgeom/query/query.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:29)
+
+```cpp
+  // True where the result is certified: the witness check found the nearest surface point
+  // (docs/ARCHITECTURE.md, section 6.2). The search that finds it everywhere else is not built
+  // yet, so elsewhere no point is given.
+  bool found = false;
+```
 <!-- context:end -->
 
 ## Connections
-- [[found_name()]] - `references` [EXTRACTED]
+- [[Closest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_76

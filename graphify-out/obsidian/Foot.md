@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 174"
+community: "Community 183"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Community_183
 ---
 
 # Foot
@@ -33,8 +33,8 @@ struct Foot {
 - [[apex]] - `defines` [EXTRACTED]
 - [[distance_2]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[normal_1]] - `defines` [EXTRACTED]
-- [[point_2]] - `defines` [EXTRACTED]
+- [[normal]] - `defines` [EXTRACTED]
+- [[point]] - `defines` [EXTRACTED]
 - [[side]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_174
+#graphify/code #graphify/EXTRACTED #community/Community_183

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 16"
+community: "Community 10"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_10
 ---
 
 # Reader::frame()
@@ -75,11 +75,11 @@ bool Reader::frame(Inst placement, const Context& c, Frame3& out) {
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
-- [[Context_5]] - `references` [EXTRACTED]
+- [[Context_4]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[make_frame()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_10

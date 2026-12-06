@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 13"
+community: "Brief, Phases and Plan"
 location: "L153"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_13
+  - community/Brief_Phases_and_Plan
 ---
 
 # sqrt()
@@ -31,7 +31,7 @@ inline Interval sqrt(const Interval& a) {
 ## Connections
 - [[dot-invalid()]] - `calls` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_17]] - `calls` [INFERRED]
 - [[box_of()]] - `calls` [INFERRED]
 - [[box_value()]] - `calls` [INFERRED]
 - [[capsule_value()]] - `calls` [INFERRED]
@@ -41,7 +41,7 @@ inline Interval sqrt(const Interval& a) {
 - [[down()]] - `calls` [EXTRACTED]
 - [[extent()]] - `calls` [INFERRED]
 - [[finish_placement()]] - `calls` [INFERRED]
-- [[foot()_1]] - `calls` [INFERRED]
+- [[foot()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
@@ -59,4 +59,4 @@ inline Interval sqrt(const Interval& a) {
 - [[torus_value()]] - `calls` [INFERRED]
 - [[up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_13
+#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

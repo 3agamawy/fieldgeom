@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 80"
+community: "Expected Geometry Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Expected_Geometry_Data
 ---
 
 # uint8_t
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Sha256]] - `references` [EXTRACTED]
+- [[dot-u8()]] - `references` [EXTRACTED]
+- [[Dump]] - `references` [EXTRACTED]
+- [[Scratch_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

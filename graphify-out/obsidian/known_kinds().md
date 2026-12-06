@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 44"
+community: "View Page Builder"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/View_Page_Builder
 ---
 
 # known_kinds()
@@ -32,6 +32,6 @@ std::string known_kinds() {
 - [[dot-node()]] - `calls` [EXTRACTED]
 - [[kind_name()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_35]] - `references` [EXTRACTED]
+- [[string_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

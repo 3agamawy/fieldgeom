@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 128
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Header]] - code - include/fieldgeom/step/part21.h
-- [[author]] - code - include/fieldgeom/step/part21.h
-- [[authorization]] - code - include/fieldgeom/step/part21.h
-- [[description]] - code - include/fieldgeom/step/part21.h
-- [[implementation_level]] - code - include/fieldgeom/step/part21.h
-- [[name_10]] - code - include/fieldgeom/step/part21.h
-- [[organization]] - code - include/fieldgeom/step/part21.h
-- [[originating_system]] - code - include/fieldgeom/step/part21.h
-- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
-- [[schemas]] - code - include/fieldgeom/step/part21.h
-- [[string_10]] - code
-- [[time_stamp]] - code - include/fieldgeom/step/part21.h
+- [[FaceSetData]] - code - src/brep/face_set_data.h
+- [[boxes]] - code - src/brep/face_set_data.h
+- [[edges_3]] - code - src/brep/face_set_data.h
+- [[exact_2]] - code - src/brep/face_set_data.h
+- [[faces_4]] - code - src/brep/face_set_data.h
+- [[flip]] - code - src/brep/face_set_data.h
+- [[info]] - code - src/brep/face_set_data.h
+- [[nodes]] - code - src/brep/face_set_data.h
+- [[of_model]] - code - src/brep/face_set_data.h
+- [[order]] - code - src/brep/face_set_data.h
+- [[reach_1]] - code - src/brep/face_set_data.h
+- [[slack]] - code - src/brep/face_set_data.h
 - [[vector_11]] - code
+- [[vertices_2]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +37,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[Header]] - degree 14, connects to 2 communities
-- [[string_10]] - degree 2, connects to 1 community
+- [[FaceSetData]] - degree 20, connects to 6 communities
 - [[vector_11]] - degree 2, connects to 1 community

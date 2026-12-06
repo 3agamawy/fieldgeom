@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Fixture Solid Builders"
+community: "Diagnostics Test Helpers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Diagnostics_Test_Helpers
 ---
 
 # Surface
@@ -20,4 +20,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[expect_foot()]] - `references` [EXTRACTED]
 - [[random_surface()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

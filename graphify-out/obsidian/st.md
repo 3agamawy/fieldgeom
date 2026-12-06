@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Product Readiness and Identity"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Product_Readiness_and_Identity
 ---
 
 # st
@@ -24,4 +24,4 @@ in [[kernel_test.cpp]] · [tests/kernel_test.cpp:123](vscode://file/C:/Users/3ag
 ## Connections
 - [[Case_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

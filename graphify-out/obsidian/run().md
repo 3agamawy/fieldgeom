@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 132"
+community: "Community 124"
 location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_124
 ---
 
 # run()
@@ -44,9 +44,9 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
 - [[features()]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [EXTRACTED]
 - [[probe()_1]] - `calls` [INFERRED]
-- [[string_11]] - `references` [EXTRACTED]
-- [[vector_13]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
 - [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_124

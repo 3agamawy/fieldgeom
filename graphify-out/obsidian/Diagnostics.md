@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 91"
+community: "Community 79"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_79
 ---
 
 # Diagnostics
@@ -109,15 +109,15 @@ class Diagnostics {
 - [[first()]] - `references` [EXTRACTED]
 - [[from_json()]] - `references` [EXTRACTED]
 - [[less]] - `references` [EXTRACTED]
-- [[map_3]] - `references` [EXTRACTED]
+- [[map_2]] - `references` [EXTRACTED]
 - [[max_per_code_]] - `defines` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [INFERRED]
-- [[size_t_15]] - `references` [EXTRACTED]
-- [[string_58]] - `references` [EXTRACTED]
+- [[size_t_12]] - `references` [EXTRACTED]
+- [[string_51]] - `references` [EXTRACTED]
 - [[totals_]] - `defines` [EXTRACTED]
-- [[uint64_t_33]] - `references` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[uint64_t_28]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_79

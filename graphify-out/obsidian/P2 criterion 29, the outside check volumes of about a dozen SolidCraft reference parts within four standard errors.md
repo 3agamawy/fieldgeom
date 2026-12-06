@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 85"
+community: "Community 23"
 location: "L224"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_23
 ---
 
 # P2 criterion 29, the outside check: volumes of about a dozen SolidCraft reference parts within four standard errors
@@ -27,4 +27,4 @@ Open in VS Code: [docs/specs/P2.md:224](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - `references` [EXTRACTED]
 - [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_85
+#graphify/concept #graphify/EXTRACTED #community/Community_23

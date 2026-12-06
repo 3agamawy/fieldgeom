@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 34"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_34
 ---
 
 # Vec3
@@ -68,8 +68,8 @@ struct Vec3 {
 - [[any_perpendicular()]] - `references` [EXTRACTED]
 - [[assembly_points()]] - `references` [EXTRACTED]
 - [[at()]] - `references` [EXTRACTED]
-- [[at()_1]] - `references` [EXTRACTED]
 - [[at()_2]] - `references` [EXTRACTED]
+- [[at()_1]] - `references` [EXTRACTED]
 - [[box_between()]] - `references` [EXTRACTED]
 - [[box_distance()]] - `references` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
@@ -81,7 +81,7 @@ struct Vec3 {
 - [[closest_point()]] - `references` [EXTRACTED]
 - [[compare()]] - `references` [EXTRACTED]
 - [[cone_distance()]] - `references` [EXTRACTED]
-- [[cross()]] - `references` [EXTRACTED]
+- [[cross()_1]] - `references` [EXTRACTED]
 - [[cylinder_at()]] - `references` [EXTRACTED]
 - [[distance_to()]] - `references` [EXTRACTED]
 - [[distance_to_chord()]] - `references` [EXTRACTED]
@@ -95,7 +95,7 @@ struct Vec3 {
 - [[expect_foot()]] - `references` [EXTRACTED]
 - [[expect_nearest()]] - `references` [EXTRACTED]
 - [[expect_vec()]] - `references` [EXTRACTED]
-- [[foot()_1]] - `references` [EXTRACTED]
+- [[foot()]] - `references` [EXTRACTED]
 - [[grow()_1]] - `references` [EXTRACTED]
 - [[half_space()]] - `references` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
@@ -120,8 +120,8 @@ struct Vec3 {
 - [[plain_field()]] - `references` [EXTRACTED]
 - [[plain_value()]] - `references` [EXTRACTED]
 - [[point()]] - `references` [EXTRACTED]
-- [[point_at()_1]] - `references` [EXTRACTED]
 - [[point_at()_2]] - `references` [EXTRACTED]
+- [[point_at()_1]] - `references` [EXTRACTED]
 - [[points()]] - `references` [EXTRACTED]
 - [[points_around()]] - `references` [EXTRACTED]
 - [[probe()]] - `references` [EXTRACTED]
@@ -141,10 +141,10 @@ struct Vec3 {
 - [[some_points()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[text_of()_1]] - `references` [EXTRACTED]
+- [[text_of()_3]] - `references` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
 - [[to_local()]] - `references` [EXTRACTED]
-- [[to_world()]] - `references` [EXTRACTED]
+- [[to_world()_1]] - `references` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
 - [[vec()]] - `references` [EXTRACTED]
@@ -153,10 +153,10 @@ struct Vec3 {
 - [[vector()]] - `references` [EXTRACTED]
 - [[vertex_sign()]] - `references` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
-- [[write_json()]] - `references` [EXTRACTED]
-- [[write_text()]] - `references` [EXTRACTED]
-- [[x_2]] - `defines` [EXTRACTED]
-- [[y_1]] - `defines` [EXTRACTED]
-- [[z_1]] - `defines` [EXTRACTED]
+- [[write_json()_1]] - `references` [EXTRACTED]
+- [[write_text()_1]] - `references` [EXTRACTED]
+- [[x_4]] - `defines` [EXTRACTED]
+- [[y_3]] - `defines` [EXTRACTED]
+- [[z_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_34

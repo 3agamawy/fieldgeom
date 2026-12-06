@@ -17,10 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_3]] - `references` [EXTRACTED]
-- [[Engineimport_file()]] - `references` [EXTRACTED]
-- [[Engineload_file()]] - `references` [EXTRACTED]
-- [[JobCore]] - `references` [EXTRACTED]
-- [[Jobfailure()]] - `references` [EXTRACTED]
+- [[Face]] - `references` [EXTRACTED]
+- [[Solid]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-spline_Forms

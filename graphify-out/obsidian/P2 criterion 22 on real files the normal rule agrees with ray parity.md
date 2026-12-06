@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Assembly Reader"
+community: "B-rep Topology Types"
 location: "L167"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/B-rep_Topology_Types
 ---
 
 # P2 criterion 22: on real files the normal rule agrees with ray parity
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:167](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/concept #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 2"
 location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_2
 ---
 
 # .instance_of()
@@ -34,7 +34,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:265](vscode://file/C:/Users/3agam
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_2

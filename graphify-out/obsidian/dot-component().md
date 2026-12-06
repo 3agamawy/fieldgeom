@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Expected Shell Data"
+community: "Community 103"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Community_103
 ---
 
 # .component()
@@ -57,6 +57,6 @@ in [[scene.cpp]] · [src/api/scene.cpp:175](vscode://file/C:/Users/3agamawy/fiel
 - [[dot-unite()]] - `calls` [EXTRACTED]
 - [[dot-usable()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[uint32_t_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Community_103

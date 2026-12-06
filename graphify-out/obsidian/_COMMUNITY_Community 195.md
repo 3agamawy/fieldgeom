@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # Community 195
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Brute]] - code - tests/kernel_test.cpp
-- [[distance_4]] - code - tests/kernel_test.cpp
-- [[t]] - code - tests/kernel_test.cpp
+- [[ByName]] - code - include/fieldgeom/graph/feature.h
+- [[Found_1]] - code - include/fieldgeom/graph/feature.h
+- [[Missing]] - code - include/fieldgeom/graph/feature.h
+- [[NotFound]] - code - include/fieldgeom/graph/feature.h
+- [[Waiting]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[Brute]] - degree 4, connects to 2 communities
+- [[Found_1]] - degree 6, connects to 2 communities

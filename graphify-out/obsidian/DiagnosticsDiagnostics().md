@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/diagnostic.cpp"
 type: "code"
-community: "Community 111"
+community: "Community 30"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_30
 ---
 
 # Diagnostics::Diagnostics()
@@ -23,6 +23,6 @@ Diagnostics::Diagnostics(std::size_t max_per_code) : max_per_code_(max_per_code)
 
 ## Connections
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[size_t_1]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_30

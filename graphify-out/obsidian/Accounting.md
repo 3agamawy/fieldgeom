@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 87"
+community: "Diagnostic Severity"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Diagnostic_Severity
 ---
 
 # Accounting
@@ -33,9 +33,9 @@ struct Accounting {
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `rationale_for` [INFERRED]
 - [[ignored_2]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[instances_4]] - `defines` [EXTRACTED]
+- [[instances_3]] - `defines` [EXTRACTED]
 - [[reported_1]] - `defines` [EXTRACTED]
-- [[uint64_t_31]] - `references` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
 - [[used_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

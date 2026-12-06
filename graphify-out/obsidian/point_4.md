@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 21"
-location: "L18"
+community: "Community 33"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_33
 ---
 
 # point
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:18)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:95)
 
 ```cpp
-  IVec3 point;
+  Vec3 point;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_1]] - `defines` [EXTRACTED]
+- [[Vertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_33

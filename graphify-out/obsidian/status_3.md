@@ -1,25 +1,29 @@
 ---
-source_file: ""
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 125"
+community: "Community 114"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_114
 ---
 
-# Status
+# status
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[cli.cpp]] · [apps/fg/cli.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:90)
+
+```cpp
+  std::string file;    // as given
+  std::string page;    // the page's file name, empty when none was written
+  std::string status;  // "loaded", "partly", "no solid", "failed" (could not be read or written)
+```
 <!-- context:end -->
 
 ## Connections
-- [[dot-face()_1]] - `references` [EXTRACTED]
-- [[dot-of()_1]] - `references` [EXTRACTED]
-- [[check()]] - `references` [EXTRACTED]
-- [[note()]] - `references` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_114

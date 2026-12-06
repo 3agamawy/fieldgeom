@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 75"
+community: "Expected Part Data"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Expected_Part_Data
 ---
 
 # lipschitz
@@ -24,4 +24,4 @@ in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:19](vscode:/
 ## Connections
 - [[DistanceClass]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

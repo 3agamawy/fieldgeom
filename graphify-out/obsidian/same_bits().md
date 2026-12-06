@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Community 179"
+community: "Fixture Shell Emission"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/Fixture_Shell_Emission
 ---
 
 # same_bits()
@@ -26,9 +26,9 @@ bool same_bits(const fg::eval::Sample& a, const fg::eval::Sample& b) {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_5]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[Sample_8]] - `references` [EXTRACTED]
+- [[TEST()_15]] - `calls` [EXTRACTED]
 - [[bits()]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

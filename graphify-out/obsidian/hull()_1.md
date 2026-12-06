@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 13"
+community: "Product Readiness and Identity"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Product_Readiness_and_Identity
 ---
 
 # hull()
@@ -29,8 +29,8 @@ constexpr Box3 hull(const Box3& a, const Box3& b) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[box_of()]] - `calls` [INFERRED]
 - [[cross_edge()]] - `calls` [INFERRED]
-- [[foot()_1]] - `calls` [INFERRED]
+- [[foot()]] - `calls` [INFERRED]
 - [[hull()_1]] - `calls` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

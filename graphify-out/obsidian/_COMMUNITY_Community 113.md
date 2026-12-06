@@ -14,22 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Totals]] - code - src/io/report.cpp
-- [[closed_solids]] - code - src/io/report.cpp
-- [[edges_1]] - code - src/io/report.cpp
-- [[edges_by_kind]] - code - src/io/report.cpp
-- [[edges_not_measured]] - code - src/io/report.cpp
-- [[faces_2]] - code - src/io/report.cpp
-- [[faces_beyond_edges]] - code - src/io/report.cpp
-- [[faces_by_kind]] - code - src/io/report.cpp
-- [[faces_not_exact]] - code - src/io/report.cpp
-- [[measured_tolerance]] - code - src/io/report.cpp
-- [[open_shells]] - code - src/io/report.cpp
-- [[shells_1]] - code - src/io/report.cpp
-- [[solids]] - code - src/io/report.cpp
+- [[XCoEdge]] - code - tests/reader_test.cpp
+- [[XFace]] - code - tests/reader_test.cpp
+- [[XLoop]] - code - tests/reader_test.cpp
+- [[by_entity()]] - code - tests/reader_test.cpp
+- [[coedges]] - code - tests/reader_test.cpp
+- [[edge_1]] - code - tests/reader_test.cpp
+- [[id_1]] - code - tests/reader_test.cpp
+- [[loops]] - code - tests/reader_test.cpp
+- [[map]] - code
+- [[reversed]] - code - tests/reader_test.cpp
+- [[same]] - code - tests/reader_test.cpp
+- [[same_cycle()]] - code - tests/reader_test.cpp
+- [[surface_1]] - code - tests/reader_test.cpp
 - [[uint64_t_3]] - code
-- [[unmeasured]] - code - src/io/report.cpp
-- [[vertices]] - code - src/io/report.cpp
+- [[vector_6]] - code
+- [[vertex_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,8 +39,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 4 edges to [[_COMMUNITY_Community 158]]
+- 3 edges to [[_COMMUNITY_Community 122]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 179]]
+- 2 edges to [[_COMMUNITY_Community 188]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 
 ## Top bridge nodes
-- [[Totals]] - degree 18, connects to 1 community
-- [[uint64_t_3]] - degree 2, connects to 1 community
+- [[uint64_t_3]] - degree 11, connects to 7 communities
+- [[vector_6]] - degree 9, connects to 5 communities
+- [[same_cycle()]] - degree 5, connects to 4 communities
+- [[by_entity()]] - degree 7, connects to 3 communities
+- [[XFace]] - degree 9, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 31"
+community: "Brief, Phases and Plan"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Brief_Phases_and_Plan
 ---
 
 # quadratic()
@@ -55,6 +55,6 @@ bool quadratic(const Interval& A, const Interval& B, const Interval& C, std::vec
 - [[ray_hits()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

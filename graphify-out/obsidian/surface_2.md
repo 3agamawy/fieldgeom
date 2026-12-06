@@ -1,27 +1,22 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: ""
 type: "code"
-community: "Community 114"
-location: "L61"
+community: "Community 123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_123
 ---
 
-# surface
+# Surface
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:61)
-
-```cpp
-  std::uint64_t id, surface;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[XFace]] - `defines` [EXTRACTED]
+- [[spline_surface()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_123

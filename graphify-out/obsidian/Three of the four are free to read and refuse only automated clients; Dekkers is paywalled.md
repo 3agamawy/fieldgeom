@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/MISSING.md"
 type: "concept"
-community: "Community 32"
+community: "Community 0"
 location: "L27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_0
 ---
 
 # Three of the four are free to read and refuse only automated clients; Dekkers is paywalled
@@ -26,4 +26,4 @@ Open in VS Code: [docs/refs/MISSING.md:27](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[refsMISSING]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_32
+#graphify/concept #graphify/EXTRACTED #community/Community_0

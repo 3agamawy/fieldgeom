@@ -1,12 +1,12 @@
 ---
 source_file: "tests/report_test.cpp"
 type: "code"
-community: "Expected Edge Data"
+community: "Community 18"
 location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_18
 ---
 
 # Box
@@ -34,7 +34,7 @@ struct Box {
 - [[min]] - `defines` [EXTRACTED]
 - [[placed_2]] - `defines` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t]] - `references` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
 - [[walk()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_18

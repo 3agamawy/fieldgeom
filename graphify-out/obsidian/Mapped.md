@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 41"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_41
 ---
 
 # Mapped
@@ -43,6 +43,6 @@ tags:
 - [[origin_1]] - `defines` [EXTRACTED]
 - [[parent_group]] - `defines` [EXTRACTED]
 - [[rep]] - `defines` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add_once()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-by_code()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-count()]] - code - include/fieldgeom/core/diagnostic.h
-- [[CodeCount]] - code - include/fieldgeom/core/diagnostic.h
-- [[Counts]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnostics]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnosticsby_code()]] - code - src/core/diagnostic.cpp
-- [[code_5]] - code - include/fieldgeom/core/diagnostic.h
-- [[kept]] - code - include/fieldgeom/core/diagnostic.h
-- [[kept_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[less]] - code
-- [[map_3]] - code
-- [[max_per_code_]] - code - include/fieldgeom/core/diagnostic.h
-- [[size_t_15]] - code
-- [[string_58]] - code
-- [[total_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[total_2]] - code - include/fieldgeom/core/diagnostic.h
-- [[totals_]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint64_t_33]] - code
-- [[vector_61]] - code
+- [[Face_1]] - code - include/fieldgeom/feature/check.h
+- [[FaceName]] - code - include/fieldgeom/graph/feature.h
+- [[FaceOrigin]] - code - include/fieldgeom/graph/feature.h
+- [[FaceRef]] - code - include/fieldgeom/graph/feature.h
+- [[Owner]] - code - include/fieldgeom/graph/feature.h
+- [[face_14]] - code - include/fieldgeom/feature/check.h
+- [[face_15]] - code - include/fieldgeom/graph/feature.h
+- [[feature_4]] - code - include/fieldgeom/graph/feature.h
+- [[feature_5]] - code - include/fieldgeom/graph/feature.h
+- [[node_17]] - code - include/fieldgeom/graph/feature.h
+- [[number_2]] - code - include/fieldgeom/graph/feature.h
+- [[number_3]] - code - include/fieldgeom/graph/feature.h
+- [[number_4]] - code - include/fieldgeom/graph/feature.h
+- [[origin_2]] - code - include/fieldgeom/graph/feature.h
+- [[owner_3]] - code - include/fieldgeom/feature/check.h
+- [[role_5]] - code - include/fieldgeom/graph/feature.h
+- [[role_6]] - code - include/fieldgeom/graph/feature.h
+- [[role_7]] - code - include/fieldgeom/graph/feature.h
+- [[string_59]] - code
+- [[uint32_t_37]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,35 +44,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 111]]
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 156]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 120]]
 
 ## Top bridge nodes
-- [[Diagnostics]] - degree 56, connects to 26 communities
-- [[uint64_t_33]] - degree 6, connects to 3 communities
-- [[Diagnosticsby_code()]] - degree 4, connects to 1 community
-- [[string_58]] - degree 3, connects to 1 community
+- [[FaceOrigin]] - degree 10, connects to 4 communities
+- [[Owner]] - degree 10, connects to 4 communities
+- [[FaceName]] - degree 10, connects to 4 communities
+- [[FaceRef]] - degree 9, connects to 3 communities
+- [[string_59]] - degree 5, connects to 2 communities

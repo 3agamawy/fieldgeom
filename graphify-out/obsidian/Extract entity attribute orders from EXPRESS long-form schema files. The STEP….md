@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "rationale"
-community: "Fixture Shell Emission"
+community: "Community 118"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_118
 ---
 
 # Extract entity attribute orders from EXPRESS long-form schema files. The STEP…
@@ -24,4 +24,4 @@ From [[express_attrs.py|tools/express_attrs.py]] · [tools/express_attrs.py:1](v
 ## Connections
 - [[express_attrs.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/rationale #graphify/EXTRACTED #community/Community_118

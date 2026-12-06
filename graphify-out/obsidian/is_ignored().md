@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 26"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_26
 ---
 
 # is_ignored()
@@ -29,4 +29,4 @@ constexpr bool is_ignored(unsigned char c) { return c < 0x20 || c == 0x7F; }
 - [[dot-settle()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_26

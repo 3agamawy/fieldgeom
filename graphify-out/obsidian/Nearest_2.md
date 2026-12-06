@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Topology Types"
+community: "Product Readiness and Identity"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Product_Readiness_and_Identity
 ---
 
 # Nearest
@@ -17,7 +17,9 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[Scratch_2]] - `references` [EXTRACTED]
-- [[near_of()]] - `references` [EXTRACTED]
+- [[nearest_on()]] - `references` [EXTRACTED]
+- [[nearest_on_circle()]] - `references` [EXTRACTED]
+- [[nearest_on_ellipse()]] - `references` [EXTRACTED]
+- [[nearest_on_line()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

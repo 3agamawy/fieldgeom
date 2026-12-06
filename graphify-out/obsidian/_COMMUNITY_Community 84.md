@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Community 84
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
-- [[Kind_16]] - code
-- [[LeafRange]] - code - include/fieldgeom/compile/program.h
-- [[Placement_3]] - code
-- [[Shape_16]] - code
-- [[Size]] - code - src/compile/compile.cpp
-- [[compile.cpp]] - code - src/compile/compile.cpp
-- [[finish_placement()]] - code - src/compile/compile.cpp
-- [[is_primitive()_2]] - code - src/compile/compile.cpp
-- [[leaf_eval()]] - code - src/compile/compile.cpp
-- [[leaf_range()]] - code - src/compile/compile.cpp
-- [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[name_24]] - code - src/compile/compile.cpp
-- [[shape_of()_1]] - code - src/compile/compile.cpp
-- [[sizes_of()]] - code - src/compile/compile.cpp
-- [[string_view_30]] - code
-- [[to_own()]] - code - src/compile/compile.cpp
-- [[to_world()_2]] - code - src/compile/compile.cpp
-- [[uint32_t_36]] - code
-- [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[value_10]] - code - include/fieldgeom/compile/program.h
-- [[zero_ok]] - code - src/compile/compile.cpp
+- [[Compiled]] - code - include/fieldgeom/compile/program.h
+- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
+- [[FaceSet]] - code - include/fieldgeom/compile/program.h
+- [[InstanceInfo]] - code - include/fieldgeom/compile/program.h
+- [[Program]] - code - include/fieldgeom/compile/program.h
+- [[bounds_2]] - code - include/fieldgeom/compile/program.h
+- [[closest_point()]] - code - src/query/query.cpp
+- [[codes()]] - code - tests/compile_test.cpp
+- [[diagnostics_4]] - code - include/fieldgeom/compile/program.h
+- [[face_sets]] - code - include/fieldgeom/compile/program.h
+- [[instances_4]] - code - include/fieldgeom/compile/program.h
+- [[leaves]] - code - include/fieldgeom/compile/program.h
+- [[ops()]] - code - tests/compile_test.cpp
+- [[path_10]] - code - include/fieldgeom/compile/program.h
+- [[program_4]] - code - include/fieldgeom/compile/program.h
+- [[root_class]] - code - include/fieldgeom/compile/program.h
+- [[shared_ptr_14]] - code
+- [[string_55]] - code
+- [[tape]] - code - include/fieldgeom/compile/program.h
+- [[vector_58]] - code
+- [[vector_59]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,28 +44,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Expected Face Loops]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 161]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[compile.cpp]] - degree 23, connects to 6 communities
-- [[leaf_eval()]] - degree 13, connects to 5 communities
-- [[to_world()_2]] - degree 9, connects to 5 communities
-- [[leaf_range()]] - degree 12, connects to 4 communities
-- [[LeafRange]] - degree 6, connects to 2 communities
+- [[Program]] - degree 44, connects to 17 communities
+- [[closest_point()]] - degree 6, connects to 4 communities
+- [[Compiled]] - degree 9, connects to 3 communities
+- [[ops()]] - degree 5, connects to 3 communities
+- [[InstanceInfo]] - degree 5, connects to 2 communities

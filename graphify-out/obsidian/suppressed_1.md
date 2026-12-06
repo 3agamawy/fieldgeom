@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 50"
+community: "Community 45"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_45
 ---
 
 # suppressed
@@ -24,4 +24,4 @@ in [[history.h]] · [include/fieldgeom/graph/history.h:37](vscode://file/C:/User
 ## Connections
 - [[SetSuppressed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 58
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
-- [[ShellCheck]] - code - include/fieldgeom/brep/check.h
-- [[SolidCheck]] - code - include/fieldgeom/brep/check.h
-- [[boundary_edges]] - code - include/fieldgeom/brep/check.h
-- [[closed_2]] - code - include/fieldgeom/brep/check.h
-- [[edges_6]] - code - include/fieldgeom/brep/check.h
-- [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
-- [[extent_max]] - code - include/fieldgeom/brep/check.h
-- [[extent_min]] - code - include/fieldgeom/brep/check.h
-- [[faces_9]] - code - include/fieldgeom/brep/check.h
-- [[faces_by_kind_1]] - code - include/fieldgeom/brep/check.h
-- [[genus_1]] - code - include/fieldgeom/brep/check.h
-- [[has_extent]] - code - include/fieldgeom/brep/check.h
-- [[incomplete_faces]] - code - include/fieldgeom/brep/check.h
-- [[int32_t_3]] - code
-- [[loops_2]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance_2]] - code - include/fieldgeom/brep/check.h
-- [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
-- [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
-- [[open_loops_1]] - code - include/fieldgeom/brep/check.h
-- [[pieces]] - code - include/fieldgeom/brep/check.h
-- [[shells_3]] - code - include/fieldgeom/brep/check.h
-- [[solids_7]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_29]] - code
-- [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_51]] - code
-- [[vertices_4]] - code - include/fieldgeom/brep/check.h
+- [[AWiderInputNeverGivesANarrowerResult]] - code
+- [[ComparisonsAreThreeValued]] - code
+- [[Exact]] - code - tests/interval_test.cpp
+- [[FloatingPoint]] - code
+- [[MinMaxAbsNegationAndHullAreExact]] - code
+- [[OperationsOnIntervalsEncloseEveryPointResult]] - code
+- [[OperationsThatAreExactByNatureAddNoWidth]] - code
+- [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
+- [[RoundsToNearestWithoutContractionOrReassociation]] - code
+- [[TEST()_17]] - code - tests/interval_test.cpp
+- [[ZeroAndInfinity]] - code
+- [[cfenv]] - concept
+- [[encloses()]] - code - tests/interval_test.cpp
+- [[err_sign]] - code - tests/interval_test.cpp
+- [[exact_product()]] - code - tests/interval_test.cpp
+- [[exact_quotient()]] - code - tests/interval_test.cpp
+- [[exact_sqrt()]] - code - tests/interval_test.cpp
+- [[exact_sum()]] - code - tests/interval_test.cpp
+- [[interval_test.cpp]] - code - tests/interval_test.cpp
+- [[mt19937_64_6]] - code
+- [[one_step_wide()]] - code - tests/interval_test.cpp
+- [[pick()]] - code - tests/interval_test.cpp
+- [[random_interval()]] - code - tests/interval_test.cpp
+- [[random_value()]] - code - tests/interval_test.cpp
+- [[rounded]] - code - tests/interval_test.cpp
+- [[sign()]] - code - tests/interval_test.cpp
+- [[unit()_1]] - code - tests/interval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,14 +50,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[ModelCheck]] - degree 11, connects to 4 communities
-- [[ShellCheck]] - degree 18, connects to 3 communities
-- [[SolidCheck]] - degree 12, connects to 3 communities
+- [[interval_test.cpp]] - degree 20, connects to 4 communities
+- [[TEST()_17]] - degree 24, connects to 1 community
+- [[pick()]] - degree 5, connects to 1 community
+- [[random_interval()]] - degree 5, connects to 1 community
+- [[encloses()]] - degree 4, connects to 1 community

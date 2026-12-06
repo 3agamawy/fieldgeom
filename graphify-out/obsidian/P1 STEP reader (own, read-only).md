@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 64"
+community: "Explainer Pages"
 location: "L59"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Explainer_Pages
 ---
 
 # P1: STEP reader (own, read-only)
@@ -63,4 +63,4 @@ Groups it belongs to:
 - [[reportsP1]] - `references` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_64
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

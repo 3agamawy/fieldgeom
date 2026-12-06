@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 35"
+community: "Assembly Reader"
 location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Assembly_Reader
 ---
 
 # Solid
@@ -90,7 +90,7 @@ class Solid:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_2]] - `method` [EXTRACTED]
 - [[dot-_c()]] - `method` [EXTRACTED]
 - [[dot-_s()]] - `method` [EXTRACTED]
 - [[dot-all_shells()]] - `method` [EXTRACTED]
@@ -121,4 +121,4 @@ class Solid:
 - [[torus_solid()]] - `calls` [EXTRACTED]
 - [[wedge_solid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

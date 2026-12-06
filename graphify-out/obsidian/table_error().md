@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 11"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_11
 ---
 
 # table_error()
@@ -32,4 +32,4 @@ in [[schema.cpp]] · [src/step/schema.cpp:60](vscode://file/C:/Users/3agamawy/fi
 - [[schema.cpp]] - `contains` [EXTRACTED]
 - [[string_view_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_11

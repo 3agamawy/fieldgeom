@@ -19,30 +19,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-context_of()]] - code - src/step/reader_impl.h
-- [[dot-follow()]] - code - src/step/reader_impl.h
-- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
-- [[dot-placement_frame()]] - code - src/step/reader_impl.h
-- [[dot-product_name()]] - code - src/step/reader_impl.h
-- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
-- [[dot-src()]] - code - src/step/reader_impl.h
-- [[dot-use()]] - code - src/step/reader_impl.h
-- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
-- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
-- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
-- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
-- [[Transform_2]] - code
-- [[inverse()_1]] - code - include/fieldgeom/core/vec.h
-- [[pair_key()]] - code - src/step/reader_assembly.cpp
-- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
-- [[string_48]] - code
-- [[uint32_t_30]] - code
-- [[uint64_t_23]] - code
+- [[dot-input()]] - code - src/graph/graph.cpp
+- [[dot-of()]] - code - src/graph/graph.cpp
+- [[dot-offset()_1]] - code - src/graph/graph.cpp
+- [[dot-rule()]] - code - src/graph/graph.cpp
+- [[dot-swapped()]] - code - src/graph/graph.cpp
+- [[dot-union_of()]] - code - src/graph/graph.cpp
+- [[Classifier]] - code - src/graph/graph.cpp
+- [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
+- [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
+- [[Exact_5]] - code - include/fieldgeom/core/distance_class.h
+- [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
+- [[Unknown_3]] - code - include/fieldgeom/core/distance_class.h
+- [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
+- [[complete_4]] - code - include/fieldgeom/core/distance_class.h
+- [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
+- [[inside_1]] - code - include/fieldgeom/core/distance_class.h
+- [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
+- [[map_1]] - code
+- [[memo_]] - code - src/graph/graph.cpp
+- [[no_promise()]] - code - src/graph/graph.cpp
+- [[outside]] - code - include/fieldgeom/core/distance_class.h
+- [[size_t_11]] - code
+- [[to_string()_5]] - code - include/fieldgeom/core/distance_class.h
+- [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,24 +52,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 45 edges to [[_COMMUNITY_Community 16]]
-- 22 edges to [[_COMMUNITY_Community 8]]
-- 12 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 8 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[reader_assembly.cpp]] - degree 25, connects to 10 communities
-- [[dot-use()]] - degree 24, connects to 4 communities
-- [[dot-follow()]] - degree 16, connects to 4 communities
-- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
-- [[Readerplacement_from_relationship()]] - degree 18, connects to 3 communities
+- [[DistanceClass]] - degree 16, connects to 2 communities
+- [[Classifier]] - degree 13, connects to 2 communities
+- [[distance_class.h]] - degree 8, connects to 2 communities
+- [[dot-of()]] - degree 7, connects to 2 communities
+- [[DistanceKind]] - degree 10, connects to 1 community

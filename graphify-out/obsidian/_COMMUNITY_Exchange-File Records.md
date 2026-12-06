@@ -1,11 +1,11 @@
 ---
 type: community
-members: 43
+members: 64
 ---
 
 # Exchange-File Records
 
-**Members:** 43 nodes
+**Members:** 64 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,49 +19,70 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - code
-- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
-- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
-- [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
-- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - code
-- [[AnOpenShellIsNeverCertified]] - code
-- [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
-- [[DistanceSignAndFaceAgreeWithTheReferences]] - code
-- [[EveryTestModelIsPreparedInFull]] - code
-- [[FaceSet_5]] - code
-- [[InTrimAgreesWithTheSlowTest]] - code
-- [[Model]] - code - include/fieldgeom/brep/model.h
-- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
-- [[SpecialPositionsKeepEveryPromise]] - code
-- [[Surface_7]] - code
-- [[TEST()_12]] - code - tests/face_set_test.cpp
-- [[TheContentIdNamesTheSolidAndNothingElse]] - code
-- [[TheFoldOfTheWedgeFallsBackToRays]] - code
-- [[TheHierarchyChangesNothing]] - code
-- [[Twin]] - code - tests/brep_support.h
-- [[chart()]] - code - tests/brep_support.h
-- [[curves_1]] - code - include/fieldgeom/brep/model.h
-- [[edges_5]] - code - include/fieldgeom/brep/model.h
-- [[expect_honest()]] - code - tests/face_set_test.cpp
-- [[face_cloud()]] - code - tests/brep_support.h
-- [[faces_8]] - code - include/fieldgeom/brep/model.h
-- [[full_tier()]] - code - tests/brep_support.h
-- [[g_3]] - code - tests/brep_support.h
-- [[half_width()]] - code - tests/face_set_test.cpp
-- [[loop_points()]] - code - tests/brep_support.h
-- [[magnitude()]] - code - tests/face_set_test.cpp
-- [[on_twin_surface()]] - code - tests/brep_support.h
-- [[refit_edges()]] - code - tests/face_set_test.cpp
-- [[root_4]] - code - tests/brep_support.h
-- [[solids_5]] - code - include/fieldgeom/brep/model.h
-- [[splines]] - code - include/fieldgeom/brep/model.h
-- [[surface_point()]] - code - tests/brep_support.h
-- [[surfaces_1]] - code - include/fieldgeom/brep/model.h
-- [[to_boundary()]] - code - tests/brep_support.h
-- [[uint64_t_16]] - code
-- [[vector_40]] - code
-- [[vertices_3]] - code - include/fieldgeom/brep/model.h
-- [[winding()]] - code - tests/brep_support.h
+- [[A project is saved as canonical JSON plus resources named by content hash]] - concept - docs/ARCHITECTURE.md
+- [[B2 Node.js with npm install, before P4]] - concept - docs/OPEN_QUESTIONS.md
+- [[Client bindings (Python fieldgeom, P2) nanobind wrappers over the facade]] - concept - docs/ARCHITECTURE.md
+- [[Client cli (fg executable, P1)]] - concept - docs/ARCHITECTURE.md
+- [[Client service (fg_service executable, P4) HTTP and event stream over the facade]] - concept - docs/ARCHITECTURE.md
+- [[Client web (TypeScript browser UI, P4) uses the service protocol only]] - concept - docs/ARCHITECTURE.md
+- [[Commands, revisions, undo and redo every change is a command that produces a new immutable revision]] - rationale - docs/ARCHITECTURE.md
+- [[Data-model sketches of later records Selection, Sketch, Feature, Stock, Setup, Tool, Operation, Toolpath, Post, Machine, Drawing, InspectionPlan]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Edits are commands on the field graph (undo, redo, history)]] - concept - docs/PROJECT_BRIEF.md
+- [[Engine API (section 12) what product-ready from day one means in code]] - concept - docs/ARCHITECTURE.md
+- [[Every record refers to geometry by node id or PatchId, never by a copy]] - rationale - docs/PRODUCT_ROADMAP.md
+- [[Field graph (section 3) nodes, parameters and ids]] - concept - docs/ARCHITECTURE.md
+- [[H7 an imported solid is named in a shape file by its content id, and its data is not stored yet]] - rationale - docs/DECISIONS.md
+- [[Hook P4 a versioned service protocol; picking returns PatchId and ElementRef; the UI keeps no model state]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Importers and exporters are plugins behind interfaces]] - concept - docs/PROJECT_BRIEF.md
+- [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - concept - docs/ARCHITECTURE.md
+- [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - concept - docs/ARCHITECTURE.md
+- [[L15 a new module, feature (fgfeature), above eval and beside query in the layering]] - rationale - docs/DECISIONS.md
+- [[Large imported data is named by content hash (ResourceId), not stored in the graph]] - rationale - docs/ARCHITECTURE.md
+- [[Layers and modules (kernel, import, product, client) and their dependency order]] - concept - docs/ARCHITECTURE.md
+- [[Long-running work runs as cancellable jobs with progress]] - concept - docs/PROJECT_BRIEF.md
+- [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - concept - docs/ARCHITECTURE.md
+- [[Module brep (fgbrep) neutral B-rep data, topology validation, the face-set kernel]] - concept - docs/ARCHITECTURE.md
+- [[Module cache (fgcache) spatial index interface and implementations]] - concept - docs/ARCHITECTURE.md
+- [[Module compile (fgcompile) lowering a graph to a program (tape)]] - concept - docs/ARCHITECTURE.md
+- [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - concept - docs/ARCHITECTURE.md
+- [[Module eval (fgeval) evaluator interface, CPU reference backend, certificates]] - concept - docs/ARCHITECTURE.md
+- [[Module feature (fgfeature, new in step 2c) the state of every feature and the coverage of the surfaces, worked out from the field; the feature records themselves are in graph]] - concept - docs/ARCHITECTURE.md
+- [[Module gpu (fggpu, P3) CUDA backend]] - concept - docs/ARCHITECTURE.md
+- [[Module graph (fggraph) nodes, parameters, editing, validation, distance classes, serialization, diff; from step 2c the feature records, the commands and their history]] - concept - docs/ARCHITECTURE.md
+- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - concept - docs/ARCHITECTURE.md
+- [[Module mesh (fgmesh, first version in P4) feature-preserving extraction]] - concept - docs/ARCHITECTURE.md
+- [[Module prim (fgprim) one kernel per primitive]] - concept - docs/ARCHITECTURE.md
+- [[Module project (fgproject) project model, commands, revisions, stored resources]] - concept - docs/ARCHITECTURE.md
+- [[Module query (fgquery) probe, closest point, casts, slices, clearance, deviation, mass properties]] - concept - docs/ARCHITECTURE.md
+- [[Module rules graph is pure data; step knows nothing about fields; clients contain no geometry code]] - rationale - docs/ARCHITECTURE.md
+- [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - concept - docs/ARCHITECTURE.md
+- [[Module sweep (fgsweep, Phase 2) tool profile, motion, sweep methods]] - concept - docs/ARCHITECTURE.md
+- [[Node.js and npm are not installed; needed for P4]] - concept - docs/ENVIRONMENT.md
+- [[P4 upload and viewer, the first client of the engine API]] - concept - docs/PROJECT_BRIEF.md
+- [[Part 2b, weaker than asked and not built no store for imported data, empty model tables in the page, fg inspect takes STEP only, no diff]] - concept - docs/reports/P2.md
+- [[Product-ready from day one the engine and the app are separate]] - rationale - docs/PROJECT_BRIEF.md
+- [[Project model (section 12.4) Project, Part, Assembly, Resources, Graph now; Stock, Setup, Tool, Operation, Toolpath, Post later]] - concept - docs/ARCHITECTURE.md
+- [[Project model Project, Parts and assemblies, Stock, Setups, Tools, Operations, Toolpaths, Post-processors]] - concept - docs/PROJECT_BRIEF.md
+- [[Q4.4 DXF, DWG and PDF import]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - concept - docs/ARCHITECTURE.md
+- [[Results of a job do not depend on scheduling or on the number of threads]] - rationale - docs/ARCHITECTURE.md
+- [[S1 the project lives in its own folder fieldgeom with namespace fg]] - rationale - docs/DECISIONS.md
+- [[S2 modules and dependency order as in ARCHITECTURE section 2]] - rationale - docs/DECISIONS.md
+- [[S3 the graph is an immutable value; an edit returns a new version]] - rationale - docs/DECISIONS.md
+- [[S4 line endings are LF, enforced by .gitattributes]] - rationale - docs/DECISIONS.md
+- [[S5 one facade fgapi with three faces (C++, Python, HTTP service); clients contain no geometry code]] - rationale - docs/DECISIONS.md
+- [[S6 every change to a project is a command that produces a new immutable revision]] - rationale - docs/DECISIONS.md
+- [[S7 the STEP reader produces neutral B-rep data (fgbrep) and knows nothing about fields]] - rationale - docs/DECISIONS.md
+- [[S9 imported data is stored beside the project by content hash, not inside the graph]] - rationale - docs/DECISIONS.md
+- [[STL is the second importer (P4) a triangle mesh is a face set of planar faces]] - concept - docs/ARCHITECTURE.md
+- [[Service interface (section 12.6) versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash]] - concept - docs/ARCHITECTURE.md
+- [[Stable, versioned engine API (C++, Python, service interface)]] - concept - docs/PROJECT_BRIEF.md
+- [[Structure decisions (S1 to S9)]] - concept - docs/DECISIONS.md
+- [[Test layering which module may include which]] - concept - tests/CMakeLists.txt
+- [[The Graph is a value an edit returns a new version and old versions stay valid]] - rationale - docs/ARCHITECTURE.md
+- [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - rationale - docs/ARCHITECTURE.md
+- [[The field graph is the design model parametric, editable, serializable, diffable]] - rationale - docs/PROJECT_BRIEF.md
+- [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - concept - docs/PRODUCT_ROADMAP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,38 +92,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Expected Face Loops]]
-- 8 edges to [[_COMMUNITY_Community 118]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 123]]
-- 5 edges to [[_COMMUNITY_Community 60]]
+- 16 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 15 edges to [[_COMMUNITY_Explainer Pages]]
+- 6 edges to [[_COMMUNITY_Community 30]]
 - 5 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Geometry Reader]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_JSON Writer]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[Model]] - degree 49, connects to 19 communities
-- [[TEST()_12]] - degree 39, connects to 9 communities
-- [[face_cloud()]] - degree 13, connects to 4 communities
-- [[expect_honest()]] - degree 11, connects to 4 communities
-- [[loop_points()]] - degree 9, connects to 4 communities
+- [[P4 upload and viewer, the first client of the engine API]] - degree 23, connects to 6 communities
+- [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - degree 14, connects to 6 communities
+- [[Importers, exporters and diagnostics (section 12.5) Importer, Diagnostic, ImportResult]] - degree 9, connects to 5 communities
+- [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - degree 8, connects to 4 communities
+- [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - degree 10, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 40"
+community: "B-rep Topology Types"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/B-rep_Topology_Types
 ---
 
 # spline_test.cpp
@@ -1005,7 +1005,7 @@ Opening comment:
 - [[Form]] - `contains` [EXTRACTED]
 - [[Found]] - `contains` [EXTRACTED]
 - [[Ring]] - `contains` [EXTRACTED]
-- [[TEST()_13]] - `contains` [EXTRACTED]
+- [[TEST()_14]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[all_diagnostics()]] - `contains` [EXTRACTED]
 - [[basis()]] - `contains` [EXTRACTED]
@@ -1033,7 +1033,7 @@ Opening comment:
 - [[one_edge()]] - `contains` [EXTRACTED]
 - [[one_spline_edge()]] - `contains` [EXTRACTED]
 - [[quarter()]] - `contains` [EXTRACTED]
-- [[read_file()_3]] - `contains` [EXTRACTED]
+- [[read_file()_4]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[replace_all()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
@@ -1042,4 +1042,4 @@ Opening comment:
 - [[uniform()_1]] - `contains` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

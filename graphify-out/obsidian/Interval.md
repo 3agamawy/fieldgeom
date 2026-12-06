@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 13"
+community: "Brief, Phases and Plan"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Brief_Phases_and_Plan
 ---
 
 # Interval
@@ -84,7 +84,7 @@ class Interval {
 - [[Sample]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `references` [EXTRACTED]
+- [[TEST()_17]] - `references` [EXTRACTED]
 - [[above()]] - `references` [EXTRACTED]
 - [[abs()]] - `references` [EXTRACTED]
 - [[aim()]] - `references` [EXTRACTED]
@@ -127,4 +127,4 @@ class Interval {
 - [[width()]] - `references` [EXTRACTED]
 - [[with_sign_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

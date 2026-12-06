@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w02-plate-2d.html"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 153"
 location: "L96"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Community_153
 ---
 
 # Hover probe: the distance, which leaf decided it, and a circle of that radius that holds no surface
@@ -34,4 +34,4 @@ function drawProbe(cx,r){
 - [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - `conceptually_related_to` [INFERRED]
 - [[interactivesw02-plate-2d.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Explainer_Pages
+#graphify/concept #graphify/INFERRED #community/Community_153

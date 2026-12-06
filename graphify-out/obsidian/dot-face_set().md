@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 2"
 location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_2
 ---
 
 # .face_set()
@@ -80,10 +80,10 @@ in [[compile.cpp]] · [src/compile/compile.cpp:343](vscode://file/C:/Users/3agam
 - [[Context_1]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_10]] - `references` [EXTRACTED]
+- [[Node_7]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 - [[describe()_2]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]
 - [[to_hex()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_2

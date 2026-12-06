@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 2"
 location: "L276"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_2
 ---
 
 # .sizes()
@@ -67,10 +67,10 @@ in [[compile.cpp]] · [src/compile/compile.cpp:276](vscode://file/C:/Users/3agam
 - [[dot-error()]] - `calls` [EXTRACTED]
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_10]] - `references` [EXTRACTED]
+- [[Node_7]] - `references` [EXTRACTED]
 - [[Params_2]] - `references` [EXTRACTED]
 - [[describe()_2]] - `calls` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[number()_1]] - `calls` [EXTRACTED]
 - [[sizes_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_2

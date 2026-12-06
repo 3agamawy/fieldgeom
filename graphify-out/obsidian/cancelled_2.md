@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Geometry Reader"
-location: "L122"
+community: "Community 44"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_44
 ---
 
-# cancelled
+# Cancelled
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:122)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:39)
 
 ```cpp
-  bool cancelled = false;  // the job was cancelled: the result is incomplete and must not be used
+enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ImportResult]] - `defines` [EXTRACTED]
+- [[JobState]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_44

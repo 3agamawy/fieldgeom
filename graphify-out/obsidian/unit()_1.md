@@ -1,12 +1,12 @@
 ---
 source_file: "tests/interval_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
+community: "Community 58"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_58
 ---
 
 # unit()
@@ -30,4 +30,4 @@ double unit(std::mt19937_64& rng) {
 - [[pick()]] - `calls` [EXTRACTED]
 - [[random_value()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_58

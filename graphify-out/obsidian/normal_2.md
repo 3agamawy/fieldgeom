@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 21"
-location: "L19"
+community: "Community 201"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_201
 ---
 
 # normal
@@ -14,14 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:19)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:46)
 
 ```cpp
-  Vec3 normal;  // outward unit normal of the face there
+  // The sum of the outward normals of the faces around the vertex, each weighted by the angle
+  // the face takes up there. A point whose nearest surface point is this vertex is outside
+  // exactly when it lies on the side this vector points to.
+  IVec3 normal;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_1]] - `defines` [EXTRACTED]
+- [[PVertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_201

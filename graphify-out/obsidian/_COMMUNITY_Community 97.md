@@ -14,25 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BSpline]] - code - include/fieldgeom/brep/model.h
-- [[BSpline_1]] - code - include/fieldgeom/brep/model.h
-- [[Circle]] - code - include/fieldgeom/brep/model.h
-- [[Cone_2]] - code - include/fieldgeom/brep/model.h
-- [[CurveKind]] - code - include/fieldgeom/brep/model.h
-- [[Cylinder_2]] - code - include/fieldgeom/brep/model.h
-- [[Ellipse]] - code - include/fieldgeom/brep/model.h
-- [[Extrusion]] - code - include/fieldgeom/brep/model.h
-- [[Line_6]] - code - include/fieldgeom/brep/model.h
-- [[Plane_4]] - code - include/fieldgeom/brep/model.h
-- [[Revolution]] - code - include/fieldgeom/brep/model.h
-- [[Sphere_2]] - code - include/fieldgeom/brep/model.h
-- [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
-- [[Torus_2]] - code - include/fieldgeom/brep/model.h
-- [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
-- [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
-- [[brepmodel.cpp]] - code - src/brep/model.cpp
-- [[is_exact()_1]] - code - include/fieldgeom/brep/model.h
-- [[to_string()_5]] - code - src/brep/model.cpp
+- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
+- [[FaceCheck]] - code - include/fieldgeom/feature/check.h
+- [[bound_only_2]] - code - include/fieldgeom/feature/check.h
+- [[checked]] - code - include/fieldgeom/feature/check.h
+- [[covered_1]] - code - include/fieldgeom/feature/check.h
+- [[expect_2]] - code - include/fieldgeom/feature/check.h
+- [[imported_samples]] - code - include/fieldgeom/feature/check.h
+- [[name_25]] - code - include/fieldgeom/feature/check.h
+- [[resolved_1]] - code - include/fieldgeom/feature/check.h
+- [[samples_4]] - code - include/fieldgeom/feature/check.h
+- [[samples_5]] - code - include/fieldgeom/feature/check.h
+- [[sectors]] - code - include/fieldgeom/feature/check.h
+- [[sectors_1]] - code - include/fieldgeom/feature/check.h
+- [[sectors_shown]] - code - include/fieldgeom/feature/check.h
+- [[seed]] - code - include/fieldgeom/feature/check.h
+- [[shown_1]] - code - include/fieldgeom/feature/check.h
+- [[uint32_t_38]] - code
+- [[uint64_t_34]] - code
+- [[unknown_5]] - code - include/fieldgeom/feature/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,17 +42,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[SurfaceKind]] - degree 16, connects to 5 communities
-- [[CurveKind]] - degree 13, connects to 5 communities
-- [[brepmodel.cpp]] - degree 4, connects to 3 communities
-- [[is_exact()_1]] - degree 3, connects to 1 community
+- [[FaceCheck]] - degree 18, connects to 6 communities
+- [[CheckOptions]] - degree 11, connects to 4 communities

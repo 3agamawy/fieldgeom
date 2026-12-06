@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 0"
+community: "Assembly Representation Mapping"
 location: "L1232"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Assembly_Representation_Mapping
 ---
 
 # Koch et al. 2019: ABC, a big CAD model dataset
@@ -40,4 +40,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1232](vscode://file/C:/Users/3agamaw
 - [[P6 hardening on real files]] - `conceptually_related_to` [EXTRACTED]
 - [[Verify the licence of sample STEP files and keep them out of git]] - `conceptually_related_to` [INFERRED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_0
+#graphify/paper #graphify/EXTRACTED #community/Assembly_Representation_Mapping

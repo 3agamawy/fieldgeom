@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Expected Face Loops"
+community: "Community 23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_23
 ---
 
 # set
@@ -23,4 +23,4 @@ tags:
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/concept #graphify/EXTRACTED #community/Community_23

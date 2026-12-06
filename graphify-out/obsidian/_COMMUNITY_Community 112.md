@@ -14,22 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Feature]] - code - include/fieldgeom/graph/feature.h
-- [[FeatureId]] - code - include/fieldgeom/graph/feature.h
-- [[Featuresfind()]] - code - src/graph/feature.cpp
-- [[Relation]] - code - include/fieldgeom/graph/feature.h
-- [[faces_1]] - code - include/fieldgeom/graph/feature.h
-- [[id]] - code - include/fieldgeom/graph/feature.h
-- [[inputs]] - code - include/fieldgeom/graph/feature.h
-- [[kind_3]] - code - include/fieldgeom/graph/feature.h
-- [[kind_4]] - code - include/fieldgeom/graph/feature.h
-- [[makers]] - code - include/fieldgeom/graph/feature.h
-- [[name_5]] - code - include/fieldgeom/graph/feature.h
-- [[note]] - code - include/fieldgeom/graph/feature.h
-- [[relations]] - code - include/fieldgeom/graph/feature.h
-- [[suppressed]] - code - include/fieldgeom/graph/feature.h
-- [[to]] - code - include/fieldgeom/graph/feature.h
-- [[v]] - code - include/fieldgeom/graph/feature.h
+- [[Totals]] - code - src/io/report.cpp
+- [[closed_solids]] - code - src/io/report.cpp
+- [[edges]] - code - src/io/report.cpp
+- [[edges_by_kind]] - code - src/io/report.cpp
+- [[edges_not_measured]] - code - src/io/report.cpp
+- [[faces_1]] - code - src/io/report.cpp
+- [[faces_beyond_edges]] - code - src/io/report.cpp
+- [[faces_by_kind]] - code - src/io/report.cpp
+- [[faces_not_exact]] - code - src/io/report.cpp
+- [[measured_tolerance]] - code - src/io/report.cpp
+- [[open_shells]] - code - src/io/report.cpp
+- [[shells]] - code - src/io/report.cpp
+- [[solids]] - code - src/io/report.cpp
+- [[uint64_t_2]] - code
+- [[unmeasured]] - code - src/io/report.cpp
+- [[vertices]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,21 +39,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 4 edges to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[Feature]] - degree 24, connects to 8 communities
-- [[FeatureId]] - degree 11, connects to 6 communities
-- [[Relation]] - degree 6, connects to 2 communities
-- [[Featuresfind()]] - degree 4, connects to 2 communities
+- [[Totals]] - degree 18, connects to 1 community
+- [[uint64_t_2]] - degree 2, connects to 1 community

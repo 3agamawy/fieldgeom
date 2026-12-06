@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 27
 ---
 
 # Community 60
 
-**Members:** 18 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[brepcheck.cpp]] - code - src/brep/check.cpp
-- [[check()_2]] - code - src/brep/check.cpp
-- [[check_shell()]] - code - src/brep/check.cpp
-- [[distance_to()]] - code - src/brep/check.cpp
-- [[distance_to_segment()]] - code - tests/spline_test.cpp
-- [[dot()_1]] - code - include/fieldgeom/core/vec.h
-- [[is_exact()]] - code - src/brep/model.cpp
-- [[is_finite()]] - code - include/fieldgeom/core/vec.h
-- [[make_frame()]] - code - src/core/vec.cpp
-- [[norm()_1]] - code - include/fieldgeom/core/vec.h
-- [[number()_3]] - code - src/brep/check.cpp
-- [[numeric]] - concept
-- [[orthonormality_error()]] - code - src/core/vec.cpp
-- [[planar_area()]] - code - src/brep/check.cpp
-- [[point_at()_1]] - code - src/brep/check.cpp
-- [[ref()]] - code - src/brep/check.cpp
+- [[dot-Parser()]] - code - src/core/json_value.cpp
+- [[dot-get()]] - code - include/fieldgeom/core/json_value.h
+- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
+- [[JsonError]] - code - include/fieldgeom/core/json_value.h
+- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValue]] - code - include/fieldgeom/core/json_value.h
+- [[JsonValueget()]] - code - src/core/json_value.cpp
+- [[column]] - code - include/fieldgeom/core/json_value.h
+- [[count_2]] - code - include/fieldgeom/core/json_value.h
+- [[flag]] - code - include/fieldgeom/core/json_value.h
+- [[is_count]] - code - include/fieldgeom/core/json_value.h
+- [[items]] - code - include/fieldgeom/core/json_value.h
+- [[line_5]] - code - include/fieldgeom/core/json_value.h
+- [[line_6]] - code - include/fieldgeom/core/json_value.h
+- [[max_bytes_1]] - code - include/fieldgeom/core/json_value.h
+- [[max_depth]] - code - include/fieldgeom/core/json_value.h
+- [[members]] - code - include/fieldgeom/core/json_value.h
+- [[message_1]] - code - include/fieldgeom/core/json_value.h
+- [[number_1]] - code - include/fieldgeom/core/json_value.h
+- [[parse_json()]] - code - src/core/json_value.cpp
+- [[size_t_9]] - code
 - [[string_43]] - code
-- [[valid()]] - code - src/brep/check.cpp
+- [[string_view_27]] - code
+- [[text_1]] - code - include/fieldgeom/core/json_value.h
+- [[uint32_t_29]] - code
+- [[uint64_t_24]] - code
+- [[vector_46]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,34 +50,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Exchange-File Records]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Expected Face Loops]]
-- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 11 edges to [[_COMMUNITY_Expected Face Loops]]
+- 11 edges to [[_COMMUNITY_View Page Builder]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[brepcheck.cpp]] - degree 17, connects to 7 communities
-- [[check()_2]] - degree 17, connects to 6 communities
-- [[dot()_1]] - degree 12, connects to 5 communities
-- [[norm()_1]] - degree 12, connects to 5 communities
-- [[check_shell()]] - degree 9, connects to 5 communities
+- [[JsonValue]] - degree 33, connects to 5 communities
+- [[parse_json()]] - degree 8, connects to 3 communities
+- [[JsonError]] - degree 9, connects to 2 communities
+- [[JsonLimits]] - degree 8, connects to 2 communities
+- [[string_view_27]] - degree 5, connects to 1 community

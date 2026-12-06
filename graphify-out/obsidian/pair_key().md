@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Community 27"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_27
 ---
 
 # pair_key()
@@ -26,7 +26,7 @@ std::uint64_t pair_key(std::uint32_t parent, std::uint32_t child) {
 ## Connections
 - [[dot-read_structure()]] - `calls` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[uint64_t_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_27

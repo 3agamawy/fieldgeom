@@ -1,12 +1,12 @@
 ---
-source_file: "tests/feature_test.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 53"
-location: "L130"
+community: "Byte Sources"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Byte_Sources
 ---
 
 # TEST()
@@ -14,49 +14,73 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature_test.cpp]] · [tests/feature_test.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:130)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:152](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:152)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Features.TheCatalogueHasEveryStandardKindOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:130): ------------------------------------------------------------------------------ the catalogue
-- [`Features.SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:180): ---------------------------------------------------------------------------- the shape file
-- [`Features.RecordsThatAreNotInOrderAreRefusedWithTheirReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:222)
-- [`History.ARefusedCommandChangesNothingAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:260): ----------------------------------------------------------------------- commands and history
-- [`History.UndoAndRedoGiveEveryRevisionBackByteForByte`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:303)
-- [`FeatureLayer.TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:343): ------------------------------------------------------------------- criterion 25: the hole test
-- [`FeatureLayer.AHoleThatBreaksOutOfTheBlockIsNeverCalledOk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:468): --------------------------------------------------- criterion 26: the hole that is too wide
-- [`FeatureLayer.AReferenceIsFoundByItsNameOrReportedNeverGuessed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:552)
-- [`FeatureLayer.EverySurfaceIsInAFeatureOrListedAsUnrecognised`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:679)
-- [`FeatureLayer.AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:762): A feature declared by hand on faces of an imported solid: the names resolve, a flat face is looked at with the field, and what cannot be looked at is said, not passed.
+- [`Spline.ARationalCurveOfDegreeTwoIsAnExactQuarterCircle`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:152)
+- [`Spline.EvaluationAgreesWithTheDefinitionOfTheBasisFunctions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:170)
+- [`Spline.ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:186)
+- [`Spline.ParameterOfFindsTheNearestPointAndTheEndsExactly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:198)
+- [`Spline.ClosedMeansThatTheCurveEndsWhereItStarts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:219)
+- [`Polyline.ALineEdgeIsItsTwoEnds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:227)
+- [`Polyline.ACircleOrEllipseEdgeStaysWithinTheChordTolerance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:240)
+- [`Polyline.ASplineEdgeStaysWithinTheChordTolerance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:285)
+- [`Polyline.AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:320)
+- [`Polyline.AnEdgeOverTheStartOfAClosedCurveGoesAround`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:340)
+- [`Polyline.AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:371)
+- [`SplineReader.EveryFormOfABSplineCurveIsReadAsItIsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:530)
+- [`SplineReader.TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:668)
+- [`SplineReader.ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:689)
+- [`SplineReader.AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:835)
+- [`SplineReader.AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:863)
+- [`Extent.OfASolidWithCircleEdgesIsTheBoxOfItsCircles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:879)
+- [`Extent.CountsTheFacesThatCanReachBeyondTheirEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:919)
+- [`Extent.IncludesASplineEdgeThatLeavesTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:930)
 <!-- context:end -->
 
 ## Connections
-- [[AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows]] - `references` [EXTRACTED]
-- [[AHoleThatBreaksOutOfTheBlockIsNeverCalledOk]] - `references` [EXTRACTED]
-- [[AReferenceIsFoundByItsNameOrReportedNeverGuessed]] - `references` [EXTRACTED]
-- [[ARefusedCommandChangesNothingAndSaysWhy]] - `references` [EXTRACTED]
-- [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - `references` [EXTRACTED]
-- [[FeatureLayer]] - `references` [EXTRACTED]
-- [[Features_7]] - `references` [EXTRACTED]
-- [[History]] - `references` [EXTRACTED]
-- [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - `references` [EXTRACTED]
-- [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[TheCatalogueHasEveryStandardKindOnce]] - `references` [EXTRACTED]
-- [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - `references` [EXTRACTED]
-- [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - `references` [EXTRACTED]
-- [[block_with_hole()_1]] - `calls` [EXTRACTED]
-- [[compiled()]] - `calls` [EXTRACTED]
-- [[count()]] - `calls` [INFERRED]
-- [[data()]] - `calls` [EXTRACTED]
-- [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[how]] - `calls` [INFERRED]
-- [[must()]] - `calls` [EXTRACTED]
-- [[plate_with_two_holes()]] - `calls` [EXTRACTED]
-- [[same_bits()_1]] - `calls` [EXTRACTED]
-- [[state_4]] - `calls` [INFERRED]
-- [[status_of()]] - `calls` [EXTRACTED]
-- [[stored()_1]] - `calls` [EXTRACTED]
-- [[text_of()_3]] - `calls` [EXTRACTED]
+- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - `references` [EXTRACTED]
+- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - `references` [EXTRACTED]
+- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - `references` [EXTRACTED]
+- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - `references` [EXTRACTED]
+- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - `references` [EXTRACTED]
+- [[ALineEdgeIsItsTwoEnds]] - `references` [EXTRACTED]
+- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - `references` [EXTRACTED]
+- [[ASplineEdgeStaysWithinTheChordTolerance]] - `references` [EXTRACTED]
+- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - `references` [EXTRACTED]
+- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - `references` [EXTRACTED]
+- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - `references` [EXTRACTED]
+- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - `references` [EXTRACTED]
+- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - `references` [EXTRACTED]
+- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - `references` [EXTRACTED]
+- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - `references` [EXTRACTED]
+- [[Extent]] - `references` [EXTRACTED]
+- [[IncludesASplineEdgeThatLeavesTheBox]] - `references` [EXTRACTED]
+- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - `references` [EXTRACTED]
+- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - `references` [EXTRACTED]
+- [[Polyline]] - `references` [EXTRACTED]
+- [[Spline_1]] - `references` [EXTRACTED]
+- [[SplineReader]] - `references` [EXTRACTED]
+- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - `references` [EXTRACTED]
+- [[all_diagnostics()]] - `calls` [EXTRACTED]
+- [[by_definition()]] - `calls` [EXTRACTED]
+- [[circle()]] - `calls` [EXTRACTED]
+- [[count_at()]] - `calls` [EXTRACTED]
+- [[cubic()]] - `calls` [EXTRACTED]
+- [[distance_to_polyline()]] - `calls` [EXTRACTED]
+- [[distance_to_segment()]] - `calls` [EXTRACTED]
+- [[find_curve()]] - `calls` [EXTRACTED]
+- [[high()]] - `calls` [EXTRACTED]
+- [[import_text()]] - `calls` [EXTRACTED]
+- [[length_of()]] - `calls` [EXTRACTED]
+- [[low()]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [INFERRED]
+- [[one_edge()]] - `calls` [EXTRACTED]
+- [[one_spline_edge()]] - `calls` [EXTRACTED]
+- [[quarter()]] - `calls` [EXTRACTED]
+- [[read_file()_4]] - `calls` [EXTRACTED]
+- [[spline_test.cpp]] - `contains` [EXTRACTED]
+- [[uniform()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

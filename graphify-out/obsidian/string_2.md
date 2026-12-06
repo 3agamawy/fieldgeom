@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Census State"
+community: "Community 109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_109
 ---
 
 # string
@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[html_text()]] - `references` [EXTRACTED]
-- [[view_model_json()]] - `references` [EXTRACTED]
-- [[view_page()]] - `references` [EXTRACTED]
+- [[import_step()]] - `references` [EXTRACTED]
+- [[twin_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_109

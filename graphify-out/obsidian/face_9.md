@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 175"
+community: "Community 184"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_184
 ---
 
 # face
@@ -26,4 +26,4 @@ in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:32](vscode://file/C:/U
 ## Connections
 - [[Sample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_184

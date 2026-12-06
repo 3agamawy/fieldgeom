@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 118
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceCloud]] - code - tests/brep_support.h
-- [[FacePoint]] - code - tests/brep_support.h
-- [[NearestFace]] - code - tests/brep_support.h
-- [[cover]] - code - tests/brep_support.h
-- [[distance]] - code - tests/brep_support.h
-- [[face_2]] - code - tests/brep_support.h
-- [[face_3]] - code - tests/brep_support.h
-- [[mt19937_64]] - code
-- [[nearest_face()]] - code - tests/brep_support.h
-- [[normal]] - code - tests/brep_support.h
-- [[on_edge]] - code - tests/brep_support.h
-- [[other]] - code - tests/brep_support.h
-- [[point]] - code - tests/brep_support.h
-- [[points]] - code - tests/brep_support.h
-- [[solid_points()]] - code - tests/brep_support.h
-- [[uint32_t_4]] - code
-- [[vector_6]] - code
+- [[dot-__init__()_1]] - code - tools/express_attrs.py
+- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
+- [[Entity]] - code - tools/express_attrs.py
+- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
+- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - concept - docs/TASKS.md
+- [[cmd_check()]] - code - tools/express_attrs.py
+- [[cmd_show()]] - code - tools/express_attrs.py
+- [[describe()_1]] - code - tools/express_attrs.py
+- [[express_attrs.py]] - code - tools/express_attrs.py
+- [[full_order()]] - code - tools/express_attrs.py
+- [[main()]] - code - tools/express_attrs.py
+- [[parse_schema()]] - code - tools/express_attrs.py
+- [[re]] - concept
+- [[strip_comments()]] - code - tools/express_attrs.py
+- [[table_full()]] - code - tools/express_attrs.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,18 +38,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Exchange-File Records]]
-- 5 edges to [[_COMMUNITY_Expected Face Loops]]
-- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
 
 ## Top bridge nodes
-- [[solid_points()]] - degree 13, connects to 7 communities
-- [[FaceCloud]] - degree 10, connects to 4 communities
-- [[FacePoint]] - degree 9, connects to 3 communities
-- [[nearest_face()]] - degree 5, connects to 3 communities
-- [[NearestFace]] - degree 6, connects to 1 community
+- [[express_attrs.py]] - degree 14, connects to 2 communities
+- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - degree 2, connects to 1 community

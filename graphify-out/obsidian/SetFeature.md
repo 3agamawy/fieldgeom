@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 50"
+community: "Community 45"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_45
 ---
 
 # SetFeature
@@ -30,4 +30,4 @@ struct SetFeature {  // "feature.set": replaces the feature that has feature.id
 - [[feature_3]] - `defines` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_45

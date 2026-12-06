@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 72"
+community: "Community 67"
 location: "L791"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_67
 ---
 
 # .Ring()
@@ -65,8 +65,8 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:791](vscode://file/C:/Users/3ag
 ## Connections
 - [[Ring]] - `method` [EXTRACTED]
 - [[circle()]] - `calls` [EXTRACTED]
-- [[cross()]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
 - [[import_text()]] - `calls` [EXTRACTED]
-- [[read_file()_3]] - `calls` [EXTRACTED]
+- [[read_file()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_67

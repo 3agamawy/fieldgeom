@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 21"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_19
 ---
 
 # primitive.cpp
@@ -448,10 +448,10 @@ Opening comment:
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cylinder_foot()]] - `contains` [EXTRACTED]
 - [[eval()]] - `contains` [EXTRACTED]
-- [[face_count()_1]] - `contains` [EXTRACTED]
+- [[face_count()]] - `contains` [EXTRACTED]
 - [[face_name()]] - `contains` [EXTRACTED]
 - [[first_error()]] - `contains` [EXTRACTED]
-- [[foot()]] - `contains` [EXTRACTED]
+- [[foot()_1]] - `contains` [EXTRACTED]
 - [[initializer_list_3]] - `imports` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
 - [[name()]] - `contains` [EXTRACTED]
@@ -467,4 +467,4 @@ Opening comment:
 - [[sphere_foot()]] - `contains` [EXTRACTED]
 - [[torus_foot()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_19

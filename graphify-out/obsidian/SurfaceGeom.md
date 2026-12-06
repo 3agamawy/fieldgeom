@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 83"
+community: "Diagnostics Test Helpers"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Diagnostics_Test_Helpers
 ---
 
 # SurfaceGeom
@@ -37,15 +37,15 @@ struct SurfaceGeom {
 - [[cone_distance()]] - `references` [EXTRACTED]
 - [[expect_foot()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
-- [[foot()_1]] - `references` [EXTRACTED]
-- [[frame_7]] - `defines` [EXTRACTED]
+- [[foot()]] - `references` [EXTRACTED]
+- [[frame_4]] - `defines` [EXTRACTED]
 - [[implicit()]] - `references` [EXTRACTED]
-- [[k_3]] - `defines` [EXTRACTED]
+- [[k_2]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_15]] - `defines` [EXTRACTED]
+- [[kind_14]] - `defines` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
 - [[prepare()]] - `references` [EXTRACTED]
 - [[r]] - `defines` [EXTRACTED]
 - [[ray_hits()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

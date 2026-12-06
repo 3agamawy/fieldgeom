@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_17
 ---
 
 # face_set.cpp
@@ -487,4 +487,4 @@ Opening comment:
 - [[vector_66]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_17

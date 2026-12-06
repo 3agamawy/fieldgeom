@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 80"
+community: "Expected Face Loops"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Expected_Face_Loops
 ---
 
 # uint32_t
@@ -17,17 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_1]] - `references` [EXTRACTED]
-- [[dot-edge()_2]] - `references` [EXTRACTED]
-- [[dot-first()]] - `references` [EXTRACTED]
-- [[dot-grow()]] - `references` [EXTRACTED]
-- [[dot-read_loops()]] - `references` [EXTRACTED]
-- [[dot-run()_2]] - `references` [EXTRACTED]
-- [[dot-surface()_1]] - `references` [EXTRACTED]
-- [[dot-u32()]] - `references` [EXTRACTED]
-- [[dot-vertex()_1]] - `references` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
-- [[Dump]] - `references` [EXTRACTED]
-- [[FaceSetbuild()]] - `references` [EXTRACTED]
+- [[dot-append_utf8()]] - `references` [EXTRACTED]
+- [[dot-array()]] - `references` [EXTRACTED]
+- [[dot-hex4()]] - `references` [EXTRACTED]
+- [[dot-object()]] - `references` [EXTRACTED]
+- [[dot-value()_1]] - `references` [EXTRACTED]
+- [[Parser]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

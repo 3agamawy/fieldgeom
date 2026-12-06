@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/job.cpp"
 type: "code"
-community: "Community 158"
+community: "Community 31"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_31
 ---
 
 # null_job_context()
@@ -28,4 +28,4 @@ JobContext& null_job_context() noexcept {
 - [[JobContext]] - `references` [EXTRACTED]
 - [[job.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_31

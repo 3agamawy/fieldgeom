@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 11"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_11
 ---
 
 # .attr()
@@ -44,4 +44,4 @@ Attr Schema::attr(Ent owner, std::string_view name) const {
 - [[string_view_3]] - `references` [EXTRACTED]
 - [[table_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_11

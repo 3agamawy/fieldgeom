@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 44"
+community: "Expected Face Loops"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Expected_Face_Loops
 ---
 
 # Parser
@@ -123,9 +123,9 @@ class Parser {
 - [[json_value.cpp]] - `contains` [EXTRACTED]
 - [[line__1]] - `defines` [EXTRACTED]
 - [[line_start__1]] - `defines` [EXTRACTED]
-- [[size_t_8]] - `references` [EXTRACTED]
-- [[string_view_21]] - `references` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
+- [[string_view_27]] - `references` [EXTRACTED]
 - [[text_]] - `defines` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

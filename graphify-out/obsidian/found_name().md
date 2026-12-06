@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 57"
+community: "Community 52"
 location: "L397"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_52
 ---
 
 # found_name()
@@ -34,8 +34,8 @@ std::string_view found_name(Found f) {
 <!-- context:end -->
 
 ## Connections
-- [[Found_3]] - `references` [EXTRACTED]
+- [[Found_2]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_view_27]] - `references` [EXTRACTED]
+- [[string_view_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_52

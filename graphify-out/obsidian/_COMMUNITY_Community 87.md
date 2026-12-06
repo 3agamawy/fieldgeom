@@ -14,27 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Accounting]] - code - include/fieldgeom/io/importer.h
-- [[CensusEntry]] - code - include/fieldgeom/io/importer.h
-- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_4]] - code - include/fieldgeom/io/importer.h
-- [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
-- [[Read]] - code - include/fieldgeom/io/importer.h
-- [[Treatment]] - code - include/fieldgeom/io/importer.h
-- [[Unknown_5]] - code - include/fieldgeom/io/importer.h
-- [[Unsupported_2]] - code - include/fieldgeom/io/importer.h
-- [[count_3]] - code - include/fieldgeom/io/importer.h
-- [[ignored_2]] - code - include/fieldgeom/io/importer.h
-- [[ignored_3]] - code - include/fieldgeom/io/importer.h
-- [[instances_4]] - code - include/fieldgeom/io/importer.h
-- [[kind_17]] - code - include/fieldgeom/io/importer.h
-- [[reported_1]] - code - include/fieldgeom/io/importer.h
-- [[reported_2]] - code - include/fieldgeom/io/importer.h
-- [[treatment_1]] - code - include/fieldgeom/io/importer.h
-- [[type_2]] - code - include/fieldgeom/io/importer.h
-- [[uint64_t_31]] - code
-- [[used_1]] - code - include/fieldgeom/io/importer.h
-- [[used_2]] - code - include/fieldgeom/io/importer.h
+- [[dot-at_end()]] - code - src/step/part21.cpp
+- [[dot-bump()]] - code - src/step/part21.cpp
+- [[dot-cur()]] - code - src/step/part21.cpp
+- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
+- [[dot-fail_eof()]] - code - src/step/part21.cpp
+- [[dot-fail_expected()]] - code - src/step/part21.cpp
+- [[dot-parse_data_section()]] - code - src/step/part21.cpp
+- [[dot-parse_header()]] - code - src/step/part21.cpp
+- [[dot-parse_instance()]] - code - src/step/part21.cpp
+- [[dot-parse_list_body()]] - code - src/step/part21.cpp
+- [[dot-parse_record()]] - code - src/step/part21.cpp
+- [[dot-read_word()]] - code - src/step/part21.cpp
+- [[dot-report_failure()]] - code - src/step/part21.cpp
+- [[dot-resync()]] - code - src/step/part21.cpp
+- [[dot-run()]] - code - src/step/part21.cpp
+- [[dot-shown()]] - code - src/step/part21.cpp
+- [[dot-skip_comment()]] - code - src/step/part21.cpp
+- [[dot-skip_section()]] - code - src/step/part21.cpp
+- [[dot-skip_signature()]] - code - src/step/part21.cpp
+- [[dot-skip_space()]] - code - src/step/part21.cpp
+- [[uint32_t_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,18 +44,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Geometry Reader]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 61 edges to [[_COMMUNITY_Community 86]]
+- 34 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 178]]
+- 4 edges to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[CensusEntry]] - degree 14, connects to 4 communities
-- [[Accounting]] - degree 9, connects to 3 communities
-- [[Treatment]] - degree 8, connects to 2 communities
-- [[uint64_t_31]] - degree 4, connects to 2 communities
-- [[P1.9 census, accounting, diagnostics]] - degree 4, connects to 2 communities
+- [[dot-run()]] - degree 20, connects to 3 communities
+- [[dot-read_word()]] - degree 12, connects to 3 communities
+- [[dot-skip_section()]] - degree 11, connects to 3 communities
+- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities
+- [[dot-fail_eof()]] - degree 10, connects to 3 communities

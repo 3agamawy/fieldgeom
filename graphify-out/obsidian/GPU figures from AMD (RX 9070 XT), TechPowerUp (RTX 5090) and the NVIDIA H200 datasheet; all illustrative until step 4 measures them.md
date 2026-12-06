@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/index.html"
 type: "rationale"
-community: "Explainer Pages"
+community: "Community 6"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # GPU figures from AMD (RX 9070 XT), TechPowerUp (RTX 5090) and the NVIDIA H200 datasheet; all illustrative until step 4 measures them
@@ -34,4 +34,4 @@ window.addEventListener('message',e=>{const d=e.data;if(!d||typeof d.fgH!=='numb
 - [[Step 4 GPU speed check at equal error bound]] - `references` [EXTRACTED]
 - [[interactivesindex.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

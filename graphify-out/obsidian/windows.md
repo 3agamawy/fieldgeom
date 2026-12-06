@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Assembly Reader"
+community: "Community 32"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_32
 ---
 
 # windows
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[harness.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_32

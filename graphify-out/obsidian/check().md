@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 125"
+community: "Community 120"
 location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_120
 ---
 
 # check()
@@ -33,9 +33,9 @@ std::vector<Status> check(const graph::Shape& shape, const compile::Program* pro
 - [[dot-of()_1]] - `calls` [EXTRACTED]
 - [[CheckOptions]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_5]] - `references` [EXTRACTED]
-- [[Status_3]] - `references` [EXTRACTED]
+- [[Shape_17]] - `references` [EXTRACTED]
+- [[Status_4]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_120

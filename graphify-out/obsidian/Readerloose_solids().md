@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Community 16"
+community: "Community 203"
 location: "L403"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_203
 ---
 
 # Reader::loose_solids()
@@ -51,8 +51,8 @@ std::int32_t Reader::loose_solids(const std::vector<Inst>& solids) {
 - [[dot-solid()]] - `calls` [EXTRACTED]
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[int32_t]] - `references` [EXTRACTED]
+- [[int32_t_1]] - `references` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_203

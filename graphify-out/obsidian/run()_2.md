@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 46"
-location: "L97"
+community: "Community 139"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_139
 ---
 
 # run()
@@ -14,55 +14,63 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:97)
+in [[harness.cpp]] · [bench/harness.cpp:284](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:284)
 
 ```cpp
-// Runs the tape. `leaf` gives what is known of one leaf, at a point or over a box.
-template <class LeafFn>
-void run(const Program& program, std::vector<Slot>& slots, LeafFn&& leaf) {
-  slots.resize(program.tape.size());
-  for (std::size_t i = 0; i < program.tape.size(); ++i) {
-    const Instr& in = program.tape[i];
-    switch (in.op) {
-      case Op::Leaf:
-        slots[i] = leaf(in.a);
-        break;
-      case Op::Min:
-        slots[i] = min_of(slots[in.a], slots[in.b]);
-        break;
-      case Op::Max:
-        slots[i] = max_of(slots[in.a], slots[in.b]);
-        break;
-      case Op::Neg:
-        slots[i] = neg_of(slots[in.a]);
-        break;
-      case Op::Offset:
-        slots[i] = offset_of(slots[in.a], in.c);
-        break;
-      case Op::MinRange:
-      case Op::MaxRange:
-        // Reserved: nothing emits these yet. Until then they say that nothing is known.
-        slots[i] = Slot{};
-        slots[i].f = Interval::entire();
-        break;
+int run(const Registry& registry, int argc, char** argv) {
+  const ParseOutcome parsed = parse_arguments(argc, argv);
+  if (parsed.help) {
+    std::cout << kUsage;
+    return 0;
+  }
+  if (!parsed.error.empty()) {
+    std::cerr << "fg_bench: " << parsed.error << "\n" << kUsage;
+    return 2;
+  }
+  const Options& options = parsed.options;
+  if (options.list) {
+    for (const Benchmark& benchmark : registry.all()) {
+      std::cout << benchmark.name << "\n";
     }
+    return 0;
+  }
+  try {
+    const std::vector<Result> results = run_benchmarks(registry, options);
+    const BuildInfo build{version_string(), FG_BENCH_COMPILER, FG_BENCH_BUILD_TYPE};
+    const std::int64_t unix_time = std::chrono::duration_cast<std::chrono::seconds>(
+                                       std::chrono::system_clock::now().time_since_epoch())
+                                       .count();
+    const std::string document = to_json(build, options, results, peak_memory_bytes(), unix_time);
+    if (options.out_path.empty()) {
+      std::cout << document;
+      return 0;
+    }
+    std::ofstream file(options.out_path, std::ios::binary);
+    file << document;
+    file.close();
+    if (!file) {
+      std::cerr << "fg_bench: could not write " << options.out_path << "\n";
+      return 1;
+    }
+    std::cerr << "fg_bench: wrote " << results.size() << " result(s) to " << options.out_path
+              << "\n";
+    return 0;
+  } catch (const std::exception& error) {
+    std::cerr << "fg_bench: " << error.what() << "\n";
+    return 1;
   }
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-entire()]] - `calls` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
-- [[Slot_1]] - `references` [EXTRACTED]
-- [[evaluate_with()]] - `calls` [EXTRACTED]
-- [[field_range()]] - `calls` [EXTRACTED]
-- [[max_of()]] - `calls` [EXTRACTED]
-- [[min_of()]] - `calls` [EXTRACTED]
-- [[neg_of()]] - `calls` [EXTRACTED]
-- [[offset_of()]] - `calls` [EXTRACTED]
-- [[reference.cpp]] - `contains` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
-- [[witness()]] - `calls` [EXTRACTED]
+- [[dot-all()]] - `calls` [INFERRED]
+- [[Registry]] - `references` [EXTRACTED]
+- [[harness.cpp]] - `contains` [EXTRACTED]
+- [[parse_arguments()]] - `calls` [EXTRACTED]
+- [[peak_memory_bytes()]] - `calls` [EXTRACTED]
+- [[run_benchmarks()]] - `calls` [EXTRACTED]
+- [[to_json()]] - `calls` [EXTRACTED]
+- [[version_string()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_139

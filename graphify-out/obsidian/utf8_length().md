@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json.cpp"
 type: "code"
-community: "Assembly Representation Mapping"
+community: "Fixture Solid Builders"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Fixture_Solid_Builders
 ---
 
 # utf8_length()
@@ -56,6 +56,6 @@ std::size_t utf8_length(std::string_view s, std::size_t i) {
 - [[append_string()_1]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 - [[size_t_5]] - `references` [EXTRACTED]
-- [[string_view_17]] - `references` [EXTRACTED]
+- [[string_view_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

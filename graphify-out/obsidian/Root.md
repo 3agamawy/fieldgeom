@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 13"
+community: "Brief, Phases and Plan"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Brief_Phases_and_Plan
 ---
 
 # Root
@@ -29,6 +29,6 @@ struct Root {
 - [[kernel.h]] - `contains` [EXTRACTED]
 - [[roots()]] - `references` [EXTRACTED]
 - [[simple]] - `defines` [EXTRACTED]
-- [[x_1]] - `defines` [EXTRACTED]
+- [[x]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

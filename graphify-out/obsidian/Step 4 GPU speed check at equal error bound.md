@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 25"
+community: "JSON Writer"
 location: "L23"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_25
+  - community/JSON_Writer
 ---
 
 # Step 4: GPU speed check at equal error bound
@@ -35,4 +35,4 @@ Groups it belongs to:
 - [[Schnös et al. 2021 GPU accelerated voxel-based machining simulation]] - `cites` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_25
+#graphify/concept #graphify/INFERRED #community/JSON_Writer

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 8"
+community: "Community 5"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_5
 ---
 
 # Reader
@@ -262,15 +262,15 @@ class Reader {
 - [[reps_]] - `defines` [EXTRACTED]
 - [[solids_read_]] - `defines` [EXTRACTED]
 - [[stamp_]] - `defines` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 - [[unordered_map_2]] - `references` [EXTRACTED]
 - [[unordered_set]] - `references` [EXTRACTED]
 - [[usage_of_mapped_]] - `defines` [EXTRACTED]
 - [[usages_]] - `defines` [EXTRACTED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[vector_36]] - `references` [EXTRACTED]
 - [[without_context_]] - `defines` [EXTRACTED]
 - [[work_]] - `defines` [EXTRACTED]
 - [[work_limit_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Assembly Reader"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_32
 ---
 
 # harness.cpp
@@ -376,7 +376,7 @@ Recent commits:
 - [[peak_memory_bytes()]] - `contains` [EXTRACTED]
 - [[psapi]] - `imports` [EXTRACTED]
 - [[resource_1]] - `imports` [EXTRACTED]
-- [[run()_1]] - `contains` [EXTRACTED]
+- [[run()_2]] - `contains` [EXTRACTED]
 - [[run_benchmarks()]] - `contains` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
@@ -385,4 +385,4 @@ Recent commits:
 - [[version.h]] - `imports` [EXTRACTED]
 - [[windows]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_32

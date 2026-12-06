@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 43"
+community: "Community 152"
 location: "L1220"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_152
 ---
 
 # Server-sent events, not WebSockets
@@ -39,4 +39,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1280](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/Community_152

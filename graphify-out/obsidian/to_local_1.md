@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 2"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_2
 ---
 
 # to_local
@@ -25,4 +25,4 @@ in [[compile.cpp]] · [src/compile/compile.cpp:77](vscode://file/C:/Users/3agama
 - [[Context_1]] - `defines` [EXTRACTED]
 - [[plain_field()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_2

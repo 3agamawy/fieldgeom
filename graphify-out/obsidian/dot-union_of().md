@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 75"
+community: "Expected Part Data"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Expected_Part_Data
 ---
 
 # .union_of()
@@ -40,4 +40,4 @@ in [[graph.cpp]] · [src/graph/graph.cpp:183](vscode://file/C:/Users/3agamawy/fi
 - [[vector_32]] - `references` [EXTRACTED]
 - [[weaker()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

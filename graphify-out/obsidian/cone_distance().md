@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 83"
+community: "Diagnostics Test Helpers"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Diagnostics_Test_Helpers
 ---
 
 # cone_distance()
@@ -37,4 +37,4 @@ double cone_distance(const SurfaceGeom& g, const Vec3& p) {
 - [[expect_foot()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

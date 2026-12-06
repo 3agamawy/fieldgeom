@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 67"
+community: "Community 62"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_62
 ---
 
 # TEST()
@@ -72,4 +72,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[random_vec()]] - `calls` [EXTRACTED]
 - [[uniform()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_62

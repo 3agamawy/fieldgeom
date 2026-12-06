@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 20
 ---
 
 # Community 90
 
-**Members:** 24 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ACycleIsFoundAndNotFollowedForever]] - code
-- [[ASharedInputIsCheckedOnce]] - code
-- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - code
-- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - code
-- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - code
-- [[ClassesFollowTheTable]] - code
-- [[IdsGoUpAndAreNeverReused]] - code
-- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
-- [[Scalar]] - code - include/fieldgeom/graph/graph.h
-- [[Shape_17]] - code
-- [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
-- [[TEST()_23]] - code - tests/graph_test.cpp
-- [[ValidateNamesWhatCannotBeBuilt]] - code
-- [[block_with_hole()_2]] - code - tests/shape_test.cpp
-- [[box()_2]] - code - tests/graph_test.cpp
-- [[codes()_1]] - code - tests/graph_test.cpp
-- [[has()]] - code - tests/graph_test.cpp
-- [[kinds()_1]] - code - tests/graph_test.cpp
-- [[one_of_everything()]] - code - tests/shape_test.cpp
-- [[pair_3]] - code
-- [[sides()]] - code - tests/graph_test.cpp
-- [[sphere()]] - code - tests/graph_test.cpp
-- [[string_57]] - code
-- [[vector_60]] - code
+- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
+- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
+- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-report()_2]] - code - tests/part21_test.cpp
+- [[RecordingJob]] - code - tests/part21_test.cpp
+- [[all_diagnostics()]] - code - tests/spline_test.cpp
+- [[all_messages()]] - code - tests/part21_test.cpp
+- [[cancel_after_]] - code - tests/part21_test.cpp
+- [[codes()_2]] - code - tests/part21_test.cpp
+- [[dump()]] - code - tests/part21_test.cpp
+- [[first()]] - code - tests/part21_test.cpp
+- [[fractions]] - code - tests/part21_test.cpp
+- [[many_instances()]] - code - tests/part21_test.cpp
+- [[polls_]] - code - tests/part21_test.cpp
+- [[stages]] - code - tests/part21_test.cpp
+- [[string_58]] - code
+- [[string_view_31]] - code
+- [[vector_61]] - code
+- [[vector_62]] - code
+- [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,22 +43,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Expected Face Loops]]
-- 4 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 181]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[Scalar]] - degree 12, connects to 8 communities
-- [[sides()]] - degree 6, connects to 3 communities
-- [[block_with_hole()_2]] - degree 6, connects to 3 communities
-- [[one_of_everything()]] - degree 5, connects to 3 communities
-- [[TEST()_23]] - degree 19, connects to 2 communities
+- [[dot-items()]] - degree 18, connects to 12 communities
+- [[first()]] - degree 6, connects to 4 communities
+- [[all_diagnostics()]] - degree 5, connects to 4 communities
+- [[codes()_2]] - degree 6, connects to 3 communities
+- [[all_messages()]] - degree 5, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/diagnostic.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 79"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_79
 ---
 
 # Diagnostics::by_code()
@@ -30,6 +30,6 @@ std::vector<Diagnostics::CodeCount> Diagnostics::by_code() const {
 - [[CodeCount]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_79

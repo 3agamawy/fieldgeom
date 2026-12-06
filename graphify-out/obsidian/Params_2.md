@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 21"
+community: "Community 19"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_19
 ---
 
 # Params
@@ -38,7 +38,7 @@ using Params = std::array<double, 8>;
 - [[cone_foot()]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
 - [[eval()]] - `references` [EXTRACTED]
-- [[foot()]] - `references` [EXTRACTED]
+- [[foot()_1]] - `references` [EXTRACTED]
 - [[kernel_sizes()]] - `references` [EXTRACTED]
 - [[plain_value()]] - `references` [EXTRACTED]
 - [[plane_foot()]] - `references` [EXTRACTED]
@@ -47,4 +47,4 @@ using Params = std::array<double, 8>;
 - [[sphere_foot()]] - `references` [EXTRACTED]
 - [[torus_foot()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_19

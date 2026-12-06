@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 22
 ---
 
 # Expected Geometry Data
 
-**Members:** 23 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,29 +16,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
-- [[dot-close()_1]] - code - tools/gen_step_fixtures.py
-- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
-- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
-- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
-- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_2]] - code - tools/gen_step_fixtures.py
-- [[Units_1]] - code - tools/gen_step_fixtures.py
-- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
-- [[drop_context()]] - code - tools/gen_step_fixtures.py
-- [[end_patch()]] - code - tools/gen_step_fixtures.py
-- [[no_part()]] - code - tools/gen_step_fixtures.py
-- [[revolution()]] - code - tools/gen_step_fixtures.py
-- [[saved_views()]] - code - tools/gen_step_fixtures.py
-- [[single()]] - code - tools/gen_step_fixtures.py
-- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
-- [[truncate()]] - code - tools/gen_step_fixtures.py
-- [[unbalance()]] - code - tools/gen_step_fixtures.py
-- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
-- [[unknown()]] - code - tools/gen_step_fixtures.py
-- [[write_assembly()_1]] - code - tools/gen_step_fixtures.py
-- [[write_parts()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
+- [[dot-edge()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-f64()]] - code - src/brep/face_set_build.cpp
+- [[dot-first()]] - code - src/brep/face_set_build.cpp
+- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-known()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-surface()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-u32()]] - code - src/brep/face_set_build.cpp
+- [[dot-u8()]] - code - src/brep/face_set_build.cpp
+- [[dot-vec()]] - code - src/brep/face_set_build.cpp
+- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
+- [[Dump]] - code - src/brep/face_set_build.cpp
+- [[Solid_8]] - code
+- [[bytes__1]] - code - src/brep/face_set_build.cpp
+- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
+- [[hash_]] - code - src/brep/face_set_build.cpp
+- [[next_edge_]] - code - src/brep/face_set_build.cpp
+- [[next_vertex_]] - code - src/brep/face_set_build.cpp
+- [[uint8_t_5]] - code
+- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,15 +47,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 35]]
-- 11 edges to [[_COMMUNITY_Community 51]]
-- 11 edges to [[_COMMUNITY_API Tests]]
-- 7 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 62]]
+- 8 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 196]]
+- 2 edges to [[_COMMUNITY_Web Stack Licences]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
-- [[write_parts()_1]] - degree 40, connects to 5 communities
-- [[write_assembly()_1]] - degree 14, connects to 5 communities
-- [[single()]] - degree 9, connects to 3 communities
-- [[Shape_2]] - degree 8, connects to 1 community
-- [[single_unbalanced()]] - degree 8, connects to 1 community
+- [[Dump]] - degree 27, connects to 5 communities
+- [[dot-edge()_2]] - degree 12, connects to 1 community
+- [[dot-u8()]] - degree 9, connects to 1 community
+- [[dot-solid()_1]] - degree 9, connects to 1 community
+- [[dot-surface()_1]] - degree 9, connects to 1 community

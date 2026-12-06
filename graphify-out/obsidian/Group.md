@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 41"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_41
 ---
 
 # Group
@@ -34,11 +34,11 @@ tags:
 - [[Reader]] - `contains` [EXTRACTED]
 - [[component_3]] - `defines` [EXTRACTED]
 - [[int32_t_2]] - `references` [EXTRACTED]
-- [[part_8]] - `defines` [EXTRACTED]
+- [[part_7]] - `defines` [EXTRACTED]
 - [[products]] - `defines` [EXTRACTED]
 - [[reps]] - `defines` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 - [[usage_only]] - `defines` [EXTRACTED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[vector_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_41

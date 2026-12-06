@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 137
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceCheck]] - code - include/fieldgeom/feature/check.h
-- [[bound_only_1]] - code - include/fieldgeom/feature/check.h
-- [[checked]] - code - include/fieldgeom/feature/check.h
-- [[covered_1]] - code - include/fieldgeom/feature/check.h
-- [[expect_2]] - code - include/fieldgeom/feature/check.h
-- [[name_13]] - code - include/fieldgeom/feature/check.h
-- [[resolved_1]] - code - include/fieldgeom/feature/check.h
-- [[samples_2]] - code - include/fieldgeom/feature/check.h
-- [[sectors_1]] - code - include/fieldgeom/feature/check.h
-- [[sectors_shown]] - code - include/fieldgeom/feature/check.h
-- [[shown_1]] - code - include/fieldgeom/feature/check.h
-- [[unknown_2]] - code - include/fieldgeom/feature/check.h
+- [[Form]] - code - tests/spline_test.cpp
+- [[basis()]] - code - tests/spline_test.cpp
+- [[degree]] - code - tests/spline_test.cpp
+- [[knots]] - code - tests/spline_test.cpp
+- [[name_7]] - code - tests/spline_test.cpp
+- [[points_1]] - code - tests/spline_test.cpp
+- [[same_sense]] - code - tests/spline_test.cpp
+- [[size_t_2]] - code
+- [[t0]] - code - tests/spline_test.cpp
+- [[t1]] - code - tests/spline_test.cpp
+- [[uint32_t_6]] - code
+- [[weights]] - code - tests/spline_test.cpp
+- [[written]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
 
 ## Top bridge nodes
-- [[FaceCheck]] - degree 18, connects to 6 communities
+- [[basis()]] - degree 7, connects to 3 communities
+- [[Form]] - degree 13, connects to 2 communities

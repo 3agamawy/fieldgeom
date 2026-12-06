@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 18"
+community: "Community 64"
 location: "L85"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_64
 ---
 
 # Q5: CMM inspection
@@ -37,4 +37,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:85](vscode://file/C:/Users/3agamawy/fiel
 - [[Q5.4 Output for measuring machines]] - `references` [EXTRACTED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Community_64

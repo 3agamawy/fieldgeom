@@ -1,27 +1,30 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "src/step/schema.h"
 type: "code"
-community: "Community 125"
-location: "L65"
+community: "Community 11"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_11
 ---
 
-# unknown
+# Unknown
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:65)
+in [[schema.h]] · [src/step/schema.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:39)
 
 ```cpp
-  std::uint32_t unknown = 0;
+  Unsupported,  // geometry that is not read
+  Ignored,      // not geometry: presentation, annotation, administration, property values
+  Unknown       // not in the table at all
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally]] - `defines` [EXTRACTED]
+- [[Role]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_11

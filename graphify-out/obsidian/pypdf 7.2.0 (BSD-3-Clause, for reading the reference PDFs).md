@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 43"
+community: "Community 153"
 location: "L52"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_153
 ---
 
 # pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs)
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:53](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[A project-local .venv holding pypdf, ignored by git]] - `references` [INFERRED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_43
+#graphify/concept #graphify/EXTRACTED #community/Community_153

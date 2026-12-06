@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/version.h"
 type: "code"
-community: "Assembly Reader"
+community: "Community 32"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_32
 ---
 
 # patch_version
@@ -24,4 +24,4 @@ in [[version.h]] · [include/fieldgeom/version.h:11](vscode://file/C:/Users/3aga
 ## Connections
 - [[Version]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_32

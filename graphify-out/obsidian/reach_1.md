@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "B-rep Topology Types"
-location: "L34"
+community: "Community 128"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_128
 ---
 
 # reach
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:34)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:106)
 
 ```cpp
-  std::uint32_t face = 0;  // index into Data::faces
-  double reach = 0.0;      // a lower bound of the distance to the face's box
+  double flip = 1.0;   // -1: the solid is written inside out
+  double slack = 0.0;  // added to both ends of every distance: tolerance and frame rounding
+  double reach = 0.0;  // the largest coordinate of the solid, for that rounding
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_128

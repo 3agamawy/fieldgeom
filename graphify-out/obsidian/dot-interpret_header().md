@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 34"
+community: "Community 26"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_26
 ---
 
 # .interpret_header()
@@ -28,4 +28,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:219](vscode://file/C:/Users/3agamawy/f
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_26

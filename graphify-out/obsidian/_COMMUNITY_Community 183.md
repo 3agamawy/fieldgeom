@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 183
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Fault]] - code - tests/spline_test.cpp
-- [[at_1]] - code - tests/spline_test.cpp
-- [[code_3]] - code - tests/spline_test.cpp
-- [[name_17]] - code - tests/spline_test.cpp
-- [[written_1]] - code - tests/spline_test.cpp
+- [[Foot]] - code - include/fieldgeom/brep/kernel.h
+- [[apex]] - code - include/fieldgeom/brep/kernel.h
+- [[distance_2]] - code - include/fieldgeom/brep/kernel.h
+- [[normal]] - code - include/fieldgeom/brep/kernel.h
+- [[point]] - code - include/fieldgeom/brep/kernel.h
+- [[side]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[Fault]] - degree 6, connects to 2 communities
+- [[Foot]] - degree 8, connects to 3 communities

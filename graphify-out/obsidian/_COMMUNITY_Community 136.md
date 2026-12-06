@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 136
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Edge]] - code - include/fieldgeom/brep/model.h
-- [[Found]] - code - tests/spline_test.cpp
-- [[curve_1]] - code - include/fieldgeom/brep/model.h
-- [[curve_2]] - code - tests/spline_test.cpp
-- [[edge_3]] - code - tests/spline_test.cpp
-- [[model_4]] - code - tests/spline_test.cpp
-- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
-- [[source_5]] - code - include/fieldgeom/brep/model.h
-- [[t0_1]] - code - include/fieldgeom/brep/model.h
-- [[t1_1]] - code - include/fieldgeom/brep/model.h
-- [[v0]] - code - include/fieldgeom/brep/model.h
-- [[v1]] - code - include/fieldgeom/brep/model.h
+- [[XGeo]] - code - tests/reader_test.cpp
+- [[XOcc]] - code - tests/reader_test.cpp
+- [[array_1]] - code
+- [[frame]] - code - tests/reader_test.cpp
+- [[id_5]] - code - tests/reader_test.cpp
+- [[kind_6]] - code - tests/reader_test.cpp
+- [[o]] - code - tests/reader_test.cpp
+- [[params_1]] - code - tests/reader_test.cpp
+- [[part_2]] - code - tests/reader_test.cpp
+- [[path_4]] - code - tests/reader_test.cpp
+- [[x_1]] - code - tests/reader_test.cpp
+- [[y]] - code - tests/reader_test.cpp
+- [[z]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +36,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 113]]
 
 ## Top bridge nodes
-- [[Edge]] - degree 17, connects to 8 communities
-- [[Found]] - degree 8, connects to 4 communities
+- [[XGeo]] - degree 13, connects to 4 communities
+- [[XOcc]] - degree 6, connects to 2 communities

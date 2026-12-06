@@ -1,27 +1,28 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 141"
-location: "L97"
+community: "Community 192"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_192
 ---
 
-# surface
+# Surface
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:97)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:42)
 
 ```cpp
-  const char* surface = "";
+  None,      // not found: the value spans both signs
+  Surface,   // the point is on the surface within the bound, so no sign is needed
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[SignBy]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_192

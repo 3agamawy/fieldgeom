@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 2"
+community: "Assembly Representation Mapping"
 location: "L655"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Assembly_Representation_Mapping
 ---
 
 # The witness check: a bound becomes a certified distance when the siblings are tested at the closest point
@@ -72,4 +72,4 @@ Groups it belongs to:
 - [[The witness check moves into P2]] - `references` [INFERRED]
 - [[What a result from a face set promises certified, with rounding, in-trim and tolerance terms]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping

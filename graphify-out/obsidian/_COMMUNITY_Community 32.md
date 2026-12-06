@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 33
 ---
 
 # Community 32
 
-**Members:** 41 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,47 +14,39 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A 2011 paper on GPU minimum distance and clearance queries (no open copy found)]] - paper - docs/refs/MISSING.md
-- [[A design made in Q1 cannot be exported as STEP]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Added by Claude (first pass)]] - concept - docs/refs/READING_LIST.md
-- [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - concept - docs/OPEN_QUESTIONS.md
-- [[D2 four reference papers are still missing; none blocks a decision in Phase 1 or 2]] - concept - docs/OPEN_QUESTIONS.md
-- [[D3 the review of libfive and nTop is still owed before M7]] - concept - docs/OPEN_QUESTIONS.md
-- [[Dekkers et al. 2004 CSG with soft blending using Lipschitz-based implicit surfaces (not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[Download rules open sources only, no paywall bypass, no shadow libraries]] - rationale - docs/PROJECT_BRIEF.md
-- [[Farjana, Han 2018 Persistent Identification of Topological Entities in CAD (not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[Four reference documents are still missing on 2026-12-04; none blocks a Phase 1 or Phase 2 decision]] - concept - docs/refs/MISSING.md
-- [[Hook M7 feature history as a view, sketch profiles, blends, mass properties, meshing, names for split faces]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Ju et al. 2002 Dual Contouring of Hermite Data]] - paper - docs/refs/READING_LIST.md
-- [[Keeter 2018 Implicit kernels for solid modeling (libfive talk slides)]] - paper - docs/refs/READING_LIST.md
-- [[Kobbelt et al. 2001 Feature Sensitive Surface Extraction from Volume Data]] - paper - docs/refs/READING_LIST.md
-- [[Kurfess et al. Converting Multi-Axis Machine Tools into Subtractive 3D Printers (slide deck, not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[Local edits of imported geometry are not available]] - concept - docs/PRODUCT_ROADMAP.md
-- [[M7 CAD modeling layer]] - concept - docs/PROJECT_BRIEF.md
-- [[Mesh extraction dual contouring over boundary cells, with a patch id on every triangle]] - concept - docs/ARCHITECTURE.md
-- [[Never copy text or figures from a paper into code or docs]] - rationale - docs/PROJECT_BRIEF.md
-- [[Not given yet a stable face name across re-imports, and names for the pieces of a split face]] - concept - docs/ARCHITECTURE.md
-- [[Not obtained yet four documents]] - concept - research/references/README.md
-- [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - concept - docs/PROJECT_BRIEF.md
-- [[Q1.1 Feature tree]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q1.4 Assemblies parts placed by transforms, then by mates]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q1.5 Imported parts as a base feature]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q1 CAD application]] - concept - docs/PROJECT_BRIEF.md
-- [[Q4.1 Views and sections]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.2 Dimensions and annotations]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.3 Drawing output (DXF and PDF)]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4 drawings and 2D import]] - concept - docs/PROJECT_BRIEF.md
-- [[Reading-list rules own words only, the sign convention of each paper, read status, phase it matters for]] - rationale - docs/refs/READING_LIST.md
-- [[Reference documents and reading rules (brief section 11)]] - concept - docs/PROJECT_BRIEF.md
-- [[Repository layout]] - concept - README.md
-- [[The PDF files stay on the project's computer and git ignores them]] - rationale - research/references/README.md
-- [[Three of the four are free to read and refuse only automated clients; Dekkers is paywalled]] - concept - docs/refs/MISSING.md
-- [[U12 naming of faces that an edit splits or merges is done in M7]] - rationale - docs/DECISIONS.md
-- [[Van Hook 1986 Real-time shaded NC milling display (not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - concept - docs/refs/READING_LIST.md
-- [[referencesREADME]] - document - research/references/README.md
-- [[refsMISSING]] - paper - docs/refs/MISSING.md
+- [[CMakeLists.txt]] - document - CMakeLists.txt
+- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - rationale - CMakeLists.txt
+- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
+- [[Smoke]] - code
+- [[TEST()_11]] - code - tests/smoke_test.cpp
+- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
+- [[The bench folder comes before the tests, because the harness has unit tests of its own]] - concept - CMakeLists.txt
+- [[The executable fg, from main.cpp, linked to the command library]] - concept - apps/CMakeLists.txt
+- [[Version]] - code - include/fieldgeom/version.h
+- [[VersionMatchesBuild]] - code
+- [[appsCMakeLists.txt]] - document - apps/CMakeLists.txt
+- [[brepmodel.cpp]] - code - src/brep/model.cpp
+- [[charconv]] - concept
+- [[fcntl]] - concept
+- [[fgmain.cpp]] - code - apps/fg/main.cpp
+- [[harness.cpp]] - code - bench/harness.cpp
+- [[importer.cpp]] - code - src/io/importer.cpp
+- [[io]] - concept
+- [[job.cpp]] - code - src/core/job.cpp
+- [[json_value.cpp]] - code - src/core/json_value.cpp
+- [[main()_2]] - code - apps/fg/main.cpp
+- [[major_version]] - code - include/fieldgeom/version.h
+- [[minor_version]] - code - include/fieldgeom/version.h
+- [[patch_version]] - code - include/fieldgeom/version.h
+- [[psapi]] - concept
+- [[resource_1]] - concept
+- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
+- [[version()]] - code - src/version.cpp
+- [[version.cpp]] - code - src/version.cpp
+- [[version.h]] - code - include/fieldgeom/version.h
+- [[version_string()]] - code - src/version.cpp
+- [[windows]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,23 +56,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 17]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 7 edges to [[_COMMUNITY_Community 25]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 13 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 9 edges to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 159]]
+- 4 edges to [[_COMMUNITY_Community 139]]
+- 4 edges to [[_COMMUNITY_Community 102]]
+- 4 edges to [[_COMMUNITY_Community 190]]
+- 4 edges to [[_COMMUNITY_Exchange-File Records]]
+- 3 edges to [[_COMMUNITY_Community 167]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Web Stack Licences]]
+- 2 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 202]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[Repository layout]] - degree 6, connects to 5 communities
-- [[M7 CAD modeling layer]] - degree 19, connects to 4 communities
-- [[Reference documents and reading rules (brief section 11)]] - degree 20, connects to 3 communities
-- [[Q4 drawings and 2D import]] - degree 6, connects to 3 communities
-- [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - degree 5, connects to 3 communities
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 16 communities
+- [[harness.cpp]] - degree 30, connects to 10 communities
+- [[charconv]] - degree 9, connects to 7 communities
+- [[fgmain.cpp]] - degree 11, connects to 5 communities
+- [[json_value.cpp]] - degree 7, connects to 5 communities

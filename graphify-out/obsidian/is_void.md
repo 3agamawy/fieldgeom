@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 11"
-location: "L139"
+community: "Community 130"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_130
 ---
 
 # is_void
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:139)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:67)
 
 ```cpp
-  bool closed = false;   // set by the topology check
-  bool is_void = false;  // bounds a cavity inside the solid
+  bool is_void, closed;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shell]] - `defines` [EXTRACTED]
+- [[XShell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_130

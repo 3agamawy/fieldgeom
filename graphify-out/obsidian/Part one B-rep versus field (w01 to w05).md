@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/index.html"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 6"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # Part one: B-rep versus field (w01 to w05)
@@ -51,4 +51,4 @@ window.addEventListener('message',e=>{const d=e.data;if(!d||typeof d.fgH!=='numb
 - [[interactivesw04-bvh.html]] - `references` [EXTRACTED]
 - [[interactivesw05-plate-3d.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_6

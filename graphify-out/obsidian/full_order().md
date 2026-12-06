@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 118"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_118
 ---
 
 # full_order()
@@ -39,4 +39,4 @@ def full_order(entities, name, seen=None):
 - [[express_attrs.py]] - `contains` [EXTRACTED]
 - [[full_order()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_118

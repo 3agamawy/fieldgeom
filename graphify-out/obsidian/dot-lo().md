@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 31"
+community: "Brief, Phases and Plan"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_31
+  - community/Brief_Phases_and_Plan
 ---
 
 # .lo()
@@ -36,14 +36,14 @@ tags:
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[expect_nearest()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
-- [[foot()_1]] - `calls` [INFERRED]
+- [[foot()]] - `calls` [INFERRED]
 - [[hit_face()]] - `calls` [INFERRED]
 - [[hull()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
-- [[make_stretch()_1]] - `calls` [INFERRED]
+- [[make_stretch()]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
@@ -61,4 +61,4 @@ tags:
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_31
+#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

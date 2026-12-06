@@ -14,34 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - code
-- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - code
-- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - code
-- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - code
-- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - code
-- [[ALineEdgeIsItsTwoEnds]] - code
-- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - code
-- [[ASplineEdgeStaysWithinTheChordTolerance]] - code
-- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - code
-- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - code
-- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - code
-- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - code
-- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - code
-- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
-- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
-- [[IncludesASplineEdgeThatLeavesTheBox]] - code
-- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
-- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
-- [[Polyline]] - code
-- [[Spline]] - code
-- [[SplineReader]] - code
-- [[TEST()_13]] - code - tests/spline_test.cpp
-- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
-- [[by_definition()]] - code - tests/spline_test.cpp
-- [[high()]] - code - tests/spline_test.cpp
-- [[low()]] - code - tests/spline_test.cpp
-- [[one_edge()]] - code - tests/spline_test.cpp
-- [[one_spline_edge()]] - code - tests/spline_test.cpp
+- [[AdjacentTo]] - code - include/fieldgeom/graph/feature.h
+- [[Axis_2]] - code - include/fieldgeom/graph/feature.h
+- [[DatumKind]] - code - include/fieldgeom/graph/feature.h
+- [[DependsOn]] - code - include/fieldgeom/graph/feature.h
+- [[Expect]] - code - include/fieldgeom/graph/feature.h
+- [[Found_2]] - code
+- [[Frame_6]] - code - include/fieldgeom/graph/feature.h
+- [[None_3]] - code - include/fieldgeom/graph/feature.h
+- [[Owns]] - code - include/fieldgeom/graph/feature.h
+- [[PatternOf]] - code - include/fieldgeom/graph/feature.h
+- [[Plane_3]] - code - include/fieldgeom/graph/feature.h
+- [[Point_6]] - code - include/fieldgeom/graph/feature.h
+- [[RelationKind]] - code - include/fieldgeom/graph/feature.h
+- [[Ring_1]] - code - include/fieldgeom/graph/feature.h
+- [[Some]] - code - include/fieldgeom/graph/feature.h
+- [[datum_arg_count()]] - code - src/graph/feature.cpp
+- [[datum_name()]] - code - src/graph/feature.cpp
+- [[error()_1]] - code - src/graph/feature.cpp
+- [[expect_name()]] - code - src/graph/feature.cpp
+- [[expect_of()]] - code - src/graph/feature.cpp
+- [[found_name()]] - code - src/graph/feature.cpp
+- [[kind_rule()]] - code - src/graph/feature.cpp
+- [[relation_name()]] - code - src/graph/feature.cpp
+- [[string_41]] - code
+- [[string_view_26]] - code
+- [[uint64_t_22]] - code
+- [[validate()]] - code - src/graph/feature.cpp
+- [[vector_42]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,20 +51,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 77]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 9 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 42, connects to 7 communities
-- [[by_definition()]] - degree 7, connects to 4 communities
-- [[one_edge()]] - degree 5, connects to 3 communities
-- [[one_spline_edge()]] - degree 5, connects to 3 communities
-- [[high()]] - degree 4, connects to 2 communities
+- [[validate()]] - degree 13, connects to 6 communities
+- [[Expect]] - degree 9, connects to 4 communities
+- [[datum_name()]] - degree 6, connects to 3 communities
+- [[relation_name()]] - degree 6, connects to 3 communities
+- [[DatumKind]] - degree 8, connects to 2 communities

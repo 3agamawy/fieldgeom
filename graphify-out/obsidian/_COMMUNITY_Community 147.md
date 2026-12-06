@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 11
 ---
 
 # Community 147
 
-**Members:** 20 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_3]] - code - include/fieldgeom/compile/program.h
-- [[Capsule]] - code - include/fieldgeom/compile/program.h
-- [[Cone]] - code - include/fieldgeom/compile/program.h
-- [[Cylinder]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_3]] - code - include/fieldgeom/compile/program.h
-- [[Leaf]] - code - include/fieldgeom/compile/program.h
-- [[LeafKind]] - code - include/fieldgeom/compile/program.h
-- [[Plane_1]] - code - include/fieldgeom/compile/program.h
-- [[Revolve]] - code - include/fieldgeom/compile/program.h
-- [[Sphere]] - code - include/fieldgeom/compile/program.h
-- [[Sweep_1]] - code - include/fieldgeom/compile/program.h
-- [[Torus]] - code - include/fieldgeom/compile/program.h
-- [[bounds]] - code - include/fieldgeom/compile/program.h
-- [[instance_1]] - code - include/fieldgeom/compile/program.h
-- [[is_primitive()_1]] - code - src/feature/check.cpp
-- [[kind_7]] - code - include/fieldgeom/compile/program.h
-- [[params_1]] - code - include/fieldgeom/compile/program.h
-- [[place]] - code - include/fieldgeom/compile/program.h
-- [[resource]] - code - include/fieldgeom/compile/program.h
-- [[source_8]] - code - include/fieldgeom/compile/program.h
+- [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - concept - docs/ARCHITECTURE.md
+- [[Features_3]] - code
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - rationale - docs/DECISIONS.md
+- [[Part 2b is done a shape can be written as a file without STEP; fg probe and fg view take a shape file]] - concept - docs/TASKS.md
+- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - concept - docs/specs/P2.md
+- [[Part 2b fields without STEP, the shape file; 321 of 321 tests pass on both compilers]] - concept - docs/reports/P2.md
+- [[Serialization one canonical JSON document that always produces the same bytes]] - concept - docs/ARCHITECTURE.md
+- [[Shape]] - code - include/fieldgeom/graph/shape.h
+- [[features_4]] - code - include/fieldgeom/graph/shape.h
+- [[graph_2]] - code - include/fieldgeom/graph/shape.h
+- [[root_3]] - code - include/fieldgeom/graph/shape.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,17 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 125]]
-- 3 edges to [[_COMMUNITY_Expected Face Loops]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[Leaf]] - degree 15, connects to 7 communities
-- [[LeafKind]] - degree 17, connects to 3 communities
-- [[is_primitive()_1]] - degree 4, connects to 2 communities
+- [[Shape]] - degree 9, connects to 2 communities
+- [[Serialization one canonical JSON document that always produces the same bytes]] - degree 6, connects to 2 communities
+- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - degree 4, connects to 1 community
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - degree 3, connects to 1 community

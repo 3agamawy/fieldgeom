@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 120"
+community: "Community 123"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_123
 ---
 
 # near
@@ -25,4 +25,4 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:44](vscode://file/C:/Users/3agamaw
 - [[Scratch_2]] - `defines` [EXTRACTED]
 - [[TEST()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_123

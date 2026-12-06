@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Geometry Reader"
+community: "Community 18"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_18
 ---
 
 # Component
@@ -34,11 +34,11 @@ struct Component {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[children]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[int32_t_1]] - `references` [EXTRACTED]
-- [[name_19]] - `defines` [EXTRACTED]
-- [[part_7]] - `defines` [EXTRACTED]
-- [[source_9]] - `defines` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[int32_t]] - `references` [EXTRACTED]
+- [[name_14]] - `defines` [EXTRACTED]
+- [[part_5]] - `defines` [EXTRACTED]
+- [[source_2]] - `defines` [EXTRACTED]
+- [[string_22]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_18

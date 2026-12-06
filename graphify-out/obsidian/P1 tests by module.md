@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "Community 40"
+community: "B-rep Topology Types"
 location: "L48"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_40
+  - community/B-rep_Topology_Types
 ---
 
 # P1 tests by module
@@ -47,4 +47,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:48](vscode://file/C:/Users/3agamawy/fi
 - [[report_test.cpp]] - `implements` [INFERRED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_40
+#graphify/concept #graphify/INFERRED #community/B-rep_Topology_Types

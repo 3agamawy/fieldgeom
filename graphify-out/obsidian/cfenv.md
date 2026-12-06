@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Diagnostic Severity"
+community: "Community 58"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_58
 ---
 
 # cfenv
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/concept #graphify/EXTRACTED #community/Community_58

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 54
+members: 70
 ---
 
 # Community 2
 
-**Members:** 54 nodes
+**Members:** 70 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,60 +14,76 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A box farther away than the closest face found so far is skipped, and the answer equals measuring every face]] - rationale - docs/interactives/w04-bvh.html
-- [[Around it the facade grows to import, compile, evaluate; Python bindings; fg probe]] - concept - docs/specs/P2.md
-- [[Assemblies a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only]] - concept - docs/ARCHITECTURE.md
-- [[CertifyExact a failed check escalates to a branch-and-bound closest-point search]] - concept - docs/ARCHITECTURE.md
-- [[Checks at import every edge used twice, Euler characteristic, outward normals]] - concept - docs/ARCHITECTURE.md
-- [[Closed-form foot points on plane, sphere, cylinder, cone and torus]] - concept - docs/ARCHITECTURE.md
-- [[Closest point on an edge curve line and circle in closed form, ellipse by an interval-isolated quartic]] - concept - docs/ARCHITECTURE.md
-- [[Distance to one trimmed face the interior term (foot points) and the boundary term (edges)]] - concept - docs/ARCHITECTURE.md
-- [[Every answer names the STEP face that produced it]] - concept - docs/interactives/w03-face-set.html
-- [[F16 the Python bindings (P2 criterion 19) are not built in step 2]] - rationale - docs/DECISIONS.md
-- [[Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box]] - concept - docs/ARCHITECTURE.md
-- [[Faces grouped into nested boxes, split at the median along the longer side, at most four faces per box]] - concept - docs/interactives/w04-bvh.html
-- [[Five independent references Boolean twin, closed forms, brute force, slow in-trim, ray parity]] - rationale - docs/specs/P2.md
-- [[Imported geometry B-rep face-set leaf with a face BVH and exact closest point on trimmed analytic faces]] - concept - docs/PROJECT_BRIEF.md
-- [[In-trim test is a surface point inside the face Three-valued, decided along the surface's coordinate curves]] - concept - docs/ARCHITECTURE.md
-- [[MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves)]] - concept - docs/ARCHITECTURE.md
-- [[N10 the sign of an imported solid comes from the nearest face, edge or vertex; ray parity is the fallback]] - rationale - docs/DECISIONS.md
-- [[N9 an imported solid is one leaf whose value is the exact distance to its trimmed faces]] - rationale - docs/DECISIONS.md
-- [[Not in P2 spatial cache, GPU, display, B-spline evaluation, sweeps]] - concept - docs/specs/P2.md
-- [[P2 criteria 1 to 6 (foundation) intervals enclose, kernels, lower bound, declared classes, Booleans and offsets, witness check]] - concept - docs/specs/P2.md
-- [[P2 criteria 13 and 14 special positions, and the fallback]] - concept - docs/specs/P2.md
-- [[P2 criteria 20 and 21 determinism, and a clean build on both compilers]] - concept - docs/specs/P2.md
-- [[P2 criteria 8 and 9 distance against closed forms and against brute force]] - concept - docs/specs/P2.md
-- [[P2 criterion 10 the largest error bound on the test models is at most 1 nm (a target until measured)]] - concept - docs/specs/P2.md
-- [[P2 criterion 11 the in-trim test against the slow method]] - concept - docs/specs/P2.md
-- [[P2 criterion 12 face and instance identity equals the brute-force nearest face]] - concept - docs/specs/P2.md
-- [[P2 criterion 16 bound-only faces never give a confident wrong answer]] - concept - docs/specs/P2.md
-- [[P2 criterion 17 the hierarchy changes nothing, bit for bit]] - concept - docs/specs/P2.md
-- [[P2 criterion 18 assemblies, with contacts reported as bound-only]] - concept - docs/specs/P2.md
-- [[P2 criterion 19 Python equals C++ bit for bit]] - concept - docs/specs/P2.md
-- [[P2 criterion 7 the sign equals the Boolean twin's at 100,000 points per model]] - concept - docs/specs/P2.md
-- [[P2 pass criteria (22 checks)]] - concept - docs/specs/P2.md
-- [[P2 B-rep to field, CPU float64 reference]] - concept - docs/PROJECT_BRIEF.md
-- [[Part 2a criteria 1 to 18 and 20 to 22 pass; 306 of 306 tests on each compiler at the full tier]] - concept - docs/reports/P2.md
-- [[Robust sign strategy for imported solids (pseudo-normals, winding numbers, or both)]] - concept - docs/PROJECT_BRIEF.md
-- [[Rule 3 references are independent, never the same code path]] - rationale - docs/specs/TEST_PLAN.md
-- [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - concept - docs/ARCHITECTURE.md
-- [[Slimmed P2 criteria 1 to 18 and 22, no Python bindings]] - concept - docs/COST_PLAN.md
-- [[Step 2 P2 slimmed, with slices (fg probe)]] - concept - docs/COST_PLAN.md
-- [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - rationale - docs/ARCHITECTURE.md
-- [[The face-set leaf is built in ten steps, each with its tests first]] - concept - docs/specs/P2.md
-- [[The outward normal at the closest point decides inside or outside; at a corner the two faces' normals are added]] - concept - docs/interactives/w03-face-set.html
-- [[The probe measures its distance to all five faces (four planes, one cylinder) and the smallest wins]] - concept - docs/interactives/w03-face-set.html
-- [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - concept - docs/ARCHITECTURE.md
-- [[What a result from a face set promises certified, with rounding, in-trim and tolerance terms]] - concept - docs/ARCHITECTURE.md
-- [[What the tests must show before the face set is relied on (section 4.11)]] - concept - docs/ARCHITECTURE.md
-- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - concept - README.md
-- [[Why small errors in the in-trim test are harmless delta is added to the error bound]] - rationale - docs/ARCHITECTURE.md
-- [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - concept - docs/COST_PLAN.md
-- [[imgbvh.png]] - image - docs/interactives/img/bvh.png
-- [[imgface-set.png]] - image - docs/interactives/img/face-set.png
-- [[interactivesw03-face-set.html]] - document - docs/interactives/w03-face-set.html
-- [[interactivesw04-bvh.html]] - document - docs/interactives/w04-bvh.html
-- [[specsP2]] - document - docs/specs/P2.md
+- [[dot-IVec3()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-Lowering()]] - code - src/compile/compile.cpp
+- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-contains()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-emit()]] - code - src/compile/compile.cpp
+- [[dot-error()]] - code - src/compile/compile.cpp
+- [[dot-everything()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-face_set()]] - code - src/compile/compile.cpp
+- [[dot-instance_of()]] - code - src/compile/compile.cpp
+- [[dot-is_finite()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-lower()]] - code - src/compile/compile.cpp
+- [[dot-negate()]] - code - src/compile/compile.cpp
+- [[dot-primitive()]] - code - src/compile/compile.cpp
+- [[dot-push()_1]] - code - src/compile/compile.cpp
+- [[dot-sizes()]] - code - src/compile/compile.cpp
+- [[dot-transform_of()]] - code - src/compile/compile.cpp
+- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-world_box()]] - code - src/compile/compile.cpp
+- [[Box3]] - code - include/fieldgeom/core/ivec.h
+- [[Context_1]] - code - src/compile/compile.cpp
+- [[IAffine]] - code - include/fieldgeom/core/ivec.h
+- [[Kind_8]] - code
+- [[LeafRange]] - code - include/fieldgeom/compile/program.h
+- [[Lowering]] - code - src/compile/compile.cpp
+- [[Node_7]] - code
+- [[Placement_3]] - code
+- [[Resources]] - code - include/fieldgeom/compile/program.h
+- [[Shape_8]] - code
+- [[Size]] - code - src/compile/compile.cpp
+- [[Slot]] - code - src/compile/compile.cpp
+- [[at_2]] - code - src/compile/compile.cpp
+- [[box_5]] - code - src/compile/compile.cpp
+- [[box_distance()]] - code - src/brep/face_set.cpp
+- [[c_1]] - code - include/fieldgeom/core/ivec.h
+- [[compile.cpp]] - code - src/compile/compile.cpp
+- [[describe()_2]] - code - src/compile/compile.cpp
+- [[edge_box()]] - code - src/brep/face_set_build.cpp
+- [[face_box()]] - code - src/brep/face_set_build.cpp
+- [[finish_placement()]] - code - src/compile/compile.cpp
+- [[grown()]] - code - src/brep/face_set_build.cpp
+- [[hi_2]] - code - include/fieldgeom/core/ivec.h
+- [[identity_1]] - code - src/compile/compile.cpp
+- [[inflate()]] - code - include/fieldgeom/core/ivec.h
+- [[intersection()]] - code - src/compile/compile.cpp
+- [[is_primitive()]] - code - src/compile/compile.cpp
+- [[leaf_eval()]] - code - src/compile/compile.cpp
+- [[leaf_range()]] - code - src/compile/compile.cpp
+- [[lo_2]] - code - include/fieldgeom/core/ivec.h
+- [[lower_ok_1]] - code - include/fieldgeom/compile/program.h
+- [[m]] - code - include/fieldgeom/core/ivec.h
+- [[name_17]] - code - src/compile/compile.cpp
+- [[number()_1]] - code - src/compile/compile.cpp
+- [[path_7]] - code - src/compile/compile.cpp
+- [[scale]] - code - src/compile/compile.cpp
+- [[shape_of()]] - code - src/compile/compile.cpp
+- [[sizes_of()]] - code - src/compile/compile.cpp
+- [[string_25]] - code
+- [[string_view_14]] - code
+- [[then()]] - code - include/fieldgeom/core/ivec.h
+- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
+- [[to_local_1]] - code - src/compile/compile.cpp
+- [[to_own()]] - code - src/compile/compile.cpp
+- [[to_world()]] - code - src/compile/compile.cpp
+- [[uint32_t_19]] - code
+- [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
+- [[value_8]] - code - include/fieldgeom/compile/program.h
+- [[vector_25]] - code
+- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
+- [[zero_ok]] - code - src/compile/compile.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,29 +93,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 0]]
-- 15 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Explainer Pages]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 121]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_View Page Builder]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 15 edges to [[_COMMUNITY_Community 19]]
+- 14 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 8 edges to [[_COMMUNITY_Community 115]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 5 edges to [[_COMMUNITY_Community 84]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_API Tests]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 2 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Web Stack Licences]]
+- 2 edges to [[_COMMUNITY_Community 151]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[P2 B-rep to field, CPU float64 reference]] - degree 19, connects to 9 communities
-- [[specsP2]] - degree 16, connects to 6 communities
-- [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - degree 19, connects to 5 communities
-- [[Imported geometry B-rep face-set leaf with a face BVH and exact closest point on trimmed analytic faces]] - degree 11, connects to 5 communities
-- [[P2 pass criteria (22 checks)]] - degree 19, connects to 4 communities
+- [[Box3]] - degree 35, connects to 19 communities
+- [[face_box()]] - degree 11, connects to 7 communities
+- [[compile.cpp]] - degree 23, connects to 5 communities
+- [[leaf_eval()]] - degree 13, connects to 5 communities
+- [[inflate()]] - degree 8, connects to 5 communities

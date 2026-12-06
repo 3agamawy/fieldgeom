@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostics Counts"
+community: "View Page Builder"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/View_Page_Builder
 ---
 
 # uint32_t
@@ -17,12 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-remember()]] - `references` [EXTRACTED]
-- [[Group]] - `references` [EXTRACTED]
-- [[Mapped]] - `references` [EXTRACTED]
-- [[Reader]] - `references` [EXTRACTED]
-- [[RepInfo]] - `references` [EXTRACTED]
-- [[Usage]] - `references` [EXTRACTED]
-- [[built_]] - `references` [EXTRACTED]
+- [[dot-fail()_1]] - `references` [EXTRACTED]
+- [[dot-small()]] - `references` [EXTRACTED]
+- [[Reader_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

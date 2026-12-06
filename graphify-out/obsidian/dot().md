@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 26"
+community: "Community 24"
 location: "L64"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/Community_24
 ---
 
 # dot()
@@ -31,4 +31,4 @@ inline Interval dot(const IVec3& a, const IVec3& b) { return a.x * b.x + a.y * b
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[to_frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/Community_24

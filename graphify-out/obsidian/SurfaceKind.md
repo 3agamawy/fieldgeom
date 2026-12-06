@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 97"
+community: "Expected Edge Data"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Expected_Edge_Data
 ---
 
 # SurfaceKind
@@ -33,20 +33,20 @@ enum class SurfaceKind : std::uint8_t {
 
 ## Connections
 - [[BSpline_1]] - `case_of` [EXTRACTED]
-- [[Cone_2]] - `case_of` [EXTRACTED]
-- [[Cylinder_2]] - `case_of` [EXTRACTED]
+- [[Cone]] - `case_of` [EXTRACTED]
+- [[Cylinder]] - `case_of` [EXTRACTED]
 - [[Extrusion]] - `case_of` [EXTRACTED]
-- [[Plane_4]] - `case_of` [EXTRACTED]
+- [[Plane]] - `case_of` [EXTRACTED]
 - [[Readerplaceholder_surface()]] - `references` [EXTRACTED]
 - [[Revolution]] - `case_of` [EXTRACTED]
-- [[Sphere_2]] - `case_of` [EXTRACTED]
+- [[Sphere]] - `case_of` [EXTRACTED]
 - [[Surface]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[Torus_2]] - `case_of` [EXTRACTED]
-- [[Unsupported_4]] - `case_of` [EXTRACTED]
+- [[Torus]] - `case_of` [EXTRACTED]
+- [[Unsupported_1]] - `case_of` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[is_exact()_1]] - `references` [EXTRACTED]
+- [[is_exact()]] - `references` [EXTRACTED]
 - [[random_surface()]] - `references` [EXTRACTED]
-- [[to_string()_5]] - `references` [EXTRACTED]
+- [[to_string()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

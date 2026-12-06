@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-TestImporter()]] - code - tests/api_test.cpp
-- [[dot-info()_2]] - code - tests/api_test.cpp
-- [[Seen]] - code - tests/api_test.cpp
-- [[TestImporter]] - code - tests/api_test.cpp
-- [[atomic]] - code
-- [[cancelled]] - code - tests/api_test.cpp
-- [[finished]] - code - tests/api_test.cpp
-- [[ioImporter]] - code
-- [[promise]] - code
-- [[seen_]] - code - tests/api_test.cpp
-- [[shared_ptr_2]] - code
-- [[started]] - code - tests/api_test.cpp
+- [[dot-all()]] - code - bench/harness.h
+- [[dot-metrics()]] - code - bench/harness.h
+- [[Benchmark]] - code - bench/harness.h
+- [[Registry]] - code - bench/harness.h
+- [[benchmarks_]] - code - bench/harness.h
+- [[body]] - code - bench/harness.h
+- [[function_1]] - code
+- [[is_selected()]] - code - bench/harness.cpp
+- [[name_8]] - code - bench/harness.h
+- [[run()_2]] - code - bench/harness.cpp
+- [[run_benchmarks()]] - code - bench/harness.cpp
+- [[vector_14]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +35,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 6 edges to [[_COMMUNITY_Community 131]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 146]]
+- 3 edges to [[_COMMUNITY_Community 159]]
+- 2 edges to [[_COMMUNITY_Community 168]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 167]]
 
 ## Top bridge nodes
-- [[TestImporter]] - degree 9, connects to 2 communities
-- [[Seen]] - degree 8, connects to 1 community
-- [[dot-info()_2]] - degree 2, connects to 1 community
+- [[run_benchmarks()]] - degree 13, connects to 6 communities
+- [[run()_2]] - degree 8, connects to 3 communities
+- [[Registry]] - degree 8, connects to 2 communities
+- [[Benchmark]] - degree 8, connects to 2 communities
+- [[vector_14]] - degree 5, connects to 2 communities

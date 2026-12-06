@@ -1,11 +1,11 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 191
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-ends()]] - code - tools/gen_step_fixtures.py
-- [[Start and end vertex of one use of an edge.]] - rationale - tools/gen_step_fixtures.py
+- [[Answer]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[Outcome]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[Q Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[Source Nodes]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +26,3 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_191
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-
-## Top bridge nodes
-- [[dot-ends()]] - degree 2, connects to 1 community

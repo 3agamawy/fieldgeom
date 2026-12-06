@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 119"
-location: "L83"
+community: "Community 5"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_5
 ---
 
 # stated
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:83)
+in [[reader_impl.h]] · [src/step/reader_impl.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:71)
 
 ```cpp
-  double length, angle, stated, measured;
+    double stated = -1.0;  // the stated uncertainty in millimetres. Negative: none
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XPart]] - `defines` [EXTRACTED]
+- [[Context_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_5

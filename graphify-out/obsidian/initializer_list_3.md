@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 21"
+community: "Community 19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_19
 ---
 
 # initializer_list
@@ -20,4 +20,4 @@ tags:
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[primitive.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_21
+#graphify/concept #graphify/EXTRACTED #community/Community_19

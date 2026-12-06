@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 40"
+community: "B-rep Topology Types"
 location: "L166"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/B-rep_Topology_Types
 ---
 
 # P1 criterion 6: assemblies (tree and transforms, both mechanisms)
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P1.md:166](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/concept #graphify/EXTRACTED #community/B-rep_Topology_Types

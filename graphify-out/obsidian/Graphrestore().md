@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 27"
+community: "Community 36"
 location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_36
 ---
 
 # Graph::restore()
@@ -57,7 +57,7 @@ bool Graph::restore(std::vector<Node> nodes, std::vector<Param> params, std::uin
 - [[Node_8]] - `references` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_27]] - `references` [EXTRACTED]
+- [[uint64_t_17]] - `references` [EXTRACTED]
 - [[vector_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_36

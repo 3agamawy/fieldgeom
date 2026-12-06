@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 56"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_56
 ---
 
 # assembly_test.cpp
@@ -498,7 +498,7 @@ Opening comment:
 ## Connections
 - [[RefPart]] - `contains` [EXTRACTED]
 - [[ScenePtr]] - `contains` [EXTRACTED]
-- [[TEST()_11]] - `contains` [EXTRACTED]
+- [[TEST()_13]] - `contains` [EXTRACTED]
 - [[Truth]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[assembly_points()]] - `contains` [EXTRACTED]
@@ -521,4 +521,4 @@ Opening comment:
 - [[truth()]] - `contains` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_56

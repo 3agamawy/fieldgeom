@@ -1,23 +1,28 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 100"
+community: "Community 111"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_111
 ---
 
-# Kind
+# kind
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:74)
+
+```cpp
+  std::string name;             // for people: "H1"
+  std::string kind;             // a kind of the catalogue below: "hole"
+```
 <!-- context:end -->
 
 ## Connections
-- [[has_kind()]] - `references` [EXTRACTED]
-- [[is_primitive()]] - `references` [EXTRACTED]
+- [[Feature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_111

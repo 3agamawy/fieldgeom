@@ -1,11 +1,11 @@
 ---
 type: community
-members: 74
+members: 47
 ---
 
 # Community 19
 
-**Members:** 74 nodes
+**Members:** 47 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,80 +14,53 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Value()_2]] - code - include/fieldgeom/step/part21.h
-- [[dot-account()]] - code - src/step/reader_impl.h
-- [[dot-ent()]] - code - src/step/reader_impl.h
-- [[dot-enum_name()]] - code - include/fieldgeom/step/part21.h
-- [[dot-find()_3]] - code - include/fieldgeom/step/part21.h
-- [[dot-for_each_ref()]] - code - src/step/reader_impl.h
-- [[dot-info()_3]] - code - src/step/reader.cpp
-- [[dot-inner()]] - code - include/fieldgeom/step/part21.h
-- [[dot-items()_1]] - code - include/fieldgeom/step/part21.h
-- [[dot-params()_1]] - code - include/fieldgeom/step/part21.h
-- [[dot-read_header()]] - code - src/step/reader_impl.h
-- [[dot-records_of()]] - code - include/fieldgeom/step/part21.h
-- [[dot-run()_1]] - code - src/step/reader_impl.h
-- [[dot-string()_1]] - code - include/fieldgeom/step/part21.h
-- [[dot-target()_1]] - code - include/fieldgeom/step/part21.h
-- [[dot-type_name()]] - code - include/fieldgeom/step/part21.h
-- [[dot-type_text()]] - code - src/step/reader_impl.h
-- [[ExchangeFile]] - code - include/fieldgeom/step/part21.h
-- [[Instance]] - code - include/fieldgeom/step/part21.h
-- [[ReaderReader()]] - code - src/step/reader.cpp
-- [[Readerdiag()]] - code - src/step/reader.cpp
-- [[Readerenum_text()]] - code - src/step/reader.cpp
-- [[Readerflag()]] - code - src/step/reader.cpp
-- [[Readerget()]] - code - src/step/reader.cpp
-- [[Readeris()]] - code - src/step/reader.cpp
-- [[Readeris_view()]] - code - src/step/reader.cpp
-- [[Readerlabel()]] - code - src/step/reader.cpp
-- [[Readerlist()]] - code - src/step/reader.cpp
-- [[Readernumber()]] - code - src/step/reader.cpp
-- [[Readerremove_cycles()]] - code - src/step/reader_assembly.cpp
-- [[Readerrole()]] - code - src/step/reader.cpp
-- [[Readersrc()]] - code - src/step/reader.cpp
-- [[Readertarget()]] - code - src/step/reader.cpp
-- [[Readertext()]] - code - src/step/reader.cpp
-- [[Readertype_text()]] - code - src/step/reader.cpp
-- [[Record]] - code - include/fieldgeom/step/part21.h
-- [[Value]] - code - include/fieldgeom/step/part21.h
-- [[append_value()]] - code - src/step/part21.cpp
-- [[attrs()]] - code - src/step/reader.cpp
-- [[aux]] - code - include/fieldgeom/step/part21.h
-- [[cancelled_1]] - code - include/fieldgeom/step/part21.h
-- [[complete_1]] - code - include/fieldgeom/step/part21.h
-- [[complex]] - code - include/fieldgeom/step/part21.h
-- [[count]] - code - include/fieldgeom/step/part21.h
-- [[data_sections]] - code - include/fieldgeom/step/part21.h
-- [[first]] - code - include/fieldgeom/step/part21.h
-- [[first_record]] - code - include/fieldgeom/step/part21.h
-- [[header_1]] - code - include/fieldgeom/step/part21.h
-- [[header_records]] - code - include/fieldgeom/step/part21.h
-- [[id_9]] - code - include/fieldgeom/step/part21.h
-- [[id_index]] - code - include/fieldgeom/step/part21.h
-- [[instances_2]] - code - include/fieldgeom/step/part21.h
-- [[int64_t_1]] - code
-- [[is_step]] - code - include/fieldgeom/step/part21.h
-- [[kind_8]] - code - include/fieldgeom/step/part21.h
-- [[line_3]] - code - include/fieldgeom/step/part21.h
-- [[lines]] - code - include/fieldgeom/step/part21.h
-- [[names]] - code - include/fieldgeom/step/part21.h
-- [[pair_2]] - code
-- [[read()]] - code - src/step/reader.cpp
-- [[reader.cpp]] - code - src/step/reader.cpp
-- [[record_count]] - code - include/fieldgeom/step/part21.h
-- [[records]] - code - include/fieldgeom/step/part21.h
-- [[span_4]] - code
-- [[span_5]] - code
-- [[string_21]] - code
-- [[string_view_14]] - code
-- [[string_view_15]] - code
-- [[text]] - code - include/fieldgeom/step/part21.h
-- [[to_text()]] - code - src/step/part21.cpp
-- [[type_1]] - code - include/fieldgeom/step/part21.h
+- [[dot-foot()]] - code - src/prim/primitive.cpp
+- [[dot-mid()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-mid()_1]] - code - include/fieldgeom/core/interval.h
+- [[dot-rad()]] - code - include/fieldgeom/core/interval.h
+- [[Foot_1]] - code - src/prim/primitive.cpp
+- [[IVec3]] - code - include/fieldgeom/core/ivec.h
+- [[Nearest_1]] - code - src/prim/primitive.cpp
+- [[Params_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Sample_7]] - code
+- [[Shape_7]] - code
+- [[any_]] - code - src/prim/primitive.cpp
+- [[bounds()]] - code - src/prim/primitive.cpp
+- [[box_foot()]] - code - src/prim/primitive.cpp
+- [[capsule_foot()]] - code - src/prim/primitive.cpp
+- [[check()_1]] - code - src/prim/primitive.cpp
+- [[clamp()]] - code - include/fieldgeom/core/ivec.h
+- [[cone_foot()]] - code - src/prim/primitive.cpp
+- [[cylinder_foot()]] - code - src/prim/primitive.cpp
+- [[direction()]] - code - include/fieldgeom/core/ivec.h
+- [[eval()]] - code - src/prim/primitive.cpp
+- [[face_10]] - code - src/prim/primitive.cpp
+- [[face_count()]] - code - src/prim/primitive.cpp
+- [[face_name()]] - code - src/prim/primitive.cpp
+- [[first_error()]] - code - src/prim/primitive.cpp
+- [[foot()_1]] - code - src/prim/primitive.cpp
+- [[initializer_list]] - code
+- [[initializer_list_3]] - concept
+- [[key_]] - code - src/prim/primitive.cpp
+- [[name()]] - code - src/prim/primitive.cpp
+- [[normal_1]] - code - src/prim/primitive.cpp
+- [[number()]] - code - src/prim/primitive.cpp
+- [[offer_cap()]] - code - src/prim/primitive.cpp
+- [[param_count()]] - code - src/prim/primitive.cpp
+- [[plane_foot()]] - code - src/prim/primitive.cpp
+- [[point_1]] - code - src/prim/primitive.cpp
+- [[primitive.cpp]] - code - src/prim/primitive.cpp
+- [[radial()]] - code - src/prim/primitive.cpp
+- [[rho_of()]] - code - src/prim/primitive.cpp
+- [[size_error()]] - code - src/prim/primitive.cpp
+- [[sphere_foot()]] - code - src/prim/primitive.cpp
+- [[string_24]] - code
+- [[string_view_13]] - code
+- [[torus_foot()]] - code - src/prim/primitive.cpp
 - [[uint32_t_18]] - code
-- [[uint64_t_13]] - code
-- [[values]] - code - include/fieldgeom/step/part21.h
+- [[x_3]] - code - include/fieldgeom/core/ivec.h
+- [[y_2]] - code - include/fieldgeom/core/ivec.h
+- [[z_2]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -97,35 +70,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 16]]
-- 23 edges to [[_COMMUNITY_Community 8]]
-- 9 edges to [[_COMMUNITY_Community 41]]
-- 9 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 7 edges to [[_COMMUNITY_Community 88]]
-- 7 edges to [[_COMMUNITY_Community 158]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Geometry Reader]]
-- 3 edges to [[_COMMUNITY_Community 128]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 28 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 22 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 15 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 115]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_API Tests]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[reader.cpp]] - degree 38, connects to 11 communities
-- [[ExchangeFile]] - degree 44, connects to 8 communities
-- [[Value]] - degree 26, connects to 5 communities
-- [[Readerdiag()]] - degree 8, connects to 4 communities
-- [[Readerremove_cycles()]] - degree 6, connects to 4 communities
+- [[IVec3]] - degree 75, connects to 18 communities
+- [[dot-mid()]] - degree 16, connects to 8 communities
+- [[Params_2]] - degree 20, connects to 7 communities
+- [[direction()]] - degree 16, connects to 6 communities
+- [[primitive.cpp]] - degree 30, connects to 4 communities

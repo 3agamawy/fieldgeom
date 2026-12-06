@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "View Page Builder"
+community: "Community 16"
 location: "L67"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_16
 ---
 
 # P2 tests by module
@@ -43,4 +43,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:67](vscode://file/C:/Users/3agamawy/fi
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/concept #graphify/EXTRACTED #community/Community_16

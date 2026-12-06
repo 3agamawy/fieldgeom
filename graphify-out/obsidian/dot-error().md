@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 2"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_2
 ---
 
 # .error()
@@ -36,8 +36,8 @@ in [[compile.cpp]] · [src/compile/compile.cpp:218](vscode://file/C:/Users/3agam
 - [[dot-sizes()]] - `calls` [EXTRACTED]
 - [[dot-transform_of()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_10]] - `references` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[string_view_30]] - `references` [EXTRACTED]
+- [[Node_7]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
+- [[string_view_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_2

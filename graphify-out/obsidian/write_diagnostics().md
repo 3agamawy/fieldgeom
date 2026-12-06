@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 23"
+community: "Community 25"
 location: "L291"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_25
 ---
 
 # write_diagnostics()
@@ -52,6 +52,6 @@ void write_diagnostics(JsonWriter& j, const Diagnostics& d) {
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_json()]] - `calls` [EXTRACTED]
-- [[to_string()_2]] - `calls` [INFERRED]
+- [[to_string()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_25

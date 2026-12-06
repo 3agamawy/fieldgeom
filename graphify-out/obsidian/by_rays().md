@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 17"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_17
 ---
 
 # by_rays()
@@ -99,4 +99,4 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[ray_may_meet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md"
 type: "document"
-community: "Community 180"
+community: "Community 191"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/Community_191
 ---
 
 # Outcome
@@ -26,4 +26,4 @@ Open in VS Code: [graphify-out/memory/query_20261205_043443_09fe6305_why_does_jo
 ## Connections
 - [[Q Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_180
+#graphify/document #graphify/EXTRACTED #community/Community_191

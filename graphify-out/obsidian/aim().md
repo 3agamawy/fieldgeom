@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 21"
+community: "Product Readiness and Identity"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Product_Readiness_and_Identity
 ---
 
 # aim()
@@ -38,7 +38,7 @@ IVec3 aim(const Interval& x, const Interval& y, const Interval& z) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[aim_radial()]] - `calls` [EXTRACTED]
 - [[direction()]] - `calls` [INFERRED]
-- [[foot()_1]] - `calls` [EXTRACTED]
+- [[foot()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

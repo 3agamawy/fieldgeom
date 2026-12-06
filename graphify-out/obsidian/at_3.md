@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Fixture Part Writers"
-location: "L134"
+community: "Community 67"
+location: "L686"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_67
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:134)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:686](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:686)
 
 ```cpp
-  std::uint32_t at = 0;
+  std::uint64_t at;  // the instance that reports it. 0: the curve
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slot]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_67

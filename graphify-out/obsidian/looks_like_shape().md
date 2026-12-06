@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 44"
+community: "View Page Builder"
 location: "L771"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/View_Page_Builder
 ---
 
 # looks_like_shape()
@@ -34,6 +34,6 @@ bool looks_like_shape(std::string_view text) {
 ## Connections
 - [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - `rationale_for` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_view_22]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

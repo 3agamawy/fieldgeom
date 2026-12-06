@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 46"
+community: "Community 107"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_107
 ---
 
 # Detail
@@ -35,13 +35,13 @@ struct Detail {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Sample_1]] - `references` [EXTRACTED]
-- [[closest_3]] - `defines` [EXTRACTED]
-- [[distance_5]] - `defines` [EXTRACTED]
+- [[closest_1]] - `defines` [EXTRACTED]
+- [[distance]] - `defines` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[field]] - `defines` [EXTRACTED]
-- [[has_closest_1]] - `defines` [EXTRACTED]
-- [[sample_9]] - `defines` [EXTRACTED]
+- [[has_closest]] - `defines` [EXTRACTED]
+- [[sample_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_107

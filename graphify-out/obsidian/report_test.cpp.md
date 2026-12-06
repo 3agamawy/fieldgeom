@@ -1,12 +1,12 @@
 ---
 source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 40"
+community: "B-rep Topology Types"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/B-rep_Topology_Types
 ---
 
 # report_test.cpp
@@ -333,7 +333,7 @@ Opening comment:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[StoredReport]] - `contains` [EXTRACTED]
-- [[TEST()_3]] - `contains` [EXTRACTED]
+- [[TEST()_22]] - `contains` [EXTRACTED]
 - [[TEST_P()_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
@@ -348,15 +348,15 @@ Opening comment:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
 - [[model_names()]] - `contains` [EXTRACTED]
-- [[read_file()_2]] - `contains` [EXTRACTED]
+- [[read_file()_5]] - `contains` [EXTRACTED]
 - [[read_model()]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_64]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[update_wanted()]] - `contains` [EXTRACTED]
+- [[update_wanted()_1]] - `contains` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 - [[walk()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

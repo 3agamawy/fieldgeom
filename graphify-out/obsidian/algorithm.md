@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Expected Face Loops"
+community: "Community 56"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_56
 ---
 
 # algorithm
@@ -66,4 +66,4 @@ tags:
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/concept #graphify/EXTRACTED #community/Community_56

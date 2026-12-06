@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 23"
+community: "B-spline Forms"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/B-spline_Forms
 ---
 
 # write_shell()
@@ -45,4 +45,4 @@ void write_shell(JsonWriter& j, const brep::Shell& shell, const brep::ShellCheck
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

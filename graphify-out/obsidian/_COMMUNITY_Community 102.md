@@ -14,24 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[Block]] - code - tests/eval_test.cpp
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval]] - code
-- [[OffsetsScaleAndComplement]] - code
-- [[RangesContainTheFieldOverABox]] - code
-- [[TEST()]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[block_1]] - code - tests/eval_test.cpp
-- [[block_with_hole()]] - code - tests/eval_test.cpp
-- [[g]] - code - tests/eval_test.cpp
-- [[hole]] - code - tests/eval_test.cpp
-- [[part_1]] - code - tests/eval_test.cpp
+- [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - rationale - docs/DECISIONS.md
+- [[api_test.cpp]] - code - tests/api_test.cpp
+- [[benchmain.cpp]] - code - bench/main.cpp
+- [[chrono]] - concept
+- [[determinism_test.cpp]] - code - tests/determinism_test.cpp
+- [[engine.h]] - code - include/fieldgeom/api/engine.h
+- [[evaluator.h]] - code - include/fieldgeom/eval/evaluator.h
+- [[fgmodel.h]] - code - apps/fg/model.h
+- [[future]] - concept
+- [[memory]] - concept
+- [[optional_1]] - concept
+- [[probe.cpp]] - code - apps/fg/probe.cpp
+- [[query.h]] - code - include/fieldgeom/query/query.h
+- [[scene.cpp]] - code - src/api/scene.cpp
+- [[scene.h]] - code - include/fieldgeom/api/scene.h
+- [[span_15]] - concept
+- [[stdexcept]] - concept
+- [[view.h]] - code - apps/fg/view.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,14 +41,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Expected Face Loops]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 44 edges to [[_COMMUNITY_Community 30]]
+- 33 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 27 edges to [[_COMMUNITY_Community 56]]
+- 14 edges to [[_COMMUNITY_Community 115]]
+- 10 edges to [[_COMMUNITY_Community 76]]
+- 5 edges to [[_COMMUNITY_Real Files Tests]]
+- 5 edges to [[_COMMUNITY_Community 151]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 167]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 207]]
+- 1 edge to [[_COMMUNITY_Community 182]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[TEST()]] - degree 21, connects to 6 communities
-- [[Block]] - degree 8, connects to 2 communities
-- [[block_with_hole()]] - degree 3, connects to 1 community
+- [[engine.h]] - degree 34, connects to 10 communities
+- [[evaluator.h]] - degree 28, connects to 10 communities
+- [[scene.h]] - degree 29, connects to 8 communities
+- [[probe.cpp]] - degree 24, connects to 8 communities
+- [[determinism_test.cpp]] - degree 23, connects to 6 communities

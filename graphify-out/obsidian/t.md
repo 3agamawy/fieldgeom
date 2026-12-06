@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 195"
+community: "Product Readiness and Identity"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Product_Readiness_and_Identity
 ---
 
 # t
@@ -24,4 +24,4 @@ in [[kernel_test.cpp]] · [tests/kernel_test.cpp:83](vscode://file/C:/Users/3aga
 ## Connections
 - [[Brute]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

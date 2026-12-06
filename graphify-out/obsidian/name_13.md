@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 137"
-location: "L42"
+community: "Community 18"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_18
 ---
 
 # name
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:42)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:48)
 
 ```cpp
-  graph::FaceName name;
+  std::uint32_t component = 0;  // index into Assembly::components
+  Transform to_parent;          // component coordinates to parent coordinates, millimetres
+  std::string name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceCheck]] - `defines` [EXTRACTED]
+- [[Occurrence]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_18

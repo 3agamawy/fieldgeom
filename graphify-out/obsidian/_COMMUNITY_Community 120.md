@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 120
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - code
-- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
-- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
-- [[Surface_3]] - code
-- [[TEST()_2]] - code - tests/reader_test.cpp
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
-- [[UnitVariantsAreTheSamePart]] - code
-- [[import()]] - code - tests/reader_test.cpp
-- [[near]] - code - src/brep/face_set.cpp
-- [[read_file()]] - code - tests/reader_test.cpp
-- [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_6]] - code
-- [[with_spline_surface()]] - code - tests/reader_test.cpp
+- [[dot-face()_1]] - code - src/feature/check.cpp
+- [[dot-of()_1]] - code - src/feature/check.cpp
+- [[State_2]] - code
+- [[Status_4]] - code
+- [[check()]] - code - src/feature/check.cpp
+- [[face_text()]] - code - src/feature/check.cpp
+- [[node_text()]] - code - src/feature/check.cpp
+- [[nodes_under()]] - code - src/feature/check.cpp
+- [[note()]] - code - src/feature/check.cpp
+- [[rank()]] - code - src/feature/check.cpp
+- [[set]] - code
+- [[state_name()]] - code - src/feature/check.cpp
+- [[string_4]] - code
+- [[string_view_5]] - code
+- [[uint64_t_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +38,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 94]]
+- 5 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[TEST()_2]] - degree 15, connects to 4 communities
-- [[import()]] - degree 6, connects to 3 communities
-- [[string_6]] - degree 6, connects to 2 communities
-- [[spline_surface()]] - degree 4, connects to 2 communities
-- [[read_file()]] - degree 5, connects to 1 community
+- [[check()]] - degree 7, connects to 5 communities
+- [[dot-face()_1]] - degree 11, connects to 3 communities
+- [[nodes_under()]] - degree 7, connects to 3 communities
+- [[dot-of()_1]] - degree 10, connects to 2 communities
+- [[node_text()]] - degree 6, connects to 2 communities

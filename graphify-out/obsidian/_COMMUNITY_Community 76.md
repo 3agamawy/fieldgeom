@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 22
 ---
 
 # Community 76
 
-**Members:** 50 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,56 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - code
-- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - code
-- [[Cli]] - code
-- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - code
-- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - code
-- [[FeaturesSaysWhatAnEditDidToAFeature]] - code
-- [[InspectSaysWhatIsInAFile]] - code
-- [[Loaded_1]] - code - tests/cli_test.cpp
-- [[NamesFromAFileCannotBreakThePage]] - code
-- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - code
-- [[ProbeNamesTheOccurrenceAndWritesJson]] - code
-- [[ProbeReadsManyPointsFromAFile]] - code
-- [[ProbeRefusesWhatItCannotAnswer]] - code
-- [[ProbeSaysWhatTheFieldIsAtAPoint]] - code
-- [[Ran]] - code - tests/cli_test.cpp
-- [[SaysHowItIsUsed]] - code
-- [[Scene_12]] - code
-- [[TEST()_20]] - code - tests/cli_test.cpp
-- [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
-- [[ThePageHoldsTheReportAndTheEdges]] - code
-- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
-- [[View]] - code
-- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
-- [[ViewCutsAShapeFile]] - code
-- [[ViewTakesTheNumberOfSlices]] - code
-- [[ViewWritesOnePagePerModelAndAnIndex]] - code
-- [[WrongUsageIsAnErrorWithAReason]] - code
-- [[code_4]] - code - tests/cli_test.cpp
-- [[count()]] - code - tests/cli_test.cpp
-- [[data()_2]] - code - tests/cli_test.cpp
-- [[engine_1]] - code - tests/cli_test.cpp
-- [[err]] - code - tests/cli_test.cpp
-- [[fresh_folder()]] - code - tests/cli_test.cpp
-- [[json_number()]] - code - tests/cli_test.cpp
-- [[load()_1]] - code - tests/cli_test.cpp
-- [[load_path()]] - code - tests/cli_test.cpp
-- [[next_text()]] - code - tests/cli_test.cpp
-- [[number_at()]] - code - tests/cli_test.cpp
-- [[out_1]] - code - tests/cli_test.cpp
-- [[path_10]] - code
-- [[read_file()_4]] - code - tests/cli_test.cpp
-- [[run()_3]] - code - tests/cli_test.cpp
-- [[scene_13]] - code - tests/cli_test.cpp
-- [[shape()]] - code - tests/cli_test.cpp
-- [[shared_ptr_13]] - code
-- [[size_t_13]] - code
-- [[string_52]] - code
-- [[string_view_29]] - code
-- [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_57]] - code
+- [[Closest]] - code - include/fieldgeom/query/query.h
+- [[Sample_10]] - code
+- [[Scene_13]] - code
+- [[distance_5]] - code - include/fieldgeom/query/query.h
+- [[error_bound_1]] - code - include/fieldgeom/query/query.h
+- [[found_3]] - code - include/fieldgeom/query/query.h
+- [[name()_1]] - code - apps/fg/probe.cpp
+- [[number()_2]] - code - apps/fg/probe.cpp
+- [[patch_3]] - code - include/fieldgeom/query/query.h
+- [[point_8]] - code - include/fieldgeom/query/query.h
+- [[point_error]] - code - include/fieldgeom/query/query.h
+- [[probe()_1]] - code - apps/fg/probe.cpp
+- [[read_points()]] - code - apps/fg/probe.cpp
+- [[side_of()]] - code - apps/fg/probe.cpp
+- [[status_7]] - code - include/fieldgeom/query/query.h
+- [[string_50]] - code
+- [[string_view_30]] - code
+- [[text_of()_3]] - code - apps/fg/probe.cpp
+- [[vector_55]] - code
+- [[vector()_1]] - code - apps/fg/probe.cpp
+- [[write_json()_1]] - code - apps/fg/probe.cpp
+- [[write_text()_1]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,16 +45,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 10 edges to [[_COMMUNITY_Community 102]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 181]]
 
 ## Top bridge nodes
-- [[Loaded_1]] - degree 9, connects to 3 communities
-- [[TEST()_20]] - degree 38, connects to 2 communities
-- [[count()]] - degree 5, connects to 2 communities
-- [[json_number()]] - degree 4, connects to 2 communities
-- [[Ran]] - degree 6, connects to 1 community
+- [[probe()_1]] - degree 12, connects to 6 communities
+- [[Closest]] - degree 14, connects to 5 communities
+- [[write_json()_1]] - degree 11, connects to 4 communities
+- [[name()_1]] - degree 8, connects to 4 communities
+- [[write_text()_1]] - degree 11, connects to 3 communities

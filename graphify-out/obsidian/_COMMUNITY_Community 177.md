@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 177
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Hand]] - code - tests/prim_test.cpp
-- [[Shape_6]] - code
-- [[k_1]] - code - tests/prim_test.cpp
-- [[p_1]] - code - tests/prim_test.cpp
-- [[shape_7]] - code - tests/prim_test.cpp
-- [[value_5]] - code - tests/prim_test.cpp
+- [[Array_5]] - code - include/fieldgeom/core/json_value.h
+- [[Bool]] - code - include/fieldgeom/core/json_value.h
+- [[Null]] - code - include/fieldgeom/core/json_value.h
+- [[Number]] - code - include/fieldgeom/core/json_value.h
+- [[Object]] - code - include/fieldgeom/core/json_value.h
+- [[String_63]] - code - include/fieldgeom/core/json_value.h
+- [[Type]] - code - include/fieldgeom/core/json_value.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 2 edges to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[Hand]] - degree 8, connects to 3 communities
+- [[Type]] - degree 9, connects to 2 communities

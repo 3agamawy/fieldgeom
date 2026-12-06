@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 126"
+community: "Community 130"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_130
 ---
 
 # XShell
@@ -30,21 +30,21 @@ struct XShell {
 ## Connections
 - [[XSolid]] - `references` [EXTRACTED]
 - [[boundary]] - `defines` [EXTRACTED]
-- [[closed_1]] - `defines` [EXTRACTED]
+- [[closed]] - `defines` [EXTRACTED]
 - [[e]] - `defines` [EXTRACTED]
 - [[f]] - `defines` [EXTRACTED]
-- [[faces_6]] - `defines` [EXTRACTED]
+- [[faces_5]] - `defines` [EXTRACTED]
 - [[genus]] - `defines` [EXTRACTED]
 - [[id_3]] - `defines` [EXTRACTED]
-- [[is_void_1]] - `defines` [EXTRACTED]
+- [[is_void]] - `defines` [EXTRACTED]
 - [[l]] - `defines` [EXTRACTED]
 - [[misoriented]] - `defines` [EXTRACTED]
 - [[nonmanifold]] - `defines` [EXTRACTED]
 - [[open_loops]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_17]] - `references` [EXTRACTED]
-- [[uint64_t_4]] - `references` [EXTRACTED]
+- [[uint64_t_3]] - `references` [EXTRACTED]
 - [[v_1]] - `defines` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_130

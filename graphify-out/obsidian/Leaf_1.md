@@ -1,30 +1,27 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 122"
-location: "L67"
+community: "Community 101"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_101
 ---
 
-# Leaf
+# leaf
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:67)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:70](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:70)
 
 ```cpp
-// Operands a and b are the positions of earlier instructions, except for Leaf, where a is the
-// position of the leaf. Offset subtracts c, which is the node's distance in world millimetres
-// (an interval, because a scale above the node multiplies it).
-enum class Op : std::uint8_t { Leaf, Min, Max, Neg, Offset, MinRange, MaxRange };
+  NodeId leaf;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Op]] - `case_of` [EXTRACTED]
+- [[Pair]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_101

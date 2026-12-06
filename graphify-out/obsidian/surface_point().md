@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 54"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_54
 ---
 
 # surface_point()
@@ -57,8 +57,8 @@ inline FacePoint surface_point(const brep::Surface& s, double u, double v) {
 ## Connections
 - [[FacePoint]] - `references` [EXTRACTED]
 - [[Surface_7]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_21]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_54

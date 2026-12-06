@@ -14,22 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
-- [[DiagnosticsDiagnostics()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
-- [[Error]] - code - include/fieldgeom/core/diagnostic.h
-- [[Info]] - code - include/fieldgeom/core/diagnostic.h
-- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
-- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
-- [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
-- [[size_t_1]] - code
-- [[string_4]] - code
-- [[string_view_1]] - code
-- [[to_string()]] - code - src/core/diagnostic.cpp
-- [[uint32_t_2]] - code
-- [[uint64_t_2]] - code
+- [[Feature]] - code - include/fieldgeom/graph/feature.h
+- [[FeatureId]] - code - include/fieldgeom/graph/feature.h
+- [[Featuresfind()]] - code - src/graph/feature.cpp
+- [[Relation]] - code - include/fieldgeom/graph/feature.h
+- [[faces]] - code - include/fieldgeom/graph/feature.h
+- [[id]] - code - include/fieldgeom/graph/feature.h
+- [[inputs]] - code - include/fieldgeom/graph/feature.h
+- [[kind_2]] - code - include/fieldgeom/graph/feature.h
+- [[kind_3]] - code - include/fieldgeom/graph/feature.h
+- [[makers]] - code - include/fieldgeom/graph/feature.h
+- [[name_3]] - code - include/fieldgeom/graph/feature.h
+- [[note]] - code - include/fieldgeom/graph/feature.h
+- [[relations]] - code - include/fieldgeom/graph/feature.h
+- [[suppressed]] - code - include/fieldgeom/graph/feature.h
+- [[to]] - code - include/fieldgeom/graph/feature.h
+- [[v]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,16 +40,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 156]]
-- 2 edges to [[_COMMUNITY_Community 69]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[Severity]] - degree 10, connects to 4 communities
-- [[Diagnosticsadd()]] - degree 9, connects to 3 communities
-- [[diagnostic.cpp]] - degree 9, connects to 3 communities
-- [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
-- [[Diagnosticscount()]] - degree 4, connects to 1 community
+- [[Feature]] - degree 24, connects to 8 communities
+- [[FeatureId]] - degree 11, connects to 6 communities
+- [[Relation]] - degree 6, connects to 2 communities
+- [[Featuresfind()]] - degree 4, connects to 2 communities

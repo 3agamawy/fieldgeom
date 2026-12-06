@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 50"
+community: "Community 45"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_45
 ---
 
 # AddDatum
@@ -30,4 +30,4 @@ struct AddDatum {  // "datum.add": datum.id is not used
 - [[datum_1]] - `defines` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 47
+members: 48
 ---
 
 # Community 17
 
-**Members:** 47 nodes
+**Members:** 48 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,53 +14,54 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A4 what the user's approved covers]] - concept - docs/OPEN_QUESTIONS.md
-- [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - concept - README.md
-- [[Ask the user for three real files prismatic, with fillets and chamfers, with freeform surfaces]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[Building on Windows with toolsbuild.ps1]] - concept - README.md
-- [[CLAUDE]] - document - CLAUDE.md
-- [[End goal a CADCAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code)]] - concept - docs/PROJECT_BRIEF.md
-- [[Explain in plain language before asking for a confirmation]] - rationale - docs/PROJECT_BRIEF.md
-- [[First deliverable upload a STEP model, convert it to a signed-distance model on the GPU, see and probe it]] - concept - docs/PROJECT_BRIEF.md
-- [[GATE 0 stop after the section 9 documents; ARCHITECTURE is not approved until the user says so]] - concept - docs/PROJECT_BRIEF.md
-- [[How to build toolsbuild.ps1 (default and clang-cl presets, -Bench, -Format, -Clean)]] - concept - docs/ENVIRONMENT.md
-- [[Import-MsvcEnvironment()]] - code - tools/build.ps1
-- [[Invoke-Step()]] - code - tools/build.ps1
-- [[Keep DECISIONS, OPEN_QUESTIONS and TASKS current]] - rationale - docs/PROJECT_BRIEF.md
-- [[Kill criterion after M3 stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[M0 measured outcome (2026-12-03, commit 4cb9d66) 6 of 6 tests on MSVC and on clang-cl, no warnings]] - concept - docs/specs/M0.md
-- [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - concept - docs/specs/M0.md
-- [[Milestones M0 to M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Order of Q1 to Q5 a machining-first order would reach G-code sooner; the user chooses]] - concept - docs/PRODUCT_ROADMAP.md
-- [[P0 repo, build, test runner, benchmark harness (was M0)]] - concept - docs/PROJECT_BRIEF.md
-- [[P1 criterion 11 a clean build on MSVC and clang-cl]] - concept - docs/specs/P1.md
-- [[Phase 1 STEP in, SDF engine, see it]] - concept - docs/PROJECT_BRIEF.md
-- [[Phase 2 cuts (only after Phase 1 is approved)]] - concept - docs/PROJECT_BRIEF.md
-- [[Phase 3 deeper engine]] - concept - docs/PROJECT_BRIEF.md
-- [[Phase 4 the CADCAM product, built last]] - concept - docs/PROJECT_BRIEF.md
-- [[Plan first; ask about forks that are expensive to undo]] - rationale - docs/PROJECT_BRIEF.md
-- [[Plan Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5)]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1)]] - concept - docs/PRODUCT_ROADMAP.md
-- [[README]] - document - README.md
-- [[Reading list in priority A (read fully) and B (skim)]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Small commits, one concern each]] - rationale - docs/PROJECT_BRIEF.md
-- [[Status early development; P1 and fg are done; the engine does not produce a field yet]] - concept - README.md
-- [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[T8 toolsbuild.ps1 is the entry point on Windows]] - rationale - docs/DECISIONS.md
-- [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - rationale - docs/DECISIONS.md
-- [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[Working agreements (brief section 8)]] - concept - docs/PROJECT_BRIEF.md
-- [[archivePROJECT_BRIEF_v1]] - document - docs/archive/PROJECT_BRIEF_v1.md
-- [[archivePROJECT_BRIEF_v2_step_first_draft]] - document - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[build.ps1]] - code - tools/build.ps1
-- [[docsPRODUCT_ROADMAP]] - document - docs/PRODUCT_ROADMAP.md
-- [[docsPROJECT_BRIEF]] - document - docs/PROJECT_BRIEF.md
-- [[docsTASKS]] - document - docs/TASKS.md
-- [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - concept - README.md
-- [[specsM0]] - document - docs/specs/M0.md
+- [[dot-FaceSet()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-build()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-eval()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-in_trim()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-info()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-inside_by_rays()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-operator=()_1]] - code - include/fieldgeom/brep/face_set.h
+- [[A6 inside or outside by rays in a file with large gaps a known limit, not a question for the user]] - concept - docs/OPEN_QUESTIONS.md
+- [[F6 inside or outside by rays six fixed directions; a ray is given up within 4 x tau of a face's edges]] - rationale - docs/DECISIONS.md
+- [[FaceSet_1]] - code - include/fieldgeom/brep/face_set.h
+- [[FaceSetFaceSet()]] - code - src/brep/face_set.cpp
+- [[FaceSeteval()]] - code - src/brep/face_set.cpp
+- [[FaceSetin_trim()]] - code - src/brep/face_set.cpp
+- [[FaceSetinside_by_rays()]] - code - src/brep/face_set.cpp
+- [[FaceSetQuery]] - code - include/fieldgeom/brep/face_set.h
+- [[Foot_2]] - code
+- [[Hit]] - code - src/brep/face_set.cpp
+- [[Nearest_3]] - code
+- [[Scratch_2]] - code - src/brep/face_set.cpp
+- [[by_rays()]] - code - src/brep/face_set.cpp
+- [[data_]] - code - include/fieldgeom/brep/face_set.h
+- [[edge_sign()]] - code - src/brep/face_set.cpp
+- [[face_7]] - code - src/brep/face_set.cpp
+- [[face_set.cpp]] - code - src/brep/face_set.cpp
+- [[foot_3]] - code - src/brep/face_set.cpp
+- [[hi_1]] - code - src/brep/face_set.cpp
+- [[hierarchy]] - code - include/fieldgeom/brep/face_set.h
+- [[hit_face()]] - code - src/brep/face_set.cpp
+- [[hits]] - code - src/brep/face_set.cpp
+- [[in]] - code - src/brep/face_set.cpp
+- [[interior]] - code - src/brep/face_set.cpp
+- [[lo_1]] - code - src/brep/face_set.cpp
+- [[near_of()]] - code - src/brep/face_set.cpp
+- [[near_stamp]] - code - src/brep/face_set.cpp
+- [[normal_at()]] - code - src/brep/kernel.cpp
+- [[ray]] - code - src/brep/face_set.cpp
+- [[ray_may_meet()]] - code - src/brep/face_set.cpp
+- [[rays_only]] - code - include/fieldgeom/brep/face_set.h
+- [[reach_2]] - code - src/brep/face_set.cpp
+- [[scratch_for()]] - code - src/brep/face_set.cpp
+- [[sign_of()]] - code - src/brep/face_set.cpp
+- [[sign_stamp]] - code - src/brep/face_set.cpp
+- [[stack]] - code - src/brep/face_set.cpp
+- [[stamp]] - code - src/brep/face_set.cpp
+- [[uint32_t_13]] - code
+- [[unique_ptr_2]] - code
+- [[vector_21]] - code
+- [[vertex_sign()]] - code - src/brep/face_set.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,29 +71,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 25]]
-- 11 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Community 32]]
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_View Page Builder]]
-- 3 edges to [[_COMMUNITY_Explainer Pages]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 13 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 9 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 4 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[README]] - degree 11, connects to 7 communities
-- [[docsPROJECT_BRIEF]] - degree 18, connects to 6 communities
-- [[CLAUDE]] - degree 15, connects to 5 communities
-- [[Phase 1 STEP in, SDF engine, see it]] - degree 13, connects to 5 communities
-- [[Phase 2 cuts (only after Phase 1 is approved)]] - degree 10, connects to 4 communities
+- [[FaceSeteval()]] - degree 19, connects to 6 communities
+- [[FaceSet_1]] - degree 18, connects to 6 communities
+- [[by_rays()]] - degree 16, connects to 6 communities
+- [[face_set.cpp]] - degree 21, connects to 5 communities
+- [[normal_at()]] - degree 13, connects to 5 communities

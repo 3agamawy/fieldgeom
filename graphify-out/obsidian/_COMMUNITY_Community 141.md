@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 141
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_6]] - code
-- [[Named]] - code - apps/fg/probe.cpp
-- [[Node_6]] - code
-- [[face_5]] - code - apps/fg/probe.cpp
-- [[feature_1]] - code - apps/fg/probe.cpp
-- [[info_1]] - code - apps/fg/probe.cpp
-- [[node_7]] - code - apps/fg/probe.cpp
-- [[occurrence_1]] - code - apps/fg/probe.cpp
-- [[owner_1]] - code - apps/fg/probe.cpp
-- [[part_4]] - code - apps/fg/probe.cpp
-- [[surface_4]] - code - apps/fg/probe.cpp
+- [[Binary]] - code - include/fieldgeom/step/part21.h
+- [[Derived]] - code - include/fieldgeom/step/part21.h
+- [[Enum]] - code - include/fieldgeom/step/part21.h
+- [[Integer]] - code - include/fieldgeom/step/part21.h
+- [[List]] - code - include/fieldgeom/step/part21.h
+- [[Omitted]] - code - include/fieldgeom/step/part21.h
+- [[Other]] - code - include/fieldgeom/step/part21.h
+- [[Real]] - code - include/fieldgeom/step/part21.h
+- [[Ref]] - code - include/fieldgeom/step/part21.h
+- [[String_62]] - code - include/fieldgeom/step/part21.h
+- [[Typed]] - code - include/fieldgeom/step/part21.h
+- [[ValueKind]] - code - include/fieldgeom/step/part21.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,11 +35,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[Named]] - degree 17, connects to 5 communities
+- [[ValueKind]] - degree 13, connects to 2 communities

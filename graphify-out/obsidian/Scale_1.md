@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L78"
+community: "API Tests"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/API_Tests
 ---
 
 # scale
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:78)
+in [[scene_support.h]] · [tests/scene_support.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:101)
 
 ```cpp
-  Interval scale{1.0};  // the product of the Scale factors above
+  double scale = 1.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Context_1]] - `defines` [EXTRACTED]
+- [[Placed_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/API_Tests

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_164
 ---
 
 # uint32_t
@@ -17,10 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetin_trim()]] - `references` [EXTRACTED]
-- [[Hit]] - `references` [EXTRACTED]
-- [[Scratch_2]] - `references` [EXTRACTED]
-- [[hit_face()]] - `references` [EXTRACTED]
-- [[vertex_sign()]] - `references` [EXTRACTED]
+- [[FaceSetData]] - `references` [EXTRACTED]
+- [[Node_1]] - `references` [EXTRACTED]
+- [[PEdge]] - `references` [EXTRACTED]
+- [[PFace]] - `references` [EXTRACTED]
+- [[TrimUse]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_164

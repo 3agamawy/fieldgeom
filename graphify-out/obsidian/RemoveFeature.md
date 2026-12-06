@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 50"
+community: "Community 45"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_45
 ---
 
 # RemoveFeature
@@ -28,6 +28,6 @@ struct RemoveFeature {  // "feature.remove"
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[FeatureId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[id_11]] - `defines` [EXTRACTED]
+- [[id_15]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Options]] - code - bench/harness.h
-- [[ParseOutcome]] - code - bench/harness.cpp
-- [[commit]] - code - bench/harness.h
-- [[error_1]] - code - bench/harness.cpp
-- [[filter]] - code - bench/harness.h
-- [[help]] - code - bench/harness.cpp
-- [[list_2]] - code - bench/harness.h
-- [[options_2]] - code - bench/harness.cpp
-- [[out_path]] - code - bench/harness.h
-- [[parse_arguments()]] - code - bench/harness.cpp
-- [[repetitions_1]] - code - bench/harness.h
+- [[Scene_5]] - code
+- [[base64()]] - code - apps/fg/view_slices.cpp
+- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
+- [[put()]] - code - apps/fg/view_slices.cpp
+- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
+- [[put_f64()]] - code - apps/fg/view_slices.cpp
+- [[shared_ptr_5]] - code
+- [[string_14]] - code
+- [[vector_16]] - code
+- [[vector()]] - code - apps/fg/view_slices.cpp
+- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +34,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_File Header]]
+- 7 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 166]]
 
 ## Top bridge nodes
-- [[Options]] - degree 11, connects to 4 communities
-- [[ParseOutcome]] - degree 7, connects to 2 communities
-- [[parse_arguments()]] - degree 3, connects to 2 communities
+- [[view_slices_json()]] - degree 14, connects to 7 communities
+- [[evaluate_slices()]] - degree 7, connects to 4 communities
+- [[vector()]] - degree 4, connects to 3 communities
+- [[put()]] - degree 5, connects to 1 community
+- [[base64()]] - degree 4, connects to 1 community

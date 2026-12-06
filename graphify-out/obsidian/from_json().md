@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 44"
+community: "View Page Builder"
 location: "L758"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/View_Page_Builder
 ---
 
 # from_json()
@@ -36,9 +36,9 @@ bool from_json(std::string_view text, Shape& out, Diagnostics& found) {
 - [[dot-Reader()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[H3 the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used]] - `rationale_for` [INFERRED]
-- [[Shape_11]] - `references` [EXTRACTED]
+- [[Shape_9]] - `references` [EXTRACTED]
 - [[parse_json()]] - `calls` [INFERRED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_view_22]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

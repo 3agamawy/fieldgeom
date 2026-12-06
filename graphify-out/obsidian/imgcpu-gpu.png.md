@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/img/cpu-gpu.png"
 type: "image"
-community: "Explainer Pages"
+community: "Community 6"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # img/cpu-gpu.png
@@ -26,4 +26,4 @@ Shown in: [[README|README.md]]
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 - [[interactivesw06-cpu-gpu-fields.html]] - `references` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/image #graphify/EXTRACTED #community/Community_6

@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 34"
 location: "L8"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/B-rep_Topology_Types
+  - community/Community_34
 ---
 
 # any_perpendicular()
@@ -39,11 +39,11 @@ Vec3 any_perpendicular(Vec3 d) {
 ## Connections
 - [[Readercurve()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
 - [[cylinder_at()]] - `calls` [INFERRED]
 - [[norm()_1]] - `calls` [INFERRED]
-- [[random_frame()]] - `calls` [INFERRED]
+- [[random_frame()_1]] - `calls` [INFERRED]
 - [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/B-rep_Topology_Types
+#graphify/code #graphify/INFERRED #community/Community_34

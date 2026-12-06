@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Community 150
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-accuracy()]] - code - bench/harness.h
-- [[dot-metrics()]] - code - bench/harness.h
-- [[dot-no_accuracy_reason()]] - code - bench/harness.h
-- [[Context]] - code - bench/harness.h
-- [[Metric]] - code - bench/harness.h
-- [[name_14]] - code - bench/harness.h
-- [[string_16]] - code
-- [[unit]] - code - bench/harness.h
-- [[value_2]] - code - bench/harness.h
-- [[vector_20]] - code
+- [[dot-find()_5]] - code - src/brep/check.cpp
+- [[Scratch_1]] - code - src/brep/check.cpp
+- [[first_face]] - code - src/brep/check.cpp
+- [[forward]] - code - src/brep/check.cpp
+- [[parent_1]] - code - src/brep/check.cpp
+- [[touched_edges]] - code - src/brep/check.cpp
+- [[touched_vertices]] - code - src/brep/check.cpp
+- [[uint32_t_8]] - code
+- [[uses]] - code - src/brep/check.cpp
+- [[vector_17]] - code
+- [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +34,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 127]]
-- 5 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
 
 ## Top bridge nodes
-- [[string_16]] - degree 7, connects to 4 communities
-- [[Context]] - degree 12, connects to 3 communities
-- [[Metric]] - degree 8, connects to 2 communities
-- [[vector_20]] - degree 5, connects to 2 communities
-- [[dot-metrics()]] - degree 4, connects to 1 community
+- [[Scratch_1]] - degree 13, connects to 2 communities

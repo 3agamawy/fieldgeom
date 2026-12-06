@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Expected Shell Data"
+community: "Community 103"
 location: "L151"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Expected_Shell_Data
+  - community/Community_103
 ---
 
 # F8: what an assembly gets wrong is reported, not dropped in silence
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:151](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[Builder_1]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Expected_Shell_Data
+#graphify/rationale #graphify/INFERRED #community/Community_103

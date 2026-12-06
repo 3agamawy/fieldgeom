@@ -1,33 +1,27 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 57"
-location: "L90"
+community: "Diagnostics Test Helpers"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Diagnostics_Test_Helpers
 ---
 
-# Frame
+# frame
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:90)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:78)
 
 ```cpp
-// Reference geometry: a named point, axis, plane or coordinate system. The numbers are in world
-// millimetres, and each may be a parameter:
-//   point  x, y, z
-//   axis   a point on it, then its direction
-//   plane  a point on it, then its normal
-//   frame  the origin, then the x, y and z axes (as a Transform node takes them)
-enum class DatumKind : std::uint8_t { Point, Axis, Plane, Frame };
+  Frame3 frame;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DatumKind]] - `case_of` [EXTRACTED]
+- [[SurfaceGeom]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

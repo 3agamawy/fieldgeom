@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 83"
+community: "Product Readiness and Identity"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Product_Readiness_and_Identity
 ---
 
 # travel()
@@ -37,4 +37,4 @@ Vec3 travel(const Stretch& st, bool at_end, bool along) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

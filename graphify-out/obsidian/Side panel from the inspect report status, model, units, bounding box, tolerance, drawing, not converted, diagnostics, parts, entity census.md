@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 165"
-location: "L451"
+community: "Community 175"
+location: "L460"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_165
+  - community/Community_175
 ---
 
 # Side panel from the inspect report: status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census
@@ -14,18 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:451-475](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:451)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:460-476](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:460)
 
 ```html
-      let c;
-      if (layer === 'distance' && (s.status[k00] | s.status[k10] | s.status[k01] | s.status[k11])) {
-        c = CHEQUER(px, py);
-      } else if (layer === 'distance') {
-        const d = (s.value[k00] * (1 - fx) + s.value[k10] * fx) * (1 - fy) +
-                  (s.value[k01] * (1 - fx) + s.value[k11] * fx) * fy;
-        const t = Math.sqrt(Math.min(1, Math.abs(d) / sliceReach));
-        c = d < 0 ? mix(INSIDE[0], INSIDE[1], t) : mix(OUTSIDE[0], OUTSIDE[1], t);
-        const f = Math.abs(d) / sliceStep;
         if (Math.abs(f - Math.round(f)) * sliceStep < line) c = mix(c, [20, 23, 28], 0.4);
         if (Math.abs(d) < 1.5 * line) c = [255, 255, 255];
       } else if (layer === 'bound') {
@@ -42,6 +33,7 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:451-
     }
   }
   return { w, h, data, smooth };
+}
 ```
 
 Groups it belongs to:
@@ -55,4 +47,4 @@ Groups it belongs to:
 - [[The inspection tool fg inspect file --json]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_165
+#graphify/concept #graphify/INFERRED #community/Community_175

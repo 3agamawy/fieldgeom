@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 30
 ---
 
 # Diagnostics Test Helpers
 
-**Members:** 35 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,41 +17,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetData]] - code - src/brep/face_set_data.h
-- [[Node_1]] - code - src/brep/face_set_data.h
-- [[PEdge]] - code - src/brep/face_set_data.h
-- [[PVertex]] - code - src/brep/face_set_data.h
-- [[TrimUse]] - code - src/brep/face_set_data.h
-- [[along]] - code - src/brep/face_set_data.h
-- [[box_6]] - code - src/brep/face_set_data.h
-- [[boxes]] - code - src/brep/face_set_data.h
-- [[child_1]] - code - src/brep/face_set_data.h
-- [[count_1]] - code - src/brep/face_set_data.h
-- [[decided]] - code - src/brep/face_set_data.h
-- [[edge_4]] - code - src/brep/face_set_data.h
-- [[edges_4]] - code - src/brep/face_set_data.h
-- [[exact_3]] - code - src/brep/face_set_data.h
-- [[face_11]] - code - src/brep/face_set_data.h
-- [[faces_7]] - code - src/brep/face_set_data.h
-- [[first_1]] - code - src/brep/face_set_data.h
-- [[flip]] - code - src/brep/face_set_data.h
-- [[info_2]] - code - src/brep/face_set_data.h
-- [[nodes]] - code - src/brep/face_set_data.h
-- [[normal_3]] - code - src/brep/face_set_data.h
-- [[of_model]] - code - src/brep/face_set_data.h
-- [[order]] - code - src/brep/face_set_data.h
-- [[point_6]] - code - src/brep/face_set_data.h
-- [[reach_2]] - code - src/brep/face_set_data.h
-- [[seam]] - code - src/brep/face_set_data.h
-- [[slack]] - code - src/brep/face_set_data.h
-- [[st_1]] - code - src/brep/face_set_data.h
-- [[uint32_t_21]] - code
-- [[uint8_t_2]] - code
-- [[uses_1]] - code - src/brep/face_set_data.h
-- [[v0_2]] - code - src/brep/face_set_data.h
-- [[v1_2]] - code - src/brep/face_set_data.h
-- [[vector_38]] - code
-- [[vertices_2]] - code - src/brep/face_set_data.h
+- [[dot-is_valid()]] - code - include/fieldgeom/core/ivec.h
+- [[dot-is_valid()_1]] - code - include/fieldgeom/core/interval.h
+- [[ADirectionIsOnAStretchOrNot]] - code
+- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - code
+- [[FootPointsAtSpecialPositions]] - code
+- [[FootPointsOfTheFiveSurfaces]] - code
+- [[Kernel]] - code
+- [[NearestPointAtSpecialPositions]] - code
+- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - code
+- [[NormalsAtSurfacePoints]] - code
+- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
+- [[RootsOfAPolynomialAreAllEnclosed]] - code
+- [[Surface_5]] - code
+- [[Surface_6]] - code
+- [[SurfaceGeom]] - code - include/fieldgeom/brep/kernel.h
+- [[Sweep_2]] - code
+- [[TEST()_12]] - code - tests/kernel_test.cpp
+- [[big]] - code - include/fieldgeom/brep/kernel.h
+- [[cone_distance()]] - code - tests/kernel_test.cpp
+- [[expect_foot()]] - code - tests/kernel_test.cpp
+- [[frame_4]] - code - include/fieldgeom/brep/kernel.h
+- [[implicit()]] - code - tests/kernel_test.cpp
+- [[k_2]] - code - include/fieldgeom/brep/kernel.h
+- [[kind_14]] - code - include/fieldgeom/brep/kernel.h
+- [[make_stretch()_1]] - code - tests/kernel_test.cpp
+- [[poly()]] - code - tests/kernel_test.cpp
+- [[prepare()]] - code - src/brep/kernel.cpp
+- [[r]] - code - include/fieldgeom/brep/kernel.h
+- [[sweep_of()]] - code - tests/kernel_test.cpp
+- [[vector_33]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,18 +56,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 11 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 5 edges to [[_COMMUNITY_Community 198]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Expected Edge Data]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
-- [[PEdge]] - degree 13, connects to 4 communities
-- [[FaceSetData]] - degree 20, connects to 3 communities
-- [[PVertex]] - degree 7, connects to 3 communities
-- [[TrimUse]] - degree 6, connects to 3 communities
-- [[Node_1]] - degree 8, connects to 2 communities
+- [[SurfaceGeom]] - degree 18, connects to 8 communities
+- [[TEST()_12]] - degree 28, connects to 6 communities
+- [[expect_foot()]] - degree 14, connects to 5 communities
+- [[make_stretch()_1]] - degree 7, connects to 5 communities
+- [[implicit()]] - degree 6, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 31"
+community: "Product Readiness and Identity"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Product_Readiness_and_Identity
 ---
 
 # nearest_on_ellipse()
@@ -93,7 +93,7 @@ Nearest nearest_on_ellipse(const Stretch& st, const IVec3& p) {
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Nearest_4]] - `references` [EXTRACTED]
+- [[Nearest_2]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[ends_of()]] - `calls` [EXTRACTED]
 - [[from_frame()]] - `calls` [EXTRACTED]
@@ -110,4 +110,4 @@ Nearest nearest_on_ellipse(const Stretch& st, const IVec3& p) {
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

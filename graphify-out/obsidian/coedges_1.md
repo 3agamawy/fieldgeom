@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 114"
-location: "L58"
+community: "B-spline Forms"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/B-spline_Forms
 ---
 
 # coedges
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:58)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:123)
 
 ```cpp
-  std::vector<XCoEdge> coedges;
+  std::vector<CoEdge> coedges;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XLoop]] - `defines` [EXTRACTED]
+- [[Loop]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

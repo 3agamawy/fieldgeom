@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 87"
+community: "Diagnostic Severity"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Diagnostic_Severity
 ---
 
 # used
@@ -24,4 +24,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:89](vscode://file/C:/Users
 ## Connections
 - [[CensusEntry]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

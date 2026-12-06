@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 31"
+community: "Diagnostics Test Helpers"
 location: "L39"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_31
+  - community/Diagnostics_Test_Helpers
 ---
 
 # .is_valid()
@@ -27,4 +27,4 @@ tags:
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[expect_nearest()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_31
+#graphify/code #graphify/INFERRED #community/Diagnostics_Test_Helpers

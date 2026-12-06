@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Community 103
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - document - docs/reports/P2.md
-- [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - concept - docs/TASKS.md
-- [[Part 2b fields without STEP, the shape file]] - document - docs/reports/P2.md
-- [[Pass criteria]] - document - docs/reports/P2.md
-- [[Pass criteria_1]] - document - docs/reports/P2.md
-- [[Real files (criterion 22)]] - document - docs/reports/P2.md
-- [[Reported without a gate]] - document - docs/reports/P2.md
-- [[Reported without a gate_1]] - document - docs/reports/P2.md
-- [[Seeds]] - document - docs/reports/P2.md
-- [[Seeds_1]] - document - docs/reports/P2.md
-- [[Weaker than asked, and not built]] - document - docs/reports/P2.md
-- [[What exists]] - document - docs/reports/P2.md
-- [[What exists_1]] - document - docs/reports/P2.md
-- [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - concept - docs/reports/P2.md
-- [[Where the tests are weaker than the spec asked, and what is not built]] - document - docs/reports/P2.md
-- [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - concept - docs/reports/P2.md
-- [[reportsP2]] - document - docs/reports/P2.md
+- [[dot-at()]] - code - src/api/scene.cpp
+- [[dot-component()]] - code - src/api/scene.cpp
+- [[dot-count()_2]] - code - src/api/scene.cpp
+- [[dot-order()]] - code - src/api/scene.cpp
+- [[dot-run()_3]] - code - src/api/scene.cpp
+- [[dot-solids()]] - code - src/api/scene.cpp
+- [[dot-unite()]] - code - src/api/scene.cpp
+- [[dot-usable()]] - code - src/api/scene.cpp
+- [[Builder_1]] - code - src/api/scene.cpp
+- [[F8 what an assembly gets wrong is reported, not dropped in silence]] - rationale - docs/DECISIONS.md
+- [[add_capped()]] - code - src/api/scene.cpp
+- [[part_nodes_]] - code - src/api/scene.cpp
+- [[part_used_]] - code - src/api/scene.cpp
+- [[placed_]] - code - src/api/scene.cpp
+- [[rank_]] - code - src/api/scene.cpp
+- [[uint32_t_1]] - code
+- [[uint64_t]] - code
+- [[vector_1]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +41,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Real Files Tests]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 
 ## Top bridge nodes
-- [[reportsP2]] - degree 6, connects to 1 community
+- [[Builder_1]] - degree 21, connects to 4 communities
+- [[dot-unite()]] - degree 7, connects to 2 communities
+- [[dot-at()]] - degree 6, connects to 2 communities
+- [[dot-run()_3]] - degree 7, connects to 1 community
+- [[dot-usable()]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 32"
+community: "Community 0"
 location: "L794"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_0
 ---
 
 # Van Hook 1986: Real-time shaded NC milling display (not retrieved)
@@ -30,4 +30,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:794](vscode://file/C:/Users/3agamawy
 - [[Priority B papers]] - `references` [EXTRACTED]
 - [[Reference documents and reading rules (brief section 11)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_32
+#graphify/paper #graphify/EXTRACTED #community/Community_0

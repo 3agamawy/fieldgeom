@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Geometry Reader"
+community: "Community 85"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_85
 ---
 
 # ImportResult
@@ -52,10 +52,10 @@ struct ImportResult {
 - [[all_diagnostics()]] - `references` [EXTRACTED]
 - [[assembly_1]] - `defines` [EXTRACTED]
 - [[build_scene()]] - `references` [EXTRACTED]
-- [[cancelled_2]] - `defines` [EXTRACTED]
+- [[cancelled_3]] - `defines` [EXTRACTED]
 - [[census]] - `defines` [EXTRACTED]
 - [[count_at()]] - `references` [EXTRACTED]
-- [[diagnostics_4]] - `defines` [EXTRACTED]
+- [[diagnostics_5]] - `defines` [EXTRACTED]
 - [[expect_accounting()]] - `references` [EXTRACTED]
 - [[expect_assembly()]] - `references` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [EXTRACTED]
@@ -76,7 +76,7 @@ struct ImportResult {
 - [[spline_surface()]] - `references` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
 - [[tower()]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
 - [[walk()]] - `references` [EXTRACTED]
@@ -84,4 +84,4 @@ struct ImportResult {
 - [[write_parts()]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_85

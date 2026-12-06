@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "JSON Writer"
+community: "Community 23"
 location: "L223"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_23
 ---
 
 # P2 criterion 28: coverage, every surface leads somewhere
@@ -27,4 +27,4 @@ Open in VS Code: [docs/specs/P2.md:223](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[L11 every face of the shape is in a feature or listed as unrecognised; an import starts with every face unrecognised; recognition is not built]] - `references` [EXTRACTED]
 - [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_23

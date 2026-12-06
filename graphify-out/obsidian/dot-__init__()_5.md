@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Expected Geometry Data"
+community: "Community 75"
 location: "L1001"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_75
 ---
 
 # .__init__()
@@ -42,4 +42,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1001](vscode://file/C
 - [[Shape_2]] - `method` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_75

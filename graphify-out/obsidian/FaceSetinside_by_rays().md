@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 17"
 location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_17
 ---
 
 # FaceSet::inside_by_rays()
@@ -29,4 +29,4 @@ Tri FaceSet::inside_by_rays(const Vec3& p) const { return by_rays(*data_, scratc
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_17

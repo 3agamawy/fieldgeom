@@ -1,61 +1,75 @@
 ---
 type: community
-members: 36
+members: 56
 ---
 
 # JSON Writer
 
-**Members:** 36 nodes
+**Members:** 56 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
-
-- [[specsP2|docs/specs/P2.md]]: 12
-- [[reportsP2|docs/reports/P2.md]]: 11
-- [[docsDECISIONS|docs/DECISIONS.md]]: 9
-- [[docsCOST_PLAN|docs/COST_PLAN.md]]: 2
-- [[docsTASKS|docs/TASKS.md]]: 2
 <!-- context:end -->
 
 ## Members
-- [[A narrow break-out can be missed holes of 30.01 and 30.05 mm in the 30 mm block are called ok, 30.2 mm is reported as changed]] - concept - docs/reports/P2.md
-- [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - concept - docs/specs/P2.md
-- [[Changed on 2026-12-05 GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate]] - concept - docs/COST_PLAN.md
-- [[Criterion 24 passes 9,348 and 7,503 slice samples of the two example shapes equal their probes in every bit]] - concept - docs/reports/P2.md
-- [[Criterion 25 passes on the wall at most 2.6e-15 mm before and 5.3e-15 mm after the edit, 17,300 far points with 0 differing in any bit, undo gives the first file back byte for byte]] - concept - docs/reports/P2.md
-- [[Criterion 26 passes the 35 mm hole reports changed (open on 24 of 72 sides) with where and remedy; 60 mm reports broken]] - concept - docs/reports/P2.md
-- [[Criterion 27 passes waiting, missing and not found as stated; wall still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess]] - concept - docs/reports/P2.md
-- [[Criterion 28 passes on eight models every face is in a feature or unrecognised, none in both and none in neither]] - concept - docs/reports/P2.md
-- [[Declaring, not designing a feature is declared on nodes or faces that exist; building and recognising features are later steps]] - concept - docs/specs/P2.md
-- [[Every feature has a status after every edit ok, changed, broken, not checked, waiting or missing]] - concept - docs/specs/P2.md
-- [[Face names are stored as data; a name that cannot be found never falls back to the nearest face]] - concept - docs/specs/P2.md
-- [[L11 every face of the shape is in a feature or listed as unrecognised; an import starts with every face unrecognised; recognition is not built]] - rationale - docs/DECISIONS.md
-- [[L2 the kinds of feature are a fixed catalogue of 27, each with a rule for how its named faces must show somewhere, all the way round, or nowhere]] - rationale - docs/DECISIONS.md
-- [[L3 the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do]] - rationale - docs/DECISIONS.md
-- [[L4 a face is looked at by sampling the field (20,000 seeded points per primitive, 72 sectors of 5 degrees); an opening narrower than 10 degrees can be missed]] - rationale - docs/DECISIONS.md
-- [[L6 a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face]] - rationale - docs/DECISIONS.md
-- [[L7 a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins]] - rationale - docs/DECISIONS.md
-- [[Later, as their own steps commands that design features, recognising features on imported parts, fillets, shells, patterns, drafts and threads]] - concept - docs/COST_PLAN.md
-- [[P2 criterion 24 every sampled slice value equals the probe at the same point, bit for bit]] - concept - docs/specs/P2.md
-- [[P2 criterion 25, the hole test a 40 x 30 x 12 block minus a 10 mm through hole; the feature layer survives an edit]] - concept - docs/specs/P2.md
-- [[P2 criterion 26 a hole that is too wide is noticed]] - concept - docs/specs/P2.md
-- [[P2 criterion 27 names and status; a reference is never silently moved to something else]] - concept - docs/specs/P2.md
-- [[P2 criterion 28 coverage, every surface leads somewhere]] - concept - docs/specs/P2.md
-- [[Part 2c is done a shape file says what its geometry is (features, named faces, datums), every feature has a state worked out from the field, edits are commands with undo; criteria 25 to 29 pass]] - concept - docs/TASKS.md
-- [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - concept - docs/specs/P2.md
-- [[Part 2c, weaker than asked and not built no recognition in imports, no JSON commands, no branches, datums are fixed numbers, the view page shows no features, the true box was not measured]] - concept - docs/reports/P2.md
-- [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - concept - docs/reports/P2.md
-- [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - concept - docs/specs/P2.md
-- [[Sign on two public cone-band STEP files (local) 102.881 mm3 against the known 102.625, 1.14 standard errors off, every answer certified]] - concept - docs/reports/P2.md
-- [[Step 2 started on 2026-12-05 (GATE S1 open) parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate]] - concept - docs/TASKS.md
-- [[The feature catalogue holes, pockets, slots, steps, bosses, ribs, chamfers, fillets, patterns, shells, drafts, threads and more]] - concept - docs/specs/P2.md
-- [[The outside check is coarse a defect that moves a volume by less than 0.1 to 0.5 % could pass]] - concept - docs/reports/P2.md
-- [[U18 step 2 started on 2026-12-05, which opens GATE S1]] - rationale - docs/DECISIONS.md
-- [[U19 step 2 also gets fields without STEP and a feature layer]] - rationale - docs/DECISIONS.md
-- [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - rationale - docs/DECISIONS.md
-- [[What exists after part 2c features and datums in the shape file, eleven commands with undo, a state for every feature, coverage, fg features and --set]] - concept - docs/reports/P2.md
+- [[A GPU speed-up depends heavily on which GPU is used (V100 about 25x, laptop GPU under 2x, one part below 1x)]] - concept - docs/refs/READING_LIST.md
+- [[A box farther away than the closest face found so far is skipped, and the answer equals measuring every face]] - rationale - docs/interactives/w04-bvh.html
+- [[A2 which CAD systems and STEP exporters do the customers use]] - concept - docs/OPEN_QUESTIONS.md
+- [[B1 CUDA Toolkit install, before P3]] - concept - docs/OPEN_QUESTIONS.md
+- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - concept - docs/PROJECT_BRIEF.md
+- [[C3 the NanoVDB licence is Apache 2.0; nothing is built on it]] - concept - docs/OPEN_QUESTIONS.md
+- [[C5 matching faces between two exports of the same part]] - concept - docs/OPEN_QUESTIONS.md
+- [[CUDA must be a 12.x release 12.6 Update 1 or 2 fits the installed driver 560.94]] - rationale - docs/ENVIRONMENT.md
+- [[Caution any measured speedup is a GTX 1080 number, a generation NVIDIA no longer develops for]] - concept - docs/ENVIRONMENT.md
+- [[D3 the review of libfive and nTop is still owed before M7]] - concept - docs/OPEN_QUESTIONS.md
+- [[Decisions made by the user (U1 to U17)]] - concept - docs/DECISIONS.md
+- [[Deliberately left open (section 16)]] - concept - docs/ARCHITECTURE.md
+- [[Development machine Windows 10, i7-8700K (6 cores), 16 GB RAM, GTX 1080 with 8 GB]] - concept - docs/ENVIRONMENT.md
+- [[Differentiator analytic fields + certified bounds + provenance, not GPU alone]] - rationale - docs/PROJECT_BRIEF.md
+- [[Equal accuracy needs a definition before the voxel baseline is built]] - concept - docs/refs/READING_LIST.md
+- [[Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box]] - concept - docs/ARCHITECTURE.md
+- [[Faces grouped into nested boxes, split at the median along the longer side, at most four faces per box]] - concept - docs/interactives/w04-bvh.html
+- [[GATE G1 thesis check, the GPU engine about 10x the CPU reference at equal error]] - concept - docs/PROJECT_BRIEF.md
+- [[GPU bricks and local frames (P3) data is re-expressed relative to the brick origin in float64, then rounded to FP32]] - concept - docs/ARCHITECTURE.md
+- [[Jobs a 1080p frame, inspecting 1M points, building a 2563 brick cache; certified bounds double the work]] - concept - docs/interactives/w09-gpu-generations.html
+- [[Karras 2012 Maximizing Parallelism in the Construction of BVHs]] - paper - docs/refs/READING_LIST.md
+- [[Local coordinate frame per brick for FP32 precision on the GPU]] - rationale - docs/PROJECT_BRIEF.md
+- [[N14 on the GPU, ranges may come from the value at the cell centre and the rate bound alone]] - rationale - docs/DECISIONS.md
+- [[N7 culling is value-preserving a primitive is dropped only when ranges prove it cannot win]] - rationale - docs/DECISIONS.md
+- [[N8 the GPU backend is CUDA 12.x behind the backend interface]] - rationale - docs/DECISIONS.md
+- [[Not adopted for values replacing far-away parts of the tree by a constant]] - rationale - docs/ARCHITECTURE.md
+- [[Not given yet a stable face name across re-imports, and names for the pieces of a split face]] - concept - docs/ARCHITECTURE.md
+- [[OpenVDB with NanoVDB (Apache-2.0, a candidate compared with a hash grid at gate G1)]] - concept - docs/DECISIONS.md
+- [[P2 criterion 17 the hierarchy changes nothing, bit for bit]] - concept - docs/specs/P2.md
+- [[P3 GPU evaluation]] - concept - docs/PROJECT_BRIEF.md
+- [[Per-cell face lists a face is dropped only when it can never be the nearest one in the cell]] - concept - docs/ARCHITECTURE.md
+- [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - rationale - docs/ARCHITECTURE.md
+- [[Python 3.12.0 (py launcher), 3.10, and Miniconda 3.11.4 first on PATH]] - concept - docs/ENVIRONMENT.md
+- [[Question for the user parametric feature history, API-first, or both]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Schnös et al. 2021 GPU accelerated voxel-based machining simulation]] - paper - docs/refs/READING_LIST.md
+- [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - concept - docs/ARCHITECTURE.md
+- [[Spatial cache behind an interface (uniform octree or hash grid first)]] - concept - docs/PROJECT_BRIEF.md
+- [[Step 4 GPU speed check at equal error bound]] - concept - docs/COST_PLAN.md
+- [[The CUDA Toolkit is not installed; it needs approval, asked when P3 is next]] - concept - docs/ENVIRONMENT.md
+- [[U10 CUDA is not installed until it is approved when P3 is next (12.x on D or E)]] - rationale - docs/DECISIONS.md
+- [[U11 the three thesis-check definitions are settled before gate G1]] - rationale - docs/DECISIONS.md
+- [[U12 naming of faces that an edit splits or merges is done in M7]] - rationale - docs/DECISIONS.md
+- [[U13 the project's own code has no licence yet]] - rationale - docs/DECISIONS.md
+- [[U1 the CAD user model is API-first first; feature history comes later as a view over the same graph]] - rationale - docs/DECISIONS.md
+- [[U2 the names fieldgeom and fg are kept]] - rationale - docs/DECISIONS.md
+- [[U4 identical for culling means value, gradient, patch id and status, bit for bit]] - rationale - docs/DECISIONS.md
+- [[U5 the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM]] - rationale - docs/DECISIONS.md
+- [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
+- [[U8 named parameters only; expressions in M7; angles in radians]] - rationale - docs/DECISIONS.md
+- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - concept - README.md
+- [[docsENVIRONMENT]] - document - docs/ENVIRONMENT.md
+- [[docsOPEN_QUESTIONS]] - document - docs/OPEN_QUESTIONS.md
+- [[float64 runs at 132 of the float32 rate on the GTX 1080]] - concept - docs/interactives/w06-cpu-gpu-fields.html
+- [[imgbvh.png]] - image - docs/interactives/img/bvh.png
+- [[interactivesw04-bvh.html]] - document - docs/interactives/w04-bvh.html
+- [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - concept - docs/refs/READING_LIST.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,19 +79,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Expected Face Loops]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 36 edges to [[_COMMUNITY_Community 0]]
+- 20 edges to [[_COMMUNITY_Community 8]]
+- 16 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 14 edges to [[_COMMUNITY_Explainer Pages]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 8 edges to [[_COMMUNITY_Geometry Reader]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Exchange-File Records]]
+- 3 edges to [[_COMMUNITY_Community 153]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - degree 8, connects to 2 communities
-- [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - degree 10, connects to 1 community
-- [[Part 2c, weaker than asked and not built no recognition in imports, no JSON commands, no branches, datums are fixed numbers, the view page shows no features, the true box was not measured]] - degree 5, connects to 1 community
-- [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - degree 4, connects to 1 community
-- [[Changed on 2026-12-05 GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate]] - degree 3, connects to 1 community
+- [[docsOPEN_QUESTIONS]] - degree 19, connects to 9 communities
+- [[docsENVIRONMENT]] - degree 14, connects to 7 communities
+- [[Decisions made by the user (U1 to U17)]] - degree 18, connects to 6 communities
+- [[P3 GPU evaluation]] - degree 18, connects to 5 communities
+- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - degree 12, connects to 5 communities

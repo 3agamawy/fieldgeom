@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 171
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AcceptsAStatedReasonForHavingNoAccuracy]] - code
-- [[BenchHarness]] - code
-- [[DocumentIsDeterministicAndEscapesText]] - code
-- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - code
-- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - code
-- [[TEST()_6]] - code - tests/bench_harness_test.cpp
+- [[Box_4]] - code - include/fieldgeom/prim/primitive.h
+- [[Capsule]] - code - include/fieldgeom/prim/primitive.h
+- [[Cone_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Cylinder_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Plane_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Shape_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Sphere_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Torus_1]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[TEST()_6]] - degree 6, connects to 1 community
+- [[Shape_1]] - degree 8, connects to 1 community

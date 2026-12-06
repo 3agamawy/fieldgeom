@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Product Readiness and Identity"
+community: "B-rep Topology Types"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/B-rep_Topology_Types
 ---
 
 # exception
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[engine.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 43"
+community: "Community 152"
 location: "L44"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_152
 ---
 
 # T11: web stack for P4: a C++ service with cpp-httplib and nlohmann/json, server-sent events, TypeScript with React, three.js and Vite
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:47](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[cpp-httplib (MIT, planned for the service in P4)]] - `references` [EXTRACTED]
 - [[nlohmannjson (MIT, planned for the service and the project file)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/Community_152

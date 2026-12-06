@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 6"
 location: "L31"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # Field graph nodes: primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:31](vscode://file/C:/Users/3agamawy/fiel
 - [[Node kinds primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep]] - `references` [INFERRED]
 - [[Technical requirements (brief section 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_6

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 103"
+community: "Community 106"
 location: "L82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_106
 ---
 
 # Reported without a gate
@@ -38,4 +38,4 @@ Open in VS Code: [docs/reports/P2.md:82](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_103
+#graphify/document #graphify/EXTRACTED #community/Community_106

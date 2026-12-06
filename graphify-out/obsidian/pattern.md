@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 11"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_11
 ---
 
 # pattern
@@ -24,4 +24,4 @@ in [[schema.cpp]] · [src/step/schema.cpp:23](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[RawClass]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_11

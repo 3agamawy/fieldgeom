@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.cpp"
 type: "code"
-community: "Census State"
+community: "Community 35"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_35
 ---
 
 # matrix()
@@ -27,8 +27,8 @@ void matrix(JsonWriter& j, const Transform& t) {
 
 ## Connections
 - [[JsonWriter]] - `references` [EXTRACTED]
-- [[Transform_2]] - `references` [EXTRACTED]
+- [[Transform_1]] - `references` [EXTRACTED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_35

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # Community 72
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Box()]] - code - tests/spline_test.cpp
-- [[dot-Ring()]] - code - tests/spline_test.cpp
-- [[dot-with()]] - code - tests/spline_test.cpp
-- [[Box]] - code - tests/spline_test.cpp
-- [[Ring]] - code - tests/spline_test.cpp
-- [[a_4]] - code - tests/spline_test.cpp
-- [[b_3]] - code - tests/spline_test.cpp
-- [[circle()]] - code - tests/spline_test.cpp
-- [[count_at()]] - code - tests/spline_test.cpp
-- [[curve_4]] - code - tests/spline_test.cpp
-- [[curve_5]] - code - tests/spline_test.cpp
-- [[find_curve()]] - code - tests/spline_test.cpp
-- [[import_text()]] - code - tests/spline_test.cpp
-- [[read_file()_3]] - code - tests/spline_test.cpp
-- [[replace_all()]] - code - tests/spline_test.cpp
-- [[string_50]] - code
-- [[text_2]] - code - tests/spline_test.cpp
-- [[text_3]] - code - tests/spline_test.cpp
-- [[uint64_t_25]] - code
-- [[vertex_3]] - code - tests/spline_test.cpp
-- [[was]] - code - tests/spline_test.cpp
+- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - code
+- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
+- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
+- [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
+- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - code
+- [[AnOpenShellIsNeverCertified]] - code
+- [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
+- [[DistanceSignAndFaceAgreeWithTheReferences]] - code
+- [[EveryTestModelIsPreparedInFull]] - code
+- [[FaceSet_5]] - code
+- [[InTrimAgreesWithTheSlowTest]] - code
+- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
+- [[SpecialPositionsKeepEveryPromise]] - code
+- [[TEST()_21]] - code - tests/face_set_test.cpp
+- [[TheContentIdNamesTheSolidAndNothingElse]] - code
+- [[TheFoldOfTheWedgeFallsBackToRays]] - code
+- [[TheHierarchyChangesNothing]] - code
+- [[expect_honest()]] - code - tests/face_set_test.cpp
+- [[full_tier()]] - code - tests/brep_support.h
+- [[half_width()]] - code - tests/face_set_test.cpp
+- [[magnitude()]] - code - tests/face_set_test.cpp
+- [[uint64_t_27]] - code
+- [[vector_53]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,19 +46,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Geometry Reader]]
-- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 136]]
+- 9 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 129]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Web Stack Licences]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_API Tests]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[count_at()]] - degree 6, connects to 4 communities
-- [[circle()]] - degree 5, connects to 4 communities
-- [[find_curve()]] - degree 5, connects to 4 communities
-- [[Ring]] - degree 10, connects to 3 communities
-- [[import_text()]] - degree 5, connects to 3 communities
+- [[TEST()_21]] - degree 39, connects to 10 communities
+- [[expect_honest()]] - degree 11, connects to 5 communities
+- [[full_tier()]] - degree 5, connects to 3 communities
+- [[magnitude()]] - degree 4, connects to 2 communities
+- [[half_width()]] - degree 3, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # API Tests
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,33 +17,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
-- [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
-- [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
-- [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
-- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
-- [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
-- [[add()]] - code - tools/gen_step_fixtures.py
-- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
-- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
-- [[check_solid()]] - code - tools/gen_step_fixtures.py
-- [[cross()_2]] - code - tools/gen_step_fixtures.py
-- [[curve_param()]] - code - tools/gen_step_fixtures.py
-- [[curve_point()]] - code - tools/gen_step_fixtures.py
-- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
-- [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()_2]] - code - tools/gen_step_fixtures.py
-- [[edge_range()]] - code - tools/gen_step_fixtures.py
-- [[frame_of()_1]] - code - tools/gen_step_fixtures.py
-- [[make_frame()_1]] - code - tools/gen_step_fixtures.py
-- [[math]] - concept
-- [[mul()]] - code - tools/gen_step_fixtures.py
-- [[norm()_2]] - code - tools/gen_step_fixtures.py
-- [[point_line_distance()]] - code - tools/gen_step_fixtures.py
-- [[sub()]] - code - tools/gen_step_fixtures.py
-- [[surf_project()]] - code - tools/gen_step_fixtures.py
-- [[tw()]] - code - tools/gen_step_fixtures.py
-- [[unit()_2]] - code - tools/gen_step_fixtures.py
+- [[Kind_17]] - code
+- [[Node_15]] - code
+- [[Placed_1]] - code - tests/scene_support.h
+- [[Shape_12]] - code
+- [[SurfaceCloud]] - code - tests/scene_support.h
+- [[changes_sign_near()]] - code - tests/scene_support.h
+- [[collect()]] - code - tests/scene_support.h
+- [[cover_2]] - code - tests/scene_support.h
+- [[frame_7]] - code - tests/scene_support.h
+- [[frame_of()_1]] - code - tests/scene_support.h
+- [[grown]] - code - tests/scene_support.h
+- [[has_kind()]] - code - tests/scene_support.h
+- [[is_primitive()_1]] - code - tests/scene_support.h
+- [[k_3]] - code - tests/scene_support.h
+- [[kernel_sizes()]] - code - tests/scene_support.h
+- [[nearest()_1]] - code - tests/scene_support.h
+- [[node_16]] - code - tests/scene_support.h
+- [[placed_primitives()]] - code - tests/scene_support.h
+- [[plain_field()]] - code - tests/scene_support.h
+- [[plain_value()]] - code - tests/scene_support.h
+- [[points_5]] - code - tests/scene_support.h
+- [[rect()]] - code - tests/prim_support.h
+- [[scale_1]] - code - tests/scene_support.h
+- [[shape_13]] - code - tests/scene_support.h
+- [[surface_cloud()]] - code - tests/scene_support.h
+- [[vector_48]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,13 +52,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 35]]
-- 27 edges to [[_COMMUNITY_Community 51]]
-- 11 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 15 edges to [[_COMMUNITY_Community 28]]
+- 14 edges to [[_COMMUNITY_Community 56]]
+- 12 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 138]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[check_solid()]] - degree 17, connects to 3 communities
-- [[add()]] - degree 16, connects to 3 communities
-- [[math]] - degree 15, connects to 3 communities
-- [[sub()]] - degree 12, connects to 3 communities
-- [[unit()_2]] - degree 10, connects to 3 communities
+- [[plain_field()]] - degree 17, connects to 8 communities
+- [[surface_cloud()]] - degree 14, connects to 6 communities
+- [[collect()]] - degree 14, connects to 4 communities
+- [[Placed_1]] - degree 12, connects to 4 communities
+- [[changes_sign_near()]] - degree 6, connects to 4 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "document"
-community: "Community 5"
+community: "JSON Writer"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/JSON_Writer
 ---
 
 # docs/OPEN_QUESTIONS.md
@@ -256,4 +256,4 @@ CAD side, at the latest before M7, as the brief says.
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_5
+#graphify/document #graphify/EXTRACTED #community/JSON_Writer

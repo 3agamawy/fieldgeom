@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 21"
+community: "Community 19"
 location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_19
 ---
 
 # check()
@@ -68,12 +68,12 @@ std::string check(Shape s, const Params& k) {
 
 ## Connections
 - [[Params_2]] - `references` [EXTRACTED]
-- [[Shape_8]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [INFERRED]
+- [[Shape_7]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `calls` [INFERRED]
 - [[first_error()]] - `calls` [EXTRACTED]
 - [[number()]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[size_error()]] - `calls` [EXTRACTED]
-- [[string_22]] - `references` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_19

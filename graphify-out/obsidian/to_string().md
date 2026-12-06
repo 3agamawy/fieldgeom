@@ -1,12 +1,12 @@
 ---
-source_file: "src/core/diagnostic.cpp"
+source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 111"
-location: "L7"
+community: "Expected Edge Data"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Expected_Edge_Data
 ---
 
 # to_string()
@@ -14,17 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.cpp]] · [src/core/diagnostic.cpp:7](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/diagnostic.cpp:7)
+in [[brepmodel.cpp]] · [src/brep/model.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:5)
 
 ```cpp
-const char* to_string(Severity s) noexcept {
-  switch (s) {
-    case Severity::Info:
-      return "info";
-    case Severity::Warning:
-      return "warning";
-    case Severity::Error:
-      return "error";
+const char* to_string(SurfaceKind k) noexcept {
+  switch (k) {
+    case SurfaceKind::Plane:
+      return "plane";
+    case SurfaceKind::Cylinder:
+      return "cylinder";
+    case SurfaceKind::Cone:
+      return "cone";
+    case SurfaceKind::Sphere:
+      return "sphere";
+    case SurfaceKind::Torus:
+      return "torus";
+    case SurfaceKind::BSpline:
+      return "b_spline";
+    case SurfaceKind::Revolution:
+      return "revolution";
+    case SurfaceKind::Extrusion:
+      return "extrusion";
+    case SurfaceKind::Unsupported:
+      return "unsupported";
   }
   return "unknown";
 }
@@ -32,7 +44,8 @@ const char* to_string(Severity s) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Severity]] - `references` [EXTRACTED]
-- [[diagnostic.cpp]] - `contains` [EXTRACTED]
+- [[CurveKind]] - `references` [EXTRACTED]
+- [[SurfaceKind]] - `references` [EXTRACTED]
+- [[brepmodel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

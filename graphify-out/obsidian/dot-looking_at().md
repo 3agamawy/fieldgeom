@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 26"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_26
 ---
 
 # .looking_at()
@@ -35,7 +35,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:140](vscode://file/C:/Users/3agamawy/f
 - [[dot-skip_signature()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[is_ignored()]] - `calls` [EXTRACTED]
-- [[string_view_11]] - `references` [EXTRACTED]
+- [[string_view_12]] - `references` [EXTRACTED]
 - [[to_upper()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_26

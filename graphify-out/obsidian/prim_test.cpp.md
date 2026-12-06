@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_test.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 56"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_56
 ---
 
 # prim_test.cpp
@@ -439,7 +439,7 @@ Opening comment:
 
 ## Connections
 - [[Hand]] - `contains` [EXTRACTED]
-- [[TEST()_8]] - `contains` [EXTRACTED]
+- [[TEST()_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -452,4 +452,4 @@ Opening comment:
 - [[string_64]] - `imports` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_56

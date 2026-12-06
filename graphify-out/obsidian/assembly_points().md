@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Diagnostics Counts"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Diagnostics_Counts
 ---
 
 # assembly_points()
@@ -45,12 +45,12 @@ std::vector<Vec3> assembly_points(const std::vector<RefPart>& parts, std::mt1993
 
 ## Connections
 - [[RefPart]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[TEST()_13]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[box_of()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_3]] - `references` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

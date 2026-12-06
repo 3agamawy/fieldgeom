@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 33
 ---
 
 # Community 33
 
-**Members:** 16 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,39 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample_8]] - code
-- [[Scene_9]] - code
-- [[name()_1]] - code - apps/fg/probe.cpp
-- [[number()_1]] - code - apps/fg/probe.cpp
-- [[optional_1]] - concept
-- [[probe()_1]] - code - apps/fg/probe.cpp
-- [[probe.cpp]] - code - apps/fg/probe.cpp
-- [[read_points()]] - code - apps/fg/probe.cpp
-- [[side_of()]] - code - apps/fg/probe.cpp
-- [[string_32]] - code
+- [[Curve]] - code - include/fieldgeom/brep/model.h
+- [[Edge]] - code - include/fieldgeom/brep/model.h
+- [[Found]] - code - tests/spline_test.cpp
+- [[SourceRef]] - code - include/fieldgeom/core/diagnostic.h
+- [[Surface]] - code - include/fieldgeom/brep/model.h
+- [[Vertex]] - code - include/fieldgeom/brep/model.h
+- [[array_2]] - code
+- [[box_7]] - code - include/fieldgeom/brep/model.h
+- [[boxed_1]] - code - include/fieldgeom/brep/model.h
+- [[curve_2]] - code - include/fieldgeom/brep/model.h
+- [[curve_3]] - code - tests/spline_test.cpp
+- [[edge_3]] - code - tests/spline_test.cpp
+- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[frame_2]] - code - include/fieldgeom/brep/model.h
+- [[frame_3]] - code - include/fieldgeom/brep/model.h
+- [[kind_11]] - code - include/fieldgeom/brep/model.h
+- [[kind_12]] - code - include/fieldgeom/brep/model.h
+- [[model_5]] - code - tests/spline_test.cpp
+- [[params_3]] - code - include/fieldgeom/brep/model.h
+- [[params_4]] - code - include/fieldgeom/brep/model.h
+- [[point_4]] - code - include/fieldgeom/brep/model.h
+- [[same_sense_1]] - code - include/fieldgeom/brep/model.h
+- [[source_3]] - code - include/fieldgeom/brep/model.h
+- [[source_4]] - code - include/fieldgeom/brep/model.h
+- [[source_5]] - code - include/fieldgeom/brep/model.h
+- [[source_6]] - code - include/fieldgeom/brep/model.h
+- [[spline]] - code - include/fieldgeom/brep/model.h
 - [[string_view_20]] - code
-- [[text_of()_1]] - code - apps/fg/probe.cpp
-- [[vector_36]] - code
-- [[vector()_1]] - code - apps/fg/probe.cpp
-- [[write_json()]] - code - apps/fg/probe.cpp
-- [[write_text()]] - code - apps/fg/probe.cpp
+- [[t0_4]] - code - include/fieldgeom/brep/model.h
+- [[t1_3]] - code - include/fieldgeom/brep/model.h
+- [[v0_2]] - code - include/fieldgeom/brep/model.h
+- [[v1_2]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,28 +56,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 5 edges to [[_COMMUNITY_File Header]]
-- 3 edges to [[_COMMUNITY_Assembly Representation Mapping]]
-- 3 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 166]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Assembly Reader]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 7 edges to [[_COMMUNITY_Web Stack Licences]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_B-spline Forms]]
+- 4 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Expected Edge Data]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[probe.cpp]] - degree 24, connects to 8 communities
-- [[probe()_1]] - degree 12, connects to 5 communities
-- [[write_json()]] - degree 11, connects to 4 communities
-- [[write_text()]] - degree 11, connects to 3 communities
-- [[name()_1]] - degree 8, connects to 3 communities
+- [[SourceRef]] - degree 22, connects to 11 communities
+- [[Edge]] - degree 17, connects to 7 communities
+- [[Curve]] - degree 17, connects to 7 communities
+- [[Surface]] - degree 14, connects to 5 communities
+- [[Found]] - degree 8, connects to 3 communities

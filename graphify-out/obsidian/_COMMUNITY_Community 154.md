@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 10
 ---
 
 # Community 154
 
-**Members:** 3 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sha256Sha256()]] - code - src/core/sha256.cpp
-- [[bit]] - concept
-- [[sha256.cpp]] - code - src/core/sha256.cpp
+- [[dot-contains()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-contains()_2]] - code - include/fieldgeom/core/interval.h
+- [[ExchangeFileLayer]] - code
+- [[RealFiles]] - code
+- [[TEST()_8]] - code - tests/real_files_test.cpp
+- [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
+- [[WholeImport]] - code
+- [[path_5]] - code
+- [[sample_files()]] - code - tests/real_files_test.cpp
+- [[vector_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_File Header]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
-- [[sha256.cpp]] - degree 9, connects to 3 communities
-- [[bit]] - degree 4, connects to 3 communities
+- [[TEST()_8]] - degree 8, connects to 2 communities
+- [[dot-contains()_1]] - degree 3, connects to 2 communities
+- [[sample_files()]] - degree 4, connects to 1 community
+- [[dot-contains()_2]] - degree 3, connects to 1 community

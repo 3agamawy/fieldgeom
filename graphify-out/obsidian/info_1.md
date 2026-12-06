@@ -1,27 +1,27 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 141"
-location: "L94"
+community: "Community 133"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_133
 ---
 
-# info
+# Info
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:94](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:94)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:16](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:16)
 
 ```cpp
-  api::PatchInfo info;
+enum class Severity : std::uint8_t { Info, Warning, Error };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[Severity]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_133

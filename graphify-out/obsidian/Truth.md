@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 167"
+community: "Community 185"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_185
 ---
 
 # Truth
@@ -33,10 +33,10 @@ struct Truth {
 ## Connections
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[margin]] - `defines` [EXTRACTED]
-- [[nearest_3]] - `defines` [EXTRACTED]
+- [[nearest_4]] - `defines` [EXTRACTED]
 - [[second]] - `defines` [EXTRACTED]
 - [[size_t_4]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
-- [[value_3]] - `defines` [EXTRACTED]
+- [[value_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/Community_185

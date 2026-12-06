@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 140
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-find()_5]] - code - src/brep/check.cpp
-- [[Scratch_1]] - code - src/brep/check.cpp
-- [[first_face]] - code - src/brep/check.cpp
-- [[forward]] - code - src/brep/check.cpp
-- [[parent_1]] - code - src/brep/check.cpp
-- [[touched_edges]] - code - src/brep/check.cpp
-- [[touched_vertices]] - code - src/brep/check.cpp
-- [[uint32_t_10]] - code
-- [[uses]] - code - src/brep/check.cpp
-- [[vector_15]] - code
-- [[vertex_seen]] - code - src/brep/check.cpp
+- [[FaceSet_3]] - code
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child]] - code - include/fieldgeom/api/scene.h
+- [[node_3]] - code - include/fieldgeom/api/scene.h
+- [[node_4]] - code - include/fieldgeom/api/scene.h
+- [[parent]] - code - include/fieldgeom/api/scene.h
+- [[part_3]] - code - include/fieldgeom/api/scene.h
+- [[set_3]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_4]] - code
+- [[solid_6]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,8 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
 
 ## Top bridge nodes
-- [[Scratch_1]] - degree 13, connects to 2 communities
+- [[SceneSolid]] - degree 10, connects to 3 communities
+- [[SceneOccurrence]] - degree 7, connects to 3 communities
+- [[uint32_t_7]] - degree 3, connects to 1 community
+- [[shared_ptr_4]] - degree 2, connects to 1 community

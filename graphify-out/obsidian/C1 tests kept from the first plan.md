@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "View Page Builder"
+community: "Community 16"
 location: "L112"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_16
 ---
 
 # C1 tests kept from the first plan
@@ -39,4 +39,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:112](vscode://file/C:/Users/3agamawy/f
 - [[specsC1]] - `references` [EXTRACTED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/concept #graphify/EXTRACTED #community/Community_16

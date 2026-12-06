@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 79"
-location: "L50"
+community: "Community 76"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_76
 ---
 
 # error_bound
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:50)
+in [[query.h]] · [include/fieldgeom/query/query.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:33)
 
 ```cpp
-  double value = 0.0;        // field value in mm, negative inside
-  double error_bound = 0.0;  // >= 0, mm; what it means depends on the status
+  double point_error = 0.0;  // mm
+  double distance = 0.0;     // from p to the surface, mm, never negative
+  double error_bound = 0.0;  // of the distance, with the meaning the status gives it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_1]] - `defines` [EXTRACTED]
+- [[Closest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_76

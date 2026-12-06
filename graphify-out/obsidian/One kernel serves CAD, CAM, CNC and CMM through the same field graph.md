@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Explainer Pages"
+community: "Community 6"
 location: "L12"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # One kernel serves CAD, CAM, CNC and CMM through the same field graph
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:12](vscode://file/C:/Users/3agamawy/fiel
 - [[The field graph is the design model parametric, editable, serializable, diffable]] - `references` [INFERRED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Explainer_Pages
+#graphify/rationale #graphify/INFERRED #community/Community_6

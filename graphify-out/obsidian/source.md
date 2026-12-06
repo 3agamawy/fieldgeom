@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Expected Edge Data"
-location: "L49"
+community: "Community 125"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_125
 ---
 
 # source
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:49)
+in [[program.h]] · [include/fieldgeom/compile/program.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:59)
 
 ```cpp
-  SourceRef source;
+  prim::Params params{};       // primitives: the sizes, in the leaf's own frame
+  std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets
+  graph::NodeId source;        // the node this leaf came from, for identity
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Occurrence]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_125

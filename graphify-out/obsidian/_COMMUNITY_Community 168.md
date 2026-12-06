@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 168
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Tally_1]] - code - tests/solid_leaf_test.cpp
-- [[certified_1]] - code - tests/solid_leaf_test.cpp
-- [[failures]] - code - tests/solid_leaf_test.cpp
-- [[points_3]] - code - tests/solid_leaf_test.cpp
-- [[twin_certified]] - code - tests/solid_leaf_test.cpp
-- [[widest]] - code - tests/solid_leaf_test.cpp
+- [[Result]] - code - bench/harness.h
+- [[accuracy_1]] - code - bench/harness.h
+- [[metrics]] - code - bench/harness.h
+- [[name_11]] - code - bench/harness.h
+- [[no_accuracy_reason]] - code - bench/harness.h
+- [[repetitions_1]] - code - bench/harness.h
+- [[seconds_median]] - code - bench/harness.h
+- [[seconds_min]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 4 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[Tally_1]] - degree 7, connects to 2 communities
+- [[Result]] - degree 15, connects to 4 communities

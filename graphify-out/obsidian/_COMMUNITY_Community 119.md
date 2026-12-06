@@ -14,21 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XPart]] - code - tests/reader_test.cpp
-- [[XVertex]] - code - tests/reader_test.cpp
-- [[angle]] - code - tests/reader_test.cpp
-- [[curves]] - code - tests/reader_test.cpp
-- [[edges_3]] - code - tests/reader_test.cpp
-- [[faces_4]] - code - tests/reader_test.cpp
-- [[id_2]] - code - tests/reader_test.cpp
-- [[length]] - code - tests/reader_test.cpp
-- [[measured]] - code - tests/reader_test.cpp
-- [[name_6]] - code - tests/reader_test.cpp
-- [[p]] - code - tests/reader_test.cpp
-- [[solids_2]] - code - tests/reader_test.cpp
-- [[stated_1]] - code - tests/reader_test.cpp
-- [[surfaces]] - code - tests/reader_test.cpp
-- [[vertices_1]] - code - tests/reader_test.cpp
+- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
+- [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
+- [[Exact_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[None_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
+- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
+- [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
+- [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
+- [[face_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[gradient_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[instance_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[node_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[uint32_t_4]] - code
+- [[uint64_t_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +38,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 163]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Expected Shell Data]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[XPart]] - degree 20, connects to 7 communities
-- [[XVertex]] - degree 6, connects to 3 communities
+- [[EvalOptions]] - degree 13, connects to 5 communities
+- [[PatchId]] - degree 10, connects to 5 communities
+- [[Certify]] - degree 5, connects to 1 community

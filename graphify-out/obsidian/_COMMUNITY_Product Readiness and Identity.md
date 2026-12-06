@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 50
 ---
 
 # Product Readiness and Identity
 
-**Members:** 32 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,38 +18,56 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-wait()]] - code - include/fieldgeom/api/engine.h
-- [[Core]] - code
-- [[Enginecreate()]] - code - src/api/engine.cpp
-- [[Engineevaluate()]] - code - src/api/engine.cpp
-- [[Engineimport()]] - code - src/api/engine.cpp
-- [[EvalJobEvalJob()]] - code - src/api/engine.cpp
-- [[EvalJobImpl]] - code - src/api/engine.cpp
-- [[ImportJobImpl]] - code - src/api/engine.cpp
-- [[ImportJobImportJob()]] - code - src/api/engine.cpp
-- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
-- [[JobJob()]] - code - src/api/engine.cpp
-- [[LoadJobImpl]] - code - src/api/engine.cpp
-- [[LoadJobLoadJob()]] - code - src/api/engine.cpp
-- [[LoadJobscene()]] - code - src/api/engine.cpp
-- [[Scene_2]] - code
-- [[atomic_2]] - concept
-- [[cancel]] - code - src/api/engine.cpp
-- [[engine.cpp]] - code - src/api/engine.cpp
-- [[exception]] - concept
-- [[mutex_2]] - concept
-- [[options_1]] - code - src/api/engine.cpp
-- [[points_2]] - code - src/api/engine.cpp
-- [[result_2]] - code - src/api/engine.cpp
-- [[samples_3]] - code - src/api/engine.cpp
-- [[scene_3]] - code - src/api/engine.cpp
-- [[scene_4]] - code - src/api/engine.cpp
-- [[shared_ptr_3]] - code
-- [[source_6]] - code - src/api/engine.cpp
-- [[source_7]] - code - src/api/engine.cpp
-- [[threads]] - code - src/api/engine.cpp
-- [[unique_ptr_1]] - code
-- [[vector_14]] - code
+- [[Brute]] - code - tests/kernel_test.cpp
+- [[Case_2]] - code - tests/kernel_test.cpp
+- [[Dir2]] - code - include/fieldgeom/brep/kernel.h
+- [[Ends]] - code - src/brep/kernel.cpp
+- [[Nearest_2]] - code
+- [[Stretch]] - code - include/fieldgeom/brep/kernel.h
+- [[a]] - code - include/fieldgeom/brep/kernel.h
+- [[aim()]] - code - src/brep/kernel.cpp
+- [[aim_radial()]] - code - src/brep/kernel.cpp
+- [[at()_1]] - code - tests/kernel_test.cpp
+- [[b]] - code - include/fieldgeom/brep/kernel.h
+- [[box_of()]] - code - src/brep/kernel.cpp
+- [[brute_nearest()]] - code - tests/kernel_test.cpp
+- [[c]] - code - include/fieldgeom/brep/kernel.h
+- [[d0]] - code - include/fieldgeom/brep/kernel.h
+- [[d1]] - code - include/fieldgeom/brep/kernel.h
+- [[distance_1]] - code - tests/kernel_test.cpp
+- [[e0]] - code - src/brep/kernel.cpp
+- [[e1]] - code - src/brep/kernel.cpp
+- [[end_of()]] - code - src/brep/kernel.cpp
+- [[ends_of()]] - code - src/brep/kernel.cpp
+- [[expect_nearest()]] - code - tests/kernel_test.cpp
+- [[foot()]] - code - src/brep/kernel.cpp
+- [[frame_1]] - code - include/fieldgeom/brep/kernel.h
+- [[from_frame()]] - code - src/brep/kernel.cpp
+- [[hull()_1]] - code - include/fieldgeom/core/ivec.h
+- [[kernel.cpp]] - code - src/brep/kernel.cpp
+- [[kind_7]] - code - include/fieldgeom/brep/kernel.h
+- [[local()]] - code - src/brep/kernel.cpp
+- [[nearest_on()]] - code - src/brep/kernel.cpp
+- [[nearest_on_circle()]] - code - src/brep/kernel.cpp
+- [[nearest_on_ellipse()]] - code - src/brep/kernel.cpp
+- [[nearest_on_line()]] - code - src/brep/kernel.cpp
+- [[norm()]] - code - include/fieldgeom/core/ivec.h
+- [[offer_ends()]] - code - src/brep/kernel.cpp
+- [[on_stretch()]] - code - src/brep/kernel.cpp
+- [[p0]] - code - src/brep/kernel.cpp
+- [[p1]] - code - src/brep/kernel.cpp
+- [[point_at()]] - code - src/brep/kernel.cpp
+- [[s]] - code - include/fieldgeom/brep/kernel.h
+- [[span_14]] - code - tests/kernel_test.cpp
+- [[st]] - code - tests/kernel_test.cpp
+- [[start_of()]] - code - src/brep/kernel.cpp
+- [[sweep_1]] - code - include/fieldgeom/brep/kernel.h
+- [[t]] - code - tests/kernel_test.cpp
+- [[t0_1]] - code - include/fieldgeom/brep/kernel.h
+- [[t0_2]] - code - tests/kernel_test.cpp
+- [[t1_1]] - code - include/fieldgeom/brep/kernel.h
+- [[travel()]] - code - src/brep/face_set_build.cpp
+- [[turned()_1]] - code - src/brep/kernel.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,27 +77,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_B-spline Forms]]
-- 7 edges to [[_COMMUNITY_Community 86]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Community 110]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 50 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 22 edges to [[_COMMUNITY_Community 19]]
+- 11 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 10 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 115]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 198]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[engine.cpp]] - degree 38, connects to 14 communities
-- [[EvalJobImpl]] - degree 14, connects to 4 communities
-- [[Engineevaluate()]] - degree 9, connects to 4 communities
-- [[unique_ptr_1]] - degree 13, connects to 3 communities
-- [[Engineimport()]] - degree 6, connects to 3 communities
+- [[Stretch]] - degree 33, connects to 8 communities
+- [[norm()]] - degree 17, connects to 6 communities
+- [[kernel.cpp]] - degree 31, connects to 5 communities
+- [[expect_nearest()]] - degree 13, connects to 5 communities
+- [[local()]] - degree 10, connects to 5 communities

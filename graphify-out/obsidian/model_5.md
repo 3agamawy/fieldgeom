@@ -1,22 +1,27 @@
 ---
-source_file: ""
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 172"
+community: "Community 33"
+location: "L475"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_33
 ---
 
-# Model
+# model
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[spline_test.cpp]] · [tests/spline_test.cpp:475](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:475)
+
+```cpp
+  const fg::brep::Model* model = nullptr;
+```
 <!-- context:end -->
 
 ## Connections
-- [[load_model()]] - `references` [EXTRACTED]
+- [[Found]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_172
+#graphify/code #graphify/EXTRACTED #community/Community_33

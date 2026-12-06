@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 118"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_118
 ---
 
 # express_attrs.py
@@ -282,10 +282,10 @@ The schema files are not part of this repository (see docs/refs/express/ and doc
 - [[cmd_show()]] - `contains` [EXTRACTED]
 - [[describe()_1]] - `contains` [EXTRACTED]
 - [[full_order()]] - `contains` [EXTRACTED]
-- [[main()_2]] - `contains` [EXTRACTED]
+- [[main()]] - `contains` [EXTRACTED]
 - [[parse_schema()]] - `contains` [EXTRACTED]
 - [[re]] - `imports` [EXTRACTED]
 - [[strip_comments()]] - `contains` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_118

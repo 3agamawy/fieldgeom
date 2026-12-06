@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/reader.h"
 type: "code"
-community: "Community 40"
+community: "B-rep Topology Types"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/B-rep_Topology_Types
 ---
 
 # reader.h
@@ -103,4 +103,4 @@ Opening comment:
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

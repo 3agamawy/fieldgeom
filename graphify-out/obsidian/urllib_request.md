@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 62"
+community: "Community 57"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_57
 ---
 
 # urllib_request
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[fetch_refs.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_62
+#graphify/concept #graphify/EXTRACTED #community/Community_57

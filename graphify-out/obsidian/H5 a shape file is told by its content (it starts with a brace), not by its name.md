@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 44"
-location: "L170"
+community: "View Page Builder"
+location: "L171"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_44
+  - community/View_Page_Builder
 ---
 
 # H5: a shape file is told by its content (it starts with a brace), not by its name
@@ -17,13 +17,13 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › The shape file, as built in step 2b
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | H4 | **The JSON reader is our own** (`core/json_value`), limited to 64 MiB and 64 levels of nesting | No dependency for a small, fixed job. The limits keep a hostile upload from exhausting memory or the stack | Cheap |
+> | H5 | **A shape file is told by its content** (its first character that is not white space is `{`), not by its name | An upload can have any name. A STEP file never starts that way | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:170](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:170)
+Open in VS Code: [docs/DECISIONS.md:171](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:171)
 <!-- context:end -->
 
 ## Connections
 - [[Engineload()]] - `rationale_for` [INFERRED]
 - [[looks_like_shape()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_44
+#graphify/rationale #graphify/INFERRED #community/View_Page_Builder

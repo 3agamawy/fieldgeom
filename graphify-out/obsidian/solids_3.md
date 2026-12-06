@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/report.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 23"
-location: "L27"
+community: "Community 132"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_132
 ---
 
 # solids
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.h]] · [include/fieldgeom/io/report.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:27)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:56)
 
 ```cpp
-  std::vector<std::vector<brep::Extent>> solids;  // [part][solid], in the part's own frame
+  std::vector<graph::NodeId> components;  // per component of the assembly. v == 0: holds no solid
+  std::vector<SceneSolid> solids;         // in the order of the parts, then of their solids
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_132

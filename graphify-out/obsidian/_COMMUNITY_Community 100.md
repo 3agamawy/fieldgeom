@@ -14,25 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_2]] - code
-- [[Node_2]] - code
-- [[Placed_1]] - code - tests/scene_support.h
-- [[Shape_3]] - code
-- [[changes_sign_near()]] - code - tests/scene_support.h
-- [[collect()]] - code - tests/scene_support.h
-- [[frame]] - code - tests/scene_support.h
-- [[frame_of()]] - code - tests/scene_support.h
-- [[has_kind()]] - code - tests/scene_support.h
-- [[is_primitive()]] - code - tests/scene_support.h
-- [[k]] - code - tests/scene_support.h
-- [[kernel_sizes()]] - code - tests/scene_support.h
-- [[node_3]] - code - tests/scene_support.h
-- [[placed_primitives()]] - code - tests/scene_support.h
-- [[plain_field()]] - code - tests/scene_support.h
-- [[plain_value()]] - code - tests/scene_support.h
-- [[scale]] - code - tests/scene_support.h
-- [[shape_4]] - code - tests/scene_support.h
-- [[vector]] - code
+- [[GeneratedFile]] - code - tests/reader_test.cpp
+- [[ReadsAsWritten]] - code
+- [[TEST_P()]] - code - tests/reader_test.cpp
+- [[TestParamInfo]] - code
+- [[XFile]] - code - tests/reader_test.cpp
+- [[diags]] - code - tests/reader_test.cpp
+- [[exact_codes]] - code - tests/reader_test.cpp
+- [[expect_accounting()]] - code - tests/reader_test.cpp
+- [[expect_assembly()]] - code - tests/reader_test.cpp
+- [[expect_diagnostics()]] - code - tests/reader_test.cpp
+- [[expected_files()]] - code - tests/reader_test.cpp
+- [[file_label()]] - code - tests/reader_test.cpp
+- [[group_1]] - code - tests/reader_test.cpp
+- [[instances]] - code - tests/reader_test.cpp
+- [[name]] - code - tests/reader_test.cpp
+- [[occurrences]] - code - tests/reader_test.cpp
+- [[parts]] - code - tests/reader_test.cpp
+- [[size_t]] - code
+- [[testingTestWithParamstdsize_t]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,21 +42,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Expected Face Loops]]
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 8 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 3 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 113]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 188]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 158]]
 
 ## Top bridge nodes
-- [[plain_field()]] - degree 17, connects to 8 communities
-- [[collect()]] - degree 14, connects to 4 communities
-- [[Placed_1]] - degree 12, connects to 4 communities
-- [[changes_sign_near()]] - degree 6, connects to 4 communities
-- [[plain_value()]] - degree 6, connects to 4 communities
+- [[XFile]] - degree 16, connects to 5 communities
+- [[expect_diagnostics()]] - degree 6, connects to 4 communities
+- [[TEST_P()]] - degree 9, connects to 3 communities
+- [[expect_accounting()]] - degree 4, connects to 3 communities
+- [[expected_files()]] - degree 5, connects to 2 communities

@@ -17,7 +17,16 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Totals]] - `references` [EXTRACTED]
-- [[many()]] - `references` [EXTRACTED]
+- [[XCoEdge]] - `references` [EXTRACTED]
+- [[XDiag]] - `references` [EXTRACTED]
+- [[XEdge]] - `references` [EXTRACTED]
+- [[XFace]] - `references` [EXTRACTED]
+- [[XFile]] - `references` [EXTRACTED]
+- [[XGeo]] - `references` [EXTRACTED]
+- [[XLoop]] - `references` [EXTRACTED]
+- [[XShell]] - `references` [EXTRACTED]
+- [[XSolid]] - `references` [EXTRACTED]
+- [[XVertex]] - `references` [EXTRACTED]
+- [[by_entity()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_113

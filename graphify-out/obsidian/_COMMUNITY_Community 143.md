@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Scene_5]] - code
-- [[base64()]] - code - apps/fg/view_slices.cpp
-- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
-- [[put()]] - code - apps/fg/view_slices.cpp
-- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
-- [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_4]] - code
-- [[string_13]] - code
-- [[vector_17]] - code
-- [[vector()]] - code - apps/fg/view_slices.cpp
-- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
+- [[Face_5]] - code
+- [[Named]] - code - apps/fg/probe.cpp
+- [[Node_5]] - code
+- [[face_4]] - code - apps/fg/probe.cpp
+- [[feature_1]] - code - apps/fg/probe.cpp
+- [[info_2]] - code - apps/fg/probe.cpp
+- [[node_6]] - code - apps/fg/probe.cpp
+- [[occurrence_1]] - code - apps/fg/probe.cpp
+- [[owner_2]] - code - apps/fg/probe.cpp
+- [[part_4]] - code - apps/fg/probe.cpp
+- [[surface_3]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Assembly Reader]]
-- 2 edges to [[_COMMUNITY_Assembly Representation Mapping]]
-- 2 edges to [[_COMMUNITY_Community 142]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 
 ## Top bridge nodes
-- [[view_slices_json()]] - degree 14, connects to 7 communities
-- [[evaluate_slices()]] - degree 7, connects to 4 communities
-- [[vector()]] - degree 4, connects to 3 communities
-- [[put()]] - degree 5, connects to 1 community
-- [[base64()]] - degree 4, connects to 1 community
+- [[Named]] - degree 17, connects to 6 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.cpp"
 type: "code"
-community: "Census State"
+community: "Community 35"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_35
 ---
 
 # view_page()
@@ -41,16 +41,17 @@ std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, 
 <!-- context:end -->
 
 ## Connections
+- [[F18 the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess]] - `rationale_for` [INFERRED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[ModelExtent]] - `references` [EXTRACTED]
 - [[Placeholders for the title, the report and the model that fg view fills in]] - `references` [INFERRED]
 - [[R8 fg view holds its data as JSON in inert script blocks and builds all text with textContent]] - `rationale_for` [INFERRED]
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `implements` [INFERRED]
 - [[ViewStats]] - `references` [EXTRACTED]
-- [[html_text()]] - `calls` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[html_text()_1]] - `calls` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_35

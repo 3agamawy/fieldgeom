@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 43"
+community: "Community 95"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_43
+  - community/Community_95
 ---
 
 # T1: CMake 3.24 or later, Ninja, CMake presets
@@ -71,4 +71,4 @@ Open in VS Code: [docs/DECISIONS.md:34](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Toolchain from VS Build Tools 2022 MSVC 19.37, clang-cl 16.0.5, CMake 3.26.4, Ninja 1.11.0, clang-format 16.0.5, none on PATH]] - `references` [INFERRED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_43
+#graphify/rationale #graphify/INFERRED #community/Community_95

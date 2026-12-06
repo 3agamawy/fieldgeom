@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Census State"
+community: "Community 35"
 location: "L6"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Census_State
+  - community/Community_35
 ---
 
 # Placeholders for the title, the report and the model that fg view fills in
@@ -50,4 +50,4 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:6-30
 - [[view_model_json()]] - `references` [INFERRED]
 - [[view_page()]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Census_State
+#graphify/concept #graphify/INFERRED #community/Community_35

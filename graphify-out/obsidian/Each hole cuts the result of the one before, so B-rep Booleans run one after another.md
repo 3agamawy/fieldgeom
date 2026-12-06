@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w07-brep-pipeline.html"
 type: "rationale"
-community: "Explainer Pages"
+community: "Community 6"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # Each hole cuts the result of the one before, so B-rep Booleans run one after another
@@ -25,4 +25,4 @@ From [[interactivesw07-brep-pipeline.html|docs/interactives/w07-brep-pipeline.ht
 - [[Moving a B-rep kernel onto the GPU does not shorten the chain of Booleans and adds copies]] - `rationale_for` [EXTRACTED]
 - [[interactivesw07-brep-pipeline.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

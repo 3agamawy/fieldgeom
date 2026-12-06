@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 39
 ---
 
 # Community 26
 
-**Members:** 46 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,52 +14,45 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc_1]] - code - src/brep/trim.cpp
-- [[Data_1]] - code - src/step/part21.cpp
-- [[Kind]] - code - src/brep/trim.cpp
-- [[KnownPoint]] - code - src/brep/face_set_data.h
-- [[Maybe]] - code - include/fieldgeom/brep/kernel.h
-- [[No]] - code - include/fieldgeom/brep/kernel.h
-- [[PFace]] - code - src/brep/face_set_data.h
-- [[Path]] - code - src/brep/trim.cpp
-- [[Ray_1]] - code - src/brep/trim.cpp
-- [[Ruling]] - code - src/brep/trim.cpp
-- [[Tri]] - code - include/fieldgeom/brep/kernel.h
-- [[Yes]] - code - include/fieldgeom/brep/kernel.h
-- [[a_1]] - code - src/brep/trim.cpp
-- [[above()]] - code - src/brep/trim.cpp
-- [[around]] - code - src/brep/face_set_data.h
-- [[both()]] - code - src/brep/face_set_data.h
-- [[box_5]] - code - src/brep/face_set_data.h
-- [[boxed]] - code - src/brep/face_set_data.h
-- [[cross()_1]] - code - include/fieldgeom/core/ivec.h
-- [[cross_edge()]] - code - src/brep/trim.cpp
-- [[d]] - code - src/brep/trim.cpp
-- [[dot()]] - code - include/fieldgeom/core/ivec.h
-- [[exact_2]] - code - src/brep/face_set_data.h
-- [[g_2]] - code - src/brep/face_set_data.h
-- [[in_plane()]] - code - src/brep/trim.cpp
-- [[in_ruled()]] - code - src/brep/trim.cpp
-- [[in_sphere()]] - code - src/brep/trim.cpp
-- [[in_torus()]] - code - src/brep/trim.cpp
-- [[in_trim()]] - code - src/brep/trim.cpp
-- [[inside]] - code - src/brep/face_set_data.h
-- [[known_2]] - code - src/brep/face_set_data.h
-- [[m_1]] - code - src/brep/trim.cpp
-- [[model_face]] - code - src/brep/face_set_data.h
-- [[o_1]] - code - src/brep/trim.cpp
-- [[odd()]] - code - src/brep/trim.cpp
-- [[on_path()]] - code - src/brep/trim.cpp
-- [[point_5]] - code - src/brep/face_set_data.h
-- [[positive()]] - code - src/brep/face_set_data.h
-- [[prepare_torus()]] - code - src/brep/face_set_build.cpp
-- [[q]] - code - src/brep/trim.cpp
-- [[sense]] - code - src/brep/face_set_data.h
-- [[to_frame()]] - code - src/brep/face_set_data.h
-- [[trim]] - code - src/brep/face_set_data.h
-- [[trim.cpp]] - code - src/brep/trim.cpp
-- [[tube]] - code - src/brep/face_set_data.h
-- [[u]] - code - src/brep/trim.cpp
+- [[dot-interpret_header()]] - code - src/step/part21.cpp
+- [[dot-link()]] - code - src/step/part21.cpp
+- [[dot-list_param()]] - code - src/step/part21.cpp
+- [[dot-looking_at()]] - code - src/step/part21.cpp
+- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
+- [[dot-operator()()_2]] - code - src/step/part21.cpp
+- [[dot-peek()]] - code - src/step/part21.cpp
+- [[dot-rollback()]] - code - src/step/part21.cpp
+- [[dot-settle()]] - code - src/step/part21.cpp
+- [[dot-string_param()]] - code - src/step/part21.cpp
+- [[Header_2]] - code - src/step/part21.cpp
+- [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - concept - docs/specs/P1.md
+- [[Mode]] - code - src/step/part21.cpp
+- [[NameHash]] - code - src/step/part21.cpp
+- [[Parser_1]] - code - src/step/part21.cpp
+- [[R9 the reader stops after a fixed amount of work per file and says so]] - rationale - docs/DECISIONS.md
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - rationale - docs/specs/P1.md
+- [[begin_]] - code - src/step/part21.cpp
+- [[end_]] - code - src/step/part21.cpp
+- [[eof_]] - code - src/step/part21.cpp
+- [[error_]] - code - src/step/part21.cpp
+- [[error_line_]] - code - src/step/part21.cpp
+- [[failed_]] - code - src/step/part21.cpp
+- [[is_ignored()]] - code - src/step/part21.cpp
+- [[limits_]] - code - src/step/part21.cpp
+- [[line_]] - code - src/step/part21.cpp
+- [[line_start_]] - code - src/step/part21.cpp
+- [[name_index_]] - code - src/step/part21.cpp
+- [[p_]] - code - src/step/part21.cpp
+- [[pending_line_]] - code - src/step/part21.cpp
+- [[pending_word_]] - code - src/step/part21.cpp
+- [[prev_line_]] - code - src/step/part21.cpp
+- [[size_t_6]] - code
+- [[stack_]] - code - src/step/part21.cpp
+- [[token_]] - code - src/step/part21.cpp
+- [[truncation_reported_]] - code - src/step/part21.cpp
+- [[unordered_map_1]] - code
+- [[utf8_sequence()]] - code - src/step/part21.cpp
+- [[vector_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,21 +62,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 31]]
-- 13 edges to [[_COMMUNITY_Community 21]]
-- 11 edges to [[_COMMUNITY_Community 13]]
-- 9 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 5 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 34 edges to [[_COMMUNITY_Community 87]]
+- 24 edges to [[_COMMUNITY_Community 86]]
+- 8 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 178]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[Data_1]] - degree 15, connects to 5 communities
-- [[PFace]] - degree 28, connects to 4 communities
-- [[cross_edge()]] - degree 18, connects to 4 communities
-- [[Tri]] - degree 18, connects to 3 communities
-- [[in_torus()]] - degree 10, connects to 3 communities
+- [[Parser_1]] - degree 74, connects to 8 communities
+- [[dot-looking_at()]] - degree 6, connects to 3 communities
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - degree 5, connects to 3 communities
+- [[dot-list_param()]] - degree 7, connects to 2 communities
+- [[dot-string_param()]] - degree 6, connects to 2 communities

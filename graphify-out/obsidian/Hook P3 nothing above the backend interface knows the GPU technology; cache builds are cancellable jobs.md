@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 25"
+community: "Assembly Representation Mapping"
 location: "L104"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Assembly_Representation_Mapping
 ---
 
 # Hook P3: nothing above the backend interface knows the GPU technology; cache builds are cancellable jobs
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:104](vscode://file/C:/Users/3agamawy/f
 - [[P3 GPU evaluation]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers is not decided]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_25
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping

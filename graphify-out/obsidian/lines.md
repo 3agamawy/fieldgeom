@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 19"
+community: "Community 18"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_18
 ---
 
 # lines
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:98)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:98)
 
 ```cpp
   std::uint32_t lines = 0;
@@ -22,6 +22,6 @@ in [[part21.h]] · [include/fieldgeom/step/part21.h:98](vscode://file/C:/Users/3
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `defines` [EXTRACTED]
+- [[FileInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_18

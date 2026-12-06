@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 127
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-reported_accuracy()]] - code - bench/harness.h
-- [[Accuracy]] - code - bench/harness.h
-- [[Result]] - code - bench/harness.h
-- [[accuracy_1]] - code - bench/harness.h
-- [[bound_mm]] - code - bench/harness.h
-- [[error_mm]] - code - bench/harness.h
-- [[metrics]] - code - bench/harness.h
-- [[name_9]] - code - bench/harness.h
-- [[no_accuracy_reason]] - code - bench/harness.h
-- [[optional]] - code
-- [[repetitions]] - code - bench/harness.h
-- [[seconds_median]] - code - bench/harness.h
-- [[seconds_min]] - code - bench/harness.h
+- [[KindRule]] - code - include/fieldgeom/graph/feature.h
+- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
+- [[catalogue()]] - code - src/graph/feature.cpp
+- [[expect_1]] - code - include/fieldgeom/graph/feature.h
+- [[kind_5]] - code - include/fieldgeom/graph/feature.h
+- [[meaning]] - code - include/fieldgeom/graph/feature.h
+- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
+- [[needs_source]] - code - include/fieldgeom/graph/feature.h
+- [[required]] - code - include/fieldgeom/graph/feature.h
+- [[role_4]] - code - include/fieldgeom/graph/feature.h
+- [[roles]] - code - include/fieldgeom/graph/feature.h
+- [[span_3]] - code
+- [[span_4]] - code
+- [[string_view_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,15 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[Result]] - degree 15, connects to 4 communities
-- [[Accuracy]] - degree 7, connects to 3 communities
-- [[optional]] - degree 5, connects to 2 communities
-- [[dot-reported_accuracy()]] - degree 4, connects to 2 communities
+- [[KindRule]] - degree 10, connects to 2 communities
+- [[RoleRule]] - degree 8, connects to 2 communities
+- [[catalogue()]] - degree 3, connects to 1 community

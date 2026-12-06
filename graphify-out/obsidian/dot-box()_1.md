@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 31"
+community: "Brief, Phases and Plan"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Brief_Phases_and_Plan
 ---
 
 # .box()
@@ -27,4 +27,4 @@ tags:
 - [[Box3]] - `references` [EXTRACTED]
 - [[IVec3]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # Diagnostic Severity
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,33 +17,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AWiderInputNeverGivesANarrowerResult]] - code
-- [[ComparisonsAreThreeValued]] - code
-- [[Exact]] - code - tests/interval_test.cpp
-- [[FloatingPoint]] - code
-- [[MinMaxAbsNegationAndHullAreExact]] - code
-- [[OperationsOnIntervalsEncloseEveryPointResult]] - code
-- [[OperationsThatAreExactByNatureAddNoWidth]] - code
-- [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
-- [[RoundsToNearestWithoutContractionOrReassociation]] - code
-- [[TEST()_18]] - code - tests/interval_test.cpp
-- [[ZeroAndInfinity]] - code
-- [[cfenv]] - concept
-- [[encloses()]] - code - tests/interval_test.cpp
-- [[err_sign]] - code - tests/interval_test.cpp
-- [[exact_product()]] - code - tests/interval_test.cpp
-- [[exact_quotient()]] - code - tests/interval_test.cpp
-- [[exact_sqrt()]] - code - tests/interval_test.cpp
-- [[exact_sum()]] - code - tests/interval_test.cpp
-- [[interval_test.cpp]] - code - tests/interval_test.cpp
-- [[mt19937_64_6]] - code
-- [[one_step_wide()]] - code - tests/interval_test.cpp
-- [[pick()]] - code - tests/interval_test.cpp
-- [[random_interval()]] - code - tests/interval_test.cpp
-- [[random_value()]] - code - tests/interval_test.cpp
-- [[rounded]] - code - tests/interval_test.cpp
-- [[sign()]] - code - tests/interval_test.cpp
-- [[unit()_1]] - code - tests/interval_test.cpp
+- [[Accounting]] - code - include/fieldgeom/io/importer.h
+- [[CensusEntry]] - code - include/fieldgeom/io/importer.h
+- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
+- [[Ignored_4]] - code - include/fieldgeom/io/importer.h
+- [[Never fail silently is enforced by construction an importer produces data or a Diagnostic for every entity]] - rationale - docs/ARCHITECTURE.md
+- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not converted deferred, unsupported and unknown entity types, each with its count]] - concept - apps/fg/view_page.html
+- [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - concept - docs/specs/P1.md
+- [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
+- [[Read]] - code - include/fieldgeom/io/importer.h
+- [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - rationale - docs/DECISIONS.md
+- [[Treatment]] - code - include/fieldgeom/io/importer.h
+- [[Unknown_2]] - code - include/fieldgeom/io/importer.h
+- [[Unsupported_4]] - code - include/fieldgeom/io/importer.h
+- [[count_3]] - code - include/fieldgeom/io/importer.h
+- [[ignored_2]] - code - include/fieldgeom/io/importer.h
+- [[ignored_3]] - code - include/fieldgeom/io/importer.h
+- [[instances_3]] - code - include/fieldgeom/io/importer.h
+- [[kind_16]] - code - include/fieldgeom/io/importer.h
+- [[reported_1]] - code - include/fieldgeom/io/importer.h
+- [[reported_2]] - code - include/fieldgeom/io/importer.h
+- [[treatment_1]] - code - include/fieldgeom/io/importer.h
+- [[type_2]] - code - include/fieldgeom/io/importer.h
+- [[uint64_t_25]] - code
+- [[used_1]] - code - include/fieldgeom/io/importer.h
+- [[used_2]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,13 +52,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Expected Face Loops]]
-- 2 edges to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Explainer Pages]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[interval_test.cpp]] - degree 20, connects to 3 communities
-- [[TEST()_18]] - degree 24, connects to 1 community
-- [[pick()]] - degree 5, connects to 1 community
-- [[random_interval()]] - degree 5, connects to 1 community
-- [[encloses()]] - degree 4, connects to 1 community
+- [[CensusEntry]] - degree 14, connects to 3 communities
+- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - degree 7, connects to 3 communities
+- [[Accounting]] - degree 9, connects to 2 communities
+- [[Treatment]] - degree 8, connects to 2 communities
+- [[uint64_t_25]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 31"
+community: "Product Readiness and Identity"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Product_Readiness_and_Identity
 ---
 
 # kernel.cpp
@@ -717,7 +717,7 @@ Opening comment:
 - [[end_of()]] - `contains` [EXTRACTED]
 - [[ends_of()]] - `contains` [EXTRACTED]
 - [[extent()]] - `contains` [EXTRACTED]
-- [[foot()_1]] - `contains` [EXTRACTED]
+- [[foot()]] - `contains` [EXTRACTED]
 - [[from_frame()]] - `contains` [EXTRACTED]
 - [[horner()]] - `contains` [EXTRACTED]
 - [[horner_slope()]] - `contains` [EXTRACTED]
@@ -740,4 +740,4 @@ Opening comment:
 - [[start_of()]] - `contains` [EXTRACTED]
 - [[turned()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

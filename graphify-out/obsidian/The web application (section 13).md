@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 25"
+community: "Assembly Representation Mapping"
 location: "L1175"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Assembly_Representation_Mapping
 ---
 
 # The web application (section 13)
@@ -44,4 +44,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:77](vscode://file/C:/Users/3agamawy/field
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_25
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping

@@ -1,5 +1,5 @@
 # Chunk 6: the page of fg view, the four CMake files, the two archived briefs
-F vp apps/fg/view_page.html 1000
+F vp apps/fg/view_page.html 1015
 F cm CMakeLists.txt 72
 F cma apps/CMakeLists.txt 26
 F cmb bench/CMakeLists.txt 24
@@ -14,12 +14,12 @@ N vp:edge_layers | Two layers of edge pieces: drawn edges as polylines, and edge
 N vp:colour_modes | Colour by face (an edge shows the colours of its two faces in turns), by placed part, or by curve kind | c | @L163
 N vp:webgl2_lines | WebGL 2 draws each piece as an instanced screen-space quad with dashes, in parallel projection | c | @L250
 N vp:picking | Click an edge: the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part | c | @L362
-N vp:report_panel | Side panel from the inspect report: status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census | c | @L451
-N vp:box_caveats | The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges | c | @L481
-N vp:tolerance_table | Tolerance per part: stated by the file against measured (the largest gap between pieces the file joins) | c | @L500
-N vp:not_converted | Not converted: deferred, unsupported and unknown entity types, each with its count | c | @L529
-N vp:link_hash | A link can open the page on one colouring and one picked edge | c | @L672
-N vp:check_hooks | The page writes its counts and status into data attributes of the body for checks from outside | c | @L689
+N vp:report_panel | Side panel from the inspect report: status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census | c | @L460
+N vp:box_caveats | The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges | c | @L490
+N vp:tolerance_table | Tolerance per part: stated by the file against measured (the largest gap between pieces the file joins) | c | @L509
+N vp:not_converted | Not converted: deferred, unsupported and unknown entity types, each with its count | c | @L543
+N vp:link_hash | A link can open the page on one colouring and one picked edge | c | @L687
+N vp:check_hooks | The page writes its counts and status into data attributes of the body for checks from outside | c | @L704
 
 N cm:one_library | One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which | r | @L15 | One target keeps the build simple while the rule is still enforced
 N cm:options | C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH | c | @L5
@@ -168,14 +168,17 @@ H cmt:build_and_tests | How the build is wired: one library, the command library
 H vp:view_page_parts | The page of fg view: offline data blocks, two edge layers, colour modes, picking and the report panel | form | X | vp:offline_page vp:edge_layers vp:colour_modes vp:picking vp:report_panel
 H b2:brief_lineage | The brief's lineage: version 1, the step-first draft, version 2 | participate_in | I85 | b1: b2: br:
 N vp:slices | Slices: cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them | c | @L396
-N vp:slice_layers | A slice has four layers: distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown) | c | @L419
-N vp:slice_probe | The read-out under the pointer: point, distance, error bound, status, and the part and face or the graph node that is nearest | c | @L582
+N vp:slice_layers | A slice has four layers: distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown) | c | @L421
+N vp:certified_only | A distance is drawn only between four certified samples; a value that is not certified is the engine's guess and is drawn chequered | c | @L437
+N vp:slice_probe | The read-out under the pointer: point, distance, error bound, status, and the part and face or the graph node that is nearest | c | @L597
 N vp:slices_frame_shape | A shape file has no edges to draw: the slices then give the size of the view | c | @L218
-N vp:slice_links | A link can open the page on one slice, one layer and one probed sample | c | @L978
+N vp:slice_links | A link can open the page on one slice, one layer and one probed sample | c | @L993
 E vp:slices ref de:f13 I95 vp
 E vp:slices ref s2:c24 I95 vp
 E vp:slices data apps_fg_view_slices_plan_slices I85 vp
 E vp:slice_layers ref vp:slices X vp
+E vp:certified_only ref vp:slice_layers X vp
+E vp:certified_only why de:f18 X vp
 E vp:slice_probe ref vp:slices X vp
 E vp:slice_probe ref de:f12 I75 vp
 E vp:slices_frame_shape ref de:h10 I95 vp

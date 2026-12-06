@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 11"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_11
 ---
 
 # Schema
@@ -66,6 +66,6 @@ class Schema {
 - [[schema.h]] - `contains` [EXTRACTED]
 - [[string_view_4]] - `references` [EXTRACTED]
 - [[unordered_map]] - `references` [EXTRACTED]
-- [[vector_8]] - `references` [EXTRACTED]
+- [[vector_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_11

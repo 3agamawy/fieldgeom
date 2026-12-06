@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 6"
+community: "Exchange-File Records"
 location: "L1157"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Exchange-File_Records
 ---
 
 # Service interface (section 12.6): versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash
@@ -39,4 +39,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1157](vscode://file/C:/Users/3agamawy/fie
 - [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - `references` [EXTRACTED]
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_6
+#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records

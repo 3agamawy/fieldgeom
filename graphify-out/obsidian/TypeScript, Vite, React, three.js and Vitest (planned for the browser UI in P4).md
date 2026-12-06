@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 43"
+community: "Community 152"
 location: "L64"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_152
 ---
 
 # TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4)
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:64](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[T12 a licence report of the whole dependency tree before any npm package is adopted]] - `references` [INFERRED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_43
+#graphify/concept #graphify/EXTRACTED #community/Community_152

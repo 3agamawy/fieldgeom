@@ -1,12 +1,12 @@
 ---
-source_file: "tests/feature_test.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 53"
-location: "L677"
+community: "Community 13"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_13
 ---
 
 # data()
@@ -14,17 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature_test.cpp]] · [tests/feature_test.cpp:677](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:677)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:26)
 
 ```cpp
-// ------------------------------------------------------------------- criterion 28: coverage
-std::string data(const std::string& name) { return std::string(FG_TEST_DATA_DIR) + "/" + name; }
+std::string data(const std::string& name) {
+  return std::string(FG_TEST_DATA_DIR) + "/step/" + name;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_14]] - `calls` [EXTRACTED]
-- [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[string_41]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[cli_test.cpp]] - `contains` [EXTRACTED]
+- [[load()_1]] - `calls` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_13

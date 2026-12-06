@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Community 189
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Level]] - code - include/fieldgeom/core/json.h
-- [[empty]] - code - include/fieldgeom/core/json.h
-- [[one_line]] - code - include/fieldgeom/core/json.h
+- [[Tally_1]] - code - tests/solid_leaf_test.cpp
+- [[certified_1]] - code - tests/solid_leaf_test.cpp
+- [[failures]] - code - tests/solid_leaf_test.cpp
+- [[points_2]] - code - tests/solid_leaf_test.cpp
+- [[twin_certified]] - code - tests/solid_leaf_test.cpp
+- [[widest]] - code - tests/solid_leaf_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[Level]] - degree 3, connects to 1 community
+- [[Tally_1]] - degree 7, connects to 2 communities

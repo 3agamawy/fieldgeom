@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 114"
-location: "L63"
+community: "Community 53"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_53
 ---
 
 # loops
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:63](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:63)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:29)
 
 ```cpp
-  std::vector<XLoop> loops;
+  std::uint32_t loops = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XFace]] - `defines` [EXTRACTED]
+- [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_53

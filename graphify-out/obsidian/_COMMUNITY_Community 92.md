@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
-- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
-- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-report()_2]] - code - tests/part21_test.cpp
-- [[RecordingJob]] - code - tests/part21_test.cpp
-- [[all_diagnostics()]] - code - tests/spline_test.cpp
-- [[all_messages()]] - code - tests/part21_test.cpp
-- [[cancel_after_]] - code - tests/part21_test.cpp
-- [[codes()_2]] - code - tests/part21_test.cpp
-- [[dump()]] - code - tests/part21_test.cpp
-- [[first()]] - code - tests/part21_test.cpp
-- [[fractions]] - code - tests/part21_test.cpp
-- [[many_instances()]] - code - tests/part21_test.cpp
-- [[polls_]] - code - tests/part21_test.cpp
-- [[stages]] - code - tests/part21_test.cpp
-- [[string_59]] - code
-- [[string_view_31]] - code
-- [[vector_62]] - code
+- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
+- [[Node]] - code - include/fieldgeom/graph/graph.h
+- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
+- [[args_2]] - code - include/fieldgeom/graph/graph.h
+- [[array_4]] - code
+- [[hash]] - code - include/fieldgeom/graph/graph.h
+- [[hex_of()]] - code - src/graph/shape.cpp
+- [[id_17]] - code - include/fieldgeom/graph/graph.h
+- [[inputs_1]] - code - include/fieldgeom/graph/graph.h
+- [[kind_18]] - code - include/fieldgeom/graph/graph.h
+- [[name_24]] - code - include/fieldgeom/graph/graph.h
+- [[resources_1]] - code - include/fieldgeom/graph/graph.h
+- [[span_12]] - code
+- [[suppressed_2]] - code - include/fieldgeom/graph/graph.h
+- [[to_json()_1]] - code - src/graph/shape.cpp
+- [[uint64_t_31]] - code
+- [[uint8_t_6]] - code
 - [[vector_63]] - code
-- [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,30 +43,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 156]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Community 162]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[dot-items()]] - degree 18, connects to 12 communities
-- [[first()]] - degree 6, connects to 4 communities
-- [[all_diagnostics()]] - degree 5, connects to 4 communities
-- [[codes()_2]] - degree 6, connects to 3 communities
-- [[all_messages()]] - degree 5, connects to 3 communities
+- [[to_json()_1]] - degree 13, connects to 7 communities
+- [[Node]] - degree 16, connects to 5 communities
+- [[ResourceId]] - degree 8, connects to 3 communities
+- [[uint64_t_31]] - degree 5, connects to 2 communities
+- [[hex_of()]] - degree 4, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 56
 ---
 
 # Community 11
 
-**Members:** 25 nodes
+**Members:** 56 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,62 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CoEdge]] - code - include/fieldgeom/brep/model.h
-- [[Face]] - code - include/fieldgeom/brep/model.h
-- [[Loop]] - code - include/fieldgeom/brep/model.h
-- [[Shell]] - code - include/fieldgeom/brep/model.h
-- [[Solid]] - code - include/fieldgeom/brep/model.h
-- [[closed]] - code - include/fieldgeom/brep/model.h
-- [[coedges]] - code - include/fieldgeom/brep/model.h
-- [[complete]] - code - include/fieldgeom/brep/model.h
-- [[edge_1]] - code - include/fieldgeom/brep/model.h
-- [[faces]] - code - include/fieldgeom/brep/model.h
-- [[is_void]] - code - include/fieldgeom/brep/model.h
-- [[loops]] - code - include/fieldgeom/brep/model.h
-- [[name_3]] - code - include/fieldgeom/brep/model.h
-- [[name_4]] - code - include/fieldgeom/brep/model.h
-- [[reversed]] - code - include/fieldgeom/brep/model.h
-- [[same_sense]] - code - include/fieldgeom/brep/model.h
-- [[shells]] - code - include/fieldgeom/brep/model.h
-- [[source_2]] - code - include/fieldgeom/brep/model.h
-- [[source_3]] - code - include/fieldgeom/brep/model.h
-- [[source_4]] - code - include/fieldgeom/brep/model.h
-- [[string_3]] - code
-- [[surface_1]] - code - include/fieldgeom/brep/model.h
-- [[uint32_t_1]] - code
-- [[vector_1]] - code
-- [[vertex_1]] - code - include/fieldgeom/brep/model.h
+- [[dot-attr()]] - code - src/step/schema.h
+- [[dot-classify()_1]] - code - src/step/schema.h
+- [[dot-ent()]] - code - src/step/reader_impl.h
+- [[dot-find()_4]] - code - src/step/schema.h
+- [[dot-get()_2]] - code - src/step/schema.h
+- [[dot-info()_4]] - code - src/step/schema.h
+- [[dot-is_a()]] - code - src/step/schema.h
+- [[dot-offset()]] - code - src/step/schema.h
+- [[dot-principal()]] - code - src/step/reader_impl.h
+- [[AttrsAttrs()]] - code - src/step/reader.cpp
+- [[Deferred]] - code - src/step/schema.h
+- [[Ent]] - code - src/step/schema.h
+- [[EntityInfo]] - code - src/step/schema.h
+- [[Ignored]] - code - src/step/schema.h
+- [[Known_1]] - code - src/step/schema.h
+- [[None]] - code - src/step/schema.h
+- [[RawClass]] - code - src/step/schema.cpp
+- [[RawEntity]] - code - src/step/schema.cpp
+- [[Readerget()]] - code - src/step/reader.cpp
+- [[Readeris()]] - code - src/step/reader.cpp
+- [[Readerrole()]] - code - src/step/reader.cpp
+- [[Role]] - code - src/step/schema.h
+- [[Schema]] - code - src/step/schema.h
+- [[SchemaSchema()]] - code - src/step/schema.cpp
+- [[Schemaget()]] - code - src/step/schema.cpp
+- [[Unknown_1]] - code - src/step/schema.h
+- [[Unsupported_2]] - code - src/step/schema.h
+- [[ancestors]] - code - src/step/schema.h
+- [[array]] - code
+- [[attrs_1]] - code - src/step/schema.h
+- [[attrs_2]] - code - src/step/schema.cpp
+- [[by_name_]] - code - src/step/schema.h
+- [[entities_]] - code - src/step/schema.h
+- [[label]] - code - src/step/schema.h
+- [[label_1]] - code - src/step/schema.cpp
+- [[layout]] - code - src/step/schema.h
+- [[matches()]] - code - src/step/schema.cpp
+- [[name_1]] - code - src/step/schema.h
+- [[name_2]] - code - src/step/schema.cpp
+- [[pair_1]] - code
+- [[pattern]] - code - src/step/schema.cpp
+- [[role_1]] - code - src/step/schema.h
+- [[role_2]] - code - src/step/schema.h
+- [[role_3]] - code - src/step/schema.cpp
+- [[schema.cpp]] - code - src/step/schema.cpp
+- [[string_view_3]] - code
+- [[string_view_4]] - code
+- [[supers]] - code - src/step/schema.h
+- [[supers_1]] - code - src/step/schema.cpp
+- [[table_error()]] - code - src/step/schema.cpp
+- [[uint16_t]] - code
+- [[uint64_t_1]] - code
+- [[unordered_map]] - code
+- [[vector_3]] - code
+- [[vector_4]] - code
+- [[words()]] - code - src/step/schema.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,22 +79,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Exchange-File Records]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 136]]
+- 12 edges to [[_COMMUNITY_Community 10]]
+- 10 edges to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[Face]] - degree 23, connects to 8 communities
-- [[Shell]] - degree 13, connects to 6 communities
-- [[Loop]] - degree 9, connects to 3 communities
-- [[Solid]] - degree 9, connects to 3 communities
-- [[uint32_t_1]] - degree 7, connects to 3 communities
+- [[Schema]] - degree 19, connects to 4 communities
+- [[schema.cpp]] - degree 16, connects to 4 communities
+- [[Readerget()]] - degree 9, connects to 4 communities
+- [[Readerrole()]] - degree 8, connects to 4 communities
+- [[Ent]] - degree 14, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 21"
+community: "Community 19"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_19
 ---
 
 # capsule_foot()
@@ -40,7 +40,7 @@ Foot capsule_foot(const Params& k, const IVec3& p) {
 - [[Params_2]] - `references` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
-- [[foot()]] - `calls` [EXTRACTED]
+- [[foot()_1]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_19

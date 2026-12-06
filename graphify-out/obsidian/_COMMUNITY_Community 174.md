@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 174
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Foot]] - code - include/fieldgeom/brep/kernel.h
-- [[apex]] - code - include/fieldgeom/brep/kernel.h
-- [[distance_2]] - code - include/fieldgeom/brep/kernel.h
-- [[normal_1]] - code - include/fieldgeom/brep/kernel.h
-- [[point_2]] - code - include/fieldgeom/brep/kernel.h
-- [[side]] - code - include/fieldgeom/brep/kernel.h
+- [[Model_1]] - code - apps/fg/model.h
+- [[Scene_6]] - code
+- [[edits]] - code - apps/fg/model.h
+- [[scene_7]] - code - apps/fg/model.h
+- [[shared_ptr_7]] - code
+- [[string_21]] - code
+- [[vector_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 
 ## Top bridge nodes
-- [[Foot]] - degree 8, connects to 3 communities
+- [[Model_1]] - degree 7, connects to 1 community

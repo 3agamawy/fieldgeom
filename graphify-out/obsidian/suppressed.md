@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 112"
+community: "Community 111"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_111
 ---
 
 # suppressed
@@ -25,4 +25,4 @@ in [[feature.h]] · [include/fieldgeom/graph/feature.h:80](vscode://file/C:/User
 ## Connections
 - [[Feature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_111

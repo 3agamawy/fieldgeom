@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 74"
+community: "Community 148"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_148
 ---
 
 # FaceSetInfo
@@ -39,16 +39,16 @@ struct FaceSetInfo {
 - [[Digest]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[FaceSetinfo()]] - `references` [EXTRACTED]
-- [[bound_only_2]] - `defines` [EXTRACTED]
-- [[bounds_2]] - `defines` [EXTRACTED]
-- [[closed_3]] - `defines` [EXTRACTED]
-- [[exact_4]] - `defines` [EXTRACTED]
+- [[bound_only]] - `defines` [EXTRACTED]
+- [[bounds_1]] - `defines` [EXTRACTED]
+- [[closed_1]] - `defines` [EXTRACTED]
+- [[exact_3]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[faces_10]] - `defines` [EXTRACTED]
-- [[id_15]] - `defines` [EXTRACTED]
+- [[faces_6]] - `defines` [EXTRACTED]
+- [[id_6]] - `defines` [EXTRACTED]
 - [[inside_out]] - `defines` [EXTRACTED]
 - [[tolerance_1]] - `defines` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
 - [[unbounded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_148

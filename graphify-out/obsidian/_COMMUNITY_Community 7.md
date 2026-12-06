@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 57
 ---
 
 # Community 7
 
-**Members:** 38 nodes
+**Members:** 57 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,44 +14,63 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Classifier()]] - code - src/graph/graph.cpp
-- [[dot-active_inputs()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-add_face_set()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-add_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-classify()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-restore()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-validate()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-value()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-with_node()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-with_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-without_node()]] - code - include/fieldgeom/graph/graph.h
-- [[Graph]] - code - include/fieldgeom/graph/graph.h
-- [[Graphclassify()]] - code - src/graph/graph.cpp
-- [[Graphvalue()]] - code - src/graph/graph.cpp
-- [[Graphwithout_node()]] - code - src/graph/graph.cpp
-- [[Kind_13]] - code
-- [[NodeId]] - code - include/fieldgeom/graph/graph.h
-- [[Scene_1]] - code - tests/scene_support.h
-- [[box()_1]] - code - tests/oracle_test.cpp
-- [[box_between()]] - code - tests/brep_support.h
-- [[build()]] - code - tests/eval_test.cpp
-- [[combine()]] - code - tests/oracle_test.cpp
-- [[compile()]] - code - src/compile/compile.cpp
-- [[cone()]] - code - tests/oracle_test.cpp
-- [[cylinder()]] - code - tests/oracle_test.cpp
-- [[cylinder_at()]] - code - tests/brep_support.h
-- [[graph_3]] - code - tests/scene_support.h
-- [[half_space()]] - code - tests/brep_support.h
-- [[moved()]] - code - tests/brep_support.h
-- [[next_node_]] - code - include/fieldgeom/graph/graph.h
-- [[next_param_]] - code - include/fieldgeom/graph/graph.h
-- [[part_twin()]] - code - tests/assembly_test.cpp
-- [[root_6]] - code - tests/scene_support.h
+- [[dot-apply()]] - code - include/fieldgeom/graph/history.h
+- [[dot-at()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-head()]] - code - include/fieldgeom/graph/history.h
+- [[dot-label()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-redo()]] - code - include/fieldgeom/graph/history.h
+- [[dot-size()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-undo()]] - code - include/fieldgeom/graph/history.h
+- [[AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows]] - code
+- [[AHoleThatBreaksOutOfTheBlockIsNeverCalledOk]] - code
+- [[AReferenceIsFoundByItsNameOrReportedNeverGuessed]] - code
+- [[ARefusedCommandChangesNothingAndSaysWhy]] - code
+- [[Apply]] - code - src/graph/history.cpp
+- [[Command]] - code - include/fieldgeom/graph/history.h
+- [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - code
+- [[FeatureLayer]] - code
+- [[Features_8]] - code
+- [[History]] - code - include/fieldgeom/graph/history.h
+- [[HistoryHistory()]] - code - src/graph/history.cpp
+- [[Historyapply()]] - code - src/graph/history.cpp
+- [[Historyredo()]] - code - src/graph/history.cpp
+- [[Historyundo()]] - code - src/graph/history.cpp
+- [[L10 a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state missing, not a file error]] - rationale - docs/DECISIONS.md
+- [[L9 undo and redo move along a list of whole shapes; an edit after an undo drops what was undone]] - rationale - docs/DECISIONS.md
+- [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - code
+- [[Sample_9]] - code
+- [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
+- [[Shape_14]] - code
+- [[Shape_15]] - code
+- [[Shape_16]] - code
+- [[Status_6]] - code
+- [[TEST()_20]] - code - tests/feature_test.cpp
+- [[TheCatalogueHasEveryStandardKindOnce]] - code
+- [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - code
+- [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - code
+- [[apply()]] - code - src/graph/history.cpp
+- [[block_with_hole()_2]] - code - tests/feature_test.cpp
+- [[compiled()]] - code - tests/feature_test.cpp
+- [[data()_2]] - code - tests/feature_test.cpp
+- [[history.cpp]] - code - src/graph/history.cpp
+- [[labels_]] - code - include/fieldgeom/graph/history.h
+- [[must()]] - code - tests/feature_test.cpp
+- [[plate_with_two_holes()]] - code - tests/feature_test.cpp
+- [[revisions_]] - code - include/fieldgeom/graph/history.h
+- [[same_bits()_1]] - code - tests/feature_test.cpp
 - [[shared_ptr_12]] - code
-- [[twin_of()]] - code - tests/brep_support.h
-- [[v_2]] - code - include/fieldgeom/graph/graph.h
-- [[vector_54]] - code
+- [[size_t_10]] - code
+- [[span_9]] - code
+- [[status_of()]] - code - tests/feature_test.cpp
+- [[stored()_1]] - code - tests/feature_test.cpp
+- [[string_48]] - code
+- [[string_49]] - code
+- [[string_view_28]] - code
+- [[string_view_29]] - code
+- [[text_of()_2]] - code - tests/feature_test.cpp
+- [[type_of()]] - code - src/graph/history.cpp
+- [[vector_50]] - code
+- [[vector_51]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,44 +80,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 27]]
-- 13 edges to [[_COMMUNITY_Community 100]]
-- 12 edges to [[_COMMUNITY_Community 90]]
-- 11 edges to [[_COMMUNITY_Community 71]]
-- 8 edges to [[_COMMUNITY_Expected Face Loops]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 6 edges to [[_COMMUNITY_Byte Sources]]
-- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Exchange-File Records]]
-- 4 edges to [[_COMMUNITY_Community 125]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Expected Shell Data]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 12 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
 - 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[Graph]] - degree 92, connects to 23 communities
-- [[NodeId]] - degree 61, connects to 23 communities
-- [[twin_of()]] - degree 12, connects to 4 communities
-- [[compile()]] - degree 7, connects to 4 communities
-- [[cylinder_at()]] - degree 8, connects to 3 communities
+- [[TEST()_20]] - degree 27, connects to 5 communities
+- [[history.cpp]] - degree 15, connects to 4 communities
+- [[apply()]] - degree 9, connects to 3 communities
+- [[block_with_hole()_2]] - degree 7, connects to 3 communities
+- [[must()]] - degree 8, connects to 2 communities

@@ -14,23 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()]] - code - tools/gen_step_fixtures.py
-- [[dot-add()_4]] - code - tools/gen_step_fixtures.py
-- [[dot-context()]] - code - tools/gen_step_fixtures.py
-- [[dot-direction()]] - code - tools/gen_step_fixtures.py
-- [[dot-line_of()]] - code - tools/gen_step_fixtures.py
-- [[dot-placement()]] - code - tools/gen_step_fixtures.py
-- [[dot-point()]] - code - tools/gen_step_fixtures.py
-- [[dot-product()]] - code - tools/gen_step_fixtures.py
-- [[dot-reserve()]] - code - tools/gen_step_fixtures.py
-- [[dot-set()]] - code - tools/gen_step_fixtures.py
-- [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - rationale - tools/gen_step_fixtures.py
-- [[Collects the instances of one file. One instance per line, so lines are known.]] - rationale - tools/gen_step_fixtures.py
-- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - rationale - tools/gen_step_fixtures.py
-- [[Writer]] - code - tools/gen_step_fixtures.py
-- [[extrusion()]] - code - tools/gen_step_fixtures.py
-- [[rational_curve()]] - code - tools/gen_step_fixtures.py
-- [[real()]] - code - tools/gen_step_fixtures.py
+- [[P2 report, part 2a an imported file as a field, `fg probe`, slices in `fg view`]] - document - docs/reports/P2.md
+- [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - concept - docs/TASKS.md
+- [[Part 2b fields without STEP, the shape file]] - document - docs/reports/P2.md
+- [[Pass criteria]] - document - docs/reports/P2.md
+- [[Pass criteria_1]] - document - docs/reports/P2.md
+- [[Real files (criterion 22)]] - document - docs/reports/P2.md
+- [[Reported without a gate]] - document - docs/reports/P2.md
+- [[Reported without a gate_1]] - document - docs/reports/P2.md
+- [[Seeds]] - document - docs/reports/P2.md
+- [[Seeds_1]] - document - docs/reports/P2.md
+- [[Weaker than asked, and not built]] - document - docs/reports/P2.md
+- [[What exists]] - document - docs/reports/P2.md
+- [[What exists_1]] - document - docs/reports/P2.md
+- [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - concept - docs/reports/P2.md
+- [[Where the tests are weaker than the spec asked, and what is not built]] - document - docs/reports/P2.md
+- [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - concept - docs/reports/P2.md
+- [[reportsP2]] - document - docs/reports/P2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,11 +40,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 3 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[Writer]] - degree 17, connects to 2 communities
-- [[real()]] - degree 8, connects to 1 community
-- [[extrusion()]] - degree 2, connects to 1 community
-- [[rational_curve()]] - degree 2, connects to 1 community
+- [[reportsP2]] - degree 6, connects to 1 community

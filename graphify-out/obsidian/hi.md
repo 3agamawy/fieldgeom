@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "B-rep Topology Types"
-location: "L36"
+community: "Community 135"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_135
 ---
 
 # hi
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:36)
+in [[oracle_test.cpp]] · [tests/oracle_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:58)
 
 ```cpp
-  double reach = 0.0;      // a lower bound of the distance to the face's box
-  double lo = kInf;        // the distance to the face lies in [lo, hi]
-  double hi = kInf;
+  const char* id;           // SolidCraft's name of the case
+  double volume;            // their volume_mm3
+  double lo[3], hi[3];      // their bbox
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_135

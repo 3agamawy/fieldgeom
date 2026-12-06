@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 47
 ---
 
 # Fixture Solid Builders
 
-**Members:** 36 nodes
+**Members:** 47 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,42 +19,53 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ADirectionIsOnAStretchOrNot]] - code
-- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - code
-- [[Case_2]] - code - tests/kernel_test.cpp
-- [[FootPointsAtSpecialPositions]] - code
-- [[FootPointsOfTheFiveSurfaces]] - code
-- [[Frame3]] - code - include/fieldgeom/core/vec.h
-- [[Kernel]] - code
-- [[NearestPointAtSpecialPositions]] - code
-- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - code
-- [[NormalsAtSurfacePoints]] - code
-- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
-- [[RootsOfAPolynomialAreAllEnclosed]] - code
-- [[Surface_6]] - code
-- [[Sweep_2]] - code
-- [[TEST()_7]] - code - tests/kernel_test.cpp
-- [[compose()]] - code - include/fieldgeom/core/vec.h
-- [[make_stretch()]] - code - tests/kernel_test.cpp
-- [[mt19937_64_2]] - code
-- [[origin]] - code - include/fieldgeom/core/vec.h
-- [[poly()]] - code - tests/kernel_test.cpp
-- [[random_case()]] - code - tests/kernel_test.cpp
-- [[random_direction()]] - code - tests/kernel_test.cpp
-- [[random_frame()]] - code - tests/kernel_test.cpp
-- [[random_surface()]] - code - tests/kernel_test.cpp
-- [[rotate()]] - code - include/fieldgeom/core/vec.h
-- [[span_14]] - code - tests/kernel_test.cpp
-- [[st]] - code - tests/kernel_test.cpp
-- [[sweep_of()]] - code - tests/kernel_test.cpp
-- [[t0_3]] - code - tests/kernel_test.cpp
-- [[to_local()]] - code - include/fieldgeom/core/vec.h
-- [[to_world()]] - code - include/fieldgeom/core/vec.h
-- [[turn()]] - code - src/brep/face_set_data.h
-- [[vector_28]] - code
-- [[x_4]] - code - include/fieldgeom/core/vec.h
-- [[y_3]] - code - include/fieldgeom/core/vec.h
-- [[z_3]] - code - include/fieldgeom/core/vec.h
+- [[dot-before_value()]] - code - include/fieldgeom/core/json.h
+- [[dot-begin_array()]] - code - include/fieldgeom/core/json.h
+- [[dot-begin_object()]] - code - include/fieldgeom/core/json.h
+- [[dot-close()]] - code - include/fieldgeom/core/json.h
+- [[dot-count()_1]] - code - include/fieldgeom/core/json.h
+- [[dot-end_array()]] - code - include/fieldgeom/core/json.h
+- [[dot-end_object()]] - code - include/fieldgeom/core/json.h
+- [[dot-exact()]] - code - include/fieldgeom/core/json.h
+- [[dot-flag()]] - code - include/fieldgeom/core/json.h
+- [[dot-integer()]] - code - include/fieldgeom/core/json.h
+- [[dot-key()]] - code - include/fieldgeom/core/json.h
+- [[dot-null()]] - code - include/fieldgeom/core/json.h
+- [[dot-number()]] - code - include/fieldgeom/core/json.h
+- [[dot-separate()]] - code - include/fieldgeom/core/json.h
+- [[dot-single()]] - code - include/fieldgeom/core/json.h
+- [[dot-take()]] - code - include/fieldgeom/core/json.h
+- [[dot-text()]] - code - include/fieldgeom/core/json.h
+- [[JsonWriter]] - code - include/fieldgeom/core/json.h
+- [[JsonWriterbefore_value()]] - code - src/core/json.cpp
+- [[JsonWriterbegin_array()]] - code - src/core/json.cpp
+- [[JsonWriterbegin_object()]] - code - src/core/json.cpp
+- [[JsonWriterclose()]] - code - src/core/json.cpp
+- [[JsonWritercount()]] - code - src/core/json.cpp
+- [[JsonWriterend_array()]] - code - src/core/json.cpp
+- [[JsonWriterend_object()]] - code - src/core/json.cpp
+- [[JsonWriterexact()]] - code - src/core/json.cpp
+- [[JsonWriterflag()]] - code - src/core/json.cpp
+- [[JsonWriterinteger()]] - code - src/core/json.cpp
+- [[JsonWriterkey()]] - code - src/core/json.cpp
+- [[JsonWriternull()]] - code - src/core/json.cpp
+- [[JsonWriternumber()]] - code - src/core/json.cpp
+- [[JsonWriterseparate()]] - code - src/core/json.cpp
+- [[JsonWritersingle()]] - code - src/core/json.cpp
+- [[JsonWritertake()]] - code - src/core/json.cpp
+- [[JsonWritertext()]] - code - src/core/json.cpp
+- [[after_key_]] - code - include/fieldgeom/core/json.h
+- [[append_string()_1]] - code - src/core/json.cpp
+- [[json.cpp]] - code - src/core/json.cpp
+- [[json_string()]] - code - src/core/json.cpp
+- [[levels_]] - code - include/fieldgeom/core/json.h
+- [[out_]] - code - include/fieldgeom/core/json.h
+- [[size_t_5]] - code
+- [[string_26]] - code
+- [[string_27]] - code
+- [[string_view_15]] - code
+- [[utf8_length()]] - code - src/core/json.cpp
+- [[vector_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,32 +75,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 31]]
-- 9 edges to [[_COMMUNITY_Expected Face Loops]]
-- 7 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Expected Part Data]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 12 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 206]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[Frame3]] - degree 37, connects to 17 communities
-- [[rotate()]] - degree 7, connects to 5 communities
-- [[TEST()_7]] - degree 28, connects to 4 communities
-- [[random_frame()]] - degree 9, connects to 4 communities
-- [[compose()]] - degree 8, connects to 4 communities
+- [[JsonWriter]] - degree 64, connects to 10 communities
+- [[json.cpp]] - degree 24, connects to 3 communities

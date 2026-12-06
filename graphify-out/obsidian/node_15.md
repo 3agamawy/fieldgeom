@@ -1,28 +1,23 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: ""
 type: "code"
-community: "Community 50"
-location: "L36"
+community: "API Tests"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/API_Tests
 ---
 
-# node
+# Node
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:36)
-
-```cpp
-struct SetSuppressed {  // "graph.suppress"
-  NodeId node;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[SetSuppressed]] - `defines` [EXTRACTED]
+- [[frame_of()_1]] - `references` [EXTRACTED]
+- [[kernel_sizes()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/API_Tests

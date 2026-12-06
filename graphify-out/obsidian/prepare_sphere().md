@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 31"
+community: "Brief, Phases and Plan"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Brief_Phases_and_Plan
 ---
 
 # prepare_sphere()
@@ -87,4 +87,4 @@ bool prepare_sphere(const FaceSet::Data& d, PFace& f) {
 - [[nearest_on()]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 122"
-location: "L72"
+community: "Product Readiness and Identity"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Product_Readiness_and_Identity
 ---
 
 # c
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:72)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:28)
 
 ```cpp
-  Interval c{0.0};
+  double c = 1.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Instr]] - `defines` [EXTRACTED]
+- [[Dir2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

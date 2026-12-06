@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 26
 ---
 
 # B-spline Forms
 
-**Members:** 24 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,30 +19,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Engine()]] - code - include/fieldgeom/api/engine.h
-- [[dot-create()]] - code - include/fieldgeom/api/engine.h
-- [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
-- [[dot-fail()_3]] - code - src/api/engine.cpp
-- [[dot-import()]] - code - include/fieldgeom/api/engine.h
-- [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
-- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
-- [[dot-load()]] - code - include/fieldgeom/api/engine.h
-- [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
-- [[dot-version()]] - code - include/fieldgeom/api/engine.h
-- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
-- [[Engine]] - code - include/fieldgeom/api/engine.h
-- [[Engineimport_file()]] - code - src/api/engine.cpp
-- [[Engineload_file()]] - code - src/api/engine.cpp
-- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
-- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
-- [[config_]] - code - include/fieldgeom/api/engine.h
-- [[major]] - code - include/fieldgeom/api/engine.h
-- [[max_bytes_1]] - code - include/fieldgeom/io/importer.h
-- [[minor]] - code - include/fieldgeom/api/engine.h
-- [[patch_2]] - code - include/fieldgeom/api/engine.h
+- [[CoEdge]] - code - include/fieldgeom/brep/model.h
+- [[Face]] - code - include/fieldgeom/brep/model.h
+- [[Loop]] - code - include/fieldgeom/brep/model.h
+- [[Shell]] - code - include/fieldgeom/brep/model.h
+- [[Solid]] - code - include/fieldgeom/brep/model.h
+- [[closed_3]] - code - include/fieldgeom/brep/model.h
+- [[coedges_1]] - code - include/fieldgeom/brep/model.h
+- [[complete_3]] - code - include/fieldgeom/brep/model.h
+- [[edge_4]] - code - include/fieldgeom/brep/model.h
+- [[faces_9]] - code - include/fieldgeom/brep/model.h
+- [[is_void_1]] - code - include/fieldgeom/brep/model.h
+- [[loops_2]] - code - include/fieldgeom/brep/model.h
+- [[name_20]] - code - include/fieldgeom/brep/model.h
+- [[name_21]] - code - include/fieldgeom/brep/model.h
+- [[reversed_1]] - code - include/fieldgeom/brep/model.h
+- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
+- [[shells_3]] - code - include/fieldgeom/brep/model.h
+- [[source_7]] - code - include/fieldgeom/brep/model.h
+- [[source_8]] - code - include/fieldgeom/brep/model.h
+- [[source_9]] - code - include/fieldgeom/brep/model.h
 - [[string_45]] - code
-- [[threads_1]] - code - include/fieldgeom/api/engine.h
-- [[uint16_t_1]] - code
+- [[surface_8]] - code - include/fieldgeom/brep/model.h
+- [[uint32_t_30]] - code
+- [[vector_47]] - code
+- [[vertex_2]] - code - include/fieldgeom/brep/model.h
+- [[write_shell()]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,31 +54,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_File Header]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Web Stack Licences]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 115]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 30, connects to 13 communities
-- [[ImportOptions]] - degree 11, connects to 6 communities
-- [[dot-fail()_3]] - degree 8, connects to 4 communities
-- [[Engineimport_file()]] - degree 8, connects to 2 communities
-- [[Engineload_file()]] - degree 8, connects to 2 communities
+- [[Face]] - degree 23, connects to 8 communities
+- [[Shell]] - degree 13, connects to 5 communities
+- [[Loop]] - degree 9, connects to 3 communities
+- [[Solid]] - degree 9, connects to 3 communities
+- [[write_shell()]] - degree 5, connects to 3 communities

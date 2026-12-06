@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v2_step_first_draft.md"
 type: "concept"
-community: "Community 6"
+community: "Geometry Reader"
 location: "L60"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_6
+  - community/Geometry_Reader
 ---
 
 # P4 as drafted: orbit view of GPU meshes, sections, click-to-probe, error-bound heat map, deviation against an uploaded STL, a runbook
@@ -34,4 +34,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v2_step_first_draft.md:60](vscode:/
 - [[Step 3 finish the view]] - `conceptually_related_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_6
+#graphify/concept #graphify/INFERRED #community/Geometry_Reader

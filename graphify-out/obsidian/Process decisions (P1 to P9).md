@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Fixture Shell Emission"
+community: "Community 96"
 location: "L108"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_96
 ---
 
 # Process decisions (P1 to P9)
@@ -34,4 +34,4 @@ Open in VS Code: [docs/DECISIONS.md:108](vscode://file/C:/Users/3agamawy/fieldge
 - [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/concept #graphify/EXTRACTED #community/Community_96

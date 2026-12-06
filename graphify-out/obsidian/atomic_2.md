@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Product Readiness and Identity"
+community: "B-rep Topology Types"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Product_Readiness_and_Identity
+  - community/B-rep_Topology_Types
 ---
 
 # atomic
@@ -20,4 +20,4 @@ tags:
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Product_Readiness_and_Identity
+#graphify/concept #graphify/EXTRACTED #community/B-rep_Topology_Types

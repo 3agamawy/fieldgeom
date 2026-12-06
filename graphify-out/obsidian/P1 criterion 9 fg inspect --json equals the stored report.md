@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 40"
+community: "B-rep Topology Types"
 location: "L169"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_40
+  - community/B-rep_Topology_Types
 ---
 
 # P1 criterion 9: fg inspect --json equals the stored report
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/P1.md:169](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `semantically_similar_to` [INFERRED]
 - [[report_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_40
+#graphify/concept #graphify/INFERRED #community/B-rep_Topology_Types

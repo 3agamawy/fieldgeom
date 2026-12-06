@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 6"
-location: "L500"
+community: "Community 8"
+location: "L509"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_6
+  - community/Community_8
 ---
 
 # Tolerance per part: stated by the file against measured (the largest gap between pieces the file joins)
@@ -14,18 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:500-524](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:500)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:509-533](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:509)
 
 ```html
-  s.style.background = 'rgb(' + rgb.map(Math.round).join(',') + ')';
-  d.appendChild(s);
-  d.appendChild(el('span', text));
-  box.appendChild(d);
-}
-function buildSliceLegend() {
-  const box = $('slice-legend'), s = sliceView.shown;
-  box.textContent = '';
-  if (!sliceData.list.length) { box.appendChild(el('div', 'No slices: ' + sliceData.note + '.', 'warn')); return; }
   if (!s) return;
   box.appendChild(el('div', 'Slice ' + s.axis + ' = ' + fmt(s.at) + ' mm: ' + s.nx + ' x ' + s.ny +
                             ' samples, ' + fmt(s.width / (s.nx - 1)) + ' mm apart', 'dim'));
@@ -42,6 +33,15 @@ function buildSliceLegend() {
   } else if (sliceView.layer === 'bound') {
     [1e-16, 1e-13, 1e-10, 1e-6, 1e-3].forEach((b, k) => swatch(box, boundColour(b), b.toExponential(0) + ' mm' + (k === 4 ? ' and more' : '')));
     swatch(box, [96, 98, 106], 'chequered: no bound, the value is not certified');
+  } else if (sliceView.layer === 'status') {
+    const n = [0, 0, 0];
+    for (const st of s.status) n[Math.min(2, st)] += 1;
+    STATUS.forEach((name, k) => swatch(box, STATUS_COLOUR[k], name + ':  ' + n[k]));
+  } else {
+    box.appendChild(el('div', 'One colour per nearest face and placement: ' + new Set(s.patch).size + ' in this slice.', 'dim'));
+  }
+}
+function showSlice() {  // after a change of axis, position or layer
 ```
 <!-- context:end -->
 
@@ -50,4 +50,4 @@ function buildSliceLegend() {
 - [[The tolerance of the file is measured on import and 2 x tau is part of every error bound]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_6
+#graphify/concept #graphify/INFERRED #community/Community_8

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Expected Edge Data"
+community: "Community 18"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_18
 ---
 
 # component
@@ -24,4 +24,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:71](vscode://file/C:/Users
 ## Connections
 - [[Placed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 23
 ---
 
 # Community 75
 
-**Members:** 25 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-input()]] - code - src/graph/graph.cpp
-- [[dot-of()]] - code - src/graph/graph.cpp
-- [[dot-offset()_1]] - code - src/graph/graph.cpp
-- [[dot-rule()]] - code - src/graph/graph.cpp
-- [[dot-swapped()]] - code - src/graph/graph.cpp
-- [[dot-union_of()]] - code - src/graph/graph.cpp
-- [[Classifier]] - code - src/graph/graph.cpp
-- [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
-- [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
-- [[Exact_5]] - code - include/fieldgeom/core/distance_class.h
-- [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
-- [[Unknown_4]] - code - include/fieldgeom/core/distance_class.h
-- [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
-- [[complete_4]] - code - include/fieldgeom/core/distance_class.h
-- [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
-- [[inside_1]] - code - include/fieldgeom/core/distance_class.h
-- [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
-- [[map_2]] - code
-- [[memo_]] - code - src/graph/graph.cpp
-- [[no_promise()]] - code - src/graph/graph.cpp
-- [[outside]] - code - include/fieldgeom/core/distance_class.h
-- [[size_t_12]] - code
-- [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
-- [[uint64_t_27]] - code
-- [[weaker()]] - code - include/fieldgeom/core/distance_class.h
+- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
+- [[dot-close()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
+- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
+- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
+- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
+- [[Shape_2]] - code - tools/gen_step_fixtures.py
+- [[Units_1]] - code - tools/gen_step_fixtures.py
+- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
+- [[drop_context()]] - code - tools/gen_step_fixtures.py
+- [[end_patch()]] - code - tools/gen_step_fixtures.py
+- [[no_part()]] - code - tools/gen_step_fixtures.py
+- [[revolution()]] - code - tools/gen_step_fixtures.py
+- [[saved_views()]] - code - tools/gen_step_fixtures.py
+- [[single()]] - code - tools/gen_step_fixtures.py
+- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
+- [[truncate()]] - code - tools/gen_step_fixtures.py
+- [[unbalance()]] - code - tools/gen_step_fixtures.py
+- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
+- [[unknown()]] - code - tools/gen_step_fixtures.py
+- [[write_assembly()_1]] - code - tools/gen_step_fixtures.py
+- [[write_parts()_1]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,17 +46,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Expected Face Loops]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 16 edges to [[_COMMUNITY_Assembly Reader]]
+- 11 edges to [[_COMMUNITY_Community 46]]
+- 11 edges to [[_COMMUNITY_Community 61]]
+- 7 edges to [[_COMMUNITY_Census State]]
+- 2 edges to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[distance_class.h]] - degree 8, connects to 3 communities
-- [[DistanceClass]] - degree 16, connects to 2 communities
-- [[Classifier]] - degree 13, connects to 2 communities
-- [[dot-of()]] - degree 7, connects to 2 communities
-- [[DistanceKind]] - degree 10, connects to 1 community
+- [[write_parts()_1]] - degree 40, connects to 5 communities
+- [[write_assembly()_1]] - degree 14, connects to 5 communities
+- [[single()]] - degree 9, connects to 3 communities
+- [[Shape_2]] - degree 8, connects to 1 community
+- [[single_unbalanced()]] - degree 8, connects to 1 community

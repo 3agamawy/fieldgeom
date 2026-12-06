@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 188
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Parsed]] - code - tests/part21_test.cpp
-- [[diags_1]] - code - tests/part21_test.cpp
-- [[file_2]] - code - tests/part21_test.cpp
-- [[parse()]] - code - tests/part21_test.cpp
+- [[XDiag]] - code - tests/reader_test.cpp
+- [[code_3]] - code - tests/reader_test.cpp
+- [[id_11]] - code - tests/reader_test.cpp
+- [[line_3]] - code - tests/reader_test.cpp
+- [[n]] - code - tests/reader_test.cpp
+- [[uint32_t_17]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[Parsed]] - degree 6, connects to 3 communities
-- [[parse()]] - degree 4, connects to 3 communities
+- [[XDiag]] - degree 8, connects to 3 communities
+- [[uint32_t_17]] - degree 3, connects to 2 communities

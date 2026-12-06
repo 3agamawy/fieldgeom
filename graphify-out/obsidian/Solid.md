@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 11"
+community: "B-spline Forms"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/B-spline_Forms
 ---
 
 # Solid
@@ -30,10 +30,10 @@ struct Solid {
 - [[Shell]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[name_4]] - `defines` [EXTRACTED]
-- [[shells]] - `defines` [EXTRACTED]
-- [[source_4]] - `defines` [EXTRACTED]
-- [[string_3]] - `references` [EXTRACTED]
-- [[vector_1]] - `references` [EXTRACTED]
+- [[name_21]] - `defines` [EXTRACTED]
+- [[shells_3]] - `defines` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
+- [[string_45]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

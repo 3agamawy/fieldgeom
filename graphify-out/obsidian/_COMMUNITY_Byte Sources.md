@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Byte Sources
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,40 +14,38 @@ Where its members come from:
 
 - [[features.cpp|apps/fg/features.cpp]]: 19
 - names from outside the repository: 8
-- [[docsDECISIONS|docs/DECISIONS.md]]: 1
 - [[graph.h|include/fieldgeom/graph/graph.h]]: 1
 <!-- context:end -->
 
 ## Members
-- [[dot-params()]] - code - include/fieldgeom/graph/graph.h
-- [[Features_6]] - code
-- [[L13 fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file]] - rationale - docs/DECISIONS.md
-- [[Report]] - code - apps/fg/features.cpp
-- [[Scene_10]] - code
-- [[Shape_12]] - code
-- [[Status_5]] - code
-- [[count_of()]] - code - apps/fg/features.cpp
-- [[counted]] - code - apps/fg/features.cpp
-- [[coverage_1]] - code - apps/fg/features.cpp
-- [[expect_key()]] - code - apps/fg/features.cpp
-- [[face_text()_1]] - code - apps/fg/features.cpp
-- [[feature_text()]] - code - apps/fg/features.cpp
-- [[features()]] - code - apps/fg/features.cpp
-- [[features.cpp]] - code - apps/fg/features.cpp
-- [[finding()]] - code - apps/fg/features.cpp
-- [[joined()]] - code - apps/fg/features.cpp
-- [[label()_1]] - code - apps/fg/features.cpp
-- [[node_text()_1]] - code - apps/fg/features.cpp
-- [[references]] - code - apps/fg/features.cpp
-- [[size_t_9]] - code
-- [[spaced()]] - code - apps/fg/features.cpp
-- [[states]] - code - apps/fg/features.cpp
-- [[string_37]] - code
-- [[string_view_24]] - code
-- [[text_of()_2]] - code - apps/fg/features.cpp
-- [[vector_45]] - code
-- [[write_json()_1]] - code - apps/fg/features.cpp
-- [[write_text()_1]] - code - apps/fg/features.cpp
+- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - code
+- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - code
+- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - code
+- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - code
+- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - code
+- [[ALineEdgeIsItsTwoEnds]] - code
+- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - code
+- [[ASplineEdgeStaysWithinTheChordTolerance]] - code
+- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - code
+- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - code
+- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - code
+- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - code
+- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - code
+- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
+- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
+- [[IncludesASplineEdgeThatLeavesTheBox]] - code
+- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
+- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
+- [[Polyline]] - code
+- [[Spline_1]] - code
+- [[SplineReader]] - code
+- [[TEST()_14]] - code - tests/spline_test.cpp
+- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
+- [[by_definition()]] - code - tests/spline_test.cpp
+- [[high()]] - code - tests/spline_test.cpp
+- [[low()]] - code - tests/spline_test.cpp
+- [[one_edge()]] - code - tests/spline_test.cpp
+- [[one_spline_edge()]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,29 +55,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Assembly Reader]]
-- 3 edges to [[_COMMUNITY_File Header]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 172]]
-- 2 edges to [[_COMMUNITY_Expected Face Loops]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 7 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[features.cpp]] - degree 28, connects to 6 communities
-- [[features()]] - degree 10, connects to 4 communities
-- [[dot-params()]] - degree 7, connects to 3 communities
-- [[write_text()_1]] - degree 15, connects to 2 communities
-- [[Report]] - degree 14, connects to 2 communities
+- [[TEST()_14]] - degree 42, connects to 6 communities
+- [[by_definition()]] - degree 7, connects to 4 communities
+- [[one_edge()]] - degree 5, connects to 3 communities
+- [[one_spline_edge()]] - degree 5, connects to 3 communities
+- [[high()]] - degree 4, connects to 2 communities

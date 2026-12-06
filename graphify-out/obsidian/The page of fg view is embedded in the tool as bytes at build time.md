@@ -1,12 +1,12 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "concept"
-community: "Community 10"
+community: "Community 35"
 location: "L4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_35
 ---
 
 # The page of fg view is embedded in the tool as bytes at build time
@@ -36,4 +36,4 @@ add_custom_command(
 - [[appsCMakeLists.txt]] - `references` [EXTRACTED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_35

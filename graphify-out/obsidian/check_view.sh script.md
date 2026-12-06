@@ -1,12 +1,12 @@
 ---
 source_file: "tools/check_view.sh"
 type: "code"
-community: "Community 190"
+community: "Community 209"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_209
 ---
 
 # check_view.sh script
@@ -24,4 +24,4 @@ in [[check_view.sh]] · [tools/check_view.sh:1](vscode://file/C:/Users/3agamawy/
 ## Connections
 - [[check_view.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_209

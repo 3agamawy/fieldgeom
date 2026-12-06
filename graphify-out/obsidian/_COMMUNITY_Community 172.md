@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 172
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Model_5]] - code
-- [[edited()_1]] - code - apps/fg/model.cpp
-- [[load_model()]] - code - apps/fg/model.cpp
-- [[string_20]] - code
-- [[text_of()]] - code - apps/fg/model.cpp
-- [[vector_26]] - code
+- [[PEdge]] - code - src/brep/face_set_data.h
+- [[face_8]] - code - src/brep/face_set_data.h
+- [[seam]] - code - src/brep/face_set_data.h
+- [[st_1]] - code - src/brep/face_set_data.h
+- [[uint8_t]] - code
+- [[uses_1]] - code - src/brep/face_set_data.h
+- [[v0]] - code - src/brep/face_set_data.h
+- [[v1]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 164]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[load_model()]] - degree 9, connects to 5 communities
-- [[edited()_1]] - degree 7, connects to 3 communities
-- [[text_of()]] - degree 3, connects to 1 community
+- [[PEdge]] - degree 13, connects to 6 communities

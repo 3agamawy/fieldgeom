@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 31"
+community: "Product Readiness and Identity"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Product_Readiness_and_Identity
 ---
 
 # Stretch
@@ -41,21 +41,21 @@ struct Stretch {
 - [[PEdge]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Sweep]] - `references` [EXTRACTED]
-- [[a_2]] - `defines` [EXTRACTED]
+- [[a]] - `defines` [EXTRACTED]
 - [[arc_between()]] - `references` [EXTRACTED]
-- [[at()_2]] - `references` [EXTRACTED]
-- [[b_1]] - `defines` [EXTRACTED]
+- [[at()_1]] - `references` [EXTRACTED]
+- [[b]] - `defines` [EXTRACTED]
 - [[box_of()]] - `references` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
 - [[d0]] - `defines` [EXTRACTED]
 - [[d1]] - `defines` [EXTRACTED]
 - [[end_of()]] - `references` [EXTRACTED]
 - [[ends_of()]] - `references` [EXTRACTED]
-- [[frame_2]] - `defines` [EXTRACTED]
+- [[frame_1]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_10]] - `defines` [EXTRACTED]
-- [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[kind_7]] - `defines` [EXTRACTED]
 - [[make_stretch()]] - `references` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[nearest_on()]] - `references` [EXTRACTED]
 - [[nearest_on_circle()]] - `references` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `references` [EXTRACTED]
@@ -63,9 +63,9 @@ struct Stretch {
 - [[on_stretch()]] - `references` [EXTRACTED]
 - [[point_at()]] - `references` [EXTRACTED]
 - [[start_of()]] - `references` [EXTRACTED]
-- [[sweep_3]] - `defines` [EXTRACTED]
-- [[t0_4]] - `defines` [EXTRACTED]
-- [[t1_3]] - `defines` [EXTRACTED]
+- [[sweep_1]] - `defines` [EXTRACTED]
+- [[t0_1]] - `defines` [EXTRACTED]
+- [[t1_1]] - `defines` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

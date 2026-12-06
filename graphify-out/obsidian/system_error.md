@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Assembly Reader"
+community: "B-rep Topology Types"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/B-rep_Topology_Types
 ---
 
 # system_error
@@ -23,4 +23,4 @@ tags:
 - [[part21.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/concept #graphify/EXTRACTED #community/B-rep_Topology_Types

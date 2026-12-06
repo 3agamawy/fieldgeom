@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Community 55"
+community: "Fixture Part Writers"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Fixture_Part_Writers
 ---
 
 # arcs
@@ -24,4 +24,4 @@ in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:52](vscode://file/C:
 ## Connections
 - [[Reach]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

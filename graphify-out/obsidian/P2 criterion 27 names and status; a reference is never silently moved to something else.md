@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "JSON Writer"
+community: "Community 23"
 location: "L222"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_23
 ---
 
 # P2 criterion 27: names and status; a reference is never silently moved to something else
@@ -27,4 +27,4 @@ Open in VS Code: [docs/specs/P2.md:222](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[L6 a reference is resolved by its name only (by name, waiting, missing, not found); no code picks the nearest face]] - `references` [EXTRACTED]
 - [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_23

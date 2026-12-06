@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 26
 ---
 
 # Community 67
 
-**Members:** 46 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,52 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
-- [[dot-name()_1]] - code - include/fieldgeom/io/source.h
-- [[dot-name()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-ok()]] - code - include/fieldgeom/io/source.h
-- [[dot-operator=()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
-- [[dot-read_at()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_3]] - code - include/fieldgeom/io/source.h
-- [[AnyPerpendicular]] - code
-- [[Arithmetic]] - code
-- [[BaseName]] - code
-- [[BrepModel]] - code
-- [[ComposeAndInverse]] - code
-- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - code
-- [[CrossIsRightHanded]] - code
-- [[DefaultIsIdentity]] - code
-- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - code
-- [[FileSource]] - code - include/fieldgeom/io/source.h
-- [[FileSourceread_at()]] - code - src/io/source.cpp
-- [[IsFinite]] - code
-- [[KeepsOrderCountsAndCaps]] - code
-- [[KindNamesAndExactness]] - code
-- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - code
-- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - code
-- [[MakeFrameRejectsBadInput]] - code
-- [[MemorySource]] - code - include/fieldgeom/io/source.h
-- [[MemorySourceread_at()]] - code - src/io/source.cpp
-- [[NullContextNeverCancels]] - code
-- [[SeverityNames]] - code
-- [[StandardExamples]] - code
-- [[TEST()_19]] - code - tests/core_test.cpp
-- [[bytes_]] - code - include/fieldgeom/io/source.h
-- [[bytes_of()]] - code - tests/core_test.cpp
-- [[file_]] - code - include/fieldgeom/io/source.h
-- [[mt19937_64_7]] - code
-- [[random_vec()]] - code - tests/core_test.cpp
-- [[size_t_11]] - code
-- [[span_9]] - code
-- [[span_10]] - code
+- [[dot-Box()]] - code - tests/spline_test.cpp
+- [[dot-Ring()]] - code - tests/spline_test.cpp
+- [[dot-with()]] - code - tests/spline_test.cpp
+- [[Box]] - code - tests/spline_test.cpp
+- [[Fault]] - code - tests/spline_test.cpp
+- [[Ring]] - code - tests/spline_test.cpp
+- [[a_3]] - code - tests/spline_test.cpp
+- [[at_3]] - code - tests/spline_test.cpp
+- [[b_2]] - code - tests/spline_test.cpp
+- [[circle()]] - code - tests/spline_test.cpp
+- [[code_4]] - code - tests/spline_test.cpp
+- [[count_at()]] - code - tests/spline_test.cpp
+- [[curve_4]] - code - tests/spline_test.cpp
+- [[curve_5]] - code - tests/spline_test.cpp
+- [[find_curve()]] - code - tests/spline_test.cpp
+- [[import_text()]] - code - tests/spline_test.cpp
+- [[name_22]] - code - tests/spline_test.cpp
+- [[read_file()_4]] - code - tests/spline_test.cpp
+- [[replace_all()]] - code - tests/spline_test.cpp
 - [[string_46]] - code
-- [[string_47]] - code
-- [[uint64_t_21]] - code
-- [[uint64_t_22]] - code
-- [[uint8_t_3]] - code
-- [[uniform()]] - code - tests/core_test.cpp
+- [[text_2]] - code - tests/spline_test.cpp
+- [[text_3]] - code - tests/spline_test.cpp
+- [[uint64_t_26]] - code
+- [[vertex_3]] - code - tests/spline_test.cpp
+- [[was]] - code - tests/spline_test.cpp
+- [[written_1]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,19 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Assembly Reader]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 9 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 5 edges to [[_COMMUNITY_Byte Sources]]
+- 3 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[TEST()_19]] - degree 31, connects to 8 communities
-- [[FileSource]] - degree 13, connects to 2 communities
-- [[MemorySource]] - degree 9, connects to 2 communities
-- [[random_vec()]] - degree 5, connects to 2 communities
-- [[FileSourceread_at()]] - degree 5, connects to 1 community
+- [[count_at()]] - degree 6, connects to 4 communities
+- [[circle()]] - degree 5, connects to 4 communities
+- [[find_curve()]] - degree 5, connects to 4 communities
+- [[Ring]] - degree 10, connects to 3 communities
+- [[import_text()]] - degree 5, connects to 3 communities

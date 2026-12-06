@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 75"
+community: "Expected Part Data"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Expected_Part_Data
 ---
 
 # weaker()
@@ -26,4 +26,4 @@ constexpr DistanceKind weaker(DistanceKind a, DistanceKind b) { return a < b ? b
 - [[DistanceKind]] - `references` [EXTRACTED]
 - [[distance_class.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

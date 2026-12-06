@@ -14,16 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-has_errors()]] - code - include/fieldgeom/core/diagnostic.h
-- [[ReaderFuzz]] - code
-- [[TEST()_5]] - code - tests/reader_fuzz_test.cpp
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
-- [[below()]] - code - tests/reader_fuzz_test.cpp
-- [[corrupt()]] - code - tests/reader_fuzz_test.cpp
-- [[mt19937_64_1]] - code
-- [[read_file()_1]] - code - tests/reader_fuzz_test.cpp
-- [[size_t_3]] - code
-- [[string_17]] - code
+- [[A C++ service, not a Python one]] - rationale - docs/ARCHITECTURE.md
+- [[Mongoose was checked and excluded (GPL version 2 or commercial)]] - concept - docs/DECISIONS.md
+- [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - concept - docs/ARCHITECTURE.md
+- [[Server-sent events, not WebSockets]] - rationale - docs/ARCHITECTURE.md
+- [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - rationale - docs/DECISIONS.md
+- [[T12 a licence report of the whole dependency tree before any npm package is adopted]] - rationale - docs/DECISIONS.md
+- [[Third-party components in use and planned, with their licences]] - concept - docs/DECISIONS.md
+- [[TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4)]] - concept - docs/DECISIONS.md
+- [[cpp-httplib (MIT, planned for the service in P4)]] - concept - docs/DECISIONS.md
+- [[nlohmannjson (MIT, planned for the service and the project file)]] - concept - docs/DECISIONS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,18 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_JSON Writer]]
 
 ## Top bridge nodes
-- [[dot-has_errors()]] - degree 8, connects to 7 communities
-- [[TEST()_5]] - degree 6, connects to 1 community
-- [[corrupt()]] - degree 5, connects to 1 community
-- [[below()]] - degree 4, connects to 1 community
-- [[read_file()_1]] - degree 3, connects to 1 community
+- [[Third-party components in use and planned, with their licences]] - degree 9, connects to 4 communities
+- [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - degree 12, connects to 2 communities
+- [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - degree 7, connects to 2 communities
+- [[T12 a licence report of the whole dependency tree before any npm package is adopted]] - degree 4, connects to 1 community

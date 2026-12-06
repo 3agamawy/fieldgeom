@@ -1,12 +1,12 @@
 ---
 source_file: "tests/report_test.cpp"
 type: "code"
-community: "Expected Edge Data"
+community: "Community 18"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_18
 ---
 
 # min
@@ -24,4 +24,4 @@ in [[report_test.cpp]] · [tests/report_test.cpp:235](vscode://file/C:/Users/3ag
 ## Connections
 - [[Box_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_18

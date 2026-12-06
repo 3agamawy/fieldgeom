@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 122"
-location: "L71"
+community: "Product Readiness and Identity"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Product_Readiness_and_Identity
 ---
 
 # b
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:71)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:41)
 
 ```cpp
-  std::uint32_t b = 0;
+  Frame3 frame;                      // line: origin + t * x
+  double a = 0.0;                    // circle: the radius. Ellipse: the half axis along x
+  double b = 0.0;                    // circle: the radius. Ellipse: the half axis along y
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Instr]] - `defines` [EXTRACTED]
+- [[Stretch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

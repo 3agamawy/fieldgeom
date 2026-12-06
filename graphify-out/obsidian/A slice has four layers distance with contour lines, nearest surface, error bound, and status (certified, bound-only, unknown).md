@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 173"
-location: "L419"
+community: "Community 166"
+location: "L421"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_166
 ---
 
 # A slice has four layers: distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown)
@@ -14,11 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:419-443](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:419)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:421-445](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:421)
 
 ```html
-}
-const sliceStep = sliceReach > 0 ? niceStep(sliceReach / 10) : 1;
 const STATUS = ['certified', 'bound-only', 'unknown'];
 const STATUS_COLOUR = [[70, 168, 116], [226, 170, 60], [112, 116, 126]];
 const INSIDE = [[150, 190, 250], [22, 52, 130]], OUTSIDE = [[250, 224, 184], [140, 58, 22]];
@@ -42,10 +40,13 @@ function paintSlice(s, layer) {
   const up = smooth ? 4 : 1;
   const w = (s.nx - 1) * up + 1, h = (s.ny - 1) * up + 1;
   const data = new Uint8Array(w * h * 4);
+  const line = 0.6 * (s.width / (s.nx - 1)) / up;  // mm: a contour line is about a pixel wide
+  for (let py = 0; py < h; ++py) {
 ```
 <!-- context:end -->
 
 ## Connections
+- [[A distance is drawn only between four certified samples; a value that is not certified is the engine's guess and is drawn chequered]] - `references` [EXTRACTED]
 - [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_173
+#graphify/concept #graphify/EXTRACTED #community/Community_166
