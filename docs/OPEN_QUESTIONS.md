@@ -64,6 +64,11 @@ right, but no second program has confirmed a number in them (`reports/P1.md`).
   risk left in P1.
 - **Still open, by your choice on 2026-12-05.** To be raised again after the B-spline edge-curve
   step and before step 3.
+- On 2026-12-06 you said what you want from it: once B-splines are read, install CadQuery (which
+  brings Open CASCADE) and score the engine on the BenchCAD edit set, by working out its overlap
+  measure for the 748 before/after pairs and comparing with the values recorded there. The install
+  still waits for your yes at that point. Files that need B-spline surfaces (P5) stay outside the
+  score until those are read.
 
 **A6. Inside or outside by rays, in a file with large gaps.** Not a question for you: a known limit.
 Where the nearest edge has no side of its own, the sign comes from counting how often a ray passes

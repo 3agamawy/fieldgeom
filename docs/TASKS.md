@@ -51,7 +51,9 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 ## Waiting on you
 
 - [x] GATE S1: step 2 started on 2026-12-05
-- [!] Open CASCADE in tests only? (A5, to be raised after the B-spline edge-curve step)
+- [!] Open CASCADE in tests only? (A5, to be raised after the B-spline edge-curve step). With it:
+  the score on the BenchCAD edit set, which you asked on 2026-12-06 to be reminded of then
+- [!] A closed shell whose faces cross is still answered as certified (A7): build the small check?
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
