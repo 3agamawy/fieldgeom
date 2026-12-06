@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 158"
+community: "Community 152"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_152
 ---
 
 # expect_geometry()
@@ -52,7 +52,7 @@ void expect_geometry(const std::vector<Item>& items, const std::vector<XGeo>& wa
 - [[expect_vec()]] - `calls` [EXTRACTED]
 - [[is_zero()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_6]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_152

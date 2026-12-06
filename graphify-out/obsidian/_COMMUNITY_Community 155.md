@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 155
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
-- [[closest_2]] - code - include/fieldgeom/brep/face_set.h
-- [[face_6]] - code - include/fieldgeom/brep/face_set.h
-- [[gradient_2]] - code - include/fieldgeom/brep/face_set.h
-- [[has_closest_1]] - code - include/fieldgeom/brep/face_set.h
-- [[lower_ok]] - code - include/fieldgeom/brep/face_set.h
-- [[sign_by]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_9]] - code
-- [[upper_ok]] - code - include/fieldgeom/brep/face_set.h
-- [[value_3]] - code - include/fieldgeom/brep/face_set.h
+- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
+- [[code_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[effect]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_id]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_type]] - code - include/fieldgeom/core/diagnostic.h
+- [[line_2]] - code - include/fieldgeom/core/diagnostic.h
+- [[message_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[uint32_t_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 192]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 4 edges to [[_COMMUNITY_File Header]]
+- 3 edges to [[_COMMUNITY_Byte Sources]]
+- 2 edges to [[_COMMUNITY_Real Files Tests]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[FaceSetSample]] - degree 15, connects to 6 communities
-- [[uint32_t_9]] - degree 2, connects to 1 community
+- [[Diagnostic]] - degree 25, connects to 9 communities

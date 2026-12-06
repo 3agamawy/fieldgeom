@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "B-rep Topology Types"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/B-rep_Topology_Types
 ---
 
 # interval.h
@@ -245,7 +245,7 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
-- [[hull()]] - `contains` [EXTRACTED]
+- [[hull()_1]] - `contains` [EXTRACTED]
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
 - [[is()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
@@ -263,4 +263,4 @@ Opening comment:
 - [[sqrt()]] - `contains` [EXTRACTED]
 - [[up()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

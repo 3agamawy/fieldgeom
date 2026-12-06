@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w07-brep-pipeline.html"
 type: "document"
-community: "Community 6"
+community: "Community 7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # interactives/w07-brep-pipeline.html
@@ -119,4 +119,4 @@ Groups it belongs to:
 - [[imgbrep-pipeline.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_6
+#graphify/document #graphify/EXTRACTED #community/Community_7

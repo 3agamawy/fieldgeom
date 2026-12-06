@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "View Page Builder"
+community: "Community 0"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_0
 ---
 
 # .Reader()
@@ -26,4 +26,4 @@ in [[shape.cpp]] · [src/graph/shape.cpp:77](vscode://file/C:/Users/3agamawy/fie
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[from_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_0

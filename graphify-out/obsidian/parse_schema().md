@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 118"
+community: "Community 40"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_40
 ---
 
 # parse_schema()
@@ -60,4 +60,4 @@ def parse_schema(path):
 - [[re]] - `calls` [EXTRACTED]
 - [[strip_comments()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_40

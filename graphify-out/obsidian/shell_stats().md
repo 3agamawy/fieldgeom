@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 46"
+community: "Community 21"
 location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_21
 ---
 
 # shell_stats()
@@ -68,4 +68,4 @@ def shell_stats(s, faces):
 - [[find()]] - `contains` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 141"
+community: "Community 134"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_134
 ---
 
 # ValueKind
@@ -43,9 +43,9 @@ enum class ValueKind : std::uint8_t {
 - [[Other]] - `case_of` [EXTRACTED]
 - [[Real]] - `case_of` [EXTRACTED]
 - [[Ref]] - `case_of` [EXTRACTED]
-- [[String_62]] - `case_of` [EXTRACTED]
+- [[String_63]] - `case_of` [EXTRACTED]
 - [[Typed]] - `case_of` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_134

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 155"
+community: "Brief, Phases and Plan"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Brief_Phases_and_Plan
 ---
 
 # uint32_t
@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetInfo]] - `references` [EXTRACTED]
-- [[FaceSetSample]] - `references` [EXTRACTED]
+- [[Readercurve()]] - `references` [EXTRACTED]
+- [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
+- [[Readerplaceholder_surface()]] - `references` [EXTRACTED]
+- [[Readerspline()]] - `references` [EXTRACTED]
+- [[Readersurface()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

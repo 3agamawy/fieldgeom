@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w06-cpu-gpu-fields.html"
 type: "concept"
-community: "Community 6"
+community: "Community 7"
 location: "L40"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs
@@ -27,4 +27,4 @@ const SPEC={cpu:{32:0.82e12,64:0.41e12,cores:6,w:{32:8,64:4}},gpu:{32:8.9e12,64:
 - [[Race any two of five chips on the same field, with precision, resolution and face count]] - `semantically_similar_to` [INFERRED]
 - [[interactivesw06-cpu-gpu-fields.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_6
+#graphify/concept #graphify/INFERRED #community/Community_7

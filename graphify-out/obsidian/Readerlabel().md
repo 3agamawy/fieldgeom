@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 68"
+community: "Exchange-File Records"
 location: "L274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Exchange-File_Records
 ---
 
 # Reader::label()
@@ -33,6 +33,6 @@ std::string Reader::label(Inst i) const {
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
+- [[string_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

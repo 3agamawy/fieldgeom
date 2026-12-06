@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "B-rep Topology Types"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/B-rep_Topology_Types
 ---
 
 # above()
@@ -40,4 +40,4 @@ bool above(const Interval& g, bool& unsure) {
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

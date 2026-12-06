@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "B-rep Topology Types"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/B-rep_Topology_Types
 ---
 
 # Interval
@@ -84,19 +84,19 @@ class Interval {
 - [[Sample]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `references` [EXTRACTED]
+- [[TEST()_14]] - `references` [EXTRACTED]
 - [[above()]] - `references` [EXTRACTED]
 - [[abs()]] - `references` [EXTRACTED]
 - [[aim()]] - `references` [EXTRACTED]
 - [[certainly_less()]] - `references` [EXTRACTED]
 - [[clamp()]] - `references` [EXTRACTED]
-- [[dot()]] - `references` [EXTRACTED]
+- [[dot()_1]] - `references` [EXTRACTED]
 - [[encloses()]] - `references` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
 - [[half_width()]] - `references` [EXTRACTED]
 - [[horner()]] - `references` [EXTRACTED]
 - [[horner_slope()]] - `references` [EXTRACTED]
-- [[hull()]] - `references` [EXTRACTED]
+- [[hull()_1]] - `references` [EXTRACTED]
 - [[intersect()]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
 - [[is()]] - `references` [EXTRACTED]
@@ -127,4 +127,4 @@ class Interval {
 - [[width()]] - `references` [EXTRACTED]
 - [[with_sign_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

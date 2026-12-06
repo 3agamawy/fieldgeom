@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/index.html"
 type: "concept"
-community: "Community 6"
+community: "Community 7"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # Each page sits in an iframe whose height follows a message (fgH) posted through shim.js
@@ -24,4 +24,4 @@ frames.forEach(f=>{f.style.height=(f.dataset.h||520)+'px';});
 - [[interactivesindex.html]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_6
+#graphify/concept #graphify/EXTRACTED #community/Community_7

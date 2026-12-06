@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 2"
+community: "Community 5"
 location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_5
 ---
 
 # .transform_of()
@@ -51,10 +51,10 @@ in [[compile.cpp]] · [src/compile/compile.cpp:239](vscode://file/C:/Users/3agam
 - [[dot-lower()]] - `calls` [EXTRACTED]
 - [[IAffine]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_7]] - `references` [EXTRACTED]
+- [[Node_9]] - `references` [EXTRACTED]
 - [[describe()_2]] - `calls` [EXTRACTED]
-- [[number()_1]] - `calls` [EXTRACTED]
+- [[number()_2]] - `calls` [EXTRACTED]
 - [[orthonormality_error()]] - `calls` [INFERRED]
 - [[world_to_frame()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_5

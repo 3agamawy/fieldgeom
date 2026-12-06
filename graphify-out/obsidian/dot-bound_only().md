@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 110"
+community: "Community 10"
 location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_10
 ---
 
 # .bound_only()
@@ -32,4 +32,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:396](vscode://file/C:/
 - [[Face]] - `references` [EXTRACTED]
 - [[ref()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_10

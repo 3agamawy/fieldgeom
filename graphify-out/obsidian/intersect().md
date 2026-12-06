@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "B-rep Topology Types"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/B-rep_Topology_Types
 ---
 
 # intersect()
@@ -38,4 +38,4 @@ bool intersect(Interval& a, const Interval& b) {
 - [[point_at()]] - `calls` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

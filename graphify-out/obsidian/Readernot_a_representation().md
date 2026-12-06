@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Community 10"
+community: "Brief, Phases and Plan"
 location: "L535"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Brief_Phases_and_Plan
 ---
 
 # Reader::not_a_representation()
@@ -39,6 +39,6 @@ void Reader::not_a_representation(Inst i, std::string_view effect) {
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[string_view_1]] - `references` [EXTRACTED]
+- [[string_view_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

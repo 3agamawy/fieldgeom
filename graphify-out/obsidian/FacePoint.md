@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 54"
+community: "Community 79"
 location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_79
 ---
 
 # FacePoint
@@ -34,8 +34,8 @@ struct FacePoint {
 - [[face_11]] - `defines` [EXTRACTED]
 - [[normal_3]] - `defines` [EXTRACTED]
 - [[on_edge]] - `defines` [EXTRACTED]
-- [[point_7]] - `defines` [EXTRACTED]
+- [[point_8]] - `defines` [EXTRACTED]
 - [[surface_point()]] - `references` [EXTRACTED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_79

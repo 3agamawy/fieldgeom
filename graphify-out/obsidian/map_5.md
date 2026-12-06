@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "B-rep Topology Types"
+community: "Community 72"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_72
 ---
 
 # map
@@ -29,4 +29,4 @@ tags:
 - [[scene.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/concept #graphify/EXTRACTED #community/Community_72

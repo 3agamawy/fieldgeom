@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "B-rep Topology Types"
 location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Brief_Phases_and_Plan
+  - community/B-rep_Topology_Types
 ---
 
 # sqr()
@@ -37,9 +37,9 @@ inline Interval sqr(const Interval& a) {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
 - [[box_foot()]] - `calls` [INFERRED]
-- [[box_of()]] - `calls` [INFERRED]
+- [[box_of()_1]] - `calls` [INFERRED]
 - [[box_value()]] - `calls` [INFERRED]
 - [[capsule_value()]] - `calls` [INFERRED]
 - [[cone_foot()]] - `calls` [INFERRED]
@@ -70,4 +70,4 @@ inline Interval sqr(const Interval& a) {
 - [[torus_value()]] - `calls` [INFERRED]
 - [[up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/INFERRED #community/B-rep_Topology_Types

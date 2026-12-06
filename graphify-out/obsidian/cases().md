@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 121"
+community: "Diagnostics Test Helpers"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Diagnostics_Test_Helpers
 ---
 
 # cases()
@@ -33,8 +33,8 @@ inline std::vector<Case> cases() {
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()_9]] - `calls` [INFERRED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[vector_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

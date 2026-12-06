@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 153
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A 3D probe sphere of radius d touches the part exactly at the closest point]] - concept - docs/interactives/w05-plate-3d.html
-- [[A project-local .venv holding pypdf, ignored by git]] - concept - docs/ENVIRONMENT.md
-- [[Around it the facade grows to import, compile, evaluate; Python bindings; fg probe]] - concept - docs/specs/P2.md
-- [[B3 Python packages for P2 go into the project's own .venv]] - concept - docs/OPEN_QUESTIONS.md
-- [[Hover probe the distance, which leaf decided it, and a circle of that radius that holds no surface]] - concept - docs/interactives/w02-plate-2d.html
-- [[T6 Python bindings with nanobind]] - rationale - docs/DECISIONS.md
-- [[U3 GoogleTest and nanobind are acceptable]] - rationale - docs/DECISIONS.md
-- [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - concept - docs/COST_PLAN.md
-- [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - concept - docs/DECISIONS.md
-- [[pypdf 7.2.0 (BSD-3-Clause, for reading the reference PDFs)]] - concept - docs/DECISIONS.md
+- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - concept - docs/reports/P2.md
+- [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - rationale - docs/DECISIONS.md
+- [[NOTICE]] - document - tests/data/oracle/NOTICE.md
+- [[Not taken from SolidCraft its recipe format, its code and its other data; the shape files are written by fieldgeom from parts built again out of its own primitives]] - concept - tests/data/oracle/NOTICE.md
+- [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - concept - docs/specs/P2.md
+- [[SolidCraft is licensed MIT OR Apache-2.0 and is used here under the MIT licence; its name and artwork are not covered]] - concept - tests/data/oracle/NOTICE.md
+- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - concept - tests/data/oracle/NOTICE.md
+- [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - rationale - docs/DECISIONS.md
+- [[Where these reference parts come from]] - document - tests/data/oracle/NOTICE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,19 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_JSON Writer]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 165]]
 
 ## Top bridge nodes
-- [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - degree 7, connects to 3 communities
-- [[A project-local .venv holding pypdf, ignored by git]] - degree 4, connects to 2 communities
-- [[U3 GoogleTest and nanobind are acceptable]] - degree 3, connects to 2 communities
-- [[B3 Python packages for P2 go into the project's own .venv]] - degree 4, connects to 1 community
-- [[Around it the facade grows to import, compile, evaluate; Python bindings; fg probe]] - degree 4, connects to 1 community
+- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - degree 5, connects to 3 communities
+- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - degree 5, connects to 1 community
+- [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - degree 4, connects to 1 community
+- [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - degree 3, connects to 1 community
+- [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - degree 2, connects to 1 community

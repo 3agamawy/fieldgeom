@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 19"
+community: "Fixture Solid Builders"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Fixture_Solid_Builders
 ---
 
 # Foot
@@ -38,14 +38,14 @@ struct Foot {
 - [[capsule_foot()]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
-- [[face_10]] - `defines` [EXTRACTED]
+- [[face_9]] - `defines` [EXTRACTED]
 - [[foot()_1]] - `references` [EXTRACTED]
-- [[normal_1]] - `defines` [EXTRACTED]
+- [[normal_2]] - `defines` [EXTRACTED]
 - [[plane_foot()]] - `references` [EXTRACTED]
-- [[point_1]] - `defines` [EXTRACTED]
+- [[point_4]] - `defines` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[sphere_foot()]] - `references` [EXTRACTED]
 - [[torus_foot()]] - `references` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

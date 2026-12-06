@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Expected Part Data"
+community: "Community 69"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_69
 ---
 
 # .union_of()
@@ -37,7 +37,7 @@ in [[graph.cpp]] · [src/graph/graph.cpp:183](vscode://file/C:/Users/3agamawy/fi
 - [[Classifier]] - `method` [EXTRACTED]
 - [[DistanceClass]] - `references` [EXTRACTED]
 - [[bound_at_best()]] - `calls` [INFERRED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 - [[weaker()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_69

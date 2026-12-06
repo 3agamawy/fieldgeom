@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 28"
+community: "Byte Sources"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Byte_Sources
 ---
 
 # Kind
@@ -17,6 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[combine()]] - `references` [EXTRACTED]
+- [[Graphadd()]] - `references` [EXTRACTED]
+- [[is_boolean()]] - `references` [EXTRACTED]
+- [[kind_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

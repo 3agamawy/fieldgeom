@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 185
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Truth]] - code - tests/assembly_test.cpp
-- [[margin]] - code - tests/assembly_test.cpp
-- [[nearest_4]] - code - tests/assembly_test.cpp
-- [[second]] - code - tests/assembly_test.cpp
-- [[size_t_4]] - code
-- [[value_6]] - code - tests/assembly_test.cpp
+- [[Full]] - code - include/fieldgeom/brep/kernel.h
+- [[Half]] - code - include/fieldgeom/brep/kernel.h
+- [[Major]] - code - include/fieldgeom/brep/kernel.h
+- [[Minor]] - code - include/fieldgeom/brep/kernel.h
+- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[Truth]] - degree 7, connects to 2 communities
+- [[Sweep]] - degree 6, connects to 2 communities

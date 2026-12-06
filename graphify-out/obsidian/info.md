@@ -1,27 +1,27 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 128"
-location: "L95"
+community: "Real Files Tests"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Real_Files_Tests
 ---
 
-# info
+# Info
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:95)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:16](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:16)
 
 ```cpp
-  FaceSetInfo info;
+enum class Severity : std::uint8_t { Info, Warning, Error };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[Severity]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

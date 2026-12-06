@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AcceptsAStatedReasonForHavingNoAccuracy]] - code
-- [[BenchHarness]] - code
-- [[DocumentIsDeterministicAndEscapesText]] - code
-- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - code
-- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - code
-- [[TEST()_10]] - code - tests/bench_harness_test.cpp
+- [[Tally_1]] - code - tests/solid_leaf_test.cpp
+- [[certified_1]] - code - tests/solid_leaf_test.cpp
+- [[failures]] - code - tests/solid_leaf_test.cpp
+- [[points_1]] - code - tests/solid_leaf_test.cpp
+- [[twin_certified]] - code - tests/solid_leaf_test.cpp
+- [[widest]] - code - tests/solid_leaf_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[TEST()_10]] - degree 6, connects to 1 community
+- [[Tally_1]] - degree 7, connects to 2 communities

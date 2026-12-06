@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "B-rep Topology Types"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/B-rep_Topology_Types
 ---
 
 # horner_slope()
@@ -32,6 +32,6 @@ Interval horner_slope(std::span<const Interval> c, const Interval& x) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]
-- [[span_1]] - `references` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

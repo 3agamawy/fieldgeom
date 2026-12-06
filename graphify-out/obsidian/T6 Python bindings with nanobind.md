@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 153"
+community: "Community 34"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_34
 ---
 
 # T6: Python bindings with nanobind
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:42](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_153
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 96"
+community: "Community 40"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_40
 ---
 
 # Process P3: legal and patent observations are reported in chat only
@@ -34,4 +34,4 @@ Open in VS Code: [docs/DECISIONS.md:114](vscode://file/C:/Users/3agamawy/fieldge
 - [[Legal and patent concerns do not steer design and stay out of the repo]] - `references` [EXTRACTED]
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_96
+#graphify/rationale #graphify/EXTRACTED #community/Community_40

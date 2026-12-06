@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.cpp"
 type: "code"
-community: "Community 35"
+community: "Community 71"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_71
 ---
 
 # view_model_json()
@@ -108,8 +108,8 @@ std::string view_model_json(const io::ImportResult& r, const io::ModelExtent& ex
 - [[Placeholders for the title, the report and the model that fg view fills in]] - `references` [INFERRED]
 - [[ViewStats]] - `references` [EXTRACTED]
 - [[matrix()]] - `calls` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
+- [[string_51]] - `references` [EXTRACTED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_page()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_71

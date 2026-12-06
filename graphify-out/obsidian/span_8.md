@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 68"
+community: "Exchange-File Records"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Exchange-File_Records
 ---
 
 # span
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[Readerlist()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

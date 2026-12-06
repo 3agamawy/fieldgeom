@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 97"
+community: "Community 95"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_95
 ---
 
 # FaceCheck
@@ -45,7 +45,7 @@ struct FaceCheck {
 - [[expect_2]] - `defines` [EXTRACTED]
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[finding()]] - `references` [EXTRACTED]
-- [[name_25]] - `defines` [EXTRACTED]
+- [[name_24]] - `defines` [EXTRACTED]
 - [[resolved_1]] - `defines` [EXTRACTED]
 - [[samples_4]] - `defines` [EXTRACTED]
 - [[sectors]] - `defines` [EXTRACTED]
@@ -54,4 +54,4 @@ struct FaceCheck {
 - [[uint32_t_38]] - `references` [EXTRACTED]
 - [[unknown_5]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_95

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 88"
+community: "Community 87"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_87
 ---
 
 # TEST()
@@ -44,11 +44,11 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[SuppressedInputsOfABooleanAreLeftOut_1]] - `references` [EXTRACTED]
 - [[ValidateNamesWhatCannotBeBuilt]] - `references` [EXTRACTED]
 - [[box()_2]] - `calls` [EXTRACTED]
-- [[codes()_1]] - `calls` [EXTRACTED]
+- [[codes()_2]] - `calls` [EXTRACTED]
 - [[graph_test.cpp]] - `contains` [EXTRACTED]
 - [[has()]] - `calls` [EXTRACTED]
 - [[kinds()_1]] - `calls` [EXTRACTED]
 - [[sides()]] - `calls` [EXTRACTED]
 - [[sphere()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_87

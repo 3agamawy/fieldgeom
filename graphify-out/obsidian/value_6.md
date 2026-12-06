@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "tests/prim_test.cpp"
 type: "code"
-community: "Community 185"
-location: "L81"
+community: "Community 178"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_178
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:81](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:81)
+in [[prim_test.cpp]] · [tests/prim_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:35)
 
 ```cpp
-  double value = 0.0;       // the smallest part distance
+  double value;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Truth]] - `defines` [EXTRACTED]
+- [[Hand]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_178

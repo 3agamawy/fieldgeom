@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 69"
+community: "Community 59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_59
 ---
 
 # vector
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[cut()]] - `references` [EXTRACTED]
-- [[edge_polyline()]] - `references` [EXTRACTED]
-- [[spline_polyline()]] - `references` [EXTRACTED]
-- [[stretch()]] - `references` [EXTRACTED]
+- [[some_points()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_59

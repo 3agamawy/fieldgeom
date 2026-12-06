@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 0"
+community: "JSON Writer"
 location: "L703"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/JSON_Writer
 ---
 
 # Qu et al. 2025: INF-3DP, Implicit Neural Fields for Collision-Free Multi-Axis 3D Printing
@@ -40,4 +40,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:703](vscode://file/C:/Users/3agamawy
 - [[Priority B papers]] - `references` [EXTRACTED]
 - [[Stock update and provenance (Phase 2) first_cut_move is recorded at insertion time]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_0
+#graphify/paper #graphify/EXTRACTED #community/JSON_Writer

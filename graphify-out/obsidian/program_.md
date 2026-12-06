@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 126"
-location: "L283"
+community: "Community 27"
+location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_27
 ---
 
 # program_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:283](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:283)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:406](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:406)
 
 ```cpp
-  std::shared_ptr<const Program> program_;
+  const compile::Program* program_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Reference]] - `defines` [EXTRACTED]
+- [[Checker]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_27

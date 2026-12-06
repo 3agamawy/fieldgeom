@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 184"
+community: "Community 175"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_175
 ---
 
 # gradient
@@ -26,4 +26,4 @@ in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:31](vscode://file/C:/U
 ## Connections
 - [[Sample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_175

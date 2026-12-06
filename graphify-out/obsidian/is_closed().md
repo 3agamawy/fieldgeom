@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 69"
+community: "Community 84"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_84
 ---
 
 # is_closed()
@@ -36,4 +36,4 @@ bool is_closed(const BSplineCurve& c) noexcept {
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_84

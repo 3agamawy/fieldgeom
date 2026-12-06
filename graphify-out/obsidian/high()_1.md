@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 69"
+community: "Community 84"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_84
 ---
 
 # high()
@@ -24,10 +24,10 @@ double high(const BSplineCurve& c) { return c.knots[c.points.size()]; }
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[is_closed()]] - `calls` [EXTRACTED]
-- [[parameter_of()_1]] - `calls` [EXTRACTED]
+- [[parameter_of()]] - `calls` [EXTRACTED]
 - [[point_at()_1]] - `calls` [EXTRACTED]
 - [[spline_polyline()]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_84

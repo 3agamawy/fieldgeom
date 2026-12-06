@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 115"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_72
 ---
 
 # brep/model.h
@@ -239,7 +239,7 @@ Opening comment:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[is_exact()]] - `contains` [EXTRACTED]
+- [[is_exact()_1]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
@@ -253,4 +253,4 @@ Opening comment:
 - [[vector_66]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_72

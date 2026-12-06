@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 71"
+community: "Fixture Shell Emission"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Fixture_Shell_Emission
 ---
 
 # evaluate_with()
@@ -100,4 +100,4 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
 - [[run()_3]] - `calls` [EXTRACTED]
 - [[witness()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

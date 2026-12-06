@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "tests/real_files_test.cpp"
 type: "code"
-community: "Community 138"
-location: "L65"
+community: "Community 150"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_150
 ---
 
 # TEST()
@@ -14,43 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
+in [[real_files_test.cpp]] · [tests/real_files_test.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:49)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Eval.TheTapeAgreesWithAPlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
-- [`Eval.WhatAResultPromisesHoldsOnRandomBooleanScenes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:85): P2 criterion 3. A result may be vague, but it may not be wrong: the surface is never nearer than a result says, a certified distance is the distance, and the sign is the sign.
-- [`Eval.DeclaredClassesAreTrue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:155): P2 criterion 4. A side that the graph declares exact is exact with no help from the witness check, and a side declared a lower bound is at least that.
-- [`Eval.ACreaseIsNotClaimedExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:195): The known case where min/max is not the distance: outside the corner of an intersection.
-- [`Eval.TheBlockWithAHole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:224): P2 criterion 5, by hand.
-- [`Eval.UnionOfTwoSpheres`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:273)
-- [`Eval.OffsetsScaleAndComplement`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:309)
-- [`Eval.TouchingPartsReportABoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:355): P2 criterion 6: parts that touch tie, and a tie is never certified.
-- [`Eval.ABatchEqualsOnePointAtATimeForAnyNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:382)
-- [`Eval.RangesContainTheFieldOverABox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:410)
+- [`RealFiles.ExchangeFileLayer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:73)
+- [`RealFiles.WholeImport`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:112): P1 criterion 12: every file is read to the end through the engine, as a client reads it, without a crash or a hang, and every instance in it is accounted for (criterion 7). What the reader made of each file is printed: the P1 report quotes these lines.
+- [`RealFiles.TheSignAgreesWithRaysAndTheStatusesAreMeasured`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:208): P2 criterion 22: on real exporter output the sign found from the nearest face, edge or vertex agrees with the sign found by counting crossings along rays, which uses no face normal. The shares of certified, bound-only and unknown results are measured over each model's field.  One line is printed per folder under samples/, never per file: the folder of the user's own files is private (docs/DECISIONS.md, U16), and a line of totals says nothing about a part.
 <!-- context:end -->
 
 ## Connections
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - `references` [EXTRACTED]
-- [[ACreaseIsNotClaimedExact]] - `references` [EXTRACTED]
-- [[DeclaredClassesAreTrue]] - `references` [EXTRACTED]
-- [[Eval]] - `references` [EXTRACTED]
-- [[OffsetsScaleAndComplement]] - `references` [EXTRACTED]
-- [[RangesContainTheFieldOverABox]] - `references` [EXTRACTED]
-- [[TheBlockWithAHole]] - `references` [EXTRACTED]
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
-- [[TouchingPartsReportABoundOnly]] - `references` [EXTRACTED]
-- [[UnionOfTwoSpheres]] - `references` [EXTRACTED]
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[block_with_hole()]] - `calls` [EXTRACTED]
-- [[build()]] - `calls` [EXTRACTED]
-- [[changes_sign_near()]] - `calls` [INFERRED]
-- [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[evaluate()]] - `calls` [INFERRED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[random_scene()]] - `calls` [INFERRED]
-- [[surface_cloud()]] - `calls` [INFERRED]
+- [[dot-contains()_2]] - `calls` [INFERRED]
+- [[dot-hi()]] - `calls` [INFERRED]
+- [[ExchangeFileLayer]] - `references` [EXTRACTED]
+- [[RealFiles]] - `references` [EXTRACTED]
+- [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - `references` [EXTRACTED]
+- [[WholeImport]] - `references` [EXTRACTED]
+- [[real_files_test.cpp]] - `contains` [EXTRACTED]
+- [[sample_files()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_150

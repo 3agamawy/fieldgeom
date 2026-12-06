@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Community 30"
+community: "Diagnostics Counts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Diagnostics_Counts
 ---
 
 # source.h
@@ -120,4 +120,4 @@ Opening comment:
 - [[string_64]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

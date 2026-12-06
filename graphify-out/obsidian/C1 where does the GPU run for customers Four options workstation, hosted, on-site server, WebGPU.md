@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Assembly Representation Mapping"
-location: "L122"
+community: "Community 19"
+location: "L143"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_19
 ---
 
 # C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU
@@ -20,7 +20,7 @@ tags:
 >
 > **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:135](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:135)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:156](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:156)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:135](vscode://file/C:/Users/3agamawy/fi
 - [[Where the GPU runs for customers is not decided]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_19

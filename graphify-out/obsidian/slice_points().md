@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/query.cpp"
 type: "code"
-community: "Community 117"
+community: "Community 110"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_110
 ---
 
 # slice_points()
@@ -38,6 +38,6 @@ std::vector<Vec3> slice_points(const SliceRequest& r) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 - [[slice()]] - `calls` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_110

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 0"
+community: "JSON Writer"
 location: "L780"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/JSON_Writer
 ---
 
 # Subdivision: a cell is split when its pruned program has too many leaves; the hierarchy is wide and shallow
@@ -50,4 +50,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:780](vscode://file/C:/Users/3agamawy/fiel
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [EXTRACTED]
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_0
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

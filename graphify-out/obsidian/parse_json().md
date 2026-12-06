@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 0"
 location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_0
 ---
 
 # parse_json()
@@ -37,6 +37,6 @@ bool parse_json(std::string_view text, JsonValue& out, JsonError& error, const J
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[from_json()]] - `calls` [INFERRED]
 - [[json_value.cpp]] - `contains` [EXTRACTED]
-- [[string_view_27]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 75"
+community: "Community 74"
 location: "L751"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_75
+  - community/Community_74
 ---
 
 # .text()
@@ -29,4 +29,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:751](vscode://file/C:
 - [[single_unbalanced()]] - `calls` [INFERRED]
 - [[write_assembly()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_75
+#graphify/code #graphify/INFERRED #community/Community_74

@@ -14,27 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ImportResult]] - code - include/fieldgeom/io/importer.h
-- [[Part]] - code - include/fieldgeom/io/importer.h
-- [[Units]] - code - include/fieldgeom/io/importer.h
-- [[accounting_1]] - code - include/fieldgeom/io/importer.h
-- [[angle_name]] - code - include/fieldgeom/io/importer.h
-- [[angle_to_rad]] - code - include/fieldgeom/io/importer.h
-- [[assembly_1]] - code - include/fieldgeom/io/importer.h
-- [[cancelled_3]] - code - include/fieldgeom/io/importer.h
-- [[census]] - code - include/fieldgeom/io/importer.h
-- [[check]] - code - include/fieldgeom/io/importer.h
-- [[diagnostics_5]] - code - include/fieldgeom/io/importer.h
-- [[file_4]] - code - include/fieldgeom/io/importer.h
-- [[length_name]] - code - include/fieldgeom/io/importer.h
-- [[length_to_mm]] - code - include/fieldgeom/io/importer.h
-- [[model_6]] - code - include/fieldgeom/io/importer.h
-- [[name_23]] - code - include/fieldgeom/io/importer.h
-- [[parts_2]] - code - include/fieldgeom/io/importer.h
-- [[source_12]] - code - include/fieldgeom/io/importer.h
-- [[stated_2]] - code - include/fieldgeom/io/importer.h
-- [[stated_tolerance]] - code - include/fieldgeom/io/importer.h
-- [[units_5]] - code - include/fieldgeom/io/importer.h
+- [[AdjacentTo]] - code - include/fieldgeom/graph/feature.h
+- [[DependsOn]] - code - include/fieldgeom/graph/feature.h
+- [[Feature]] - code - include/fieldgeom/graph/feature.h
+- [[FeatureId]] - code - include/fieldgeom/graph/feature.h
+- [[Featuresfind()]] - code - src/graph/feature.cpp
+- [[Owns]] - code - include/fieldgeom/graph/feature.h
+- [[PatternOf]] - code - include/fieldgeom/graph/feature.h
+- [[Relation]] - code - include/fieldgeom/graph/feature.h
+- [[RelationKind]] - code - include/fieldgeom/graph/feature.h
+- [[faces_10]] - code - include/fieldgeom/graph/feature.h
+- [[id_14]] - code - include/fieldgeom/graph/feature.h
+- [[inputs]] - code - include/fieldgeom/graph/feature.h
+- [[kind_14]] - code - include/fieldgeom/graph/feature.h
+- [[kind_15]] - code - include/fieldgeom/graph/feature.h
+- [[makers]] - code - include/fieldgeom/graph/feature.h
+- [[name_20]] - code - include/fieldgeom/graph/feature.h
+- [[note_2]] - code - include/fieldgeom/graph/feature.h
+- [[relations]] - code - include/fieldgeom/graph/feature.h
+- [[suppressed_1]] - code - include/fieldgeom/graph/feature.h
+- [[to]] - code - include/fieldgeom/graph/feature.h
+- [[v_2]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,37 +44,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 25]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Expected Shell Data]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 158]]
+- 5 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_Web Stack Licences]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[ImportResult]] - degree 53, connects to 24 communities
-- [[Part]] - degree 16, connects to 8 communities
-- [[Units]] - degree 8, connects to 2 communities
+- [[Feature]] - degree 24, connects to 8 communities
+- [[FeatureId]] - degree 11, connects to 6 communities
+- [[RelationKind]] - degree 7, connects to 2 communities
+- [[Featuresfind()]] - degree 4, connects to 2 communities
+- [[Relation]] - degree 6, connects to 1 community

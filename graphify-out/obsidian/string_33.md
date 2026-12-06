@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[describe()_3]] - `references` [EXTRACTED]
-- [[error()]] - `references` [EXTRACTED]
+- [[Solid_1]] - `references` [EXTRACTED]
+- [[compare()]] - `references` [EXTRACTED]
+- [[load()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_36

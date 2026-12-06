@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Expected Face Loops"
+community: "Community 0"
 location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Face_Loops
+  - community/Community_0
 ---
 
 # .append_utf8()
@@ -40,7 +40,7 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:196](vscode://file/C:/Users/3a
 ## Connections
 - [[dot-string()]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
+- [[uint32_t_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops
+#graphify/code #graphify/EXTRACTED #community/Community_0

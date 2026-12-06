@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 86"
+community: "STEP Attribute Names"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/STEP_Attribute_Names
 ---
 
 # hex_value()
@@ -32,4 +32,4 @@ constexpr int hex_value(char c) {
 - [[is_digit()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

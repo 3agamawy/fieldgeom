@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 99"
-location: "L71"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:71)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:40)
 
 ```cpp
-  Torus,
+  Torus,  // these five are exact
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[SurfaceKind]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/MISSING.md"
 type: "concept"
-community: "Community 0"
+community: "Community 18"
 location: "L9"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_18
 ---
 
 # Four reference documents are still missing on 2026-12-04; none blocks a Phase 1 or Phase 2 decision
@@ -30,4 +30,4 @@ Open in VS Code: [docs/refs/MISSING.md:9](vscode://file/C:/Users/3agamawy/fieldg
 - [[Van Hook 1986 Real-time shaded NC milling display (not retrieved)]] - `references` [EXTRACTED]
 - [[refsMISSING]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_0
+#graphify/concept #graphify/EXTRACTED #community/Community_18

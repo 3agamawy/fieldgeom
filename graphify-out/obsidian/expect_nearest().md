@@ -64,7 +64,7 @@ void expect_nearest(const Case& c, const Vec3& p, double tightness, const char* 
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[Case_2]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at()_1]] - `calls` [EXTRACTED]
 - [[brute_nearest()]] - `calls` [EXTRACTED]

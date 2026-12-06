@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 109"
+community: "Expected Geometry Data"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Expected_Geometry_Data
 ---
 
 # loaded()
@@ -46,10 +46,10 @@ const Loaded& loaded(const std::string& file) {
 
 ## Connections
 - [[Loaded]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[face_cloud()]] - `calls` [INFERRED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
 - [[twin_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

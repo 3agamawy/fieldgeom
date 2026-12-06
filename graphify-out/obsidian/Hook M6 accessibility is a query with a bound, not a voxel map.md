@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 50"
+community: "API Tests"
 location: "L113"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/API_Tests
 ---
 
 # Hook M6: accessibility is a query with a bound, not a voxel map
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:113](vscode://file/C:/Users/3agamawy/f
 - [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - `references` [EXTRACTED]
 - [[M6 accessibility and sequencing against the PARC baseline]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_50
+#graphify/concept #graphify/EXTRACTED #community/API_Tests

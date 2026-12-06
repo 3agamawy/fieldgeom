@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/brep/model.cpp"
 type: "code"
-community: "Expected Edge Data"
-location: "L59"
+community: "Community 94"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_94
 ---
 
 # is_exact()
@@ -14,16 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:59)
+in [[brepmodel.cpp]] · [src/brep/model.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:45)
 
 ```cpp
-constexpr bool is_exact(SurfaceKind k) noexcept { return k <= SurfaceKind::Torus; }
+bool is_exact(const Model& m, const Face& f) noexcept {
+  if (!f.complete || f.surface >= m.surfaces.size()) return false;
+  if (!is_exact(m.surfaces[f.surface].kind)) return false;
+  for (const Loop& loop : f.loops) {
+    for (const CoEdge& ce : loop.coedges) {
+      if (ce.edge >= m.edges.size()) return false;
+      const Edge& e = m.edges[ce.edge];
+      if (e.curve >= m.curves.size() || !is_exact(m.curves[e.curve].kind)) return false;
+    }
+  }
+  return true;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveKind]] - `references` [EXTRACTED]
-- [[SurfaceKind]] - `references` [EXTRACTED]
-- [[brepmodel.h]] - `contains` [EXTRACTED]
+- [[Face]] - `references` [EXTRACTED]
+- [[Model]] - `references` [EXTRACTED]
+- [[brepmodel.cpp]] - `contains` [EXTRACTED]
+- [[check()_2]] - `calls` [INFERRED]
+- [[is_exact()]] - `calls` [EXTRACTED]
+- [[planar_area()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_94

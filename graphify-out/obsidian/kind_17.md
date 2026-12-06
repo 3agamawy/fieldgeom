@@ -1,23 +1,27 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "API Tests"
+community: "Community 90"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/API_Tests
+  - community/Community_90
 ---
 
-# Kind
+# kind
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:89)
+
+```cpp
+  Kind kind = Kind::Union;
+```
 <!-- context:end -->
 
 ## Connections
-- [[has_kind()]] - `references` [EXTRACTED]
-- [[is_primitive()_1]] - `references` [EXTRACTED]
+- [[Node]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/API_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_90

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 86"
+community: "STEP Attribute Names"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/STEP_Attribute_Names
 ---
 
 # .push()
@@ -30,4 +30,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:199](vscode://file/C:/Users/3agamawy/f
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

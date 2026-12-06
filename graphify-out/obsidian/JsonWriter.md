@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 16"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_16
 ---
 
 # JsonWriter
@@ -105,22 +105,22 @@ class JsonWriter {
 - [[probe()_1]] - `references` [INFERRED]
 - [[report_json()]] - `references` [INFERRED]
 - [[source()]] - `references` [EXTRACTED]
-- [[string_26]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [INFERRED]
+- [[string_21]] - `references` [EXTRACTED]
+- [[to_json()]] - `references` [INFERRED]
 - [[vec()]] - `references` [EXTRACTED]
-- [[vector_26]] - `references` [EXTRACTED]
-- [[vector()_1]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 - [[vector()]] - `references` [EXTRACTED]
+- [[vector()_1]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [INFERRED]
 - [[view_slices_json()]] - `references` [INFERRED]
 - [[write_assembly()]] - `references` [EXTRACTED]
 - [[write_census()]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `references` [EXTRACTED]
 - [[write_file()]] - `references` [EXTRACTED]
-- [[write_json()_1]] - `references` [EXTRACTED]
-- [[write_json()]] - `references` [INFERRED]
+- [[write_json()]] - `references` [EXTRACTED]
+- [[write_json()_1]] - `references` [INFERRED]
 - [[write_parts()]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_16

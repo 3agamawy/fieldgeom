@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Scene_5]] - code
-- [[base64()]] - code - apps/fg/view_slices.cpp
-- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
-- [[put()]] - code - apps/fg/view_slices.cpp
-- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
-- [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_5]] - code
-- [[string_14]] - code
-- [[vector_16]] - code
-- [[vector()]] - code - apps/fg/view_slices.cpp
-- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
+- [[Box_3]] - code - include/fieldgeom/compile/program.h
+- [[Capsule]] - code - include/fieldgeom/compile/program.h
+- [[Cone]] - code - include/fieldgeom/compile/program.h
+- [[Cylinder]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_3]] - code - include/fieldgeom/compile/program.h
+- [[LeafKind]] - code - include/fieldgeom/compile/program.h
+- [[Plane_1]] - code - include/fieldgeom/compile/program.h
+- [[Revolve]] - code - include/fieldgeom/compile/program.h
+- [[Sphere]] - code - include/fieldgeom/compile/program.h
+- [[Sweep_2]] - code - include/fieldgeom/compile/program.h
+- [[Torus]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 166]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[view_slices_json()]] - degree 14, connects to 7 communities
-- [[evaluate_slices()]] - degree 7, connects to 4 communities
-- [[vector()]] - degree 4, connects to 3 communities
-- [[put()]] - degree 5, connects to 1 community
-- [[base64()]] - degree 4, connects to 1 community
+- [[LeafKind]] - degree 17, connects to 4 communities

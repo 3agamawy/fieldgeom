@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Community 94
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-sampled_leaf()]] - code - src/feature/check.cpp
-- [[Checker]] - code - src/feature/check.cpp
-- [[LeafTally]] - code - src/feature/check.cpp
-- [[Tally]] - code - src/feature/check.cpp
-- [[bound_only_1]] - code - src/feature/check.cpp
-- [[covered]] - code - src/feature/check.cpp
-- [[faces_11]] - code - src/feature/check.cpp
-- [[has]] - code - src/feature/check.cpp
-- [[leaves_]] - code - src/feature/check.cpp
-- [[map_3]] - code
-- [[options_]] - code - src/feature/check.cpp
-- [[program__1]] - code - src/feature/check.cpp
-- [[sampled]] - code - src/feature/check.cpp
-- [[samples_3]] - code - src/feature/check.cpp
-- [[shown]] - code - src/feature/check.cpp
-- [[shows]] - code - src/feature/check.cpp
-- [[tallies_]] - code - src/feature/check.cpp
-- [[uint8_t_7]] - code
-- [[unknown_4]] - code - src/feature/check.cpp
-- [[vector_64]] - code
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - rationale - CMakeLists.txt
+- [[brepcheck.cpp]] - code - src/brep/check.cpp
+- [[brepmodel.cpp]] - code - src/brep/model.cpp
+- [[check()_2]] - code - src/brep/check.cpp
+- [[check_shell()]] - code - src/brep/check.cpp
+- [[distance_to()]] - code - src/brep/check.cpp
+- [[distance_to_segment()]] - code - tests/spline_test.cpp
+- [[dot()_2]] - code - include/fieldgeom/core/vec.h
+- [[is_exact()]] - code - src/brep/model.cpp
+- [[norm()_2]] - code - include/fieldgeom/core/vec.h
+- [[number()_3]] - code - src/brep/check.cpp
+- [[numeric]] - concept
+- [[orthonormality_error()]] - code - src/core/vec.cpp
+- [[parameter_of()_1]] - code - src/brep/check.cpp
+- [[planar_area()]] - code - src/brep/check.cpp
+- [[point_at()_2]] - code - src/brep/check.cpp
+- [[ref()_1]] - code - src/brep/check.cpp
+- [[string_60]] - code
+- [[valid()]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +42,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 56]]
+- 13 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 45]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_File Header]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Assembly Representation Mapping]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 192]]
+- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
-- [[Checker]] - degree 17, connects to 5 communities
-- [[Tally]] - degree 12, connects to 2 communities
-- [[LeafTally]] - degree 8, connects to 2 communities
-- [[dot-sampled_leaf()]] - degree 4, connects to 2 communities
-- [[vector_64]] - degree 4, connects to 1 community
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 20 communities
+- [[check()_2]] - degree 17, connects to 6 communities
+- [[brepcheck.cpp]] - degree 17, connects to 5 communities
+- [[norm()_2]] - degree 12, connects to 5 communities
+- [[check_shell()]] - degree 9, connects to 5 communities

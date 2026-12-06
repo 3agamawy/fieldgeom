@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 19"
+community: "Fixture Solid Builders"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Fixture_Solid_Builders
 ---
 
 # plane_foot()
@@ -37,4 +37,4 @@ Foot plane_foot(const Params& k, const IVec3& p) {
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[sqr_norm()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

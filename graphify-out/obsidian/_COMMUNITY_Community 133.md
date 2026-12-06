@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 133
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
-- [[Error]] - code - include/fieldgeom/core/diagnostic.h
-- [[Info_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
-- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
-- [[string_10]] - code
-- [[string_view_9]] - code
-- [[to_string()_2]] - code - src/core/diagnostic.cpp
-- [[uint32_t_5]] - code
-- [[uint64_t_7]] - code
+- [[dot-eval()_2]] - code - src/eval/reference.cpp
+- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
+- [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
+- [[Exact_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[None_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sample_4]] - code
+- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
+- [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
+- [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
+- [[gradient]] - code - include/fieldgeom/eval/evaluator.h
+- [[span_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,15 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 161]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[Severity]] - degree 10, connects to 4 communities
-- [[Diagnosticsadd()]] - degree 9, connects to 4 communities
-- [[Diagnosticsadd_once()]] - degree 8, connects to 3 communities
-- [[Diagnosticscount()]] - degree 4, connects to 2 communities
-- [[dot-add()]] - degree 3, connects to 1 community
+- [[EvalOptions]] - degree 13, connects to 5 communities
+- [[dot-eval()_2]] - degree 6, connects to 3 communities
+- [[Certify]] - degree 5, connects to 1 community
+- [[span_5]] - degree 2, connects to 1 community

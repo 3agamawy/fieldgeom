@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 29
 ---
 
 # Community 53
 
-**Members:** 28 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
-- [[ShellCheck]] - code - include/fieldgeom/brep/check.h
-- [[SolidCheck]] - code - include/fieldgeom/brep/check.h
-- [[boundary_edges]] - code - include/fieldgeom/brep/check.h
-- [[closed_2]] - code - include/fieldgeom/brep/check.h
-- [[edges_5]] - code - include/fieldgeom/brep/check.h
-- [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
-- [[extent_max]] - code - include/fieldgeom/brep/check.h
-- [[extent_min]] - code - include/fieldgeom/brep/check.h
-- [[faces_8]] - code - include/fieldgeom/brep/check.h
-- [[faces_by_kind_1]] - code - include/fieldgeom/brep/check.h
-- [[genus_1]] - code - include/fieldgeom/brep/check.h
-- [[has_extent]] - code - include/fieldgeom/brep/check.h
-- [[incomplete_faces]] - code - include/fieldgeom/brep/check.h
-- [[int32_t_3]] - code
-- [[loops_1]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance_2]] - code - include/fieldgeom/brep/check.h
-- [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
-- [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
-- [[open_loops_1]] - code - include/fieldgeom/brep/check.h
-- [[pieces]] - code - include/fieldgeom/brep/check.h
-- [[shells_2]] - code - include/fieldgeom/brep/check.h
-- [[solids_6]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_27]] - code
-- [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_43]] - code
-- [[vertices_3]] - code - include/fieldgeom/brep/check.h
+- [[dot-Reference()]] - code - src/eval/reference.cpp
+- [[dot-range()]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
+- [[Compiled]] - code - include/fieldgeom/compile/program.h
+- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
+- [[FaceSet]] - code - include/fieldgeom/compile/program.h
+- [[InstanceInfo]] - code - include/fieldgeom/compile/program.h
+- [[Program]] - code - include/fieldgeom/compile/program.h
+- [[Reference]] - code - src/eval/reference.cpp
+- [[bounds_2]] - code - include/fieldgeom/compile/program.h
+- [[codes()_1]] - code - tests/compile_test.cpp
+- [[diagnostics_5]] - code - include/fieldgeom/compile/program.h
+- [[face_sets]] - code - include/fieldgeom/compile/program.h
+- [[instances_1]] - code - include/fieldgeom/compile/program.h
+- [[leaves]] - code - include/fieldgeom/compile/program.h
+- [[make_reference_evaluator()]] - code - src/eval/reference.cpp
+- [[ops()]] - code - tests/compile_test.cpp
+- [[path_10]] - code - include/fieldgeom/compile/program.h
+- [[program_4]] - code - include/fieldgeom/compile/program.h
+- [[program__1]] - code - src/eval/reference.cpp
+- [[root_class]] - code - include/fieldgeom/compile/program.h
+- [[shared_ptr_11]] - code
+- [[shared_ptr_12]] - code
+- [[string_43]] - code
+- [[tape]] - code - include/fieldgeom/compile/program.h
+- [[threads_]] - code - src/eval/reference.cpp
+- [[unique_ptr_4]] - code
+- [[vector_46]] - code
+- [[vector_47]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,15 +52,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 7 edges to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 
 ## Top bridge nodes
-- [[ModelCheck]] - degree 11, connects to 4 communities
-- [[ShellCheck]] - degree 18, connects to 3 communities
-- [[SolidCheck]] - degree 12, connects to 3 communities
+- [[Program]] - degree 44, connects to 15 communities
+- [[Compiled]] - degree 9, connects to 3 communities
+- [[Reference]] - degree 9, connects to 3 communities
+- [[ops()]] - degree 5, connects to 3 communities
+- [[Evaluator]] - degree 6, connects to 2 communities

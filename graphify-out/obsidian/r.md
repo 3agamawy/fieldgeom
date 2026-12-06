@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Community 51"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_51
 ---
 
 # r
@@ -24,4 +24,4 @@ in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:79](vscode://file/C:/Users/3
 ## Connections
 - [[SurfaceGeom]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_51

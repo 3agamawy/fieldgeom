@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 109
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AShearedPlacementIsRefused]] - code
-- [[ASolidThatIsNotExactMustSaySo]] - code
-- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - code
-- [[AloneItAnswersAsItsFaceSet]] - code
-- [[AnOpenOrUnboundedSolidPromisesNothing]] - code
-- [[CompileSaysWhatIsWrongWithAResource]] - code
-- [[InsideBooleansItBehavesLikeItsTwin]] - code
-- [[PlacedAndScaledItAnswersLikeItsTwin]] - code
-- [[SolidLeaf]] - code
-- [[TEST()]] - code - tests/solid_leaf_test.cpp
-- [[import_step()]] - code - tests/brep_support.h
-- [[load()]] - code - tests/solid_leaf_test.cpp
-- [[loaded()]] - code - tests/face_set_test.cpp
-- [[place()]] - code - tests/solid_leaf_test.cpp
-- [[string_2]] - code
-- [[unique_ptr]] - code
+- [[dot-add()_2]] - code - bench/harness.h
+- [[dot-metric()]] - code - bench/harness.h
+- [[dot-no_accuracy()]] - code - bench/harness.h
+- [[Context_3]] - code
+- [[append_key()]] - code - bench/harness.cpp
+- [[append_number()]] - code - bench/harness.cpp
+- [[append_string()]] - code - bench/harness.cpp
+- [[function]] - code
+- [[int64_t_1]] - code
+- [[main()]] - code - bench/main.cpp
+- [[probe_model()]] - code - bench/main.cpp
+- [[string_7]] - code
+- [[string_view_5]] - code
+- [[to_json()_1]] - code - bench/harness.cpp
+- [[vector_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,22 +38,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 101]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 9 edges to [[_COMMUNITY_Community 76]]
+- 4 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[TEST()]] - degree 24, connects to 8 communities
-- [[loaded()]] - degree 6, connects to 5 communities
-- [[import_step()]] - degree 10, connects to 4 communities
-- [[load()]] - degree 8, connects to 4 communities
-- [[place()]] - degree 5, connects to 3 communities
+- [[to_json()_1]] - degree 12, connects to 5 communities
+- [[probe_model()]] - degree 6, connects to 2 communities
+- [[dot-add()_2]] - degree 5, connects to 2 communities
+- [[dot-metric()]] - degree 4, connects to 2 communities
+- [[dot-no_accuracy()]] - degree 4, connects to 2 communities

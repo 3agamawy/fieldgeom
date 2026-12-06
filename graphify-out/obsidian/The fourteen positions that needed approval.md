@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Explainer Pages"
 location: "L43"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Explainer_Pages
 ---
 
 # The fourteen positions that needed approval
@@ -37,4 +37,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:43](vscode://file/C:/Users/3agamawy/field
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

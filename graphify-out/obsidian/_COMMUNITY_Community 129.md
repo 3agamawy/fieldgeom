@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 129
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Loaded]] - code - tests/face_set_test.cpp
-- [[at()]] - code - tests/face_set_test.cpp
-- [[box_2]] - code - tests/face_set_test.cpp
-- [[cloud_2]] - code - tests/face_set_test.cpp
-- [[diagnostics_2]] - code - tests/face_set_test.cpp
-- [[file_2]] - code - tests/face_set_test.cpp
-- [[model_3]] - code - tests/face_set_test.cpp
-- [[program_1]] - code - tests/face_set_test.cpp
-- [[result_2]] - code - tests/face_set_test.cpp
-- [[set_2]] - code - tests/face_set_test.cpp
-- [[shared_ptr_2]] - code
-- [[string_7]] - code
-- [[tolerance]] - code - tests/face_set_test.cpp
-- [[twin_2]] - code - tests/face_set_test.cpp
+- [[AModelWithoutSolidsHasNoBox]] - code
+- [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - code
+- [[NamesTheFileWithoutItsFolders]] - code
+- [[NothingInAStringCanEndAScriptBlock]] - code
+- [[NumbersAreShortAndReadBackExactly]] - code
+- [[Report_1]] - code
+- [[StringsAreEscaped]] - code
+- [[TEST()_3]] - code - tests/report_test.cpp
+- [[TextThatIsNotUtf8IsReplaced]] - code
+- [[TheLayoutIsFixed]] - code
+- [[TheTextFormSaysTheSame]] - code
+- [[TheTotalBoxHoldsEveryPlacedPart]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +35,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[Loaded]] - degree 24, connects to 9 communities
-- [[at()]] - degree 5, connects to 3 communities
+- [[TEST()_3]] - degree 16, connects to 3 communities

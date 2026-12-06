@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 39
 ---
 
 # Assembly Reader
 
-**Members:** 37 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -27,43 +27,45 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_2]] - code - tools/gen_step_fixtures.py
-- [[dot-_c()]] - code - tools/gen_step_fixtures.py
-- [[dot-_s()]] - code - tools/gen_step_fixtures.py
-- [[dot-all_shells()]] - code - tools/gen_step_fixtures.py
-- [[dot-circle()]] - code - tools/gen_step_fixtures.py
-- [[dot-cone()]] - code - tools/gen_step_fixtures.py
-- [[dot-cyl()]] - code - tools/gen_step_fixtures.py
-- [[dot-e()]] - code - tools/gen_step_fixtures.py
-- [[dot-ellipse()]] - code - tools/gen_step_fixtures.py
-- [[dot-f()]] - code - tools/gen_step_fixtures.py
-- [[dot-line()]] - code - tools/gen_step_fixtures.py
-- [[dot-plane()]] - code - tools/gen_step_fixtures.py
-- [[dot-seg()]] - code - tools/gen_step_fixtures.py
-- [[dot-sphere()]] - code - tools/gen_step_fixtures.py
-- [[dot-torus()]] - code - tools/gen_step_fixtures.py
-- [[dot-v()]] - code - tools/gen_step_fixtures.py
-- [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - rationale - tools/gen_step_fixtures.py
-- [[A curve or a surface in millimetres kind, placement and parameters. `kind` is…]] - rationale - tools/gen_step_fixtures.py
-- [[A straight edge from v0 to v1.]] - rationale - tools/gen_step_fixtures.py
-- [[Geo]] - code - tools/gen_step_fixtures.py
-- [[Solid_2]] - code - tools/gen_step_fixtures.py
-- [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
-- [[The same cone with nothing at its apex the side face has the base circle as…]] - rationale - tools/gen_step_fixtures.py
-- [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
-- [[box_solid()]] - code - tools/gen_step_fixtures.py
-- [[bracket_solid()]] - code - tools/gen_step_fixtures.py
-- [[cone_apex_solid()]] - code - tools/gen_step_fixtures.py
-- [[cone_bare_apex_solid()]] - code - tools/gen_step_fixtures.py
-- [[cut_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[frustum_solid()]] - code - tools/gen_step_fixtures.py
-- [[neg()]] - code - tools/gen_step_fixtures.py
-- [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_solid()]] - code - tools/gen_step_fixtures.py
-- [[torus_solid()]] - code - tools/gen_step_fixtures.py
-- [[wedge_solid()]] - code - tools/gen_step_fixtures.py
+- [[A GPU speed-up depends heavily on which GPU is used (V100 about 25x, laptop GPU under 2x, one part below 1x)]] - concept - docs/refs/READING_LIST.md
+- [[A box farther away than the closest face found so far is skipped, and the answer equals measuring every face]] - rationale - docs/interactives/w04-bvh.html
+- [[B1 CUDA Toolkit install, before P3]] - concept - docs/OPEN_QUESTIONS.md
+- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - concept - docs/PROJECT_BRIEF.md
+- [[CPU float64 reference first; the GPU must match it within the stated bound]] - rationale - docs/PROJECT_BRIEF.md
+- [[CUDA must be a 12.x release 12.6 Update 1 or 2 fits the installed driver 560.94]] - rationale - docs/ENVIRONMENT.md
+- [[Caution any measured speedup is a GTX 1080 number, a generation NVIDIA no longer develops for]] - concept - docs/ENVIRONMENT.md
+- [[Compute backends (section 11) the CPU reference is the definition of correct; CUDA must match it within the bound]] - rationale - docs/ARCHITECTURE.md
+- [[Decisions made by the user (U1 to U17)]] - concept - docs/DECISIONS.md
+- [[Deterministic, seeded, no hidden global state]] - rationale - docs/PROJECT_BRIEF.md
+- [[Development machine Windows 10, i7-8700K (6 cores), 16 GB RAM, GTX 1080 with 8 GB]] - concept - docs/ENVIRONMENT.md
+- [[Differentiator analytic fields + certified bounds + provenance, not GPU alone]] - rationale - docs/PROJECT_BRIEF.md
+- [[Equal accuracy needs a definition before the voxel baseline is built]] - concept - docs/refs/READING_LIST.md
+- [[GATE G1 thesis check, the GPU engine about 10x the CPU reference at equal error]] - concept - docs/PROJECT_BRIEF.md
+- [[GPU backend plan CUDA 12.x behind the compute-backend interface; Vulkan compute and SYCL are later candidates]] - rationale - docs/ENVIRONMENT.md
+- [[GPU bricks and local frames (P3) data is re-expressed relative to the brick origin in float64, then rounded to FP32]] - concept - docs/ARCHITECTURE.md
+- [[Hook C1 and C2 a sweep is a leaf with the move index as its instance; cells record the first move that cut them]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Jobs a 1080p frame, inspecting 1M points, building a 2563 brick cache; certified bounds double the work]] - concept - docs/interactives/w09-gpu-generations.html
+- [[Local coordinate frame per brick for FP32 precision on the GPU]] - rationale - docs/PROJECT_BRIEF.md
+- [[N7 culling is value-preserving a primitive is dropped only when ranges prove it cannot win]] - rationale - docs/DECISIONS.md
+- [[N8 the GPU backend is CUDA 12.x behind the backend interface]] - rationale - docs/DECISIONS.md
+- [[P2 goal turn the B-rep data into a signed distance field on the CPU in float64, with a rigorous error bound, identity and status]] - concept - docs/specs/P2.md
+- [[P3 GPU evaluation]] - concept - docs/PROJECT_BRIEF.md
+- [[Per-cell face lists a face is dropped only when it can never be the nearest one in the cell]] - concept - docs/ARCHITECTURE.md
+- [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - rationale - docs/ARCHITECTURE.md
+- [[Python 3.12.0 (py launcher), 3.10, and Miniconda 3.11.4 first on PATH]] - concept - docs/ENVIRONMENT.md
+- [[Schnös et al. 2021 GPU accelerated voxel-based machining simulation]] - paper - docs/refs/READING_LIST.md
+- [[Step 4 GPU speed check at equal error bound]] - concept - docs/COST_PLAN.md
+- [[The CUDA Toolkit is not installed; it needs approval, asked when P3 is next]] - concept - docs/ENVIRONMENT.md
+- [[U10 CUDA is not installed until it is approved when P3 is next (12.x on D or E)]] - rationale - docs/DECISIONS.md
+- [[U11 the three thesis-check definitions are settled before gate G1]] - rationale - docs/DECISIONS.md
+- [[U13 the project's own code has no licence yet]] - rationale - docs/DECISIONS.md
+- [[U2 the names fieldgeom and fg are kept]] - rationale - docs/DECISIONS.md
+- [[U4 identical for culling means value, gradient, patch id and status, bit for bit]] - rationale - docs/DECISIONS.md
+- [[U5 the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM]] - rationale - docs/DECISIONS.md
+- [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
+- [[U8 named parameters only; expressions in M7; angles in radians]] - rationale - docs/DECISIONS.md
+- [[docsENVIRONMENT]] - document - docs/ENVIRONMENT.md
+- [[float64 runs at 132 of the float32 rate on the GTX 1080]] - concept - docs/interactives/w06-cpu-gpu-fields.html
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,15 +75,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 61]]
-- 17 edges to [[_COMMUNITY_Community 46]]
-- 16 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 210]]
+- 19 edges to [[_COMMUNITY_JSON Writer]]
+- 15 edges to [[_COMMUNITY_Explainer Pages]]
+- 15 edges to [[_COMMUNITY_Community 6]]
+- 11 edges to [[_COMMUNITY_Community 18]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Geometry Reader]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 2 edges to [[_COMMUNITY_API Tests]]
 
 ## Top bridge nodes
-- [[bracket_solid()]] - degree 15, connects to 3 communities
-- [[cut_cylinder_solid()]] - degree 15, connects to 3 communities
-- [[frustum_solid()]] - degree 15, connects to 3 communities
-- [[cone_apex_solid()]] - degree 14, connects to 3 communities
-- [[cone_bare_apex_solid()]] - degree 14, connects to 3 communities
+- [[Decisions made by the user (U1 to U17)]] - degree 18, connects to 8 communities
+- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - degree 12, connects to 6 communities
+- [[P3 GPU evaluation]] - degree 18, connects to 5 communities
+- [[GATE G1 thesis check, the GPU engine about 10x the CPU reference at equal error]] - degree 16, connects to 4 communities
+- [[docsENVIRONMENT]] - degree 14, connects to 4 communities

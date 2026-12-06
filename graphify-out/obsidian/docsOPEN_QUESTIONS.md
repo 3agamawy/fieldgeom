@@ -1,11 +1,11 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "document"
-community: "JSON Writer"
+community: "Community 19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_19
 ---
 
 # docs/OPEN_QUESTIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 202 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 223 lines
 
 Recent commits:
 
+- 2026-12-05 · `6660b26d` · docs: A8, what is not evaluated yet besides B-splines, measured on the public files
 - 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
 - 2026-12-05 · `7a264aad` · docs: A7, a closed shell that is not the boundary of a solid
 - 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-03 · `5cf86227` · docs: P1 report, step 1 done, stopped at GATE S1
 - 2026-12-03 · `9f2e69ce` · P1.0: verify format sources, add checked entity table
 - 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
-- 2026-12-03 · `453721db` · Record M0 outcome and update the task list
-- and 1 earlier
+- and 2 earlier
 
 ### Full text
 
@@ -136,6 +136,27 @@ meaning, and the engine still answers "certified".
     files).
 - Until one of them exists, the three files are kept apart on this computer and the tests do not
   read them.
+
+**A8. What is not evaluated yet, besides B-splines.** Measured on 2026-12-06 on the 1,588 public
+files: what the reader reported, and the status of the field at 200 seeded points a file, in a box
+1.2 times the part's own.
+
+- Where nothing is unread and no shell fault is reported, every point was certified: 1,195 of 1,195
+  files. One more file of that group is a test file with an edge that has no curve.
+- **Hyperbola and parabola edges** (a plane cutting a cone): 36 files. `specs/P1.md` lists them as
+  unsupported and no plan item reads them. **A question for you at the gate of part 2d:** read
+  them together with the B-spline edge curves?
+- Surfaces of revolution: 18 files. They come with P5, like surfaces of extrusion (`DECISIONS.md`,
+  F2).
+- Shells reported as faulty (not closed, more than two faces on an edge, faces that disagree about
+  the outside, loops that do not close): 66 files, 64 of them in the BenchCAD set. Not examined
+  yet: which are faults of the file and which of our reading. For P6.
+- Not solids, and not converted by design: wireframe in 20 files, meshes in 16, surface models and
+  open shells in 14.
+- Share of points certified, by the first cause that applies to a file: a shell fault or a gap
+  warning 38.8% (103 files), a kind that is not supported 21.4% (118), B-spline surfaces 32.8%
+  (64), B-spline edge curves and nothing else 14.0% (104). All files together: 81.8% certified,
+  18.0% unknown, 0.2% bound-only.
 
 ##### B. Needed before a later item can start
 
@@ -256,4 +277,4 @@ CAD side, at the latest before M7, as the brief says.
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/JSON_Writer
+#graphify/document #graphify/EXTRACTED #community/Community_19

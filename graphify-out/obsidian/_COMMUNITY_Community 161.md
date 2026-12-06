@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 161
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
-- [[code_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[effect]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_id]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type]] - code - include/fieldgeom/core/diagnostic.h
-- [[line_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[message]] - code - include/fieldgeom/core/diagnostic.h
-- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint32_t_10]] - code
+- [[Box_5]] - code - include/fieldgeom/prim/primitive.h
+- [[Capsule_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Cone_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Cylinder_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Plane_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Shape_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Sphere_1]] - code - include/fieldgeom/prim/primitive.h
+- [[Torus_1]] - code - include/fieldgeom/prim/primitive.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[Diagnostic]] - degree 25, connects to 9 communities
+- [[Shape_1]] - degree 8, connects to 1 community

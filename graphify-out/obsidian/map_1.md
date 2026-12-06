@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Part Data"
+community: "Community 27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_27
 ---
 
 # map
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Classifier]] - `references` [EXTRACTED]
+- [[Checker]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_27

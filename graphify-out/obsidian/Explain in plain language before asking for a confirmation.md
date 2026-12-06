@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 16"
+community: "Geometry Reader"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Geometry_Reader
 ---
 
 # Explain in plain language before asking for a confirmation
@@ -23,4 +23,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:100](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Geometry_Reader

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-spline Forms"
+community: "Community 30"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_30
 ---
 
 # CoEdge
@@ -28,9 +28,9 @@ struct CoEdge {
 ## Connections
 - [[Loop]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[edge_4]] - `defines` [EXTRACTED]
+- [[edge_3]] - `defines` [EXTRACTED]
 - [[reversed_1]] - `defines` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 85
+members: 88
 ---
 
 # STEP Attribute Names
 
-**Members:** 85 nodes
+**Members:** 88 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,91 +16,94 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Attrs]] - code - src/step/reader_impl.h
-- [[axis]] - code - src/step/reader_impl.h
-- [[basis_curve]] - code - src/step/reader_impl.h
-- [[bound]] - code - src/step/reader_impl.h
-- [[bound_orientation]] - code - src/step/reader_impl.h
-- [[cfs_faces]] - code - src/step/reader_impl.h
-- [[circle_radius]] - code - src/step/reader_impl.h
-- [[closed_shell_element]] - code - src/step/reader_impl.h
-- [[cone_radius]] - code - src/step/reader_impl.h
-- [[cone_semi_angle]] - code - src/step/reader_impl.h
-- [[conic_position]] - code - src/step/reader_impl.h
-- [[context_of_items]] - code - src/step/reader_impl.h
-- [[control_points_list]] - code - src/step/reader_impl.h
-- [[conversion_factor]] - code - src/step/reader_impl.h
-- [[coordinates]] - code - src/step/reader_impl.h
-- [[curve_3d]] - code - src/step/reader_impl.h
-- [[cylinder_radius]] - code - src/step/reader_impl.h
-- [[dimensions]] - code - src/step/reader_impl.h
-- [[direction_ratios]] - code - src/step/reader_impl.h
-- [[edge_element]] - code - src/step/reader_impl.h
-- [[edge_end]] - code - src/step/reader_impl.h
-- [[edge_geometry]] - code - src/step/reader_impl.h
-- [[edge_list]] - code - src/step/reader_impl.h
-- [[edge_orientation]] - code - src/step/reader_impl.h
-- [[edge_same_sense]] - code - src/step/reader_impl.h
-- [[edge_start]] - code - src/step/reader_impl.h
-- [[face_bounds]] - code - src/step/reader_impl.h
-- [[face_geometry]] - code - src/step/reader_impl.h
-- [[face_same_sense]] - code - src/step/reader_impl.h
-- [[formation]] - code - src/step/reader_impl.h
-- [[item_name]] - code - src/step/reader_impl.h
-- [[knot_multiplicities]] - code - src/step/reader_impl.h
-- [[line_dir]] - code - src/step/reader_impl.h
-- [[line_pnt]] - code - src/step/reader_impl.h
-- [[location]] - code - src/step/reader_impl.h
-- [[loop_vertex]] - code - src/step/reader_impl.h
-- [[major_radius]] - code - src/step/reader_impl.h
-- [[mapped_representation]] - code - src/step/reader_impl.h
-- [[mapping_origin]] - code - src/step/reader_impl.h
-- [[mapping_source]] - code - src/step/reader_impl.h
-- [[mapping_target]] - code - src/step/reader_impl.h
-- [[minor_radius]] - code - src/step/reader_impl.h
-- [[of_product]] - code - src/step/reader_impl.h
-- [[outer]] - code - src/step/reader_impl.h
-- [[product_id]] - code - src/step/reader_impl.h
-- [[product_name]] - code - src/step/reader_impl.h
-- [[property_definition]] - code - src/step/reader_impl.h
-- [[ref_direction]] - code - src/step/reader_impl.h
-- [[related]] - code - src/step/reader_impl.h
-- [[relating]] - code - src/step/reader_impl.h
-- [[rep_1]] - code - src/step/reader_impl.h
-- [[rep_2]] - code - src/step/reader_impl.h
-- [[rep_items]] - code - src/step/reader_impl.h
-- [[rep_name]] - code - src/step/reader_impl.h
-- [[representation_definition]] - code - src/step/reader_impl.h
-- [[representation_relation]] - code - src/step/reader_impl.h
-- [[represented_product_relation]] - code - src/step/reader_impl.h
-- [[semi_axis_1]] - code - src/step/reader_impl.h
-- [[semi_axis_2]] - code - src/step/reader_impl.h
-- [[shell_orientation]] - code - src/step/reader_impl.h
-- [[si_name]] - code - src/step/reader_impl.h
-- [[si_prefix]] - code - src/step/reader_impl.h
-- [[sphere_radius]] - code - src/step/reader_impl.h
-- [[spline_degree]] - code - src/step/reader_impl.h
-- [[spline_knots]] - code - src/step/reader_impl.h
-- [[surface_points]] - code - src/step/reader_impl.h
-- [[surface_position]] - code - src/step/reader_impl.h
-- [[surface_u_degree]] - code - src/step/reader_impl.h
-- [[surface_v_degree]] - code - src/step/reader_impl.h
-- [[surface_weights]] - code - src/step/reader_impl.h
-- [[transform_item_1]] - code - src/step/reader_impl.h
-- [[transform_item_2]] - code - src/step/reader_impl.h
-- [[transformation_operator]] - code - src/step/reader_impl.h
-- [[uncertainty]] - code - src/step/reader_impl.h
-- [[unit_component]] - code - src/step/reader_impl.h
-- [[unit_name]] - code - src/step/reader_impl.h
-- [[units_2]] - code - src/step/reader_impl.h
-- [[usage_id]] - code - src/step/reader_impl.h
-- [[usage_name]] - code - src/step/reader_impl.h
-- [[used_representation]] - code - src/step/reader_impl.h
-- [[value_component]] - code - src/step/reader_impl.h
-- [[vector_orientation]] - code - src/step/reader_impl.h
-- [[vertex_geometry]] - code - src/step/reader_impl.h
-- [[voids]] - code - src/step/reader_impl.h
-- [[weights_data]] - code - src/step/reader_impl.h
+- [[dot-Parser()_1]] - code - src/step/part21.cpp
+- [[dot-at_end()]] - code - src/step/part21.cpp
+- [[dot-bump()]] - code - src/step/part21.cpp
+- [[dot-cur()]] - code - src/step/part21.cpp
+- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
+- [[dot-fail()]] - code - src/step/part21.cpp
+- [[dot-fail_eof()]] - code - src/step/part21.cpp
+- [[dot-fail_expected()]] - code - src/step/part21.cpp
+- [[dot-intern()]] - code - src/step/part21.cpp
+- [[dot-interpret_header()]] - code - src/step/part21.cpp
+- [[dot-lenient()]] - code - src/step/part21.cpp
+- [[dot-link()]] - code - src/step/part21.cpp
+- [[dot-list_param()]] - code - src/step/part21.cpp
+- [[dot-looking_at()]] - code - src/step/part21.cpp
+- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
+- [[dot-operator()()_2]] - code - src/step/part21.cpp
+- [[dot-operator()()_3]] - code - src/step/part21.cpp
+- [[dot-parse_binary()]] - code - src/step/part21.cpp
+- [[dot-parse_data_section()]] - code - src/step/part21.cpp
+- [[dot-parse_enum()]] - code - src/step/part21.cpp
+- [[dot-parse_header()]] - code - src/step/part21.cpp
+- [[dot-parse_instance()]] - code - src/step/part21.cpp
+- [[dot-parse_list_body()]] - code - src/step/part21.cpp
+- [[dot-parse_number()]] - code - src/step/part21.cpp
+- [[dot-parse_param()]] - code - src/step/part21.cpp
+- [[dot-parse_record()]] - code - src/step/part21.cpp
+- [[dot-parse_string()]] - code - src/step/part21.cpp
+- [[dot-peek()]] - code - src/step/part21.cpp
+- [[dot-push()]] - code - src/step/part21.cpp
+- [[dot-read_keyword()]] - code - src/step/part21.cpp
+- [[dot-read_uint()]] - code - src/step/part21.cpp
+- [[dot-read_word()]] - code - src/step/part21.cpp
+- [[dot-report_failure()]] - code - src/step/part21.cpp
+- [[dot-resync()]] - code - src/step/part21.cpp
+- [[dot-rollback()]] - code - src/step/part21.cpp
+- [[dot-run()]] - code - src/step/part21.cpp
+- [[dot-settle()]] - code - src/step/part21.cpp
+- [[dot-shown()]] - code - src/step/part21.cpp
+- [[dot-skip_comment()]] - code - src/step/part21.cpp
+- [[dot-skip_section()]] - code - src/step/part21.cpp
+- [[dot-skip_signature()]] - code - src/step/part21.cpp
+- [[dot-skip_space()]] - code - src/step/part21.cpp
+- [[dot-string_param()]] - code - src/step/part21.cpp
+- [[ExchangeFilefind()]] - code - src/step/part21.cpp
+- [[Header_1]] - code - src/step/part21.cpp
+- [[Mode]] - code - src/step/part21.cpp
+- [[NameEq]] - code - src/step/part21.cpp
+- [[NameHash]] - code - src/step/part21.cpp
+- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
+- [[Parser_1]] - code - src/step/part21.cpp
+- [[append_real()]] - code - src/step/part21.cpp
+- [[append_utf8()]] - code - src/step/part21.cpp
+- [[begin_]] - code - src/step/part21.cpp
+- [[end_]] - code - src/step/part21.cpp
+- [[eof_]] - code - src/step/part21.cpp
+- [[error_]] - code - src/step/part21.cpp
+- [[error_line_]] - code - src/step/part21.cpp
+- [[failed_]] - code - src/step/part21.cpp
+- [[hex_value()]] - code - src/step/part21.cpp
+- [[int64_t]] - code
+- [[is_digit()]] - code - src/step/part21.cpp
+- [[is_ignored()]] - code - src/step/part21.cpp
+- [[is_letter()]] - code - src/step/part21.cpp
+- [[is_lower()]] - code - src/step/part21.cpp
+- [[is_upper()]] - code - src/step/part21.cpp
+- [[limits_]] - code - src/step/part21.cpp
+- [[line__1]] - code - src/step/part21.cpp
+- [[line_start__1]] - code - src/step/part21.cpp
+- [[max_nesting]] - code - include/fieldgeom/step/part21.h
+- [[name_index_]] - code - src/step/part21.cpp
+- [[p_]] - code - src/step/part21.cpp
+- [[parse_exchange_file()]] - code - src/step/part21.cpp
+- [[part21.cpp]] - code - src/step/part21.cpp
+- [[pending_line_]] - code - src/step/part21.cpp
+- [[pending_word_]] - code - src/step/part21.cpp
+- [[prev_line_]] - code - src/step/part21.cpp
+- [[size_t_2]] - code
+- [[stack_]] - code - src/step/part21.cpp
+- [[string_3]] - code
+- [[string_view_2]] - code
+- [[to_upper()]] - code - src/step/part21.cpp
+- [[token_]] - code - src/step/part21.cpp
+- [[truncation_reported_]] - code - src/step/part21.cpp
+- [[uint32_t_3]] - code
+- [[uint64_t_2]] - code
+- [[unordered_map]] - code
+- [[utf8_sequence()]] - code - src/step/part21.cpp
+- [[vector_2]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -110,9 +113,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 14 edges to [[_COMMUNITY_Exchange-File Records]]
+- 4 edges to [[_COMMUNITY_View Page Builder]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_File Header]]
+- 2 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[Attrs]] - degree 87, connects to 3 communities
+- [[Parser_1]] - degree 74, connects to 6 communities
+- [[part21.cpp]] - degree 52, connects to 6 communities
+- [[parse_exchange_file()]] - degree 8, connects to 3 communities
+- [[dot-Parser()_1]] - degree 6, connects to 3 communities
+- [[ParseLimits]] - degree 6, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Diagnostic Severity"
 location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Diagnostic_Severity
 ---
 
 # edited()
@@ -34,6 +34,6 @@ std::string edited(const std::string& from, const std::string& to) {
 - [[TEST()_15]] - `calls` [EXTRACTED]
 - [[block_with_hole()_1]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

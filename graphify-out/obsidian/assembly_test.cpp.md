@@ -1,12 +1,12 @@
 ---
 source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 56"
+community: "Community 55"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_55
 ---
 
 # assembly_test.cpp
@@ -498,11 +498,11 @@ Opening comment:
 ## Connections
 - [[RefPart]] - `contains` [EXTRACTED]
 - [[ScenePtr]] - `contains` [EXTRACTED]
-- [[TEST()_13]] - `contains` [EXTRACTED]
+- [[TEST()_20]] - `contains` [EXTRACTED]
 - [[Truth]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[assembly_points()]] - `contains` [EXTRACTED]
-- [[box_of()_1]] - `contains` [EXTRACTED]
+- [[box_of()]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -521,4 +521,4 @@ Opening comment:
 - [[truth()]] - `contains` [EXTRACTED]
 - [[vector_66]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_55

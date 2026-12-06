@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Assembly Reader"
+community: "Community 32"
 location: "L517"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Assembly_Reader
+  - community/Community_32
 ---
 
 # cut_cylinder_solid()
@@ -52,4 +52,4 @@ def cut_cylinder_solid(name, c0, r, h, phi):
 - [[neg()]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Assembly_Reader
+#graphify/code #graphify/INFERRED #community/Community_32

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Census State"
+community: "Community 103"
 location: "L1311"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_103
 ---
 
 # rational_curve()
@@ -34,4 +34,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1311](vscode://file/C
 - [[real()]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_103

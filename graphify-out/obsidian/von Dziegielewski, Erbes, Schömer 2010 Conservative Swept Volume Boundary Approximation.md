@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 0"
+community: "JSON Writer"
 location: "L407"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/JSON_Writer
 ---
 
 # von Dziegielewski, Erbes, Schömer 2010: Conservative Swept Volume Boundary Approximation
@@ -42,4 +42,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:407](vscode://file/C:/Users/3agamawy
 - [[Priority B papers]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_0
+#graphify/paper #graphify/EXTRACTED #community/JSON_Writer

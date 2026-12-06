@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Community 5"
+community: "Community 11"
 location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_11
 ---
 
 # Reader::missing_face()
@@ -35,4 +35,4 @@ void Reader::missing_face(brep::Shell& shell) {
 - [[Shell]] - `references` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_11

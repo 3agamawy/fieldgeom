@@ -1,22 +1,27 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 2"
+community: "Community 45"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_45
 ---
 
-# Kind
+# kind
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:76)
+
+```cpp
+  CurveKind kind = CurveKind::Unsupported;
+```
 <!-- context:end -->
 
 ## Connections
-- [[sizes_of()]] - `references` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_45

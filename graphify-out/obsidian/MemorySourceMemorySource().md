@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/source.cpp"
 type: "code"
-community: "Community 208"
+community: "Community 192"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_208
+  - community/Community_192
 ---
 
 # MemorySource::MemorySource()
@@ -24,6 +24,6 @@ MemorySource::MemorySource(std::string name, std::string bytes)
 
 ## Connections
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_208
+#graphify/code #graphify/EXTRACTED #community/Community_192

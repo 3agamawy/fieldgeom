@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Census State"
+community: "Community 103"
 location: "L709"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_103
 ---
 
 # .__init__()
@@ -40,4 +40,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:709](vscode://file/C:
 - [[dot-add()_4]] - `calls` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_103

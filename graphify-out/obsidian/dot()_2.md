@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 61"
-location: "L46"
+community: "Community 94"
+location: "L23"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_61
+  - graphify/INFERRED
+  - community/Community_94
 ---
 
 # dot()
@@ -14,22 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:46](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:46)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:23)
 
-```python
-def dot(a, b):
-    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
+```cpp
+constexpr double dot(Vec3 a, Vec3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[curve_param()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[check()_2]] - `calls` [INFERRED]
+- [[distance_to()]] - `calls` [INFERRED]
+- [[distance_to_segment()]] - `calls` [INFERRED]
 - [[inverse()_1]] - `calls` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [INFERRED]
 - [[norm()_2]] - `calls` [EXTRACTED]
-- [[point_line_distance()]] - `calls` [EXTRACTED]
-- [[surf_project()]] - `calls` [EXTRACTED]
-- [[tw()]] - `calls` [EXTRACTED]
+- [[orthonormality_error()]] - `calls` [INFERRED]
+- [[parameter_of()_1]] - `calls` [INFERRED]
+- [[planar_area()]] - `calls` [INFERRED]
+- [[to_local()]] - `calls` [EXTRACTED]
+- [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/INFERRED #community/Community_94

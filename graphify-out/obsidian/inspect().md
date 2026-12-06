@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 124"
+community: "Community 46"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_46
 ---
 
 # inspect()
@@ -59,8 +59,8 @@ int inspect(const std::vector<std::string>& args, std::string& out, std::string&
 - [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - `implements` [INFERRED]
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - `references` [INFERRED]
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_46

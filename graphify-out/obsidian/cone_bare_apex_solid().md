@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Assembly Reader"
+community: "Community 32"
 location: "L482"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_32
 ---
 
 # cone_bare_apex_solid()
@@ -47,4 +47,4 @@ def cone_bare_apex_solid(name, c0, r0, h):
 - [[neg()]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_32

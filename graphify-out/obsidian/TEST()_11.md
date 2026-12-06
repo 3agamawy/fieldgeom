@@ -1,12 +1,12 @@
 ---
-source_file: "tests/smoke_test.cpp"
+source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 32"
-location: "L8"
+community: "Community 51"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_51
 ---
 
 # TEST()
@@ -14,16 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[smoke_test.cpp]] · [tests/smoke_test.cpp:8](vscode://file/C:/Users/3agamawy/fieldgeom/tests/smoke_test.cpp:8)
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:179](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Smoke.VersionMatchesBuild`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/smoke_test.cpp:8)
+- [`Kernel.NearestPointOfASegmentAnArcAndAnEllipticalArc`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
+- [`Kernel.NearestPointAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:195)
+- [`Kernel.ADirectionIsOnAStretchOrNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:225)
+- [`Kernel.RootsOfAPolynomialAreAllEnclosed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:261)
+- [`Kernel.FootPointsOfTheFiveSurfaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:423)
+- [`Kernel.FootPointsAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:441)
+- [`Kernel.NormalsAtSurfacePoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:475)
+- [`Kernel.RaysCrossSurfacesWhereTheImplicitFunctionChangesSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:505)
+- [`Kernel.ARayMayStartOnASurfaceWhenTheCallerAsks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:569): A ray that starts on a surface is refused, unless the caller asks to be told: then the crossing at the start is reported and left out of the list, and what it means is the caller's to decide (the face set looks at the face there).
 <!-- context:end -->
 
 ## Connections
-- [[Smoke]] - `references` [EXTRACTED]
-- [[VersionMatchesBuild]] - `references` [EXTRACTED]
-- [[smoke_test.cpp]] - `contains` [EXTRACTED]
+- [[ADirectionIsOnAStretchOrNot]] - `references` [EXTRACTED]
+- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - `references` [EXTRACTED]
+- [[FootPointsAtSpecialPositions]] - `references` [EXTRACTED]
+- [[FootPointsOfTheFiveSurfaces]] - `references` [EXTRACTED]
+- [[Kernel]] - `references` [EXTRACTED]
+- [[NearestPointAtSpecialPositions]] - `references` [EXTRACTED]
+- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - `references` [EXTRACTED]
+- [[NormalsAtSurfacePoints]] - `references` [EXTRACTED]
+- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - `references` [EXTRACTED]
+- [[RootsOfAPolynomialAreAllEnclosed]] - `references` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[expect_foot()]] - `calls` [EXTRACTED]
+- [[expect_nearest()]] - `calls` [EXTRACTED]
+- [[implicit()]] - `calls` [EXTRACTED]
+- [[kernel_test.cpp]] - `contains` [EXTRACTED]
+- [[make_stretch()_1]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [INFERRED]
+- [[normal_at()]] - `calls` [INFERRED]
+- [[on_stretch()]] - `calls` [INFERRED]
+- [[poly()]] - `calls` [EXTRACTED]
+- [[prepare()]] - `calls` [INFERRED]
+- [[random_case()]] - `calls` [EXTRACTED]
+- [[random_direction()]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_surface()]] - `calls` [EXTRACTED]
+- [[ray_hits()]] - `calls` [INFERRED]
+- [[roots()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_51

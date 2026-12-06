@@ -1,12 +1,12 @@
 ---
 source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 83"
+community: "Community 43"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_43
 ---
 
 # update_wanted()
@@ -32,7 +32,7 @@ bool update_wanted() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[TEST_P()]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_43

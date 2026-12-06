@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 125"
-location: "L55"
+community: "Community 128"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_128
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:55)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:43)
 
 ```cpp
-  LeafKind kind = LeafKind::Sphere;
+  const char* kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf]] - `defines` [EXTRACTED]
+- [[XGeo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_128

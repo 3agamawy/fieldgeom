@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w04-bvh.html"
 type: "rationale"
-community: "JSON Writer"
+community: "Assembly Reader"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/JSON_Writer
+  - community/Assembly_Reader
 ---
 
 # A box farther away than the closest face found so far is skipped, and the answer equals measuring every face
@@ -36,4 +36,4 @@ Groups it belongs to:
 - [[imgbvh.png]] - `references` [EXTRACTED]
 - [[interactivesw04-bvh.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/JSON_Writer
+#graphify/rationale #graphify/INFERRED #community/Assembly_Reader

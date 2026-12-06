@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 55"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_55
 ---
 
 # brep_support.h
@@ -521,4 +521,4 @@ Opening comment:
 - [[vector_66]] - `imports` [EXTRACTED]
 - [[winding()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_55

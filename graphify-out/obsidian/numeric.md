@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Web Stack Licences"
+community: "Community 94"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_94
 ---
 
 # numeric
@@ -20,4 +20,4 @@ tags:
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
 - [[reader_assembly.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/concept #graphify/EXTRACTED #community/Community_94

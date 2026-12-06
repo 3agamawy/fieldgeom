@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 52"
+community: "Community 68"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_68
 ---
 
 # validate()
@@ -104,7 +104,7 @@ std::vector<Diagnostic> validate(const Features& features, const Graph& graph) {
 ## Connections
 - [[dot-read()]] - `calls` [INFERRED]
 - [[Diagnostic]] - `references` [EXTRACTED]
-- [[Features_6]] - `references` [EXTRACTED]
+- [[Features_7]] - `references` [EXTRACTED]
 - [[Features]] - `references` [INFERRED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[apply()]] - `calls` [INFERRED]
@@ -114,6 +114,6 @@ std::vector<Diagnostic> validate(const Features& features, const Graph& graph) {
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[kind_rule()]] - `calls` [EXTRACTED]
 - [[relation_name()]] - `calls` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_68

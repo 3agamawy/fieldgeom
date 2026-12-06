@@ -17,18 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Report]] - `references` [EXTRACTED]
-- [[count_of()]] - `references` [EXTRACTED]
-- [[face_text()_1]] - `references` [EXTRACTED]
-- [[feature_text()]] - `references` [EXTRACTED]
-- [[features()]] - `references` [EXTRACTED]
-- [[finding()]] - `references` [EXTRACTED]
-- [[joined()]] - `references` [EXTRACTED]
-- [[label()_1]] - `references` [EXTRACTED]
-- [[node_text()_1]] - `references` [EXTRACTED]
-- [[spaced()]] - `references` [EXTRACTED]
-- [[text_of()_1]] - `references` [EXTRACTED]
-- [[write_json()]] - `references` [EXTRACTED]
-- [[write_text()]] - `references` [EXTRACTED]
+- [[model_names()]] - `references` [EXTRACTED]
+- [[read_file()_4]] - `references` [EXTRACTED]
+- [[read_model()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 156"
+community: "Diagnostics Test Helpers"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Diagnostics_Test_Helpers
 ---
 
 # label()
@@ -29,8 +29,8 @@ inline std::string label(const Case& c) {
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()_9]] - `calls` [INFERRED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
+- [[string_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

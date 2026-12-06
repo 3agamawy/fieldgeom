@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Diagnostic Severity"
-location: "L80"
+community: "Community 157"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_157
 ---
 
-# Unknown
+# unknown
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:80)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:65)
 
 ```cpp
-enum class Treatment : std::uint8_t { Read, Ignored, Deferred, Unsupported, Unknown };
+  std::uint32_t unknown = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Treatment]] - `case_of` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_157

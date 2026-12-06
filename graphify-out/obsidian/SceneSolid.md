@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 140"
+community: "Community 35"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_35
 ---
 
 # SceneSolid
@@ -28,15 +28,15 @@ struct SceneSolid {
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_3]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
-- [[node_4]] - `defines` [EXTRACTED]
-- [[part_3]] - `defines` [EXTRACTED]
+- [[node_7]] - `defines` [EXTRACTED]
+- [[part_6]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[set_3]] - `defines` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[set_2]] - `defines` [EXTRACTED]
+- [[shared_ptr_8]] - `references` [EXTRACTED]
 - [[solid_6]] - `defines` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_35

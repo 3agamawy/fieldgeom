@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Expected Edge Data"
+community: "Community 99"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_99
 ---
 
 # Extrusion
@@ -24,4 +24,4 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:43](vscode://file/C:/Users
 ## Connections
 - [[SurfaceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_99

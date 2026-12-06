@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 19"
 location: "L28"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_19
 ---
 
 # Where the GPU runs for customers is not decided
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:28](vscode://file/C:/Users/3agamawy/fiel
 - [[Platform a web application; the service runs locally in Phase 1]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_19

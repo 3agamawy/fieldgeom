@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Expected Shell Data"
 location: "L358"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Expected_Shell_Data
 ---
 
 # merge()
@@ -33,4 +33,4 @@ void merge(Extent& into, const Extent& other) {
 - [[grow()_1]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

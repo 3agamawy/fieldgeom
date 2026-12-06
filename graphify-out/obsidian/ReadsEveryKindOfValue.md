@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Fixture Shell Emission"
+community: "Diagnostic Severity"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Diagnostic_Severity
 ---
 
 # ReadsEveryKindOfValue
@@ -19,4 +19,4 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[TEST()_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

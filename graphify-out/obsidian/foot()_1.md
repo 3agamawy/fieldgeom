@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 19"
+community: "Fixture Solid Builders"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Fixture_Solid_Builders
 ---
 
 # foot()
@@ -43,7 +43,7 @@ Foot foot(Shape s, const Params& k, const IVec3& p) {
 - [[Foot_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Params_2]] - `references` [EXTRACTED]
-- [[Shape_7]] - `references` [EXTRACTED]
+- [[Shape_9]] - `references` [EXTRACTED]
 - [[box_foot()]] - `calls` [EXTRACTED]
 - [[capsule_foot()]] - `calls` [EXTRACTED]
 - [[cone_foot()]] - `calls` [EXTRACTED]
@@ -54,4 +54,4 @@ Foot foot(Shape s, const Params& k, const IVec3& p) {
 - [[sphere_foot()]] - `calls` [EXTRACTED]
 - [[torus_foot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

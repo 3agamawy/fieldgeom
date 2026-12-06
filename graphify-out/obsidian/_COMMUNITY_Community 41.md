@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 33
 ---
 
 # Community 41
 
-**Members:** 30 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,36 +14,39 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Group]] - code - src/step/reader_impl.h
-- [[Mapped]] - code - src/step/reader_impl.h
-- [[RepInfo]] - code - src/step/reader_impl.h
-- [[Usage]] - code - src/step/reader_impl.h
-- [[built_]] - code - src/step/reader_impl.h
-- [[child_2]] - code - src/step/reader_impl.h
-- [[child_group]] - code - src/step/reader_impl.h
-- [[component_3]] - code - src/step/reader_impl.h
-- [[done]] - code - src/step/reader_impl.h
-- [[group_2]] - code - src/step/reader_impl.h
-- [[inst_1]] - code - src/step/reader_impl.h
-- [[int32_t_2]] - code
-- [[item]] - code - src/step/reader_impl.h
-- [[map_4]] - code - src/step/reader_impl.h
-- [[mapped_1]] - code - src/step/reader_impl.h
-- [[mapped_rep]] - code - src/step/reader_impl.h
-- [[origin_1]] - code - src/step/reader_impl.h
-- [[parent_2]] - code - src/step/reader_impl.h
-- [[parent_group]] - code - src/step/reader_impl.h
-- [[part_7]] - code - src/step/reader_impl.h
-- [[placed_3]] - code - src/step/reader_impl.h
-- [[products]] - code - src/step/reader_impl.h
-- [[rep]] - code - src/step/reader_impl.h
-- [[reps]] - code - src/step/reader_impl.h
-- [[solids_5]] - code - src/step/reader_impl.h
-- [[uint32_t_24]] - code
-- [[usage_1]] - code - src/step/reader_impl.h
-- [[usage_only]] - code - src/step/reader_impl.h
-- [[valid]] - code - src/step/reader_impl.h
-- [[vector_36]] - code
+- [[dot-Engine()]] - code - include/fieldgeom/api/engine.h
+- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
+- [[dot-create()]] - code - include/fieldgeom/api/engine.h
+- [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
+- [[dot-find()]] - code - include/fieldgeom/api/engine.h
+- [[dot-import()]] - code - include/fieldgeom/api/engine.h
+- [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
+- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
+- [[dot-list()]] - code - include/fieldgeom/api/engine.h
+- [[dot-load()]] - code - include/fieldgeom/api/engine.h
+- [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
+- [[dot-result()]] - code - include/fieldgeom/api/engine.h
+- [[dot-version()]] - code - include/fieldgeom/api/engine.h
+- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
+- [[Engine]] - code - include/fieldgeom/api/engine.h
+- [[Enginecreate()]] - code - src/api/engine.cpp
+- [[Engineimport_file()]] - code - src/api/engine.cpp
+- [[Engineload_file()]] - code - src/api/engine.cpp
+- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
+- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - concept - docs/PRODUCT_ROADMAP.md
+- [[ImportJob]] - code - include/fieldgeom/api/engine.h
+- [[ImportJobresult()]] - code - src/api/engine.cpp
+- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
+- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
+- [[config_]] - code - include/fieldgeom/api/engine.h
+- [[importers_]] - code - include/fieldgeom/api/engine.h
+- [[major_1]] - code - include/fieldgeom/api/engine.h
+- [[minor_1]] - code - include/fieldgeom/api/engine.h
+- [[patch_3]] - code - include/fieldgeom/api/engine.h
+- [[threads]] - code - include/fieldgeom/api/engine.h
+- [[uint16_t_1]] - code
+- [[unique_ptr_3]] - code
+- [[vector_37]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,13 +56,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 27]]
+- 8 edges to [[_COMMUNITY_View Page Builder]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_API Tests]]
 
 ## Top bridge nodes
-- [[Mapped]] - degree 12, connects to 3 communities
-- [[RepInfo]] - degree 11, connects to 3 communities
-- [[Group]] - degree 10, connects to 2 communities
-- [[uint32_t_24]] - degree 7, connects to 2 communities
-- [[built_]] - degree 3, connects to 2 communities
+- [[Engine]] - degree 30, connects to 9 communities
+- [[ImportJob]] - degree 9, connects to 5 communities
+- [[Engineload_file()]] - degree 8, connects to 5 communities
+- [[ImporterRegistry]] - degree 16, connects to 4 communities
+- [[Engineimport_file()]] - degree 8, connects to 4 communities

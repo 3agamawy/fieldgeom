@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "B-rep Topology Types"
 location: "L274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/B-rep_Topology_Types
 ---
 
 # .range()
@@ -34,6 +34,6 @@ in [[reference.cpp]] · [src/eval/reference.cpp:274](vscode://file/C:/Users/3aga
 - [[Range]] - `references` [EXTRACTED]
 - [[Reference]] - `method` [EXTRACTED]
 - [[field_range()]] - `calls` [EXTRACTED]
-- [[span_2]] - `references` [EXTRACTED]
+- [[span_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

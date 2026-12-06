@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 54"
+community: "Fixture Shell Emission"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Fixture_Shell_Emission
 ---
 
 # uint32_t
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FacePoint]] - `references` [EXTRACTED]
-- [[NearestFace]] - `references` [EXTRACTED]
-- [[face_cloud()]] - `references` [EXTRACTED]
+- [[Slot_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

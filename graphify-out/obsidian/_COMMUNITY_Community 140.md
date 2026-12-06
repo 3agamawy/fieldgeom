@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 140
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_3]] - code
-- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
-- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
-- [[child]] - code - include/fieldgeom/api/scene.h
-- [[node_3]] - code - include/fieldgeom/api/scene.h
-- [[node_4]] - code - include/fieldgeom/api/scene.h
-- [[parent]] - code - include/fieldgeom/api/scene.h
-- [[part_3]] - code - include/fieldgeom/api/scene.h
-- [[set_3]] - code - include/fieldgeom/api/scene.h
-- [[shared_ptr_4]] - code
-- [[solid_6]] - code - include/fieldgeom/api/scene.h
-- [[uint32_t_7]] - code
+- [[Scene_5]] - code
+- [[base64()]] - code - apps/fg/view_slices.cpp
+- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
+- [[put()]] - code - apps/fg/view_slices.cpp
+- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
+- [[put_f64()]] - code - apps/fg/view_slices.cpp
+- [[shared_ptr_5]] - code
+- [[string_18]] - code
+- [[vector_20]] - code
+- [[vector()_1]] - code - apps/fg/view_slices.cpp
+- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,13 +34,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 7 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[SceneSolid]] - degree 10, connects to 3 communities
-- [[SceneOccurrence]] - degree 7, connects to 3 communities
-- [[uint32_t_7]] - degree 3, connects to 1 community
-- [[shared_ptr_4]] - degree 2, connects to 1 community
+- [[view_slices_json()]] - degree 14, connects to 7 communities
+- [[evaluate_slices()]] - degree 7, connects to 4 communities
+- [[vector()_1]] - degree 4, connects to 3 communities
+- [[put()]] - degree 5, connects to 1 community
+- [[base64()]] - degree 4, connects to 1 community

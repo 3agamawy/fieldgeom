@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 111"
-location: "L79"
+community: "Census State"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Census_State
 ---
 
 # note
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:79)
+in [[cli.cpp]] · [apps/fg/cli.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:91)
 
 ```cpp
-  std::string note;  // the intent, in words
+  std::string note;    // what was left out, or why it failed
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Feature]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Census_State

@@ -17,11 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_1]] - `references` [EXTRACTED]
-- [[dot-known()]] - `references` [EXTRACTED]
-- [[dot-member()]] - `references` [EXTRACTED]
-- [[from_json()]] - `references` [EXTRACTED]
-- [[hex_to()]] - `references` [EXTRACTED]
-- [[looks_like_shape()]] - `references` [EXTRACTED]
+- [[shape_scene()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/View_Page_Builder

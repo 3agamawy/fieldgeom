@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 19"
+community: "Fixture Solid Builders"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Fixture_Solid_Builders
 ---
 
 # IVec3
@@ -59,16 +59,16 @@ struct IVec3 {
 - [[PVertex]] - `references` [EXTRACTED]
 - [[Path]] - `references` [EXTRACTED]
 - [[Sample]] - `references` [EXTRACTED]
-- [[TEST()_19]] - `references` [EXTRACTED]
+- [[TEST()_16]] - `references` [EXTRACTED]
 - [[aim()]] - `references` [EXTRACTED]
 - [[aim_radial()]] - `references` [EXTRACTED]
 - [[box_foot()]] - `references` [EXTRACTED]
 - [[capsule_foot()]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `references` [EXTRACTED]
-- [[cross()]] - `references` [EXTRACTED]
+- [[cross()_2]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
 - [[direction()]] - `references` [EXTRACTED]
-- [[dot()]] - `references` [EXTRACTED]
+- [[dot()_1]] - `references` [EXTRACTED]
 - [[edge_sign()]] - `references` [EXTRACTED]
 - [[end_of()]] - `references` [EXTRACTED]
 - [[ends_of()]] - `references` [EXTRACTED]
@@ -76,7 +76,7 @@ struct IVec3 {
 - [[field_range()]] - `references` [EXTRACTED]
 - [[foot()_1]] - `references` [EXTRACTED]
 - [[from_frame()]] - `references` [EXTRACTED]
-- [[hull()_1]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `references` [EXTRACTED]
@@ -106,13 +106,13 @@ struct IVec3 {
 - [[start_of()]] - `references` [EXTRACTED]
 - [[to_frame()]] - `references` [EXTRACTED]
 - [[to_own()]] - `references` [EXTRACTED]
-- [[to_world()]] - `references` [EXTRACTED]
+- [[to_world()_2]] - `references` [EXTRACTED]
 - [[torus_foot()]] - `references` [EXTRACTED]
 - [[turn()]] - `references` [EXTRACTED]
-- [[turned()_1]] - `references` [EXTRACTED]
+- [[turned()]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 - [[x_3]] - `defines` [EXTRACTED]
 - [[y_2]] - `defines` [EXTRACTED]
 - [[z_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

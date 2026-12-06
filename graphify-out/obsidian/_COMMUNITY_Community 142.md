@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AMovedSphereAnswersInWorldCoordinates]] - code
-- [[AScaleAboveAnOffsetScalesItsDistance]] - code
-- [[Compile]] - code
-- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
-- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
-- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
-- [[RefusesAFrameThatIsNotRigid]] - code
-- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
-- [[SuppressedInputsOfABooleanAreLeftOut]] - code
-- [[TEST()_6]] - code - tests/compile_test.cpp
-- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
+- [[Options]] - code - bench/harness.h
+- [[ParseOutcome]] - code - bench/harness.cpp
+- [[commit]] - code - bench/harness.h
+- [[error_1]] - code - bench/harness.cpp
+- [[filter]] - code - bench/harness.h
+- [[help]] - code - bench/harness.cpp
+- [[list_2]] - code - bench/harness.h
+- [[options_1]] - code - bench/harness.cpp
+- [[out_path]] - code - bench/harness.h
+- [[parse_arguments()]] - code - bench/harness.cpp
+- [[repetitions_1]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_API Tests]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 130]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[TEST()_6]] - degree 19, connects to 6 communities
+- [[Options]] - degree 11, connects to 4 communities
+- [[ParseOutcome]] - degree 7, connects to 2 communities
+- [[parse_arguments()]] - degree 3, connects to 2 communities

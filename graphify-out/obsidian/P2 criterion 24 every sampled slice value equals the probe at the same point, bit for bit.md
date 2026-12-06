@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 23"
+community: "Community 123"
 location: "L219"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_123
 ---
 
 # P2 criterion 24: every sampled slice value equals the probe at the same point, bit for bit
@@ -27,4 +27,4 @@ Open in VS Code: [docs/specs/P2.md:219](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05]] - `references` [EXTRACTED]
 - [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_23
+#graphify/concept #graphify/EXTRACTED #community/Community_123

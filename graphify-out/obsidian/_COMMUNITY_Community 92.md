@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
-- [[Node]] - code - include/fieldgeom/graph/graph.h
-- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
-- [[args_2]] - code - include/fieldgeom/graph/graph.h
-- [[array_4]] - code
-- [[hash]] - code - include/fieldgeom/graph/graph.h
-- [[hex_of()]] - code - src/graph/shape.cpp
-- [[id_17]] - code - include/fieldgeom/graph/graph.h
-- [[inputs_1]] - code - include/fieldgeom/graph/graph.h
-- [[kind_18]] - code - include/fieldgeom/graph/graph.h
-- [[name_24]] - code - include/fieldgeom/graph/graph.h
-- [[resources_1]] - code - include/fieldgeom/graph/graph.h
-- [[span_12]] - code
-- [[suppressed_2]] - code - include/fieldgeom/graph/graph.h
-- [[to_json()_1]] - code - src/graph/shape.cpp
-- [[uint64_t_31]] - code
-- [[uint8_t_6]] - code
-- [[vector_63]] - code
+- [[Kind_18]] - code
+- [[Node_16]] - code
+- [[Placed_1]] - code - tests/scene_support.h
+- [[Shape_16]] - code
+- [[changes_sign_near()]] - code - tests/scene_support.h
+- [[collect()]] - code - tests/scene_support.h
+- [[frame_7]] - code - tests/scene_support.h
+- [[frame_of()_1]] - code - tests/scene_support.h
+- [[has_kind()]] - code - tests/scene_support.h
+- [[is_primitive()_2]] - code - tests/scene_support.h
+- [[k_3]] - code - tests/scene_support.h
+- [[kernel_sizes()]] - code - tests/scene_support.h
+- [[node_17]] - code - tests/scene_support.h
+- [[placed_primitives()]] - code - tests/scene_support.h
+- [[plain_field()]] - code - tests/scene_support.h
+- [[plain_value()]] - code - tests/scene_support.h
+- [[scale_1]] - code - tests/scene_support.h
+- [[shape_17]] - code - tests/scene_support.h
+- [[to_local_1]] - code - src/compile/compile.cpp
+- [[vector_64]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,21 +43,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_View Page Builder]]
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 13 edges to [[_COMMUNITY_Community 31]]
+- 12 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[to_json()_1]] - degree 13, connects to 7 communities
-- [[Node]] - degree 16, connects to 5 communities
-- [[ResourceId]] - degree 8, connects to 3 communities
-- [[uint64_t_31]] - degree 5, connects to 2 communities
-- [[hex_of()]] - degree 4, connects to 2 communities
+- [[plain_field()]] - degree 17, connects to 7 communities
+- [[collect()]] - degree 14, connects to 4 communities
+- [[Placed_1]] - degree 12, connects to 4 communities
+- [[changes_sign_near()]] - degree 6, connects to 4 communities
+- [[has_kind()]] - degree 7, connects to 3 communities

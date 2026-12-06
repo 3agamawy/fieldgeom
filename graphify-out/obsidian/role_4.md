@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "src/step/schema.cpp"
 type: "code"
-community: "Community 127"
-location: "L123"
+community: "Community 13"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_13
 ---
 
 # role
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:123)
+in [[schema.cpp]] · [src/step/schema.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.cpp:24)
 
 ```cpp
-  std::string_view role;
+  Role role;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RoleRule]] - `defines` [EXTRACTED]
+- [[RawClass]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_13

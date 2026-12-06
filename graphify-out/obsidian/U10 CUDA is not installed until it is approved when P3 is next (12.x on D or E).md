@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "JSON Writer"
+community: "Assembly Reader"
 location: "L21"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/JSON_Writer
+  - community/Assembly_Reader
 ---
 
 # U10: CUDA is not installed until it is approved when P3 is next (12.x on D: or E:)
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:21](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P3 GPU evaluation]] - `references` [EXTRACTED]
 - [[The CUDA Toolkit is not installed; it needs approval, asked when P3 is next]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/JSON_Writer
+#graphify/rationale #graphify/INFERRED #community/Assembly_Reader

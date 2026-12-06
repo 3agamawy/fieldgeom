@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 85"
+community: "Community 124"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_124
 ---
 
 # Part
@@ -39,11 +39,11 @@ struct Part {
 - [[check]] - `defines` [EXTRACTED]
 - [[expect_part()]] - `references` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[model_6]] - `defines` [EXTRACTED]
-- [[name_23]] - `defines` [EXTRACTED]
-- [[source_12]] - `defines` [EXTRACTED]
+- [[model_3]] - `defines` [EXTRACTED]
+- [[name_3]] - `defines` [EXTRACTED]
+- [[source_1]] - `defines` [EXTRACTED]
 - [[stated_tolerance]] - `defines` [EXTRACTED]
-- [[string_22]] - `references` [EXTRACTED]
-- [[units_5]] - `defines` [EXTRACTED]
+- [[string_29]] - `references` [EXTRACTED]
+- [[units_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_124

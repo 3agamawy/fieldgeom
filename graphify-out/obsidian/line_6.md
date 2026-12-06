@@ -1,29 +1,27 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 60"
-location: "L28"
+community: "Community 99"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_99
 ---
 
-# line
+# Line
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:28)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:49)
 
 ```cpp
-  std::vector<JsonValue> items;  // Array
-  std::vector<std::pair<std::string, JsonValue>> members;  // Object, in the order of the text
-  std::uint32_t line = 0;                                  // where the value starts, from 1
+  Line,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonValue]] - `defines` [EXTRACTED]
+- [[CurveKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_99

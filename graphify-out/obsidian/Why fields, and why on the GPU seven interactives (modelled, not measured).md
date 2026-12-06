@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 6"
+community: "Community 7"
 location: "L17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # Why fields, and why on the GPU: seven interactives (modelled, not measured)
@@ -100,4 +100,4 @@ Open in VS Code: [README.md:17](vscode://file/C:/Users/3agamawy/fieldgeom/README
 - [[interactivesw10-two-chip-race.html]] - `references` [EXTRACTED]
 - [[interactivesw11-whole-stack.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_6
+#graphify/concept #graphify/EXTRACTED #community/Community_7

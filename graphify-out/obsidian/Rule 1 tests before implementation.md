@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "rationale"
-community: "Community 16"
+community: "Geometry Reader"
 location: "L12"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Geometry_Reader
 ---
 
 # Rule 1: tests before implementation
@@ -29,4 +29,4 @@ Groups it belongs to:
 - [[Test rules (seven)]] - `references` [EXTRACTED]
 - [[Tests before implementation; every claim comes from a test or benchmark that was run]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Geometry_Reader

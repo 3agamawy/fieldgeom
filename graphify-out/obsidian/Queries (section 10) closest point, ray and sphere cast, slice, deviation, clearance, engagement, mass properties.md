@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Exchange-File Records"
+community: "Assembly Representation Mapping"
 location: "L892"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Assembly_Representation_Mapping
 ---
 
 # Queries (section 10): closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties
@@ -37,4 +37,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:892](vscode://file/C:/Users/3agamawy/fiel
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping

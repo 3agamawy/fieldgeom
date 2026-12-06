@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 61"
+community: "Community 21"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_21
 ---
 
 # sub()
@@ -29,11 +29,11 @@ def sub(a, b):
 - [[check_solid()]] - `calls` [EXTRACTED]
 - [[curve_param()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[make_frame()]] - `calls` [EXTRACTED]
 - [[point_line_distance()]] - `calls` [EXTRACTED]
 - [[sphere_solid()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Explainer Pages"
 location: "L114"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Assembly_Representation_Mapping
+  - community/Explainer_Pages
 ---
 
 # Decisions inside the P2 spec that the user may change: sign method, B-spline edge curves, inside-out shells, contacts
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/P2.md:114](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - `references` [INFERRED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/INFERRED #community/Explainer_Pages

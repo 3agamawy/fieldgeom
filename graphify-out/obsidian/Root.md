@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "B-rep Topology Types"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/B-rep_Topology_Types
 ---
 
 # Root
@@ -29,6 +29,6 @@ struct Root {
 - [[kernel.h]] - `contains` [EXTRACTED]
 - [[roots()]] - `references` [EXTRACTED]
 - [[simple]] - `defines` [EXTRACTED]
-- [[x]] - `defines` [EXTRACTED]
+- [[x_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

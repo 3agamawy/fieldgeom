@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 0"
+community: "JSON Writer"
 location: "L1162"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/JSON_Writer
 ---
 
 # Added by Claude, second pass (nine papers for the STEP-first plan)
@@ -93,4 +93,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1162](vscode://file/C:/Users/3agamaw
 - [[Spainhour, Weiss 2025 Containment Queries over Trimmed NURBS via Generalized Winding Numbers]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_0
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

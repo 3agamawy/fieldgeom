@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 24"
+community: "Community 26"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_26
 ---
 
 # q
@@ -26,4 +26,4 @@ in [[trim.cpp]] · [src/brep/trim.cpp:21](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Path]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_26

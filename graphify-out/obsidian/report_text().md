@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 23"
 location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_23
 ---
 
 # report_text()
@@ -117,9 +117,9 @@ std::string report_text(const ImportResult& r, const ModelExtent& x) {
 - [[point()]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[small()]] - `calls` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
-- [[to_string()_3]] - `calls` [INFERRED]
+- [[string_28]] - `references` [EXTRACTED]
+- [[to_string()_2]] - `calls` [INFERRED]
 - [[totals_of()]] - `calls` [EXTRACTED]
 - [[visit()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_23

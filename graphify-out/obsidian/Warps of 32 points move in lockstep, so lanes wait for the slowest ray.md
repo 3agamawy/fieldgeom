@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w06-cpu-gpu-fields.html"
 type: "concept"
-community: "Community 6"
+community: "Community 7"
 location: "L83"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # Warps of 32 points move in lockstep, so lanes wait for the slowest ray
@@ -40,4 +40,4 @@ run();
 - [[imgcpu-gpu.png]] - `references` [EXTRACTED]
 - [[interactivesw06-cpu-gpu-fields.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_6
+#graphify/concept #graphify/EXTRACTED #community/Community_7

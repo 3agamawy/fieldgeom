@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 68"
+community: "Exchange-File Records"
 location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Exchange-File_Records
 ---
 
 # Reader::src()
@@ -33,4 +33,4 @@ SourceRef Reader::src(Inst i) const {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

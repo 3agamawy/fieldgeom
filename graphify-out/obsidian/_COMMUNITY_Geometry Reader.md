@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 34
 ---
 
 # Geometry Reader
 
-**Members:** 30 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,36 +17,40 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A stop report of at most 12 lines after each step]] - concept - docs/COST_PLAN.md
-- [[A1 one more real STEP file is wanted, a part with freeform surfaces]] - concept - docs/OPEN_QUESTIONS.md
-- [[A5 an independent check against Open CASCADE, in tests only Recommendation yes]] - concept - docs/OPEN_QUESTIONS.md
-- [[An honest limit generated files prove agreement with my reading of the format, not with real CAD systems]] - rationale - docs/specs/P1.md
-- [[An independent check against Open CASCADE in tests only discussed and deferred]] - concept - docs/COST_PLAN.md
-- [[Changed on 2026-12-05 GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate]] - concept - docs/COST_PLAN.md
-- [[Cost habits short specs and reports, short build output, warn before an overrun]] - rationale - docs/COST_PLAN.md
-- [[Current state step 1 is done, stopped at GATE S1]] - concept - docs/TASKS.md
-- [[Deferred until the user says go P4, P5, P6 and the Python bindings]] - concept - docs/COST_PLAN.md
-- [[Estimated total of the four steps 14.5 to 26 hours, about $377 to $676 (estimates, not measurements)]] - concept - docs/COST_PLAN.md
-- [[F15 the test on real files prints one line per folder under samples, never a line per file]] - rationale - docs/DECISIONS.md
-- [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - concept - docs/COST_PLAN.md
-- [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - rationale - docs/PROJECT_BRIEF.md
-- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - concept - docs/TASKS.md
-- [[P2 test models the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts]] - concept - docs/specs/P2.md
-- [[P4 as drafted orbit view of GPU meshes, sections, click-to-probe, error-bound heat map, deviation against an uploaded STL, a runbook]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - concept - README.md
-- [[Step 1 finish P1, with the edge view (fg inspect and fg view)]] - concept - docs/COST_PLAN.md
-- [[Step 2 started on 2026-12-05 (GATE S1 open) parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate]] - concept - docs/TASKS.md
-- [[Step 2 P2 slimmed, with slices (fg probe)]] - concept - docs/COST_PLAN.md
-- [[Step 3 finish the view]] - concept - docs/COST_PLAN.md
-- [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - concept - docs/specs/P1.md
-- [[The cost plan decides the order of work where it conflicts with the brief]] - rationale - docs/COST_PLAN.md
-- [[The user's wish of 2026-12-06 for A5 once B-splines are read, install CadQuery and score the engine on the BenchCAD edit set (overlap measure of the 748 beforeafter pairs against the recorded_84f50f1a]] - concept - docs/OPEN_QUESTIONS.md
-- [[The view (fg view) one self-contained offline HTML page per model under outview]] - concept - docs/COST_PLAN.md
-- [[U16 the user's own STEP files are private and secret and stay on this computer only]] - rationale - docs/DECISIONS.md
-- [[U17 the view index calls a file without a solid no solid, not failed]] - rationale - docs/DECISIONS.md
-- [[U18 step 2 started on 2026-12-05, which opens GATE S1]] - rationale - docs/DECISIONS.md
-- [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - concept - docs/TASKS.md
-- [[docsCOST_PLAN]] - document - docs/COST_PLAN.md
+- [[Brute-force reference sizes spacing 0.02 mm, 100 scenes of 200 points, 100,000 points per imported model]] - concept - docs/specs/TEST_PLAN.md
+- [[Brute-force reference surface samples are kept only where the composite field changes sign]] - concept - docs/specs/C1.md
+- [[C1 proposed pass criteria the enclosure contains the closed form, half-width 50 nm (1 nm target on the CPU), zero violations, determinism]] - concept - docs/specs/C1.md
+- [[C1 status a proposal, not approved and not due until Phase 2; the old M1 spec kept as written]] - concept - docs/specs/C1.md
+- [[C1 tests kept from the first plan]] - concept - docs/specs/TEST_PLAN.md
+- [[C1 cusp test and sweep tests]] - concept - docs/PROJECT_BRIEF.md
+- [[Expected cusp height 0.6251 um for R = 2 mm and s = 100 um]] - concept - docs/PROJECT_BRIEF.md
+- [[Expected cusp height R - sqrt(R2 - (s2)2) = 0.000625097686779504 mm]] - concept - docs/specs/C1.md
+- [[Explain in plain language before asking for a confirmation]] - rationale - docs/PROJECT_BRIEF.md
+- [[Keep DECISIONS, OPEN_QUESTIONS and TASKS current]] - rationale - docs/PROJECT_BRIEF.md
+- [[M1 was the closed-form cusp test, 0.6251 um]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Never state a number you did not measure; say what could not be verified]] - rationale - docs/PROJECT_BRIEF.md
+- [[P2 foundation Interval, primitives, graph, compile, the CPU evaluator with the witness check, probe and closest point]] - concept - docs/specs/P2.md
+- [[P2 tests by module]] - concept - docs/specs/TEST_PLAN.md
+- [[Plan first; ask about forks that are expensive to undo]] - rationale - docs/PROJECT_BRIEF.md
+- [[Process P5 each plan item gets a spec with pass criteria before it starts and a report with measured numbers when it ends]] - rationale - docs/DECISIONS.md
+- [[Property tests on random scenes of two to eight primitives]] - concept - docs/specs/C1.md
+- [[Rule 1 tests before implementation]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 2 every tolerance is derived, not chosen]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 4 everything random is seeded]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 5 a number in a document comes from a test or benchmark that was run]] - rationale - docs/specs/TEST_PLAN.md
+- [[Small commits, one concern each]] - rationale - docs/PROJECT_BRIEF.md
+- [[Test rules (seven)]] - concept - docs/specs/TEST_PLAN.md
+- [[Tests before implementation; every claim comes from a test or benchmark that was run]] - rationale - docs/PROJECT_BRIEF.md
+- [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - concept - docs/specs/C1.md
+- [[The pages are modelled illustrations, not measurements]] - rationale - docs/interactives/README.md
+- [[The revolved 2D profile moves out of P2 and is built with C1 or P5, whichever comes first]] - rationale - docs/specs/P2.md
+- [[The witness check moves into P2]] - rationale - docs/specs/P2.md
+- [[U14 the C1 pass criteria are explained and confirmed before C1 starts]] - rationale - docs/DECISIONS.md
+- [[What C1 builds tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark]] - concept - docs/specs/C1.md
+- [[What an item's report contains]] - concept - docs/specs/TEST_PLAN.md
+- [[Working agreements (brief section 8)]] - concept - docs/PROJECT_BRIEF.md
+- [[specsC1]] - document - docs/specs/C1.md
+- [[specsTEST_PLAN]] - document - docs/specs/TEST_PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,29 +60,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Explainer Pages]]
-- 8 edges to [[_COMMUNITY_JSON Writer]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 124]]
-- 4 edges to [[_COMMUNITY_Exchange-File Records]]
-- 3 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Assembly Reader]]
+- 5 edges to [[_COMMUNITY_Explainer Pages]]
+- 5 edges to [[_COMMUNITY_JSON Writer]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 19]]
 - 2 edges to [[_COMMUNITY_Assembly Representation Mapping]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 176]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[The view (fg view) one self-contained offline HTML page per model under outview]] - degree 9, connects to 4 communities
-- [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - degree 8, connects to 4 communities
-- [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - degree 8, connects to 3 communities
-- [[U16 the user's own STEP files are private and secret and stay on this computer only]] - degree 7, connects to 3 communities
-- [[Step 2 P2 slimmed, with slices (fg probe)]] - degree 6, connects to 3 communities
+- [[C1 cusp test and sweep tests]] - degree 9, connects to 3 communities
+- [[specsTEST_PLAN]] - degree 9, connects to 3 communities
+- [[Test rules (seven)]] - degree 8, connects to 3 communities
+- [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - degree 6, connects to 2 communities
+- [[Working agreements (brief section 8)]] - degree 8, connects to 1 community

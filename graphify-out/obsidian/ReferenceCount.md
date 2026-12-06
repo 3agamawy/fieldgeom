@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 40"
+community: "Community 166"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_166
 ---
 
 # ReferenceCount
@@ -34,9 +34,9 @@ struct ReferenceCount {
 - [[by_name]] - `defines` [EXTRACTED]
 - [[count_references()]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[missing_1]] - `defines` [EXTRACTED]
+- [[missing]] - `defines` [EXTRACTED]
 - [[not_found]] - `defines` [EXTRACTED]
-- [[uint64_t_19]] - `references` [EXTRACTED]
-- [[waiting_1]] - `defines` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
+- [[waiting]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_166

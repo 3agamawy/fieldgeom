@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 138
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval]] - code
-- [[OffsetsScaleAndComplement]] - code
-- [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_5]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
+- [[Face_3]] - code
+- [[Named]] - code - apps/fg/probe.cpp
+- [[Node_3]] - code
+- [[face_2]] - code - apps/fg/probe.cpp
+- [[feature_1]] - code - apps/fg/probe.cpp
+- [[info_2]] - code - apps/fg/probe.cpp
+- [[node_4]] - code - apps/fg/probe.cpp
+- [[occurrence_1]] - code - apps/fg/probe.cpp
+- [[owner_2]] - code - apps/fg/probe.cpp
+- [[part_3]] - code - apps/fg/probe.cpp
+- [[surface_3]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_API Tests]]
-- 3 edges to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[TEST()_5]] - degree 21, connects to 6 communities
+- [[Named]] - degree 17, connects to 6 communities

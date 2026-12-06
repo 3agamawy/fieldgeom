@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 18"
 location: "L134"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Assembly_Representation_Mapping
+  - community/Community_18
 ---
 
 # P2 criteria 1 to 6 (foundation): intervals enclose, kernels, lower bound, declared classes, Booleans and offsets, witness check
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:134](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/INFERRED #community/Community_18

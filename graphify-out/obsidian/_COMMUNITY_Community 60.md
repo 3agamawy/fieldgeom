@@ -14,33 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()]] - code - src/core/json_value.cpp
-- [[dot-get()]] - code - include/fieldgeom/core/json_value.h
-- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
-- [[JsonError]] - code - include/fieldgeom/core/json_value.h
-- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValue]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValueget()]] - code - src/core/json_value.cpp
-- [[column]] - code - include/fieldgeom/core/json_value.h
-- [[count_2]] - code - include/fieldgeom/core/json_value.h
-- [[flag]] - code - include/fieldgeom/core/json_value.h
-- [[is_count]] - code - include/fieldgeom/core/json_value.h
-- [[items]] - code - include/fieldgeom/core/json_value.h
-- [[line_5]] - code - include/fieldgeom/core/json_value.h
-- [[line_6]] - code - include/fieldgeom/core/json_value.h
-- [[max_bytes_1]] - code - include/fieldgeom/core/json_value.h
-- [[max_depth]] - code - include/fieldgeom/core/json_value.h
-- [[members]] - code - include/fieldgeom/core/json_value.h
-- [[message_1]] - code - include/fieldgeom/core/json_value.h
-- [[number_1]] - code - include/fieldgeom/core/json_value.h
-- [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_9]] - code
-- [[string_43]] - code
-- [[string_view_27]] - code
-- [[text_1]] - code - include/fieldgeom/core/json_value.h
-- [[uint32_t_29]] - code
-- [[uint64_t_24]] - code
-- [[vector_46]] - code
+- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
+- [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
+- [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
+- [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
+- [[Json]] - code
+- [[Out]] - code - tools/gen_step_fixtures.py
+- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
+- [[argparse]] - concept
+- [[collections]] - concept
+- [[extract_ref_text.py]] - code - tools/extract_ref_text.py
+- [[fetch()]] - code - tools/fetch_refs.py
+- [[fetch_refs.py]] - code - tools/fetch_refs.py
+- [[main()_3]] - code - tools/extract_ref_text.py
+- [[main()_4]] - code - tools/fetch_refs.py
+- [[main()_5]] - code - tools/gen_step_fixtures.py
+- [[main()_6]] - code - tools/samples_census.py
+- [[os]] - concept
+- [[pathlib]] - concept
+- [[pypdf]] - concept
+- [[read_manifest()]] - code - tools/fetch_refs.py
+- [[samples_census.py]] - code - tools/samples_census.py
+- [[subprocess]] - concept
+- [[sys]] - concept
+- [[time]] - concept
+- [[urllib_error]] - concept
+- [[urllib_parse]] - concept
+- [[urllib_request]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,16 +50,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Expected Face Loops]]
-- 11 edges to [[_COMMUNITY_View Page Builder]]
-- 3 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[JsonValue]] - degree 33, connects to 5 communities
-- [[parse_json()]] - degree 8, connects to 3 communities
-- [[JsonError]] - degree 9, connects to 2 communities
-- [[JsonLimits]] - degree 8, connects to 2 communities
-- [[string_view_27]] - degree 5, connects to 1 community
+- [[main()_5]] - degree 7, connects to 2 communities
+- [[sys]] - degree 6, connects to 2 communities
+- [[Out]] - degree 5, connects to 2 communities
+- [[fetch_refs.py]] - degree 12, connects to 1 community
+- [[extract_ref_text.py]] - degree 7, connects to 1 community

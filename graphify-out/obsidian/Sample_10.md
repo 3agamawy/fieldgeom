@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 76"
+community: "Expected Face Loops"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Expected_Face_Loops
 ---
 
 # Sample
@@ -17,9 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[name()_1]] - `references` [EXTRACTED]
-- [[side_of()]] - `references` [EXTRACTED]
-- [[write_json()_1]] - `references` [EXTRACTED]
-- [[write_text()_1]] - `references` [EXTRACTED]
+- [[same_bits()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

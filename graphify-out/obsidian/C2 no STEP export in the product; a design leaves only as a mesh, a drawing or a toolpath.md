@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Explainer Pages"
-location: "L145"
+community: "Community 6"
+location: "L166"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath
@@ -21,7 +21,7 @@ tags:
 > from decisions already made. Recorded here so they are a choice and not a surprise. No action
 > needed now.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:159](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:159)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:180](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:180)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:159](vscode://file/C:/Users/3agamawy/fi
 - [[Q1 CAD application]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_6

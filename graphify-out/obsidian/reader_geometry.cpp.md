@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 10"
+community: "Brief, Phases and Plan"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Brief_Phases_and_Plan
 ---
 
 # reader_geometry.cpp
@@ -647,4 +647,4 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

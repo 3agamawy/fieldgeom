@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 8"
+community: "Explainer Pages"
 location: "L33"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Explainer_Pages
 ---
 
 # Evaluation API: value, gradient, error_bound, patch_id and status (certified, bound-only, unknown)
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:33](vscode://file/C:/Users/3agamawy/fiel
 - [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - `references` [EXTRACTED]
 - [[Technical requirements (brief section 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages

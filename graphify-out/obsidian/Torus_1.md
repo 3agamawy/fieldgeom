@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 171"
+community: "Community 161"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_161
 ---
 
 # Torus
@@ -24,4 +24,4 @@ enum class Shape : std::uint8_t { Plane, Sphere, Box, Cylinder, Capsule, Cone, T
 ## Connections
 - [[Shape_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_161

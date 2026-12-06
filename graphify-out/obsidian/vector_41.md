@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 51"
+community: "Fixture Shell Emission"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Fixture_Shell_Emission
 ---
 
 # vector
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ImporterRegistry]] - `references` [EXTRACTED]
+- [[Scratch]] - `references` [EXTRACTED]
+- [[run()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

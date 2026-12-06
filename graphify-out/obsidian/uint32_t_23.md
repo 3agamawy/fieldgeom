@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "View Page Builder"
+community: "Community 28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_28
 ---
 
 # uint32_t
@@ -17,8 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_1]] - `references` [EXTRACTED]
-- [[dot-small()]] - `references` [EXTRACTED]
-- [[Reader_1]] - `references` [EXTRACTED]
+- [[Readeradd_occurrence()]] - `references` [EXTRACTED]
+- [[Readeradopt()]] - `references` [EXTRACTED]
+- [[Readerbuild_part()]] - `references` [EXTRACTED]
+- [[Readercomponent_for_group()]] - `references` [EXTRACTED]
+- [[Readercomponent_for_product()]] - `references` [EXTRACTED]
+- [[Readerplacement_from_relationship()]] - `references` [EXTRACTED]
+- [[pair_key()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_28

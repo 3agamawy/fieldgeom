@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Diagnostic Severity"
+community: "B-spline Forms"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/B-spline_Forms
 ---
 
 # Deferred
@@ -24,4 +24,4 @@ enum class Treatment : std::uint8_t { Read, Ignored, Deferred, Unsupported, Unkn
 ## Connections
 - [[Treatment]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

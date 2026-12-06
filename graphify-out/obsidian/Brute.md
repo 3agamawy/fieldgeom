@@ -26,7 +26,7 @@ struct Brute {
 
 ## Connections
 - [[brute_nearest()]] - `references` [EXTRACTED]
-- [[distance_1]] - `defines` [EXTRACTED]
+- [[distance]] - `defines` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[t]] - `defines` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Assembly Representation Mapping"
+community: "Community 19"
 location: "L1242"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assembly_Representation_Mapping
+  - community/Community_19
 ---
 
 # Large models: one mesh per part, coarse first and refined as jobs, binary transfer by content hash
@@ -35,4 +35,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1243](vscode://file/C:/Users/3agamawy/fie
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[The web application (section 13)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping
+#graphify/concept #graphify/EXTRACTED #community/Community_19

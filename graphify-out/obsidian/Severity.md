@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 133"
+community: "Real Files Tests"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Real_Files_Tests
 ---
 
 # Severity
@@ -27,10 +27,10 @@ enum class Severity : std::uint8_t { Info, Warning, Error };
 - [[Diagnosticsadd()]] - `references` [EXTRACTED]
 - [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
 - [[Error]] - `case_of` [EXTRACTED]
-- [[Info_1]] - `case_of` [EXTRACTED]
+- [[Info]] - `case_of` [EXTRACTED]
 - [[Readerdiag()]] - `references` [EXTRACTED]
 - [[Warning]] - `case_of` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
-- [[to_string()_2]] - `references` [EXTRACTED]
+- [[to_string()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

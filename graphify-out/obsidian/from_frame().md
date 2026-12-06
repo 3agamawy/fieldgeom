@@ -29,6 +29,6 @@ IVec3 from_frame(const Frame3& f, const IVec3& l) { return IVec3(f.origin) + tur
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[point_at()]] - `calls` [EXTRACTED]
-- [[turned()_1]] - `calls` [EXTRACTED]
+- [[turned()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

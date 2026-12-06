@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 50"
+community: "API Tests"
 location: "L1353"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/API_Tests
 ---
 
 # Post-processors: one per target controller behind one interface; the G-code reader is the inverse
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1419](vscode://file/C:/Users/3agamawy/fie
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[Q3 output, post-processors and G-code for our own controllers]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_50
+#graphify/concept #graphify/EXTRACTED #community/API_Tests

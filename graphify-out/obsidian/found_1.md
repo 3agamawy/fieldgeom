@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 195"
+community: "Community 186"
 location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_186
 ---
 
 # Found
@@ -30,10 +30,10 @@ enum class Found : std::uint8_t {
 
 ## Connections
 - [[ByName]] - `case_of` [EXTRACTED]
-- [[Missing]] - `case_of` [EXTRACTED]
+- [[Missing_1]] - `case_of` [EXTRACTED]
 - [[NotFound]] - `case_of` [EXTRACTED]
 - [[Resolved]] - `references` [EXTRACTED]
-- [[Waiting]] - `case_of` [EXTRACTED]
+- [[Waiting_1]] - `case_of` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_186

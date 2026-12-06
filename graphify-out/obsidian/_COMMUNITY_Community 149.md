@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Community 149
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-TestImporter()]] - code - tests/api_test.cpp
-- [[Seen]] - code - tests/api_test.cpp
-- [[TestImporter]] - code - tests/api_test.cpp
-- [[atomic]] - code
-- [[cancelled]] - code - tests/api_test.cpp
-- [[finished]] - code - tests/api_test.cpp
-- [[ioImporter]] - code
-- [[promise]] - code
-- [[seen_]] - code - tests/api_test.cpp
-- [[shared_ptr_6]] - code
-- [[started]] - code - tests/api_test.cpp
+- [[Closest]] - code - include/fieldgeom/query/query.h
+- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
+- [[closest_point()]] - code - src/query/query.cpp
+- [[distance_1]] - code - include/fieldgeom/query/query.h
+- [[error_bound_1]] - code - include/fieldgeom/query/query.h
+- [[found_2]] - code - include/fieldgeom/query/query.h
+- [[patch_2]] - code - include/fieldgeom/query/query.h
+- [[point]] - code - include/fieldgeom/query/query.h
+- [[point_error]] - code - include/fieldgeom/query/query.h
+- [[status_4]] - code - include/fieldgeom/query/query.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,10 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[TestImporter]] - degree 9, connects to 3 communities
-- [[Seen]] - degree 8, connects to 1 community
+- [[Closest]] - degree 14, connects to 5 communities
+- [[closest_point()]] - degree 6, connects to 4 communities

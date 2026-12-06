@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 43"
+community: "Community 52"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_52
 ---
 
 # spaced()
@@ -27,8 +27,8 @@ std::string spaced(std::string_view name) {
 
 ## Connections
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_36]] - `references` [EXTRACTED]
-- [[string_view_24]] - `references` [EXTRACTED]
-- [[write_text()]] - `calls` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
+- [[string_view_29]] - `references` [EXTRACTED]
+- [[write_text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 153"
+community: "Explainer Pages"
 location: "L57"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_153
+  - community/Explainer_Pages
 ---
 
 # Around it: the facade grows to import, compile, evaluate; Python bindings; fg probe
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:61](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - `references` [INFERRED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_153
+#graphify/concept #graphify/INFERRED #community/Explainer_Pages

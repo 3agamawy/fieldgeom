@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 40"
+community: "Web Stack Licences"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Web_Stack_Licences
 ---
 
 # next_feature
@@ -24,4 +24,4 @@ in [[feature.h]] · [include/fieldgeom/graph/feature.h:105](vscode://file/C:/Use
 ## Connections
 - [[Features]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

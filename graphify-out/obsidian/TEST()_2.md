@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Community 123"
-location: "L454"
+community: "Community 126"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_126
 ---
 
 # TEST()
@@ -14,34 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:454](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454)
+in [[oracle_test.cpp]] · [tests/oracle_test.cpp:202](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:419)
-- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:454): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
-- [`Reader.ABSplineSurfaceKeepsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:525)
-- [`Reader.ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:580)
-- [`Reader.ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:597): Whatever keeps the box from being known is said, and then there is no box: a face without one leaves nothing to say about its solid, which is better than a box that might not hold it.
-- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:632)
-- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:655)
+- [`OutsideCheck.TheStoredShapeFilesAreThePartsBuiltHere`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202): The stored shape files are the ones built above. To write them again run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
+- [`OutsideCheck.VolumesAgreeWithSolidCraftsWithinFourStandardErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:228)
 <!-- context:end -->
 
 ## Connections
-- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
-- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - `references` [EXTRACTED]
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - `references` [EXTRACTED]
-- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [INFERRED]
-- [[Reader]] - `references` [EXTRACTED]
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - `references` [EXTRACTED]
-- [[UnitVariantsAreTheSamePart]] - `references` [EXTRACTED]
-- [[expect_accounting()]] - `calls` [EXTRACTED]
-- [[import()]] - `calls` [EXTRACTED]
-- [[near]] - `calls` [INFERRED]
-- [[read_file()]] - `calls` [EXTRACTED]
-- [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[spline_surface()]] - `calls` [EXTRACTED]
-- [[with_spline_surface()]] - `calls` [EXTRACTED]
+- [[OutsideCheck]] - `references` [EXTRACTED]
+- [[TheStoredShapeFilesAreThePartsBuiltHere]] - `references` [EXTRACTED]
+- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - `references` [EXTRACTED]
+- [[file_of()]] - `calls` [EXTRACTED]
+- [[oracle_test.cpp]] - `contains` [EXTRACTED]
+- [[read_file()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_126

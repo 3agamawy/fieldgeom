@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 60"
+community: "Byte Sources"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Byte_Sources
 ---
 
 # string_view
@@ -17,10 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-Parser()]] - `references` [EXTRACTED]
-- [[dot-word()]] - `references` [EXTRACTED]
-- [[JsonValueget()]] - `references` [EXTRACTED]
-- [[Parser]] - `references` [EXTRACTED]
-- [[parse_json()]] - `references` [EXTRACTED]
+- [[Graphadd()]] - `references` [EXTRACTED]
+- [[Graphadd_face_set()]] - `references` [EXTRACTED]
+- [[Graphadd_param()]] - `references` [EXTRACTED]
+- [[KindInfo]] - `references` [EXTRACTED]
+- [[error()]] - `references` [EXTRACTED]
+- [[kind_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

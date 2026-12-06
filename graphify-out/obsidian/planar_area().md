@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 94"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_94
 ---
 
 # planar_area()
@@ -64,9 +64,9 @@ bool planar_area(const Model& m, const Face& face, double& twice_area) {
 - [[Model]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()_2]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
-- [[is_exact()_1]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
+- [[is_exact()]] - `calls` [INFERRED]
 - [[point_at()_2]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_94

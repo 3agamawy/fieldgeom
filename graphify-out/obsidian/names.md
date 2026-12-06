@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 21"
+community: "Exchange-File Records"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Exchange-File_Records
 ---
 
 # names
@@ -24,4 +24,4 @@ in [[part21.h]] · [include/fieldgeom/step/part21.h:95](vscode://file/C:/Users/3
 ## Connections
 - [[ExchangeFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

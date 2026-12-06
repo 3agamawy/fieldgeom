@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 36
 ---
 
 # Community 33
 
-**Members:** 33 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,39 +14,42 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve]] - code - include/fieldgeom/brep/model.h
-- [[Edge]] - code - include/fieldgeom/brep/model.h
-- [[Found]] - code - tests/spline_test.cpp
-- [[SourceRef]] - code - include/fieldgeom/core/diagnostic.h
-- [[Surface]] - code - include/fieldgeom/brep/model.h
-- [[Vertex]] - code - include/fieldgeom/brep/model.h
-- [[array_2]] - code
-- [[box_7]] - code - include/fieldgeom/brep/model.h
-- [[boxed_1]] - code - include/fieldgeom/brep/model.h
-- [[curve_2]] - code - include/fieldgeom/brep/model.h
-- [[curve_3]] - code - tests/spline_test.cpp
-- [[edge_3]] - code - tests/spline_test.cpp
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[frame_2]] - code - include/fieldgeom/brep/model.h
-- [[frame_3]] - code - include/fieldgeom/brep/model.h
-- [[kind_11]] - code - include/fieldgeom/brep/model.h
-- [[kind_12]] - code - include/fieldgeom/brep/model.h
-- [[model_5]] - code - tests/spline_test.cpp
-- [[params_3]] - code - include/fieldgeom/brep/model.h
-- [[params_4]] - code - include/fieldgeom/brep/model.h
-- [[point_4]] - code - include/fieldgeom/brep/model.h
-- [[same_sense_1]] - code - include/fieldgeom/brep/model.h
-- [[source_3]] - code - include/fieldgeom/brep/model.h
-- [[source_4]] - code - include/fieldgeom/brep/model.h
-- [[source_5]] - code - include/fieldgeom/brep/model.h
-- [[source_6]] - code - include/fieldgeom/brep/model.h
-- [[spline]] - code - include/fieldgeom/brep/model.h
-- [[string_view_20]] - code
-- [[t0_4]] - code - include/fieldgeom/brep/model.h
-- [[t1_3]] - code - include/fieldgeom/brep/model.h
-- [[v0_2]] - code - include/fieldgeom/brep/model.h
-- [[v1_2]] - code - include/fieldgeom/brep/model.h
+- [[Determinism]] - code
+- [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - rationale - docs/DECISIONS.md
+- [[TEST()_7]] - code - tests/determinism_test.cpp
+- [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - rationale - apps/CMakeLists.txt
+- [[The executable fg, from main.cpp, linked to the command library]] - concept - apps/CMakeLists.txt
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
+- [[appsCMakeLists.txt]] - document - apps/CMakeLists.txt
+- [[charconv]] - concept
+- [[cli.cpp]] - code - apps/fg/cli.cpp
+- [[cli.h]] - code - apps/fg/cli.h
+- [[cli_test.cpp]] - code - tests/cli_test.cpp
+- [[cstring]] - concept
+- [[determinism_test.cpp]] - code - tests/determinism_test.cpp
+- [[engine.h]] - code - include/fieldgeom/api/engine.h
+- [[fcntl]] - concept
+- [[feature_test.cpp]] - code - tests/feature_test.cpp
+- [[features.h]] - code - apps/fg/features.h
+- [[fgmain.cpp]] - code - apps/fg/main.cpp
+- [[fgmodel.cpp]] - code - apps/fg/model.cpp
+- [[fgmodel.h]] - code - apps/fg/model.h
+- [[filesystem]] - concept
+- [[fstream]] - concept
+- [[io]] - concept
+- [[json.h]] - code - include/fieldgeom/core/json.h
+- [[main()_1]] - code - apps/fg/main.cpp
+- [[oracle_test.cpp]] - code - tests/oracle_test.cpp
+- [[probe.cpp]] - code - apps/fg/probe.cpp
+- [[probe.h]] - code - apps/fg/probe.h
+- [[query.h]] - code - include/fieldgeom/query/query.h
+- [[report.h]] - code - include/fieldgeom/io/report.h
+- [[set_4]] - concept
+- [[sstream]] - concept
+- [[update_wanted()]] - code - tests/determinism_test.cpp
+- [[vector_66]] - concept
+- [[view.cpp]] - code - apps/fg/view.cpp
+- [[view.h]] - code - apps/fg/view.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,31 +59,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Web Stack Licences]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_B-spline Forms]]
-- 4 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Expected Edge Data]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 56 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 51 edges to [[_COMMUNITY_Community 55]]
+- 25 edges to [[_COMMUNITY_Community 72]]
+- 24 edges to [[_COMMUNITY_Community 43]]
+- 10 edges to [[_COMMUNITY_Community 76]]
+- 9 edges to [[_COMMUNITY_Community 114]]
+- 8 edges to [[_COMMUNITY_Community 117]]
+- 7 edges to [[_COMMUNITY_Community 52]]
+- 6 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 136]]
+- 6 edges to [[_COMMUNITY_Expected Face Loops]]
+- 6 edges to [[_COMMUNITY_Expected Edge Data]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 126]]
+- 4 edges to [[_COMMUNITY_Community 167]]
+- 4 edges to [[_COMMUNITY_Community 177]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 172]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_STEP Attribute Names]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 164]]
 - 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Census State]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Expected Part Data]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 192]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 
 ## Top bridge nodes
-- [[SourceRef]] - degree 22, connects to 11 communities
-- [[Edge]] - degree 17, connects to 7 communities
-- [[Curve]] - degree 17, connects to 7 communities
-- [[Surface]] - degree 14, connects to 5 communities
-- [[Found]] - degree 8, connects to 3 communities
+- [[engine.h]] - degree 34, connects to 10 communities
+- [[vector_66]] - degree 57, connects to 9 communities
+- [[feature_test.cpp]] - degree 37, connects to 9 communities
+- [[oracle_test.cpp]] - degree 27, connects to 8 communities
+- [[json.h]] - degree 15, connects to 8 communities

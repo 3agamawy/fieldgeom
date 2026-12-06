@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 76"
-location: "L103"
+community: "Fixture Solid Builders"
+location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Fixture_Solid_Builders
 ---
 
 # name()
@@ -14,40 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:103)
+in [[primitive.cpp]] · [src/prim/primitive.cpp:221](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:221)
 
 ```cpp
-Named name(const api::Scene& scene, const eval::Sample& s) {
-  Named out;
-  out.owner =
-      graph::owner_of(scene.features, scene.graph, {graph::NodeId{s.patch.node}, s.patch.face});
-  out.feature = scene.features.find(out.owner.feature);
-  out.info = api::describe(scene, s.patch);
-  if (!out.info.known) {
-    out.node = scene.graph.find(graph::NodeId{s.patch.node});
-    return out;
+std::string_view name(Shape s) {
+  switch (s) {
+    case Shape::Plane:
+      return "plane";
+    case Shape::Sphere:
+      return "sphere";
+    case Shape::Box:
+      return "box";
+    case Shape::Cylinder:
+      return "cylinder";
+    case Shape::Capsule:
+      return "capsule";
+    case Shape::Cone:
+      return "cone";
+    case Shape::Torus:
+      return "torus";
   }
-  out.part = &scene.import.parts[out.info.part];
-  out.occurrence = api::path_text(scene, out.info);
-  if (out.info.has_face) {
-    out.face = &out.part->model.faces[out.info.face];
-    if (out.face->surface < out.part->model.surfaces.size()) {
-      out.surface = brep::to_string(out.part->model.surfaces[out.face->surface].kind);
-    }
-  }
-  return out;
+  return "?";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Features]] - `references` [INFERRED]
-- [[Graph]] - `references` [INFERRED]
-- [[Named]] - `references` [EXTRACTED]
-- [[Sample_10]] - `references` [EXTRACTED]
-- [[Scene_13]] - `references` [EXTRACTED]
-- [[probe.cpp]] - `contains` [EXTRACTED]
-- [[write_json()_1]] - `calls` [EXTRACTED]
-- [[write_text()_1]] - `calls` [EXTRACTED]
+- [[Shape_9]] - `references` [EXTRACTED]
+- [[primitive.cpp]] - `contains` [EXTRACTED]
+- [[string_view_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

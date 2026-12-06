@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Expected Geometry Data"
+community: "Community 10"
 location: "L670"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_10
 ---
 
 # .f64()
@@ -34,4 +34,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:670](vscode://file/C:/
 - [[Dump]] - `method` [EXTRACTED]
 - [[FaceSetbuild()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_10

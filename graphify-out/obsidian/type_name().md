@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "View Page Builder"
+community: "Community 0"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_0
 ---
 
 # type_name()
@@ -43,4 +43,4 @@ const char* type_name(Type t) {
 - [[Type]] - `references` [EXTRACTED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_0

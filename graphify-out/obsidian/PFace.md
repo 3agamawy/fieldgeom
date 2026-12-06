@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 24"
+community: "Community 26"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_26
 ---
 
 # PFace
@@ -48,13 +48,13 @@ struct PFace {
 - [[boxed]] - `defines` [EXTRACTED]
 - [[exact_4]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[g_2]] - `defines` [EXTRACTED]
+- [[g_1]] - `defines` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `references` [EXTRACTED]
 - [[in_torus()]] - `references` [EXTRACTED]
 - [[in_trim()]] - `references` [EXTRACTED]
-- [[known_2]] - `defines` [EXTRACTED]
+- [[known_1]] - `defines` [EXTRACTED]
 - [[model_face]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
@@ -62,7 +62,7 @@ struct PFace {
 - [[sense]] - `defines` [EXTRACTED]
 - [[trim]] - `defines` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_26

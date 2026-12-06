@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 79"
+community: "Community 77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_77
 ---
 
 # vector
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Diagnosticsby_code()]] - `references` [EXTRACTED]
+- [[Engineevaluate()]] - `references` [EXTRACTED]
+- [[EvalJobImpl]] - `references` [EXTRACTED]
+- [[ImporterRegistrylist()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_77

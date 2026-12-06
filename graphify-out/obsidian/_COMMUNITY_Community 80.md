@@ -14,28 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-finish()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-update()]] - code - include/fieldgeom/core/sha256.h
-- [[Digest]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256block()]] - code - src/core/sha256.cpp
-- [[Sha256finish()]] - code - src/core/sha256.cpp
-- [[Sha256update()]] - code - src/core/sha256.cpp
-- [[array_3]] - code
-- [[buffer_]] - code - include/fieldgeom/core/sha256.h
-- [[bytes_]] - code - include/fieldgeom/core/sha256.h
-- [[filled_]] - code - include/fieldgeom/core/sha256.h
-- [[sha256()]] - code - src/core/sha256.cpp
-- [[size_t_13]] - code
-- [[span_11]] - code
-- [[state_]] - code - include/fieldgeom/core/sha256.h
-- [[string_52]] - code
-- [[to_hex()]] - code - src/core/sha256.cpp
-- [[uint32_t_34]] - code
-- [[uint64_t_29]] - code
-- [[uint8_t_3]] - code
-- [[uint8_t_4]] - code
+- [[Instr]] - code - include/fieldgeom/compile/program.h
+- [[Leaf_3]] - code - include/fieldgeom/compile/program.h
+- [[LeafSample]] - code - include/fieldgeom/compile/program.h
+- [[Max_2]] - code - include/fieldgeom/compile/program.h
+- [[MaxRange]] - code - include/fieldgeom/compile/program.h
+- [[Min_2]] - code - include/fieldgeom/compile/program.h
+- [[MinRange]] - code - include/fieldgeom/compile/program.h
+- [[Neg]] - code - include/fieldgeom/compile/program.h
+- [[Offset]] - code - include/fieldgeom/compile/program.h
+- [[Op]] - code - include/fieldgeom/compile/program.h
+- [[a_4]] - code - include/fieldgeom/compile/program.h
+- [[b_3]] - code - include/fieldgeom/compile/program.h
+- [[c_2]] - code - include/fieldgeom/compile/program.h
+- [[closest_4]] - code - include/fieldgeom/compile/program.h
+- [[face_13]] - code - include/fieldgeom/compile/program.h
+- [[gradient_4]] - code - include/fieldgeom/compile/program.h
+- [[has_closest_2]] - code - include/fieldgeom/compile/program.h
+- [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
+- [[op_1]] - code - include/fieldgeom/compile/program.h
+- [[uint32_t_35]] - code
+- [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
+- [[value_9]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,18 +45,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 160]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 196]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
 
 ## Top bridge nodes
-- [[Sha256]] - degree 21, connects to 4 communities
-- [[Digest]] - degree 6, connects to 3 communities
-- [[to_hex()]] - degree 4, connects to 2 communities
-- [[Sha256update()]] - degree 5, connects to 1 community
-- [[sha256()]] - degree 5, connects to 1 community
+- [[LeafSample]] - degree 14, connects to 6 communities
+- [[Op]] - degree 11, connects to 3 communities
+- [[Instr]] - degree 9, connects to 3 communities
+- [[uint32_t_35]] - degree 3, connects to 1 community

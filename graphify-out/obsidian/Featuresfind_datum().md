@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 40"
+community: "Web Stack Licences"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Web_Stack_Licences
 ---
 
 # Features::find_datum()
@@ -31,4 +31,4 @@ const Datum* Features::find_datum(DatumId id) const {
 - [[Features]] - `method` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 43"
+community: "Community 52"
 location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_43
+  - community/Community_52
 ---
 
 # .params()
@@ -27,8 +27,8 @@ tags:
 - [[Param]] - `references` [EXTRACTED]
 - [[edited()]] - `calls` [INFERRED]
 - [[span_12]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `calls` [INFERRED]
-- [[write_json()]] - `calls` [INFERRED]
-- [[write_text()]] - `calls` [INFERRED]
+- [[to_json()]] - `calls` [INFERRED]
+- [[write_json()_1]] - `calls` [INFERRED]
+- [[write_text()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_43
+#graphify/code #graphify/INFERRED #community/Community_52

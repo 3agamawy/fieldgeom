@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 23
 ---
 
 # File Header
 
-**Members:** 22 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -29,28 +29,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Instr]] - code - include/fieldgeom/compile/program.h
-- [[Leaf_3]] - code - include/fieldgeom/compile/program.h
-- [[LeafSample]] - code - include/fieldgeom/compile/program.h
-- [[Max_2]] - code - include/fieldgeom/compile/program.h
-- [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_2]] - code - include/fieldgeom/compile/program.h
-- [[MinRange]] - code - include/fieldgeom/compile/program.h
-- [[Neg]] - code - include/fieldgeom/compile/program.h
-- [[Offset]] - code - include/fieldgeom/compile/program.h
-- [[Op]] - code - include/fieldgeom/compile/program.h
-- [[a_4]] - code - include/fieldgeom/compile/program.h
-- [[b_3]] - code - include/fieldgeom/compile/program.h
-- [[c_2]] - code - include/fieldgeom/compile/program.h
-- [[closest_4]] - code - include/fieldgeom/compile/program.h
-- [[face_13]] - code - include/fieldgeom/compile/program.h
-- [[gradient_4]] - code - include/fieldgeom/compile/program.h
-- [[has_closest_2]] - code - include/fieldgeom/compile/program.h
-- [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[op_1]] - code - include/fieldgeom/compile/program.h
-- [[uint32_t_33]] - code
-- [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[value_10]] - code - include/fieldgeom/compile/program.h
+- [[dot-add_once()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-by_code()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-count()]] - code - include/fieldgeom/core/diagnostic.h
+- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
+- [[CodeCount]] - code - include/fieldgeom/core/diagnostic.h
+- [[Counts]] - code - include/fieldgeom/core/diagnostic.h
+- [[Diagnostics]] - code - include/fieldgeom/core/diagnostic.h
+- [[Diagnosticsby_code()]] - code - src/core/diagnostic.cpp
+- [[all_messages()]] - code - tests/part21_test.cpp
+- [[code_5]] - code - include/fieldgeom/core/diagnostic.h
+- [[kept]] - code - include/fieldgeom/core/diagnostic.h
+- [[kept_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[less]] - code
+- [[map_3]] - code
+- [[max_per_code_]] - code - include/fieldgeom/core/diagnostic.h
+- [[size_t_13]] - code
+- [[string_52]] - code
+- [[total_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[total_2]] - code - include/fieldgeom/core/diagnostic.h
+- [[totals_]] - code - include/fieldgeom/core/diagnostic.h
+- [[uint64_t_31]] - code
+- [[vector_57]] - code
+- [[vector_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,17 +61,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Real Files Tests]]
+- 4 edges to [[_COMMUNITY_Community 155]]
+- 3 edges to [[_COMMUNITY_STEP Attribute Names]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 168]]
+- 3 edges to [[_COMMUNITY_Community 127]]
+- 3 edges to [[_COMMUNITY_Exchange-File Records]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[LeafSample]] - degree 14, connects to 6 communities
-- [[Op]] - degree 11, connects to 3 communities
-- [[Instr]] - degree 9, connects to 3 communities
-- [[uint32_t_33]] - degree 3, connects to 1 community
+- [[Diagnostics]] - degree 56, connects to 24 communities
+- [[dot-items()]] - degree 18, connects to 13 communities
+- [[uint64_t_31]] - degree 6, connects to 3 communities
+- [[all_messages()]] - degree 5, connects to 3 communities
+- [[Diagnosticsby_code()]] - degree 4, connects to 1 community

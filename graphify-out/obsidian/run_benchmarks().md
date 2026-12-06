@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 139"
+community: "Community 130"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_130
 ---
 
 # run_benchmarks()
@@ -67,7 +67,7 @@ std::vector<Result> run_benchmarks(const Registry& registry, const Options& opti
 - [[T5 benchmarks use an in-house harness with JSON output]] - `rationale_for` [INFERRED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[is_selected()]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_130

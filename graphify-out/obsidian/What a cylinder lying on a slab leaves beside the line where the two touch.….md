@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Assembly Reader"
+community: "Community 32"
 location: "L645"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_32
 ---
 
 # What a cylinder lying on a slab leaves beside the line where the two touch.…
@@ -46,4 +46,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[wedge_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/rationale #graphify/EXTRACTED #community/Community_32

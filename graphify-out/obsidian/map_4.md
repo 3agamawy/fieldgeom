@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 41"
+community: "Fixture Part Writers"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Fixture_Part_Writers
 ---
 
 # map
@@ -25,4 +25,4 @@ in [[reader_impl.h]] · [src/step/reader_impl.h:96](vscode://file/C:/Users/3agam
 ## Connections
 - [[Mapped]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

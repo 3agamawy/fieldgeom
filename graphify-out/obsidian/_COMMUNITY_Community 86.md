@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 86
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-fail()]] - code - src/step/part21.cpp
-- [[dot-intern()]] - code - src/step/part21.cpp
-- [[dot-lenient()]] - code - src/step/part21.cpp
-- [[dot-parse_binary()]] - code - src/step/part21.cpp
-- [[dot-parse_enum()]] - code - src/step/part21.cpp
-- [[dot-parse_number()]] - code - src/step/part21.cpp
-- [[dot-parse_param()]] - code - src/step/part21.cpp
-- [[dot-parse_string()]] - code - src/step/part21.cpp
-- [[dot-push()]] - code - src/step/part21.cpp
-- [[dot-read_keyword()]] - code - src/step/part21.cpp
-- [[dot-read_uint()]] - code - src/step/part21.cpp
-- [[ExchangeFilefind()]] - code - src/step/part21.cpp
-- [[hex_value()]] - code - src/step/part21.cpp
-- [[int64_t_2]] - code
-- [[is_digit()]] - code - src/step/part21.cpp
-- [[is_letter()]] - code - src/step/part21.cpp
-- [[is_lower()]] - code - src/step/part21.cpp
-- [[is_upper()]] - code - src/step/part21.cpp
-- [[part21.cpp]] - code - src/step/part21.cpp
-- [[to_upper()]] - code - src/step/part21.cpp
-- [[uint64_t_30]] - code
+- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
+- [[ACreaseIsNotClaimedExact]] - code
+- [[Block]] - code - tests/eval_test.cpp
+- [[DeclaredClassesAreTrue]] - code
+- [[Eval]] - code
+- [[OffsetsScaleAndComplement]] - code
+- [[RangesContainTheFieldOverABox]] - code
+- [[TEST()_22]] - code - tests/eval_test.cpp
+- [[TheBlockWithAHole]] - code
+- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
+- [[TouchingPartsReportABoundOnly]] - code
+- [[UnionOfTwoSpheres]] - code
+- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
+- [[block_1]] - code - tests/eval_test.cpp
+- [[block_with_hole()_2]] - code - tests/eval_test.cpp
+- [[build()]] - code - tests/eval_test.cpp
+- [[g_3]] - code - tests/eval_test.cpp
+- [[hole]] - code - tests/eval_test.cpp
+- [[part_8]] - code - tests/eval_test.cpp
+- [[shared_ptr_14]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,18 +43,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 61 edges to [[_COMMUNITY_Community 87]]
-- 24 edges to [[_COMMUNITY_Community 26]]
-- 9 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 178]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 8 communities
-- [[dot-lenient()]] - degree 8, connects to 4 communities
-- [[dot-parse_string()]] - degree 12, connects to 3 communities
-- [[dot-fail()]] - degree 12, connects to 3 communities
-- [[dot-intern()]] - degree 6, connects to 3 communities
+- [[TEST()_22]] - degree 21, connects to 5 communities
+- [[build()]] - degree 7, connects to 4 communities
+- [[Block]] - degree 8, connects to 2 communities
+- [[block_with_hole()_2]] - degree 3, connects to 1 community

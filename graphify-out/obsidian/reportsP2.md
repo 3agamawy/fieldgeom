@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 106"
+community: "Community 101"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_101
 ---
 
 # reports/P2.md
@@ -349,4 +349,4 @@ plus the number of the part in the list.
 - [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - `references` [EXTRACTED]
 - [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_106
+#graphify/document #graphify/EXTRACTED #community/Community_101

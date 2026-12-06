@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Assembly Reader"
+community: "Community 32"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_32
 ---
 
 # neg()
@@ -38,4 +38,4 @@ def neg(a):
 - [[wedge_solid()]] - `calls` [EXTRACTED]
 - [[write_assembly()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_32

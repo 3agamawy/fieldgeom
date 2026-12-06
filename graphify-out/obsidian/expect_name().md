@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 52"
+community: "Community 68"
 location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_68
 ---
 
 # expect_name()
@@ -34,6 +34,6 @@ std::string_view expect_name(Expect e) {
 ## Connections
 - [[Expect]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_view_26]] - `references` [EXTRACTED]
+- [[string_view_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_68

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/img/face-set.png"
 type: "image"
-community: "Community 8"
+community: "Community 7"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_7
 ---
 
 # img/face-set.png
@@ -26,4 +26,4 @@ Shown in: [[README|README.md]]
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - `references` [EXTRACTED]
 - [[interactivesw03-face-set.html]] - `references` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_8
+#graphify/image #graphify/EXTRACTED #community/Community_7

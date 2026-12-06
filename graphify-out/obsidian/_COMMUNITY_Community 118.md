@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 118
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_1]] - code - tools/express_attrs.py
-- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
-- [[Entity]] - code - tools/express_attrs.py
-- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
-- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - concept - docs/TASKS.md
-- [[cmd_check()]] - code - tools/express_attrs.py
-- [[cmd_show()]] - code - tools/express_attrs.py
-- [[describe()_1]] - code - tools/express_attrs.py
-- [[express_attrs.py]] - code - tools/express_attrs.py
-- [[full_order()]] - code - tools/express_attrs.py
-- [[main()]] - code - tools/express_attrs.py
-- [[parse_schema()]] - code - tools/express_attrs.py
-- [[re]] - concept
-- [[strip_comments()]] - code - tools/express_attrs.py
-- [[table_full()]] - code - tools/express_attrs.py
+- [[FaceSetData]] - code - src/brep/face_set_data.h
+- [[boxes]] - code - src/brep/face_set_data.h
+- [[edges_3]] - code - src/brep/face_set_data.h
+- [[exact_1]] - code - src/brep/face_set_data.h
+- [[faces_3]] - code - src/brep/face_set_data.h
+- [[flip]] - code - src/brep/face_set_data.h
+- [[info_1]] - code - src/brep/face_set_data.h
+- [[nodes]] - code - src/brep/face_set_data.h
+- [[of_model]] - code - src/brep/face_set_data.h
+- [[order]] - code - src/brep/face_set_data.h
+- [[reach_1]] - code - src/brep/face_set_data.h
+- [[slack]] - code - src/brep/face_set_data.h
+- [[vector_12]] - code
+- [[vertices_2]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,10 +37,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 191]]
+- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[express_attrs.py]] - degree 14, connects to 2 communities
-- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - degree 2, connects to 1 community
+- [[FaceSetData]] - degree 20, connects to 6 communities
+- [[vector_12]] - degree 2, connects to 1 community

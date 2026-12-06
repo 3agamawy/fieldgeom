@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 16"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_16
 ---
 
 # out_
@@ -24,4 +24,4 @@ in [[json.h]] · [include/fieldgeom/core/json.h:49](vscode://file/C:/Users/3agam
 ## Connections
 - [[JsonWriter]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_16

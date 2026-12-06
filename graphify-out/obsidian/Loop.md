@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-spline Forms"
+community: "Community 30"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_30
 ---
 
 # Loop
@@ -33,8 +33,8 @@ struct Loop {
 - [[coedges_1]] - `defines` [EXTRACTED]
 - [[loop_points()]] - `references` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 - [[vertex_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_30

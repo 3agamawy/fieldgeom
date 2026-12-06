@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 46"
+community: "Community 21"
 location: "L816"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_21
 ---
 
 # emit_solid()
@@ -113,7 +113,7 @@ def emit_solid(w, s, u):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[grow()]] - `contains` [EXTRACTED]
 - [[lengths()]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [EXTRACTED]
 - [[open_shell()]] - `calls` [EXTRACTED]
 - [[pcurve()]] - `contains` [EXTRACTED]
 - [[real()]] - `calls` [EXTRACTED]
@@ -122,4 +122,4 @@ def emit_solid(w, s, u):
 - [[shell_stats()]] - `calls` [EXTRACTED]
 - [[write_parts()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_21

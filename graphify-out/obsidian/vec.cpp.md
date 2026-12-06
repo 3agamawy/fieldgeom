@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 56"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_24
 ---
 
 # vec.cpp
@@ -80,8 +80,8 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any_perpendicular()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[make_frame()]] - `contains` [EXTRACTED]
+- [[make_frame()_1]] - `contains` [EXTRACTED]
 - [[orthonormality_error()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_24

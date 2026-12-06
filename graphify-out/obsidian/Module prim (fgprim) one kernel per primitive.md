@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Exchange-File Records"
+community: "Community 8"
 location: "L89"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_8
 ---
 
 # Module prim (fg::prim): one kernel per primitive
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:89](vscode://file/C:/Users/3agamawy/field
 - [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - `references` [EXTRACTED]
 - [[Module sweep (fgsweep, Phase 2) tool profile, motion, sweep methods]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/concept #graphify/EXTRACTED #community/Community_8

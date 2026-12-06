@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 99"
+community: "Community 97"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_97
 ---
 
 # Capsule
@@ -24,4 +24,4 @@ in [[graph.h]] · [include/fieldgeom/graph/graph.h:69](vscode://file/C:/Users/3a
 ## Connections
 - [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_97

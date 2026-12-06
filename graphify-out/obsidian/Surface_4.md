@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 192"
+community: "Community 183"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_192
+  - community/Community_183
 ---
 
 # Surface
@@ -25,4 +25,4 @@ in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:42](vscode://file/C:/Use
 ## Connections
 - [[SignBy]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_192
+#graphify/code #graphify/EXTRACTED #community/Community_183

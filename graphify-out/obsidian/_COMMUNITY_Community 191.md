@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 191
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Answer]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[Outcome]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[Q Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[Source Nodes]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
-- [[query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c]] - document - graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c.md
+- [[PVertex]] - code - src/brep/face_set_data.h
+- [[decided]] - code - src/brep/face_set_data.h
+- [[normal_1]] - code - src/brep/face_set_data.h
+- [[point_3]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +25,12 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_191
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+
+## Top bridge nodes
+- [[PVertex]] - degree 7, connects to 4 communities

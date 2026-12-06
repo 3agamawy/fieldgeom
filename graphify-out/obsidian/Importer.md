@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 170"
+community: "Community 160"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_160
 ---
 
 # Importer
@@ -42,4 +42,4 @@ class Importer {
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[make_importer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_160

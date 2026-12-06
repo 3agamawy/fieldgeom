@@ -1,29 +1,27 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 195"
-location: "L162"
+community: "Community 166"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_166
 ---
 
-# Missing
+# missing
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:162](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:162)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:176](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:176)
 
 ```cpp
-  ByName,    // the feature has the face, and its node is in the graph
-  Waiting,   // found, but the feature or the face's node is suppressed
-  Missing,   // the feature names the face, and its node was deleted
+  std::uint64_t missing = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found_1]] - `case_of` [EXTRACTED]
+- [[ReferenceCount]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_166

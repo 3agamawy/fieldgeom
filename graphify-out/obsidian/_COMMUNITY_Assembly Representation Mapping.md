@@ -1,11 +1,11 @@
 ---
 type: community
-members: 43
+members: 44
 ---
 
 # Assembly Representation Mapping
 
-**Members:** 43 nodes
+**Members:** 44 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,49 +18,50 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Assemblies a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only]] - concept - docs/ARCHITECTURE.md
-- [[B4 pass criteria for P3 to P6 go on without waiting while they stay within the test plan]] - concept - docs/OPEN_QUESTIONS.md
-- [[C1 where does the GPU run for customers Four options workstation, hosted, on-site server, WebGPU]] - concept - docs/OPEN_QUESTIONS.md
+- [[A defect traces straight to the design face, its STEP entity and instance, with its own error bound]] - rationale - docs/interactives/w11-whole-stack.html
+- [[A4 what the user's approved covers]] - concept - docs/OPEN_QUESTIONS.md
 - [[CertifyExact a failed check escalates to a branch-and-bound closest-point search]] - concept - docs/ARCHITECTURE.md
-- [[Compute backends (section 11) the CPU reference is the definition of correct; CUDA must match it within the bound]] - rationale - docs/ARCHITECTURE.md
-- [[Consumer cards run float64 at 132 to 164 speed; the H200 runs it at half speed and could run the float64 reference directly]] - rationale - docs/interactives/w09-gpu-generations.html
-- [[Decisions inside the P2 spec that the user may change sign method, B-spline edge curves, inside-out shells, contacts]] - concept - docs/specs/P2.md
-- [[Deterministic, seeded, no hidden global state]] - rationale - docs/PROJECT_BRIEF.md
+- [[Click an edge the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part]] - concept - apps/fg/view_page.html
 - [[Drawing generation views from patch-id changes, sections as 2D fields, dimensions attached by PatchId]] - concept - docs/ARCHITECTURE.md
 - [[Evaluation API (section 6) Sample with value, error_bound, gradient, PatchId and Status]] - concept - docs/ARCHITECTURE.md
-- [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - concept - docs/ARCHITECTURE.md
-- [[GATE 1 stop after P6 for the review of Phase 1]] - concept - docs/PROJECT_BRIEF.md
-- [[Hook P3 nothing above the backend interface knows the GPU technology; cache builds are cancellable jobs]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook P6 the census of real files and the data to match faces between two exports]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Every answer names the STEP face that produced it]] - concept - docs/interactives/w03-face-set.html
+- [[Every item keeps the id and type of its STEP entity (SourceRef)]] - rationale - docs/ARCHITECTURE.md
+- [[Face table of an imported solid STEP entity id, name, surface kind and geometric signature]] - concept - docs/ARCHITECTURE.md
+- [[GATE 0 stop after the section 9 documents; ARCHITECTURE is not approved until the user says so]] - concept - docs/PROJECT_BRIEF.md
+- [[Hook P2 every result carries a PatchId; a face table with a geometric signature; a canonical text form of the graph]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Identity and provenance (section 9) PatchId is (node, face, instance), from ids that are never reused]] - rationale - docs/ARCHITECTURE.md
-- [[Koch et al. 2019 ABC, a big CAD model dataset]] - paper - docs/refs/READING_LIST.md
-- [[Large models one mesh per part, coarse first and refined as jobs, binary transfer by content hash]] - concept - docs/ARCHITECTURE.md
-- [[Leaf-level instructions the tape is made of whole leaves, not arithmetic]] - rationale - docs/ARCHITECTURE.md
-- [[Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Inspection (CMM) probe contact is a sphere cast followed by the certified distance at the contact]] - concept - docs/ARCHITECTURE.md
+- [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - concept - docs/specs/P1.md
+- [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - concept - docs/specs/P1.md
+- [[Machine models a chain of axes with solids that are fields; collision is queryclearance]] - concept - docs/ARCHITECTURE.md
 - [[Mesh extraction dual contouring over boundary cells, with a patch id on every triangle]] - concept - docs/ARCHITECTURE.md
-- [[MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves)]] - concept - docs/ARCHITECTURE.md
-- [[N2 tape instructions are whole primitives, not arithmetic operations]] - rationale - docs/DECISIONS.md
-- [[One interface for every leaf leaf_eval and leaf_range]] - rationale - docs/ARCHITECTURE.md
-- [[Outline of the checks for P3 to P6 (not criteria yet)]] - concept - docs/specs/TEST_PLAN.md
-- [[P2 criteria 1 to 6 (foundation) intervals enclose, kernels, lower bound, declared classes, Booleans and offsets, witness check]] - concept - docs/specs/P2.md
-- [[P2 criterion 18 assemblies, with contacts reported as bound-only]] - concept - docs/specs/P2.md
-- [[P6 hardening on real files]] - concept - docs/PROJECT_BRIEF.md
-- [[Pipeline importers, project, graph, compile to a program (flat tape), evaluator, spatial cache, queries]] - concept - docs/ARCHITECTURE.md
-- [[Platform a web application; the service runs locally in Phase 1]] - rationale - docs/PROJECT_BRIEF.md
+- [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - concept - docs/ARCHITECTURE.md
+- [[Not in P1 distance, sign, B-spline evaluation, display, face matching, writing STEP]] - concept - docs/specs/P1.md
+- [[P1 goal read a STEP file into neutral B-rep data, check it, and say exactly what is in it]] - concept - docs/specs/P1.md
+- [[P2 criterion 12 face and instance identity equals the brute-force nearest face]] - concept - docs/specs/P2.md
+- [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - rationale - docs/PROJECT_BRIEF.md
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - concept - docs/ARCHITECTURE.md
-- [[The design in one page every solid is a field, and the graph of fields is the model]] - rationale - docs/ARCHITECTURE.md
-- [[The fourteen positions that needed approval]] - concept - docs/ARCHITECTURE.md
-- [[The web application (section 13)]] - concept - docs/ARCHITECTURE.md
+- [[Q2.5 Machine models kinematics, travel limits, collision]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q4.1 Views and sections]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q4.2 Dimensions and annotations]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q4.3 Drawing output (DXF and PDF)]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q4 drawings and 2D import]] - concept - docs/PROJECT_BRIEF.md
+- [[Q5.1 Inspection plan]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q5.2 Probe paths]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q5.3 Deviation reports]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q5.4 Output for measuring machines]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q5 CMM inspection]] - concept - docs/PROJECT_BRIEF.md
+- [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - concept - docs/ARCHITECTURE.md
+- [[Queries closest point, ray and sphere cast, engagement volume, collision, clearance]] - concept - docs/PROJECT_BRIEF.md
+- [[R9 the reader stops after a fixed amount of work per file and says so]] - rationale - docs/DECISIONS.md
+- [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - rationale - docs/specs/TEST_PLAN.md
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - rationale - docs/specs/P1.md
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - concept - docs/ARCHITECTURE.md
-- [[Ties are broken by the lower leaf index, and inside a face set by the lower face index]] - rationale - docs/ARCHITECTURE.md
-- [[Transforms are folded into leaves, so evaluation never walks a transform stack]] - concept - docs/ARCHITECTURE.md
-- [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - rationale - docs/DECISIONS.md
-- [[U9 the platform is a web application]] - rationale - docs/DECISIONS.md
+- [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - rationale - docs/DECISIONS.md
 - [[What a result from a face set promises certified, with rounding, in-trim and tolerance terms]] - concept - docs/ARCHITECTURE.md
-- [[Where customer CAD files are stored in Phase 1 nothing leaves the machine; loopback only, with a random token]] - concept - docs/ARCHITECTURE.md
-- [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - concept - docs/ARCHITECTURE.md
-- [[Where the GPU runs for customers is not decided]] - concept - docs/PROJECT_BRIEF.md
+- [[What each status promises certified, bound-only, unknown]] - concept - docs/ARCHITECTURE.md
 - [[docsARCHITECTURE]] - document - docs/ARCHITECTURE.md
+- [[specsP1]] - document - docs/specs/P1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,25 +71,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 8]]
-- 16 edges to [[_COMMUNITY_Exchange-File Records]]
-- 16 edges to [[_COMMUNITY_JSON Writer]]
-- 15 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Explainer Pages]]
-- 6 edges to [[_COMMUNITY_Community 50]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 64]]
+- 18 edges to [[_COMMUNITY_Explainer Pages]]
+- 14 edges to [[_COMMUNITY_Community 8]]
+- 13 edges to [[_COMMUNITY_Community 18]]
+- 13 edges to [[_COMMUNITY_JSON Writer]]
+- 12 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_API Tests]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_STEP Attribute Names]]
 - 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[docsARCHITECTURE]] - degree 20, connects to 6 communities
-- [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - degree 13, connects to 6 communities
-- [[The fourteen positions that needed approval]] - degree 15, connects to 4 communities
-- [[P6 hardening on real files]] - degree 11, connects to 4 communities
-- [[Identity and provenance (section 9) PatchId is (node, face, instance), from ids that are never reused]] - degree 11, connects to 4 communities
+- [[docsARCHITECTURE]] - degree 20, connects to 7 communities
+- [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - degree 19, connects to 7 communities
+- [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - degree 14, connects to 6 communities
+- [[specsP1]] - degree 13, connects to 6 communities
+- [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - degree 13, connects to 5 communities

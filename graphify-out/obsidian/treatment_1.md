@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Diagnostic Severity"
+community: "B-spline Forms"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/B-spline_Forms
 ---
 
 # treatment
@@ -25,4 +25,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:86](vscode://file/C:/Users
 ## Connections
 - [[CensusEntry]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/B-spline_Forms

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 123"
+community: "Expected Edge Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Expected_Edge_Data
 ---
 
 # string
@@ -17,11 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[expect_part()]] - `references` [EXTRACTED]
-- [[expect_vec()]] - `references` [EXTRACTED]
-- [[file_label()]] - `references` [EXTRACTED]
-- [[import()]] - `references` [EXTRACTED]
+- [[corrupt()]] - `references` [EXTRACTED]
 - [[read_file()]] - `references` [EXTRACTED]
-- [[with_spline_surface()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data

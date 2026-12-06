@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Exchange-File Records"
+community: "Community 8"
 location: "L196"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_8
 ---
 
 # L15: a new module, feature (fg::feature), above eval and beside query in the layering
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:196](vscode://file/C:/Users/3agamawy/fieldge
 - [[Module feature (fgfeature, new in step 2c) the state of every feature and the coverage of the surfaces, worked out from the field; the feature records themselves are in graph]] - `references` [EXTRACTED]
 - [[featurecheck.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

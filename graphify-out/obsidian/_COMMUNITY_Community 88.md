@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ACycleIsFoundAndNotFollowedForever]] - code
-- [[ASharedInputIsCheckedOnce]] - code
-- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - code
-- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - code
-- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - code
-- [[ClassesFollowTheTable]] - code
-- [[IdsGoUpAndAreNeverReused]] - code
-- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
-- [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
-- [[TEST()_23]] - code - tests/graph_test.cpp
-- [[ValidateNamesWhatCannotBeBuilt]] - code
-- [[box()_2]] - code - tests/graph_test.cpp
-- [[codes()_1]] - code - tests/graph_test.cpp
-- [[has()]] - code - tests/graph_test.cpp
-- [[kinds()_1]] - code - tests/graph_test.cpp
-- [[pair_3]] - code
-- [[sides()]] - code - tests/graph_test.cpp
-- [[sphere()]] - code - tests/graph_test.cpp
-- [[string_56]] - code
-- [[vector_60]] - code
+- [[Face_1]] - code - include/fieldgeom/feature/check.h
+- [[FaceName]] - code - include/fieldgeom/graph/feature.h
+- [[FaceOrigin]] - code - include/fieldgeom/graph/feature.h
+- [[FaceRef]] - code - include/fieldgeom/graph/feature.h
+- [[Owner]] - code - include/fieldgeom/graph/feature.h
+- [[face_14]] - code - include/fieldgeom/feature/check.h
+- [[face_15]] - code - include/fieldgeom/graph/feature.h
+- [[feature_4]] - code - include/fieldgeom/graph/feature.h
+- [[feature_5]] - code - include/fieldgeom/graph/feature.h
+- [[node_15]] - code - include/fieldgeom/graph/feature.h
+- [[number_2]] - code - include/fieldgeom/graph/feature.h
+- [[number_3]] - code - include/fieldgeom/graph/feature.h
+- [[number_4]] - code - include/fieldgeom/graph/feature.h
+- [[origin_2]] - code - include/fieldgeom/graph/feature.h
+- [[owner_3]] - code - include/fieldgeom/feature/check.h
+- [[role_5]] - code - include/fieldgeom/graph/feature.h
+- [[role_6]] - code - include/fieldgeom/graph/feature.h
+- [[role_7]] - code - include/fieldgeom/graph/feature.h
+- [[string_57]] - code
+- [[uint32_t_37]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +43,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Expected Part Data]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 5 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[TEST()_23]] - degree 19, connects to 3 communities
-- [[sides()]] - degree 6, connects to 3 communities
-- [[codes()_1]] - degree 6, connects to 2 communities
-- [[box()_2]] - degree 4, connects to 2 communities
-- [[kinds()_1]] - degree 4, connects to 2 communities
+- [[FaceOrigin]] - degree 10, connects to 5 communities
+- [[Owner]] - degree 10, connects to 4 communities
+- [[FaceName]] - degree 10, connects to 4 communities
+- [[FaceRef]] - degree 9, connects to 3 communities
+- [[string_57]] - degree 5, connects to 2 communities

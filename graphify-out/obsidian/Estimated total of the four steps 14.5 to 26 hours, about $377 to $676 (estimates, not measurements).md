@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Geometry Reader"
+community: "Community 6"
 location: "L25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_6
 ---
 
 # Estimated total of the four steps: 14.5 to 26 hours, about $377 to $676 (estimates, not measurements)
@@ -23,4 +23,4 @@ Open in VS Code: [docs/COST_PLAN.md:25](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_6

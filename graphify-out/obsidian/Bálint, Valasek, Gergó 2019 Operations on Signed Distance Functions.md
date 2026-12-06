@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 0"
+community: "Community 18"
 location: "L995"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_18
 ---
 
 # Bálint, Valasek, Gergó 2019: Operations on Signed Distance Functions
@@ -43,4 +43,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:995](vscode://file/C:/Users/3agamawy
 - [[Reference documents and reading rules (brief section 11)]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_0
+#graphify/paper #graphify/EXTRACTED #community/Community_18

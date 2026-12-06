@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Expected Geometry Data"
+community: "Community 10"
 location: "L646"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_10
 ---
 
 # Dump
@@ -119,15 +119,15 @@ class Dump {
 - [[dot-vertex()_1]] - `method` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[Sha256]] - `references` [EXTRACTED]
-- [[bytes__1]] - `defines` [EXTRACTED]
+- [[bytes_]] - `defines` [EXTRACTED]
 - [[edge_numbers_]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[hash_]] - `defines` [EXTRACTED]
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
-- [[uint8_t_5]] - `references` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint8_t_1]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_10

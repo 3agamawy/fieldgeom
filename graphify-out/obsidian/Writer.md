@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Census State"
+community: "Community 103"
 location: "L706"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_103
 ---
 
 # Writer
@@ -120,4 +120,4 @@ class Writer:
 - [[single_unbalanced()]] - `calls` [EXTRACTED]
 - [[write_assembly()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_103

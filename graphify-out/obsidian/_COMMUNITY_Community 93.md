@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
-- [[dot-name()_1]] - code - include/fieldgeom/io/source.h
-- [[dot-name()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-ok()]] - code - include/fieldgeom/io/source.h
-- [[dot-operator=()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
-- [[dot-read_at()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_3]] - code - include/fieldgeom/io/source.h
-- [[FileSource]] - code - include/fieldgeom/io/source.h
-- [[FileSourceread_at()]] - code - src/io/source.cpp
-- [[MemorySource]] - code - include/fieldgeom/io/source.h
-- [[MemorySourceread_at()]] - code - src/io/source.cpp
-- [[bytes__2]] - code - include/fieldgeom/io/source.h
-- [[file_]] - code - include/fieldgeom/io/source.h
-- [[size_t_15]] - code
-- [[span_13]] - code
-- [[string_60]] - code
-- [[uint64_t_32]] - code
-- [[uint64_t_33]] - code
+- [[SceneOptions]] - code - tests/scene_support.h
+- [[Surface_9]] - code
+- [[between()]] - code - tests/prim_support.h
+- [[complements]] - code - tests/scene_support.h
+- [[mt19937_64_5]] - code
+- [[mt19937_64_6]] - code
+- [[mt19937_64_7]] - code
+- [[offsets]] - code - tests/scene_support.h
+- [[planes]] - code - tests/scene_support.h
+- [[random_case()]] - code - tests/kernel_test.cpp
+- [[random_direction()]] - code - tests/kernel_test.cpp
+- [[random_frame()]] - code - tests/kernel_test.cpp
+- [[random_frame()_1]] - code - tests/scene_support.h
+- [[random_part()]] - code - tests/scene_support.h
+- [[random_point()]] - code - tests/prim_support.h
+- [[random_scene()]] - code - tests/scene_support.h
+- [[random_surface()]] - code - tests/kernel_test.cpp
+- [[random_tree()]] - code - tests/scene_support.h
+- [[scales]] - code - tests/scene_support.h
+- [[unit()_2]] - code - tests/prim_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,14 +43,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 56]]
+- 12 edges to [[_COMMUNITY_Community 55]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Product Readiness and Identity]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
 
 ## Top bridge nodes
-- [[FileSource]] - degree 13, connects to 3 communities
-- [[MemorySource]] - degree 9, connects to 3 communities
-- [[FileSourceread_at()]] - degree 5, connects to 1 community
-- [[MemorySourceread_at()]] - degree 5, connects to 1 community
-- [[uint64_t_33]] - degree 3, connects to 1 community
+- [[between()]] - degree 20, connects to 10 communities
+- [[random_point()]] - degree 14, connects to 9 communities
+- [[random_case()]] - degree 8, connects to 4 communities
+- [[random_direction()]] - degree 7, connects to 4 communities
+- [[random_part()]] - degree 10, connects to 3 communities

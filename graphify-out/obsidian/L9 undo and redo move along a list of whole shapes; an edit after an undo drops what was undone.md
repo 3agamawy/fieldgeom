@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 7"
+community: "Community 115"
 location: "L190"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_7
+  - community/Community_115
 ---
 
 # L9: undo and redo move along a list of whole shapes; an edit after an undo drops what was undone
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:190](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[history.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_7
+#graphify/rationale #graphify/INFERRED #community/Community_115

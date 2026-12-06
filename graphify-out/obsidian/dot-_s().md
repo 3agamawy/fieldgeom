@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Assembly Reader"
+community: "Community 32"
 location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_32
 ---
 
 # ._s()
@@ -31,4 +31,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:237](vscode://file/C:
 - [[dot-torus()]] - `calls` [EXTRACTED]
 - [[Solid_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_32

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Assembly Reader"
+community: "Community 32"
 location: "L229"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Assembly_Reader
+  - community/Community_32
 ---
 
 # .v()
@@ -38,4 +38,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:229](vscode://file/C:
 - [[torus_solid()]] - `calls` [INFERRED]
 - [[wedge_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Assembly_Reader
+#graphify/code #graphify/INFERRED #community/Community_32

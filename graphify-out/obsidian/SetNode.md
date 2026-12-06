@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 45"
+community: "Community 54"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_54
 ---
 
 # SetNode
@@ -30,4 +30,4 @@ struct SetNode {  // "graph.set_node": replaces the node that has node.id
 - [[history.h]] - `contains` [EXTRACTED]
 - [[node_13]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_54

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "JSON Writer"
+community: "Assembly Reader"
 location: "L13"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Assembly_Reader
 ---
 
 # U2: the names fieldgeom and fg are kept
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:13](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer
+#graphify/rationale #graphify/EXTRACTED #community/Assembly_Reader

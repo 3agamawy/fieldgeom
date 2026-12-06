@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 34
 ---
 
 # Community 36
 
-**Members:** 32 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,38 +14,40 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
-- [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
-- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
-- [[Graphadd()]] - code - src/graph/graph.cpp
-- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
-- [[Graphadd_param()]] - code - src/graph/graph.cpp
-- [[Graphfind()]] - code - src/graph/graph.cpp
-- [[Graphrestore()]] - code - src/graph/graph.cpp
-- [[Graphvalidate()]] - code - src/graph/graph.cpp
-- [[Graphwith_node()]] - code - src/graph/graph.cpp
-- [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
-- [[Kind_13]] - code
-- [[KindInfo]] - code - src/graph/graph.cpp
-- [[Node_8]] - code
-- [[args]] - code - src/graph/graph.cpp
-- [[check_node()]] - code - src/graph/graph.cpp
-- [[describe()_3]] - code - src/graph/graph.cpp
-- [[error()]] - code - src/graph/graph.cpp
-- [[graph.cpp]] - code - src/graph/graph.cpp
-- [[info()]] - code - src/graph/graph.cpp
-- [[initializer_list_1]] - code
-- [[is_boolean()]] - code - src/graph/graph.cpp
-- [[kind_name()]] - code - src/graph/graph.cpp
-- [[max_inputs]] - code - src/graph/graph.cpp
-- [[min_inputs]] - code - src/graph/graph.cpp
-- [[name_18]] - code - src/graph/graph.cpp
-- [[span_6]] - code
+- [[AShearedPlacementIsRefused]] - code
+- [[ASolidThatIsNotExactMustSaySo]] - code
+- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - code
+- [[AloneItAnswersAsItsFaceSet]] - code
+- [[AnOpenOrUnboundedSolidPromisesNothing]] - code
+- [[CompileSaysWhatIsWrongWithAResource]] - code
+- [[FaceSet_5]] - code
+- [[InsideBooleansItBehavesLikeItsTwin]] - code
+- [[Pair]] - code - tests/solid_leaf_test.cpp
+- [[PlacedAndScaledItAnswersLikeItsTwin]] - code
+- [[Solid_1]] - code - tests/solid_leaf_test.cpp
+- [[SolidLeaf]] - code
+- [[TEST()_8]] - code - tests/solid_leaf_test.cpp
+- [[Wrap]] - code - tests/solid_leaf_test.cpp
+- [[both()_1]] - code - tests/solid_leaf_test.cpp
+- [[cloud_2]] - code - tests/solid_leaf_test.cpp
+- [[compare()]] - code - tests/solid_leaf_test.cpp
+- [[diagnostics_4]] - code - tests/solid_leaf_test.cpp
+- [[file_4]] - code - tests/solid_leaf_test.cpp
+- [[leaf_2]] - code - tests/solid_leaf_test.cpp
+- [[load()_1]] - code - tests/solid_leaf_test.cpp
+- [[model_5]] - code - tests/solid_leaf_test.cpp
+- [[only()]] - code - tests/solid_leaf_test.cpp
+- [[place()_1]] - code - tests/solid_leaf_test.cpp
+- [[placed()]] - code - tests/solid_leaf_test.cpp
+- [[result_2]] - code - tests/solid_leaf_test.cpp
+- [[set_3]] - code - tests/solid_leaf_test.cpp
+- [[shared_ptr_9]] - code
+- [[solid_7]] - code - tests/solid_leaf_test.cpp
 - [[string_33]] - code
-- [[string_view_22]] - code
-- [[supported]] - code - src/graph/graph.cpp
-- [[uint64_t_17]] - code
-- [[vector_32]] - code
+- [[to_string()_3]] - code - src/api/engine.cpp
+- [[twin_2]] - code - tests/solid_leaf_test.cpp
+- [[unique_ptr_2]] - code
+- [[vector_35]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,21 +57,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 28]]
-- 8 edges to [[_COMMUNITY_Expected Part Data]]
-- 4 edges to [[_COMMUNITY_Community 162]]
-- 3 edges to [[_COMMUNITY_Community 161]]
-- 3 edges to [[_COMMUNITY_View Page Builder]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 55]]
+- 7 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 180]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[graph.cpp]] - degree 27, connects to 8 communities
-- [[check_node()]] - degree 10, connects to 3 communities
-- [[Graphrestore()]] - degree 8, connects to 3 communities
-- [[Graphvalidate()]] - degree 12, connects to 2 communities
-- [[Graphadd()]] - degree 9, connects to 2 communities
+- [[TEST()_8]] - degree 24, connects to 7 communities
+- [[Solid_1]] - degree 16, connects to 5 communities
+- [[to_string()_3]] - degree 7, connects to 5 communities
+- [[load()_1]] - degree 8, connects to 4 communities
+- [[Pair]] - degree 9, connects to 3 communities

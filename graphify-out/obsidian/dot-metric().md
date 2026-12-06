@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 167"
+community: "Community 109"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_109
 ---
 
 # .metric()
@@ -33,6 +33,6 @@ void Context::metric(std::string_view name, double value, std::string_view unit)
 - [[Context]] - `method` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[probe_model()]] - `calls` [INFERRED]
-- [[string_view_10]] - `references` [EXTRACTED]
+- [[string_view_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/Community_109

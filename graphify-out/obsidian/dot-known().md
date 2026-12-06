@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "View Page Builder"
+community: "Community 0"
 location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_0
 ---
 
 # .known()
@@ -43,8 +43,8 @@ in [[shape.cpp]] · [src/graph/shape.cpp:238](vscode://file/C:/Users/3agamawy/fi
 - [[dot-read()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
-- [[initializer_list_2]] - `references` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[initializer_list]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
+- [[string_view_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_0

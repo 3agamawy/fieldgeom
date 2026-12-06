@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 166"
+community: "Community 159"
 location: "L156"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_166
+  - community/Community_159
 ---
 
 # F13: slices in fg view: 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:156](vscode://file/C:/Users/3agamawy/fieldge
 - [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - `references` [INFERRED]
 - [[plan_slices()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_166
+#graphify/rationale #graphify/INFERRED #community/Community_159

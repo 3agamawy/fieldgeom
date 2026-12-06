@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 117
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - concept - docs/ARCHITECTURE.md
-- [[F10 queries take the compiled program, not a scene object]] - rationale - docs/DECISIONS.md
-- [[Sample_3]] - code
-- [[SliceRequest]] - code - include/fieldgeom/query/query.h
-- [[height]] - code - include/fieldgeom/query/query.h
-- [[nx]] - code - include/fieldgeom/query/query.h
-- [[ny]] - code - include/fieldgeom/query/query.h
-- [[plane_1]] - code - include/fieldgeom/query/query.h
-- [[probe()]] - code - src/query/query.cpp
-- [[slice()]] - code - src/query/query.cpp
-- [[slice_points()]] - code - src/query/query.cpp
-- [[span]] - code
-- [[uint32_t_3]] - code
-- [[vector_7]] - code
-- [[width]] - code - include/fieldgeom/query/query.h
+- [[Loaded_1]] - code - tests/cli_test.cpp
+- [[Scene_3]] - code
+- [[data()]] - code - tests/cli_test.cpp
+- [[engine_1]] - code - tests/cli_test.cpp
+- [[fresh_folder()]] - code - tests/cli_test.cpp
+- [[json_number()]] - code - tests/cli_test.cpp
+- [[load()]] - code - tests/cli_test.cpp
+- [[load_path()]] - code - tests/cli_test.cpp
+- [[path_3]] - code
+- [[read_file()_1]] - code - tests/cli_test.cpp
+- [[scene_4]] - code - tests/cli_test.cpp
+- [[shape()]] - code - tests/cli_test.cpp
+- [[shared_ptr_2]] - code
+- [[string_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,15 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 8 edges to [[_COMMUNITY_Community 33]]
+- 8 edges to [[_COMMUNITY_Expected Part Data]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[probe()]] - degree 8, connects to 4 communities
-- [[SliceRequest]] - degree 11, connects to 3 communities
-- [[slice()]] - degree 7, connects to 2 communities
-- [[slice_points()]] - degree 5, connects to 2 communities
+- [[Loaded_1]] - degree 9, connects to 3 communities
+- [[json_number()]] - degree 4, connects to 3 communities
+- [[load()]] - degree 6, connects to 2 communities
+- [[load_path()]] - degree 6, connects to 2 communities
+- [[data()]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 71"
+community: "Fixture Shell Emission"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Fixture_Shell_Emission
 ---
 
 # lower_ok
@@ -24,4 +24,4 @@ in [[reference.cpp]] · [src/eval/reference.cpp:39](vscode://file/C:/Users/3agam
 ## Connections
 - [[Slot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

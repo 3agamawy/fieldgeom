@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Exchange-File Records"
+community: "Community 8"
 location: "L149"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_8
 ---
 
 # The Graph is a value: an edit returns a new version and old versions stay valid
@@ -69,4 +69,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:149](vscode://file/C:/Users/3agamawy/fiel
 - [[Field graph (section 3) nodes, parameters and ids]] - `references` [EXTRACTED]
 - [[S3 the graph is an immutable value; an edit returns a new version]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

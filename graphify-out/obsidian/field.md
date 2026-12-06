@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 107"
+community: "Fixture Shell Emission"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Fixture_Shell_Emission
 ---
 
 # field
@@ -24,4 +24,4 @@ in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:84](vscode://file/C:/U
 ## Connections
 - [[Detail]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

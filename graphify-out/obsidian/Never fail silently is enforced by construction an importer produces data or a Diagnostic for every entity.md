@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Diagnostic Severity"
+community: "B-spline Forms"
 location: "L1140"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Diagnostic_Severity
+  - community/B-spline_Forms
 ---
 
 # Never fail silently is enforced by construction: an importer produces data or a Diagnostic for every entity
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1210](vscode://file/C:/Users/3agamawy/fie
 - [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - `references` [INFERRED]
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Diagnostic_Severity
+#graphify/rationale #graphify/INFERRED #community/B-spline_Forms

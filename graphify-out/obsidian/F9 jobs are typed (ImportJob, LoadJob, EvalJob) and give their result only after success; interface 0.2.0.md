@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 77"
+community: "Community 83"
 location: "L152"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_77
+  - community/Community_83
 ---
 
 # F9: jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:152](vscode://file/C:/Users/3agamawy/fieldge
 - [[EvalJob]] - `rationale_for` [INFERRED]
 - [[LoadJob]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_77
+#graphify/rationale #graphify/INFERRED #community/Community_83

@@ -1,27 +1,25 @@
 ---
-source_file: "tests/prim_test.cpp"
+source_file: ""
 type: "code"
-community: "Community 187"
-location: "L32"
+community: "Community 167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_167
 ---
 
-# shape
+# Shape
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_test.cpp]] · [tests/prim_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:32)
-
-```cpp
-  Shape shape;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Hand]] - `defines` [EXTRACTED]
+- [[block_with_hole()]] - `references` [EXTRACTED]
+- [[compiled()]] - `references` [EXTRACTED]
+- [[must()]] - `references` [EXTRACTED]
+- [[plate_with_two_holes()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_167

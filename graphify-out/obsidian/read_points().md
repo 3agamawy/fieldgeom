@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 76"
+community: "Community 114"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_114
 ---
 
 # read_points()
@@ -60,10 +60,10 @@ bool read_points(const std::string& path, std::vector<Vec3>& out, std::string& w
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[number()]] - `calls` [EXTRACTED]
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_114

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Community 103
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-at()]] - code - src/api/scene.cpp
-- [[dot-component()]] - code - src/api/scene.cpp
-- [[dot-count()_2]] - code - src/api/scene.cpp
-- [[dot-order()]] - code - src/api/scene.cpp
-- [[dot-run()_3]] - code - src/api/scene.cpp
-- [[dot-solids()]] - code - src/api/scene.cpp
-- [[dot-unite()]] - code - src/api/scene.cpp
-- [[dot-usable()]] - code - src/api/scene.cpp
-- [[Builder_1]] - code - src/api/scene.cpp
-- [[F8 what an assembly gets wrong is reported, not dropped in silence]] - rationale - docs/DECISIONS.md
-- [[add_capped()]] - code - src/api/scene.cpp
-- [[part_nodes_]] - code - src/api/scene.cpp
-- [[part_used_]] - code - src/api/scene.cpp
-- [[placed_]] - code - src/api/scene.cpp
-- [[rank_]] - code - src/api/scene.cpp
-- [[uint32_t_1]] - code
-- [[uint64_t]] - code
-- [[vector_1]] - code
+- [[dot-__init__()]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_4]] - code - tools/gen_step_fixtures.py
+- [[dot-context()]] - code - tools/gen_step_fixtures.py
+- [[dot-direction()]] - code - tools/gen_step_fixtures.py
+- [[dot-line_of()]] - code - tools/gen_step_fixtures.py
+- [[dot-placement()]] - code - tools/gen_step_fixtures.py
+- [[dot-point()]] - code - tools/gen_step_fixtures.py
+- [[dot-product()]] - code - tools/gen_step_fixtures.py
+- [[dot-reserve()]] - code - tools/gen_step_fixtures.py
+- [[dot-set()]] - code - tools/gen_step_fixtures.py
+- [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - rationale - tools/gen_step_fixtures.py
+- [[Collects the instances of one file. One instance per line, so lines are known.]] - rationale - tools/gen_step_fixtures.py
+- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - rationale - tools/gen_step_fixtures.py
+- [[Writer]] - code - tools/gen_step_fixtures.py
+- [[extrusion()]] - code - tools/gen_step_fixtures.py
+- [[rational_curve()]] - code - tools/gen_step_fixtures.py
+- [[real()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,17 +40,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Real Files Tests]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 7 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[Builder_1]] - degree 21, connects to 4 communities
-- [[dot-unite()]] - degree 7, connects to 2 communities
-- [[dot-at()]] - degree 6, connects to 2 communities
-- [[dot-run()_3]] - degree 7, connects to 1 community
-- [[dot-usable()]] - degree 5, connects to 1 community
+- [[Writer]] - degree 17, connects to 2 communities
+- [[real()]] - degree 8, connects to 1 community
+- [[extrusion()]] - degree 2, connects to 1 community
+- [[rational_curve()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 35"
+community: "Community 56"
 location: "L122"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_56
 ---
 
 # Reader, report and view decisions as built in P1 (R1 to R9)
@@ -43,4 +43,4 @@ Open in VS Code: [docs/DECISIONS.md:125](vscode://file/C:/Users/3agamawy/fieldge
 - [[R9 the reader stops after a fixed amount of work per file and says so]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_35
+#graphify/concept #graphify/EXTRACTED #community/Community_56

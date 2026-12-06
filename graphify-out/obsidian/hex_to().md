@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "View Page Builder"
+community: "Community 0"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_0
 ---
 
 # hex_to()
@@ -43,6 +43,6 @@ bool hex_to(std::string_view text, ResourceId& id) {
 - [[dot-node()]] - `calls` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[string_view_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_0

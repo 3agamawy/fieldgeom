@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "rationale"
-community: "JSON Writer"
+community: "Assembly Reader"
 location: "L61"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Assembly_Reader
 ---
 
 # CUDA must be a 12.x release: 12.6 Update 1 or 2 fits the installed driver 560.94
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:61](vscode://file/C:/Users/3agamawy/fieldg
 - [[N8 the GPU backend is CUDA 12.x behind the backend interface]] - `references` [INFERRED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/JSON_Writer
+#graphify/rationale #graphify/EXTRACTED #community/Assembly_Reader

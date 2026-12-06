@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "JSON Writer"
+community: "Assembly Reader"
 location: "L74"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Assembly_Reader
 ---
 
 # B1: CUDA Toolkit install, before P3
@@ -19,7 +19,7 @@ tags:
 > **B1. CUDA Toolkit, before P3.** The brief says to ask again when P3 is next. Asking now only so
 > that you can answer early.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:108](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:108)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:129)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:108](vscode://file/C:/Users/3agamawy/fi
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Reader

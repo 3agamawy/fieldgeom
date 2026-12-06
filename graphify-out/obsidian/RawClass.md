@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.cpp"
 type: "code"
-community: "Community 11"
+community: "Community 13"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_13
 ---
 
 # RawClass
@@ -29,8 +29,8 @@ struct RawClass {
 - [[Role]] - `references` [EXTRACTED]
 - [[label_1]] - `defines` [EXTRACTED]
 - [[pattern]] - `defines` [EXTRACTED]
-- [[role_3]] - `defines` [EXTRACTED]
+- [[role_4]] - `defines` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_3]] - `references` [EXTRACTED]
+- [[string_view_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_13

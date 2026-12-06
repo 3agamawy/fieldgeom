@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 131
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-accuracy()]] - code - bench/harness.h
-- [[dot-no_accuracy_reason()]] - code - bench/harness.h
-- [[dot-reported_accuracy()]] - code - bench/harness.h
-- [[Accuracy]] - code - bench/harness.h
-- [[Context]] - code - bench/harness.h
-- [[Metric]] - code - bench/harness.h
-- [[bound_mm]] - code - bench/harness.h
-- [[error_mm]] - code - bench/harness.h
-- [[name_5]] - code - bench/harness.h
-- [[optional]] - code
-- [[string_9]] - code
-- [[unit]] - code - bench/harness.h
-- [[value_2]] - code - bench/harness.h
+- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
+- [[Digest]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256Sha256()]] - code - src/core/sha256.cpp
+- [[Sha256block()]] - code - src/core/sha256.cpp
+- [[Sha256finish()]] - code - src/core/sha256.cpp
+- [[Sha256update()]] - code - src/core/sha256.cpp
+- [[sha256()]] - code - src/core/sha256.cpp
+- [[sha256.cpp]] - code - src/core/sha256.cpp
+- [[span_4]] - code
+- [[string_16]] - code
+- [[to_hex()]] - code - src/core/sha256.cpp
+- [[uint8_t_2]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,19 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 139]]
-- 4 edges to [[_COMMUNITY_Community 168]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 167]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[string_9]] - degree 7, connects to 4 communities
-- [[Context]] - degree 12, connects to 3 communities
-- [[Metric]] - degree 8, connects to 3 communities
-- [[Accuracy]] - degree 7, connects to 3 communities
-- [[optional]] - degree 5, connects to 2 communities
+- [[Digest]] - degree 6, connects to 3 communities
+- [[sha256.cpp]] - degree 9, connects to 2 communities
+- [[Sha256update()]] - degree 5, connects to 1 community
+- [[sha256()]] - degree 5, connects to 1 community
+- [[Sha256finish()]] - degree 4, connects to 1 community

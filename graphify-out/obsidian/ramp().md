@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/shim.js"
 type: "code"
-community: "Community 6"
+community: "Community 7"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # ramp()
@@ -25,4 +25,4 @@ function ramp(p,n,c,dk){var fill=dk?c[5]:c[0],st=dk?c[2]:c[4],th=dk?c[1]:c[5],ts
 ## Connections
 - [[shim.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_7

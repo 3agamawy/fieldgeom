@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "Community 106"
+community: "Community 101"
 location: "L25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_101
 ---
 
 # Part 2a is done: an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed
@@ -27,4 +27,4 @@ Open in VS Code: [docs/TASKS.md:25](vscode://file/C:/Users/3agamawy/fieldgeom/do
 ## Connections
 - [[reportsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_106
+#graphify/concept #graphify/EXTRACTED #community/Community_101

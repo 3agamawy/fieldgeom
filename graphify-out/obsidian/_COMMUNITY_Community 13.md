@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 54
 ---
 
 # Community 13
 
-**Members:** 50 nodes
+**Members:** 54 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,56 +14,60 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - code
-- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - code
-- [[Cli]] - code
-- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - code
-- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - code
-- [[FeaturesSaysWhatAnEditDidToAFeature]] - code
-- [[InspectSaysWhatIsInAFile]] - code
-- [[Loaded_1]] - code - tests/cli_test.cpp
-- [[NamesFromAFileCannotBreakThePage]] - code
-- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - code
-- [[ProbeNamesTheOccurrenceAndWritesJson]] - code
-- [[ProbeReadsManyPointsFromAFile]] - code
-- [[ProbeRefusesWhatItCannotAnswer]] - code
-- [[ProbeSaysWhatTheFieldIsAtAPoint]] - code
-- [[Ran]] - code - tests/cli_test.cpp
-- [[SaysHowItIsUsed]] - code
-- [[Scene_3]] - code
-- [[TEST()_3]] - code - tests/cli_test.cpp
-- [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
-- [[ThePageHoldsTheReportAndTheEdges]] - code
-- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
-- [[View]] - code
-- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
-- [[ViewCutsAShapeFile]] - code
-- [[ViewTakesTheNumberOfSlices]] - code
-- [[ViewWritesOnePagePerModelAndAnIndex]] - code
-- [[WrongUsageIsAnErrorWithAReason]] - code
-- [[code]] - code - tests/cli_test.cpp
-- [[count()]] - code - tests/cli_test.cpp
-- [[data()]] - code - tests/cli_test.cpp
-- [[engine_1]] - code - tests/cli_test.cpp
-- [[err]] - code - tests/cli_test.cpp
-- [[fresh_folder()]] - code - tests/cli_test.cpp
-- [[json_number()]] - code - tests/cli_test.cpp
-- [[load()_1]] - code - tests/cli_test.cpp
-- [[load_path()]] - code - tests/cli_test.cpp
-- [[next_text()]] - code - tests/cli_test.cpp
-- [[number_at()]] - code - tests/cli_test.cpp
-- [[out_1]] - code - tests/cli_test.cpp
-- [[path_3]] - code
-- [[read_file()_1]] - code - tests/cli_test.cpp
-- [[run()_1]] - code - tests/cli_test.cpp
-- [[scene_4]] - code - tests/cli_test.cpp
-- [[shape()]] - code - tests/cli_test.cpp
-- [[shared_ptr_3]] - code
-- [[size_t_1]] - code
-- [[string_8]] - code
-- [[string_view_8]] - code
-- [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_12]] - code
+- [[dot-attr()]] - code - src/step/schema.h
+- [[dot-classify()_1]] - code - src/step/schema.h
+- [[dot-ent()]] - code - src/step/reader_impl.h
+- [[dot-find()_4]] - code - src/step/schema.h
+- [[dot-info()_4]] - code - src/step/schema.h
+- [[dot-is_a()]] - code - src/step/schema.h
+- [[dot-offset()]] - code - src/step/schema.h
+- [[dot-principal()]] - code - src/step/reader_impl.h
+- [[Deferred]] - code - src/step/schema.h
+- [[Ent]] - code - src/step/schema.h
+- [[EntityInfo]] - code - src/step/schema.h
+- [[Ignored]] - code - src/step/schema.h
+- [[Known]] - code - src/step/schema.h
+- [[None_1]] - code - src/step/schema.h
+- [[RawClass]] - code - src/step/schema.cpp
+- [[RawEntity]] - code - src/step/schema.cpp
+- [[Readeris()]] - code - src/step/reader.cpp
+- [[Readeris_view()]] - code - src/step/reader.cpp
+- [[Readerrole()]] - code - src/step/reader.cpp
+- [[Role]] - code - src/step/schema.h
+- [[Schema]] - code - src/step/schema.h
+- [[SchemaSchema()]] - code - src/step/schema.cpp
+- [[Schemaget()]] - code - src/step/schema.cpp
+- [[Unknown]] - code - src/step/schema.h
+- [[Unsupported]] - code - src/step/schema.h
+- [[ancestors]] - code - src/step/schema.h
+- [[array_2]] - code
+- [[attrs_1]] - code - src/step/schema.h
+- [[attrs_2]] - code - src/step/schema.cpp
+- [[by_name_]] - code - src/step/schema.h
+- [[entities_]] - code - src/step/schema.h
+- [[label]] - code - src/step/schema.h
+- [[label_1]] - code - src/step/schema.cpp
+- [[layout]] - code - src/step/schema.h
+- [[matches()]] - code - src/step/schema.cpp
+- [[name_5]] - code - src/step/schema.h
+- [[name_6]] - code - src/step/schema.cpp
+- [[pair_1]] - code
+- [[pattern]] - code - src/step/schema.cpp
+- [[role_2]] - code - src/step/schema.h
+- [[role_3]] - code - src/step/schema.h
+- [[role_4]] - code - src/step/schema.cpp
+- [[schema.cpp]] - code - src/step/schema.cpp
+- [[string_view_12]] - code
+- [[string_view_13]] - code
+- [[supers]] - code - src/step/schema.h
+- [[supers_1]] - code - src/step/schema.cpp
+- [[table_error()]] - code - src/step/schema.cpp
+- [[uint16_t]] - code
+- [[uint64_t_8]] - code
+- [[unordered_map_2]] - code
+- [[vector_16]] - code
+- [[vector_17]] - code
+- [[words()]] - code - src/step/schema.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,16 +77,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 15 edges to [[_COMMUNITY_Exchange-File Records]]
+- 12 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[Loaded_1]] - degree 9, connects to 3 communities
-- [[TEST()_3]] - degree 38, connects to 2 communities
-- [[count()]] - degree 5, connects to 2 communities
-- [[json_number()]] - degree 4, connects to 2 communities
-- [[Ran]] - degree 6, connects to 1 community
+- [[Schema]] - degree 19, connects to 5 communities
+- [[schema.cpp]] - degree 16, connects to 5 communities
+- [[Ent]] - degree 14, connects to 3 communities
+- [[Readerrole()]] - degree 8, connects to 3 communities
+- [[Readeris()]] - degree 7, connects to 3 communities

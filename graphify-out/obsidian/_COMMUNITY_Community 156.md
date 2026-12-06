@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 156
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Case]] - code - tests/prim_support.h
-- [[Sample_6]] - code
-- [[Shape_4]] - code
-- [[at()_2]] - code - tests/prim_support.h
-- [[inside()]] - code - tests/prim_support.h
-- [[k]] - code - tests/prim_support.h
-- [[label()]] - code - tests/prim_support.h
-- [[shape_3]] - code - tests/prim_support.h
-- [[size_1]] - code - tests/prim_support.h
-- [[string_16]] - code
+- [[Node_1]] - code - src/brep/face_set_data.h
+- [[TrimUse]] - code - src/brep/face_set_data.h
+- [[along]] - code - src/brep/face_set_data.h
+- [[box_4]] - code - src/brep/face_set_data.h
+- [[child]] - code - src/brep/face_set_data.h
+- [[count_1]] - code - src/brep/face_set_data.h
+- [[edge_2]] - code - src/brep/face_set_data.h
+- [[first]] - code - src/brep/face_set_data.h
+- [[uint32_t_13]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +32,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 162]]
 
 ## Top bridge nodes
-- [[Case]] - degree 13, connects to 4 communities
-- [[inside()]] - degree 4, connects to 3 communities
-- [[at()_2]] - degree 4, connects to 2 communities
-- [[label()]] - degree 4, connects to 2 communities
+- [[Node_1]] - degree 8, connects to 3 communities
+- [[TrimUse]] - degree 6, connects to 3 communities
+- [[uint32_t_13]] - degree 5, connects to 3 communities

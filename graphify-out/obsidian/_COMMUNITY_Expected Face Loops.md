@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Expected Face Loops
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -33,28 +33,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-append_utf8()]] - code - src/core/json_value.cpp
-- [[dot-array()]] - code - src/core/json_value.cpp
-- [[dot-document()]] - code - src/core/json_value.cpp
-- [[dot-fail()_2]] - code - src/core/json_value.cpp
-- [[dot-hex4()]] - code - src/core/json_value.cpp
-- [[dot-more()]] - code - src/core/json_value.cpp
-- [[dot-number()_2]] - code - src/core/json_value.cpp
-- [[dot-object()]] - code - src/core/json_value.cpp
-- [[dot-peek()_1]] - code - src/core/json_value.cpp
-- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
-- [[dot-string()]] - code - src/core/json_value.cpp
-- [[dot-utf8()]] - code - src/core/json_value.cpp
-- [[dot-value()_1]] - code - src/core/json_value.cpp
-- [[dot-word()]] - code - src/core/json_value.cpp
-- [[Parser]] - code - src/core/json_value.cpp
-- [[at_]] - code - src/core/json_value.cpp
-- [[line__1]] - code - src/core/json_value.cpp
-- [[line_start__1]] - code - src/core/json_value.cpp
-- [[size_t_14]] - code
-- [[string_53]] - code
-- [[text_]] - code - src/core/json_value.cpp
-- [[uint32_t_35]] - code
+- [[AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows]] - code
+- [[AHoleThatBreaksOutOfTheBlockIsNeverCalledOk]] - code
+- [[AReferenceIsFoundByItsNameOrReportedNeverGuessed]] - code
+- [[ARefusedCommandChangesNothingAndSaysWhy]] - code
+- [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - code
+- [[FeatureLayer]] - code
+- [[Features_8]] - code
+- [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - code
+- [[Sample_10]] - code
+- [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
+- [[Status_7]] - code
+- [[TEST()_21]] - code - tests/feature_test.cpp
+- [[TheCatalogueHasEveryStandardKindOnce]] - code
+- [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - code
+- [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - code
+- [[data()_2]] - code - tests/feature_test.cpp
+- [[same_bits()_1]] - code - tests/feature_test.cpp
+- [[status_of()]] - code - tests/feature_test.cpp
+- [[stored()_1]] - code - tests/feature_test.cpp
+- [[string_55]] - code
+- [[text_of()_3]] - code - tests/feature_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,12 +63,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 
 ## Top bridge nodes
-- [[Parser]] - degree 25, connects to 2 communities
-- [[dot-value()_1]] - degree 12, connects to 1 community
-- [[dot-object()]] - degree 9, connects to 1 community
-- [[dot-array()]] - degree 8, connects to 1 community
-- [[dot-document()]] - degree 6, connects to 1 community
+- [[TEST()_21]] - degree 27, connects to 7 communities
+- [[text_of()_3]] - degree 4, connects to 1 community
+- [[data()_2]] - degree 3, connects to 1 community
+- [[same_bits()_1]] - degree 3, connects to 1 community
+- [[status_of()]] - degree 3, connects to 1 community

@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 99"
-location: "L66"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:66)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:39)
 
 ```cpp
   Sphere,
@@ -22,6 +22,6 @@ in [[graph.h]] · [include/fieldgeom/graph/graph.h:66](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[SurfaceKind]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

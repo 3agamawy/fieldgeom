@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "document"
-community: "Community 106"
+community: "Community 101"
 location: "L173"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_101
 ---
 
 # Seeds
@@ -26,4 +26,4 @@ Open in VS Code: [docs/reports/P2.md:173](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Part 2b fields without STEP, the shape file]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_106
+#graphify/document #graphify/EXTRACTED #community/Community_101

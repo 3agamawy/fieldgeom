@@ -14,29 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
-- [[dot-close()_1]] - code - tools/gen_step_fixtures.py
-- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
-- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
-- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
-- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_2]] - code - tools/gen_step_fixtures.py
-- [[Units_1]] - code - tools/gen_step_fixtures.py
-- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
-- [[drop_context()]] - code - tools/gen_step_fixtures.py
-- [[end_patch()]] - code - tools/gen_step_fixtures.py
-- [[no_part()]] - code - tools/gen_step_fixtures.py
-- [[revolution()]] - code - tools/gen_step_fixtures.py
-- [[saved_views()]] - code - tools/gen_step_fixtures.py
-- [[single()]] - code - tools/gen_step_fixtures.py
-- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
-- [[truncate()]] - code - tools/gen_step_fixtures.py
-- [[unbalance()]] - code - tools/gen_step_fixtures.py
-- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
-- [[unknown()]] - code - tools/gen_step_fixtures.py
-- [[write_assembly()_1]] - code - tools/gen_step_fixtures.py
-- [[write_parts()_1]] - code - tools/gen_step_fixtures.py
+- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - code
+- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
+- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
+- [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
+- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - code
+- [[AnOpenShellIsNeverCertified]] - code
+- [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
+- [[DistanceSignAndFaceAgreeWithTheReferences]] - code
+- [[EveryTestModelIsPreparedInFull]] - code
+- [[FaceSet_6]] - code
+- [[InTrimAgreesWithTheSlowTest]] - code
+- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
+- [[SpecialPositionsKeepEveryPromise]] - code
+- [[TEST()_18]] - code - tests/face_set_test.cpp
+- [[TheContentIdNamesTheSolidAndNothingElse]] - code
+- [[TheFoldOfTheWedgeFallsBackToRays]] - code
+- [[TheHierarchyChangesNothing]] - code
+- [[expect_honest()]] - code - tests/face_set_test.cpp
+- [[full_tier()]] - code - tests/brep_support.h
+- [[half_width()]] - code - tests/face_set_test.cpp
+- [[magnitude()]] - code - tests/face_set_test.cpp
+- [[uint64_t_30]] - code
+- [[vector_55]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,15 +46,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Assembly Reader]]
-- 11 edges to [[_COMMUNITY_Community 46]]
-- 11 edges to [[_COMMUNITY_Community 61]]
-- 7 edges to [[_COMMUNITY_Census State]]
-- 2 edges to [[_COMMUNITY_Community 57]]
+- 6 edges to [[_COMMUNITY_Community 79]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[write_parts()_1]] - degree 40, connects to 5 communities
-- [[write_assembly()_1]] - degree 14, connects to 5 communities
-- [[single()]] - degree 9, connects to 3 communities
-- [[Shape_2]] - degree 8, connects to 1 community
-- [[single_unbalanced()]] - degree 8, connects to 1 community
+- [[TEST()_18]] - degree 39, connects to 11 communities
+- [[expect_honest()]] - degree 11, connects to 5 communities
+- [[full_tier()]] - degree 5, connects to 3 communities
+- [[magnitude()]] - degree 4, connects to 2 communities
+- [[half_width()]] - degree 3, connects to 2 communities

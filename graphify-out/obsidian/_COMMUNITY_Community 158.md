@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 158
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XV3]] - code - tests/reader_test.cpp
-- [[expect_geometry()]] - code - tests/reader_test.cpp
-- [[expect_part()]] - code - tests/reader_test.cpp
-- [[expect_vec()]] - code - tests/reader_test.cpp
-- [[is_zero()]] - code - tests/reader_test.cpp
-- [[scale_of()]] - code - tests/reader_test.cpp
-- [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x_2]] - code - tests/reader_test.cpp
-- [[y_1]] - code - tests/reader_test.cpp
-- [[z_1]] - code - tests/reader_test.cpp
+- [[Damage]] - code - tests/part21_test.cpp
+- [[code_2]] - code - tests/part21_test.cpp
+- [[data]] - code - tests/part21_test.cpp
+- [[id_6]] - code - tests/part21_test.cpp
+- [[line_3]] - code - tests/part21_test.cpp
+- [[name_9]] - code - tests/part21_test.cpp
+- [[remain]] - code - tests/part21_test.cpp
+- [[uint32_t_14]] - code
+- [[uint64_t_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,19 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 4 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[expect_part()]] - degree 10, connects to 6 communities
-- [[XV3]] - degree 10, connects to 4 communities
-- [[expect_geometry()]] - degree 8, connects to 3 communities
-- [[expect_vec()]] - degree 8, connects to 3 communities
-- [[within_ulp()]] - degree 4, connects to 1 community
+- [[Damage]] - degree 10, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
-community: "Community 10"
+community: "Brief, Phases and Plan"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Brief_Phases_and_Plan
 ---
 
 # Reader::curve()
@@ -123,6 +123,6 @@ std::uint32_t Reader::curve(Inst edge) {
 - [[Reader]] - `method` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

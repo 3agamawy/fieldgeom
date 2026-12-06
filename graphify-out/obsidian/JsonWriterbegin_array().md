@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 16"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_16
 ---
 
 # JsonWriter::begin_array()
@@ -31,4 +31,4 @@ JsonWriter& JsonWriter::begin_array(bool on_one_line) {
 - [[JsonWriter]] - `method` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_16

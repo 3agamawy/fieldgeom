@@ -14,30 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-entire()]] - code - include/fieldgeom/core/interval.h
-- [[Scratch]] - code - src/eval/reference.cpp
-- [[Slot_1]] - code - src/eval/reference.cpp
-- [[at_point]] - code - src/eval/reference.cpp
-- [[evaluate()]] - code - src/eval/reference.cpp
-- [[evaluate_with()]] - code - src/eval/reference.cpp
-- [[f_1]] - code - src/eval/reference.cpp
-- [[field_range()]] - code - src/eval/reference.cpp
-- [[flipped]] - code - src/eval/reference.cpp
-- [[lower_ok_2]] - code - src/eval/reference.cpp
-- [[max_of()]] - code - src/eval/reference.cpp
-- [[min_of()]] - code - src/eval/reference.cpp
-- [[neg_of()]] - code - src/eval/reference.cpp
-- [[offset_of()]] - code - src/eval/reference.cpp
-- [[over_box]] - code - src/eval/reference.cpp
-- [[reference.cpp]] - code - src/eval/reference.cpp
-- [[run()_3]] - code - src/eval/reference.cpp
-- [[samples_1]] - code - src/eval/reference.cpp
-- [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_31]] - code
-- [[upper_ok_2]] - code - src/eval/reference.cpp
-- [[vector_52]] - code
-- [[winner]] - code - src/eval/reference.cpp
-- [[witness()]] - code - src/eval/reference.cpp
+- [[ModelExtent]] - code - include/fieldgeom/io/report.h
+- [[Placeholders for the title, the report and the model that fg view fills in]] - concept - apps/fg/view_page.html
+- [[ViewStats]] - code - apps/fg/view.h
+- [[chord_tolerance]] - code - apps/fg/view.h
+- [[chord_tolerance_1]] - code - include/fieldgeom/io/report.h
+- [[complete_4]] - code - include/fieldgeom/io/report.h
+- [[edges_6]] - code - apps/fg/view.h
+- [[edges_not_drawn]] - code - apps/fg/view.h
+- [[html_text()_1]] - code - apps/fg/view.cpp
+- [[instances_3]] - code - apps/fg/view.h
+- [[instances_complete]] - code - apps/fg/view.h
+- [[matrix()]] - code - apps/fg/view.cpp
+- [[placed_parts]] - code - include/fieldgeom/io/report.h
+- [[segments]] - code - apps/fg/view.h
+- [[solids_7]] - code - include/fieldgeom/io/report.h
+- [[string_51]] - code
+- [[string_view_31]] - code
+- [[tight]] - code - include/fieldgeom/io/report.h
+- [[total]] - code - include/fieldgeom/io/report.h
+- [[uint64_t_28]] - code
+- [[uint64_t_29]] - code
+- [[vector_53]] - code
+- [[view_model_json()]] - code - apps/fg/view.cpp
+- [[view_page()]] - code - apps/fg/view.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,27 +47,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Product Readiness and Identity]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Expected Shell Data]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
-- [[evaluate_with()]] - degree 14, connects to 7 communities
-- [[reference.cpp]] - degree 19, connects to 6 communities
-- [[evaluate()]] - degree 7, connects to 5 communities
-- [[dot-entire()]] - degree 8, connects to 3 communities
-- [[field_range()]] - degree 7, connects to 3 communities
+- [[view_page()]] - degree 12, connects to 5 communities
+- [[ModelExtent]] - degree 18, connects to 3 communities
+- [[view_model_json()]] - degree 9, connects to 3 communities
+- [[matrix()]] - degree 4, connects to 3 communities
+- [[ViewStats]] - degree 11, connects to 2 communities

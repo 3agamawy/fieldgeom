@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 115"
+community: "Diagnostics Counts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Diagnostics_Counts
 ---
 
 # array
@@ -25,4 +25,4 @@ tags:
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_115
+#graphify/concept #graphify/EXTRACTED #community/Diagnostics_Counts

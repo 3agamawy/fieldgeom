@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w05-plate-3d.html"
 type: "document"
-community: "Community 6"
+community: "Community 7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # interactives/w05-plate-3d.html
@@ -175,4 +175,4 @@ Groups it belongs to:
 - [[imgplate-3d.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_6
+#graphify/document #graphify/EXTRACTED #community/Community_7

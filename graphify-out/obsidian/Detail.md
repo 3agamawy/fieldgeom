@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 107"
+community: "Fixture Shell Emission"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Fixture_Shell_Emission
 ---
 
 # Detail
@@ -35,13 +35,13 @@ struct Detail {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Sample_1]] - `references` [EXTRACTED]
-- [[closest_1]] - `defines` [EXTRACTED]
-- [[distance]] - `defines` [EXTRACTED]
+- [[closest_3]] - `defines` [EXTRACTED]
+- [[distance_4]] - `defines` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[field]] - `defines` [EXTRACTED]
-- [[has_closest]] - `defines` [EXTRACTED]
-- [[sample_2]] - `defines` [EXTRACTED]
+- [[has_closest_1]] - `defines` [EXTRACTED]
+- [[sample_8]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

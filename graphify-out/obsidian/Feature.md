@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 111"
+community: "Community 85"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_85
 ---
 
 # Feature
@@ -45,17 +45,17 @@ struct Feature {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Relation]] - `references` [EXTRACTED]
 - [[SetFeature]] - `references` [EXTRACTED]
-- [[faces]] - `defines` [EXTRACTED]
+- [[faces_10]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[id]] - `defines` [EXTRACTED]
+- [[id_14]] - `defines` [EXTRACTED]
 - [[inputs]] - `defines` [EXTRACTED]
-- [[kind_2]] - `defines` [EXTRACTED]
+- [[kind_14]] - `defines` [EXTRACTED]
 - [[makers]] - `defines` [EXTRACTED]
-- [[name_3]] - `defines` [EXTRACTED]
-- [[note]] - `defines` [EXTRACTED]
+- [[name_20]] - `defines` [EXTRACTED]
+- [[note_2]] - `defines` [EXTRACTED]
 - [[relations]] - `defines` [EXTRACTED]
-- [[string_59]] - `references` [EXTRACTED]
-- [[suppressed]] - `defines` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
+- [[suppressed_1]] - `defines` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_85

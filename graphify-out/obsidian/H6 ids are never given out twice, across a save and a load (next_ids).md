@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 36"
+community: "Byte Sources"
 location: "L172"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_36
+  - community/Byte_Sources
 ---
 
 # H6: ids are never given out twice, across a save and a load (next_ids)
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:172](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[Graphrestore()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_36
+#graphify/rationale #graphify/INFERRED #community/Byte_Sources

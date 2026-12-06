@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 19"
+community: "Fixture Solid Builders"
 location: "L91"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/Fixture_Solid_Builders
 ---
 
 # direction()
@@ -55,4 +55,4 @@ inline bool direction(const IVec3& v, IVec3& out) {
 - [[sphere_foot()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders

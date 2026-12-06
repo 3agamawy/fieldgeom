@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "View Page Builder"
+community: "Community 0"
 location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_0
 ---
 
 # .scalars()
@@ -48,8 +48,8 @@ in [[shape.cpp]] · [src/graph/shape.cpp:386](vscode://file/C:/Users/3agamawy/fi
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
 - [[type_name()]] - `calls` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[vector_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 23"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_23
 ---
 
 # totals_of()
@@ -58,4 +58,4 @@ Totals totals_of(const ImportResult& r, const ModelExtent& x) {
 - [[report_json()]] - `calls` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_23

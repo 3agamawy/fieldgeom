@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 57"
+community: "Community 60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_60
 ---
 
 # argparse
@@ -22,4 +22,4 @@ tags:
 - [[main()_3]] - `calls` [EXTRACTED]
 - [[main()_4]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_57
+#graphify/concept #graphify/EXTRACTED #community/Community_60

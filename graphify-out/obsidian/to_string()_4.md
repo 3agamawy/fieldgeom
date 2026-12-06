@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 44"
-location: "L17"
+community: "Community 69"
+location: "L30"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_44
+  - graphify/EXTRACTED
+  - community/Community_69
 ---
 
 # to_string()
@@ -14,34 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:17)
+in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:30)
 
 ```cpp
-const char* to_string(JobState s) noexcept {
-  switch (s) {
-    case JobState::Queued:
-      return "queued";
-    case JobState::Running:
-      return "running";
-    case JobState::Succeeded:
-      return "succeeded";
-    case JobState::Failed:
-      return "failed";
-    case JobState::Cancelled:
-      return "cancelled";
+constexpr const char* to_string(DistanceKind k) {
+  switch (k) {
+    case DistanceKind::Exact:
+      return "exact";
+    case DistanceKind::LowerBound:
+      return "lower bound";
+    case DistanceKind::Unknown:
+      return "unknown";
   }
-  return "unknown";
+  return "?";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [INFERRED]
-- [[TEST()_21]] - `calls` [INFERRED]
-- [[compare()]] - `calls` [INFERRED]
-- [[engine.cpp]] - `contains` [EXTRACTED]
-- [[view_slices_json()]] - `calls` [INFERRED]
+- [[DistanceKind]] - `references` [EXTRACTED]
+- [[distance_class.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_69

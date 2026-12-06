@@ -1,12 +1,12 @@
 ---
 source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 88"
+community: "Community 87"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_87
 ---
 
 # box()
@@ -27,4 +27,4 @@ NodeId box(Graph& g) { return g.add(Kind::Box, {}, {2.0, 3.0, 4.0}); }
 - [[TEST()_23]] - `calls` [EXTRACTED]
 - [[graph_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_87

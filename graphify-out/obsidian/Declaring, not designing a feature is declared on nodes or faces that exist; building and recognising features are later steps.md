@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 23"
+community: "Community 148"
 location: "L195"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_148
 ---
 
 # Declaring, not designing: a feature is declared on nodes or faces that exist; building and recognising features are later steps
@@ -40,4 +40,4 @@ Open in VS Code: [docs/specs/P2.md:195](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Later, as their own steps commands that design features, recognising features on imported parts, fillets, shells, patterns, drafts and threads]] - `references` [INFERRED]
 - [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_23
+#graphify/concept #graphify/EXTRACTED #community/Community_148

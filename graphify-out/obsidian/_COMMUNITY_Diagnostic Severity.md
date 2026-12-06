@@ -17,32 +17,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Accounting]] - code - include/fieldgeom/io/importer.h
-- [[CensusEntry]] - code - include/fieldgeom/io/importer.h
-- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_4]] - code - include/fieldgeom/io/importer.h
-- [[Never fail silently is enforced by construction an importer produces data or a Diagnostic for every entity]] - rationale - docs/ARCHITECTURE.md
-- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - rationale - docs/PROJECT_BRIEF.md
-- [[Not converted deferred, unsupported and unknown entity types, each with its count]] - concept - apps/fg/view_page.html
-- [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - concept - docs/specs/P1.md
-- [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
-- [[Read]] - code - include/fieldgeom/io/importer.h
-- [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - rationale - docs/DECISIONS.md
-- [[Treatment]] - code - include/fieldgeom/io/importer.h
-- [[Unknown_2]] - code - include/fieldgeom/io/importer.h
-- [[Unsupported_4]] - code - include/fieldgeom/io/importer.h
-- [[count_3]] - code - include/fieldgeom/io/importer.h
-- [[ignored_2]] - code - include/fieldgeom/io/importer.h
-- [[ignored_3]] - code - include/fieldgeom/io/importer.h
-- [[instances_3]] - code - include/fieldgeom/io/importer.h
-- [[kind_16]] - code - include/fieldgeom/io/importer.h
-- [[reported_1]] - code - include/fieldgeom/io/importer.h
-- [[reported_2]] - code - include/fieldgeom/io/importer.h
-- [[treatment_1]] - code - include/fieldgeom/io/importer.h
-- [[type_2]] - code - include/fieldgeom/io/importer.h
-- [[uint64_t_25]] - code
-- [[used_1]] - code - include/fieldgeom/io/importer.h
-- [[used_2]] - code - include/fieldgeom/io/importer.h
+- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - code
+- [[ANumberReadsBackToTheSameBits]] - code
+- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - code
+- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - code
+- [[JsonReader]] - code
+- [[ReadsEveryKindOfValue]] - code
+- [[Sample_9]] - code
+- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
+- [[Scalar]] - code - include/fieldgeom/graph/graph.h
+- [[Shape_15]] - code
+- [[TEST()_15]] - code - tests/shape_test.cpp
+- [[TextReadsBackAsItWasWritten]] - code
+- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
+- [[TheStoredFilesAreTheShapesBuiltInCode]] - code
+- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
+- [[WhatIsNotJsonIsRefusedWithThePlace]] - code
+- [[bits()]] - code - tests/shape_test.cpp
+- [[block_with_hole()_1]] - code - tests/shape_test.cpp
+- [[edited()_1]] - code - tests/shape_test.cpp
+- [[one_of_everything()]] - code - tests/shape_test.cpp
+- [[points()]] - code - tests/shape_test.cpp
+- [[same_bits()]] - code - tests/shape_test.cpp
+- [[stored()]] - code - tests/shape_test.cpp
+- [[string_47]] - code
+- [[uint64_t_23]] - code
+- [[vector_50]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,20 +52,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 8 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Byte Sources]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[CensusEntry]] - degree 14, connects to 3 communities
-- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - degree 7, connects to 3 communities
-- [[Accounting]] - degree 9, connects to 2 communities
-- [[Treatment]] - degree 8, connects to 2 communities
-- [[uint64_t_25]] - degree 4, connects to 2 communities
+- [[Scalar]] - degree 12, connects to 10 communities
+- [[TEST()_15]] - degree 22, connects to 2 communities
+- [[block_with_hole()_1]] - degree 6, connects to 2 communities
+- [[one_of_everything()]] - degree 5, connects to 2 communities
+- [[points()]] - degree 5, connects to 2 communities

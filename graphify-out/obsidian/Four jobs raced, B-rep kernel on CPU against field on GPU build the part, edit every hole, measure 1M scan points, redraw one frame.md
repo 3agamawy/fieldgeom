@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w08-brep-vs-field.html"
 type: "concept"
-community: "Community 6"
+community: "Community 7"
 location: "L28"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # Four jobs raced, B-rep kernel on CPU against field on GPU: build the part, edit every hole, measure 1M scan points, redraw one frame
@@ -50,4 +50,4 @@ function build(){const N=st.n,t=st.task,Fe=6+2*N,T=Fe*48+N*64;const B=[],F=[],ho
 - [[Three timelines for drilling holes, tessellating and drawing all on CPU, the usual split, and the kernel pushed onto the GPU]] - `semantically_similar_to` [INFERRED]
 - [[interactivesw08-brep-vs-field.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_6
+#graphify/concept #graphify/INFERRED #community/Community_7

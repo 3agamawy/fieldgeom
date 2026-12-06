@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 61"
+community: "Community 21"
 location: "L63"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_21
 ---
 
 # The same arithmetic, in the same order, as fg::make_frame: (origin, x, y, z).
@@ -28,6 +28,6 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 <!-- context:end -->
 
 ## Connections
-- [[make_frame()_1]] - `rationale_for` [EXTRACTED]
+- [[make_frame()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_61
+#graphify/rationale #graphify/EXTRACTED #community/Community_21

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 24"
+community: "Community 26"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_26
 ---
 
 # in_ruled()
@@ -63,11 +63,11 @@ Tri in_ruled(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[cross()]] - `calls` [INFERRED]
+- [[cross()_2]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [EXTRACTED]
 - [[odd()]] - `calls` [EXTRACTED]
 - [[to_frame()]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_26

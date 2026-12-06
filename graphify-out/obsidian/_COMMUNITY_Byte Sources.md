@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 31
 ---
 
 # Byte Sources
 
-**Members:** 28 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,34 +18,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - code
-- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - code
-- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - code
-- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - code
-- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - code
-- [[ALineEdgeIsItsTwoEnds]] - code
-- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - code
-- [[ASplineEdgeStaysWithinTheChordTolerance]] - code
-- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - code
-- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - code
-- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - code
-- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - code
-- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - code
-- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
-- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
-- [[IncludesASplineEdgeThatLeavesTheBox]] - code
-- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
-- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
-- [[Polyline]] - code
-- [[Spline_1]] - code
-- [[SplineReader]] - code
-- [[TEST()_14]] - code - tests/spline_test.cpp
-- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
-- [[by_definition()]] - code - tests/spline_test.cpp
-- [[high()]] - code - tests/spline_test.cpp
-- [[low()]] - code - tests/spline_test.cpp
-- [[one_edge()]] - code - tests/spline_test.cpp
-- [[one_spline_edge()]] - code - tests/spline_test.cpp
+- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
+- [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
+- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
+- [[Graphadd()]] - code - src/graph/graph.cpp
+- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
+- [[Graphadd_param()]] - code - src/graph/graph.cpp
+- [[Graphfind()]] - code - src/graph/graph.cpp
+- [[Graphrestore()]] - code - src/graph/graph.cpp
+- [[Graphvalidate()]] - code - src/graph/graph.cpp
+- [[Graphwith_node()]] - code - src/graph/graph.cpp
+- [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
+- [[Kind_10]] - code
+- [[KindInfo]] - code - src/graph/graph.cpp
+- [[Node_8]] - code
+- [[args]] - code - src/graph/graph.cpp
+- [[check_node()]] - code - src/graph/graph.cpp
+- [[describe()_1]] - code - src/graph/graph.cpp
+- [[error()]] - code - src/graph/graph.cpp
+- [[graph.cpp]] - code - src/graph/graph.cpp
+- [[info()]] - code - src/graph/graph.cpp
+- [[initializer_list_2]] - code
+- [[is_boolean()]] - code - src/graph/graph.cpp
+- [[kind_name()]] - code - src/graph/graph.cpp
+- [[max_inputs]] - code - src/graph/graph.cpp
+- [[min_inputs]] - code - src/graph/graph.cpp
+- [[name_17]] - code - src/graph/graph.cpp
+- [[span_9]] - code
+- [[string_40]] - code
+- [[string_view_27]] - code
+- [[supported]] - code - src/graph/graph.cpp
+- [[vector_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,19 +58,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 69]]
-- 6 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 21 edges to [[_COMMUNITY_Community 31]]
+- 8 edges to [[_COMMUNITY_Community 69]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 155]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[TEST()_14]] - degree 42, connects to 6 communities
-- [[by_definition()]] - degree 7, connects to 4 communities
-- [[one_edge()]] - degree 5, connects to 3 communities
-- [[one_spline_edge()]] - degree 5, connects to 3 communities
-- [[high()]] - degree 4, connects to 2 communities
+- [[graph.cpp]] - degree 27, connects to 6 communities
+- [[Graphrestore()]] - degree 8, connects to 4 communities
+- [[check_node()]] - degree 10, connects to 3 communities
+- [[Graphvalidate()]] - degree 12, connects to 2 communities
+- [[Graphadd()]] - degree 9, connects to 2 communities

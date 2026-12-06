@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Real Files Tests"
+community: "Community 67"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Real_Files_Tests
+  - community/Community_67
 ---
 
 # resources()
@@ -30,7 +30,7 @@ compile::Resources resources(const Scene& scene) {
 
 ## Connections
 - [[dot-run()_3]] - `calls` [EXTRACTED]
-- [[Scene_2]] - `references` [EXTRACTED]
+- [[Scene_9]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_67

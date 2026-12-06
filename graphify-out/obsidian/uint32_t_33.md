@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "File Header"
+community: "Expected Shell Data"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Expected_Shell_Data
 ---
 
 # uint32_t
@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Instr]] - `references` [EXTRACTED]
-- [[Leaf]] - `references` [EXTRACTED]
-- [[LeafSample]] - `references` [EXTRACTED]
+- [[Extent]] - `references` [EXTRACTED]
+- [[Reach]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

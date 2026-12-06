@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 45"
+community: "Community 54"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_54
 ---
 
 # RemoveDatum
@@ -28,6 +28,6 @@ struct RemoveDatum {  // "datum.remove"
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[DatumId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[id_14]] - `defines` [EXTRACTED]
+- [[id_11]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_54

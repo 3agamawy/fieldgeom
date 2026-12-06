@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 34
 ---
 
 # Diagnostics Test Helpers
 
-**Members:** 30 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,36 +17,40 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-is_valid()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-is_valid()_1]] - code - include/fieldgeom/core/interval.h
-- [[ADirectionIsOnAStretchOrNot]] - code
-- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - code
-- [[FootPointsAtSpecialPositions]] - code
-- [[FootPointsOfTheFiveSurfaces]] - code
-- [[Kernel]] - code
-- [[NearestPointAtSpecialPositions]] - code
-- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - code
-- [[NormalsAtSurfacePoints]] - code
-- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
-- [[RootsOfAPolynomialAreAllEnclosed]] - code
-- [[Surface_5]] - code
-- [[Surface_6]] - code
-- [[SurfaceGeom]] - code - include/fieldgeom/brep/kernel.h
-- [[Sweep_2]] - code
-- [[TEST()_12]] - code - tests/kernel_test.cpp
-- [[big]] - code - include/fieldgeom/brep/kernel.h
-- [[cone_distance()]] - code - tests/kernel_test.cpp
-- [[expect_foot()]] - code - tests/kernel_test.cpp
-- [[frame_4]] - code - include/fieldgeom/brep/kernel.h
-- [[implicit()]] - code - tests/kernel_test.cpp
-- [[k_2]] - code - include/fieldgeom/brep/kernel.h
-- [[kind_14]] - code - include/fieldgeom/brep/kernel.h
-- [[make_stretch()_1]] - code - tests/kernel_test.cpp
-- [[poly()]] - code - tests/kernel_test.cpp
-- [[prepare()]] - code - src/brep/kernel.cpp
-- [[r]] - code - include/fieldgeom/brep/kernel.h
-- [[sweep_of()]] - code - tests/kernel_test.cpp
-- [[vector_33]] - code
+- [[BoundsContainTheSurface]] - code
+- [[Case]] - code - tests/prim_support.h
+- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
+- [[Cloud]] - code - tests/prim_support.h
+- [[ConeTipAgainstBruteForce]] - code
+- [[FaceNumbers]] - code
+- [[GradientMatchesCentralDifferences]] - code
+- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
+- [[HandComputedValues]] - code
+- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
+- [[Prim]] - code
+- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
+- [[Sample_7]] - code
+- [[Shape_12]] - code
+- [[SignAgreesWithTheDefinitionOfEachShape]] - code
+- [[SizesAreChecked]] - code
+- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
+- [[TEST()_9]] - code - tests/prim_test.cpp
+- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
+- [[at_1]] - code - tests/prim_support.h
+- [[at()_2]] - code - tests/prim_support.h
+- [[cases()]] - code - tests/prim_support.h
+- [[cover_1]] - code - tests/prim_support.h
+- [[inside()]] - code - tests/prim_support.h
+- [[k_1]] - code - tests/prim_support.h
+- [[label()]] - code - tests/prim_support.h
+- [[nearest()_1]] - code - tests/prim_support.h
+- [[points_3]] - code - tests/prim_support.h
+- [[query_points()]] - code - tests/prim_support.h
+- [[sample_surface()]] - code - tests/prim_support.h
+- [[shape_11]] - code - tests/prim_support.h
+- [[size_1]] - code - tests/prim_support.h
+- [[string_34]] - code
+- [[vector_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,23 +60,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 7 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 5 edges to [[_COMMUNITY_Community 198]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Expected Edge Data]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 10 edges to [[_COMMUNITY_Community 55]]
+- 9 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 120]]
 
 ## Top bridge nodes
-- [[SurfaceGeom]] - degree 18, connects to 8 communities
-- [[TEST()_12]] - degree 28, connects to 6 communities
-- [[expect_foot()]] - degree 14, connects to 5 communities
-- [[make_stretch()_1]] - degree 7, connects to 5 communities
-- [[implicit()]] - degree 6, connects to 3 communities
+- [[TEST()_9]] - degree 25, connects to 5 communities
+- [[Case]] - degree 13, connects to 3 communities
+- [[query_points()]] - degree 8, connects to 3 communities
+- [[Cloud]] - degree 7, connects to 2 communities
+- [[sample_surface()]] - degree 6, connects to 2 communities

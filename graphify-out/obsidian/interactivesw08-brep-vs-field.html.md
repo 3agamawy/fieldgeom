@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w08-brep-vs-field.html"
 type: "document"
-community: "Community 6"
+community: "Community 7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # interactives/w08-brep-vs-field.html
@@ -143,4 +143,4 @@ Groups it belongs to:
 - [[imgbrep-vs-field.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_6
+#graphify/document #graphify/EXTRACTED #community/Community_7

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 179
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XSolid]] - code - tests/reader_test.cpp
-- [[box_max]] - code - tests/reader_test.cpp
-- [[box_min]] - code - tests/reader_test.cpp
-- [[has_box]] - code - tests/reader_test.cpp
-- [[id_10]] - code - tests/reader_test.cpp
-- [[name_12]] - code - tests/reader_test.cpp
-- [[shells_1]] - code - tests/reader_test.cpp
+- [[XDiag]] - code - tests/reader_test.cpp
+- [[code_3]] - code - tests/reader_test.cpp
+- [[id_9]] - code - tests/reader_test.cpp
+- [[line_4]] - code - tests/reader_test.cpp
+- [[n]] - code - tests/reader_test.cpp
+- [[uint32_t_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[XSolid]] - degree 12, connects to 5 communities
+- [[XDiag]] - degree 8, connects to 3 communities
+- [[uint32_t_18]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 101"
+community: "Community 36"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_36
 ---
 
 # Wrap
@@ -23,7 +23,7 @@ using Wrap = std::function<NodeId(Graph&, NodeId)>;
 <!-- context:end -->
 
 ## Connections
-- [[both()]] - `references` [EXTRACTED]
+- [[both()_1]] - `references` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_36

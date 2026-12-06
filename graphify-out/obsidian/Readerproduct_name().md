@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Community 27"
+community: "Community 28"
 location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_28
 ---
 
 # Reader::product_name()
@@ -41,4 +41,4 @@ std::string Reader::product_name(Inst pd) {
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 - [[string_31]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_28

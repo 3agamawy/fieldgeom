@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 155"
-location: "L56"
+community: "Community 175"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_175
 ---
 
 # closest
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:56)
+in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:30)
 
 ```cpp
-  IVec3 closest;
+  Interval value;          // contains the exact signed distance
+  IVec3 closest;           // contains a point that is exactly on the surface: a nearest one
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[Sample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_175

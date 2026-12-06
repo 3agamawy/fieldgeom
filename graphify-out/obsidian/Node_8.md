@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 36"
+community: "Byte Sources"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Byte_Sources
 ---
 
 # Node
@@ -24,7 +24,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[Graphrestore()]] - `references` [EXTRACTED]
 - [[Graphwith_node()]] - `references` [EXTRACTED]
 - [[check_node()]] - `references` [EXTRACTED]
-- [[describe()_3]] - `references` [EXTRACTED]
+- [[describe()_1]] - `references` [EXTRACTED]
 - [[error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

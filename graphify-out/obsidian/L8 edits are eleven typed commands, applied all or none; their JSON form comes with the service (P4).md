@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 30"
+community: "Diagnostics Counts"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Diagnostics_Counts
 ---
 
 # L8: edits are eleven typed commands, applied all or none; their JSON form comes with the service (P4)
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:189](vscode://file/C:/Users/3agamawy/fieldge
 - [[Part 2c, weaker than asked and not built no recognition in imports, no JSON commands, no branches, datums are fixed numbers, the view page shows no features, the true box was not measured]] - `references` [EXTRACTED]
 - [[history.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_30
+#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Counts

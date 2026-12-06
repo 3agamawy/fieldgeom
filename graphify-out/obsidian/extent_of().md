@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Expected Shell Data"
 location: "L325"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Expected_Shell_Data
 ---
 
 # extent_of()
@@ -54,12 +54,12 @@ Extent extent_of(const Reach& r, const Transform& placement) {
 - [[Model]] - `references` [EXTRACTED]
 - [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - `rationale_for` [INFERRED]
 - [[Reach]] - `references` [EXTRACTED]
-- [[Solid_7]] - `references` [EXTRACTED]
+- [[Solid_8]] - `references` [EXTRACTED]
 - [[Transform_2]] - `references` [EXTRACTED]
-- [[compose()]] - `calls` [INFERRED]
+- [[compose()_1]] - `calls` [INFERRED]
 - [[extent_of()]] - `calls` [EXTRACTED]
 - [[grow()_1]] - `calls` [EXTRACTED]
 - [[reach_of()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

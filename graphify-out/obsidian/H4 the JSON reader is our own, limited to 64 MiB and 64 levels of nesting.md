@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 60"
+community: "Community 0"
 location: "L170"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_60
+  - community/Community_0
 ---
 
 # H4: the JSON reader is our own, limited to 64 MiB and 64 levels of nesting
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:170](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[parse_json()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_60
+#graphify/rationale #graphify/INFERRED #community/Community_0

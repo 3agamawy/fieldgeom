@@ -105,12 +105,12 @@ Foot foot(const SurfaceGeom& g, const Vec3& p) {
 - [[aim()]] - `calls` [EXTRACTED]
 - [[aim_radial()]] - `calls` [EXTRACTED]
 - [[from_frame()]] - `calls` [EXTRACTED]
-- [[hull()_1]] - `calls` [INFERRED]
+- [[hull()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[local()]] - `calls` [EXTRACTED]
 - [[norm()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[turned()_1]] - `calls` [EXTRACTED]
+- [[turned()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Product_Readiness_and_Identity

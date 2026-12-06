@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 100"
+community: "Damage Records"
 location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Damage_Records
 ---
 
 # expect_assembly()
@@ -52,8 +52,8 @@ void expect_assembly(const fg::io::ImportResult& r, const XFile& x) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST_P()]] - `calls` [EXTRACTED]
+- [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[XFile]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

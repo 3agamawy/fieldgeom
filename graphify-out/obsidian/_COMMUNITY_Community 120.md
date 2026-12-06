@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 120
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-face()_1]] - code - src/feature/check.cpp
-- [[dot-of()_1]] - code - src/feature/check.cpp
-- [[State_2]] - code
-- [[Status_4]] - code
-- [[check()]] - code - src/feature/check.cpp
-- [[face_text()]] - code - src/feature/check.cpp
-- [[node_text()]] - code - src/feature/check.cpp
-- [[nodes_under()]] - code - src/feature/check.cpp
-- [[note()]] - code - src/feature/check.cpp
-- [[rank()]] - code - src/feature/check.cpp
-- [[set]] - code
-- [[state_name()]] - code - src/feature/check.cpp
-- [[string_4]] - code
-- [[string_view_5]] - code
-- [[uint64_t_6]] - code
+- [[XShell]] - code - tests/reader_test.cpp
+- [[boundary]] - code - tests/reader_test.cpp
+- [[closed]] - code - tests/reader_test.cpp
+- [[e]] - code - tests/reader_test.cpp
+- [[f]] - code - tests/reader_test.cpp
+- [[faces_4]] - code - tests/reader_test.cpp
+- [[genus]] - code - tests/reader_test.cpp
+- [[id_2]] - code - tests/reader_test.cpp
+- [[is_void]] - code - tests/reader_test.cpp
+- [[l]] - code - tests/reader_test.cpp
+- [[misoriented]] - code - tests/reader_test.cpp
+- [[nonmanifold]] - code - tests/reader_test.cpp
+- [[open_loops]] - code - tests/reader_test.cpp
+- [[v]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,18 +37,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
 
 ## Top bridge nodes
-- [[check()]] - degree 7, connects to 5 communities
-- [[dot-face()_1]] - degree 11, connects to 3 communities
-- [[nodes_under()]] - degree 7, connects to 3 communities
-- [[dot-of()_1]] - degree 10, connects to 2 communities
-- [[node_text()]] - degree 6, connects to 2 communities
+- [[XShell]] - degree 18, connects to 4 communities
+- [[f]] - degree 2, connects to 1 community

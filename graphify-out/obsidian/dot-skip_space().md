@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 87"
+community: "STEP Attribute Names"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/STEP_Attribute_Names
 ---
 
 # .skip_space()
@@ -40,4 +40,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:187](vscode://file/C:/Users/3agamawy/f
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/STEP_Attribute_Names

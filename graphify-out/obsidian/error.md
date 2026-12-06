@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 133"
+community: "Real Files Tests"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Real_Files_Tests
 ---
 
 # Error
@@ -24,4 +24,4 @@ enum class Severity : std::uint8_t { Info, Warning, Error };
 ## Connections
 - [[Severity]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests

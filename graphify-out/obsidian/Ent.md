@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 11"
+community: "Community 13"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_13
 ---
 
 # Ent
@@ -38,11 +38,11 @@ enum class Ent : std::uint16_t {
 - [[dot-principal()]] - `references` [EXTRACTED]
 - [[Attr]] - `references` [EXTRACTED]
 - [[EntityInfo]] - `references` [EXTRACTED]
-- [[None]] - `case_of` [EXTRACTED]
+- [[None_1]] - `case_of` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
 - [[Readeris()]] - `references` [EXTRACTED]
 - [[Schema]] - `references` [EXTRACTED]
-- [[role_1]] - `case_of` [EXTRACTED]
+- [[role_2]] - `case_of` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_13

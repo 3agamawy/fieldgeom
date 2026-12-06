@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "View Page Builder"
+community: "Fixture Solid Builders"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Fixture_Solid_Builders
 ---
 
 # Shape
@@ -17,8 +17,14 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-read()]] - `references` [EXTRACTED]
-- [[from_json()]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [EXTRACTED]
+- [[bounds()]] - `references` [EXTRACTED]
+- [[check()]] - `references` [EXTRACTED]
+- [[eval()]] - `references` [EXTRACTED]
+- [[face_count()]] - `references` [EXTRACTED]
+- [[face_name()]] - `references` [EXTRACTED]
+- [[foot()_1]] - `references` [EXTRACTED]
+- [[name()_1]] - `references` [EXTRACTED]
+- [[param_count()]] - `references` [EXTRACTED]
+- [[range()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

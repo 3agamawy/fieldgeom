@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Options]] - code - bench/harness.h
-- [[ParseOutcome]] - code - bench/harness.cpp
-- [[commit]] - code - bench/harness.h
-- [[error_1]] - code - bench/harness.cpp
-- [[filter]] - code - bench/harness.h
-- [[help]] - code - bench/harness.cpp
-- [[list_2]] - code - bench/harness.h
-- [[options_1]] - code - bench/harness.cpp
-- [[out_path]] - code - bench/harness.h
-- [[parse_arguments()]] - code - bench/harness.cpp
-- [[repetitions]] - code - bench/harness.h
+- [[BoundOnly]] - code - include/fieldgeom/eval/evaluator.h
+- [[Certified]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sample_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Status_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Unknown_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[error_bound]] - code - include/fieldgeom/eval/evaluator.h
+- [[gradient_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[patch_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[status_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[to_string()_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[value_2]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +34,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 177]]
 
 ## Top bridge nodes
-- [[Options]] - degree 11, connects to 4 communities
-- [[ParseOutcome]] - degree 7, connects to 2 communities
-- [[parse_arguments()]] - degree 3, connects to 2 communities
+- [[Sample_1]] - degree 10, connects to 4 communities
+- [[Status_1]] - degree 8, connects to 3 communities
+- [[to_string()_1]] - degree 2, connects to 1 community

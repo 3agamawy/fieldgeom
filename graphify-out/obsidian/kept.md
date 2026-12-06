@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 79"
+community: "File Header"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/File_Header
 ---
 
 # kept
@@ -25,4 +25,4 @@ in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:62](vscode://file/C:
 ## Connections
 - [[CodeCount]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/File_Header

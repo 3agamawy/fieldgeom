@@ -19,32 +19,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CoEdge]] - code - include/fieldgeom/brep/model.h
-- [[Face]] - code - include/fieldgeom/brep/model.h
-- [[Loop]] - code - include/fieldgeom/brep/model.h
-- [[Shell]] - code - include/fieldgeom/brep/model.h
-- [[Solid]] - code - include/fieldgeom/brep/model.h
-- [[closed_3]] - code - include/fieldgeom/brep/model.h
-- [[coedges_1]] - code - include/fieldgeom/brep/model.h
-- [[complete_3]] - code - include/fieldgeom/brep/model.h
-- [[edge_4]] - code - include/fieldgeom/brep/model.h
-- [[faces_9]] - code - include/fieldgeom/brep/model.h
-- [[is_void_1]] - code - include/fieldgeom/brep/model.h
-- [[loops_2]] - code - include/fieldgeom/brep/model.h
-- [[name_20]] - code - include/fieldgeom/brep/model.h
-- [[name_21]] - code - include/fieldgeom/brep/model.h
-- [[reversed_1]] - code - include/fieldgeom/brep/model.h
-- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
-- [[shells_3]] - code - include/fieldgeom/brep/model.h
-- [[source_7]] - code - include/fieldgeom/brep/model.h
-- [[source_8]] - code - include/fieldgeom/brep/model.h
-- [[source_9]] - code - include/fieldgeom/brep/model.h
-- [[string_45]] - code
-- [[surface_8]] - code - include/fieldgeom/brep/model.h
-- [[uint32_t_30]] - code
-- [[vector_47]] - code
-- [[vertex_2]] - code - include/fieldgeom/brep/model.h
-- [[write_shell()]] - code - src/io/report.cpp
+- [[Accounting]] - code - include/fieldgeom/io/importer.h
+- [[CensusEntry]] - code - include/fieldgeom/io/importer.h
+- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
+- [[Ignored_4]] - code - include/fieldgeom/io/importer.h
+- [[Never fail silently is enforced by construction an importer produces data or a Diagnostic for every entity]] - rationale - docs/ARCHITECTURE.md
+- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not converted deferred, unsupported and unknown entity types, each with its count]] - concept - apps/fg/view_page.html
+- [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - concept - docs/specs/P1.md
+- [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
+- [[Read]] - code - include/fieldgeom/io/importer.h
+- [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - rationale - docs/DECISIONS.md
+- [[Treatment]] - code - include/fieldgeom/io/importer.h
+- [[Unknown_3]] - code - include/fieldgeom/io/importer.h
+- [[Unsupported_2]] - code - include/fieldgeom/io/importer.h
+- [[count_3]] - code - include/fieldgeom/io/importer.h
+- [[ignored_2]] - code - include/fieldgeom/io/importer.h
+- [[ignored_3]] - code - include/fieldgeom/io/importer.h
+- [[instances_2]] - code - include/fieldgeom/io/importer.h
+- [[kind_13]] - code - include/fieldgeom/io/importer.h
+- [[reported_1]] - code - include/fieldgeom/io/importer.h
+- [[reported_2]] - code - include/fieldgeom/io/importer.h
+- [[treatment_1]] - code - include/fieldgeom/io/importer.h
+- [[type_2]] - code - include/fieldgeom/io/importer.h
+- [[uint64_t_24]] - code
+- [[used_1]] - code - include/fieldgeom/io/importer.h
+- [[used_2]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,23 +54,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Web Stack Licences]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
 - 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
 
 ## Top bridge nodes
-- [[Face]] - degree 23, connects to 8 communities
-- [[Shell]] - degree 13, connects to 5 communities
-- [[Loop]] - degree 9, connects to 3 communities
-- [[Solid]] - degree 9, connects to 3 communities
-- [[write_shell()]] - degree 5, connects to 3 communities
+- [[CensusEntry]] - degree 14, connects to 3 communities
+- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - degree 7, connects to 3 communities
+- [[Accounting]] - degree 9, connects to 2 communities
+- [[Treatment]] - degree 8, connects to 2 communities
+- [[uint64_t_24]] - degree 4, connects to 2 communities

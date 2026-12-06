@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Expected Shell Data"
-location: "L171"
+community: "Fixture Shell Emission"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Shell_Data
+  - community/Fixture_Shell_Emission
 ---
 
 # samples
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:171](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:171)
+in [[reference.cpp]] · [src/eval/reference.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:129)
 
 ```cpp
-  std::vector<eval::Sample> samples;
+  std::vector<LeafSample> samples;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalJobImpl]] - `defines` [EXTRACTED]
+- [[Scratch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

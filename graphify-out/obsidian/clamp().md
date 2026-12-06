@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 19"
+community: "Fixture Solid Builders"
 location: "L85"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/Fixture_Solid_Builders
 ---
 
 # clamp()
@@ -34,4 +34,4 @@ constexpr Interval clamp(const Interval& a, double lo, double hi) {
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/Fixture_Solid_Builders

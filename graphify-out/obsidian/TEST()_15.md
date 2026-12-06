@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Diagnostic Severity"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Diagnostic_Severity
 ---
 
 # TEST()
@@ -40,7 +40,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[JsonReader]] - `references` [EXTRACTED]
 - [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
 - [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
-- [[Shape_11]] - `references` [EXTRACTED]
+- [[Shape_15]] - `references` [EXTRACTED]
 - [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
@@ -55,4 +55,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 - [[stored()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

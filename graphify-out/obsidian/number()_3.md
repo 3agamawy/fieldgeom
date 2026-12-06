@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 94"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_94
 ---
 
 # number()
@@ -28,6 +28,6 @@ std::string number(double v) {
 ## Connections
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()_2]] - `calls` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_94

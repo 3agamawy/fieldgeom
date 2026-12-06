@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 186
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Block]] - code - tests/eval_test.cpp
-- [[block_1]] - code - tests/eval_test.cpp
-- [[block_with_hole()]] - code - tests/eval_test.cpp
-- [[g_1]] - code - tests/eval_test.cpp
-- [[hole]] - code - tests/eval_test.cpp
-- [[part_6]] - code - tests/eval_test.cpp
+- [[ByName]] - code - include/fieldgeom/graph/feature.h
+- [[Found_1]] - code - include/fieldgeom/graph/feature.h
+- [[Missing_1]] - code - include/fieldgeom/graph/feature.h
+- [[NotFound]] - code - include/fieldgeom/graph/feature.h
+- [[Waiting_1]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Web Stack Licences]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[Block]] - degree 8, connects to 2 communities
-- [[block_with_hole()]] - degree 3, connects to 2 communities
+- [[Found_1]] - degree 6, connects to 2 communities

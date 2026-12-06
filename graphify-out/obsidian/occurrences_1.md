@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 132"
-location: "L57"
+community: "Damage Records"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Damage_Records
 ---
 
 # occurrences
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:57)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:107](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:107)
 
 ```cpp
-  std::vector<graph::NodeId> components;  // per component of the assembly. v == 0: holds no solid
-  std::vector<SceneSolid> solids;         // in the order of the parts, then of their solids
-  std::vector<SceneOccurrence> occurrences;
+  std::vector<XOcc> occurrences;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[XFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

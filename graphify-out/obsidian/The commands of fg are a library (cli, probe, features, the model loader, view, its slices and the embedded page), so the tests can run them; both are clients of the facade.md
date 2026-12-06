@@ -1,12 +1,12 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "rationale"
-community: "B-rep Topology Types"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_33
 ---
 
 # The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade
@@ -38,4 +38,4 @@ Groups it belongs to:
 - [[fgmodel.cpp]] - `references` [EXTRACTED]
 - [[view.cpp]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/rationale #graphify/EXTRACTED #community/Community_33

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "View Page Builder"
+community: "Community 5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_5
 ---
 
 # Node
@@ -17,6 +17,11 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-node()]] - `references` [EXTRACTED]
+- [[dot-error()]] - `references` [EXTRACTED]
+- [[dot-face_set()]] - `references` [EXTRACTED]
+- [[dot-primitive()]] - `references` [EXTRACTED]
+- [[dot-sizes()]] - `references` [EXTRACTED]
+- [[dot-transform_of()]] - `references` [EXTRACTED]
+- [[describe()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_5

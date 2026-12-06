@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 130
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XShell]] - code - tests/reader_test.cpp
-- [[boundary]] - code - tests/reader_test.cpp
-- [[closed]] - code - tests/reader_test.cpp
-- [[e]] - code - tests/reader_test.cpp
-- [[f]] - code - tests/reader_test.cpp
-- [[faces_5]] - code - tests/reader_test.cpp
-- [[genus]] - code - tests/reader_test.cpp
-- [[id_3]] - code - tests/reader_test.cpp
-- [[is_void]] - code - tests/reader_test.cpp
-- [[l]] - code - tests/reader_test.cpp
-- [[misoriented]] - code - tests/reader_test.cpp
-- [[nonmanifold]] - code - tests/reader_test.cpp
-- [[open_loops]] - code - tests/reader_test.cpp
-- [[v_1]] - code - tests/reader_test.cpp
+- [[dot-all()]] - code - bench/harness.h
+- [[Benchmark]] - code - bench/harness.h
+- [[Registry]] - code - bench/harness.h
+- [[benchmarks_]] - code - bench/harness.h
+- [[body]] - code - bench/harness.h
+- [[function_1]] - code
+- [[is_selected()]] - code - bench/harness.cpp
+- [[name_7]] - code - bench/harness.h
+- [[peak_memory_bytes()]] - code - bench/harness.cpp
+- [[run()]] - code - bench/harness.cpp
+- [[run_benchmarks()]] - code - bench/harness.cpp
+- [[uint64_t_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,12 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 116]]
+- 6 edges to [[_COMMUNITY_Community 76]]
+- 5 edges to [[_COMMUNITY_Community 147]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 142]]
+- 3 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[XShell]] - degree 18, connects to 4 communities
-- [[f]] - degree 2, connects to 1 community
+- [[run_benchmarks()]] - degree 13, connects to 6 communities
+- [[run()]] - degree 8, connects to 4 communities
+- [[Registry]] - degree 8, connects to 3 communities
+- [[Benchmark]] - degree 8, connects to 2 communities
+- [[is_selected()]] - degree 4, connects to 2 communities

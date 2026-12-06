@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Community 150
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-find()_5]] - code - src/brep/check.cpp
-- [[Scratch_1]] - code - src/brep/check.cpp
-- [[first_face]] - code - src/brep/check.cpp
-- [[forward]] - code - src/brep/check.cpp
-- [[parent_1]] - code - src/brep/check.cpp
-- [[touched_edges]] - code - src/brep/check.cpp
-- [[touched_vertices]] - code - src/brep/check.cpp
-- [[uint32_t_8]] - code
-- [[uses]] - code - src/brep/check.cpp
-- [[vector_17]] - code
-- [[vertex_seen]] - code - src/brep/check.cpp
+- [[dot-contains()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-contains()_2]] - code - include/fieldgeom/core/interval.h
+- [[ExchangeFileLayer]] - code
+- [[RealFiles]] - code
+- [[TEST()_5]] - code - tests/real_files_test.cpp
+- [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
+- [[WholeImport]] - code
+- [[path_5]] - code
+- [[sample_files()]] - code - tests/real_files_test.cpp
+- [[vector_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,8 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[Scratch_1]] - degree 13, connects to 2 communities
+- [[TEST()_5]] - degree 8, connects to 2 communities
+- [[dot-contains()_1]] - degree 3, connects to 2 communities
+- [[sample_files()]] - degree 4, connects to 1 community
+- [[dot-contains()_2]] - degree 3, connects to 1 community

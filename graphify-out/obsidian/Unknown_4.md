@@ -1,27 +1,27 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Community 94"
-location: "L65"
+community: "Community 69"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_69
 ---
 
-# unknown
+# Unknown
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:65)
+in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:14](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:14)
 
 ```cpp
-  std::uint32_t unknown = 0;
+enum class DistanceKind : std::uint8_t { Exact, LowerBound, Unknown };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally]] - `defines` [EXTRACTED]
+- [[DistanceKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_69

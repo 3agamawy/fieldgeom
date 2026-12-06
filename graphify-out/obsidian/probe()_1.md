@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 76"
+community: "Community 114"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_114
 ---
 
 # probe()
@@ -106,13 +106,13 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[dot-items()]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[load_model()]] - `calls` [INFERRED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[number()]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
-- [[string_50]] - `references` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
-- [[write_json()_1]] - `calls` [EXTRACTED]
-- [[write_text()_1]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [INFERRED]
+- [[string_9]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
+- [[write_json()]] - `calls` [EXTRACTED]
+- [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_114

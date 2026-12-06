@@ -1,28 +1,33 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L46"
+community: "Community 68"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_68
 ---
 
-# frame
+# Frame
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:46)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:90)
 
 ```cpp
-  struct Arc {  // an edge on a circle or an ellipse: frame.origin + a cos t x + b sin t y
-    Frame3 frame;
+// Reference geometry: a named point, axis, plane or coordinate system. The numbers are in world
+// millimetres, and each may be a parameter:
+//   point  x, y, z
+//   axis   a point on it, then its direction
+//   plane  a point on it, then its normal
+//   frame  the origin, then the x, y and z axes (as a Transform node takes them)
+enum class DatumKind : std::uint8_t { Point, Axis, Plane, Frame };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Arc]] - `defines` [EXTRACTED]
+- [[DatumKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_68

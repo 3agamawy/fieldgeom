@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 87
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-at_end()]] - code - src/step/part21.cpp
-- [[dot-bump()]] - code - src/step/part21.cpp
-- [[dot-cur()]] - code - src/step/part21.cpp
-- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-fail_eof()]] - code - src/step/part21.cpp
-- [[dot-fail_expected()]] - code - src/step/part21.cpp
-- [[dot-parse_data_section()]] - code - src/step/part21.cpp
-- [[dot-parse_header()]] - code - src/step/part21.cpp
-- [[dot-parse_instance()]] - code - src/step/part21.cpp
-- [[dot-parse_list_body()]] - code - src/step/part21.cpp
-- [[dot-parse_record()]] - code - src/step/part21.cpp
-- [[dot-read_word()]] - code - src/step/part21.cpp
-- [[dot-report_failure()]] - code - src/step/part21.cpp
-- [[dot-resync()]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-shown()]] - code - src/step/part21.cpp
-- [[dot-skip_comment()]] - code - src/step/part21.cpp
-- [[dot-skip_section()]] - code - src/step/part21.cpp
-- [[dot-skip_signature()]] - code - src/step/part21.cpp
-- [[dot-skip_space()]] - code - src/step/part21.cpp
-- [[uint32_t_36]] - code
+- [[ACycleIsFoundAndNotFollowedForever]] - code
+- [[ASharedInputIsCheckedOnce]] - code
+- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - code
+- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - code
+- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - code
+- [[ClassesFollowTheTable]] - code
+- [[IdsGoUpAndAreNeverReused]] - code
+- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
+- [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
+- [[TEST()_23]] - code - tests/graph_test.cpp
+- [[ValidateNamesWhatCannotBeBuilt]] - code
+- [[box()_2]] - code - tests/graph_test.cpp
+- [[codes()_2]] - code - tests/graph_test.cpp
+- [[has()]] - code - tests/graph_test.cpp
+- [[kinds()_1]] - code - tests/graph_test.cpp
+- [[pair_3]] - code
+- [[sides()]] - code - tests/graph_test.cpp
+- [[sphere()]] - code - tests/graph_test.cpp
+- [[string_56]] - code
+- [[vector_61]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,14 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 61 edges to [[_COMMUNITY_Community 86]]
-- 34 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 178]]
-- 4 edges to [[_COMMUNITY_Community 21]]
+- 9 edges to [[_COMMUNITY_Community 31]]
+- 7 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 
 ## Top bridge nodes
-- [[dot-run()]] - degree 20, connects to 3 communities
-- [[dot-read_word()]] - degree 12, connects to 3 communities
-- [[dot-skip_section()]] - degree 11, connects to 3 communities
-- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities
-- [[dot-fail_eof()]] - degree 10, connects to 3 communities
+- [[TEST()_23]] - degree 19, connects to 3 communities
+- [[sides()]] - degree 6, connects to 3 communities
+- [[codes()_2]] - degree 6, connects to 2 communities
+- [[box()_2]] - degree 4, connects to 2 communities
+- [[kinds()_1]] - degree 4, connects to 2 communities

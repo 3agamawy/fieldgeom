@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 119"
-location: "L44"
+community: "Community 116"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_116
 ---
 
 # instance
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:44)
+in [[program.h]] · [include/fieldgeom/compile/program.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:60)
 
 ```cpp
-  std::uint32_t instance = 0;
+  std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets
+  graph::NodeId source;        // the node this leaf came from, for identity
+  std::uint32_t instance = 0;  // index into Program::instances
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_116

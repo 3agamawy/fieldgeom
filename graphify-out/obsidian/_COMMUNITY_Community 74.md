@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 24
 ---
 
 # Community 74
 
-**Members:** 23 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Checker()]] - code - src/feature/check.cpp
-- [[Box_8]] - code - include/fieldgeom/compile/program.h
-- [[Capsule_1]] - code - include/fieldgeom/compile/program.h
-- [[Cone_2]] - code - include/fieldgeom/compile/program.h
-- [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_6]] - code - include/fieldgeom/compile/program.h
-- [[Leaf_2]] - code
-- [[LeafKind]] - code - include/fieldgeom/compile/program.h
-- [[Plane_4]] - code - include/fieldgeom/compile/program.h
-- [[Revolve]] - code - include/fieldgeom/compile/program.h
-- [[Shape_17]] - code
-- [[Sphere_2]] - code - include/fieldgeom/compile/program.h
-- [[Sweep_3]] - code - include/fieldgeom/compile/program.h
-- [[Torus_2]] - code - include/fieldgeom/compile/program.h
-- [[coverage()]] - code - src/feature/check.cpp
-- [[face_count()_1]] - code - src/feature/check.cpp
-- [[face_exists()]] - code - src/feature/check.cpp
-- [[finite()]] - code - src/feature/check.cpp
-- [[has_axis()]] - code - src/feature/check.cpp
-- [[is_primitive()_2]] - code - src/feature/check.cpp
-- [[sample_leaf()]] - code - src/feature/check.cpp
-- [[shape_of()_1]] - code - src/feature/check.cpp
-- [[uint32_t_32]] - code
+- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
+- [[dot-close()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
+- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
+- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
+- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
+- [[Shape_2]] - code - tools/gen_step_fixtures.py
+- [[Units_1]] - code - tools/gen_step_fixtures.py
+- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
+- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
+- [[drop_context()]] - code - tools/gen_step_fixtures.py
+- [[end_patch()]] - code - tools/gen_step_fixtures.py
+- [[no_part()]] - code - tools/gen_step_fixtures.py
+- [[revolution()]] - code - tools/gen_step_fixtures.py
+- [[saved_views()]] - code - tools/gen_step_fixtures.py
+- [[single()]] - code - tools/gen_step_fixtures.py
+- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
+- [[truncate()]] - code - tools/gen_step_fixtures.py
+- [[unbalance()]] - code - tools/gen_step_fixtures.py
+- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
+- [[unknown()]] - code - tools/gen_step_fixtures.py
+- [[write_assembly()_1]] - code - tools/gen_step_fixtures.py
+- [[write_parts()_1]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,19 +47,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 94]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 21 edges to [[_COMMUNITY_Community 21]]
+- 18 edges to [[_COMMUNITY_Community 32]]
+- 7 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[sample_leaf()]] - degree 14, connects to 7 communities
-- [[LeafKind]] - degree 17, connects to 3 communities
-- [[face_count()_1]] - degree 11, connects to 3 communities
-- [[coverage()]] - degree 6, connects to 3 communities
-- [[dot-Checker()]] - degree 4, connects to 3 communities
+- [[write_parts()_1]] - degree 40, connects to 4 communities
+- [[write_assembly()_1]] - degree 14, connects to 4 communities
+- [[single()]] - degree 9, connects to 2 communities
+- [[bspline_surface()]] - degree 3, connects to 2 communities
+- [[Shape_2]] - degree 8, connects to 1 community

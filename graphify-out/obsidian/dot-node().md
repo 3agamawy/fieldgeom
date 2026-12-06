@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "View Page Builder"
+community: "Community 0"
 location: "L311"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_0
 ---
 
 # .node()
@@ -100,11 +100,11 @@ in [[shape.cpp]] · [src/graph/shape.cpp:311](vscode://file/C:/Users/3agamawy/fi
 - [[dot-read()]] - `calls` [EXTRACTED]
 - [[dot-scalars()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[Node_9]] - `references` [EXTRACTED]
+- [[Node_2]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[hex_to()]] - `calls` [EXTRACTED]
 - [[kind_name()]] - `calls` [INFERRED]
 - [[known_kinds()]] - `calls` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[vector_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_0

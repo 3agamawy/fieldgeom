@@ -1,27 +1,22 @@
 ---
-source_file: "include/fieldgeom/graph/shape.h"
+source_file: ""
 type: "code"
-community: "Community 147"
-location: "L62"
+community: "Community 35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_35
 ---
 
-# features
+# Features
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.h]] · [include/fieldgeom/graph/shape.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h:62)
-
-```cpp
-  Features features;  // what the pieces of the graph are (fieldgeom/graph/feature.h)
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Shape]] - `defines` [EXTRACTED]
+- [[Scene]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_35

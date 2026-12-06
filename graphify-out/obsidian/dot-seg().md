@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Assembly Reader"
+community: "Community 32"
 location: "L269"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Assembly_Reader
+  - community/Community_32
 ---
 
 # .seg()
@@ -35,7 +35,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:269](vscode://file/C:
 - [[frustum_solid()]] - `calls` [INFERRED]
 - [[rounded_cylinder_solid()]] - `calls` [INFERRED]
 - [[sub()]] - `calls` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
 - [[wedge_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Assembly_Reader
+#graphify/code #graphify/INFERRED #community/Community_32

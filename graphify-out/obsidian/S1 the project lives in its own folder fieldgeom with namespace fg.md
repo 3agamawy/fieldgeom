@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Exchange-File Records"
+community: "Community 8"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_8
 ---
 
 # S1: the project lives in its own folder fieldgeom with namespace fg
@@ -36,4 +36,4 @@ Open in VS Code: [docs/DECISIONS.md:79](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

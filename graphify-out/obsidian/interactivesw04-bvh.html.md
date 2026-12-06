@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w04-bvh.html"
 type: "document"
-community: "JSON Writer"
+community: "Community 7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_7
 ---
 
 # interactives/w04-bvh.html
@@ -93,4 +93,4 @@ Groups it belongs to:
 - [[imgbvh.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/JSON_Writer
+#graphify/document #graphify/EXTRACTED #community/Community_7

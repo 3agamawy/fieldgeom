@@ -1,27 +1,27 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Expected Edge Data"
-location: "L49"
+community: "Community 0"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_0
 ---
 
-# Line
+# line
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:49)
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:35)
 
 ```cpp
-  Line,
+  std::uint32_t line = 0;    // from 1
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveKind]] - `case_of` [EXTRACTED]
+- [[JsonError]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_0

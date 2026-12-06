@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Exchange-File Records"
+community: "Community 8"
 location: "L173"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_8
 ---
 
 # H7: an imported solid is named in a shape file by its content id, and its data is not stored yet
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:173](vscode://file/C:/Users/3agamawy/fieldge
 - [[Large imported data is named by content hash (ResourceId), not stored in the graph]] - `references` [INFERRED]
 - [[Part 2b, weaker than asked and not built no store for imported data, empty model tables in the page, fg inspect takes STEP only, no diff]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/rationale #graphify/EXTRACTED #community/Community_8

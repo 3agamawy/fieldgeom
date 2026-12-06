@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 45"
-location: "L37"
+community: "Community 85"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_85
 ---
 
 # suppressed
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:37)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:80)
 
 ```cpp
-  bool suppressed = true;
+  std::string note;  // the intent, in words
+  bool suppressed = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SetSuppressed]] - `defines` [EXTRACTED]
+- [[Feature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_85

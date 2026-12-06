@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 40"
+community: "Web Stack Licences"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Web_Stack_Licences
 ---
 
 # .find_datum()
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[Features]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

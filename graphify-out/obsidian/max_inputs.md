@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 36"
+community: "Byte Sources"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Byte_Sources
 ---
 
 # max_inputs
@@ -24,4 +24,4 @@ in [[graph.cpp]] · [src/graph/graph.cpp:15](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[KindInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Byte_Sources

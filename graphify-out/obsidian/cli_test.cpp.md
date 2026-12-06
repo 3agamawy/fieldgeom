@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_33
 ---
 
 # cli_test.cpp
@@ -789,7 +789,7 @@ Opening comment:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
-- [[TEST()_3]] - `contains` [EXTRACTED]
+- [[TEST()_17]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
@@ -805,7 +805,7 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[json_number()]] - `contains` [EXTRACTED]
-- [[load()_1]] - `contains` [EXTRACTED]
+- [[load()]] - `contains` [EXTRACTED]
 - [[load_path()]] - `contains` [EXTRACTED]
 - [[memory]] - `imports` [EXTRACTED]
 - [[next_text()]] - `contains` [EXTRACTED]
@@ -822,4 +822,4 @@ Opening comment:
 - [[vector_66]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_33

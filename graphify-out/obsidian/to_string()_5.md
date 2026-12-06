@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/distance_class.h"
+source_file: "src/brep/model.cpp"
 type: "code"
-community: "Expected Part Data"
-location: "L30"
+community: "Community 99"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_99
 ---
 
 # to_string()
@@ -14,25 +14,38 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:30)
+in [[brepmodel.cpp]] · [src/brep/model.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:5)
 
 ```cpp
-constexpr const char* to_string(DistanceKind k) {
+const char* to_string(SurfaceKind k) noexcept {
   switch (k) {
-    case DistanceKind::Exact:
-      return "exact";
-    case DistanceKind::LowerBound:
-      return "lower bound";
-    case DistanceKind::Unknown:
-      return "unknown";
+    case SurfaceKind::Plane:
+      return "plane";
+    case SurfaceKind::Cylinder:
+      return "cylinder";
+    case SurfaceKind::Cone:
+      return "cone";
+    case SurfaceKind::Sphere:
+      return "sphere";
+    case SurfaceKind::Torus:
+      return "torus";
+    case SurfaceKind::BSpline:
+      return "b_spline";
+    case SurfaceKind::Revolution:
+      return "revolution";
+    case SurfaceKind::Extrusion:
+      return "extrusion";
+    case SurfaceKind::Unsupported:
+      return "unsupported";
   }
-  return "?";
+  return "unknown";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DistanceKind]] - `references` [EXTRACTED]
-- [[distance_class.h]] - `contains` [EXTRACTED]
+- [[CurveKind]] - `references` [EXTRACTED]
+- [[SurfaceKind]] - `references` [EXTRACTED]
+- [[brepmodel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_99

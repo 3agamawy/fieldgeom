@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 112
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Totals]] - code - src/io/report.cpp
-- [[closed_solids]] - code - src/io/report.cpp
-- [[edges]] - code - src/io/report.cpp
-- [[edges_by_kind]] - code - src/io/report.cpp
-- [[edges_not_measured]] - code - src/io/report.cpp
-- [[faces_1]] - code - src/io/report.cpp
-- [[faces_beyond_edges]] - code - src/io/report.cpp
-- [[faces_by_kind]] - code - src/io/report.cpp
-- [[faces_not_exact]] - code - src/io/report.cpp
-- [[measured_tolerance]] - code - src/io/report.cpp
-- [[open_shells]] - code - src/io/report.cpp
-- [[shells]] - code - src/io/report.cpp
-- [[solids]] - code - src/io/report.cpp
-- [[uint64_t_2]] - code
-- [[unmeasured]] - code - src/io/report.cpp
-- [[vertices]] - code - src/io/report.cpp
+- [[XCoEdge]] - code - tests/reader_test.cpp
+- [[XFace]] - code - tests/reader_test.cpp
+- [[XLoop]] - code - tests/reader_test.cpp
+- [[by_entity()]] - code - tests/reader_test.cpp
+- [[coedges]] - code - tests/reader_test.cpp
+- [[edge_1]] - code - tests/reader_test.cpp
+- [[id]] - code - tests/reader_test.cpp
+- [[loops]] - code - tests/reader_test.cpp
+- [[map]] - code
+- [[reversed]] - code - tests/reader_test.cpp
+- [[same]] - code - tests/reader_test.cpp
+- [[surface_1]] - code - tests/reader_test.cpp
+- [[uint64_t_7]] - code
+- [[vector_10]] - code
+- [[vertex_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,8 +38,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 113]]
+- 3 edges to [[_COMMUNITY_Damage Records]]
+- 3 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 163]]
+- 1 edge to [[_COMMUNITY_Community 128]]
 
 ## Top bridge nodes
-- [[Totals]] - degree 18, connects to 1 community
-- [[uint64_t_2]] - degree 2, connects to 1 community
+- [[uint64_t_7]] - degree 11, connects to 7 communities
+- [[vector_10]] - degree 9, connects to 5 communities
+- [[by_entity()]] - degree 7, connects to 3 communities
+- [[XFace]] - degree 9, connects to 2 communities
+- [[XLoop]] - degree 8, connects to 2 communities

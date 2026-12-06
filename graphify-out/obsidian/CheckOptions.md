@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 97"
+community: "Community 95"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_95
 ---
 
 # CheckOptions
@@ -29,7 +29,7 @@ struct CheckOptions {
 ## Connections
 - [[dot-Checker()]] - `references` [EXTRACTED]
 - [[Checker]] - `references` [EXTRACTED]
-- [[check()]] - `references` [EXTRACTED]
+- [[check()_1]] - `references` [EXTRACTED]
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[imported_samples]] - `defines` [EXTRACTED]
 - [[sample_leaf()]] - `references` [EXTRACTED]
@@ -39,4 +39,4 @@ struct CheckOptions {
 - [[uint32_t_38]] - `references` [EXTRACTED]
 - [[uint64_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_95

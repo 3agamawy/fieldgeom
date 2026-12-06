@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 46"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_21
 ---
 
 # gen_step_fixtures.py
@@ -1610,10 +1610,10 @@ converting that file to millimetres.
 - [[box_void_solid()]] - `contains` [EXTRACTED]
 - [[bracket_solid()]] - `contains` [EXTRACTED]
 - [[check_solid()]] - `contains` [EXTRACTED]
-- [[compose()_1]] - `contains` [EXTRACTED]
+- [[compose()]] - `contains` [EXTRACTED]
 - [[cone_apex_solid()]] - `contains` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `contains` [EXTRACTED]
-- [[cross()_2]] - `contains` [EXTRACTED]
+- [[cross()]] - `contains` [EXTRACTED]
 - [[cstr()]] - `contains` [EXTRACTED]
 - [[curve_param()]] - `contains` [EXTRACTED]
 - [[curve_point()]] - `contains` [EXTRACTED]
@@ -1621,7 +1621,7 @@ converting that file to millimetres.
 - [[cut_cylinder_solid()]] - `contains` [EXTRACTED]
 - [[cylinder_solid()]] - `contains` [EXTRACTED]
 - [[div()]] - `contains` [EXTRACTED]
-- [[dot()_2]] - `contains` [EXTRACTED]
+- [[dot()]] - `contains` [EXTRACTED]
 - [[dump_geo()]] - `contains` [EXTRACTED]
 - [[dump_part()]] - `contains` [EXTRACTED]
 - [[edge_range()]] - `contains` [EXTRACTED]
@@ -1630,18 +1630,18 @@ converting that file to millimetres.
 - [[frame12()]] - `contains` [EXTRACTED]
 - [[frustum_solid()]] - `contains` [EXTRACTED]
 - [[hx()]] - `contains` [EXTRACTED]
-- [[inverse()_1]] - `contains` [EXTRACTED]
+- [[inverse()]] - `contains` [EXTRACTED]
 - [[main()_5]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `contains` [EXTRACTED]
+- [[make_frame()]] - `contains` [EXTRACTED]
 - [[math]] - `imports` [EXTRACTED]
 - [[mul()]] - `contains` [EXTRACTED]
 - [[neg()]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()_1]] - `contains` [EXTRACTED]
 - [[os]] - `imports` [EXTRACTED]
 - [[point_line_distance()]] - `contains` [EXTRACTED]
 - [[real()]] - `contains` [EXTRACTED]
 - [[reversed_loop()]] - `contains` [EXTRACTED]
-- [[rotate()_1]] - `contains` [EXTRACTED]
+- [[rotate()]] - `contains` [EXTRACTED]
 - [[rounded_cylinder_solid()]] - `contains` [EXTRACTED]
 - [[scaled()]] - `contains` [EXTRACTED]
 - [[shell_stats()]] - `contains` [EXTRACTED]
@@ -1651,13 +1651,13 @@ converting that file to millimetres.
 - [[sub()]] - `contains` [EXTRACTED]
 - [[surf_project()]] - `contains` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
-- [[to_world()_2]] - `contains` [EXTRACTED]
+- [[to_world()]] - `contains` [EXTRACTED]
 - [[torus_solid()]] - `contains` [EXTRACTED]
 - [[tw()]] - `contains` [EXTRACTED]
-- [[unit()_2]] - `contains` [EXTRACTED]
+- [[unit()]] - `contains` [EXTRACTED]
 - [[vec3()]] - `contains` [EXTRACTED]
 - [[wedge_solid()]] - `contains` [EXTRACTED]
 - [[write_assembly()_1]] - `contains` [EXTRACTED]
 - [[write_parts()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_21

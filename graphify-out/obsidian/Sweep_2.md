@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Community 145"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_145
 ---
 
 # Sweep
@@ -13,10 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[program.h]] · [include/fieldgeom/compile/program.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:38)
+
+```cpp
+  Sweep
+};
+```
 <!-- context:end -->
 
 ## Connections
-- [[sweep_of()]] - `references` [EXTRACTED]
+- [[LeafKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_145

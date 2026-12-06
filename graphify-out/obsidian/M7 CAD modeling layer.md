@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 0"
+community: "Community 18"
 location: "L78"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_18
 ---
 
 # M7: CAD modeling layer
@@ -45,4 +45,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:78](vscode://file/C:/Users/3agamawy/fiel
 - [[U12 naming of faces that an edit splits or merges is done in M7]] - `references` [EXTRACTED]
 - [[U1 the CAD user model is API-first first; feature history comes later as a view over the same graph]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_0
+#graphify/concept #graphify/EXTRACTED #community/Community_18

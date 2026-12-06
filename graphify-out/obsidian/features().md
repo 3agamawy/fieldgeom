@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 43"
+community: "Community 52"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_52
 ---
 
 # features()
@@ -83,10 +83,10 @@ int features(const std::vector<std::string>& args, std::string& out, std::string
 - [[coverage_1]] - `calls` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[load_model()]] - `calls` [INFERRED]
-- [[run()]] - `calls` [INFERRED]
-- [[string_36]] - `references` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
-- [[write_json()]] - `calls` [EXTRACTED]
-- [[write_text()]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [INFERRED]
+- [[string_42]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
+- [[write_json()_1]] - `calls` [EXTRACTED]
+- [[write_text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_52

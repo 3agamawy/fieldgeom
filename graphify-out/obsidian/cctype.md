@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "B-rep Topology Types"
+community: "Community 43"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_43
 ---
 
 # cctype
@@ -21,4 +21,4 @@ tags:
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/concept #graphify/EXTRACTED #community/Community_43

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Community 69
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
-- [[Surface_9]] - code
-- [[cubic()]] - code - tests/spline_test.cpp
-- [[cut()]] - code - src/brep/tessellate.cpp
-- [[degree_1]] - code - include/fieldgeom/brep/model.h
-- [[distance_to_chord()]] - code - src/brep/tessellate.cpp
-- [[edge_polyline()]] - code - src/brep/tessellate.cpp
-- [[high()_1]] - code - src/brep/tessellate.cpp
-- [[holds_apex()]] - code - src/brep/tessellate.cpp
-- [[is_closed()]] - code - src/brep/tessellate.cpp
-- [[knots_1]] - code - include/fieldgeom/brep/model.h
-- [[low()_1]] - code - src/brep/tessellate.cpp
-- [[parameter_of()_1]] - code - src/brep/tessellate.cpp
-- [[point_at()_1]] - code - src/brep/tessellate.cpp
-- [[points_6]] - code - include/fieldgeom/brep/model.h
-- [[quarter()]] - code - tests/spline_test.cpp
-- [[reach_of()]] - code - src/brep/tessellate.cpp
-- [[spline_polyline()]] - code - src/brep/tessellate.cpp
-- [[stretch()]] - code - src/brep/tessellate.cpp
-- [[tessellate.cpp]] - code - src/brep/tessellate.cpp
-- [[uniform()_1]] - code - tests/spline_test.cpp
-- [[usable()]] - code - src/brep/tessellate.cpp
-- [[vector_49]] - code
-- [[weights_1]] - code - include/fieldgeom/brep/model.h
+- [[dot-input()]] - code - src/graph/graph.cpp
+- [[dot-of()]] - code - src/graph/graph.cpp
+- [[dot-offset()_1]] - code - src/graph/graph.cpp
+- [[dot-rule()]] - code - src/graph/graph.cpp
+- [[dot-swapped()]] - code - src/graph/graph.cpp
+- [[dot-union_of()]] - code - src/graph/graph.cpp
+- [[Classifier]] - code - src/graph/graph.cpp
+- [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
+- [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
+- [[Exact_5]] - code - include/fieldgeom/core/distance_class.h
+- [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
+- [[Unknown_4]] - code - include/fieldgeom/core/distance_class.h
+- [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
+- [[complete_3]] - code - include/fieldgeom/core/distance_class.h
+- [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
+- [[inside_1]] - code - include/fieldgeom/core/distance_class.h
+- [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
+- [[map_2]] - code
+- [[memo_]] - code - src/graph/graph.cpp
+- [[no_promise()]] - code - src/graph/graph.cpp
+- [[outside]] - code - include/fieldgeom/core/distance_class.h
+- [[size_t_12]] - code
+- [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
+- [[uint64_t_27]] - code
+- [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,23 +48,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 34]]
-- 7 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 7 edges to [[_COMMUNITY_Byte Sources]]
-- 5 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 4 edges to [[_COMMUNITY_Web Stack Licences]]
-- 3 edges to [[_COMMUNITY_B-spline Forms]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 8 edges to [[_COMMUNITY_Byte Sources]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[BSplineCurve]] - degree 28, connects to 8 communities
-- [[tessellate.cpp]] - degree 21, connects to 4 communities
-- [[edge_polyline()]] - degree 10, connects to 3 communities
-- [[holds_apex()]] - degree 7, connects to 3 communities
-- [[quarter()]] - degree 4, connects to 3 communities
+- [[DistanceClass]] - degree 16, connects to 2 communities
+- [[Classifier]] - degree 13, connects to 2 communities
+- [[distance_class.h]] - degree 8, connects to 2 communities
+- [[dot-of()]] - degree 7, connects to 2 communities
+- [[DistanceKind]] - degree 10, connects to 1 community

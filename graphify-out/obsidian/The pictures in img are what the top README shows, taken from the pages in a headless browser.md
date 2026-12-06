@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/README.md"
 type: "concept"
-community: "Community 6"
+community: "Community 7"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # The pictures in img/ are what the top README shows, taken from the pages in a headless browser
@@ -34,4 +34,4 @@ Open in VS Code: [docs/interactives/README.md:26](vscode://file/C:/Users/3agamaw
 - [[imgwhole-stack.png]] - `references` [INFERRED]
 - [[interactivesREADME]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_6
+#graphify/concept #graphify/INFERRED #community/Community_7

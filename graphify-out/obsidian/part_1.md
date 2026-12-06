@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Real Files Tests"
-location: "L85"
+community: "Community 102"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Real_Files_Tests
+  - community/Community_102
 ---
 
 # part
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:85)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:55)
 
 ```cpp
-  bool known = false;       // false: the patch does not belong to a solid of this scene
-  std::uint32_t part = 0;   // index into ImportResult::parts
+  std::uint32_t part = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `defines` [EXTRACTED]
+- [[RefPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Real_Files_Tests
+#graphify/code #graphify/EXTRACTED #community/Community_102

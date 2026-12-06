@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 175"
+community: "Community 56"
 location: "L460"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_175
+  - community/Community_56
 ---
 
 # Side panel from the inspect report: status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census
@@ -47,4 +47,4 @@ Groups it belongs to:
 - [[The inspection tool fg inspect file --json]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_175
+#graphify/concept #graphify/INFERRED #community/Community_56

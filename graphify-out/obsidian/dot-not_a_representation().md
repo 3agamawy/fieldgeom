@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 27"
+community: "Community 28"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_28
 ---
 
 # .not_a_representation()
@@ -26,4 +26,4 @@ tags:
 - [[Readerplacement_from_relationship()]] - `calls` [EXTRACTED]
 - [[Readerresolve_mapped()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_28

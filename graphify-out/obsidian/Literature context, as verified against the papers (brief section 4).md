@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 0"
+community: "JSON Writer"
 location: "L42"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/JSON_Writer
 ---
 
 # Literature context, as verified against the papers (brief section 4)
@@ -39,4 +39,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:42](vscode://file/C:/Users/3agamawy/fiel
 - [[Zhang et al. 2025 B-Rep Distance Functions (BR-DF)]] - `cites` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_0
+#graphify/concept #graphify/EXTRACTED #community/JSON_Writer

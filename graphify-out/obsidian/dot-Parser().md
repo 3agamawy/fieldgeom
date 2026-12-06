@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 0"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_0
 ---
 
 # .Parser()
@@ -26,6 +26,6 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:23](vscode://file/C:/Users/3ag
 - [[JsonError]] - `references` [EXTRACTED]
 - [[JsonLimits]] - `references` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[string_view_27]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_0

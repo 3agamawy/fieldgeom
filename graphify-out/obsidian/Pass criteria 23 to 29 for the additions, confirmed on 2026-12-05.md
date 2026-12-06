@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 23"
+community: "Community 123"
 location: "L211"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_123
 ---
 
 # Pass criteria 23 to 29 for the additions, confirmed on 2026-12-05
@@ -47,4 +47,4 @@ Open in VS Code: [docs/specs/P2.md:211](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - `references` [EXTRACTED]
 - [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_23
+#graphify/concept #graphify/EXTRACTED #community/Community_123

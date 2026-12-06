@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 52"
+community: "Community 85"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_85
 ---
 
 # RelationKind
@@ -30,4 +30,4 @@ enum class RelationKind : std::uint8_t { Owns, DependsOn, AdjacentTo, PatternOf 
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[relation_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_85

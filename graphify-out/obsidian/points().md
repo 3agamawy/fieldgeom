@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Diagnostic Severity"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Diagnostic_Severity
 ---
 
 # points()
@@ -36,7 +36,7 @@ std::vector<fg::Vec3> points(int count, std::uint64_t seed, double reach) {
 - [[TEST()_15]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_20]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

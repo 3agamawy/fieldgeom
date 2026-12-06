@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 177"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_177
 ---
 
 # put()
@@ -37,6 +37,6 @@ void put(fg::Sha256& h, std::uint64_t v) {
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
 - [[digest_of()]] - `calls` [EXTRACTED]
 - [[put()_1]] - `calls` [EXTRACTED]
-- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[uint64_t_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_177

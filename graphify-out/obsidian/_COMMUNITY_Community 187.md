@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 187
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Hand]] - code - tests/prim_test.cpp
-- [[Shape_5]] - code
-- [[k_1]] - code - tests/prim_test.cpp
-- [[p_1]] - code - tests/prim_test.cpp
-- [[shape_6]] - code - tests/prim_test.cpp
-- [[value_7]] - code - tests/prim_test.cpp
+- [[Ignored_1]] - code - src/step/reader_impl.h
+- [[Reported]] - code - src/step/reader_impl.h
+- [[State_1]] - code - src/step/reader_impl.h
+- [[Unseen]] - code - src/step/reader_impl.h
+- [[Used]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[Hand]] - degree 8, connects to 3 communities
+- [[State_1]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Geometry Reader"
+community: "Community 19"
 location: "L52"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_19
 ---
 
 # A5: an independent check against Open CASCADE, in tests only? Recommendation: yes
@@ -35,4 +35,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:52](vscode://file/C:/Users/3agamawy/fie
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_19

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/tessellate.h"
 type: "code"
-community: "Fixture Part Writers"
+community: "Expected Shell Data"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Expected_Shell_Data
 ---
 
 # Arc
@@ -27,10 +27,10 @@ tags:
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Reach]] - `contains` [EXTRACTED]
-- [[a_2]] - `defines` [EXTRACTED]
-- [[b_1]] - `defines` [EXTRACTED]
-- [[frame_5]] - `defines` [EXTRACTED]
+- [[a_3]] - `defines` [EXTRACTED]
+- [[b_2]] - `defines` [EXTRACTED]
+- [[frame_6]] - `defines` [EXTRACTED]
 - [[t0_5]] - `defines` [EXTRACTED]
 - [[t1_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Expected_Shell_Data

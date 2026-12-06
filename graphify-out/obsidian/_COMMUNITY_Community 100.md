@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 100
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[GeneratedFile]] - code - tests/reader_test.cpp
-- [[ReadsAsWritten]] - code
-- [[TEST_P()]] - code - tests/reader_test.cpp
-- [[TestParamInfo]] - code
-- [[XFile]] - code - tests/reader_test.cpp
-- [[diags]] - code - tests/reader_test.cpp
-- [[exact_codes]] - code - tests/reader_test.cpp
-- [[expect_accounting()]] - code - tests/reader_test.cpp
-- [[expect_assembly()]] - code - tests/reader_test.cpp
-- [[expect_diagnostics()]] - code - tests/reader_test.cpp
-- [[expected_files()]] - code - tests/reader_test.cpp
-- [[file_label()]] - code - tests/reader_test.cpp
-- [[group_1]] - code - tests/reader_test.cpp
-- [[instances]] - code - tests/reader_test.cpp
-- [[name]] - code - tests/reader_test.cpp
-- [[occurrences]] - code - tests/reader_test.cpp
-- [[parts]] - code - tests/reader_test.cpp
-- [[size_t]] - code
-- [[testingTestWithParamstdsize_t]] - code
+- [[Expect]] - code - include/fieldgeom/graph/feature.h
+- [[KindRule]] - code - include/fieldgeom/graph/feature.h
+- [[None]] - code - include/fieldgeom/graph/feature.h
+- [[Ring_1]] - code - include/fieldgeom/graph/feature.h
+- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
+- [[Some]] - code - include/fieldgeom/graph/feature.h
+- [[catalogue()]] - code - src/graph/feature.cpp
+- [[expect_1]] - code - include/fieldgeom/graph/feature.h
+- [[kind_2]] - code - include/fieldgeom/graph/feature.h
+- [[meaning]] - code - include/fieldgeom/graph/feature.h
+- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
+- [[needs_source]] - code - include/fieldgeom/graph/feature.h
+- [[required]] - code - include/fieldgeom/graph/feature.h
+- [[role_1]] - code - include/fieldgeom/graph/feature.h
+- [[roles]] - code - include/fieldgeom/graph/feature.h
+- [[span]] - code
+- [[span_1]] - code
+- [[string_view_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,20 +41,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 113]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 158]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[XFile]] - degree 16, connects to 5 communities
-- [[expect_diagnostics()]] - degree 6, connects to 4 communities
-- [[TEST_P()]] - degree 9, connects to 3 communities
-- [[expect_accounting()]] - degree 4, connects to 3 communities
-- [[expected_files()]] - degree 5, connects to 2 communities
+- [[Expect]] - degree 9, connects to 4 communities
+- [[KindRule]] - degree 10, connects to 2 communities
+- [[RoleRule]] - degree 8, connects to 1 community
+- [[catalogue()]] - degree 3, connects to 1 community

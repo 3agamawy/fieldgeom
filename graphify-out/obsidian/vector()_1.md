@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 76"
-location: "L162"
+community: "Community 140"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_140
 ---
 
 # vector()
@@ -14,11 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:162)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:55)
 
 ```cpp
-void vector(JsonWriter& w, const Vec3& v) {
-  w.begin_array(true).number(v.x).number(v.y).number(v.z).end_array();
+void vector(JsonWriter& j, const Vec3& v) {
+  j.begin_array(true).number(v.x).number(v.y).number(v.z).end_array();
 }
 ```
 <!-- context:end -->
@@ -26,7 +26,7 @@ void vector(JsonWriter& w, const Vec3& v) {
 ## Connections
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[probe.cpp]] - `contains` [EXTRACTED]
-- [[write_json()_1]] - `calls` [EXTRACTED]
+- [[view_slices.cpp]] - `contains` [EXTRACTED]
+- [[view_slices_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_140

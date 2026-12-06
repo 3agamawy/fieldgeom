@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 94"
 location: "L310"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_94
 ---
 
 # check()
@@ -111,13 +111,13 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
 - [[distance_to()]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
-- [[is_exact()_1]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
+- [[is_exact()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[number()_3]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 - [[point_at()_2]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_94

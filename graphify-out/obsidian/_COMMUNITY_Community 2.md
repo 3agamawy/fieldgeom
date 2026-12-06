@@ -1,11 +1,11 @@
 ---
 type: community
-members: 70
+members: 85
 ---
 
 # Community 2
 
-**Members:** 70 nodes
+**Members:** 85 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,76 +14,91 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-IVec3()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-Lowering()]] - code - src/compile/compile.cpp
-- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
-- [[dot-contains()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-emit()]] - code - src/compile/compile.cpp
-- [[dot-error()]] - code - src/compile/compile.cpp
-- [[dot-everything()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-face_set()]] - code - src/compile/compile.cpp
-- [[dot-instance_of()]] - code - src/compile/compile.cpp
-- [[dot-is_finite()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-lower()]] - code - src/compile/compile.cpp
-- [[dot-negate()]] - code - src/compile/compile.cpp
-- [[dot-primitive()]] - code - src/compile/compile.cpp
-- [[dot-push()_1]] - code - src/compile/compile.cpp
-- [[dot-sizes()]] - code - src/compile/compile.cpp
-- [[dot-transform_of()]] - code - src/compile/compile.cpp
-- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
-- [[dot-world_box()]] - code - src/compile/compile.cpp
-- [[Box3]] - code - include/fieldgeom/core/ivec.h
-- [[Context_1]] - code - src/compile/compile.cpp
-- [[IAffine]] - code - include/fieldgeom/core/ivec.h
-- [[Kind_8]] - code
-- [[LeafRange]] - code - include/fieldgeom/compile/program.h
-- [[Lowering]] - code - src/compile/compile.cpp
-- [[Node_7]] - code
-- [[Placement_3]] - code
-- [[Resources]] - code - include/fieldgeom/compile/program.h
-- [[Shape_8]] - code
-- [[Size]] - code - src/compile/compile.cpp
-- [[Slot]] - code - src/compile/compile.cpp
-- [[at_2]] - code - src/compile/compile.cpp
-- [[box_5]] - code - src/compile/compile.cpp
-- [[box_distance()]] - code - src/brep/face_set.cpp
-- [[c_1]] - code - include/fieldgeom/core/ivec.h
-- [[compile.cpp]] - code - src/compile/compile.cpp
-- [[describe()_2]] - code - src/compile/compile.cpp
-- [[edge_box()]] - code - src/brep/face_set_build.cpp
-- [[face_box()]] - code - src/brep/face_set_build.cpp
-- [[finish_placement()]] - code - src/compile/compile.cpp
-- [[grown()]] - code - src/brep/face_set_build.cpp
-- [[hi_2]] - code - include/fieldgeom/core/ivec.h
-- [[identity_1]] - code - src/compile/compile.cpp
-- [[inflate()]] - code - include/fieldgeom/core/ivec.h
-- [[intersection()]] - code - src/compile/compile.cpp
-- [[is_primitive()]] - code - src/compile/compile.cpp
-- [[leaf_eval()]] - code - src/compile/compile.cpp
-- [[leaf_range()]] - code - src/compile/compile.cpp
-- [[lo_2]] - code - include/fieldgeom/core/ivec.h
-- [[lower_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[m]] - code - include/fieldgeom/core/ivec.h
-- [[name_17]] - code - src/compile/compile.cpp
-- [[number()_1]] - code - src/compile/compile.cpp
-- [[path_7]] - code - src/compile/compile.cpp
-- [[scale]] - code - src/compile/compile.cpp
-- [[shape_of()]] - code - src/compile/compile.cpp
-- [[sizes_of()]] - code - src/compile/compile.cpp
-- [[string_25]] - code
-- [[string_view_14]] - code
-- [[then()]] - code - include/fieldgeom/core/ivec.h
-- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
-- [[to_local_1]] - code - src/compile/compile.cpp
-- [[to_own()]] - code - src/compile/compile.cpp
-- [[to_world()]] - code - src/compile/compile.cpp
-- [[uint32_t_19]] - code
-- [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[value_8]] - code - include/fieldgeom/compile/program.h
-- [[vector_25]] - code
-- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
-- [[zero_ok]] - code - src/compile/compile.cpp
+- [[Attrs]] - code - src/step/reader_impl.h
+- [[axis_1]] - code - src/step/reader_impl.h
+- [[basis_curve]] - code - src/step/reader_impl.h
+- [[bound]] - code - src/step/reader_impl.h
+- [[bound_orientation]] - code - src/step/reader_impl.h
+- [[cfs_faces]] - code - src/step/reader_impl.h
+- [[circle_radius]] - code - src/step/reader_impl.h
+- [[closed_shell_element]] - code - src/step/reader_impl.h
+- [[cone_radius]] - code - src/step/reader_impl.h
+- [[cone_semi_angle]] - code - src/step/reader_impl.h
+- [[conic_position]] - code - src/step/reader_impl.h
+- [[context_of_items]] - code - src/step/reader_impl.h
+- [[control_points_list]] - code - src/step/reader_impl.h
+- [[conversion_factor]] - code - src/step/reader_impl.h
+- [[coordinates]] - code - src/step/reader_impl.h
+- [[curve_3d]] - code - src/step/reader_impl.h
+- [[cylinder_radius]] - code - src/step/reader_impl.h
+- [[dimensions]] - code - src/step/reader_impl.h
+- [[direction_ratios]] - code - src/step/reader_impl.h
+- [[edge_element]] - code - src/step/reader_impl.h
+- [[edge_end]] - code - src/step/reader_impl.h
+- [[edge_geometry]] - code - src/step/reader_impl.h
+- [[edge_list]] - code - src/step/reader_impl.h
+- [[edge_orientation]] - code - src/step/reader_impl.h
+- [[edge_same_sense]] - code - src/step/reader_impl.h
+- [[edge_start]] - code - src/step/reader_impl.h
+- [[face_bounds]] - code - src/step/reader_impl.h
+- [[face_geometry]] - code - src/step/reader_impl.h
+- [[face_same_sense]] - code - src/step/reader_impl.h
+- [[formation]] - code - src/step/reader_impl.h
+- [[item_name]] - code - src/step/reader_impl.h
+- [[knot_multiplicities]] - code - src/step/reader_impl.h
+- [[line_dir]] - code - src/step/reader_impl.h
+- [[line_pnt]] - code - src/step/reader_impl.h
+- [[location]] - code - src/step/reader_impl.h
+- [[loop_vertex]] - code - src/step/reader_impl.h
+- [[major_radius]] - code - src/step/reader_impl.h
+- [[mapped_representation]] - code - src/step/reader_impl.h
+- [[mapping_origin]] - code - src/step/reader_impl.h
+- [[mapping_source]] - code - src/step/reader_impl.h
+- [[mapping_target]] - code - src/step/reader_impl.h
+- [[minor_radius]] - code - src/step/reader_impl.h
+- [[of_product]] - code - src/step/reader_impl.h
+- [[outer]] - code - src/step/reader_impl.h
+- [[product_id]] - code - src/step/reader_impl.h
+- [[product_name]] - code - src/step/reader_impl.h
+- [[property_definition]] - code - src/step/reader_impl.h
+- [[ref_direction]] - code - src/step/reader_impl.h
+- [[related]] - code - src/step/reader_impl.h
+- [[relating]] - code - src/step/reader_impl.h
+- [[rep_1]] - code - src/step/reader_impl.h
+- [[rep_2]] - code - src/step/reader_impl.h
+- [[rep_items]] - code - src/step/reader_impl.h
+- [[rep_name]] - code - src/step/reader_impl.h
+- [[representation_definition]] - code - src/step/reader_impl.h
+- [[representation_relation]] - code - src/step/reader_impl.h
+- [[represented_product_relation]] - code - src/step/reader_impl.h
+- [[semi_axis_1]] - code - src/step/reader_impl.h
+- [[semi_axis_2]] - code - src/step/reader_impl.h
+- [[shell_orientation]] - code - src/step/reader_impl.h
+- [[si_name]] - code - src/step/reader_impl.h
+- [[si_prefix]] - code - src/step/reader_impl.h
+- [[sphere_radius]] - code - src/step/reader_impl.h
+- [[spline_degree]] - code - src/step/reader_impl.h
+- [[spline_knots]] - code - src/step/reader_impl.h
+- [[surface_points]] - code - src/step/reader_impl.h
+- [[surface_position]] - code - src/step/reader_impl.h
+- [[surface_u_degree]] - code - src/step/reader_impl.h
+- [[surface_v_degree]] - code - src/step/reader_impl.h
+- [[surface_weights]] - code - src/step/reader_impl.h
+- [[transform_item_1]] - code - src/step/reader_impl.h
+- [[transform_item_2]] - code - src/step/reader_impl.h
+- [[transformation_operator]] - code - src/step/reader_impl.h
+- [[uncertainty]] - code - src/step/reader_impl.h
+- [[unit_component]] - code - src/step/reader_impl.h
+- [[unit_name]] - code - src/step/reader_impl.h
+- [[units_5]] - code - src/step/reader_impl.h
+- [[usage_id]] - code - src/step/reader_impl.h
+- [[usage_name]] - code - src/step/reader_impl.h
+- [[used_representation]] - code - src/step/reader_impl.h
+- [[value_component]] - code - src/step/reader_impl.h
+- [[vector_orientation]] - code - src/step/reader_impl.h
+- [[vertex_geometry]] - code - src/step/reader_impl.h
+- [[voids]] - code - src/step/reader_impl.h
+- [[weights_data]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,44 +108,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 19]]
-- 14 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 8 edges to [[_COMMUNITY_Community 115]]
-- 8 edges to [[_COMMUNITY_Community 56]]
-- 7 edges to [[_COMMUNITY_Community 34]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Product Readiness and Identity]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_API Tests]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_File Header]]
-- 2 edges to [[_COMMUNITY_Community 161]]
-- 2 edges to [[_COMMUNITY_Web Stack Licences]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 164]]
-- 1 edge to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[Box3]] - degree 35, connects to 19 communities
-- [[face_box()]] - degree 11, connects to 7 communities
-- [[compile.cpp]] - degree 23, connects to 5 communities
-- [[leaf_eval()]] - degree 13, connects to 5 communities
-- [[inflate()]] - degree 8, connects to 5 communities
+- [[Attrs]] - degree 87, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 121
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Cloud]] - code - tests/prim_support.h
-- [[Patch]] - code - tests/prim_support.h
-- [[at]] - code - tests/prim_support.h
-- [[ball()]] - code - tests/prim_support.h
-- [[cases()]] - code - tests/prim_support.h
-- [[cover]] - code - tests/prim_support.h
-- [[function]] - code
-- [[lu]] - code - tests/prim_support.h
-- [[lv]] - code - tests/prim_support.h
-- [[nearest()]] - code - tests/prim_support.h
-- [[patches()]] - code - tests/prim_support.h
-- [[points]] - code - tests/prim_support.h
-- [[sample_surface()]] - code - tests/prim_support.h
-- [[turned()]] - code - tests/prim_support.h
-- [[vector_9]] - code
+- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - code
+- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
+- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
+- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
+- [[Surface_2]] - code
+- [[TEST()_1]] - code - tests/reader_test.cpp
+- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
+- [[UnitVariantsAreTheSamePart]] - code
+- [[import()]] - code - tests/reader_test.cpp
+- [[read_file()_2]] - code - tests/reader_test.cpp
+- [[spline_surface()]] - code - tests/reader_test.cpp
+- [[string_12]] - code
+- [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,16 +36,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_API Tests]]
-- 3 edges to [[_COMMUNITY_Community 156]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 157]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Damage Records]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Patch]] - degree 10, connects to 3 communities
-- [[patches()]] - degree 9, connects to 3 communities
-- [[sample_surface()]] - degree 6, connects to 3 communities
-- [[cases()]] - degree 4, connects to 3 communities
-- [[Cloud]] - degree 7, connects to 2 communities
+- [[TEST()_1]] - degree 15, connects to 5 communities
+- [[import()]] - degree 6, connects to 3 communities
+- [[string_12]] - degree 6, connects to 2 communities
+- [[spline_surface()]] - degree 4, connects to 2 communities
+- [[read_file()_2]] - degree 5, connects to 1 community

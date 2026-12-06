@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 122
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XPart]] - code - tests/reader_test.cpp
-- [[XVertex]] - code - tests/reader_test.cpp
-- [[angle]] - code - tests/reader_test.cpp
-- [[curves]] - code - tests/reader_test.cpp
-- [[edges_2]] - code - tests/reader_test.cpp
-- [[faces_3]] - code - tests/reader_test.cpp
-- [[id_2]] - code - tests/reader_test.cpp
-- [[length]] - code - tests/reader_test.cpp
-- [[measured]] - code - tests/reader_test.cpp
-- [[name_4]] - code - tests/reader_test.cpp
-- [[p]] - code - tests/reader_test.cpp
-- [[solids_2]] - code - tests/reader_test.cpp
-- [[stated]] - code - tests/reader_test.cpp
-- [[surfaces]] - code - tests/reader_test.cpp
-- [[vertices_1]] - code - tests/reader_test.cpp
+- [[dot-reported_accuracy()]] - code - bench/harness.h
+- [[Accuracy]] - code - bench/harness.h
+- [[Result]] - code - bench/harness.h
+- [[accuracy_1]] - code - bench/harness.h
+- [[bound_mm]] - code - bench/harness.h
+- [[error_mm]] - code - bench/harness.h
+- [[metrics]] - code - bench/harness.h
+- [[name_2]] - code - bench/harness.h
+- [[no_accuracy_reason]] - code - bench/harness.h
+- [[optional]] - code
+- [[repetitions]] - code - bench/harness.h
+- [[seconds_median]] - code - bench/harness.h
+- [[seconds_min]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +36,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 158]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 179]]
+- 6 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 
 ## Top bridge nodes
-- [[XPart]] - degree 20, connects to 7 communities
-- [[XVertex]] - degree 6, connects to 3 communities
+- [[Result]] - degree 15, connects to 4 communities
+- [[Accuracy]] - degree 7, connects to 3 communities
+- [[optional]] - degree 5, connects to 2 communities
+- [[dot-reported_accuracy()]] - degree 4, connects to 2 communities

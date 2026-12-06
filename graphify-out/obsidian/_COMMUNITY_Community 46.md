@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 31
 ---
 
 # Community 46
 
-**Members:** 29 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,35 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-file()]] - code - tools/gen_step_fixtures.py
-- [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
-- [[The transform first b, then a.]] - rationale - tools/gen_step_fixtures.py
-- [[What a reader holds after converting a written value (v  k)  k.]] - rationale - tools/gen_step_fixtures.py
-- [[Writes one solid. Returns (its instance, what the tests expect of it).]] - rationale - tools/gen_step_fixtures.py
-- [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - rationale - tools/gen_step_fixtures.py
-- [[compose()_1]] - code - tools/gen_step_fixtures.py
-- [[cstr()]] - code - tools/gen_step_fixtures.py
-- [[dump_geo()]] - code - tools/gen_step_fixtures.py
-- [[dump_part()]] - code - tools/gen_step_fixtures.py
-- [[emit_solid()]] - code - tools/gen_step_fixtures.py
-- [[expand()]] - code - tools/gen_step_fixtures.py
-- [[find()]] - code - tools/gen_step_fixtures.py
-- [[flag()]] - code - tools/gen_step_fixtures.py
-- [[frame12()]] - code - tools/gen_step_fixtures.py
-- [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
-- [[grow()]] - code - tools/gen_step_fixtures.py
-- [[hx()]] - code - tools/gen_step_fixtures.py
-- [[inverse()_1]] - code - tools/gen_step_fixtures.py
-- [[lengths()]] - code - tools/gen_step_fixtures.py
-- [[open_shell()]] - code - tools/gen_step_fixtures.py
-- [[pcurve()]] - code - tools/gen_step_fixtures.py
-- [[place()_1]] - code - tools/gen_step_fixtures.py
-- [[reversed_loop()]] - code - tools/gen_step_fixtures.py
-- [[rotate()_1]] - code - tools/gen_step_fixtures.py
-- [[scaled()]] - code - tools/gen_step_fixtures.py
-- [[shell_stats()]] - code - tools/gen_step_fixtures.py
-- [[to_world()_2]] - code - tools/gen_step_fixtures.py
-- [[vec3()]] - code - tools/gen_step_fixtures.py
+- [[A shape file has no edges to draw the slices then give the size of the view]] - concept - apps/fg/view_page.html
+- [[Current state step 1 is done, stopped at GATE S1]] - concept - docs/TASKS.md
+- [[H10 fg view shows a shape file as slices only]] - rationale - docs/DECISIONS.md
+- [[Largest file (5.83 MB) fg inspect --json takes 129 ms and 24.1 MB of peak memory]] - concept - docs/reports/P1.md
+- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - concept - docs/TASKS.md
+- [[P1.12 real files (37 public files and two of the user's)]] - concept - docs/TASKS.md
+- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - concept - docs/TASKS.md
+- [[P1.2 exchange-file parser, tests first]] - concept - docs/TASKS.md
+- [[P1.3 damaged-input and random-corruption tests]] - concept - docs/TASKS.md
+- [[P1.4 test-file generator and the 38 generated models]] - concept - docs/TASKS.md
+- [[P1.7 validation and measured tolerance]] - concept - docs/TASKS.md
+- [[P1.8 assemblies]] - concept - docs/TASKS.md
+- [[P1 STEP reader (own, read-only)]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - concept - README.md
+- [[Step 1 done fg inspect, fg view and the engine API]] - concept - README.md
+- [[Step 1 finish P1, with the edge view (fg inspect and fg view)]] - concept - docs/COST_PLAN.md
+- [[Step 3 finish the view]] - concept - docs/COST_PLAN.md
+- [[The view (fg view) one self-contained offline HTML page per model under outview]] - concept - docs/COST_PLAN.md
+- [[U17 the view index calls a file without a solid no solid, not failed]] - rationale - docs/DECISIONS.md
+- [[Units millimetres internally, STEP units converted on import]] - rationale - docs/PROJECT_BRIEF.md
+- [[Views of the public files 6 loaded fully, 30 partly, 1 has no solid (tessellated geometry only)]] - concept - docs/reports/P1.md
+- [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - concept - docs/reports/P1.md
+- [[html_text()]] - code - apps/fg/cli.cpp
+- [[index_page()]] - code - apps/fg/cli.cpp
+- [[inspect()]] - code - apps/fg/cli.cpp
+- [[reportsP1]] - document - docs/reports/P1.md
+- [[run()_2]] - code - apps/fg/cli.cpp
+- [[string_39]] - code
+- [[string_view_26]] - code
+- [[vector_39]] - code
+- [[view()]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,19 +54,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 61]]
-- 17 edges to [[_COMMUNITY_Assembly Reader]]
-- 11 edges to [[_COMMUNITY_Community 75]]
-- 5 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Expected Edge Data]]
+- 3 edges to [[_COMMUNITY_Assembly Reader]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 2 edges to [[_COMMUNITY_Census State]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_B-spline Forms]]
+- 1 edge to [[_COMMUNITY_STEP Attribute Names]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_API Tests]]
 
 ## Top bridge nodes
-- [[gen_step_fixtures.py]] - degree 65, connects to 9 communities
-- [[emit_solid()]] - degree 19, connects to 4 communities
-- [[place()_1]] - degree 5, connects to 2 communities
-- [[open_shell()]] - degree 3, connects to 2 communities
-- [[scaled()]] - degree 6, connects to 1 community
+- [[P1 STEP reader (own, read-only)]] - degree 29, connects to 11 communities
+- [[view()]] - degree 16, connects to 6 communities
+- [[reportsP1]] - degree 10, connects to 5 communities
+- [[inspect()]] - degree 11, connects to 4 communities
+- [[The view (fg view) one self-contained offline HTML page per model under outview]] - degree 9, connects to 4 communities

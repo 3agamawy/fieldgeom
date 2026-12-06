@@ -1,27 +1,33 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 54"
-location: "L246"
+community: "Community 68"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_68
 ---
 
-# point
+# Point
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:246](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:246)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:90)
 
 ```cpp
-  Vec3 point;
+// Reference geometry: a named point, axis, plane or coordinate system. The numbers are in world
+// millimetres, and each may be a parameter:
+//   point  x, y, z
+//   axis   a point on it, then its direction
+//   plane  a point on it, then its normal
+//   frame  the origin, then the x, y and z axes (as a Transform node takes them)
+enum class DatumKind : std::uint8_t { Point, Axis, Plane, Frame };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FacePoint]] - `defines` [EXTRACTED]
+- [[DatumKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_68

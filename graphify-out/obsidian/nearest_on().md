@@ -31,7 +31,7 @@ Nearest nearest_on(const Stretch& st, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
-- [[Nearest_2]] - `references` [EXTRACTED]
+- [[Nearest_3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[by_rays()]] - `calls` [INFERRED]

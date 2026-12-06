@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 30
 ---
 
 # Fixture Part Writers
 
-**Members:** 28 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,34 +18,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc]] - code - include/fieldgeom/brep/tessellate.h
-- [[Extent]] - code - include/fieldgeom/brep/tessellate.h
-- [[Not verified, and known limits no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only]] - concept - docs/reports/P1.md
-- [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - rationale - docs/DECISIONS.md
-- [[Reach]] - code - include/fieldgeom/brep/tessellate.h
-- [[Solid_7]] - code
-- [[The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges]] - concept - apps/fg/view_page.html
-- [[Transform_2]] - code
-- [[Unverified the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves]] - concept - docs/OPEN_QUESTIONS.md
-- [[a_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[arcs]] - code - include/fieldgeom/brep/tessellate.h
-- [[b_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[edges_not_measured_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[edges_not_measured_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[extent_of()]] - code - src/brep/tessellate.cpp
-- [[faces_beyond_edges_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[faces_beyond_edges_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[frame_5]] - code - include/fieldgeom/brep/tessellate.h
-- [[grow()_1]] - code - src/brep/tessellate.cpp
-- [[max_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[merge()]] - code - src/brep/tessellate.cpp
-- [[min_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_3]] - code - include/fieldgeom/brep/tessellate.h
-- [[t0_5]] - code - include/fieldgeom/brep/tessellate.h
-- [[t1_4]] - code - include/fieldgeom/brep/tessellate.h
-- [[uint32_t_26]] - code
-- [[valid_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[vector_40]] - code
+- [[Group]] - code - src/step/reader_impl.h
+- [[Mapped]] - code - src/step/reader_impl.h
+- [[RepInfo]] - code - src/step/reader_impl.h
+- [[Usage]] - code - src/step/reader_impl.h
+- [[built_]] - code - src/step/reader_impl.h
+- [[child_2]] - code - src/step/reader_impl.h
+- [[child_group]] - code - src/step/reader_impl.h
+- [[component_3]] - code - src/step/reader_impl.h
+- [[done]] - code - src/step/reader_impl.h
+- [[group_1]] - code - src/step/reader_impl.h
+- [[inst_1]] - code - src/step/reader_impl.h
+- [[int32_t_2]] - code
+- [[item]] - code - src/step/reader_impl.h
+- [[map_4]] - code - src/step/reader_impl.h
+- [[mapped_1]] - code - src/step/reader_impl.h
+- [[mapped_rep]] - code - src/step/reader_impl.h
+- [[origin_1]] - code - src/step/reader_impl.h
+- [[parent_2]] - code - src/step/reader_impl.h
+- [[parent_group]] - code - src/step/reader_impl.h
+- [[part_7]] - code - src/step/reader_impl.h
+- [[placed_3]] - code - src/step/reader_impl.h
+- [[products]] - code - src/step/reader_impl.h
+- [[rep]] - code - src/step/reader_impl.h
+- [[reps]] - code - src/step/reader_impl.h
+- [[solids_5]] - code - src/step/reader_impl.h
+- [[uint32_t_29]] - code
+- [[usage_1]] - code - src/step/reader_impl.h
+- [[usage_only]] - code - src/step/reader_impl.h
+- [[valid]] - code - src/step/reader_impl.h
+- [[vector_42]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,21 +57,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[Extent]] - degree 15, connects to 4 communities
-- [[extent_of()]] - degree 13, connects to 4 communities
-- [[Reach]] - degree 11, connects to 3 communities
-- [[grow()_1]] - degree 5, connects to 2 communities
-- [[Not verified, and known limits no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only]] - degree 4, connects to 2 communities
+- [[Mapped]] - degree 12, connects to 3 communities
+- [[RepInfo]] - degree 11, connects to 3 communities
+- [[Group]] - degree 10, connects to 2 communities
+- [[uint32_t_29]] - degree 7, connects to 2 communities
+- [[built_]] - degree 3, connects to 2 communities

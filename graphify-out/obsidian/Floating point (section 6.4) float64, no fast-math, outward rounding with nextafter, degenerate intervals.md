@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 8"
+community: "Explainer Pages"
 location: "L706"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_8
+  - community/Explainer_Pages
 ---
 
 # Floating point (section 6.4): float64, no fast-math, outward rounding with nextafter, degenerate intervals
@@ -37,4 +37,4 @@ Groups it belongs to:
 - [[N6 no fast-math and no fused multiply-add contraction, checked by a test]] - `references` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_8
+#graphify/concept #graphify/INFERRED #community/Explainer_Pages

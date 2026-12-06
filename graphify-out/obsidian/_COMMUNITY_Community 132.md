@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 132
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in step 2 an import becomes one field, apiScene]] - concept - docs/ARCHITECTURE.md
-- [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - rationale - docs/DECISIONS.md
-- [[Features_1]] - code
-- [[Scene]] - code - include/fieldgeom/api/scene.h
-- [[components]] - code - include/fieldgeom/api/scene.h
-- [[diagnostics_3]] - code - include/fieldgeom/api/scene.h
-- [[features_2]] - code - include/fieldgeom/api/scene.h
-- [[graph_1]] - code - include/fieldgeom/api/scene.h
-- [[import]] - code - include/fieldgeom/api/scene.h
-- [[occurrences_1]] - code - include/fieldgeom/api/scene.h
-- [[program_2]] - code - include/fieldgeom/api/scene.h
-- [[root_2]] - code - include/fieldgeom/api/scene.h
-- [[solids_3]] - code - include/fieldgeom/api/scene.h
+- [[dot-finish()]] - code - include/fieldgeom/core/sha256.h
+- [[dot-update()]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256]] - code - include/fieldgeom/core/sha256.h
+- [[array_3]] - code
+- [[buffer_]] - code - include/fieldgeom/core/sha256.h
+- [[bytes__1]] - code - include/fieldgeom/core/sha256.h
+- [[filled_]] - code - include/fieldgeom/core/sha256.h
+- [[size_t_8]] - code
+- [[state_]] - code - include/fieldgeom/core/sha256.h
+- [[uint32_t_10]] - code
+- [[uint64_t_10]] - code
+- [[uint8_t_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,13 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Real Files Tests]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 5 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[Scene]] - degree 22, connects to 7 communities
+- [[Sha256]] - degree 21, connects to 5 communities

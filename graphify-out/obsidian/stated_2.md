@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 85"
-location: "L32"
+community: "Community 193"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_193
 ---
 
 # stated
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:32)
+in [[reader_impl.h]] · [src/step/reader_impl.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:71)
 
 ```cpp
-  bool stated = false;  // false: the file states no units. Millimetres and radians were assumed
+    double stated = -1.0;  // the stated uncertainty in millimetres. Negative: none
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Units]] - `defines` [EXTRACTED]
+- [[Context_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_193

@@ -1,29 +1,29 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 192"
-location: "L43"
+community: "Community 35"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_192
+  - community/Community_35
 ---
 
-# Features
+# features
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:43)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:54)
 
 ```cpp
-  None,      // not found: the value spans both signs
-  Surface,   // the point is on the surface within the bound, so no sign is needed
-  Features,  // from the nearest face, edge or vertex
+  // What the graph's nodes are called as a design: features, their face names and datums. Only
+  // a shape file holds any. An import starts with none, and every face of it is unrecognised.
+  graph::Features features;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SignBy]] - `case_of` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_192
+#graphify/code #graphify/EXTRACTED #community/Community_35

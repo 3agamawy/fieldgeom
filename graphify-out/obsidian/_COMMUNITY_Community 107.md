@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 107
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BoundOnly]] - code - include/fieldgeom/eval/evaluator.h
-- [[Certified]] - code - include/fieldgeom/eval/evaluator.h
-- [[Detail]] - code - include/fieldgeom/eval/evaluator.h
-- [[Sample_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Status_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Unknown]] - code - include/fieldgeom/eval/evaluator.h
-- [[closest_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[distance]] - code - include/fieldgeom/eval/evaluator.h
-- [[error_bound]] - code - include/fieldgeom/eval/evaluator.h
-- [[field]] - code - include/fieldgeom/eval/evaluator.h
-- [[gradient]] - code - include/fieldgeom/eval/evaluator.h
-- [[has_closest]] - code - include/fieldgeom/eval/evaluator.h
-- [[patch_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[sample_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[status_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[to_string()_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[value_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Form]] - code - tests/spline_test.cpp
+- [[basis()]] - code - tests/spline_test.cpp
+- [[degree]] - code - tests/spline_test.cpp
+- [[distance_to_polyline()]] - code - tests/spline_test.cpp
+- [[knots]] - code - tests/spline_test.cpp
+- [[length_of()]] - code - tests/spline_test.cpp
+- [[name]] - code - tests/spline_test.cpp
+- [[points]] - code - tests/spline_test.cpp
+- [[same_sense]] - code - tests/spline_test.cpp
+- [[size_t_6]] - code
+- [[t0]] - code - tests/spline_test.cpp
+- [[t1]] - code - tests/spline_test.cpp
+- [[uint32_t_7]] - code
+- [[vector_6]] - code
+- [[weights]] - code - tests/spline_test.cpp
+- [[written]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,17 +39,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[Detail]] - degree 11, connects to 4 communities
-- [[Sample_1]] - degree 10, connects to 3 communities
-- [[Status_1]] - degree 8, connects to 3 communities
-- [[to_string()_1]] - degree 2, connects to 1 community
+- [[distance_to_polyline()]] - degree 5, connects to 4 communities
+- [[length_of()]] - degree 5, connects to 4 communities
+- [[Form]] - degree 13, connects to 2 communities
+- [[basis()]] - degree 7, connects to 2 communities

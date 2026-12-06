@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 43"
+community: "Community 52"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_52
 ---
 
 # features.cpp
@@ -387,8 +387,8 @@ Recent commits:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[spaced()]] - `contains` [EXTRACTED]
-- [[text_of()_1]] - `contains` [EXTRACTED]
-- [[write_json()]] - `contains` [EXTRACTED]
-- [[write_text()]] - `contains` [EXTRACTED]
+- [[text_of()_2]] - `contains` [EXTRACTED]
+- [[write_json()_1]] - `contains` [EXTRACTED]
+- [[write_text()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_52

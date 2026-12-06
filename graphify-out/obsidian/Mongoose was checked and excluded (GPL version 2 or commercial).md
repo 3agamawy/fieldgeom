@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 152"
+community: "Community 34"
 location: "L72"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_152
+  - community/Community_34
 ---
 
 # Mongoose was checked and excluded (GPL version 2 or commercial)
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - `conceptually_related_to` [INFERRED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_152
+#graphify/concept #graphify/INFERRED #community/Community_34

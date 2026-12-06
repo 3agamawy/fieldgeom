@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/shim.js"
 type: "code"
-community: "Community 6"
+community: "Community 7"
 location: "L16"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_6
+  - community/Community_7
 ---
 
 # post()
@@ -24,4 +24,4 @@ function post(){try{window.parent.postMessage({fgH:Math.ceil(document.body.getBo
 ## Connections
 - [[shim.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/INFERRED #community/Community_7

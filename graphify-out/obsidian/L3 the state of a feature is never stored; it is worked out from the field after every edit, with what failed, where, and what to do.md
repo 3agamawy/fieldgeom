@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 23"
+community: "Community 148"
 location: "L184"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_148
 ---
 
 # L3: the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:184](vscode://file/C:/Users/3agamawy/fieldge
 - [[Every feature has a status after every edit ok, changed, broken, not checked, waiting or missing]] - `references` [EXTRACTED]
 - [[featurecheck.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_23
+#graphify/rationale #graphify/EXTRACTED #community/Community_148

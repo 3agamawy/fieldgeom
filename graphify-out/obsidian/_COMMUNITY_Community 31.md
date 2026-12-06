@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 38
 ---
 
 # Community 31
 
-**Members:** 34 nodes
+**Members:** 38 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,40 +14,44 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Share()]] - code - src/api/engine.cpp
-- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
-- [[dot-cancelled()_1]] - code - src/api/engine.cpp
-- [[dot-import()_2]] - code - tests/api_test.cpp
-- [[dot-import()_3]] - code - src/step/reader.cpp
-- [[dot-name()]] - code - include/fieldgeom/io/source.h
-- [[dot-probe()_1]] - code - tests/api_test.cpp
-- [[dot-probe()_2]] - code - src/step/reader.cpp
-- [[dot-read()_1]] - code - src/api/engine.cpp
-- [[dot-read_at()]] - code - include/fieldgeom/io/source.h
-- [[dot-report()]] - code - include/fieldgeom/core/job.h
-- [[dot-size()]] - code - include/fieldgeom/io/source.h
-- [[dot-~ByteSource()]] - code - include/fieldgeom/io/source.h
-- [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
-- [[ByteSource]] - code - include/fieldgeom/io/source.h
-- [[Engineimport()]] - code - src/api/engine.cpp
-- [[Engineload()]] - code - src/api/engine.cpp
-- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
-- [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - concept - docs/PRODUCT_ROADMAP.md
-- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
-- [[ImporterRegistryfind()]] - code - src/api/engine.cpp
-- [[JobContext]] - code - include/fieldgeom/core/job.h
-- [[P1.1 core additions, B-rep data model, byte sources]] - concept - docs/TASKS.md
-- [[Share]] - code - src/api/engine.cpp
-- [[build_scene()]] - code - src/api/scene.cpp
-- [[from_]] - code - src/api/engine.cpp
-- [[max_bytes]] - code - include/fieldgeom/io/importer.h
-- [[null_job_context()]] - code - src/core/job.cpp
-- [[read()]] - code - src/step/reader.cpp
-- [[read_all()]] - code - src/io/source.cpp
-- [[shape_scene()]] - code - src/api/scene.cpp
-- [[shared_ptr_10]] - code
-- [[string_view_19]] - code
-- [[to_]] - code - src/api/engine.cpp
+- [[dot-Classifier()]] - code - src/graph/graph.cpp
+- [[dot-active_inputs()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-add_face_set()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-add_param()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-classify()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-restore()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-validate()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-value()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-with_node()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-with_param()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-without_node()]] - code - include/fieldgeom/graph/graph.h
+- [[Graph]] - code - include/fieldgeom/graph/graph.h
+- [[Graphclassify()]] - code - src/graph/graph.cpp
+- [[Graphvalue()]] - code - src/graph/graph.cpp
+- [[Graphwithout_node()]] - code - src/graph/graph.cpp
+- [[Kind_6]] - code
+- [[NodeId]] - code - include/fieldgeom/graph/graph.h
+- [[Scene_1]] - code - tests/scene_support.h
+- [[box()_1]] - code - tests/oracle_test.cpp
+- [[box_between()]] - code - tests/brep_support.h
+- [[combine()]] - code - tests/oracle_test.cpp
+- [[cone()]] - code - tests/oracle_test.cpp
+- [[cylinder()]] - code - tests/oracle_test.cpp
+- [[cylinder_at()]] - code - tests/brep_support.h
+- [[graph_2]] - code - tests/scene_support.h
+- [[half_space()]] - code - tests/brep_support.h
+- [[moved()]] - code - tests/brep_support.h
+- [[next_node_]] - code - include/fieldgeom/graph/graph.h
+- [[next_param_]] - code - include/fieldgeom/graph/graph.h
+- [[part_twin()]] - code - tests/assembly_test.cpp
+- [[root_2]] - code - tests/scene_support.h
+- [[twin_of()]] - code - tests/brep_support.h
+- [[uint64_t_19]] - code
+- [[v_1]] - code - include/fieldgeom/graph/graph.h
+- [[vector_33]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,46 +61,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 5 edges to [[_COMMUNITY_Community 85]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Real Files Tests]]
-- 4 edges to [[_COMMUNITY_Expected Shell Data]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 178]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 170]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Web Stack Licences]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 202]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 208]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 21 edges to [[_COMMUNITY_Byte Sources]]
+- 13 edges to [[_COMMUNITY_Community 92]]
+- 9 edges to [[_COMMUNITY_Community 87]]
+- 8 edges to [[_COMMUNITY_Community 90]]
+- 7 edges to [[_COMMUNITY_Community 55]]
+- 7 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 52]]
+- 6 edges to [[_COMMUNITY_Community 68]]
+- 5 edges to [[_COMMUNITY_Community 93]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 27, connects to 13 communities
-- [[Engineload()]] - degree 12, connects to 5 communities
-- [[ByteSource]] - degree 20, connects to 4 communities
-- [[ImportOptions]] - degree 11, connects to 4 communities
-- [[dot-read()_1]] - degree 10, connects to 4 communities
+- [[Graph]] - degree 92, connects to 23 communities
+- [[NodeId]] - degree 61, connects to 23 communities
+- [[twin_of()]] - degree 12, connects to 5 communities
+- [[part_twin()]] - degree 8, connects to 3 communities
+- [[cylinder_at()]] - degree 8, connects to 3 communities

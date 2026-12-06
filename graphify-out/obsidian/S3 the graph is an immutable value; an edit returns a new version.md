@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Exchange-File Records"
+community: "Community 8"
 location: "L81"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Exchange-File_Records
+  - community/Community_8
 ---
 
 # S3: the graph is an immutable value; an edit returns a new version
@@ -37,4 +37,4 @@ Open in VS Code: [docs/DECISIONS.md:81](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 - [[The Graph is a value an edit returns a new version and old versions stay valid]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Exchange-File_Records
+#graphify/rationale #graphify/INFERRED #community/Community_8

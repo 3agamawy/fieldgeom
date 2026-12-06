@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 101"
-location: "L40"
+community: "Census State"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Census_State
 ---
 
 # file
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:40)
+in [[cli.cpp]] · [apps/fg/cli.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:88)
 
 ```cpp
-  std::string file;
+  std::string file;    // as given
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Census_State

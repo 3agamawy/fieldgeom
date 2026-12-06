@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 56"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_27
 ---
 
 # feature/check.cpp
@@ -524,7 +524,7 @@ Opening comment:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[Tally]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[check()]] - `contains` [EXTRACTED]
+- [[check()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[coverage()]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -535,7 +535,7 @@ Opening comment:
 - [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[finite()]] - `contains` [EXTRACTED]
 - [[has_axis()]] - `contains` [EXTRACTED]
-- [[is_primitive()_2]] - `contains` [EXTRACTED]
+- [[is_primitive()]] - `contains` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
 - [[node_text()]] - `contains` [EXTRACTED]
 - [[nodes_under()]] - `contains` [EXTRACTED]
@@ -545,8 +545,8 @@ Opening comment:
 - [[rank()]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `contains` [EXTRACTED]
 - [[set_4]] - `imports` [EXTRACTED]
-- [[shape_of()_1]] - `contains` [EXTRACTED]
+- [[shape_of()]] - `contains` [EXTRACTED]
 - [[state_name()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_27

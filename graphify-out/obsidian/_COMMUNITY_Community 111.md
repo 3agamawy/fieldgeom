@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 111
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Feature]] - code - include/fieldgeom/graph/feature.h
-- [[FeatureId]] - code - include/fieldgeom/graph/feature.h
-- [[Featuresfind()]] - code - src/graph/feature.cpp
-- [[Relation]] - code - include/fieldgeom/graph/feature.h
-- [[faces]] - code - include/fieldgeom/graph/feature.h
-- [[id]] - code - include/fieldgeom/graph/feature.h
-- [[inputs]] - code - include/fieldgeom/graph/feature.h
-- [[kind_2]] - code - include/fieldgeom/graph/feature.h
-- [[kind_3]] - code - include/fieldgeom/graph/feature.h
-- [[makers]] - code - include/fieldgeom/graph/feature.h
-- [[name_3]] - code - include/fieldgeom/graph/feature.h
-- [[note]] - code - include/fieldgeom/graph/feature.h
-- [[relations]] - code - include/fieldgeom/graph/feature.h
-- [[suppressed]] - code - include/fieldgeom/graph/feature.h
-- [[to]] - code - include/fieldgeom/graph/feature.h
-- [[v]] - code - include/fieldgeom/graph/feature.h
+- [[dot-apply()]] - code - include/fieldgeom/graph/history.h
+- [[dot-at()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-head()]] - code - include/fieldgeom/graph/history.h
+- [[dot-label()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-redo()]] - code - include/fieldgeom/graph/history.h
+- [[dot-size()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-undo()]] - code - include/fieldgeom/graph/history.h
+- [[History]] - code - include/fieldgeom/graph/history.h
+- [[Shape_4]] - code
+- [[labels_]] - code - include/fieldgeom/graph/history.h
+- [[revisions_]] - code - include/fieldgeom/graph/history.h
+- [[size_t_7]] - code
+- [[string_8]] - code
+- [[string_view_6]] - code
+- [[vector_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,21 +38,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 91]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Expected Face Loops]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[Feature]] - degree 24, connects to 8 communities
-- [[FeatureId]] - degree 11, connects to 6 communities
-- [[Relation]] - degree 6, connects to 2 communities
-- [[Featuresfind()]] - degree 4, connects to 2 communities
+- [[History]] - degree 18, connects to 3 communities
+- [[dot-head()]] - degree 3, connects to 1 community

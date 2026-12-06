@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 71"
+community: "Fixture Shell Emission"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Fixture_Shell_Emission
 ---
 
 # run()
@@ -62,7 +62,7 @@ void run(const Program& program, std::vector<Slot>& slots, LeafFn&& leaf) {
 - [[neg_of()]] - `calls` [EXTRACTED]
 - [[offset_of()]] - `calls` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 - [[witness()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission

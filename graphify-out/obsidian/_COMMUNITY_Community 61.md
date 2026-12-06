@@ -14,33 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
-- [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
-- [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
-- [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
-- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
-- [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
-- [[add()]] - code - tools/gen_step_fixtures.py
-- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
-- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
-- [[check_solid()]] - code - tools/gen_step_fixtures.py
-- [[cross()_2]] - code - tools/gen_step_fixtures.py
-- [[curve_param()]] - code - tools/gen_step_fixtures.py
-- [[curve_point()]] - code - tools/gen_step_fixtures.py
-- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
-- [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()_2]] - code - tools/gen_step_fixtures.py
-- [[edge_range()]] - code - tools/gen_step_fixtures.py
-- [[frame_of()]] - code - tools/gen_step_fixtures.py
-- [[make_frame()_1]] - code - tools/gen_step_fixtures.py
-- [[math]] - concept
-- [[mul()]] - code - tools/gen_step_fixtures.py
-- [[norm()_2]] - code - tools/gen_step_fixtures.py
-- [[point_line_distance()]] - code - tools/gen_step_fixtures.py
-- [[sub()]] - code - tools/gen_step_fixtures.py
-- [[surf_project()]] - code - tools/gen_step_fixtures.py
-- [[tw()]] - code - tools/gen_step_fixtures.py
-- [[unit()_2]] - code - tools/gen_step_fixtures.py
+- [[AWiderInputNeverGivesANarrowerResult]] - code
+- [[ComparisonsAreThreeValued]] - code
+- [[Exact]] - code - tests/interval_test.cpp
+- [[FloatingPoint]] - code
+- [[MinMaxAbsNegationAndHullAreExact]] - code
+- [[OperationsOnIntervalsEncloseEveryPointResult]] - code
+- [[OperationsThatAreExactByNatureAddNoWidth]] - code
+- [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
+- [[RoundsToNearestWithoutContractionOrReassociation]] - code
+- [[TEST()_14]] - code - tests/interval_test.cpp
+- [[ZeroAndInfinity]] - code
+- [[cfenv]] - concept
+- [[encloses()]] - code - tests/interval_test.cpp
+- [[err_sign]] - code - tests/interval_test.cpp
+- [[exact_product()]] - code - tests/interval_test.cpp
+- [[exact_quotient()]] - code - tests/interval_test.cpp
+- [[exact_sqrt()]] - code - tests/interval_test.cpp
+- [[exact_sum()]] - code - tests/interval_test.cpp
+- [[interval_test.cpp]] - code - tests/interval_test.cpp
+- [[mt19937_64_2]] - code
+- [[one_step_wide()]] - code - tests/interval_test.cpp
+- [[pick()]] - code - tests/interval_test.cpp
+- [[random_interval()]] - code - tests/interval_test.cpp
+- [[random_value()]] - code - tests/interval_test.cpp
+- [[rounded]] - code - tests/interval_test.cpp
+- [[sign()]] - code - tests/interval_test.cpp
+- [[unit()_1]] - code - tests/interval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,13 +50,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Assembly Reader]]
-- 27 edges to [[_COMMUNITY_Community 46]]
-- 11 edges to [[_COMMUNITY_Community 75]]
+- 10 edges to [[_COMMUNITY_B-rep Topology Types]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[check_solid()]] - degree 17, connects to 3 communities
-- [[add()]] - degree 16, connects to 3 communities
-- [[math]] - degree 15, connects to 3 communities
-- [[sub()]] - degree 12, connects to 3 communities
-- [[unit()_2]] - degree 10, connects to 3 communities
+- [[interval_test.cpp]] - degree 20, connects to 4 communities
+- [[TEST()_14]] - degree 24, connects to 1 community
+- [[pick()]] - degree 5, connects to 1 community
+- [[random_interval()]] - degree 5, connects to 1 community
+- [[encloses()]] - degree 4, connects to 1 community

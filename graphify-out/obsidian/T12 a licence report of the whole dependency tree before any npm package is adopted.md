@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 152"
+community: "Community 34"
 location: "L45"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_152
+  - community/Community_34
 ---
 
 # T12: a licence report of the whole dependency tree before any npm package is adopted
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:48](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 - [[TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_152
+#graphify/rationale #graphify/INFERRED #community/Community_34

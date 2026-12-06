@@ -14,26 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_1]] - code - include/fieldgeom/feature/check.h
-- [[FaceName]] - code - include/fieldgeom/graph/feature.h
-- [[FaceOrigin]] - code - include/fieldgeom/graph/feature.h
-- [[FaceRef]] - code - include/fieldgeom/graph/feature.h
-- [[Owner]] - code - include/fieldgeom/graph/feature.h
-- [[face_14]] - code - include/fieldgeom/feature/check.h
-- [[face_15]] - code - include/fieldgeom/graph/feature.h
-- [[feature_4]] - code - include/fieldgeom/graph/feature.h
-- [[feature_5]] - code - include/fieldgeom/graph/feature.h
-- [[node_17]] - code - include/fieldgeom/graph/feature.h
-- [[number_2]] - code - include/fieldgeom/graph/feature.h
-- [[number_3]] - code - include/fieldgeom/graph/feature.h
-- [[number_4]] - code - include/fieldgeom/graph/feature.h
-- [[origin_2]] - code - include/fieldgeom/graph/feature.h
-- [[owner_3]] - code - include/fieldgeom/feature/check.h
-- [[role_5]] - code - include/fieldgeom/graph/feature.h
-- [[role_6]] - code - include/fieldgeom/graph/feature.h
-- [[role_7]] - code - include/fieldgeom/graph/feature.h
+- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
+- [[dot-name()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-name()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-ok()]] - code - include/fieldgeom/io/source.h
+- [[dot-operator=()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-read_at()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_3]] - code - include/fieldgeom/io/source.h
+- [[FileSource]] - code - include/fieldgeom/io/source.h
+- [[FileSourceread_at()]] - code - src/io/source.cpp
+- [[MemorySource]] - code - include/fieldgeom/io/source.h
+- [[MemorySourceread_at()]] - code - src/io/source.cpp
+- [[bytes__2]] - code - include/fieldgeom/io/source.h
+- [[file_]] - code - include/fieldgeom/io/source.h
+- [[size_t_14]] - code
+- [[span_13]] - code
 - [[string_59]] - code
-- [[uint32_t_37]] - code
+- [[uint64_t_32]] - code
+- [[uint64_t_33]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,19 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 111]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_View Page Builder]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 192]]
 
 ## Top bridge nodes
-- [[FaceOrigin]] - degree 10, connects to 4 communities
-- [[Owner]] - degree 10, connects to 4 communities
-- [[FaceName]] - degree 10, connects to 4 communities
-- [[FaceRef]] - degree 9, connects to 3 communities
-- [[string_59]] - degree 5, connects to 2 communities
+- [[FileSource]] - degree 13, connects to 3 communities
+- [[MemorySource]] - degree 9, connects to 3 communities
+- [[FileSourceread_at()]] - degree 5, connects to 1 community
+- [[MemorySourceread_at()]] - degree 5, connects to 1 community
+- [[uint64_t_33]] - degree 3, connects to 1 community

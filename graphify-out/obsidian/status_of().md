@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 7"
+community: "Expected Face Loops"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Expected_Face_Loops
 ---
 
 # status_of()
@@ -30,8 +30,8 @@ const fg::feature::Status& status_of(const std::vector<fg::feature::Status>& all
 <!-- context:end -->
 
 ## Connections
-- [[Status_6]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[Status_7]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Expected_Face_Loops

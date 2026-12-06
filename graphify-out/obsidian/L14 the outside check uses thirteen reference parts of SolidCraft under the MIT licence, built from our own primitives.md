@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 23"
+community: "Community 153"
 location: "L195"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_153
 ---
 
 # L14: the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:195](vscode://file/C:/Users/3agamawy/fieldge
 - [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - `references` [EXTRACTED]
 - [[oracle_test.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_23
+#graphify/rationale #graphify/EXTRACTED #community/Community_153

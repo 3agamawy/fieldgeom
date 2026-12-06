@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # API Tests
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,32 +17,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_17]] - code
-- [[Node_15]] - code
-- [[Placed_1]] - code - tests/scene_support.h
-- [[Shape_12]] - code
-- [[SurfaceCloud]] - code - tests/scene_support.h
-- [[changes_sign_near()]] - code - tests/scene_support.h
-- [[collect()]] - code - tests/scene_support.h
-- [[cover_2]] - code - tests/scene_support.h
-- [[frame_7]] - code - tests/scene_support.h
-- [[frame_of()_1]] - code - tests/scene_support.h
-- [[grown]] - code - tests/scene_support.h
-- [[has_kind()]] - code - tests/scene_support.h
-- [[is_primitive()_1]] - code - tests/scene_support.h
-- [[k_3]] - code - tests/scene_support.h
-- [[kernel_sizes()]] - code - tests/scene_support.h
-- [[nearest()_1]] - code - tests/scene_support.h
-- [[node_16]] - code - tests/scene_support.h
-- [[placed_primitives()]] - code - tests/scene_support.h
-- [[plain_field()]] - code - tests/scene_support.h
-- [[plain_value()]] - code - tests/scene_support.h
-- [[points_5]] - code - tests/scene_support.h
-- [[rect()]] - code - tests/prim_support.h
-- [[scale_1]] - code - tests/scene_support.h
-- [[shape_13]] - code - tests/scene_support.h
-- [[surface_cloud()]] - code - tests/scene_support.h
-- [[vector_48]] - code
+- [[C3 cut playback, 3-axis and 3+2]] - concept - docs/PROJECT_BRIEF.md
+- [[C4 simple toolpath generators on the field]] - concept - docs/PROJECT_BRIEF.md
+- [[C4 the Mazak machine control options and sample programs are needed for Q3]] - concept - docs/OPEN_QUESTIONS.md
+- [[Controller-neutral toolpath format moves with the tool axis as a direction; arcs stay arcs]] - concept - docs/ARCHITECTURE.md
+- [[First post-processor target Mazak ISO on a VARIAXIS 630-5X with an M640M]] - concept - docs/PROJECT_BRIEF.md
+- [[Hook C3 the toolpath format keeps arcs and the tool axis; stock is a field node; a setup has a frame]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook C4 a strategy is a function registered by name that returns a toolpath]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook M4 motion is expressed as tool poses over time, independent of any machine]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook M5 curves traced on fields are a reusable result type with identity]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook M6 accessibility is a query with a bound, not a voxel map]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook M7 feature history as a view, sketch profiles, blends, mass properties, meshing, names for split faces]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook P1 the importer returns diagnostics, census, units, the assembly tree and the source entity of every face]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook P2 selections are stored as lists of PatchId, not as screen state]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook P5 B-spline faces become evaluated faces]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - rationale - docs/PRODUCT_ROADMAP.md
+- [[Post-processors one per target controller behind one interface; the G-code reader is the inverse]] - concept - docs/ARCHITECTURE.md
+- [[Q2.1 Setups (the stock may be the result of the previous setup)]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q2.2 Tool library]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q2.4 Simulation view]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q2 CAM application]] - concept - docs/PROJECT_BRIEF.md
+- [[Q3.1 Post-processor framework]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q3.2 Mazak ISO post]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q3.3 Verifying the emitted G-code]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q3.4 Posts for our own controllers]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q3 output, post-processors and G-code for our own controllers]] - concept - docs/PROJECT_BRIEF.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,20 +51,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 28]]
-- 14 edges to [[_COMMUNITY_Community 56]]
-- 12 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 121]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 138]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 10 edges to [[_COMMUNITY_JSON Writer]]
+- 6 edges to [[_COMMUNITY_Assembly Representation Mapping]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Assembly Reader]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[plain_field()]] - degree 17, connects to 8 communities
-- [[surface_cloud()]] - degree 14, connects to 6 communities
-- [[collect()]] - degree 14, connects to 4 communities
-- [[Placed_1]] - degree 12, connects to 4 communities
-- [[changes_sign_near()]] - degree 6, connects to 4 communities
+- [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - degree 16, connects to 6 communities
+- [[C3 cut playback, 3-axis and 3+2]] - degree 15, connects to 3 communities
+- [[Q2 CAM application]] - degree 6, connects to 3 communities
+- [[C4 simple toolpath generators on the field]] - degree 4, connects to 2 communities
+- [[Hook P1 the importer returns diagnostics, census, units, the assembly tree and the source entity of every face]] - degree 3, connects to 2 communities

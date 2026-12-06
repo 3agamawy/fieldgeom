@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 79"
+community: "Expected Edge Data"
 location: "L57"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_79
+  - community/Expected_Edge_Data
 ---
 
 # .has_errors()
@@ -24,11 +24,11 @@ tags:
 ## Connections
 - [[dot-total()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
-- [[TEST()_9]] - `calls` [INFERRED]
+- [[TEST()]] - `calls` [INFERRED]
 - [[TEST()_15]] - `calls` [INFERRED]
-- [[TEST_P()_1]] - `calls` [INFERRED]
+- [[TEST_P()]] - `calls` [INFERRED]
 - [[features()]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_79
+#graphify/code #graphify/INFERRED #community/Expected_Edge_Data

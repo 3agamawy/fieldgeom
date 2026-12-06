@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/distance_class.h"
 type: "code"
-community: "Expected Part Data"
+community: "Community 69"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_69
 ---
 
 # DistanceKind
@@ -25,12 +25,12 @@ enum class DistanceKind : std::uint8_t { Exact, LowerBound, Unknown };
 - [[DistanceClass]] - `references` [EXTRACTED]
 - [[Exact_5]] - `case_of` [EXTRACTED]
 - [[LowerBound]] - `case_of` [EXTRACTED]
-- [[Unknown_3]] - `case_of` [EXTRACTED]
+- [[Unknown_4]] - `case_of` [EXTRACTED]
 - [[bound_at_best()]] - `references` [EXTRACTED]
 - [[distance_class.h]] - `contains` [EXTRACTED]
 - [[kinds()_1]] - `references` [EXTRACTED]
 - [[sides()]] - `references` [EXTRACTED]
-- [[to_string()_5]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `references` [EXTRACTED]
 - [[weaker()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_69

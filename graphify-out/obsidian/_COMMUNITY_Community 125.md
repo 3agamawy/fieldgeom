@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 125
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Leaf]] - code - include/fieldgeom/compile/program.h
-- [[Placement]] - code - include/fieldgeom/compile/program.h
-- [[back]] - code - include/fieldgeom/compile/program.h
-- [[bounds]] - code - include/fieldgeom/compile/program.h
-- [[g]] - code - include/fieldgeom/compile/program.h
-- [[identity]] - code - include/fieldgeom/compile/program.h
-- [[instance_2]] - code - include/fieldgeom/compile/program.h
-- [[kind_4]] - code - include/fieldgeom/compile/program.h
-- [[params]] - code - include/fieldgeom/compile/program.h
-- [[place]] - code - include/fieldgeom/compile/program.h
-- [[resource]] - code - include/fieldgeom/compile/program.h
-- [[source]] - code - include/fieldgeom/compile/program.h
-- [[stretch_1]] - code - include/fieldgeom/compile/program.h
-- [[to_local]] - code - include/fieldgeom/compile/program.h
+- [[Header]] - code - include/fieldgeom/step/part21.h
+- [[author]] - code - include/fieldgeom/step/part21.h
+- [[authorization]] - code - include/fieldgeom/step/part21.h
+- [[description]] - code - include/fieldgeom/step/part21.h
+- [[implementation_level]] - code - include/fieldgeom/step/part21.h
+- [[name_4]] - code - include/fieldgeom/step/part21.h
+- [[organization]] - code - include/fieldgeom/step/part21.h
+- [[originating_system]] - code - include/fieldgeom/step/part21.h
+- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
+- [[schemas]] - code - include/fieldgeom/step/part21.h
+- [[string_13]] - code
+- [[time_stamp]] - code - include/fieldgeom/step/part21.h
+- [[vector_14]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,15 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[Leaf]] - degree 15, connects to 7 communities
-- [[Placement]] - degree 9, connects to 3 communities
+- [[Header]] - degree 14, connects to 2 communities
+- [[string_13]] - degree 2, connects to 1 community
+- [[vector_14]] - degree 2, connects to 1 community

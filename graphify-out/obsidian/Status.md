@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Damage Records"
+community: "Community 96"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_96
 ---
 
 # Status
@@ -42,4 +42,4 @@ struct Status {
 - [[what]] - `defines` [EXTRACTED]
 - [[where_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_96

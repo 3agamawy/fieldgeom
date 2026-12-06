@@ -4,7 +4,7 @@ F br docs/PROJECT_BRIEF.md 135
 F cp docs/COST_PLAN.md 117
 F ta docs/TASKS.md 136
 F de docs/DECISIONS.md 196
-F oq docs/OPEN_QUESTIONS.md 202
+F oq docs/OPEN_QUESTIONS.md 223
 F pr docs/PRODUCT_ROADMAP.md 157
 F en docs/ENVIRONMENT.md 110
 
@@ -420,17 +420,17 @@ N oq:a4 | A4: what the user's "approved" covers | c | @L47
 N oq:a5 | A5: an independent check against Open CASCADE, in tests only? Recommendation: yes | c | @L52 | A reader that only its author has checked is the largest risk left in P1
 N oq:b1 | B1: CUDA Toolkit install, before P3 | c | @L74
 N oq:b2 | B2: Node.js with npm install, before P4 | c | @L82
-N oq:b3 | B3: Python packages for P2 go into the project's own .venv | c | @L108
-N oq:b4 | B4: pass criteria for P3 to P6: go on without waiting while they stay within the test plan | c | @L112
-N oq:c1 | C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU | c | @L122 | Recommendation: keep all four possible and decide after GATE 1 with measurements
-N oq:c2 | C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath | c | @L145
-N oq:c3 | C3: the NanoVDB licence is Apache 2.0; nothing is built on it | c | @L151
-N oq:c4 | C4: the Mazak machine: control options and sample programs are needed for Q3 | c | @L156
-N oq:c5 | C5: matching faces between two exports of the same part | c | @L160
-N oq:d1 | D1: the text of the ISO STEP standards was not obtained; what could not be verified | c | @L166
-N oq:knot_rule | Unverified: the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves | c | @L176
-N oq:d2 | D2: four reference papers are still missing; none blocks a decision in Phase 1 or 2 | c | @L181
-N oq:d3 | D3: the review of libfive and nTop is still owed before M7 | c | @L187
+N oq:b3 | B3: Python packages for P2 go into the project's own .venv | c | @L129
+N oq:b4 | B4: pass criteria for P3 to P6: go on without waiting while they stay within the test plan | c | @L133
+N oq:c1 | C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU | c | @L143 | Recommendation: keep all four possible and decide after GATE 1 with measurements
+N oq:c2 | C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath | c | @L166
+N oq:c3 | C3: the NanoVDB licence is Apache 2.0; nothing is built on it | c | @L172
+N oq:c4 | C4: the Mazak machine: control options and sample programs are needed for Q3 | c | @L177
+N oq:c5 | C5: matching faces between two exports of the same part | c | @L181
+N oq:d1 | D1: the text of the ISO STEP standards was not obtained; what could not be verified | c | @L187
+N oq:knot_rule | Unverified: the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves | c | @L197
+N oq:d2 | D2: four reference papers are still missing; none blocks a decision in Phase 1 or 2 | c | @L202
+N oq:d3 | D3: the review of libfive and nTop is still owed before M7 | c | @L208
 G ref X oq oq: oq:a1 oq:a2 oq:a3 oq:a4 oq:a5 oq:b1 oq:b2 oq:b3 oq:b4 oq:c1 oq:c2 oq:c3 oq:c4 oq:c5 oq:d1 oq:d2 oq:d3
 E oq:a1 ref br:p5 X oq
 E oq:a1 ref de:u16 X oq
@@ -664,6 +664,7 @@ N de:l15 | L15: a new module, feature (fg::feature), above eval and beside query
 N oq:a6 | A6: inside or outside by rays in a file with large gaps: a known limit, not a question for the user | c | @L73
 N oq:a5_score | The user's wish of 2026-12-06 for A5: once B-splines are read, install CadQuery and score the engine on the BenchCAD edit set (overlap measure of the 748 before/after pairs against the recorded values); the install still waits for the user's yes | c | @L67
 N oq:a7 | A7: a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified: a known gap, found in three files of the BenchCAD edit set | c | @L86
+N oq:a8 | A8: what is not evaluated yet besides B-splines, measured on 1,588 public files: hyperbola and parabola edges (36 files, in no plan item), surfaces of revolution (18, P5), faulty shells (66, P6), and nothing else: 1,195 of 1,195 clean files fully certified | c | @L107
 E ta:step2_started ref de:u18 X ta
 E ta:step2_started ref cp:gate_s1 X ta
 E ta:part2a_done ref r2: X ta
@@ -716,6 +717,9 @@ E de:f18 ref oq:a3 X de
 E de:f17 why tests_real_files_test I95 de
 E de:f17 ref oq:a7 X de
 E oq:a5_score ref oq:a5 X oq
+E oq:a8 ref oq:a3 X oq
+E oq:a8 ref oq:a7 X oq
+E oq:a8 ref de:f2 X oq
 E oq:a7 rel src_brep_face_set_by_rays I85 oq
 E oq:a7 rel tests_real_files_test I85 oq
 E de:f2 ref de:f1 I75 de

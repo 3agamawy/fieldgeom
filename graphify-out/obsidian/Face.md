@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "B-spline Forms"
+community: "Community 30"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_30
 ---
 
 # Face
@@ -37,20 +37,20 @@ struct Face {
 - [[Readerbound()]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[complete_3]] - `defines` [EXTRACTED]
+- [[complete_1]] - `defines` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[holds_apex()]] - `references` [EXTRACTED]
-- [[is_exact()_1]] - `references` [EXTRACTED]
-- [[loops_2]] - `defines` [EXTRACTED]
-- [[name_20]] - `defines` [EXTRACTED]
+- [[is_exact()]] - `references` [EXTRACTED]
+- [[loops_1]] - `defines` [EXTRACTED]
+- [[name_15]] - `defines` [EXTRACTED]
 - [[planar_area()]] - `references` [EXTRACTED]
 - [[same_sense_2]] - `defines` [EXTRACTED]
-- [[source_7]] - `defines` [EXTRACTED]
-- [[string_45]] - `references` [EXTRACTED]
-- [[surface_8]] - `defines` [EXTRACTED]
+- [[source_5]] - `defines` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[surface_6]] - `defines` [EXTRACTED]
 - [[to_boundary()]] - `references` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 - [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_30

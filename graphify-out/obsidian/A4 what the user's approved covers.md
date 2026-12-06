@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Assembly Representation Mapping"
 location: "L47"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Assembly_Representation_Mapping
 ---
 
 # A4: what the user's "approved" covers
@@ -29,4 +29,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:47](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Assembly_Representation_Mapping

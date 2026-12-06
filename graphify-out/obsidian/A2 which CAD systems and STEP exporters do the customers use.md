@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "JSON Writer"
+community: "Community 19"
 location: "L19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_19
 ---
 
 # A2: which CAD systems and STEP exporters do the customers use?
@@ -29,4 +29,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:19](vscode://file/C:/Users/3agamawy/fie
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_19

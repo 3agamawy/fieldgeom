@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "concept"
-community: "Community 16"
+community: "Geometry Reader"
 location: "L87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Geometry_Reader
 ---
 
 # Brute-force reference: surface samples are kept only where the composite field changes sign
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/C1.md:87](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[Brute-force reference sizes spacing 0.02 mm, 100 scenes of 200 points, 100,000 points per imported model]] - `references` [INFERRED]
 - [[Property tests on random scenes of two to eight primitives]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Geometry_Reader

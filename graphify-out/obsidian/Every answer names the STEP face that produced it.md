@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w03-face-set.html"
 type: "concept"
-community: "Community 8"
+community: "Assembly Representation Mapping"
 location: "L69"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_8
+  - community/Assembly_Representation_Mapping
 ---
 
 # Every answer names the STEP face that produced it
@@ -41,4 +41,4 @@ Groups it belongs to:
 - [[Persistent identity (patch_id) each surface patch maps back to its face and assembly instance]] - `references` [INFERRED]
 - [[interactivesw03-face-set.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_8
+#graphify/concept #graphify/INFERRED #community/Assembly_Representation_Mapping

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v1.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 6"
 location: "L86"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # Reading list in priority A (read fully) and B (skim)
@@ -31,4 +31,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v1.md:86](vscode://file/C:/Users/3a
 - [[archivePROJECT_BRIEF_v1]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_6

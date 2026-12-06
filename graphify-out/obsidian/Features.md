@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 40"
+community: "Web Stack Licences"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Web_Stack_Licences
 ---
 
 # Features
@@ -44,12 +44,12 @@ struct Features {
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[feature_text()]] - `references` [INFERRED]
 - [[list_3]] - `defines` [EXTRACTED]
-- [[name()_1]] - `references` [INFERRED]
+- [[name()]] - `references` [INFERRED]
 - [[next_datum]] - `defines` [EXTRACTED]
 - [[next_feature]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [INFERRED]
-- [[uint64_t_19]] - `references` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [INFERRED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences

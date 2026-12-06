@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 134
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Header]] - code - include/fieldgeom/step/part21.h
-- [[author]] - code - include/fieldgeom/step/part21.h
-- [[authorization]] - code - include/fieldgeom/step/part21.h
-- [[description]] - code - include/fieldgeom/step/part21.h
-- [[implementation_level]] - code - include/fieldgeom/step/part21.h
-- [[name_6]] - code - include/fieldgeom/step/part21.h
-- [[organization]] - code - include/fieldgeom/step/part21.h
-- [[originating_system]] - code - include/fieldgeom/step/part21.h
-- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
-- [[schemas]] - code - include/fieldgeom/step/part21.h
-- [[string_11]] - code
-- [[time_stamp]] - code - include/fieldgeom/step/part21.h
-- [[vector_13]] - code
+- [[Binary]] - code - include/fieldgeom/step/part21.h
+- [[Derived]] - code - include/fieldgeom/step/part21.h
+- [[Enum]] - code - include/fieldgeom/step/part21.h
+- [[Integer]] - code - include/fieldgeom/step/part21.h
+- [[List]] - code - include/fieldgeom/step/part21.h
+- [[Omitted]] - code - include/fieldgeom/step/part21.h
+- [[Other]] - code - include/fieldgeom/step/part21.h
+- [[Real]] - code - include/fieldgeom/step/part21.h
+- [[Ref]] - code - include/fieldgeom/step/part21.h
+- [[String_63]] - code - include/fieldgeom/step/part21.h
+- [[Typed]] - code - include/fieldgeom/step/part21.h
+- [[ValueKind]] - code - include/fieldgeom/step/part21.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +35,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[Header]] - degree 14, connects to 2 communities
-- [[string_11]] - degree 2, connects to 1 community
-- [[vector_13]] - degree 2, connects to 1 community
+- [[ValueKind]] - degree 13, connects to 2 communities

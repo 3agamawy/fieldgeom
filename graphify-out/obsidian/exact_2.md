@@ -1,29 +1,30 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 128"
-location: "L100"
+community: "Community 133"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Community_133
 ---
 
-# exact
+# Exact
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:100)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:65)
 
 ```cpp
-  std::vector<PFace> faces;             // in the order of the solid's shells
-  std::vector<std::uint32_t> of_model;  // Model::faces index -> faces index, or kNoIndex
-  std::vector<std::uint32_t> exact;     // the faces that are evaluated
+// None: report what min and max give by themselves. Witness: also try the witness check
+// (section 6.2), which turns many bounds into certified distances. Exact is reserved: until the
+// search behind it exists it behaves like Witness.
+enum class Certify : std::uint8_t { None, Witness, Exact };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[Certify]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Community_133

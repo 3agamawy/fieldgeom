@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Real Files Tests
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,23 +17,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Builder()]] - code - src/api/scene.cpp
-- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
-- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
-- [[Scene_2]] - code
-- [[describe()]] - code - src/api/scene.cpp
-- [[face_2]] - code - include/fieldgeom/api/scene.h
-- [[has_face]] - code - include/fieldgeom/api/scene.h
-- [[known]] - code - include/fieldgeom/api/scene.h
-- [[occurrence()]] - code - src/api/scene.cpp
-- [[part_1]] - code - include/fieldgeom/api/scene.h
-- [[path_2]] - code - include/fieldgeom/api/scene.h
-- [[path_text()]] - code - src/api/scene.cpp
-- [[resources()]] - code - src/api/scene.cpp
-- [[root_1]] - code - include/fieldgeom/api/scene.h
-- [[solid_5]] - code - include/fieldgeom/api/scene.h
-- [[string_1]] - code
-- [[vector_2]] - code
+- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
+- [[DiagnosticsDiagnostics()]] - code - src/core/diagnostic.cpp
+- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
+- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
+- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
+- [[Error]] - code - include/fieldgeom/core/diagnostic.h
+- [[Info]] - code - include/fieldgeom/core/diagnostic.h
+- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
+- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
+- [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
+- [[size_t_5]] - code
+- [[string_6]] - code
+- [[string_view_4]] - code
+- [[to_string()]] - code - src/core/diagnostic.cpp
+- [[uint32_t_6]] - code
+- [[uint64_t_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,17 +42,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 102]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 5 edges to [[_COMMUNITY_File Header]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[PatchInfo]] - degree 14, connects to 3 communities
-- [[Scene_2]] - degree 7, connects to 2 communities
-- [[describe()]] - degree 4, connects to 2 communities
-- [[dot-Builder()]] - degree 3, connects to 2 communities
-- [[resources()]] - degree 3, connects to 2 communities
+- [[Severity]] - degree 10, connects to 4 communities
+- [[Diagnosticsadd()]] - degree 9, connects to 3 communities
+- [[diagnostic.cpp]] - degree 9, connects to 3 communities
+- [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
+- [[Diagnosticscount()]] - degree 4, connects to 1 community

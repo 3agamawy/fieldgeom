@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 58"
-location: "L99"
+community: "Expected Part Data"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Expected_Part_Data
 ---
 
 # TEST()
@@ -14,44 +14,71 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:99)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:68)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`FloatingPoint.RoundsToNearestWithoutContractionOrReassociation`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:99)
-- [`Interval.PointOperationsEncloseTheExactResultWithinOneStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:116)
-- [`Interval.OperationsOnIntervalsEncloseEveryPointResult`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:137)
-- [`Interval.AWiderInputNeverGivesANarrowerResult`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:172)
-- [`Interval.MinMaxAbsNegationAndHullAreExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:190)
-- [`Interval.OperationsThatAreExactByNatureAddNoWidth`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:203)
-- [`Interval.ZeroAndInfinity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:222)
-- [`Interval.ComparisonsAreThreeValued`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:246)
+- [`Cli.SaysHowItIsUsed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:68)
+- [`Cli.WrongUsageIsAnErrorWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:82)
+- [`Cli.InspectSaysWhatIsInAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:99)
+- [`Cli.TheExitCodeSaysWhetherTheModelHasErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:111)
+- [`Cli.ProbeSaysWhatTheFieldIsAtAPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:130)
+- [`Cli.ProbeNamesTheOccurrenceAndWritesJson`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:151)
+- [`Cli.ProbeReadsManyPointsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:171)
+- [`Cli.ProbeRefusesWhatItCannotAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:208)
+- [`Cli.ProbeAnswersForAShapeFileAndNamesTheNode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:238): A shape file is probed like a STEP file. It has no part and no face of a file to name: the answer names the node of the graph whose surface is nearest.
+- [`Cli.ViewCutsAShapeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:280): `fg view` cuts a shape file like any other model. There are no edges to draw, and that is not called "no solid": the shape has a field.
+- [`Cli.FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:311): `fg features`: what the shape is as a design. Every feature with its state, every surface accounted for, every reference counted by how it was resolved.
+- [`Cli.FeaturesSaysWhatAnEditDidToAFeature`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:357): An edit from the command line: a parameter is set by a command before the field is built. The hole that is too wide (criterion 26) says what happened, where, and what to do.
+- [`Cli.ViewWritesOnePagePerModelAndAnIndex`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:407)
+- [`Cli.ViewCallsAFileWithoutASolidNoSolidAndNotFailed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:446)
+- [`Slices.ThePlanesCutAcrossEachAxisAndReachBeyondTheModel`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:534): The planes cut the box of the field across each axis and reach beyond it on every side.
+- [`Slices.EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:578): What the picture shows is what the probe says: every sample of every slice is the probe at its point, bit for bit, and the page carries those very bits. The same holds for a shape file, which has no imported solid at all.
+- [`Slices.AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:625)
+- [`Cli.ViewTakesTheNumberOfSlices`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:645)
+- [`View.ThePageHoldsTheReportAndTheEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:670)
+- [`View.AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:701)
+- [`View.NamesFromAFileCannotBreakThePage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:720)
 <!-- context:end -->
 
 ## Connections
-- [[AWiderInputNeverGivesANarrowerResult]] - `references` [EXTRACTED]
-- [[ComparisonsAreThreeValued]] - `references` [EXTRACTED]
-- [[FloatingPoint]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[MinMaxAbsNegationAndHullAreExact]] - `references` [EXTRACTED]
-- [[OperationsOnIntervalsEncloseEveryPointResult]] - `references` [EXTRACTED]
-- [[OperationsThatAreExactByNatureAddNoWidth]] - `references` [EXTRACTED]
-- [[PointOperationsEncloseTheExactResultWithinOneStep]] - `references` [EXTRACTED]
-- [[RoundsToNearestWithoutContractionOrReassociation]] - `references` [EXTRACTED]
-- [[ZeroAndInfinity]] - `references` [EXTRACTED]
-- [[certainly_less()]] - `calls` [INFERRED]
-- [[encloses()]] - `calls` [EXTRACTED]
-- [[exact_product()]] - `calls` [EXTRACTED]
-- [[exact_quotient()]] - `calls` [EXTRACTED]
-- [[exact_sqrt()]] - `calls` [EXTRACTED]
-- [[exact_sum()]] - `calls` [EXTRACTED]
-- [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[one_step_wide()]] - `calls` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
-- [[possibly_less()]] - `calls` [INFERRED]
-- [[random_interval()]] - `calls` [EXTRACTED]
-- [[random_value()]] - `calls` [EXTRACTED]
-- [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
+- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - `references` [EXTRACTED]
+- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - `references` [EXTRACTED]
+- [[Cli]] - `references` [EXTRACTED]
+- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - `references` [EXTRACTED]
+- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - `references` [EXTRACTED]
+- [[FeaturesSaysWhatAnEditDidToAFeature]] - `references` [EXTRACTED]
+- [[InspectSaysWhatIsInAFile]] - `references` [EXTRACTED]
+- [[NamesFromAFileCannotBreakThePage]] - `references` [EXTRACTED]
+- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - `references` [EXTRACTED]
+- [[ProbeNamesTheOccurrenceAndWritesJson]] - `references` [EXTRACTED]
+- [[ProbeReadsManyPointsFromAFile]] - `references` [EXTRACTED]
+- [[ProbeRefusesWhatItCannotAnswer]] - `references` [EXTRACTED]
+- [[ProbeSaysWhatTheFieldIsAtAPoint]] - `references` [EXTRACTED]
+- [[SaysHowItIsUsed]] - `references` [EXTRACTED]
+- [[Slices]] - `references` [EXTRACTED]
+- [[TheExitCodeSaysWhetherTheModelHasErrors]] - `references` [EXTRACTED]
+- [[ThePageHoldsTheReportAndTheEdges]] - `references` [EXTRACTED]
+- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - `references` [EXTRACTED]
+- [[View]] - `references` [EXTRACTED]
+- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - `references` [EXTRACTED]
+- [[ViewCutsAShapeFile]] - `references` [EXTRACTED]
+- [[ViewTakesTheNumberOfSlices]] - `references` [EXTRACTED]
+- [[ViewWritesOnePagePerModelAndAnIndex]] - `references` [EXTRACTED]
+- [[WrongUsageIsAnErrorWithAReason]] - `references` [EXTRACTED]
+- [[cli_test.cpp]] - `contains` [EXTRACTED]
+- [[count()]] - `calls` [EXTRACTED]
+- [[data()]] - `calls` [EXTRACTED]
+- [[fresh_folder()]] - `calls` [EXTRACTED]
+- [[json_number()]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
+- [[load_path()]] - `calls` [EXTRACTED]
+- [[next_text()]] - `calls` [EXTRACTED]
+- [[number_at()]] - `calls` [EXTRACTED]
+- [[read_file()_1]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
+- [[scene_4]] - `calls` [EXTRACTED]
+- [[shape()]] - `calls` [EXTRACTED]
+- [[unbase64()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

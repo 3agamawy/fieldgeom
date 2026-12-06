@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Community 169
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-unit_factor()]] - code - src/step/reader_impl.h
-- [[P1.5 units and contexts]] - concept - docs/TASKS.md
-- [[Readerunit_factor()]] - code - src/step/reader_units.cpp
-- [[lower()]] - code - src/step/reader_units.cpp
-- [[reader_units.cpp]] - code - src/step/reader_units.cpp
-- [[si_exponent()]] - code - src/step/reader_units.cpp
-- [[string_20]] - code
-- [[string_view_11]] - code
+- [[XSolid]] - code - tests/reader_test.cpp
+- [[box_max]] - code - tests/reader_test.cpp
+- [[box_min]] - code - tests/reader_test.cpp
+- [[has_box]] - code - tests/reader_test.cpp
+- [[id_8]] - code - tests/reader_test.cpp
+- [[name_10]] - code - tests/reader_test.cpp
+- [[shells_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[reader_units.cpp]] - degree 8, connects to 4 communities
-- [[Readerunit_factor()]] - degree 19, connects to 3 communities
-- [[dot-unit_factor()]] - degree 3, connects to 2 communities
-- [[P1.5 units and contexts]] - degree 2, connects to 1 community
+- [[XSolid]] - degree 12, connects to 5 communities

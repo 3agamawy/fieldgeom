@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample_5]] - code
-- [[Slice]] - code - apps/fg/view.h
-- [[Slices]] - code - apps/fg/view.h
-- [[at_1]] - code - apps/fg/view.h
-- [[axis_1]] - code - apps/fg/view.h
-- [[list_1]] - code - apps/fg/view.h
-- [[note_2]] - code - apps/fg/view.h
-- [[request]] - code - apps/fg/view.h
-- [[samples]] - code - apps/fg/view.h
-- [[string_13]] - code
-- [[vector_15]] - code
+- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
+- [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
+- [[bound_only]] - code - include/fieldgeom/brep/face_set.h
+- [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
+- [[closed_1]] - code - include/fieldgeom/brep/face_set.h
+- [[exact_3]] - code - include/fieldgeom/brep/face_set.h
+- [[faces_5]] - code - include/fieldgeom/brep/face_set.h
+- [[id_5]] - code - include/fieldgeom/brep/face_set.h
+- [[inside_out]] - code - include/fieldgeom/brep/face_set.h
+- [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
+- [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 166]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[Slices]] - degree 10, connects to 4 communities
-- [[Slice]] - degree 9, connects to 2 communities
+- [[FaceSetInfo]] - degree 15, connects to 5 communities
+- [[FaceSetinfo()]] - degree 3, connects to 1 community

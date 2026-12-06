@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/report.cpp"
 type: "code"
-community: "Community 112"
+community: "Community 106"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_106
 ---
 
 # faces_not_exact
@@ -24,4 +24,4 @@ in [[report.cpp]] · [src/io/report.cpp:16](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Totals]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_106

@@ -14,31 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-account()]] - code - src/step/reader_impl.h
-- [[dot-for_each_ref()]] - code - src/step/reader_impl.h
-- [[dot-info()_3]] - code - src/step/reader.cpp
-- [[dot-read_header()]] - code - src/step/reader_impl.h
-- [[dot-records_of()]] - code - include/fieldgeom/step/part21.h
-- [[dot-role()]] - code - src/step/reader_impl.h
-- [[dot-run()_1]] - code - src/step/reader_impl.h
-- [[dot-target()_1]] - code - include/fieldgeom/step/part21.h
-- [[dot-type_text()]] - code - src/step/reader_impl.h
-- [[ReaderReader()]] - code - src/step/reader.cpp
-- [[Readerdiag()]] - code - src/step/reader.cpp
-- [[Readerenum_text()]] - code - src/step/reader.cpp
-- [[Readeris_view()]] - code - src/step/reader.cpp
-- [[Readerlabel()]] - code - src/step/reader.cpp
-- [[Readerlist()]] - code - src/step/reader.cpp
-- [[Readersrc()]] - code - src/step/reader.cpp
-- [[Readertarget()]] - code - src/step/reader.cpp
-- [[Readertext()]] - code - src/step/reader.cpp
-- [[Readertype_text()]] - code - src/step/reader.cpp
-- [[StepImporter]] - code - src/step/reader.cpp
-- [[attrs()]] - code - src/step/reader.cpp
-- [[int64_t_1]] - code
-- [[reader.cpp]] - code - src/step/reader.cpp
-- [[span_8]] - code
-- [[string_47]] - code
+- [[Axis_2]] - code - include/fieldgeom/graph/feature.h
+- [[DatumKind]] - code - include/fieldgeom/graph/feature.h
+- [[Features_7]] - code
+- [[Found_3]] - code
+- [[Frame_5]] - code - include/fieldgeom/graph/feature.h
+- [[Plane_3]] - code - include/fieldgeom/graph/feature.h
+- [[Point_7]] - code - include/fieldgeom/graph/feature.h
+- [[count_references()]] - code - src/graph/feature.cpp
+- [[datum_arg_count()]] - code - src/graph/feature.cpp
+- [[datum_name()]] - code - src/graph/feature.cpp
+- [[error()_1]] - code - src/graph/feature.cpp
+- [[expect_name()]] - code - src/graph/feature.cpp
+- [[expect_of()]] - code - src/graph/feature.cpp
+- [[feature.cpp]] - code - src/graph/feature.cpp
+- [[found_name()]] - code - src/graph/feature.cpp
+- [[kind_rule()]] - code - src/graph/feature.cpp
+- [[owner_of()]] - code - src/graph/feature.cpp
+- [[reaches()]] - code - src/graph/feature.cpp
+- [[relation_name()]] - code - src/graph/feature.cpp
+- [[resolve()]] - code - src/graph/feature.cpp
+- [[string_50]] - code
+- [[string_view_30]] - code
+- [[uint64_t_26]] - code
+- [[validate()]] - code - src/graph/feature.cpp
+- [[vector_52]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,29 +48,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 21]]
-- 20 edges to [[_COMMUNITY_Community 10]]
-- 18 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 2 edges to [[_COMMUNITY_Community 170]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Web Stack Licences]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 166]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 - 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 203]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 
 ## Top bridge nodes
-- [[reader.cpp]] - degree 38, connects to 12 communities
-- [[dot-role()]] - degree 10, connects to 4 communities
-- [[dot-for_each_ref()]] - degree 9, connects to 4 communities
-- [[Readerdiag()]] - degree 8, connects to 4 communities
-- [[ReaderReader()]] - degree 7, connects to 4 communities
+- [[feature.cpp]] - degree 24, connects to 9 communities
+- [[validate()]] - degree 13, connects to 5 communities
+- [[resolve()]] - degree 7, connects to 3 communities
+- [[DatumKind]] - degree 8, connects to 2 communities
+- [[owner_of()]] - degree 6, connects to 2 communities

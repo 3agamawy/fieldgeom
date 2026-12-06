@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "JSON Writer"
-location: "L151"
+community: "Community 19"
+location: "L172"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_19
 ---
 
 # C3: the NanoVDB licence is Apache 2.0; nothing is built on it
@@ -20,7 +20,7 @@ tags:
 > 2026-12-03. That is permissive. Nothing is built on it. Gate G1 compares it with a hash grid, and
 > the choice is yours then.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:165](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:165)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:186](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:186)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:165](vscode://file/C:/Users/3agamawy/fi
 - [[OpenVDB with NanoVDB (Apache-2.0, a candidate compared with a hash grid at gate G1)]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JSON_Writer
+#graphify/concept #graphify/EXTRACTED #community/Community_19

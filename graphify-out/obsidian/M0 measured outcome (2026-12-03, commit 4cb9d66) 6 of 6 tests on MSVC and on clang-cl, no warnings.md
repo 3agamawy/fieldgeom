@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/M0.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 6"
 location: "L57"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_6
 ---
 
 # M0 measured outcome (2026-12-03, commit 4cb9d66): 6 of 6 tests on MSVC and on clang-cl, no warnings
@@ -35,4 +35,4 @@ Open in VS Code: [docs/specs/M0.md:57](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 - [[specsM0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_6
