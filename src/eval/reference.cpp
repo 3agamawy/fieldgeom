@@ -206,10 +206,16 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
   const bool two_sided = std::isfinite(lo) && std::isfinite(hi);
   if (options.certify != Certify::None && win.has_closest && (!two_sided || want_closest) &&
       witness(program, scratch, win.closest)) {
-    // A point of the surface is this near, so the surface is no farther, on either side. A value
-    // that was two-sided already is left as it is, so that asking for the closest point never
-    // changes the value.
-    if (!two_sided) {
+    // A point of the surface is this near, so the surface is no farther, on either side. That
+    // completes the value only on the side the point is known to be on (section 6.2 of
+    // ARCHITECTURE.md), or where the winning leaf finds the point on its own surface, which has
+    // no side to know. A known end that leaves both signs open, as beside a face that is not
+    // evaluated, would otherwise become "0, give or take the reach": certified, and saying
+    // nothing. A value that was two-sided already is left as it is, so that asking for the
+    // closest point never changes the value.
+    const bool side_known = (std::isfinite(lo) && lo >= 0.0) || (std::isfinite(hi) && hi <= 0.0);
+    const bool on_winner = win.lower_ok && win.upper_ok && win.value.contains(0.0);
+    if (!two_sided && (side_known || on_winner)) {
       const double reach = norm(IVec3(p) - win.closest).hi();
       lo = std::max(lo, -reach);
       hi = std::min(hi, reach);
