@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 156 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 158 lines
 
 Recent commits:
 
+- 2026-12-06 · `12142ec6` · fg view: a Field button, a Cross-section button with a fixed cut, one scrolling column
 - 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
 - 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
 - 2026-12-06 · `f9fff6af` · docs: record the loose bounds on the mid-plane of the cross-hole model (A9)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
 - 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
 - 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
-- 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
-- and 11 earlier
+- and 12 earlier
 
 ### Full text
 
@@ -78,8 +78,10 @@ public files the certified points went from 81.8% to 90.3%, and no file lost one
 files found two defects, both fixed with a test (`DECISIONS.md`, E9 and E13). Then the outside
 check against Open CASCADE ran (A5) and two fixes followed (E16, E17).
 
-**2026-12-06, later: step 3 is built** (`reports/STEP3.md`). Shape files are drawn as a shaded part
-that a slice cuts open. **Stopped here for your targets on criterion 38 and your go on step 4.**
+**2026-12-06, later: step 3 is built** (`reports/STEP3.md`). Shape files are drawn as a shaded part.
+After your first use the controls of the slice changed (`DECISIONS.md`, V5 and V6): a "Field"
+button, a "Cross-section" button whose cut no longer follows the camera, and a left column that
+scrolls as one piece. **Stopped here for your targets on criterion 38 and your go on step 4.**
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)

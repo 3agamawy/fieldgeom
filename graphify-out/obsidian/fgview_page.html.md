@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html) · 1,371 lines
+File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html) · 1,513 lines
 
 Recent commits:
 
+- 2026-12-06 · `12142ec6` · fg view: a Field button, a Cross-section button with a fixed cut, one scrolling column
 - 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-05 · `7a096ca0` · fg view: a slice shows a distance only where the engine certified one
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
@@ -25,7 +26,7 @@ Recent commits:
 - 2026-12-03 · `903588cb` · fg view: keep words whole in the report panel
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (1,371 lines)
+> [!abstract]- Full source (1,513 lines)
 > ```html
 > <!doctype html>
 > <html lang="en">
@@ -40,11 +41,16 @@ Recent commits:
 >   html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text);
 >                font: 13px/1.45 "Segoe UI", system-ui, sans-serif; }
 >   #app { display: flex; height: 100%; }
->   #left { width: 400px; min-width: 300px; display: flex; flex-direction: column; height: 100%;
->           background: var(--panel); border-right: 1px solid var(--line); overflow-wrap: break-word; }
->   #side { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; padding: 14px 16px 24px; }
+>   /* The left column scrolls as one piece: nothing in it is ever covered by another panel. */
+>   #left { width: 400px; min-width: 300px; height: 100%; overflow-y: auto; overflow-x: hidden;
+>           background: var(--panel); border-right: 1px solid var(--line); overflow-wrap: break-word;
+>           scrollbar-color: #566173 transparent; }
+>   #head { padding: 14px 16px 12px; }
+>   #side { padding: 0 16px 24px; }
+>   #side > h2:first-child { border-top: 0; margin-top: 4px; }
 >   #stage { position: relative; flex: 1; min-width: 0; }
->   canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; }
+>   canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab;
+>            touch-action: none; }
 >   h1 { font-size: 16px; margin: 0 0 2px; word-break: break-all; }
 >   h2 { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim);
 >        margin: 18px 0 6px; border-top: 1px solid var(--line); padding-top: 12px; }
@@ -67,19 +73,24 @@ Recent commits:
 >   label { margin-right: 10px; white-space: nowrap; } input { vertical-align: -2px; }
 >   button { background: #2a303a; color: var(--text); border: 1px solid var(--line);
 >            border-radius: 4px; padding: 3px 10px; cursor: pointer; font: inherit; }
+>   button:disabled { opacity: .45; cursor: default; }
+>   button.toggle { min-width: 92px; margin-right: 6px; }
+>   button.toggle[aria-pressed=true] { background: #23466b; border-color: var(--accent); color: #fff; }
 >   #bottom { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; gap: 12px;
 >             justify-content: space-between; align-items: flex-end; pointer-events: none; }
 >   #pick, #readout { background: rgba(28, 32, 39, .95); border: 1px solid var(--line); border-radius: 6px;
 >                     padding: 8px 12px; pointer-events: auto; min-width: 0; max-width: 520px; }
 >   #readout { width: 400px; flex-shrink: 0; }
 >   #readout:empty { display: none; }
->   #legend { flex: none; max-height: 60%; overflow-y: auto; border-top: 1px solid #3d4653;
->             background: #20252d; padding: 10px 16px 12px; }
+>   #legend { border-top: 1px solid #3d4653; border-bottom: 1px solid #3d4653; background: #20252d;
+>             padding: 10px 16px 12px; }
+>   #legend > .label { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
 >   .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
 >   #slicebar input[type=range] { width: 110px; vertical-align: middle; }
 >   select { background: #2a303a; color: var(--text); border: 1px solid var(--line);
 >            border-radius: 4px; padding: 2px 6px; font: inherit; }
->   #legend > div:not(:empty) ~ div { margin-top: 8px; border-top: 1px solid var(--line); padding-top: 6px; }
+>   #legend > div:not(.label):not(:empty) ~ div { margin-top: 8px; border-top: 1px solid var(--line); padding-top: 6px; }
+>   #legend > div:not(.label) { margin-top: 6px; }
 >   #legend > div:empty { display: none; }
 >   .scale { height: 12px; border-radius: 2px; margin-top: 6px; }
 >   .ticks { display: flex; justify-content: space-between; font-size: 11px; color: var(--dim);
@@ -87,12 +98,23 @@ Recent commits:
 >   .hidden { display: none !important; }
 >   #fail { display: none; position: absolute; inset: 60px 12px auto 12px; background: #3a1d1d;
 >           border: 1px solid var(--bad); border-radius: 6px; padding: 10px 14px; white-space: pre-wrap; }
+>   /* A narrow window: the drawing first, the report under it, and the page scrolls. */
+>   @media (max-width: 900px) {
+>     html, body, #app { height: auto; }
+>     #app { flex-direction: column-reverse; }
+>     #stage { flex: none; height: 80vh; min-height: 460px; }
+>     #left { width: auto; height: auto; overflow: visible; border-right: 0; border-top: 1px solid var(--line); }
+>     #bottom { flex-direction: column; align-items: stretch; gap: 6px; }
+>     #pick, #readout { width: auto; max-width: none; }
+>   }
 > </style>
 > </head>
 > <body>
 > <div id="app">
->   <aside id="left"><div id="side"></div>
->     <div id="legend"><div id="surface-legend"></div><div id="edge-legend"></div><div id="slice-legend"></div></div></aside>
+>   <aside id="left"><div id="head"></div>
+>     <div id="legend"><div class="label">On the drawing now</div><div id="surface-legend"></div><div id="edge-legend"></div>
+>       <div id="section-legend"></div><div id="slice-legend"></div></div>
+>     <div id="side"></div></aside>
 >   <main id="stage">
 >     <canvas id="gl"></canvas>
 >     <div id="bar">
@@ -107,19 +129,26 @@ Recent commits:
 >         <label><input type="checkbox" id="layer-edges" checked> edges</label>
 >         <label><input type="checkbox" id="layer-chords" checked> edges not drawn</label>
 >       </div>
->       <div id="slicebar">Slice
->         <label><input type="radio" name="slice-axis" value="off"> off</label>
+>       <!-- One plane, and two things to do on it: show the field, cut the shaded part open. -->
+>       <div id="slicebar">Slice across
 >         <label><input type="radio" name="slice-axis" value="x"> x</label>
 >         <label><input type="radio" name="slice-axis" value="y"> y</label>
 >         <label><input type="radio" name="slice-axis" value="z"> z</label>
 >         <input type="range" id="slice-at" min="0" max="0" step="1" value="0">
 >         <span id="slice-pos" class="mono"></span>
->         <select id="slice-layer">
+>       </div>
+>       <div id="fieldbar">
+>         <button id="field" class="toggle" aria-pressed="true">Field: on</button>
+>         <select id="slice-layer" title="What the field is coloured by">
 >           <option value="distance">distance</option>
 >           <option value="face">nearest face</option>
 >           <option value="bound">error bound</option>
 >           <option value="status">status</option>
 >         </select>
+>       </div>
+>       <div id="sectionbar" class="hidden">
+>         <button id="section" class="toggle" aria-pressed="false">Cross-section: off</button>
+>         <button id="flip" title="Take away the other half">Flip side</button>
 >       </div>
 >       <div><button id="fit">Fit</button></div>
 >     </div>
@@ -521,13 +550,21 @@ Recent commits:
 >   gl.bindBuffer(gl.ARRAY_BUFFER, surface.colourBuffer);
 >   gl.bufferData(gl.ARRAY_BUFFER, surface.colour, gl.DYNAMIC_DRAW);
 > }
-> // What the shown slice takes away of the part: the half in front of it.
+> // The cross-section: the shaded part is cut open on the picked plane, and one half is taken away.
+> // Which half is chosen when the cross-section is switched on, when the axis changes and by
+> // "Flip side". It never follows the camera: a part that changed sides while it was turned could
+> // not be looked at from behind.
+> const cutting = () => Boolean(sliceView.section && sliceView.plane && surface && surface.visible);
+> const towardsViewer = (n) => n[0] * cam.rot[6] + n[1] * cam.rot[7] + n[2] * cam.rot[8];
 > function cutPlane() {
->   const s = sliceView.shown;
->   if (!s || !surface || !surface.visible) return [0, 0, 0, 1];
->   let n = cross(s.u, s.v);
->   if (n[0] * cam.rot[6] + n[1] * cam.rot[7] + n[2] * cam.rot[8] < 0) n = n.map((c) => -c);
+>   const s = sliceView.plane;
+>   if (!cutting()) return [0, 0, 0, 1];
+>   const n = cross(s.u, s.v).map((c) => c * sliceView.side);
 >   return [...n, n[0] * s.origin[0] + n[1] * s.origin[1] + n[2] * s.origin[2]];
+> }
+> function faceViewer() {  // take away the half that faces the viewer now
+>   const s = sliceView.plane;
+>   if (s) sliceView.side = towardsViewer(cross(s.u, s.v)) < 0 ? -1 : 1;
 > }
 > function drawSurface(m, cut) {
 >   gl.useProgram(surfaceProgram);
@@ -546,7 +583,11 @@ Recent commits:
 >     gl.drawElements(gl.TRIANGLES, all - good, gl.UNSIGNED_INT, 4 * good);
 >   }
 >   if (sliceView.shown) {
->     // Where the cut goes through material, an odd number of surfaces lies behind it.
+>     // The field on its plane, in its place among the faces: what stands in front of it hides it.
+>     drawSlice(m);
+>   } else if (cutting() && capProgram && towardsViewer(cut) > 0) {
+>     // The cut face, hatched. Where the cut goes through material, an odd number of surfaces lies
+>     // behind it. Seen from the other side the cut face is hidden by the part itself.
 >     gl.disable(gl.DEPTH_TEST);
 >     gl.enable(gl.STENCIL_TEST);
 >     gl.stencilFunc(gl.ALWAYS, 0, 1);
@@ -558,7 +599,7 @@ Recent commits:
 >     gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP);
 >     gl.enable(gl.DEPTH_TEST);
 >     gl.depthFunc(gl.ALWAYS);
->     drawSlice(m);
+>     drawCap(m);
 >     gl.disable(gl.STENCIL_TEST);
 >     gl.depthFunc(gl.LEQUAL);
 >   }
@@ -696,9 +737,33 @@ Recent commits:
 >   return { w, h, data, smooth };
 > }
 >
-> const sliceView = { axis: 'off', index: 0, layer: 'distance', shown: null, tex: null, texel: [1, 1] };
-> let sliceProgram = null, sliceVao = null;
-> const sliceUniforms = {};
+> // `plane` is the picked slice. `shown` is the same slice while "Field" is on, and null otherwise.
+> // `section` cuts the shaded part open on the plane, and `side` (+1 or -1) says which half goes.
+> const sliceView = { axis: 'off', index: 0, layer: 'distance', plane: null, shown: null, field: true,
+>                     section: false, side: 1, tex: null, texel: [1, 1] };
+> let sliceProgram = null, sliceVao = null, capProgram = null;
+> const sliceUniforms = {}, capUniforms = {};
+> // The cut face of a cross-section: light, with thin lines across it as on a drawing.
+> const CAP_VS = `#version 300 es
+> uniform mat4 view;
+> uniform vec3 origin, su, sv;
+> out vec2 mm;
+> void main() {
+>   vec2 c = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1)) - 0.5;
+>   mm = c * vec2(length(su), length(sv));
+>   gl_Position = view * vec4(origin + c.x * su + c.y * sv, 1.0);
+> }`;
+> const CAP_FS = `#version 300 es
+> precision highp float;
+> uniform float pitch;  // mm from one line to the next
+> in vec2 mm;
+> out vec4 colour;
+> void main() {
+>   float t = (mm.x + mm.y) / pitch, w = fwidth(t);
+>   float line = 1.0 - smoothstep(0.6 * w, 1.6 * w, abs(fract(t) - 0.5));
+>   colour = vec4(mix(vec3(0.80, 0.83, 0.87), vec3(0.30, 0.34, 0.40), 0.85 * line), 1.0);
+> }`;
+> const CAP = [204, 212, 222];
 > const SLICE_VS = `#version 300 es
 > uniform mat4 view;
 > uniform vec3 origin, su, sv;
@@ -728,8 +793,8 @@ Recent commits:
 >   box.textContent = '';
 >   if (!sliceData.list.length) { box.appendChild(el('div', 'No slices: ' + sliceData.note + '.', 'warn')); return; }
 >   if (!s) return;
->   box.appendChild(el('div', LAYER[sliceView.layer]));
->   box.appendChild(el('div', 'Slice ' + s.axis + ' = ' + fmt(s.at) + ' mm: ' + s.nx + ' x ' + s.ny +
+>   box.appendChild(el('div', 'Field: ' + LAYER[sliceView.layer].replace(/^./, (c) => c.toLowerCase())));
+>   box.appendChild(el('div', 'On the slice ' + s.axis + ' = ' + fmt(s.at) + ' mm: ' + s.nx + ' x ' + s.ny +
 >                             ' samples, ' + fmt(s.width / (s.nx - 1)) + ' mm apart', 'dim'));
 >   const share = (n) => (100 * n / s.status.length).toFixed(1) + '%';
 >   if (sliceView.layer === 'distance') {
@@ -783,15 +848,49 @@ Recent commits:
 >   box.appendChild(bar);
 >   box.appendChild(row);
 > }
-> function showSlice() {  // after a change of axis, position or layer
+> // The legend is not shown while it has nothing to say.
+> function legendShown() {
+>   $('legend').classList.toggle('hidden', !['surface-legend', 'edge-legend', 'section-legend', 'slice-legend'].some((id) => $(id).childNodes.length));
+> }
+> function buildSectionLegend() {
+>   const box = $('section-legend'), s = sliceView.plane;
+>   box.textContent = '';
+>   if (!cutting()) return;
+>   const n = cross(s.u, s.v), c = 'xyz'.indexOf(s.axis);
+>   box.appendChild(el('div', 'Cross-section at ' + s.axis + ' = ' + fmt(s.at) + ' mm'));
+>   box.appendChild(el('div', 'The shaded part is cut open there. The half towards ' + (n[c] * sliceView.side < 0 ? '-' : '+') + s.axis +
+>                             ' is taken away, from wherever it is looked at. "Flip side" takes the other half.', 'dim'));
+>   if (!sliceView.shown) swatch(box, CAP, 'hatched: the cut through the material');
+> }
+> // The buttons and the controls of the slice say what is on.
+> function showControls() {
+>   const some = sliceData.list.length > 0, can = Boolean(some && surface && surface.visible);
+>   const press = (id, on, name) => { $(id).setAttribute('aria-pressed', String(on)); $(id).textContent = name + (on ? ': on' : ': off'); };
+>   press('field', some && sliceView.field, 'Field');
+>   press('section', cutting(), 'Cross-section');
+>   $('field').disabled = !some;
+>   $('field').title = some ? 'Show the field on the slice, or hide it' : 'This page has no slices';
+>   $('slice-layer').disabled = !some || !sliceView.field;
+>   $('section').disabled = !can;
+>   $('section').title = can ? 'Cut the shaded part open on the slice' : 'Needs the shaded surface: tick it under Layers';
+>   $('flip').disabled = !cutting();
+>   // With the field hidden and nothing cut, the slice has nothing to place.
+>   const idle = !sliceView.shown && !cutting();
+>   document.querySelectorAll('input[name=slice-axis]').forEach((i) => { i.disabled = idle || !slicesOf(i.value).length; });
+>   $('slice-at').disabled = idle || slicesOf(sliceView.axis).length < 2;
+>   $('slicebar').title = idle && some ? 'Switch on Field or Cross-section to place the slice' : '';
+>   $('slicebar').classList.toggle('dim', idle);
+> }
+> function showSlice() {  // after a change of axis, position, layer, field or cross-section
 >   const list = slicesOf(sliceView.axis);
 >   sliceView.index = Math.max(0, Math.min(list.length - 1, sliceView.index));
->   const s = sliceView.shown = list[sliceView.index] || null;
+>   const plane = sliceView.plane = list[sliceView.index] || null;
+>   const s = sliceView.shown = sliceView.field ? plane : null;
 >   const slider = $('slice-at');
 >   slider.max = String(Math.max(0, list.length - 1));
 >   slider.value = String(sliceView.index);
->   slider.disabled = list.length < 2;
->   $('slice-pos').textContent = s ? s.axis + ' = ' + fmt(s.at) + ' mm' : '';
+>   $('slice-pos').textContent = plane ? plane.axis + ' = ' + fmt(plane.at) + ' mm' : '';
+>   showControls();
 >   if (s && gl && sliceProgram) {
 >     const img = paintSlice(s, sliceView.layer);
 >     if (!sliceView.tex) sliceView.tex = gl.createTexture();
@@ -806,10 +905,26 @@ Recent commits:
 >     sliceView.texel = [1 / img.w, 1 / img.h];
 >   }
 >   buildSliceLegend();
+>   buildSectionLegend();
+>   legendShown();
 >   showProbe(null);
 >   document.body.dataset.fgSlice = s ? s.axis + ' ' + sliceView.index + ' ' + sliceView.layer : 'off';
 >   document.body.dataset.fgSliceOpen = s ? String(notCertified(s)) : '0';
+>   // The half that the cross-section takes away, as "z+" or "z-", or "off".
+>   document.body.dataset.fgSection = cutting() ? plane.axis + (cross(plane.u, plane.v)['xyz'.indexOf(plane.axis)] * sliceView.side < 0 ? '-' : '+') : 'off';
 >   draw();
+> }
+> function drawCap(m) {  // the cut face of the cross-section, where the stencil lets it through
+>   const s = sliceView.plane;
+>   gl.useProgram(capProgram);
+>   gl.bindVertexArray(sliceVao);
+>   gl.uniformMatrix4fv(capUniforms.view, false, m);
+>   gl.uniform3fv(capUniforms.origin, s.origin);
+>   gl.uniform3fv(capUniforms.su, s.u.map((c) => c * s.width));
+>   gl.uniform3fv(capUniforms.sv, s.v.map((c) => c * s.height));
+>   gl.uniform1f(capUniforms.pitch, Math.max(s.width, s.height) / 70);
+>   gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+>   gl.bindVertexArray(null);
 > }
 > function drawSlice(m) {  // called by draw() before the edges
 >   const s = sliceView.shown;
@@ -853,8 +968,8 @@ Recent commits:
 >   delete document.body.dataset.fgProbe;
 >   if (!hit) {
 >     if (!sliceView.shown) return;
->     box.appendChild(el('div', 'Layer shown: ' + LAYER[sliceView.layer]));
->     box.appendChild(el('div', 'Move the pointer over the slice to read a sample.', 'dim'));
+>     box.appendChild(el('div', 'Field shown: ' + LAYER[sliceView.layer]));
+>     box.appendChild(el('div', 'Move the pointer over the field to read a sample.', 'dim'));
 >     return;
 >   }
 >   const s = hit.s, k = hit.j * s.nx + hit.i;
@@ -863,7 +978,7 @@ Recent commits:
 >   const v = s.value[k], b = s.bound[k], st = Math.min(2, s.status[k]), patch = sliceData.patches[s.patch[k]];
 >   const t = el('table');
 >   const row = (name, text, cls) => { const tr = el('tr'); tr.appendChild(el('th', name)); tr.appendChild(el('td', text, cls)); t.appendChild(tr); };
->   row('Layer shown', LAYER[sliceView.layer]);
+>   row('Field shown', LAYER[sliceView.layer]);
 >   row('Point', vec(p) + ' mm');
 >   row(st === 0 ? 'Distance' : 'Distance (a guess)', String(v) + ' mm' + (v > b ? ', outside' : v < -b ? ', inside' : Number.isFinite(b) ? ', on the surface within the bound' : ', side not known'), 'mono');
 >   row('Error bound', Number.isFinite(b) ? b.toExponential(2) + ' mm' : 'none');
@@ -1024,7 +1139,8 @@ Recent commits:
 >   const found = sliceData.diagnostics || [];
 >   if (sliceData.list.length > 0) {
 >     side.appendChild(el('p', plural(sliceData.list.length, 'slice', 'slices') + ' through the field, evaluated when this page was written. ' +
->         'Pick one above the drawing and move the pointer over it.' + (surface ? ' The part is cut open there. To see the field around it too, untick "shaded surface".' : '')));
+>         'Pick one above the drawing. "Field" shows the field on it, inside the part and around it: move the pointer over it to read a sample.' +
+>         (surface ? ' "Cross-section" cuts the shaded part open on the same slice.' : '')));
 >   } else {
 >     side.appendChild(el('p', 'No slices: ' + sliceData.note + '.', 'warn'));
 >   }
@@ -1053,22 +1169,23 @@ Recent commits:
 >   if (surface.limited) side.appendChild(el('p', 'The shape needs more cells than are allowed: parts of it are drawn coarsely.', 'bad'));
 > }
 > function buildReport() {
->   const side = $('side'), f = report.file, s = report.summary;
->   side.appendChild(el('h1', f.name));
+>   // The name and the verdict stand above the legend, the report below it.
+>   const head = $('head'), side = $('side'), f = report.file, s = report.summary;
+>   head.appendChild(el('h1', f.name));
 >   if (isShape) {
->     side.appendChild(el('p', 'A shape file: the part written directly as a field, without STEP. Units: mm', 'dim'));
+>     head.appendChild(el('p', 'A shape file: the part written directly as a field, without STEP. Units: mm', 'dim'));
 >   } else {
->     side.appendChild(el('p', [f.format, f.application_protocol, plural(report.accounting.instances, 'instance', 'instances'),
+>     head.appendChild(el('p', [f.format, f.application_protocol, plural(report.accounting.instances, 'instance', 'instances'),
 >                               plural(f.lines, 'line', 'lines')].filter(Boolean).join(' · '), 'dim'));
 >   }
 >   if (f.originating_system || f.preprocessor) {
->     side.appendChild(el('p', 'File exported by ' + [f.originating_system, f.preprocessor].filter(Boolean).join(' / '), 'dim'));
+>     head.appendChild(el('p', 'File exported by ' + [f.originating_system, f.preprocessor].filter(Boolean).join(' / '), 'dim'));
 >   }
 >   const status = s.errors > 0 ? ['Read, with ' + plural(s.errors, 'error', 'errors') + ' and ' + plural(s.warnings, 'warning', 'warnings'), 'bad']
 >                : s.warnings > 0 ? ['Read, with ' + plural(s.warnings, 'warning', 'warnings'), 'warn']
 >                : ['Read without errors or warnings', 'good'];
->   side.appendChild(el('p', status[0], status[1]));
->   if (!f.complete) side.appendChild(el('p', 'The file is not complete: its end was not reached in good order.', 'bad'));
+>   head.appendChild(el('p', status[0], status[1]));
+>   if (!f.complete) head.appendChild(el('p', 'The file is not complete: its end was not reached in good order.', 'bad'));
 >   surfaceSection(side);
 >   if (isShape) {  // the rest is about STEP
 >     fieldSection(side);
@@ -1197,6 +1314,7 @@ Recent commits:
 >                             (surface.suspect ? 'the probed points, except where striped.' : 'all ' + surface.probed.toLocaleString('en-US') + ' points probed.'), 'dim'));
 >   if (surface.suspect) swatch(box, [255, 64, 64], 'striped red: not known to be within it');
 >   if (surface.open) box.appendChild(el('div', 'The drawing has holes that the part does not have: there the field does not know inside from outside.', 'warn'));
+>   legendShown();
 > }
 > function buildLegend() {
 >   const mode = document.querySelector('input[name=mode]:checked').value;
@@ -1223,6 +1341,7 @@ Recent commits:
 >     Object.keys(CURVE_COLOUR).forEach((k) => { if (counts[k]) swatch(CURVE_COLOUR[k], k + ':  ' + counts[k]); });
 >   }
 >   if (layers.chords.count > 0) swatch(CURVE_COLOUR.unsupported, 'dashed: an edge that could not be drawn, as a line between its ends');
+>   legendShown();
 > }
 > function recolour() {
 >   const mode = document.querySelector('input[name=mode]:checked').value;
@@ -1245,6 +1364,7 @@ Recent commits:
 >   sliceProgram = link(SLICE_VS, SLICE_FS, ['view', 'origin', 'su', 'sv', 'texel', 'tex'], sliceUniforms);
 >   sliceVao = gl.createVertexArray();
 >   if (surface) {
+>     capProgram = link(CAP_VS, CAP_FS, ['view', 'origin', 'su', 'sv', 'pitch'], capUniforms);
 >     surfaceProgram = link(SURFACE_VS, SURFACE_FS, ['view', 'turn', 'cut', 'suspect'], surfaceUniforms);
 >     setupSurface();
 >     if (creases) setupLayer(creases);
@@ -1258,27 +1378,36 @@ Recent commits:
 > control('input[name=mode][value=curve]', !isShape);
 > control('#layer-edges', layers.edges.count || creases || !isShape);
 > control('#layer-chords', layers.chords.count);
+> $('sectionbar').classList.toggle('hidden', !surface);
 > recolour();
 > select(null);
 > fit(true);
 >
-> // The page opens on the middle slice across z, or across the first axis that has slices.
+> // Every page opens the same way: on the middle slice across z, or across the first axis that has
+> // slices, with the field shown and nothing cut open.
 > function pickAxis(axis, index) {
 >   const n = slicesOf(axis).length;
 >   sliceView.axis = n ? axis : 'off';
 >   sliceView.index = index === undefined ? Math.floor(n / 2) : index;
 >   const input = document.querySelector('input[name=slice-axis][value="' + sliceView.axis + '"]');
 >   if (input) input.checked = true;
+>   sliceView.plane = slicesOf(sliceView.axis)[sliceView.index] || null;
+>   faceViewer();  // a cross-section across a new axis opens towards the viewer
 >   showSlice();
 > }
-> document.querySelectorAll('input[name=slice-axis]').forEach((i) => {
->   if (i.value !== 'off' && !slicesOf(i.value).length) i.disabled = true;
->   i.addEventListener('change', () => pickAxis(i.value));
-> });
+> function setField(on) { sliceView.field = on; showSlice(); }
+> function setSection(on) {
+>   sliceView.section = on;
+>   if (on) faceViewer();
+>   showSlice();
+> }
+> document.querySelectorAll('input[name=slice-axis]').forEach((i) => i.addEventListener('change', () => pickAxis(i.value)));
 > $('slice-at').addEventListener('input', (e) => { sliceView.index = Number(e.target.value); showSlice(); });
 > $('slice-layer').addEventListener('change', (e) => { sliceView.layer = e.target.value; showSlice(); });
-> if (!sliceData.list.length) $('slice-layer').disabled = true;
-> pickAxis(surface ? 'off' : ['z', 'x', 'y'].find((a) => slicesOf(a).length) || 'off');  // a shaded part opens whole
+> $('field').addEventListener('click', () => setField(!sliceView.field));
+> $('section').addEventListener('click', () => setSection(!sliceView.section));
+> $('flip').addEventListener('click', () => { sliceView.side = -sliceView.side; showSlice(); });
+> pickAxis(['z', 'x', 'y'].find((a) => slicesOf(a).length) || 'off');
 >
 > let drag = null;
 > canvas.addEventListener('contextmenu', (e) => e.preventDefault());
@@ -1322,14 +1451,15 @@ Recent commits:
 >   draw();
 > }, { passive: false });
 > document.querySelectorAll('input[name=mode]').forEach((i) => i.addEventListener('change', recolour));
-> $('layer-surface').addEventListener('change', (e) => { surface.visible = e.target.checked; buildSurfaceLegend(); draw(); });
+> $('layer-surface').addEventListener('change', (e) => { surface.visible = e.target.checked; buildSurfaceLegend(); showSlice(); });
 > $('layer-edges').addEventListener('change', (e) => { layers.edges.visible = e.target.checked; draw(); });
 > $('layer-chords').addEventListener('change', (e) => { layers.chords.visible = e.target.checked; draw(); });
 > $('fit').addEventListener('click', () => fit(true));
 > window.addEventListener('resize', draw);
 >
 > // A link can open the page on one edge and one colouring:  page.html#colour=instance&pick=1.7
-> // (pick = placed part, counted from 1, then the edge's index in its part).
+> // (pick = placed part, counted from 1, then the edge's index in its part). The slice, the field
+> // and the cross-section the same way:  page.html#slice=y.2&field=off&section=on
 > new URLSearchParams(location.hash.slice(1)).forEach((value, key) => {
 >   if (key === 'colour') {
 >     const input = document.querySelector('input[name=mode][value="' + value.replace(/[^a-z]/g, '') + '"]');
@@ -1341,9 +1471,15 @@ Recent commits:
 >       const name = model.parts[placed.part].edges[edge].drawn ? 'edges' : 'chords';
 >       select({ name, inst: inst - 1, edge });
 >     }
->   } else if (key === 'slice') {  // slice=z.2: the third slice across z. slice=off: none
+>   } else if (key === 'slice') {  // slice=z.2: the third slice across z. slice=off: no field, nothing cut
 >     const [axis, index] = value.split('.');
->     pickAxis(/^[xyz]$/.test(axis) ? axis : 'off', index === undefined ? undefined : parseInt(index, 10) || 0);
+>     if (/^[xyz]$/.test(axis)) pickAxis(axis, index === undefined ? undefined : parseInt(index, 10) || 0);
+>     else { sliceView.section = false; setField(false); }
+>   } else if (key === 'field') {  // field=off, field=on
+>     setField(value !== 'off');
+>   } else if (key === 'section') {  // section=on, section=off, section=flip: on, the other half taken away
+>     setSection(value !== 'off');
+>     if (value === 'flip') { sliceView.side = -sliceView.side; showSlice(); }
 >   } else if (key === 'layer') {
 >     const option = Array.from($('slice-layer').options).find((o) => o.value === value);
 >     if (option) { $('slice-layer').value = value; sliceView.layer = value; showSlice(); }
@@ -1357,7 +1493,7 @@ Recent commits:
 >   } else if (key === 'surface' && surface) {  // surface=off
 >     $('layer-surface').checked = surface.visible = value !== 'off';
 >     buildSurfaceLegend();
->     draw();
+>     showSlice();
 >   } else if (key === 'turn') {  // turn=60: the time of 60 drawings, turned a little each time
 >     const one = new Uint8Array(4), n = Math.max(1, Math.min(1000, parseInt(value, 10) || 60)), from = performance.now();
 >     for (let i = 0; i < n; ++i) {
@@ -1379,12 +1515,19 @@ Recent commits:
 > document.body.dataset.fgSlices = String(sliceData.list.length);
 > document.body.dataset.fgTriangles = String(surface ? surface.index.length / 3 : 0);
 > document.body.dataset.fgCreases = String(creases ? creases.count : 0);
-> // Panels that cover each other, or that reach out of the window.
+> // Panels that cover each other, or that reach out of the drawing or of the window. The left
+> // column is one piece that scrolls, so nothing in it can cover anything else in it. In a narrow
+> // window it stands under the drawing and the page scrolls down to it.
 > function overlaps() {
->   const shown = ['side', 'legend', 'bar', 'pick', 'readout', 'fail'].map((id) => [id, $(id).getBoundingClientRect()]).filter(([, r]) => r.width > 0);
->   const out = [];
+>   const shown = ['left', 'bar', 'pick', 'readout', 'fail'].map((id) => [id, $(id).getBoundingClientRect()]).filter(([, r]) => r.width > 0);
+>   const out = [], stage = $('stage').getBoundingClientRect();
+>   if (stage.right > innerWidth + 1 || stage.bottom > innerHeight + 1 || stage.left < -1 || stage.top < -1) out.push('drawing leaves the window');
 >   shown.forEach(([a, r], i) => {
->     if (r.right > innerWidth + 1 || r.bottom > innerHeight + 1 || r.left < -1 || r.top < -1) out.push(a + ' leaves the window');
+>     if (a === 'left') {
+>       if (r.right > innerWidth + 1 || r.left < -1) out.push(a + ' leaves the window');
+>     } else if (r.right > stage.right + 1 || r.bottom > stage.bottom + 1 || r.left < stage.left - 1 || r.top < stage.top - 1) {
+>       out.push(a + ' leaves the drawing');
+>     }
 >     shown.slice(i + 1).forEach(([b, q]) => {
 >       if (r.left < q.right - 1 && q.left < r.right - 1 && r.top < q.bottom - 1 && q.top < r.bottom - 1) out.push(a + ' over ' + b);
 >     });

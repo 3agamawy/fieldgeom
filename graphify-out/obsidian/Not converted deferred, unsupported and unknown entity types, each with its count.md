@@ -17,31 +17,31 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:543-567](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:543)
 
 ```html
-  const h = Math.max(1, Math.round(canvas.clientHeight * dpr));
-  if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
-  gl.viewport(0, 0, w, h);
-  gl.clearColor(20 / 255, 23 / 255, 28 / 255, 1);
-  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT | gl.STENCIL_BUFFER_BIT);
-  gl.disable(gl.DEPTH_TEST);
-  gl.useProgram(program);
-  // Parallel projection: view = scale * rot * (p - target), in clip coordinates.
-  const r = cam.rot, t = cam.target;
-  const sx = 2 * cam.scale * dpr / w, sy = 2 * cam.scale * dpr / h, sz = 1 / (4 * cam.radius + 1e-9);
-  const m = new Float32Array(16);
-  for (let c = 0; c < 3; ++c) {
-    m[c * 4] = sx * r[c]; m[c * 4 + 1] = sy * r[3 + c]; m[c * 4 + 2] = -sz * r[6 + c];
+  gl.uniformMatrix3fv(surfaceUniforms.turn, false, [r[0], r[3], r[6], r[1], r[4], r[7], r[2], r[5], r[8]]);
+  gl.uniform4fv(surfaceUniforms.cut, cut);
+  gl.bindVertexArray(surface.vao);
+  const all = surface.index.length, good = all - 3 * surface.suspect;
+  gl.enable(gl.DEPTH_TEST);
+  gl.depthFunc(gl.LEQUAL);
+  gl.uniform1f(surfaceUniforms.suspect, 0);
+  gl.drawElements(gl.TRIANGLES, good, gl.UNSIGNED_INT, 0);
+  if (good < all) {
+    gl.uniform1f(surfaceUniforms.suspect, 1);
+    gl.drawElements(gl.TRIANGLES, all - good, gl.UNSIGNED_INT, 4 * good);
   }
-  for (let row = 0; row < 3; ++row) {
-    m[12 + row] = -(m[row] * t[0] + m[4 + row] * t[1] + m[8 + row] * t[2]);
-  }
-  m[13] -= 2 * cam.shift * dpr / h;
-  m[15] = 1;
-  const cut = cutPlane(), solid = surface && surface.visible && surfaceProgram;
-  if (solid) drawSurface(m, cut); else drawSlice(m);  // first, so that the edges stand on it
-  gl.useProgram(program);
-  gl.uniform4fv(uniforms.cut, cut);
-  gl.uniform1f(uniforms.nearer, solid ? 0.0015 : 0);
-  gl.uniformMatrix4fv(uniforms.view, false, m);
+  if (sliceView.shown) {
+    // The field on its plane, in its place among the faces: what stands in front of it hides it.
+    drawSlice(m);
+  } else if (cutting() && capProgram && towardsViewer(cut) > 0) {
+    // The cut face, hatched. Where the cut goes through material, an odd number of surfaces lies
+    // behind it. Seen from the other side the cut face is hidden by the part itself.
+    gl.disable(gl.DEPTH_TEST);
+    gl.enable(gl.STENCIL_TEST);
+    gl.stencilFunc(gl.ALWAYS, 0, 1);
+    gl.stencilOp(gl.KEEP, gl.KEEP, gl.INVERT);
+    gl.colorMask(false, false, false, false);
+    gl.drawElements(gl.TRIANGLES, all, gl.UNSIGNED_INT, 0);
+    gl.colorMask(true, true, true, true);
 ```
 <!-- context:end -->
 

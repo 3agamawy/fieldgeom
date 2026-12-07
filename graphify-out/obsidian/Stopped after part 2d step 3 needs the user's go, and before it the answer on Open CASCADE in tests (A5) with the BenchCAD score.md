@@ -14,10 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsTASKS|docs/TASKS.md]] › Task list
-> - [x] 2c. Feature layer (`reports/P2.md`, "Part 2c")
+> [!quote] [[docsTASKS|docs/TASKS.md]] › Task list › Waiting on you
+> - [x] GATE S1: step 2 started on 2026-12-05
 
-Open in VS Code: [docs/TASKS.md:54](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md:54)
+Open in VS Code: [docs/TASKS.md:71](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md:71)
 <!-- context:end -->
 
 ## Connections

@@ -17,31 +17,31 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:490-514](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:490)
 
 ```html
-  });
-  surface.patch.forEach((p, i) => { surface.colour.set(of[p], 4 * i); });
-  gl.bindBuffer(gl.ARRAY_BUFFER, surface.colourBuffer);
-  gl.bufferData(gl.ARRAY_BUFFER, surface.colour, gl.DYNAMIC_DRAW);
 }
-// What the shown slice takes away of the part: the half in front of it.
-function cutPlane() {
-  const s = sliceView.shown;
-  if (!s || !surface || !surface.visible) return [0, 0, 0, 1];
-  let n = cross(s.u, s.v);
-  if (n[0] * cam.rot[6] + n[1] * cam.rot[7] + n[2] * cam.rot[8] < 0) n = n.map((c) => -c);
-  return [...n, n[0] * s.origin[0] + n[1] * s.origin[1] + n[2] * s.origin[2]];
-}
-function drawSurface(m, cut) {
-  gl.useProgram(surfaceProgram);
-  gl.uniformMatrix4fv(surfaceUniforms.view, false, m);
-  const r = cam.rot;
-  gl.uniformMatrix3fv(surfaceUniforms.turn, false, [r[0], r[3], r[6], r[1], r[4], r[7], r[2], r[5], r[8]]);
-  gl.uniform4fv(surfaceUniforms.cut, cut);
+function setupSurface() {
+  surface.vao = gl.createVertexArray();
   gl.bindVertexArray(surface.vao);
-  const all = surface.index.length, good = all - 3 * surface.suspect;
-  gl.enable(gl.DEPTH_TEST);
-  gl.depthFunc(gl.LEQUAL);
-  gl.uniform1f(surfaceUniforms.suspect, 0);
-  gl.drawElements(gl.TRIANGLES, good, gl.UNSIGNED_INT, 0);
+  const attribute = (loc, data, size, type, usage) => {
+    const buffer = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    gl.bufferData(gl.ARRAY_BUFFER, data, usage);
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, size, type, type !== gl.FLOAT, 0, 0);
+    return buffer;
+  };
+  attribute(0, surface.point, 3, gl.FLOAT, gl.STATIC_DRAW);
+  attribute(1, surface.normal, 4, gl.BYTE, gl.STATIC_DRAW);
+  surface.colour = new Uint8Array(surface.patch.length * 4);
+  surface.colourBuffer = attribute(2, surface.colour, 4, gl.UNSIGNED_BYTE, gl.DYNAMIC_DRAW);
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, surface.index, gl.STATIC_DRAW);
+  gl.bindVertexArray(null);
+}
+const PLAIN = [178, 188, 200];
+function colourSurface(mode) {
+  const instances = new Map(model.instances.map((inst, i) => [inst.path, i]));
+  const of = sliceData.patches.map((patch, i) => {
+    if (i === surface.picked && i > 0) return [255, 196, 70];
 ```
 <!-- context:end -->
 

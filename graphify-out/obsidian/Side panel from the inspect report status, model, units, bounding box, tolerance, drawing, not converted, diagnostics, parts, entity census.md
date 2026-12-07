@@ -14,10 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:460](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:460)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:460-465](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:460)
 
 ```html
-  names.forEach((n) => { into[n] = gl.getUniformLocation(p, n); });
+void main() {
+  at = point;
+  n = turn * normal.xyz;
+  base = colour_in.rgb;
+  gl_Position = view * vec4(point, 1.0);
+}`;
 ```
 
 Groups it belongs to:

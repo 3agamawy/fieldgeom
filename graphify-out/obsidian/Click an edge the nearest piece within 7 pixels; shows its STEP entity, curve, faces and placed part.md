@@ -14,25 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:362-377](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:362)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:363-387](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:363)
 
 ```html
-void main() {
-  vec4 pa = view * vec4(a, 1.0);
-  vec4 pb = view * vec4(b, 1.0);
-  vec2 dir = (pb.xy - pa.xy) * half_size;
-  float len = length(dir);
-  vec2 normal = len > 1e-6 ? vec2(-dir.y, dir.x) / len : vec2(0.0, 1.0);
-  vec2 lengthwise = len > 1e-6 ? dir / len : vec2(1.0, 0.0);
-  vec4 p = mix(pa, pb, corner.x);
-  p.xy += (normal * corner.y + lengthwise * (corner.x * 2.0 - 1.0)) * width * 0.5 / half_size;
-  p.z -= nearer;  // a line lies on the surface: it is drawn a little in front of it
-  gl_Position = p;
-  at = mix(a, b, corner.x);
-  col_a = colourA.rgb;
-  col_b = colourB.rgb;
-  run = mix(along.x, along.y, corner.x) * px_per_mm;
-}`;
+// ------------------------------------------------------------------------------------ drawing
+const canvas = $('gl');
+const gl = canvas.getContext('webgl2', { antialias: true, stencil: true });
+let program = null;
+function compile(type, source) {
+  const s = gl.createShader(type);
+  gl.shaderSource(s, source);
+  gl.compileShader(s);
+  if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+  return s;
+}
+const VS = `#version 300 es
+layout(location=0) in vec2 corner;
+layout(location=1) in vec3 a;
+layout(location=2) in vec3 b;
+layout(location=3) in vec2 along;
+layout(location=4) in vec4 colourA;
+layout(location=5) in vec4 colourB;
+uniform mat4 view;
+uniform vec2 half_size;
+uniform float width;
+uniform float px_per_mm;
+uniform float nearer;
+out vec3 col_a;
+out vec3 col_b;
 ```
 
 Groups it belongs to:

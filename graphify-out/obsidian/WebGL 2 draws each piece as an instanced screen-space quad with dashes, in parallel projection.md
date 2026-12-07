@@ -14,11 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:250-251](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:250)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:250-265](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:250)
 
 ```html
-    } else {
-      const f = edge.faces;
+      const back = pb * place.length + pa, other = open.get(back);  // the other way round
+      if (other === undefined) { open.set(pa * place.length + pb, a); continue; }
+      const c = (n[4 * a] * n[4 * other] + n[4 * a + 1] * n[4 * other + 1] + n[4 * a + 2] * n[4 * other + 2]) / 16129;
+      if (surface.patch[a] !== surface.patch[other] && c < 0.9) lines.push(a, b);
+    }
+  }
+  const layer = { count: lines.length / 2, geo: new Float32Array(lines.length * 4), col: new Uint8Array(lines.length * 4),
+                  ref: new Uint32Array(lines.length), visible: true };
+  for (let k = 0; k < layer.count; ++k) {
+    layer.geo.set(surface.point.subarray(3 * lines[2 * k], 3 * lines[2 * k] + 3), 8 * k);
+    layer.geo.set(surface.point.subarray(3 * lines[2 * k + 1], 3 * lines[2 * k + 1] + 3), 8 * k + 3);
+    layer.col.set([24, 28, 34, 255, 24, 28, 34, 255], 8 * k);
+  }
+  return layer;
+}
+const creases = surface && !layers.edges.count ? buildCreases() : null;
 ```
 <!-- context:end -->
 

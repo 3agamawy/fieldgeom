@@ -25,11 +25,16 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:6-30
   html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text);
                font: 13px/1.45 "Segoe UI", system-ui, sans-serif; }
   #app { display: flex; height: 100%; }
-  #left { width: 400px; min-width: 300px; display: flex; flex-direction: column; height: 100%;
-          background: var(--panel); border-right: 1px solid var(--line); overflow-wrap: break-word; }
-  #side { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; padding: 14px 16px 24px; }
+  /* The left column scrolls as one piece: nothing in it is ever covered by another panel. */
+  #left { width: 400px; min-width: 300px; height: 100%; overflow-y: auto; overflow-x: hidden;
+          background: var(--panel); border-right: 1px solid var(--line); overflow-wrap: break-word;
+          scrollbar-color: #566173 transparent; }
+  #head { padding: 14px 16px 12px; }
+  #side { padding: 0 16px 24px; }
+  #side > h2:first-child { border-top: 0; margin-top: 4px; }
   #stage { position: relative; flex: 1; min-width: 0; }
-  canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab;
+           touch-action: none; }
   h1 { font-size: 16px; margin: 0 0 2px; word-break: break-all; }
   h2 { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim);
        margin: 18px 0 6px; border-top: 1px solid var(--line); padding-top: 12px; }
@@ -37,11 +42,6 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:6-30
   .dim { color: var(--dim); }
   .bad { color: var(--bad); } .warn { color: var(--warn); } .good { color: var(--good); }
   table { border-collapse: collapse; width: 100%; }
-  td, th { text-align: left; padding: 2px 8px 2px 0; vertical-align: top; }
-  th { color: var(--dim); font-weight: 500; white-space: nowrap; }
-  td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  td.long { overflow-wrap: anywhere; }
-  .mono { font-family: Consolas, "Cascadia Mono", monospace; font-size: 12px; }
 ```
 <!-- context:end -->
 

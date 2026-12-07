@@ -14,10 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:129](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:129)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:129-142](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:129)
 
 ```html
-const plural = (n, one, more) => n + ' ' + (n === 1 ? one : more);
+<script id="fg-report" type="application/json">/*FG_REPORT*/</script>
+<script id="fg-model" type="application/json">/*FG_MODEL*/</script>
+<script id="fg-slices" type="application/json">/*FG_SLICES*/</script>
+<script>
+'use strict';
+// Everything below runs from this file alone: no network, no libraries.
+const $ = (id) => document.getElementById(id);
+function fail(message) {
+  const box = $('fail');
+  box.style.display = 'block';
+  box.textContent = 'This page could not draw the model.\n' + message;
+  document.body.dataset.fgStatus = 'error';
+}
+window.addEventListener('error', (e) => fail(e.message));
 ```
 
 Groups it belongs to:

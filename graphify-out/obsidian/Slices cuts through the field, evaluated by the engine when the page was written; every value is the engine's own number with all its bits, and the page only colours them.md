@@ -17,31 +17,31 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:396-420](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:396)
 
 ```html
-  gl.bindVertexArray(layer.vao);
-  const quad = gl.createBuffer();
-  gl.bindBuffer(gl.ARRAY_BUFFER, quad);
-  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([0, -1, 0, 1, 1, -1, 1, 1]), gl.STATIC_DRAW);
-  gl.enableVertexAttribArray(0);
-  gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
-  layer.geoBuffer = gl.createBuffer();
-  gl.bindBuffer(gl.ARRAY_BUFFER, layer.geoBuffer);
-  gl.bufferData(gl.ARRAY_BUFFER, layer.geo, gl.STATIC_DRAW);
-  [[1, 3, 0], [2, 3, 12], [3, 2, 24]].forEach(([loc, size, offset]) => {
-    gl.enableVertexAttribArray(loc);
-    gl.vertexAttribPointer(loc, size, gl.FLOAT, false, 32, offset);
-    gl.vertexAttribDivisor(loc, 1);
-  });
-  layer.colBuffer = gl.createBuffer();
-  gl.bindBuffer(gl.ARRAY_BUFFER, layer.colBuffer);
-  gl.bufferData(gl.ARRAY_BUFFER, layer.col, gl.DYNAMIC_DRAW);
-  [[4, 0], [5, 4]].forEach(([loc, offset]) => {
-    gl.enableVertexAttribArray(loc);
-    gl.vertexAttribPointer(loc, 4, gl.UNSIGNED_BYTE, true, 8, offset);
-    gl.vertexAttribDivisor(loc, 1);
-  });
-  gl.bindVertexArray(null);
-}
-function uploadColours(layer) {
+  vec2 lengthwise = len > 1e-6 ? dir / len : vec2(1.0, 0.0);
+  vec4 p = mix(pa, pb, corner.x);
+  p.xy += (normal * corner.y + lengthwise * (corner.x * 2.0 - 1.0)) * width * 0.5 / half_size;
+  p.z -= nearer;  // a line lies on the surface: it is drawn a little in front of it
+  gl_Position = p;
+  at = mix(a, b, corner.x);
+  col_a = colourA.rgb;
+  col_b = colourB.rgb;
+  run = mix(along.x, along.y, corner.x) * px_per_mm;
+}`;
+const FS = `#version 300 es
+precision highp float;
+in vec3 col_a;
+in vec3 col_b;
+in vec3 at;
+in float run;
+uniform float dash;
+uniform vec4 force;
+uniform vec4 cut;
+out vec4 colour;
+void main() {
+  if (dot(cut.xyz, at) > cut.w) discard;
+  vec3 c = mod(run, 2.0 * dash) < dash ? col_a : col_b;
+  colour = vec4(mix(c, force.rgb, force.a), 1.0);
+}`;
 ```
 <!-- context:end -->
 

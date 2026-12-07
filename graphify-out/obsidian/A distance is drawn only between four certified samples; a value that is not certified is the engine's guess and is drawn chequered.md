@@ -17,31 +17,31 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:437-461](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:437)
 
 ```html
-}`;
-const SURFACE_FS = `#version 300 es
-precision highp float;
-in vec3 at, n, base;
-uniform vec4 cut;
-uniform float suspect;
-out vec4 colour;
+  });
+  layer.colBuffer = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, layer.colBuffer);
+  gl.bufferData(gl.ARRAY_BUFFER, layer.col, gl.DYNAMIC_DRAW);
+  [[4, 0], [5, 4]].forEach(([loc, offset]) => {
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, 4, gl.UNSIGNED_BYTE, true, 8, offset);
+    gl.vertexAttribDivisor(loc, 1);
+  });
+  gl.bindVertexArray(null);
+}
+function uploadColours(layer) {
+  gl.bindBuffer(gl.ARRAY_BUFFER, layer.colBuffer);
+  gl.bufferData(gl.ARRAY_BUFFER, layer.col, gl.DYNAMIC_DRAW);
+}
+// The shaded surface. `cut` takes away the half of the part in front of the shown slice.
+const SURFACE_VS = `#version 300 es
+layout(location=0) in vec3 point;
+layout(location=1) in vec4 normal;
+layout(location=2) in vec4 colour_in;
+uniform mat4 view;
+uniform mat3 turn;
+out vec3 at, n, base;
 void main() {
-  if (dot(cut.xyz, at) > cut.w) discard;
-  vec3 m = normalize(gl_FrontFacing ? n : -n);
-  float light = 0.34 + 0.50 * max(0.0, dot(m, normalize(vec3(-0.35, 0.55, 0.76)))) + 0.18 * max(0.0, m.z);
-  vec3 c = base * light + 0.10 * pow(max(0.0, dot(m, normalize(vec3(-0.18, 0.29, 0.94)))), 30.0);
-  if (suspect > 0.5 && mod(floor((gl_FragCoord.x + gl_FragCoord.y) / 4.0), 2.0) < 1.0) c = vec3(1.0, 0.25, 0.25);
-  colour = vec4(c, 1.0);
-}`;
-let surfaceProgram = null;
-const surfaceUniforms = {};
-function link(vs, fs, names, into) {
-  const p = gl.createProgram();
-  gl.attachShader(p, compile(gl.VERTEX_SHADER, vs));
-  gl.attachShader(p, compile(gl.FRAGMENT_SHADER, fs));
-  gl.linkProgram(p);
-  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
-  names.forEach((n) => { into[n] = gl.getUniformLocation(p, n); });
-  return p;
+  at = point;
 ```
 <!-- context:end -->
 

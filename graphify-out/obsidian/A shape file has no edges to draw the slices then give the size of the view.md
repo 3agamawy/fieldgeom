@@ -14,19 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:218-227](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:218)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:218-242](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:218)
 
 ```html
-  for (let t = 0; t < surface.index.length; t += 3) {
-    for (let k = 0; k < 3; ++k) {
-      const a = surface.index[t + k], b = surface.index[t + (k + 1) % 3], pa = place[a], pb = place[b];
-      if (pa === pb) continue;
-      const back = pb * place.length + pa, other = open.get(back);  // the other way round
-      if (other === undefined) { open.set(pa * place.length + pb, a); continue; }
-      const c = (n[4 * a] * n[4 * other] + n[4 * a + 1] * n[4 * other + 1] + n[4 * a + 2] * n[4 * other + 2]) / 16129;
-      if (surface.patch[a] !== surface.patch[other] && c < 0.9) lines.push(a, b);
-    }
-  }
+      let prev = place(inst.matrix, p[0], p[1], p[2]);
+      let along = 0;
+      for (let i = 3; i + 2 < p.length; i += 3) {
+        const next = place(inst.matrix, p[i], p[i + 1], p[i + 2]);
+        const len = Math.hypot(next[0] - prev[0], next[1] - prev[1], next[2] - prev[2]);
+        layer.geo.set([prev[0], prev[1], prev[2], next[0], next[1], next[2], along, along + len],
+                      k * 8);
+        layer.ref[k * 2] = ii;
+        layer.ref[k * 2 + 1] = ei;
+        along += len;
+        prev = next;
+        ++k;
+      }
+    });
+  });
+  return layer;
+}
+const layers = { edges: buildLayer(true), chords: buildLayer(false) };
+// The creases of the drawn surface, for a shape that has no edges of its own: the sides where two
+// faces meet at an angle.
+function buildCreases() {
+  const at = new Map(), place = new Uint32Array(surface.patch.length);  // corners that stand in one place
+  for (let i = 0; i < place.length; ++i) {
+    const key = surface.point[3 * i] + ',' + surface.point[3 * i + 1] + ',' + surface.point[3 * i + 2];
+    if (!at.has(key)) at.set(key, i);
 ```
 <!-- context:end -->
 

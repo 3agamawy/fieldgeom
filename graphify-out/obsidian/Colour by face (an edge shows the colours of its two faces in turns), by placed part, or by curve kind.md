@@ -14,15 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:163-169](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:163)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:163-167](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:163)
 
 ```html
-  };
-  return [f(0), f(8), f(4)];
-}
-function place(m, x, y, z) {  // origin + x * X + y * Y + z * Z
-  return [m[0] + x * m[3] + y * m[6] + z * m[9], m[1] + x * m[4] + y * m[7] + z * m[10],
-          m[2] + x * m[5] + y * m[8] + z * m[11]];
+function unpack(text) {
+  const s = atob(text), out = new Uint8Array(s.length);
+  for (let i = 0; i < s.length; ++i) out[i] = s.charCodeAt(i);
+  return out;
 }
 ```
 

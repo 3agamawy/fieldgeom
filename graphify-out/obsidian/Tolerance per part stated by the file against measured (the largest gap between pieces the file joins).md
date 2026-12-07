@@ -17,31 +17,31 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:509-533](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:509)
 
 ```html
-  gl.bindVertexArray(surface.vao);
-  const all = surface.index.length, good = all - 3 * surface.suspect;
-  gl.enable(gl.DEPTH_TEST);
-  gl.depthFunc(gl.LEQUAL);
-  gl.uniform1f(surfaceUniforms.suspect, 0);
-  gl.drawElements(gl.TRIANGLES, good, gl.UNSIGNED_INT, 0);
-  if (good < all) {
-    gl.uniform1f(surfaceUniforms.suspect, 1);
-    gl.drawElements(gl.TRIANGLES, all - good, gl.UNSIGNED_INT, 4 * good);
-  }
-  if (sliceView.shown) {
-    // Where the cut goes through material, an odd number of surfaces lies behind it.
-    gl.disable(gl.DEPTH_TEST);
-    gl.enable(gl.STENCIL_TEST);
-    gl.stencilFunc(gl.ALWAYS, 0, 1);
-    gl.stencilOp(gl.KEEP, gl.KEEP, gl.INVERT);
-    gl.colorMask(false, false, false, false);
-    gl.drawElements(gl.TRIANGLES, all, gl.UNSIGNED_INT, 0);
-    gl.colorMask(true, true, true, true);
-    gl.stencilFunc(gl.EQUAL, 1, 1);
-    gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP);
-    gl.enable(gl.DEPTH_TEST);
-    gl.depthFunc(gl.ALWAYS);
-    drawSlice(m);
-    gl.disable(gl.STENCIL_TEST);
+}
+const PLAIN = [178, 188, 200];
+function colourSurface(mode) {
+  const instances = new Map(model.instances.map((inst, i) => [inst.path, i]));
+  const of = sliceData.patches.map((patch, i) => {
+    if (i === surface.picked && i > 0) return [255, 196, 70];
+    if (mode === 'face') return mix(PLAIN, hue(i), 0.6);
+    if (mode === 'instance' && patch && instances.has(patch.path)) return mix(PLAIN, hue(instances.get(patch.path)), 0.6);
+    return PLAIN;
+  });
+  surface.patch.forEach((p, i) => { surface.colour.set(of[p], 4 * i); });
+  gl.bindBuffer(gl.ARRAY_BUFFER, surface.colourBuffer);
+  gl.bufferData(gl.ARRAY_BUFFER, surface.colour, gl.DYNAMIC_DRAW);
+}
+// The cross-section: the shaded part is cut open on the picked plane, and one half is taken away.
+// Which half is chosen when the cross-section is switched on, when the axis changes and by
+// "Flip side". It never follows the camera: a part that changed sides while it was turned could
+// not be looked at from behind.
+const cutting = () => Boolean(sliceView.section && sliceView.plane && surface && surface.visible);
+const towardsViewer = (n) => n[0] * cam.rot[6] + n[1] * cam.rot[7] + n[2] * cam.rot[8];
+function cutPlane() {
+  const s = sliceView.plane;
+  if (!cutting()) return [0, 0, 0, 1];
+  const n = cross(s.u, s.v).map((c) => c * sliceView.side);
+  return [...n, n[0] * s.origin[0] + n[1] * s.origin[1] + n[2] * s.origin[2]];
 ```
 <!-- context:end -->
 
