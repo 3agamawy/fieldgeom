@@ -35,6 +35,7 @@ add_executable(
   api_test.cpp
   determinism_test.cpp
   report_test.cpp
+  shape_fingerprint_test.cpp
   shape_test.cpp
   feature_test.cpp
   fingerprint_test.cpp

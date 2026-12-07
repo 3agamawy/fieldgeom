@@ -22,9 +22,11 @@ add_library(
   src/core/job.cpp
   src/core/json.cpp
   src/core/json_value.cpp
+  src/core/own_frame.cpp
   src/core/sha256.cpp
   src/graph/graph.cpp
   src/graph/feature.cpp
+  src/graph/fingerprint.cpp
   src/graph/history.cpp
   src/graph/shape.cpp
   src/prim/primitive.cpp

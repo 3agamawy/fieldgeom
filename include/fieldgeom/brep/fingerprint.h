@@ -25,11 +25,6 @@ struct Fingerprint {
   Frame3 frame;           // the part's own frame, in the coordinates of the model
 };
 
-// The numbers are compared on a grid of this step, in mm. When two features move by 0.001 mm
-// against each other, one of them moves by at least 0.0005 mm, and by at least 0.00028 mm along one
-// axis. It is no round number, so that the sizes people choose do not lie between two steps.
-inline constexpr double kFingerprintStep = 0.00020123;
-
 // Model::solids[solid] must exist. brep::check() must have run: it says whether the shells close.
 Fingerprint fingerprint(const Model& model, std::uint32_t solid);
 
