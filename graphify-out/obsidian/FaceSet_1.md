@@ -43,6 +43,7 @@ class FaceSet {
   Tri inside_by_rays(const Vec3& p) const;
 
   struct Data;
+  const Data& data() const { return *data_; }  // for the other files of src/brep
 
  private:
   FaceSet();
@@ -54,6 +55,7 @@ class FaceSet {
 ## Connections
 - [[dot-FaceSet()]] - `method` [EXTRACTED]
 - [[dot-build()]] - `method` [EXTRACTED]
+- [[dot-data()]] - `method` [EXTRACTED]
 - [[dot-eval()]] - `method` [EXTRACTED]
 - [[dot-face_set()]] - `references` [INFERRED]
 - [[dot-in_trim()]] - `method` [EXTRACTED]
@@ -67,7 +69,6 @@ class FaceSet {
 - [[FaceSetin_trim()]] - `method` [EXTRACTED]
 - [[FaceSetinfo()]] - `method` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
-- [[data_]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[unique_ptr]] - `references` [EXTRACTED]
 

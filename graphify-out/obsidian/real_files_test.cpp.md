@@ -459,11 +459,11 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
 - [[top_folder()]] - `contains` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

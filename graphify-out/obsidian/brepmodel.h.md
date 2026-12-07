@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 87"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_110
 ---
 
 # brep/model.h
@@ -259,20 +259,18 @@ Opening comment:
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[face_set.h]] - `imports` [EXTRACTED]
-- [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[is_conic()]] - `contains` [EXTRACTED]
 - [[is_exact()_1]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[limits]] - `imports` [EXTRACTED]
+- [[limits_1]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_110

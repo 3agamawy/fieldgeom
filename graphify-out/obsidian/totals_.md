@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 104"
+community: "Community 84"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_84
 ---
 
 # totals_
@@ -24,4 +24,4 @@ in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:77](vscode://file/C:
 ## Connections
 - [[Diagnostics]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_84

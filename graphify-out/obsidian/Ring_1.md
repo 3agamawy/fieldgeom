@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 29"
-location: "L73"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:73)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:82)
 
 ```cpp
   std::uint8_t ring = 0;  // torus: the ring the point lies on (trim.cpp)

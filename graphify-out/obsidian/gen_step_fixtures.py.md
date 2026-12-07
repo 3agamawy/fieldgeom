@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Expected Geometry Data"
+community: "Diagnostics Test Helpers"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Diagnostics_Test_Helpers
 ---
 
 # gen_step_fixtures.py
@@ -1949,7 +1949,7 @@ converting that file to millimetres.
 - [[cut_cylinder_solid()]] - `contains` [EXTRACTED]
 - [[cylinder_solid()]] - `contains` [EXTRACTED]
 - [[div()]] - `contains` [EXTRACTED]
-- [[dot()_2]] - `contains` [EXTRACTED]
+- [[dot()_1]] - `contains` [EXTRACTED]
 - [[dump_geo()]] - `contains` [EXTRACTED]
 - [[dump_part()]] - `contains` [EXTRACTED]
 - [[edge_range()]] - `contains` [EXTRACTED]
@@ -1959,8 +1959,8 @@ converting that file to millimetres.
 - [[frame12()]] - `contains` [EXTRACTED]
 - [[frustum_solid()]] - `contains` [EXTRACTED]
 - [[hx()]] - `contains` [EXTRACTED]
-- [[inverse()_1]] - `contains` [EXTRACTED]
-- [[main()_5]] - `contains` [EXTRACTED]
+- [[inverse()]] - `contains` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
 - [[make_frame()_1]] - `contains` [EXTRACTED]
 - [[math]] - `imports` [EXTRACTED]
 - [[mul()]] - `contains` [EXTRACTED]
@@ -1987,11 +1987,11 @@ converting that file to millimetres.
 - [[torus_piece_solid()]] - `contains` [EXTRACTED]
 - [[torus_solid()]] - `contains` [EXTRACTED]
 - [[tw()]] - `contains` [EXTRACTED]
-- [[unit()_2]] - `contains` [EXTRACTED]
+- [[unit()_3]] - `contains` [EXTRACTED]
 - [[vec3()]] - `contains` [EXTRACTED]
 - [[wedge_solid()]] - `contains` [EXTRACTED]
 - [[write_assembly()]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `contains` [EXTRACTED]
 - [[write_spline()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

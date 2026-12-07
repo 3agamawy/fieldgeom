@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 60"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_60
 ---
 
 # read_ends()
@@ -50,7 +50,8 @@ int read_ends(const IVec3& p0, const IVec3& p1, const Path& path, Ends& ends, IV
 - [[above()]] - `calls` [EXTRACTED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[cross_pieces()]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [INFERRED]
 - [[read_ends()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_60

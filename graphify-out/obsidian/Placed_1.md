@@ -31,14 +31,14 @@ struct Placed {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Params_1]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
 - [[Shape_16]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
-- [[frame_5]] - `defines` [EXTRACTED]
+- [[frame_6]] - `defines` [EXTRACTED]
 - [[k_3]] - `defines` [EXTRACTED]
-- [[node_17]] - `defines` [EXTRACTED]
+- [[node_18]] - `defines` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
-- [[scale_2]] - `defines` [EXTRACTED]
+- [[scale_3]] - `defines` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[shape_17]] - `defines` [EXTRACTED]
 

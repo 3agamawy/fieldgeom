@@ -15,16 +15,16 @@ Where its members come from:
 
 ## Members
 - [[dot-find()_5]] - code - src/brep/check.cpp
-- [[Scratch_1]] - code - src/brep/check.cpp
+- [[Scratch_2]] - code - src/brep/check.cpp
 - [[first_face]] - code - src/brep/check.cpp
 - [[forward]] - code - src/brep/check.cpp
 - [[parent_2]] - code - src/brep/check.cpp
 - [[touched_edges]] - code - src/brep/check.cpp
 - [[touched_vertices]] - code - src/brep/check.cpp
-- [[uint32_t_36]] - code
+- [[uint32_t_39]] - code
 - [[uint8_t_6]] - code
-- [[uses_1]] - code - src/brep/check.cpp
-- [[vector_55]] - code
+- [[uses_2]] - code - src/brep/check.cpp
+- [[vector_61]] - code
 - [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,4 +38,4 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 117]]
 
 ## Top bridge nodes
-- [[Scratch_1]] - degree 13, connects to 1 community
+- [[Scratch_2]] - degree 13, connects to 1 community

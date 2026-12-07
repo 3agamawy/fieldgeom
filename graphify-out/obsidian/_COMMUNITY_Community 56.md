@@ -19,7 +19,7 @@ Where its members come from:
 - [[k_1]] - code - tests/prim_test.cpp
 - [[p_3]] - code - tests/prim_test.cpp
 - [[shape_12]] - code - tests/prim_test.cpp
-- [[value_7]] - code - tests/prim_test.cpp
+- [[value_8]] - code - tests/prim_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

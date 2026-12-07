@@ -41,9 +41,9 @@ Model load_model(api::Engine& engine, const std::string& file, const std::vector
 <!-- context:end -->
 
 ## Connections
-- [[Engine]] - `references` [EXTRACTED]
+- [[Engine_1]] - `references` [EXTRACTED]
 - [[LoadJob]] - `references` [INFERRED]
-- [[Model_8]] - `references` [EXTRACTED]
+- [[Model_2]] - `references` [EXTRACTED]
 - [[edited()]] - `calls` [EXTRACTED]
 - [[features()]] - `calls` [INFERRED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]

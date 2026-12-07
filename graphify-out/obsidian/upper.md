@@ -1,0 +1,27 @@
+---
+source_file: "src/brep/bricks_build.cpp"
+type: "code"
+community: "Community 154"
+location: "L111"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_154
+---
+
+# upper
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:111](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:111)
+
+```cpp
+  double upper[Anchors::kMost][8] = {};
+```
+<!-- context:end -->
+
+## Connections
+- [[Corners]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_154

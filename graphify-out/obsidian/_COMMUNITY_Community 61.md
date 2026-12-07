@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Community 61
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -38,11 +38,10 @@ Where its members come from:
 - [[pieces_4]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
 - [[solids_5]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_35]] - code
+- [[uint32_t_38]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_53]] - code
+- [[vector_59]] - code
 - [[vertices_3]] - code - include/fieldgeom/brep/check.h
-- [[write_shell()]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,17 +51,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
 - [[ModelCheck]] - degree 11, connects to 4 communities
+- [[ShellCheck]] - degree 18, connects to 3 communities
 - [[SolidCheck]] - degree 12, connects to 3 communities
-- [[write_shell()]] - degree 5, connects to 3 communities
-- [[ShellCheck]] - degree 18, connects to 2 communities

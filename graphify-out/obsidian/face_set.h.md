@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 87"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_110
 ---
 
 # face_set.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h) · 100 lines
+File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h) · 101 lines
 
 Recent commits:
 
+- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 - 2026-12-05 · `dd8be2a6` · brep: a face set carries the content id of its solid
 - 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
@@ -34,7 +35,7 @@ Opening comment:
 // A FaceSet never changes after it is built, and any number of threads may query it at once.
 ```
 
-> [!abstract]- Full source (100 lines)
+> [!abstract]- Full source (101 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -129,6 +130,7 @@ Opening comment:
 >   Tri inside_by_rays(const Vec3& p) const;
 >
 >   struct Data;
+>   const Data& data() const { return *data_; }  // for the other files of src/brep
 >
 >  private:
 >   FaceSet();
@@ -145,8 +147,10 @@ Opening comment:
 - [[FaceSetInfo]] - `contains` [EXTRACTED]
 - [[FaceSetQuery]] - `contains` [EXTRACTED]
 - [[FaceSetSample]] - `contains` [EXTRACTED]
+- [[Model_2]] - `imports` [EXTRACTED]
 - [[SignBy]] - `contains` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
+- [[bricks.h]] - `imports` [EXTRACTED]
+- [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
@@ -165,4 +169,4 @@ Opening comment:
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_110

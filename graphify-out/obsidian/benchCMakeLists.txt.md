@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 24 lines
+File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 29 lines
 
 Recent commits:
 
+- 2026-12-07 · `986ce8b6` · bench: fg_speed_check, the graphics card against all cores at the same error
 - 2026-12-05 · `29f2f83e` · bench: time per answer for the bracket and the assembly
 - 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
@@ -26,7 +27,7 @@ Opening comment:
 # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 ```
 
-> [!abstract]- Full source (24 lines)
+> [!abstract]- Full source (29 lines)
 > ```cmake
 > # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 > add_library(fg_bench_harness STATIC harness.cpp)
@@ -42,6 +43,11 @@ Opening comment:
 > target_link_libraries(fg_bench PRIVATE fg_bench_harness)
 > target_compile_definitions(fg_bench PRIVATE FG_BENCH_DATA_DIR="${PROJECT_SOURCE_DIR}/tests/data")
 > fg_set_compiler_flags(fg_bench)
+>
+> # The graphics card speed check. Takes its files on the command line.
+> add_executable(fg_speed_check speed_check.cpp)
+> target_link_libraries(fg_speed_check PRIVATE fieldgeom::fieldgeom)
+> fg_set_compiler_flags(fg_speed_check)
 >
 > # The harness itself is tested: with a filter that matches nothing it must still write a valid
 > # document with an empty result list.

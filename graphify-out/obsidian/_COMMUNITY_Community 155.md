@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 155
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Scene_1]] - code - tests/scene_support.h
 - [[SceneOptions]] - code - tests/scene_support.h
 - [[complements]] - code - tests/scene_support.h
-- [[graph_2]] - code - tests/scene_support.h
 - [[mt19937_64_2]] - code
 - [[offsets]] - code - tests/scene_support.h
 - [[planes]] - code - tests/scene_support.h
@@ -25,7 +23,6 @@ Where its members come from:
 - [[random_part()]] - code - tests/scene_support.h
 - [[random_scene()]] - code - tests/scene_support.h
 - [[random_tree()]] - code - tests/scene_support.h
-- [[root_2]] - code - tests/scene_support.h
 - [[scales]] - code - tests/scene_support.h
 
 ## Live Query (requires Dataview plugin)
@@ -36,16 +33,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 85]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 212]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[random_part()]] - degree 10, connects to 4 communities
+- [[random_part()]] - degree 10, connects to 5 communities
+- [[random_frame()_1]] - degree 6, connects to 4 communities
 - [[random_tree()]] - degree 10, connects to 3 communities
-- [[random_frame()_1]] - degree 6, connects to 3 communities
-- [[Scene_1]] - degree 6, connects to 2 communities
-- [[random_scene()]] - degree 5, connects to 2 communities
+- [[random_scene()]] - degree 5, connects to 3 communities
+- [[SceneOptions]] - degree 7, connects to 1 community

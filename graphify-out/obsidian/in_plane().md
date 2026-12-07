@@ -2,7 +2,7 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 25"
-location: "L326"
+location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:326)
+in [[trim.cpp]] · [src/brep/trim.cpp:337](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:337)
 
 ```cpp
 // A straight ray in the plane. The face is bounded, so far out the ray is outside it.

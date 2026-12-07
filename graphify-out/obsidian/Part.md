@@ -36,14 +36,14 @@ struct Part {
 - [[Reader]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[Units]] - `references` [EXTRACTED]
-- [[check]] - `defines` [EXTRACTED]
+- [[check_1]] - `defines` [EXTRACTED]
 - [[expect_part()]] - `references` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[model_3]] - `defines` [EXTRACTED]
-- [[name_8]] - `defines` [EXTRACTED]
+- [[name_7]] - `defines` [EXTRACTED]
 - [[source_2]] - `defines` [EXTRACTED]
 - [[stated_tolerance]] - `defines` [EXTRACTED]
-- [[string_1]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
 - [[units_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_112

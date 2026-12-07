@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 60"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_60
 ---
 
 # .invalid()
@@ -30,4 +30,4 @@ tags:
 - [[range()]] - `calls` [EXTRACTED]
 - [[sqrt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_60

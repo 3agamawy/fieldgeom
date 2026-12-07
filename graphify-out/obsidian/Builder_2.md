@@ -114,14 +114,14 @@ class Builder {
 - [[F8 what an assembly gets wrong is reported, not dropped in silence]] - `rationale_for` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_15]] - `references` [EXTRACTED]
+- [[Scene_12]] - `references` [EXTRACTED]
 - [[part_nodes_]] - `defines` [EXTRACTED]
 - [[part_used_]] - `defines` [EXTRACTED]
 - [[placed_]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint64_t_28]] - `references` [EXTRACTED]
+- [[vector_68]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

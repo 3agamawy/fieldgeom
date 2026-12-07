@@ -26,7 +26,7 @@ tags:
 > | VRAM | 8192 MiB total. 2282 MiB was already in use by desktop applications when measured | `nvidia-smi --query-gpu=memory.total,memory.used` |
 > | Compute capability | 6.1 | `nvidia-smi --query-gpu=compute_cap` |
 > | Highest CUDA version the driver supports | 12.6 | header line of `nvidia-smi` |
-> | CUDA Toolkit / nvcc | **Not installed** (no `nvcc`, no `CUDA_PATH`, no toolkit directory) | `Get-Command nvcc`, `$env:CUDA_PATH` |
+> | CUDA Toolkit / nvcc | 12.6.2, unpacked to `D:\cuda-12.6.2` (335 MB) on 2026-12-06. Not installed into Windows | `D:\cuda-12.6.2\bin\nvcc.exe --version` |
 > | C++ compiler | MSVC 19.37.32825 for x64 (toolset 14.37.32822), from Visual Studio Build Tools 2022 version 17.7.5 | `vswhere`, `cl` |
 > | Second compiler | clang-cl 16.0.5 (bundled with Build Tools, targets the MSVC ABI) | `clang-cl --version` |
 > | GCC / MinGW | Not installed | searched PATH and the usual install folders |

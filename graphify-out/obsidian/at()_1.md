@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.cpp"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 17"
-location: "L13"
+community: "Community 158"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_158
 ---
 
 # at()
@@ -14,17 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.cpp]] · [src/mesh/elements.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.cpp:13)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:90)
 
 ```cpp
-double& at(Vec3& v, int k) { return k == 0 ? v.x : k == 1 ? v.y : v.z; }
+std::string at(const Loaded& l, Vec3 p) {
+  char text[160];
+  std::snprintf(text, sizeof text, " %s at (%.17g, %.17g, %.17g)", l.file.c_str(), p.x, p.y, p.z);
+  return text;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-see()]] - `calls` [EXTRACTED]
+- [[Loaded]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[elements.cpp]] - `contains` [EXTRACTED]
-- [[extent_of()]] - `calls` [INFERRED]
+- [[face_set_test.cpp]] - `contains` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_158

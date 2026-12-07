@@ -20,7 +20,7 @@ Where its members come from:
 - [[Treatment]] - code - include/fieldgeom/io/importer.h
 - [[Unknown_3]] - code - include/fieldgeom/io/importer.h
 - [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
-- [[function_2]] - code
+- [[function_1]] - code
 - [[importer.cpp]] - code - src/io/importer.cpp
 - [[measure()]] - code - src/io/report.cpp
 - [[to_string()_2]] - code - src/io/importer.cpp
@@ -36,11 +36,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes

@@ -50,6 +50,6 @@ std::vector<fs::path> sample_files() {
 - [[path_5]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `contains` [EXTRACTED]
 - [[top_folder()]] - `calls` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_156

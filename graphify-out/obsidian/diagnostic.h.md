@@ -140,8 +140,8 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

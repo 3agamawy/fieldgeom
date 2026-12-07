@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 60"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_60
 ---
 
 # cross_pieces()
@@ -84,10 +84,11 @@ bool cross_pieces(const FaceSet::Data& d, const PEdge& e, const Path& path, int&
 - [[Path]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[crossings()]] - `calls` [INFERRED]
+- [[dot()_3]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [INFERRED]
+- [[point_at()_2]] - `calls` [INFERRED]
 - [[read_ends()]] - `calls` [EXTRACTED]
 - [[settle()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_60

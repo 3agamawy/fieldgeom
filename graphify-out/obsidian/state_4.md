@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 90"
-location: "L57"
+community: "Community 205"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_205
 ---
 
 # state
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:57)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:107)
 
 ```cpp
-  State state = State::NotChecked;
+  std::uint32_t face = 0;  // the nearest face. With kAskReference: a Why
+  std::uint32_t state = kAskReference;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Status]] - `defines` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
+- [[Answer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_205

@@ -29,10 +29,10 @@ struct Pair {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[both()_1]] - `references` [EXTRACTED]
-- [[compare()]] - `references` [EXTRACTED]
+- [[compare()_1]] - `references` [EXTRACTED]
 - [[leaf_3]] - `defines` [EXTRACTED]
-- [[shared_ptr_11]] - `references` [EXTRACTED]
-- [[solid_4]] - `defines` [EXTRACTED]
+- [[shared_ptr_15]] - `references` [EXTRACTED]
+- [[solid_3]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 - [[twin_3]] - `defines` [EXTRACTED]
 

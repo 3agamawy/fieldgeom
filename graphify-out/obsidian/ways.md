@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 170"
-location: "L243"
+community: "Community 25"
+location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_25
 ---
 
 # ways
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:243](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:243)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:298](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:298)
 
 ```cpp
   std::vector<PieceTangent> ways;
@@ -24,4 +24,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:243](vscode://file/C:/
 ## Connections
 - [[NearEdges]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_25

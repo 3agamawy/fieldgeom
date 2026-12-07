@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 25"
-location: "L76"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PFace` · in [[face_set_data.h]] · [src/brep/face_set_data.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:76)
+`fg::brep::PFace` · in [[face_set_data.h]] · [src/brep/face_set_data.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:85)
 
 ```cpp
 struct PFace {
@@ -33,23 +33,32 @@ struct PFace {
   Stretch around;
   Stretch tube;
   Box3 box;
+  // The hierarchy over `trim`, for a face with many edges. Empty: the edges are gone through one
+  // by one. nodes[0] is the root, and `order` holds positions in `trim`.
+  std::vector<Node> nodes;
+  std::vector<std::uint32_t> order;
 };
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-apex()]] - `references` [EXTRACTED]
+- [[dot-boundary()]] - `references` [EXTRACTED]
 - [[dot-corners()]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[KnownPoint]] - `references` [EXTRACTED]
+- [[Node_1]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
 - [[around]] - `defines` [EXTRACTED]
-- [[box_5]] - `defines` [EXTRACTED]
+- [[box_6]] - `defines` [EXTRACTED]
 - [[boxed]] - `defines` [EXTRACTED]
+- [[corners_of()]] - `references` [EXTRACTED]
 - [[exact_3]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
+- [[for_edges()]] - `references` [EXTRACTED]
 - [[g_1]] - `defines` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
@@ -57,8 +66,11 @@ struct PFace {
 - [[in_torus()]] - `references` [EXTRACTED]
 - [[in_trim()]] - `references` [EXTRACTED]
 - [[known_1]] - `defines` [EXTRACTED]
+- [[left_of()]] - `references` [EXTRACTED]
 - [[model_face]] - `defines` [EXTRACTED]
+- [[nodes_3]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
+- [[order]] - `defines` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
 - [[prepare_torus()]] - `references` [EXTRACTED]
 - [[prepare_torus_rings()]] - `references` [EXTRACTED]
@@ -68,8 +80,9 @@ struct PFace {
 - [[torus_along_ring()]] - `references` [EXTRACTED]
 - [[torus_to_ring()]] - `references` [EXTRACTED]
 - [[trim]] - `defines` [EXTRACTED]
+- [[try_edges()]] - `references` [EXTRACTED]
 - [[tube_1]] - `defines` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[vector_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

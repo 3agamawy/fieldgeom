@@ -310,7 +310,7 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

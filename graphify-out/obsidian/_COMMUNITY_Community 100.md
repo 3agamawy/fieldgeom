@@ -31,8 +31,8 @@ Where its members come from:
 - [[sectors_shown]] - code - include/fieldgeom/feature/check.h
 - [[seed]] - code - include/fieldgeom/feature/check.h
 - [[shown]] - code - include/fieldgeom/feature/check.h
-- [[uint32_t_1]] - code
-- [[uint64_t_2]] - code
+- [[uint32_t]] - code
+- [[uint64_t_1]] - code
 - [[unknown_1]] - code - include/fieldgeom/feature/check.h
 
 ## Live Query (requires Dataview plugin)
@@ -44,7 +44,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 90]]

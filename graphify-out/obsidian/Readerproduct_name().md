@@ -39,6 +39,6 @@ std::string Reader::product_name(Inst pd) {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[string_52]] - `references` [EXTRACTED]
+- [[string_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

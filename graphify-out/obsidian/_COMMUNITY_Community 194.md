@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 15
 ---
 
 # Community 194
 
-**Members:** 7 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
-- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
-- [[by_name]] - code - include/fieldgeom/graph/feature.h
-- [[missing]] - code - include/fieldgeom/graph/feature.h
-- [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_17]] - code
-- [[waiting]] - code - include/fieldgeom/graph/feature.h
+- [[Face_11]] - code
+- [[LoopPoints]] - code - tests/brep_support.h
+- [[Model_9]] - code
+- [[Surface_11]] - code
+- [[Twin]] - code - tests/brep_support.h
+- [[chart()]] - code - tests/brep_support.h
+- [[face_cloud()]] - code - tests/brep_support.h
+- [[face_loops()]] - code - tests/brep_support.h
+- [[g]] - code - tests/brep_support.h
+- [[loop_points()]] - code - tests/brep_support.h
+- [[on_twin_surface()]] - code - tests/brep_support.h
+- [[root_3]] - code - tests/brep_support.h
+- [[surface_point()]] - code - tests/brep_support.h
+- [[to_boundary()]] - code - tests/brep_support.h
+- [[winding()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +38,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 74]]
+- 5 edges to [[_COMMUNITY_Community 109]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[ReferenceCount]] - degree 9, connects to 3 communities
-- [[uint64_t_17]] - degree 5, connects to 2 communities
-- [[dot-total()_1]] - degree 3, connects to 1 community
+- [[face_cloud()]] - degree 14, connects to 6 communities
+- [[Twin]] - degree 11, connects to 5 communities
+- [[loop_points()]] - degree 8, connects to 5 communities
+- [[on_twin_surface()]] - degree 7, connects to 5 communities
+- [[winding()]] - degree 13, connects to 4 communities

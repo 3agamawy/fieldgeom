@@ -2,10 +2,10 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 25"
-location: "L487"
+location: "L498"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_25
 ---
 
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:487](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:487)
+in [[trim.cpp]] · [src/brep/trim.cpp:498](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:498)
 
 ```cpp
 Tri torus_along_ring(const FaceSet::Data& d, const PFace& f, const IVec3& a, const IVec3& b,
@@ -59,7 +59,9 @@ Tri torus_along_ring(const FaceSet::Data& d, const PFace& f, const IVec3& a, con
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
+- [[dot()_3]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [EXTRACTED]
 - [[odd()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [INFERRED]
@@ -67,4 +69,4 @@ Tri torus_along_ring(const FaceSet::Data& d, const PFace& f, const IVec3& a, con
 - [[to_frame()]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/INFERRED #community/Community_25

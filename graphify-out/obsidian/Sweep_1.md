@@ -22,6 +22,6 @@ in [[graph.h]] · [include/fieldgeom/graph/graph.h:82](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[Kind_2]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 109"
-location: "L428"
+community: "Community 116"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_116
 ---
 
 # face
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:428](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:428)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:43)
 
 ```cpp
-  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
-  std::uint32_t face = brep::kNoIndex;                        // the face it is on
+  std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NearestFace]] - `defines` [EXTRACTED]
+- [[PatchId]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_116

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 44
 ---
 
 # Community 89
 
-**Members:** 27 nodes
+**Members:** 44 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,50 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()]] - code - src/core/json_value.cpp
-- [[dot-get()]] - code - include/fieldgeom/core/json_value.h
-- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
-- [[JsonError]] - code - include/fieldgeom/core/json_value.h
-- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValue]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValueget()]] - code - src/core/json_value.cpp
-- [[column]] - code - include/fieldgeom/core/json_value.h
-- [[count_4]] - code - include/fieldgeom/core/json_value.h
-- [[flag]] - code - include/fieldgeom/core/json_value.h
-- [[is_count]] - code - include/fieldgeom/core/json_value.h
-- [[items]] - code - include/fieldgeom/core/json_value.h
-- [[line_4]] - code - include/fieldgeom/core/json_value.h
-- [[line_5]] - code - include/fieldgeom/core/json_value.h
-- [[max_bytes_1]] - code - include/fieldgeom/core/json_value.h
-- [[max_depth]] - code - include/fieldgeom/core/json_value.h
-- [[members]] - code - include/fieldgeom/core/json_value.h
-- [[message_1]] - code - include/fieldgeom/core/json_value.h
-- [[number_4]] - code - include/fieldgeom/core/json_value.h
-- [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_18]] - code
-- [[string_60]] - code
-- [[string_view_30]] - code
-- [[text_3]] - code - include/fieldgeom/core/json_value.h
-- [[uint32_t_44]] - code
-- [[uint64_t_33]] - code
-- [[vector_67]] - code
+- [[dot-apex()]] - code - src/brep/bricks_build.cpp
+- [[dot-axis()]] - code - src/brep/bricks_build.cpp
+- [[dot-boundary()]] - code - src/brep/bricks_build.cpp
+- [[dot-box()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-curve()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-edge_entry()]] - code - src/brep/bricks_build.cpp
+- [[dot-end_point()]] - code - src/brep/bricks_build.cpp
+- [[dot-face()_2]] - code - src/brep/bricks_build.cpp
+- [[dot-feet_of()]] - code - src/brep/bricks_build.cpp
+- [[dot-has_ends()]] - code - src/brep/bricks_build.cpp
+- [[dot-head()]] - code - src/brep/bricks_build.cpp
+- [[dot-link()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-numbers_of_box()]] - code - src/brep/bricks_build.cpp
+- [[dot-out_of_reach()]] - code - src/brep/bricks_build.cpp
+- [[dot-put()]] - code - src/brep/bricks_build.cpp
+- [[dot-put_word()]] - code - src/brep/bricks_build.cpp
+- [[dot-st_way()]] - code - src/brep/bricks_build.cpp
+- [[dot-write()]] - code - src/brep/bricks_build.cpp
+- [[D_]] - code - src/brep/bricks_build.cpp
+- [[Encoder]] - code - src/brep/bricks_build.cpp
+- [[End]] - code - src/brep/bricks_build.cpp
+- [[FaceRef_1]] - code - src/brep/bricks_build.cpp
+- [[Lists]] - code - src/brep/bricks_build.cpp
+- [[beaten]] - code - src/brep/bricks_build.cpp
+- [[c_]] - code - src/brep/bricks_build.cpp
+- [[corners_2]] - code - src/brep/bricks_build.cpp
+- [[cost]] - code - src/brep/bricks_build.cpp
+- [[count_8]] - code - src/brep/bricks_build.cpp
+- [[dark]] - code - src/brep/bricks_build.cpp
+- [[distance_error()]] - code - src/brep/bricks_build.cpp
+- [[edges_6]] - code - src/brep/bricks_build.cpp
+- [[ends_]] - code - src/brep/bricks_build.cpp
+- [[error_3]] - code - src/brep/bricks_build.cpp
+- [[face_22]] - code - src/brep/bricks_build.cpp
+- [[face_23]] - code - src/brep/bricks_build.cpp
+- [[faces_11]] - code - src/brep/bricks_build.cpp
+- [[in_2]] - code - src/brep/bricks_build.cpp
+- [[normal_5]] - code - src/brep/bricks_build.cpp
+- [[side_5]] - code - src/brep/bricks_build.cpp
+- [[uint32_t_48]] - code
+- [[upper_1]] - code - src/brep/bricks_build.cpp
+- [[vertex_4]] - code - src/brep/bricks_build.cpp
+- [[words_3]] - code - src/brep/bricks_build.cpp
+- [[x_11]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,16 +67,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 110]]
-- 11 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 19 edges to [[_COMMUNITY_Community 104]]
+- 14 edges to [[_COMMUNITY_Community 17]]
+- 13 edges to [[_COMMUNITY_Community 86]]
+- 12 edges to [[_COMMUNITY_Community 120]]
+- 6 edges to [[_COMMUNITY_Community 154]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 
 ## Top bridge nodes
-- [[JsonValue]] - degree 33, connects to 5 communities
-- [[parse_json()]] - degree 8, connects to 3 communities
-- [[JsonError]] - degree 9, connects to 2 communities
-- [[JsonLimits]] - degree 8, connects to 2 communities
-- [[string_view_30]] - degree 5, connects to 1 community
+- [[dot-boundary()]] - degree 28, connects to 7 communities
+- [[dot-curve()_1]] - degree 15, connects to 5 communities
+- [[dot-feet_of()]] - degree 9, connects to 5 communities
+- [[Encoder]] - degree 34, connects to 4 communities
+- [[dot-edge_entry()]] - degree 18, connects to 4 communities

@@ -100,9 +100,9 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
 - [[Program]] - `references` [EXTRACTED]
 - [[Scratch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[evaluate()]] - `calls` [EXTRACTED]
+- [[evaluate()_1]] - `calls` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [EXTRACTED]
 - [[witness()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

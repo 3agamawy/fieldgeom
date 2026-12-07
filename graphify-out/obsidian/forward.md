@@ -23,6 +23,6 @@ in [[brepcheck.cpp]] · [src/brep/check.cpp:30](vscode://file/C:/Users/3agamawy/
 <!-- context:end -->
 
 ## Connections
-- [[Scratch_1]] - `defines` [EXTRACTED]
+- [[Scratch_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

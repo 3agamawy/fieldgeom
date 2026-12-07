@@ -1,0 +1,658 @@
+---
+source_file: "include/fieldgeom/brep/brick_kernel.h"
+type: "code"
+community: "Community 86"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_86
+---
+
+# brick_kernel.h
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [include/fieldgeom/brep/brick_kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h) · 553 lines
+
+Recent commits:
+
+- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
+
+Opening comment:
+
+```cpp
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// The distance to an imported solid inside one brick, in float32. This header is compiled for the
+// processor and for the graphics card, and uses only add, subtract, multiply, divide and square
+// root, so both give the same bits (the CUDA build turns fused multiply-add off).
+//
+// A brick is a cube with a list of the faces, edges and corners that can be nearest to a point of
+// it (src/brep/bricks_build.cpp). Everything in the list is written relative to the brick's
+// centre. Where a formula would subtract two large nearly equal numbers, as a radius from the
+// distance to a far axis, the large part was cancelled in float64 when the brick was built.
+//
+// Each feature answers only where its own nearest point lies on it: a face where the foot point
+// is inside the face, an edge between its ends, and a corner everywhere. The distance is the
+// smallest answer. Deciding "inside" wrongly right beside a boundary does not matter, because the
+// boundary has its own entry there and is just as near.
+//
+// The list is a run of 32-bit words. An entry is a head word and then its numbers:
+//   head        kind | flags << 4 | votes << 16
+//   Plane       face votes | n c
+//   Cylinder    face votes | a z R c | sense
+//   Sphere      face votes | a R c | sense
+//   Cone        face votes | a z R c | sense across along cos sin
+//   Torus       face votes | a z R c | sense height r
+//   Line        face | A d t0 t1 N
+//   Circle      face | a z R c height NR NZ | n0 V0 n1 V1 (only with a flag kArc...)
+//   Point       face | V N
+//   Redo, Dark  face | lo hi
+// An edge on any other curve is a chain of short Line and Circle entries that stay within a proven
+// distance of it (short_arc() in bezier.h). Where two of them meet, each also answers for points
+// past its end (kPastStart, kPastEnd), so that the chain has no gaps. In the list of a brick such
+```
+
+> [!abstract]- Full source (553 lines)
+> ```cpp
+> // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+> //
+> // The distance to an imported solid inside one brick, in float32. This header is compiled for the
+> // processor and for the graphics card, and uses only add, subtract, multiply, divide and square
+> // root, so both give the same bits (the CUDA build turns fused multiply-add off).
+> //
+> // A brick is a cube with a list of the faces, edges and corners that can be nearest to a point of
+> // it (src/brep/bricks_build.cpp). Everything in the list is written relative to the brick's
+> // centre. Where a formula would subtract two large nearly equal numbers, as a radius from the
+> // distance to a far axis, the large part was cancelled in float64 when the brick was built.
+> //
+> // Each feature answers only where its own nearest point lies on it: a face where the foot point
+> // is inside the face, an edge between its ends, and a corner everywhere. The distance is the
+> // smallest answer. Deciding "inside" wrongly right beside a boundary does not matter, because the
+> // boundary has its own entry there and is just as near.
+> //
+> // The list is a run of 32-bit words. An entry is a head word and then its numbers:
+> //   head        kind | flags << 4 | votes << 16
+> //   Plane       face votes | n c
+> //   Cylinder    face votes | a z R c | sense
+> //   Sphere      face votes | a R c | sense
+> //   Cone        face votes | a z R c | sense across along cos sin
+> //   Torus       face votes | a z R c | sense height r
+> //   Line        face | A d t0 t1 N
+> //   Circle      face | a z R c height NR NZ | n0 V0 n1 V1 (only with a flag kArc...)
+> //   Point       face | V N
+> //   Redo, Dark  face | lo hi
+> // An edge on any other curve is a chain of short Line and Circle entries that stay within a proven
+> // distance of it (short_arc() in bezier.h). Where two of them meet, each also answers for points
+> // past its end (kPastStart, kPastEnd), so that the chain has no gaps. In the list of a brick such
+> // an entry has no normal: it gives a distance and does not tell the side. In the votes of a face
+> // its normal is that of its middle, so it counts only when it speaks clearly (kLoose).
+> //
+> // `votes` is the number of words the face's votes take up. With any, they follow the numbers of the
+> // face: tauA tauB Q, then one entry per piece of the boundary, without the face word. Q is the foot
+> // of the brick's centre, and the pieces are written relative to it.
+> #pragma once
+>
+> #include <cmath>
+> #include <cstdint>
+> #include <cstring>
+>
+> #ifdef __CUDACC__
+> #define FG_HD __host__ __device__ inline
+> #else
+> #define FG_HD inline
+> #endif
+>
+> namespace fg::brep::brick {
+>
+> enum Kind : std::uint32_t {
+>   kPlane = 1,
+>   kCylinder,
+>   kSphere,
+>   kCone,
+>   kTorus,
+>   kLine,
+>   kCircle,
+>   kPoint,
+>   kRedo,  // a box with something in it that float32 cannot answer: near it the point is redone
+>   kDark   // a box around a face that nobody can evaluate: near it nothing is known
+> };
+> enum Flag : std::uint32_t {
+>   kDirect = 1,    // the axis is close: subtract the radius directly
+>   kArcMinor = 2,  // Circle: an arc of less than half a turn
+>   kArcHalf = 4,   // half a turn
+>   kArcMajor = 6,  // more
+>   kArcMask = 6,
+>   kPastStart = 8,
+>   kPastEnd = 16,
+>   kLoose = 32
+> };
+> // How far the normal of a loose entry may be off, as a part of its length 1.
+> constexpr float kLooseBy = 0.3F;
+>
+> // What a brick says about the sign. Open: the surface may pass through it.
+> // AllRedo: the brick has no list, `first` is the reason and `count` the level of the octree.
+> enum Side : std::uint32_t { kOpen = 0, kOutside = 1, kInside = 2, kAllRedo = 3 };
+> enum Reason : std::uint32_t { kTooLong = 1, kTooCoarse = 2 };  // the list, the arithmetic
+>
+> struct Cell {
+>   double x, y, z;       // the centre
+>   std::uint32_t first;  // where its list starts, in words
+>   std::uint32_t count;  // how many entries it has
+>   std::uint32_t side;
+>   float error;  // no feature's distance is off by more than this
+> };
+>
+> enum State : std::uint32_t { kCertified = 0, kUnknown = 1, kAskReference = 2 };
+> // Why a point is left to the reference.
+> enum Why : std::uint32_t {
+>   kOutsideCube = 0,
+>   kNoList,      // its brick has none
+>   kNothing,     // nothing in the list answers
+>   kDarkNear,    // a face that is not evaluated is about as near as the nearest one
+>   kBoxNear,     // something float32 cannot answer is
+>   kTrimUnsure,  // whether the foot on a face is inside the face cannot be told, and the face is
+>                 // near
+>   kNoSide,      // the nearest things do not agree on the side
+>   kWhys
+> };
+> struct Answer {
+>   float value = 0.0F;
+>   float bound = 0.0F;  // of the arithmetic. The gaps of the file come on top
+>   float gx = 0.0F, gy = 0.0F, gz = 0.0F;
+>   std::uint32_t face = 0;  // the nearest face. With kAskReference: a Why
+>   std::uint32_t state = kAskReference;
+> };
+>
+> // The octree: `grid` is its level kGridLevel laid out flat. An entry with the top bit set is a
+> // cell, any other is the position in `nodes` of eight more entries.
+> inline constexpr std::uint32_t kLeafBit = 0x80000000U;
+> inline constexpr int kLevels = 20;  // a coordinate is a whole number below 2^kLevels
+> struct View {
+>   const std::uint32_t* grid;
+>   const std::uint32_t* nodes;
+>   const Cell* cells;
+>   const float* words;
+>   double x, y, z;  // the low corner of the whole cube
+>   double scale;    // 2^kLevels over its side
+>   int grid_level;
+>   float allow;  // how much a decision beside a boundary may add to an error, in mm
+>   float slack;  // how far off the file's own gaps may make a distance, in mm
+> };
+>
+> constexpr float kFar = 1e30F;
+>
+> struct V3 {
+>   float x, y, z;
+> };
+> FG_HD V3 operator+(V3 a, V3 b) { return {a.x + b.x, a.y + b.y, a.z + b.z}; }
+> FG_HD V3 operator-(V3 a, V3 b) { return {a.x - b.x, a.y - b.y, a.z - b.z}; }
+> FG_HD V3 operator*(float s, V3 a) { return {s * a.x, s * a.y, s * a.z}; }
+> FG_HD float dot(V3 a, V3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
+> FG_HD V3 cross(V3 a, V3 b) {
+>   return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
+> }
+> FG_HD float root(float x) { return sqrtf(x); }
+> FG_HD float norm(V3 a) { return root(dot(a, a)); }
+> FG_HD float size(float x) { return x < 0.0F ? -x : x; }
+> FG_HD float smaller(float a, float b) { return a < b ? a : b; }
+> FG_HD float larger(float a, float b) { return a < b ? b : a; }
+> FG_HD V3 v3(const float* v) { return {v[0], v[1], v[2]}; }
+> FG_HD std::uint32_t word(const float* v) {
+>   std::uint32_t w;
+>   std::memcpy(&w, v, 4);
+>   return w;
+> }
+>
+> // Where a point is in the frame of an axis: r points from the axis to it, rho is the length of r
+> // and m is rho minus the radius. `a` is r at the centre of the brick.
+> struct Radial {
+>   V3 r;
+>   float rho, m, up;
+> };
+> FG_HD Radial finish_radial(V3 a, V3 flat, float radius, float c, bool direct) {
+>   Radial o;
+>   o.r = a + flat;
+>   o.rho = norm(o.r);
+>   o.m = direct ? o.rho - radius
+>                : c + (2.0F * dot(a, flat) + dot(flat, flat)) / (o.rho + (radius + c));
+>   o.up = 0.0F;
+>   return o;
+> }
+> FG_HD Radial radial(const float* v, V3 p, bool direct) {  // v: a z R c
+>   const V3 z = v3(v + 3);
+>   const float up = dot(z, p);
+>   Radial o = finish_radial(v3(v), p - up * z, v[6], v[7], direct);
+>   o.up = up;
+>   return o;
+> }
+> FG_HD V3 unit_of(const Radial& o) {
+>   return o.rho > 0.0F ? (1.0F / o.rho) * o.r : V3{1.0F, 0.0F, 0.0F};
+> }
+>
+> // What one edge, corner or box says about a point: the way from its nearest point to the point,
+> // and how far that way goes along the stored normal.
+> struct Near {
+>   V3 y;
+>   float dist;  // kFar: the nearest point of the curve is not on the edge
+>   float w;
+> };
+>
+> // Takes away what the normal of a loose entry may be off.
+> FG_HD Near loosened(std::uint32_t flags, Near o) {
+>   if ((flags & kLoose) != 0U) {
+>     const float by = kLooseBy * o.dist;
+>     o.w = o.w > by ? o.w - by : (o.w < -by ? o.w + by : 0.0F);
+>   }
+>   return o;
+> }
+>
+> FG_HD int size_of(std::uint32_t head) {
+>   switch (head & 15U) {
+>     case kLine:
+>       return 11;
+>     case kCircle:
+>       return (((head >> 4) & kArcMask) != 0U) ? 23 : 11;
+>     default:
+>       return 6;  // Point, Redo, Dark
+>   }
+> }
+>
+> FG_HD Near nearby(std::uint32_t head, const float* v, V3 p) {
+>   Near o;
+>   o.y = {0.0F, 0.0F, 0.0F};
+>   o.dist = kFar;
+>   o.w = 0.0F;
+>   const std::uint32_t kind = head & 15U;
+>   const std::uint32_t flags = head >> 4;
+>   if (kind == kLine) {
+>     const V3 x = p - v3(v);
+>     const V3 d = v3(v + 3);
+>     float s = dot(d, x);
+>     if (s < v[6]) {
+>       if ((flags & kPastStart) == 0U) {
+>         return o;
+>       }
+>       s = v[6];
+>     } else if (s > v[7]) {
+>       if ((flags & kPastEnd) == 0U) {
+>         return o;
+>       }
+>       s = v[7];
+>     }
+>     o.y = x - s * d;
+>     o.dist = norm(o.y);
+>     o.w = dot(o.y, v3(v + 8));
+>   } else if (kind == kCircle) {
+>     const V3 z = v3(v + 3);
+>     const std::uint32_t arc = flags & kArcMask;
+>     if (arc != 0U) {
+>       // Each end cuts space with the plane through it and the axis.
+>       const V3 y0 = p - v3(v + 14);
+>       const V3 y1 = p - v3(v + 20);
+>       const bool a = dot(y0, v3(v + 11)) >= 0.0F;
+>       const bool b = dot(y1, v3(v + 17)) >= 0.0F;
+>       if (!(arc == kArcMinor ? a && b : (arc == kArcHalf ? a : a || b))) {
+>         const float s0 = dot(y0, y0);
+>         const float s1 = dot(y1, y1);
+>         const bool first = s0 <= s1;
+>         if ((flags & (first ? kPastStart : kPastEnd)) == 0U) {
+>           return o;
+>         }
+>         // From the axis to that end.
+>         const V3 out = first ? cross(v3(v + 11), z) : cross(z, v3(v + 17));
+>         o.y = first ? y0 : y1;
+>         o.dist = root(first ? s0 : s1);
+>         o.w = v[9] * dot(o.y, out) + v[10] * dot(o.y, z);
+>         return loosened(flags, o);
+>       }
+>     }
+>     const Radial c = radial(v, p, (flags & kDirect) != 0U);
+>     const float h = v[8] + c.up;
+>     o.y = c.m * unit_of(c) + h * z;
+>     o.dist = root(c.m * c.m + h * h);
+>     o.w = v[9] * c.m + v[10] * h;
+>   } else if (kind == kPoint) {
+>     o.y = p - v3(v);
+>     o.dist = norm(o.y);
+>     o.w = dot(o.y, v3(v + 3));
+>   } else {
+>     const float dx = larger(larger(v[0] - p.x, p.x - v[3]), 0.0F);
+>     const float dy = larger(larger(v[1] - p.y, p.y - v[4]), 0.0F);
+>     const float dz = larger(larger(v[2] - p.z, p.z - v[5]), 0.0F);
+>     o.dist = root(dx * dx + dy * dy + dz * dz);
+>   }
+>   return loosened(flags, o);
+> }
+>
+> // The foot of a point on the whole surface of a face.
+> struct FootF {
+>   float s;        // the signed distance to the surface, positive outside the solid
+>   V3 n;           // the unit normal of the surface's own side
+>   float off;      // the distance along n
+>   float sense;    // +1: n points out of the solid. -1: into it
+>   float stretch;  // how much a small error across an axis grows on the way to the surface
+>   bool valid;
+> };
+>
+> FG_HD int size_of_face(std::uint32_t kind) {
+>   switch (kind) {
+>     case kPlane:
+>       return 4;
+>     case kCylinder:
+>       return 9;
+>     case kSphere:
+>       return 6;
+>     case kCone:
+>       return 13;
+>     default:
+>       return 11;
+>   }
+> }
+>
+> FG_HD FootF foot_of(std::uint32_t head, const float* v, V3 p) {
+>   const std::uint32_t kind = head & 15U;
+>   const bool direct = ((head >> 4) & kDirect) != 0U;
+>   FootF o;
+>   o.stretch = 0.0F;
+>   o.valid = true;
+>   if (kind == kPlane) {
+>     o.n = v3(v);
+>     o.off = dot(o.n, p) + v[3];
+>     o.sense = 1.0F;
+>     o.s = o.off;
+>     return o;
+>   }
+>   if (kind == kSphere) {
+>     const Radial c = finish_radial(v3(v), p, v[3], v[4], direct);
+>     o.n = unit_of(c);
+>     o.off = c.m;
+>     o.sense = v[5];
+>     o.s = v[5] * c.m;
+>     o.stretch = c.rho > 0.0F ? v[3] / c.rho : kFar;
+>     return o;
+>   }
+>   const Radial c = radial(v, p, direct);
+>   const V3 z = v3(v + 3);
+>   const V3 u = unit_of(c);
+>   if (kind == kCylinder) {
+>     o.n = u;
+>     o.off = c.m;
+>     o.stretch = c.rho > 0.0F ? v[6] / c.rho : kFar;
+>   } else if (kind == kCone) {
+>     // m is the change of rho since the centre of the brick.
+>     o.off = v[9] + (v[11] * c.m - v[12] * c.up);
+>     o.valid = v[10] + (v[12] * c.m + v[11] * c.up) > 0.0F;
+>     o.n = v[11] * u - v[12] * z;
+>     o.stretch = c.rho > 0.0F ? 1.0F + size(o.off) / c.rho : kFar;
+>   } else {
+>     const float h = v[9] + c.up;
+>     const float t = root(c.m * c.m + h * h);
+>     o.n = t > 0.0F ? (c.m / t) * u + (h / t) * z : u;
+>     o.off = t - v[10];
+>     o.stretch = c.rho > 0.0F && t > 0.0F ? (v[6] + v[10]) / c.rho + v[10] / t : kFar;
+>   }
+>   o.sense = v[8];
+>   o.s = v[8] * o.off;
+>   return o;
+> }
+>
+> enum Vote : int { kOut = 0, kIn = 1, kBeside = 2, kUnsure = 3 };
+>
+> // Is the foot point inside the face? The boundary point nearest to it tells: between the two lies
+> // no other piece of the boundary, so the foot is on the side of the edge that it is seen from.
+> // (The same argument as side_by_nearest() in face_set_build.cpp. On each of the five surfaces the
+> // points within a given straight distance of a point are in one piece.) Pieces that are equally
+> // near within the arithmetic must agree. Where they do not, the foot is either so close to the
+> // boundary that both answers give the same distance (kBeside), or the point is redone.
+> FG_HD int vote(std::uint32_t head, const float* v, V3 p, const FootF& f, float allow) {
+>   const float tau = v[0] + v[1] * f.stretch;
+>   const V3 q = (p - f.off * f.n) - v3(v + 2);
+>   float in = kFar;
+>   float out = kFar;
+>   float best = kFar;
+>   V3 way{0.0F, 0.0F, 0.0F};
+>   v += 5;
+>   for (std::uint32_t i = head >> 16; i > 0; --i) {
+>     const std::uint32_t h = word(v);
+>     const Near n = nearby(h, v + 1, q);
+>     if (!(n.w < -tau)) {
+>       in = smaller(in, n.dist);
+>     }
+>     if (!(n.w > tau)) {
+>       out = smaller(out, n.dist);
+>     }
+>     if (n.dist < best) {
+>       best = n.dist;
+>       way = (h & 15U) == kRedo ? V3{kFar, 0.0F, 0.0F} : n.y;
+>     }
+>     v += 1 + size_of(h);
+>   }
+>   if (in + 2.0F * tau < out) {
+>     return kIn;
+>   }
+>   if (out + 2.0F * tau < in) {
+>     return kOut;
+>   }
+>   // From p to that boundary point, against the way to the foot.
+>   return norm(f.off * f.n + way) - size(f.off) <= allow ? kBeside : kUnsure;
+> }
+>
+> FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack) {
+>   Answer o;
+>   if (cell.side == kAllRedo) {
+>     o.face = kNoList;
+>     return o;
+>   }
+>   const float error = cell.error;
+>   float plus = kFar;   // the nearest feature that says outside
+>   float minus = kFar;  // and the nearest that says inside
+>   float best = kFar;
+>   float unsure = kFar;  // the nearest face whose trim float32 cannot decide
+>   float boxed = kFar;   // the nearest box with something in it that float32 cannot answer
+>   float dark = kFar;    // the nearest face that is not evaluated
+>   std::uint32_t nearest = 0;
+>   float extra = 0.0F;
+>   V3 g{0.0F, 0.0F, 1.0F};
+>   V3 normal{0.0F, 0.0F, 1.0F};
+>   const float* v = words + cell.first;
+>   for (std::uint32_t i = 0; i < cell.count; ++i) {
+>     const std::uint32_t head = word(v);
+>     const std::uint32_t kind = head & 15U;
+>     const std::uint32_t face = word(v + 1);
+>     float dist;
+>     float w;
+>     float sure;  // how large w must be to be believed
+>     V3 y;
+>     V3 up;
+>     if (kind <= kTorus) {
+>       const std::uint32_t voting = word(v + 2);
+>       const float* numbers = v + 3;
+>       const float* votes = numbers + size_of_face(kind);
+>       v = votes + voting;
+>       const FootF f = foot_of(head, numbers, p);
+>       dist = size(f.off);
+>       if (!f.valid || dist > best + 8.0F * error + allow) {
+>         continue;
+>       }
+>       if (voting != 0U) {
+>         const int told = vote(head, votes, p, f, allow);
+>         if (told == kOut) {
+>           continue;
+>         }
+>         if (told == kUnsure) {
+>           unsure = smaller(unsure, dist);
+>           continue;
+>         }
+>         extra = told == kBeside ? allow : extra;
+>       }
+>       w = f.s;
+>       sure = error;
+>       y = f.off * f.n;
+>       up = f.sense * f.n;
+>     } else {
+>       const Near n = nearby(head, v + 2, p);
+>       v += 2 + size_of(head);
+>       if (kind == kRedo) {
+>         boxed = smaller(boxed, n.dist);
+>         continue;
+>       }
+>       if (kind == kDark) {
+>         dark = smaller(dark, n.dist);
+>         continue;
+>       }
+>       dist = n.dist;
+>       w = n.w;
+>       sure = error + 0.001F * dist;
+>       y = n.y;
+>       up = n.y;
+>     }
+>     if (!(w < -sure)) {
+>       plus = smaller(plus, dist);
+>     }
+>     if (!(w > sure)) {
+>       minus = smaller(minus, dist);
+>     }
+>     if (dist < best) {
+>       best = dist;
+>       nearest = face;
+>       g = y;
+>       normal = up;
+>     }
+>   }
+>   const float band = 4.0F * error + extra;
+>   if (dark < kFar) {
+>     // A face that is not evaluated may be the nearest one. The reference then promises nothing.
+>     const float limit = smaller(best, smaller(unsure, boxed)) + slack;
+>     if (dark + band < limit) {
+>       o.state = kUnknown;
+>       return o;
+>     }
+>     if (dark <= limit + band) {
+>       o.face = kDarkNear;  // too close to that limit to tell
+>       return o;
+>     }
+>   }
+>   if (!(best < kFar) || smaller(unsure, boxed) <= best + band) {
+>     o.face = boxed <= unsure ? (boxed < kFar ? kBoxNear : kNothing) : kTrimUnsure;
+>     return o;
+>   }
+>   o.face = nearest;
+>   o.bound = error + extra;
+>   float sign = 1.0F;
+>   if (cell.side != kOpen) {
+>     sign = cell.side == kInside ? -1.0F : 1.0F;
+>   } else if (plus + band < minus) {
+>     sign = 1.0F;
+>   } else if (minus + band < plus) {
+>     sign = -1.0F;
+>   } else if (best <= allow) {
+>     // On the surface as far as float32 can tell: either side, with a bound that holds both.
+>     sign = plus <= minus ? 1.0F : -1.0F;
+>     o.bound = o.bound + 2.0F * best;
+>   } else {
+>     o.bound = 0.0F;
+>     o.face = kNoSide;
+>     return o;
+>   }
+>   o.value = sign * best;
+>   const float length = norm(g);
+>   if (length > 8.0F * error) {
+>     g = (sign / length) * g;
+>   } else {
+>     const float l = norm(normal);
+>     g = l > 0.0F ? (1.0F / l) * normal : V3{0.0F, 0.0F, 1.0F};
+>   }
+>   o.gx = g.x;
+>   o.gy = g.y;
+>   o.gz = g.z;
+>   o.state = kCertified;
+>   return o;
+> }
+>
+> // The brick a point of the world is in, as its place in View::cells. kNoCell outside the cube.
+> inline constexpr std::uint32_t kNoCell = 0xFFFFFFFFU;
+> FG_HD std::uint32_t cell_at(const View& view, double px, double py, double pz) {
+>   const double fx = (px - view.x) * view.scale;
+>   const double fy = (py - view.y) * view.scale;
+>   const double fz = (pz - view.z) * view.scale;
+>   const double top = static_cast<double>(1U << kLevels);
+>   if (!(fx >= 0.0 && fy >= 0.0 && fz >= 0.0 && fx < top && fy < top && fz < top)) {
+>     return kNoCell;
+>   }
+>   const std::uint32_t ix = static_cast<std::uint32_t>(fx);
+>   const std::uint32_t iy = static_cast<std::uint32_t>(fy);
+>   const std::uint32_t iz = static_cast<std::uint32_t>(fz);
+>   int shift = kLevels - view.grid_level;
+>   std::uint32_t at =
+>       view.grid[(((iz >> shift) << view.grid_level | (iy >> shift)) << view.grid_level) |
+>                 (ix >> shift)];
+>   while ((at & kLeafBit) == 0U) {
+>     --shift;
+>     at = view.nodes[at +
+>                     (((iz >> shift) & 1U) << 2 | ((iy >> shift) & 1U) << 1 | ((ix >> shift) & 1U))];
+>   }
+>   return at & ~kLeafBit;
+> }
+>
+> // The answer at a point of the world. Outside the cube the reference is asked.
+> FG_HD Answer lookup(const View& view, double px, double py, double pz) {
+>   const std::uint32_t at = cell_at(view, px, py, pz);
+>   if (at == kNoCell) {
+>     return Answer{};
+>   }
+>   const Cell& cell = view.cells[at];
+>   const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
+>              static_cast<float>(pz - cell.z)};
+>   return evaluate(cell, view.words, p, view.allow, view.slack);
+> }
+>
+> }  // namespace fg::brep::brick
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Answer]] - `contains` [EXTRACTED]
+- [[Cell]] - `contains` [EXTRACTED]
+- [[Flag]] - `contains` [EXTRACTED]
+- [[FootF]] - `contains` [EXTRACTED]
+- [[Kind_1]] - `contains` [EXTRACTED]
+- [[Near]] - `contains` [EXTRACTED]
+- [[Radial]] - `contains` [EXTRACTED]
+- [[Reason]] - `contains` [EXTRACTED]
+- [[Side]] - `contains` [EXTRACTED]
+- [[State]] - `contains` [EXTRACTED]
+- [[V3]] - `contains` [EXTRACTED]
+- [[View]] - `contains` [EXTRACTED]
+- [[Vote]] - `contains` [EXTRACTED]
+- [[Why]] - `contains` [EXTRACTED]
+- [[bricks.h]] - `imports` [EXTRACTED]
+- [[cmath]] - `imports` [EXTRACTED]
+- [[cross()_3]] - `contains` [EXTRACTED]
+- [[cstdint]] - `imports` [EXTRACTED]
+- [[cstring]] - `imports` [EXTRACTED]
+- [[dot()_3]] - `contains` [EXTRACTED]
+- [[evaluate()_2]] - `contains` [EXTRACTED]
+- [[finish_radial()]] - `contains` [EXTRACTED]
+- [[foot_of()]] - `contains` [EXTRACTED]
+- [[larger()]] - `contains` [EXTRACTED]
+- [[lookup()]] - `contains` [EXTRACTED]
+- [[loosened()]] - `contains` [EXTRACTED]
+- [[nearby()]] - `contains` [EXTRACTED]
+- [[norm()_3]] - `contains` [EXTRACTED]
+- [[operator+()_2]] - `contains` [EXTRACTED]
+- [[radial()_1]] - `contains` [EXTRACTED]
+- [[root()]] - `contains` [EXTRACTED]
+- [[size()]] - `contains` [EXTRACTED]
+- [[size_of()]] - `contains` [EXTRACTED]
+- [[size_of_face()]] - `contains` [EXTRACTED]
+- [[smaller()]] - `contains` [EXTRACTED]
+- [[stduint32_t cell_at()]] - `contains` [EXTRACTED]
+- [[stduint32_t word()]] - `contains` [EXTRACTED]
+- [[unit_of()]] - `contains` [EXTRACTED]
+- [[v3()]] - `contains` [EXTRACTED]
+- [[vote()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_86

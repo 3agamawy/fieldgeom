@@ -28,7 +28,7 @@ std::unique_ptr<Engine> Engine::create(const EngineConfig& config) {
 <!-- context:end -->
 
 ## Connections
-- [[Engine]] - `method` [EXTRACTED]
+- [[Engine_1]] - `method` [EXTRACTED]
 - [[EngineConfig]] - `references` [EXTRACTED]
 - [[ImporterRegistry]] - `references` [INFERRED]
 - [[engine.cpp]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Community 48"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_110
 ---
 
 # json.h
@@ -105,10 +105,10 @@ Opening comment:
 - [[report_test.cpp]] - `imports` [EXTRACTED]
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_110

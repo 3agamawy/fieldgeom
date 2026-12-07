@@ -27,29 +27,40 @@ struct PEdge {
   std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
   std::uint8_t uses = 0;
   bool seam = false;  // used twice by one face: it lies inside that face and bounds nothing
+  Box3 box;           // contains the stretch and the two vertex points
 };
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-beats()]] - `references` [EXTRACTED]
+- [[dot-curve()_1]] - `references` [EXTRACTED]
+- [[dot-end_point()]] - `references` [EXTRACTED]
+- [[dot-has_ends()]] - `references` [EXTRACTED]
+- [[dot-st_way()]] - `references` [EXTRACTED]
+- [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
+- [[box_9]] - `defines` [EXTRACTED]
+- [[chain_of()]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[cross_pieces()]] - `references` [EXTRACTED]
 - [[edge_sign()]] - `references` [EXTRACTED]
-- [[face_13]] - `defines` [EXTRACTED]
+- [[face_15]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
+- [[for_edges()]] - `references` [EXTRACTED]
 - [[middle_of()]] - `references` [EXTRACTED]
 - [[nearest_on()_1]] - `references` [EXTRACTED]
 - [[pieces_1]] - `defines` [EXTRACTED]
+- [[plain()]] - `references` [EXTRACTED]
 - [[read_ends()]] - `references` [EXTRACTED]
 - [[seam]] - `defines` [EXTRACTED]
-- [[st]] - `defines` [EXTRACTED]
+- [[st_2]] - `defines` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 - [[uint8_t_5]] - `references` [EXTRACTED]
-- [[uses]] - `defines` [EXTRACTED]
-- [[v0_2]] - `defines` [EXTRACTED]
-- [[v1_2]] - `defines` [EXTRACTED]
+- [[uses_1]] - `defines` [EXTRACTED]
+- [[v0_1]] - `defines` [EXTRACTED]
+- [[v1_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

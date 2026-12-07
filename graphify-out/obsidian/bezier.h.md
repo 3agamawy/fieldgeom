@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 87"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_110
 ---
 
 # bezier.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/bezier.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h) · 87 lines
+File [include/fieldgeom/brep/bezier.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h) · 105 lines
 
 Recent commits:
 
+- 2026-12-07 · `7026b5db` · bezier: an ellipse as rational pieces, and short arcs with a proven distance from the curve
 - 2026-12-06 · `1f629723` · brep: count crossings with curve edges piece by piece
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
@@ -38,7 +39,7 @@ Opening comment:
 // the same on every platform.
 ```
 
-> [!abstract]- Full source (87 lines)
+> [!abstract]- Full source (105 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -90,6 +91,8 @@ Opening comment:
 >                           PieceCurve& out);
 > // The parabola origin + focal u^2 x + 2 focal u y between u0 < u1.
 > const char* add_parabola(const Frame3& f, double focal, double u0, double u1, PieceCurve& out);
+> // A stretch of an ellipse or a circle, in pieces of at most a quarter turn.
+> const char* add_ellipse(const Stretch& st, PieceCurve& out);
 > // The stretch that an edge of a model covers on its B-spline, hyperbola or parabola.
 > const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out);
 > // Do the curve's numbers describe a curve, whatever its degree? Such a curve stays inside the
@@ -126,6 +129,22 @@ Opening comment:
 > // every point of the stretch that lies in the plane.
 > void crossings(const PieceCurve& c, const IVec3& a, const IVec3& m, std::vector<Crossing>& out);
 >
+> // A short part of a curve, and the straight segment or the circular arc that can stand in for it.
+> struct ShortArc {
+>   Vec3 from;  // the ends of the part, and of what stands in for it
+>   Vec3 to;
+>   // Proven: every point of the part has a point of the segment or arc within this distance, and
+>   // the other way round. Infinite when nothing is proven.
+>   double off = 0.0;
+>   double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
+>   double radius = 0.0;  // 0: a segment
+>   Vec3 centre;
+>   Vec3 axis;  // the arc runs counterclockwise about it, through at most a sixth of a turn
+>   Box3 box;   // contains the part
+> };
+> // For the part of one piece between t0 and t1. A segment when that is at most `enough` off.
+> ShortArc short_arc(const PieceCurve& c, std::uint32_t piece, double t0, double t1, double enough);
+>
 > }  // namespace fg::brep
 > ```
 <!-- context:end -->
@@ -134,10 +153,11 @@ Opening comment:
 - [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - `rationale_for` [INFERRED]
 - [[Crossing]] - `contains` [EXTRACTED]
 - [[E1 an edge on a B-spline curve, hyperbola or parabola is held as Bezier pieces whose control points are small boxes round the exact ones; nothing is fitted]] - `rationale_for` [INFERRED]
-- [[Model_8]] - `imports` [EXTRACTED]
+- [[Model_2]] - `imports` [EXTRACTED]
 - [[Piece]] - `contains` [EXTRACTED]
 - [[PieceCurve]] - `contains` [EXTRACTED]
 - [[PieceTangent]] - `contains` [EXTRACTED]
+- [[ShortArc]] - `contains` [EXTRACTED]
 - [[bezier.cpp]] - `imports` [EXTRACTED]
 - [[bezier_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -146,6 +166,6 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_110

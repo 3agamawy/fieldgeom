@@ -1,0 +1,43 @@
+---
+source_file: "tests/bricks_test.cpp"
+type: "code"
+community: "Community 201"
+location: "L150"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_201
+---
+
+# bricks_of()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:150](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:150)
+
+```cpp
+std::shared_ptr<const Bricks> bricks_of(const char* file) {
+  const fg::io::ImportResult r = import_step(file);
+  if (r.parts.size() != 1U) {
+    return nullptr;
+  }
+  fg::Diagnostics diagnostics;
+  const auto set = FaceSet::build(r.parts[0].model, 0,
+                                  r.parts[0].check.solids.at(0).measured_tolerance, diagnostics);
+  fg::brep::BrickOptions options;
+  options.threads = std::max(1U, std::thread::hardware_concurrency());
+  return build_bricks(set, options);
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[Bricks]] - `references` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
+- [[bricks_test.cpp]] - `contains` [EXTRACTED]
+- [[build_bricks()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[shared_ptr_12]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_201

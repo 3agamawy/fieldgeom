@@ -15,6 +15,16 @@ tags:
 ## Context
 
 > [!quote] [[docsENVIRONMENT|docs/ENVIRONMENT.md]] › Environment › CUDA Toolkit: which version, and two cautions
+> - **The toolkit must be a 12.x release.** NVIDIA removed offline compilation and library support
+>   for the Maxwell, Pascal and Volta architectures (compute capability below 7.5) in CUDA 13.0. The
+>   GTX 1080 is a Pascal card with compute capability 6.1, so CUDA 13 and later cannot target it.
+>   ([NVIDIA CUDA features archive](https://docs.nvidia.com/cuda/archive/13.3.0/cuda-features-archive/index.html))
+> - **CUDA 12.6 Update 1 or Update 2 fits the driver that is installed now.** NVIDIA's release notes
+>   list a minimum Windows driver of 560.94 for those two updates, and 560.94 is exactly what is
+>   installed. CUDA 12.6 Update 3 lists 561.17 and the later 12.8 and 12.9 releases need newer
+>   drivers still, so they would require a driver update first.
+>   ([CUDA release notes, driver table](https://docs.nvidia.com/cuda/archive/13.0.3/cuda-toolkit-release-notes/index.html))
+> - **Caution 1, disk space.** Drive C: has 20.5 GB free. The toolkit should be installed to D: or E:.
 > - **Caution 2, the hardware is a generation that NVIDIA has stopped developing for.** Any speedup
 >   measured in P3 or at the thesis check (gate G1) is a GTX 1080 number. The brief settles how this
 >   is handled: the check names this GTX 1080 and the i7-8700K, and whether a newer card is also

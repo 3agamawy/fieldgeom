@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 25"
+community: "Community 22"
 location: "L68"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_25
+  - community/Community_22
 ---
 
 # sqr_norm()
@@ -34,4 +34,4 @@ inline Interval sqr_norm(const IVec3& a) { return sqr(a.x) + sqr(a.y) + sqr(a.z)
 - [[sqr()]] - `calls` [INFERRED]
 - [[torus_along_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_25
+#graphify/code #graphify/INFERRED #community/Community_22

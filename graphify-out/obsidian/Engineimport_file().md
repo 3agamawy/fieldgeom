@@ -33,11 +33,11 @@ std::unique_ptr<ImportJob> Engine::import_file(const std::string& path,
 ## Connections
 - [[dot-fail()_3]] - `calls` [EXTRACTED]
 - [[dot-import()]] - `calls` [EXTRACTED]
-- [[Engine]] - `method` [EXTRACTED]
+- [[Engine_1]] - `method` [EXTRACTED]
 - [[ImportJob]] - `references` [EXTRACTED]
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_59]] - `references` [EXTRACTED]
+- [[string_66]] - `references` [EXTRACTED]
 - [[unique_ptr_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

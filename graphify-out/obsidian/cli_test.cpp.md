@@ -867,9 +867,9 @@ Opening comment:
 - [[run()_2]] - `contains` [EXTRACTED]
 - [[shape()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

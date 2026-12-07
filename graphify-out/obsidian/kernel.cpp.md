@@ -723,7 +723,7 @@ Opening comment:
 - [[horner_slope()]] - `contains` [EXTRACTED]
 - [[intersect()]] - `contains` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[limits]] - `imports` [EXTRACTED]
+- [[limits_1]] - `imports` [EXTRACTED]
 - [[local()]] - `contains` [EXTRACTED]
 - [[nearest_on()]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `contains` [EXTRACTED]

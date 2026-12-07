@@ -44,6 +44,7 @@ tags:
 > | U21 | **Pass criteria 23 to 29 confirmed, 2026-12-05.** You answered "yes" to the table of the seven criteria for the shape file and the feature layer (`specs/P2.md`, section 10) |
 > | U22 | **Part 2d started and its pass criteria 30 to 35 confirmed, 2026-12-06** (`specs/P2.md`, sections 11 and 12). Hyperbola and parabola edges are read in it together with the B-spline edge curves. Meshes, sheets and wireframe wait until a part of yours needs one (`OPEN_QUESTIONS.md`, A8). You also allowed me to read, from the view pages of your two own files, the shares of slice samples by st …
 > | U23 | **Step 3 started, with a shaded 3D view for shape files added to it, 2026-12-06** (`specs/P2.md`, section 13). Its pass criteria 36 to 39 were given to you that day, and you started the step without changing them. The targets of criterion 38 are set with you from the numbers measured in the step |
+> | U24 | **Step 4 started, 2026-12-06.** You approved the CUDA download and the pass marks 40 to 42 (`specs/STEP4.md`), and that I go straight through to the speed result. This answers B1 and ends U10 |
 >
 
 Open in VS Code: [docs/DECISIONS.md:6](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:6)

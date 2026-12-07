@@ -2,7 +2,7 @@
 source_file: "src/brep/bezier.cpp"
 type: "code"
 community: "Community 6"
-location: "L659"
+location: "L834"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:659](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:659)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:834](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:834)
 
 ```cpp
 // At an end a piece runs towards its next control point, and when that one is in the same
@@ -47,7 +47,9 @@ Vec3 travel_at(const PieceCurve& c, bool at_end) {
 - [[TEST()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
+- [[corners_of()]] - `calls` [INFERRED]
 - [[divide()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

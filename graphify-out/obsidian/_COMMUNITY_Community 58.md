@@ -24,7 +24,7 @@ Where its members come from:
 - [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
 - [[Scalar]] - code - include/fieldgeom/graph/graph.h
 - [[Shape_13]] - code
-- [[TEST()_16]] - code - tests/shape_test.cpp
+- [[TEST()_17]] - code - tests/shape_test.cpp
 - [[TextReadsBackAsItWasWritten]] - code
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - code
@@ -37,9 +37,9 @@ Where its members come from:
 - [[points()]] - code - tests/shape_test.cpp
 - [[same_bits()_1]] - code - tests/shape_test.cpp
 - [[stored()_1]] - code - tests/shape_test.cpp
-- [[string_48]] - code
-- [[uint64_t_22]] - code
-- [[vector_49]] - code
+- [[string_56]] - code
+- [[uint64_t_21]] - code
+- [[vector_56]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,15 +56,15 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[Scalar]] - degree 12, connects to 9 communities
-- [[TEST()_16]] - degree 22, connects to 2 communities
+- [[TEST()_17]] - degree 22, connects to 2 communities
 - [[block_with_hole()_2]] - degree 6, connects to 2 communities
 - [[one_of_everything()]] - degree 5, connects to 2 communities
 - [[points()]] - degree 5, connects to 2 communities

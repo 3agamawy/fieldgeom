@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "B-rep Topology Types"
-location: "L59"
+community: "Community 161"
+location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_161
 ---
 
 # code
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:59)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:450)
 
 ```cpp
-  int code = 0;
+  const char* data;                   // goes between the standard head and tail
+  const char* code;                   // the diagnostic expected
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ran]] - `defines` [EXTRACTED]
+- [[Damage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_161

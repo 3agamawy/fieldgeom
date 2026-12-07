@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L601"
+community: "Community 86"
+location: "L656"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_86
 ---
 
 # .corners()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:601](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:601)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:656](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:656)
 
 ```cpp
   // Adds the corners of one face to the normals of its vertices.
@@ -66,11 +66,14 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:601](vscode://file/C:/
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[Face_20]] - `references` [EXTRACTED]
+- [[Face_9]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[cross()_3]] - `calls` [INFERRED]
+- [[dot()_3]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [EXTRACTED]
-- [[vector_69]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_86

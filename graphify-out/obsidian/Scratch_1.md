@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/check.cpp"
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 66"
-location: "L28"
+community: "Community 17"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_17
 ---
 
 # Scratch
@@ -14,44 +14,46 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:28)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:45)
 
 ```cpp
-// Working arrays shared by the shells of one model, reset after each shell through the lists of
-// what was touched, so that a model with many small shells costs no more than its size.
+// Working memory of one thread, reused from query to query.
 struct Scratch {
-  std::vector<std::uint32_t> uses;        // per edge
-  std::vector<std::uint32_t> forward;     // per edge: uses in the edge's own direction
-  std::vector<std::uint32_t> first_face;  // per edge: local index of the first face using it
-  std::vector<std::uint8_t> vertex_seen;
-  std::vector<std::uint32_t> touched_edges;
-  std::vector<std::uint32_t> touched_vertices;
-  std::vector<std::uint32_t> parent;  // union-find over the faces of the shell
-
-  std::uint32_t find(std::uint32_t a) {
-    while (parent[a] != a) {
-      parent[a] = parent[parent[a]];
-      a = parent[a];
-    }
-    return a;
-  }
+  std::vector<Nearest> near;
+  std::vector<std::uint32_t> near_stamp;
+  std::vector<std::uint32_t> sign_stamp;
+  std::uint32_t stamp = 0;
+  std::vector<Hit> hits;
+  std::vector<std::uint32_t> uses;
+  std::vector<std::uint32_t> stack;
+  std::vector<std::uint32_t> edge_stack;
+  std::vector<std::uint32_t> met;  // the faces a ray may meet
+  std::vector<Interval> ray;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-find()_5]] - `method` [EXTRACTED]
-- [[brepcheck.cpp]] - `contains` [EXTRACTED]
-- [[check_shell()]] - `references` [EXTRACTED]
-- [[first_face]] - `defines` [EXTRACTED]
-- [[forward]] - `defines` [EXTRACTED]
-- [[parent_2]] - `defines` [EXTRACTED]
-- [[touched_edges]] - `defines` [EXTRACTED]
-- [[touched_vertices]] - `defines` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
-- [[uint8_t_6]] - `references` [EXTRACTED]
-- [[uses_1]] - `defines` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
-- [[vertex_seen]] - `defines` [EXTRACTED]
+- [[Hit]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[Nearest_3]] - `references` [EXTRACTED]
+- [[by_rays()]] - `references` [EXTRACTED]
+- [[edge_stack]] - `defines` [EXTRACTED]
+- [[face_set.cpp]] - `contains` [EXTRACTED]
+- [[finish_hit()]] - `references` [EXTRACTED]
+- [[hit_face()]] - `references` [EXTRACTED]
+- [[hits]] - `defines` [EXTRACTED]
+- [[met]] - `defines` [EXTRACTED]
+- [[near_1]] - `defines` [EXTRACTED]
+- [[near_stamp]] - `defines` [EXTRACTED]
+- [[ray]] - `defines` [EXTRACTED]
+- [[scratch_for()]] - `references` [EXTRACTED]
+- [[sign_stamp]] - `defines` [EXTRACTED]
+- [[stack]] - `defines` [EXTRACTED]
+- [[stamp]] - `defines` [EXTRACTED]
+- [[try_edges()]] - `references` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[uses]] - `defines` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_17

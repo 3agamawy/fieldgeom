@@ -114,10 +114,10 @@ bool Reader::bound(Inst b, Inst face_inst, bool flip, brep::Face& face, std::uin
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[dot-vertex()]] - `calls` [EXTRACTED]
-- [[Face_17]] - `references` [EXTRACTED]
+- [[Face_20]] - `references` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

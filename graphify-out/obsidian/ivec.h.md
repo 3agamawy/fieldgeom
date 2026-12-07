@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 87"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_110
 ---
 
 # ivec.h
@@ -209,17 +209,17 @@ Opening comment:
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[cross()_1]] - `contains` [EXTRACTED]
 - [[direction()]] - `contains` [EXTRACTED]
-- [[dot()]] - `contains` [EXTRACTED]
+- [[dot()_2]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
-- [[hull()_1]] - `contains` [EXTRACTED]
+- [[hull()]] - `contains` [EXTRACTED]
 - [[inflate()]] - `contains` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[limits]] - `imports` [EXTRACTED]
+- [[limits_1]] - `imports` [EXTRACTED]
 - [[norm()_1]] - `contains` [EXTRACTED]
-- [[operator+()]] - `contains` [EXTRACTED]
+- [[operator+()_1]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[query.cpp]] - `imports` [EXTRACTED]
@@ -230,4 +230,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[world_to_frame()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_110

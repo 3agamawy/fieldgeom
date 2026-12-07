@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 86"
-location: "L44"
+community: "Community 120"
+location: "L1124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_120
 ---
 
 # index
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.h]] · [src/step/schema.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:44)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:1124](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:1124)
 
 ```cpp
-  std::uint16_t index = 0;
+    std::uint32_t index;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Attr]] - `defines` [EXTRACTED]
+- [[Kept]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_120

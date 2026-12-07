@@ -42,8 +42,8 @@ struct Result {
 - [[run_benchmarks()]] - `references` [EXTRACTED]
 - [[seconds_median]] - `defines` [EXTRACTED]
 - [[seconds_min]] - `defines` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [EXTRACTED]
-- [[vector_71]] - `references` [EXTRACTED]
+- [[string_68]] - `references` [EXTRACTED]
+- [[to_json()]] - `references` [EXTRACTED]
+- [[vector_76]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_93

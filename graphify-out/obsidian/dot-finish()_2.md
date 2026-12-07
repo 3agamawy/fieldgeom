@@ -28,7 +28,7 @@ tags:
 
 ## Connections
 - [[dot-fail()_3]] - `calls` [EXTRACTED]
-- [[dot-start()]] - `calls` [EXTRACTED]
+- [[dot-start()_1]] - `calls` [EXTRACTED]
 - [[JobCore]] - `method` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
 - [[to_string()_4]] - `calls` [EXTRACTED]

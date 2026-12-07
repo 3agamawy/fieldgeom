@@ -44,7 +44,7 @@ Groups it belongs to:
 ## Connections
 - [[ApiVersion]] - `implements` [EXTRACTED]
 - [[Deterministic, seeded, no hidden global state]] - `references` [INFERRED]
-- [[Engine]] - `implements` [EXTRACTED]
+- [[Engine_1]] - `implements` [EXTRACTED]
 - [[Engine API (section 12) what product-ready from day one means in code]] - `references` [EXTRACTED]
 - [[S5 one facade fgapi with three faces (C++, Python, HTTP service); clients contain no geometry code]] - `semantically_similar_to` [INFERRED]
 - [[Stable, versioned engine API (C++, Python, service interface)]] - `references` [INFERRED]

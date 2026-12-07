@@ -22,6 +22,6 @@ in [[elements.h]] · [src/mesh/elements.h:24](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
-- [[Kind_2]] - `case_of` [EXTRACTED]
+- [[Kind_3]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_103

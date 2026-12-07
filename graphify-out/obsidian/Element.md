@@ -38,11 +38,11 @@ struct Element {
 
 ## Connections
 - [[Elements]] - `references` [EXTRACTED]
-- [[Kind_2]] - `defines` [EXTRACTED]
+- [[Kind_3]] - `defines` [EXTRACTED]
 - [[elements.h]] - `contains` [EXTRACTED]
 - [[flipped]] - `defines` [EXTRACTED]
 - [[place_1]] - `defines` [EXTRACTED]
-- [[side]] - `defines` [EXTRACTED]
+- [[side_1]] - `defines` [EXTRACTED]
 - [[uint32_t_2]] - `references` [EXTRACTED]
 - [[v]] - `defines` [EXTRACTED]
 

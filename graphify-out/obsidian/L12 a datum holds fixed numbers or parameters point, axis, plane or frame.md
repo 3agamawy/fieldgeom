@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 31"
+community: "Community 87"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_31
+  - community/Community_87
 ---
 
 # L12: a datum holds fixed numbers or parameters: point, axis, plane or frame
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | L11 | **Every face of the shape is either in a feature (named by it, or under one of its makers) or listed as unrecognised.** An import starts with every face unrecognised. Recognising features in an import is not built | P2 criterion 28: nothing is left unaccounted for, and nothing is claimed that was not declared | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:194](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:194)
+Open in VS Code: [docs/DECISIONS.md:195](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:195)
 <!-- context:end -->
 
 ## Connections
 - [[feature.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_31
+#graphify/rationale #graphify/INFERRED #community/Community_87

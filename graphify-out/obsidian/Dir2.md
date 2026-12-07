@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 183"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_183
 ---
 
 # Dir2
@@ -28,8 +28,8 @@ struct Dir2 {
 ## Connections
 - [[Stretch]] - `references` [EXTRACTED]
 - [[arc_between()]] - `references` [EXTRACTED]
-- [[c_1]] - `defines` [EXTRACTED]
+- [[c_2]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[s]] - `defines` [EXTRACTED]
+- [[s_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_183

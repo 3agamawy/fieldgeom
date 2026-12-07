@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L860"
+location: "L909"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:860](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:860)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:909](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:909)
 
 ```cpp
   void u8(std::uint8_t v) {
@@ -28,7 +28,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:860](vscode://file/C:/
 
 ## Connections
 - [[dot-Dump()]] - `calls` [EXTRACTED]
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-edge()_1]] - `calls` [EXTRACTED]
 - [[dot-f64()]] - `calls` [EXTRACTED]
 - [[dot-flag()_2]] - `calls` [EXTRACTED]
 - [[dot-flush()]] - `calls` [EXTRACTED]

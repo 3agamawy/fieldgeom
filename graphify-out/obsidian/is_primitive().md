@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 188"
-location: "L27"
+community: "Fixture Solid Builders"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Fixture_Solid_Builders
 ---
 
 # is_primitive()
@@ -14,17 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:27)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:26)
 
 ```cpp
-bool is_primitive(LeafKind k) { return static_cast<int>(k) <= static_cast<int>(LeafKind::Torus); }
+bool is_primitive(compile::LeafKind k) { return static_cast<int>(k) < prim::kShapeCount; }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[LeafKind]] - `references` [EXTRACTED]
-- [[compile.cpp]] - `contains` [EXTRACTED]
-- [[leaf_eval()]] - `calls` [EXTRACTED]
-- [[leaf_range()]] - `calls` [EXTRACTED]
+- [[face_count()]] - `calls` [EXTRACTED]
+- [[featurecheck.cpp]] - `contains` [EXTRACTED]
+- [[sample_leaf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

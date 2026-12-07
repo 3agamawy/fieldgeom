@@ -1,0 +1,29 @@
+---
+source_file: "include/fieldgeom/brep/brick_kernel.h"
+type: "code"
+community: "Community 86"
+location: "L142"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_86
+---
+
+# larger()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:142)
+
+```cpp
+FG_HD float larger(float a, float b) { return a < b ? b : a; }
+```
+<!-- context:end -->
+
+## Connections
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[brick_kernel.h]] - `contains` [EXTRACTED]
+- [[nearby()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_86

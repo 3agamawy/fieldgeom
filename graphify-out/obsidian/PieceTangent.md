@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 170"
-location: "L67"
+community: "Community 6"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_6
 ---
 
 # PieceTangent
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PieceTangent` · in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:67)
+`fg::brep::PieceTangent` · in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:69)
 
 ```cpp
 // What a caller may ask for besides the nearest point.
@@ -33,6 +33,6 @@ struct PieceTangent {
 - [[bezier.h]] - `contains` [EXTRACTED]
 - [[nearest_on()_2]] - `references` [EXTRACTED]
 - [[only]] - `defines` [EXTRACTED]
-- [[way]] - `defines` [EXTRACTED]
+- [[way_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_6

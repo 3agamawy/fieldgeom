@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 29"
-location: "L64"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::TrimUse` · in [[face_set_data.h]] · [src/brep/face_set_data.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:64)
+`fg::brep::TrimUse` · in [[face_set_data.h]] · [src/brep/face_set_data.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:73)
 
 ```cpp
 // One use of an edge by a loop of a face.
@@ -31,6 +31,6 @@ struct TrimUse {
 - [[along]] - `defines` [EXTRACTED]
 - [[edge_4]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

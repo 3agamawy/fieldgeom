@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L676"
+community: "Community 173"
+location: "L728"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_173
 ---
 
 # .run()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:676](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:676)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:728](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:728)
 
 ```cpp
   void run(std::uint32_t solid_index) {
@@ -98,25 +98,26 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:676](vscode://file/C:/
       f.boxed = face_box(m, d, edge_of, face, geom, f.g, f.box);
       is_cone[index] = geom && f.g.kind == SurfaceKind::Cone ? 1 : 0;
 ```
-*… 85 more lines: [src/brep/face_set_build.cpp:676-840](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:676)*
+*… 82 more lines: [src/brep/face_set_build.cpp:728-889](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:728)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-bound_only()]] - `calls` [EXTRACTED]
 - [[dot-corners()]] - `calls` [EXTRACTED]
 - [[dot-everything()]] - `calls` [EXTRACTED]
-- [[dot-grow()_1]] - `calls` [EXTRACTED]
+- [[dot-hierarchies()]] - `calls` [EXTRACTED]
 - [[dot-read_loops()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[grown()]] - `calls` [EXTRACTED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[prepare()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_173

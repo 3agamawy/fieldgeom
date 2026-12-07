@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L850"
+community: "Community 218"
+location: "L899"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_218
 ---
 
 # .Dump()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:850](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:850)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:899](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:899)
 
 ```cpp
   explicit Dump(const Model& m) : m_(m) {
@@ -28,6 +28,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:850](vscode://file/C:/
 ## Connections
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[Model_17]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_218

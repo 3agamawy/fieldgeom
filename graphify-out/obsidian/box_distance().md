@@ -29,9 +29,15 @@ double box_distance(const Box3& b, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-boundary()]] - `calls` [INFERRED]
+- [[dot-narrow()]] - `calls` [INFERRED]
+- [[dot-out_of_reach()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[by_rays()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
+- [[finish_hit()]] - `calls` [EXTRACTED]
+- [[try_edges()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

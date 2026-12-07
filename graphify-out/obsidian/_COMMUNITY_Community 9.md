@@ -14,10 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-write()]] - code - src/mesh/surface.cpp
+- [[dot-write()_1]] - code - src/mesh/surface.cpp
 - [[Builder]] - code - src/mesh/surface.cpp
 - [[cell_of_]] - code - src/mesh/surface.cpp
-- [[cells_]] - code - src/mesh/surface.cpp
+- [[cells__1]] - code - src/mesh/surface.cpp
 - [[corner_of_]] - code - src/mesh/surface.cpp
 - [[corners_]] - code - src/mesh/surface.cpp
 - [[crossings_]] - code - src/mesh/surface.cpp
@@ -41,9 +41,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 147]]
+- 15 edges to [[_COMMUNITY_Community 67]]
 - 3 edges to [[_COMMUNITY_Community 171]]
+- 3 edges to [[_COMMUNITY_Community 147]]
 - 2 edges to [[_COMMUNITY_Community 178]]
 - 1 edge to [[_COMMUNITY_Community 103]]
 - 1 edge to [[_COMMUNITY_Community 17]]
@@ -54,4 +54,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Builder]] - degree 45, connects to 10 communities
-- [[dot-write()]] - degree 2, connects to 1 community
+- [[dot-write()_1]] - degree 2, connects to 1 community

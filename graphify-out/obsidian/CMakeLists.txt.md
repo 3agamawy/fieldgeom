@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 75 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 78 lines
 
 Recent commits:
 
+- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 - 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
 - 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-05 · `ebc8d379` · core: SHA-256, the content hash that names stored blobs
 - 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 - 2026-12-05 · `1e17a5f8` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
-- 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
-- and 9 earlier
+- and 10 earlier
 
-> [!abstract]- Full source (75 lines)
+> [!abstract]- Full source (78 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -69,6 +69,7 @@ Recent commits:
 >   src/brep/trim.cpp
 >   src/brep/face_set_build.cpp
 >   src/brep/face_set.cpp
+>   src/brep/bricks_build.cpp
 >   src/compile/compile.cpp
 >   src/eval/reference.cpp
 >   src/query/query.cpp
@@ -94,6 +95,8 @@ Recent commits:
 >   PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
 >           FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
 > fg_set_compiler_flags(fieldgeom)
+> include(cmake/FgCuda.cmake)
+> fg_add_gpu(fieldgeom)
 >
 > add_subdirectory(apps)
 >

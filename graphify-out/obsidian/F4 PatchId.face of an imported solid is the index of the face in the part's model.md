@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 60"
+community: "Community 44"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_60
+  - community/Community_44
 ---
 
 # F4: PatchId.face of an imported solid is the index of the face in the part's model
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Imported solids, scene, queries and slices, as built in step 2a
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | F3 | **A solid names itself by a content id: the SHA-256 of a canonical dump of everything its answers depend on, the measured tolerance included.** The `FaceSet` node refers to the solid by it | S9. The same solid is the same resource wherever it comes from, and a change of the geometry is a change of the id | Moderate: saved projects will hold these ids |
+> | F2 | **A face on a surface of revolution or of extrusion gets no box. Its solid then has no answer anywhere, and `face_set.unbounded` says so** | A box that is too small would certify wrong answers. The profile code these surfaces need comes with P5 or C1 | Cheap |
 
 Open in VS Code: [docs/DECISIONS.md:148](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:148)
 <!-- context:end -->
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:148](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[PatchInfo]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_60
+#graphify/rationale #graphify/INFERRED #community/Community_44

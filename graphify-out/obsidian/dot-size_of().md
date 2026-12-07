@@ -24,6 +24,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:640](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

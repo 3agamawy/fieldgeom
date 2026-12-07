@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 31"
+source_file: "include/fieldgeom/api/scene.h"
+type: "code"
+community: "Community 44"
+location: "L38"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_44
 ---
 
 # set
@@ -13,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::set` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[scene.h]] · [include/fieldgeom/api/scene.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:38)
+
+```cpp
+  std::uint32_t solid = 0;  // index into the part's Model::solids
+  graph::NodeId node;       // its FaceSet node
+  std::shared_ptr<const brep::FaceSet> set;
+```
 <!-- context:end -->
 
 ## Connections
-- [[cli.cpp]] - `imports` [EXTRACTED]
-- [[feature.cpp]] - `imports` [EXTRACTED]
-- [[featurecheck.cpp]] - `imports` [EXTRACTED]
-- [[feature_test.cpp]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
+- [[SceneSolid]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 8. Sweeps (Phase 2)
-> A tool is a revolved profile. The distance to a surface of revolution is attained in the plane
-> through the point and the axis, so an exact 2D profile distance gives an exact 3D tool distance.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
+> | Layer | Module | Namespace | Contents | Depends on |
+> |---|---|---|---|---|
+> | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 
-Open in VS Code: [docs/ARCHITECTURE.md:921](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:921)
+Open in VS Code: [docs/ARCHITECTURE.md:94](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:94)
 <!-- context:end -->
 
 ## Connections

@@ -32,7 +32,7 @@ in [[scene.cpp]] · [src/api/scene.cpp:96](vscode://file/C:/Users/3agamawy/field
 - [[dot-solids()]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[string_49]] - `references` [EXTRACTED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
+- [[vector_68]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

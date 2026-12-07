@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 60"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_60
 ---
 
 # parity
@@ -24,4 +24,4 @@ in [[trim.cpp]] · [src/brep/trim.cpp:82](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Ends_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_60

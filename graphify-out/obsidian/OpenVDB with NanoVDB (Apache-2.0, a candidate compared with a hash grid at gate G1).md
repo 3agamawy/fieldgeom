@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 24"
+community: "Community 2"
 location: "L71"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_2
 ---
 
 # OpenVDB with NanoVDB (Apache-2.0, a candidate compared with a hash grid at gate G1)
@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | Component | Licence | Planned for | Reaches customers |
 > |---|---|---|---|
-> | Node.js with npm | not checked yet | running the UI build tools, P4. Needs your approval to install | No |
+> | TypeScript | Apache-2.0 | the browser UI, P4 | No, build tool |
 
-Open in VS Code: [docs/DECISIONS.md:75](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:75)
+Open in VS Code: [docs/DECISIONS.md:71](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:71)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:75](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [INFERRED]
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_24
+#graphify/concept #graphify/EXTRACTED #community/Community_2

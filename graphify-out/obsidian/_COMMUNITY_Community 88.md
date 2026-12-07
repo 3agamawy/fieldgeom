@@ -15,33 +15,33 @@ Where its members come from:
 
 ## Members
 - [[dot-Engine()]] - code - include/fieldgeom/api/engine.h
+- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
 - [[dot-create()]] - code - include/fieldgeom/api/engine.h
 - [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
 - [[dot-fail()_3]] - code - src/api/engine.cpp
+- [[dot-find()]] - code - include/fieldgeom/api/engine.h
 - [[dot-import()]] - code - include/fieldgeom/api/engine.h
 - [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
+- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
+- [[dot-list()]] - code - include/fieldgeom/api/engine.h
 - [[dot-load()]] - code - include/fieldgeom/api/engine.h
 - [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
 - [[dot-result()]] - code - include/fieldgeom/api/engine.h
 - [[dot-surface()]] - code - include/fieldgeom/api/engine.h
-- [[dot-version()]] - code - include/fieldgeom/api/engine.h
-- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
-- [[Engine]] - code - include/fieldgeom/api/engine.h
+- [[Engine_1]] - code - include/fieldgeom/api/engine.h
 - [[Engineimport_file()]] - code - src/api/engine.cpp
 - [[Engineload_file()]] - code - src/api/engine.cpp
 - [[EngineConfig]] - code - include/fieldgeom/api/engine.h
 - [[ImportJob]] - code - include/fieldgeom/api/engine.h
 - [[ImportJobresult()]] - code - src/api/engine.cpp
-- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
+- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
 - [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
 - [[config_]] - code - include/fieldgeom/api/engine.h
-- [[major_1]] - code - include/fieldgeom/api/engine.h
-- [[max_bytes]] - code - include/fieldgeom/io/importer.h
-- [[minor_1]] - code - include/fieldgeom/api/engine.h
-- [[patch_6]] - code - include/fieldgeom/api/engine.h
-- [[string_59]] - code
-- [[threads_2]] - code - include/fieldgeom/api/engine.h
-- [[uint16_t_1]] - code
+- [[importers_]] - code - include/fieldgeom/api/engine.h
+- [[string_66]] - code
+- [[threads_3]] - code - include/fieldgeom/api/engine.h
+- [[unique_ptr_10]] - code
+- [[vector_74]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,29 +52,25 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_Community 159]]
-- 7 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 83]]
+- 4 edges to [[_COMMUNITY_Community 110]]
 - 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 83]]
 - 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 96]]
 - 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 - 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 221]]
 - 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 33, connects to 12 communities
-- [[ImportOptions]] - degree 11, connects to 6 communities
-- [[ImportJob]] - degree 9, connects to 5 communities
-- [[Engineload_file()]] - degree 8, connects to 2 communities
-- [[ApiVersion]] - degree 7, connects to 2 communities
+- [[Engine_1]] - degree 33, connects to 12 communities
+- [[ImportJob]] - degree 9, connects to 4 communities
+- [[ImporterRegistry]] - degree 16, connects to 3 communities
+- [[Engineload_file()]] - degree 8, connects to 3 communities
+- [[Engineimport_file()]] - degree 8, connects to 2 communities

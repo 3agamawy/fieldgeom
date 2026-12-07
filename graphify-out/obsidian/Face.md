@@ -36,11 +36,11 @@ struct Face {
 - [[complete_1]] - `defines` [EXTRACTED]
 - [[loops_1]] - `defines` [EXTRACTED]
 - [[name_18]] - `defines` [EXTRACTED]
-- [[same_sense_2]] - `defines` [EXTRACTED]
+- [[same_sense_1]] - `defines` [EXTRACTED]
 - [[source_6]] - `defines` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
 - [[surface_12]] - `defines` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

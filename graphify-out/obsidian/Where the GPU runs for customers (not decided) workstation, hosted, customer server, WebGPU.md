@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.4 Where customer CAD files are stored and who can see them
-> For the other ways of running it, the answer depends on the option chosen in section 13.5, and the
-> table there states it for each. The design constraint is the same in all of them: storage sits
-> behind one interface (a local folder now, an object store later), every request carries who is
-> asking and for which customer, and those two facts are checked in one place.
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.1 Proposed stack and licences
+> - npm packages bring dependencies of their own. P4 starts by producing a licence report of the
+>   whole tree. Any copyleft or unidentified licence in it stops that adoption until you decide.
+> - Considered and set aside: Mongoose, an embedded web server, is licensed under GPL version 2 or a
+>   commercial licence, so it is excluded. Alternatives that remain open: Boost.Beast (BSL-1.0),
+>   uWebSockets (Apache-2.0), Drogon (MIT) and Crow (BSD-3-Clause) for the server; Babylon.js
+>   (Apache-2.0) for rendering; Svelte (MIT) for components; FastAPI (MIT) if the service were
+>   written in Python.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1361](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1361)
+Open in VS Code: [docs/ARCHITECTURE.md:1300](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1300)
 <!-- context:end -->
 
 ## Connections

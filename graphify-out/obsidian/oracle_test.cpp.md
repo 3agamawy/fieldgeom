@@ -352,9 +352,9 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[read_file()_1]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_16]] - `imports` [EXTRACTED]
+- [[span_18]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

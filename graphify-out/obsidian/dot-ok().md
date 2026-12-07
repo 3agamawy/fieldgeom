@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/source.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Damage Records"
-location: "L49"
+community: "Community 223"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_223
 ---
 
 # .ok()
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::FileSource::ok` · in [[source.h]] · [include/fieldgeom/io/source.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:49)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:28)
 
-```cpp
-  bool ok() const noexcept { return file_ != nullptr; }
+```text
+  bool ok() const { return first == cudaSuccess; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FileSource]] - `method` [EXTRACTED]
+- [[dot-operator()()_3]] - `calls` [EXTRACTED]
+- [[Check]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_223

@@ -19,9 +19,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | R3 | **A saved view (draughting model) places nothing.** A mapped item in it shows a part and is not an assembly placement | Found on two public NIST files, which read with phantom components or false errors before | Cheap |
+> | R7 | **An import job runs on its own thread, polls for cancel, and publishes its result only if it succeeds** | `ARCHITECTURE.md` section 12. A thread pool can replace the threads behind the same interface | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:134](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:134)
+Open in VS Code: [docs/DECISIONS.md:139](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:139)
 <!-- context:end -->
 
 ## Connections

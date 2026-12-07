@@ -36,6 +36,6 @@ Ent Schema::find(std::string_view name) const {
 - [[Ent]] - `references` [EXTRACTED]
 - [[Schema]] - `method` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_1]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

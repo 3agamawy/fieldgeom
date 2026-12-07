@@ -17,6 +17,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Diagnosticsby_code()]] - `references` [EXTRACTED]
+- [[dot-corners()]] - `references` [EXTRACTED]
+- [[dot-first()]] - `references` [EXTRACTED]
+- [[dot-read_loops()]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
+- [[Dump]] - `references` [EXTRACTED]
+- [[NearEdges]] - `references` [EXTRACTED]
+- [[face_box()]] - `references` [EXTRACTED]
+- [[grow()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

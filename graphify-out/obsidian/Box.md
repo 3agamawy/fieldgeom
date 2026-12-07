@@ -67,10 +67,10 @@ struct Box {
 - [[dot-with()]] - `method` [EXTRACTED]
 - [[a_4]] - `defines` [EXTRACTED]
 - [[b_3]] - `defines` [EXTRACTED]
-- [[curve_4]] - `defines` [EXTRACTED]
+- [[curve_3]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
-- [[text_1]] - `defines` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
+- [[text_2]] - `defines` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Part_Data

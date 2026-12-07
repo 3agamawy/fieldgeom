@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 17"
+community: "Community 154"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_154
 ---
 
 # cross()
@@ -29,4 +29,4 @@ constexpr Vec3 cross(Vec3 a, Vec3 b) {
 - [[make_frame()]] - `calls` [INFERRED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_154

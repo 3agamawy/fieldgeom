@@ -34,10 +34,10 @@ struct Record {
 - [[dot-string_param()]] - `references` [EXTRACTED]
 - [[dot-type_name()]] - `references` [EXTRACTED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
-- [[count_2]] - `defines` [EXTRACTED]
-- [[first_2]] - `defines` [EXTRACTED]
+- [[count_6]] - `defines` [EXTRACTED]
+- [[first_5]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[type_1]] - `defines` [EXTRACTED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

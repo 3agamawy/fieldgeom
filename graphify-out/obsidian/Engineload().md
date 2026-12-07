@@ -58,7 +58,7 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
 - [[dot-read_at()]] - `calls` [INFERRED]
 - [[dot-size()]] - `calls` [INFERRED]
 - [[ByteSource]] - `references` [EXTRACTED]
-- [[Engine]] - `method` [EXTRACTED]
+- [[Engine_1]] - `method` [EXTRACTED]
 - [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - `rationale_for` [INFERRED]
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[LoadJob]] - `references` [EXTRACTED]

@@ -37,7 +37,8 @@ inline Interval sqr(const Interval& a) {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_19]] - `calls` [INFERRED]
+- [[TEST()_20]] - `calls` [INFERRED]
+- [[add_ellipse()]] - `calls` [INFERRED]
 - [[add_hyperbola()]] - `calls` [INFERRED]
 - [[add_parabola()]] - `calls` [INFERRED]
 - [[box_foot()]] - `calls` [INFERRED]
@@ -69,8 +70,10 @@ inline Interval sqr(const Interval& a) {
 - [[rad()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[rho_of()]] - `calls` [INFERRED]
+- [[short_arc()]] - `calls` [INFERRED]
 - [[sphere_value()]] - `calls` [INFERRED]
 - [[sqr_norm()]] - `calls` [INFERRED]
+- [[stretch_box()]] - `calls` [INFERRED]
 - [[torus_value()]] - `calls` [INFERRED]
 - [[up()]] - `calls` [EXTRACTED]
 

@@ -26,12 +26,12 @@ Where its members come from:
 - [[points_1]] - code - include/fieldgeom/mesh/surface.h
 - [[probed]] - code - include/fieldgeom/mesh/surface.h
 - [[smallest_cell]] - code - include/fieldgeom/mesh/surface.h
-- [[string_7]] - code
+- [[string_5]] - code
 - [[suspect]] - code - include/fieldgeom/mesh/surface.h
 - [[tolerance]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles]] - code - include/fieldgeom/mesh/surface.h
-- [[uint64_t_8]] - code
-- [[vector_11]] - code
+- [[uint64_t_6]] - code
+- [[vector_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,7 +44,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
 - [[Surface_1]] - degree 21, connects to 4 communities

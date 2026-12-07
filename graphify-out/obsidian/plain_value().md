@@ -41,7 +41,7 @@ inline double plain_value(Shape s, const Params& k, Vec3 p) {
 <!-- context:end -->
 
 ## Connections
-- [[Params_1]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
 - [[Shape_16]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[plain_field()]] - `calls` [EXTRACTED]

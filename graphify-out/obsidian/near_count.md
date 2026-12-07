@@ -24,6 +24,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:146](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[Cell]] - `defines` [EXTRACTED]
+- [[Cell_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

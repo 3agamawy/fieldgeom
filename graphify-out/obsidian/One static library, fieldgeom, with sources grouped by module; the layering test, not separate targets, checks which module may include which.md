@@ -43,7 +43,7 @@ add_library(
   src/brep/trim.cpp
   src/brep/face_set_build.cpp
   src/brep/face_set.cpp
-  src/compile/compile.cpp
+  src/brep/bricks_build.cpp
 ```
 
 Groups it belongs to:

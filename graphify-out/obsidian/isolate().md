@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 60"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_60
 ---
 
 # isolate()
@@ -31,6 +31,6 @@ void isolate(const Interval* c, int n, std::vector<Zero>& out) {
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[crossings()]] - `calls` [EXTRACTED]
 - [[nearest_on()_2]] - `calls` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[vector_58]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_60

@@ -74,9 +74,9 @@ Reach reach_of(const Model& m, const Solid& s, double chord_tolerance) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Model_16]] - `references` [EXTRACTED]
 - [[Reach]] - `references` [EXTRACTED]
-- [[Solid_5]] - `references` [EXTRACTED]
+- [[Solid_6]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[extent_of()]] - `calls` [EXTRACTED]
 - [[holds_apex()]] - `calls` [EXTRACTED]

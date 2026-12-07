@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 6"
-location: "L125"
+community: "Community 205"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_205
 ---
 
 # bound
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:125](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:125)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:104)
 
 ```cpp
-  double bound = kInf;  // between lo and hi the polynomial is nowhere larger than this in size
+  float bound = 0.0F;  // of the arithmetic. The gaps of the file come on top
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Zero]] - `defines` [EXTRACTED]
+- [[Answer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_205

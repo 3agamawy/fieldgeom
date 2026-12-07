@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L146"
+community: "Community 6"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_6
 ---
 
 # face_box()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:146)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:201](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:201)
 
 ```cpp
 // A box that certainly contains the face. `geom`: the surface is one of the five kinds.
@@ -92,13 +92,14 @@ bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uin
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
-- [[Face_20]] - `references` [EXTRACTED]
-- [[Model_17]] - `references` [EXTRACTED]
+- [[Face_9]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[box_of()]] - `calls` [INFERRED]
+- [[dot()_3]] - `calls` [INFERRED]
 - [[edge_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
-- [[vector_69]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_6

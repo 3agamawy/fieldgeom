@@ -38,13 +38,13 @@ struct Undo {
 
 ## Connections
 - [[dot-Undo()_1]] - `method` [EXTRACTED]
-- [[dot-operator()()_5]] - `method` [EXTRACTED]
+- [[dot-operator()()_6]] - `method` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[box_11]] - `defines` [EXTRACTED]
+- [[box_13]] - `defines` [EXTRACTED]
 - [[pieces_3]] - `defines` [EXTRACTED]
-- [[points_7]] - `defines` [EXTRACTED]
-- [[size_t_10]] - `references` [EXTRACTED]
+- [[points_10]] - `defines` [EXTRACTED]
+- [[size_t_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

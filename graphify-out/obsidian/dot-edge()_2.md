@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L962"
+community: "Community 173"
+location: "L578"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_173
 ---
 
 # .edge()
@@ -14,63 +14,50 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:962](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:962)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:578](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:578)
 
 ```cpp
-  void edge(std::uint32_t index) {
-    if (!known(index < m_.edges.size())) {
-      return;
+  // The prepared edge for a model edge, made on first use.
+  std::uint32_t edge(std::uint32_t model_edge) {
+    if (edge_of[model_edge] != kNoIndex) {
+      return edge_of[model_edge];
     }
-    if (!first(edge_numbers_, next_edge_, index)) {
-      return;
+    const Edge& e = m.edges[model_edge];
+    PEdge pe;
+    const char* why = nullptr;
+    if (e.curve >= m.curves.size()) {
+      why = "has no curve";
+    } else if (e.v0 >= m.vertices.size() || e.v1 >= m.vertices.size()) {
+      why = "lacks a vertex";
+    } else if (is_exact(m.curves[e.curve].kind)) {
+      if (!make_stretch(m, e, pe.st)) {
+        why = "has no length on its curve, or the curve's numbers describe none";
+      }
+    } else {
+      PieceCurve curve;
+      why = pieces_of(m, e, curve);
+      if (why == nullptr) {
+        pe.pieces = static_cast<std::uint32_t>(d.curves.size());
+        d.curves.push_back(std::move(curve));
+      }
     }
-    const Edge& e = m_.edges[index];
-    vertex(e.v0);
-    vertex(e.v1);
-    f64(e.t0);
-    f64(e.t1);
-    flag(e.same_sense);
-    if (!known(e.curve < m_.curves.size())) {
-      return;
+    if (why == nullptr) {
+      pe.v0 = e.same_sense ? e.v0 : e.v1;
+      pe.v1 = e.same_sense ? e.v1 : e.v0;
     }
-    const Curve& c = m_.curves[e.curve];
-    u8(static_cast<std::uint8_t>(c.kind));
-    frame(c.frame);
-    f64(c.params[0]);
-    f64(c.params[1]);
-    if (!known(c.spline < m_.splines.size())) {
-      return;
-    }
-    const BSplineCurve& spline = m_.splines[c.spline];
-    u32(spline.degree);
-    u32(static_cast<std::uint32_t>(spline.points.size()));
-    for (const Vec3& p : spline.points) {
-      vec(p);
-    }
-    u32(static_cast<std::uint32_t>(spline.weights.size()));
-    for (const double w : spline.weights) {
-      f64(w);
-    }
-    u32(static_cast<std::uint32_t>(spline.knots.size()));
-    for (const double k : spline.knots) {
-      f64(k);
-    }
+    d.edges.push_back(pe);
+    edge_why.push_back(why);
+    edge_of[model_edge] = static_cast<std::uint32_t>(d.edges.size() - 1);
+    return edge_of[model_edge];
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-f64()]] - `calls` [EXTRACTED]
-- [[dot-first()]] - `calls` [EXTRACTED]
-- [[dot-flag()_2]] - `calls` [EXTRACTED]
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-known()_1]] - `calls` [EXTRACTED]
-- [[dot-solid()_1]] - `calls` [EXTRACTED]
-- [[dot-u32()]] - `calls` [EXTRACTED]
-- [[dot-u8()]] - `calls` [EXTRACTED]
-- [[dot-vec()]] - `calls` [EXTRACTED]
-- [[dot-vertex()_1]] - `calls` [EXTRACTED]
-- [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[dot-read_loops()]] - `calls` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
+- [[make_stretch()]] - `calls` [EXTRACTED]
+- [[pieces_of()]] - `calls` [INFERRED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_173

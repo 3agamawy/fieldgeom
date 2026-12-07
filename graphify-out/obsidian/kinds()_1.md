@@ -23,7 +23,7 @@ std::pair<DistanceKind, DistanceKind> kinds(DistanceKind out, DistanceKind in) {
 
 ## Connections
 - [[DistanceKind]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[graph_test.cpp]] - `contains` [EXTRACTED]
 - [[pair_3]] - `references` [EXTRACTED]
 

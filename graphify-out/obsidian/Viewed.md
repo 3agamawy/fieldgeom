@@ -35,7 +35,7 @@ struct Viewed {
 - [[errors]] - `defines` [EXTRACTED]
 - [[faces_1]] - `defines` [EXTRACTED]
 - [[faces_not_exact_1]] - `defines` [EXTRACTED]
-- [[file_1]] - `defines` [EXTRACTED]
+- [[file]] - `defines` [EXTRACTED]
 - [[index_page()]] - `references` [EXTRACTED]
 - [[not_drawn]] - `defines` [EXTRACTED]
 - [[note]] - `defines` [EXTRACTED]
@@ -44,8 +44,8 @@ struct Viewed {
 - [[solids_1]] - `defines` [EXTRACTED]
 - [[spline_edges]] - `defines` [EXTRACTED]
 - [[status_2]] - `defines` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
+- [[uint64_t_4]] - `references` [EXTRACTED]
 - [[warnings]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_115

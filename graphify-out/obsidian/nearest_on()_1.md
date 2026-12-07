@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 29"
-location: "L118"
+community: "Community 25"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_25
 ---
 
 # nearest_on()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:118)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:164](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:164)
 
 ```cpp
 // The point of an edge nearest to p, whatever the edge's curve.
@@ -32,4 +32,4 @@ inline Nearest nearest_on(const FaceSet::Data& d, const PEdge& e, const Vec3& p)
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[nearest_on()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_25

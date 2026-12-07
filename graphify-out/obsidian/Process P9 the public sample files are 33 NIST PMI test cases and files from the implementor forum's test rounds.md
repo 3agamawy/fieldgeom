@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
 > | # | Decision | Why |
 > |---|---|---|
-> | P4 | **Sample CAD files from anywhere but our own generator stay in `samples/`, which git ignores, and their terms are checked before use** | Brief section 7. Customer files may be confidential |
+> | P8 | **Assembly placement follows the PDM Schema Usage Guide, release 4.3 (public at the implementor forum's site): `rep_1` and `transform_item_1` belong to the component, `rep_2` and `transform_item_2` to the assembly, and the transform takes item 1 onto item 2.** The reader also checks which representation each placement is a member of, and reports files that have them the other way round | Th …
 
-Open in VS Code: [docs/DECISIONS.md:121](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:121)
+Open in VS Code: [docs/DECISIONS.md:126](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:126)
 <!-- context:end -->
 
 ## Connections

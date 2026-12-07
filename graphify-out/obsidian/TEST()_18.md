@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
-location: "L79"
+community: "Community 59"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_59
 ---
 
 # TEST()
@@ -14,57 +14,74 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Engine.HasAVersionAndReadsStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
-- [`Engine.AnImportGivesWhatTheReaderGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:88)
-- [`Engine.ReadsFromMemoryAsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:108)
-- [`Engine.AFileThatIsNotThereFailsWithAMessage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:120)
-- [`Engine.ContentThatNoImporterKnowsFails`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:129)
-- [`Engine.ADamagedFileIsReadAndSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:141)
-- [`Engine.AJobReportsProgressAndCanBeCancelled`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:152)
-- [`Engine.DestroyingAJobCancelsItAndWaits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:173)
-- [`Engine.AnImporterThatThrowsFailsItsJobOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:184)
-- [`Engine.JobsRunSideBySide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:197)
-- [`Engine.LoadingGivesTheFieldOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:221)
-- [`Engine.ALoadThatFailsOrIsCancelledPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:241)
-- [`Engine.ADamagedFileLoadsAsASceneWithoutAField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:263)
-- [`Engine.AShapeFileLoadsAsTheFieldOfItsGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:284): A shape file is the engine's own format: it loads through the same call as a STEP file, with no importer, and its field is the field of the graph it holds.
-- [`Engine.ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:334): A shape file that cannot be read is a scene without a field whose diagnostics say why, as for a damaged STEP file. No part of it is used.
-- [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:350)
-- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:384)
-- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:404): ----------------------------------------------------------------------------- queries
-- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:435)
+- [`Part21.MinimalFileAndHeader`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
+- [`Part21.EveryParameterKind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:117)
+- [`Part21.Strings`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:162)
+- [`Part21.ComplexInstances`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:210)
+- [`Part21.ReferencesForwardBackwardAndUndefined`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:234)
+- [`Part21.CommentsAnywhereBetweenTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:252)
+- [`Part21.LineBreaksAreNotSignificantEvenInsideTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:265)
+- [`Part21.LineNumbersWithEveryLineEnding`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:278)
+- [`Part21.SeveralDataSectionsAndTheParameterForm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:298)
+- [`Part21.SectionsOfTheThirdEditionAreSkippedAndReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:307)
+- [`Part21.SignatureSections`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:327)
+- [`Part21.UserDefinedKeyword`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:358)
+- [`Part21.NonStandardFormsAreAcceptedAndCounted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:364)
+- [`Part21.ByteOrderMark`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:378)
+- [`Part21.Numbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:385)
+- [`Part21.TextFormIsAFixedPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:430)
+- [`Part21.DamagedInstancesAreReportedAndTheRestIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:456)
+- [`Part21.TheEffectNamesTheLinesThatWereSkipped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:515)
+- [`Part21.TruncatedFiles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:522)
+- [`Part21.NotAStepFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:554)
+- [`Part21.DuplicateInstanceNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:566)
+- [`Part21.NestingIsLimited`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:582)
+- [`Part21.DamagedStructure`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:615)
+- [`Part21.ManyErrorsAreCountedAndCapped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:681)
+- [`Part21.ProgressIsReportedAndCancellationStopsTheWork`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:720)
+- [`Part21.LargeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:747)
 <!-- context:end -->
 
 ## Connections
-- [[dot-import()_2]] - `calls` [EXTRACTED]
-- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - `references` [EXTRACTED]
-- [[ADamagedFileIsReadAndSaysSo]] - `references` [EXTRACTED]
-- [[ADamagedFileLoadsAsASceneWithoutAField]] - `references` [EXTRACTED]
-- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - `references` [EXTRACTED]
-- [[AFileThatIsNotThereFailsWithAMessage]] - `references` [EXTRACTED]
-- [[AJobReportsProgressAndCanBeCancelled]] - `references` [EXTRACTED]
-- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - `references` [EXTRACTED]
-- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - `references` [EXTRACTED]
-- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - `references` [EXTRACTED]
-- [[AnImportGivesWhatTheReaderGives]] - `references` [EXTRACTED]
-- [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
-- [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
-- [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
-- [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
-- [[JobsRunSideBySide]] - `references` [EXTRACTED]
-- [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
-- [[Query]] - `references` [EXTRACTED]
-- [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
-- [[StatesHaveNames]] - `references` [EXTRACTED]
-- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
-- [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[data()_2]] - `calls` [EXTRACTED]
-- [[report_of()]] - `calls` [EXTRACTED]
-- [[some_points()]] - `calls` [EXTRACTED]
+- [[dot-items()]] - `calls` [INFERRED]
+- [[ByteOrderMark]] - `references` [EXTRACTED]
+- [[CommentsAnywhereBetweenTokens]] - `references` [EXTRACTED]
+- [[ComplexInstances]] - `references` [EXTRACTED]
+- [[DamagedInstancesAreReportedAndTheRestIsRead]] - `references` [EXTRACTED]
+- [[DamagedStructure]] - `references` [EXTRACTED]
+- [[DuplicateInstanceNames]] - `references` [EXTRACTED]
+- [[EveryParameterKind]] - `references` [EXTRACTED]
+- [[LargeFile]] - `references` [EXTRACTED]
+- [[LineBreaksAreNotSignificantEvenInsideTokens]] - `references` [EXTRACTED]
+- [[LineNumbersWithEveryLineEnding]] - `references` [EXTRACTED]
+- [[ManyErrorsAreCountedAndCapped]] - `references` [EXTRACTED]
+- [[MinimalFileAndHeader]] - `references` [EXTRACTED]
+- [[NestingIsLimited]] - `references` [EXTRACTED]
+- [[NonStandardFormsAreAcceptedAndCounted]] - `references` [EXTRACTED]
+- [[NotAStepFile]] - `references` [EXTRACTED]
+- [[Numbers]] - `references` [EXTRACTED]
+- [[Part21]] - `references` [EXTRACTED]
+- [[ProgressIsReportedAndCancellationStopsTheWork]] - `references` [EXTRACTED]
+- [[ReferencesForwardBackwardAndUndefined]] - `references` [EXTRACTED]
+- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - `references` [EXTRACTED]
+- [[SeveralDataSectionsAndTheParameterForm]] - `references` [EXTRACTED]
+- [[SignatureSections]] - `references` [EXTRACTED]
+- [[Strings]] - `references` [EXTRACTED]
+- [[TextFormIsAFixedPoint]] - `references` [EXTRACTED]
+- [[TheEffectNamesTheLinesThatWereSkipped]] - `references` [EXTRACTED]
+- [[TruncatedFiles]] - `references` [EXTRACTED]
+- [[UserDefinedKeyword]] - `references` [EXTRACTED]
+- [[all_messages()]] - `calls` [EXTRACTED]
+- [[codes()]] - `calls` [EXTRACTED]
+- [[dump()]] - `calls` [EXTRACTED]
+- [[first()]] - `calls` [EXTRACTED]
+- [[many_instances()]] - `calls` [EXTRACTED]
+- [[parse()]] - `calls` [EXTRACTED]
+- [[part21_test.cpp]] - `contains` [EXTRACTED]
+- [[wrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_59

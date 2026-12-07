@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 162"
+community: "Community 148"
 location: "L156"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_162
+  - community/Community_148
 ---
 
 # F12: what fg probe prints: value, side, error bound, status, gradient, the name of the surface, the closest point
@@ -19,11 +19,11 @@ tags:
 > |---|---|---|---|
 > | F11 | **`closest_point` gives a point only where the witness check certifies it** | The search that finds it elsewhere is not built. A point that is not certified would be a guess | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:156](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:156)
+Open in VS Code: [docs/DECISIONS.md:157](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:157)
 <!-- context:end -->
 
 ## Connections
 - [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - `references` [INFERRED]
 - [[probe.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_162
+#graphify/rationale #graphify/INFERRED #community/Community_148

@@ -61,7 +61,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[TheExitCodeSaysWhetherTheModelHasErrors]] - `references` [EXTRACTED]
 - [[ThePageHoldsTheReportAndTheEdges]] - `references` [EXTRACTED]
 - [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - `references` [EXTRACTED]
-- [[View]] - `references` [EXTRACTED]
+- [[View_1]] - `references` [EXTRACTED]
 - [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - `references` [EXTRACTED]
 - [[ViewCutsAShapeFile]] - `references` [EXTRACTED]
 - [[ViewDrawsTheSurfaceOfAShapeFile]] - `references` [EXTRACTED]

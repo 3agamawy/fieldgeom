@@ -46,5 +46,6 @@ Box3 box_of(const Stretch& st) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]
+- [[stretch_box()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

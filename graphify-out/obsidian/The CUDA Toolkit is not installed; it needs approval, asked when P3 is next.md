@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsENVIRONMENT|docs/ENVIRONMENT.md]] › Environment › What is missing
 > | Missing | Needed for | Size | Action |
 > |---|---|---|---|
-> | CUDA Toolkit (nvcc, headers, runtime libraries) | P3 (GPU evaluation). Not needed for P1 or P2 | Large (multi-GB installer) | **Needs your approval.** Not installed until you say so. I will ask again when P3 is next. See the next section for which version |
+> | Node.js with npm | P4 (building and testing the browser UI). Not needed for P1 to P3, and not needed to run the engine or its service | Not checked | **Needs your approval.** Not installed until you say so. I will ask when P4 is next |
 
 Open in VS Code: [docs/ENVIRONMENT.md:48](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRONMENT.md:48)
 <!-- context:end -->

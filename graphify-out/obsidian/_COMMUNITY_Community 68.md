@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 25
 ---
 
 # Community 68
 
-**Members:** 28 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-find()]] - code - include/fieldgeom/api/engine.h
 - [[dot-import()_1]] - code - include/fieldgeom/io/importer.h
+- [[dot-import()_2]] - code - tests/api_test.cpp
 - [[dot-import()_3]] - code - src/step/reader.cpp
-- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
 - [[dot-info()_1]] - code - include/fieldgeom/io/importer.h
-- [[dot-list()]] - code - include/fieldgeom/api/engine.h
 - [[dot-name()]] - code - include/fieldgeom/io/source.h
 - [[dot-probe()]] - code - include/fieldgeom/io/importer.h
 - [[dot-probe()_1]] - code - tests/api_test.cpp
@@ -31,17 +28,17 @@ Where its members come from:
 - [[dot-~ByteSource()]] - code - include/fieldgeom/io/source.h
 - [[dot-~Importer()]] - code - include/fieldgeom/io/importer.h
 - [[ByteSource]] - code - include/fieldgeom/io/source.h
+- [[Engineimport()]] - code - src/api/engine.cpp
 - [[Engineload()]] - code - src/api/engine.cpp
+- [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - rationale - docs/DECISIONS.md
+- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
 - [[Importer]] - code - include/fieldgeom/io/importer.h
-- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
 - [[ImporterRegistryfind()]] - code - src/api/engine.cpp
 - [[StepImporter]] - code - src/step/reader.cpp
-- [[importers_]] - code - include/fieldgeom/api/engine.h
 - [[make_importer()]] - code - src/step/reader.cpp
+- [[max_bytes_1]] - code - include/fieldgeom/io/importer.h
 - [[read_all()]] - code - src/io/source.cpp
-- [[unique_ptr_6]] - code
-- [[unique_ptr_7]] - code
-- [[vector_56]] - code
+- [[unique_ptr_8]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,29 +48,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 159]]
-- 7 edges to [[_COMMUNITY_Community 88]]
-- 6 edges to [[_COMMUNITY_Community 179]]
+- 8 edges to [[_COMMUNITY_Community 88]]
+- 8 edges to [[_COMMUNITY_Community 159]]
+- 7 edges to [[_COMMUNITY_Community 179]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Exchange-File Records]]
 - 3 edges to [[_COMMUNITY_Damage Records]]
 - 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 83]]
 - 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[ByteSource]] - degree 20, connects to 6 communities
-- [[Engineload()]] - degree 12, connects to 5 communities
-- [[dot-import()_3]] - degree 9, connects to 5 communities
+- [[ByteSource]] - degree 20, connects to 5 communities
+- [[Engineload()]] - degree 12, connects to 4 communities
+- [[ImportOptions]] - degree 11, connects to 4 communities
+- [[Importer]] - degree 11, connects to 4 communities
 - [[dot-read()_1]] - degree 10, connects to 4 communities
-- [[ImporterRegistry]] - degree 16, connects to 3 communities

@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 40"
+source_file: "include/fieldgeom/io/importer.h"
+type: "code"
+community: "Community 112"
+location: "L40"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_112
 ---
 
 # check
@@ -13,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`<check>`, a header or library from outside this repository, included by the files in the connections below.
+in [[importer.h]] · [include/fieldgeom/io/importer.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:40)
+
+```cpp
+  double stated_tolerance = -1.0;  // millimetres. Negative: the file states none
+  brep::ModelCheck check;          // topology and measured tolerance of each solid
+```
 <!-- context:end -->
 
 ## Connections
-- [[brepcheck.cpp]] - `imports` [EXTRACTED]
-- [[brep_support.h]] - `imports` [EXTRACTED]
-- [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
-- [[kernel_test.cpp]] - `imports` [EXTRACTED]
-- [[tessellate.cpp]] - `imports` [EXTRACTED]
+- [[Part]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_112

@@ -25,22 +25,22 @@ Where its members come from:
 - [[Ring]] - code - tests/spline_test.cpp
 - [[a_4]] - code - tests/spline_test.cpp
 - [[all_diagnostics()]] - code - tests/spline_test.cpp
-- [[at_5]] - code - tests/spline_test.cpp
+- [[at_7]] - code - tests/spline_test.cpp
 - [[b_3]] - code - tests/spline_test.cpp
 - [[circle()]] - code - tests/spline_test.cpp
-- [[code_4]] - code - tests/spline_test.cpp
+- [[code_3]] - code - tests/spline_test.cpp
 - [[count_at()]] - code - tests/spline_test.cpp
+- [[curve_3]] - code - tests/spline_test.cpp
 - [[curve_4]] - code - tests/spline_test.cpp
-- [[curve_5]] - code - tests/spline_test.cpp
 - [[find_curve()]] - code - tests/spline_test.cpp
 - [[import_text()]] - code - tests/spline_test.cpp
 - [[name_23]] - code - tests/spline_test.cpp
-- [[read_file()_4]] - code - tests/spline_test.cpp
+- [[read_file()_5]] - code - tests/spline_test.cpp
 - [[replace_all()]] - code - tests/spline_test.cpp
-- [[string_53]] - code
-- [[text_1]] - code - tests/spline_test.cpp
+- [[string_59]] - code
 - [[text_2]] - code - tests/spline_test.cpp
-- [[uint64_t_25]] - code
+- [[text_3]] - code - tests/spline_test.cpp
+- [[uint64_t_24]] - code
 - [[vertex_3]] - code - tests/spline_test.cpp
 - [[was]] - code - tests/spline_test.cpp
 - [[written_1]] - code - tests/spline_test.cpp
@@ -56,10 +56,9 @@ SORT file.name ASC
 - 10 edges to [[_COMMUNITY_Community 48]]
 - 7 edges to [[_COMMUNITY_Community 41]]
 - 4 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 160]]
 - 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 160]]
+- 2 edges to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
 - [[count_at()]] - degree 6, connects to 4 communities

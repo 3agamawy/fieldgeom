@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 82"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_40
 ---
 
 # thread
@@ -18,10 +18,13 @@ tags:
 
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[bricks_build.cpp]] - `imports` [EXTRACTED]
+- [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
 - [[mesh_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[reference.cpp]] - `imports` [EXTRACTED]
+- [[speed_check.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_82
+#graphify/concept #graphify/EXTRACTED #community/Community_40

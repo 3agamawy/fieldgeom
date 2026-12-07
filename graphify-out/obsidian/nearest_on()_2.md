@@ -2,7 +2,7 @@
 source_file: "src/brep/bezier.cpp"
 type: "code"
 community: "Community 6"
-location: "L680"
+location: "L855"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:680](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:680)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:855](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:855)
 
 ```cpp
 Nearest nearest_on(const PieceCurve& c, const Vec3& p, PieceTangent* tangent) {
@@ -98,13 +98,13 @@ Nearest nearest_on(const PieceCurve& c, const Vec3& p, PieceTangent* tangent) {
         // A wide place. Its middle is a point of the curve, which gives the upper end. For the
         // lower end the squared distance is followed from the middle with its steepest slope,
 ```
-*… 41 more lines: [src/brep/bezier.cpp:680-800](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:680)*
+*… 41 more lines: [src/brep/bezier.cpp:855-975](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:855)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Nearest_2]] - `references` [EXTRACTED]
+- [[Nearest_7]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
@@ -113,7 +113,8 @@ Nearest nearest_on(const PieceCurve& c, const Vec3& p, PieceTangent* tangent) {
 - [[divide()]] - `calls` [EXTRACTED]
 - [[end_of()_1]] - `calls` [EXTRACTED]
 - [[isolate()]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqr_norm()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L855"
+community: "Community 218"
+location: "L904"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_218
 ---
 
 # .finish()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:855](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:855)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:904](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:904)
 
 ```cpp
   Digest finish() {
@@ -30,4 +30,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:855](vscode://file/C:/
 - [[Dump]] - `method` [EXTRACTED]
 - [[FaceSetbuild()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_218

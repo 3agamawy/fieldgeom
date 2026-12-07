@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 85"
+community: "Community 210"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_210
 ---
 
 # surface_cloud()
@@ -69,7 +69,7 @@ inline SurfaceCloud surface_cloud(const Graph& g, NodeId root, int n, double pla
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[SurfaceCloud]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[has_kind()]] - `calls` [EXTRACTED]
 - [[patches()]] - `calls` [INFERRED]
@@ -81,4 +81,4 @@ inline SurfaceCloud surface_cloud(const Graph& g, NodeId root, int n, double pla
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[to_world()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_210

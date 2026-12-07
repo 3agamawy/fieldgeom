@@ -28,9 +28,9 @@ struct Nearest {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[distance_4]] - `defines` [EXTRACTED]
+- [[distance_2]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[point_3]] - `defines` [EXTRACTED]
+- [[point_2]] - `defines` [EXTRACTED]
 - [[uint8_t_3]] - `references` [EXTRACTED]
 - [[where]] - `defines` [EXTRACTED]
 

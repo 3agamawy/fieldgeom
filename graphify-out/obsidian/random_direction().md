@@ -34,6 +34,7 @@ Vec3 random_direction(std::mt19937_64& rng) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[mt19937_64]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[query_point()]] - `calls` [EXTRACTED]
 - [[random_frame()]] - `calls` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]

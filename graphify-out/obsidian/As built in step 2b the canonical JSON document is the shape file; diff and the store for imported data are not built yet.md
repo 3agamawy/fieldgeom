@@ -15,13 +15,13 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> *As built in step 2b* (`graph/shape.h`, `DECISIONS.md` H1 to H10): the document is the shape file,
-> `"fieldgeom_shape": 1`, with the root node and the units beside the tables. `graph::to_json` writes
-> it and `graph::from_json` reads it strictly. `Engine::load` accepts it beside STEP and tells it by
-> its content, so `fg probe` and `fg view` take either. Not built yet: `diff`, and the store for
-> imported data (a file that names an imported solid loads without a field and says so).
+> **Serialization.** One canonical JSON document: a schema version, the parameter table, and the
+> nodes sorted by id, each with its kind, inputs, arguments, resources and name. Numbers are written
+> in the shortest form that reads back to the same float64. The same project always produces the
+> same bytes, so files can be compared as text and `diff` can report added, removed and changed nodes
+> by id. Imported data is referenced by hash and stored beside it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1405](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1405)
+Open in VS Code: [docs/ARCHITECTURE.md:1404](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1404)
 <!-- context:end -->
 
 ## Connections

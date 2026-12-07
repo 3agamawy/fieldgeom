@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Expected Geometry Data"
+community: "Community 28"
 location: "L110"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_28
 ---
 
 # Test files from our own Python script: box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies
@@ -53,4 +53,4 @@ Open in VS Code: [docs/specs/P1.md:110](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[gen_step_fixtures.py]] - `references` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/concept #graphify/EXTRACTED #community/Community_28

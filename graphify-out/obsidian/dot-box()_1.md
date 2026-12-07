@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L52"
+community: "Community 89"
+location: "L560"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Brief_Phases_and_Plan
+  - graphify/EXTRACTED
+  - community/Community_89
 ---
 
 # .box()
@@ -14,18 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::IVec3::box` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:52)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:560](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:560)
 
 ```cpp
-  constexpr Box3 box() const { return {{x.lo(), y.lo(), z.lo()}, {x.hi(), y.hi(), z.hi()}}; }
+  void box(std::uint32_t kind, const Box3& b, std::uint32_t face) {
+    head(kind, 0, 0, face);
+    numbers_of_box(b, c_);
+    cost += 1;
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-lo()]] - `calls` [INFERRED]
+- [[dot-edge_entry()]] - `calls` [EXTRACTED]
+- [[dot-head()]] - `calls` [EXTRACTED]
+- [[dot-numbers_of_box()]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[IVec3]] - `method` [EXTRACTED]
-- [[add_box()]] - `calls` [INFERRED]
+- [[Encoder]] - `method` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_89

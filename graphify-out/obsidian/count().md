@@ -32,7 +32,7 @@ std::size_t count(std::string_view text, std::string_view what) {
 - [[TEST()_5]] - `calls` [EXTRACTED]
 - [[TEST()_2]] - `calls` [INFERRED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_10]] - `references` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

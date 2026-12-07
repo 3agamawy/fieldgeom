@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 13"
-location: "L77"
+community: "Community 89"
+location: "L498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_89
 ---
 
 # .head()
@@ -14,16 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::History::head` · in [[history.h]] · [include/fieldgeom/graph/history.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:77)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:498](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:498)
 
 ```cpp
-  const Shape& head() const { return revisions_[at_]; }
+  void head(std::uint32_t kind, std::uint32_t flags, std::uint32_t votes, std::uint32_t face) {
+    put_word(kind | flags << 4 | votes << 16);
+    put_word(face);
+    ++count;
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[History]] - `method` [EXTRACTED]
-- [[Historyapply()]] - `calls` [EXTRACTED]
-- [[Shape_3]] - `references` [EXTRACTED]
+- [[dot-box()_1]] - `calls` [EXTRACTED]
+- [[dot-curve()_1]] - `calls` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-link()_1]] - `calls` [EXTRACTED]
+- [[dot-put_word()]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
+- [[Encoder]] - `method` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_89

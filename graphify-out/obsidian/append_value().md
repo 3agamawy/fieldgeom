@@ -90,7 +90,7 @@ void append_value(const ExchangeFile& file, const Value& v, std::string& out, in
 - [[append_real()]] - `calls` [EXTRACTED]
 - [[append_value()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

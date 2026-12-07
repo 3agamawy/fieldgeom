@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 132"
-location: "L45"
+community: "Community 187"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_187
 ---
 
 # child
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:45)
+in [[surface.cpp]] · [src/mesh/surface.cpp:145](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:145)
 
 ```cpp
-  std::uint32_t parent = 0;  // index into Assembly::components: the component that uses
-  std::uint32_t child = 0;   // index into that component's children
+  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
+  std::uint32_t child = kNone;                  // the first of eight
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SceneOccurrence]] - `defines` [EXTRACTED]
+- [[Cell_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_187

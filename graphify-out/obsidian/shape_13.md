@@ -17,7 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_16]] - `references` [EXTRACTED]
+- [[TEST()_17]] - `references` [EXTRACTED]
 - [[block_with_hole()_2]] - `references` [EXTRACTED]
 - [[one_of_everything()]] - `references` [EXTRACTED]
 

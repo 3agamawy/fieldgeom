@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L230"
+location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::in_trim` · in [[face_set.cpp]] · [src/brep/face_set.cpp:230](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:230)
+`fg::brep::FaceSet::in_trim` · in [[face_set.cpp]] · [src/brep/face_set.cpp:315](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:315)
 
 ```cpp
 Tri FaceSet::in_trim(std::uint32_t face, const Vec3& q) const {
@@ -36,7 +36,7 @@ Tri FaceSet::in_trim(std::uint32_t face, const Vec3& q) const {
 - [[Tri]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[foot_3]] - `calls` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[foot_5]] - `calls` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

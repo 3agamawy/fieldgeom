@@ -39,6 +39,7 @@ void add_conic(const Frame3& f, const Interval* x, const Interval* y, const Inte
 - [[Interval]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[add_box()]] - `calls` [EXTRACTED]
+- [[add_ellipse()]] - `calls` [EXTRACTED]
 - [[add_hyperbola()]] - `calls` [EXTRACTED]
 - [[add_parabola()]] - `calls` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]

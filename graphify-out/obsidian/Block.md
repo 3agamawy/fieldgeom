@@ -33,7 +33,7 @@ struct Block {
 - [[block_1]] - `defines` [EXTRACTED]
 - [[block_with_hole()_1]] - `references` [EXTRACTED]
 - [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[g_3]] - `defines` [EXTRACTED]
+- [[g_2]] - `defines` [EXTRACTED]
 - [[hole]] - `defines` [EXTRACTED]
 - [[part_5]] - `defines` [EXTRACTED]
 

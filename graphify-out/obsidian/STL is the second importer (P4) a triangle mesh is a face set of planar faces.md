@@ -18,7 +18,7 @@ tags:
 > - STEP is the first importer (P1). STL is the second (P4, for cross-checking): a triangle mesh is
 >   a face set whose faces are all planar, so it uses the same leaf.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1238](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1238)
+Open in VS Code: [docs/ARCHITECTURE.md:1241](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1241)
 <!-- context:end -->
 
 ## Connections

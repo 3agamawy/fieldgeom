@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 21
 ---
 
 # Community 82
 
-**Members:** 23 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,27 +16,25 @@ Where its members come from:
 ## Members
 - [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
 - [[Smoke]] - code
-- [[TEST()_24]] - code - tests/smoke_test.cpp
+- [[TEST()_25]] - code - tests/smoke_test.cpp
 - [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
-- [[The executable fg, from main.cpp, linked to the command library]] - concept - apps/CMakeLists.txt
 - [[Version]] - code - include/fieldgeom/version.h
 - [[VersionMatchesBuild]] - code
-- [[appsCMakeLists.txt]] - document - apps/CMakeLists.txt
+- [[bench_harness_test.cpp]] - code - tests/bench_harness_test.cpp
 - [[charconv]] - concept
-- [[cli.cpp]] - code - apps/fg/cli.cpp
-- [[cli.h]] - code - apps/fg/cli.h
-- [[fcntl]] - concept
-- [[fgmain.cpp]] - code - apps/fg/main.cpp
-- [[io]] - concept
+- [[chrono]] - concept
+- [[harness.cpp]] - code - bench/harness.cpp
 - [[json_value.cpp]] - code - src/core/json_value.cpp
-- [[main()_6]] - code - apps/fg/main.cpp
 - [[major_version]] - code - include/fieldgeom/version.h
 - [[minor_version]] - code - include/fieldgeom/version.h
 - [[patch_version]] - code - include/fieldgeom/version.h
+- [[psapi]] - concept
+- [[resource_1]] - concept
 - [[smoke_test.cpp]] - code - tests/smoke_test.cpp
+- [[stdexcept]] - concept
 - [[system_error]] - concept
-- [[thread_2]] - concept
 - [[version.h]] - code - include/fieldgeom/version.h
+- [[windows]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,33 +44,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 40]]
-- 12 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 129]]
-- 3 edges to [[_COMMUNITY_Community 163]]
-- 3 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 48]]
+- 7 edges to [[_COMMUNITY_Community 163]]
+- 7 edges to [[_COMMUNITY_Community 110]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 140]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 174]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 159]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 214]]
 - 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
+- [[harness.cpp]] - degree 30, connects to 9 communities
 - [[charconv]] - degree 9, connects to 7 communities
-- [[cli.cpp]] - degree 22, connects to 6 communities
-- [[fgmain.cpp]] - degree 11, connects to 5 communities
-- [[thread_2]] - degree 6, connects to 5 communities
-- [[json_value.cpp]] - degree 7, connects to 4 communities
+- [[chrono]] - degree 8, connects to 6 communities
+- [[bench_harness_test.cpp]] - degree 8, connects to 5 communities
+- [[json_value.cpp]] - degree 7, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "document"
-community: "Community 3"
+community: "Community 48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_48
 ---
 
 # tests/CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 79 lines
+File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 80 lines
 
 Recent commits:
 
+- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 - 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `1d981074` · tests: the field is the same bits on every run, thread count and compiler
 - 2026-12-05 · `83c345c0` · api: a scene, an import as one field with its assembly (P2 step 9)
 - 2026-12-05 · `50a34c56` · compile: an imported solid is a leaf of a program
-- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
-- and 14 earlier
+- and 15 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 # repository. See docs/DECISIONS.md, T3 and T9.
 ```
 
-> [!abstract]- Full source (79 lines)
+> [!abstract]- Full source (80 lines)
 > ```cmake
 > # GoogleTest is fetched at configure time and pinned by archive hash. Nothing is copied into the
 > # repository. See docs/DECISIONS.md, T3 and T9.
@@ -64,6 +64,7 @@ Opening comment:
 >   bezier_test.cpp
 >   face_set_test.cpp
 >   curve_edges_test.cpp
+>   bricks_test.cpp
 >   solid_leaf_test.cpp
 >   assembly_test.cpp
 >   part21_test.cpp
@@ -129,4 +130,4 @@ Opening comment:
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_3
+#graphify/document #graphify/EXTRACTED #community/Community_48

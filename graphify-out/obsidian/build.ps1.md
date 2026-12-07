@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tools/build.ps1](vscode://file/C:/Users/3agamawy/fieldgeom/tools/build.ps1) · 120 lines
+File [tools/build.ps1](vscode://file/C:/Users/3agamawy/fieldgeom/tools/build.ps1) · 126 lines
 
 Recent commits:
 
+- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 - 2026-12-05 · `c54d192e` · tools: build.ps1 can run only the tests that match a pattern
 - 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
 - 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
-> [!abstract]- Full source (120 lines)
+> [!abstract]- Full source (126 lines)
 > ```powershell
 > <#
 > .SYNOPSIS
@@ -101,6 +102,12 @@ Recent commits:
 > }
 > else {
 >   Remove-Item Env:CC, Env:CXX -ErrorAction SilentlyContinue
+> }
+>
+> # The graphics card part needs a CUDA 12 toolkit. Without one the build goes on and leaves it out
+> # (docs/ENVIRONMENT.md).
+> if (-not $env:FG_CUDA_ROOT -and (Test-Path 'D:\cuda-12.6.2\bin\nvcc.exe')) {
+>   $env:FG_CUDA_ROOT = 'D:/cuda-12.6.2'
 > }
 >
 > Push-Location $root

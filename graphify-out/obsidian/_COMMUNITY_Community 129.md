@@ -24,9 +24,9 @@ Where its members come from:
 - [[inspect()]] - code - apps/fg/cli.cpp
 - [[reportsP1]] - document - docs/reports/P1.md
 - [[run()]] - code - apps/fg/cli.cpp
-- [[string_10]] - code
-- [[string_view_5]] - code
-- [[vector_14]] - code
+- [[string_9]] - code
+- [[string_view_6]] - code
+- [[vector_17]] - code
 - [[view()]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -37,27 +37,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 152]]
+- 6 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 88]]
 - 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 216]]
 
 ## Top bridge nodes
 - [[view()]] - degree 17, connects to 8 communities

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 6"
+community: "Fixture Part Writers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Fixture_Part_Writers
 ---
 
 # vector
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-Isolator()]] - `references` [EXTRACTED]
-- [[Isolator]] - `references` [EXTRACTED]
-- [[crossings()]] - `references` [EXTRACTED]
-- [[isolate()]] - `references` [EXTRACTED]
+- [[validate()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 3"
+community: "Community 43"
 location: "L66"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_43
 ---
 
 # GoogleTest cases are discovered by CTest and labelled unit
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:66](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:66)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:64-66](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:64)
 
 ```cmake
-  string(REPLACE ":" ";" case "${case}")
+# The tool itself, as a user starts it: what `fg inspect --json` prints is the stored report,
+# byte for byte, and its exit code says whether the model has errors.
+foreach(case "box:0" "assembly_nauo:0" "box_bspline:0" "box_missing_face:2")
 ```
 <!-- context:end -->
 
@@ -25,4 +27,4 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:66](v
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_43

@@ -37,7 +37,7 @@ Foot cylinder_foot(const Params& k, const IVec3& p) {
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[Foot_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Params_1]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]
 - [[foot()_1]] - `calls` [EXTRACTED]
 - [[offer_cap()]] - `calls` [EXTRACTED]

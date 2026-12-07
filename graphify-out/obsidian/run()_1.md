@@ -70,7 +70,7 @@ int run(const Registry& registry, int argc, char** argv) {
 - [[parse_arguments()]] - `calls` [EXTRACTED]
 - [[peak_memory_bytes()]] - `calls` [EXTRACTED]
 - [[run_benchmarks()]] - `calls` [EXTRACTED]
-- [[to_json()_1]] - `calls` [EXTRACTED]
+- [[to_json()]] - `calls` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_140

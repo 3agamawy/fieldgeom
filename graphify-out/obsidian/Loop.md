@@ -33,8 +33,8 @@ struct Loop {
 - [[coedges_1]] - `defines` [EXTRACTED]
 - [[loop_points()]] - `references` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 - [[vertex_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 6"
-location: "L26"
+community: "Community 223"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_223
 ---
 
 # first
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:26)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:27)
 
-```cpp
-  std::uint32_t first = 0;  // its control points are number first to first + degree
+```text
+  cudaError_t first = cudaSuccess;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece]] - `defines` [EXTRACTED]
+- [[Check]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_223

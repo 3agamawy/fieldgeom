@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,060 lines
+File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,109 lines
 
 Recent commits:
 
+- 2026-12-06 · `29ab9b77` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `961259f5` · brep: a small torus face with such edges finds its starting points
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
@@ -33,7 +34,7 @@ Opening comment:
 // Preparing a solid: everything a query needs that does not depend on the query point.
 ```
 
-> [!abstract]- Full source (1,060 lines)
+> [!abstract]- Full source (1,109 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -176,6 +177,61 @@ Opening comment:
 >     default:
 >       return false;
 >   }
+> }
+>
+> // A box around the stretch an edge covers. An arc of less than half a turn stays within its
+> // height of the straight line between its ends, which is a much smaller box than its circle's.
+> Box3 stretch_box(const Stretch& st) {
+>   const Box3 whole = box_of(st);
+>   if (st.kind != CurveKind::Circle || st.sweep != Sweep::Minor) {
+>     return whole;
+>   }
+>   const IVec3 a = start_of(st);
+>   const IVec3 b = end_of(st);
+>   const Interval half = Interval(0.5) * norm(b - a);
+>   const Interval rest = max(sqr(Interval(st.a)) - sqr(half), Interval(0.0));
+>   const Box3 arc = inflate(hull(a, b), (Interval(st.a) - sqrt(rest)).hi()).box();
+>   return {{std::max(whole.lo.x, arc.lo.x), std::max(whole.lo.y, arc.lo.y),
+>            std::max(whole.lo.z, arc.lo.z)},
+>           {std::min(whole.hi.x, arc.hi.x), std::min(whole.hi.y, arc.hi.y),
+>            std::min(whole.hi.z, arc.hi.z)}};
+> }
+>
+> // Builds the hierarchy over order[first .. first+count), halving at the longest side of each box.
+> // `box` gives the box of an item. Returns the position of the node made.
+> template <class BoxOf>
+> std::uint32_t grow(std::vector<Node>& nodes, std::vector<std::uint32_t>& order, std::uint32_t first,
+>                    std::uint32_t count, const BoxOf& box) {
+>   Node node;
+>   node.box = box(order[first]);
+>   for (std::uint32_t i = 1; i < count; ++i) {
+>     node.box = hull(node.box, box(order[first + i]));
+>   }
+>   const auto index = static_cast<std::uint32_t>(nodes.size());
+>   nodes.push_back(node);
+>   if (count <= 2) {
+>     nodes[index].first = first;
+>     nodes[index].count = count;
+>     return index;
+>   }
+>   const Vec3 size = node.box.hi - node.box.lo;
+>   const int axis = size.x >= size.y && size.x >= size.z ? 0 : (size.y >= size.z ? 1 : 2);
+>   const auto middle = [&](std::uint32_t item) {
+>     const Box3& b = box(item);
+>     return axis == 0 ? b.lo.x + b.hi.x : (axis == 1 ? b.lo.y + b.hi.y : b.lo.z + b.hi.z);
+>   };
+>   std::sort(order.begin() + first, order.begin() + first + count,
+>             [&](std::uint32_t a, std::uint32_t b) {
+>               const double ma = middle(a);
+>               const double mb = middle(b);
+>               return ma != mb ? ma < mb : a < b;
+>             });
+>   const std::uint32_t half = count / 2;
+>   const std::uint32_t left = grow(nodes, order, first, half, box);
+>   const std::uint32_t right = grow(nodes, order, first + half, count - half, box);
+>   nodes[index].child[0] = left;
+>   nodes[index].child[1] = right;
+>   return index;
 > }
 >
 > // A box that certainly contains the face. `geom`: the surface is one of the five kinds.
@@ -677,37 +733,34 @@ Opening comment:
 >     }
 >   }
 >
->   std::uint32_t grow(std::uint32_t first, std::uint32_t count) {
->     Node node;
->     node.box = d.faces[d.order[first]].box;
->     for (std::uint32_t i = 1; i < count; ++i) {
->       node.box = hull(node.box, d.faces[d.order[first + i]].box);
+>   // The boxes of the edges, and the hierarchies over the faces and over each large face's edges.
+>   void hierarchies() {
+>     for (std::size_t i = 0; i < d.edges.size(); ++i) {
+>       PEdge& e = d.edges[i];
+>       e.box = Box3::everything();
+>       if (edge_why[i] != nullptr) {
+>         continue;
+>       }
+>       const Vec3 a = d.vertices[e.v0].point;
+>       const Vec3 b = d.vertices[e.v1].point;
+>       const Box3 curve = e.pieces == kNoIndex ? stretch_box(e.st) : d.curves[e.pieces].box;
+>       e.box = hull(curve, hull(Box3{a, a}, Box3{b, b}));
 >     }
->     const auto index = static_cast<std::uint32_t>(d.nodes.size());
->     d.nodes.push_back(node);
->     if (count <= 2) {
->       d.nodes[index].first = first;
->       d.nodes[index].count = count;
->       return index;
+>     for (PFace& f : d.faces) {
+>       if (f.trim.size() > kFlatTrim) {
+>         f.order.resize(f.trim.size());
+>         for (std::uint32_t i = 0; i < f.order.size(); ++i) {
+>           f.order[i] = i;
+>         }
+>         grow(f.nodes, f.order, 0, static_cast<std::uint32_t>(f.order.size()),
+>              [&](std::uint32_t i) -> const Box3& { return d.edges[f.trim[i].edge].box; });
+>       }
 >     }
->     const Vec3 size = node.box.hi - node.box.lo;
->     const int axis = size.x >= size.y && size.x >= size.z ? 0 : (size.y >= size.z ? 1 : 2);
->     const auto middle = [&](std::uint32_t face) {
->       const Box3& b = d.faces[face].box;
->       return axis == 0 ? b.lo.x + b.hi.x : (axis == 1 ? b.lo.y + b.hi.y : b.lo.z + b.hi.z);
->     };
->     std::sort(d.order.begin() + first, d.order.begin() + first + count,
->               [&](std::uint32_t a, std::uint32_t b) {
->                 const double ma = middle(a);
->                 const double mb = middle(b);
->                 return ma != mb ? ma < mb : a < b;
->               });
->     const std::uint32_t half = count / 2;
->     const std::uint32_t left = grow(first, half);
->     const std::uint32_t right = grow(first + half, count - half);
->     d.nodes[index].child[0] = left;
->     d.nodes[index].child[1] = right;
->     return index;
+>     if (!d.exact.empty()) {
+>       d.order = d.exact;
+>       grow(d.nodes, d.order, 0, static_cast<std::uint32_t>(d.order.size()),
+>            [&](std::uint32_t i) -> const Box3& { return d.faces[i].box; });
+>     }
 >   }
 >
 >   void run(std::uint32_t solid_index) {
@@ -864,10 +917,7 @@ Opening comment:
 >       d.vertices[v].normal = inflate(IVec3(sum[v]), 1e-9 * angle[v]);
 >     }
 >
->     if (!d.exact.empty()) {
->       d.order = d.exact;
->       grow(0, static_cast<std::uint32_t>(d.order.size()));
->     }
+>     hierarchies();
 >     if (!d.info.closed) {
 >       diags.add(Severity::Error, "face_set.open", solid.source, 0,
 >                 "solid " + ref(solid.source) + " is not closed",
@@ -1114,8 +1164,9 @@ Opening comment:
 - [[edge_box()]] - `contains` [EXTRACTED]
 - [[face_box()]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
+- [[grow()]] - `contains` [EXTRACTED]
 - [[grown()]] - `contains` [EXTRACTED]
-- [[make_stretch()_1]] - `contains` [EXTRACTED]
+- [[make_stretch()]] - `contains` [EXTRACTED]
 - [[middle_of()]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `contains` [EXTRACTED]
@@ -1123,7 +1174,8 @@ Opening comment:
 - [[ref()_1]] - `contains` [EXTRACTED]
 - [[round_edges()]] - `contains` [EXTRACTED]
 - [[side_by_nearest()]] - `contains` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
+- [[stretch_box()]] - `contains` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 

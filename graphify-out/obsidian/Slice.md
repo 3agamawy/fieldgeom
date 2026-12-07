@@ -31,11 +31,11 @@ struct Slice {
 - [[Sample_6]] - `references` [EXTRACTED]
 - [[SliceRequest]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[at_1]] - `defines` [EXTRACTED]
+- [[at_2]] - `defines` [EXTRACTED]
 - [[axis_1]] - `defines` [EXTRACTED]
 - [[request]] - `defines` [EXTRACTED]
 - [[samples_3]] - `defines` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_148

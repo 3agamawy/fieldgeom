@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L53"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:53)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:58)
 
 ```cpp
 Scratch& scratch_for(const FaceSet::Data& d) {
@@ -30,6 +30,7 @@ Scratch& scratch_for(const FaceSet::Data& d) {
     s.stamp = 1;
   }
   s.hits.clear();
+  s.uses.clear();
   return s;
 }
 ```
@@ -38,7 +39,7 @@ Scratch& scratch_for(const FaceSet::Data& d) {
 ## Connections
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `calls` [EXTRACTED]
-- [[Scratch_2]] - `references` [EXTRACTED]
+- [[Scratch_1]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

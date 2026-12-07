@@ -17,6 +17,7 @@ File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPE
 
 Recent commits:
 
+- 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `bc95b2c7` · docs: open questions on the toolpath format and on output without G-code
 - 2026-12-06 · `ab08e2f4` · docs: what the CAD and CAM layers will need from the engine (B5 to B9, C2)
 - 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
 - 2026-12-05 · `7a264aad` · docs: A7, a closed shell that is not the boundary of a solid
 - 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
-- 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
-- and 7 earlier
+- and 8 earlier
 
 ### Full text
 
@@ -192,8 +192,8 @@ points of the part 2d tests never lay on that plane, so they did not see it.
 
 ##### B. Needed before a later item can start
 
-**B1. CUDA Toolkit, before P3.** The brief says to ask again when P3 is next. Asking now only so
-that you can answer early.
+**B1. CUDA Toolkit, before P3. Answered: yes, 2026-12-06** (`DECISIONS.md`, U24). It is unpacked
+to `D:\cuda-12.6.2` (`ENVIRONMENT.md`). The question as it was asked:
 
 - What: CUDA 12.6 Update 1 or 2, which fits the installed driver, installed to D: or E:. A
   multi-gigabyte download from NVIDIA. Details in `ENVIRONMENT.md`.

@@ -1,11 +1,11 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 24"
+community: "Community 106"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_106
 ---
 
 # CLAUDE.md
@@ -17,6 +17,7 @@ File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 109 lin
 
 Recent commits:
 
+- 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
 - 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
 - 2026-12-03 · `ce9bb12c` · Adopt project brief v2 (STEP first) and archive the earlier versions
@@ -122,8 +123,8 @@ are in `docs/TASKS.md`.
 - Reference PDFs live in `docs/refs/` and are never committed. Never copy their text or figures into
   code or docs. Download from open sources only, never from shadow libraries.
 - Keep the spatial structure, the swept-volume method and all GPU code behind interfaces.
-- Do not install anything without asking. CUDA and Node.js are not installed. The user is asked
-  about CUDA when P3 is next and about Node.js when P4 is next.
+- Do not install anything without asking. CUDA 12.6.2 is approved and unpacked in `D:\cuda-12.6.2`.
+  Node.js is not installed: the user is asked about it when P4 is next.
 
 ##### Build and test (Windows, MSVC)
 
@@ -153,4 +154,4 @@ Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_24
+#graphify/document #graphify/EXTRACTED #community/Community_106

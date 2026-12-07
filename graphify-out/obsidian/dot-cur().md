@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 0"
+community: "Community 152"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_152
 ---
 
 # .cur()
@@ -44,4 +44,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:126](vscode://file/C:/Users/3agamawy/f
 - [[dot-skip_space()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_152

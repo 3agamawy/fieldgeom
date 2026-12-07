@@ -33,9 +33,9 @@ std::vector<Status> check(const graph::Shape& shape, const compile::Program* pro
 - [[dot-of()_1]] - `calls` [EXTRACTED]
 - [[CheckOptions]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_8]] - `references` [EXTRACTED]
-- [[Status_7]] - `references` [EXTRACTED]
+- [[Shape_7]] - `references` [EXTRACTED]
+- [[Status_6]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

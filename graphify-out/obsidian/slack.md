@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 29"
-location: "L113"
+community: "Community 170"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_170
 ---
 
 # slack
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:113)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:123)
 
 ```cpp
-  double flip = 1.0;   // -1: the solid is written inside out
-  double slack = 0.0;  // added to both ends of every distance: tolerance and frame rounding
+  float allow;  // how much a decision beside a boundary may add to an error, in mm
+  float slack;  // how far off the file's own gaps may make a distance, in mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[View]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_170

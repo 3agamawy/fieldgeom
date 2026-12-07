@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bench_harness_test.cpp"
+source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 174"
-location: "L17"
+community: "Community 169"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/Community_169
 ---
 
 # TEST()
@@ -14,22 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bench_harness_test.cpp]] · [tests/bench_harness_test.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:17)
+in [[determinism_test.cpp]] · [tests/determinism_test.cpp:173](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:173)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`BenchHarness.RunsSelectedBenchmarksAndKeepsTheirReports`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:17)
-- [`BenchHarness.AcceptsAStatedReasonForHavingNoAccuracy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:46)
-- [`BenchHarness.RejectsABenchmarkThatSaysNothingAboutAccuracy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:56)
-- [`BenchHarness.DocumentIsDeterministicAndEscapesText`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bench_harness_test.cpp:63)
+- [`Determinism.TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:173)
 <!-- context:end -->
 
 ## Connections
-- [[AcceptsAStatedReasonForHavingNoAccuracy]] - `references` [EXTRACTED]
-- [[BenchHarness]] - `references` [EXTRACTED]
-- [[DocumentIsDeterministicAndEscapesText]] - `references` [EXTRACTED]
-- [[RejectsABenchmarkThatSaysNothingAboutAccuracy]] - `references` [EXTRACTED]
-- [[RunsSelectedBenchmarksAndKeepsTheirReports]] - `references` [EXTRACTED]
-- [[bench_harness_test.cpp]] - `contains` [EXTRACTED]
+- [[Determinism]] - `references` [EXTRACTED]
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - `references` [EXTRACTED]
+- [[determinism_test.cpp]] - `contains` [EXTRACTED]
+- [[digest_of()]] - `calls` [EXTRACTED]
+- [[update_wanted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_174
+#graphify/code #graphify/EXTRACTED #community/Community_169

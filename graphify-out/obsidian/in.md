@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 17"
-location: "L38"
+community: "Community 120"
+location: "L1120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_120
 ---
 
 # in
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:38)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:1120](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:1120)
 
 ```cpp
-  Foot foot;              // the nearest point of the whole surface
-  Tri in = Tri::No;       // is it inside the face
+    Tri in = Tri::Maybe;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[Seen_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_120

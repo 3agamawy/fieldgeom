@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 34"
-location: "L404"
+community: "Community 211"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_211
 ---
 
 # wrong
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:404](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:404)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:38)
 
 ```cpp
-  int wrong = 0;
+  std::size_t wrong = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Refused]] - `defines` [EXTRACTED]
+- [[Tally_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_211

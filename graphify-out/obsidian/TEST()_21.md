@@ -1,12 +1,12 @@
 ---
-source_file: "tests/core_test.cpp"
+source_file: "tests/prim_test.cpp"
 type: "code"
-community: "Community 71"
-location: "L36"
+community: "Community 69"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_69
 ---
 
 # TEST()
@@ -14,62 +14,50 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[core_test.cpp]] · [tests/core_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
+in [[prim_test.cpp]] · [tests/prim_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Vec3.Arithmetic`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
-- [`Vec3.CrossIsRightHanded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:49)
-- [`IVec3.CrossEnclosesTheCrossOfEveryPairOfPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:55)
-- [`Vec3.IsFinite`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:83)
-- [`Frame3.DefaultIsIdentity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:89)
-- [`Frame3.MakeFrameIsOrthonormalAndKeepsTheAxis`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:97)
-- [`Frame3.MakeFrameKeepsAnExactlyPerpendicularReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:120)
-- [`Frame3.MakeFrameRejectsBadInput`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:130)
-- [`Frame3.ComposeAndInverse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:145)
-- [`Frame3.AnyPerpendicular`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:172)
-- [`Diagnostics.KeepsOrderCountsAndCaps`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:191)
-- [`Diagnostics.SeverityNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:225)
-- [`JobContext.NullContextNeverCancels`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:231)
-- [`ByteSource.MemorySource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:237)
-- [`ByteSource.FileSource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:253)
-- [`ByteSource.BaseName`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:289)
-- [`BrepModel.KindNamesAndExactness`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:296)
-- [`Sha256.StandardExamples`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:351)
-- [`Sha256.EveryLengthAroundABlockAndEveryWayOfFeedingIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:363)
+- [`Prim.HandComputedValues`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
+- [`Prim.SignAgreesWithTheDefinitionOfEachShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:87)
+- [`Prim.ValueIsTheDistanceToTheNearestSurfacePoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:104)
+- [`Prim.ConeTipAgainstBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:120)
+- [`Prim.ClosestPointIsOnTheSurfaceAtTheStatedDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:148)
+- [`Prim.BoundsContainTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:171)
+- [`Prim.GradientMatchesCentralDifferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:195)
+- [`Prim.GradientOnTheSurfaceIsTheFaceNormal`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:222)
+- [`Prim.FaceNumbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:232)
+- [`Prim.RangeContainsEveryValueAndNarrowsWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:276)
+- [`Prim.SpecialPositionsGiveAValidAndRepeatableAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:300)
+- [`Prim.PlainDoubleKernelsAgreeWithTheIntervalOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:338)
+- [`Prim.SizesAreChecked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:375)
 <!-- context:end -->
 
 ## Connections
-- [[AnyPerpendicular]] - `references` [EXTRACTED]
-- [[Arithmetic]] - `references` [EXTRACTED]
-- [[BaseName]] - `references` [EXTRACTED]
-- [[BrepModel]] - `references` [EXTRACTED]
-- [[ByteSource]] - `references` [EXTRACTED]
-- [[ComposeAndInverse]] - `references` [EXTRACTED]
-- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - `references` [EXTRACTED]
-- [[CrossIsRightHanded]] - `references` [EXTRACTED]
-- [[DefaultIsIdentity]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [EXTRACTED]
-- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - `references` [EXTRACTED]
-- [[FileSource]] - `references` [EXTRACTED]
-- [[Frame3]] - `references` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[IsFinite]] - `references` [EXTRACTED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[KeepsOrderCountsAndCaps]] - `references` [EXTRACTED]
-- [[KindNamesAndExactness]] - `references` [EXTRACTED]
-- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - `references` [EXTRACTED]
-- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - `references` [EXTRACTED]
-- [[MakeFrameRejectsBadInput]] - `references` [EXTRACTED]
-- [[MemorySource]] - `references` [EXTRACTED]
-- [[NullContextNeverCancels]] - `references` [EXTRACTED]
-- [[SeverityNames]] - `references` [EXTRACTED]
-- [[Sha256]] - `references` [EXTRACTED]
-- [[StandardExamples]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[bytes_of()]] - `calls` [EXTRACTED]
-- [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[random_vec()]] - `calls` [EXTRACTED]
-- [[uniform()_1]] - `calls` [EXTRACTED]
+- [[BoundsContainTheSurface]] - `references` [EXTRACTED]
+- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - `references` [EXTRACTED]
+- [[ConeTipAgainstBruteForce]] - `references` [EXTRACTED]
+- [[FaceNumbers]] - `references` [EXTRACTED]
+- [[GradientMatchesCentralDifferences]] - `references` [EXTRACTED]
+- [[GradientOnTheSurfaceIsTheFaceNormal]] - `references` [EXTRACTED]
+- [[HandComputedValues]] - `references` [EXTRACTED]
+- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - `references` [EXTRACTED]
+- [[Prim]] - `references` [EXTRACTED]
+- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - `references` [EXTRACTED]
+- [[SignAgreesWithTheDefinitionOfEachShape]] - `references` [EXTRACTED]
+- [[SizesAreChecked]] - `references` [EXTRACTED]
+- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - `references` [EXTRACTED]
+- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[cases()_1]] - `calls` [INFERRED]
+- [[check()_2]] - `calls` [INFERRED]
+- [[f]] - `calls` [INFERRED]
+- [[inside()]] - `calls` [INFERRED]
+- [[label()_1]] - `calls` [INFERRED]
+- [[prim_test.cpp]] - `contains` [EXTRACTED]
+- [[query_points()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[sample_surface()]] - `calls` [INFERRED]
+- [[width()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_69

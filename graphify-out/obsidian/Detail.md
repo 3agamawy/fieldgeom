@@ -37,7 +37,7 @@ struct Detail {
 - [[Sample_1]] - `references` [EXTRACTED]
 - [[closest_3]] - `defines` [EXTRACTED]
 - [[distance_7]] - `defines` [EXTRACTED]
-- [[evaluate()]] - `references` [EXTRACTED]
+- [[evaluate()_1]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[field_1]] - `defines` [EXTRACTED]

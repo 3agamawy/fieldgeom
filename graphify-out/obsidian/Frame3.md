@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 17"
+community: "Community 154"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_154
 ---
 
 # Frame3
@@ -30,6 +30,8 @@ struct Frame3 {
 <!-- context:end -->
 
 ## Connections
+- [[dot-axis()]] - `references` [EXTRACTED]
+- [[dot-beats_ring()]] - `references` [EXTRACTED]
 - [[dot-frame()_1]] - `references` [EXTRACTED]
 - [[Arc]] - `references` [EXTRACTED]
 - [[Curve]] - `references` [EXTRACTED]
@@ -40,7 +42,7 @@ struct Frame3 {
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Surface]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `references` [EXTRACTED]
+- [[TEST()_22]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[add_conic()]] - `references` [EXTRACTED]
 - [[add_hyperbola()]] - `references` [EXTRACTED]
@@ -49,10 +51,10 @@ struct Frame3 {
 - [[compose()]] - `references` [EXTRACTED]
 - [[frame_of()_1]] - `references` [EXTRACTED]
 - [[from_frame()]] - `references` [EXTRACTED]
-- [[inverse()]] - `references` [EXTRACTED]
+- [[inverse()_1]] - `references` [EXTRACTED]
 - [[local()]] - `references` [EXTRACTED]
 - [[make_frame()]] - `references` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[origin]] - `defines` [EXTRACTED]
 - [[orthonormality_error()]] - `references` [EXTRACTED]
 - [[place()]] - `references` [EXTRACTED]
@@ -72,4 +74,4 @@ struct Frame3 {
 - [[y_2]] - `defines` [EXTRACTED]
 - [[z_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_154

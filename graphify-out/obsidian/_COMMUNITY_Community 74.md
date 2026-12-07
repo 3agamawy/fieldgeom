@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 33
 ---
 
 # Community 74
 
-**Members:** 27 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Star()]] - code - tests/face_set_test.cpp
+- [[dot-distance()]] - code - tests/face_set_test.cpp
+- [[dot-model()]] - code - tests/face_set_test.cpp
 - [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - code
 - [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
+- [[AFaceWithManyEdgesGivesTheSameAnswers]] - code
 - [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
 - [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
 - [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - code
@@ -23,24 +27,26 @@ Where its members come from:
 - [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
 - [[DistanceSignAndFaceAgreeWithTheReferences]] - code
 - [[EveryTestModelIsPreparedInFull]] - code
-- [[FaceSet_6]] - code
+- [[FaceSet_9]] - code
 - [[InTrimAgreesWithTheSlowTest]] - code
-- [[Model_16]] - code
+- [[Model_18]] - code
 - [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
 - [[SpecialPositionsKeepEveryPromise]] - code
-- [[TEST()_22]] - code - tests/face_set_test.cpp
+- [[Star]] - code - tests/face_set_test.cpp
+- [[TEST()_23]] - code - tests/face_set_test.cpp
 - [[TheContentIdNamesTheSolidAndNothingElse]] - code
 - [[TheFoldOfTheWedgeFallsBackToRays]] - code
 - [[TheHierarchyChangesNothing]] - code
+- [[corner_1]] - code - tests/face_set_test.cpp
 - [[expect_honest()]] - code - tests/face_set_test.cpp
-- [[full_tier()]] - code - tests/brep_support.h
 - [[half_width()_1]] - code - tests/face_set_test.cpp
+- [[hole_1]] - code - tests/face_set_test.cpp
+- [[kHalf]] - code - tests/face_set_test.cpp
+- [[kSides]] - code - tests/face_set_test.cpp
 - [[magnitude()]] - code - tests/face_set_test.cpp
-- [[mt19937_64_7]] - code
 - [[refit_edges()]] - code - tests/face_set_test.cpp
-- [[solid_points()]] - code - tests/brep_support.h
-- [[uint64_t_26]] - code
-- [[vector_60]] - code
+- [[uint64_t_25]] - code
+- [[vector_66]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,24 +56,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 108]]
-- 5 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 194]]
 - 4 edges to [[_COMMUNITY_Community 158]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 201]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 212]]
 - 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[TEST()_22]] - degree 38, connects to 9 communities
-- [[solid_points()]] - degree 14, connects to 8 communities
-- [[full_tier()]] - degree 7, connects to 5 communities
-- [[expect_honest()]] - degree 11, connects to 3 communities
+- [[TEST()_23]] - degree 39, connects to 10 communities
+- [[expect_honest()]] - degree 12, connects to 6 communities
+- [[Star]] - degree 10, connects to 2 communities
 - [[magnitude()]] - degree 4, connects to 2 communities
+- [[half_width()_1]] - degree 3, connects to 2 communities

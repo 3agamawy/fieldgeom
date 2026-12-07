@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 6"
-location: "L76"
+community: "Community 225"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_225
 ---
 
 # Crossing
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Crossing` · in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:76)
+`fg::brep::Crossing` · in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:78)
 
 ```cpp
 struct Crossing {
@@ -29,11 +29,10 @@ struct Crossing {
 
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
-- [[at_3]] - `defines` [EXTRACTED]
+- [[at_4]] - `defines` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
 - [[certain]] - `defines` [EXTRACTED]
-- [[crossings()]] - `references` [EXTRACTED]
 - [[piece_1]] - `defines` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_225

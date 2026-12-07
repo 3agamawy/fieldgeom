@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 15
 ---
 
 # Community 163
 
-**Members:** 20 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,19 +21,14 @@ Where its members come from:
 - [[append_key()]] - code - bench/harness.cpp
 - [[append_number()]] - code - bench/harness.cpp
 - [[append_string()]] - code - bench/harness.cpp
-- [[function_3]] - code
-- [[harness.cpp]] - code - bench/harness.cpp
+- [[function_2]] - code
 - [[int64_t_1]] - code
-- [[main()]] - code - bench/main.cpp
-- [[peak_memory_bytes()]] - code - bench/harness.cpp
+- [[main()_1]] - code - bench/main.cpp
 - [[probe_model()]] - code - bench/main.cpp
-- [[psapi]] - concept
-- [[resource_1]] - concept
-- [[string_25]] - code
+- [[string_24]] - code
 - [[string_view_11]] - code
-- [[to_json()_1]] - code - bench/harness.cpp
-- [[uint64_t_15]] - code
-- [[windows]] - concept
+- [[to_json()]] - code - bench/harness.cpp
+- [[vector_28]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,20 +38,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 140]]
-- 4 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 150]]
-- 3 edges to [[_COMMUNITY_Community 135]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 48]]
+- 7 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 140]]
+- 3 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 198]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[harness.cpp]] - degree 30, connects to 8 communities
-- [[to_json()_1]] - degree 12, connects to 5 communities
+- [[to_json()]] - degree 12, connects to 5 communities
 - [[probe_model()]] - degree 6, connects to 2 communities
-- [[string_25]] - degree 6, connects to 1 community
-- [[dot-add()_2]] - degree 5, connects to 1 community
+- [[dot-add()_2]] - degree 5, connects to 2 communities
+- [[dot-metric()]] - degree 4, connects to 2 communities
+- [[dot-no_accuracy()]] - degree 4, connects to 2 communities

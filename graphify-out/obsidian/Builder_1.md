@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L512"
+community: "Community 173"
+location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_173
 ---
 
 # Builder
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:512](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:512)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:567](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:567)
 
 ```cpp
 struct Builder {
@@ -98,25 +98,25 @@ struct Builder {
     }
     return why;
 ```
-*… 250 more lines: [src/brep/face_set_build.cpp:512-841](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:512)*
+*… 244 more lines: [src/brep/face_set_build.cpp:567-890](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:567)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-bound_only()]] - `method` [EXTRACTED]
 - [[dot-corners()]] - `method` [EXTRACTED]
-- [[dot-edge()_1]] - `method` [EXTRACTED]
-- [[dot-grow()_1]] - `method` [EXTRACTED]
+- [[dot-edge()_2]] - `method` [EXTRACTED]
+- [[dot-hierarchies()]] - `method` [EXTRACTED]
 - [[dot-read_loops()]] - `method` [EXTRACTED]
 - [[dot-run()_2]] - `method` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Model_17]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
-- [[vector_69]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_173

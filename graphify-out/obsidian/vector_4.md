@@ -17,7 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-items()]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [EXTRACTED]
+- [[dot-boundary()]] - `references` [EXTRACTED]
+- [[Encoder]] - `references` [EXTRACTED]
+- [[Lists]] - `references` [EXTRACTED]
+- [[Shared]] - `references` [EXTRACTED]
+- [[Task]] - `references` [EXTRACTED]
+- [[chain_of()]] - `references` [EXTRACTED]
+- [[corners_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

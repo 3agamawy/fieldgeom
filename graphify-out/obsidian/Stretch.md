@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 183"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_183
 ---
 
 # Stretch
@@ -41,7 +41,9 @@ struct Stretch {
 - [[PEdge]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Sweep]] - `references` [EXTRACTED]
-- [[a]] - `defines` [EXTRACTED]
+- [[Turn]] - `references` [EXTRACTED]
+- [[a_1]] - `defines` [EXTRACTED]
+- [[add_ellipse()]] - `references` [EXTRACTED]
 - [[arc_between()]] - `references` [EXTRACTED]
 - [[at()_2]] - `references` [EXTRACTED]
 - [[b]] - `defines` [EXTRACTED]
@@ -51,11 +53,12 @@ struct Stretch {
 - [[d1]] - `defines` [EXTRACTED]
 - [[end_of()]] - `references` [EXTRACTED]
 - [[ends_of()]] - `references` [EXTRACTED]
-- [[frame]] - `defines` [EXTRACTED]
+- [[frame_2]] - `defines` [EXTRACTED]
+- [[grows_at()]] - `references` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_3]] - `defines` [EXTRACTED]
-- [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[kind_9]] - `defines` [EXTRACTED]
 - [[make_stretch()]] - `references` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[nearest_on()]] - `references` [EXTRACTED]
 - [[nearest_on_circle()]] - `references` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `references` [EXTRACTED]
@@ -63,8 +66,9 @@ struct Stretch {
 - [[on_stretch()]] - `references` [EXTRACTED]
 - [[point_at()]] - `references` [EXTRACTED]
 - [[start_of()]] - `references` [EXTRACTED]
+- [[stretch_box()]] - `references` [EXTRACTED]
 - [[sweep_2]] - `defines` [EXTRACTED]
-- [[t0]] - `defines` [EXTRACTED]
-- [[t1]] - `defines` [EXTRACTED]
+- [[t0_2]] - `defines` [EXTRACTED]
+- [[t1_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_183

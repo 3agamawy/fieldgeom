@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 104"
+community: "Community 84"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_84
 ---
 
 # Diagnostics
@@ -98,7 +98,7 @@ class Diagnostics {
 - [[Readerremove_cycles()]] - `references` [INFERRED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[Solid_1]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `references` [EXTRACTED]
+- [[TEST()_22]] - `references` [EXTRACTED]
 - [[TEST()_1]] - `references` [INFERRED]
 - [[all_messages()]] - `references` [EXTRACTED]
 - [[apply()]] - `references` [EXTRACTED]
@@ -110,15 +110,15 @@ class Diagnostics {
 - [[first()]] - `references` [EXTRACTED]
 - [[from_json()]] - `references` [EXTRACTED]
 - [[less]] - `references` [EXTRACTED]
-- [[map]] - `references` [EXTRACTED]
+- [[map_3]] - `references` [EXTRACTED]
 - [[max_per_code_]] - `defines` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [INFERRED]
-- [[size_t_3]] - `references` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[size_t_24]] - `references` [EXTRACTED]
+- [[string_65]] - `references` [EXTRACTED]
 - [[totals_]] - `defines` [EXTRACTED]
 - [[uint64_t_32]] - `references` [EXTRACTED]
-- [[vector_4]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_84

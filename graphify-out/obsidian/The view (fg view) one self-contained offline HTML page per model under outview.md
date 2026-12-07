@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 11"
+community: "Community 96"
 location: "L27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_96
 ---
 
 # The view (fg view): one self-contained offline HTML page per model under out/view
@@ -23,7 +23,7 @@ Open in VS Code: [docs/COST_PLAN.md:46](vscode://file/C:/Users/3agamawy/fieldgeo
 <!-- context:end -->
 
 ## Connections
-- [[Engine]] - `references` [INFERRED]
+- [[Engine_1]] - `references` [INFERRED]
 - [[P1.13 fg view, a 3D edge outline beside the inspect report]] - `references` [EXTRACTED]
 - [[P4 upload and viewer, the first client of the engine API]] - `conceptually_related_to` [EXTRACTED]
 - [[Step 1 finish P1, with the edge view (fg inspect and fg view)]] - `references` [EXTRACTED]
@@ -33,4 +33,4 @@ Open in VS Code: [docs/COST_PLAN.md:46](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[view()]] - `implements` [INFERRED]
 - [[view_page()]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_11
+#graphify/concept #graphify/EXTRACTED #community/Community_96

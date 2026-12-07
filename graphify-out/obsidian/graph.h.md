@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 31"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_87
 ---
 
 # graph.h
@@ -224,7 +224,7 @@ Opening comment:
 
 ## Connections
 - [[Graph]] - `contains` [EXTRACTED]
-- [[Kind_1]] - `contains` [EXTRACTED]
+- [[Kind_2]] - `contains` [EXTRACTED]
 - [[Node]] - `contains` [EXTRACTED]
 - [[NodeId]] - `contains` [EXTRACTED]
 - [[Param]] - `contains` [EXTRACTED]
@@ -244,11 +244,11 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_16]] - `imports` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
+- [[span_18]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_87

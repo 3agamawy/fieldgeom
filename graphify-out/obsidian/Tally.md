@@ -39,9 +39,9 @@ struct Tally {
 - [[samples_5]] - `defines` [EXTRACTED]
 - [[shown_1]] - `defines` [EXTRACTED]
 - [[shows]] - `defines` [EXTRACTED]
-- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 - [[uint8_t_4]] - `references` [EXTRACTED]
 - [[unknown_4]] - `defines` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

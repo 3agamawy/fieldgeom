@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 122"
-location: "L58"
+community: "Community 141"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_141
 ---
 
 # face
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:58)
+in [[probe.cpp]] · [apps/fg/probe.cpp:96](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:96)
 
 ```cpp
-  Vec3 gradient;                  // unit vector: the direction in which the distance grows
-  std::uint32_t face = kNoIndex;  // the nearest face: an index into Model::faces
+  const brep::Face* face = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_141

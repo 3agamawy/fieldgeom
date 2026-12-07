@@ -23,6 +23,7 @@ tags:
 
 ## Connections
 - [[History]] - `method` [EXTRACTED]
+- [[add_ellipse()]] - `calls` [INFERRED]
 - [[add_spline()]] - `calls` [INFERRED]
 - [[pieces_of()]] - `calls` [INFERRED]
 

@@ -19,7 +19,7 @@ tags:
 ## Connections
 - [[extract_ref_text.py]] - `imports` [EXTRACTED]
 - [[fetch_refs.py]] - `imports` [EXTRACTED]
-- [[main()_2]] - `calls` [EXTRACTED]
-- [[main()_3]] - `calls` [EXTRACTED]
+- [[main()_4]] - `calls` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_64

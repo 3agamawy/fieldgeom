@@ -42,5 +42,6 @@ void split(const T* c, int n, const Interval& t, T* left, T* right) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[restricted()]] - `calls` [EXTRACTED]
+- [[short_arc()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

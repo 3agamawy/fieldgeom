@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/bezier_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp) · 747 lines
+File [tests/bezier_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp) · 969 lines
 
 Recent commits:
 
+- 2026-12-07 · `7026b5db` · bezier: an ellipse as rational pieces, and short arcs with a proven distance from the curve
 - 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
 
 Opening comment:
@@ -31,7 +32,7 @@ Opening comment:
 // dense sampling refined by a search.
 ```
 
-> [!abstract]- Full source (747 lines)
+> [!abstract]- Full source (969 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -779,6 +780,228 @@ Opening comment:
 >   EXPECT_EQ(out.pieces.size(), 2U);
 > }
 >
+> // ---------------------------------------------------------------------------------- ellipses
+> // A stretch of an ellipse from the angle u0 on, of each of the four kinds.
+> struct Turn {
+>   fg::brep::Stretch st;
+>   double u0 = 0.0;
+>   double angle = 0.0;
+> };
+> Turn random_turn(std::mt19937_64& rng, int kind) {
+>   Turn t;
+>   t.st.kind = fg::brep::CurveKind::Ellipse;
+>   t.st.frame = random_frame(rng, 20.0);
+>   t.st.a = between(rng, 0.5, 15.0);
+>   t.st.b = between(rng, 0.5, 15.0);
+>   t.u0 = between(rng, -kPi, kPi);
+>   t.st.d0 = {std::cos(t.u0), std::sin(t.u0)};
+>   switch (kind % 4) {
+>     case 0:
+>       t.st.sweep = fg::brep::Sweep::Minor;
+>       t.angle = kind % 8 == 0 ? between(rng, 1e-3, 0.1) : between(rng, 0.1, kPi - 1e-3);
+>       break;
+>     case 1:
+>       t.st.sweep = fg::brep::Sweep::Half;
+>       t.angle = kPi;
+>       break;
+>     case 2:
+>       t.st.sweep = fg::brep::Sweep::Major;
+>       t.angle = kind % 8 == 2 ? between(rng, 2.0 * kPi - 0.1, 2.0 * kPi - 1e-3)
+>                               : between(rng, kPi + 1e-3, 2.0 * kPi - 0.1);
+>       break;
+>     default:
+>       t.st.sweep = fg::brep::Sweep::Full;
+>       t.angle = 2.0 * kPi;
+>       break;
+>   }
+>   t.st.d1 = {std::cos(t.u0 + t.angle), std::sin(t.u0 + t.angle)};
+>   if (kind % 4 == 1) {
+>     t.st.d1 = {-t.st.d0.c, -t.st.d0.s};
+>   } else if (kind % 4 == 3) {
+>     t.st.d1 = t.st.d0;
+>   }
+>   return t;
+> }
+>
+> TEST(Bezier, AnEllipseInPiecesIsTheEllipse) {
+>   std::mt19937_64 rng(kSeed + 6);
+>   const int count = full_tier() ? 4000 : 400;
+>   double worst = 0.0;
+>   for (int i = 0; i < count; ++i) {
+>     const Turn turn = random_turn(rng, i);
+>     const fg::brep::Stretch& st = turn.st;
+>     PieceCurve pieces;
+>     ASSERT_EQ(fg::brep::add_ellipse(st, pieces), nullptr) << "ellipse " << i;
+>     ASSERT_EQ(pieces.pieces.size(), i % 4 == 0 || i % 4 == 1 ? 2U : 4U) << "ellipse " << i;
+>     const double size = std::max(st.a, st.b);
+>     const auto at = [&](double u) {
+>       return st.frame.origin + (st.a * std::cos(u)) * st.frame.x +
+>              (st.b * std::sin(u)) * st.frame.y;
+>     };
+>     // Every point of every piece is on the ellipse, and the pieces go round it once, from the
+>     // start of the stretch to its end, without ever turning back.
+>     double gone = 0.0;
+>     double before = turn.u0;
+>     for (std::uint32_t k = 0; k < pieces.pieces.size(); ++k) {
+>       for (int j = 0; j <= 16; ++j) {
+>         const IVec3 got = point_at(pieces, k, Interval(j / 16.0));
+>         ASSERT_TRUE(got.is_valid());
+>         const Vec3 l = fg::to_local(st.frame, got.mid());
+>         const double u = std::atan2(l.y / st.b, l.x / st.a);
+>         worst = std::max({worst, std::fabs(std::hypot(l.x / st.a, l.y / st.b) - 1.0),
+>                           std::fabs(l.z) / size, rad(got) / size});
+>         double step = u - before;
+>         step -= 2.0 * kPi * std::round(step / (2.0 * kPi));
+>         EXPECT_GE(step, -1e-9) << "ellipse " << i << ", piece " << k;
+>         EXPECT_LE(step, 0.5 * kPi / 16.0 * 4.0) << "ellipse " << i << ", piece " << k;
+>         gone += step;
+>         before = u;
+>       }
+>     }
+>     EXPECT_NEAR(gone, turn.angle, 1e-9) << "ellipse " << i;
+>     EXPECT_LE(norm(start_of(pieces).mid() - at(turn.u0)), 1e-11 * size) << "ellipse " << i;
+>     EXPECT_LE(norm(end_of(pieces).mid() - at(turn.u0 + turn.angle)), 1e-11 * size)
+>         << "ellipse " << i;
+>     if (::testing::Test::HasFailure()) {
+>       FAIL() << "ellipse " << i;
+>     }
+>   }
+>   std::printf("[ measured ] %d ellipses in pieces: farthest off the ellipse %.3g of its size\n",
+>               count, worst);
+>   EXPECT_LE(worst, 1e-11);  // as for the pieces of the other curves
+> }
+>
+> // ------------------------------------------------------------------------------- short arcs
+> double to_segment(const Vec3& a, const Vec3& b, const Vec3& p) {
+>   const Vec3 d = b - a;
+>   const double s = std::clamp(dot(p - a, d) / dot(d, d), 0.0, 1.0);
+>   return norm(p - (a + s * d));
+> }
+> // How far a point is from what stands in for a part of a curve.
+> double to_stand_in(const fg::brep::ShortArc& arc, const Vec3& p) {
+>   if (!(arc.radius > 0.0)) {
+>     return to_segment(arc.from, arc.to, p);
+>   }
+>   const Vec3 v = p - arc.centre;
+>   const double h = dot(v, arc.axis);
+>   const Vec3 flat = v - h * arc.axis;
+>   const bool after = dot(cross(arc.from - arc.centre, flat), arc.axis) >= 0.0;
+>   const bool before = dot(cross(flat, arc.to - arc.centre), arc.axis) >= 0.0;
+>   if (after && before) {
+>     return std::hypot(norm(flat) - arc.radius, h);
+>   }
+>   return std::min(norm(p - arc.from), norm(p - arc.to));
+> }
+> Vec3 on_stand_in(const fg::brep::ShortArc& arc, double s) {
+>   if (!(arc.radius > 0.0)) {
+>     return arc.from + s * (arc.to - arc.from);
+>   }
+>   const Vec3 r0 = arc.from - arc.centre;
+>   const Vec3 r1 = arc.to - arc.centre;
+>   const double angle = std::atan2(dot(cross(r0, r1), arc.axis), dot(r0, r1));
+>   return arc.centre + std::cos(s * angle) * r0 + std::sin(s * angle) * cross(arc.axis, r0);
+> }
+>
+> // Every point of a part of a curve is within the stated distance of the segment or arc that
+> // stands in for it, and every point of that is as near to the part.
+> TEST(Bezier, AShortArcStaysWithinItsBound) {
+>   std::mt19937_64 rng(kSeed + 7);
+>   const int curves = full_tier() ? 1200 : 240;
+>   int parts = 0;
+>   int proven = 0;
+>   int arcs = 0;
+>   double used = 0.0;
+>   constexpr int kSamples = 64;
+>   for (int i = 0; i < curves; ++i) {
+>     PieceCurve pieces;
+>     double size = 1.0;
+>     std::string what = "ellipse";
+>     if (i % 6 == 5) {
+>       const Turn turn = random_turn(rng, i / 6);
+>       ASSERT_EQ(fg::brep::add_ellipse(turn.st, pieces), nullptr);
+>       size = std::max(turn.st.a, turn.st.b);
+>     } else {
+>       const Ref r = curve(rng, i);
+>       pieces = r.pieces;
+>       size = r.size;
+>       what = r.what;
+>     }
+>     const double near = 1e-10 * size;
+>     for (std::uint32_t k = 0; k < pieces.pieces.size(); ++k) {
+>       for (int depth = 0; depth <= 7; ++depth) {
+>         const double width = std::ldexp(1.0, -depth);
+>         const double t0 = width * static_cast<double>(rng() % (1ULL << depth));
+>         const double t1 = t0 + width;
+>         const double enough = depth % 3 == 0 ? 0.0 : (depth % 3 == 1 ? 1e-6 : 1e-3) * size;
+>         const fg::brep::ShortArc arc = short_arc(pieces, k, t0, t1, enough);
+>         Vec3 p[kSamples + 1];
+>         for (int j = 0; j <= kSamples; ++j) {
+>           p[j] = point_at(pieces, k, Interval(t0 + (t1 - t0) * j / kSamples)).mid();
+>           EXPECT_TRUE(inflate(IVec3(arc.box), near).contains(p[j])) << what << ": the box";
+>         }
+>         EXPECT_LE(norm(arc.from - p[0]), near) << what;
+>         EXPECT_LE(norm(arc.to - p[kSamples]), near) << what;
+>         ++parts;
+>         if (!(arc.off < std::numeric_limits<double>::infinity())) {
+>           continue;
+>         }
+>         ++proven;
+>         const Vec3 chord = arc.to - arc.from;
+>         const double len = norm(chord);
+>         ASSERT_GT(len, 0.0) << what;
+>         double off = 0.0;
+>         double step = 0.0;
+>         for (int j = 0; j <= kSamples; ++j) {
+>           off = std::max(off, to_stand_in(arc, p[j]));
+>           if (j > 0) {
+>             // The part never runs at more than the stated angle to the way between its ends.
+>             const Vec3 d = p[j] - p[j - 1];
+>             step = std::max(step, norm(d));
+>             if (norm(d) > 1e-7 * len) {
+>               EXPECT_LE(norm(cross(d, chord)), (arc.turn + 1e-3) * dot(d, chord) + 1e-12)
+>                   << what << ", piece " << k << " from " << t0 << " to " << t1;
+>             }
+>           }
+>         }
+>         EXPECT_LE(off, arc.off + near) << what << ", piece " << k << " from " << t0 << " to " << t1;
+>         // The other way round, against the part as its samples joined by straight pieces. What
+>         // those cut off the part is small against their length.
+>         for (int j = 0; j <= kSamples / 2; ++j) {
+>           const Vec3 s = on_stand_in(arc, 2.0 * j / kSamples);
+>           double least = std::numeric_limits<double>::infinity();
+>           for (int m = 0; m < kSamples; ++m) {
+>             least = std::min(least, to_segment(p[m], p[m + 1], s));
+>           }
+>           EXPECT_LE(least, arc.off + 0.25 * step + near)
+>               << what << ", piece " << k << " from " << t0 << " to " << t1;
+>         }
+>         if (arc.radius > 0.0) {
+>           ++arcs;
+>           EXPECT_GE(arc.radius, len * (1.0 - 1e-12)) << what;
+>           EXPECT_NEAR(norm(arc.axis), 1.0, 1e-12) << what;
+>           EXPECT_NEAR(norm(arc.from - arc.centre), arc.radius, 1e-9 * arc.radius) << what;
+>           EXPECT_LE(std::fabs(dot(arc.from - arc.centre, arc.axis)), 1e-9 * arc.radius) << what;
+>         } else {
+>           EXPECT_LE(arc.off, enough) << what;
+>         }
+>         if (arc.off > 1e-9 * size) {
+>           used = std::max(used, off / arc.off);
+>         }
+>         if (::testing::Test::HasFailure()) {
+>           FAIL() << "curve " << i;
+>         }
+>       }
+>     }
+>   }
+>   std::printf(
+>       "[ measured ] %d parts of %d curves: %d with a stand-in (%d arcs), the largest part "
+>       "of a stated distance that was needed %.3f\n",
+>       parts, curves, proven, arcs, used);
+>   EXPECT_GT(proven, parts / 2);
+>   EXPECT_GT(arcs, parts / 8);
+>   EXPECT_LE(used, 1.0);
+> }
+>
 > }  // namespace
 > ```
 <!-- context:end -->
@@ -788,6 +1011,7 @@ Opening comment:
 - [[Criterion 30 passes on both compilers with the same numbers 100,000 points on 1,000 curves, widest distance interval 1.24e-9 mm; 104,072 certain crossings, 20.45% of planes with a place left unsure]] - `references` [INFERRED]
 - [[Ref]] - `contains` [EXTRACTED]
 - [[TEST()]] - `contains` [EXTRACTED]
+- [[Turn]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -799,17 +1023,21 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[hyperbola_ref()]] - `contains` [EXTRACTED]
+- [[on_stand_in()]] - `contains` [EXTRACTED]
 - [[parabola_ref()]] - `contains` [EXTRACTED]
 - [[query_point()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[random_direction()]] - `contains` [EXTRACTED]
 - [[random_frame()]] - `contains` [EXTRACTED]
 - [[random_spline()]] - `contains` [EXTRACTED]
+- [[random_turn()]] - `contains` [EXTRACTED]
 - [[sample()]] - `contains` [EXTRACTED]
 - [[spline_at()]] - `contains` [EXTRACTED]
 - [[spline_ref()]] - `contains` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
+- [[to_segment()]] - `contains` [EXTRACTED]
+- [[to_stand_in()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

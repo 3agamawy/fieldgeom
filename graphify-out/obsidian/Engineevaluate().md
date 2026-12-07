@@ -33,7 +33,7 @@ std::unique_ptr<EvalJob> Engine::evaluate(std::shared_ptr<const Scene> scene,
 <!-- context:end -->
 
 ## Connections
-- [[Engine]] - `method` [EXTRACTED]
+- [[Engine_1]] - `method` [EXTRACTED]
 - [[EvalJob]] - `references` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[Scene_6]] - `references` [EXTRACTED]
@@ -41,6 +41,6 @@ std::unique_ptr<EvalJob> Engine::evaluate(std::shared_ptr<const Scene> scene,
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_7]] - `references` [EXTRACTED]
 - [[unique_ptr_2]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

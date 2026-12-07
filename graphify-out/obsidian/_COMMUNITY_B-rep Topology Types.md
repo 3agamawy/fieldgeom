@@ -38,17 +38,17 @@ Where its members come from:
 - [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
 - [[ThePageHoldsTheReportAndTheEdges]] - code
 - [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
-- [[View]] - code
+- [[View_1]] - code
 - [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
 - [[ViewCutsAShapeFile]] - code
 - [[ViewDrawsTheSurfaceOfAShapeFile]] - code
 - [[ViewTakesTheNumberOfSlices]] - code
 - [[ViewWritesOnePagePerModelAndAnIndex]] - code
 - [[WrongUsageIsAnErrorWithAReason]] - code
-- [[code_1]] - code - tests/cli_test.cpp
+- [[code]] - code - tests/cli_test.cpp
 - [[count()]] - code - tests/cli_test.cpp
 - [[data()_1]] - code - tests/cli_test.cpp
-- [[engine_1]] - code - tests/cli_test.cpp
+- [[engine_2]] - code - tests/cli_test.cpp
 - [[err]] - code - tests/cli_test.cpp
 - [[fresh_folder()]] - code - tests/cli_test.cpp
 - [[json_number()]] - code - tests/cli_test.cpp
@@ -63,12 +63,12 @@ Where its members come from:
 - [[scene_5]] - code - tests/cli_test.cpp
 - [[shape()]] - code - tests/cli_test.cpp
 - [[shared_ptr_5]] - code
-- [[size_t_10]] - code
-- [[string_19]] - code
-- [[string_view_10]] - code
+- [[size_t_8]] - code
+- [[string_16]] - code
+- [[string_view_9]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
 - [[unique_ptr_1]] - code
-- [[vector_26]] - code
+- [[vector_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,7 +81,6 @@ SORT file.name ASC
 - 15 edges to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 13]]
 

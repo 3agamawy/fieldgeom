@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 6"
-location: "L802"
+community: "Community 60"
+location: "L977"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_60
 ---
 
 # crossings()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:802](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:802)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:977](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:977)
 
 ```cpp
 void crossings(const PieceCurve& c, const IVec3& a, const IVec3& m, std::vector<Crossing>& out) {
@@ -48,14 +48,15 @@ void crossings(const PieceCurve& c, const IVec3& a, const IVec3& m, std::vector<
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Crossing]] - `references` [EXTRACTED]
+- [[Crossing_3]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[TEST()]] - `calls` [INFERRED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[cross_pieces()]] - `calls` [INFERRED]
+- [[dot()_3]] - `calls` [INFERRED]
 - [[isolate()]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
+- [[vector_58]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_60

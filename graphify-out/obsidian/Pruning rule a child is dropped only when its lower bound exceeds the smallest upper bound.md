@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 154"
+community: "Community 24"
 location: "L789"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_24
 ---
 
 # Pruning rule: a child is dropped only when its lower bound exceeds the smallest upper bound
@@ -78,7 +78,7 @@ tags:
 > **7.3 Subdivision**
 >
 >
-> *… 30 more lines in the source.*
+> *… 33 more lines in the source.*
 
 Open in VS Code: [docs/ARCHITECTURE.md:790](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:790)
 
@@ -100,4 +100,4 @@ Groups it belongs to:
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_154
+#graphify/rationale #graphify/EXTRACTED #community/Community_24

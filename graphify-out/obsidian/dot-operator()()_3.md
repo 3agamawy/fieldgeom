@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/part21.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 0"
-location: "L38"
+community: "Community 223"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_223
 ---
 
 # .operator()()
@@ -14,18 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:38)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:29)
 
-```cpp
-  std::size_t operator()(std::string_view s) const noexcept {
-    return std::hash<std::string_view>{}(s);
+```text
+  void operator()(cudaError_t e) {
+    if (ok()) {
+      first = e;
+    }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NameHash]] - `method` [EXTRACTED]
-- [[size_t]] - `references` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[dot-ok()]] - `calls` [EXTRACTED]
+- [[Check]] - `method` [EXTRACTED]
+- [[cudaError_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_223

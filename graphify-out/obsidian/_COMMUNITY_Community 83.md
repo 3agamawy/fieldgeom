@@ -21,18 +21,18 @@ Where its members come from:
 - [[dot-progress()]] - code - include/fieldgeom/api/engine.h
 - [[dot-samples()]] - code - include/fieldgeom/api/engine.h
 - [[dot-scene()]] - code - include/fieldgeom/api/engine.h
-- [[dot-wait()]] - code - include/fieldgeom/api/engine.h
 - [[As built in step 2 the facade is interface 0.2.0 and there is no Project yet]] - concept - docs/ARCHITECTURE.md
 - [[Core_1]] - code
 - [[EvalJob]] - code - include/fieldgeom/api/engine.h
+- [[EvalJobsamples()]] - code - src/api/engine.cpp
 - [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - rationale - docs/DECISIONS.md
 - [[Job]] - code - include/fieldgeom/api/engine.h
-- [[JobJob()]] - code - src/api/engine.cpp
 - [[Jobcancel()]] - code - src/api/engine.cpp
 - [[Jobfailure()]] - code - src/api/engine.cpp
 - [[LoadJob]] - code - include/fieldgeom/api/engine.h
-- [[cancel]] - code - src/api/engine.cpp
+- [[Sample_12]] - code
 - [[core_]] - code - include/fieldgeom/api/engine.h
+- [[span_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,16 +42,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 159]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 88]]
+- 7 edges to [[_COMMUNITY_Community 159]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 110]]
 - 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
-- [[Job]] - degree 18, connects to 5 communities
 - [[LoadJob]] - degree 8, connects to 5 communities
+- [[Job]] - degree 18, connects to 4 communities
 - [[EvalJob]] - degree 6, connects to 2 communities
 - [[Jobfailure()]] - degree 3, connects to 2 communities
-- [[JobJob()]] - degree 4, connects to 1 community
+- [[EvalJobsamples()]] - degree 4, connects to 1 community

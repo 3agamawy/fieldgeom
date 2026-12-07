@@ -1,0 +1,34 @@
+---
+type: community
+members: 5
+---
+
+# Community 227
+
+**Members:** 5 nodes
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+Where its members come from:
+<!-- context:end -->
+
+## Members
+- [[Vote]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[kBeside]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[kIn]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[kOut]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[kUnsure]] - code - include/fieldgeom/brep/brick_kernel.h
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_227
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 86]]
+
+## Top bridge nodes
+- [[Vote]] - degree 5, connects to 1 community

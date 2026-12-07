@@ -24,6 +24,6 @@ std::uint64_t add_capped(std::uint64_t a, std::uint64_t b) { return std::min(kCo
 ## Connections
 - [[dot-count()_2]] - `calls` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[uint64_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

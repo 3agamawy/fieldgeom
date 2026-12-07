@@ -87,19 +87,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 24]]
-- 8 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 47]]
+- 8 edges to [[_COMMUNITY_Community 106]]
+- 8 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 26]]
 - 4 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
 - [[interactivesw03-face-set.html]] - degree 8, connects to 2 communities
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 2 communities
 - [[interactivesw09-gpu-generations.html]] - degree 7, connects to 2 communities
-- [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - degree 6, connects to 2 communities
 - [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - degree 5, connects to 2 communities
+- [[interactivesREADME]] - degree 5, connects to 2 communities

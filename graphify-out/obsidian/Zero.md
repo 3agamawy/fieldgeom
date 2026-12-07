@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 60"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_60
 ---
 
 # Zero
@@ -33,10 +33,10 @@ struct Zero {
 - [[dot-Isolator()]] - `references` [EXTRACTED]
 - [[Isolator]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[bound_1]] - `defines` [EXTRACTED]
-- [[hi_4]] - `defines` [EXTRACTED]
+- [[bound_2]] - `defines` [EXTRACTED]
+- [[hi_3]] - `defines` [EXTRACTED]
 - [[isolate()]] - `references` [EXTRACTED]
-- [[lo_4]] - `defines` [EXTRACTED]
+- [[lo_3]] - `defines` [EXTRACTED]
 - [[simple_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_60

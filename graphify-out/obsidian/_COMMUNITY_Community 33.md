@@ -25,12 +25,12 @@ Where its members come from:
 - [[Graphvalidate()]] - code - src/graph/graph.cpp
 - [[Graphwith_node()]] - code - src/graph/graph.cpp
 - [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
-- [[Kind_10]] - code
+- [[Kind_12]] - code
 - [[KindInfo]] - code - src/graph/graph.cpp
-- [[Node_9]] - code
+- [[Node_8]] - code
 - [[args_1]] - code - src/graph/graph.cpp
 - [[check_node()]] - code - src/graph/graph.cpp
-- [[describe()_1]] - code - src/graph/graph.cpp
+- [[describe()_2]] - code - src/graph/graph.cpp
 - [[error()]] - code - src/graph/graph.cpp
 - [[graph.cpp]] - code - src/graph/graph.cpp
 - [[info()]] - code - src/graph/graph.cpp
@@ -40,11 +40,11 @@ Where its members come from:
 - [[max_inputs]] - code - src/graph/graph.cpp
 - [[min_inputs]] - code - src/graph/graph.cpp
 - [[name_20]] - code - src/graph/graph.cpp
-- [[span_10]] - code
-- [[string_38]] - code
-- [[string_view_20]] - code
+- [[span_11]] - code
+- [[string_43]] - code
+- [[string_view_23]] - code
 - [[supported]] - code - src/graph/graph.cpp
-- [[vector_41]] - code
+- [[vector_46]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,16 +56,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 21 edges to [[_COMMUNITY_Community 14]]
 - 8 edges to [[_COMMUNITY_Community 79]]
-- 6 edges to [[_COMMUNITY_Community 124]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 124]]
 - 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[graph.cpp]] - degree 27, connects to 6 communities
+- [[graph.cpp]] - degree 27, connects to 5 communities
 - [[Graphrestore()]] - degree 8, connects to 4 communities
 - [[check_node()]] - degree 10, connects to 3 communities
 - [[Graphvalidate()]] - degree 12, connects to 2 communities

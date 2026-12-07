@@ -54,7 +54,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[must()]] - `calls` [EXTRACTED]
 - [[plate_with_two_holes()]] - `calls` [EXTRACTED]
 - [[same_bits()]] - `calls` [EXTRACTED]
-- [[state_4]] - `calls` [INFERRED]
+- [[state_6]] - `calls` [INFERRED]
 - [[status_of()]] - `calls` [EXTRACTED]
 - [[stored()]] - `calls` [EXTRACTED]
 - [[text_of()]] - `calls` [EXTRACTED]

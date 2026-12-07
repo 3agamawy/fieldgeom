@@ -1,12 +1,12 @@
 ---
 source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 60"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_60
 ---
 
 # .offer()
@@ -34,4 +34,4 @@ in [[primitive.cpp]] · [src/prim/primitive.cpp:29](vscode://file/C:/Users/3agam
 - [[Interval]] - `references` [EXTRACTED]
 - [[Nearest_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_60

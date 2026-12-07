@@ -14,9 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:36)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:36)
 
 ```cmake
+  determinism_test.cpp
   report_test.cpp
   shape_test.cpp
   feature_test.cpp

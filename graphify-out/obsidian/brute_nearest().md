@@ -66,5 +66,6 @@ Brute brute_nearest(const Ref& r, const Vec3& p) {
 - [[TEST()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

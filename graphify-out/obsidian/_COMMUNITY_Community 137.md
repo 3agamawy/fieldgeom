@@ -21,11 +21,11 @@ Where its members come from:
 - [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
 - [[file_of()]] - code - tests/oracle_test.cpp
 - [[hi]] - code - tests/oracle_test.cpp
-- [[id_7]] - code - tests/oracle_test.cpp
+- [[id_6]] - code - tests/oracle_test.cpp
 - [[lo]] - code - tests/oracle_test.cpp
 - [[path_1]] - code
 - [[read_file()_1]] - code - tests/oracle_test.cpp
-- [[string_15]] - code
+- [[string_13]] - code
 - [[volume]] - code - tests/oracle_test.cpp
 
 ## Live Query (requires Dataview plugin)

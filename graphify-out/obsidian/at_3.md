@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 6"
-location: "L77"
+community: "Community 154"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_154
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:77)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:110)
 
 ```cpp
-  IVec3 at;  // contains the place
+  Vec3 at[8];
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Crossing]] - `defines` [EXTRACTED]
+- [[Corners]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_154

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 6"
-location: "L470"
+community: "Community 0"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_0
 ---
 
 # .operator()()
@@ -14,20 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:470](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:470)
+in [[part21.cpp]] · [src/step/part21.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:44)
 
 ```cpp
-  const char* operator()(const char* why) const {
-    out.xyz.resize(points);
-    out.w.resize(points);
-    out.pieces.resize(pieces);
-    out.box = box;
-    return why;
-  }
+  bool operator()(std::string_view a, std::string_view b) const noexcept { return a == b; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Undo]] - `method` [EXTRACTED]
+- [[NameEq]] - `method` [EXTRACTED]
+- [[string_view_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_0

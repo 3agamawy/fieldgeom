@@ -21,7 +21,7 @@ Where its members come from:
 - [[at_point]] - code - src/eval/reference.cpp
 - [[closest_3]] - code - include/fieldgeom/eval/evaluator.h
 - [[distance_7]] - code - include/fieldgeom/eval/evaluator.h
-- [[evaluate()]] - code - src/eval/reference.cpp
+- [[evaluate()_1]] - code - src/eval/reference.cpp
 - [[evaluate_with()]] - code - src/eval/reference.cpp
 - [[f_1]] - code - src/eval/reference.cpp
 - [[field_1]] - code - include/fieldgeom/eval/evaluator.h
@@ -35,13 +35,13 @@ Where its members come from:
 - [[offset_of()]] - code - src/eval/reference.cpp
 - [[over_box]] - code - src/eval/reference.cpp
 - [[reference.cpp]] - code - src/eval/reference.cpp
-- [[run()_3]] - code - src/eval/reference.cpp
+- [[run()_5]] - code - src/eval/reference.cpp
 - [[sample_9]] - code - include/fieldgeom/eval/evaluator.h
 - [[samples_6]] - code - src/eval/reference.cpp
 - [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_30]] - code
+- [[uint32_t_34]] - code
 - [[upper_ok_2]] - code - src/eval/reference.cpp
-- [[vector_45]] - code
+- [[vector_52]] - code
 - [[winner]] - code - src/eval/reference.cpp
 - [[witness()]] - code - src/eval/reference.cpp
 
@@ -53,22 +53,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_File Header]]
-- 8 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 8 edges to [[_COMMUNITY_Community 60]]
+- 7 edges to [[_COMMUNITY_File Header]]
 - 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 188]]
+- 3 edges to [[_COMMUNITY_Community 110]]
 - 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 188]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 118]]
 - 1 edge to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
 - [[reference.cpp]] - degree 19, connects to 4 communities
 - [[evaluate_with()]] - degree 13, connects to 4 communities
 - [[Detail]] - degree 11, connects to 4 communities
-- [[evaluate()]] - degree 7, connects to 4 communities
+- [[evaluate()_1]] - degree 7, connects to 4 communities
 - [[dot-entire()]] - degree 8, connects to 3 communities

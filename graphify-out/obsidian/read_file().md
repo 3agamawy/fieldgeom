@@ -31,7 +31,7 @@ std::string read_file(const std::string& name) {
 - [[TEST()_1]] - `calls` [EXTRACTED]
 - [[import()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[with_spline_surface()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_128

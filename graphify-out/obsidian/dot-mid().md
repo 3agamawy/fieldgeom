@@ -23,8 +23,11 @@ tags:
 
 ## Connections
 - [[dot-add_leaf()]] - `calls` [INFERRED]
+- [[dot-boundary()]] - `calls` [INFERRED]
 - [[dot-corners()]] - `calls` [INFERRED]
+- [[dot-edge_entry()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
+- [[dot-narrow()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[IVec3]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
@@ -36,9 +39,11 @@ tags:
 - [[expect_nearest()]] - `calls` [INFERRED]
 - [[leaf_eval()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
+- [[left_of()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
 - [[prepare_torus_rings()]] - `calls` [INFERRED]
 - [[sample_leaf()]] - `calls` [INFERRED]
+- [[short_arc()]] - `calls` [INFERRED]
 - [[sphere_foot()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_22

@@ -15,8 +15,8 @@ Where its members come from:
 
 ## Members
 - [[Range]] - code - include/fieldgeom/eval/evaluator.h
-- [[hi_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[lo_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[hi_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[lo_1]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
 - [[Range]] - degree 4, connects to 2 communities

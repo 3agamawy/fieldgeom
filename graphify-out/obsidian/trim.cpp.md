@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/trim.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp) · 544 lines
+File [src/brep/trim.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp) · 555 lines
 
 Recent commits:
 
+- 2026-12-06 · `29ab9b77` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `1f629723` · brep: count crossings with curve edges piece by piece
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
@@ -38,7 +39,7 @@ Opening comment:
 // intervals, and when one cannot be decided the answer is Maybe.
 ```
 
-> [!abstract]- Full source (544 lines)
+> [!abstract]- Full source (555 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -349,14 +350,25 @@ Opening comment:
 > }
 >
 > // Does the path cross the face's boundary an odd number of times?
+> //
+> // On a face with many edges, whole groups of them are left out by the box around the group: when
+> // the box is clear of the path's plane, or no point of it can be on the path. An edge in such a
+> // box adds nothing to the count. Its ends are in the box too, so they are certainly on the side
+> // the box is on, also for the neighbouring edges that are looked at.
 > Tri odd(const FaceSet::Data& d, const PFace& f, const Path& path) {
 >   int count = 0;
->   for (const TrimUse& use : f.trim) {
->     if (!cross_edge(d, d.edges[use.edge], path, count)) {
->       return Tri::Maybe;
+>   const auto clear = [&](const Box3& b) {
+>     if (f.nodes.empty()) {
+>       return false;  // with few edges the edges themselves are as quick to ask
 >     }
->   }
->   return (count & 1) != 0 ? Tri::Yes : Tri::No;
+>     const IVec3 box(b);
+>     const Interval side = dot(box - path.a, path.m);
+>     return side.lo() > 0.0 || side.hi() < 0.0 || on_path(path, box) == Tri::No;
+>   };
+>   const bool told = for_edges(d.edges, f, clear, [&](std::uint32_t i) {
+>     return cross_edge(d, d.edges[f.trim[i].edge], path, count);
+>   });
+>   return !told ? Tri::Maybe : ((count & 1) != 0 ? Tri::Yes : Tri::No);
 > }
 >
 > // Three directions that no part is likely to have an edge along: 0.7, 2.3 and 4.1 radians.
@@ -610,6 +622,6 @@ Opening comment:
 - [[settle()]] - `contains` [EXTRACTED]
 - [[torus_along_ring()]] - `contains` [EXTRACTED]
 - [[torus_to_ring()]] - `contains` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

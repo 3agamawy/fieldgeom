@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Expected Geometry Data"
+community: "Diagnostics Test Helpers"
 location: "L2"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Diagnostics_Test_Helpers
 ---
 
 # Writes the STEP test files of tests/data/step/ and the values the C++ tests…
@@ -25,4 +25,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[gen_step_fixtures.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

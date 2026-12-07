@@ -40,6 +40,7 @@ void sample(Ref& r, int per_span) {
 - [[Ref]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[hyperbola_ref()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[parabola_ref()]] - `calls` [EXTRACTED]
 - [[spline_ref()]] - `calls` [EXTRACTED]
 

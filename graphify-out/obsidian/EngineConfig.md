@@ -27,9 +27,9 @@ struct EngineConfig {
 
 ## Connections
 - [[dot-Engine()]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
+- [[Engine_1]] - `references` [EXTRACTED]
 - [[Enginecreate()]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[threads_2]] - `defines` [EXTRACTED]
+- [[threads_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

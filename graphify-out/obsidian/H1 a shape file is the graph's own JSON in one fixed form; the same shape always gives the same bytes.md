@@ -34,6 +34,6 @@ Open in VS Code: [docs/DECISIONS.md:168](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - `references` [EXTRACTED]
 - [[Serialization one canonical JSON document that always produces the same bytes]] - `references` [EXTRACTED]
-- [[to_json()]] - `rationale_for` [INFERRED]
+- [[to_json()_1]] - `rationale_for` [INFERRED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Community_153

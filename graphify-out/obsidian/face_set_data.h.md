@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 87"
+community: "Community 25"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_25
 ---
 
 # face_set_data.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h) · 144 lines
+File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h) · 190 lines
 
 Recent commits:
 
+- 2026-12-06 · `29ab9b77` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
@@ -29,7 +30,7 @@ Opening comment:
 // What a FaceSet holds after preparation. Internal to src/brep.
 ```
 
-> [!abstract]- Full source (144 lines)
+> [!abstract]- Full source (190 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -91,6 +92,15 @@ Opening comment:
 >   std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
 >   std::uint8_t uses = 0;
 >   bool seam = false;  // used twice by one face: it lies inside that face and bounds nothing
+>   Box3 box;           // contains the stretch and the two vertex points
+> };
+>
+> // A node of a hierarchy of boxes: over the faces of the solid, or over the edges of one face.
+> struct Node {
+>   Box3 box;
+>   std::uint32_t child[2] = {kNoIndex, kNoIndex};  // kNoIndex: a leaf
+>   std::uint32_t first = 0;                        // leaf: its items are order[first .. first+count)
+>   std::uint32_t count = 0;
 > };
 >
 > // One use of an edge by a loop of a face.
@@ -122,14 +132,51 @@ Opening comment:
 >   Stretch around;
 >   Stretch tube;
 >   Box3 box;
+>   // The hierarchy over `trim`, for a face with many edges. Empty: the edges are gone through one
+>   // by one. nodes[0] is the root, and `order` holds positions in `trim`.
+>   std::vector<Node> nodes;
+>   std::vector<std::uint32_t> order;
 > };
+> // A face with more edges than this gets a hierarchy over them.
+> inline constexpr std::size_t kFlatTrim = 12;
 >
-> struct Node {
->   Box3 box;
->   std::uint32_t child[2] = {kNoIndex, kNoIndex};  // kNoIndex: a leaf
->   std::uint32_t first = 0;                        // leaf: its faces are order[first .. first+count)
->   std::uint32_t count = 0;
-> };
+> // Calls `visit` with the position in f.trim of every edge that `skip` does not rule out by its
+> // box. `skip` is asked about the boxes of the hierarchy and then about each edge's own box, so
+> // the edges visited are the same with and without a hierarchy as long as a box that is skipped
+> // holds no box that is not. `visit` returns false to stop, and then so does this.
+> template <class Skip, class Visit>
+> bool for_edges(const std::vector<PEdge>& edges, const PFace& f, const Skip& skip,
+>                const Visit& visit) {
+>   const auto one = [&](std::uint32_t i) { return skip(edges[f.trim[i].edge].box) || visit(i); };
+>   if (f.nodes.empty()) {
+>     for (std::uint32_t i = 0; i < f.trim.size(); ++i) {
+>       if (!one(i)) {
+>         return false;
+>       }
+>     }
+>     return true;
+>   }
+>   std::uint32_t stack[64];  // the hierarchy halves its items at every level: 32 levels at most
+>   int depth = 0;
+>   stack[depth++] = 0;
+>   while (depth > 0) {
+>     const Node& node = f.nodes[stack[--depth]];
+>     if (skip(node.box)) {
+>       continue;
+>     }
+>     if (node.child[0] != kNoIndex) {
+>       stack[depth++] = node.child[1];
+>       stack[depth++] = node.child[0];
+>       continue;
+>     }
+>     for (std::uint32_t i = 0; i < node.count; ++i) {
+>       if (!one(f.order[node.first + i])) {
+>         return false;
+>       }
+>     }
+>   }
+>   return true;
+> }
 >
 > struct FaceSet::Data {
 >   FaceSetInfo info;
@@ -181,6 +228,7 @@ Opening comment:
 ## Connections
 - [[FaceSetData]] - `contains` [EXTRACTED]
 - [[KnownPoint]] - `contains` [EXTRACTED]
+- [[Model_2]] - `imports` [EXTRACTED]
 - [[Node_1]] - `contains` [EXTRACTED]
 - [[PEdge]] - `contains` [EXTRACTED]
 - [[PFace]] - `contains` [EXTRACTED]
@@ -188,21 +236,22 @@ Opening comment:
 - [[TrimUse]] - `contains` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
 - [[both()]] - `contains` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
+- [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.cpp]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_build.cpp]] - `imports` [EXTRACTED]
+- [[for_edges()]] - `contains` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[limits]] - `imports` [EXTRACTED]
+- [[limits_1]] - `imports` [EXTRACTED]
 - [[nearest_on()_1]] - `contains` [EXTRACTED]
 - [[positive()]] - `contains` [EXTRACTED]
 - [[to_frame()]] - `contains` [EXTRACTED]
 - [[trim.cpp]] - `imports` [EXTRACTED]
 - [[turn()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_25

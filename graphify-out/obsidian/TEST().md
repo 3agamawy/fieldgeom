@@ -24,9 +24,13 @@ graphify keeps one node for all the test cases of a file. They are:
 - [`Bezier.PointsWhereEveryPlaceIsAsNear`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:586)
 - [`Bezier.PointsOnTheCurveAtItsEndsAndAtACorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:620)
 - [`Bezier.CurvesThatCannotBeReadAreRefusedWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:681): --------------------------------------------------------------------------- what is refused
+- [`Bezier.AnEllipseInPiecesIsTheEllipse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:790)
+- [`Bezier.AShortArcStaysWithinItsBound`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:871): Every point of a part of a curve is within the stated distance of the segment or arc that stands in for it, and every point of that is as near to the part.
 <!-- context:end -->
 
 ## Connections
+- [[AShortArcStaysWithinItsBound]] - `references` [EXTRACTED]
+- [[AnEllipseInPiecesIsTheEllipse]] - `references` [EXTRACTED]
 - [[Bezier]] - `references` [EXTRACTED]
 - [[CrossingsOfAPlaneAreTheSignChanges]] - `references` [EXTRACTED]
 - [[CurvesThatCannotBeReadAreRefusedWithAReason]] - `references` [EXTRACTED]
@@ -34,22 +38,31 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[PointsWhereEveryPlaceIsAsNear]] - `references` [EXTRACTED]
 - [[TheDistanceIntervalContainsTheSlowSearch]] - `references` [EXTRACTED]
 - [[ThePiecesAreTheCurve]] - `references` [EXTRACTED]
+- [[at]] - `calls` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `calls` [EXTRACTED]
 - [[circle_spline()]] - `calls` [EXTRACTED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[crossings()]] - `calls` [INFERRED]
 - [[curve()]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [INFERRED]
 - [[end_of()_1]] - `calls` [INFERRED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[g_2]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[on_stand_in()]] - `calls` [EXTRACTED]
+- [[point_at()_2]] - `calls` [INFERRED]
 - [[query_point()]] - `calls` [EXTRACTED]
 - [[random_direction()]] - `calls` [EXTRACTED]
 - [[random_frame()]] - `calls` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 - [[random_spline()]] - `calls` [EXTRACTED]
+- [[random_turn()]] - `calls` [EXTRACTED]
+- [[short_arc()]] - `calls` [INFERRED]
 - [[size_1]] - `calls` [EXTRACTED]
 - [[start_of()_1]] - `calls` [INFERRED]
+- [[to_segment()]] - `calls` [EXTRACTED]
+- [[to_stand_in()]] - `calls` [EXTRACTED]
 - [[travel_at()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

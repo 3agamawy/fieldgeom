@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 30"
-location: "L441"
+community: "Community 25"
+location: "L452"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_25
 ---
 
 # ring_point()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:441](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:441)
+in [[trim.cpp]] · [src/brep/trim.cpp:452](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:452)
 
 ```cpp
 // The rings are at 0.7, 2.3 and 4.1 radians of the turn about the tube: places where no part is
@@ -45,4 +45,4 @@ Vec3 ring_point(const SurfaceGeom& g, const Vec3& p, int ring, int sixths) {
 - [[prepare_torus_rings()]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -14,18 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[benchCMakeLists.txt|bench/CMakeLists.txt]] · [bench/CMakeLists.txt:16-24](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt:16)
+From [[benchCMakeLists.txt|bench/CMakeLists.txt]] · [bench/CMakeLists.txt:16-19](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt:16)
 
 ```cmake
-# The harness itself is tested: with a filter that matches nothing it must still write a valid
-# document with an empty result list.
-add_test(
-  NAME bench.empty_harness
-  COMMAND
-    ${CMAKE_COMMAND} -DFG_BENCH=$<TARGET_FILE:fg_bench>
-    -DFG_OUT=${CMAKE_CURRENT_BINARY_DIR}/empty_harness.json -P
-    ${CMAKE_CURRENT_SOURCE_DIR}/check_empty_harness.cmake)
-set_tests_properties(bench.empty_harness PROPERTIES LABELS unit)
+# The graphics card speed check. Takes its files on the command line.
+add_executable(fg_speed_check speed_check.cpp)
+target_link_libraries(fg_speed_check PRIVATE fieldgeom::fieldgeom)
+fg_set_compiler_flags(fg_speed_check)
 ```
 <!-- context:end -->
 

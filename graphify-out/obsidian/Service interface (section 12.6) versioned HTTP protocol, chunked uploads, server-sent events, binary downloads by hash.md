@@ -14,23 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.4 Project model
-> ```
-> Project        id, name, schema version, units (mm), history
->   Part         id, name, body (NodeId: the root of its field graph), import record, face table
->   Assembly     id, name, occurrences: [ id, name, target (part or assembly), transform ]
->   Resources    immutable blobs by content hash: imported B-rep data, the original file, profiles
->   Graph        every field node and named parameter
->   ---------------------------------------------------------------- Phase 2 and later
->   Stock        id, base shape (NodeId), material name
->   Setup        id, part or assembly, stock, work coordinate system (a frame), fixture (NodeId), machine
->   Tool         id, cutting profile (Profile2D), holder profile, flutes, default feeds and speeds
->   Operation    id, setup, tool, strategy and its parameters, target faces (sets of PatchId)
->   Toolpath     id, operation, moves in the controller-neutral format, the revision it was made from
->   Post         id, target controller, options
-> ```
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.1 Proposed stack and licences
+> - **A C++ service, not a Python one.** The engine and its facade are C++. A small C++ server keeps
+>   the application to one executable that also serves the UI's files, with no Python runtime to
+>   install at a customer. cpp-httplib is a single header with blocking sockets and a thread pool,
+>   which is enough for one user on one machine. Its README documents streamed request bodies and
+>   chunked responses and links a server-sent-events example. P4 begins by confirming it on the
+>   three things the protocol needs (streamed uploads, ranged downloads, the event stream). If it
+>   falls short, or when many users share one server, the transport is replaced behind the same
+>   protocol. The alternative, a Python service on the nanobind bindings, is faster to write and
+>   heavier to ship. Changing later costs a rewrite of a thin layer, not of the protocol.
+> - **Server-sent events, not WebSockets.** Progress flows one way, from server to browser. Commands
+>   and cancellation are ordinary requests. One fewer protocol to secure and to proxy.
+> - **three.js** is the most widely used rendering library for CAD-like viewers and stays out of the
+>   way. **React** is proposed because the Phase 4 product has a great deal of interface state
+>   (feature tree, operation list, tool library, property panels) and the largest pool of people
+>   who know it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1186](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1186)
+Open in VS Code: [docs/ARCHITECTURE.md:1309](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1309)
 <!-- context:end -->
 
 ## Connections

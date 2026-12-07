@@ -16,12 +16,18 @@ tags:
 
 **Why:** The engine never blocks its caller, and a cancelled job publishes nothing
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
->
-> Anything that can take longer than a frame runs as a job: importing a file, building a cache,
-> extracting a mesh, a large batch of probes.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 11. Compute backends
+> - The CPU reference backend is the definition of correct. It is float64, interval-based and
+>   deterministic at any thread count (reductions use index-ordered tie-breaks and a fixed summation
+>   order).
+> - The CUDA backend must return results within the stated bound of the reference's. The same test
+>   suites run against both backends through this interface.
+> - No file outside `fg::gpu` includes a CUDA header. The build works with no toolkit installed.
+> - Because everything above this interface is backend-neutral, a different GPU technology is one
+>   more backend and not a redesign. That matters for the open question of where the GPU runs
+>   (section 13.5).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1106](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1106)
+Open in VS Code: [docs/ARCHITECTURE.md:1052](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1052)
 
 Groups it belongs to:
 

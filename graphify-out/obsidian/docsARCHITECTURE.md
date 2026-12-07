@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 24"
+community: "Community 106"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_106
 ---
 
 # docs/ARCHITECTURE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,532 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,535 lines
 
 Recent commits:
 
+- 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
 - 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
 - 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
 - 2026-12-03 · `22a93d70` · Add the P1 and P2 specs and keep the M1 spec as C1
-- 2026-12-03 · `a6f69d32` · Revise the architecture for the STEP-first plan
-- and 1 earlier
+- and 2 earlier
 
 ### Full text
 
@@ -910,6 +910,9 @@ computed in float64 when the brick is built, which the GPU adds to every `error_
 The P3 pass criterion is that every GPU result lies within the stated bound of the CPU reference
 result for the same point. What bound FP32 can hold on real parts is a P3 measurement, not a claim.
 
+Built in step 4 for one solid (`brep/bricks.h`, `gpu/brick_engine.h`): measured on five public
+parts, every stated bound is below 0.001 mm (`reports/STEP4.md`; `DECISIONS.md`, G1 to G9).
+
 ##### 8. Sweeps (Phase 2)
 
 ```cpp
@@ -1587,4 +1590,4 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_24
+#graphify/document #graphify/EXTRACTED #community/Community_106

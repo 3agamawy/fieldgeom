@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L48"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:48)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:50)
 
 ```cpp
   std::vector<Hit> hits;
@@ -22,6 +22,6 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:48](vscode://file/C:/Users/3agamaw
 <!-- context:end -->
 
 ## Connections
-- [[Scratch_2]] - `defines` [EXTRACTED]
+- [[Scratch_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

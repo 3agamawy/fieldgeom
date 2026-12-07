@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 26
 ---
 
 # Community 179
 
-**Members:** 21 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Builder()_1]] - code - src/api/scene.cpp
 - [[dot-Share()]] - code - src/api/engine.cpp
 - [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
 - [[dot-cancelled()_1]] - code - src/api/engine.cpp
 - [[dot-cancelled()_3]] - code - src/core/job.cpp
-- [[dot-import()_2]] - code - tests/api_test.cpp
 - [[dot-report()]] - code - include/fieldgeom/core/job.h
 - [[dot-report()_3]] - code - src/core/job.cpp
 - [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
 - [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
 - [[JobContext]] - code - include/fieldgeom/core/job.h
 - [[NullJobContext]] - code - src/core/job.cpp
+- [[Scene_12]] - code
 - [[Share]] - code - src/api/engine.cpp
 - [[build_scene()]] - code - src/api/scene.cpp
+- [[describe()]] - code - src/api/scene.cpp
 - [[from_]] - code - src/api/engine.cpp
 - [[job.cpp]] - code - src/core/job.cpp
 - [[null_job_context()]] - code - src/core/job.cpp
+- [[occurrence()]] - code - src/api/scene.cpp
+- [[path_text()]] - code - src/api/scene.cpp
 - [[shape_scene()]] - code - src/api/scene.cpp
 - [[shared_ptr_9]] - code
+- [[string_30]] - code
 - [[string_view_13]] - code
 - [[string_view_14]] - code
 - [[to_]] - code - src/api/engine.cpp
@@ -44,35 +49,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 77]]
 - 3 edges to [[_COMMUNITY_Community 171]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Exchange-File Records]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 0]]
 - 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 32, connects to 17 communities
-- [[dot-import()_2]] - degree 9, connects to 5 communities
-- [[build_scene()]] - degree 6, connects to 4 communities
-- [[shape_scene()]] - degree 10, connects to 3 communities
+- [[JobContext]] - degree 32, connects to 16 communities
+- [[build_scene()]] - degree 6, connects to 3 communities
+- [[describe()]] - degree 4, connects to 3 communities
+- [[shape_scene()]] - degree 10, connects to 2 communities
 - [[Share]] - degree 7, connects to 2 communities

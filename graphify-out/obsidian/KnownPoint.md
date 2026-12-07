@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 29"
-location: "L70"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::KnownPoint` · in [[face_set_data.h]] · [src/brep/face_set_data.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:70)
+`fg::brep::KnownPoint` · in [[face_set_data.h]] · [src/brep/face_set_data.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:79)
 
 ```cpp
 // A point of a sphere or of a torus whose side of the face is known.

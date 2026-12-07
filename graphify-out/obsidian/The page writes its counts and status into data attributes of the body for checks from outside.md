@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 11"
+community: "Community 76"
 location: "L704"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_76
 ---
 
 # The page writes its counts and status into data attributes of the body for checks from outside
@@ -49,4 +49,4 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:704-
 - [[ViewStats]] - `conceptually_related_to` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_11
+#graphify/concept #graphify/EXTRACTED #community/Community_76

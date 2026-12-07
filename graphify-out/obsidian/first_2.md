@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L63"
+community: "Community 170"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_170
 ---
 
 # first
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:63)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:83)
 
 ```cpp
-  std::uint32_t type = 0;   // index into ExchangeFile::names
-  std::uint32_t first = 0;  // its parameters are values[first .. first + count)
+  double x, y, z;       // the centre
+  std::uint32_t first;  // where its list starts, in words
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Record]] - `defines` [EXTRACTED]
+- [[Cell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_170

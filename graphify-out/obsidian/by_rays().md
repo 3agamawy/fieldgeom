@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L164"
+location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:164](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:164)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:226](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:226)
 
 ```cpp
 // Inside or outside by the number of times a ray from p passes through the surface. A ray that
@@ -29,13 +29,37 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
   for (const Vec3& way : kRays) {
     int count = 0;
     bool ok = true;
-    for (std::size_t index = 0; index < d.faces.size() && ok; ++index) {
-      const PFace& f = d.faces[index];
-      if (!ray_may_meet(f.box, p, way, pad + margin)) {
+    for (const std::uint32_t index : d.boxes) {
+      ok = ok && !ray_may_meet(d.faces[index].box, p, way, pad + margin);
+    }
+    if (!ok) {
+      continue;
+    }
+    // The faces whose box the ray may meet, in their own order.
+    s.met.clear();
+    s.stack.assign(d.nodes.empty() ? 0 : 1, 0U);
+    while (!s.stack.empty()) {
+      const Node& node = d.nodes[s.stack.back()];
+      s.stack.pop_back();
+      if (!ray_may_meet(node.box, p, way, pad + margin)) {
         continue;
       }
+      if (node.child[0] != kNoIndex) {
+        s.stack.push_back(node.child[0]);
+        s.stack.push_back(node.child[1]);
+        continue;
+      }
+      for (std::uint32_t i = 0; i < node.count; ++i) {
+        if (ray_may_meet(d.faces[d.order[node.first + i]].box, p, way, pad + margin)) {
+          s.met.push_back(d.order[node.first + i]);
+        }
+      }
+    }
+    std::sort(s.met.begin(), s.met.end());
+    for (std::size_t k = 0; k < s.met.size() && ok; ++k) {
+      const PFace& f = d.faces[s.met[k]];
       bool starts_on = false;
-      if (!f.exact || !ray_hits(f.g, p, way, s.ray, &starts_on)) {
+      if (!ray_hits(f.g, p, way, s.ray, &starts_on)) {
         ok = false;
         break;
       }
@@ -59,12 +83,11 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
         // ray is given up beside the face as well as on it.
         if (margin > 0.0) {
           const Vec3 at = x.mid();
-          for (const TrimUse& use : f.trim) {
-            if (nearest_on(d, d.edges[use.edge], at).distance.lo() <= margin) {
-              ok = false;
-              break;
-            }
-          }
+          ok = for_edges(
+              d.edges, f, [&](const Box3& box) { return box_distance(box, at) > margin; },
+              [&](std::uint32_t i) {
+                return nearest_on(d, d.edges[f.trim[i].edge], at).distance.lo() > margin;
+              });
           if (!ok) {
             break;
           }
@@ -74,11 +97,8 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
     }
     if (ok) {
       return (count & 1) != 0 ? Tri::Yes : Tri::No;
-    }
-  }
-  return Tri::Maybe;
-}
 ```
+*… 4 more lines: [src/brep/face_set.cpp:223-306](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:223)*
 <!-- context:end -->
 
 ## Connections
@@ -90,11 +110,13 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 - [[F6 inside or outside by rays six fixed directions; a ray is given up within 4 x tau of a face's edges]] - `rationale_for` [INFERRED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `calls` [EXTRACTED]
-- [[Scratch_2]] - `references` [EXTRACTED]
+- [[Scratch_1]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[box_distance()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[foot_3]] - `calls` [EXTRACTED]
+- [[foot_5]] - `calls` [EXTRACTED]
+- [[for_edges()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[ray_may_meet()]] - `calls` [EXTRACTED]

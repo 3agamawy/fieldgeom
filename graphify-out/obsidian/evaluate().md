@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 51"
-location: "L295"
+community: "Community 205"
+location: "L1285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_205
 ---
 
 # evaluate()
@@ -14,23 +14,36 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:295](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:295)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:1285](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:1285)
 
 ```cpp
-Detail evaluate(const Program& program, const Vec3& p, const EvalOptions& options) {
-  Scratch scratch;
-  return evaluate_with(program, p, options, true, scratch);
+void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<brick::Answer> out,
+              unsigned threads) {
+  const brick::View view = bricks.view();
+  const std::size_t n = std::min(points.size(), out.size());
+  const std::size_t parts = std::max(1U, threads);
+  const auto work = [&](std::size_t part) {
+    for (std::size_t i = n * part / parts; i < n * (part + 1) / parts; ++i) {
+      out[i] = brick::lookup(view, points[i].x, points[i].y, points[i].z);
+    }
+  };
+  std::vector<std::thread> pool;
+  for (std::size_t part = 1; part < parts; ++part) {
+    pool.emplace_back(work, part);
+  }
+  work(0);
+  for (std::thread& t : pool) {
+    t.join();
+  }
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Detail]] - `references` [EXTRACTED]
-- [[EvalOptions]] - `references` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [INFERRED]
+- [[Answer]] - `references` [EXTRACTED]
+- [[Bricks]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[evaluate_with()]] - `calls` [EXTRACTED]
-- [[reference.cpp]] - `contains` [EXTRACTED]
+- [[bricks_build.cpp]] - `contains` [EXTRACTED]
+- [[span_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_205

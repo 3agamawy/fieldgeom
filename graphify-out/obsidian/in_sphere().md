@@ -2,7 +2,7 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 25"
-location: "L385"
+location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:385](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:385)
+in [[trim.cpp]] · [src/brep/trim.cpp:396](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:396)
 
 ```cpp
 // An arc of a great circle from the point to a place whose side is known. A sphere has no far
@@ -49,6 +49,7 @@ Tri in_sphere(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [EXTRACTED]
 - [[odd()]] - `calls` [EXTRACTED]

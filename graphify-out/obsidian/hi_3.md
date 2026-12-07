@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 27"
-location: "L20"
+community: "Community 60"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_60
 ---
 
 # hi
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:20)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:121](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:121)
 
 ```cpp
-  Vec3 hi{};
+  double hi = 1.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box3]] - `defines` [EXTRACTED]
+- [[Zero]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_60

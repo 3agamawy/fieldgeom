@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 423 lines
+File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 509 lines
 
 Recent commits:
 
+- 2026-12-06 · `29ab9b77` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `f36c6c37` · brep: a ray is given up beside a face's edge as well as on it
 - 2026-12-05 · `50a34c56` · compile: an imported solid is a leaf of a program
@@ -37,7 +38,7 @@ Opening comment:
 // its faces, and the sign comes from the feature the nearest point lies on.
 ```
 
-> [!abstract]- Full source (423 lines)
+> [!abstract]- Full source (509 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -73,11 +74,13 @@ Opening comment:
 > struct Hit {
 >   std::uint32_t face = 0;  // index into Data::faces
 >   double reach = 0.0;      // a lower bound of the distance to the face's box
->   double lo = kInf;        // the distance to the face lies in [lo, hi]
->   double hi = kInf;
->   Foot foot;              // the nearest point of the whole surface
->   Tri in = Tri::No;       // is it inside the face
->   bool interior = false;  // may it be the nearest point of the face
+>   Foot foot;               // the nearest point of the whole surface
+>   Tri in = Tri::No;        // is it inside the face. Not asked when the surface is out of reach
+>   bool interior = false;   // may it be the nearest point of the face
+>   // The edges of the face that are within reach: Scratch::uses[first .. first+count), positions
+>   // in PFace::trim.
+>   std::uint32_t first = 0;
+>   std::uint32_t count = 0;
 > };
 >
 > // Working memory of one thread, reused from query to query.
@@ -87,7 +90,10 @@ Opening comment:
 >   std::vector<std::uint32_t> sign_stamp;
 >   std::uint32_t stamp = 0;
 >   std::vector<Hit> hits;
+>   std::vector<std::uint32_t> uses;
 >   std::vector<std::uint32_t> stack;
+>   std::vector<std::uint32_t> edge_stack;
+>   std::vector<std::uint32_t> met;  // the faces a ray may meet
 >   std::vector<Interval> ray;
 > };
 >
@@ -104,6 +110,7 @@ Opening comment:
 >     s.stamp = 1;
 >   }
 >   s.hits.clear();
+>   s.uses.clear();
 >   return s;
 > }
 >
@@ -115,32 +122,88 @@ Opening comment:
 >   return s.near[edge];
 > }
 >
-> Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3& p) {
+> // Brings `best` down to the distance of the face's nearest edge, if that is smaller.
+> void try_edges(const FaceSet::Data& d, Scratch& s, const PFace& f, const Vec3& p, double& best) {
+>   const auto one = [&](std::uint32_t edge) {
+>     if (box_distance(d.edges[edge].box, p) <= best) {
+>       best = std::min(best, near_of(d, s, edge, p).distance.hi());
+>     }
+>   };
+>   if (f.nodes.empty()) {
+>     for (const TrimUse& use : f.trim) {
+>       one(use.edge);
+>     }
+>     return;
+>   }
+>   s.edge_stack.assign(1, 0U);
+>   while (!s.edge_stack.empty()) {
+>     const Node& node = f.nodes[s.edge_stack.back()];
+>     s.edge_stack.pop_back();
+>     if (box_distance(node.box, p) > best) {
+>       continue;
+>     }
+>     if (node.child[0] == kNoIndex) {
+>       for (std::uint32_t i = 0; i < node.count; ++i) {
+>         one(f.trim[f.order[node.first + i]].edge);
+>       }
+>       continue;
+>     }
+>     const double left = box_distance(f.nodes[node.child[0]].box, p);
+>     const double right = box_distance(f.nodes[node.child[1]].box, p);
+>     s.edge_stack.push_back(node.child[left <= right ? 1 : 0]);
+>     s.edge_stack.push_back(node.child[left <= right ? 0 : 1]);
+>   }
+> }
+>
+> // Looks at one face and brings `best` down to its distance, if that is smaller. A surface that is
+> // farther away as a whole than something already found cannot be nearest inside its face, so then
+> // the trim test is not made. Neither that nor the order the faces are looked at in can change the
+> // final `best`: the feature it comes from is never out of reach.
+> Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3& p, double& best) {
 >   const PFace& f = d.faces[index];
 >   Hit h;
 >   h.face = index;
 >   h.foot = foot(f.g, p);
->   for (const TrimUse& use : f.trim) {
->     const Nearest& n = near_of(d, s, use.edge, p);
->     h.lo = std::min(h.lo, n.distance.lo());
->     h.hi = std::min(h.hi, n.distance.hi());
->   }
->   h.in = in_trim(d, f, h.foot.point);
->   if (h.in == Tri::Yes) {
->     h.interior = true;
->     h.hi = std::min(h.hi, h.foot.distance.hi());
->   } else if (h.in == Tri::Maybe) {
->     h.interior = true;
->   } else {
->     // The point that was tested is a nearest point of the surface only up to rounding. If the
->     // true one is inside the face after all, the boundary passes between the two, no farther
->     // from p than the tested point is.
->     h.interior = h.lo <= h.foot.distance.hi();
->   }
->   if (h.interior) {
->     h.lo = std::min(h.lo, h.foot.distance.lo());
+>   try_edges(d, s, f, p, best);
+>   if (h.foot.distance.lo() <= best) {
+>     h.in = in_trim(d, f, h.foot.point);
+>     if (h.in == Tri::Yes) {
+>       best = std::min(best, h.foot.distance.hi());
+>     }
 >   }
 >   return h;
+> }
+>
+> // Collects the edges of a face that are within reach of the final `best`, says whether the
+> // nearest point may lie inside the face, and returns a lower bound of the distance to the face
+> // (which counts only as far as it is below `best`).
+> double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best, Hit& h) {
+>   const PFace& f = d.faces[h.face];
+>   const bool near_surface = h.foot.distance.lo() <= best;
+>   const double reach = near_surface ? std::max(best, h.foot.distance.hi()) : best;
+>   h.first = static_cast<std::uint32_t>(s.uses.size());
+>   for_edges(
+>       d.edges, f, [&](const Box3& box) { return box_distance(box, p) > reach; },
+>       [&](std::uint32_t i) {
+>         s.uses.push_back(i);
+>         return true;
+>       });
+>   h.count = static_cast<std::uint32_t>(s.uses.size()) - h.first;
+>   if (!f.nodes.empty()) {
+>     std::sort(s.uses.begin() + h.first, s.uses.end());
+>   }
+>   double lo = kInf;
+>   for (std::uint32_t i = 0; i < h.count; ++i) {
+>     lo = std::min(lo, near_of(d, s, f.trim[s.uses[h.first + i]].edge, p).distance.lo());
+>   }
+>   if (!near_surface) {
+>     return lo;
+>   }
+>   // No: the point that was tested is a nearest point of the surface only up to rounding. If the
+>   // true one is inside the face after all, the boundary passes between the two, no farther from
+>   // p than the tested point is.
+>   h.interior = h.in != Tri::No || lo <= h.foot.distance.hi();
+>   return h.interior ? std::min(lo, h.foot.distance.lo()) : lo;
 > }
 >
 > int sign_of(const Interval& v) { return v.lo() > 0.0 ? 1 : (v.hi() < 0.0 ? -1 : 0); }
@@ -211,13 +274,37 @@ Opening comment:
 >   for (const Vec3& way : kRays) {
 >     int count = 0;
 >     bool ok = true;
->     for (std::size_t index = 0; index < d.faces.size() && ok; ++index) {
->       const PFace& f = d.faces[index];
->       if (!ray_may_meet(f.box, p, way, pad + margin)) {
+>     for (const std::uint32_t index : d.boxes) {
+>       ok = ok && !ray_may_meet(d.faces[index].box, p, way, pad + margin);
+>     }
+>     if (!ok) {
+>       continue;
+>     }
+>     // The faces whose box the ray may meet, in their own order.
+>     s.met.clear();
+>     s.stack.assign(d.nodes.empty() ? 0 : 1, 0U);
+>     while (!s.stack.empty()) {
+>       const Node& node = d.nodes[s.stack.back()];
+>       s.stack.pop_back();
+>       if (!ray_may_meet(node.box, p, way, pad + margin)) {
 >         continue;
 >       }
+>       if (node.child[0] != kNoIndex) {
+>         s.stack.push_back(node.child[0]);
+>         s.stack.push_back(node.child[1]);
+>         continue;
+>       }
+>       for (std::uint32_t i = 0; i < node.count; ++i) {
+>         if (ray_may_meet(d.faces[d.order[node.first + i]].box, p, way, pad + margin)) {
+>           s.met.push_back(d.order[node.first + i]);
+>         }
+>       }
+>     }
+>     std::sort(s.met.begin(), s.met.end());
+>     for (std::size_t k = 0; k < s.met.size() && ok; ++k) {
+>       const PFace& f = d.faces[s.met[k]];
 >       bool starts_on = false;
->       if (!f.exact || !ray_hits(f.g, p, way, s.ray, &starts_on)) {
+>       if (!ray_hits(f.g, p, way, s.ray, &starts_on)) {
 >         ok = false;
 >         break;
 >       }
@@ -241,12 +328,11 @@ Opening comment:
 >         // ray is given up beside the face as well as on it.
 >         if (margin > 0.0) {
 >           const Vec3 at = x.mid();
->           for (const TrimUse& use : f.trim) {
->             if (nearest_on(d, d.edges[use.edge], at).distance.lo() <= margin) {
->               ok = false;
->               break;
->             }
->           }
+>           ok = for_edges(
+>               d.edges, f, [&](const Box3& box) { return box_distance(box, at) > margin; },
+>               [&](std::uint32_t i) {
+>                 return nearest_on(d, d.edges[f.trim[i].edge], at).distance.lo() > margin;
+>               });
 >           if (!ok) {
 >             break;
 >           }
@@ -299,9 +385,8 @@ Opening comment:
 >     if (prune && reach > best) {
 >       return;
 >     }
->     Hit h = hit_face(d, s, index, p);
+>     Hit h = hit_face(d, s, index, p, best);
 >     h.reach = reach;
->     best = std::min(best, h.hi);
 >     s.hits.push_back(h);
 >   };
 >   if (query.hierarchy) {
@@ -345,19 +430,20 @@ Opening comment:
 >   double won = kInf;
 >   const Hit* winner = nullptr;
 >   std::uint32_t winning_edge = kNoIndex;
->   for (const Hit& h : s.hits) {
->     lo = std::min(lo, h.lo);
+>   for (Hit& h : s.hits) {
+>     lo = std::min(lo, finish_hit(d, s, p, best, h));
 >     if (h.in == Tri::Yes && h.foot.distance.hi() < won) {
 >       won = h.foot.distance.hi();
 >       winner = &h;
 >       winning_edge = kNoIndex;
 >     }
->     for (const TrimUse& use : d.faces[h.face].trim) {
->       const Nearest& n = near_of(d, s, use.edge, p);
+>     for (std::uint32_t i = 0; i < h.count; ++i) {
+>       const std::uint32_t edge = d.faces[h.face].trim[s.uses[h.first + i]].edge;
+>       const Nearest& n = near_of(d, s, edge, p);
 >       if (n.distance.hi() < won) {
 >         won = n.distance.hi();
 >         winner = &h;
->         winning_edge = use.edge;
+>         winning_edge = edge;
 >       }
 >     }
 >   }
@@ -392,7 +478,8 @@ Opening comment:
 >         if (h.interior && h.foot.distance.lo() <= best) {
 >           offer(sign_of(Interval(f.sense) * h.foot.side));
 >         }
->         for (const TrimUse& use : f.trim) {
+>         for (std::uint32_t i = 0; i < h.count; ++i) {
+>           const TrimUse& use = f.trim[s.uses[h.first + i]];
 >           if (s.sign_stamp[use.edge] == s.stamp) {
 >             continue;
 >           }
@@ -472,7 +559,7 @@ Opening comment:
 - [[FaceSetinfo()]] - `contains` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `contains` [EXTRACTED]
 - [[Hit]] - `contains` [EXTRACTED]
-- [[Scratch_2]] - `contains` [EXTRACTED]
+- [[Scratch_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[box_distance()]] - `contains` [EXTRACTED]
 - [[by_rays()]] - `contains` [EXTRACTED]
@@ -480,12 +567,14 @@ Opening comment:
 - [[edge_sign()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
+- [[finish_hit()]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `contains` [EXTRACTED]
 - [[near_of()]] - `contains` [EXTRACTED]
 - [[ray_may_meet()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
-- [[sign_of()_1]] - `contains` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[sign_of()]] - `contains` [EXTRACTED]
+- [[try_edges()]] - `contains` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

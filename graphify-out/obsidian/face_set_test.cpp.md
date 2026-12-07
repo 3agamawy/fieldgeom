@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 1,003 lines
+File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 1,205 lines
 
 Recent commits:
 
+- 2026-12-06 · `29ab9b77` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-05 · `f36c6c37` · brep: a ray is given up beside a face's edge as well as on it
@@ -34,7 +35,7 @@ Opening comment:
 // sampled faces, a slow in-trim test by winding numbers, and counting crossings along rays.
 ```
 
-> [!abstract]- Full source (1,003 lines)
+> [!abstract]- Full source (1,205 lines)
 > ```cpp
 > // Tests for imported solids (P2 criteria 7 to 17, docs/specs/P2.md). A test never compares the
 > // code with itself: the references are the Boolean twin of each model, a brute-force search over
@@ -937,6 +938,208 @@ Opening comment:
 >   }
 > }
 >
+> // ------------------------------------------------------------- faces with many edges
+> // A prism over a star with 400 sides and seven round holes: its top and bottom have 407 edges each,
+> // so they are searched through the hierarchy over a face's edges. The reference is the distance
+> // to a polygon with round holes, pulled straight up, which has a closed form.
+> struct Star {
+>   static constexpr int kSides = 400;
+>   static constexpr double kHalf = 4.0;  // half the height
+>   std::vector<Vec3> corner;             // z = 0
+>   std::vector<Vec3> hole;               // the centre, with the radius in z
+>
+>   Star() {
+>     for (int i = 0; i < kSides; ++i) {
+>       const double a = 2.0 * 3.141592653589793 * i / kSides;
+>       const double r = (i % 2 == 0 ? 50.0 : 47.0) + 4.0 * std::sin(5.0 * a);
+>       corner.push_back({r * std::cos(a) + 3.0, r * std::sin(a) - 2.0, 0.0});
+>     }
+>     hole.push_back({3.0, -2.0, 9.0});
+>     for (int i = 0; i < 6; ++i) {
+>       const double a = 2.0 * 3.141592653589793 * (i + 0.2) / 6;
+>       hole.push_back({3.0 + 27.0 * std::cos(a), -2.0 + 27.0 * std::sin(a), 4.0 + 0.5 * i});
+>     }
+>   }
+>
+>   fg::brep::Model model() const {
+>     using namespace fg::brep;
+>     Model m;
+>     const auto frame = [](Vec3 o, Vec3 x, Vec3 z) {
+>       fg::Frame3 f;
+>       f.origin = o;
+>       f.x = x;
+>       f.y = fg::cross(z, x);
+>       f.z = z;
+>       return f;
+>     };
+>     const auto index = [](const auto& v) { return static_cast<std::uint32_t>(v.size() - 1); };
+>     const auto line = [&](std::uint32_t a, std::uint32_t b) {
+>       const Vec3 from = m.vertices[a].point;
+>       const Vec3 way = m.vertices[b].point - from;
+>       const double len = fg::norm(way);
+>       const Vec3 x = way / len;
+>       const Vec3 up = std::fabs(x.z) > 0.5 ? Vec3{1.0, 0.0, 0.0} : Vec3{0.0, 0.0, 1.0};
+>       Curve c;
+>       c.kind = CurveKind::Line;
+>       c.frame = frame(from, x, up);
+>       m.curves.push_back(c);
+>       Edge e;
+>       e.curve = index(m.curves);
+>       e.v0 = a;
+>       e.v1 = b;
+>       e.t1 = len;
+>       m.edges.push_back(e);
+>       return index(m.edges);
+>     };
+>     const auto face = [&](SurfaceKind kind, const fg::Frame3& f, double r, bool same_sense,
+>                           std::vector<Loop> loops) {
+>       Surface s;
+>       s.kind = kind;
+>       s.frame = f;
+>       s.params[0] = r;
+>       m.surfaces.push_back(s);
+>       Face out;
+>       out.surface = index(m.surfaces);
+>       out.same_sense = same_sense;
+>       out.loops = std::move(loops);
+>       m.faces.push_back(out);
+>     };
+>     const auto n = static_cast<std::uint32_t>(kSides);
+>     for (const double z : {-kHalf, kHalf}) {
+>       for (const Vec3& c : corner) {
+>         m.vertices.push_back({{c.x, c.y, z}, {}});
+>       }
+>     }
+>     for (const std::uint32_t level : {0U, n}) {
+>       for (std::uint32_t i = 0; i < n; ++i) {
+>         line(level + i, level + (i + 1) % n);  // edge number level + i
+>       }
+>     }
+>     for (std::uint32_t i = 0; i < n; ++i) {
+>       line(i, n + i);  // edge number 2 n + i
+>     }
+>     Loop bottom;
+>     Loop top;
+>     for (std::uint32_t i = 0; i < n; ++i) {
+>       bottom.coedges.push_back({n - 1 - i, true});
+>       top.coedges.push_back({n + i, false});
+>       Loop side;
+>       side.coedges = {{i, false}, {2 * n + (i + 1) % n, false}, {n + i, true}, {2 * n + i, true}};
+>       const Vec3 way = m.vertices[(i + 1) % n].point - m.vertices[i].point;
+>       const Vec3 x = way / fg::norm(way);
+>       face(SurfaceKind::Plane, frame(m.vertices[i].point, x, {x.y, -x.x, 0.0}), 0.0, true, {side});
+>     }
+>     std::vector<Loop> low{bottom};
+>     std::vector<Loop> high{top};
+>     for (const Vec3& h : hole) {
+>       const double r = h.z;
+>       std::uint32_t ring[2];
+>       for (const int level : {0, 1}) {
+>         const double z = level == 0 ? -kHalf : kHalf;
+>         m.vertices.push_back({{h.x + r, h.y, z}, {}});
+>         Curve c;
+>         c.kind = CurveKind::Circle;
+>         c.frame = frame({h.x, h.y, z}, {1.0, 0.0, 0.0}, {0.0, 0.0, 1.0});
+>         c.params[0] = r;
+>         m.curves.push_back(c);
+>         Edge e;
+>         e.curve = index(m.curves);
+>         e.v0 = e.v1 = index(m.vertices);
+>         e.t1 = 2.0 * 3.141592653589793;
+>         m.edges.push_back(e);
+>         ring[level] = index(m.edges);
+>       }
+>       low.push_back({{{ring[0], false}}, kNoIndex});
+>       high.push_back({{{ring[1], true}}, kNoIndex});
+>       face(SurfaceKind::Cylinder, frame({h.x, h.y, 0.0}, {1.0, 0.0, 0.0}, {0.0, 0.0, 1.0}), r,
+>            false, {{{{ring[0], true}}, kNoIndex}, {{{ring[1], false}}, kNoIndex}});
+>     }
+>     face(SurfaceKind::Plane, frame({0.0, 0.0, -kHalf}, {1.0, 0.0, 0.0}, {0.0, 0.0, -1.0}), 0.0,
+>          true, low);
+>     face(SurfaceKind::Plane, frame({0.0, 0.0, kHalf}, {1.0, 0.0, 0.0}, {0.0, 0.0, 1.0}), 0.0, true,
+>          high);
+>     Shell shell;
+>     for (std::uint32_t i = 0; i < m.faces.size(); ++i) {
+>       shell.faces.push_back(i);
+>     }
+>     shell.closed = true;
+>     Solid solid;
+>     solid.shells.push_back(shell);
+>     m.solids.push_back(solid);
+>     return m;
+>   }
+>
+>   double distance(Vec3 p) const {
+>     double flat = 1e300;
+>     bool inside = false;
+>     for (std::size_t i = 0; i < corner.size(); ++i) {
+>       const Vec3 a = corner[i];
+>       const Vec3 b = corner[(i + 1) % corner.size()];
+>       const double ex = b.x - a.x;
+>       const double ey = b.y - a.y;
+>       const double t =
+>           std::clamp(((p.x - a.x) * ex + (p.y - a.y) * ey) / (ex * ex + ey * ey), 0.0, 1.0);
+>       flat = std::min(flat, std::hypot(p.x - a.x - t * ex, p.y - a.y - t * ey));
+>       if ((a.y > p.y) != (b.y > p.y) && p.x < a.x + (p.y - a.y) / ey * ex) {
+>         inside = !inside;
+>       }
+>     }
+>     for (const Vec3& h : hole) {
+>       const double off = std::hypot(p.x - h.x, p.y - h.y) - h.z;
+>       flat = std::min(flat, std::fabs(off));
+>       inside = inside && off > 0.0;
+>     }
+>     flat = inside ? -flat : flat;
+>     const double up = std::fabs(p.z) - kHalf;
+>     return std::min(std::max(flat, up), 0.0) + std::hypot(std::max(flat, 0.0), std::max(up, 0.0));
+>   }
+> };
+>
+> TEST(FaceSet, AFaceWithManyEdgesGivesTheSameAnswers) {
+>   const Star star;
+>   const fg::brep::Model model = star.model();
+>   fg::Diagnostics diagnostics;
+>   const std::shared_ptr<const FaceSet> set = FaceSet::build(model, 0, 0.0, diagnostics);
+>   ASSERT_EQ(set->info().exact, 409U);
+>   ASSERT_TRUE(set->info().closed);
+>   ASSERT_FALSE(set->info().inside_out);
+>   std::mt19937_64 rng(kSeed + 20);
+>   const int count = full_tier() ? 50000 : 5000;
+>   int failures = 0;
+>   for (int i = 0; i < count; ++i) {
+>     Vec3 p = random_point(rng, i % 2 == 0 ? 70.0 : 55.0);
+>     if (i % 2 != 0) {
+>       p.z *= 0.1;  // near the two large faces
+>     }
+>     if (i % 8 == 1) {  // and right beside the outline
+>       const Vec3 c = star.corner[static_cast<std::size_t>(i) % star.corner.size()];
+>       p = {c.x + 0.02 * p.x, c.y + 0.02 * p.y, p.z};
+>     }
+>     const FaceSetSample s = set->eval(p);
+>     const double want = star.distance(p);
+>     if ((!s.lower_ok || !s.upper_ok || want < s.value.lo() - 1e-9 || want > s.value.hi() + 1e-9 ||
+>          half_width(s.value) > 1e-9) &&
+>         ++failures <= 5) {
+>       ADD_FAILURE() << "(" << p.x << ", " << p.y << ", " << p.z << "): [" << s.value.lo() << ", "
+>                     << s.value.hi() << "], the formula says " << want;
+>     }
+>     FaceSetQuery all;
+>     all.hierarchy = false;
+>     const FaceSetSample b = set->eval(p, all);
+>     if ((s.value != b.value || s.gradient != b.gradient || s.face != b.face ||
+>          s.sign_by != b.sign_by) &&
+>         ++failures <= 5) {
+>       ADD_FAILURE() << "the hierarchy changed the answer";
+>     }
+>     const Tri rays = set->inside_by_rays(p);
+>     if (rays != Tri::Maybe && std::fabs(want) > 1e-9 && (rays == Tri::Yes) != (want < 0.0) &&
+>         ++failures <= 5) {
+>       ADD_FAILURE() << "the rays find the wrong side";
+>     }
+>   }
+>   EXPECT_EQ(failures, 0);
+> }
+>
 > // ------------------------------------------------------------------------- the content id
 > // The id names what the answers depend on: the solid's geometry, its face numbers and the
 > // tolerance. Where the file kept its entities does not matter.
@@ -1044,11 +1247,12 @@ Opening comment:
 
 ## Connections
 - [[Loaded]] - `contains` [EXTRACTED]
-- [[TEST()_22]] - `contains` [EXTRACTED]
+- [[Star]] - `contains` [EXTRACTED]
+- [[TEST()_23]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[at()]] - `contains` [EXTRACTED]
-- [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[at()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
+- [[check_3]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -1066,7 +1270,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[refit_edges()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

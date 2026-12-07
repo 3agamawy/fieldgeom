@@ -42,13 +42,13 @@ struct FaceSetInfo {
 - [[bound_only_1]] - `defines` [EXTRACTED]
 - [[bounds]] - `defines` [EXTRACTED]
 - [[closed]] - `defines` [EXTRACTED]
-- [[exact_2]] - `defines` [EXTRACTED]
+- [[exact_1]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[faces_2]] - `defines` [EXTRACTED]
 - [[id]] - `defines` [EXTRACTED]
 - [[inside_out]] - `defines` [EXTRACTED]
 - [[tolerance_1]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
 - [[unbounded]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

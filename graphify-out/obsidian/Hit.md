@@ -21,28 +21,31 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:32](vscode://file/C:/Users/3agamaw
 struct Hit {
   std::uint32_t face = 0;  // index into Data::faces
   double reach = 0.0;      // a lower bound of the distance to the face's box
-  double lo = kInf;        // the distance to the face lies in [lo, hi]
-  double hi = kInf;
-  Foot foot;              // the nearest point of the whole surface
-  Tri in = Tri::No;       // is it inside the face
-  bool interior = false;  // may it be the nearest point of the face
+  Foot foot;               // the nearest point of the whole surface
+  Tri in = Tri::No;        // is it inside the face. Not asked when the surface is out of reach
+  bool interior = false;   // may it be the nearest point of the face
+  // The edges of the face that are within reach: Scratch::uses[first .. first+count), positions
+  // in PFace::trim.
+  std::uint32_t first = 0;
+  std::uint32_t count = 0;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_2]] - `references` [EXTRACTED]
-- [[Scratch_2]] - `references` [EXTRACTED]
+- [[Foot_4]] - `references` [EXTRACTED]
+- [[Scratch_1]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[face_10]] - `defines` [EXTRACTED]
+- [[count_1]] - `defines` [EXTRACTED]
+- [[face_8]] - `defines` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[foot_3]] - `defines` [EXTRACTED]
-- [[hi_1]] - `defines` [EXTRACTED]
+- [[finish_hit()]] - `references` [EXTRACTED]
+- [[first_1]] - `defines` [EXTRACTED]
+- [[foot_5]] - `defines` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
-- [[in]] - `defines` [EXTRACTED]
+- [[in_1]] - `defines` [EXTRACTED]
 - [[interior]] - `defines` [EXTRACTED]
-- [[lo_1]] - `defines` [EXTRACTED]
 - [[reach_1]] - `defines` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

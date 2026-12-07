@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L244"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::eval` · in [[face_set.cpp]] · [src/brep/face_set.cpp:244](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:244)
+`fg::brep::FaceSet::eval` · in [[face_set.cpp]] · [src/brep/face_set.cpp:329](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:329)
 
 ```cpp
 FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
@@ -34,9 +34,8 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
     if (prune && reach > best) {
       return;
     }
-    Hit h = hit_face(d, s, index, p);
+    Hit h = hit_face(d, s, index, p, best);
     h.reach = reach;
-    best = std::min(best, h.hi);
     s.hits.push_back(h);
   };
   if (query.hierarchy) {
@@ -80,25 +79,26 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   double won = kInf;
   const Hit* winner = nullptr;
   std::uint32_t winning_edge = kNoIndex;
-  for (const Hit& h : s.hits) {
-    lo = std::min(lo, h.lo);
+  for (Hit& h : s.hits) {
+    lo = std::min(lo, finish_hit(d, s, p, best, h));
     if (h.in == Tri::Yes && h.foot.distance.hi() < won) {
       won = h.foot.distance.hi();
       winner = &h;
       winning_edge = kNoIndex;
     }
-    for (const TrimUse& use : d.faces[h.face].trim) {
-      const Nearest& n = near_of(d, s, use.edge, p);
+    for (std::uint32_t i = 0; i < h.count; ++i) {
+      const std::uint32_t edge = d.faces[h.face].trim[s.uses[h.first + i]].edge;
+      const Nearest& n = near_of(d, s, edge, p);
       if (n.distance.hi() < won) {
         won = n.distance.hi();
         winner = &h;
-        winning_edge = use.edge;
+        winning_edge = edge;
       }
     }
   }
   if (winner == nullptr) {
 ```
-*… 98 more lines: [src/brep/face_set.cpp:244-421](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:244)*
+*… 99 more lines: [src/brep/face_set.cpp:329-507](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:329)*
 <!-- context:end -->
 
 ## Connections
@@ -114,12 +114,14 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
 - [[by_rays()]] - `calls` [EXTRACTED]
 - [[edge_sign()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
+- [[finish_hit()]] - `calls` [EXTRACTED]
 - [[hit_face()]] - `calls` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[near_of()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[scratch_for()]] - `calls` [EXTRACTED]
-- [[sign_of()_1]] - `calls` [EXTRACTED]
+- [[sign_of()]] - `calls` [EXTRACTED]
 - [[vertex_sign()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

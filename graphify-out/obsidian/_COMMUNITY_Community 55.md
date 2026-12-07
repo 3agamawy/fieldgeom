@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 29
 ---
 
 # Community 55
 
-**Members:** 33 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,16 +16,12 @@ Where its members come from:
 ## Members
 - [[Arc]] - code - include/fieldgeom/brep/tessellate.h
 - [[Extent]] - code - include/fieldgeom/brep/tessellate.h
-- [[Face_15]] - code
-- [[Model_14]] - code
-- [[Not verified, and known limits no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only]] - concept - docs/reports/P1.md
-- [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - rationale - docs/DECISIONS.md
+- [[Face_19]] - code
+- [[Model_16]] - code
 - [[Reach]] - code - include/fieldgeom/brep/tessellate.h
-- [[Solid_5]] - code
+- [[Solid_6]] - code
 - [[Surface_17]] - code
-- [[The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges]] - concept - apps/fg/view_page.html
-- [[Transform_3]] - code
-- [[Unverified the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves]] - concept - docs/OPEN_QUESTIONS.md
+- [[Transform_2]] - code
 - [[a_3]] - code - include/fieldgeom/brep/tessellate.h
 - [[arcs]] - code - include/fieldgeom/brep/tessellate.h
 - [[b_2]] - code - include/fieldgeom/brep/tessellate.h
@@ -34,19 +30,19 @@ Where its members come from:
 - [[extent_of()]] - code - src/brep/tessellate.cpp
 - [[faces_beyond_edges_1]] - code - include/fieldgeom/brep/tessellate.h
 - [[faces_beyond_edges_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[frame_4]] - code - include/fieldgeom/brep/tessellate.h
-- [[grow()]] - code - src/brep/tessellate.cpp
+- [[frame_5]] - code - include/fieldgeom/brep/tessellate.h
+- [[grow()_1]] - code - src/brep/tessellate.cpp
 - [[holds_apex()]] - code - src/brep/tessellate.cpp
-- [[max_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[max]] - code - include/fieldgeom/brep/tessellate.h
 - [[merge()]] - code - src/brep/tessellate.cpp
-- [[min_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_6]] - code - include/fieldgeom/brep/tessellate.h
+- [[min]] - code - include/fieldgeom/brep/tessellate.h
+- [[points_9]] - code - include/fieldgeom/brep/tessellate.h
 - [[reach_of()]] - code - src/brep/tessellate.cpp
-- [[t0_5]] - code - include/fieldgeom/brep/tessellate.h
-- [[t1_4]] - code - include/fieldgeom/brep/tessellate.h
-- [[uint32_t_32]] - code
+- [[t0_4]] - code - include/fieldgeom/brep/tessellate.h
+- [[t1_3]] - code - include/fieldgeom/brep/tessellate.h
+- [[uint32_t_36]] - code
 - [[valid_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[vector_48]] - code
+- [[vector_55]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,20 +53,21 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 72]]
-- 7 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 17]]
 - 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 41]]
 - 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 103]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
 - [[Extent]] - degree 15, connects to 5 communities
-- [[extent_of()]] - degree 13, connects to 2 communities
+- [[extent_of()]] - degree 13, connects to 4 communities
 - [[Reach]] - degree 11, connects to 2 communities
 - [[holds_apex()]] - degree 7, connects to 2 communities
-- [[Model_14]] - degree 6, connects to 2 communities
+- [[Model_16]] - degree 6, connects to 2 communities

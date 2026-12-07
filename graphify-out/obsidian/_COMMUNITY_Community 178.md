@@ -16,13 +16,13 @@ Where its members come from:
 ## Members
 - [[Crossing_1]] - code - src/mesh/surface.cpp
 - [[Triangle_1]] - code - src/mesh/surface.cpp
-- [[array_4]] - code
-- [[c_3]] - code - src/mesh/surface.cpp
-- [[cells]] - code - src/mesh/surface.cpp
+- [[array_3]] - code
+- [[c_1]] - code - src/mesh/surface.cpp
+- [[cells_3]] - code - src/mesh/surface.cpp
 - [[crossing_2]] - code - src/mesh/surface.cpp
-- [[n_2]] - code - src/mesh/surface.cpp
+- [[n_1]] - code - src/mesh/surface.cpp
 - [[p_2]] - code - src/mesh/surface.cpp
-- [[patch_5]] - code - src/mesh/surface.cpp
+- [[patch_4]] - code - src/mesh/surface.cpp
 - [[suspect_1]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)

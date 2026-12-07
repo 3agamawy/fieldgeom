@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 228"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_228
 ---
 
 # brep/model.cpp
@@ -100,4 +100,4 @@ Recent commits:
 - [[is_exact()]] - `contains` [EXTRACTED]
 - [[to_string()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_228

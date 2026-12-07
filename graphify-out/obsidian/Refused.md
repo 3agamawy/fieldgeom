@@ -31,12 +31,12 @@ struct Refused {
 ## Connections
 - [[ask_refused()]] - `references` [EXTRACTED]
 - [[bound_only_3]] - `defines` [EXTRACTED]
-- [[certified_1]] - `defines` [EXTRACTED]
+- [[certified_2]] - `defines` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 - [[said]] - `defines` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
+- [[uint32_t_29]] - `references` [EXTRACTED]
 - [[unbounded_1]] - `defines` [EXTRACTED]
-- [[wrong]] - `defines` [EXTRACTED]
+- [[wrong_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

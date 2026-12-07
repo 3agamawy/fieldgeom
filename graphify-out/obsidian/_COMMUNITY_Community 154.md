@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 25
 ---
 
 # Community 154
 
-**Members:** 10 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A box farther away than the closest face found so far is skipped, and the answer equals measuring every face]] - rationale - docs/interactives/w04-bvh.html
-- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - concept - docs/PROJECT_BRIEF.md
-- [[Hook C1 and C2 a sweep is a leaf with the move index as its instance; cells record the first move that cut them]] - concept - docs/PRODUCT_ROADMAP.md
-- [[N14 on the GPU, ranges may come from the value at the cell centre and the rate bound alone]] - rationale - docs/DECISIONS.md
-- [[N7 culling is value-preserving a primitive is dropped only when ranges prove it cannot win]] - rationale - docs/DECISIONS.md
-- [[Not adopted for values replacing far-away parts of the tree by a constant]] - rationale - docs/ARCHITECTURE.md
-- [[Per-cell face lists a face is dropped only when it can never be the nearest one in the cell]] - concept - docs/ARCHITECTURE.md
-- [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - rationale - docs/ARCHITECTURE.md
-- [[U4 identical for culling means value, gradient, patch id and status, bit for bit]] - rationale - docs/DECISIONS.md
-- [[U5 the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM]] - rationale - docs/DECISIONS.md
+- [[dot-beats()]] - code - src/brep/bricks_build.cpp
+- [[dot-beats_ring()]] - code - src/brep/bricks_build.cpp
+- [[dot-start()]] - code - src/brep/bricks_build.cpp
+- [[Corners]] - code - src/brep/bricks_build.cpp
+- [[Frame3]] - code - include/fieldgeom/core/vec.h
+- [[anchors_1]] - code - src/brep/bricks_build.cpp
+- [[any_perpendicular()]] - code - src/core/vec.cpp
+- [[at_3]] - code - src/brep/bricks_build.cpp
+- [[compose()]] - code - include/fieldgeom/core/vec.h
+- [[cross()]] - code - include/fieldgeom/core/vec.h
+- [[dot()]] - code - include/fieldgeom/core/vec.h
+- [[is_finite()]] - code - include/fieldgeom/core/vec.h
+- [[make_frame()]] - code - src/core/vec.cpp
+- [[norm()]] - code - include/fieldgeom/core/vec.h
+- [[origin]] - code - include/fieldgeom/core/vec.h
+- [[orthonormality_error()]] - code - src/core/vec.cpp
+- [[pad]] - code - src/brep/bricks_build.cpp
+- [[rotate()]] - code - include/fieldgeom/core/vec.h
+- [[to_local()]] - code - include/fieldgeom/core/vec.h
+- [[to_world()]] - code - include/fieldgeom/core/vec.h
+- [[turn()]] - code - src/brep/face_set_data.h
+- [[upper]] - code - src/brep/bricks_build.cpp
+- [[x_3]] - code - include/fieldgeom/core/vec.h
+- [[y_2]] - code - include/fieldgeom/core/vec.h
+- [[z_2]] - code - include/fieldgeom/core/vec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,19 +48,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 14 edges to [[_COMMUNITY_Community 17]]
+- 9 edges to [[_COMMUNITY_Community 110]]
+- 6 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 212]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 210]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 142]]
 
 ## Top bridge nodes
-- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - degree 12, connects to 6 communities
-- [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - degree 11, connects to 3 communities
-- [[Hook C1 and C2 a sweep is a leaf with the move index as its instance; cells record the first move that cut them]] - degree 4, connects to 3 communities
-- [[N14 on the GPU, ranges may come from the value at the cell centre and the rate bound alone]] - degree 4, connects to 3 communities
-- [[Per-cell face lists a face is dropped only when it can never be the nearest one in the cell]] - degree 7, connects to 2 communities
+- [[Frame3]] - degree 43, connects to 23 communities
+- [[rotate()]] - degree 11, connects to 6 communities
+- [[any_perpendicular()]] - degree 8, connects to 6 communities
+- [[dot-beats()]] - degree 11, connects to 5 communities
+- [[Corners]] - degree 13, connects to 4 communities

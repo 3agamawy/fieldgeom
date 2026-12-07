@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 187"
-location: "L143"
+community: "Community 170"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_170
 ---
 
 # Cell
@@ -14,30 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:143)
+`fg::brep::brick::Cell` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:81)
 
 ```cpp
-// ------------------------------------------------------------------------------------- the octree
 struct Cell {
-  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
-  std::uint32_t child = kNone;                  // the first of eight
-  std::uint32_t near = 0, near_count = 0;       // the elements that may reach into it
-  bool live = false;                            // the surface may pass through it
+  double x, y, z;       // the centre
+  std::uint32_t first;  // where its list starts, in words
+  std::uint32_t count;  // how many entries it has
+  std::uint32_t side;
+  float error;  // no feature's distance is off by more than this
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `references` [EXTRACTED]
-- [[child_1]] - `defines` [EXTRACTED]
-- [[live]] - `defines` [EXTRACTED]
-- [[near_2]] - `defines` [EXTRACTED]
-- [[near_count]] - `defines` [EXTRACTED]
-- [[size_2]] - `defines` [EXTRACTED]
-- [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[View]] - `references` [EXTRACTED]
+- [[brick_kernel.h]] - `contains` [EXTRACTED]
+- [[count_2]] - `defines` [EXTRACTED]
+- [[error_2]] - `defines` [EXTRACTED]
+- [[evaluate()_2]] - `references` [EXTRACTED]
+- [[first_2]] - `defines` [EXTRACTED]
+- [[side_2]] - `defines` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 - [[x_5]] - `defines` [EXTRACTED]
 - [[y_4]] - `defines` [EXTRACTED]
 - [[z_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_170

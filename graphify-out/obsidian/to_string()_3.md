@@ -5,7 +5,7 @@ community: "Community 50"
 location: "L5"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_50
 ---
 
@@ -46,10 +46,9 @@ const char* to_string(SurfaceKind k) noexcept {
 ## Connections
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [INFERRED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [INFERRED]
 - [[write_census()]] - `calls` [INFERRED]
 - [[write_diagnostics()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_50

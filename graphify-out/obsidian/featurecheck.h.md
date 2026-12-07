@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 31"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_87
 ---
 
 # feature/check.h
@@ -138,7 +138,7 @@ Opening comment:
 - [[L15 a new module, feature (fgfeature), above eval and beside query in the layering]] - `rationale_for` [INFERRED]
 - [[L3 the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do]] - `rationale_for` [INFERRED]
 - [[Module feature (fgfeature, new in step 2c) the state of every feature and the coverage of the surfaces, worked out from the field; the feature records themselves are in graph]] - `rationale_for` [INFERRED]
-- [[State]] - `contains` [EXTRACTED]
+- [[State_1]] - `contains` [EXTRACTED]
 - [[Status]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
@@ -147,8 +147,8 @@ Opening comment:
 - [[features.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[string_69]] - `imports` [EXTRACTED]
+- [[string_73]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
-- [[vector_73]] - `imports` [EXTRACTED]
+- [[vector_78]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_87

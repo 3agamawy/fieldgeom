@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 77
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -29,9 +29,10 @@ Where its members come from:
 - [[part_used_]] - code - src/api/scene.cpp
 - [[placed_]] - code - src/api/scene.cpp
 - [[rank_]] - code - src/api/scene.cpp
-- [[uint32_t_42]] - code
-- [[uint64_t_29]] - code
-- [[vector_63]] - code
+- [[resources()]] - code - src/api/scene.cpp
+- [[uint32_t_45]] - code
+- [[uint64_t_28]] - code
+- [[vector_68]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,16 +42,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 179]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 107]]
 - 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[Builder_2]] - degree 21, connects to 4 communities
+- [[Builder_2]] - degree 21, connects to 3 communities
 - [[dot-unite()]] - degree 7, connects to 2 communities
-- [[dot-run()_4]] - degree 7, connects to 1 community
+- [[resources()]] - degree 3, connects to 2 communities
 - [[dot-at()]] - degree 5, connects to 1 community
 - [[dot-usable()]] - degree 5, connects to 1 community

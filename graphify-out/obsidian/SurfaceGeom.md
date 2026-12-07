@@ -29,24 +29,28 @@ struct SurfaceGeom {
 <!-- context:end -->
 
 ## Connections
+- [[dot-beats()]] - `references` [EXTRACTED]
+- [[dot-feet_of()]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
+- [[bend()]] - `references` [EXTRACTED]
 - [[big_1]] - `defines` [EXTRACTED]
 - [[box_of()]] - `references` [EXTRACTED]
 - [[cone_distance()]] - `references` [EXTRACTED]
 - [[expect_foot()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[foot()]] - `references` [EXTRACTED]
-- [[frame_2]] - `defines` [EXTRACTED]
+- [[frame_3]] - `defines` [EXTRACTED]
 - [[implicit()]] - `references` [EXTRACTED]
 - [[k]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_9]] - `defines` [EXTRACTED]
+- [[kind_11]] - `defines` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
 - [[prepare()]] - `references` [EXTRACTED]
 - [[r]] - `defines` [EXTRACTED]
 - [[ray_hits()]] - `references` [EXTRACTED]
 - [[ring_point()]] - `references` [EXTRACTED]
+- [[spread()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

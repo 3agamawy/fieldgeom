@@ -2,7 +2,7 @@
 source_file: "src/brep/bezier.cpp"
 type: "code"
 community: "Community 6"
-location: "L553"
+location: "L629"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:553](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:553)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:629](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:629)
 
 ```cpp
 const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out) {
@@ -76,10 +76,10 @@ const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_1]] - `calls` [INFERRED]
+- [[dot-edge()_2]] - `calls` [INFERRED]
 - [[dot-undo()]] - `calls` [INFERRED]
 - [[Edge]] - `references` [EXTRACTED]
-- [[Model_15]] - `references` [EXTRACTED]
+- [[Model_17]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[add_hyperbola()]] - `calls` [EXTRACTED]
 - [[add_parabola()]] - `calls` [EXTRACTED]
