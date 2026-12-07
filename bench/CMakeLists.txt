@@ -13,6 +13,11 @@ target_link_libraries(fg_bench PRIVATE fg_bench_harness)
 target_compile_definitions(fg_bench PRIVATE FG_BENCH_DATA_DIR="${PROJECT_SOURCE_DIR}/tests/data")
 fg_set_compiler_flags(fg_bench)
 
+# The graphics card speed check. Takes its files on the command line.
+add_executable(fg_speed_check speed_check.cpp)
+target_link_libraries(fg_speed_check PRIVATE fieldgeom::fieldgeom)
+fg_set_compiler_flags(fg_speed_check)
+
 # The harness itself is tested: with a filter that matches nothing it must still write a valid
 # document with an empty result list.
 add_test(

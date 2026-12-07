@@ -1,0 +1,454 @@
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// The graphics card speed check (docs/specs/STEP4.md): one imported solid, the same points through
+//
+//   the reference     float64 intervals, one thread and all threads
+//   the bricks        float32 on the processor, one thread and all threads
+//   the bricks        float32 on the graphics card
+//
+// The bricks and the card are compared at the same error bound, because they are the same
+// arithmetic. A point they cannot answer within the bound goes to the reference on all threads,
+// and that time counts against them.
+//
+//   fg_speed_check [--points n] [--check n] [--entries n] [--worth x] [--deepest n]
+//                  [--show-gaps] <file.stp> ...
+#include <algorithm>
+#include <chrono>
+#include <cmath>
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
+#include <random>
+#include <string>
+#include <thread>
+#include <vector>
+
+#include "fieldgeom/api/engine.h"
+#include "fieldgeom/api/scene.h"
+#include "fieldgeom/brep/bricks.h"
+#include "fieldgeom/gpu/brick_engine.h"
+
+namespace {
+
+using Clock = std::chrono::steady_clock;
+using fg::Vec3;
+using fg::brep::FaceSet;
+using fg::brep::FaceSetSample;
+namespace brick = fg::brep::brick;
+
+double since(Clock::time_point from) {
+  return std::chrono::duration<double>(Clock::now() - from).count();
+}
+
+template <class Work>
+double timed(unsigned threads, std::size_t n, const Work& work) {
+  const Clock::time_point start = Clock::now();
+  std::vector<std::thread> pool;
+  const auto part = [&](std::size_t k) {
+    for (std::size_t i = k; i < n; i += threads) {
+      work(i);
+    }
+  };
+  for (unsigned k = 1; k < threads; ++k) {
+    pool.emplace_back(part, k);
+  }
+  part(0);
+  for (std::thread& t : pool) {
+    t.join();
+  }
+  return since(start);
+}
+
+// Points in the box of the solid and a fifth of its size around it: anywhere, or as the pixels of
+// one slice after another.
+std::vector<Vec3> make_points(const fg::Box3& box, std::size_t n, bool slices) {
+  const Vec3 size = box.hi - box.lo;
+  const double more = 0.2 * std::max({size.x, size.y, size.z});
+  const Vec3 lo = box.lo - Vec3{more, more, more};
+  const Vec3 span = size + Vec3{2.0 * more, 2.0 * more, 2.0 * more};
+  std::vector<Vec3> out(n);
+  std::mt19937_64 rng(0x5eed'0004);
+  const auto unit = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-53; };
+  constexpr std::size_t kWide = 1024;
+  const std::size_t layers = (n + kWide * kWide - 1) / (kWide * kWide);
+  for (std::size_t i = 0; i < n; ++i) {
+    if (slices) {
+      const auto x = static_cast<double>(i % kWide);
+      const auto y = static_cast<double>(i / kWide % kWide);
+      const auto z = static_cast<double>(i / (kWide * kWide));
+      out[i] = {lo.x + span.x * (x + 0.5) / kWide, lo.y + span.y * (y + 0.5) / kWide,
+                lo.z + span.z * (z + 0.5) / static_cast<double>(layers)};
+    } else {
+      const double x = unit();
+      const double y = unit();
+      out[i] = {lo.x + span.x * x, lo.y + span.y * y, lo.z + span.z * unit()};
+    }
+  }
+  return out;
+}
+
+// Everything the brick of a point lists, and what each entry says about the point.
+void dump(const fg::brep::Bricks& bricks, const Vec3& at) {
+  const brick::View view = bricks.view();
+  const std::uint32_t index = brick::cell_at(view, at.x, at.y, at.z);
+  if (index == brick::kNoCell) {
+    return;
+  }
+  const brick::Cell& cell = view.cells[index];
+  std::printf("        its brick: centre (%.4f, %.4f, %.4f), side %u, %u entries, error %.3g\n",
+              cell.x, cell.y, cell.z, cell.side, cell.count, static_cast<double>(cell.error));
+  if (cell.side == brick::kAllRedo) {
+    return;
+  }
+  const brick::V3 p{static_cast<float>(at.x - cell.x), static_cast<float>(at.y - cell.y),
+                    static_cast<float>(at.z - cell.z)};
+  const float* v = view.words + cell.first;
+  for (std::uint32_t i = 0; i < cell.count; ++i) {
+    const std::uint32_t head = brick::word(v);
+    const std::uint32_t kind = head & 15U;
+    const std::uint32_t face = brick::word(v + 1);
+    if (kind <= brick::kTorus) {
+      const std::uint32_t voting = brick::word(v + 2);
+      const float* numbers = v + 3;
+      const float* votes = numbers + brick::size_of_face(kind);
+      v = votes + voting;
+      const brick::FootF f = brick::foot_of(head, numbers, p);
+      const int told = voting != 0U ? brick::vote(head, votes, p, f, view.allow) : -1;
+      std::printf("        face %u kind %u: off %.6f valid %d, %u votes say %d\n", face, kind,
+                  static_cast<double>(f.off), f.valid ? 1 : 0, head >> 16, told);
+    } else {
+      const brick::Near n = brick::nearby(head, v + 2, p);
+      v += 2 + brick::size_of(head);
+      std::printf("        face %u kind %u flags %u: distance %.6f w %.4g\n", face, kind,
+                  (head >> 4) & 63U, static_cast<double>(n.dist), static_cast<double>(n.w));
+    }
+  }
+}
+
+// Why the votes of the nearest face that could not tell could not: what the piece of its boundary
+// nearest to the foot is.
+enum VoteWhy { kVoteBox, kVoteFoot, kVoteCorner, kVoteLink, kVoteLine, kVoteArc, kVoteWhys };
+int why_unsure(const brick::View& view, const Vec3& at) {
+  const std::uint32_t index = brick::cell_at(view, at.x, at.y, at.z);
+  if (index == brick::kNoCell || view.cells[index].side == brick::kAllRedo) {
+    return -1;
+  }
+  const brick::Cell& cell = view.cells[index];
+  const brick::V3 p{static_cast<float>(at.x - cell.x), static_cast<float>(at.y - cell.y),
+                    static_cast<float>(at.z - cell.z)};
+  const float* v = view.words + cell.first;
+  float least = brick::kFar;
+  int why = -1;
+  for (std::uint32_t i = 0; i < cell.count; ++i) {
+    const std::uint32_t head = brick::word(v);
+    const std::uint32_t kind = head & 15U;
+    if (kind > brick::kTorus) {
+      v += 2 + brick::size_of(head);
+      continue;
+    }
+    const std::uint32_t voting = brick::word(v + 2);
+    const float* numbers = v + 3;
+    const float* votes = numbers + brick::size_of_face(kind);
+    v = votes + voting;
+    const brick::FootF f = brick::foot_of(head, numbers, p);
+    if (voting == 0U || !f.valid || brick::size(f.off) >= least ||
+        brick::vote(head, votes, p, f, view.allow) != brick::kUnsure) {
+      continue;
+    }
+    least = brick::size(f.off);
+    const float tau = votes[0] + votes[1] * f.stretch;
+    const brick::V3 q = (p - f.off * f.n) - brick::v3(votes + 2);
+    const float* w = votes + 5;
+    float best = brick::kFar;
+    for (std::uint32_t k = head >> 16; k > 0; --k) {
+      const std::uint32_t h = brick::word(w);
+      const brick::Near n = brick::nearby(h, w + 1, q);
+      if (n.dist < best) {
+        best = n.dist;
+        const std::uint32_t piece = h & 15U;
+        why = piece == brick::kRedo              ? kVoteBox
+              : tau > 0.25F * best               ? kVoteFoot
+              : piece == brick::kPoint           ? kVoteCorner
+              : ((h >> 4) & brick::kLoose) != 0U ? kVoteLink
+              : piece == brick::kLine            ? kVoteLine
+                                                 : kVoteArc;
+      }
+      w += 1 + brick::size_of(h);
+    }
+  }
+  return why;
+}
+
+struct Settings {
+  std::size_t points = 16'000'000;
+  std::size_t check = 1'000'000;
+  bool show_gaps = false;  // also print the points that are right only within the file's gaps
+  fg::brep::BrickOptions bricks;
+};
+
+bool run(const std::string& file, const Settings& settings) {
+  const unsigned threads = std::max(1U, std::thread::hardware_concurrency());
+  const auto engine = fg::api::Engine::create();
+  const auto load = engine->load_file(file);
+  const auto name = file.substr(file.find_last_of("/\\") + 1);
+  if (load->wait() != fg::api::JobState::Succeeded || load->scene() == nullptr ||
+      load->scene()->solids.empty()) {
+    std::printf("%s: no solid (%s)\n", name.c_str(), load->failure().c_str());
+    return false;
+  }
+  const std::shared_ptr<const FaceSet> set = load->scene()->solids[0].set;
+  const fg::brep::FaceSetInfo& info = set->info();
+  std::printf("\n%s: %zu solid(s), the first has %u faces, %u of them not evaluated\n",
+              name.c_str(), load->scene()->solids.size(), info.faces, info.bound_only);
+
+  fg::brep::BrickOptions options = settings.bricks;
+  options.threads = threads;
+  const Clock::time_point start = Clock::now();
+  const std::shared_ptr<const fg::brep::Bricks> bricks = build_bricks(set, options);
+  if (bricks == nullptr) {
+    std::printf("  the solid has no field to cut up\n");
+    return false;
+  }
+  const double took = since(start);
+  std::size_t redo_cells = 0;
+  double part_of_cube[3][brick::kLevels + 1] = {};  // by reason and level
+  for (const brick::Cell& c : bricks->cells) {
+    if (c.side == brick::kAllRedo) {
+      ++redo_cells;
+      part_of_cube[c.first][c.count] += std::ldexp(1.0, -3 * static_cast<int>(c.count));
+    }
+  }
+  std::printf("  bricks: %.2f s to build, %zu cells (%zu left to the reference), %.1f MB\n", took,
+              bricks->cells.size(), redo_cells, bricks->bytes() / 1048576.0);
+  for (const brick::Reason reason : {brick::kTooLong, brick::kTooCoarse}) {
+    for (int level = 0; level <= brick::kLevels; ++level) {
+      if (part_of_cube[reason][level] > 0.0) {
+        std::printf("    left, %s, level %d: %.4f%% of the cube\n",
+                    reason == brick::kTooLong ? "list too long" : "error too large", level,
+                    100.0 * part_of_cube[reason][level]);
+      }
+    }
+  }
+  std::fflush(stdout);
+  std::string why;
+  const auto card = fg::gpu::BrickEngine::create(*bricks, why);
+  if (card == nullptr) {
+    std::printf("  no graphics card: %s\n", why.c_str());
+  }
+
+  bool good = true;
+  for (const bool slices : {false, true}) {
+    const std::size_t n = settings.points;
+    const std::vector<Vec3> made = make_points(info.bounds, n, slices);
+    void* in = fg::gpu::pinned(n * sizeof(Vec3));
+    void* back = fg::gpu::pinned(n * sizeof(brick::Answer));
+    std::vector<Vec3> own_in;
+    std::vector<brick::Answer> own_back;
+    if (in == nullptr || back == nullptr) {
+      own_in.resize(n);
+      own_back.resize(n);
+    }
+    const std::span<Vec3> points(own_in.empty() ? static_cast<Vec3*>(in) : own_in.data(), n);
+    const std::span<brick::Answer> from_card(
+        own_back.empty() ? static_cast<brick::Answer*>(back) : own_back.data(), n);
+    std::copy(made.begin(), made.end(), points.begin());
+    std::vector<brick::Answer> from_cpu(n);
+
+    // The reference, on as many points as it takes to be measured well.
+    const std::size_t some = std::min<std::size_t>(n, 20'000);
+    const std::size_t step = n / some;
+    std::vector<double> sink(threads * 64, 0.0);
+    const double ref1 =
+        timed(1, some, [&](std::size_t i) { sink[0] += set->eval(made[i * step]).value.lo(); });
+    const std::size_t many = std::min<std::size_t>(n, 200'000);
+    const double ref_all = timed(threads, many, [&](std::size_t i) {
+      sink[(i % threads) * 64] += set->eval(made[i * (n / many)]).value.lo();
+    });
+
+    const std::size_t part = n / 8;
+    const Clock::time_point t1 = Clock::now();
+    evaluate(*bricks, points.first(part), from_cpu, 1);
+    const double cpu1 = since(t1) / static_cast<double>(part);
+    evaluate(*bricks, points, from_cpu, threads);
+    const Clock::time_point t2 = Clock::now();
+    evaluate(*bricks, points, from_cpu, threads);
+    const double cpu_all = since(t2);
+
+    fg::gpu::BrickTimes times;
+    std::size_t different = 0;
+    if (card != nullptr) {
+      for (int round = 0; round < 3; ++round) {
+        fg::gpu::BrickTimes now;
+        if (!card->evaluate(points, from_card, now, why)) {
+          std::printf("  the graphics card failed: %s\n", why.c_str());
+          return false;
+        }
+        if (round == 0 || now.total < times.total) {
+          times = now;
+        }
+      }
+      for (std::size_t i = 0; i < n; ++i) {
+        different += std::memcmp(&from_cpu[i], &from_card[i], sizeof(brick::Answer)) != 0 ? 1 : 0;
+      }
+    }
+
+    std::vector<std::size_t> redo;
+    std::size_t unknown = 0;
+    std::size_t why_redone[brick::kWhys] = {};
+    double widest = 0.0;
+    for (std::size_t i = 0; i < n; ++i) {
+      if (from_cpu[i].state == brick::kAskReference) {
+        redo.push_back(i);
+        ++why_redone[std::min<std::uint32_t>(from_cpu[i].face, brick::kWhys - 1)];
+      } else if (from_cpu[i].state == brick::kUnknown) {
+        ++unknown;
+      } else {
+        widest = std::max(widest, static_cast<double>(from_cpu[i].bound));
+      }
+    }
+    std::vector<double> kept(redo.size());
+    const double redone = timed(threads, redo.size(), [&](std::size_t i) {
+      kept[i] = set->eval(made[redo[i]]).value.lo();
+    });
+
+    // Against the reference: the pass mark "correct". The reference's own range holds the gaps of
+    // the file: an answer is wrong when it lies farther outside that range than its bound. Answers
+    // that are only right because of the gaps are counted on their own (`gaps`).
+    const std::size_t checked = std::min(n, settings.check);
+    std::vector<double> off(checked, 0.0);
+    std::vector<char> wrong(checked, 0);
+    std::vector<char> gaps(checked, 0);
+    timed(threads, checked, [&](std::size_t k) {
+      const std::size_t i = k * (n / checked);
+      const brick::Answer& a = from_cpu[i];
+      if (a.state == brick::kAskReference) {
+        return;
+      }
+      const FaceSetSample s = set->eval(made[i]);
+      const bool knows = s.lower_ok && s.upper_ok;
+      if (a.state == brick::kUnknown || !knows) {
+        wrong[k] = (a.state == brick::kUnknown) == knows ? 1 : 0;
+        return;
+      }
+      const double own = std::max(0.0, s.value.rad() - bricks->slack);
+      const bool on = s.sign_by == fg::brep::SignBy::Surface;
+      off[k] = on ? std::fabs(std::fabs(a.value) - std::max(0.0, s.value.hi() - bricks->slack))
+                  : std::fabs(a.value - s.value.mid());
+      gaps[k] = off[k] > a.bound + own ? 1 : 0;
+      wrong[k] = off[k] > a.bound + own + bricks->slack ? 1 : 0;
+    });
+    const auto wrongs = static_cast<std::size_t>(std::count(wrong.begin(), wrong.end(), 1));
+    const auto by_gaps = static_cast<std::size_t>(std::count(gaps.begin(), gaps.end(), 1)) - wrongs;
+    good = good && wrongs == 0 && different == 0;
+
+    const double count = static_cast<double>(n);
+    const double million = 1e-6;
+    std::printf("  %s, %zu million points\n", slices ? "slices" : "anywhere", n / 1'000'000);
+    std::printf(
+        "    wrong %zu of %zu checked, right only within the file's gaps %zu, largest "
+        "difference %.2e mm, largest bound %.2e mm, file gaps %.2e mm\n",
+        wrongs, checked, by_gaps, *std::max_element(off.begin(), off.end()), widest, bricks->slack);
+    std::printf("    unknown %.3f%%, back to the reference %.4f%% (%.3f s)\n",
+                100.0 * unknown / count, 100.0 * redo.size() / count, redone);
+    static const char* const kWhy[brick::kWhys] = {
+        "outside the cube", "the brick has no list", "nothing answers", "a dark face is near",
+        "a box is near",    "a trim cannot be told", "no side"};
+    for (std::uint32_t r = 0; r < brick::kWhys; ++r) {
+      if (why_redone[r] != 0) {
+        std::printf("      %-22s %.4f%%\n", kWhy[r], 100.0 * why_redone[r] / count);
+      }
+    }
+    // Of the trims that cannot be told, on at most 50,000 of those points: the piece of the
+    // boundary nearest to the foot.
+    std::size_t votes_by[kVoteWhys + 1] = {};
+    std::size_t asked = 0;
+    const brick::View view = bricks->view();
+    for (std::size_t k = 0; k < redo.size() && asked < 50'000; ++k) {
+      if (from_cpu[redo[k]].face == brick::kTrimUnsure) {
+        const int cause = why_unsure(view, made[redo[k]]);
+        ++votes_by[cause < 0 ? kVoteWhys : cause];
+        ++asked;
+      }
+    }
+    static const char* const kVote[kVoteWhys + 1] = {"a box",    "the foot is too uncertain",
+                                                     "a corner", "a link of a chain",
+                                                     "a line",   "an arc",
+                                                     "not found"};
+    for (int r = 0; r <= kVoteWhys && asked != 0; ++r) {
+      if (votes_by[r] != 0) {
+        std::printf("        nearest to the foot: %-26s %5.1f%% of them\n", kVote[r],
+                    100.0 * votes_by[r] / asked);
+      }
+    }
+    // Never more than five: the first wrong points, as they are.
+    int told = 0;
+    for (std::size_t k = 0; k < checked && told < 5; ++k) {
+      if (wrong[k] != 0 || (settings.show_gaps && gaps[k] != 0)) {
+        const std::size_t i = k * (n / checked);
+        const brick::Answer& a = from_cpu[i];
+        const FaceSetSample s = set->eval(made[i]);
+        std::printf(
+            "      WRONG at (%.6f, %.6f, %.6f): bricks state %u value %.6g bound %.3g face "
+            "%u. Reference [%.6g, %.6g] lower %d upper %d sign by %d face %u\n",
+            made[i].x, made[i].y, made[i].z, a.state, a.value, a.bound, a.face, s.value.lo(),
+            s.value.hi(), s.lower_ok ? 1 : 0, s.upper_ok ? 1 : 0, static_cast<int>(s.sign_by),
+            s.face);
+        if (s.has_closest) {
+          const Vec3 x = s.closest.mid();
+          std::printf("        the reference's nearest point: (%.6f, %.6f, %.6f)\n", x.x, x.y, x.z);
+        }
+        if (told == 0) {
+          dump(*bricks, made[i]);
+        }
+        ++told;
+      }
+    }
+    std::printf("    million points a second:\n");
+    std::printf("      reference   1 thread %9.4f   %u threads %9.4f\n", some / ref1 * million,
+                threads, many / ref_all * million);
+    std::printf("      bricks CPU  1 thread %9.3f   %u threads %9.3f   with redone points %9.3f\n",
+                million / cpu1, threads, count / cpu_all * million,
+                count / (cpu_all + redone) * million);
+    if (card != nullptr) {
+      std::printf("      %s  card only %9.3f   with transfers %9.3f   with redone points %9.3f\n",
+                  card->device().c_str(), count / times.kernel * million,
+                  count / times.total * million, count / (times.total + redone) * million);
+      std::printf(
+          "      card against CPU bricks: %.1fx card only, %.1fx with transfers, %.1fx with "
+          "everything. Different bits: %zu\n",
+          cpu_all / times.kernel, cpu_all / times.total,
+          (cpu_all + redone) / (times.total + redone), different);
+    }
+    fg::gpu::unpin(in);
+    fg::gpu::unpin(back);
+  }
+  return good;
+}
+
+}  // namespace
+
+int main(int argc, char** argv) {
+  Settings settings;
+  bool good = true;
+  for (int i = 1; i < argc; ++i) {
+    const std::string arg = argv[i];
+    const auto number = [&] { return i + 1 < argc ? std::strtoull(argv[++i], nullptr, 10) : 0ULL; };
+    if (arg == "--points") {
+      settings.points = std::max<std::size_t>(100'000, number());
+    } else if (arg == "--check") {
+      settings.check = std::max<std::size_t>(1, number());
+    } else if (arg == "--entries") {
+      settings.bricks.entries = static_cast<std::uint32_t>(number());
+    } else if (arg == "--show-gaps") {
+      settings.show_gaps = true;
+    } else if (arg == "--worth") {
+      settings.bricks.worth = i + 1 < argc ? std::strtod(argv[++i], nullptr) : 0.0;
+    } else if (arg == "--deepest") {
+      settings.bricks.deepest = static_cast<int>(number());
+    } else {
+      good = run(arg, settings) && good;
+    }
+    std::fflush(stdout);
+  }
+  return good ? 0 : 1;
+}
