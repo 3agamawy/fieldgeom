@@ -43,8 +43,10 @@ tries an edit by hand. Criteria 25 to 29 pass on both compilers. **Stopped here 
 like any other, on all five surfaces. Criteria 30 to 35 pass on both compilers. On the 1,588
 public files the certified points went from 81.8% to 90.3%, and no file lost one. The public
 files found two defects, both fixed with a test (`DECISIONS.md`, E9 and E13). Then the outside
-check against Open CASCADE ran (A5) and two fixes followed (E16, E17). **Stopped here: step 3
-needs your go.**
+check against Open CASCADE ran (A5) and two fixes followed (E16, E17).
+
+**2026-12-06, later: step 3 is built** (`reports/STEP3.md`). Shape files are drawn as a shaded part
+that a slice cuts open. **Stopped here for your targets on criterion 38 and your go on step 4.**
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
@@ -52,7 +54,11 @@ needs your go.**
 - [x] 2c. Feature layer (`reports/P2.md`, "Part 2c")
 - [x] Confirm pass criteria 30 to 35
 - [x] 2d. Edges on B-spline curves, hyperbolas and parabolas (`reports/P2.md`, "Part 2d")
-- [!] Step 3: needs your go
+- [x] Pass criteria 36 to 39 for step 3 (`specs/P2.md`, section 13)
+- [x] Step 3: finish the view. Started and built on 2026-12-06 (`DECISIONS.md`, U23; report:
+  `reports/STEP3.md`). Criteria 36, 37 and 39 pass
+- [!] Criterion 38: the speed on the largest file is measured. You set the targets
+- [!] Step 4, the GPU speed check: needs your go and the CUDA install (B1)
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
@@ -131,7 +137,8 @@ None of these blocks P1 or P2.
 
 - [ ] C1. Cusp test and sweep tests (`specs/C1.md`). Criteria confirmed with you first
 - [ ] C2. Guaranteed culling for sweeps, 500,000-move workload
-- [ ] C3. Cut playback, 3-axis and 3+2
+- [ ] C3. Cut playback, 3-axis and 3+2. **Reminder for you before it starts:** what the toolpath
+  format keeps (`OPEN_QUESTIONS.md`, B10)
 - [ ] C4. Simple toolpath generators
 - [ ] Gate G1. Thesis check
 
@@ -144,4 +151,6 @@ None of these blocks P1 or P2.
 
 ## Phase 4: the product
 
-Plan only, in `docs/PRODUCT_ROADMAP.md`, until you approve it after Phase 3.
+Plan only, in `docs/PRODUCT_ROADMAP.md`, until you approve it after Phase 3. **Reminder for you
+when Q3 is planned:** driving our own controllers and 3D printers without G-code
+(`OPEN_QUESTIONS.md`, C6).

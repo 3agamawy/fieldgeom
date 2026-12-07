@@ -200,8 +200,8 @@ at each step, it is being built in this order (details in
 | **1. Finish P1, with a first view** | `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report | done |
 | **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | passed |
 | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([report](docs/reports/P2.md)) |
-| **Gate** | Step 3 starts on the owner's word | the project is here |
-| **3. Finish the view** | Legend, layout, and speed on the largest file | |
+| **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([report](docs/reports/STEP3.md)) |
+| **Gate** | Step 4 starts on the owner's word | the project is here |
 | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | |
 
 Deferred until these steps have been reviewed: the full web viewer (P4), freeform faces (P5),

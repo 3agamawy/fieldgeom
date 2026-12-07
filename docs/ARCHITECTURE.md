@@ -94,7 +94,7 @@ New in this version:
 | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 | kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties | cache |
 | kernel | feature (new, step 2c) | `fg::feature` | the state of every feature and the coverage of the surfaces, worked out from the field. The feature records themselves are in graph | eval |
-| kernel | mesh (first version in P4) | `fg::mesh` | feature-preserving extraction | query |
+| kernel | mesh (first version in step 3, for display) | `fg::mesh` | feature-preserving extraction | query |
 | kernel | gpu (P3) | `fg::gpu` | CUDA backend | compile, eval, cache interfaces |
 | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
 | import | step (new, P1) | `fg::step` | ISO 10303-21 parser, mapping of AP203, AP214 and AP242 entities to B-rep data, units, assembly tree | core, brep, io |
@@ -1136,7 +1136,8 @@ class JobContext {                   // what the running code sees. It lives in 
 - **Outputs are stored by content hash** (meshes, slices, reports). A repeated request is answered
   from the store, and a large output can be fetched in pieces.
 
-As built in step 2 (interface 0.2.0, `include/fieldgeom/api/engine.h`): there is no `Project` yet.
+As built in step 2 (interface 0.2.0, `include/fieldgeom/api/engine.h`; step 3 made it 0.3.0 with
+`Engine::surface` and its `SurfaceJob`, the drawn surface): there is no `Project` yet.
 `Engine::load` and `load_file` start a `LoadJob` (read the file, then build the scene),
 `Engine::evaluate` starts an `EvalJob` over a batch of points, and `ImportJob` reads without
 building a field. Each job class gives its own typed result (`result()`, `scene()`, `samples()`)
