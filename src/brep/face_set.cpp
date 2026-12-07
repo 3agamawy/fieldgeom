@@ -326,6 +326,14 @@ Tri FaceSet::in_trim(std::uint32_t face, const Vec3& q) const {
 
 Tri FaceSet::inside_by_rays(const Vec3& p) const { return by_rays(*data_, scratch_for(*data_), p); }
 
+double FaceSet::unevaluated(const Vec3& p) const {
+  double least = kInf;
+  for (const std::uint32_t index : data_->boxes) {
+    least = std::min(least, box_distance(data_->faces[index].box, p));
+  }
+  return least;
+}
+
 FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   const Data& d = *data_;
   FaceSetSample out;
@@ -475,11 +483,7 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   }
 
   // A face that is not evaluated may be nearer than everything found. Then nothing is promised.
-  double other = kInf;
-  for (const std::uint32_t index : d.boxes) {
-    other = std::min(other, box_distance(d.faces[index].box, p));
-  }
-  const bool shadowed = other <= b;
+  const bool shadowed = unevaluated(p) <= b;
   out.lower_ok = out.upper_ok = d.info.closed && !shadowed;
   // Without an inside there is no solid whose surface the point could be the nearest of.
   out.has_closest = d.info.closed && !shadowed;

@@ -728,6 +728,7 @@ std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const Bric
   plan.mid = flat(mid);
   plan.half = 0.5 * side;
   plan.most_error = options.most_error;
+  plan.far_error = options.far_error;
   plan.worth = options.worth;
   plan.tolerance = d.info.tolerance;
   plan.slack = d.slack;

@@ -17,7 +17,7 @@
 
 namespace fg::brep::brick {
 
-FG_HD double root(double x) { return sqrt(x); }
+FG_HD double root(double x) { return ::sqrt(x); }
 
 template <class R>
 struct P {

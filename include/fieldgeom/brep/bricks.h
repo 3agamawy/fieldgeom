@@ -25,13 +25,25 @@ struct BrickOptions {
   double margin = 0.25;  // how far the cube reaches past the solid, as a part of its size
   // No answer's bound is more than most_error + 3 allow: below 0.001 mm, the pass mark of step 4.
   double most_error = 6.5e-4;  // the largest arithmetic error a cell may have, in mm
-  double allow = 1e-4;         // what a decision right beside a face's boundary may add, in mm
-  std::uint32_t entries = 8;   // a cell with more work than this is split,
-  double worth = 3e-5;         // if its share of the cube times its work is more than this
-  int deepest = 12;            // how often the cube may be halved, at most brick::kLevels
+  // Where the surface is far away a cell may have this error per mm of distance instead, if that is
+  // more. Float32 cannot keep 0.001 mm at any distance. 0: it has to.
+  double far_error = 0.0;
+  double allow = 1e-4;        // what a decision right beside a face's boundary may add, in mm
+  std::uint32_t entries = 8;  // a cell with more work than this is split,
+  double worth = 3e-5;        // if its share of the cube times its work is more than this
+  int deepest = 12;           // how often the cube may be halved, at most brick::kLevels
   std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
   unsigned threads = 1;
 };
+
+// For scores of motions (brick_score.h): a cube that has room for the tool and its holder, and an
+// error that may grow with the distance, to 0.001 mm at 100 mm.
+inline BrickOptions motion_options() {
+  BrickOptions o;
+  o.margin = 1.0;
+  o.far_error = 1e-5;
+  return o;
+}
 
 struct Bricks {
   std::vector<std::uint32_t> grid;

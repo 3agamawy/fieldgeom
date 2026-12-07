@@ -82,6 +82,8 @@ class FaceSet {
 
   const FaceSetInfo& info() const;
   FaceSetSample eval(const Vec3& p, const FaceSetQuery& query = {}) const;
+  // No face that is not evaluated is nearer to p than this. Infinite when there is none.
+  double unevaluated(const Vec3& p) const;
 
   // Is the surface point nearest to q inside the face? `face` is an index into Model::faces.
   // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
