@@ -202,6 +202,33 @@ std::span<const eval::Sample> EvalJob::samples() const {
   return static_cast<const Impl&>(*core_).samples;
 }
 
+// ------------------------------------------------------------------------------ surface
+struct SurfaceJob::Impl final : Job::Core {
+  std::shared_ptr<const Scene> scene;
+  mesh::SurfaceOptions options;
+  unsigned threads = 1;
+  mesh::Surface surface;
+
+  JobState run() {
+    if (scene == nullptr || scene->program == nullptr) {
+      failure = scene == nullptr ? "there is no scene to draw" : "the scene has no field to draw";
+      return JobState::Failed;
+    }
+    const std::unique_ptr<eval::Evaluator> evaluator =
+        eval::make_reference_evaluator(scene->program, threads);
+    mesh::Surface out = mesh::extract(*scene->program, *evaluator, options, *this);
+    if (cancelled()) return JobState::Cancelled;
+    surface = std::move(out);
+    return JobState::Succeeded;
+  }
+};
+
+SurfaceJob::SurfaceJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+
+const mesh::Surface& SurfaceJob::surface() const {
+  return static_cast<const Impl&>(*core_).surface;
+}
+
 // ---------------------------------------------------------------------------- importers
 void ImporterRegistry::add(std::unique_ptr<io::Importer> importer) {
   if (importer) importers_.push_back(std::move(importer));
@@ -316,6 +343,17 @@ std::unique_ptr<EvalJob> Engine::evaluate(std::shared_ptr<const Scene> scene,
   job->threads = config_.threads;
   job->start("evaluation", [job] { return job->run(); });
   return std::unique_ptr<EvalJob>(new EvalJob(std::move(impl)));
+}
+
+std::unique_ptr<SurfaceJob> Engine::surface(std::shared_ptr<const Scene> scene,
+                                            const mesh::SurfaceOptions& options) {
+  auto impl = std::make_unique<SurfaceJob::Impl>();
+  SurfaceJob::Impl* job = impl.get();
+  job->scene = std::move(scene);
+  job->options = options;
+  job->threads = config_.threads;
+  job->start("surface", [job] { return job->run(); });
+  return std::unique_ptr<SurfaceJob>(new SurfaceJob(std::move(impl)));
 }
 
 }  // namespace fg::api

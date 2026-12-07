@@ -79,7 +79,7 @@ class TestImporter final : public fg::io::Importer {
 TEST(Engine, HasAVersionAndReadsStep) {
   const auto engine = Engine::create();
   EXPECT_EQ(engine->version().major, 0);
-  EXPECT_EQ(engine->version().minor, 2);
+  EXPECT_EQ(engine->version().minor, 3);
   const auto list = engine->importers().list();
   ASSERT_EQ(list.size(), 1u);
   EXPECT_EQ(list[0].name, "STEP");

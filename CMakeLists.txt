@@ -40,6 +40,8 @@ add_library(
   src/eval/reference.cpp
   src/query/query.cpp
   src/feature/check.cpp
+  src/mesh/elements.cpp
+  src/mesh/surface.cpp
   src/io/source.cpp
   src/io/importer.cpp
   src/io/report.cpp

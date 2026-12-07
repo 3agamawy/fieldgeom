@@ -21,12 +21,13 @@
 #include "fieldgeom/eval/evaluator.h"
 #include "fieldgeom/io/importer.h"
 #include "fieldgeom/io/source.h"
+#include "fieldgeom/mesh/surface.h"
 
 namespace fg::api {
 
 struct ApiVersion {
   std::uint16_t major = 0;  // a change here may break clients. 0: nothing is promised yet
-  std::uint16_t minor = 2;
+  std::uint16_t minor = 3;
   std::uint16_t patch = 0;
 };
 
@@ -104,6 +105,18 @@ class EvalJob final : public Job {
   explicit EvalJob(std::unique_ptr<Impl> impl);
 };
 
+// Drawing the surface of a scene as triangles, for display only.
+class SurfaceJob final : public Job {
+ public:
+  // After wait(): the surface. Empty unless the job succeeded. One without triangles says why.
+  const mesh::Surface& surface() const;
+
+ private:
+  friend class Engine;
+  struct Impl;
+  explicit SurfaceJob(std::unique_ptr<Impl> impl);
+};
+
 class ImporterRegistry {
  public:
   void add(std::unique_ptr<io::Importer> importer);
@@ -140,6 +153,11 @@ class Engine {
   // those of the reference evaluator, whatever the number of threads.
   std::unique_ptr<EvalJob> evaluate(std::shared_ptr<const Scene> scene, std::vector<Vec3> points,
                                     const eval::EvalOptions& options = {});
+
+  // Starts drawing the scene's surface and returns at once. The triangles do not depend on the
+  // number of threads.
+  std::unique_ptr<SurfaceJob> surface(std::shared_ptr<const Scene> scene,
+                                      const mesh::SurfaceOptions& options = {});
 
  private:
   explicit Engine(const EngineConfig& config) : config_(config) {}
