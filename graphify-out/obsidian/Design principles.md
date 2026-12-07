@@ -14,26 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom
-> **Design principles**
->
-> - **Analytic fields are the source of truth.** Grids and bricks are caches.
-> - **Every result carries an error bound.** Bounds and culling use interval arithmetic, not
->   sampling.
-> - **CPU reference first.** A float64 CPU implementation comes first. The GPU must match it within
->   the stated bound.
-> - **Our own STEP reader, read-only.** STEP files are parsed and converted to fields. There is no
->   B-rep modelling kernel.
-> - **Persistent identity.** Every surface patch maps back to the face and assembly instance it came
->   from, and that identity survives edits.
-> - **Engine and app are separate.** The engine exposes a versioned API (C++, Python and a service
->   interface). Every UI, including the first viewer, is a client of it. Long work runs as
->   cancellable jobs with progress.
-> - **Conventions:** distances are negative inside (union = min). Lengths are in millimetres
->   internally. Results are deterministic.
+> [!quote] [[README|README.md]] › fieldgeom › Step 2, done: files and shapes as fields
+> [Every pass criterion and what it measured](https://3agamawy.github.io/fieldgeom/interactives/#tests),
+> and [why some answers are bound-only](https://3agamawy.github.io/fieldgeom/interactives/#witness)
+> (a field written as block minus cutters is only a lower bound next to an opening; the engine says
+> so and never calls it exact).
 >
 
-Open in VS Code: [README.md:128](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:128)
+Open in VS Code: [README.md:172](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:172)
 <!-- context:end -->
 
 ## Connections

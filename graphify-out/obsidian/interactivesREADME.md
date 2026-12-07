@@ -13,17 +13,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/interactives/README.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/interactives/README.md) · 27 lines
+File [docs/interactives/README.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/interactives/README.md) · 35 lines
 
 Recent commits:
 
+- 2026-12-06 · `c23ddbba` · docs: interactives for step 2, the test results and the witness check
 - 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
 
 ### Full text
 
 #### Interactive explainers
 
-Eleven small interactive pages that explain why fieldgeom models with distance fields and why it
+Fourteen small interactive pages that explain why fieldgeom models with distance fields and why it
 runs them on the GPU. `index.html` shows them all on one page. Each `w*.html` is one interactive
 and needs only `shim.js` beside it.
 
@@ -44,6 +45,14 @@ values in the whole-stack comparison are typical examples. Nothing in them is a 
 | `w09-gpu-generations.html` | field jobs on five chips, on one chart |
 | `w10-two-chip-race.html` | a race between any two of those chips |
 | `w11-whole-stack.html` | one field through design, viewing, machining and inspection |
+| `w12-step2.html` | step 2 in four tabs: a file as a field, the shape file, the feature layer, curved edges |
+| `w13-tests.html` | every pass criterion so far with its measured result, the public files, the check against Open CASCADE |
+| `w14-witness.html` | certified or bound-only: the witness check on a slice of the demo block |
+
+Pages 12 to 14 were added on 2026-12-06. Page 13 holds only measured numbers, copied from
+`docs/reports/`. Pages 12 and 14 are 2D illustrations that quote measured results; the
+bound-only region of page 14 has the same count as the engine on that slice (1,000 of 3,600
+points).
 
 The pages are served as a website from the `docs/` folder of the `main` branch (GitHub Pages),
 which is why `docs/.nojekyll` exists. The pictures in `img/` are what the top-level README shows.

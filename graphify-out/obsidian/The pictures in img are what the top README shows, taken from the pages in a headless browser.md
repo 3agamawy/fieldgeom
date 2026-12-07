@@ -18,7 +18,7 @@ tags:
 > which is why `docs/.nojekyll` exists. The pictures in `img/` are what the top-level README shows.
 > They were taken from these pages in a headless browser at their default settings.
 
-Open in VS Code: [docs/interactives/README.md:26](vscode://file/C:/Users/3agamawy/fieldgeom/docs/interactives/README.md:26)
+Open in VS Code: [docs/interactives/README.md:34](vscode://file/C:/Users/3agamawy/fieldgeom/docs/interactives/README.md:34)
 <!-- context:end -->
 
 ## Connections

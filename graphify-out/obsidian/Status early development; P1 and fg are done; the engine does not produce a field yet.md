@@ -15,9 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[README|README.md]] › fieldgeom
-> **Status:** early development. The first step of Phase 1 is done: the STEP reader (P1) and a
-> command-line tool, `fg`, that inspects a STEP file and writes a 3D outline view of it. The
-> conversion to distance fields (P2) has not started, so the engine does not produce a field yet.
+> **Status:** early development, on the CPU. Steps 1 and 2 of Phase 1 are done. The engine reads a
+> STEP file (P1), turns each solid into a distance field with a certified error bound, and answers
+> queries on it: `fg probe` at any point, slices in `fg view`. Parts can also be written directly as
+> fields, in the engine's own shape file, with named parameters and features that check themselves.
+> Faces on B-spline surfaces are not converted yet (P5), and nothing runs on the GPU yet (P3).
 
 Open in VS Code: [README.md:13](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:13)
 <!-- context:end -->

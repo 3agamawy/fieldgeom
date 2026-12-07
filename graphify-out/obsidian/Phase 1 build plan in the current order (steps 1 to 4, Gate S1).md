@@ -14,27 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom
-> **Phase 1 build plan (current order)**
->
-> Phase 1 delivers this: load a STEP model, convert it to the engine's distance-field
-> representation, and see, probe and check the result. To show real results early and allow a stop
-> at each step, it is being built in this order (details in
-> [[docsCOST_PLAN|`docs/COST_PLAN.md`]]):
->
-> | Step | What it delivers | Status |
-> |---|---|---|
-> | **1. Finish P1, with a first view** | `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report | done |
-> | **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | the project is here |
-> | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices coloured by distance and by face, then an error-bound heat map | not started |
-> | **3. Finish the view** | Legend, layout, and speed on the largest file | |
-> | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | |
->
-> Deferred until these steps have been reviewed: the full web viewer (P4), freeform faces (P5),
-> hardening on real files (P6), and the Python bindings.
+> [!quote] [[README|README.md]] › fieldgeom › Design principles
+> - **Analytic fields are the source of truth.** Grids and bricks are caches.
+> - **Every result carries an error bound.** Bounds and culling use interval arithmetic, not
+>   sampling.
+> - **CPU reference first.** A float64 CPU implementation comes first. The GPU must match it within
+>   the stated bound.
+> - **Our own STEP reader, read-only.** STEP files are parsed and converted to fields. There is no
+>   B-rep modelling kernel.
+> - **Persistent identity.** Every surface patch maps back to the face and assembly instance it came
+>   from, and that identity survives edits.
+> - **Engine and app are separate.** The engine exposes a versioned API (C++, Python and a service
+>   interface). Every UI, including the first viewer, is a client of it. Long work runs as
+>   cancellable jobs with progress.
+> - **Conventions:** distances are negative inside (union = min). Lengths are in millimetres
+>   internally. Results are deterministic.
 >
 
-Open in VS Code: [README.md:145](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:145)
+Open in VS Code: [README.md:189](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:189)
 <!-- context:end -->
 
 ## Connections

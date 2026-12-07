@@ -14,7 +14,7 @@ tags:
 ## Context
 
 > [!quote] [[interactivesREADME|docs/interactives/README.md]] › Interactive explainers
-> Eleven small interactive pages that explain why fieldgeom models with distance fields and why it
+> Fourteen small interactive pages that explain why fieldgeom models with distance fields and why it
 > runs them on the GPU. `index.html` shows them all on one page. Each `w*.html` is one interactive
 > and needs only `shim.js` beside it.
 

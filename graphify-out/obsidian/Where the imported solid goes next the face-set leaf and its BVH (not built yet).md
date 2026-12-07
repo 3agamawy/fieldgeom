@@ -15,24 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[README|README.md]] › fieldgeom › Step 1, done: reading and viewing STEP
-> **Where the imported solid goes next: the face-set leaf and its BVH**
->
-> Step 1 reads a solid as exact faces. Step 2 turns that solid into one building block of the field,
-> the face-set leaf, and searches its faces through a bounding volume hierarchy (BVH). The two
-> interactives show that design. Neither is built yet.
->
-> [[imgface-set.png|![A probe point measured against the five faces of a plate with a hole]]](https://3agamawy.github.io/fieldgeom/interactives/#face-set)
->
-> **The face-set leaf.** To answer one query the leaf measures the distance to every face, keeps the
-> closest, and reads inside or outside from the normal at the closest point. The answer names the
-> face it came from.
->
-> [[imgbvh.png|![Nested boxes around the faces, with the boxes a query skips]]](https://3agamawy.github.io/fieldgeom/interactives/#bvh)
->
-> **The BVH.** The faces are grouped into nested boxes. A query skips every box that is farther away
-> than the closest face found so far, so it measures a handful of faces and still returns exactly
-> the same answer.
->
+> Measured in December 2026, with details in [[reportsP1|`docs/reports/P1.md`]]: 184 tests
+> pass with MSVC and with clang-cl. The reader loads 37 public sample files (NIST and STEPcode test
+> files, which are not part of this repository) with 0 errors and 2,606 warnings: 42 solids, all
+> closed, 7,987 faces and 19,265 edges, the slowest file in 0.12 s. One of the files holds only
+> tessellated geometry, which is reported and not converted. 18.5% of the faces are not exact yet,
+> because they lie on a B-spline surface or have a B-spline edge.
 
 Open in VS Code: [README.md:110](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:110)
 <!-- context:end -->

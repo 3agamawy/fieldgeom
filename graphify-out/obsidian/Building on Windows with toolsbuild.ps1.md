@@ -14,23 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom
-> **Building**
+> [!quote] [[README|README.md]] › fieldgeom › All phases
+> **Phase 1: STEP in, distance-field engine, see it**
 >
-> Windows with Visual Studio Build Tools 2022 (MSVC, with CMake, Ninja and clang-cl). The script
-> loads the compiler environment itself:
->
-> ```powershell
-> ./tools/build.ps1                    # configure, build and run the tests
-> ./tools/build.ps1 -Preset clang-cl   # the second compiler
-> ./tools/build.ps1 -Bench -Format     # also the benchmark harness and the format check
-> ```
->
-> The first configure downloads GoogleTest, so it needs network access. See
-> [[docsENVIRONMENT|`docs/ENVIRONMENT.md`]] for the toolchain.
+> | Item | Content | Status |
+> |---|---|---|
+> | P0 | Repository, build, test runner, benchmark harness | done |
+> | P1 | STEP reader: ISO 10303-21 parsing; AP203, AP214 and AP242 geometry and topology; units; assemblies; topology validation and measured tolerance | done ([[reportsP1\|report]]) |
+> | P2 | B-rep to field: the CPU float64 reference with error bounds | done in its slimmed form, as step 2 ([[reportsP2\|report]]) |
+> | P3 | GPU evaluation: face hierarchy with lower-bound culling, brick cache, GPU matching the CPU within the bound | |
+> | P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | |
+> | P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | edges on B-spline curves done in step 2; the surfaces not started |
+> | P6 | Hardening on real files and larger assemblies | |
+> | Gate 1 | Review of Phase 1 | |
 >
 
-Open in VS Code: [README.md:210](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:210)
+Open in VS Code: [README.md:211](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:211)
 <!-- context:end -->
 
 ## Connections

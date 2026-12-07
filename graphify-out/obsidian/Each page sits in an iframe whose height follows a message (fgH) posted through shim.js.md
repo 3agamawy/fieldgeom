@@ -13,7 +13,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[interactivesindex.html|docs/interactives/index.html]] · [docs/interactives/index.html:66](vscode://file/C:/Users/3agamawy/fieldgeom/docs/interactives/index.html:66)
+From [[interactivesindex.html|docs/interactives/index.html]] · [docs/interactives/index.html:70](vscode://file/C:/Users/3agamawy/fieldgeom/docs/interactives/index.html:70)
 
 ```html
 frames.forEach(f=>{f.style.height=(f.dataset.h||520)+'px';});
