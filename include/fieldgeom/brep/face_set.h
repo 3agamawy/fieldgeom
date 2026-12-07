@@ -91,6 +91,7 @@ class FaceSet {
   Tri inside_by_rays(const Vec3& p) const;
 
   struct Data;
+  const Data& data() const { return *data_; }  // for the other files of src/brep
 
  private:
   FaceSet();

@@ -77,6 +77,12 @@ else {
   Remove-Item Env:CC, Env:CXX -ErrorAction SilentlyContinue
 }
 
+# The graphics card part needs a CUDA 12 toolkit. Without one the build goes on and leaves it out
+# (docs/ENVIRONMENT.md).
+if (-not $env:FG_CUDA_ROOT -and (Test-Path 'D:\cuda-12.6.2\bin\nvcc.exe')) {
+  $env:FG_CUDA_ROOT = 'D:/cuda-12.6.2'
+}
+
 Push-Location $root
 try {
   $buildDir = Join-Path $root "build\$Preset"

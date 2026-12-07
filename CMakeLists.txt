@@ -36,6 +36,7 @@ add_library(
   src/brep/trim.cpp
   src/brep/face_set_build.cpp
   src/brep/face_set.cpp
+  src/brep/bricks_build.cpp
   src/compile/compile.cpp
   src/eval/reference.cpp
   src/query/query.cpp
@@ -61,6 +62,8 @@ target_compile_definitions(
   PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
           FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
 fg_set_compiler_flags(fieldgeom)
+include(cmake/FgCuda.cmake)
+fg_add_gpu(fieldgeom)
 
 add_subdirectory(apps)
 

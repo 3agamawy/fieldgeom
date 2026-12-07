@@ -1,0 +1,34 @@
+# The graphics card part of the library, when a CUDA 12 toolkit is there. FG_CUDA_ROOT is the folder
+# that holds bin/nvcc. Without it the library is built all the same, and fg::gpu says that it is
+# not there.
+#
+# nvcc is called directly and not as a CMake language: the host part is then always compiled by
+# cl, also in the clang-cl build, which nvcc does not support as a host compiler.
+set(FG_CUDA_ROOT "$ENV{FG_CUDA_ROOT}" CACHE PATH "Folder of a CUDA 12 toolkit (holds bin/nvcc)")
+set(FG_CUDA_ARCH sm_61 CACHE STRING "The oldest graphics card generation to build for")
+
+function(fg_add_gpu target)
+  find_program(FG_NVCC nvcc HINTS "${FG_CUDA_ROOT}/bin" NO_DEFAULT_PATH)
+  if(NOT FG_CUDA_ROOT OR NOT FG_NVCC OR NOT MSVC)
+    message(STATUS "fieldgeom: no CUDA toolkit, the graphics card part is left out")
+    target_sources(${target} PRIVATE src/gpu/brick_engine_none.cpp)
+    return()
+  endif()
+  message(STATUS "fieldgeom: graphics card part with ${FG_NVCC}")
+  set(object "${CMAKE_CURRENT_BINARY_DIR}/brick_engine.cu.obj")
+  # No fused multiply-add, no flushing of tiny numbers, exact division and square root: the card
+  # then gives the same bits as the processor.
+  add_custom_command(
+    OUTPUT "${object}"
+    COMMAND
+      "${FG_NVCC}" -c -std=c++20 -arch=${FG_CUDA_ARCH} -O3 -fmad=false -ftz=false -prec-div=true
+      -prec-sqrt=true -Xcompiler "/MD,/EHsc,/O2,/fp:precise,/utf-8,/DNOMINMAX" -I
+      "${PROJECT_SOURCE_DIR}/include" -o "${object}" "${PROJECT_SOURCE_DIR}/src/gpu/brick_engine.cu"
+    DEPENDS src/gpu/brick_engine.cu include/fieldgeom/gpu/brick_engine.h
+            include/fieldgeom/brep/brick_kernel.h include/fieldgeom/brep/bricks.h
+    COMMENT "Building the graphics card part"
+    VERBATIM)
+  target_sources(${target} PRIVATE "${object}")
+  set_source_files_properties("${object}" PROPERTIES EXTERNAL_OBJECT TRUE GENERATED TRUE)
+  target_link_libraries(${target} PUBLIC "${FG_CUDA_ROOT}/lib/x64/cudart_static.lib")
+endfunction()

@@ -5,11 +5,12 @@
 # the top-level headers (fieldgeom/version.h).
 cmake_minimum_required(VERSION 3.24)
 
-set(FG_MODULES core graph prim brep compile eval query feature mesh io step api)
+set(FG_MODULES core graph prim brep gpu compile eval query feature mesh io step api)
 set(FG_DEPS_core "")
 set(FG_DEPS_graph core)
 set(FG_DEPS_prim core)
 set(FG_DEPS_brep core prim)
+set(FG_DEPS_gpu core brep)
 set(FG_DEPS_compile core graph prim brep)
 set(FG_DEPS_eval core graph prim brep compile)
 set(FG_DEPS_query core graph prim brep compile eval)
