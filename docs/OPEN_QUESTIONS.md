@@ -69,6 +69,11 @@ right, but no second program has confirmed a number in them (`reports/P1.md`).
   measure for the 748 before/after pairs and comparing with the values recorded there. The install
   still waits for your yes at that point. Files that need B-spline surfaces (P5) stay outside the
   score until those are read.
+- **Answered and run on 2026-12-06** ("lets run the occt and bench"): CadQuery 2.8.0 is in the
+  project's own environment, used by a test script outside the repo only. Results in
+  `reports/P2.md`, "After part 2d: the outside check". In short: 745 pairs, 26,956,671 points,
+  19 disagreements, each checked by hand against the part's own geometry and each an error of
+  Open CASCADE's; no file failed.
 
 **A6. Inside or outside by rays, in a file with large gaps.** Not a question for you: a known limit.
 Where the nearest edge has no side of its own, the sign comes from counting how often a ray passes
@@ -129,7 +134,8 @@ files: what the reader reported, and the status of the field at 200 seeded point
   18.0% unknown, 0.2% bound-only.
 
 **A9. Loose bounds on the mid-plane of a model with B-spline edges. Found 2026-12-06, after part
-2d; not fixed.** On `cylinder_cross_hole.stp` (a cylinder of radius 8 with a cross hole of radius 3
+2d. Fixed the same day (`DECISIONS.md`, E16): on the plane z = 0 all 6,400 points are now
+certified with a widest bound of 3.08e-5 mm, as on the other two planes.** The record as found: On `cylinder_cross_hole.stp` (a cylinder of radius 8 with a cross hole of radius 3
 along x) the answers are correct and certified, but along the plane z = 0 the bound is far wider
 than elsewhere. Measured on an 80 by 80 grid, x and y from -10 to 10:
 
@@ -142,10 +148,10 @@ than elsewhere. Measured on an 80 by 80 grid, x and y from -10 to 10:
 At (0, 5, 0) the answer is -2.5 give or take 0.5, the true distance is -2. The randomly placed
 points of the part 2d tests never lay on that plane, so they did not see it.
 
-- **Cause: not traced.** My suspicion, unverified: the in-trim path of the hole's wall ends exactly
-  at a seam vertex of a B-spline edge when the foot point lies in the plane through the axis and
-  that vertex, and it then cannot decide. The distance is then only known to lie between the
-  distance to the face's surface and the distance to the next certified face.
+- **Cause, traced:** the plane z = 0 meets each fitted curve exactly at two joints between its
+  pieces. Both pieces reported each crossing, one as certain and one not, and counted over the
+  whole edge that could not be settled. My first suspicion (a seam vertex) was wrong. The same
+  flaw gave bounds up to 5.3 mm on test models whose arcs are written as B-spline curves.
 - **Why it matters:** an axis-aligned slice through a hole is the most natural one to look at, and
   the goal is submicron.
 - **Plan (the user's word, 2026-12-06):** first run the outside check (A5) and the BenchCAD score,

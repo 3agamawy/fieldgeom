@@ -42,8 +42,9 @@ tries an edit by hand. Criteria 25 to 29 pass on both compilers. **Stopped here 
 `DECISIONS.md`, U22). A face whose edges are B-spline curves, hyperbolas or parabolas is evaluated
 like any other, on all five surfaces. Criteria 30 to 35 pass on both compilers. On the 1,588
 public files the certified points went from 81.8% to 90.3%, and no file lost one. The public
-files found two defects, both fixed with a test (`DECISIONS.md`, E9 and E13). **Stopped here:
-step 3 needs your go, and before it your answer on Open CASCADE in tests (A5).**
+files found two defects, both fixed with a test (`DECISIONS.md`, E9 and E13). Then the outside
+check against Open CASCADE ran (A5) and two fixes followed (E16, E17). **Stopped here: step 3
+needs your go.**
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
@@ -60,12 +61,10 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 ## Waiting on you
 
 - [x] GATE S1: step 2 started on 2026-12-05
-- [!] Open CASCADE in tests only? (A5). Due now: part 2d is done. With it: the score on the
-  BenchCAD edit set, which you asked on 2026-12-06 to be reminded of at this point. It needs
-  CadQuery installed, which waits for your yes
-- [~] Loose bounds on the mid-plane of the cross-hole model, up to 2.5 mm (A9). To be fixed
-  together with what the outside check and the BenchCAD score find
-- [!] A closed shell whose faces cross is still answered as certified (A7): build the small check?
+- [x] Open CASCADE in tests only (A5): run on 2026-12-06 on the BenchCAD edit set, 19
+  disagreements in 26,956,671 points, all Open CASCADE's (`reports/P2.md`, "After part 2d")
+- [x] Loose bounds on the mid-plane of the cross-hole model (A9): fixed 2026-12-06 (E16)
+- [x] "Certified" with the side open, up to 39.5 mm: fixed 2026-12-06 (E17)- [!] A closed shell whose faces cross is still answered as certified (A7): build the small check?
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
