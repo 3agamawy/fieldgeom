@@ -48,6 +48,8 @@ const char* add_hyperbola(const Frame3& f, double a, double b, double s0, double
                           PieceCurve& out);
 // The parabola origin + focal u^2 x + 2 focal u y between u0 < u1.
 const char* add_parabola(const Frame3& f, double focal, double u0, double u1, PieceCurve& out);
+// A stretch of an ellipse or a circle, in pieces of at most a quarter turn.
+const char* add_ellipse(const Stretch& st, PieceCurve& out);
 // The stretch that an edge of a model covers on its B-spline, hyperbola or parabola.
 const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out);
 // Do the curve's numbers describe a curve, whatever its degree? Such a curve stays inside the
@@ -83,5 +85,21 @@ struct Crossing {
 // Where the stretch meets the plane through `a` with normal `m`: places that together contain
 // every point of the stretch that lies in the plane.
 void crossings(const PieceCurve& c, const IVec3& a, const IVec3& m, std::vector<Crossing>& out);
+
+// A short part of a curve, and the straight segment or the circular arc that can stand in for it.
+struct ShortArc {
+  Vec3 from;  // the ends of the part, and of what stands in for it
+  Vec3 to;
+  // Proven: every point of the part has a point of the segment or arc within this distance, and
+  // the other way round. Infinite when nothing is proven.
+  double off = 0.0;
+  double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
+  double radius = 0.0;  // 0: a segment
+  Vec3 centre;
+  Vec3 axis;  // the arc runs counterclockwise about it, through at most a sixth of a turn
+  Box3 box;   // contains the part
+};
+// For the part of one piece between t0 and t1. A segment when that is at most `enough` off.
+ShortArc short_arc(const PieceCurve& c, std::uint32_t piece, double t0, double t1, double enough);
 
 }  // namespace fg::brep

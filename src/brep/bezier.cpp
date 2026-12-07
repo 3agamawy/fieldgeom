@@ -550,6 +550,82 @@ const char* add_parabola(const Frame3& f, double focal, double u0, double u1, Pi
   return nullptr;
 }
 
+// The part of the unit circle between the unit vectors p and q, less than half a turn apart, is
+// the quotient with the middle control point (p + q) / 2c and the weights 1, c, 1, where c is the
+// cosine of half the angle between them.
+const char* add_ellipse(const Stretch& st, PieceCurve& out) {
+  if (!(st.a > 0.0 && st.b > 0.0 && std::isfinite(st.a) && std::isfinite(st.b))) {
+    return "is an ellipse with an axis that is not a positive number";
+  }
+  struct Way {
+    Interval c, s;
+  };
+  const auto unit = [](const Interval& c, const Interval& s) {
+    const Interval len = sqrt(sqr(c) + sqr(s));
+    return Way{c / len, s / len};
+  };
+  const auto quarter_on = [](const Way& a) { return Way{-a.s, a.c}; };
+  // The way halfway between two that are less than half a turn apart. When they are almost
+  // opposite, a quarter turn on from the first: that lies between them as well.
+  const auto between = [&](const Way& a, const Way& b) {
+    const Interval c = a.c + b.c;
+    const Interval s = a.s + b.s;
+    return (sqr(c) + sqr(s)).lo() > 1e-6 ? unit(c, s) : quarter_on(a);
+  };
+  // The ways where the pieces meet, at most a quarter turn apart, give or take the rounding. Which
+  // of the cases it is comes from the stretch itself, so no angle is ever compared with a limit.
+  const Way first = unit(Interval(st.d0.c), Interval(st.d0.s));
+  const Way last = unit(Interval(st.d1.c), Interval(st.d1.s));
+  Way at[5];
+  int count = 0;
+  at[count++] = first;
+  switch (st.sweep) {
+    case Sweep::Full:
+      at[count++] = quarter_on(at[0]);
+      at[count++] = quarter_on(at[1]);
+      at[count++] = quarter_on(at[2]);
+      at[count++] = first;
+      break;
+    case Sweep::Half:
+      at[count++] = quarter_on(first);
+      at[count++] = last;
+      break;
+    case Sweep::Minor:
+      at[count++] = between(first, last);
+      at[count++] = last;
+      break;
+    case Sweep::Major: {
+      // The middle of the long way round is opposite the middle of the short one.
+      const Interval c = -(first.c + last.c);
+      const Interval s = -(first.s + last.s);
+      const Way middle = (sqr(c) + sqr(s)).lo() > 1e-6 ? unit(c, s) : quarter_on(first);
+      at[count++] = between(first, middle);
+      at[count++] = middle;
+      at[count++] = between(middle, last);
+      at[count++] = last;
+      break;
+    }
+  }
+  const Interval half(0.5);
+  const Interval one(1.0);
+  const Interval a(st.a);
+  const Interval b(st.b);
+  const Undo undo(out);
+  for (int i = 0; i + 1 < count; ++i) {
+    const Way& p = at[i];
+    const Way& q = at[i + 1];
+    const Interval c = sqrt(half * (one + p.c * q.c + p.s * q.s));
+    if (!(c.lo() > 0.25)) {  // more than five twelfths of a turn: the numbers are no stretch
+      return undo("is an ellipse whose ends could not be read");
+    }
+    const Interval x[3] = {a * p.c, a * (half * (p.c + q.c) / c), a * q.c};
+    const Interval y[3] = {b * p.s, b * (half * (p.s + q.s) / c), b * q.s};
+    const Interval w[3] = {one, c, one};
+    add_conic(st.frame, x, y, w, true, out);
+  }
+  return nullptr;
+}
+
 const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out) {
   if (e.curve >= m.curves.size()) {
     return "has no curve";
@@ -642,6 +718,105 @@ IVec3 point_at(const PieceCurve& c, std::uint32_t index, const Interval& t) {
     out = hull(out, divide(part[i], weight[i]));
   }
   return out;
+}
+
+// How far off a segment is: the distance to it is a convex function, so no point of the part is
+// farther from it than a control point. And every point of the segment is the foot of one of the
+// part's points, because the part runs from one end to the other.
+//
+// How far off an arc of radius R is: with e = |P - centre|^2 - R^2 and h the height over the
+// arc's plane, the distance from P to the axis is the root of R^2 + e - h^2. Both e and h are
+// quotients of polynomials in Bernstein form. The part and the arc cover each other because the
+// part never turns back: it runs within 45 degrees of the chord and the arc within 30, which
+// leaves less than a right angle between the two.
+ShortArc short_arc(const PieceCurve& c, std::uint32_t index, double t0, double t1, double enough) {
+  const Piece& piece = c.pieces[index];
+  const int n = static_cast<int>(piece.degree);
+  IVec3 x[kTop + 1];
+  Interval w[kTop + 1];
+  restricted(&c.xyz[piece.first], n, t0, t1, x);
+  restricted(&c.w[piece.first], n, t0, t1, w);
+  ShortArc o;
+  o.off = kInf;
+  IVec3 all = divide(x[0], w[0]);
+  for (int i = 1; i <= n; ++i) {
+    all = hull(all, divide(x[i], w[i]));
+  }
+  o.box = all.box();
+  o.from = divide(x[0], w[0]).mid();
+  o.to = divide(x[n], w[n]).mid();
+  const Vec3 chord = o.to - o.from;
+  const double len = norm(chord);
+  const double least = hull_of(w, n).lo();
+  if (!(len > 1e-9) || !std::isfinite(len) || !(least > 0.0)) {
+    return o;
+  }
+  // From here on relative to `from`, times the weight.
+  IVec3 step[kTop + 1];
+  Interval weight_step[kTop + 1];
+  for (int i = 0; i <= n; ++i) {
+    x[i] = x[i] - w[i] * IVec3(o.from);
+  }
+  for (int i = 0; i < n; ++i) {
+    step[i] = x[i + 1] - x[i];
+    weight_step[i] = w[i + 1] - w[i];
+  }
+  const IVec3 way =
+      hull_of(w, n) * hull_of(step, n - 1) - hull_of(weight_step, n - 1) * hull_of(x, n);
+  const IVec3 u(chord / len);
+  const double ahead = dot(way, u).lo();
+  o.turn = ahead > 0.0 ? norm(cross(way, u)).hi() / ahead : kInf;  // the tangent: never too small
+  if (!(o.turn <= 1.0)) {
+    return o;
+  }
+  double off = 0.0;
+  for (int i = 0; i <= n; ++i) {
+    const IVec3 at = divide(x[i], w[i]);
+    const double s = std::clamp(dot(at.mid(), chord) / len, 0.0, len);
+    off = std::max(off, norm(at - Interval(s) * u).hi());
+  }
+  if (off <= enough) {
+    o.off = off;
+    return o;
+  }
+  // The circle through the two ends and the middle.
+  IVec3 left[kTop + 1];
+  IVec3 right[kTop + 1];
+  Interval weight_left[kTop + 1];
+  Interval weight_right[kTop + 1];
+  split<IVec3, kTop + 1>(x, n, Interval(0.5), left, right);
+  split<Interval, kTop + 1>(w, n, Interval(0.5), weight_left, weight_right);
+  const Vec3 middle = divide(left[n], weight_left[n]).mid();
+  const Vec3 up = cross(middle, chord);
+  const double size = norm(up);
+  if (!(size > 0.0)) {
+    return o;
+  }
+  const Vec3 centre = (dot(middle, middle) * cross(chord, up) + len * len * cross(up, middle)) /
+                      (2.0 * size * size);
+  o.axis = up / size;
+  o.centre = o.from + centre;
+  o.radius = norm(centre);
+  if (!(o.radius >= len) || !std::isfinite(o.radius)) {
+    return o;
+  }
+  Interval square[kMaxPoly + 1];
+  Interval weights[kMaxPoly + 1];
+  double h = 0.0;
+  for (int i = 0; i <= n; ++i) {
+    x[i] = x[i] - w[i] * IVec3(centre);
+    h = std::max(h, abs(dot(x[i], IVec3(o.axis))).hi() / least);
+  }
+  multiply(x, n, x, n, square);
+  multiply(w, n, w, n, weights);
+  double e = 0.0;
+  for (int k = 0; k <= 2 * n; ++k) {
+    e = std::max(e, abs(square[k] - sqr(Interval(o.radius)) * weights[k]).hi() / (least * least));
+  }
+  const double across =
+      (e + h * h) / (o.radius + std::sqrt(std::max(0.0, o.radius * o.radius - e - h * h)));
+  o.off = std::hypot(across, h) * (1.0 + 1e-9) + 1e-15 * (norm(o.centre) + o.radius);
+  return o;
 }
 
 IVec3 start_of(const PieceCurve& c) {
