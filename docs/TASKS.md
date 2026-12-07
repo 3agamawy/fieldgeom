@@ -45,8 +45,10 @@ public files the certified points went from 81.8% to 90.3%, and no file lost one
 files found two defects, both fixed with a test (`DECISIONS.md`, E9 and E13). Then the outside
 check against Open CASCADE ran (A5) and two fixes followed (E16, E17).
 
-**2026-12-06, later: step 3 is built** (`reports/STEP3.md`). Shape files are drawn as a shaded part
-that a slice cuts open. **Stopped here for your targets on criterion 38 and your go on step 4.**
+**2026-12-06, later: step 3 is built** (`reports/STEP3.md`). Shape files are drawn as a shaded part.
+After your first use the controls of the slice changed (`DECISIONS.md`, V5 and V6): a "Field"
+button, a "Cross-section" button whose cut no longer follows the camera, and a left column that
+scrolls as one piece. **Stopped here for your targets on criterion 38 and your go on step 4.**
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
