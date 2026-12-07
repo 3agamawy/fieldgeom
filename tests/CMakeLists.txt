@@ -37,6 +37,7 @@ add_executable(
   report_test.cpp
   shape_test.cpp
   feature_test.cpp
+  fingerprint_test.cpp
   mesh_test.cpp
   oracle_test.cpp
   cli_test.cpp)

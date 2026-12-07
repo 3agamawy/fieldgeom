@@ -35,6 +35,8 @@ add_library(
   src/brep/bezier.cpp
   src/brep/trim.cpp
   src/brep/face_set_build.cpp
+  src/brep/fingerprint.cpp
+  src/brep/fingerprint_text.cpp
   src/brep/face_set.cpp
   src/brep/bricks_build.cpp
   src/brep/bricks_score.cpp
