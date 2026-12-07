@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Certified or bound-only: the witness check</title><script src="shim.js"></script></head><body>
+<style>
+.row{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.pane{flex:1 1 420px;border:0.5px solid var(--border);border-radius:12px;padding:12px}
+.side{flex:1 1 240px;max-width:330px}
+.sub{font-size:13px;color:var(--text-secondary);margin:0 0 8px}
+.read{font-size:13px;line-height:1.7;color:var(--text-secondary)}
+.read b{font-weight:500;color:var(--text-primary)}
+.big{font:500 20px var(--font-sans);margin:4px 0}
+.ok{color:var(--text-success)} .warn{color:var(--text-warning)}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0}
+.ctl button{font:13px var(--font-sans);padding:4px 10px;border-radius:8px;border:0.5px solid var(--border-strong);background:var(--surface-1);color:var(--text-primary);cursor:pointer}
+.ctl button.on{background:var(--bg-accent);border-color:var(--border-accent)}
+.key{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--text-secondary);margin-top:8px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;margin-right:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<h2 class="sr-only">A slice through a block with two through holes and a pocket, written as block minus cutters. Drag the probe: the field value, the true distance, the witness point and whether the result is certified or bound-only.</h2>
+<div class="row">
+<div class="pane">
+<p class="sub">The slice y = 0 of the demo block: 60 x 20 mm, two 8 mm through holes, a pocket 4 mm deep. Drag the probe, or click anywhere.</p>
+<canvas id="cv" width="1280" height="704" style="width:100%;display:block;cursor:crosshair;touch-action:none"></canvas>
+<div class="ctl">
+<button id="bMap" class="on">Show where it is bound-only</button>
+<button id="bIso">Show iso-lines of the field</button>
+<button data-go="-22,-19.5">Below a hole</button>
+<button data-go="0,12">Above the pocket</button>
+<button data-go="-38,0">Beside the block</button>
+<button data-go="-5,0">Inside the material</button>
+</div>
+<div class="key">
+<span><span class="sw" style="background:rgba(29,158,117,.45)"></span>material</span>
+<span><span class="sw" style="background:rgba(186,117,23,.35)"></span>bound-only</span>
+<span><span class="sw" style="background:#D85A30"></span>witness point q</span>
+<span><span class="sw" style="background:#378ADD"></span>true nearest point</span>
+</div>
+</div>
+<div class="pane side">
+<div class="read" id="out"></div>
+</div>
+</div>
+<p class="read" style="margin-top:10px">The part is <b>max(block, -drill 1, -drill 2, -pocket cutter)</b>: one formula that is right about the shape everywhere. Its value is the true distance wherever the nearest point of the winning term really is on the part. The engine checks exactly that (the witness check, ARCHITECTURE 6.2): it takes the nearest point q on the winning term's surface and asks every other term whether q is outside its cutter. If one says no, q lies in an opening, the value is only a lower bound, and the answer is <b>bound-only</b>: the side is right, and the true distance is at least the value. The planned <i>Exact</i> mode would then search for the true nearest point.</p>
+<script>
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d'),out=document.getElementById('out');
+const S=16,X0=-40,Z1=22,W=cv.width,H=cv.height;
+const toPx=(x,z)=>[(x-X0)*S,(Z1-z)*S],toW=(px,py)=>[px/S+X0,Z1-py/S];
+// Boxes as [x0,x1,z0,z1]. Drills are 30 long (z -15..15), the pocket cutter 8 tall centred on the top face.
+const BLOCK=[-30,30,-10,10],D1=[-26,-18,-15,15],D2=[18,26,-15,15],PK=[-15,15,6,14];
+const terms=[{n:'block',b:BLOCK,s:1},{n:'drill 1',b:D1,s:-1},{n:'drill 2',b:D2,s:-1},{n:'pocket cutter',b:PK,s:-1}];
+function sdBox(b,x,z){const cx=(b[0]+b[1])/2,cz=(b[2]+b[3])/2,hx=(b[1]-b[0])/2,hz=(b[3]-b[2])/2;
+ const dx=Math.abs(x-cx)-hx,dz=Math.abs(z-cz)-hz;return Math.hypot(Math.max(dx,0),Math.max(dz,0))+Math.min(Math.max(dx,dz),0);}
+function nearOnBox(b,x,z){// the nearest point of the box's boundary
+ const inside=x>b[0]&&x<b[1]&&z>b[2]&&z<b[3];
+ if(!inside)return[Math.min(Math.max(x,b[0]),b[1]),Math.min(Math.max(z,b[2]),b[3])];
+ const c=[[x-b[0],b[0],z],[b[1]-x,b[1],z],[z-b[2],x,b[2]],[b[3]-z,x,b[3]]];c.sort((a,b)=>a[0]-b[0]);return[c[0][1],c[0][2]];}
+function field(x,z){let best=-Infinity,win=0;terms.forEach((t,i)=>{const v=t.s*sdBox(t.b,x,z);if(v>best){best=v;win=i;}});return{v:best,win};}
+// The part as five rectangles: outside it, the true distance is the nearest of them. Inside, max() is exact.
+const PARTS=[[-30,-26,-10,10],[-18,-15,-10,10],[-15,15,-10,6],[15,18,-10,10],[26,30,-10,10]];
+function truth(x,z){const f=field(x,z);if(f.v<=0)return{d:f.v,q:null};
+ let d=Infinity,q=null;for(const b of PARTS){const v=sdBox(b,x,z);if(v<d){d=v;q=nearOnBox(b,x,z);}}return{d,q};}
+function witness(x,z){const f=field(x,z),t=terms[f.win],q=nearOnBox(t.b,x,z);let ok=true,who='';
+ terms.forEach((u,i)=>{if(i===f.win)return;const v=u.s*sdBox(u.b,q[0],q[1]);if(!(v<-1e-9)){ok=false;who=u.n;}});return{f,q,ok,who};}
+let showMap=true,showIso=false,probe=[-22,-19.5],bg=null;
+const dark=(document.documentElement.dataset.mode||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark';
+function paintBg(){const img=ctx.createImageData(W,H),d=img.data;
+ for(let py=0;py<H;py++)for(let px=0;px<W;px++){const[x,z]=toW(px+.5,py+.5),f=field(x,z),k=(py*W+px)*4;let r=0,g=0,b=0,a=0;
+  if(f.v<=0){r=29;g=158;b=117;a=115;}
+  else if(showMap&&!witness(x,z).ok){r=186;g=117;b=23;a=90;}
+  if(showIso&&f.v>0){const m=f.v%2;if(m<.06||m>1.94){r=dark?240:60;g=dark?240:60;b=dark?240:60;a=70;}}
+  d[k]=r;d[k+1]=g;d[k+2]=b;d[k+3]=a;}
+ bg=img;}
+function dot(x,z,c,r){const[a,b]=toPx(x,z);ctx.beginPath();ctx.arc(a,b,r,0,7);ctx.fillStyle=c;ctx.fill();}
+function line(p,q,c,dash){const[a,b]=toPx(p[0],p[1]),[e,f]=toPx(q[0],q[1]);ctx.setLineDash(dash||[]);ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(e,f);ctx.strokeStyle=c;ctx.lineWidth=3;ctx.stroke();ctx.setLineDash([]);}
+function fmt(v){return Math.abs(v)<5e-13?'0':v.toFixed(3);}
+function draw(){ctx.putImageData(bg,0,0);
+ const ink=getComputedStyle(document.documentElement).getPropertyValue('--text-muted');
+ ctx.strokeStyle=ink;ctx.lineWidth=1.5;ctx.setLineDash([8,8]);
+ for(const t of terms.slice(1)){const[a,b]=toPx(t.b[0],t.b[3]),[c,d]=toPx(t.b[1],t.b[2]);ctx.strokeRect(a,b,c-a,d-b);}
+ ctx.setLineDash([]);
+ const[x,z]=probe,w=witness(x,z),tr=truth(x,z);
+ if(tr.q)line(probe,tr.q,'#378ADD');
+ line(probe,w.q,'#D85A30',[10,8]);
+ dot(w.q[0],w.q[1],'#D85A30',9);if(tr.q)dot(tr.q[0],tr.q[1],'#378ADD',8);dot(x,z,dark?'#f1efe8':'#1f1e1d',10);
+ const inside=w.f.v<0,status=w.ok?'certified':'bound-only';
+ out.innerHTML=`<div>Probe at (${x.toFixed(1)}, ${z.toFixed(1)}) mm</div>
+ <div class="big ${w.ok?'ok':'warn'}">${status}</div>
+ <div>Field value <b>${fmt(w.f.v)} mm</b>, ${inside?'inside':w.f.v>0?'outside':'on the surface'}</div>
+ <div>True distance <b>${fmt(tr.d)} mm</b>${w.ok?'':` (${(tr.d-w.f.v).toFixed(3)} mm more)`}</div>
+ <div style="margin-top:8px">Winning term: <b>${terms[w.f.win].n}</b></div>
+ <div>Its nearest point q: (${w.q[0].toFixed(2)}, ${w.q[1].toFixed(2)})</div>
+ <div>${w.ok?'Every other term says q is outside its cutter: q is on the part, so the value is the distance.':`<b>${w.who}</b> says q is inside its cutter: q lies in an opening, not on the part. The value is a lower bound, and the side is still certain.`}</div>`;}
+function at(ev){const r=cv.getBoundingClientRect();const px=(ev.clientX-r.left)*W/r.width,py=(ev.clientY-r.top)*H/r.height;probe=toW(px,py);draw();}
+let drag=false;cv.addEventListener('pointerdown',e=>{drag=true;cv.setPointerCapture(e.pointerId);at(e);});
+cv.addEventListener('pointermove',e=>{if(drag)at(e);});cv.addEventListener('pointerup',()=>drag=false);
+document.getElementById('bMap').onclick=e=>{showMap=!showMap;e.target.classList.toggle('on',showMap);paintBg();draw();};
+document.getElementById('bIso').onclick=e=>{showIso=!showIso;e.target.classList.toggle('on',showIso);paintBg();draw();};
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{probe=b.dataset.go.split(',').map(Number);draw();});
+paintBg();draw();
+</script>
+</body></html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What the tests proved, step 1 and step 2</title><script src="shim.js"></script></head><body>
+<style>
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.tabs button{font:13px var(--font-sans);padding:6px 12px;border-radius:8px;border:0.5px solid var(--border-strong);background:var(--surface-1);color:var(--text-primary);cursor:pointer}
+.tabs button.on{background:var(--bg-accent);border-color:var(--border-accent)}
+.tiles{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.tile{flex:1 1 150px;border:0.5px solid var(--border);border-radius:10px;padding:8px 12px}
+.tile .n{font:500 22px var(--font-sans)}.tile .l{font-size:12px;color:var(--text-secondary);line-height:1.4}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:0.5px solid var(--border)}
+th{font-weight:500;color:var(--text-secondary);font-size:12px}
+td.n{width:34px;color:var(--text-muted)}
+.st{display:inline-block;font:500 11px var(--font-sans);padding:1px 7px;border-radius:10px;white-space:nowrap}
+.pass{background:var(--bg-success);color:var(--text-success)}.nb{background:var(--bg-neutral);color:var(--text-secondary)}
+.sec{display:none}.sec.on{display:block}
+.note{font-size:12px;color:var(--text-muted);margin:10px 0 0;line-height:1.6}
+.bars{display:grid;grid-template-columns:120px 1fr;gap:6px 10px;align-items:center;font-size:13px;margin:8px 0}
+.bar{position:relative;height:22px;background:var(--bg-neutral);border-radius:6px;overflow:hidden}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:6px}
+.bar span{position:absolute;left:8px;top:1px;font-size:12px;color:var(--text-primary)}
+.case{border:0.5px solid var(--border);border-radius:10px;padding:8px 12px;margin:8px 0;font-size:13px;line-height:1.6}
+.case b{font-weight:500}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<h2 class="sr-only">Every pass criterion of step 1 and step 2 with its measured result, the public real files before and after, the check against Open CASCADE and the two fixes that followed.</h2>
+<div class="tabs" id="tabs"></div>
+<div id="body"></div>
+<p class="note">Every number on this page was measured by a test that was run, and is copied from <code>docs/reports/P1.md</code> and <code>docs/reports/P2.md</code>. Nothing here is modelled.</p>
+<script>
+const P='pass';
+const S={
+p1:{t:'Step 1 · reading STEP',tiles:[['12 of 12','criteria pass'],['10,000','corrupted copies: no crash, no hang'],['37','public sample files load, 0 errors'],['184 of 184','tests on each compiler']],rows:[
+[1,'Exchange-file parsing',P,''],[2,'Damaged input gives the right diagnostic and line',P,'10,000 corrupted copies: no crash, no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s'],
+[3,'Geometry within one unit in the last place',P,'against the generator\'s own values'],[4,'mm, inch and metre models agree',P,''],
+[5,'Topology: closed, oriented, genus; damaged models report their defect',P,''],[6,'Assemblies: tree and every transform',P,'both mechanisms'],
+[7,'Nothing skipped silently',P,'instances = read + ignored + reported, on 38 generated and 37 real files'],[8,'Measured tolerance equals the constructed displacement',P,''],
+[9,'fg inspect --json equals the stored report',P,'38 files, byte for byte'],[10,'Determinism',P,'two runs, eight jobs side by side, both compilers give the same bytes'],
+[11,'Two compilers, no warnings',P,'183 of 183 on each, 184 since one more test'],[12,'Every sample file loads',P,'37 files, 0 errors, slowest 0.12 s']]},
+a:{t:'2a · a file as a field',tiles:[['1.87e-12 mm','largest error bound on the test models'],['0','sign disagreements, 100,000 points on each of 15 models'],['78,372','of 100,000 points at a fold signed by rays, 0 wrong'],['306 of 306','tests on each compiler, full tier']],rows:[
+[1,'Interval operations enclose',P,''],[2,'Primitive kernels',P,''],[3,'Lower bound never violated',P,''],[4,'Declared classes are true',P,''],[5,'Booleans and offsets',P,''],
+[6,'Witness check',P,'of 20,000 points in random scenes 15,525 certified, 4,475 bound-only'],[7,'Sign equals the twin\'s',P,'15 models x 100,000 points, 0 disagreements'],
+[8,'Distance against closed forms',P,'the 9 models whose twin is one primitive'],[9,'Distance against brute force',P,'all 15'],[10,'The bound is small (target 1 nm)',P,'largest 1.87e-12 mm'],
+[11,'In-trim against the slow method',P,'0 disagreements'],[12,'Face and occurrence identity',P,'37,391 occurrences in each assembly file'],[13,'Special positions',P,''],
+[14,'Fallback to rays',P,'78,372 of 100,000 at the fold signed by rays, 0 wrong'],[15,'File tolerance',P,'curves moved 0.003 mm measured as 0.003 mm, bound 0.006 mm holds'],
+[16,'Faces that are not evaluated',P,'with a B-spline face: 78,883 certified, 21,117 unknown, none wrong'],[17,'The hierarchy changes nothing',P,'bit for bit'],
+[18,'Assemblies',P,'of 40,000 points 37,391 certified, 2,609 bound-only at contacts, 0 unknown'],[19,'Python equals C++','not built','bindings left out of step 2 by the cost plan'],
+[20,'Determinism',P,'1 and 4 threads, both compilers, same digest'],[21,'Build',P,'306 of 306 on each compiler, full tier'],[22,'Real files',P,'0 sign disagreements (the Public files tab)']]},
+b:{t:'2b · the shape file',tiles:[['same bytes','after save, load, save'],['9 slices','each sample equals the probe']],rows:[
+[23,'A saved shape reads back as the same shape',P,'save, load and save again gives the same bytes for both example shapes'],[24,'Slices show what the probe says',P,'every sample of nine slices equals the probe at its point']]},
+c:{t:'2c · the feature layer',tiles:[['5.3e-15 mm','wall position after the edit'],['17,300','points far from the hole: no bit changed'],['24 of 72','open sides reported at 35 mm'],['13','reference parts, volumes within 2.5 standard errors']],rows:[
+[25,'The hole survives an edit',P,'after setting 20 mm the wall is at radius 10 within 5.3e-15 mm; undo gives the file back byte for byte'],
+[26,'A hole that is too wide is noticed',P,'at 35 mm: "open on 24 of 72 sides"; at 60 mm: broken'],[27,'A reference is never silently moved',P,''],
+[28,'Every surface leads somewhere',P,''],[29,'Volumes agree with answers that are not mine',P,'13 SolidCraft parts, 1,000,000 points each (table below)']],
+extra:()=>{const v=[['01 box',0],['02 cylinder',-0.84],['03 box with a through hole',0.90],['10 plate with 12 holes',2.47],['11 flange with 6 holes',-0.13],['12 block with two bosses',0.92],['13 box joined with a cylinder',-0.20],['14 box minus a sphere',0.32],['15 cube cut by a sphere',0.36],['18 counterbore, countersink, blind hole',-1.10],['38 cylinders sharing a wall',0.88],['40 box, sphere and torus',1.96],['43 a cut that splits the body',-1.33]];
+ return '<h3 style="margin:14px 0 4px">Criterion 29: our volume against the hand-worked one, off by how many standard errors</h3><div class="bars">'+v.map(([n,s])=>`<div style="font-size:12px">${n}</div><div class="bar" style="background:none"><i style="left:50%;width:0;border-left:1px solid var(--border-strong)"></i><i style="left:${s<0?50+s*12:50}%;width:${Math.abs(s)*12}%;background:#85B7EB;opacity:.8"></i><span style="left:${s<0?50+s*12-11:51+s*12}%">${s>0?'+':''}${s}</span></div>`).join('')+'</div><p class="note">Sampling noise alone stays within about 2 standard errors most of the time; the widest is 2.47.</p>';}},
+d:{t:'2d · curved edges',tiles:[['269,621','in-trim points, no confident wrong answer'],['0','disagreements at 3,158,380 points of real files'],['81.8% → 90.3%','certified points on 1,588 public files'],['364 of 364','tests on each compiler']],rows:[
+[30,'The curve kernel',P,'both compilers, the same numbers'],[31,'In-trim',P,'269,621 points, 0 confident wrong, 0 "cannot tell"'],[32,'Twins',P,'20 models, 100,000 points each'],
+[33,'Real files',P,'0 disagreements at 3,158,380 points'],[34,'Refusals',P,'a curve that cannot be read is said, never guessed'],[35,'Same everywhere',P,'the digests MSVC stored are what clang-cl computes']]},
+files:{t:'Public files',custom:()=>{const F=[['benchcad',85.7,91.6,91.6,'1,493 files'],['nist',71.8,99.3,99.3,'33 files'],['solidcraft',67.5,86.8,86.4,'58 files'],['stepcode-data',50.0,50.0,50.0,'4 files'],['our own cube',100,100,100,'1 file']];
+ return `<div class="tiles"><div class="tile"><div class="n">0</div><div class="l">sign disagreements with the ray count, in every folder, every run</div></div><div class="tile"><div class="n">1,588</div><div class="l">public files from four sources</div></div><div class="tile"><div class="n">1,248 → 1,399</div><div class="l">fully certified files, part 2d</div></div></div>
+ <h3 style="margin:4px 0">Certified points: before part 2d, after it, and after the two fixes</h3>
+ <div class="bars">${F.map(([n,a,b,c,f])=>`<div>${n}<div style="font-size:11px;color:var(--text-muted)">${f}</div></div><div>
+ <div class="bar" style="margin-bottom:3px"><i style="width:${a}%;background:#B4B2A9"></i><span>before 2d: ${a}%</span></div>
+ <div class="bar" style="margin-bottom:3px"><i style="width:${b}%;background:#5DCAA5"></i><span>after 2d: ${b}%</span></div>
+ <div class="bar"><i style="width:${c}%;background:#1D9E75"></i><span>after the fixes: ${c}%</span></div></div>`).join('')}</div>
+ <p class="note">What is not certified is "unknown": points whose nearest face may be a B-spline surface, read in P5. solidcraft drops 0.4 points after the fixes: answers that were "certified" with the side open no longer are. Widest certified bound after the fixes: 0.0312 mm (benchcad), 1.19 mm (solidcraft, files built with gaps on purpose; not traced).</p>`;}},
+occt:{t:'Against Open CASCADE',custom:()=>`<div class="tiles"><div class="tile"><div class="n">745</div><div class="l">before/after pairs of the BenchCAD edit set, 1,490 files, none failed</div></div><div class="tile"><div class="n">26,956,671</div><div class="l">points compared, 20,000 per file</div></div><div class="tile"><div class="n">19</div><div class="l">disagreements, in 5 files; each checked by hand</div></div><div class="tile"><div class="n">0</div><div class="l">where fieldgeom was wrong</div></div></div>
+ <div class="case"><b>Torus link with a drilled hole, 8 points.</b> The points are 1.8 to 2.9 mm from the hole's axis, inside the 3.22 mm hole, so outside the material. Our value is exactly 3.22 minus that distance. Open CASCADE said inside.</div>
+ <div class="case"><b>Spur gear, the same 3 points in both files.</b> A point-in-polygon test on the gear outline puts two 9.4 and 10.4 mm inside and one 0.645 mm outside, where our value is 0.6450. In the edited file one point is 1.87 mm from a new hole; our value is -1.867. Open CASCADE said the opposite each time.</div>
+ <div class="case"><b>Torsion spring, 5 points.</b> The end leg runs from x = 16.25 to 18.75; the points are at x = 20.7 to 20.9, outside it. One of our values is exactly x - 18.75. Open CASCADE said inside.</div>
+ <h3 style="margin:14px 0 4px">Overlap before and after each edit (IoU), mean over 691 pairs</h3>
+ <div class="bars"><div>fieldgeom</div><div class="bar"><i style="width:66.96%;background:#5DCAA5"></i><span>0.6696</span></div><div>Open CASCADE</div><div class="bar"><i style="width:67.14%;background:#85B7EB"></i><span>0.6714</span></div><div>BenchCAD's own</div><div class="bar"><i style="width:66.71%;background:#B4B2A9"></i><span>0.6671</span></div></div>
+ <p class="note">The IoU measures how much each edit changes the part, not how good either program is. What tests the engine: on the 639 pairs where it gives a side at every point, its IoU and Open CASCADE's differ by at most 0.0013, and that difference comes from Open CASCADE's errors above. 10.5% of the points have no side from us yet: they are next to B-spline surfaces (P5). Not checked by this run: distances (Open CASCADE gives only a side) and speed.</p>`},
+fixes:{t:'Two fixes',custom:()=>`<div class="case"><b>1. A path through a joint between curve pieces (A9, E16).</b> On the plane z = 0 of the cross-hole model, before: 2,196 of 6,400 points with a bound above 0.001 mm, the widest 2.5 mm. After: none, the widest 3.08e-5 mm, as on every other plane. The new test asks the three axis planes of 20 models and found the same flaw where arcs are written as B-spline curves (up to 5.3 mm before).
+ <div class="bars"><div>widest bound, before</div><div class="bar"><i style="width:100%;background:#F0997B"></i><span>2.5 mm</span></div><div>widest bound, after</div><div class="bar"><i style="width:0.5%;background:#1D9E75"></i><span>0.0000308 mm</span></div></div></div>
+ <div class="case"><b>2. "Certified" with the side open (E17).</b> On a propeller of the BenchCAD set, before: 3,910 of 20,000 points certified, 1,902 of them with a bound above 0.001 mm, the widest 39.5 mm ("0, give or take 39.5"). After: 2,008 certified, exactly the points with a side, widest 1.19e-7 mm; the rest say "unknown", as they should next to a surface that is not read yet.
+ <div class="bars"><div>widest bound, before</div><div class="bar"><i style="width:100%;background:#F0997B"></i><span>39.5 mm</span></div><div>widest bound, after</div><div class="bar"><i style="width:0.5%;background:#1D9E75"></i><span>0.000000119 mm</span></div></div></div>
+ <p class="note">Both fixes: 366 of 366 tests on MSVC and clang-cl, format check clean, and the public files again with 0 sign disagreements.</p>`}};
+const order=['p1','a','b','c','d','files','occt','fixes'];
+const tabs=document.getElementById('tabs'),body=document.getElementById('body');
+function show(k){[...tabs.children].forEach(b=>b.classList.toggle('on',b.dataset.k===k));const s=S[k];let h='';
+ if(s.custom)h=s.custom();else{h='<div class="tiles">'+s.tiles.map(([n,l])=>`<div class="tile"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('')+'</div>';
+  h+='<table><tr><th>#</th><th>Criterion</th><th>Result</th><th>Measured</th></tr>'+s.rows.map(([n,c,r,m])=>`<tr><td class="n">${n}</td><td>${c}</td><td><span class="st ${r===P?'pass':'nb'}">${r}</span></td><td style="color:var(--text-secondary)">${m}</td></tr>`).join('')+'</table>';
+  if(s.extra)h+=s.extra();}
+ body.innerHTML=h;}
+order.forEach(k=>{const b=document.createElement('button');b.textContent=S[k].t;b.dataset.k=k;b.onclick=()=>show(k);tabs.appendChild(b);});
+show('p1');
+</script>
+</body></html>

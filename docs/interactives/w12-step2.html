@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Step 2: from a file to a field you can edit</title><script src="shim.js"></script></head><body>
+<style>
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.tabs button{font:13px var(--font-sans);padding:6px 12px;border-radius:8px;border:0.5px solid var(--border-strong);background:var(--surface-1);color:var(--text-primary);cursor:pointer}
+.tabs button.on{background:var(--bg-accent);border-color:var(--border-accent)}
+.tab{display:none}.tab.on{display:block}
+.row{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.pane{flex:1 1 340px;border:0.5px solid var(--border);border-radius:12px;padding:12px;min-width:0}
+.side{flex:1 1 260px;max-width:380px}
+.sub{font-size:13px;color:var(--text-secondary);margin:0 0 8px}
+.read{font-size:13px;line-height:1.7;color:var(--text-secondary)}
+.read b{font-weight:500;color:var(--text-primary)}
+.ctl{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--text-secondary);margin:6px 0}
+.ctl input[type=range]{flex:1}
+.ctl span:first-child{min-width:110px}
+.btns{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.btns button{font:12px var(--font-sans);padding:3px 9px;border-radius:8px;border:0.5px solid var(--border-strong);background:var(--surface-1);color:var(--text-primary);cursor:pointer}
+.btns button.on{background:var(--bg-accent);border-color:var(--border-accent)}
+pre{font:12px/1.5 var(--font-mono);background:var(--surface-1);border:0.5px solid var(--border);border-radius:8px;padding:10px;margin:0;overflow:auto;white-space:pre}
+pre .hl{background:var(--bg-warning);border-radius:3px}
+.state{display:inline-block;font:500 12px var(--font-sans);padding:1px 8px;border-radius:10px}
+.s-ok{background:var(--bg-success);color:var(--text-success)}
+.s-changed{background:var(--bg-warning);color:var(--text-warning)}
+.s-broken{background:var(--bg-danger);color:var(--text-danger)}
+.big{font:500 18px var(--font-sans);margin:2px 0}
+.measured{font-size:12px;color:var(--text-muted);margin-top:8px;border-top:0.5px solid var(--border);padding-top:6px}
+canvas{display:block;width:100%;touch-action:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<h2 class="sr-only">Step 2 of fieldgeom in four parts: an imported solid answers as a field, a shape file is the model, the feature layer names and checks features, and edges on B-spline curves are counted piece by piece.</h2>
+<div class="tabs">
+<button data-t="a" class="on">2a · A file becomes a field</button>
+<button data-t="b">2b · The shape file is the model</button>
+<button data-t="c">2c · Features that check themselves</button>
+<button data-t="d">2d · Curved edges, counted piece by piece</button>
+</div>
+
+<!-- 2a -->
+<div class="tab on" id="t-a"><div class="row">
+<div class="pane"><p class="sub">A slice through an imported part: six faces from the file (four lines, a rounded corner, a hole). Hover or drag to probe.</p>
+<canvas id="ca" width="640" height="420" style="cursor:crosshair"></canvas></div>
+<div class="pane side"><div class="read" id="ra"></div>
+<div class="measured">What the engine does for every query (part 2a): measure the distance to each face as the file states it, keep the nearest, take the sign from that face, and attach the face's number. Measured: largest bound 1.87e-12 mm on the test models; 0 sign disagreements at 100,000 points on each of 15 models.</div></div>
+</div></div>
+
+<!-- 2b -->
+<div class="tab" id="t-b"><div class="row">
+<div class="pane"><p class="sub">No STEP file: the shape file holds the field graph and its named parameters. Move a slider and the file and the field change together.</p>
+<pre id="jb"></pre>
+<div class="ctl"><span>block width</span><input type="range" id="bw" min="30" max="70" value="40"><span id="bwv"></span></div>
+<div class="ctl"><span>hole_diameter</span><input type="range" id="bd" min="2" max="40" value="10"><span id="bdv"></span></div>
+<div class="ctl"><span>hole at x</span><input type="range" id="bx" min="-20" max="20" value="0"><span id="bxv"></span></div></div>
+<div class="pane side"><canvas id="cb" width="560" height="420"></canvas>
+<div class="read" id="rb" style="margin-top:6px"></div>
+<div class="measured">Measured (criteria 23, 24): save, load and save again gives the same bytes; every sample of nine slices equals the probe at its point.</div></div>
+</div></div>
+
+<!-- 2c -->
+<div class="tab" id="t-c"><div class="row">
+<div class="pane"><p class="sub">The block from criterion 25: 40 x 30 x 12 minus a hole declared as feature "H1". Widen the hole: the feature layer works out from the field what has become of it.</p>
+<canvas id="cc" width="640" height="440"></canvas>
+<div class="ctl"><span>hole_diameter</span><input type="range" id="cd" min="4" max="64" step="0.5" value="10"><span id="cdv"></span></div>
+<div class="btns"><button data-d="10">10 mm</button><button data-d="20">20 (the edit of criterion 25)</button><button data-d="35">35 (criterion 26)</button><button data-d="60">60</button></div></div>
+<div class="pane side"><div class="read" id="rc"></div>
+<div class="measured">Measured (criteria 25, 26): after the edit to 20 mm the wall is at radius 10 within 5.3e-15 mm, 17,300 points far from the hole keep every bit, undo gives the file back byte for byte. At 35 mm the engine reports "open on 24 of 72 sides"; at 60 mm, broken.</div></div>
+</div></div>
+
+<!-- 2d -->
+<div class="tab" id="t-d"><div class="row">
+<div class="pane"><p class="sub">A face's boundary as a curve made of four pieces (the rim of a cross hole). To know if a point is on the face, a path is followed from it and the crossings with the boundary are counted: odd means inside.</p>
+<canvas id="cd2" width="640" height="420"></canvas>
+<div class="ctl"><span>path height</span><input type="range" id="dy" min="-60" max="60" value="18"><span id="dyv"></span></div>
+<div class="btns"><button id="dj">Put the path through a joint</button><button id="dm0" class="on">Count piece by piece (now)</button><button id="dm1">Count the whole edge (before the fix)</button></div></div>
+<div class="pane side"><div class="read" id="rd"></div>
+<div class="measured">Measured (part 2d and fix E16): 269,621 in-trim points with no confident wrong answer. Before the fix, on the plane through the joints of the cross-hole model, 2,196 of 6,400 points had a bound above 0.001 mm (widest 2.5 mm); after it, none (widest 3.08e-5 mm).</div></div>
+</div></div>
+
+<script>
+const dark=(document.documentElement.dataset.mode||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark';
+const INK=dark?'#f1efe8':'#1f1e1d',MUTED=dark?'#9c9a92':'#888780';
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+ document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.id==='t-'+b.dataset.t));});
+function view(cv,x0,x1,y0,y1){const s=Math.min(cv.width/(x1-x0),cv.height/(y1-y0));const ox=(cv.width-(x1-x0)*s)/2,oy=(cv.height-(y1-y0)*s)/2;
+ return{s,px:(x,y)=>[ox+(x-x0)*s,cv.height-oy-(y-y0)*s],w:(a,b)=>[(a-ox)/s+x0,(cv.height-oy-b)/s+y0]};}
+function paint(cv,v,f,step){const ctx=cv.getContext('2d'),W=cv.width,H=cv.height,img=ctx.createImageData(W,H),d=img.data;
+ for(let py=0;py<H;py++)for(let px=0;px<W;px++){const[x,y]=v.w(px+.5,py+.5),val=f(x,y),k=(py*W+px)*4;
+  let r=0,g=0,b=0,a=0;if(val<=0){r=29;g=158;b=117;a=110;}
+  const m=((val%step)+step)%step,e=1.1/v.s;if(m<e||m>step-e){const c=dark?235:70;r=c;g=c;b=c;a=val<=0?60:80;}
+  if(Math.abs(val)<1.4/v.s){r=dark?240:30;g=r;b=r;a=255;}
+  d[k]=r;d[k+1]=g;d[k+2]=b;d[k+3]=a;}
+ ctx.putImageData(img,0,0);return ctx;}
+const sdBox=(x,y,cx,cy,hx,hy)=>{const dx=Math.abs(x-cx)-hx,dy=Math.abs(y-cy)-hy;return Math.hypot(Math.max(dx,0),Math.max(dy,0))+Math.min(Math.max(dx,dy),0);};
+function pointer(cv,cb){let on=false;const at=e=>{const r=cv.getBoundingClientRect();cb((e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height);};
+ cv.addEventListener('pointerdown',e=>{on=true;cv.setPointerCapture(e.pointerId);at(e);});cv.addEventListener('pointermove',e=>{if(on||e.pointerType==='mouse')at(e);});cv.addEventListener('pointerup',()=>on=false);}
+
+// ---------- 2a: a face set
+(function(){const cv=document.getElementById('ca'),v=view(cv,-50,50,-32,32),out=document.getElementById('ra');
+ const R=12,CX=28,CY=13,HX=-15,HR=8;
+ const segD=(x,y,a,b,c,d)=>{const vx=c-a,vy=d-b,t=Math.max(0,Math.min(1,((x-a)*vx+(y-b)*vy)/(vx*vx+vy*vy)));return[Math.hypot(x-a-t*vx,y-b-t*vy),a+t*vx,b+t*vy];};
+ const faces=[
+  {n:'#1 line',f:(x,y)=>segD(x,y,-40,-25,40,-25)},{n:'#2 line',f:(x,y)=>segD(x,y,40,-25,40,CY)},
+  {n:'#3 circle (rounded corner)',f:(x,y)=>{let a=Math.atan2(y-CY,x-CX);a=Math.max(0,Math.min(Math.PI/2,a));const qx=CX+R*Math.cos(a),qy=CY+R*Math.sin(a);return[Math.hypot(x-qx,y-qy),qx,qy];}},
+  {n:'#4 line',f:(x,y)=>segD(x,y,CX,25,-40,25)},{n:'#5 line',f:(x,y)=>segD(x,y,-40,25,-40,-25)},
+  {n:'#6 circle (hole)',f:(x,y)=>{const r=Math.hypot(x-HX,y)||1e-9;return[Math.abs(r-HR),HX+(x-HX)*HR/r,y*HR/r];}}];
+ const inside=(x,y)=>x>-40&&x<40&&y>-25&&y<25&&!(x>CX&&y>CY&&Math.hypot(x-CX,y-CY)>R)&&Math.hypot(x-HX,y)>HR;
+ const near=(x,y)=>{let b=null;faces.forEach((F,i)=>{const r=F.f(x,y);if(!b||r[0]<b.d)b={d:r[0],i,q:[r[1],r[2]]};});b.v=inside(x,y)?-b.d:b.d;return b;};
+ const ctx=paint(cv,v,(x,y)=>near(x,y).v,4),bg=ctx.getImageData(0,0,cv.width,cv.height);let p=[10,-12];
+ function draw(){ctx.putImageData(bg,0,0);const n=near(p[0],p[1]);const[a,b]=v.px(p[0],p[1]),[c,d]=v.px(n.q[0],n.q[1]);
+  ctx.strokeStyle='#D85A30';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.stroke();
+  ctx.fillStyle='#D85A30';ctx.beginPath();ctx.arc(c,d,6,0,7);ctx.fill();ctx.fillStyle=INK;ctx.beginPath();ctx.arc(a,b,6,0,7);ctx.fill();
+  out.innerHTML=`<div>Point (${p[0].toFixed(1)}, ${p[1].toFixed(1)}) mm</div><div class="big">${n.v.toFixed(3)} mm, ${n.v<0?'inside':'outside'}</div>
+  <div>Nearest face <b>${faces[n.i].n}</b>, at (${n.q[0].toFixed(2)}, ${n.q[1].toFixed(2)})</div>
+  <div>Each answer comes with an error bound and the face it belongs to, so a result traces back to the face, its STEP entity and its occurrence in an assembly.</div>
+  <div style="margin-top:6px">Lines are iso-lines every 4 mm: this picture is what a slice of <b>fg view</b> shows.</div>`;}
+ pointer(cv,(px,py)=>{p=v.w(px,py);draw();});draw();})();
+
+// ---------- 2b: the shape file
+(function(){const cv=document.getElementById('cb'),v=view(cv,-38,38,-28,28),pre=document.getElementById('jb'),out=document.getElementById('rb');
+ const bw=document.getElementById('bw'),bd=document.getElementById('bd'),bx=document.getElementById('bx');let last={};
+ function json(W,D,X){const h=k=>last[k]!==undefined&&last[k]!==({W,D,X})[k];const s=(t,k)=>h(k)?`<span class="hl">${t}</span>`:t;
+  return `{
+  "fieldgeom_shape": 1,
+  "units": "mm",
+  "root": 4,
+  "params": [
+    {"id": 1, "name": "hole_diameter", "value": ${s(D,'D')}}
+  ],
+  "nodes": [
+    {"id": 1, "kind": "box", "name": "block", "args": [${s(W,'W')}, 30, 12]},
+    {"id": 2, "kind": "cylinder", "name": "drill",
+     "args": [{"param": 1}, 20]},
+    {"id": 3, "kind": "transform", "inputs": [2], "args": [${s(X,'X')}, 0, 0]},
+    {"id": 4, "kind": "difference", "inputs": [1, 3]}
+  ]
+}`;}
+ function upd(){const W=+bw.value,D=+bd.value,X=+bx.value;document.getElementById('bwv').textContent=W;document.getElementById('bdv').textContent=D;document.getElementById('bxv').textContent=X;
+  pre.innerHTML=json(W,D,X);last={W,D,X};
+  const ctx=paint(cv,v,(x,y)=>Math.max(sdBox(x,y,0,0,W/2,15),D/2-Math.hypot(x-X,y)),2);
+  const breaks=Math.abs(X)+D/2>W/2||D/2>15;
+  out.innerHTML=`The field is <b>max(block, -drill)</b>: one function of the parameters. ${breaks?'<b>The hole now breaks out of the block.</b> The file is still valid: whether that is still a hole is the feature layer\'s question (2c).':'Changing a number changes the field at once: nothing is re-trimmed or rebuilt.'}`;}
+ [bw,bd,bx].forEach(i=>i.oninput=upd);upd();})();
+
+// ---------- 2c: the feature layer
+(function(){const cv=document.getElementById('cc'),v=view(cv,-36,36,-26,26),out=document.getElementById('rc'),inp=document.getElementById('cd');
+ function state(D){const r=D/2;if(r>=Math.hypot(20,15))return{st:'broken',open:72};
+  let open=0;for(let k=0;k<72;k++){const a=(k+.5)*5*Math.PI/180,x=r*Math.cos(a),y=r*Math.sin(a);if(Math.abs(x)>20||Math.abs(y)>15)open++;}
+  return{st:open?'changed':'ok',open};}
+ function upd(){const D=+inp.value;document.getElementById('cdv').textContent=D;
+  const ctx=paint(cv,v,(x,y)=>Math.max(sdBox(x,y,0,0,20,15),D/2-Math.hypot(x,y)),2),s=state(D),r=D/2;
+  for(let k=0;k<72;k++){const a0=k*5*Math.PI/180,a1=(k+1)*5*Math.PI/180,am=(a0+a1)/2,x=r*Math.cos(am),y=r*Math.sin(am),open=Math.abs(x)>20||Math.abs(y)>15;
+   ctx.beginPath();const c=v.px(0,0);ctx.arc(c[0],c[1],r*v.s,-a1,-a0);ctx.strokeStyle=open?'#E24B4A':'#378ADD';ctx.lineWidth=open?2:4;ctx.setLineDash(open?[4,5]:[]);ctx.stroke();}
+  ctx.setLineDash([]);
+  const msg={ok:'its wall goes all the way round, inside the part.',
+   changed:`its face "wall" no longer goes all the way round: it is open on ${s.open} of 72 sides, so it breaks out of the part. Remedy: make it smaller or move it into the part, or declare it as what it has become.`,
+   broken:'nothing of the block is left for it to be a hole in. Remedy: move or resize the feature so that it meets the part, or remove it.'}[s.st];
+  out.innerHTML=`<div><b>#1 "block"</b>, base <span class="state s-${s.st==='broken'?'broken':'ok'}">${s.st==='broken'?'broken':'ok'}</span></div>
+  <div style="margin-top:6px"><b>#2 "H1"</b>, hole <span class="state s-${s.st}">${s.st}</span></div><div>${msg}</div>
+  <div style="margin-top:8px">The wall is drawn as 72 sectors: <span style="color:#378ADD">solid</span> where it is on the part, <span style="color:#E24B4A">dashed</span> where it is open. The name H1 and its face "wall" stay the same through every edit: a reference is never silently moved.</div>`;}
+ inp.oninput=upd;document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{inp.value=b.dataset.d;upd();});upd();})();
+
+// ---------- 2d: crossings counted piece by piece
+(function(){const cv=document.getElementById('cd2'),v=view(cv,-14,14,-9,9),ctx=cv.getContext('2d'),out=document.getElementById('rd'),inp=document.getElementById('dy');
+ const R=6,P0=[-2.5,0];let mode=0;
+ const PC=['#7F77DD','#D85A30','#1D9E75','#BA7517'];
+ function upd(){const y=+inp.value/10;document.getElementById('dyv').textContent=y.toFixed(1);
+  ctx.clearRect(0,0,cv.width,cv.height);
+  const c=v.px(0,0);for(let k=0;k<4;k++){ctx.beginPath();ctx.arc(c[0],c[1],R*v.s,-(k+1)*Math.PI/2,-k*Math.PI/2);ctx.strokeStyle=PC[k];ctx.lineWidth=5;ctx.stroke();}
+  ctx.fillStyle='rgba(29,158,117,.12)';ctx.beginPath();ctx.arc(c[0],c[1],R*v.s,0,7);ctx.fill();
+  for(let k=0;k<4;k++){const j=v.px(R*Math.cos(k*Math.PI/2),R*Math.sin(k*Math.PI/2));ctx.fillStyle=INK;ctx.beginPath();ctx.arc(j[0],j[1],6,0,7);ctx.fill();}
+  const p=[P0[0],y],a=v.px(p[0],p[1]),b=v.px(13.5,y);ctx.strokeStyle=MUTED;ctx.lineWidth=2;ctx.setLineDash([8,6]);ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();ctx.setLineDash([]);
+  ctx.fillStyle=INK;ctx.beginPath();ctx.arc(a[0],a[1],7,0,7);ctx.fill();
+  let html=`<div>Point (${p[0]}, ${y.toFixed(1)}), path to the right</div>`;
+  if(Math.abs(y)>=R){html+=`<div class="big">0 crossings: outside</div><div>The path misses the boundary.</div>`;}
+  else{const x=Math.sqrt(R*R-y*y),q=v.px(x,y),joint=y===0;
+   ctx.fillStyle='#E24B4A';ctx.beginPath();ctx.arc(q[0],q[1],joint?11:7,0,7);ctx.lineWidth=2;ctx.strokeStyle='#E24B4A';joint?ctx.stroke():ctx.fill();
+   if(!joint){const piece=y>0?'piece 1 (upper right)':'piece 4 (lower right)';
+    html+=`<div class="big">1 crossing: inside</div><div>One piece, <b>${piece}</b>, reports one certain crossing strictly inside it. Odd count: the point is on the face.</div>`;}
+   else if(mode===1){html+=`<div class="big" style="color:var(--text-warning)">cannot tell</div>
+    <div>The path meets the curve exactly at a joint. <b>Both</b> pieces that meet there report it: one as a certain crossing near its end, one as a place it cannot be sure of. Counted over the whole edge, the parity cannot be settled, so the in-trim test answers "cannot tell". The face then only bounds the distance: on the cross-hole model this widened answers to 2.5 mm.</div>`;}
+   else{html+=`<div class="big">1 crossing: inside</div>
+    <div>The joint is put on one side of the path's plane (above it), <b>the same side for both pieces</b>, as a vertex is shared by two edges. Then piece 1 has both ends above: 0 crossings. Piece 4 goes from below to above: 1 crossing. One crossing in all, counted once.</div>`;}}
+  out.innerHTML=html;}
+ inp.oninput=upd;document.getElementById('dj').onclick=()=>{inp.value=0;upd();};
+ const m0=document.getElementById('dm0'),m1=document.getElementById('dm1');
+ m0.onclick=()=>{mode=0;m0.classList.add('on');m1.classList.remove('on');upd();};m1.onclick=()=>{mode=1;m1.classList.add('on');m0.classList.remove('on');upd();};upd();})();
+</script>
+</body></html>
