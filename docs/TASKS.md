@@ -70,7 +70,7 @@ to show you that number, as agreed, before stage 2.**
 - [!] Criterion 38: the speed on the largest file is measured. You set the targets
 - [x] Step 4, the GPU speed check (`specs/STEP4.md`, `reports/STEP4.md`). Marks 40 and 41 pass
 - [x] Step 5, stage 1: preparing a part on the GPU
-- [!] Step 5, stage 2: the data stays on the GPU, and the leftover points are solved there
+- [x] Step 5, stage 2: simulations scored on the GPU, almost no leftover points (`reports/STEP5.md`)
 - [ ] Step 5, stage 3: `fg view` and `fg probe` use the GPU, with every solid of a file
 - [ ] The fingerprint of a part (U30): every part gives its field equation. After step 5, stage 2;
       pass marks to be agreed first
