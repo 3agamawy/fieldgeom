@@ -34,8 +34,8 @@ Diagnostic error(std::string_view code, std::uint64_t id, std::string_view type,
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[string_view_24]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 - [[uint64_t_19]] - `references` [EXTRACTED]
 - [[validate()]] - `calls` [EXTRACTED]
 

@@ -30,7 +30,7 @@ struct Case {
 - [[expect_nearest()]] - `references` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
-- [[span_14]] - `defines` [EXTRACTED]
+- [[span_13]] - `defines` [EXTRACTED]
 - [[st_1]] - `defines` [EXTRACTED]
 - [[t0_3]] - `defines` [EXTRACTED]
 

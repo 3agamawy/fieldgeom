@@ -25,9 +25,9 @@ ScenePtr scene_of(const std::string& file) {
 
 ## Connections
 - [[ScenePtr]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[TEST()_22]] - `calls` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[string_49]] - `references` [EXTRACTED]
+- [[string_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

@@ -25,9 +25,9 @@ Where its members come from:
 - [[probe()]] - code - src/query/query.cpp
 - [[slice()]] - code - src/query/query.cpp
 - [[slice_points()]] - code - src/query/query.cpp
-- [[span]] - code
+- [[span_1]] - code
 - [[uint32_t_5]] - code
-- [[vector_7]] - code
+- [[vector_6]] - code
 - [[width]] - code - include/fieldgeom/query/query.h
 
 ## Live Query (requires Dataview plugin)
@@ -39,10 +39,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Expected Edge Data]]
+- 3 edges to [[_COMMUNITY_Community 86]]
 - 2 edges to [[_COMMUNITY_File Header]]
 - 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes

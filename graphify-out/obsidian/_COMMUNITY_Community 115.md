@@ -19,7 +19,7 @@ Where its members come from:
 - [[errors]] - code - apps/fg/cli.cpp
 - [[faces_1]] - code - apps/fg/cli.cpp
 - [[faces_not_exact_1]] - code - apps/fg/cli.cpp
-- [[file]] - code - apps/fg/cli.cpp
+- [[file_1]] - code - apps/fg/cli.cpp
 - [[not_drawn]] - code - apps/fg/cli.cpp
 - [[note]] - code - apps/fg/cli.cpp
 - [[page]] - code - apps/fg/cli.cpp
@@ -27,7 +27,7 @@ Where its members come from:
 - [[solids_1]] - code - apps/fg/cli.cpp
 - [[spline_edges]] - code - apps/fg/cli.cpp
 - [[status_2]] - code - apps/fg/cli.cpp
-- [[uint64_t_6]] - code
+- [[uint64_t_5]] - code
 - [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -39,7 +39,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 
 ## Top bridge nodes
 - [[Viewed]] - degree 17, connects to 2 communities

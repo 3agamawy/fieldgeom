@@ -25,7 +25,7 @@ Loaded load(const std::string& file, unsigned threads = 3) {
 
 ## Connections
 - [[Loaded_1]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[data()_1]] - `calls` [EXTRACTED]
 - [[load_path()]] - `calls` [EXTRACTED]

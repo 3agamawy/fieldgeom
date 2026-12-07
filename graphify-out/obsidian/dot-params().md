@@ -26,8 +26,8 @@ tags:
 - [[Graph]] - `method` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
 - [[edited()]] - `calls` [INFERRED]
-- [[span_1]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `calls` [INFERRED]
+- [[span_2]] - `references` [EXTRACTED]
+- [[to_json()]] - `calls` [INFERRED]
 - [[write_json()_1]] - `calls` [INFERRED]
 - [[write_text()_1]] - `calls` [INFERRED]
 

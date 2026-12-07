@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 11"
+community: "Community 24"
 location: "L29"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_24
 ---
 
 # U18: step 2 started on 2026-12-05, which opens GATE S1
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:29](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Changed on 2026-12-05 GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate]] - `references` [EXTRACTED]
 - [[Step 2 started on 2026-12-05 (GATE S1 open) parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_11
+#graphify/rationale #graphify/EXTRACTED #community/Community_24

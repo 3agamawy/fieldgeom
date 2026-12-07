@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
 - [[dot-finish()_3]] - code - tools/gen_step_fixtures.py
 - [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - rationale - tools/fetch_refs.py
 - [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - rationale - tools/extract_ref_text.py
@@ -55,9 +55,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Geometry Reader]]
 - 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
 - [[main()_4]] - degree 7, connects to 2 communities

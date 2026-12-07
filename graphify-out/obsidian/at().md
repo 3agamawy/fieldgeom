@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 30"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_30
 ---
 
 # at()
@@ -28,10 +28,10 @@ Vec3 at(const Stretch& st, double t) {
 
 ## Connections
 - [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brute_nearest()_1]] - `calls` [EXTRACTED]
 - [[expect_nearest()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_30

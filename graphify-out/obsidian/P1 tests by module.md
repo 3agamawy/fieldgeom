@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "Fixture Shell Emission"
+community: "Community 48"
 location: "L48"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Fixture_Shell_Emission
+  - community/Community_48
 ---
 
 # P1 tests by module
@@ -47,4 +47,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:48](vscode://file/C:/Users/3agamawy/fi
 - [[report_test.cpp]] - `implements` [INFERRED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Fixture_Shell_Emission
+#graphify/concept #graphify/INFERRED #community/Community_48

@@ -2,7 +2,7 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 30"
-location: "L417"
+location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:417](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:417)
+in [[trim.cpp]] · [src/brep/trim.cpp:441](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:441)
 
 ```cpp
 // The rings are at 0.7, 2.3 and 4.1 radians of the turn about the tube: places where no part is

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 10
 ---
 
 # Community 118
 
-**Members:** 15 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BoundsContainTheSurface]] - code
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
-- [[ConeTipAgainstBruteForce]] - code
-- [[FaceNumbers]] - code
-- [[GradientMatchesCentralDifferences]] - code
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
-- [[HandComputedValues]] - code
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
-- [[Prim]] - code
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
-- [[SignAgreesWithTheDefinitionOfEachShape]] - code
-- [[SizesAreChecked]] - code
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
-- [[TEST()_2]] - code - tests/prim_test.cpp
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
+- [[Closest]] - code - include/fieldgeom/query/query.h
+- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
+- [[closest_point()]] - code - src/query/query.cpp
+- [[distance_2]] - code - include/fieldgeom/query/query.h
+- [[error_bound]] - code - include/fieldgeom/query/query.h
+- [[found_2]] - code - include/fieldgeom/query/query.h
+- [[patch_1]] - code - include/fieldgeom/query/query.h
+- [[point_1]] - code - include/fieldgeom/query/query.h
+- [[point_error]] - code - include/fieldgeom/query/query.h
+- [[status_3]] - code - include/fieldgeom/query/query.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,12 +33,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[TEST()_2]] - degree 25, connects to 6 communities
+- [[Closest]] - degree 14, connects to 4 communities
+- [[closest_point()]] - degree 6, connects to 4 communities

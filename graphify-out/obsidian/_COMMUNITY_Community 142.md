@@ -15,12 +15,12 @@ Where its members come from:
 
 ## Members
 - [[Deferred_1]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_3]] - code - include/fieldgeom/io/importer.h
+- [[Ignored_1]] - code - include/fieldgeom/io/importer.h
 - [[Read]] - code - include/fieldgeom/io/importer.h
 - [[Treatment]] - code - include/fieldgeom/io/importer.h
 - [[Unknown_2]] - code - include/fieldgeom/io/importer.h
 - [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
-- [[function_1]] - code
+- [[function_2]] - code
 - [[importer.cpp]] - code - src/io/importer.cpp
 - [[measure()]] - code - src/io/report.cpp
 - [[to_string()_1]] - code - src/io/importer.cpp
@@ -36,12 +36,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
 - [[visit()]] - degree 7, connects to 3 communities

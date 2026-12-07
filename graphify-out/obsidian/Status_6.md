@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 53"
+community: "Fixture Solid Builders"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Fixture_Solid_Builders
 ---
 
 # Status
@@ -17,6 +17,9 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[Report]] - `references` [EXTRACTED]
+- [[dot-face()_1]] - `references` [EXTRACTED]
+- [[dot-of()_1]] - `references` [EXTRACTED]
+- [[check()_1]] - `references` [EXTRACTED]
+- [[note()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

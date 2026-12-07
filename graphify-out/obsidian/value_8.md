@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 67"
-location: "L49"
+community: "Community 75"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_75
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:49)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:81](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:81)
 
 ```cpp
-  double value = 0.0;        // field value in mm, negative inside
+  double value = 0.0;       // the smallest part distance
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_1]] - `defines` [EXTRACTED]
+- [[Truth]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_75

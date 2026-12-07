@@ -29,11 +29,11 @@ void must(Shape& shape, std::vector<Command> commands) {
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[Command]] - `references` [EXTRACTED]
-- [[Shape_5]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[Shape_3]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[block_with_hole()_1]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[plate_with_two_holes()]] - `calls` [EXTRACTED]
-- [[vector_13]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

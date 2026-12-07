@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Geometry Reader"
+community: "Community 96"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_96
 ---
 
 # strip_comments()
@@ -49,4 +49,4 @@ def strip_comments(text):
 - [[express_attrs.py]] - `contains` [EXTRACTED]
 - [[parse_schema()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_96

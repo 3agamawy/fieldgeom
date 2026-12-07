@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 60"
+community: "Community 3"
 location: "L87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_3
 ---
 
 # Module core (fg): vectors, transforms, Interval, ids, diagnostics, job context
@@ -34,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:87](vscode://file/C:/Users/3agamawy/field
 - [[job.h]] - `implements` [INFERRED]
 - [[vec.h]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_60
+#graphify/concept #graphify/EXTRACTED #community/Community_3

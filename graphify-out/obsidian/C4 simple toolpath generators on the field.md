@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Byte Sources"
+community: "Community 2"
 location: "L71"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Community_2
 ---
 
 # C4: simple toolpath generators on the field
@@ -31,4 +31,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:71](vscode://file/C:/Users/3agamawy/fiel
 - [[Phase 2 cuts (only after Phase 1 is approved)]] - `references` [EXTRACTED]
 - [[Q2.3 Operations roughing, finishing, 3+2 and continuous 5-axis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Byte_Sources
+#graphify/concept #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 91"
 location: "L594"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_91
 ---
 
 # .bound_only()
@@ -31,6 +31,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:594](vscode://file/C:/
 - [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - `rationale_for` [INFERRED]
 - [[Face_19]] - `references` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[string_59]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_91

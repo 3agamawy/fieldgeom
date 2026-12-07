@@ -97,7 +97,7 @@ void roots(std::span<const Interval> c, double lo, double hi, std::vector<Root>&
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Root]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
 - [[horner()]] - `calls` [EXTRACTED]
 - [[horner_slope()]] - `calls` [EXTRACTED]
 - [[intersect()]] - `calls` [EXTRACTED]
@@ -105,6 +105,6 @@ void roots(std::span<const Interval> c, double lo, double hi, std::vector<Root>&
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[ray_hits()]] - `calls` [EXTRACTED]
 - [[span_8]] - `references` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/View_Page_Builder

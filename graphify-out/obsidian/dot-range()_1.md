@@ -2,7 +2,7 @@
 source_file: "src/eval/reference.cpp"
 type: "code"
 community: "View Page Builder"
-location: "L274"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:274](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:274)
+in [[reference.cpp]] · [src/eval/reference.cpp:280](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:280)
 
 ```cpp
   void range(std::span<const Box3> boxes, std::span<Range> out) const override {
@@ -34,6 +34,6 @@ in [[reference.cpp]] · [src/eval/reference.cpp:274](vscode://file/C:/Users/3aga
 - [[Range]] - `references` [EXTRACTED]
 - [[Reference]] - `method` [EXTRACTED]
 - [[field_range()]] - `calls` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/View_Page_Builder

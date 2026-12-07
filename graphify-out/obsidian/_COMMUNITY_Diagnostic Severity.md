@@ -12,9 +12,8 @@ members: 27
 
 Where its members come from:
 
-- names from outside the repository: 17
-- [[shape_test.cpp|tests/shape_test.cpp]]: 8
-- [[graph.h|include/fieldgeom/graph/graph.h]]: 1
+- names from outside the repository: 23
+- [[api_test.cpp|tests/api_test.cpp]]: 4
 <!-- context:end -->
 
 ## Members
@@ -37,14 +36,14 @@ Where its members come from:
 - [[Query]] - code
 - [[ReadsFromMemoryAsFromAFile]] - code
 - [[StatesHaveNames]] - code
-- [[TEST()_19]] - code - tests/api_test.cpp
+- [[TEST()_17]] - code - tests/api_test.cpp
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
 - [[data()_2]] - code - tests/api_test.cpp
 - [[report_of()]] - code - tests/api_test.cpp
 - [[some_points()]] - code - tests/api_test.cpp
-- [[string_43]] - code
-- [[uint64_t_21]] - code
-- [[vector_53]] - code
+- [[string_47]] - code
+- [[uint64_t_22]] - code
+- [[vector_48]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,10 +57,10 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 179]]
 
 ## Top bridge nodes
-- [[TEST()_19]] - degree 26, connects to 3 communities
+- [[TEST()_17]] - degree 26, connects to 3 communities
 - [[some_points()]] - degree 5, connects to 2 communities
 - [[report_of()]] - degree 4, connects to 2 communities
 - [[data()_2]] - degree 3, connects to 1 community

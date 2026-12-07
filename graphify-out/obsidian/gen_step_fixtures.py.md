@@ -1949,7 +1949,7 @@ converting that file to millimetres.
 - [[cut_cylinder_solid()]] - `contains` [EXTRACTED]
 - [[cylinder_solid()]] - `contains` [EXTRACTED]
 - [[div()]] - `contains` [EXTRACTED]
-- [[dot()]] - `contains` [EXTRACTED]
+- [[dot()_1]] - `contains` [EXTRACTED]
 - [[dump_geo()]] - `contains` [EXTRACTED]
 - [[dump_part()]] - `contains` [EXTRACTED]
 - [[edge_range()]] - `contains` [EXTRACTED]

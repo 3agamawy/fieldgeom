@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 117"
+community: "Community 108"
 location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_108
 ---
 
 # TEST()
@@ -41,7 +41,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[curve()]] - `calls` [EXTRACTED]
 - [[end_of()_1]] - `calls` [INFERRED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[g_1]] - `calls` [INFERRED]
+- [[g_3]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[query_point()]] - `calls` [EXTRACTED]
 - [[random_direction()]] - `calls` [EXTRACTED]
@@ -52,4 +52,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[start_of()_1]] - `calls` [INFERRED]
 - [[travel_at()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_108

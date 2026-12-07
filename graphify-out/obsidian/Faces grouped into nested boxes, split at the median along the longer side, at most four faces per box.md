@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w04-bvh.html"
 type: "concept"
-community: "Community 5"
+community: "Community 26"
 location: "L30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_26
 ---
 
 # Faces grouped into nested boxes, split at the median along the longer side, at most four faces per box
@@ -28,4 +28,4 @@ function build(list,depth){const bb=bbOf(list);const node={bb,depth,id:nodes.len
 - [[Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box]] - `semantically_similar_to` [INFERRED]
 - [[interactivesw04-bvh.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_26

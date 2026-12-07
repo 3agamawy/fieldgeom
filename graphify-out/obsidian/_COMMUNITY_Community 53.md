@@ -18,9 +18,9 @@ Where its members come from:
 - [[Features_8]] - code
 - [[L13 fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file]] - rationale - docs/DECISIONS.md
 - [[Report]] - code - apps/fg/features.cpp
-- [[Scene_11]] - code
-- [[Shape_14]] - code
-- [[Status_6]] - code
+- [[Scene_12]] - code
+- [[Shape_10]] - code
+- [[Status_7]] - code
 - [[count_of()]] - code - apps/fg/features.cpp
 - [[counted]] - code - apps/fg/features.cpp
 - [[coverage_1]] - code - apps/fg/features.cpp
@@ -34,13 +34,13 @@ Where its members come from:
 - [[label()]] - code - apps/fg/features.cpp
 - [[node_text()_1]] - code - apps/fg/features.cpp
 - [[references]] - code - apps/fg/features.cpp
-- [[size_t_12]] - code
+- [[size_t_10]] - code
 - [[spaced()]] - code - apps/fg/features.cpp
 - [[states]] - code - apps/fg/features.cpp
-- [[string_40]] - code
-- [[string_view_26]] - code
+- [[string_41]] - code
+- [[string_view_25]] - code
 - [[text_of()_3]] - code - apps/fg/features.cpp
-- [[vector_46]] - code
+- [[vector_41]] - code
 - [[write_json()_1]] - code - apps/fg/features.cpp
 - [[write_text()_1]] - code - apps/fg/features.cpp
 
@@ -53,28 +53,28 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 170]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 124]]
 - 2 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[features.cpp]] - degree 28, connects to 5 communities
-- [[dot-params()]] - degree 7, connects to 5 communities
-- [[features()]] - degree 10, connects to 4 communities
+- [[features.cpp]] - degree 28, connects to 6 communities
+- [[dot-params()]] - degree 7, connects to 4 communities
+- [[features()]] - degree 10, connects to 3 communities
 - [[write_text()_1]] - degree 15, connects to 2 communities
 - [[Report]] - degree 14, connects to 2 communities

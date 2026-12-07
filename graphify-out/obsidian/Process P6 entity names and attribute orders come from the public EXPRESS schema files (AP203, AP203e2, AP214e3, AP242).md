@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Geometry Reader"
+community: "Community 38"
 location: "L118"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_38
 ---
 
 # Process P6: entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:121](vscode://file/C:/Users/3agamawy/fieldge
 - [[entity_table.inc]] - `rationale_for` [EXTRACTED]
 - [[express_attrs.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

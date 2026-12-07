@@ -27,7 +27,7 @@ IVec3 start_of(const Stretch& st) {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[box_of()_1]] - `calls` [EXTRACTED]
+- [[box_of()]] - `calls` [EXTRACTED]
 - [[ends_of()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]

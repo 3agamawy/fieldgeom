@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 91"
 location: "L601"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_91
 ---
 
 # .corners()
@@ -73,4 +73,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:601](vscode://file/C:/
 - [[travel()]] - `calls` [EXTRACTED]
 - [[vector_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_91

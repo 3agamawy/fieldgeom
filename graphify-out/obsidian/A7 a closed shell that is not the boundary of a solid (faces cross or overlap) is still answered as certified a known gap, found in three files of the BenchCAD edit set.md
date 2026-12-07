@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 155"
+community: "Community 48"
 location: "L86"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_48
 ---
 
 # A7: a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified: a known gap, found in three files of the BenchCAD edit set
@@ -15,10 +15,8 @@ tags:
 ## Context
 
 > [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › A. Affecting Phase 1 results now
-> **A7. A closed shell that is not the boundary of a solid.** A known gap, with a choice to make.
-> The engine takes a closed shell to be the boundary of a solid. A file can hold a closed shell whose
-> faces pass through each other or lie on top of each other. For such a shell "inside" has no single
-> meaning, and the engine still answers "certified".
+> - What would close it: measuring how close the ray itself comes to each edge, or the generalized
+>   winding number. To be decided with P6 (hardening on real files).
 
 Open in VS Code: [docs/OPEN_QUESTIONS.md:86](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:86)
 <!-- context:end -->
@@ -29,4 +27,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:86](vscode://file/C:/Users/3agamawy/fie
 - [[by_rays()]] - `conceptually_related_to` [INFERRED]
 - [[real_files_test.cpp]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_155
+#graphify/concept #graphify/EXTRACTED #community/Community_48

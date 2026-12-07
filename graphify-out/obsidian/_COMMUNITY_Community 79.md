@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 79
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -23,7 +23,7 @@ Where its members come from:
 - [[Classifier]] - code - src/graph/graph.cpp
 - [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
 - [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
-- [[Exact_4]] - code - include/fieldgeom/core/distance_class.h
+- [[Exact_5]] - code - include/fieldgeom/core/distance_class.h
 - [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
 - [[Unknown_5]] - code - include/fieldgeom/core/distance_class.h
 - [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
@@ -37,7 +37,6 @@ Where its members come from:
 - [[outside]] - code - include/fieldgeom/core/distance_class.h
 - [[size_t_14]] - code
 - [[to_string()_5]] - code - include/fieldgeom/core/distance_class.h
-- [[uint64_t_28]] - code
 - [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
@@ -54,7 +53,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_File Header]]
 - 1 edge to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[distance_class.h]] - degree 8, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 25"
 location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_25
 ---
 
 # prepare_torus()
@@ -98,4 +98,4 @@ bool prepare_torus(const FaceSet::Data& d, PFace& f) {
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[rotate()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_25

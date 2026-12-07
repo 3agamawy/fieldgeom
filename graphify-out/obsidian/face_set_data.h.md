@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Expected Edge Data"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_40
 ---
 
 # face_set_data.h
@@ -205,4 +205,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_40

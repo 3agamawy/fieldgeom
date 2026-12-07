@@ -98,7 +98,7 @@ class ExchangeFile {
 - [[header_2]] - `defines` [EXTRACTED]
 - [[header_records]] - `defines` [EXTRACTED]
 - [[id_index]] - `defines` [EXTRACTED]
-- [[instances_2]] - `defines` [EXTRACTED]
+- [[instances_1]] - `defines` [EXTRACTED]
 - [[is_step]] - `defines` [EXTRACTED]
 - [[lines]] - `defines` [EXTRACTED]
 - [[names]] - `defines` [EXTRACTED]
@@ -109,9 +109,9 @@ class ExchangeFile {
 - [[string_10]] - `references` [EXTRACTED]
 - [[text_1]] - `defines` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 - [[uint64_t_18]] - `references` [EXTRACTED]
 - [[values]] - `defines` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[vector_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

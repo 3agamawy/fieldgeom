@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 171"
+community: "Community 91"
 location: "L850"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_91
 ---
 
 # .Dump()
@@ -28,6 +28,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:850](vscode://file/C:/
 ## Connections
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Model_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_91

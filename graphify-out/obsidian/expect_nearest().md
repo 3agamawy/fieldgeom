@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 30"
 location: "L140"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Brief_Phases_and_Plan
+  - community/Community_30
 ---
 
 # expect_nearest()
@@ -64,7 +64,7 @@ void expect_nearest(const Case& c, const Vec3& p, double tightness, const char* 
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[Case_3]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at()]] - `calls` [EXTRACTED]
 - [[brute_nearest()_1]] - `calls` [EXTRACTED]
@@ -73,4 +73,4 @@ void expect_nearest(const Case& c, const Vec3& p, double tightness, const char* 
 - [[norm()]] - `calls` [INFERRED]
 - [[rad()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/INFERRED #community/Community_30

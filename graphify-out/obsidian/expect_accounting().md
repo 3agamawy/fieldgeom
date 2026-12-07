@@ -39,7 +39,7 @@ void expect_accounting(const fg::io::ImportResult& r) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[TEST()_2]] - `calls` [EXTRACTED]
 - [[TEST_P()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 

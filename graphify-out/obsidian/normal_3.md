@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Assembly Reader"
+community: "Community 56"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_56
 ---
 
 # normal
@@ -27,4 +27,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:47](vscode://file/C:/Users/3
 ## Connections
 - [[PVertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_56

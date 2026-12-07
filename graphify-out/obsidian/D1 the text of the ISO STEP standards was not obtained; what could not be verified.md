@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Geometry Reader"
+community: "Community 38"
 location: "L190"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_38
 ---
 
 # D1: the text of the ISO STEP standards was not obtained; what could not be verified
@@ -18,7 +18,7 @@ tags:
 > **D1. The text of the ISO STEP standards.** Paywalled and not used. What was obtained instead is in
 > `DECISIONS.md`, P6 to P9. What could not be obtained or verified:
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:204](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:204)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:233](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:233)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:204](vscode://file/C:/Users/3agamawy/fi
 - [[Unverified the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_38

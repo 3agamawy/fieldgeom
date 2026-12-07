@@ -491,7 +491,7 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[check_node()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[describe()_1]] - `contains` [EXTRACTED]
+- [[describe()_2]] - `contains` [EXTRACTED]
 - [[error()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[info()]] - `contains` [EXTRACTED]

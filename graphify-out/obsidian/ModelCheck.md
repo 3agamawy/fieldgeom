@@ -32,12 +32,12 @@ struct ModelCheck {
 - [[SolidCheck]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcheck.h]] - `contains` [EXTRACTED]
-- [[check()_2]] - `references` [EXTRACTED]
+- [[check()]] - `references` [EXTRACTED]
 - [[extent_max]] - `defines` [EXTRACTED]
 - [[extent_min]] - `defines` [EXTRACTED]
 - [[has_extent]] - `defines` [EXTRACTED]
 - [[measured_tolerance_1]] - `defines` [EXTRACTED]
-- [[solids_6]] - `defines` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[solids_5]] - `defines` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_61

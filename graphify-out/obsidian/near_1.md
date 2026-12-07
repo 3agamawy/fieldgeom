@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 9"
 location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_9
 ---
 
 # near
@@ -24,4 +24,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:242](vscode://file/C:/
 ## Connections
 - [[NearEdges]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_9

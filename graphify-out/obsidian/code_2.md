@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 161"
-location: "L450"
+community: "Community 186"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/Community_186
 ---
 
 # code
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:450)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:96](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:96)
 
 ```cpp
-  const char* data;                   // goes between the standard head and tail
-  const char* code;                   // the diagnostic expected
+  const char* code;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Damage]] - `defines` [EXTRACTED]
+- [[XDiag]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/Community_186

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 114
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,19 +17,17 @@ Where its members come from:
 - [[dot-RecordingJob()]] - code - tests/part21_test.cpp
 - [[dot-cancelled()_2]] - code - tests/part21_test.cpp
 - [[dot-report()_2]] - code - tests/part21_test.cpp
+- [[Parsed]] - code - tests/part21_test.cpp
 - [[RecordingJob]] - code - tests/part21_test.cpp
 - [[cancel_after_]] - code - tests/part21_test.cpp
-- [[codes()]] - code - tests/part21_test.cpp
-- [[dump()]] - code - tests/part21_test.cpp
+- [[diags_1]] - code - tests/part21_test.cpp
+- [[file]] - code - tests/part21_test.cpp
 - [[first()]] - code - tests/part21_test.cpp
 - [[fractions]] - code - tests/part21_test.cpp
-- [[many_instances()]] - code - tests/part21_test.cpp
+- [[parse()]] - code - tests/part21_test.cpp
 - [[polls_]] - code - tests/part21_test.cpp
 - [[stages]] - code - tests/part21_test.cpp
-- [[string_3]] - code
 - [[string_view_4]] - code
-- [[vector_6]] - code
-- [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,18 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 82]]
 - 5 edges to [[_COMMUNITY_Community 84]]
-- 5 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 179]]
 
 ## Top bridge nodes
-- [[first()]] - degree 6, connects to 4 communities
-- [[codes()]] - degree 6, connects to 3 communities
-- [[dump()]] - degree 4, connects to 3 communities
-- [[RecordingJob]] - degree 11, connects to 2 communities
-- [[wrap()]] - degree 4, connects to 2 communities
+- [[RecordingJob]] - degree 11, connects to 4 communities
+- [[Parsed]] - degree 6, connects to 3 communities
+- [[first()]] - degree 6, connects to 3 communities
+- [[parse()]] - degree 4, connects to 2 communities
+- [[string_view_4]] - degree 4, connects to 1 community

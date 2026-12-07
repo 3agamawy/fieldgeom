@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/trim.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp) · 520 lines
+File [src/brep/trim.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp) · 544 lines
 
 Recent commits:
 
+- 2026-12-06 · `1f629723` · brep: count crossings with curve edges piece by piece
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
@@ -37,7 +38,7 @@ Opening comment:
 // intervals, and when one cannot be decided the answer is Maybe.
 ```
 
-> [!abstract]- Full source (520 lines)
+> [!abstract]- Full source (544 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -127,11 +128,11 @@ Opening comment:
 >   Interval g1;
 > };
 >
-> // Reads the ends of an edge that is not closed. An end too close to the plane to tell its side
-> // is written to `unsure`. Returns how many were written.
-> int read_ends(const FaceSet::Data& d, const PEdge& e, const Path& path, Ends& ends, IVec3* unsure) {
->   ends.p0 = IVec3(d.vertices[e.v0].point);
->   ends.p1 = IVec3(d.vertices[e.v1].point);
+> // Reads the two ends of a stretch that is not closed. An end too close to the plane to tell its
+> // side is written to `unsure`. Returns how many were written.
+> int read_ends(const IVec3& p0, const IVec3& p1, const Path& path, Ends& ends, IVec3* unsure) {
+>   ends.p0 = p0;
+>   ends.p1 = p1;
 >   ends.g0 = dot(ends.p0 - path.a, path.m);
 >   ends.g1 = dot(ends.p1 - path.a, path.m);
 >   bool unsure0 = false;
@@ -147,6 +148,11 @@ Opening comment:
 >     unsure[written++] = ends.p1;
 >   }
 >   return written;
+> }
+>
+> int read_ends(const FaceSet::Data& d, const PEdge& e, const Path& path, Ends& ends, IVec3* unsure) {
+>   return read_ends(IVec3(d.vertices[e.v0].point), IVec3(d.vertices[e.v1].point), path, ends,
+>                    unsure);
 > }
 >
 > // What the ends of an edge still ask for after its `certain` crossings: it lies at the places
@@ -192,41 +198,60 @@ Opening comment:
 > }
 >
 > // The crossings of an edge on a B-spline curve, a hyperbola or a parabola.
+> //
+> // Each piece is counted as an edge of its own, from joint to joint. A joint is put on one side
+> // of the plane, the same for the two pieces that meet there, as a vertex is for the two edges
+> // that meet at it. So a crossing at a joint, which both pieces report, is counted once, and
+> // whatever a piece's ends still ask for is looked for next to that piece only. (Counting the
+> // whole edge at once left a crossing at a joint, reported once as certain and once as not,
+> // beside a far one that was not certain either, and then nothing could be decided: A9.)
 > bool cross_pieces(const FaceSet::Data& d, const PEdge& e, const Path& path, int& count) {
 >   const PieceCurve& curve = d.curves[e.pieces];
->   const bool closed = e.v0 == e.v1;
+>   const IVec3 first(d.vertices[e.v0].point);
+>   const IVec3 last(d.vertices[e.v1].point);
 >   thread_local std::vector<Crossing> found;
 >   thread_local std::vector<IVec3> unsure;
->   unsure.resize(2);
->   Ends ends;
->   std::size_t unsure_count = 0;
->   if (!closed) {
->     unsure_count = static_cast<std::size_t>(read_ends(d, e, path, ends, unsure.data()));
->   }
->   unsure.resize(unsure_count);
->   found.clear();
->   // A curve whose box is clear of the plane does not meet it.
+>   // A curve whose box is clear of the plane does not meet it. Only its ends, which may stand
+>   // off the curve by the file's tolerance, can still ask for a crossing.
 >   const Interval side = dot(IVec3(curve.box) - path.a, path.m);
->   if (!(side.lo() > 0.0 || side.hi() < 0.0)) {
->     crossings(curve, path.a, path.m, found);
+>   if (side.lo() > 0.0 || side.hi() < 0.0) {
+>     Ends ends;
+>     IVec3 room[4];
+>     const int written = read_ends(first, last, path, ends, room);
+>     return settle(d, path, ends, false, 0, room, written, count);
 >   }
->   int certain = 0;
->   for (const Crossing& place : found) {
->     if (!place.certain) {
->       unsure.push_back(place.at);
->       continue;
+>   crossings(curve, path.a, path.m, found);
+>   const auto pieces = static_cast<std::uint32_t>(curve.pieces.size());
+>   std::size_t next = 0;
+>   IVec3 start = first;
+>   for (std::uint32_t k = 0; k < pieces; ++k) {
+>     const IVec3 end = k + 1 < pieces ? point_at(curve, k + 1, Interval(0.0)) : last;
+>     Ends ends;
+>     unsure.resize(2);
+>     unsure.resize(static_cast<std::size_t>(read_ends(start, end, path, ends, unsure.data())));
+>     int certain = 0;
+>     for (; next < found.size() && found[next].piece == k; ++next) {
+>       const Crossing& place = found[next];
+>       if (!place.certain) {
+>         unsure.push_back(place.at);
+>         continue;
+>       }
+>       ++certain;
+>       const Tri t = on_path(path, place.at);
+>       if (t == Tri::Maybe) {
+>         return false;
+>       }
+>       count += t == Tri::Yes ? 1 : 0;
 >     }
->     ++certain;
->     const Tri t = on_path(path, place.at);
->     if (t == Tri::Maybe) {
+>     const std::size_t unsure_count = unsure.size();
+>     unsure.resize(unsure_count + 2);
+>     if (!settle(d, path, ends, false, certain, unsure.data(), static_cast<int>(unsure_count),
+>                 count)) {
 >       return false;
 >     }
->     count += t == Tri::Yes ? 1 : 0;
+>     start = end;
 >   }
->   unsure_count = unsure.size();
->   unsure.resize(unsure_count + 2);
->   return settle(d, path, ends, closed, certain, unsure.data(), static_cast<int>(unsure_count),
->                 count);
+>   return true;
 > }
 >
 > // Adds to `count` the crossings of one edge with the path. False: cannot tell.

@@ -20,9 +20,9 @@ Where its members come from:
 - [[put()]] - code - apps/fg/view_slices.cpp
 - [[put_f32_up()]] - code - apps/fg/view_slices.cpp
 - [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_5]] - code
+- [[shared_ptr_3]] - code
 - [[string_14]] - code
-- [[vector_21]] - code
+- [[vector_16]] - code
 - [[vector()_1]] - code - apps/fg/view_slices.cpp
 - [[view_slices_json()]] - code - apps/fg/view_slices.cpp
 
@@ -34,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 116]]
+- 7 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 19]]
 - 2 edges to [[_COMMUNITY_Community 148]]
 - 2 edges to [[_COMMUNITY_Community 129]]

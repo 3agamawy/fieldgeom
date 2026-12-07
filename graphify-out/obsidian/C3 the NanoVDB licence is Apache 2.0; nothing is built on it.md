@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 28"
+community: "Community 46"
 location: "L175"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_46
 ---
 
 # C3: the NanoVDB licence is Apache 2.0; nothing is built on it
@@ -14,13 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › C. Product questions that do not block Phase 1
-> **C3. NanoVDB licence (the brief asked for a report before anything is built on it).** The OpenVDB
-> repository, which contains NanoVDB, carries the Apache License 2.0, read from the repository on
-> 2026-12-03. That is permissive. Nothing is built on it. Gate G1 compares it with a hash grid, and
-> the choice is yours then.
+> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › B. Needed before a later item can start
+> **B3. Python packages for P2.** nanobind, NumPy and pytest go into the project's own `.venv`, as
+> `ENVIRONMENT.md` has said since the first gate. Nothing system-wide. I will do this at the start of
+> the bindings work unless you object.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:189](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:189)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:175](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:175)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +28,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:189](vscode://file/C:/Users/3agamawy/fi
 - [[OpenVDB with NanoVDB (Apache-2.0, a candidate compared with a hash grid at gate G1)]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_28
+#graphify/concept #graphify/EXTRACTED #community/Community_46

@@ -40,8 +40,8 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
 - [[XShell]] - degree 18, connects to 4 communities

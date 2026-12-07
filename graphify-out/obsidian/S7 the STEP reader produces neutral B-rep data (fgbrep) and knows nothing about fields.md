@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Explainer Pages"
+community: "Community 3"
 location: "L86"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Community_3
 ---
 
 # S7: the STEP reader produces neutral B-rep data (fg::brep) and knows nothing about fields
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:89](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Reader]] - `rationale_for` [INFERRED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Explainer_Pages
+#graphify/rationale #graphify/INFERRED #community/Community_3

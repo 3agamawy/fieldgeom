@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "JSON Writer"
+community: "Community 9"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_9
 ---
 
 # only
@@ -26,4 +26,4 @@ in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:71](vscode://file/C:/Users/3
 ## Connections
 - [[PieceTangent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_9

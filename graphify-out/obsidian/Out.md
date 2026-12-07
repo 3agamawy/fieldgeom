@@ -54,7 +54,7 @@ class Out:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_5]] - `method` [EXTRACTED]
+- [[dot-__init__()_4]] - `method` [EXTRACTED]
 - [[dot-file()]] - `method` [EXTRACTED]
 - [[dot-finish()_3]] - `method` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]

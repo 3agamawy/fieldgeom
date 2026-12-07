@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 22"
+community: "Brief, Phases and Plan"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Brief_Phases_and_Plan
 ---
 
 # aim()
@@ -41,4 +41,4 @@ IVec3 aim(const Interval& x, const Interval& y, const Interval& z) {
 - [[foot()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

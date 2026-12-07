@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Byte Sources"
+community: "Community 2"
 location: "L1367"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Byte_Sources
+  - community/Community_2
 ---
 
 # Controller-neutral toolpath format: moves with the tool axis as a direction; arcs stay arcs
@@ -38,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1195](vscode://file/C:/Users/3agamawy/fie
 - [[Hook C3 the toolpath format keeps arcs and the tool axis; stock is a field node; a setup has a frame]] - `semantically_similar_to` [INFERRED]
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Byte_Sources
+#graphify/concept #graphify/EXTRACTED #community/Community_2

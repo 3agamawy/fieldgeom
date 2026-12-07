@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_fuzz_test.cpp"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 48"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_48
 ---
 
 # reader_fuzz_test.cpp
@@ -166,7 +166,7 @@ Opening comment:
 - [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - `implements` [INFERRED]
 - [[P1.3 damaged-input and random-corruption tests]] - `implements` [INFERRED]
 - [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - `implements` [INFERRED]
-- [[TEST()_10]] - `contains` [EXTRACTED]
+- [[TEST()_9]] - `contains` [EXTRACTED]
 - [[below()]] - `contains` [EXTRACTED]
 - [[corrupt()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -186,4 +186,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_48

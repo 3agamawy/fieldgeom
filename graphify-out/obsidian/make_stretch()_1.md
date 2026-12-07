@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "JSON Writer"
+community: "View Page Builder"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/View_Page_Builder
 ---
 
 # make_stretch()
@@ -81,9 +81,9 @@ bool make_stretch(const Model& m, const Edge& e, Stretch& st) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Edge]] - `references` [EXTRACTED]
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Model_16]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[is_exact()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

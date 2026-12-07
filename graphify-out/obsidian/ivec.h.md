@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Expected Edge Data"
+community: "Community 123"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_123
 ---
 
 # ivec.h
@@ -209,7 +209,7 @@ Opening comment:
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[cross()]] - `contains` [EXTRACTED]
 - [[direction()]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `contains` [EXTRACTED]
+- [[dot()]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
@@ -230,4 +230,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[world_to_frame()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_123

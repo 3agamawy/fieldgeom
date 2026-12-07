@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 91"
 location: "L557"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_91
 ---
 
 # .read_loops()
@@ -63,8 +63,8 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:557](vscode://file/C:/
 - [[Builder]] - `method` [EXTRACTED]
 - [[Face_19]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
-- [[string_59]] - `references` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 - [[vector_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_91

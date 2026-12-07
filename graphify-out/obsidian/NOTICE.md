@@ -1,12 +1,12 @@
 ---
 source_file: "tests/data/oracle/NOTICE.md"
 type: "document"
-community: "Community 31"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_137
 ---
 
 # NOTICE.md
@@ -77,4 +77,4 @@ beyond naming the source.
 - [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - `references` [EXTRACTED]
 - [[Where these reference parts come from]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_31
+#graphify/document #graphify/EXTRACTED #community/Community_137

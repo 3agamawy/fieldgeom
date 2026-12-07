@@ -56,8 +56,8 @@ std::string index_page(const std::vector<Viewed>& rows) {
 - [[Viewed]] - `references` [EXTRACTED]
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[html_text()]] - `calls` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_129

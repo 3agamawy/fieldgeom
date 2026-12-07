@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Expected Edge Data"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_40
 ---
 
 # kernel.h
@@ -177,8 +177,8 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.cpp]] - `imports` [EXTRACTED]
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
-- [[span_15]] - `imports` [EXTRACTED]
+- [[span_14]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 123"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_123
 ---
 
 # face_box()
@@ -93,12 +93,12 @@ bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uin
 - [[Box3]] - `references` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Face_19]] - `references` [EXTRACTED]
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Model_16]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[box_of()_1]] - `calls` [INFERRED]
+- [[box_of()]] - `calls` [INFERRED]
 - [[edge_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 - [[vector_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_123

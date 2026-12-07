@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 104"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_104
 ---
 
 # cli_test.cpp
@@ -790,7 +790,7 @@ Opening comment:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_6]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
@@ -823,4 +823,4 @@ Opening comment:
 - [[vector_70]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_104

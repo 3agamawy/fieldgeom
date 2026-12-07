@@ -75,7 +75,7 @@ std::string digest_of(const std::string& file, unsigned threads) {
 ## Connections
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[Sha256]] - `references` [INFERRED]
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
 - [[points_around()]] - `calls` [EXTRACTED]
 - [[put()_1]] - `calls` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Expected Part Data"
+community: "Community 67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_67
 ---
 
 # uint64_t
@@ -17,10 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Box]] - `references` [EXTRACTED]
-- [[Fault]] - `references` [EXTRACTED]
-- [[Ring]] - `references` [EXTRACTED]
-- [[count_at()]] - `references` [EXTRACTED]
-- [[find_curve()]] - `references` [EXTRACTED]
+- [[PatchId]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_67

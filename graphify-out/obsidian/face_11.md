@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Assembly Reader"
-location: "L58"
+community: "Community 22"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_22
 ---
 
 # face
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:58)
+in [[primitive.cpp]] · [src/prim/primitive.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:20)
 
 ```cpp
-  std::uint32_t v0 = kNoIndex;                   // the vertex where the stretch starts
-  std::uint32_t v1 = kNoIndex;                   // and where it ends
-  std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
+  Vec3 normal;  // outward unit normal of the face there
+  std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PEdge]] - `defines` [EXTRACTED]
+- [[Foot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_22

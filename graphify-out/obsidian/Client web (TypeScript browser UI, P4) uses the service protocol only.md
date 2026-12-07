@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 60"
+community: "Community 3"
 location: "L106"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_3
 ---
 
 # Client web (TypeScript browser UI, P4): uses the service protocol only
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:106](vscode://file/C:/Users/3agamawy/fiel
 - [[Layers and modules (kernel, import, product, client) and their dependency order]] - `references` [EXTRACTED]
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_60
+#graphify/concept #graphify/EXTRACTED #community/Community_3

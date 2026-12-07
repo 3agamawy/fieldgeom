@@ -31,10 +31,10 @@ std::vector<fg::Vec3> some_points(int count, std::uint64_t seed) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_21]] - `references` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

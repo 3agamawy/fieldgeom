@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Expected Edge Data"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_40
 ---
 
 # bezier.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/bezier.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h) · 86 lines
+File [include/fieldgeom/brep/bezier.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h) · 87 lines
 
 Recent commits:
 
+- 2026-12-06 · `1f629723` · brep: count crossings with curve edges piece by piece
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
 
@@ -37,7 +38,7 @@ Opening comment:
 // the same on every platform.
 ```
 
-> [!abstract]- Full source (86 lines)
+> [!abstract]- Full source (87 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -119,6 +120,7 @@ Opening comment:
 >   // Exactly one crossing lies there, strictly inside a piece, and the curve passes through the
 >   // plane. Otherwise the place may hold any number of crossings, or none.
 >   bool certain = false;
+>   std::uint32_t piece = 0;  // the piece it was found on
 > };
 > // Where the stretch meets the plane through `a` with normal `m`: places that together contain
 > // every point of the stretch that lies in the plane.
@@ -132,12 +134,12 @@ Opening comment:
 - [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - `rationale_for` [INFERRED]
 - [[Crossing]] - `contains` [EXTRACTED]
 - [[E1 an edge on a B-spline curve, hyperbola or parabola is held as Bezier pieces whose control points are small boxes round the exact ones; nothing is fitted]] - `rationale_for` [INFERRED]
+- [[Model_6]] - `imports` [EXTRACTED]
 - [[Piece]] - `contains` [EXTRACTED]
 - [[PieceCurve]] - `contains` [EXTRACTED]
 - [[PieceTangent]] - `contains` [EXTRACTED]
 - [[bezier.cpp]] - `imports` [EXTRACTED]
 - [[bezier_test.cpp]] - `imports` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
@@ -146,4 +148,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_70]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_40

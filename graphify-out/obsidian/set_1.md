@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 133"
-location: "L53"
+community: "Community 34"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_34
 ---
 
 # set
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:53)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:117](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:117)
 
 ```cpp
   std::shared_ptr<const FaceSet> set;
@@ -22,6 +22,6 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:53](vscode://file/C:/Users/
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_34

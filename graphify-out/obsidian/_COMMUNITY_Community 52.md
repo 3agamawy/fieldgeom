@@ -33,17 +33,17 @@ Where its members come from:
 - [[origin_1]] - code - src/step/reader_impl.h
 - [[parent_1]] - code - src/step/reader_impl.h
 - [[parent_group]] - code - src/step/reader_impl.h
-- [[part_8]] - code - src/step/reader_impl.h
+- [[part_7]] - code - src/step/reader_impl.h
 - [[placed_3]] - code - src/step/reader_impl.h
 - [[products]] - code - src/step/reader_impl.h
 - [[rep]] - code - src/step/reader_impl.h
 - [[reps]] - code - src/step/reader_impl.h
-- [[solids_5]] - code - src/step/reader_impl.h
+- [[solids_4]] - code - src/step/reader_impl.h
 - [[uint32_t_26]] - code
 - [[usage_1]] - code - src/step/reader_impl.h
 - [[usage_only]] - code - src/step/reader_impl.h
 - [[valid]] - code - src/step/reader_impl.h
-- [[vector_45]] - code
+- [[vector_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,13 +53,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 8 edges to [[_COMMUNITY_Community 7]]
 - 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[Mapped]] - degree 12, connects to 3 communities
-- [[RepInfo]] - degree 11, connects to 3 communities
+- [[Mapped]] - degree 12, connects to 2 communities
+- [[RepInfo]] - degree 11, connects to 2 communities
 - [[Group]] - degree 10, connects to 2 communities
 - [[uint32_t_26]] - degree 7, connects to 2 communities
 - [[built_]] - degree 3, connects to 2 communities

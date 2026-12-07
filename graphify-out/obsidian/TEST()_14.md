@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 41"
-location: "L152"
+community: "Diagnostics Counts"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Diagnostics_Counts
 ---
 
 # TEST()
@@ -14,72 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:152](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:152)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Spline.ARationalCurveOfDegreeTwoIsAnExactQuarterCircle`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:152)
-- [`Spline.EvaluationAgreesWithTheDefinitionOfTheBasisFunctions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:170)
-- [`Spline.ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:186)
-- [`Spline.ParameterOfFindsTheNearestPointAndTheEndsExactly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:198)
-- [`Spline.ClosedMeansThatTheCurveEndsWhereItStarts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:229)
-- [`Polyline.ALineEdgeIsItsTwoEnds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:237)
-- [`Polyline.ACircleOrEllipseEdgeStaysWithinTheChordTolerance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:250)
-- [`Polyline.ASplineEdgeStaysWithinTheChordTolerance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:295)
-- [`Polyline.AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:330)
-- [`Polyline.AnEdgeOverTheStartOfAClosedCurveGoesAround`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:350)
-- [`Polyline.AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:381)
-- [`SplineReader.EveryFormOfABSplineCurveIsReadAsItIsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:540)
-- [`SplineReader.TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:679)
-- [`SplineReader.ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:700)
-- [`SplineReader.AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:847)
-- [`SplineReader.AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:875)
-- [`Extent.OfASolidWithCircleEdgesIsTheBoxOfItsCircles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:891)
-- [`Extent.CountsTheFacesThatCanReachBeyondTheirEdges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:931)
-- [`Extent.IncludesASplineEdgeThatLeavesTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:942)
+- [`SolidLeaf.AloneItAnswersAsItsFaceSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160): ------------------------------------------------------------------------------- alone A graph that is one imported solid gives the face set's own answer, with its status.
+- [`SolidLeaf.PlacedAndScaledItAnswersLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:204): ------------------------------------------------------------------------------ placed Turned, moved and scaled, the solid answers in world coordinates like its twin.
+- [`SolidLeaf.AShearedPlacementIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:268): A placement that is not a rotation with a uniform scale is refused, as for a primitive.
+- [`SolidLeaf.InsideBooleansItBehavesLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:283): ------------------------------------------------------------------------- in Booleans The imported box with a hole drilled by a primitive cylinder and a primitive ball added at a corner: the solid takes part in min, max and the witness check like any other leaf.
+- [`SolidLeaf.ASolidUsedTwiceIsSharedAndKeepsItsPlacements`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:330): One solid used twice is one resource, two leaves and two placements.
+- [`SolidLeaf.CompileSaysWhatIsWrongWithAResource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:357): ------------------------------------------------------------------- what is refused
+- [`SolidLeaf.ASolidThatIsNotExactMustSaySo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:383): A node may not claim more than its solid can give: "exact" needs every face evaluated and a closed shell. Stated as not exact, the same solid compiles and never certifies a wrong answer.
+- [`SolidLeaf.AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:440): The witness check completes a result only on the side the point is known to be on (ARCHITECTURE 6.2). Next to a face that is not evaluated the side is not known, and a surface point found elsewhere then says only how far the surface is at most. Calling that certified gave answers like "0, give or take 39.5 mm, certified" on a public propeller file (found after part 2d).
+- [`SolidLeaf.AnOpenOrUnboundedSolidPromisesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:488): An open shell and a solid with a face that has no box compile when they say what they are, and then promise nothing anywhere.
 <!-- context:end -->
 
 ## Connections
-- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - `references` [EXTRACTED]
-- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - `references` [EXTRACTED]
-- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - `references` [EXTRACTED]
-- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - `references` [EXTRACTED]
-- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - `references` [EXTRACTED]
-- [[ALineEdgeIsItsTwoEnds]] - `references` [EXTRACTED]
-- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - `references` [EXTRACTED]
-- [[ASplineEdgeStaysWithinTheChordTolerance]] - `references` [EXTRACTED]
-- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - `references` [EXTRACTED]
-- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - `references` [EXTRACTED]
-- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - `references` [EXTRACTED]
-- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - `references` [EXTRACTED]
-- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - `references` [EXTRACTED]
-- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - `references` [EXTRACTED]
-- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - `references` [EXTRACTED]
-- [[Extent]] - `references` [EXTRACTED]
-- [[IncludesASplineEdgeThatLeavesTheBox]] - `references` [EXTRACTED]
-- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - `references` [EXTRACTED]
-- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - `references` [EXTRACTED]
-- [[Polyline]] - `references` [EXTRACTED]
-- [[Spline]] - `references` [EXTRACTED]
-- [[SplineReader]] - `references` [EXTRACTED]
-- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - `references` [EXTRACTED]
-- [[all_diagnostics()]] - `calls` [EXTRACTED]
-- [[by_definition()]] - `calls` [EXTRACTED]
-- [[circle()]] - `calls` [EXTRACTED]
-- [[count_at()]] - `calls` [EXTRACTED]
-- [[cubic()]] - `calls` [EXTRACTED]
-- [[distance_to_polyline()]] - `calls` [EXTRACTED]
-- [[distance_to_segment()]] - `calls` [EXTRACTED]
-- [[find_curve()]] - `calls` [EXTRACTED]
-- [[high()]] - `calls` [EXTRACTED]
-- [[import_text()]] - `calls` [EXTRACTED]
-- [[length_of()]] - `calls` [EXTRACTED]
-- [[low()]] - `calls` [EXTRACTED]
-- [[one_edge()]] - `calls` [EXTRACTED]
-- [[one_spline_edge()]] - `calls` [EXTRACTED]
-- [[quarter()]] - `calls` [EXTRACTED]
-- [[read_file()_4]] - `calls` [EXTRACTED]
-- [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[uniform()]] - `calls` [EXTRACTED]
+- [[AShearedPlacementIsRefused]] - `references` [EXTRACTED]
+- [[ASolidThatIsNotExactMustSaySo]] - `references` [EXTRACTED]
+- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - `references` [EXTRACTED]
+- [[AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown]] - `references` [EXTRACTED]
+- [[AloneItAnswersAsItsFaceSet]] - `references` [EXTRACTED]
+- [[AnOpenOrUnboundedSolidPromisesNothing]] - `references` [EXTRACTED]
+- [[CompileSaysWhatIsWrongWithAResource]] - `references` [EXTRACTED]
+- [[InsideBooleansItBehavesLikeItsTwin]] - `references` [EXTRACTED]
+- [[PlacedAndScaledItAnswersLikeItsTwin]] - `references` [EXTRACTED]
+- [[SolidLeaf]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[both()_1]] - `calls` [EXTRACTED]
+- [[compare()]] - `calls` [EXTRACTED]
+- [[cylinder_at()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[load()_1]] - `calls` [EXTRACTED]
+- [[moved()]] - `calls` [INFERRED]
+- [[only()]] - `calls` [EXTRACTED]
+- [[place()]] - `calls` [EXTRACTED]
+- [[placed()]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[solid_points()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

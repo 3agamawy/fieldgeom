@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 121"
-location: "L88"
+community: "Community 18"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_18
 ---
 
 # count
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:88)
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:24)
 
 ```cpp
-  Treatment treatment = Treatment::Unknown;  // what the importer does with this type as a rule
-  std::string kind;  // what the type is, in a few words: "tessellated geometry". May be empty
-  std::uint64_t count = 0;
+  double number = 0.0;           // Number
+  bool is_count = false;         // Number: written as plain digits that fit 64 bits, as an id is
+  std::uint64_t count = 0;       // the digits, when is_count
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CensusEntry]] - `defines` [EXTRACTED]
+- [[JsonValue]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -19,11 +19,11 @@ Where its members come from:
 - [[SolidCheck]] - code - include/fieldgeom/brep/check.h
 - [[boundary_edges]] - code - include/fieldgeom/brep/check.h
 - [[closed_3]] - code - include/fieldgeom/brep/check.h
-- [[edges_5]] - code - include/fieldgeom/brep/check.h
+- [[edges_4]] - code - include/fieldgeom/brep/check.h
 - [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
 - [[extent_max]] - code - include/fieldgeom/brep/check.h
 - [[extent_min]] - code - include/fieldgeom/brep/check.h
-- [[faces_10]] - code - include/fieldgeom/brep/check.h
+- [[faces_9]] - code - include/fieldgeom/brep/check.h
 - [[faces_by_kind_1]] - code - include/fieldgeom/brep/check.h
 - [[genus_1]] - code - include/fieldgeom/brep/check.h
 - [[has_extent]] - code - include/fieldgeom/brep/check.h
@@ -37,11 +37,11 @@ Where its members come from:
 - [[open_loops_1]] - code - include/fieldgeom/brep/check.h
 - [[pieces_4]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
-- [[solids_6]] - code - include/fieldgeom/brep/check.h
+- [[solids_5]] - code - include/fieldgeom/brep/check.h
 - [[uint32_t_30]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_51]] - code
-- [[vertices_4]] - code - include/fieldgeom/brep/check.h
+- [[vector_47]] - code
+- [[vertices_3]] - code - include/fieldgeom/brep/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,12 +51,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Explainer Pages]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
 - [[ModelCheck]] - degree 11, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Assembly Reader"
-location: "L98"
+community: "Exchange-File Records"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Exchange-File_Records
 ---
 
 # count
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:98)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:64)
 
 ```cpp
   std::uint32_t count = 0;
@@ -22,6 +22,6 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:98](vscode://file/C:/Users/3
 <!-- context:end -->
 
 ## Connections
-- [[Node_1]] - `defines` [EXTRACTED]
+- [[Record]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 107"
+community: "Community 106"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_106
 ---
 
 # part
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:55)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:55)
 
 ```cpp
-  std::uint32_t part = 0;
+  std::int32_t part = -1;  // index into ImportResult::parts. -1: it has no solid of its own
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RefPart]] - `defines` [EXTRACTED]
+- [[Component]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_106

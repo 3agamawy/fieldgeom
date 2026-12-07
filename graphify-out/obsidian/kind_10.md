@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 30"
-location: "L77"
+community: "Exchange-File Records"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Exchange-File_Records
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:77)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:46)
 
 ```cpp
-  SurfaceKind kind = SurfaceKind::Plane;
+  ValueKind kind = ValueKind::Omitted;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceGeom]] - `defines` [EXTRACTED]
+- [[Value]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

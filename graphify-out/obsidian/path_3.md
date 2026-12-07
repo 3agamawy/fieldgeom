@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 107"
-location: "L56"
+community: "Community 139"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_139
 ---
 
 # path
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:56)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:91)
 
 ```cpp
-  std::vector<const fg::io::Occurrence*> path;
+  const char* path;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RefPart]] - `defines` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_139

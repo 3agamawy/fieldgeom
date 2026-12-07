@@ -2,7 +2,7 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 25"
-location: "L115"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:115)
+in [[trim.cpp]] · [src/brep/trim.cpp:120](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:120)
 
 ```cpp
 // What the ends of an edge still ask for after its `certain` crossings: it lies at the places

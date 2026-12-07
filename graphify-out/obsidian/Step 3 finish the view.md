@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 11"
+community: "Community 24"
 location: "L22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_24
 ---
 
 # Step 3: finish the view
@@ -31,4 +31,4 @@ Groups it belongs to:
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `references` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_11
+#graphify/concept #graphify/EXTRACTED #community/Community_24

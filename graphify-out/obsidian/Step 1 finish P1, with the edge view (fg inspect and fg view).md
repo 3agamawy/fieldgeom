@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 11"
+community: "Community 24"
 location: "L19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_24
 ---
 
 # Step 1: finish P1, with the edge view (fg inspect and fg view)
@@ -35,4 +35,4 @@ Groups it belongs to:
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[inspect()]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_11
+#graphify/concept #graphify/EXTRACTED #community/Community_24

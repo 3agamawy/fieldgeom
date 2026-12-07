@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 35"
+community: "Community 83"
 location: "L1139"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_35
+  - community/Community_83
 ---
 
 # As built in step 2: the facade is interface 0.2.0 and there is no Project yet
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1139](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_35
+#graphify/concept #graphify/INFERRED #community/Community_83

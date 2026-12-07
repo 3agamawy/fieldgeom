@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 123"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_123
 ---
 
 # hull()
@@ -27,9 +27,9 @@ constexpr Box3 hull(const Box3& a, const Box3& b) {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[box_of()_1]] - `calls` [INFERRED]
+- [[box_of()]] - `calls` [INFERRED]
 - [[foot()]] - `calls` [INFERRED]
 - [[hull()]] - `calls` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_123

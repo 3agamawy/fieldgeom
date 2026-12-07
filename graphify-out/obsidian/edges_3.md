@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 21"
-location: "L174"
+community: "Assembly Reader"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Assembly_Reader
 ---
 
 # edges
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:174](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:174)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:104)
 
 ```cpp
-  std::vector<Edge> edges;
+  std::vector<PEdge> edges;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

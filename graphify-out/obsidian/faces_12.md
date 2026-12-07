@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 90"
-location: "L61"
+community: "Community 97"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_97
 ---
 
 # faces
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:61)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:175](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:175)
 
 ```cpp
-  std::string where;   // on which node or face
-  std::string remedy;  // what to do about it
-  std::vector<FaceCheck> faces;
+  std::vector<Face> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Status]] - `defines` [EXTRACTED]
+- [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_97

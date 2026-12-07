@@ -24,8 +24,8 @@ std::string data(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

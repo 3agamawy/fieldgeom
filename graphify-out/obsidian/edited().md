@@ -84,6 +84,6 @@ bool edited(const std::string& file, const std::vector<std::string>& sets,
 - [[load_model()]] - `calls` [EXTRACTED]
 - [[string_22]] - `references` [EXTRACTED]
 - [[text_of()_2]] - `calls` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

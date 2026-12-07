@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 116"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_87
 ---
 
 # scene.cpp
@@ -340,7 +340,7 @@ Recent commits:
 - [[add_capped()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[build_scene()]] - `contains` [EXTRACTED]
-- [[describe()_3]] - `contains` [EXTRACTED]
+- [[describe()]] - `contains` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
 - [[occurrence()]] - `contains` [EXTRACTED]
 - [[path_text()]] - `contains` [EXTRACTED]
@@ -348,7 +348,7 @@ Recent commits:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[shape_scene()]] - `contains` [EXTRACTED]
-- [[span_15]] - `imports` [EXTRACTED]
+- [[span_14]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_87

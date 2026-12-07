@@ -1,24 +1,10 @@
 {
   "colorGroups": [
     {
-      "query": "tag:#community/Explainer_Pages",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
       "query": "tag:#community/Exchange-File_Records",
       "color": {
         "a": 1,
         "rgb": 5873999
-      }
-    },
-    {
-      "query": "tag:#community/JSON_Writer",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
       }
     },
     {
@@ -57,13 +43,6 @@
       }
     },
     {
-      "query": "tag:#community/Geometry_Reader",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
       "query": "tag:#community/View_Page_Builder",
       "color": {
         "a": 1,
@@ -75,20 +54,6 @@
       "color": {
         "a": 1,
         "rgb": 14767961
-      }
-    },
-    {
-      "query": "tag:#community/Byte_Sources",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/Fixture_Shell_Emission",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
       }
     },
     {
@@ -120,13 +85,6 @@
       }
     },
     {
-      "query": "tag:#community/Expected_Shell_Data",
-      "color": {
-        "a": 1,
-        "rgb": 7780274
-      }
-    },
-    {
       "query": "tag:#community/File_Header",
       "color": {
         "a": 1,
@@ -155,24 +113,10 @@
       }
     },
     {
-      "query": "tag:#community/Expected_Edge_Data",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
       "query": "tag:#community/Real_Files_Tests",
       "color": {
         "a": 1,
         "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/Census_State",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
       }
     }
   ]

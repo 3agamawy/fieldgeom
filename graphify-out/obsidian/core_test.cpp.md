@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Expected Edge Data"
+community: "Community 48"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_48
 ---
 
 # core_test.cpp
@@ -425,7 +425,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_21]] - `contains` [EXTRACTED]
+- [[TEST()_20]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bytes_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -440,9 +440,9 @@ Opening comment:
 - [[random_vec()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_15]] - `imports` [EXTRACTED]
+- [[span_14]] - `imports` [EXTRACTED]
 - [[string_67]] - `imports` [EXTRACTED]
 - [[uniform()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/code #graphify/EXTRACTED #community/Community_48

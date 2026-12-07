@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 132"
+community: "Community 109"
 location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_109
 ---
 
 # face_cloud()
@@ -103,9 +103,9 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
 
 ## Connections
 - [[FaceCloud]] - `references` [EXTRACTED]
-- [[Model_3]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [INFERRED]
+- [[Model_2]] - `references` [EXTRACTED]
 - [[TEST()_22]] - `calls` [INFERRED]
+- [[TEST()_21]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[load()_1]] - `calls` [INFERRED]
@@ -117,4 +117,4 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
 - [[uint32_t_3]] - `references` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_109

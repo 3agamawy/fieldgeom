@@ -12,9 +12,9 @@ members: 39
 
 Where its members come from:
 
-- [[prim_support.h|tests/prim_support.h]]: 23
-- names from outside the repository: 20
-- [[prim_test.cpp|tests/prim_test.cpp]]: 1
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 37
+- names from outside the repository: 1
+- [[docsDECISIONS|docs/DECISIONS.md]]: 1
 <!-- context:end -->
 
 ## Members
@@ -41,7 +41,7 @@ Where its members come from:
 - [[curve_point()]] - code - tools/gen_step_fixtures.py
 - [[curve_tangent()]] - code - tools/gen_step_fixtures.py
 - [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()]] - code - tools/gen_step_fixtures.py
+- [[dot()_1]] - code - tools/gen_step_fixtures.py
 - [[fitted_closed_spline()]] - code - tools/gen_step_fixtures.py
 - [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
 - [[inverse()]] - code - tools/gen_step_fixtures.py
@@ -71,10 +71,10 @@ SORT file.name ASC
 - 17 edges to [[_COMMUNITY_Expected Geometry Data]]
 - 6 edges to [[_COMMUNITY_Community 173]]
 - 4 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Geometry Reader]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
 - [[gen_step_fixtures.py]] - degree 75, connects to 8 communities

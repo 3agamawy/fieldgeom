@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 6"
-location: "L121"
+community: "View Page Builder"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/View_Page_Builder
 ---
 
 # hi
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:121](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:121)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:59)
 
 ```cpp
-  double hi = 1.0;
+  double lo = 0.0;  // lo <= f(x) <= hi for every x in the box
+  double hi = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Zero]] - `defines` [EXTRACTED]
+- [[Range]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/View_Page_Builder

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/curve_edges_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp) · 621 lines
+File [tests/curve_edges_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp) · 667 lines
 
 Recent commits:
 
+- 2026-12-06 · `1f629723` · brep: count crossings with curve edges piece by piece
 - 2026-12-06 · `961259f5` · brep: a small torus face with such edges finds its starting points
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 
@@ -31,7 +32,7 @@ Opening comment:
 // the exact test models with every edge written once more as a B-spline curve.
 ```
 
-> [!abstract]- Full source (621 lines)
+> [!abstract]- Full source (667 lines)
 > ```cpp
 > // Tests for faces whose edges are B-spline curves, hyperbolas or parabolas (P2 criteria 31, 32
 > // and 34, docs/specs/P2.md, section 12). The references are those of face_set_test.cpp: the
@@ -493,6 +494,52 @@ Opening comment:
 >   return text.find(part) != std::string::npos;
 > }
 >
+> // The planes through the middle of a model, along its axes, pass through the joints between the
+> // pieces of its curves: the cross hole's fitted curves have joints at y = 3 and y = -3 on the
+> // plane z = 0, and an arc written as a B-spline curve has one every quarter turn. A path in such
+> // a plane meets a curve exactly at a joint, and both pieces that meet there report it. Found
+> // after part 2d (A9): the answer was then certain but up to 2.5 mm wide.
+> TEST(CurveEdges, AJointOnAPathsPlaneIsCountedOnce) {
+>   const int n = full_tier() ? 120 : 40;
+>   for (const auto& made : cases()) {
+>     const Case& c = *made;
+>     const Box3& b = c.box;
+>     const Vec3 mid = 0.5 * (b.lo + b.hi);
+>     const Vec3 size = b.hi - b.lo;
+>     // A bound well clear of what the file's own gaps allow is a path that could not decide.
+>     const double allowed = 4.0 * c.tolerance + 1e-9;
+>     int wide = 0;
+>     double widest = 0.0;
+>     for (int axis = 0; axis < 3; ++axis) {
+>       for (int i = 0; i < n; ++i) {
+>         for (int j = 0; j < n; ++j) {
+>           // A little beyond the box on every side, so the outside is asked too.
+>           const double u = -0.6 + 1.2 * (i + 0.5) / n;
+>           const double v = -0.6 + 1.2 * (j + 0.5) / n;
+>           Vec3 p = mid;
+>           if (axis == 0) {
+>             p = Vec3{mid.x, mid.y + u * size.y, mid.z + v * size.z};
+>           } else if (axis == 1) {
+>             p = Vec3{mid.x + u * size.x, mid.y, mid.z + v * size.z};
+>           } else {
+>             p = Vec3{mid.x + u * size.x, mid.y + v * size.y, mid.z};
+>           }
+>           const FaceSetSample s = c.set->eval(p);
+>           if (!(s.lower_ok && s.upper_ok)) {
+>             continue;
+>           }
+>           const double w = half_width(s.value);
+>           widest = std::max(widest, w);
+>           if (w > allowed && ++wide <= 3) {
+>             ADD_FAILURE() << "a bound of " << w << " mm" << at(c, p);
+>           }
+>         }
+>       }
+>     }
+>     EXPECT_EQ(wide, 0) << c.name << ", widest " << widest << " mm";
+>   }
+> }
+>
 > TEST(CurveEdges, ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy) {
 >   // The ball whose upper circle is a B-spline curve, written in four ways that cannot be
 >   // evaluated. The reader names what is wrong, and the two faces that use the circle are kept
@@ -662,14 +709,14 @@ Opening comment:
 - [[Criterion 31 passes 269,621 points on the faces of 20 models, no confident wrong answer, 0 cannot tell]] - `references` [INFERRED]
 - [[Criterion 32 passes 20 models at 100,000 points each; the cross hole's bound is 6.16e-5 mm for a measured gap of 1.54e-5 mm, the cut cone's 1.87e-12 mm]] - `references` [INFERRED]
 - [[Refused]] - `contains` [EXTRACTED]
-- [[TEST()_13]] - `contains` [EXTRACTED]
+- [[TEST()_12]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[as_splines()]] - `contains` [EXTRACTED]
 - [[ask_refused()]] - `contains` [EXTRACTED]
-- [[at()_2]] - `contains` [EXTRACTED]
-- [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[at()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cases()]] - `contains` [EXTRACTED]
+- [[check_1]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]

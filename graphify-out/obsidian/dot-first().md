@@ -39,7 +39,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:926](vscode://file/C:/
 - [[dot-u32()]] - `calls` [EXTRACTED]
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 - [[vector_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

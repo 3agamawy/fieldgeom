@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 159"
+community: "Community 163"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_163
 ---
 
 # append_number()
@@ -33,6 +33,6 @@ void append_number(std::string& out, double value) {
 ## Connections
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[string_19]] - `references` [EXTRACTED]
-- [[to_json()]] - `calls` [EXTRACTED]
+- [[to_json()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_163

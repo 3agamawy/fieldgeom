@@ -32,7 +32,7 @@ struct Loaded {
 - [[load()]] - `references` [EXTRACTED]
 - [[load_path()]] - `references` [EXTRACTED]
 - [[scene_5]] - `defines` [EXTRACTED]
-- [[shared_ptr_6]] - `references` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

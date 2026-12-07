@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "JSON Writer"
+community: "Brief, Phases and Plan"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Brief_Phases_and_Plan
 ---
 
 # Dir2
@@ -28,8 +28,8 @@ struct Dir2 {
 ## Connections
 - [[Stretch]] - `references` [EXTRACTED]
 - [[arc_between()]] - `references` [EXTRACTED]
-- [[c_3]] - `defines` [EXTRACTED]
+- [[c]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[s_1]] - `defines` [EXTRACTED]
+- [[s]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

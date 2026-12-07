@@ -17,11 +17,11 @@ tags:
 in [[trim.cpp]] · [src/brep/trim.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:91)
 
 ```cpp
-// Reads the ends of an edge that is not closed. An end too close to the plane to tell its side
-// is written to `unsure`. Returns how many were written.
-int read_ends(const FaceSet::Data& d, const PEdge& e, const Path& path, Ends& ends, IVec3* unsure) {
-  ends.p0 = IVec3(d.vertices[e.v0].point);
-  ends.p1 = IVec3(d.vertices[e.v1].point);
+// Reads the two ends of a stretch that is not closed. An end too close to the plane to tell its
+// side is written to `unsure`. Returns how many were written.
+int read_ends(const IVec3& p0, const IVec3& p1, const Path& path, Ends& ends, IVec3* unsure) {
+  ends.p0 = p0;
+  ends.p1 = p1;
   ends.g0 = dot(ends.p0 - path.a, path.m);
   ends.g1 = dot(ends.p1 - path.a, path.m);
   bool unsure0 = false;
@@ -50,6 +50,7 @@ int read_ends(const FaceSet::Data& d, const PEdge& e, const Path& path, Ends& en
 - [[above()]] - `calls` [EXTRACTED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[cross_pieces()]] - `calls` [EXTRACTED]
+- [[read_ends()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

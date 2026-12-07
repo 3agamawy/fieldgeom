@@ -1,11 +1,11 @@
 ---
 type: community
-members: 59
+members: 57
 ---
 
 # Community 10
 
-**Members:** 59 nodes
+**Members:** 57 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,7 +22,6 @@ Where its members come from:
 - [[dot-get()_2]] - code - src/step/schema.h
 - [[dot-info()_4]] - code - src/step/schema.h
 - [[dot-is_a()]] - code - src/step/schema.h
-- [[dot-offset()]] - code - src/step/schema.h
 - [[dot-principal()]] - code - src/step/reader_impl.h
 - [[Attr]] - code - src/step/schema.h
 - [[AttrsAttrs()]] - code - src/step/reader.cpp
@@ -35,7 +34,6 @@ Where its members come from:
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
 - [[Readeris()]] - code - src/step/reader.cpp
-- [[Readerunusable()]] - code - src/step/reader.cpp
 - [[Role]] - code - src/step/schema.h
 - [[Schema]] - code - src/step/schema.h
 - [[SchemaSchema()]] - code - src/step/schema.cpp
@@ -82,18 +80,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Exchange-File Records]]
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 82]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Geometry Reader]]
+- 16 edges to [[_COMMUNITY_Exchange-File Records]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 168]]
+- 2 edges to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Fixture Shell Emission]]
-- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[schema.cpp]] - degree 16, connects to 4 communities
-- [[Attr]] - degree 13, connects to 4 communities
-- [[Schema]] - degree 19, connects to 3 communities
-- [[Readerunusable()]] - degree 9, connects to 3 communities
-- [[Readeris()]] - degree 7, connects to 3 communities
+- [[schema.cpp]] - degree 16, connects to 5 communities
+- [[Attr]] - degree 13, connects to 5 communities
+- [[Schema]] - degree 19, connects to 4 communities
+- [[Ent]] - degree 14, connects to 3 communities
+- [[dot-attr_name()]] - degree 8, connects to 3 communities

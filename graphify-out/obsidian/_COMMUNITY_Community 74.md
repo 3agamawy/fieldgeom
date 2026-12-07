@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 39
 ---
 
 # Community 74
 
-**Members:** 25 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -23,22 +23,36 @@ Where its members come from:
 - [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
 - [[DistanceSignAndFaceAgreeWithTheReferences]] - code
 - [[EveryTestModelIsPreparedInFull]] - code
-- [[FaceSet_7]] - code
+- [[FaceSet_6]] - code
 - [[InTrimAgreesWithTheSlowTest]] - code
-- [[Model_15]] - code
+- [[Loaded]] - code - tests/face_set_test.cpp
+- [[Model_14]] - code
 - [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
 - [[SpecialPositionsKeepEveryPromise]] - code
-- [[TEST()_22]] - code - tests/face_set_test.cpp
+- [[TEST()_21]] - code - tests/face_set_test.cpp
 - [[TheContentIdNamesTheSolidAndNothingElse]] - code
 - [[TheFoldOfTheWedgeFallsBackToRays]] - code
 - [[TheHierarchyChangesNothing]] - code
+- [[at()_3]] - code - tests/face_set_test.cpp
+- [[box_11]] - code - tests/face_set_test.cpp
+- [[cloud_3]] - code - tests/face_set_test.cpp
+- [[diagnostics_5]] - code - tests/face_set_test.cpp
 - [[expect_honest()]] - code - tests/face_set_test.cpp
+- [[file_4]] - code - tests/face_set_test.cpp
 - [[full_tier()]] - code - tests/brep_support.h
 - [[half_width()_1]] - code - tests/face_set_test.cpp
 - [[magnitude()]] - code - tests/face_set_test.cpp
+- [[model_15]] - code - tests/face_set_test.cpp
+- [[program_3]] - code - tests/face_set_test.cpp
 - [[refit_edges()]] - code - tests/face_set_test.cpp
-- [[uint64_t_24]] - code
-- [[vector_59]] - code
+- [[result_3]] - code - tests/face_set_test.cpp
+- [[set_4]] - code - tests/face_set_test.cpp
+- [[shared_ptr_11]] - code
+- [[string_52]] - code
+- [[tolerance_2]] - code - tests/face_set_test.cpp
+- [[twin_3]] - code - tests/face_set_test.cpp
+- [[uint64_t_26]] - code
+- [[vector_54]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,23 +62,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 132]]
-- 6 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 133]]
+- 9 edges to [[_COMMUNITY_Community 109]]
+- 7 edges to [[_COMMUNITY_Community 86]]
 - 4 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 123]]
 - 2 edges to [[_COMMUNITY_View Page Builder]]
-- 2 edges to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[TEST()_22]] - degree 38, connects to 8 communities
+- [[TEST()_21]] - degree 38, connects to 8 communities
+- [[Loaded]] - degree 24, connects to 8 communities
 - [[full_tier()]] - degree 7, connects to 5 communities
-- [[expect_honest()]] - degree 11, connects to 4 communities
-- [[magnitude()]] - degree 4, connects to 2 communities
-- [[half_width()_1]] - degree 3, connects to 2 communities
+- [[expect_honest()]] - degree 11, connects to 3 communities
+- [[at()_3]] - degree 5, connects to 2 communities

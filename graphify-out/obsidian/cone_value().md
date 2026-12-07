@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 22"
 location: "L76"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Brief_Phases_and_Plan
+  - community/Community_22
 ---
 
 # cone_value()
@@ -45,4 +45,4 @@ S cone_value(double r1, double r2, double h, const S& x, const S& y, const S& z)
 - [[sqrt()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/INFERRED #community/Community_22

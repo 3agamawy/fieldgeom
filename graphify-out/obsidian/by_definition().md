@@ -35,7 +35,7 @@ Vec3 by_definition(const BSplineCurve& c, double t) {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [EXTRACTED]
+- [[TEST()_13]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[basis()]] - `calls` [EXTRACTED]
 - [[high()]] - `calls` [EXTRACTED]

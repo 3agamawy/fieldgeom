@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Ignored_4]] - code - src/step/reader_impl.h
-- [[Reported_2]] - code - src/step/reader_impl.h
+- [[Ignored_2]] - code - src/step/reader_impl.h
+- [[Reported]] - code - src/step/reader_impl.h
 - [[State_1]] - code - src/step/reader_impl.h
 - [[Unseen]] - code - src/step/reader_impl.h
-- [[Used_2]] - code - src/step/reader_impl.h
+- [[Used]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 

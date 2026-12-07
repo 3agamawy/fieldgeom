@@ -22,6 +22,7 @@ struct Crossing {
   // Exactly one crossing lies there, strictly inside a piece, and the curve passes through the
   // plane. Otherwise the place may hold any number of crossings, or none.
   bool certain = false;
+  std::uint32_t piece = 0;  // the piece it was found on
 };
 ```
 <!-- context:end -->
@@ -32,5 +33,7 @@ struct Crossing {
 - [[bezier.h]] - `contains` [EXTRACTED]
 - [[certain]] - `defines` [EXTRACTED]
 - [[crossings()]] - `references` [EXTRACTED]
+- [[piece_1]] - `defines` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

@@ -44,8 +44,8 @@ struct ShellCheck {
 - [[brepcheck.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
 - [[closed_3]] - `defines` [EXTRACTED]
-- [[edges_5]] - `defines` [EXTRACTED]
-- [[faces_10]] - `defines` [EXTRACTED]
+- [[edges_4]] - `defines` [EXTRACTED]
+- [[faces_9]] - `defines` [EXTRACTED]
 - [[genus_1]] - `defines` [EXTRACTED]
 - [[incomplete_faces]] - `defines` [EXTRACTED]
 - [[int32_t_2]] - `references` [EXTRACTED]
@@ -55,7 +55,7 @@ struct ShellCheck {
 - [[open_loops_1]] - `defines` [EXTRACTED]
 - [[pieces_4]] - `defines` [EXTRACTED]
 - [[uint32_t_30]] - `references` [EXTRACTED]
-- [[vertices_4]] - `defines` [EXTRACTED]
+- [[vertices_3]] - `defines` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_61

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 133"
-location: "L52"
+community: "Assembly Reader"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Assembly_Reader
 ---
 
 # tolerance
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:52)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:31)
 
 ```cpp
-  double tolerance = 0.0;
+  bool closed = false;           // every shell is closed, so inside and outside exist
+  bool inside_out = false;       // the faces point into the material: read the other way round
+  double tolerance = 0.0;        // the largest gap measured in the solid, in mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Assembly_Reader

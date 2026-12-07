@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "JSON Writer"
+community: "Community 25"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_25
 ---
 
 # model_face
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:77](vscode://file/C:/Users/3
 ## Connections
 - [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_25

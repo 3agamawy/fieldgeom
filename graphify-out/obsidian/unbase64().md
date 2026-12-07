@@ -44,9 +44,9 @@ std::vector<unsigned char> unbase64(std::string_view text) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[string_view_8]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

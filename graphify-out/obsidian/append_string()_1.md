@@ -58,7 +58,7 @@ void append_string(std::string& out, std::string_view value) {
 - [[JsonWritertext()]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 - [[json_string()]] - `calls` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
 - [[string_view_15]] - `references` [EXTRACTED]
 - [[utf8_length()]] - `calls` [EXTRACTED]
 

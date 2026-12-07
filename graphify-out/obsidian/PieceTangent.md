@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "JSON Writer"
+community: "Community 9"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_9
 ---
 
 # PieceTangent
@@ -35,4 +35,4 @@ struct PieceTangent {
 - [[only]] - `defines` [EXTRACTED]
 - [[way]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_9

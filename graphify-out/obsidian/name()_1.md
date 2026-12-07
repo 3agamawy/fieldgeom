@@ -40,7 +40,7 @@ std::string_view name(Shape s) {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_12]] - `references` [EXTRACTED]
+- [[Shape_8]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[string_view_18]] - `references` [EXTRACTED]
 

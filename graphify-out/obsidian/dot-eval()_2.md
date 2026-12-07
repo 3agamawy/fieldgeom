@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 141"
-location: "L252"
+community: "Community 67"
+location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_67
 ---
 
 # .eval()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:252](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:252)
+in [[reference.cpp]] · [src/eval/reference.cpp:258](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:258)
 
 ```cpp
   void eval(std::span<const Vec3> points, const EvalOptions& options,
@@ -44,9 +44,9 @@ in [[reference.cpp]] · [src/eval/reference.cpp:252](vscode://file/C:/Users/3aga
 ## Connections
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[Reference]] - `method` [EXTRACTED]
-- [[Sample_5]] - `references` [EXTRACTED]
+- [[Sample_10]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `calls` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_67

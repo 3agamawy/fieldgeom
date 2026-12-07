@@ -34,7 +34,7 @@ void expect_vec(const fg::Vec3& got, const XV3& want, const std::string& what) {
 - [[expect_part()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[scale_of()]] - `calls` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_138

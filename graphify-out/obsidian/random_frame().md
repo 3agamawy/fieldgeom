@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Census State"
+community: "Community 108"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Census_State
+  - community/Community_108
 ---
 
 # random_frame()
@@ -30,9 +30,9 @@ Frame3 random_frame(std::mt19937_64& rng, double reach) {
 - [[TEST()_1]] - `calls` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[hyperbola_ref()]] - `calls` [EXTRACTED]
-- [[mt19937_64_2]] - `references` [EXTRACTED]
+- [[mt19937_64]] - `references` [EXTRACTED]
 - [[parabola_ref()]] - `calls` [EXTRACTED]
 - [[random_direction()]] - `calls` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Census_State
+#graphify/code #graphify/EXTRACTED #community/Community_108

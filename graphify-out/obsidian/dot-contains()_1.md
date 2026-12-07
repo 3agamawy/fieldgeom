@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "View Page Builder"
+community: "Brief, Phases and Plan"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Brief_Phases_and_Plan
 ---
 
 # .contains()
@@ -28,4 +28,4 @@ tags:
 - [[IVec3]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

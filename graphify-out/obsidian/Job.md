@@ -57,6 +57,6 @@ class Job {
 - [[LoadJob]] - `inherits` [EXTRACTED]
 - [[core_]] - `defines` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_83

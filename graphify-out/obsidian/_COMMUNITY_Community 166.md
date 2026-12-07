@@ -18,9 +18,9 @@ Where its members come from:
 - [[Scene_6]] - code
 - [[edits]] - code - apps/fg/model.h
 - [[scene_7]] - code - apps/fg/model.h
-- [[shared_ptr_7]] - code
+- [[shared_ptr_5]] - code
 - [[string_20]] - code
-- [[vector_26]] - code
+- [[vector_21]] - code
 
 ## Live Query (requires Dataview plugin)
 

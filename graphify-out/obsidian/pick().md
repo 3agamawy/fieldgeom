@@ -34,9 +34,9 @@ double pick(std::mt19937_64& rng, const Interval& a) {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_7]] - `references` [EXTRACTED]
+- [[mt19937_64_6]] - `references` [EXTRACTED]
 - [[unit()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-spline_Forms

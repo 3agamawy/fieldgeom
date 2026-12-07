@@ -2,7 +2,7 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 25"
-location: "L286"
+location: "L310"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:286](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:286)
+in [[trim.cpp]] · [src/brep/trim.cpp:310](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:310)
 
 ```cpp
 // Does the path cross the face's boundary an odd number of times?

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
 community: "Community 57"
-location: "L30"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:30)
+in [[history.h]] · [include/fieldgeom/graph/history.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:42)
 
 ```cpp
-struct AddNode {  // "graph.add_node": node.id is not used, the node gets the graph's next id
-  Node node;
+  NodeId node;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[AddNode]] - `defines` [EXTRACTED]
+- [[RemoveNode]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

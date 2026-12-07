@@ -31,13 +31,13 @@ struct PatchId {
 ## Connections
 - [[Closest]] - `references` [EXTRACTED]
 - [[Sample_1]] - `references` [EXTRACTED]
-- [[describe()_3]] - `references` [EXTRACTED]
+- [[describe()]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[face_16]] - `defines` [EXTRACTED]
 - [[instance_1]] - `defines` [EXTRACTED]
-- [[node_17]] - `defines` [EXTRACTED]
+- [[node_15]] - `defines` [EXTRACTED]
 - [[put()_1]] - `references` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

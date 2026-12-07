@@ -48,8 +48,8 @@ struct Features {
 - [[next_datum]] - `defines` [EXTRACTED]
 - [[next_feature]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [INFERRED]
-- [[uint64_t_14]] - `references` [EXTRACTED]
+- [[uint64_t_31]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [INFERRED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

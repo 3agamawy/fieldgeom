@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 91"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_91
 ---
 
 # is_exact()
@@ -41,11 +41,11 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 ## Connections
 - [[dot-edge()_1]] - `calls` [INFERRED]
 - [[Face_20]] - `references` [EXTRACTED]
-- [[Model_16]] - `references` [EXTRACTED]
+- [[Model_17]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
-- [[check()_2]] - `calls` [INFERRED]
+- [[check()]] - `calls` [INFERRED]
 - [[is_conic()]] - `calls` [INFERRED]
 - [[is_exact()]] - `calls` [EXTRACTED]
 - [[make_stretch()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_91

@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 43"
+community: "Community 18"
 location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_18
 ---
 
 # .append_utf8()
@@ -40,7 +40,7 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:196](vscode://file/C:/Users/3a
 ## Connections
 - [[dot-string()]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[string_36]] - `references` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_18

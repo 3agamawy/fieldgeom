@@ -31,9 +31,9 @@ struct Pair {
 - [[both()_1]] - `references` [EXTRACTED]
 - [[compare()]] - `references` [EXTRACTED]
 - [[leaf_2]] - `defines` [EXTRACTED]
-- [[shared_ptr_11]] - `references` [EXTRACTED]
+- [[shared_ptr_9]] - `references` [EXTRACTED]
 - [[solid_3]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[twin_3]] - `defines` [EXTRACTED]
+- [[twin_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

@@ -49,6 +49,6 @@ Model load_model(api::Engine& engine, const std::string& file, const std::vector
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
 - [[probe()_1]] - `calls` [INFERRED]
 - [[string_22]] - `references` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

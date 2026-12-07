@@ -67,10 +67,10 @@ in [[compile.cpp]] · [src/compile/compile.cpp:276](vscode://file/C:/Users/3agam
 - [[dot-error()]] - `calls` [EXTRACTED]
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_7]] - `references` [EXTRACTED]
+- [[Node_5]] - `references` [EXTRACTED]
 - [[Params_1]] - `references` [EXTRACTED]
-- [[describe()]] - `calls` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[describe()_1]] - `calls` [EXTRACTED]
+- [[number()_3]] - `calls` [EXTRACTED]
 - [[sizes_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

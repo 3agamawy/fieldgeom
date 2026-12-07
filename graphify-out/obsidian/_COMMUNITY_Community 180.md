@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[Hand]] - code - tests/prim_test.cpp
-- [[Shape_9]] - code
-- [[k_1]] - code - tests/prim_test.cpp
+- [[Shape_5]] - code
+- [[k]] - code - tests/prim_test.cpp
 - [[p_1]] - code - tests/prim_test.cpp
-- [[shape_10]] - code - tests/prim_test.cpp
-- [[value_4]] - code - tests/prim_test.cpp
+- [[shape_6]] - code - tests/prim_test.cpp
+- [[value_3]] - code - tests/prim_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

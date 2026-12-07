@@ -34,7 +34,7 @@ Where its members come from:
 - [[read_model()]] - code - tests/report_test.cpp
 - [[string_61]] - code
 - [[update_wanted()_1]] - code - tests/report_test.cpp
-- [[vector_68]] - code
+- [[vector_67]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,10 +44,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 6 edges to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 64]]
 

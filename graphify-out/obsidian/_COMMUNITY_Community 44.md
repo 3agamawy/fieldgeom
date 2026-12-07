@@ -17,38 +17,38 @@ Where its members come from:
 - [[As built in step 2 an import becomes one field, apiScene]] - concept - docs/ARCHITECTURE.md
 - [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
 - [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - rationale - docs/DECISIONS.md
-- [[FaceSet_6]] - code
-- [[Features_5]] - code
+- [[FaceSet_5]] - code
+- [[Features_6]] - code
 - [[PatchInfo]] - code - include/fieldgeom/api/scene.h
 - [[Scene]] - code - include/fieldgeom/api/scene.h
 - [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
 - [[SceneSolid]] - code - include/fieldgeom/api/scene.h
 - [[child_1]] - code - include/fieldgeom/api/scene.h
-- [[components]] - code - include/fieldgeom/api/scene.h
-- [[diagnostics_4]] - code - include/fieldgeom/api/scene.h
-- [[face_12]] - code - include/fieldgeom/api/scene.h
-- [[features_6]] - code - include/fieldgeom/api/scene.h
+- [[components_1]] - code - include/fieldgeom/api/scene.h
+- [[diagnostics_3]] - code - include/fieldgeom/api/scene.h
+- [[face_13]] - code - include/fieldgeom/api/scene.h
+- [[features_7]] - code - include/fieldgeom/api/scene.h
 - [[graph_3]] - code - include/fieldgeom/api/scene.h
 - [[has_face]] - code - include/fieldgeom/api/scene.h
 - [[import]] - code - include/fieldgeom/api/scene.h
-- [[known_1]] - code - include/fieldgeom/api/scene.h
-- [[node_9]] - code - include/fieldgeom/api/scene.h
-- [[node_10]] - code - include/fieldgeom/api/scene.h
+- [[known_2]] - code - include/fieldgeom/api/scene.h
+- [[node_7]] - code - include/fieldgeom/api/scene.h
+- [[node_8]] - code - include/fieldgeom/api/scene.h
 - [[occurrences_1]] - code - include/fieldgeom/api/scene.h
 - [[parent]] - code - include/fieldgeom/api/scene.h
+- [[part_5]] - code - include/fieldgeom/api/scene.h
 - [[part_6]] - code - include/fieldgeom/api/scene.h
-- [[part_7]] - code - include/fieldgeom/api/scene.h
-- [[path_8]] - code - include/fieldgeom/api/scene.h
-- [[program_4]] - code - include/fieldgeom/api/scene.h
+- [[path_7]] - code - include/fieldgeom/api/scene.h
+- [[program_2]] - code - include/fieldgeom/api/scene.h
 - [[root_4]] - code - include/fieldgeom/api/scene.h
 - [[root_5]] - code - include/fieldgeom/api/scene.h
-- [[set_4]] - code - include/fieldgeom/api/scene.h
-- [[shared_ptr_12]] - code
+- [[set_3]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_10]] - code
 - [[solid_4]] - code - include/fieldgeom/api/scene.h
 - [[solid_5]] - code - include/fieldgeom/api/scene.h
-- [[solids_4]] - code - include/fieldgeom/api/scene.h
+- [[solids_3]] - code - include/fieldgeom/api/scene.h
 - [[uint32_t_23]] - code
-- [[vector_42]] - code
+- [[vector_37]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,7 +60,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 14]]
 - 4 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_File Header]]
 - 1 edge to [[_COMMUNITY_Community 84]]

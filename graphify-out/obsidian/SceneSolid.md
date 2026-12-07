@@ -28,14 +28,14 @@ struct SceneSolid {
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_6]] - `references` [EXTRACTED]
+- [[FaceSet_5]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
-- [[node_10]] - `defines` [EXTRACTED]
-- [[part_7]] - `defines` [EXTRACTED]
+- [[node_8]] - `defines` [EXTRACTED]
+- [[part_6]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[set_4]] - `defines` [EXTRACTED]
-- [[shared_ptr_12]] - `references` [EXTRACTED]
+- [[set_3]] - `defines` [EXTRACTED]
+- [[shared_ptr_10]] - `references` [EXTRACTED]
 - [[solid_5]] - `defines` [EXTRACTED]
 - [[uint32_t_23]] - `references` [EXTRACTED]
 

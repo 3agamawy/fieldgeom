@@ -38,7 +38,7 @@ void crossings(const PieceCurve& c, const IVec3& a, const IVec3& m, std::vector<
     }
     isolate(height, n, zeros);
     for (const Zero& z : zeros) {
-      out.push_back({point_at(c, index, Interval(z.lo, z.hi)), z.simple});
+      out.push_back({point_at(c, index, Interval(z.lo, z.hi)), z.simple, index});
     }
   }
 }
@@ -56,6 +56,6 @@ void crossings(const PieceCurve& c, const IVec3& a, const IVec3& m, std::vector<
 - [[cross_pieces()]] - `calls` [INFERRED]
 - [[isolate()]] - `calls` [EXTRACTED]
 - [[point_at()_1]] - `calls` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

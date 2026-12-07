@@ -20,7 +20,7 @@ tags:
 >   follows my understanding of it. 31 such curves occur in the public samples, all in one file,
 >   and its view looks right.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:214](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:214)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:243](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:243)
 <!-- context:end -->
 
 ## Connections

@@ -12,14 +12,11 @@ members: 24
 
 Where its members come from:
 
-- names from outside the repository: 18
-- [[assembly_test.cpp|tests/assembly_test.cpp]]: 18
-- [[brep_support.h|tests/brep_support.h]]: 1
-- [[face_set_test.cpp|tests/face_set_test.cpp]]: 1
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 24
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
 - [[dot-range_of()]] - code - tools/gen_step_fixtures.py
 - [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
 - [[The transform first b, then a.]] - rationale - tools/gen_step_fixtures.py
@@ -32,7 +29,7 @@ Where its members come from:
 - [[expand()]] - code - tools/gen_step_fixtures.py
 - [[find()]] - code - tools/gen_step_fixtures.py
 - [[flag()]] - code - tools/gen_step_fixtures.py
-- [[frame_of()_1]] - code - tools/gen_step_fixtures.py
+- [[frame_of()]] - code - tools/gen_step_fixtures.py
 - [[grow()_1]] - code - tools/gen_step_fixtures.py
 - [[lengths()]] - code - tools/gen_step_fixtures.py
 - [[open_shell()]] - code - tools/gen_step_fixtures.py

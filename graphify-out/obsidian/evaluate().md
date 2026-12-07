@@ -2,7 +2,7 @@
 source_file: "src/eval/reference.cpp"
 type: "code"
 community: "Community 51"
-location: "L289"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:289](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:289)
+in [[reference.cpp]] · [src/eval/reference.cpp:295](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:295)
 
 ```cpp
 Detail evaluate(const Program& program, const Vec3& p, const EvalOptions& options) {

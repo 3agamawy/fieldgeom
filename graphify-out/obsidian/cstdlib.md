@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Fixture Shell Emission"
+community: "Community 48"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_48
 ---
 
 # cstdlib
@@ -27,4 +27,4 @@ tags:
 - [[schema.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/concept #graphify/EXTRACTED #community/Community_48

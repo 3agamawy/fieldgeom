@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Web Stack Licences"
+community: "Community 91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_91
 ---
 
 # uint32_t
@@ -17,6 +17,18 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Sha256]] - `references` [EXTRACTED]
+- [[dot-edge()_1]] - `references` [EXTRACTED]
+- [[dot-edge()_2]] - `references` [EXTRACTED]
+- [[dot-first()]] - `references` [EXTRACTED]
+- [[dot-grow()]] - `references` [EXTRACTED]
+- [[dot-read_loops()]] - `references` [EXTRACTED]
+- [[dot-run()_2]] - `references` [EXTRACTED]
+- [[dot-surface()_1]] - `references` [EXTRACTED]
+- [[dot-u32()]] - `references` [EXTRACTED]
+- [[dot-vertex()_1]] - `references` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
+- [[Dump]] - `references` [EXTRACTED]
+- [[FaceSetbuild()]] - `references` [EXTRACTED]
+- [[face_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_91

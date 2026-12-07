@@ -12,8 +12,8 @@ members: 27
 
 Where its members come from:
 
-- [[importer.h|include/fieldgeom/io/importer.h]]: 21
-- names from outside the repository: 1
+- [[interval_test.cpp|tests/interval_test.cpp]]: 16
+- names from outside the repository: 11
 <!-- context:end -->
 
 ## Members
@@ -26,7 +26,7 @@ Where its members come from:
 - [[OperationsThatAreExactByNatureAddNoWidth]] - code
 - [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
 - [[RoundsToNearestWithoutContractionOrReassociation]] - code
-- [[TEST()_20]] - code - tests/interval_test.cpp
+- [[TEST()_18]] - code - tests/interval_test.cpp
 - [[ZeroAndInfinity]] - code
 - [[cfenv]] - concept
 - [[encloses()]] - code - tests/interval_test.cpp
@@ -36,7 +36,7 @@ Where its members come from:
 - [[exact_sqrt()]] - code - tests/interval_test.cpp
 - [[exact_sum()]] - code - tests/interval_test.cpp
 - [[interval_test.cpp]] - code - tests/interval_test.cpp
-- [[mt19937_64_7]] - code
+- [[mt19937_64_6]] - code
 - [[one_step_wide()]] - code - tests/interval_test.cpp
 - [[pick()]] - code - tests/interval_test.cpp
 - [[random_interval()]] - code - tests/interval_test.cpp
@@ -53,15 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_View Page Builder]]
+- 8 edges to [[_COMMUNITY_View Page Builder]]
 - 3 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[interval_test.cpp]] - degree 20, connects to 3 communities
-- [[TEST()_20]] - degree 24, connects to 2 communities
+- [[interval_test.cpp]] - degree 20, connects to 4 communities
+- [[TEST()_18]] - degree 24, connects to 2 communities
 - [[pick()]] - degree 5, connects to 1 community
 - [[random_interval()]] - degree 5, connects to 1 community
 - [[encloses()]] - degree 4, connects to 1 community

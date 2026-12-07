@@ -36,7 +36,7 @@ std::string html_text(std::string_view s) {
 <!-- context:end -->
 
 ## Connections
-- [[string_51]] - `references` [EXTRACTED]
+- [[string_55]] - `references` [EXTRACTED]
 - [[string_view_31]] - `references` [EXTRACTED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_page()]] - `calls` [EXTRACTED]

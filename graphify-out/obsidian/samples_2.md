@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 148"
-location: "L41"
+community: "Fixture Solid Builders"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Fixture_Solid_Builders
 ---
 
 # samples
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:41)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:65)
 
 ```cpp
-  double at = 0.0;                    // where it cuts that axis, mm
-  query::SliceRequest request;        // the plane and its points
-  std::vector<eval::Sample> samples;  // one per point, row by row. Empty until evaluated
+  std::uint32_t samples = 20000;          // seeded points per leaf of a primitive
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slice]] - `defines` [EXTRACTED]
+- [[CheckOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

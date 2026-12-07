@@ -43,11 +43,11 @@ struct Node {
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[id]] - `defines` [EXTRACTED]
 - [[inputs]] - `defines` [EXTRACTED]
-- [[kind_4]] - `defines` [EXTRACTED]
-- [[name_6]] - `defines` [EXTRACTED]
+- [[kind_3]] - `defines` [EXTRACTED]
+- [[name_8]] - `defines` [EXTRACTED]
 - [[resources]] - `defines` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
 - [[suppressed]] - `defines` [EXTRACTED]
-- [[vector_8]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

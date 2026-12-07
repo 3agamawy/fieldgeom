@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 10"
+community: "Exchange-File Records"
 location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Exchange-File_Records
 ---
 
 # Reader::unusable()
@@ -38,4 +38,4 @@ void Reader::unusable(Inst i, Attr a, Inst because, std::string_view effect) {
 - [[reader.cpp]] - `contains` [EXTRACTED]
 - [[string_view_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Explainer Pages"
+community: "Community 47"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_47
 ---
 
 # Units: millimetres internally, STEP units converted on import
@@ -24,4 +24,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:27](vscode://file/C:/Users/3agamawy/fiel
 - [[Decisions already made (brief section 2)]] - `references` [EXTRACTED]
 - [[P1 STEP reader (own, read-only)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/rationale #graphify/EXTRACTED #community/Community_47

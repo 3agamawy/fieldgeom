@@ -36,6 +36,6 @@ double basis(const std::vector<double>& u, std::size_t i, std::uint32_t p, doubl
 - [[size_t_4]] - `references` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_7]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_127

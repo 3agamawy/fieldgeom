@@ -23,7 +23,7 @@ tags:
 > exports again, entity ids change. Whether faces can be matched by names in the file depends on the
 > exporting system (question A2). I will report what your files contain after P6.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:197](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:197)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:226](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:226)
 <!-- context:end -->
 
 ## Connections

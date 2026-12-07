@@ -23,6 +23,6 @@ in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:57](vscode://file/C:
 
 ## Connections
 - [[Status]] - `defines` [EXTRACTED]
-- [[TEST()_4]] - `calls` [INFERRED]
+- [[TEST()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_90

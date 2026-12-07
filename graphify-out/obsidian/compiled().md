@@ -27,9 +27,9 @@ std::shared_ptr<const fg::compile::Program> compiled(const Shape& s) {
 
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_5]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[Shape_3]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_1]] - `references` [EXTRACTED]
+- [[shared_ptr]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

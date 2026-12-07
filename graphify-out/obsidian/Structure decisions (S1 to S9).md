@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 3"
 location: "L76"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_3
 ---
 
 # Structure decisions (S1 to S9)
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:77](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[S9 imported data is stored beside the project by content hash, not inside the graph]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_3

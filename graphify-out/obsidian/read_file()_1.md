@@ -27,7 +27,7 @@ std::string read_file(const std::filesystem::path& path) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_5]] - `calls` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
 - [[oracle_test.cpp]] - `contains` [EXTRACTED]
 - [[path_1]] - `references` [EXTRACTED]
 - [[string_11]] - `references` [EXTRACTED]

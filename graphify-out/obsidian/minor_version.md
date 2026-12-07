@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/version.h"
 type: "code"
-community: "Fixture Shell Emission"
+community: "Community 82"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_82
 ---
 
 # minor_version
@@ -24,4 +24,4 @@ in [[version.h]] · [include/fieldgeom/version.h:10](vscode://file/C:/Users/3aga
 ## Connections
 - [[Version]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/code #graphify/EXTRACTED #community/Community_82

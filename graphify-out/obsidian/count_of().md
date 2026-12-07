@@ -25,8 +25,8 @@ std::string count_of(std::size_t n, const char* one) {
 
 ## Connections
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[size_t_12]] - `references` [EXTRACTED]
-- [[string_40]] - `references` [EXTRACTED]
+- [[size_t_10]] - `references` [EXTRACTED]
+- [[string_41]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Geometry Reader"
+community: "Community 38"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_38
 ---
 
 # Process P2: the git author identity is set for this repository only
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:115](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

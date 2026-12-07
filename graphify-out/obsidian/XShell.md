@@ -45,6 +45,6 @@ struct XShell {
 - [[uint32_t_8]] - `references` [EXTRACTED]
 - [[uint64_t_8]] - `references` [EXTRACTED]
 - [[v]] - `defines` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_134

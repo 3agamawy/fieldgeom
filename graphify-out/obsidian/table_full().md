@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Geometry Reader"
+community: "Community 96"
 location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_96
 ---
 
 # table_full()
@@ -32,4 +32,4 @@ in [[express_attrs.py]] · [tools/express_attrs.py:194](vscode://file/C:/Users/3
 - [[cmd_check()]] - `contains` [EXTRACTED]
 - [[table_full()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_96

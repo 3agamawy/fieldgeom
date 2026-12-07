@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 44"
-location: "L84"
+community: "Community 25"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_25
 ---
 
 # known
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:84)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:86)
 
 ```cpp
-  bool known = false;       // false: the patch does not belong to a solid of this scene
+  // Sphere: where the arcs of the trim test end. Torus: the same, for a face that is no
+  // rectangle in the two angles. Empty on a torus: the face is that rectangle.
+  std::vector<KnownPoint> known;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `defines` [EXTRACTED]
+- [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 20
 ---
 
 # Community 124
 
-**Members:** 15 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
 - [[Node]] - code - include/fieldgeom/graph/graph.h
 - [[ResourceId]] - code - include/fieldgeom/graph/graph.h
 - [[args]] - code - include/fieldgeom/graph/graph.h
 - [[array_1]] - code
 - [[hash]] - code - include/fieldgeom/graph/graph.h
+- [[hex_of()]] - code - src/graph/shape.cpp
 - [[id]] - code - include/fieldgeom/graph/graph.h
 - [[inputs]] - code - include/fieldgeom/graph/graph.h
-- [[kind_4]] - code - include/fieldgeom/graph/graph.h
-- [[name_6]] - code - include/fieldgeom/graph/graph.h
+- [[kind_3]] - code - include/fieldgeom/graph/graph.h
+- [[name_8]] - code - include/fieldgeom/graph/graph.h
 - [[resources]] - code - include/fieldgeom/graph/graph.h
-- [[span_1]] - code
+- [[span_2]] - code
 - [[suppressed]] - code - include/fieldgeom/graph/graph.h
-- [[uint8_t]] - code
-- [[vector_8]] - code
+- [[to_json()]] - code - src/graph/shape.cpp
+- [[uint64_t_7]] - code
+- [[uint8_t_1]] - code
+- [[vector_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,18 +43,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 18]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 101]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 153]]
 
 ## Top bridge nodes
+- [[to_json()]] - degree 13, connects to 7 communities
 - [[Node]] - degree 16, connects to 5 communities
 - [[ResourceId]] - degree 8, connects to 3 communities
-- [[dot-nodes()]] - degree 4, connects to 2 communities
-- [[span_1]] - degree 2, connects to 1 community
-- [[vector_8]] - degree 2, connects to 1 community
+- [[uint64_t_7]] - degree 5, connects to 2 communities
+- [[hex_of()]] - degree 4, connects to 2 communities

@@ -19,16 +19,16 @@ Where its members come from:
 - [[None_1]] - code - include/fieldgeom/brep/face_set.h
 - [[Rays]] - code - include/fieldgeom/brep/face_set.h
 - [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_1]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_3]] - code - include/fieldgeom/brep/face_set.h
 - [[closest_1]] - code - include/fieldgeom/brep/face_set.h
-- [[face_4]] - code - include/fieldgeom/brep/face_set.h
+- [[face_6]] - code - include/fieldgeom/brep/face_set.h
 - [[gradient]] - code - include/fieldgeom/brep/face_set.h
 - [[has_closest]] - code - include/fieldgeom/brep/face_set.h
 - [[lower_ok]] - code - include/fieldgeom/brep/face_set.h
 - [[sign_by]] - code - include/fieldgeom/brep/face_set.h
 - [[uint32_t_6]] - code
 - [[upper_ok]] - code - include/fieldgeom/brep/face_set.h
-- [[value_2]] - code - include/fieldgeom/brep/face_set.h
+- [[value_1]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,10 +38,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Expected Edge Data]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
 - 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 

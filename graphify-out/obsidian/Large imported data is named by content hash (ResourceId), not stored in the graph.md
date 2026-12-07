@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Explainer Pages"
+community: "Community 3"
 location: "L171"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Explainer_Pages
+  - community/Community_3
 ---
 
 # Large imported data is named by content hash (ResourceId), not stored in the graph
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:171](vscode://file/C:/Users/3agamawy/fiel
 - [[S9 imported data is stored beside the project by content hash, not inside the graph]] - `semantically_similar_to` [INFERRED]
 - [[Serialization one canonical JSON document that always produces the same bytes]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Explainer_Pages
+#graphify/rationale #graphify/INFERRED #community/Community_3

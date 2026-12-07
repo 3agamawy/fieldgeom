@@ -18,7 +18,7 @@ Where its members come from:
 - [[RoleRule]] - code - include/fieldgeom/graph/feature.h
 - [[catalogue()]] - code - src/graph/feature.cpp
 - [[expect_2]] - code - include/fieldgeom/graph/feature.h
-- [[kind_5]] - code - include/fieldgeom/graph/feature.h
+- [[kind_4]] - code - include/fieldgeom/graph/feature.h
 - [[meaning]] - code - include/fieldgeom/graph/feature.h
 - [[meaning_1]] - code - include/fieldgeom/graph/feature.h
 - [[needs_source]] - code - include/fieldgeom/graph/feature.h
@@ -27,7 +27,7 @@ Where its members come from:
 - [[roles]] - code - include/fieldgeom/graph/feature.h
 - [[span_3]] - code
 - [[span_4]] - code
-- [[string_view_9]] - code
+- [[string_view_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,8 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
 - [[KindRule]] - degree 10, connects to 2 communities

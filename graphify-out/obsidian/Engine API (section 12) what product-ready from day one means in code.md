@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Explainer Pages"
+community: "Community 3"
 location: "L1004"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Explainer_Pages
+  - community/Community_3
 ---
 
 # Engine API (section 12): what product-ready from day one means in code
@@ -61,4 +61,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1005](vscode://file/C:/Users/3agamawy/fie
 - [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Explainer_Pages
+#graphify/concept #graphify/EXTRACTED #community/Community_3

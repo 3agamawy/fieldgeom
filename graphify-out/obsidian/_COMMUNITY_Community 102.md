@@ -42,7 +42,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 8 edges to [[_COMMUNITY_Community 48]]
 - 3 edges to [[_COMMUNITY_Community 62]]
 - 3 edges to [[_COMMUNITY_Community 125]]
 - 3 edges to [[_COMMUNITY_Community 128]]

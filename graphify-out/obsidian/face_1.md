@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 90"
+community: "Community 45"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_45
 ---
 
 # Face
@@ -28,7 +28,7 @@ tags:
 - [[Coverage]] - `contains` [EXTRACTED]
 - [[FaceOrigin]] - `references` [EXTRACTED]
 - [[Owner]] - `references` [EXTRACTED]
-- [[face_21]] - `defines` [EXTRACTED]
+- [[face_14]] - `defines` [EXTRACTED]
 - [[owner_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_45

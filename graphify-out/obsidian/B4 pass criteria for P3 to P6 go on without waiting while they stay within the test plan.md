@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 26"
+community: "Community 46"
 location: "L136"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_46
 ---
 
 # B4: pass criteria for P3 to P6: go on without waiting while they stay within the test plan
@@ -20,11 +20,11 @@ tags:
 >   they have to depart from it. You can change any criterion at any time.
 > - If you prefer to confirm each one: say so, and I stop before every item with its spec.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:154](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:154)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:183](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:183)
 <!-- context:end -->
 
 ## Connections
 - [[Outline of the checks for P3 to P6 (not criteria yet)]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_26
+#graphify/concept #graphify/EXTRACTED #community/Community_46

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Geometry Reader"
+community: "Community 38"
 location: "L119"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_38
 ---
 
 # Process P7: the exchange-file syntax follows a publicly hosted committee draft of the format's third edition
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:122](vscode://file/C:/Users/3agamawy/fieldge
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

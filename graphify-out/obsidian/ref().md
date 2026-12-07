@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 66"
+community: "Community 117"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_117
 ---
 
 # ref()
@@ -26,8 +26,8 @@ std::string ref(const SourceRef& s) {
 ## Connections
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
-- [[check()_2]] - `calls` [EXTRACTED]
+- [[check()]] - `calls` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
-- [[string_44]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_117

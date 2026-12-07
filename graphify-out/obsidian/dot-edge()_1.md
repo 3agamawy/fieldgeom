@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "JSON Writer"
+community: "Community 91"
 location: "L523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/JSON_Writer
+  - community/Community_91
 ---
 
 # .edge()
@@ -59,6 +59,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:523](vscode://file/C:/
 - [[is_exact()]] - `calls` [INFERRED]
 - [[make_stretch()_1]] - `calls` [EXTRACTED]
 - [[pieces_of()]] - `calls` [INFERRED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/JSON_Writer
+#graphify/code #graphify/EXTRACTED #community/Community_91

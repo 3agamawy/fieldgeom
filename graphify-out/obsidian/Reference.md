@@ -2,7 +2,7 @@
 source_file: "src/eval/reference.cpp"
 type: "code"
 community: "File Header"
-location: "L247"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:247](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:247)
+in [[reference.cpp]] · [src/eval/reference.cpp:253](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:253)
 
 ```cpp
 class Reference final : public Evaluator {
@@ -67,7 +67,7 @@ class Reference final : public Evaluator {
 - [[Program]] - `references` [EXTRACTED]
 - [[program__1]] - `defines` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_15]] - `references` [EXTRACTED]
+- [[shared_ptr_14]] - `references` [EXTRACTED]
 - [[threads_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/File_Header

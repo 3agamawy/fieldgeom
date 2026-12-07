@@ -2,7 +2,7 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 25"
-location: "L322"
+location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:322](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:322)
+in [[trim.cpp]] · [src/brep/trim.cpp:346](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:346)
 
 ```cpp
 // The straight line of a cylinder or a cone through the point. The face is bounded and the line

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 47
 ---
 
 # Community 30
 
-**Members:** 41 nodes
+**Members:** 47 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,6 +18,7 @@ Where its members come from:
 - [[dot-is_valid()_1]] - code - include/fieldgeom/core/interval.h
 - [[ADirectionIsOnAStretchOrNot]] - code
 - [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - code
+- [[Brute]] - code - tests/kernel_test.cpp
 - [[Case_3]] - code - tests/kernel_test.cpp
 - [[FootPointsAtSpecialPositions]] - code
 - [[FootPointsOfTheFiveSurfaces]] - code
@@ -27,21 +28,25 @@ Where its members come from:
 - [[NormalsAtSurfacePoints]] - code
 - [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
 - [[RootsOfAPolynomialAreAllEnclosed]] - code
-- [[Surface_7]] - code
 - [[Surface_8]] - code
+- [[Surface_9]] - code
 - [[SurfaceGeom]] - code - include/fieldgeom/brep/kernel.h
 - [[Sweep_3]] - code
-- [[TEST()_12]] - code - tests/kernel_test.cpp
+- [[TEST()_11]] - code - tests/kernel_test.cpp
+- [[at()]] - code - tests/kernel_test.cpp
 - [[big_1]] - code - include/fieldgeom/brep/kernel.h
+- [[brute_nearest()_1]] - code - tests/kernel_test.cpp
 - [[cone_distance()]] - code - tests/kernel_test.cpp
 - [[cross()]] - code - include/fieldgeom/core/ivec.h
+- [[distance_5]] - code - tests/kernel_test.cpp
 - [[expect_foot()]] - code - tests/kernel_test.cpp
-- [[frame_3]] - code - include/fieldgeom/brep/kernel.h
+- [[expect_nearest()]] - code - tests/kernel_test.cpp
+- [[frame_2]] - code - include/fieldgeom/brep/kernel.h
 - [[implicit()]] - code - tests/kernel_test.cpp
-- [[k_2]] - code - include/fieldgeom/brep/kernel.h
-- [[kind_10]] - code - include/fieldgeom/brep/kernel.h
+- [[k_1]] - code - include/fieldgeom/brep/kernel.h
+- [[kind_8]] - code - include/fieldgeom/brep/kernel.h
 - [[make_stretch()]] - code - tests/kernel_test.cpp
-- [[mt19937_64_6]] - code
+- [[mt19937_64_5]] - code
 - [[poly()]] - code - tests/kernel_test.cpp
 - [[prepare()]] - code - src/brep/kernel.cpp
 - [[r]] - code - include/fieldgeom/brep/kernel.h
@@ -50,11 +55,12 @@ Where its members come from:
 - [[random_frame()_2]] - code - tests/kernel_test.cpp
 - [[random_surface()]] - code - tests/kernel_test.cpp
 - [[ring_point()]] - code - src/brep/trim.cpp
-- [[span_14]] - code - tests/kernel_test.cpp
+- [[span_13]] - code - tests/kernel_test.cpp
 - [[st_1]] - code - tests/kernel_test.cpp
 - [[sweep_of()]] - code - tests/kernel_test.cpp
+- [[t_1]] - code - tests/kernel_test.cpp
 - [[t0_3]] - code - tests/kernel_test.cpp
-- [[vector_36]] - code
+- [[vector_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,21 +70,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 12 edges to [[_COMMUNITY_Community 86]]
-- 9 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_View Page Builder]]
-- 6 edges to [[_COMMUNITY_Census State]]
-- 4 edges to [[_COMMUNITY_JSON Writer]]
+- 17 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 16 edges to [[_COMMUNITY_Community 86]]
+- 12 edges to [[_COMMUNITY_Community 56]]
+- 8 edges to [[_COMMUNITY_View Page Builder]]
+- 6 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 25]]
 - 4 edges to [[_COMMUNITY_Community 94]]
 - 4 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Expected Edge Data]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 117]]
 
 ## Top bridge nodes
-- [[SurfaceGeom]] - degree 19, connects to 6 communities
+- [[SurfaceGeom]] - degree 19, connects to 7 communities
 - [[expect_foot()]] - degree 14, connects to 6 communities
-- [[TEST()_12]] - degree 28, connects to 5 communities
+- [[TEST()_11]] - degree 28, connects to 5 communities
+- [[expect_nearest()]] - degree 13, connects to 5 communities
 - [[make_stretch()]] - degree 7, connects to 4 communities
-- [[random_direction()_1]] - degree 7, connects to 4 communities

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Geometry Reader"
+community: "Community 96"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_96
 ---
 
 # re
@@ -21,4 +21,4 @@ tags:
 - [[express_attrs.py]] - `imports` [EXTRACTED]
 - [[parse_schema()]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/concept #graphify/EXTRACTED #community/Community_96

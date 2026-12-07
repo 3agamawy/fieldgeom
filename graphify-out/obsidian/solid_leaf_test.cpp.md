@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/solid_leaf_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp) · 468 lines
+File [tests/solid_leaf_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp) · 518 lines
 
 Recent commits:
 
+- 2026-12-06 · `54f04118` · eval: a witness completes a value only on a known side
 - 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `50a34c56` · compile: an imported solid is a leaf of a program
 
@@ -29,7 +30,7 @@ Opening comment:
 // the model put through the same graph, which reaches the evaluator through the primitives only.
 ```
 
-> [!abstract]- Full source (468 lines)
+> [!abstract]- Full source (518 lines)
 > ```cpp
 > // Tests for an imported solid as a leaf of a field graph (docs/specs/P2.md, section 2.2): alone,
 > // placed and scaled, and inside Booleans with primitives. The reference is the Boolean twin of
@@ -466,6 +467,56 @@ Opening comment:
 >   EXPECT_GT(unknown, static_cast<int>(points.size()) / 100);
 > }
 >
+> // The witness check completes a result only on the side the point is known to be on (ARCHITECTURE
+> // 6.2). Next to a face that is not evaluated the side is not known, and a surface point found
+> // elsewhere then says only how far the surface is at most. Calling that certified gave answers
+> // like "0, give or take 39.5 mm, certified" on a public propeller file (found after part 2d).
+> TEST(SolidLeaf, AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown) {
+>   const std::unique_ptr<Solid> whole = load("bracket.stp");
+>   const fg::io::ImportResult r = import_step("bracket_bspline.stp");
+>   fg::Diagnostics diagnostics;
+>   const std::shared_ptr<const FaceSet> set =
+>       FaceSet::build(r.parts.at(0).model, 0, whole->set->info().tolerance, diagnostics);
+>   ASSERT_EQ(set->info().bound_only, 1U);
+>   Graph g;
+>   const NodeId leaf = g.add_face_set(ResourceId{set->info().id}, false);
+>   // A ball above the bracket's leg, clear of it. Where the ball meets the bracket's field, the
+>   // bracket is certain, so the ball's surface is a witness for points beside the face at x = 40
+>   // that is not evaluated.
+>   const NodeId ball = moved(g, g.add(Kind::Sphere, {}, {3.0}), {30.0, 12.0, 12.0});
+>   const NodeId root = g.add(Kind::Union, {leaf, ball}, {});
+>   const Compiled c = fg::compile::compile(g, root, only(set));
+>   ASSERT_NE(c.program, nullptr);
+>
+>   std::mt19937_64 rng(kSeed + 7);
+>   const int count = full_tier() ? 40000 : 4000;
+>   int certified = 0;
+>   int sided = 0;
+>   int failures = 0;
+>   for (int i = 0; i < count; ++i) {
+>     // Half all around, half beside the face that is not evaluated.
+>     const Vec3 p =
+>         i % 2 == 0
+>             ? Vec3{between(rng, -15.0, 60.0), between(rng, -15.0, 40.0), between(rng, -15.0, 48.0)}
+>             : Vec3{between(rng, 38.0, 50.0), between(rng, -5.0, 30.0), between(rng, -5.0, 15.0)};
+>     const Detail d = fg::eval::evaluate(*c.program, p);
+>     const fg::eval::Sample& s = d.sample;
+>     if (s.status != Status::Certified) {
+>       continue;
+>     }
+>     ++certified;
+>     if (std::fabs(s.value) > s.error_bound) {
+>       ++sided;
+>     } else if (s.error_bound > 1e-6 && ++failures <= 5) {
+>       ADD_FAILURE() << "certified without a side at (" << p.x << ", " << p.y << ", " << p.z
+>                     << "): " << s.value << " give or take " << s.error_bound << " mm";
+>     }
+>   }
+>   EXPECT_EQ(failures, 0);
+>   EXPECT_GT(certified, count / 4);
+>   EXPECT_GE(sided, certified * 99 / 100);
+> }
+>
 > // An open shell and a solid with a face that has no box compile when they say what they are,
 > // and then promise nothing anywhere.
 > TEST(SolidLeaf, AnOpenOrUnboundedSolidPromisesNothing) {
@@ -505,7 +556,7 @@ Opening comment:
 ## Connections
 - [[Pair]] - `contains` [EXTRACTED]
 - [[Solid_1]] - `contains` [EXTRACTED]
-- [[TEST()_15]] - `contains` [EXTRACTED]
+- [[TEST()_14]] - `contains` [EXTRACTED]
 - [[Tally_1]] - `contains` [EXTRACTED]
 - [[Wrap]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]

@@ -44,8 +44,8 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
 - [[features()]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [EXTRACTED]
 - [[probe()_1]] - `calls` [INFERRED]
-- [[string_5]] - `references` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
 - [[view()]] - `calls` [EXTRACTED]
 

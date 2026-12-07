@@ -1,12 +1,12 @@
 ---
-source_file: "tests/core_test.cpp"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 71"
-location: "L36"
+community: "Community 74"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_74
 ---
 
 # TEST()
@@ -14,62 +14,65 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[core_test.cpp]] · [tests/core_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:97)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Vec3.Arithmetic`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
-- [`Vec3.CrossIsRightHanded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:49)
-- [`IVec3.CrossEnclosesTheCrossOfEveryPairOfPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:55)
-- [`Vec3.IsFinite`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:83)
-- [`Frame3.DefaultIsIdentity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:89)
-- [`Frame3.MakeFrameIsOrthonormalAndKeepsTheAxis`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:97)
-- [`Frame3.MakeFrameKeepsAnExactlyPerpendicularReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:120)
-- [`Frame3.MakeFrameRejectsBadInput`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:130)
-- [`Frame3.ComposeAndInverse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:145)
-- [`Frame3.AnyPerpendicular`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:172)
-- [`Diagnostics.KeepsOrderCountsAndCaps`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:191)
-- [`Diagnostics.SeverityNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:225)
-- [`JobContext.NullContextNeverCancels`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:231)
-- [`ByteSource.MemorySource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:237)
-- [`ByteSource.FileSource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:253)
-- [`ByteSource.BaseName`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:289)
-- [`BrepModel.KindNamesAndExactness`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:296)
-- [`Sha256.StandardExamples`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:351)
-- [`Sha256.EveryLengthAroundABlockAndEveryWayOfFeedingIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:363)
+- [`FaceSet.EveryTestModelIsPreparedInFull`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:97): ------------------------------------------------------------------------- preparation
+- [`FaceSet.DistanceSignAndFaceAgreeWithTheReferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:122): ---------------------------------------------------- criteria 7, 8, 9, 10 and 12, in one sweep
+- [`FaceSet.InTrimAgreesWithTheSlowTest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:231): ----------------------------------------------------------------------------- criterion 11
+- [`FaceSet.SpecialPositionsKeepEveryPromise`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:314): ----------------------------------------------------------------------------- criterion 13 Points where a formula could divide by zero or a rule could fail to choose: every vertex, the middle of every edge, points of every face, and the centres, axes and apexes of the surfaces and curves.
+- [`FaceSet.RaysAgreeWithTheNearestFeatureAndWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:411): ----------------------------------------------------------------------------- criterion 14
+- [`FaceSet.TheFoldOfTheWedgeFallsBackToRays`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:452): Where two faces fold onto each other the nearest edge has no side of its own. The wedge has such an edge along the y axis, and the points here are the ones nearest to it.
+- [`FaceSet.AFileWithGapsGetsAWiderBoundThatHolds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:508): Every edge curve is moved 3 microns off its place. The surfaces and the vertices stay. The solid the file then states is each surface trimmed by its own, displaced, curves.
+- [`FaceSet.ARayNeverSlipsThroughTheStepBetweenTwoFaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:582): Every plane of the box is moved 0.3 mm along its own normal. The edges and the vertices stay, so each face now ends in a step of that height. A ray can pass through such a step and meet neither of the two faces, or both: it must be given up, never counted.
+- [`FaceSet.AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:708): The bracket with one straight edge given a curve the kernel does not evaluate: the same straight stretch as a B-spline curve of degree 17, one above the highest that is. The two faces that use the edge are then known only as boxes.
+- [`FaceSet.ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:782): The same from a file: the bracket with the end face of one leg on a B-spline surface. The reader keeps the box of the surface's control points, which the test knows from the fixture (tools/gen_step_fixtures.py).
+- [`FaceSet.BSplineEdgesAndSurfacesAllGetBoxes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:806): The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational: every face still has a box, so the solid can be asked. The rational curve is a quarter circle that leaves the box sideways, off both of its faces: that is measured as a gap of several millimetres, and the solid is known no better than that.
+- [`FaceSet.AFaceWithoutABoxMakesTheWholeSolidUnknown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:830): A face whose surface is of a kind that gives no box leaves nothing to say about the solid.
+- [`FaceSet.AnOpenShellIsNeverCertified`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:859): An open shell has no inside: distances are given without a promise.
+- [`FaceSet.TheHierarchyChangesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:877): ----------------------------------------------------------------------------- criterion 17
+- [`FaceSet.TheContentIdNamesTheSolidAndNothingElse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:905): ------------------------------------------------------------------------- the content id The id names what the answers depend on: the solid's geometry, its face numbers and the tolerance. Where the file kept its entities does not matter.
 <!-- context:end -->
 
 ## Connections
-- [[AnyPerpendicular]] - `references` [EXTRACTED]
-- [[Arithmetic]] - `references` [EXTRACTED]
-- [[BaseName]] - `references` [EXTRACTED]
-- [[BrepModel]] - `references` [EXTRACTED]
-- [[ByteSource]] - `references` [EXTRACTED]
-- [[ComposeAndInverse]] - `references` [EXTRACTED]
-- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - `references` [EXTRACTED]
-- [[CrossIsRightHanded]] - `references` [EXTRACTED]
-- [[DefaultIsIdentity]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [EXTRACTED]
-- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - `references` [EXTRACTED]
-- [[FileSource]] - `references` [EXTRACTED]
-- [[Frame3]] - `references` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[IsFinite]] - `references` [EXTRACTED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[KeepsOrderCountsAndCaps]] - `references` [EXTRACTED]
-- [[KindNamesAndExactness]] - `references` [EXTRACTED]
-- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - `references` [EXTRACTED]
-- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - `references` [EXTRACTED]
-- [[MakeFrameRejectsBadInput]] - `references` [EXTRACTED]
-- [[MemorySource]] - `references` [EXTRACTED]
-- [[NullContextNeverCancels]] - `references` [EXTRACTED]
-- [[SeverityNames]] - `references` [EXTRACTED]
-- [[Sha256]] - `references` [EXTRACTED]
-- [[StandardExamples]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[bytes_of()]] - `calls` [EXTRACTED]
-- [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[random_vec()]] - `calls` [EXTRACTED]
-- [[uniform()_1]] - `calls` [EXTRACTED]
+- [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
+- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - `references` [EXTRACTED]
+- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - `references` [EXTRACTED]
+- [[AFileWithGapsGetsAWiderBoundThatHolds]] - `references` [EXTRACTED]
+- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - `references` [EXTRACTED]
+- [[AnOpenShellIsNeverCertified]] - `references` [EXTRACTED]
+- [[BSplineEdgesAndSurfacesAllGetBoxes]] - `references` [EXTRACTED]
+- [[DistanceSignAndFaceAgreeWithTheReferences]] - `references` [EXTRACTED]
+- [[EveryTestModelIsPreparedInFull]] - `references` [EXTRACTED]
+- [[FaceSet_6]] - `references` [EXTRACTED]
+- [[InTrimAgreesWithTheSlowTest]] - `references` [EXTRACTED]
+- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - `references` [EXTRACTED]
+- [[SpecialPositionsKeepEveryPromise]] - `references` [EXTRACTED]
+- [[TheContentIdNamesTheSolidAndNothingElse]] - `references` [EXTRACTED]
+- [[TheFoldOfTheWedgeFallsBackToRays]] - `references` [EXTRACTED]
+- [[TheHierarchyChangesNothing]] - `references` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[expect_honest()]] - `calls` [EXTRACTED]
+- [[face_cloud()]] - `calls` [INFERRED]
+- [[face_set_test.cpp]] - `contains` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[half_width()_1]] - `calls` [EXTRACTED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[loaded()]] - `calls` [EXTRACTED]
+- [[loop_points()]] - `calls` [INFERRED]
+- [[magnitude()]] - `calls` [EXTRACTED]
+- [[nearest_face()]] - `calls` [INFERRED]
+- [[on_twin_surface()]] - `calls` [INFERRED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[refit_edges()]] - `calls` [EXTRACTED]
+- [[solid_points()]] - `calls` [INFERRED]
+- [[surface_point()]] - `calls` [INFERRED]
+- [[to_boundary()]] - `calls` [INFERRED]
+- [[to_string()_2]] - `calls` [INFERRED]
+- [[twin_of()]] - `calls` [INFERRED]
+- [[winding()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_74

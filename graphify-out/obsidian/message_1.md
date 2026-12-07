@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 43"
-location: "L37"
+community: "Community 84"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_84
 ---
 
 # message
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:37)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:33)
 
 ```cpp
-  std::uint32_t line = 0;    // from 1
-  std::uint32_t column = 0;  // in bytes, from 1
-  std::string message;
+  std::string entity_type;      // may be empty
+  std::uint32_t line = 0;       // line in the file, from 1. 0: unknown
+  std::string message;          // what was found
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonError]] - `defines` [EXTRACTED]
+- [[Diagnostic]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_84

@@ -2,7 +2,7 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 25"
-location: "L198"
+location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:198](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:198)
+in [[trim.cpp]] · [src/brep/trim.cpp:222](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:222)
 
 ```cpp
 // Adds to `count` the crossings of one edge with the path. False: cannot tell.
@@ -98,7 +98,7 @@ bool cross_edge(const FaceSet::Data& d, const PEdge& e, const Path& path, int& c
   int certain = 0;
   for (int i = 0; i < spots; ++i) {
 ```
-*… 13 more lines: [src/brep/trim.cpp:191-283](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:191)*
+*… 13 more lines: [src/brep/trim.cpp:215-307](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:215)*
 <!-- context:end -->
 
 ## Connections
@@ -113,6 +113,7 @@ bool cross_edge(const FaceSet::Data& d, const PEdge& e, const Path& path, int& c
 - [[odd()]] - `calls` [EXTRACTED]
 - [[on_path()]] - `calls` [EXTRACTED]
 - [[on_stretch()]] - `calls` [INFERRED]
+- [[point_at()_1]] - `calls` [INFERRED]
 - [[read_ends()]] - `calls` [EXTRACTED]
 - [[settle()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]

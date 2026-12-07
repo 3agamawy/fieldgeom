@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 83
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,24 +19,21 @@ Where its members come from:
 - [[dot-failure()]] - code - include/fieldgeom/api/engine.h
 - [[dot-operator=()]] - code - include/fieldgeom/api/engine.h
 - [[dot-progress()]] - code - include/fieldgeom/api/engine.h
-- [[dot-result()]] - code - include/fieldgeom/api/engine.h
+- [[dot-scene()]] - code - include/fieldgeom/api/engine.h
+- [[As built in step 2 the facade is interface 0.2.0 and there is no Project yet]] - concept - docs/ARCHITECTURE.md
 - [[Core_1]] - code
-- [[ImportJob]] - code - include/fieldgeom/api/engine.h
-- [[ImportJobresult()]] - code - src/api/engine.cpp
+- [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - rationale - docs/DECISIONS.md
 - [[Job]] - code - include/fieldgeom/api/engine.h
 - [[Jobcancel()]] - code - src/api/engine.cpp
 - [[Jobfailure()]] - code - src/api/engine.cpp
 - [[Jobprogress()]] - code - src/api/engine.cpp
 - [[JobProgress]] - code - include/fieldgeom/api/engine.h
-- [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - concept - docs/ARCHITECTURE.md
-- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
-- [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - rationale - docs/DECISIONS.md
-- [[Results of a job do not depend on scheduling or on the number of threads]] - rationale - docs/ARCHITECTURE.md
+- [[LoadJob]] - code - include/fieldgeom/api/engine.h
 - [[core_]] - code - include/fieldgeom/api/engine.h
 - [[fraction]] - code - include/fieldgeom/api/engine.h
 - [[stage]] - code - include/fieldgeom/api/engine.h
 - [[state_3]] - code - include/fieldgeom/api/engine.h
-- [[string_54]] - code
+- [[string_56]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,20 +44,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 54]]
 - 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Explainer Pages]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
+- [[LoadJob]] - degree 8, connects to 5 communities
 - [[Job]] - degree 17, connects to 4 communities
-- [[ImportJob]] - degree 9, connects to 3 communities
-- [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - degree 8, connects to 3 communities
-- [[P1.10 engine facade, importer registry, import as a job]] - degree 4, connects to 3 communities
-- [[JobProgress]] - degree 9, connects to 2 communities
+- [[JobProgress]] - degree 9, connects to 3 communities
+- [[Jobfailure()]] - degree 3, connects to 2 communities
+- [[Jobprogress()]] - degree 3, connects to 1 community

@@ -33,12 +33,12 @@ struct Shell {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[closed_2]] - `defines` [EXTRACTED]
-- [[faces_7]] - `defines` [EXTRACTED]
+- [[closed_1]] - `defines` [EXTRACTED]
+- [[faces_5]] - `defines` [EXTRACTED]
 - [[is_void_1]] - `defines` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
-- [[vector_33]] - `references` [EXTRACTED]
+- [[source_4]] - `defines` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

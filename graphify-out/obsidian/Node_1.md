@@ -31,9 +31,9 @@ struct Node {
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[box_6]] - `defines` [EXTRACTED]
 - [[child]] - `defines` [EXTRACTED]
-- [[count_2]] - `defines` [EXTRACTED]
+- [[count_1]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[first_1]] - `defines` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Assembly_Reader

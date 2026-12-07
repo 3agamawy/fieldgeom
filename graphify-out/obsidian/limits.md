@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Expected Edge Data"
+community: "Community 48"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Expected_Edge_Data
+  - community/Community_48
 ---
 
 # limits
@@ -34,4 +34,4 @@ tags:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Expected_Edge_Data
+#graphify/concept #graphify/EXTRACTED #community/Community_48

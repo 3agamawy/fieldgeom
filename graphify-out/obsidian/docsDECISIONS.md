@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 36"
+community: "Community 3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_3
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 217 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 224 lines
 
 Recent commits:
 
+- 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
 - 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `acdc5849` · docs: part 2d, what it builds and its pass criteria 30 to 35 (U22)
 - 2026-12-05 · `7a096ca0` · fg view: a slice shows a distance only where the engine certified one
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
 - 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
 - 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
-- and 5 earlier
+- and 6 earlier
 
 ### Full text
 
@@ -248,6 +248,13 @@ commercial licence.
 | E13 | **On a torus the probes are twelve fixed places and, besides, a short step to either side of the middle of every edge of the face** | Found by four public NIST files: a small patch of a rounded edge lay where from every fixed place the nearest boundary point was a corner, which says nothing, and 10 such faces stayed unevaluated. Our own fixture `torus_piece.stp` holds the case | Cheap |
 | E14 | **The table of what the test files must read as is one statement for each file** (`tests/data/step/expected_models.inc`, each entry the argument of a macro) | As one initializer it ran MSVC out of heap space (C1060) when the 51st file was added | Cheap |
 | E15 | **The test on real files counts why every face is not evaluated, by preparing each solid once more with room for all the words.** A scene keeps the words of 50 faces a file | Criterion 33 asks that no face is left out only because of an edge of these kinds. With 6,372 reasons not kept that could not be said | Cheap |
+
+##### Two fixes after the outside check, 2026-12-06
+
+| # | Decision | Why | Cost to change |
+|---|---|---|---|
+| E16 | **The crossings of a path with an edge on such a curve are counted piece by piece.** A joint between two pieces is put on one side of the path's plane, the same for both pieces, as a vertex is for two edges (`cross_pieces` in `brep/trim.cpp`). Each piece then settles its own uncertain places | A9: a plane through the joints of a curve (the plane z = 0 of the cross hole, an axis plane of an arc written as a B-spline) meets it at a joint, and both pieces report it, one as certain and one not. Counted over the whole edge that could not be settled, and the answer was certain but up to 2.5 mm wide (5.3 mm on rewritten test models). Test: `CurveEdges.AJointOnAPathsPlaneIsCountedOnce` | Cheap |
+| E17 | **The witness check completes a value only on the side the point is known to be on, or where the winning leaf finds the point on its own surface** (`src/eval/reference.cpp`). Otherwise the result keeps the status it had without the witness | ARCHITECTURE 6.2 says this. The code had also completed a known end that leaves both signs open, which beside a face that is not evaluated gave "0, give or take 39.5 mm, certified" (the BenchCAD propeller; E12's 89.8 and 113 mm). That was true, and said nothing. Test: `SolidLeaf.AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown`. On the public files E12's first number went from 89.8 to 0.0312 mm (benchcad) and from 113 to 1.19 mm (solidcraft): what is left can only be points that their winning surface puts on itself (not traced) | Cheap |
 <!-- context:end -->
 
 ## Connections
@@ -259,4 +266,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_36
+#graphify/document #graphify/EXTRACTED #community/Community_3

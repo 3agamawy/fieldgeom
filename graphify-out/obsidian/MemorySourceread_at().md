@@ -31,7 +31,7 @@ std::size_t MemorySource::read_at(std::uint64_t offset, std::span<char> out) {
 - [[MemorySource]] - `method` [EXTRACTED]
 - [[size_t_17]] - `references` [EXTRACTED]
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[span_13]] - `references` [EXTRACTED]
+- [[span_12]] - `references` [EXTRACTED]
 - [[uint64_t_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Damage_Records

@@ -16,8 +16,8 @@ Where its members come from:
 ## Members
 - [[Full]] - code - include/fieldgeom/brep/kernel.h
 - [[Half]] - code - include/fieldgeom/brep/kernel.h
-- [[Major]] - code - include/fieldgeom/brep/kernel.h
-- [[Minor]] - code - include/fieldgeom/brep/kernel.h
+- [[Major_1]] - code - include/fieldgeom/brep/kernel.h
+- [[Minor_1]] - code - include/fieldgeom/brep/kernel.h
 - [[Sweep]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
@@ -29,7 +29,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Expected Edge Data]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[Sweep]] - degree 6, connects to 2 communities

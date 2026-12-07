@@ -2,7 +2,7 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 25"
-location: "L387"
+location: "L411"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:387](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:387)
+in [[trim.cpp]] · [src/brep/trim.cpp:411](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:411)
 
 ```cpp
 // A face that is a rectangle in the torus's two angles needs no path. Any other face is asked

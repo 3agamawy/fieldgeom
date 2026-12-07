@@ -45,6 +45,6 @@ struct Undo {
 - [[box_10]] - `defines` [EXTRACTED]
 - [[pieces_3]] - `defines` [EXTRACTED]
 - [[points_7]] - `defines` [EXTRACTED]
-- [[size_t_13]] - `references` [EXTRACTED]
+- [[size_t_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

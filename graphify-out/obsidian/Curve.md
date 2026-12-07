@@ -45,8 +45,8 @@ struct Curve {
 - [[parameter_of()_1]] - `references` [EXTRACTED]
 - [[params_2]] - `defines` [EXTRACTED]
 - [[point_at()_3]] - `references` [EXTRACTED]
-- [[source_10]] - `defines` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
 - [[spline_1]] - `defines` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

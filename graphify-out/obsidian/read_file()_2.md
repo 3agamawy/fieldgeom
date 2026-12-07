@@ -27,9 +27,9 @@ std::string read_file(const fs::path& path) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[path_5]] - `references` [EXTRACTED]
+- [[path_4]] - `references` [EXTRACTED]
 - [[string_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 68
+members: 67
 ---
 
 # Community 5
 
-**Members:** 68 nodes
+**Members:** 67 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,8 +21,6 @@ Where its members come from:
 - [[Each hole cuts the result of the one before, so B-rep Booleans run one after another]] - rationale - docs/interactives/w07-brep-pipeline.html
 - [[Each page sits in an iframe whose height follows a message (fgH) posted through shim.js]] - concept - docs/interactives/index.html
 - [[Eleven explainer pages, one line each on what it shows]] - concept - docs/interactives/README.md
-- [[Every scan point is an independent query, the kind of work a GPU is built for]] - rationale - docs/interactives/w08-brep-vs-field.html
-- [[Faces grouped into nested boxes, split at the median along the longer side, at most four faces per box]] - concept - docs/interactives/w04-bvh.html
 - [[Field graph nodes primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets]] - concept - docs/PROJECT_BRIEF.md
 - [[Field in 3D see-through shells at d = 0.12, 0.24 and 0.36, ray-marched in WebGL]] - concept - docs/interactives/w05-plate-3d.html
 - [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - concept - docs/interactives/w11-whole-stack.html
@@ -35,20 +33,20 @@ Where its members come from:
 - [[In a field a Boolean is one more max() and an edit changes one number; there is no topology to rebuild]] - rationale - docs/interactives/w08-brep-vs-field.html
 - [[Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs]] - concept - docs/interactives/w06-cpu-gpu-fields.html
 - [[Moving a B-rep kernel onto the GPU does not shorten the chain of Booleans and adds copies]] - rationale - docs/interactives/w07-brep-pipeline.html
-- [[Never state a number you did not measure; say what could not be verified]] - rationale - docs/PROJECT_BRIEF.md
 - [[Node kinds primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep]] - concept - docs/ARCHITECTURE.md
 - [[One kernel serves CAD, CAM, CNC and CMM through the same field graph]] - rationale - docs/PROJECT_BRIEF.md
 - [[Part one B-rep versus field (w01 to w05)]] - concept - docs/interactives/index.html
 - [[Part three fields through the whole stack (w11)]] - concept - docs/interactives/index.html
 - [[Part two CPU versus GPU (w06 to w10)]] - concept - docs/interactives/index.html
+- [[README]] - document - README.md
 - [[Race any two of five chips on the same field, with precision, resolution and face count]] - concept - docs/interactives/w10-two-chip-race.html
-- [[Rule 5 a number in a document comes from a test or benchmark that was run]] - rationale - docs/specs/TEST_PLAN.md
+- [[Repository layout]] - concept - README.md
 - [[Served by GitHub Pages from docs on main (docs.nojekyll)]] - concept - docs/interactives/README.md
-- [[The API is batch-first arrays in, arrays out]] - rationale - docs/ARCHITECTURE.md
+- [[Status early development; P1 and fg are done; the engine does not produce a field yet]] - concept - README.md
 - [[The B-rep side changes topology as the hole moves a second loop inside, or split edge, trimmed arc and six vertices when it crosses the edge]] - concept - docs/interactives/w02-plate-2d.html
+- [[The field graph is the design model parametric, editable, serializable, diffable]] - rationale - docs/PROJECT_BRIEF.md
 - [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - concept - docs/interactives/w02-plate-2d.html
 - [[The outward normal at the closest point decides inside or outside; at a corner the two faces' normals are added]] - concept - docs/interactives/w03-face-set.html
-- [[The pages are modelled illustrations, not measurements]] - rationale - docs/interactives/README.md
 - [[The pictures in img are what the top README shows, taken from the pages in a headless browser]] - concept - docs/interactives/README.md
 - [[Three timelines for drilling holes, tessellating and drawing all on CPU, the usual split, and the kernel pushed onto the GPU]] - concept - docs/interactives/w07-brep-pipeline.html
 - [[Too little work leaves most warp slots of a big chip idle]] - concept - docs/interactives/w10-two-chip-race.html
@@ -56,7 +54,7 @@ Where its members come from:
 - [[Warps of 32 points move in lockstep, so lanes wait for the slowest ray]] - concept - docs/interactives/w06-cpu-gpu-fields.html
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - concept - README.md
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - concept - README.md
-- [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - concept - docs/COST_PLAN.md
+- [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - concept - README.md
 - [[imgbrep-pipeline.png]] - image - docs/interactives/img/brep-pipeline.png
 - [[imgbrep-vs-field.png]] - image - docs/interactives/img/brep-vs-field.png
 - [[imgbvh.png]] - image - docs/interactives/img/bvh.png
@@ -81,6 +79,7 @@ Where its members come from:
 - [[interactivesw11-whole-stack.html]] - document - docs/interactives/w11-whole-stack.html
 - [[post()]] - code - docs/interactives/shim.js
 - [[ramp()]] - code - docs/interactives/shim.js
+- [[referencesREADME]] - document - research/references/README.md
 - [[shim.js]] - code - docs/interactives/shim.js
 
 ## Live Query (requires Dataview plugin)
@@ -91,20 +90,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Explainer Pages]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 2]]
+- 12 edges to [[_COMMUNITY_Community 47]]
+- 10 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 28]]
 - 4 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Byte Sources]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 153]]
 - 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
+- [[README]] - degree 11, connects to 5 communities
+- [[referencesREADME]] - degree 7, connects to 3 communities
+- [[The field graph is the design model parametric, editable, serializable, diffable]] - degree 7, connects to 3 communities
+- [[Repository layout]] - degree 6, connects to 3 communities
 - [[interactivesw03-face-set.html]] - degree 8, connects to 2 communities
-- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 2 communities
-- [[interactivesw09-gpu-generations.html]] - degree 7, connects to 2 communities
-- [[Field graph nodes primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets]] - degree 4, connects to 2 communities
-- [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - degree 3, connects to 2 communities

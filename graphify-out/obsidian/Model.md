@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 21"
+community: "Community 97"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_97
 ---
 
 # Model
@@ -39,18 +39,17 @@ struct Model {
 - [[P1.1 core additions, B-rep data model, byte sources]] - `implements` [INFERRED]
 - [[Part]] - `references` [EXTRACTED]
 - [[S7 the STEP reader produces neutral B-rep data (fgbrep) and knows nothing about fields]] - `rationale_for` [INFERRED]
-- [[Solid_1]] - `references` [EXTRACTED]
 - [[Solid]] - `references` [EXTRACTED]
 - [[Surface]] - `references` [EXTRACTED]
 - [[Vertex]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[curves_1]] - `defines` [EXTRACTED]
-- [[edges_3]] - `defines` [EXTRACTED]
-- [[faces_6]] - `defines` [EXTRACTED]
-- [[solids_3]] - `defines` [EXTRACTED]
+- [[curves_2]] - `defines` [EXTRACTED]
+- [[edges_6]] - `defines` [EXTRACTED]
+- [[faces_12]] - `defines` [EXTRACTED]
+- [[solids_7]] - `defines` [EXTRACTED]
 - [[splines]] - `defines` [EXTRACTED]
 - [[surfaces_1]] - `defines` [EXTRACTED]
-- [[vector_33]] - `references` [EXTRACTED]
-- [[vertices_2]] - `defines` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
+- [[vertices_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_97

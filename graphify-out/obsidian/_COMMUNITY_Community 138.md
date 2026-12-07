@@ -24,9 +24,9 @@ Where its members come from:
 - [[scale_of()]] - code - tests/reader_test.cpp
 - [[uint32_t_8]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x]] - code - tests/reader_test.cpp
-- [[y]] - code - tests/reader_test.cpp
-- [[z]] - code - tests/reader_test.cpp
+- [[x_1]] - code - tests/reader_test.cpp
+- [[y_1]] - code - tests/reader_test.cpp
+- [[z_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,12 +36,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 8 edges to [[_COMMUNITY_Community 48]]
 - 4 edges to [[_COMMUNITY_Community 125]]
 - 2 edges to [[_COMMUNITY_Community 126]]
 - 2 edges to [[_COMMUNITY_Community 139]]
 - 2 edges to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 172]]

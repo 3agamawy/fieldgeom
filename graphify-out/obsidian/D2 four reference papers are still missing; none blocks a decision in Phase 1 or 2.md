@@ -14,26 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › D. What I needed and could not get
-> - The published text of the exchange-file format. A committee draft of the third edition is public
->   and its grammar is used. If the published text differs, real files would show it.
-> - A recommended practice for units. None is listed at the implementor forum. Units are read as the
->   schemas define them.
-> - Terms of use for the forum's test-round files found in the STEPcode repository. None are stated.
->   They are used for local reading tests only and are not redistributed.
-> - Which CAD system wrote each NIST file. NIST removed that information from the files.
-> - The rule for the knots of B-spline curves that are written without them (uniform, quasi-uniform
->   and Bezier forms). The public schema files name the forms and do not contain the rule. The reader
->   follows my understanding of it. 31 such curves occur in the public samples, all in one file,
->   and its view looks right.
->
-> **D2. Four reference papers are still missing** (Dekkers 2004, Farjana 2018, Van Hook 1986, the
-> Kurfess slide deck). Saye 2015 was found on 2026-12-04, in a third try. Farjana, Van Hook and the
-> Kurfess deck are free to read but refuse automated download, so saving them from a browser is all
-> that is needed. Dekkers is paywalled. **None blocks a decision in Phase 1 or Phase 2.** Dekkers and
-> Farjana matter for M7. `refs/MISSING.md` has the links and file names.
+> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › C. Product questions that do not block Phase 1
+> - Hosting prices, as an indication only: about $0.53 per hour for an AWS instance with one T4
+>   card, about $0.80 with one L4, about $1.01 with one A10G (Linux, on demand, US East). These are
+>   from third-party trackers of AWS's price list, checked in late 2026, not from AWS's own page:
+>   [cloud-credits.org](https://cloud-credits.org/prices/ec2),
+>   [cloudprice.net](https://cloudprice.net/aws/ec2/instances/g4dn.xlarge),
+>   [opslyft.com](https://www.opslyft.com/blog/aws-gpu-pricing).
+> - Not known: how many customers one GPU serves, because no job has been timed. P3 and P4 give the
+>   timings that turn an hourly price into a cost per customer.
+> - What your answer changes: A and C need an installer and a hardware support list. B needs
+>   accounts, storage per customer and security work. D needs a second backend. A, B and C run the
+>   same software.
+> - Recommendation: keep all four possible, build nothing specific to any in Phase 1, decide after
+>   GATE 1 with measurements.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:218](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:218)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:205](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:205)
 <!-- context:end -->
 
 ## Connections

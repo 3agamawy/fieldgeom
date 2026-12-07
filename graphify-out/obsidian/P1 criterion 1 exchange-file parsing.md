@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Fixture Shell Emission"
+community: "Community 48"
 location: "L161"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fixture_Shell_Emission
+  - community/Community_48
 ---
 
 # P1 criterion 1: exchange-file parsing
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P1.md:161](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[part21_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fixture_Shell_Emission
+#graphify/concept #graphify/EXTRACTED #community/Community_48

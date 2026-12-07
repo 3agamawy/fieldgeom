@@ -19,14 +19,14 @@ Where its members come from:
 - [[array_2]] - code
 - [[frame_1]] - code - tests/reader_test.cpp
 - [[id_5]] - code - tests/reader_test.cpp
-- [[kind_6]] - code - tests/reader_test.cpp
+- [[kind_5]] - code - tests/reader_test.cpp
 - [[o]] - code - tests/reader_test.cpp
 - [[params]] - code - tests/reader_test.cpp
-- [[part_4]] - code - tests/reader_test.cpp
-- [[path_4]] - code - tests/reader_test.cpp
-- [[x_1]] - code - tests/reader_test.cpp
-- [[y_1]] - code - tests/reader_test.cpp
-- [[z_1]] - code - tests/reader_test.cpp
+- [[part_3]] - code - tests/reader_test.cpp
+- [[path_3]] - code - tests/reader_test.cpp
+- [[x_2]] - code - tests/reader_test.cpp
+- [[y_2]] - code - tests/reader_test.cpp
+- [[z_2]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Fixture Shell Emission]]
+- 2 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 102]]

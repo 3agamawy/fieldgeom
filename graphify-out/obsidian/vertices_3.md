@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Assembly Reader"
-location: "L103"
+community: "Community 61"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_61
 ---
 
 # vertices
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:103)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:29)
 
 ```cpp
-  std::vector<PVertex> vertices;
+  std::uint32_t vertices = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_61

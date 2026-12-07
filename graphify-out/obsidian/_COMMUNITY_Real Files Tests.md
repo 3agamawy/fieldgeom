@@ -12,9 +12,8 @@ members: 17
 
 Where its members come from:
 
-- [[diagnostic.cpp|src/core/diagnostic.cpp]]: 6
-- names from outside the repository: 5
-- [[diagnostic.h|include/fieldgeom/core/diagnostic.h]]: 5
+- [[reportsP2|docs/reports/P2.md]]: 16
+- [[docsTASKS|docs/TASKS.md]]: 1
 <!-- context:end -->
 
 ## Members

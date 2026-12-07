@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 118"
+community: "Community 69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_69
 ---
 
 # ClosestPointIsOnTheSurfaceAtTheStatedDistance
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_2]] - `references` [EXTRACTED]
+- [[TEST()_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_69

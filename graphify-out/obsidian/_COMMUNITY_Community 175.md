@@ -19,7 +19,7 @@ Where its members come from:
 - [[load_model()]] - code - apps/fg/model.cpp
 - [[string_22]] - code
 - [[text_of()_2]] - code - apps/fg/model.cpp
-- [[vector_28]] - code
+- [[vector_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[load_model()]] - degree 9, connects to 5 communities
 - [[edited()]] - degree 7, connects to 3 communities
 - [[text_of()_2]] - degree 3, connects to 1 community
+- [[Model_6]] - degree 2, connects to 1 community

@@ -33,11 +33,11 @@ struct Sample {
 - [[PatchId]] - `references` [EXTRACTED]
 - [[Status_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[error_bound]] - `defines` [EXTRACTED]
+- [[error_bound_1]] - `defines` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[gradient_3]] - `defines` [EXTRACTED]
-- [[patch_1]] - `defines` [EXTRACTED]
-- [[status_7]] - `defines` [EXTRACTED]
-- [[value_8]] - `defines` [EXTRACTED]
+- [[patch_3]] - `defines` [EXTRACTED]
+- [[status_8]] - `defines` [EXTRACTED]
+- [[value_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

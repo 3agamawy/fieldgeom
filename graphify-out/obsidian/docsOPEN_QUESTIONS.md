@@ -1,11 +1,11 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "document"
-community: "Geometry Reader"
+community: "Community 46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Geometry_Reader
+  - community/Community_46
 ---
 
 # docs/OPEN_QUESTIONS.md
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 226 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 255 lines
 
 Recent commits:
 
+- 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
+- 2026-12-06 · `f9fff6af` · docs: record the loose bounds on the mid-plane of the cross-hole model (A9)
 - 2026-12-05 · `32f17693` · docs: hyperbola and parabola edges join part 2d; meshes, sheets and wireframe wait
 - 2026-12-05 · `6660b26d` · docs: A8, what is not evaluated yet besides B-splines, measured on the public files
 - 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
 - 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
 - 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
-- 2026-12-03 · `5cf86227` · docs: P1 report, step 1 done, stopped at GATE S1
-- 2026-12-03 · `9f2e69ce` · P1.0: verify format sources, add checked entity table
-- and 3 earlier
+- and 5 earlier
 
 ### Full text
 
@@ -102,6 +102,11 @@ right, but no second program has confirmed a number in them (`reports/P1.md`).
   measure for the 748 before/after pairs and comparing with the values recorded there. The install
   still waits for your yes at that point. Files that need B-spline surfaces (P5) stay outside the
   score until those are read.
+- **Answered and run on 2026-12-06** ("lets run the occt and bench"): CadQuery 2.8.0 is in the
+  project's own environment, used by a test script outside the repo only. Results in
+  `reports/P2.md`, "After part 2d: the outside check". In short: 745 pairs, 26,956,671 points,
+  19 disagreements, each checked by hand against the part's own geometry and each an error of
+  Open CASCADE's; no file failed.
 
 **A6. Inside or outside by rays, in a file with large gaps.** Not a question for you: a known limit.
 Where the nearest edge has no side of its own, the sign comes from counting how often a ray passes
@@ -160,6 +165,30 @@ files: what the reader reported, and the status of the field at 200 seeded point
   warning 38.8% (103 files), a kind that is not supported 21.4% (118), B-spline surfaces 32.8%
   (64), B-spline edge curves and nothing else 14.0% (104). All files together: 81.8% certified,
   18.0% unknown, 0.2% bound-only.
+
+**A9. Loose bounds on the mid-plane of a model with B-spline edges. Found 2026-12-06, after part
+2d. Fixed the same day (`DECISIONS.md`, E16): on the plane z = 0 all 6,400 points are now
+certified with a widest bound of 3.08e-5 mm, as on the other two planes.** The record as found: On `cylinder_cross_hole.stp` (a cylinder of radius 8 with a cross hole of radius 3
+along x) the answers are correct and certified, but along the plane z = 0 the bound is far wider
+than elsewhere. Measured on an 80 by 80 grid, x and y from -10 to 10:
+
+| Plane | Certified | Bound above 0.001 mm | Widest bound |
+|---|---|---|---|
+| z = 0 | 6,400 of 6,400 | 2,196 (34.3%) | 2.5 mm |
+| z = 0.37 | 6,400 of 6,400 | 0 | 3.08e-5 mm |
+| z = 2.5 | 6,400 of 6,400 | 0 | 3.08e-5 mm |
+
+At (0, 5, 0) the answer is -2.5 give or take 0.5, the true distance is -2. The randomly placed
+points of the part 2d tests never lay on that plane, so they did not see it.
+
+- **Cause, traced:** the plane z = 0 meets each fitted curve exactly at two joints between its
+  pieces. Both pieces reported each crossing, one as certain and one not, and counted over the
+  whole edge that could not be settled. My first suspicion (a seam vertex) was wrong. The same
+  flaw gave bounds up to 5.3 mm on test models whose arcs are written as B-spline curves.
+- **Why it matters:** an axis-aligned slice through a hole is the most natural one to look at, and
+  the goal is submicron.
+- **Plan (the user's word, 2026-12-06):** first run the outside check (A5) and the BenchCAD score,
+  see what else turns up, and then decide the fixes together.
 
 ##### B. Needed before a later item can start
 
@@ -280,4 +309,4 @@ CAD side, at the latest before M7, as the brief says.
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Geometry_Reader
+#graphify/document #graphify/EXTRACTED #community/Community_46

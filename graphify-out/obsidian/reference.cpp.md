@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/eval/reference.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp) · 312 lines
+File [src/eval/reference.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp) · 318 lines
 
 Recent commits:
 
+- 2026-12-06 · `54f04118` · eval: a witness completes a value only on a known side
 - 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
 
 Opening comment:
@@ -43,7 +44,7 @@ Opening comment:
 // (docs/ARCHITECTURE.md, section 6.2) can then supply the missing side.
 ```
 
-> [!abstract]- Full source (312 lines)
+> [!abstract]- Full source (318 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -253,10 +254,16 @@ Opening comment:
 >   const bool two_sided = std::isfinite(lo) && std::isfinite(hi);
 >   if (options.certify != Certify::None && win.has_closest && (!two_sided || want_closest) &&
 >       witness(program, scratch, win.closest)) {
->     // A point of the surface is this near, so the surface is no farther, on either side. A value
->     // that was two-sided already is left as it is, so that asking for the closest point never
->     // changes the value.
->     if (!two_sided) {
+>     // A point of the surface is this near, so the surface is no farther, on either side. That
+>     // completes the value only on the side the point is known to be on (section 6.2 of
+>     // ARCHITECTURE.md), or where the winning leaf finds the point on its own surface, which has
+>     // no side to know. A known end that leaves both signs open, as beside a face that is not
+>     // evaluated, would otherwise become "0, give or take the reach": certified, and saying
+>     // nothing. A value that was two-sided already is left as it is, so that asking for the
+>     // closest point never changes the value.
+>     const bool side_known = (std::isfinite(lo) && lo >= 0.0) || (std::isfinite(hi) && hi <= 0.0);
+>     const bool on_winner = win.lower_ok && win.upper_ok && win.value.contains(0.0);
+>     if (!two_sided && (side_known || on_winner)) {
 >       const double reach = norm(IVec3(p) - win.closest).hi();
 >       lo = std::max(lo, -reach);
 >       hi = std::min(hi, reach);

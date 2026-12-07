@@ -29,7 +29,8 @@ tags:
 >   part 2a. On the ball in bands it is a closed form, because the twin is a whole sphere and
 >   cannot tell its three faces apart.
 > - **A hyperbola that is all but two lines is refused**, as said under criterion 33.
-> - **Not verified:** nothing here was compared with another CAD system (question A5).
+> - **Not verified:** nothing here was compared with another CAD system (question A5). Done after
+>   the part, below.
 >
 
 Open in VS Code: [docs/reports/P2.md:444](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/P2.md:444)

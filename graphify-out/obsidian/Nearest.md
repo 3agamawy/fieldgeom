@@ -30,8 +30,8 @@ struct Nearest {
 - [[Interval]] - `references` [EXTRACTED]
 - [[distance_4]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[point_2]] - `defines` [EXTRACTED]
-- [[uint8_t_1]] - `references` [EXTRACTED]
+- [[point_3]] - `defines` [EXTRACTED]
+- [[uint8_t_3]] - `references` [EXTRACTED]
 - [[where]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_182

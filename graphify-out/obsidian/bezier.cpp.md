@@ -18,6 +18,7 @@ File [src/brep/bezier.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/be
 
 Recent commits:
 
+- 2026-12-06 · `1f629723` · brep: count crossings with curve edges piece by piece
 - 2026-12-06 · `725fee9c` · brep: an edge whose curve is missing or of another kind says both
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
@@ -857,7 +858,7 @@ Opening comment:
 >     }
 >     isolate(height, n, zeros);
 >     for (const Zero& z : zeros) {
->       out.push_back({point_at(c, index, Interval(z.lo, z.hi)), z.simple});
+>       out.push_back({point_at(c, index, Interval(z.lo, z.hi)), z.simple, index});
 >     }
 >   }
 > }

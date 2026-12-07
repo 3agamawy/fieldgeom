@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 12
 ---
 
 # Community 107
 
-**Members:** 17 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[RefPart]] - code - tests/assembly_test.cpp
-- [[Truth]] - code - tests/assembly_test.cpp
-- [[assembly_points()]] - code - tests/assembly_test.cpp
-- [[box_of()]] - code - tests/assembly_test.cpp
-- [[margin]] - code - tests/assembly_test.cpp
-- [[mt19937_64]] - code
-- [[nearest_2]] - code - tests/assembly_test.cpp
-- [[part_2]] - code - tests/assembly_test.cpp
-- [[path_3]] - code - tests/assembly_test.cpp
-- [[program_1]] - code - tests/assembly_test.cpp
-- [[reference()]] - code - tests/assembly_test.cpp
-- [[second]] - code - tests/assembly_test.cpp
-- [[shared_ptr]] - code
-- [[size_t_2]] - code
-- [[truth()]] - code - tests/assembly_test.cpp
-- [[value_1]] - code - tests/assembly_test.cpp
-- [[vector_3]] - code
+- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
+- [[Digest]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256Sha256()]] - code - src/core/sha256.cpp
+- [[Sha256block()]] - code - src/core/sha256.cpp
+- [[Sha256finish()]] - code - src/core/sha256.cpp
+- [[Sha256update()]] - code - src/core/sha256.cpp
+- [[sha256()]] - code - src/core/sha256.cpp
+- [[sha256.cpp]] - code - src/core/sha256.cpp
+- [[span]] - code
+- [[string_1]] - code
+- [[to_hex()]] - code - src/core/sha256.cpp
+- [[uint8_t]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,19 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 86]]
-- 5 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
-- 1 edge to [[_COMMUNITY_Census State]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Web Stack Licences]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Assembly Reader]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[RefPart]] - degree 13, connects to 4 communities
-- [[assembly_points()]] - degree 8, connects to 4 communities
-- [[reference()]] - degree 6, connects to 4 communities
-- [[truth()]] - degree 6, connects to 3 communities
-- [[box_of()]] - degree 5, connects to 2 communities
+- [[sha256.cpp]] - degree 9, connects to 3 communities
+- [[Digest]] - degree 6, connects to 3 communities
+- [[Sha256update()]] - degree 5, connects to 1 community
+- [[sha256()]] - degree 5, connects to 1 community
+- [[Sha256finish()]] - degree 4, connects to 1 community

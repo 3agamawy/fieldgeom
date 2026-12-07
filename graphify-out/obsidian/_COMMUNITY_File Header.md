@@ -12,9 +12,10 @@ members: 25
 
 Where its members come from:
 
-- [[diagnostic.h|include/fieldgeom/core/diagnostic.h]]: 7
+- [[program.h|include/fieldgeom/compile/program.h]]: 13
+- [[reference.cpp|src/eval/reference.cpp]]: 5
 - names from outside the repository: 4
-- [[part21_test.cpp|tests/part21_test.cpp]]: 3
+- [[evaluator.h|include/fieldgeom/eval/evaluator.h]]: 3
 <!-- context:end -->
 
 ## Members
@@ -37,12 +38,12 @@ Where its members come from:
 - [[program_5]] - code - include/fieldgeom/compile/program.h
 - [[program__1]] - code - src/eval/reference.cpp
 - [[root_class]] - code - include/fieldgeom/compile/program.h
+- [[shared_ptr_13]] - code
 - [[shared_ptr_14]] - code
-- [[shared_ptr_15]] - code
 - [[tape]] - code - include/fieldgeom/compile/program.h
 - [[threads_]] - code - src/eval/reference.cpp
-- [[unique_ptr_7]] - code
-- [[vector_62]] - code
+- [[unique_ptr_6]] - code
+- [[vector_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,23 +57,23 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Fixture Solid Builders]]
 - 4 edges to [[_COMMUNITY_Community 27]]
 - 4 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Expected Shell Data]]
 - 3 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 99]]
 - 2 edges to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_JSON Writer]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_View Page Builder]]
 
 ## Top bridge nodes

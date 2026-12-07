@@ -32,16 +32,16 @@ struct Tally {
 
 ## Connections
 - [[LeafTally]] - `references` [EXTRACTED]
-- [[bound_only_2]] - `defines` [EXTRACTED]
+- [[bound_only_1]] - `defines` [EXTRACTED]
 - [[covered_1]] - `defines` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[has]] - `defines` [EXTRACTED]
 - [[samples_3]] - `defines` [EXTRACTED]
 - [[shown_1]] - `defines` [EXTRACTED]
 - [[shows]] - `defines` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint8_t_4]] - `references` [EXTRACTED]
 - [[unknown_3]] - `defines` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

@@ -26,8 +26,8 @@ tags:
 
 ## Connections
 - [[Diagnostics]] - `defines` [EXTRACTED]
-- [[kept]] - `defines` [EXTRACTED]
-- [[total_1]] - `defines` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
+- [[kept_1]] - `defines` [EXTRACTED]
+- [[total_2]] - `defines` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_84
