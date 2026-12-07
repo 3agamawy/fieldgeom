@@ -48,7 +48,7 @@ struct IAffine {
 - [[Placement]] - `references` [EXTRACTED]
 - [[c_1]] - `defines` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[m]] - `defines` [EXTRACTED]
+- [[m_1]] - `defines` [EXTRACTED]
 - [[then()]] - `references` [EXTRACTED]
 - [[then_divide()]] - `references` [EXTRACTED]
 - [[world_to_frame()]] - `references` [EXTRACTED]

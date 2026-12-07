@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Community 161"
-location: "L452"
+community: "Community 137"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/Community_137
 ---
 
 # id
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:452](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:452)
+in [[oracle_test.cpp]] · [tests/oracle_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:56)
 
 ```cpp
-  const char* code;                   // the diagnostic expected
-  std::uint32_t line;                 // its line
-  std::uint64_t id;                   // its instance, 0 for none
+  const char* id;           // SolidCraft's name of the case
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Damage]] - `defines` [EXTRACTED]
+- [[Case_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/Community_137

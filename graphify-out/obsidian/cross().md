@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 30"
+community: "Community 22"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_22
 ---
 
 # cross()
@@ -26,6 +26,5 @@ inline IVec3 cross(const IVec3& a, const IVec3& b) {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[random_frame()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_22

@@ -23,32 +23,32 @@ Where its members come from:
 - [[Scene]] - code - include/fieldgeom/api/scene.h
 - [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
 - [[SceneSolid]] - code - include/fieldgeom/api/scene.h
-- [[child_1]] - code - include/fieldgeom/api/scene.h
+- [[child_2]] - code - include/fieldgeom/api/scene.h
 - [[components_1]] - code - include/fieldgeom/api/scene.h
-- [[diagnostics_3]] - code - include/fieldgeom/api/scene.h
-- [[face_13]] - code - include/fieldgeom/api/scene.h
+- [[diagnostics_5]] - code - include/fieldgeom/api/scene.h
+- [[face_15]] - code - include/fieldgeom/api/scene.h
 - [[features_7]] - code - include/fieldgeom/api/scene.h
 - [[graph_3]] - code - include/fieldgeom/api/scene.h
 - [[has_face]] - code - include/fieldgeom/api/scene.h
 - [[import]] - code - include/fieldgeom/api/scene.h
 - [[known_2]] - code - include/fieldgeom/api/scene.h
-- [[node_7]] - code - include/fieldgeom/api/scene.h
 - [[node_8]] - code - include/fieldgeom/api/scene.h
+- [[node_9]] - code - include/fieldgeom/api/scene.h
 - [[occurrences_1]] - code - include/fieldgeom/api/scene.h
 - [[parent]] - code - include/fieldgeom/api/scene.h
+- [[part_4]] - code - include/fieldgeom/api/scene.h
 - [[part_5]] - code - include/fieldgeom/api/scene.h
-- [[part_6]] - code - include/fieldgeom/api/scene.h
 - [[path_7]] - code - include/fieldgeom/api/scene.h
-- [[program_2]] - code - include/fieldgeom/api/scene.h
+- [[program_3]] - code - include/fieldgeom/api/scene.h
 - [[root_4]] - code - include/fieldgeom/api/scene.h
 - [[root_5]] - code - include/fieldgeom/api/scene.h
-- [[set_3]] - code - include/fieldgeom/api/scene.h
+- [[set_4]] - code - include/fieldgeom/api/scene.h
 - [[shared_ptr_10]] - code
 - [[solid_4]] - code - include/fieldgeom/api/scene.h
 - [[solid_5]] - code - include/fieldgeom/api/scene.h
 - [[solids_3]] - code - include/fieldgeom/api/scene.h
-- [[uint32_t_23]] - code
-- [[vector_37]] - code
+- [[uint32_t_26]] - code
+- [[vector_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,10 +61,10 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 14]]
 - 4 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 142]]
 - 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 
 ## Top bridge nodes
 - [[Scene]] - degree 22, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 188"
-location: "L108"
+community: "Community 177"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_177
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:108)
+in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:29)
 
 ```cpp
-  Interval value;
+  Interval value;          // contains the exact signed distance
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafRange]] - `defines` [EXTRACTED]
+- [[Sample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_177

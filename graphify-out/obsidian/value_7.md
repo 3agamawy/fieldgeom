@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "tests/prim_test.cpp"
 type: "code"
-community: "Community 67"
-location: "L49"
+community: "Community 56"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_56
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:49)
+in [[prim_test.cpp]] · [tests/prim_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:35)
 
 ```cpp
-  double value = 0.0;        // field value in mm, negative inside
+  double value;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_1]] - `defines` [EXTRACTED]
+- [[Hand]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_56

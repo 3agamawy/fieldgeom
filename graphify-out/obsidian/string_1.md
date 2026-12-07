@@ -17,6 +17,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[to_hex()]] - `references` [EXTRACTED]
+- [[CensusEntry]] - `references` [EXTRACTED]
+- [[Component]] - `references` [EXTRACTED]
+- [[FileInfo]] - `references` [EXTRACTED]
+- [[ImporterInfo]] - `references` [EXTRACTED]
+- [[Occurrence]] - `references` [EXTRACTED]
+- [[Part]] - `references` [EXTRACTED]
+- [[Probe]] - `references` [EXTRACTED]
+- [[Units]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_107

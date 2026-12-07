@@ -25,7 +25,7 @@ Where its members come from:
 - [[Hyperbola]] - code - include/fieldgeom/brep/model.h
 - [[Line_6]] - code - include/fieldgeom/brep/model.h
 - [[Parabola]] - code - include/fieldgeom/brep/model.h
-- [[Plane_4]] - code - include/fieldgeom/brep/model.h
+- [[Plane_5]] - code - include/fieldgeom/brep/model.h
 - [[Revolution]] - code - include/fieldgeom/brep/model.h
 - [[Sphere_2]] - code - include/fieldgeom/brep/model.h
 - [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
@@ -44,13 +44,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 97]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 - 1 edge to [[_COMMUNITY_Community 72]]
 - 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
 - [[CurveKind]] - degree 17, connects to 7 communities

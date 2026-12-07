@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 24"
+community: "Community 38"
 location: "L60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_38
 ---
 
 # GATE S1 (hard): step 2 starts only when the user explicitly says so
@@ -43,4 +43,4 @@ Groups it belongs to:
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_24
+#graphify/concept #graphify/EXTRACTED #community/Community_38

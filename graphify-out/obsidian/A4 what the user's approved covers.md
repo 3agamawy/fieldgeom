@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 47"
+community: "Community 24"
 location: "L47"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_24
 ---
 
 # A4: what the user's "approved" covers
@@ -29,4 +29,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:47](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_24

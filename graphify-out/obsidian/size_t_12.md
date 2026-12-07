@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 60"
+community: "Community 196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_196
 ---
 
 # size_t
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-at()_1]] - `references` [EXTRACTED]
-- [[dot-label()_1]] - `references` [EXTRACTED]
-- [[dot-size()_1]] - `references` [EXTRACTED]
-- [[History]] - `references` [EXTRACTED]
+- [[Truth]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_196

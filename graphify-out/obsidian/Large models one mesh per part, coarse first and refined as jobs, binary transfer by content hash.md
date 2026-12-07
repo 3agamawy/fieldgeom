@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 46"
+community: "Community 28"
 location: "L1271"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_28
 ---
 
 # Large models: one mesh per part, coarse first and refined as jobs, binary transfer by content hash
@@ -14,25 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.1 Proposed stack and licences
-> | Dependency | Role | Licence | Reaches customers |
-> |---|---|---|---|
-> | cpp-httplib | HTTP server inside `fg_service` | MIT | yes, compiled in |
-> | nlohmann/json | JSON for the protocol and the project file | MIT | yes, compiled in |
-> | TypeScript | language of the browser UI | Apache-2.0 | no, build tool |
-> | Vite | builds and bundles the UI | MIT | no, build tool |
-> | React | UI components (tree, panels, lists) | MIT | yes |
-> | three.js | 3D rendering in the browser (WebGL 2 now, its WebGPU renderer later) | MIT | yes |
-> | meshoptimizer (optional) | compressing meshes for transfer | MIT | yes, if used |
-> | Vitest | UI unit tests | MIT | no |
-> | Playwright (optional) | end-to-end tests in a real browser | Apache-2.0 | no |
-> | Node.js with npm | runs the build tools | not checked yet | no, build tool. Needs your approval to install, asked at P4 |
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.3 Large models
+> - One mesh per part, drawn once per occurrence with its transform. A thousand identical bolts cost
+>   one mesh.
+> - Meshes are extracted to a tolerance, coarse first and refined in the background as jobs, so a
+>   large assembly is on screen early.
+> - Binary transfer, optional compression, downloads by content hash so the browser's own cache
+>   works across sessions.
+> - Uploads are streamed to disk in chunks. The HTTP library's default limit on the size of a
+>   request is raised deliberately, for uploads.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1272](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1272)
+Open in VS Code: [docs/ARCHITECTURE.md:1336](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1336)
 <!-- context:end -->
 
 ## Connections
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[The web application (section 13)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_46
+#graphify/concept #graphify/EXTRACTED #community/Community_28

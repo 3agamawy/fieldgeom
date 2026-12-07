@@ -36,14 +36,14 @@ struct CensusEntry {
 - [[P1.9 census, accounting, diagnostics]] - `implements` [INFERRED]
 - [[Treatment]] - `references` [EXTRACTED]
 - [[count_3]] - `defines` [EXTRACTED]
-- [[ignored_4]] - `defines` [EXTRACTED]
+- [[ignored_3]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[kind_13]] - `defines` [EXTRACTED]
 - [[reported_2]] - `defines` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
 - [[treatment_1]] - `defines` [EXTRACTED]
 - [[type_2]] - `defines` [EXTRACTED]
-- [[uint64_t_21]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
 - [[used_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_62

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L28"
+community: "Community 103"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_103
 ---
 
 # c
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:28)
+in [[elements.h]] · [src/mesh/elements.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:62)
 
 ```cpp
-  double c = 1.0;
+    Vec3 c;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Dir2]] - `defines` [EXTRACTED]
+- [[Place]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_103

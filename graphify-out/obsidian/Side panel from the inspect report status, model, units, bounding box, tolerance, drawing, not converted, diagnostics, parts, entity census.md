@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 50"
+community: "Community 11"
 location: "L460"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_50
+  - community/Community_11
 ---
 
 # Side panel from the inspect report: status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census
@@ -14,26 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:460-476](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:460)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:460](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:460)
 
 ```html
-        if (Math.abs(f - Math.round(f)) * sliceStep < line) c = mix(c, [20, 23, 28], 0.4);
-        if (Math.abs(d) < 1.5 * line) c = [255, 255, 255];
-      } else if (layer === 'bound') {
-        // The largest bound of the four samples around: a bound is never drawn smaller than it is.
-        c = boundColour(Math.max(s.bound[k00], s.bound[k10], s.bound[k01], s.bound[k11])) ||
-            CHEQUER(px, py);
-      } else if (layer === 'status') {
-        c = STATUS_COLOUR[s.status[near]] || STATUS_COLOUR[2];
-      } else {
-        c = s.patch[near] ? hue(s.patch[near]) : [60, 62, 70];
-      }
-      const o = (py * w + px) * 4;
-      data[o] = c[0]; data[o + 1] = c[1]; data[o + 2] = c[2]; data[o + 3] = 255;
-    }
-  }
-  return { w, h, data, smooth };
-}
+  names.forEach((n) => { into[n] = gl.getUniformLocation(p, n); });
 ```
 
 Groups it belongs to:
@@ -47,4 +31,4 @@ Groups it belongs to:
 - [[The inspection tool fg inspect file --json]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_50
+#graphify/concept #graphify/INFERRED #community/Community_11

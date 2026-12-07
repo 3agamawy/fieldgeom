@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 134"
-location: "L69"
+community: "Community 103"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_103
 ---
 
 # v
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:69](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:69)
+in [[elements.h]] · [src/mesh/elements.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:33)
 
 ```cpp
-  std::uint32_t v, e, f, l, open_loops, boundary, nonmanifold, misoriented;
+  bool flipped = false;     // the material is on the other side: the leaf is cut away
+  std::uint32_t place = 0;  // the leaf's placement, an index into Elements::places
+  double v[6] = {};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XShell]] - `defines` [EXTRACTED]
+- [[Element]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_103

@@ -120,12 +120,12 @@ Opening comment:
 
 ## Connections
 - [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - `implements` [INFERRED]
-- [[TEST()_10]] - `contains` [EXTRACTED]
+- [[TEST()_9]] - `contains` [EXTRACTED]
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[harness.h]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_67]] - `imports` [EXTRACTED]
-- [[vector_70]] - `imports` [EXTRACTED]
+- [[string_69]] - `imports` [EXTRACTED]
+- [[vector_73]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

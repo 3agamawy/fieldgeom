@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 17"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_17
 ---
 
 # Interval
@@ -88,7 +88,7 @@ class Interval {
 - [[Sample]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `references` [EXTRACTED]
+- [[TEST()_20]] - `references` [EXTRACTED]
 - [[above()]] - `references` [EXTRACTED]
 - [[abs()]] - `references` [EXTRACTED]
 - [[add_conic()]] - `references` [EXTRACTED]
@@ -103,7 +103,7 @@ class Interval {
 - [[half_width()_1]] - `references` [EXTRACTED]
 - [[horner()]] - `references` [EXTRACTED]
 - [[horner_slope()]] - `references` [EXTRACTED]
-- [[hull()_1]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
 - [[hull_of()]] - `references` [EXTRACTED]
 - [[intersect()]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
@@ -131,8 +131,8 @@ class Interval {
 - [[ray_hits()]] - `references` [EXTRACTED]
 - [[rho_of()]] - `references` [EXTRACTED]
 - [[roots()]] - `references` [EXTRACTED]
-- [[sign_of()_1]] - `references` [EXTRACTED]
 - [[sign_of()]] - `references` [EXTRACTED]
+- [[sign_of()_1]] - `references` [EXTRACTED]
 - [[split()]] - `references` [EXTRACTED]
 - [[sqr()]] - `references` [EXTRACTED]
 - [[sqr_norm()]] - `references` [EXTRACTED]
@@ -142,4 +142,4 @@ class Interval {
 - [[width()]] - `references` [EXTRACTED]
 - [[with_sign_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_17

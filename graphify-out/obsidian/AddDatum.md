@@ -24,7 +24,7 @@ struct AddDatum {  // "datum.add": datum.id is not used
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_1]] - `references` [EXTRACTED]
+- [[dot-operator()()_2]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[Datum]] - `references` [EXTRACTED]
 - [[datum_1]] - `defines` [EXTRACTED]

@@ -32,7 +32,9 @@ class JobContext {
 <!-- context:end -->
 
 ## Connections
+- [[dot-Builder()_1]] - `references` [EXTRACTED]
 - [[dot-Builder()]] - `references` [EXTRACTED]
+- [[dot-Field()]] - `references` [EXTRACTED]
 - [[dot-Parser()_1]] - `references` [EXTRACTED]
 - [[dot-Share()]] - `references` [EXTRACTED]
 - [[dot-cancelled()]] - `method` [EXTRACTED]
@@ -41,7 +43,9 @@ class JobContext {
 - [[dot-read()_1]] - `references` [EXTRACTED]
 - [[dot-report()]] - `method` [EXTRACTED]
 - [[dot-~JobContext()]] - `method` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
+- [[Builder_2]] - `references` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
+- [[Field]] - `references` [EXTRACTED]
 - [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - `implements` [INFERRED]
 - [[JobCore]] - `inherits` [EXTRACTED]
 - [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - `implements` [EXTRACTED]
@@ -52,8 +56,9 @@ class JobContext {
 - [[RecordingJob]] - `inherits` [EXTRACTED]
 - [[Share]] - `inherits` [EXTRACTED]
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [INFERRED]
-- [[TEST()_20]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `references` [EXTRACTED]
 - [[build_scene()]] - `references` [EXTRACTED]
+- [[extract()]] - `references` [EXTRACTED]
 - [[job.h]] - `contains` [EXTRACTED]
 - [[null_job_context()]] - `references` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]

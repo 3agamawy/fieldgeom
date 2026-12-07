@@ -31,7 +31,7 @@ struct NodeId {
 - [[dot-of()]] - `references` [EXTRACTED]
 - [[dot-unite()]] - `references` [EXTRACTED]
 - [[Block]] - `references` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
+- [[Builder_2]] - `references` [EXTRACTED]
 - [[Context_1]] - `references` [EXTRACTED]
 - [[FaceOrigin]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
@@ -85,7 +85,7 @@ struct NodeId {
 - [[sides()]] - `references` [EXTRACTED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
-- [[v_1]] - `defines` [EXTRACTED]
+- [[uint64_t_9]] - `references` [EXTRACTED]
+- [[v_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

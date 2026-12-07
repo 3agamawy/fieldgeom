@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 77
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,20 +18,21 @@ Where its members come from:
 - [[dot-component()]] - code - src/api/scene.cpp
 - [[dot-count()_2]] - code - src/api/scene.cpp
 - [[dot-order()]] - code - src/api/scene.cpp
-- [[dot-run()_3]] - code - src/api/scene.cpp
+- [[dot-run()_4]] - code - src/api/scene.cpp
 - [[dot-solids()]] - code - src/api/scene.cpp
 - [[dot-unite()]] - code - src/api/scene.cpp
 - [[dot-usable()]] - code - src/api/scene.cpp
-- [[Builder_1]] - code - src/api/scene.cpp
+- [[Builder_2]] - code - src/api/scene.cpp
 - [[F8 what an assembly gets wrong is reported, not dropped in silence]] - rationale - docs/DECISIONS.md
 - [[add_capped()]] - code - src/api/scene.cpp
 - [[part_nodes_]] - code - src/api/scene.cpp
 - [[part_used_]] - code - src/api/scene.cpp
 - [[placed_]] - code - src/api/scene.cpp
 - [[rank_]] - code - src/api/scene.cpp
-- [[uint32_t_37]] - code
-- [[uint64_t_29]] - code
-- [[vector_57]] - code
+- [[resources()]] - code - src/api/scene.cpp
+- [[uint32_t_41]] - code
+- [[uint64_t_30]] - code
+- [[vector_63]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,14 +43,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 179]]
-- 2 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 170]]
 
 ## Top bridge nodes
-- [[Builder_1]] - degree 21, connects to 3 communities
+- [[Builder_2]] - degree 21, connects to 3 communities
 - [[dot-unite()]] - degree 7, connects to 2 communities
-- [[dot-run()_3]] - degree 7, connects to 1 community
+- [[resources()]] - degree 3, connects to 2 communities
 - [[dot-at()]] - degree 5, connects to 1 community
 - [[dot-usable()]] - degree 5, connects to 1 community

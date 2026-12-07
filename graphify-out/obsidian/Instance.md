@@ -33,11 +33,11 @@ struct Instance {
 - [[complex]] - `defines` [EXTRACTED]
 - [[first_record]] - `defines` [EXTRACTED]
 - [[id_12]] - `defines` [EXTRACTED]
-- [[line_4]] - `defines` [EXTRACTED]
+- [[line_2]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[record_count]] - `defines` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

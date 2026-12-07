@@ -30,8 +30,8 @@ struct XLoop {
 - [[coedges]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint64_t_8]] - `references` [EXTRACTED]
-- [[vector_8]] - `references` [EXTRACTED]
+- [[uint64_t_10]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 - [[vertex_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_125

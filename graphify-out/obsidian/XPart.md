@@ -40,15 +40,15 @@ struct XPart {
 - [[curves]] - `defines` [EXTRACTED]
 - [[edges_2]] - `defines` [EXTRACTED]
 - [[expect_part()]] - `references` [EXTRACTED]
-- [[faces_2]] - `defines` [EXTRACTED]
+- [[faces_3]] - `defines` [EXTRACTED]
 - [[length]] - `defines` [EXTRACTED]
 - [[measured]] - `defines` [EXTRACTED]
-- [[name_9]] - `defines` [EXTRACTED]
+- [[name_11]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[solids_2]] - `defines` [EXTRACTED]
 - [[stated_1]] - `defines` [EXTRACTED]
 - [[surfaces]] - `defines` [EXTRACTED]
-- [[vector_8]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 - [[vertices_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_126

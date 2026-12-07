@@ -20,8 +20,7 @@ tags:
 > like any other, on all five surfaces. Criteria 30 to 35 pass on both compilers. On the 1,588
 > public files the certified points went from 81.8% to 90.3%, and no file lost one. The public
 > files found two defects, both fixed with a test (`DECISIONS.md`, E9 and E13). Then the outside
-> check against Open CASCADE ran (A5) and two fixes followed (E16, E17). **Stopped here: step 3
-> needs your go.**
+> check against Open CASCADE ran (A5) and two fixes followed (E16, E17).
 
 Open in VS Code: [docs/TASKS.md:41](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md:41)
 <!-- context:end -->

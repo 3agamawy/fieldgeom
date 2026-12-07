@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 21"
-location: "L157"
+community: "Community 134"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_134
 ---
 
 # closed
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:157](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:157)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:67)
 
 ```cpp
-  bool closed = false;   // set by the topology check
+  bool is_void, closed;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shell]] - `defines` [EXTRACTED]
+- [[XShell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_134

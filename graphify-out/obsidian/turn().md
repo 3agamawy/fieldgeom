@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 56"
+community: "Community 6"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_6
 ---
 
 # turn()
@@ -28,4 +28,4 @@ inline IVec3 turn(const Frame3& f, const IVec3& l) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_6

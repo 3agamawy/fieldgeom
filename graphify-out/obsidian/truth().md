@@ -46,10 +46,10 @@ Truth truth(const std::vector<RefPart>& parts, Vec3 p) {
 
 ## Connections
 - [[RefPart]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
 - [[Truth]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

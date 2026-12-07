@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Assembly Reader"
+community: "Community 122"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_122
 ---
 
 # bounds
@@ -26,4 +26,4 @@ in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:32](vscode://file/C:/Use
 ## Connections
 - [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_122

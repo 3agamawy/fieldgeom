@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/sha256.h"
 type: "code"
-community: "Web Stack Licences"
+community: "Community 122"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_122
 ---
 
 # bytes_
@@ -24,4 +24,4 @@ in [[sha256.h]] · [include/fieldgeom/core/sha256.h:28](vscode://file/C:/Users/3
 ## Connections
 - [[Sha256]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_122

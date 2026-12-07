@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 83"
-location: "L50"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job` · in [[engine.h]] · [include/fieldgeom/api/engine.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:50)
+`fg::api::Job` · in [[engine.h]] · [include/fieldgeom/api/engine.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:51)
 
 ```cpp
 // A piece of work running on a thread of its own. Destroying the job cancels it and waits. A job
@@ -55,8 +55,9 @@ class Job {
 - [[Jobprogress()]] - `method` [EXTRACTED]
 - [[Jobwait()]] - `method` [EXTRACTED]
 - [[LoadJob]] - `inherits` [EXTRACTED]
+- [[SurfaceJob]] - `inherits` [EXTRACTED]
 - [[core_]] - `defines` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_7]] - `references` [EXTRACTED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_83

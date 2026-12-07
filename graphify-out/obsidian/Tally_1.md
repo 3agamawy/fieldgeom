@@ -28,10 +28,10 @@ struct Tally {
 <!-- context:end -->
 
 ## Connections
-- [[certified_1]] - `defines` [EXTRACTED]
+- [[certified_2]] - `defines` [EXTRACTED]
 - [[compare()]] - `references` [EXTRACTED]
 - [[failures]] - `defines` [EXTRACTED]
-- [[points_4]] - `defines` [EXTRACTED]
+- [[points_5]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 - [[twin_certified]] - `defines` [EXTRACTED]
 - [[widest]] - `defines` [EXTRACTED]

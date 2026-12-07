@@ -36,7 +36,6 @@ Ends ends_of(const Stretch& st, const IVec3& p) {
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
-- [[norm()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

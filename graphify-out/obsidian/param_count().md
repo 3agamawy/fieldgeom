@@ -37,7 +37,7 @@ int param_count(Shape s) {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_8]] - `references` [EXTRACTED]
+- [[Shape_7]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

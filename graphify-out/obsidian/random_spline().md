@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 108"
+community: "Community 167"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_167
 ---
 
 # random_spline()
@@ -70,11 +70,11 @@ BSplineCurve random_spline(std::mt19937_64& rng, int degree, bool rational) {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64]] - `references` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 - [[spline_ref()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_167

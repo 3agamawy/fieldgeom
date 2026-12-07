@@ -35,13 +35,13 @@ Where its members come from:
 - [[history.cpp]] - code - src/graph/history.cpp
 - [[labels_]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_12]] - code
+- [[size_t_16]] - code
 - [[span_11]] - code
-- [[string_46]] - code
-- [[string_view_27]] - code
-- [[string_view_28]] - code
+- [[string_50]] - code
+- [[string_view_24]] - code
+- [[string_view_25]] - code
 - [[type_of()]] - code - src/graph/history.cpp
-- [[vector_46]] - code
+- [[vector_52]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,18 +51,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 31]]
 - 3 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 111]]
 - 2 edges to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 180]]
 
 ## Top bridge nodes
-- [[history.cpp]] - degree 15, connects to 4 communities
+- [[history.cpp]] - degree 15, connects to 5 communities
 - [[History]] - degree 18, connects to 3 communities
 - [[apply()]] - degree 9, connects to 3 communities
 - [[Command]] - degree 5, connects to 2 communities

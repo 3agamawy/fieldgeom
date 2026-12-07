@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 46"
+community: "Community 38"
 location: "L184"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_38
 ---
 
 # C5: matching faces between two exports of the same part
@@ -15,15 +15,16 @@ tags:
 ## Context
 
 > [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › C. Product questions that do not block Phase 1
-> **C4. The Mazak machine (for Q3, later).** Which control options the VARIAXIS 630-5X with the M640M
-> has, and two or three programs that run on it today, will be needed when the post-processor is
-> planned. Nothing is needed now.
+> Emergency stop, limits and servo control stay in a real-time controller on the machine in every
+> case. None of this is measured. What a yes would change in the brief: "controller firmware" is
+> listed as not planned, and so is "error compensation", which correcting a path after probing would
+> be. 3D printing is not in the brief at all.
 >
 > **C5. Matching faces between two exports of the same part.** When a customer revises a part and
 > exports again, entity ids change. Whether faces can be matched by names in the file depends on the
 > exporting system (question A2). I will report what your files contain after P6.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:226](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:226)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:284](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:284)
 <!-- context:end -->
 
 ## Connections
@@ -34,4 +35,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:226](vscode://file/C:/Users/3agamawy/fi
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_46
+#graphify/concept #graphify/EXTRACTED #community/Community_38

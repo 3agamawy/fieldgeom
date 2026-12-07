@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N7 | **Culling is value-preserving: a primitive is dropped only when ranges prove it cannot win** | Makes "identical with and without culling" true by construction | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:104](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:104)
+Open in VS Code: [docs/DECISIONS.md:105](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:105)
 <!-- context:end -->
 
 ## Connections

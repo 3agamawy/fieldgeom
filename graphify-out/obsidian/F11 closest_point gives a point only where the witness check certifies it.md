@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Imported solids, scene, queries and slices, as built in step 2a
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | F11 | **`closest_point` gives a point only where the witness check certifies it** | The search that finds it elsewhere is not built. A point that is not certified would be a guess | Cheap |
+> | F10 | **Queries take the compiled program, not a scene object** | There is no spatial index before P3, so a scene would only wrap the program. `ARCHITECTURE.md`, section 10, says where it returns | Cheap |
 
 Open in VS Code: [docs/DECISIONS.md:155](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:155)
 <!-- context:end -->

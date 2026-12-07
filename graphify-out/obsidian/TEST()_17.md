@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Diagnostic Severity"
-location: "L79"
+community: "Community 58"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Community_58
 ---
 
 # TEST()
@@ -14,57 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
+in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Engine.HasAVersionAndReadsStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
-- [`Engine.AnImportGivesWhatTheReaderGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:88)
-- [`Engine.ReadsFromMemoryAsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:108)
-- [`Engine.AFileThatIsNotThereFailsWithAMessage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:120)
-- [`Engine.ContentThatNoImporterKnowsFails`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:129)
-- [`Engine.ADamagedFileIsReadAndSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:141)
-- [`Engine.AJobReportsProgressAndCanBeCancelled`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:152)
-- [`Engine.DestroyingAJobCancelsItAndWaits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:173)
-- [`Engine.AnImporterThatThrowsFailsItsJobOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:184)
-- [`Engine.JobsRunSideBySide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:197)
-- [`Engine.LoadingGivesTheFieldOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:221)
-- [`Engine.ALoadThatFailsOrIsCancelledPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:241)
-- [`Engine.ADamagedFileLoadsAsASceneWithoutAField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:263)
-- [`Engine.AShapeFileLoadsAsTheFieldOfItsGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:284): A shape file is the engine's own format: it loads through the same call as a STEP file, with no importer, and its field is the field of the graph it holds.
-- [`Engine.ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:334): A shape file that cannot be read is a scene without a field whose diagnostics say why, as for a damaged STEP file. No part of it is used.
-- [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:350)
-- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:384)
-- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:404): ----------------------------------------------------------------------------- queries
-- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:435)
+- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
+- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
+- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
+- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
+- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
+- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
+- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
+- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
+- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
+- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
+- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
 <!-- context:end -->
 
 ## Connections
-- [[dot-import()_2]] - `calls` [EXTRACTED]
-- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - `references` [EXTRACTED]
-- [[ADamagedFileIsReadAndSaysSo]] - `references` [EXTRACTED]
-- [[ADamagedFileLoadsAsASceneWithoutAField]] - `references` [EXTRACTED]
-- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - `references` [EXTRACTED]
-- [[AFileThatIsNotThereFailsWithAMessage]] - `references` [EXTRACTED]
-- [[AJobReportsProgressAndCanBeCancelled]] - `references` [EXTRACTED]
-- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - `references` [EXTRACTED]
-- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - `references` [EXTRACTED]
-- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - `references` [EXTRACTED]
-- [[AnImportGivesWhatTheReaderGives]] - `references` [EXTRACTED]
-- [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
-- [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
-- [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
-- [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
-- [[JobsRunSideBySide]] - `references` [EXTRACTED]
-- [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
-- [[Query]] - `references` [EXTRACTED]
-- [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
-- [[StatesHaveNames]] - `references` [EXTRACTED]
-- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
-- [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[data()_2]] - `calls` [EXTRACTED]
-- [[report_of()]] - `calls` [EXTRACTED]
-- [[some_points()]] - `calls` [EXTRACTED]
+- [[dot-has_errors()]] - `calls` [INFERRED]
+- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
+- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
+- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
+- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
+- [[JsonReader]] - `references` [EXTRACTED]
+- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
+- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
+- [[Shape_11]] - `references` [EXTRACTED]
+- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
+- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
+- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
+- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
+- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
+- [[bits()]] - `calls` [EXTRACTED]
+- [[block_with_hole()_1]] - `calls` [EXTRACTED]
+- [[edited()_1]] - `calls` [EXTRACTED]
+- [[one_of_everything()]] - `calls` [EXTRACTED]
+- [[points()]] - `calls` [EXTRACTED]
+- [[same_bits()_1]] - `calls` [EXTRACTED]
+- [[shape_test.cpp]] - `contains` [EXTRACTED]
+- [[stored()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Community_58

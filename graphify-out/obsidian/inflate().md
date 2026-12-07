@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 123"
+community: "Community 188"
 location: "L74"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_123
+  - community/Community_188
 ---
 
 # inflate()
@@ -30,10 +30,10 @@ inline IVec3 inflate(const IVec3& a, double r) {
 - [[dot-run()_2]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()]] - `calls` [INFERRED]
 - [[box_of()]] - `calls` [INFERRED]
 - [[grown()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[to_world()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_123
+#graphify/code #graphify/INFERRED #community/Community_188

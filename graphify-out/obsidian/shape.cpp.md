@@ -817,7 +817,7 @@ Opening comment:
 
 ## Connections
 - [[Reader_1]] - `contains` [EXTRACTED]
-- [[array_6]] - `imports` [EXTRACTED]
+- [[array_7]] - `imports` [EXTRACTED]
 - [[from_json()]] - `contains` [EXTRACTED]
 - [[hex_of()]] - `contains` [EXTRACTED]
 - [[hex_to()]] - `contains` [EXTRACTED]
@@ -829,6 +829,6 @@ Opening comment:
 - [[to_json()]] - `contains` [EXTRACTED]
 - [[type_name()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_70]] - `imports` [EXTRACTED]
+- [[vector_73]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

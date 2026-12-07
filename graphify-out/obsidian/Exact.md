@@ -34,6 +34,6 @@ struct Exact {
 - [[exact_sqrt()]] - `references` [EXTRACTED]
 - [[exact_sum()]] - `references` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[rounded]] - `defines` [EXTRACTED]
+- [[rounded_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-spline_Forms

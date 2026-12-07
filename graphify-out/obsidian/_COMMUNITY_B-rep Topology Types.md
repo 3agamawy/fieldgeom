@@ -1,18 +1,18 @@
 ---
 type: community
-members: 51
+members: 52
 ---
 
 # B-rep Topology Types
 
-**Members:** 51 nodes
+**Members:** 52 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 31
+- names from outside the repository: 32
 - [[cli_test.cpp|tests/cli_test.cpp]]: 20
 <!-- context:end -->
 
@@ -34,13 +34,14 @@ Where its members come from:
 - [[Ran]] - code - tests/cli_test.cpp
 - [[SaysHowItIsUsed]] - code
 - [[Scene_4]] - code
-- [[TEST()_6]] - code - tests/cli_test.cpp
+- [[TEST()_5]] - code - tests/cli_test.cpp
 - [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
 - [[ThePageHoldsTheReportAndTheEdges]] - code
 - [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
 - [[View]] - code
 - [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
 - [[ViewCutsAShapeFile]] - code
+- [[ViewDrawsTheSurfaceOfAShapeFile]] - code
 - [[ViewTakesTheNumberOfSlices]] - code
 - [[ViewWritesOnePagePerModelAndAnIndex]] - code
 - [[WrongUsageIsAnErrorWithAReason]] - code
@@ -61,13 +62,13 @@ Where its members come from:
 - [[run()_2]] - code - tests/cli_test.cpp
 - [[scene_5]] - code - tests/cli_test.cpp
 - [[shape()]] - code - tests/cli_test.cpp
-- [[shared_ptr_4]] - code
-- [[size_t_5]] - code
-- [[string_15]] - code
+- [[shared_ptr_5]] - code
+- [[size_t_8]] - code
+- [[string_16]] - code
 - [[string_view_8]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
-- [[unique_ptr_1]] - code
-- [[vector_17]] - code
+- [[unique_ptr]] - code
+- [[vector_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,14 +78,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 104]]
+- 15 edges to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[TEST()_6]] - degree 38, connects to 2 communities
+- [[TEST()_5]] - degree 39, connects to 2 communities
 - [[Loaded_1]] - degree 9, connects to 2 communities
 - [[count()]] - degree 5, connects to 2 communities
 - [[json_number()]] - degree 4, connects to 2 communities

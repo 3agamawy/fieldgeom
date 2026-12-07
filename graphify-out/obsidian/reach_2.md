@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Assembly Reader"
+community: "Community 29"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_29
 ---
 
 # reach
@@ -26,4 +26,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:114](vscode://file/C:/Users/
 ## Connections
 - [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_29

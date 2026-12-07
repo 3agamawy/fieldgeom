@@ -2,7 +2,7 @@
 source_file: "apps/fg/view.h"
 type: "code"
 community: "Community 76"
-location: "L28"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:28)
+in [[view.h]] · [apps/fg/view.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:29)
 
 ```cpp
   std::uint64_t edges_not_drawn = 0;  // listed in the page and shown as a chord between ends

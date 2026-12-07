@@ -105,9 +105,9 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:676](vscode://file/C:/
 - [[dot-bound_only()]] - `calls` [EXTRACTED]
 - [[dot-corners()]] - `calls` [EXTRACTED]
 - [[dot-everything()]] - `calls` [EXTRACTED]
-- [[dot-grow()]] - `calls` [EXTRACTED]
+- [[dot-grow()_1]] - `calls` [EXTRACTED]
 - [[dot-read_loops()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[grown()]] - `calls` [EXTRACTED]
 - [[in_trim()]] - `calls` [INFERRED]
@@ -117,6 +117,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:676](vscode://file/C:/
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

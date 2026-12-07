@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 104"
+community: "Community 48"
 location: "L224"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_104
+  - community/Community_48
 ---
 
 # Trying it: fg inspect and fg view on a generated test model; exit codes 0, 2 and 1
@@ -26,7 +26,7 @@ tags:
 > | Gate G1 | Thesis check: the GPU against an optimized CPU reference at equal error |
 >
 
-Open in VS Code: [README.md:224](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:224)
+Open in VS Code: [README.md:225](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:225)
 <!-- context:end -->
 
 ## Connections
@@ -34,4 +34,4 @@ Open in VS Code: [README.md:224](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[gen_step_fixtures.py]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_104
+#graphify/concept #graphify/INFERRED #community/Community_48

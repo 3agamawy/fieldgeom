@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "Community 22"
+community: "Brief, Phases and Plan"
 location: "L60"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_22
+  - community/Brief_Phases_and_Plan
 ---
 
 # cylinder_value()
@@ -33,4 +33,4 @@ S cylinder_value(double r, double h, const S& x, const S& y, const S& z) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_22
+#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

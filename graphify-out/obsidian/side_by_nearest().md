@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 91"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_91
 ---
 
 # side_by_nearest()
@@ -92,4 +92,4 @@ int side_by_nearest(const FaceSet::Data& d, const PFace& f, const Vec3& c, doubl
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_91

@@ -1,0 +1,42 @@
+---
+source_file: "include/fieldgeom/api/engine.h"
+type: "code"
+community: "Community 159"
+location: "L109"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_159
+---
+
+# SurfaceJob
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::api::SurfaceJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:109)
+
+```cpp
+// Drawing the surface of a scene as triangles, for display only.
+class SurfaceJob final : public Job {
+ public:
+  // After wait(): the surface. Empty unless the job succeeded. One without triangles says why.
+  const mesh::Surface& surface() const;
+
+ private:
+  friend class Engine;
+  struct Impl;
+  explicit SurfaceJob(std::unique_ptr<Impl> impl);
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-surface()_1]] - `method` [EXTRACTED]
+- [[Enginesurface()]] - `references` [EXTRACTED]
+- [[Job]] - `inherits` [EXTRACTED]
+- [[SurfaceJobsurface()]] - `method` [EXTRACTED]
+- [[engine.h]] - `contains` [EXTRACTED]
+- [[view()]] - `references` [INFERRED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_159

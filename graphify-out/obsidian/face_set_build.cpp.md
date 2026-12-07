@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 91"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_91
 ---
 
 # face_set_build.cpp
@@ -1099,7 +1099,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `contains` [EXTRACTED]
+- [[Builder_1]] - `contains` [EXTRACTED]
 - [[Dump]] - `contains` [EXTRACTED]
 - [[E13 on a torus the probes are twelve fixed places and a short step to either side of the middle of every edge; found by four public NIST files where 10 small patches stayed unevaluated]] - `rationale_for` [INFERRED]
 - [[E5 on a sphere or a torus a face with such edges gets its known point from the boundary point nearest to a probe; on a torus only below 0.9 of the smaller of the tube's radius and the hole's]] - `rationale_for` [INFERRED]
@@ -1123,8 +1123,8 @@ Opening comment:
 - [[ref()_1]] - `contains` [EXTRACTED]
 - [[round_edges()]] - `contains` [EXTRACTED]
 - [[side_by_nearest()]] - `contains` [EXTRACTED]
-- [[string_67]] - `imports` [EXTRACTED]
+- [[string_69]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_91

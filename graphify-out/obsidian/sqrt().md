@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 22"
+community: "Brief, Phases and Plan"
 location: "L153"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_22
+  - community/Brief_Phases_and_Plan
 ---
 
 # sqrt()
@@ -31,7 +31,7 @@ inline Interval sqrt(const Interval& a) {
 ## Connections
 - [[dot-invalid()]] - `calls` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_20]] - `calls` [INFERRED]
 - [[box_of()]] - `calls` [INFERRED]
 - [[box_value()]] - `calls` [INFERRED]
 - [[capsule_value()]] - `calls` [INFERRED]
@@ -60,4 +60,4 @@ inline Interval sqrt(const Interval& a) {
 - [[torus_value()]] - `calls` [INFERRED]
 - [[up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_22
+#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

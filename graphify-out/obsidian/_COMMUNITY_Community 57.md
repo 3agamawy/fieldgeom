@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[dot-operator()()]] - code - src/graph/history.cpp
-- [[dot-operator()()_1]] - code - src/graph/history.cpp
+- [[dot-operator()()_2]] - code - src/graph/history.cpp
 - [[AddDatum]] - code - include/fieldgeom/graph/history.h
 - [[AddNode]] - code - include/fieldgeom/graph/history.h
 - [[DeclareFeature]] - code - include/fieldgeom/graph/history.h
-- [[Node_11]] - code
+- [[Node_12]] - code
 - [[RemoveDatum]] - code - include/fieldgeom/graph/history.h
 - [[RemoveFeature]] - code - include/fieldgeom/graph/history.h
 - [[RemoveNode]] - code - include/fieldgeom/graph/history.h
@@ -35,14 +35,14 @@ Where its members come from:
 - [[id_14]] - code - include/fieldgeom/graph/history.h
 - [[id_15]] - code - include/fieldgeom/graph/history.h
 - [[id_16]] - code - include/fieldgeom/graph/history.h
-- [[node_10]] - code - include/fieldgeom/graph/history.h
-- [[node_12]] - code - include/fieldgeom/graph/history.h
+- [[node_11]] - code - include/fieldgeom/graph/history.h
 - [[node_13]] - code - include/fieldgeom/graph/history.h
 - [[node_14]] - code - include/fieldgeom/graph/history.h
+- [[node_15]] - code - include/fieldgeom/graph/history.h
 - [[root_6]] - code - include/fieldgeom/graph/history.h
-- [[string_43]] - code
+- [[string_47]] - code
 - [[suppressed_2]] - code - include/fieldgeom/graph/history.h
-- [[value_6]] - code - include/fieldgeom/graph/history.h
+- [[value_8]] - code - include/fieldgeom/graph/history.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,12 +52,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 87]]
+- 11 edges to [[_COMMUNITY_Community 31]]
 - 3 edges to [[_COMMUNITY_Community 45]]
 - 3 edges to [[_COMMUNITY_Community 14]]
 - 3 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 124]]
 
 ## Top bridge nodes
 - [[SetParam]] - degree 6, connects to 2 communities

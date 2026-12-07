@@ -34,6 +34,6 @@ void slice(const compile::Program& program, const SliceRequest& request,
 - [[probe()]] - `calls` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 - [[slice_points()]] - `calls` [EXTRACTED]
-- [[span_1]] - `references` [EXTRACTED]
+- [[span]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_119

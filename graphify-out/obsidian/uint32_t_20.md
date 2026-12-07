@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Assembly Reader"
+community: "Community 21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_21
 ---
 
 # uint32_t
@@ -17,10 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `references` [EXTRACTED]
-- [[Node_1]] - `references` [EXTRACTED]
-- [[PEdge]] - `references` [EXTRACTED]
-- [[PFace]] - `references` [EXTRACTED]
-- [[TrimUse]] - `references` [EXTRACTED]
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[CoEdge]] - `references` [EXTRACTED]
+- [[Curve]] - `references` [EXTRACTED]
+- [[Edge]] - `references` [EXTRACTED]
+- [[Face]] - `references` [EXTRACTED]
+- [[Loop]] - `references` [EXTRACTED]
+- [[Shell]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_21

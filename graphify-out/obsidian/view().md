@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Community 129"
-location: "L128"
+location: "L130"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:128](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:128)
+in [[cli.cpp]] · [apps/fg/cli.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:130)
 
 ```cpp
 int view(const std::vector<std::string>& args, std::string& out, std::string& err) {
   std::vector<std::string> files;
   std::string dir = "out/view";
   unsigned per_axis = 5;
+  bool with_surface = false;
   for (std::size_t i = 1; i < args.size(); ++i) {
     if (args[i] == "--out" && i + 1 < args.size()) {
       dir = args[++i];
@@ -31,6 +32,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
         err += "fg view: --slices takes a number from 0 to 25, not \"" + n + "\"\n" + kUsage;
         return 1;
       }
+    } else if (args[i] == "--surface") {
+      with_surface = true;
     } else if (!args[i].starts_with("--")) {
       files.push_back(args[i]);
     } else {
@@ -94,11 +97,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
       slices.list.clear();
       slices.note = "the slices could not be evaluated: " + why;
     }
-    ViewStats stats;
-    const std::string page = view_page(r, extent, stats, view_slices_json(*scene, slices));
-
 ```
-*… 84 more lines: [apps/fg/cli.cpp:128-291](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:128)*
+*… 107 more lines: [apps/fg/cli.cpp:130-316](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:130)*
 <!-- context:end -->
 
 ## Connections
@@ -107,6 +107,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[H10 fg view shows a shape file as slices only]] - `rationale_for` [INFERRED]
 - [[P1.13 fg view, a 3D edge outline beside the inspect report]] - `implements` [INFERRED]
 - [[Step 1 done fg inspect, fg view and the engine API]] - `references` [EXTRACTED]
+- [[SurfaceJob]] - `references` [INFERRED]
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `implements` [INFERRED]
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - `references` [INFERRED]
 - [[cli.cpp]] - `contains` [EXTRACTED]
@@ -114,8 +115,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[index_page()]] - `calls` [EXTRACTED]
 - [[plan_slices()]] - `calls` [INFERRED]
 - [[run()]] - `calls` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 

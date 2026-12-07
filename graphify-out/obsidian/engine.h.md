@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 150 lines
+File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 168 lines
 
 Recent commits:
 
+- 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
@@ -36,7 +37,7 @@ Opening comment:
 // engine must outlive the jobs it started, and importers are added before jobs are started.
 ```
 
-> [!abstract]- Full source (150 lines)
+> [!abstract]- Full source (168 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -61,12 +62,13 @@ Opening comment:
 > #include "fieldgeom/eval/evaluator.h"
 > #include "fieldgeom/io/importer.h"
 > #include "fieldgeom/io/source.h"
+> #include "fieldgeom/mesh/surface.h"
 >
 > namespace fg::api {
 >
 > struct ApiVersion {
 >   std::uint16_t major = 0;  // a change here may break clients. 0: nothing is promised yet
->   std::uint16_t minor = 2;
+>   std::uint16_t minor = 3;
 >   std::uint16_t patch = 0;
 > };
 >
@@ -144,6 +146,18 @@ Opening comment:
 >   explicit EvalJob(std::unique_ptr<Impl> impl);
 > };
 >
+> // Drawing the surface of a scene as triangles, for display only.
+> class SurfaceJob final : public Job {
+>  public:
+>   // After wait(): the surface. Empty unless the job succeeded. One without triangles says why.
+>   const mesh::Surface& surface() const;
+>
+>  private:
+>   friend class Engine;
+>   struct Impl;
+>   explicit SurfaceJob(std::unique_ptr<Impl> impl);
+> };
+>
 > class ImporterRegistry {
 >  public:
 >   void add(std::unique_ptr<io::Importer> importer);
@@ -181,6 +195,11 @@ Opening comment:
 >   std::unique_ptr<EvalJob> evaluate(std::shared_ptr<const Scene> scene, std::vector<Vec3> points,
 >                                     const eval::EvalOptions& options = {});
 >
+>   // Starts drawing the scene's surface and returns at once. The triangles do not depend on the
+>   // number of threads.
+>   std::unique_ptr<SurfaceJob> surface(std::shared_ptr<const Scene> scene,
+>                                       const mesh::SurfaceOptions& options = {});
+>
 >  private:
 >   explicit Engine(const EngineConfig& config) : config_(config) {}
 >   EngineConfig config_;
@@ -203,6 +222,7 @@ Opening comment:
 - [[JobState]] - `contains` [EXTRACTED]
 - [[LoadJob]] - `contains` [EXTRACTED]
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - `implements` [INFERRED]
+- [[SurfaceJob]] - `contains` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
@@ -215,16 +235,18 @@ Opening comment:
 - [[features.cpp]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[memory]] - `imports` [EXTRACTED]
+- [[memory_1]] - `imports` [EXTRACTED]
+- [[mesh_test.cpp]] - `imports` [EXTRACTED]
 - [[oracle_test.cpp]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_14]] - `imports` [EXTRACTED]
-- [[string_67]] - `imports` [EXTRACTED]
+- [[span_16]] - `imports` [EXTRACTED]
+- [[string_69]] - `imports` [EXTRACTED]
+- [[surface.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_70]] - `imports` [EXTRACTED]
+- [[vector_73]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

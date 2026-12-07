@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # vec.h
@@ -126,6 +126,7 @@ Opening comment:
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[cross()_2]] - `contains` [EXTRACTED]
 - [[dot()_2]] - `contains` [EXTRACTED]
+- [[elements.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
@@ -144,10 +145,11 @@ Opening comment:
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[rotate()]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
+- [[surface.h]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_local()]] - `contains` [EXTRACTED]
 - [[to_world()_1]] - `contains` [EXTRACTED]
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

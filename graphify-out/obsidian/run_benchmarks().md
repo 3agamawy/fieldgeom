@@ -68,6 +68,6 @@ std::vector<Result> run_benchmarks(const Registry& registry, const Options& opti
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[is_selected()]] - `calls` [EXTRACTED]
 - [[run()_1]] - `calls` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[vector_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_140

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 17"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/View_Page_Builder
+  - community/Community_17
 ---
 
 # .lo()
@@ -26,6 +26,7 @@ tags:
 - [[dot-offer()]] - `calls` [INFERRED]
 - [[dot-one_root()]] - `calls` [INFERRED]
 - [[dot-range()_1]] - `calls` [INFERRED]
+- [[dot-see()]] - `calls` [INFERRED]
 - [[dot-solve()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
@@ -42,7 +43,7 @@ tags:
 - [[face_box()]] - `calls` [INFERRED]
 - [[foot()]] - `calls` [INFERRED]
 - [[hit_face()]] - `calls` [INFERRED]
-- [[hull()_1]] - `calls` [INFERRED]
+- [[hull()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
@@ -63,11 +64,11 @@ tags:
 - [[roots()]] - `calls` [INFERRED]
 - [[sample_leaf()]] - `calls` [INFERRED]
 - [[side_by_nearest()]] - `calls` [INFERRED]
-- [[sign_of()_1]] - `calls` [INFERRED]
 - [[sign_of()]] - `calls` [INFERRED]
+- [[sign_of()_1]] - `calls` [INFERRED]
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/View_Page_Builder
+#graphify/code #graphify/INFERRED #community/Community_17

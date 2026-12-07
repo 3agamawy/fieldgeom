@@ -32,6 +32,7 @@ tags:
 > Reported without a gate: the time of a query near a face with B-spline edges against a plain
 > face; the widest certified bound on the public folders; and for your two own files only the shares
 > of slice samples that are certified, bound-only and unknown, before and after.
+>
 
 Open in VS Code: [docs/specs/P2.md:276](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md:276)
 <!-- context:end -->

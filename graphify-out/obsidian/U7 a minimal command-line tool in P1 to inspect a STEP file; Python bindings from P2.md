@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 129"
+community: "Community 28"
 location: "L18"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_28
 ---
 
 # U7: a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:18](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 STEP reader (own, read-only)]] - `references` [EXTRACTED]
 - [[inspect()]] - `implements` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_129
+#graphify/rationale #graphify/EXTRACTED #community/Community_28

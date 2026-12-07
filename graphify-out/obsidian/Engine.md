@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L119"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine` · in [[engine.h]] · [include/fieldgeom/api/engine.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:119)
+`fg::api::Engine` · in [[engine.h]] · [include/fieldgeom/api/engine.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:132)
 
 ```cpp
 class Engine {
@@ -42,6 +42,11 @@ class Engine {
   std::unique_ptr<EvalJob> evaluate(std::shared_ptr<const Scene> scene, std::vector<Vec3> points,
                                     const eval::EvalOptions& options = {});
 
+  // Starts drawing the scene's surface and returns at once. The triangles do not depend on the
+  // number of threads.
+  std::unique_ptr<SurfaceJob> surface(std::shared_ptr<const Scene> scene,
+                                      const mesh::SurfaceOptions& options = {});
+
  private:
   explicit Engine(const EngineConfig& config) : config_(config) {}
   EngineConfig config_;
@@ -59,13 +64,16 @@ class Engine {
 - [[dot-importers()]] - `method` [EXTRACTED]
 - [[dot-load()]] - `method` [EXTRACTED]
 - [[dot-load_file()]] - `method` [EXTRACTED]
+- [[dot-surface()]] - `method` [EXTRACTED]
 - [[dot-version()]] - `method` [EXTRACTED]
+- [[Drawn]] - `references` [EXTRACTED]
 - [[Enginecreate()]] - `method` [EXTRACTED]
 - [[Engineevaluate()]] - `method` [EXTRACTED]
 - [[Engineimport()]] - `method` [EXTRACTED]
 - [[Engineimport_file()]] - `method` [EXTRACTED]
 - [[Engineload()]] - `method` [EXTRACTED]
 - [[Engineload_file()]] - `method` [EXTRACTED]
+- [[Enginesurface()]] - `method` [EXTRACTED]
 - [[EngineConfig]] - `references` [EXTRACTED]
 - [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - `implements` [INFERRED]
 - [[ImporterRegistry]] - `references` [EXTRACTED]
@@ -73,7 +81,7 @@ class Engine {
 - [[P1.10 engine facade, importer registry, import as a job]] - `implements` [INFERRED]
 - [[S5 one facade fgapi with three faces (C++, Python, HTTP service); clients contain no geometry code]] - `rationale_for` [INFERRED]
 - [[Step 1 done fg inspect, fg view and the engine API]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `references` [EXTRACTED]
+- [[TEST()_19]] - `references` [EXTRACTED]
 - [[The facade Engine and Project; one facade with three faces, no global state, versioned]] - `implements` [EXTRACTED]
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `references` [INFERRED]
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - `references` [INFERRED]

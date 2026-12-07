@@ -164,14 +164,14 @@ Opening comment:
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[limits]] - `imports` [EXTRACTED]
-- [[memory]] - `imports` [EXTRACTED]
+- [[memory_1]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
-- [[string_67]] - `imports` [EXTRACTED]
+- [[string_69]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
-- [[vector_70]] - `imports` [EXTRACTED]
+- [[vector_73]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

@@ -610,6 +610,6 @@ Opening comment:
 - [[settle()]] - `contains` [EXTRACTED]
 - [[torus_along_ring()]] - `contains` [EXTRACTED]
 - [[torus_to_ring()]] - `contains` [EXTRACTED]
-- [[vector_70]] - `imports` [EXTRACTED]
+- [[vector_73]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

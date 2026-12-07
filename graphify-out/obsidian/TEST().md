@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 103"
-location: "L65"
+community: "Community 108"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_108
 ---
 
 # TEST()
@@ -14,43 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Eval.TheTapeAgreesWithAPlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
-- [`Eval.WhatAResultPromisesHoldsOnRandomBooleanScenes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:85): P2 criterion 3. A result may be vague, but it may not be wrong: the surface is never nearer than a result says, a certified distance is the distance, and the sign is the sign.
-- [`Eval.DeclaredClassesAreTrue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:155): P2 criterion 4. A side that the graph declares exact is exact with no help from the witness check, and a side declared a lower bound is at least that.
-- [`Eval.ACreaseIsNotClaimedExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:195): The known case where min/max is not the distance: outside the corner of an intersection.
-- [`Eval.TheBlockWithAHole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:224): P2 criterion 5, by hand.
-- [`Eval.UnionOfTwoSpheres`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:273)
-- [`Eval.OffsetsScaleAndComplement`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:309)
-- [`Eval.TouchingPartsReportABoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:355): P2 criterion 6: parts that touch tie, and a tie is never certified.
-- [`Eval.ABatchEqualsOnePointAtATimeForAnyNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:382)
-- [`Eval.RangesContainTheFieldOverABox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:410)
+- [`Bezier.ThePiecesAreTheCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326): --------------------------------------------------------------------------------- the pieces
+- [`Bezier.TheDistanceIntervalContainsTheSlowSearch`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:384): --------------------------------------------------------------- criterion 30, nearest point
+- [`Bezier.CrossingsOfAPlaneAreTheSignChanges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:443): ------------------------------------------------------------ criterion 30, crossing a plane
+- [`Bezier.PointsWhereEveryPlaceIsAsNear`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:586)
+- [`Bezier.PointsOnTheCurveAtItsEndsAndAtACorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:620)
+- [`Bezier.CurvesThatCannotBeReadAreRefusedWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:681): --------------------------------------------------------------------------- what is refused
 <!-- context:end -->
 
 ## Connections
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - `references` [EXTRACTED]
-- [[ACreaseIsNotClaimedExact]] - `references` [EXTRACTED]
-- [[DeclaredClassesAreTrue]] - `references` [EXTRACTED]
-- [[Eval]] - `references` [EXTRACTED]
-- [[OffsetsScaleAndComplement]] - `references` [EXTRACTED]
-- [[RangesContainTheFieldOverABox]] - `references` [EXTRACTED]
-- [[TheBlockWithAHole]] - `references` [EXTRACTED]
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
-- [[TouchingPartsReportABoundOnly]] - `references` [EXTRACTED]
-- [[UnionOfTwoSpheres]] - `references` [EXTRACTED]
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[block_with_hole()]] - `calls` [EXTRACTED]
-- [[build()]] - `calls` [EXTRACTED]
-- [[changes_sign_near()]] - `calls` [INFERRED]
-- [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[evaluate()]] - `calls` [INFERRED]
-- [[plain_field()]] - `calls` [INFERRED]
+- [[Bezier]] - `references` [EXTRACTED]
+- [[CrossingsOfAPlaneAreTheSignChanges]] - `references` [EXTRACTED]
+- [[CurvesThatCannotBeReadAreRefusedWithAReason]] - `references` [EXTRACTED]
+- [[PointsOnTheCurveAtItsEndsAndAtACorner]] - `references` [EXTRACTED]
+- [[PointsWhereEveryPlaceIsAsNear]] - `references` [EXTRACTED]
+- [[TheDistanceIntervalContainsTheSlowSearch]] - `references` [EXTRACTED]
+- [[ThePiecesAreTheCurve]] - `references` [EXTRACTED]
+- [[bezier_test.cpp]] - `contains` [EXTRACTED]
+- [[brute_nearest()]] - `calls` [EXTRACTED]
+- [[circle_spline()]] - `calls` [EXTRACTED]
+- [[crossings()]] - `calls` [INFERRED]
+- [[curve()]] - `calls` [EXTRACTED]
+- [[end_of()_1]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[g_1]] - `calls` [INFERRED]
+- [[inflate()]] - `calls` [INFERRED]
+- [[query_point()]] - `calls` [EXTRACTED]
+- [[random_direction()]] - `calls` [EXTRACTED]
+- [[random_frame()_1]] - `calls` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
-- [[random_scene()]] - `calls` [INFERRED]
-- [[surface_cloud()]] - `calls` [INFERRED]
+- [[random_spline()]] - `calls` [EXTRACTED]
+- [[size_1]] - `calls` [EXTRACTED]
+- [[start_of()_1]] - `calls` [INFERRED]
+- [[travel_at()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_108

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 35"
-location: "L59"
+community: "Community 83"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_83
 ---
 
 # .wait()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::wait` · in [[engine.h]] · [include/fieldgeom/api/engine.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:59)
+`fg::api::Job::wait` · in [[engine.h]] · [include/fieldgeom/api/engine.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:60)
 
 ```cpp
   // Waits for the job to end and says how it ended.
@@ -26,4 +26,4 @@ tags:
 - [[Job]] - `method` [EXTRACTED]
 - [[JobJob()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_83

@@ -14,11 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:993-994](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:993)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:992-1007](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:992)
 
 ```html
-  } else if (key === 'slice') {  // slice=z.2: the third slice across z. slice=off: none
-    const [axis, index] = value.split('.');
+// What the signed-distance field of the model can answer, as building it found.
+function fieldSection(side) {
+  section(side, 'Distance field');
+  const found = sliceData.diagnostics || [];
+  if (sliceData.list.length > 0) {
+    side.appendChild(el('p', plural(sliceData.list.length, 'slice', 'slices') + ' through the field, evaluated when this page was written. ' +
+        'Pick one above the drawing and move the pointer over it.' + (surface ? ' The part is cut open there. To see the field around it too, untick "shaded surface".' : '')));
+  } else {
+    side.appendChild(el('p', 'No slices: ' + sliceData.note + '.', 'warn'));
+  }
+  if (found.length > 0) {
+    list(fold(side, (isShape ? 'What building the field found (' : 'What the field cannot answer (') + found.length + ' listed)', found.length <= 12), found);
+  } else if (sliceData.list.length > 0) {
+    if (!isShape) side.appendChild(el('p', 'Every solid is evaluated exactly.', 'good'));
+  }
+}
 ```
 <!-- context:end -->
 

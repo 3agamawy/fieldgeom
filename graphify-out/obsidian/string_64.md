@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Damage Records"
+community: "Community 93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_93
 ---
 
 # string
@@ -17,9 +17,12 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-name()_1]] - `references` [EXTRACTED]
-- [[dot-name()_2]] - `references` [EXTRACTED]
-- [[FileSource]] - `references` [EXTRACTED]
-- [[MemorySource]] - `references` [EXTRACTED]
+- [[dot-no_accuracy_reason()]] - `references` [EXTRACTED]
+- [[Benchmark]] - `references` [EXTRACTED]
+- [[BuildInfo]] - `references` [EXTRACTED]
+- [[Context]] - `references` [EXTRACTED]
+- [[Metric]] - `references` [EXTRACTED]
+- [[Options]] - `references` [EXTRACTED]
+- [[Result]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_93

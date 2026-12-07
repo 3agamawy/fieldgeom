@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 142"
-location: "L80"
+community: "Community 118"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_118
 ---
 
 # Unknown
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:80)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:26)
 
 ```cpp
-enum class Treatment : std::uint8_t { Read, Ignored, Deferred, Unsupported, Unknown };
+enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Treatment]] - `case_of` [EXTRACTED]
+- [[Status_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_118

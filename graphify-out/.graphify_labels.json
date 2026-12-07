@@ -3,9 +3,7 @@
   "12": "Brief, Phases and Plan",
   "15": "B-rep Topology Types",
   "20": "Fixture Solid Builders",
-  "29": "Assembly Reader",
   "37": "Diagnostics Test Helpers",
-  "39": "View Page Builder",
   "42": "Diagnostics Counts",
   "49": "Fixture Part Writers",
   "63": "Diagnostic Severity",
@@ -13,7 +11,6 @@
   "70": "Expected Part Data",
   "78": "File Header",
   "81": "Expected Geometry Data",
-  "89": "Web Stack Licences",
   "98": "Damage Records",
   "105": "Real Files Tests"
 }

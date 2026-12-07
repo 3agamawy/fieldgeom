@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 3"
+community: "Community 36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_36
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 224 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 236 lines
 
 Recent commits:
 
+- 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
 - 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
 - 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `acdc5849` · docs: part 2d, what it builds and its pass criteria 30 to 35 (U22)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
 - 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
 - 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
-- 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
-- and 6 earlier
+- and 7 earlier
 
 ### Full text
 
@@ -64,6 +64,7 @@ From brief version 2, section 10, unless another source is named.
 | U20 | **B-spline edge curves are their own step right after step 2, behind its own gate and before step 3, 2026-12-05** (was question A3) |
 | U21 | **Pass criteria 23 to 29 confirmed, 2026-12-05.** You answered "yes" to the table of the seven criteria for the shape file and the feature layer (`specs/P2.md`, section 10) |
 | U22 | **Part 2d started and its pass criteria 30 to 35 confirmed, 2026-12-06** (`specs/P2.md`, sections 11 and 12). Hyperbola and parabola edges are read in it together with the B-spline edge curves. Meshes, sheets and wireframe wait until a part of yours needs one (`OPEN_QUESTIONS.md`, A8). You also allowed me to read, from the view pages of your two own files, the shares of slice samples by status, and nothing else, to report what 2d changes for them |
+| U23 | **Step 3 started, with a shaded 3D view for shape files added to it, 2026-12-06** (`specs/P2.md`, section 13). Its pass criteria 36 to 39 were given to you that day, and you started the step without changing them. The targets of criterion 38 are set with you from the numbers measured in the step |
 
 ##### Tooling
 
@@ -255,6 +256,17 @@ commercial licence.
 |---|---|---|---|
 | E16 | **The crossings of a path with an edge on such a curve are counted piece by piece.** A joint between two pieces is put on one side of the path's plane, the same for both pieces, as a vertex is for two edges (`cross_pieces` in `brep/trim.cpp`). Each piece then settles its own uncertain places | A9: a plane through the joints of a curve (the plane z = 0 of the cross hole, an axis plane of an arc written as a B-spline) meets it at a joint, and both pieces report it, one as certain and one not. Counted over the whole edge that could not be settled, and the answer was certain but up to 2.5 mm wide (5.3 mm on rewritten test models). Test: `CurveEdges.AJointOnAPathsPlaneIsCountedOnce` | Cheap |
 | E17 | **The witness check completes a value only on the side the point is known to be on, or where the winning leaf finds the point on its own surface** (`src/eval/reference.cpp`). Otherwise the result keeps the status it had without the witness | ARCHITECTURE 6.2 says this. The code had also completed a known end that leaves both signs open, which beside a face that is not evaluated gave "0, give or take 39.5 mm, certified" (the BenchCAD propeller; E12's 89.8 and 113 mm). That was true, and said nothing. Test: `SolidLeaf.AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown`. On the public files E12's first number went from 89.8 to 0.0312 mm (benchcad) and from 113 to 1.19 mm (solidcraft): what is left can only be points that their winning surface puts on itself (not traced) | Cheap |
+
+##### The view, as finished in step 3
+
+| # | Decision | Why | Cost to change |
+|---|---|---|---|
+| V1 | **The shaded surface is made by the engine (`fg::mesh`, job `Engine::surface`), not in the page** | The plan for P4 already puts meshes there. A test can then probe every triangle. Drawing the field directly in the browser would be a second evaluator, in float32, to keep right | Moderate |
+| V2 | **Dual contouring on an octree that is refined by the smooth pieces a shape is cut from** (`src/mesh/elements.h`): a cell is fine enough when one piece reaches it, or two or three that meet at a clear angle | Sampling can miss a small hole in a big plate. The list of pieces cannot. Flat areas stay coarse | Cheap |
+| V3 | **The drawing is checked while it is made, and cells around a point beyond the tolerance are split again.** What is still beyond it is drawn striped red and counted | The tolerance on the page is then a result and not a hope | Cheap |
+| V4 | **Where no distance is certified, an upper bound comes from a point certainly inside and a point certainly outside, close together** | On edges and where faces coincide the engine certifies nothing. Without this rule the chassis was split into 500,852 triangles, with it 60,230 | Cheap |
+| V5 | **A slice cuts the shaded part open and is painted on the cut. Without the shaded surface the whole slice is shown as before** | The part stays readable and the field is seen where it belongs | Cheap |
+| V6 | **The legend stands in the left column, the read-out in a place of its own, and the part is centred in what the panels leave free.** The page reports its own overlapping panels, load time and frame time (`tools/check_view.sh`) | At 1280 x 720 the legend covered the part and hid the read-out | Cheap |
 <!-- context:end -->
 
 ## Connections
@@ -266,4 +278,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_3
+#graphify/document #graphify/EXTRACTED #community/Community_36

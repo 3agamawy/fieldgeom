@@ -44,9 +44,9 @@ in [[reference.cpp]] · [src/eval/reference.cpp:258](vscode://file/C:/Users/3aga
 ## Connections
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[Reference]] - `method` [EXTRACTED]
-- [[Sample_10]] - `references` [EXTRACTED]
+- [[Sample_11]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `calls` [EXTRACTED]
-- [[span_8]] - `references` [EXTRACTED]
+- [[span_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

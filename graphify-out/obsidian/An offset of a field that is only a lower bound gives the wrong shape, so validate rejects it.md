@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 2"
 location: "L221"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_2
 ---
 
 # An offset of a field that is only a lower bound gives the wrong shape, so validate rejects it
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:221](vscode://file/C:/Users/3agamawy/fiel
 - [[Composition rules for distance classes union, intersection, difference, offset, sweep]] - `references` [EXTRACTED]
 - [[M7 CAD modeling layer]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

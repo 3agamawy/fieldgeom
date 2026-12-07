@@ -34,9 +34,9 @@ void note(Status& s, State state, std::string what, std::string where, std::stri
 - [[dot-face()_1]] - `calls` [EXTRACTED]
 - [[dot-of()_1]] - `calls` [EXTRACTED]
 - [[State_2]] - `references` [EXTRACTED]
-- [[Status_6]] - `references` [EXTRACTED]
+- [[Status_7]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[rank()]] - `calls` [EXTRACTED]
-- [[string_29]] - `references` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

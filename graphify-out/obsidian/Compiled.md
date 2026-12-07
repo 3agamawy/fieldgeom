@@ -27,12 +27,12 @@ struct Compiled {
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[codes()]] - `references` [EXTRACTED]
+- [[codes()_1]] - `references` [EXTRACTED]
 - [[compile()]] - `references` [EXTRACTED]
 - [[diagnostics_6]] - `defines` [EXTRACTED]
 - [[program_5]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[shared_ptr_13]] - `references` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/File_Header

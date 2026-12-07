@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 91"
-location: "L938"
+community: "Community 159"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_159
 ---
 
 # .surface()
@@ -14,37 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:938](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:938)
+`fg::api::SurfaceJob::surface` · in [[engine.h]] · [include/fieldgeom/api/engine.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:112)
 
 ```cpp
-  void surface(std::uint32_t index) {
-    if (!known(index < m_.surfaces.size())) {
-      return;
-    }
-    const Surface& s = m_.surfaces[index];
-    u8(static_cast<std::uint8_t>(s.kind));
-    frame(s.frame);
-    for (const double p : s.params) {
-      f64(p);
-    }
-    flag(s.boxed);
-    if (s.boxed) {
-      vec(s.box.lo);
-      vec(s.box.hi);
-    }
-  }
+  // After wait(): the surface. Empty unless the job succeeded. One without triangles says why.
+  const mesh::Surface& surface() const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-f64()]] - `calls` [EXTRACTED]
-- [[dot-flag()_2]] - `calls` [EXTRACTED]
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-known()_1]] - `calls` [EXTRACTED]
-- [[dot-solid()_1]] - `calls` [EXTRACTED]
-- [[dot-u8()]] - `calls` [EXTRACTED]
-- [[dot-vec()]] - `calls` [EXTRACTED]
-- [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[SurfaceJob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_159

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 22"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_22
 ---
 
 # IVec3
@@ -63,7 +63,7 @@ struct IVec3 {
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[Sample]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `references` [EXTRACTED]
 - [[aim()]] - `references` [EXTRACTED]
 - [[aim_radial()]] - `references` [EXTRACTED]
 - [[box_foot()]] - `references` [EXTRACTED]
@@ -83,7 +83,7 @@ struct IVec3 {
 - [[field_range()]] - `references` [EXTRACTED]
 - [[foot()_1]] - `references` [EXTRACTED]
 - [[from_frame()]] - `references` [EXTRACTED]
-- [[hull()]] - `references` [EXTRACTED]
+- [[hull()_1]] - `references` [EXTRACTED]
 - [[hull_of()]] - `references` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
@@ -129,8 +129,8 @@ struct IVec3 {
 - [[turned()]] - `references` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
-- [[x]] - `defines` [EXTRACTED]
-- [[y]] - `defines` [EXTRACTED]
-- [[z]] - `defines` [EXTRACTED]
+- [[x_4]] - `defines` [EXTRACTED]
+- [[y_3]] - `defines` [EXTRACTED]
+- [[z_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_22

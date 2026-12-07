@@ -27,10 +27,10 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:594](vscode://file/C:/
 
 ## Connections
 - [[dot-run()_2]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - `rationale_for` [INFERRED]
-- [[Face_19]] - `references` [EXTRACTED]
+- [[Face_21]] - `references` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[string_60]] - `references` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 91"
-location: "L512"
+community: "Community 9"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_9
 ---
 
 # Builder
@@ -14,109 +14,138 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:512](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:512)
+in [[surface.cpp]] · [src/mesh/surface.cpp:224](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:224)
 
 ```cpp
-struct Builder {
-  const Model& m;
-  FaceSet::Data& d;
-  Diagnostics& diags;
-  std::vector<std::uint32_t> edge_of;  // Model::edges index -> d.edges index
-  // By d.edges index: why the edge cannot be evaluated, as words that finish the sentence "an
-  // edge of it ...". nullptr: it can.
-  std::vector<const char*> edge_why;
-  std::vector<char> vertex_bad;  // by vertex: a face around it gives no normal
-
-  // The prepared edge for a model edge, made on first use.
-  std::uint32_t edge(std::uint32_t model_edge) {
-    if (edge_of[model_edge] != kNoIndex) {
-      return edge_of[model_edge];
-    }
-    const Edge& e = m.edges[model_edge];
-    PEdge pe;
-    const char* why = nullptr;
-    if (e.curve >= m.curves.size()) {
-      why = "has no curve";
-    } else if (e.v0 >= m.vertices.size() || e.v1 >= m.vertices.size()) {
-      why = "lacks a vertex";
-    } else if (is_exact(m.curves[e.curve].kind)) {
-      if (!make_stretch(m, e, pe.st)) {
-        why = "has no length on its curve, or the curve's numbers describe none";
-      }
-    } else {
-      PieceCurve curve;
-      why = pieces_of(m, e, curve);
-      if (why == nullptr) {
-        pe.pieces = static_cast<std::uint32_t>(d.curves.size());
-        d.curves.push_back(std::move(curve));
-      }
-    }
-    if (why == nullptr) {
-      pe.v0 = e.same_sense ? e.v0 : e.v1;
-      pe.v1 = e.same_sense ? e.v1 : e.v0;
-    }
-    d.edges.push_back(pe);
-    edge_why.push_back(why);
-    edge_of[model_edge] = static_cast<std::uint32_t>(d.edges.size() - 1);
-    return edge_of[model_edge];
+class Builder {
+ public:
+  Builder(const compile::Program& program, const eval::Evaluator& evaluator,
+          const SurfaceOptions& options, JobContext& job)
+      : elements_(program), field_(evaluator, job), options_(options), job_(job) {
+    const Vec3 size = program.bounds.hi - program.bounds.lo;
+    longest_ = std::max({size.x, size.y, size.z});
+    out_.tolerance = options.tolerance > 0.0 ? options.tolerance : norm(size) / 4000.0;
+    // The smallest cell is about two tolerances wide. The grid stands a little off centre, so
+    // that its planes do not fall into the planes of a symmetric part.
+    const double side = 1.1 * longest_;
+    while (side / units_ > 2.0 * out_.tolerance && units_ < 4096) units_ *= 2;
+    unit_ = side / units_;
+    out_.smallest_cell = unit_;
+    const Vec3 centre = 0.5 * (program.bounds.lo + program.bounds.hi);
+    origin_ = centre - Vec3{0.5 * side, 0.5 * side, 0.5 * side} + unit_ * Vec3{0.382, 0.414, 0.446};
   }
 
-  // Reads the loops of one face. Returns why they cannot bound an exact face, or nothing.
-  std::string read_loops(const Face& face, std::uint32_t index, std::vector<TrimUse>& uses) {
-    std::string why = face.complete ? "" : "part of its boundary could not be read";
-    const auto fails = [&why](const std::string& reason) {
-      if (why.empty()) {
-        why = reason;
-      }
-    };
-    for (const Loop& loop : face.loops) {
-      const std::size_t n = loop.coedges.size();
-      for (std::size_t i = 0; i < n; ++i) {
-        const CoEdge& ce = loop.coedges[i];
-        const CoEdge& next = loop.coedges[(i + 1) % n];
-        if (ce.edge >= m.edges.size() || next.edge >= m.edges.size()) {
-          fails("its boundary names an edge that the model does not have");
-          return why;
-        }
-        const Edge& e = m.edges[ce.edge];
-        const std::uint32_t pe = edge(ce.edge);
-        PEdge& prepared = d.edges[pe];
-        if (prepared.uses < 2) {
-          prepared.face[prepared.uses] = index;
-        }
-        ++prepared.uses;
-        if (edge_why[pe] != nullptr) {
-          fails(std::string("an edge of it ") + edge_why[pe]);
-        }
-        uses.push_back({pe, e.same_sense != ce.reversed});
-        // The loop must be a closed chain: this edge ends where the next one starts.
-        const Edge& en = m.edges[next.edge];
-        if ((ce.reversed ? e.v0 : e.v1) != (next.reversed ? en.v1 : en.v0)) {
-          fails("its boundary is not closed");
-        }
-      }
+  Surface run() {
+    Cell root;
+    root.size = units_;
+    root.near_count = static_cast<std::uint32_t>(elements_.size());
+    for (std::uint32_t e = 0; e < elements_.size(); ++e) near_.push_back(e);
+    cells_.push_back(root);
+    grow({0});
+    constexpr int kRounds = 10;
+    for (int round = 0; round < kRounds && !job_.cancelled(); ++round) {
+      job_.report("drawing the surface", static_cast<double>(round) / kRounds);
+      find_crossings();
+      place_corners();
+      make_triangles();
+      const std::vector<std::uint32_t> again = check_triangles();
+      if (again.empty() || round + 1 == kRounds) break;
+      std::vector<std::uint32_t> fresh;
+      for (const std::uint32_t c : again) split(c, fresh);
+      if (fresh.empty()) break;
+      grow(std::move(fresh));
     }
-    return why;
+    if (job_.cancelled()) {
+      Surface none;
+      none.note = "cancelled";
+      return none;
+    }
+    write();
+    return std::move(out_);
+  }
+
+ private:
+  Vec3 place(double x, double y, double z) const { return origin_ + unit_ * Vec3{x, y, z}; }
+
+  void split(std::uint32_t c, std::vector<std::uint32_t>& fresh) {
+    if (cells_[c].size < 2) return;
+    if (cells_.size() + 8 > options_.max_cells) {
+      out_.limited = true;
+      return;
+    }
+    const std::uint32_t first = static_cast<std::uint32_t>(cells_.size());
+    const Cell parent = cells_[c];
+    cells_[c].child = first;
+    cells_[c].live = false;
+    for (std::uint32_t k = 0; k < 8; ++k) {
+      Cell child = parent;
+      child.size = parent.size / 2;
+      child.x += (k & 1) != 0 ? child.size : 0;
+      child.y += (k & 2) != 0 ? child.size : 0;
+      child.z += (k & 4) != 0 ? child.size : 0;
+      child.live = false;
+      cells_.push_back(child);
+      fresh.push_back(first + k);
+    }
+  }
+
+  // Refines the given cells until none of them can hide anything: at most one smooth piece of
+  // surface in a cell, or two or three that meet at a clear angle.
+  void grow(std::vector<std::uint32_t> queue) {
+    while (!queue.empty() && !job_.cancelled()) {
+      std::vector<std::uint32_t> reached;
+      std::vector<char> enough;
+      std::vector<Vec3> centres;
+      for (const std::uint32_t c : queue) {
 ```
-*… 250 more lines: [src/brep/face_set_build.cpp:512-841](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:512)*
+*… 320 more lines: [src/mesh/surface.cpp:224-623](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:224)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-bound_only()]] - `method` [EXTRACTED]
-- [[dot-corners()]] - `method` [EXTRACTED]
-- [[dot-edge()_1]] - `method` [EXTRACTED]
+- [[dot-Builder()]] - `method` [EXTRACTED]
+- [[dot-centre()]] - `method` [EXTRACTED]
+- [[dot-check_triangles()]] - `method` [EXTRACTED]
+- [[dot-find_crossings()]] - `method` [EXTRACTED]
 - [[dot-grow()]] - `method` [EXTRACTED]
-- [[dot-read_loops()]] - `method` [EXTRACTED]
-- [[dot-run()_2]] - `method` [EXTRACTED]
-- [[Data_1]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [EXTRACTED]
-- [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Model_16]] - `references` [EXTRACTED]
-- [[edge_of]] - `defines` [EXTRACTED]
-- [[edge_why]] - `defines` [EXTRACTED]
-- [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
-- [[vector_66]] - `references` [EXTRACTED]
-- [[vertex_bad]] - `defines` [EXTRACTED]
+- [[dot-locate()_1]] - `method` [EXTRACTED]
+- [[dot-look()]] - `method` [EXTRACTED]
+- [[dot-make_triangles()]] - `method` [EXTRACTED]
+- [[dot-place()]] - `method` [EXTRACTED]
+- [[dot-place_corners()]] - `method` [EXTRACTED]
+- [[dot-run()_3]] - `method` [EXTRACTED]
+- [[dot-size_of()]] - `method` [EXTRACTED]
+- [[dot-split()]] - `method` [EXTRACTED]
+- [[dot-step()]] - `method` [EXTRACTED]
+- [[dot-write()]] - `method` [EXTRACTED]
+- [[Cell]] - `references` [EXTRACTED]
+- [[Crossing_1]] - `references` [EXTRACTED]
+- [[Elements]] - `references` [EXTRACTED]
+- [[Field]] - `references` [EXTRACTED]
+- [[JobContext]] - `references` [EXTRACTED]
+- [[Sheet]] - `references` [EXTRACTED]
+- [[Surface_17]] - `references` [EXTRACTED]
+- [[SurfaceOptions]] - `references` [EXTRACTED]
+- [[Triangle_1]] - `contains` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[cell_of_]] - `defines` [EXTRACTED]
+- [[cells_]] - `defines` [EXTRACTED]
+- [[corner_of_]] - `defines` [EXTRACTED]
+- [[corners_]] - `defines` [EXTRACTED]
+- [[crossings_]] - `defines` [EXTRACTED]
+- [[elements_]] - `defines` [EXTRACTED]
+- [[field_]] - `defines` [EXTRACTED]
+- [[longest_]] - `defines` [EXTRACTED]
+- [[near_]] - `defines` [EXTRACTED]
+- [[options__1]] - `defines` [EXTRACTED]
+- [[origin_]] - `defines` [EXTRACTED]
+- [[out__1]] - `defines` [EXTRACTED]
+- [[sheets_]] - `defines` [EXTRACTED]
+- [[surface.cpp]] - `contains` [EXTRACTED]
+- [[triangles_]] - `defines` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[unit_]] - `defines` [EXTRACTED]
+- [[units_]] - `defines` [EXTRACTED]
+- [[unordered_map_2]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_9

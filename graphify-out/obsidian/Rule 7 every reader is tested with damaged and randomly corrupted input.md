@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "rationale"
-community: "Community 38"
+community: "Community 11"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_38
+  - community/Community_11
 ---
 
 # Rule 7: every reader is tested with damaged and randomly corrupted input
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:25](vscode://file/C:/Users/3agamawy/fi
 - [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - `semantically_similar_to` [INFERRED]
 - [[reader_fuzz_test.cpp]] - `implements` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_38
+#graphify/rationale #graphify/INFERRED #community/Community_11

@@ -1,0 +1,39 @@
+---
+source_file: ""
+type: "concept"
+community: "Community 40"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Community_40
+---
+
+# memory
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`<memory>`, a header or library from outside this repository, included by the files in the connections below.
+<!-- context:end -->
+
+## Connections
+- [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[assembly_test.cpp]] - `imports` [EXTRACTED]
+- [[benchmain.cpp]] - `imports` [EXTRACTED]
+- [[cli_test.cpp]] - `imports` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
+- [[determinism_test.cpp]] - `imports` [EXTRACTED]
+- [[engine.h]] - `imports` [EXTRACTED]
+- [[evaluator.h]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
+- [[face_set_test.cpp]] - `imports` [EXTRACTED]
+- [[fgmodel.h]] - `imports` [EXTRACTED]
+- [[mesh_test.cpp]] - `imports` [EXTRACTED]
+- [[program.h]] - `imports` [EXTRACTED]
+- [[reader.h]] - `imports` [EXTRACTED]
+- [[real_files_test.cpp]] - `imports` [EXTRACTED]
+- [[scene.h]] - `imports` [EXTRACTED]
+- [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
+- [[view.h]] - `imports` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Community_40

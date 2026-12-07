@@ -21,7 +21,7 @@ tags:
 > |---|---|---|
 > | P6 | **The STEP reader's knowledge of entity names and attribute orders comes from the public EXPRESS long-form schema files of AP203, AP203 edition 2, AP214 edition 3 and AP242, as distributed in the STEPcode repository** (downloaded 2026-12-03 into `docs/refs/express/`, not committed). `tools/express_attrs.py` extracts the orders and checks `src/step/entity_table.inc` against all four: 135 ent …
 
-Open in VS Code: [docs/DECISIONS.md:122](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:122)
+Open in VS Code: [docs/DECISIONS.md:123](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:123)
 <!-- context:end -->
 
 ## Connections

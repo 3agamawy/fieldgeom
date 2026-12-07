@@ -16,7 +16,9 @@ tags:
 
 **Why:** Both assembly mechanisms give the same tree
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions
+> **Reader, report and view, as built in P1**
+>
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
 > | R1 | **Who reports a fault: the instance where it is found. What depends on it reports `step.unusable`.** Error: something in a returned solid is wrong or missing, or the file is damaged. Warning: shape-like content that is not converted, or something suspicious. Info: a skip that is by design | One fault gives one message at the place to look, and the severity says whether the solid can be trus …
@@ -28,8 +30,9 @@ tags:
 > | R7 | **An import job runs on its own thread, polls for cancel, and publishes its result only if it succeeds** | `ARCHITECTURE.md` section 12. A thread pool can replace the threads behind the same interface | Cheap |
 > | R8 | **`fg view` writes one page that holds its data as JSON in inert script blocks, with every "<" escaped, and builds all text with `textContent`** | A name inside an uploaded file must not be able to run as script in the page. Tested with a hostile name | Cheap |
 > | R9 | **The reader stops after a fixed amount of work per file and says so** | A small hostile file can otherwise ask for unbounded work (one face repeated a million times) | Cheap |
+>
 
-Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:129)
+Open in VS Code: [docs/DECISIONS.md:128](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:128)
 <!-- context:end -->
 
 ## Connections

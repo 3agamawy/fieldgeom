@@ -1,11 +1,11 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 47"
+community: "Community 24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_24
 ---
 
 # CLAUDE.md
@@ -153,4 +153,4 @@ Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_24

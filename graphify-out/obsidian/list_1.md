@@ -2,7 +2,7 @@
 source_file: "apps/fg/view.h"
 type: "code"
 community: "Community 148"
-location: "L45"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:45)
+in [[view.h]] · [apps/fg/view.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:46)
 
 ```cpp
   std::string note;  // when there are none: why

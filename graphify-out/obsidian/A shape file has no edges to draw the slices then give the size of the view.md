@@ -14,20 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:218-230](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:218)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:218-227](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:218)
 
 ```html
-  if (lo[0] > hi[0]) {  // nothing is drawn (a shape file has no edges): the slices give the size
-    for (const s of sliceData.list) {
-      for (const a of [-0.5, 0.5]) {
-        for (const b of [-0.5, 0.5]) {
-          for (let c = 0; c < 3; ++c) {
-            const v = s.origin[c] + a * s.width * s.u[c] + b * s.height * s.v[c];
-            if (v < lo[c]) lo[c] = v;
-            if (v > hi[c]) hi[c] = v;
-          }
-        }
-      }
+  for (let t = 0; t < surface.index.length; t += 3) {
+    for (let k = 0; k < 3; ++k) {
+      const a = surface.index[t + k], b = surface.index[t + (k + 1) % 3], pa = place[a], pb = place[b];
+      if (pa === pb) continue;
+      const back = pb * place.length + pa, other = open.get(back);  // the other way round
+      if (other === undefined) { open.set(pa * place.length + pb, a); continue; }
+      const c = (n[4 * a] * n[4 * other] + n[4 * a + 1] * n[4 * other + 1] + n[4 * a + 2] * n[4 * other + 2]) / 16129;
+      if (surface.patch[a] !== surface.patch[other] && c < 0.9) lines.push(a, b);
     }
   }
 ```

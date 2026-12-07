@@ -473,7 +473,7 @@ Recent commits:
 - [[E9 the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)]] - `rationale_for` [INFERRED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[check_1]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[conic_polyline()]] - `contains` [EXTRACTED]
 - [[cut()]] - `contains` [EXTRACTED]

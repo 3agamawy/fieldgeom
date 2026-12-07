@@ -1,12 +1,12 @@
 ---
 source_file: "tools/build.ps1"
 type: "code"
-community: "Community 28"
+community: "Community 24"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_24
 ---
 
 # Import-MsvcEnvironment()
@@ -44,4 +44,4 @@ function Import-MsvcEnvironment {
 ## Connections
 - [[build.ps1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_24

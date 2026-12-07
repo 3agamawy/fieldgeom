@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 22"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_22
 ---
 
 # dot()
@@ -25,7 +25,5 @@ inline Interval dot(const IVec3& a, const IVec3& b) { return a.x * b.x + a.y * b
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[local()]] - `calls` [INFERRED]
-- [[ray_hits()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_22

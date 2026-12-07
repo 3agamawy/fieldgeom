@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Diagnostics Counts"
-location: "L89"
+community: "Community 41"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_41
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:89)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:105](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:105)
 
 ```cpp
-  int points = 0;
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_1]] - `defines` [EXTRACTED]
+- [[BSplineCurve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_41

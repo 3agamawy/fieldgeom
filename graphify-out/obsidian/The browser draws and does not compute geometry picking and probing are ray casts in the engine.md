@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 3"
+community: "Community 11"
 location: "L1256"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_11
 ---
 
 # The browser draws and does not compute geometry: picking and probing are ray casts in the engine
@@ -20,7 +20,7 @@ tags:
 >
 > The browser draws. It does not compute geometry.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1318](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1318)
+Open in VS Code: [docs/ARCHITECTURE.md:1319](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1319)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1318](vscode://file/C:/Users/3agamawy/fie
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 - [[The web application (section 13)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_3
+#graphify/rationale #graphify/EXTRACTED #community/Community_11

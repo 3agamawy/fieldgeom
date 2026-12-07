@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 178"
+community: "Community 25"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_25
 ---
 
 # Kind
@@ -23,11 +23,11 @@ in [[trim.cpp]] · [src/brep/trim.cpp:22](vscode://file/C:/Users/3agamawy/fieldg
 <!-- context:end -->
 
 ## Connections
-- [[Arc_1]] - `case_of` [EXTRACTED]
+- [[Arc_2]] - `case_of` [EXTRACTED]
 - [[Path]] - `defines` [EXTRACTED]
 - [[Ray_1]] - `case_of` [EXTRACTED]
 - [[Rim]] - `case_of` [EXTRACTED]
 - [[Ruling]] - `case_of` [EXTRACTED]
 - [[Tube]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_25

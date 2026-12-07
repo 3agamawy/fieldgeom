@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 56"
+community: "Community 6"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_6
 ---
 
 # origin
@@ -24,4 +24,4 @@ in [[vec.h]] · [include/fieldgeom/core/vec.h:35](vscode://file/C:/Users/3agamaw
 ## Connections
 - [[Frame3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_6

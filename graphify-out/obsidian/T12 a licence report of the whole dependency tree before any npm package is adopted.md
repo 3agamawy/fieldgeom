@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | T11 | **Web stack, adopted when P4 starts: a C++ service with cpp-httplib and nlohmann/json, server-sent events for progress, and a browser UI in TypeScript with React, three.js and Vite** | One executable that also serves the UI, no Python runtime at a customer, permissive licences throughout. Reasons and alternatives are in `ARCHITECTURE.md` section 13.1 | Moderate. The protocol is the contrac …
 
-Open in VS Code: [docs/DECISIONS.md:49](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:49)
+Open in VS Code: [docs/DECISIONS.md:50](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:50)
 <!-- context:end -->
 
 ## Connections

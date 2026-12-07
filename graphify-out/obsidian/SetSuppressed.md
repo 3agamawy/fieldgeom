@@ -25,11 +25,11 @@ struct SetSuppressed {  // "graph.suppress"
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_1]] - `references` [EXTRACTED]
+- [[dot-operator()()_2]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[node_14]] - `defines` [EXTRACTED]
+- [[node_15]] - `defines` [EXTRACTED]
 - [[suppressed_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

@@ -24,7 +24,7 @@ struct SetFeature {  // "feature.set": replaces the feature that has feature.id
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_1]] - `references` [EXTRACTED]
+- [[dot-operator()()_2]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
 - [[feature_5]] - `defines` [EXTRACTED]

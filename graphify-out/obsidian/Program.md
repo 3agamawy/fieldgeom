@@ -29,6 +29,7 @@ struct Program {
 <!-- context:end -->
 
 ## Connections
+- [[dot-Builder()]] - `references` [EXTRACTED]
 - [[dot-Checker()]] - `references` [EXTRACTED]
 - [[dot-Lowering()]] - `references` [EXTRACTED]
 - [[dot-Reference()]] - `references` [EXTRACTED]
@@ -37,6 +38,8 @@ struct Program {
 - [[Checker]] - `references` [EXTRACTED]
 - [[Compiled]] - `references` [EXTRACTED]
 - [[DistanceClass]] - `references` [EXTRACTED]
+- [[Elements]] - `references` [EXTRACTED]
+- [[ElementsElements()]] - `references` [EXTRACTED]
 - [[FaceSet]] - `references` [EXTRACTED]
 - [[InstanceInfo]] - `references` [EXTRACTED]
 - [[Instr]] - `references` [EXTRACTED]
@@ -53,8 +56,10 @@ struct Program {
 - [[closest_point()]] - `references` [EXTRACTED]
 - [[compiled()]] - `references` [EXTRACTED]
 - [[coverage()]] - `references` [EXTRACTED]
+- [[distance_to_true()]] - `references` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
+- [[extract()]] - `references` [EXTRACTED]
 - [[face_count()]] - `references` [EXTRACTED]
 - [[face_sets]] - `defines` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
@@ -72,7 +77,7 @@ struct Program {
 - [[shared_ptr_13]] - `references` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[tape]] - `defines` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/File_Header

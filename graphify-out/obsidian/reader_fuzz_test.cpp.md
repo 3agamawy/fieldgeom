@@ -166,7 +166,7 @@ Opening comment:
 - [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - `implements` [INFERRED]
 - [[P1.3 damaged-input and random-corruption tests]] - `implements` [INFERRED]
 - [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - `implements` [INFERRED]
-- [[TEST()_9]] - `contains` [EXTRACTED]
+- [[TEST()_8]] - `contains` [EXTRACTED]
 - [[below()]] - `contains` [EXTRACTED]
 - [[corrupt()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -181,9 +181,9 @@ Opening comment:
 - [[read_file()_3]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_67]] - `imports` [EXTRACTED]
+- [[string_69]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_70]] - `imports` [EXTRACTED]
+- [[vector_73]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

@@ -36,6 +36,6 @@ struct FacePoint {
 - [[on_edge]] - `defines` [EXTRACTED]
 - [[point]] - `defines` [EXTRACTED]
 - [[surface_point()]] - `references` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_109

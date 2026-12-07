@@ -30,13 +30,13 @@ Where its members come from:
 - [[placed_parts]] - code - include/fieldgeom/io/report.h
 - [[segments]] - code - apps/fg/view.h
 - [[solids_6]] - code - include/fieldgeom/io/report.h
-- [[string_55]] - code
-- [[string_view_31]] - code
+- [[string_56]] - code
+- [[string_view_30]] - code
 - [[tight]] - code - include/fieldgeom/io/report.h
 - [[total]] - code - include/fieldgeom/io/report.h
-- [[uint64_t_27]] - code
 - [[uint64_t_28]] - code
-- [[vector_56]] - code
+- [[uint64_t_29]] - code
+- [[vector_62]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
 
@@ -49,19 +49,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 50]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 62]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 142]]
 - 2 edges to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 24]]
 - 1 edge to [[_COMMUNITY_Community 162]]
 
 ## Top bridge nodes
-- [[view_page()]] - degree 12, connects to 6 communities
+- [[view_page()]] - degree 12, connects to 5 communities
 - [[ModelExtent]] - degree 18, connects to 4 communities
 - [[view_model_json()]] - degree 9, connects to 3 communities
 - [[ViewStats]] - degree 11, connects to 2 communities

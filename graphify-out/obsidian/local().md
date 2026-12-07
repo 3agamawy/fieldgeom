@@ -29,7 +29,6 @@ IVec3 local(const Frame3& f, const IVec3& p) {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[dot()]] - `calls` [INFERRED]
 - [[foot()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]

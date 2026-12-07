@@ -34,7 +34,7 @@ Case random_case(std::mt19937_64& rng, CurveKind kind) {
 ## Connections
 - [[Case_3]] - `references` [EXTRACTED]
 - [[CurveKind]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[make_stretch()]] - `calls` [EXTRACTED]

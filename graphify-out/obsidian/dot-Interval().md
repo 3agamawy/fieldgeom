@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "View Page Builder"
+community: "Brief, Phases and Plan"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Brief_Phases_and_Plan
 ---
 
 # .Interval()
@@ -25,4 +25,4 @@ tags:
 - [[Interval]] - `method` [EXTRACTED]
 - [[operator-()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

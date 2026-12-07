@@ -27,7 +27,7 @@ struct NameHash {
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_2]] - `method` [EXTRACTED]
+- [[dot-operator()()_3]] - `method` [EXTRACTED]
 - [[Parser_1]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 

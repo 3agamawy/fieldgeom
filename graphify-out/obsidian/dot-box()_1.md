@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 17"
 location: "L52"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/View_Page_Builder
+  - community/Community_17
 ---
 
 # .box()
@@ -28,4 +28,4 @@ tags:
 - [[IVec3]] - `method` [EXTRACTED]
 - [[add_box()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/View_Page_Builder
+#graphify/code #graphify/INFERRED #community/Community_17

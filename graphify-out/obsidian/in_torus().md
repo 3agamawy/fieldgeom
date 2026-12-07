@@ -53,7 +53,7 @@ Tri in_torus(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[both()]] - `calls` [INFERRED]
+- [[both()_1]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [EXTRACTED]
 - [[on_stretch()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]

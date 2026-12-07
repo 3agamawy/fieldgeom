@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | Component | Licence | Planned for | Reaches customers |
 > |---|---|---|---|
-> | NumPy | BSD-style licence text. GitHub does not classify the file because it also lists bundled components | arrays in the Python API, P2 | As a dependency of the Python module |
+> | nanobind | BSD-3-Clause | Python bindings, P2 | Yes, compiled into the Python module |
 
 Open in VS Code: [docs/DECISIONS.md:65](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:65)
 <!-- context:end -->

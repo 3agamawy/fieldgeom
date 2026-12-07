@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample_5]] - code
+- [[Sample_6]] - code
 - [[Slice]] - code - apps/fg/view.h
 - [[Slices]] - code - apps/fg/view.h
-- [[at_1]] - code - apps/fg/view.h
+- [[at]] - code - apps/fg/view.h
 - [[axis_1]] - code - apps/fg/view.h
 - [[list_1]] - code - apps/fg/view.h
-- [[note_1]] - code - apps/fg/view.h
+- [[note_2]] - code - apps/fg/view.h
 - [[request]] - code - apps/fg/view.h
-- [[samples_1]] - code - apps/fg/view.h
-- [[string_13]] - code
-- [[vector_15]] - code
+- [[samples_2]] - code - apps/fg/view.h
+- [[string_14]] - code
+- [[vector_19]] - code
 
 ## Live Query (requires Dataview plugin)
 

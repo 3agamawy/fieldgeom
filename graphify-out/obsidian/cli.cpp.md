@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 315 lines
+File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 340 lines
 
 Recent commits:
 
+- 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
@@ -25,7 +26,7 @@ Recent commits:
 - 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (315 lines)
+> [!abstract]- Full source (340 lines)
 > ```cpp
 > #include "cli.h"
 >
@@ -53,6 +54,8 @@ Recent commits:
 >     "  fg inspect <file> [--json]        report what is in a model file\n"
 >     "  fg view <file>... [--out <dir>]   write one web page per model (default: out/view)\n"
 >     "                    [--slices <n>]  cuts through the field per axis, 0 to 25 (default: 5)\n"
+>     "                    [--surface]     a shaded surface for STEP files too (slow: each takes\n"
+>     "                                    from seconds to minutes). Shape files always have one\n"
 >     "  fg probe <file> <x> <y> <z>       the signed distance to a model at a point, in mm\n"
 >     "  fg probe <file> --points <file>   the same at every point of a text file\n"
 >     "                  [--json]\n"
@@ -158,6 +161,7 @@ Recent commits:
 >   std::vector<std::string> files;
 >   std::string dir = "out/view";
 >   unsigned per_axis = 5;
+>   bool with_surface = false;
 >   for (std::size_t i = 1; i < args.size(); ++i) {
 >     if (args[i] == "--out" && i + 1 < args.size()) {
 >       dir = args[++i];
@@ -168,6 +172,8 @@ Recent commits:
 >         err += "fg view: --slices takes a number from 0 to 25, not \"" + n + "\"\n" + kUsage;
 >         return 1;
 >       }
+>     } else if (args[i] == "--surface") {
+>       with_surface = true;
 >     } else if (!args[i].starts_with("--")) {
 >       files.push_back(args[i]);
 >     } else {
@@ -231,8 +237,22 @@ Recent commits:
 >       slices.list.clear();
 >       slices.note = "the slices could not be evaluated: " + why;
 >     }
+>     // A shape file has no edges to draw: its surface is traced from the field.
+>     std::unique_ptr<api::SurfaceJob> drawing;
+>     const mesh::Surface* surface = nullptr;
+>     std::string no_surface;
+>     if (shape || with_surface) {
+>       drawing = engine->surface(scene);
+>       const api::JobState drawn = drawing->wait();
+>       if (drawn == api::JobState::Succeeded) {
+>         surface = &drawing->surface();
+>         no_surface = surface->note;
+>       } else {
+>         no_surface = drawn == api::JobState::Failed ? drawing->failure() : "cancelled";
+>       }
+>     }
 >     ViewStats stats;
->     const std::string page = view_page(r, extent, stats, view_slices_json(*scene, slices));
+>     const std::string page = view_page(r, extent, stats, view_slices_json(*scene, slices, surface));
 >
 >     // The page is named after the file. Two files of one name get a number.
 >     const std::string base = std::filesystem::path(file).filename().string();
@@ -287,6 +307,10 @@ Recent commits:
 >     const bool has_shape = v.solids != 0 || shape;
 >     if (!has_shape) add("no solid was read");
 >     if (has_shape && per_axis != 0 && slices.list.empty()) add("no slices: " + slices.note);
+>     if (!no_surface.empty()) add("no shaded surface: " + no_surface);
+>     if (surface != nullptr && (surface->suspect != 0 || surface->open != 0)) {
+>       add("parts of the shaded surface are not known to be right: see the page");
+>     }
 >     if (v.not_drawn != 0) add(std::to_string(v.not_drawn) + " edge(s) not drawn");
 >     if (v.errors != 0) add(std::to_string(v.errors) + " error(s): see the page");
 >     if (!not_converted.empty()) {
@@ -302,11 +326,13 @@ Recent commits:
 >     v.status = !has_shape ? "no solid" : v.note.empty() ? "loaded" : "partly";
 >     if (v.errors != 0 && code == 0) code = 2;
 >     if (!has_shape) code = 1;
->     out += file + ": " + v.status + " -> " + target.generic_string() + "  (" +
->            std::to_string(v.edges) + " edges, " + std::to_string(v.not_drawn) + " not drawn, " +
->            std::to_string(slices.list.size()) + " slices, " + std::to_string(v.errors) +
->            " errors, " + std::to_string(v.warnings) + " warnings)" +
->            (v.note.empty() ? "" : "  left out: " + v.note) + "\n";
+>     out +=
+>         file + ": " + v.status + " -> " + target.generic_string() + "  (" +
+>         std::to_string(v.edges) + " edges, " + std::to_string(v.not_drawn) + " not drawn, " +
+>         std::to_string(slices.list.size()) + " slices, " +
+>         (surface == nullptr ? "" : std::to_string(surface->triangles.size() / 3) + " triangles, ") +
+>         std::to_string(v.errors) + " errors, " + std::to_string(v.warnings) + " warnings)" +
+>         (v.note.empty() ? "" : "  left out: " + v.note) + "\n";
 >     rows.push_back(v);
 >   }
 >   if (files.size() > 1) {

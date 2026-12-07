@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Web Stack Licences"
+community: "Community 178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Web_Stack_Licences
+  - community/Community_178
 ---
 
 # array
@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Sha256]] - `references` [EXTRACTED]
+- [[Crossing_1]] - `references` [EXTRACTED]
+- [[Triangle_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Web_Stack_Licences
+#graphify/code #graphify/EXTRACTED #community/Community_178

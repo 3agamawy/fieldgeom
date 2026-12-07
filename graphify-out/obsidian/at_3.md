@@ -23,6 +23,5 @@ in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:77](vscode://file/C:/Users/3
 
 ## Connections
 - [[Crossing]] - `defines` [EXTRACTED]
-- [[extent_of()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

@@ -31,11 +31,11 @@ Where its members come from:
 - [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
 - [[inside_1]] - code - include/fieldgeom/core/distance_class.h
 - [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
-- [[map_2]] - code
+- [[map_3]] - code
 - [[memo_]] - code - src/graph/graph.cpp
 - [[no_promise()]] - code - src/graph/graph.cpp
 - [[outside]] - code - include/fieldgeom/core/distance_class.h
-- [[size_t_14]] - code
+- [[size_t_17]] - code
 - [[to_string()_5]] - code - include/fieldgeom/core/distance_class.h
 - [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
@@ -52,8 +52,8 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_File Header]]
 - 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[distance_class.h]] - degree 8, connects to 3 communities

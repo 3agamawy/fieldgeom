@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 108"
+community: "Community 167"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_167
 ---
 
 # curve()
@@ -34,11 +34,11 @@ Ref curve(std::mt19937_64& rng, int i) {
 
 ## Connections
 - [[Ref]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()]] - `calls` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[hyperbola_ref()]] - `calls` [EXTRACTED]
-- [[mt19937_64]] - `references` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
 - [[parabola_ref()]] - `calls` [EXTRACTED]
 - [[spline_ref()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_167

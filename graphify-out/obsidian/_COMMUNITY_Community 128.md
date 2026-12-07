@@ -20,13 +20,13 @@ Where its members come from:
 - [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
 - [[Reader_2]] - code
 - [[Surface_5]] - code
-- [[TEST()_2]] - code - tests/reader_test.cpp
+- [[TEST()_1]] - code - tests/reader_test.cpp
 - [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
 - [[UnitVariantsAreTheSamePart]] - code
 - [[import()]] - code - tests/reader_test.cpp
 - [[read_file()]] - code - tests/reader_test.cpp
 - [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_6]] - code
+- [[string_8]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -39,13 +39,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 48]]
 - 3 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 142]]
 - 2 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 
 ## Top bridge nodes
-- [[TEST()_2]] - degree 14, connects to 3 communities
+- [[TEST()_1]] - degree 15, connects to 4 communities
 - [[import()]] - degree 6, connects to 3 communities
-- [[string_6]] - degree 6, connects to 2 communities
+- [[string_8]] - degree 6, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
 - [[read_file()]] - degree 5, connects to 1 community

@@ -29,8 +29,8 @@ Where its members come from:
 - [[dot-list_param()]] - code - src/step/part21.cpp
 - [[dot-looking_at()]] - code - src/step/part21.cpp
 - [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
-- [[dot-operator()()_2]] - code - src/step/part21.cpp
 - [[dot-operator()()_3]] - code - src/step/part21.cpp
+- [[dot-operator()()_4]] - code - src/step/part21.cpp
 - [[dot-parse_binary()]] - code - src/step/part21.cpp
 - [[dot-parse_data_section()]] - code - src/step/part21.cpp
 - [[dot-parse_enum()]] - code - src/step/part21.cpp
@@ -111,21 +111,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Exchange-File Records]]
-- 3 edges to [[_COMMUNITY_Community 179]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 14 edges to [[_COMMUNITY_Exchange-File Records]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 179]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 180]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 6 communities
 - [[Parser_1]] - degree 74, connects to 5 communities
+- [[part21.cpp]] - degree 52, connects to 5 communities
 - [[parse_exchange_file()]] - degree 8, connects to 3 communities
 - [[dot-Parser()_1]] - degree 6, connects to 3 communities
 - [[ParseLimits]] - degree 6, connects to 2 communities

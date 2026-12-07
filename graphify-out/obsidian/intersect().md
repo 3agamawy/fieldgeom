@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "View Page Builder"
+community: "Brief, Phases and Plan"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Brief_Phases_and_Plan
 ---
 
 # intersect()
@@ -38,4 +38,4 @@ bool intersect(Interval& a, const Interval& b) {
 - [[point_at()]] - `calls` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

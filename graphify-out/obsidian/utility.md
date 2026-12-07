@@ -19,17 +19,20 @@ tags:
 ## Connections
 - [[bezier_test.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.cpp]] - `imports` [EXTRACTED]
+- [[elements.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
 - [[feature.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
 - [[harness.cpp]] - `imports` [EXTRACTED]
 - [[history.cpp]] - `imports` [EXTRACTED]
 - [[json_value.h]] - `imports` [EXTRACTED]
+- [[mesh_test.cpp]] - `imports` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
 - [[reader.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
 - [[schema.h]] - `imports` [EXTRACTED]
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[source.cpp]] - `imports` [EXTRACTED]
+- [[surface.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_87

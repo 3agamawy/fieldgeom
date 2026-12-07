@@ -38,9 +38,9 @@ class MemorySource final : public ByteSource {
 - [[dot-size()_3]] - `method` [EXTRACTED]
 - [[ByteSource]] - `inherits` [EXTRACTED]
 - [[MemorySourceread_at()]] - `method` [EXTRACTED]
-- [[TEST()_20]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `references` [EXTRACTED]
 - [[bytes__2]] - `defines` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[string_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Damage_Records

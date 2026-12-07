@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 17"
 location: "L181"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/View_Page_Builder
+  - community/Community_17
 ---
 
 # certainly_less()
@@ -26,7 +26,7 @@ constexpr bool certainly_less(const Interval& a, const Interval& b) { return a.h
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_20]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/View_Page_Builder
+#graphify/code #graphify/INFERRED #community/Community_17

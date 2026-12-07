@@ -484,8 +484,8 @@ Opening comment:
 - [[near_of()]] - `contains` [EXTRACTED]
 - [[ray_may_meet()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
-- [[sign_of()]] - `contains` [EXTRACTED]
-- [[vector_70]] - `imports` [EXTRACTED]
+- [[sign_of()_1]] - `contains` [EXTRACTED]
+- [[vector_73]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

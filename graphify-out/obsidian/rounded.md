@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "B-spline Forms"
-location: "L61"
+community: "Community 103"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_103
 ---
 
 # rounded
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:61)
+in [[elements.h]] · [src/mesh/elements.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:66)
 
 ```cpp
-  double rounded;
+    bool rounded = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Exact]] - `defines` [EXTRACTED]
+- [[Place]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_103

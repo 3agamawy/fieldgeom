@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 35"
+community: "Community 46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_46
 ---
 
 # unique_ptr
@@ -17,18 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Enginecreate()]] - `references` [EXTRACTED]
-- [[Engineevaluate()]] - `references` [EXTRACTED]
-- [[Engineimport()]] - `references` [EXTRACTED]
-- [[Engineimport_file()]] - `references` [EXTRACTED]
-- [[Engineload()]] - `references` [EXTRACTED]
-- [[Engineload_file()]] - `references` [EXTRACTED]
-- [[EvalJobEvalJob()]] - `references` [EXTRACTED]
-- [[ImportJobImpl]] - `references` [EXTRACTED]
-- [[ImportJobImportJob()]] - `references` [EXTRACTED]
-- [[ImporterRegistryadd()]] - `references` [EXTRACTED]
-- [[JobJob()]] - `references` [EXTRACTED]
-- [[LoadJobImpl]] - `references` [EXTRACTED]
-- [[LoadJobLoadJob()]] - `references` [EXTRACTED]
+- [[Drawn]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_46

@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 73 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 75 lines
 
 Recent commits:
 
+- 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
 - 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
 - 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 - 2026-12-05 · `1e17a5f8` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
 - 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
-- 2026-12-05 · `f6b0b014` · compile: the graph becomes leaves and a tape
-- and 8 earlier
+- and 9 earlier
 
-> [!abstract]- Full source (73 lines)
+> [!abstract]- Full source (75 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -73,6 +73,8 @@ Recent commits:
 >   src/eval/reference.cpp
 >   src/query/query.cpp
 >   src/feature/check.cpp
+>   src/mesh/elements.cpp
+>   src/mesh/surface.cpp
 >   src/io/source.cpp
 >   src/io/importer.cpp
 >   src/io/report.cpp

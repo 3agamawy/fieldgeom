@@ -332,7 +332,7 @@ Opening comment:
 - [[Case_2]] - `contains` [EXTRACTED]
 - [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - `references` [INFERRED]
 - [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - `rationale_for` [INFERRED]
-- [[TEST()_4]] - `contains` [EXTRACTED]
+- [[TEST()_3]] - `contains` [EXTRACTED]
 - [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - `references` [EXTRACTED]
 - [[box()]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -352,9 +352,9 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[read_file()_1]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_14]] - `imports` [EXTRACTED]
+- [[span_16]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_67]] - `imports` [EXTRACTED]
-- [[vector_70]] - `imports` [EXTRACTED]
+- [[string_69]] - `imports` [EXTRACTED]
+- [[vector_73]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

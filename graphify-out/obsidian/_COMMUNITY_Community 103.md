@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 27
 ---
 
 # Community 103
 
-**Members:** 18 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[Block]] - code - tests/eval_test.cpp
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval]] - code
-- [[OffsetsScaleAndComplement]] - code
-- [[RangesContainTheFieldOverABox]] - code
-- [[TEST()]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[block_1]] - code - tests/eval_test.cpp
-- [[block_with_hole()]] - code - tests/eval_test.cpp
-- [[g]] - code - tests/eval_test.cpp
-- [[hole]] - code - tests/eval_test.cpp
-- [[part_1]] - code - tests/eval_test.cpp
+- [[dot-blob()]] - code - src/mesh/elements.h
+- [[dot-same_skin()]] - code - src/mesh/elements.h
+- [[dot-size()_4]] - code - src/mesh/elements.h
+- [[Arc_1]] - code - src/mesh/elements.h
+- [[Blob]] - code - src/mesh/elements.h
+- [[BoxPart]] - code - src/mesh/elements.h
+- [[Element]] - code - src/mesh/elements.h
+- [[Elements]] - code - src/mesh/elements.h
+- [[Kind_2]] - code - src/mesh/elements.h
+- [[Place]] - code - src/mesh/elements.h
+- [[Plane_1]] - code - src/mesh/elements.h
+- [[Segment]] - code - src/mesh/elements.h
+- [[c]] - code - src/mesh/elements.h
+- [[flipped]] - code - src/mesh/elements.h
+- [[leaf_1]] - code - src/mesh/elements.h
+- [[level_1]] - code - src/mesh/elements.h
+- [[list_]] - code - src/mesh/elements.h
+- [[m]] - code - src/mesh/elements.h
+- [[place_1]] - code - src/mesh/elements.h
+- [[places_]] - code - src/mesh/elements.h
+- [[rounded]] - code - src/mesh/elements.h
+- [[side]] - code - src/mesh/elements.h
+- [[size_t_2]] - code
+- [[stretch_1]] - code - src/mesh/elements.h
+- [[uint32_t_1]] - code
+- [[v]] - code - src/mesh/elements.h
+- [[vector_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,15 +50,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[TEST()]] - degree 21, connects to 7 communities
-- [[Block]] - degree 8, connects to 2 communities
-- [[block_with_hole()]] - degree 3, connects to 1 community
+- [[Elements]] - degree 13, connects to 5 communities
+- [[Place]] - degree 9, connects to 1 community
+- [[Element]] - degree 8, connects to 1 community

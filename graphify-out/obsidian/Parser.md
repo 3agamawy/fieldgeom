@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 18"
+community: "Community 110"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_110
 ---
 
 # Parser
@@ -123,9 +123,9 @@ class Parser {
 - [[json_value.cpp]] - `contains` [EXTRACTED]
 - [[line__1]] - `defines` [EXTRACTED]
 - [[line_start__1]] - `defines` [EXTRACTED]
-- [[size_t_8]] - `references` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
+- [[size_t_3]] - `references` [EXTRACTED]
+- [[string_view_31]] - `references` [EXTRACTED]
 - [[text_]] - `defines` [EXTRACTED]
-- [[uint32_t_13]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_110

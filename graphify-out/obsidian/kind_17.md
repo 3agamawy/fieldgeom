@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 97"
-location: "L79"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:79)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:92)
 
 ```cpp
-  SurfaceKind kind = SurfaceKind::Unsupported;
+  CurveKind kind = CurveKind::Unsupported;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

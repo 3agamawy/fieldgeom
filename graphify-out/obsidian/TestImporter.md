@@ -56,10 +56,10 @@ class TestImporter final : public fg::io::Importer {
 - [[dot-import()_2]] - `method` [EXTRACTED]
 - [[dot-info()_2]] - `method` [EXTRACTED]
 - [[dot-probe()_1]] - `method` [EXTRACTED]
-- [[Seen]] - `references` [EXTRACTED]
+- [[Seen_1]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
 - [[ioImporter]] - `inherits` [EXTRACTED]
 - [[seen_]] - `defines` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_144

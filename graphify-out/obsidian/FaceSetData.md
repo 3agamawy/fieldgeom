@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Assembly Reader"
+community: "Community 29"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Assembly_Reader
+  - community/Community_29
 ---
 
 # FaceSet::Data
@@ -45,7 +45,7 @@ struct FaceSet::Data {
 - [[boxes]] - `defines` [EXTRACTED]
 - [[curves_1]] - `defines` [EXTRACTED]
 - [[edges_3]] - `defines` [EXTRACTED]
-- [[exact_3]] - `defines` [EXTRACTED]
+- [[exact_2]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[faces_7]] - `defines` [EXTRACTED]
 - [[flip]] - `defines` [EXTRACTED]
@@ -55,8 +55,8 @@ struct FaceSet::Data {
 - [[order]] - `defines` [EXTRACTED]
 - [[reach_2]] - `defines` [EXTRACTED]
 - [[slack]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[vector_36]] - `references` [EXTRACTED]
 - [[vertices_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Assembly_Reader
+#graphify/code #graphify/EXTRACTED #community/Community_29

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 38"
+community: "Community 36"
 location: "L66"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_36
 ---
 
 # GoogleTest cases are discovered by CTest and labelled unit
@@ -17,7 +17,7 @@ tags:
 From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:66](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:66)
 
 ```cmake
-  list(GET case 0 model)
+  string(REPLACE ":" ";" case "${case}")
 ```
 <!-- context:end -->
 
@@ -25,4 +25,4 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:66](v
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_38
+#graphify/concept #graphify/EXTRACTED #community/Community_36

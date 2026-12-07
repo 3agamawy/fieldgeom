@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_test.cpp"
+source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 58"
-location: "L166"
+community: "Community 85"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_85
 ---
 
 # block_with_hole()
@@ -14,30 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_test.cpp]] · [tests/shape_test.cpp:166](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:166)
+in [[eval_test.cpp]] · [tests/eval_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:57)
 
 ```cpp
-// ---------------------------------------------------------------------------------- the shapes
-// The block of the hole test (criterion 25): 40 x 30 x 12, minus a through hole whose diameter
-// is a named parameter. The drill is longer than the block is thick: features overlap.
-Shape block_with_hole() {
-  Shape s;
-  fg::graph::Graph& g = s.graph;
-  const fg::graph::ParamId d = g.add_param("hole_diameter", 10.0);
-  const NodeId block = g.add(Kind::Box, {}, {40.0, 30.0, 12.0}, "block");
-  const NodeId drill = g.add(Kind::Cylinder, {}, {Scalar(d), 20.0}, "drill");
-  s.root = g.add(Kind::Difference, {block, drill}, {}, "block with hole");
-  return s;
+Block block_with_hole() {
+  Block b;
+  b.block = b.g.add(Kind::Box, {}, {40.0, 30.0, 12.0}, "block");
+  b.hole = b.g.add(Kind::Cylinder, {}, {10.0, 20.0}, "hole");
+  b.part = b.g.add(Kind::Difference, {b.block, b.hole}, {});
+  return b;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [INFERRED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[Shape_11]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `calls` [EXTRACTED]
-- [[edited()_1]] - `calls` [EXTRACTED]
-- [[shape_test.cpp]] - `contains` [EXTRACTED]
+- [[Block]] - `references` [EXTRACTED]
+- [[TEST()_24]] - `calls` [EXTRACTED]
+- [[eval_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_85

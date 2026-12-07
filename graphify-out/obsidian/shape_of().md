@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Fixture Solid Builders"
-location: "L27"
+community: "Community 188"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_188
 ---
 
 # shape_of()
@@ -14,17 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:27)
+in [[compile.cpp]] · [src/compile/compile.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:26)
 
 ```cpp
-prim::Shape shape_of(compile::LeafKind k) { return static_cast<prim::Shape>(k); }
+prim::Shape shape_of(LeafKind k) { return static_cast<prim::Shape>(k); }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[LeafKind]] - `references` [EXTRACTED]
-- [[Shape_7]] - `references` [EXTRACTED]
-- [[face_count()]] - `calls` [EXTRACTED]
-- [[featurecheck.cpp]] - `contains` [EXTRACTED]
+- [[Shape_5]] - `references` [EXTRACTED]
+- [[compile.cpp]] - `contains` [EXTRACTED]
+- [[leaf_eval()]] - `calls` [EXTRACTED]
+- [[leaf_range()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_188

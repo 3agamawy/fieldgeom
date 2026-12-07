@@ -2,7 +2,7 @@
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
 community: "Community 149"
-location: "L135"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:135)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:142](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:142)
 
 ```cpp
-std::string view_slices_json(const api::Scene& scene, const Slices& slices) {
+std::string view_slices_json(const api::Scene& scene, const Slices& slices,
+                             const mesh::Surface* surface) {
   // Every surface a sample names, once. Entry 0 stands for "none".
   using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
   std::map<Key, std::uint32_t> index;
@@ -80,25 +81,24 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices) {
   }
   j.end_array();
 
-  j.key("patches").begin_array();
-  j.null();
-  for (const eval::PatchId& p : patches) {
-    const api::PatchInfo info = api::describe(scene, p);
-    if (!info.known) {
-      // Not an imported solid: a primitive of the graph, named by its node.
-      const graph::Node* node = scene.graph.find(graph::NodeId{p.node});
-      if (node == nullptr) {
-        j.null();
-        continue;
-      }
-      j.begin_object(true);
-      j.key("node").count(node->id.v);
-      j.key("kind").text(graph::kind_name(node->kind));
-      j.key("name").text(node->name);
-      j.key("face").count(p.face);
-      j.end_object();
+  // The drawn surface. Its faces are numbered in the same table as those of the slices, so that a
+  // face has one colour in both.
+  j.key("surface");
+  if (surface == nullptr) {
+    j.null();
+  } else {
+    std::vector<unsigned char> point;
+    std::vector<unsigned char> normal;
+    std::vector<unsigned char> patch;
+    std::vector<unsigned char> triangle;
+    for (std::size_t i = 0; i < surface->points.size(); ++i) {
+      const Vec3& p = surface->points[i];
+      const Vec3& n = surface->normals[i];
+      for (const double v : {p.x, p.y, p.z}) put_f32(point, v);
+      // Four signed bytes, the last one empty: enough for light and shadow.
+      for (const double v : {n.x, n.y, n.z, 0.0}) {
 ```
-*… 21 more lines: [apps/fg/view_slices.cpp:135-235](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:135)*
+*… 75 more lines: [apps/fg/view_slices.cpp:142-296](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:142)*
 <!-- context:end -->
 
 ## Connections
@@ -107,11 +107,13 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices) {
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Scene_3]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
+- [[Surface_7]] - `references` [EXTRACTED]
 - [[base64()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
+- [[put_f32()]] - `calls` [EXTRACTED]
 - [[put_f32_up()]] - `calls` [EXTRACTED]
 - [[put_f64()]] - `calls` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 - [[to_string()_3]] - `calls` [INFERRED]
 - [[vector()_1]] - `calls` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 54"
-location: "L39"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::JobState` · in [[engine.h]] · [include/fieldgeom/api/engine.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:39)
+`fg::api::JobState` · in [[engine.h]] · [include/fieldgeom/api/engine.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:40)
 
 ```cpp
 enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
@@ -24,8 +24,9 @@ enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancell
 ## Connections
 - [[dot-finish()_2]] - `references` [EXTRACTED]
 - [[dot-read()_1]] - `references` [EXTRACTED]
-- [[dot-run()_4]] - `references` [EXTRACTED]
-- [[Cancelled_2]] - `case_of` [EXTRACTED]
+- [[dot-run()_5]] - `references` [EXTRACTED]
+- [[dot-run()_6]] - `references` [EXTRACTED]
+- [[Cancelled_3]] - `case_of` [EXTRACTED]
 - [[Failed_1]] - `case_of` [EXTRACTED]
 - [[Jobwait()]] - `references` [EXTRACTED]
 - [[JobProgress]] - `references` [EXTRACTED]

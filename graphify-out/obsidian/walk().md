@@ -44,10 +44,10 @@ void walk(const fg::io::ImportResult& r, std::uint32_t component, const fg::Tran
 ## Connections
 - [[Box_1]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [EXTRACTED]
+- [[TEST()_25]] - `calls` [EXTRACTED]
 - [[Transform_1]] - `references` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 - [[walk()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_106

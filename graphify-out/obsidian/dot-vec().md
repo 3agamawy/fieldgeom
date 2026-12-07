@@ -29,7 +29,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:878](vscode://file/C:/
 - [[dot-edge()_2]] - `calls` [EXTRACTED]
 - [[dot-f64()]] - `calls` [EXTRACTED]
 - [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-surface()_1]] - `calls` [EXTRACTED]
+- [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

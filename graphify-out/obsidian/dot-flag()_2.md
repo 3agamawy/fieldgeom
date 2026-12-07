@@ -26,7 +26,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:866](vscode://file/C:/
 - [[dot-first()]] - `calls` [EXTRACTED]
 - [[dot-known()_1]] - `calls` [EXTRACTED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
-- [[dot-surface()_1]] - `calls` [EXTRACTED]
+- [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 

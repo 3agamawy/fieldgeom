@@ -23,8 +23,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-add_leaf()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [EXTRACTED]
+- [[ElementsElements()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
 - [[aim()]] - `calls` [INFERRED]
 - [[capsule_foot()]] - `calls` [INFERRED]

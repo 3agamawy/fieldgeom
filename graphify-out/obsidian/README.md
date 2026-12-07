@@ -1,11 +1,11 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 5"
+community: "Community 24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_24
 ---
 
 # README.md
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 313 lines
+File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 314 lines
 
 Recent commits:
 
+- 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
+- 2026-12-06 · `3693c6f3` · README: the shape file's node kinds as accepted today
 - 2026-12-06 · `c59db88b` · README: step 2 done, with its interactive and measured results
 - 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-04 · `0b0d6261` · docs: research/references lists the reference papers with links
@@ -170,8 +172,9 @@ numbers it quotes are measured.
   face, its STEP entity and its assembly occurrence, and a certified error bound. `fg view` gains
   slices through the field. Faces that cannot be evaluated yet answer as bounds and say why.
 - **2b. The shape file.** A part can be written directly as a field: a JSON file that holds the
-  field graph (boxes, cylinders, cones, tori, profiles, revolves; union, difference, offset) with
-  named parameters. `--set name=value` changes a parameter before the field is built.
+  field graph (planes, spheres, boxes, cylinders, capsules, cones, tori; moves and rotations;
+  union, intersection, difference, offset) with named parameters. Profiles and revolves are
+  reserved in the format and not accepted yet. `--set name=value` changes a parameter before the field is built.
 - **2c. The feature layer.** Holes, pockets, slots, bosses and 21 more kinds are declared with
   named faces and datums. Edits are commands with undo. After each edit the engine works out from
   the field what became of every feature: "ok", "changed" (a hole that now breaks out of the part)
@@ -228,8 +231,8 @@ at each step, it is being built in this order (details in
 | **1. Finish P1, with a first view** | `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report | done |
 | **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | passed |
 | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
-| **Gate** | Step 3 starts on the owner's word | the project is here |
-| **3. Finish the view** | Legend, layout, and speed on the largest file | |
+| **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
+| **Gate** | Step 4 starts on the owner's word | the project is here |
 | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | |
 
 Deferred until these steps have been reviewed: the full web viewer (P4), freeform faces (P5),
@@ -355,4 +358,4 @@ errors, and 1 when it could not be read at all.
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 - [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_5
+#graphify/document #graphify/EXTRACTED #community/Community_24

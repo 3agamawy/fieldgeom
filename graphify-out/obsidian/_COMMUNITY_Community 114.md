@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 114
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -28,6 +28,7 @@ Where its members come from:
 - [[polls_]] - code - tests/part21_test.cpp
 - [[stages]] - code - tests/part21_test.cpp
 - [[string_view_4]] - code
+- [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,15 +38,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
+- [[first()]] - degree 6, connects to 5 communities
 - [[RecordingJob]] - degree 11, connects to 4 communities
 - [[Parsed]] - degree 6, connects to 3 communities
-- [[first()]] - degree 6, connects to 3 communities
 - [[parse()]] - degree 4, connects to 2 communities
-- [[string_view_4]] - degree 4, connects to 1 community
+- [[wrap()]] - degree 4, connects to 2 communities

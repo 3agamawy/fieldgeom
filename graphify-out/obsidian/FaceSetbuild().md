@@ -70,10 +70,10 @@ std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t 
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[FaceSet_7]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[Model_16]] - `references` [EXTRACTED]
+- [[Model_18]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_15]] - `references` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[shared_ptr_16]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

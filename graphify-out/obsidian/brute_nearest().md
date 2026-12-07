@@ -63,7 +63,7 @@ Brute brute_nearest(const Ref& r, const Vec3& p) {
 ## Connections
 - [[Brute_1]] - `references` [EXTRACTED]
 - [[Ref]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 

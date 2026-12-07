@@ -14,28 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:163-181](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:163)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:163-169](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:163)
 
 ```html
-      const p = edge.points;
-      let prev = place(inst.matrix, p[0], p[1], p[2]);
-      let along = 0;
-      for (let i = 3; i + 2 < p.length; i += 3) {
-        const next = place(inst.matrix, p[i], p[i + 1], p[i + 2]);
-        const len = Math.hypot(next[0] - prev[0], next[1] - prev[1], next[2] - prev[2]);
-        layer.geo.set([prev[0], prev[1], prev[2], next[0], next[1], next[2], along, along + len],
-                      k * 8);
-        layer.ref[k * 2] = ii;
-        layer.ref[k * 2 + 1] = ei;
-        along += len;
-        prev = next;
-        ++k;
-      }
-    });
-  });
-  return layer;
+  };
+  return [f(0), f(8), f(4)];
 }
-const layers = { edges: buildLayer(true), chords: buildLayer(false) };
+function place(m, x, y, z) {  // origin + x * X + y * Y + z * Z
+  return [m[0] + x * m[3] + y * m[6] + z * m[9], m[1] + x * m[4] + y * m[7] + z * m[10],
+          m[2] + x * m[5] + y * m[8] + z * m[11]];
+}
 ```
 
 Groups it belongs to:

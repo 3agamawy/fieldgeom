@@ -20,13 +20,13 @@ Where its members come from:
 - [[expect_part()]] - code - tests/reader_test.cpp
 - [[expect_vec()]] - code - tests/reader_test.cpp
 - [[is_zero()]] - code - tests/reader_test.cpp
-- [[map]] - code
+- [[map_1]] - code
 - [[scale_of()]] - code - tests/reader_test.cpp
-- [[uint32_t_8]] - code
+- [[uint32_t_11]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x_1]] - code - tests/reader_test.cpp
-- [[y_1]] - code - tests/reader_test.cpp
-- [[z_1]] - code - tests/reader_test.cpp
+- [[x]] - code - tests/reader_test.cpp
+- [[y]] - code - tests/reader_test.cpp
+- [[z]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

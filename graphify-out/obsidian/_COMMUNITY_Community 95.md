@@ -23,7 +23,7 @@ Where its members come from:
 - [[IdsGoUpAndAreNeverReused]] - code
 - [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
 - [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
-- [[TEST()_25]] - code - tests/graph_test.cpp
+- [[TEST()_26]] - code - tests/graph_test.cpp
 - [[ValidateNamesWhatCannotBeBuilt]] - code
 - [[box()_2]] - code - tests/graph_test.cpp
 - [[codes()_2]] - code - tests/graph_test.cpp
@@ -32,8 +32,8 @@ Where its members come from:
 - [[pair_3]] - code
 - [[sides()]] - code - tests/graph_test.cpp
 - [[sphere()]] - code - tests/graph_test.cpp
-- [[string_63]] - code
-- [[vector_69]] - code
+- [[string_65]] - code
+- [[vector_72]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,12 +46,12 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_Community 14]]
 - 7 edges to [[_COMMUNITY_Community 86]]
 - 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[TEST()_25]] - degree 19, connects to 3 communities
+- [[TEST()_26]] - degree 19, connects to 3 communities
 - [[sides()]] - degree 6, connects to 3 communities
 - [[codes()_2]] - degree 6, connects to 2 communities
 - [[box()_2]] - degree 4, connects to 2 communities

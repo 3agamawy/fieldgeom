@@ -17,31 +17,31 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:396-420](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:396)
 
 ```html
-// ------------------------------------------------------------------------------------- slices
-// Cuts through the field, evaluated by the engine when the page was written. Every value here is
-// the engine's own number with all its bits. The page only colours them.
-const sliceData = JSON.parse($('fg-slices').textContent) ||
-                  { note: 'this page was written without slices', list: [], patches: [], diagnostics: [] };
-function unpack(text) {
-  const s = atob(text), out = new Uint8Array(s.length);
-  for (let i = 0; i < s.length; ++i) out[i] = s.charCodeAt(i);
-  return out;
-}
-let sliceReach = 0;  // the largest certified distance in any slice, mm
-for (const s of sliceData.list) {
-  s.value = new Float64Array(unpack(s.value).buffer);
-  s.bound = new Float32Array(unpack(s.bound).buffer);
-  s.patch = new Uint32Array(unpack(s.patch).buffer);
-  s.status = unpack(s.status);
-  s.value.forEach((v, k) => {
-    if (s.status[k] === 0 && Math.abs(v) > sliceReach) sliceReach = Math.abs(v);
+  gl.bindVertexArray(layer.vao);
+  const quad = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, quad);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([0, -1, 0, 1, 1, -1, 1, 1]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  layer.geoBuffer = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, layer.geoBuffer);
+  gl.bufferData(gl.ARRAY_BUFFER, layer.geo, gl.STATIC_DRAW);
+  [[1, 3, 0], [2, 3, 12], [3, 2, 24]].forEach(([loc, size, offset]) => {
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, size, gl.FLOAT, false, 32, offset);
+    gl.vertexAttribDivisor(loc, 1);
   });
+  layer.colBuffer = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, layer.colBuffer);
+  gl.bufferData(gl.ARRAY_BUFFER, layer.col, gl.DYNAMIC_DRAW);
+  [[4, 0], [5, 4]].forEach(([loc, offset]) => {
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, 4, gl.UNSIGNED_BYTE, true, 8, offset);
+    gl.vertexAttribDivisor(loc, 1);
+  });
+  gl.bindVertexArray(null);
 }
-function niceStep(x) {  // 1, 2 or 5 times a power of ten, near x
-  const p = Math.pow(10, Math.floor(Math.log10(x))), m = x / p;
-  return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p;
-}
-const sliceStep = sliceReach > 0 ? niceStep(sliceReach / 10) : 1;
+function uploadColours(layer) {
 ```
 <!-- context:end -->
 

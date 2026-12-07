@@ -29,7 +29,7 @@ std::pair<DistanceKind, DistanceKind> sides(const Graph& g, NodeId id) {
 - [[DistanceKind]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[graph_test.cpp]] - `contains` [EXTRACTED]
 - [[pair_3]] - `references` [EXTRACTED]
 

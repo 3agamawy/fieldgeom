@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/history.cpp"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 57"
-location: "L15"
+community: "Community 147"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_147
 ---
 
 # .operator()()
@@ -14,35 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.cpp]] · [src/graph/history.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/history.cpp:15)
+in [[surface.cpp]] · [src/mesh/surface.cpp:121](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:121)
 
 ```cpp
-  std::string operator()(const SetParam& c) const {
-    if (shape.graph.find_param(c.id) == nullptr) {
-      return "there is no parameter #" + std::to_string(c.id.v);
+    std::size_t operator()(const Vec3& p) const {
+      std::uint64_t bits[3];
+      std::memcpy(bits, &p, sizeof bits);
+      std::uint64_t h = 0x9e3779b97f4a7c15ULL;
+      for (const std::uint64_t b : bits) {
+        h = (h ^ b) * 0xff51afd7ed558ccdULL;
+        h ^= h >> 32;
+      }
+      return static_cast<std::size_t>(h);
     }
-    if (!std::isfinite(c.value)) {
-      return "the new value is not a finite number";
-    }
-    shape.graph = shape.graph.with_param(c.id, c.value);
-    return {};
-  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[AddDatum]] - `references` [EXTRACTED]
-- [[AddNode]] - `references` [EXTRACTED]
-- [[Apply]] - `method` [EXTRACTED]
-- [[DeclareFeature]] - `references` [EXTRACTED]
-- [[RemoveDatum]] - `references` [EXTRACTED]
-- [[RemoveFeature]] - `references` [EXTRACTED]
-- [[RemoveNode]] - `references` [EXTRACTED]
-- [[SetFeature]] - `references` [EXTRACTED]
-- [[SetNode]] - `references` [EXTRACTED]
-- [[SetParam]] - `references` [EXTRACTED]
-- [[SetRoot]] - `references` [EXTRACTED]
-- [[SetSuppressed]] - `references` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[Hash]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_147

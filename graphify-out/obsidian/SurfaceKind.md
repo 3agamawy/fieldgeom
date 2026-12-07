@@ -36,7 +36,7 @@ enum class SurfaceKind : std::uint8_t {
 - [[Cone_2]] - `case_of` [EXTRACTED]
 - [[Cylinder_2]] - `case_of` [EXTRACTED]
 - [[Extrusion]] - `case_of` [EXTRACTED]
-- [[Plane_4]] - `case_of` [EXTRACTED]
+- [[Plane_5]] - `case_of` [EXTRACTED]
 - [[Readerplaceholder_surface()]] - `references` [EXTRACTED]
 - [[Revolution]] - `case_of` [EXTRACTED]
 - [[Sphere_2]] - `case_of` [EXTRACTED]

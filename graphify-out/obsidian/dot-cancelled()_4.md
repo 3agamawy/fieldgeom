@@ -23,7 +23,8 @@ tags:
 
 ## Connections
 - [[dot-read()_1]] - `calls` [EXTRACTED]
-- [[dot-run()_4]] - `calls` [EXTRACTED]
+- [[dot-run()_5]] - `calls` [EXTRACTED]
+- [[dot-run()_6]] - `calls` [EXTRACTED]
 - [[dot-start()]] - `calls` [EXTRACTED]
 - [[JobCore]] - `method` [EXTRACTED]
 

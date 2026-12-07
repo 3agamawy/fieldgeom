@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 123"
-location: "L108"
+community: "Community 103"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_103
 ---
 
 # m
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:108)
+in [[elements.h]] · [src/mesh/elements.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:61)
 
 ```cpp
-  Interval m[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};
+    double m[3][3] = {};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IAffine]] - `defines` [EXTRACTED]
+- [[Place]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_103

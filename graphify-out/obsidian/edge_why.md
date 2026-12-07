@@ -24,6 +24,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:519](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `defines` [EXTRACTED]
+- [[Builder_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

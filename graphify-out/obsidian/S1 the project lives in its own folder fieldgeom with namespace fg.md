@@ -30,7 +30,7 @@ tags:
 > | S9 | **Imported data is stored beside the project by content hash, not inside the graph** | The model file stays small and comparable as text, and revisions share data | Moderate |
 >
 
-Open in VS Code: [docs/DECISIONS.md:80](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:80)
+Open in VS Code: [docs/DECISIONS.md:81](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:81)
 <!-- context:end -->
 
 ## Connections

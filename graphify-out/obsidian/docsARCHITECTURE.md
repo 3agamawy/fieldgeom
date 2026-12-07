@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 47"
+community: "Community 24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_24
 ---
 
 # docs/ARCHITECTURE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,531 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,532 lines
 
 Recent commits:
 
+- 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
 - 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
 - 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
@@ -26,7 +27,7 @@ Recent commits:
 - 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
 - 2026-12-03 · `22a93d70` · Add the P1 and P2 specs and keep the M1 spec as C1
 - 2026-12-03 · `a6f69d32` · Revise the architecture for the STEP-first plan
-- 2026-12-03 · `96f57b09` · Add architecture proposal
+- and 1 earlier
 
 ### Full text
 
@@ -126,7 +127,7 @@ New in this version:
 | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 | kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties | cache |
 | kernel | feature (new, step 2c) | `fg::feature` | the state of every feature and the coverage of the surfaces, worked out from the field. The feature records themselves are in graph | eval |
-| kernel | mesh (first version in P4) | `fg::mesh` | feature-preserving extraction | query |
+| kernel | mesh (first version in step 3, for display) | `fg::mesh` | feature-preserving extraction | query |
 | kernel | gpu (P3) | `fg::gpu` | CUDA backend | compile, eval, cache interfaces |
 | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
 | import | step (new, P1) | `fg::step` | ISO 10303-21 parser, mapping of AP203, AP214 and AP242 entities to B-rep data, units, assembly tree | core, brep, io |
@@ -1168,7 +1169,8 @@ class JobContext {                   // what the running code sees. It lives in 
 - **Outputs are stored by content hash** (meshes, slices, reports). A repeated request is answered
   from the store, and a large output can be fetched in pieces.
 
-As built in step 2 (interface 0.2.0, `include/fieldgeom/api/engine.h`): there is no `Project` yet.
+As built in step 2 (interface 0.2.0, `include/fieldgeom/api/engine.h`; step 3 made it 0.3.0 with
+`Engine::surface` and its `SurfaceJob`, the drawn surface): there is no `Project` yet.
 `Engine::load` and `load_file` start a `LoadJob` (read the file, then build the scene),
 `Engine::evaluate` starts an `EvalJob` over a batch of points, and `ImportJob` reads without
 building a field. Each job class gives its own typed result (`result()`, `scene()`, `samples()`)
@@ -1585,4 +1587,4 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_24

@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Community 129"
-location: "L295"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:295](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:295)
+in [[cli.cpp]] · [apps/fg/cli.cpp:320](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:320)
 
 ```cpp
 int run(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -41,11 +41,9 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
 
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[features()]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [EXTRACTED]
-- [[probe()_1]] - `calls` [INFERRED]
-- [[string_7]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
 - [[view()]] - `calls` [EXTRACTED]
 

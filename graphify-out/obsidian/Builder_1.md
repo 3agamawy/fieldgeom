@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/scene.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 77"
-location: "L21"
+community: "Community 91"
+location: "L512"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_91
 ---
 
 # Builder
@@ -14,114 +14,109 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:21)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:512](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:512)
 
 ```cpp
-class Builder {
- public:
-  Builder(Scene& scene, JobContext& job) : s_(scene), job_(job) {}
+struct Builder {
+  const Model& m;
+  FaceSet::Data& d;
+  Diagnostics& diags;
+  std::vector<std::uint32_t> edge_of;  // Model::edges index -> d.edges index
+  // By d.edges index: why the edge cannot be evaluated, as words that finish the sentence "an
+  // edge of it ...". nullptr: it can.
+  std::vector<const char*> edge_why;
+  std::vector<char> vertex_bad;  // by vertex: a face around it gives no normal
 
-  // False: the job was cancelled.
-  bool run() {
-    if (!solids()) return false;
-    const io::Assembly& assembly = s_.import.assembly;
-    s_.components.assign(assembly.components.size(), NodeId{});
-    placed_.assign(assembly.components.size(), 0);
-    order();
-    if (!count()) return true;  // refused, and said so
-
-    for (const std::uint32_t c : order_) component(c);
-    std::vector<NodeId> tops;
-    for (const std::uint32_t r : assembly.roots) {
-      if (r < s_.components.size() && s_.components[r].v != 0) tops.push_back(s_.components[r]);
+  // The prepared edge for a model edge, made on first use.
+  std::uint32_t edge(std::uint32_t model_edge) {
+    if (edge_of[model_edge] != kNoIndex) {
+      return edge_of[model_edge];
     }
-    for (std::size_t p = 0; p < part_nodes_.size(); ++p) {
-      if (part_nodes_[p].v == 0 || part_used_[p]) continue;
-      const io::Part& part = s_.import.parts[p];
-      s_.diagnostics.add(Severity::Warning, "scene.part_not_placed", part.source, 0,
-                         "part \"" + part.name + "\" is used by no component of the assembly",
-                         "it is kept where its own coordinates put it");
-      tops.push_back(part_nodes_[p]);
-    }
-    s_.root = unite(tops, s_.import.file.name);
-    if (s_.root.v == 0) {
-      s_.diagnostics.add(Severity::Warning, "scene.empty", SourceRef{}, 0,
-                         "the import holds no solid", "there is nothing to evaluate");
-      return true;
-    }
-    if (job_.cancelled()) return false;
-    job_.report("compiling the field", 0.9);
-    compile::Compiled compiled = compile::compile(s_.graph, s_.root, resources(s_));
-    for (Diagnostic& d : compiled.diagnostics) s_.diagnostics.add(std::move(d));
-    s_.program = std::move(compiled.program);
-    return true;
-  }
-
- private:
-  // One FaceSet node per solid, and one node per part.
-  bool solids() {
-    std::size_t total = 0;
-    for (const io::Part& part : s_.import.parts) total += part.model.solids.size();
-    std::size_t done = 0;
-    part_nodes_.assign(s_.import.parts.size(), NodeId{});
-    part_used_.assign(s_.import.parts.size(), false);
-    for (std::size_t p = 0; p < s_.import.parts.size(); ++p) {
-      const io::Part& part = s_.import.parts[p];
-      std::vector<NodeId> nodes;
-      for (std::size_t k = 0; k < part.model.solids.size(); ++k) {
-        if (job_.cancelled()) return false;
-        job_.report("preparing the solids",
-                    0.9 * static_cast<double>(done++) / static_cast<double>(total));
-        const double tolerance = k < part.check.solids.size()
-                                     ? part.check.solids[k].measured_tolerance
-                                     : part.check.measured_tolerance;
-        SceneSolid solid;
-        solid.part = static_cast<std::uint32_t>(p);
-        solid.solid = static_cast<std::uint32_t>(k);
-        solid.set = brep::FaceSet::build(part.model, solid.solid, tolerance, s_.diagnostics);
-        const brep::FaceSetInfo& info = solid.set->info();
-        const bool exact = info.bound_only == 0 && info.unbounded == 0 && info.closed;
-        const std::string& name = part.model.solids[k].name;
-        solid.node = s_.graph.add_face_set(graph::ResourceId{info.id}, exact,
-                                           name.empty() ? part.name : name);
-        nodes.push_back(solid.node);
-        s_.solids.push_back(std::move(solid));
+    const Edge& e = m.edges[model_edge];
+    PEdge pe;
+    const char* why = nullptr;
+    if (e.curve >= m.curves.size()) {
+      why = "has no curve";
+    } else if (e.v0 >= m.vertices.size() || e.v1 >= m.vertices.size()) {
+      why = "lacks a vertex";
+    } else if (is_exact(m.curves[e.curve].kind)) {
+      if (!make_stretch(m, e, pe.st)) {
+        why = "has no length on its curve, or the curve's numbers describe none";
       }
-      part_nodes_[p] = unite(nodes, part.name);
+    } else {
+      PieceCurve curve;
+      why = pieces_of(m, e, curve);
+      if (why == nullptr) {
+        pe.pieces = static_cast<std::uint32_t>(d.curves.size());
+        d.curves.push_back(std::move(curve));
+      }
     }
-    return true;
+    if (why == nullptr) {
+      pe.v0 = e.same_sense ? e.v0 : e.v1;
+      pe.v1 = e.same_sense ? e.v1 : e.v0;
+    }
+    d.edges.push_back(pe);
+    edge_why.push_back(why);
+    edge_of[model_edge] = static_cast<std::uint32_t>(d.edges.size() - 1);
+    return edge_of[model_edge];
   }
 
-  NodeId unite(const std::vector<NodeId>& inputs, const std::string& name) {
-    if (inputs.empty()) return {};
-    if (inputs.size() == 1) return inputs[0];
-    return s_.graph.add(Kind::Union, std::span<const NodeId>(inputs),
-                        std::span<const graph::Scalar>(), name);
+  // Reads the loops of one face. Returns why they cannot bound an exact face, or nothing.
+  std::string read_loops(const Face& face, std::uint32_t index, std::vector<TrimUse>& uses) {
+    std::string why = face.complete ? "" : "part of its boundary could not be read";
+    const auto fails = [&why](const std::string& reason) {
+      if (why.empty()) {
+        why = reason;
+      }
+    };
+    for (const Loop& loop : face.loops) {
+      const std::size_t n = loop.coedges.size();
+      for (std::size_t i = 0; i < n; ++i) {
+        const CoEdge& ce = loop.coedges[i];
+        const CoEdge& next = loop.coedges[(i + 1) % n];
+        if (ce.edge >= m.edges.size() || next.edge >= m.edges.size()) {
+          fails("its boundary names an edge that the model does not have");
+          return why;
+        }
+        const Edge& e = m.edges[ce.edge];
+        const std::uint32_t pe = edge(ce.edge);
+        PEdge& prepared = d.edges[pe];
+        if (prepared.uses < 2) {
+          prepared.face[prepared.uses] = index;
+        }
+        ++prepared.uses;
+        if (edge_why[pe] != nullptr) {
+          fails(std::string("an edge of it ") + edge_why[pe]);
+        }
+        uses.push_back({pe, e.same_sense != ce.reversed});
+        // The loop must be a closed chain: this edge ends where the next one starts.
+        const Edge& en = m.edges[next.edge];
+        if ((ce.reversed ? e.v0 : e.v1) != (next.reversed ? en.v1 : en.v0)) {
+          fails("its boundary is not closed");
+        }
+      }
+    }
+    return why;
 ```
-*… 114 more lines: [src/api/scene.cpp:21-214](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:21)*
+*… 250 more lines: [src/brep/face_set_build.cpp:512-841](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:512)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()]] - `method` [EXTRACTED]
-- [[dot-at()]] - `method` [EXTRACTED]
-- [[dot-component()]] - `method` [EXTRACTED]
-- [[dot-count()_2]] - `method` [EXTRACTED]
-- [[dot-order()]] - `method` [EXTRACTED]
-- [[dot-run()_3]] - `method` [EXTRACTED]
-- [[dot-solids()]] - `method` [EXTRACTED]
-- [[dot-unite()]] - `method` [EXTRACTED]
-- [[dot-usable()]] - `method` [EXTRACTED]
-- [[F8 what an assembly gets wrong is reported, not dropped in silence]] - `rationale_for` [INFERRED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_8]] - `references` [EXTRACTED]
-- [[part_nodes_]] - `defines` [EXTRACTED]
-- [[part_used_]] - `defines` [EXTRACTED]
-- [[placed_]] - `defines` [EXTRACTED]
-- [[rank_]] - `defines` [EXTRACTED]
-- [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
-- [[vector_57]] - `references` [EXTRACTED]
+- [[dot-bound_only()]] - `method` [EXTRACTED]
+- [[dot-corners()]] - `method` [EXTRACTED]
+- [[dot-edge()_1]] - `method` [EXTRACTED]
+- [[dot-grow()_1]] - `method` [EXTRACTED]
+- [[dot-read_loops()]] - `method` [EXTRACTED]
+- [[dot-run()_2]] - `method` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [EXTRACTED]
+- [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
+- [[Model_18]] - `references` [EXTRACTED]
+- [[edge_of]] - `defines` [EXTRACTED]
+- [[edge_why]] - `defines` [EXTRACTED]
+- [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[vector_70]] - `references` [EXTRACTED]
+- [[vertex_bad]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_91

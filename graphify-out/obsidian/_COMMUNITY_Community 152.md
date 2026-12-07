@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 15
 ---
 
 # Community 152
 
-**Members:** 3 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Level]] - code - include/fieldgeom/core/json.h
-- [[empty]] - code - include/fieldgeom/core/json.h
-- [[one_line]] - code - include/fieldgeom/core/json.h
+- [[BoundsContainTheSurface]] - code
+- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
+- [[ConeTipAgainstBruteForce]] - code
+- [[FaceNumbers]] - code
+- [[GradientMatchesCentralDifferences]] - code
+- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
+- [[HandComputedValues]] - code
+- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
+- [[Prim]] - code
+- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
+- [[SignAgreesWithTheDefinitionOfEachShape]] - code
+- [[SizesAreChecked]] - code
+- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
+- [[TEST()_6]] - code - tests/prim_test.cpp
+- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Level]] - degree 3, connects to 1 community
+- [[TEST()_6]] - degree 25, connects to 6 communities

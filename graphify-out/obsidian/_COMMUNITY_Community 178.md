@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Community 178
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc_1]] - code - src/brep/trim.cpp
-- [[Kind]] - code - src/brep/trim.cpp
-- [[Ray_1]] - code - src/brep/trim.cpp
-- [[Rim]] - code - src/brep/trim.cpp
-- [[Ruling]] - code - src/brep/trim.cpp
-- [[Tube]] - code - src/brep/trim.cpp
+- [[Crossing_1]] - code - src/mesh/surface.cpp
+- [[Triangle_1]] - code - src/mesh/surface.cpp
+- [[array_3]] - code
+- [[c_2]] - code - src/mesh/surface.cpp
+- [[cells]] - code - src/mesh/surface.cpp
+- [[crossing_2]] - code - src/mesh/surface.cpp
+- [[n_1]] - code - src/mesh/surface.cpp
+- [[p_2]] - code - src/mesh/surface.cpp
+- [[patch_6]] - code - src/mesh/surface.cpp
+- [[suspect_1]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +33,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Kind]] - degree 6, connects to 1 community
+- [[Crossing_1]] - degree 10, connects to 4 communities
+- [[Triangle_1]] - degree 6, connects to 1 community

@@ -27,7 +27,7 @@ const Node* Graph::find(NodeId id) const {
 
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
-- [[Node_6]] - `references` [EXTRACTED]
+- [[Node_7]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 

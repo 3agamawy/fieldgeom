@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 47"
+community: "Community 24"
 location: "L30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_24
 ---
 
 # Technical requirements (brief section 3)
@@ -30,4 +30,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:30](vscode://file/C:/Users/3agamawy/fiel
 - [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_24

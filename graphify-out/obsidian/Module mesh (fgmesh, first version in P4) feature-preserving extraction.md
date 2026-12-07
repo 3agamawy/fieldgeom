@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | kernel | mesh (first version in P4) | `fg::mesh` | feature-preserving extraction | query |
+> | kernel | mesh (first version in step 3, for display) | `fg::mesh` | feature-preserving extraction | query |
 
 Open in VS Code: [docs/ARCHITECTURE.md:97](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:97)
 <!-- context:end -->

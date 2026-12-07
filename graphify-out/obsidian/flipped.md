@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 51"
-location: "L43"
+community: "Community 103"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_103
 ---
 
 # flipped
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:43)
+in [[elements.h]] · [src/mesh/elements.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:31)
 
 ```cpp
-  std::uint32_t winner = 0;  // the leaf that decides the value
-  bool took_b = false;       // Min and Max: the winner is under operand b
-  bool flipped = false;      // an odd number of Neg between the winner and here
+  bool flipped = false;     // the material is on the other side: the leaf is cut away
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slot_1]] - `defines` [EXTRACTED]
+- [[Element]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_103

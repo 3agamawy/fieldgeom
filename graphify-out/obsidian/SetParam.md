@@ -25,11 +25,11 @@ struct SetParam {  // "graph.set_param"
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_1]] - `references` [EXTRACTED]
+- [[dot-operator()()_2]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[ParamId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
 - [[id_16]] - `defines` [EXTRACTED]
-- [[value_6]] - `defines` [EXTRACTED]
+- [[value_8]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

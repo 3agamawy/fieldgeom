@@ -102,7 +102,7 @@ struct Apply {
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_1]] - `method` [EXTRACTED]
+- [[dot-operator()()_2]] - `method` [EXTRACTED]
 - [[Shape_13]] - `references` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_test.cpp"
+source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 69"
-location: "L38"
+community: "Diagnostic Severity"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Diagnostic_Severity
 ---
 
 # TEST()
@@ -14,50 +14,57 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_test.cpp]] · [tests/prim_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
+in [[api_test.cpp]] · [tests/api_test.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Prim.HandComputedValues`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
-- [`Prim.SignAgreesWithTheDefinitionOfEachShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:87)
-- [`Prim.ValueIsTheDistanceToTheNearestSurfacePoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:104)
-- [`Prim.ConeTipAgainstBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:120)
-- [`Prim.ClosestPointIsOnTheSurfaceAtTheStatedDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:148)
-- [`Prim.BoundsContainTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:171)
-- [`Prim.GradientMatchesCentralDifferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:195)
-- [`Prim.GradientOnTheSurfaceIsTheFaceNormal`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:222)
-- [`Prim.FaceNumbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:232)
-- [`Prim.RangeContainsEveryValueAndNarrowsWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:276)
-- [`Prim.SpecialPositionsGiveAValidAndRepeatableAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:300)
-- [`Prim.PlainDoubleKernelsAgreeWithTheIntervalOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:338)
-- [`Prim.SizesAreChecked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:375)
+- [`Engine.HasAVersionAndReadsStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:79)
+- [`Engine.AnImportGivesWhatTheReaderGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:88)
+- [`Engine.ReadsFromMemoryAsFromAFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:108)
+- [`Engine.AFileThatIsNotThereFailsWithAMessage`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:120)
+- [`Engine.ContentThatNoImporterKnowsFails`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:129)
+- [`Engine.ADamagedFileIsReadAndSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:141)
+- [`Engine.AJobReportsProgressAndCanBeCancelled`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:152)
+- [`Engine.DestroyingAJobCancelsItAndWaits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:173)
+- [`Engine.AnImporterThatThrowsFailsItsJobOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:184)
+- [`Engine.JobsRunSideBySide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:197)
+- [`Engine.LoadingGivesTheFieldOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:221)
+- [`Engine.ALoadThatFailsOrIsCancelledPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:241)
+- [`Engine.ADamagedFileLoadsAsASceneWithoutAField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:263)
+- [`Engine.AShapeFileLoadsAsTheFieldOfItsGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:284): A shape file is the engine's own format: it loads through the same call as a STEP file, with no importer, and its field is the field of the graph it holds.
+- [`Engine.ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:334): A shape file that cannot be read is a scene without a field whose diagnostics say why, as for a damaged STEP file. No part of it is used.
+- [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:350)
+- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:384)
+- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:404): ----------------------------------------------------------------------------- queries
+- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:435)
 <!-- context:end -->
 
 ## Connections
-- [[BoundsContainTheSurface]] - `references` [EXTRACTED]
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - `references` [EXTRACTED]
-- [[ConeTipAgainstBruteForce]] - `references` [EXTRACTED]
-- [[FaceNumbers]] - `references` [EXTRACTED]
-- [[GradientMatchesCentralDifferences]] - `references` [EXTRACTED]
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - `references` [EXTRACTED]
-- [[HandComputedValues]] - `references` [EXTRACTED]
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - `references` [EXTRACTED]
-- [[Prim]] - `references` [EXTRACTED]
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - `references` [EXTRACTED]
-- [[SignAgreesWithTheDefinitionOfEachShape]] - `references` [EXTRACTED]
-- [[SizesAreChecked]] - `references` [EXTRACTED]
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - `references` [EXTRACTED]
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[cases()_1]] - `calls` [INFERRED]
-- [[check()_2]] - `calls` [INFERRED]
-- [[f]] - `calls` [INFERRED]
-- [[inside()]] - `calls` [INFERRED]
-- [[label()_1]] - `calls` [INFERRED]
-- [[prim_test.cpp]] - `contains` [EXTRACTED]
-- [[query_points()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[sample_surface()]] - `calls` [INFERRED]
-- [[width()]] - `calls` [INFERRED]
+- [[dot-import()_2]] - `calls` [EXTRACTED]
+- [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - `references` [EXTRACTED]
+- [[ADamagedFileIsReadAndSaysSo]] - `references` [EXTRACTED]
+- [[ADamagedFileLoadsAsASceneWithoutAField]] - `references` [EXTRACTED]
+- [[ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy]] - `references` [EXTRACTED]
+- [[AFileThatIsNotThereFailsWithAMessage]] - `references` [EXTRACTED]
+- [[AJobReportsProgressAndCanBeCancelled]] - `references` [EXTRACTED]
+- [[ALoadThatFailsOrIsCancelledPublishesNothing]] - `references` [EXTRACTED]
+- [[AShapeFileLoadsAsTheFieldOfItsGraph]] - `references` [EXTRACTED]
+- [[AnEvaluationCanBeCancelledAndThenPublishesNothing]] - `references` [EXTRACTED]
+- [[AnImportGivesWhatTheReaderGives]] - `references` [EXTRACTED]
+- [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
+- [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
+- [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
+- [[Engine]] - `references` [EXTRACTED]
+- [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
+- [[JobsRunSideBySide]] - `references` [EXTRACTED]
+- [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
+- [[Query]] - `references` [EXTRACTED]
+- [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
+- [[StatesHaveNames]] - `references` [EXTRACTED]
+- [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
+- [[api_test.cpp]] - `contains` [EXTRACTED]
+- [[data()_2]] - `calls` [EXTRACTED]
+- [[report_of()]] - `calls` [EXTRACTED]
+- [[some_points()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 11"
+community: "Community 55"
 location: "L490"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_55
 ---
 
 # The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges
@@ -17,31 +17,31 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:490-514](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:490)
 
 ```html
-}`;
-const SLICE_FS = `#version 300 es
-precision mediump float;
-uniform sampler2D tex;
-in vec2 uv;
-out vec4 colour;
-void main() { colour = vec4(texture(tex, uv).rgb, 0.94); }`;
-const slicesOf = (axis) => sliceData.list.filter((s) => s.axis === axis);
-function swatch(box, rgb, text) {
-  const d = el('div'), s = el('span', null, 'sw');
-  s.style.background = 'rgb(' + rgb.map(Math.round).join(',') + ')';
-  d.appendChild(s);
-  d.appendChild(el('span', text));
-  box.appendChild(d);
+  });
+  surface.patch.forEach((p, i) => { surface.colour.set(of[p], 4 * i); });
+  gl.bindBuffer(gl.ARRAY_BUFFER, surface.colourBuffer);
+  gl.bufferData(gl.ARRAY_BUFFER, surface.colour, gl.DYNAMIC_DRAW);
 }
-function buildSliceLegend() {
-  const box = $('slice-legend'), s = sliceView.shown;
-  box.textContent = '';
-  if (!sliceData.list.length) { box.appendChild(el('div', 'No slices: ' + sliceData.note + '.', 'warn')); return; }
-  if (!s) return;
-  box.appendChild(el('div', 'Slice ' + s.axis + ' = ' + fmt(s.at) + ' mm: ' + s.nx + ' x ' + s.ny +
-                            ' samples, ' + fmt(s.width / (s.nx - 1)) + ' mm apart', 'dim'));
-  if (sliceView.layer === 'distance') {
-    swatch(box, INSIDE[1], 'inside (negative), darker with depth');
-    swatch(box, OUTSIDE[1], 'outside, darker with distance');
+// What the shown slice takes away of the part: the half in front of it.
+function cutPlane() {
+  const s = sliceView.shown;
+  if (!s || !surface || !surface.visible) return [0, 0, 0, 1];
+  let n = cross(s.u, s.v);
+  if (n[0] * cam.rot[6] + n[1] * cam.rot[7] + n[2] * cam.rot[8] < 0) n = n.map((c) => -c);
+  return [...n, n[0] * s.origin[0] + n[1] * s.origin[1] + n[2] * s.origin[2]];
+}
+function drawSurface(m, cut) {
+  gl.useProgram(surfaceProgram);
+  gl.uniformMatrix4fv(surfaceUniforms.view, false, m);
+  const r = cam.rot;
+  gl.uniformMatrix3fv(surfaceUniforms.turn, false, [r[0], r[3], r[6], r[1], r[4], r[7], r[2], r[5], r[8]]);
+  gl.uniform4fv(surfaceUniforms.cut, cut);
+  gl.bindVertexArray(surface.vao);
+  const all = surface.index.length, good = all - 3 * surface.suspect;
+  gl.enable(gl.DEPTH_TEST);
+  gl.depthFunc(gl.LEQUAL);
+  gl.uniform1f(surfaceUniforms.suspect, 0);
+  gl.drawElements(gl.TRIANGLES, good, gl.UNSIGNED_INT, 0);
 ```
 <!-- context:end -->
 
@@ -49,4 +49,4 @@ function buildSliceLegend() {
 - [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - `semantically_similar_to` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_11
+#graphify/concept #graphify/EXTRACTED #community/Community_55

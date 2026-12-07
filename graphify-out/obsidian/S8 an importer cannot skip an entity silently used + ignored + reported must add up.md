@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | S7 | **The STEP reader produces neutral B-rep data (`fg::brep`) and knows nothing about fields. The kernel knows nothing about STEP** | A second CAD format is a second importer. The reader can be tested without the kernel | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:90](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:90)
+Open in VS Code: [docs/DECISIONS.md:91](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:91)
 
 Groups it belongs to:
 

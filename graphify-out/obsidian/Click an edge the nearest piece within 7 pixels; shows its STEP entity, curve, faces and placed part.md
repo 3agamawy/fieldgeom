@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 47"
+community: "Community 11"
 location: "L362"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_11
 ---
 
 # Click an edge: the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part
@@ -14,34 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:362-386](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:362)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:362-377](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:362)
 
 ```html
-  gl.clearColor(20 / 255, 23 / 255, 28 / 255, 1);
-  gl.clear(gl.COLOR_BUFFER_BIT);
-  gl.disable(gl.DEPTH_TEST);
-  gl.useProgram(program);
-  // Parallel projection: view = scale * rot * (p - target), in clip coordinates.
-  const r = cam.rot, t = cam.target;
-  const sx = 2 * cam.scale * dpr / w, sy = 2 * cam.scale * dpr / h, sz = 1 / (4 * cam.radius + 1e-9);
-  const m = new Float32Array(16);
-  for (let c = 0; c < 3; ++c) {
-    m[c * 4] = sx * r[c]; m[c * 4 + 1] = sy * r[3 + c]; m[c * 4 + 2] = -sz * r[6 + c];
-  }
-  for (let row = 0; row < 3; ++row) {
-    m[12 + row] = -(m[row] * t[0] + m[4 + row] * t[1] + m[8 + row] * t[2]);
-  }
-  m[15] = 1;
-  drawSlice(m);  // first, so that the edges stand on it
-  gl.useProgram(program);
-  gl.uniformMatrix4fv(uniforms.view, false, m);
-  gl.uniform2f(uniforms.half_size, w / 2, h / 2);
-  gl.uniform1f(uniforms.px_per_mm, cam.scale * dpr);
-  const pass = (layer, width, dash, force) => {
-    if (!layer.count) return;
-    gl.bindVertexArray(layer.vao);
-    gl.uniform1f(uniforms.width, width * dpr);
-    gl.uniform1f(uniforms.dash, dash * dpr);
+void main() {
+  vec4 pa = view * vec4(a, 1.0);
+  vec4 pb = view * vec4(b, 1.0);
+  vec2 dir = (pb.xy - pa.xy) * half_size;
+  float len = length(dir);
+  vec2 normal = len > 1e-6 ? vec2(-dir.y, dir.x) / len : vec2(0.0, 1.0);
+  vec2 lengthwise = len > 1e-6 ? dir / len : vec2(1.0, 0.0);
+  vec4 p = mix(pa, pb, corner.x);
+  p.xy += (normal * corner.y + lengthwise * (corner.x * 2.0 - 1.0)) * width * 0.5 / half_size;
+  p.z -= nearer;  // a line lies on the surface: it is drawn a little in front of it
+  gl_Position = p;
+  at = mix(a, b, corner.x);
+  col_a = colourA.rgb;
+  col_b = colourB.rgb;
+  run = mix(along.x, along.y, corner.x) * px_per_mm;
+}`;
 ```
 
 Groups it belongs to:
@@ -55,4 +46,4 @@ Groups it belongs to:
 - [[The browser draws and does not compute geometry picking and probing are ray casts in the engine]] - `conceptually_related_to` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_11

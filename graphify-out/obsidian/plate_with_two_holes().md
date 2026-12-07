@@ -51,8 +51,8 @@ Shape plate_with_two_holes() {
 
 ## Connections
 - [[Shape_3]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
-- [[block_with_hole()_1]] - `calls` [EXTRACTED]
+- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[block_with_hole()]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[must()]] - `calls` [EXTRACTED]
 

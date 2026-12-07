@@ -32,7 +32,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:860](vscode://file/C:/
 - [[dot-f64()]] - `calls` [EXTRACTED]
 - [[dot-flag()_2]] - `calls` [EXTRACTED]
 - [[dot-flush()]] - `calls` [EXTRACTED]
-- [[dot-surface()_1]] - `calls` [EXTRACTED]
+- [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[dot-u32()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 - [[uint8_t_8]] - `references` [EXTRACTED]

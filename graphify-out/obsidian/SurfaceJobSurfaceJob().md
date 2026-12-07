@@ -1,0 +1,28 @@
+---
+source_file: "src/api/engine.cpp"
+type: "code"
+community: "Community 88"
+location: "L226"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_88
+---
+
+# SurfaceJob::SurfaceJob()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::api::SurfaceJob::SurfaceJob` · in [[engine.cpp]] · [src/api/engine.cpp:226](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:226)
+
+```cpp
+SurfaceJob::SurfaceJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+```
+<!-- context:end -->
+
+## Connections
+- [[engine.cpp]] - `contains` [EXTRACTED]
+- [[unique_ptr_8]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_88

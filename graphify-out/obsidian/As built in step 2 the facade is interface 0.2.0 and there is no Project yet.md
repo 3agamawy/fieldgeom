@@ -15,7 +15,8 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
-> As built in step 2 (interface 0.2.0, `include/fieldgeom/api/engine.h`): there is no `Project` yet.
+> As built in step 2 (interface 0.2.0, `include/fieldgeom/api/engine.h`; step 3 made it 0.3.0 with
+> `Engine::surface` and its `SurfaceJob`, the drawn surface): there is no `Project` yet.
 > `Engine::load` and `load_file` start a `LoadJob` (read the file, then build the scene),
 > `Engine::evaluate` starts an `EvalJob` over a batch of points, and `ImportJob` reads without
 > building a field. Each job class gives its own typed result (`result()`, `scene()`, `samples()`)

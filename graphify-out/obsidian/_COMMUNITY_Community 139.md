@@ -18,15 +18,15 @@ Where its members come from:
 - [[XOcc]] - code - tests/reader_test.cpp
 - [[array_2]] - code
 - [[frame_1]] - code - tests/reader_test.cpp
-- [[id_5]] - code - tests/reader_test.cpp
-- [[kind_5]] - code - tests/reader_test.cpp
+- [[id_7]] - code - tests/reader_test.cpp
+- [[kind_6]] - code - tests/reader_test.cpp
 - [[o]] - code - tests/reader_test.cpp
 - [[params]] - code - tests/reader_test.cpp
 - [[part_3]] - code - tests/reader_test.cpp
 - [[path_3]] - code - tests/reader_test.cpp
-- [[x_2]] - code - tests/reader_test.cpp
-- [[y_2]] - code - tests/reader_test.cpp
-- [[z_2]] - code - tests/reader_test.cpp
+- [[x_1]] - code - tests/reader_test.cpp
+- [[y_1]] - code - tests/reader_test.cpp
+- [[z_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

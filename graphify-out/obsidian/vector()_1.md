@@ -2,7 +2,7 @@
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
 community: "Community 149"
-location: "L55"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:55)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:62)
 
 ```cpp
 void vector(JsonWriter& j, const Vec3& v) {

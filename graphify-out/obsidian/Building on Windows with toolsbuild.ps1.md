@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 28"
+community: "Community 24"
 location: "L210"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_24
 ---
 
 # Building on Windows with tools/build.ps1
@@ -14,7 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom › All phases
+> [!quote] [[README|README.md]] › fieldgeom
+> **All phases**
+>
 > **Phase 1: STEP in, distance-field engine, see it**
 >
 > | Item | Content | Status |
@@ -28,8 +30,40 @@ tags:
 > | P6 | Hardening on real files and larger assemblies | |
 > | Gate 1 | Review of Phase 1 | |
 >
+> **Phase 2: cuts (after Phase 1 is approved)**
+>
+> | Item | Content |
+> |---|---|
+> | C1 | Cusp test and the tool-sweep tests |
+> | C2 | Guaranteed interval culling for tool sweeps, with a workload of 500,000 cutter locations |
+> | C3 | Cut playback for 3-axis and 3+2: tools, stock, toolpaths, G-code reading, deviation and gouge display |
+> | C4 | Simple toolpath generators: raster finishing and Z-level roughing |
+> | Gate G1 | Thesis check: the GPU against an optimized CPU reference at equal error |
+>
+> **Phase 3: deeper engine**
+>
+> | Item | Content |
+> |---|---|
+> | M4 | Continuous 5-axis swept volumes |
+> | M5 | Curve tracing as field intersection, and 3D constant engagement |
+> | M6 | Accessibility and sequencing |
+> | M7 | CAD modelling layer: parametric editing, sketches, blends, shells, patterns, mass properties, meshing |
+>
+> **Phase 4: the CAD/CAM product (planned only, built last)**
+>
+> | Item | Content |
+> |---|---|
+> | Q1 | CAD application: sketcher, feature tree, parametric editing, assemblies |
+> | Q2 | CAM application: setups, stock, tool library, operations, simulation, machine models and collision |
+> | Q3 | Post-processors and G-code output, with simulation of the emitted program |
+> | Q4 | Drawings (views, sections, dimensions) and 2D import |
+> | Q5 | Inspection (CMM): planning, probe paths, deviation reports |
+>
+> The breakdown is proposed in [[docsPRODUCT_ROADMAP|`docs/PRODUCT_ROADMAP.md`]]. Nothing built in
+> Phases 1 to 3 should need to be thrown away or redesigned for Phase 4.
+>
 
-Open in VS Code: [README.md:211](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:211)
+Open in VS Code: [README.md:210](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:210)
 <!-- context:end -->
 
 ## Connections
@@ -37,4 +71,4 @@ Open in VS Code: [README.md:211](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[build.ps1]] - `references` [EXTRACTED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_28
+#graphify/concept #graphify/EXTRACTED #community/Community_24

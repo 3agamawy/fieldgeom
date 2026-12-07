@@ -21,7 +21,7 @@ tags:
 > its content, so `fg probe` and `fg view` take either. Not built yet: `diff`, and the store for
 > imported data (a file that names an imported solid loads without a field and says so).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1404](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1404)
+Open in VS Code: [docs/ARCHITECTURE.md:1405](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1405)
 <!-- context:end -->
 
 ## Connections

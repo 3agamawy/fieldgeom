@@ -27,7 +27,7 @@ void append_key(std::string& out, std::string_view key) {
 ## Connections
 - [[append_string()]] - `calls` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
-- [[string_19]] - `references` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
 - [[string_view_9]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/kernels.h"
 type: "code"
-community: "View Page Builder"
+community: "Community 17"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_17
 ---
 
 # with_sign_of()
@@ -30,4 +30,4 @@ inline double with_sign_of(double u, double m) { return m < 0.0 ? -u : u; }
 - [[cone_value()]] - `calls` [EXTRACTED]
 - [[kernels.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_17

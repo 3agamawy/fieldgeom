@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 22"
-location: "L19"
+community: "Community 195"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_195
 ---
 
 # normal
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:19)
+in [[elements.h]] · [src/mesh/elements.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:41)
 
 ```cpp
-  Vec3 normal;  // outward unit normal of the face there
+  Vec3 point;             // the nearest point of the element
+  Vec3 toward;            // unit vector from the seeing point to it
+  Vec3 normal;            // unit vector out of the material there
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_1]] - `defines` [EXTRACTED]
+- [[Seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_195

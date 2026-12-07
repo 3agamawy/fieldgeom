@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 91"
-location: "L643"
+community: "Community 9"
+location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_9
 ---
 
 # .grow()
@@ -14,48 +14,50 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:643](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:643)
+in [[surface.cpp]] · [src/mesh/surface.cpp:298](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:298)
 
 ```cpp
-  std::uint32_t grow(std::uint32_t first, std::uint32_t count) {
-    Node node;
-    node.box = d.faces[d.order[first]].box;
-    for (std::uint32_t i = 1; i < count; ++i) {
-      node.box = hull(node.box, d.faces[d.order[first + i]].box);
+  // Refines the given cells until none of them can hide anything: at most one smooth piece of
+  // surface in a cell, or two or three that meet at a clear angle.
+  void grow(std::vector<std::uint32_t> queue) {
+    while (!queue.empty() && !job_.cancelled()) {
+      std::vector<std::uint32_t> reached;
+      std::vector<char> enough;
+      std::vector<Vec3> centres;
+      for (const std::uint32_t c : queue) {
+        const std::uint32_t begin = static_cast<std::uint32_t>(near_.size());
+        const bool ok = look(c);
+        cells_[c].near = begin;
+        cells_[c].near_count = static_cast<std::uint32_t>(near_.size()) - begin;
+        if (cells_[c].near_count == 0) continue;
+        reached.push_back(c);
+        enough.push_back(ok ? 1 : 0);
+        centres.push_back(centre(c));
+      }
+      // The engine's word: a cell that is farther from the surface than its corners reach is
+      // empty, whatever pieces pass through it (a piece can lie inside the material).
+      const std::vector<eval::Sample> s = field_.ask(centres, eval::Certify::None);
+      std::vector<std::uint32_t> next;
+      for (std::size_t i = 0; i < reached.size(); ++i) {
+        const double reach = 0.8660254037844387 * unit_ * cells_[reached[i]].size;
+        if (std::abs(s[i].value) - s[i].error_bound > reach * (1.0 + 1e-9)) continue;
+        cells_[reached[i]].live = true;
+        if (enough[i] == 0) split(reached[i], next);
+      }
+      queue = std::move(next);
     }
-    const auto index = static_cast<std::uint32_t>(d.nodes.size());
-    d.nodes.push_back(node);
-    if (count <= 2) {
-      d.nodes[index].first = first;
-      d.nodes[index].count = count;
-      return index;
-    }
-    const Vec3 size = node.box.hi - node.box.lo;
-    const int axis = size.x >= size.y && size.x >= size.z ? 0 : (size.y >= size.z ? 1 : 2);
-    const auto middle = [&](std::uint32_t face) {
-      const Box3& b = d.faces[face].box;
-      return axis == 0 ? b.lo.x + b.hi.x : (axis == 1 ? b.lo.y + b.hi.y : b.lo.z + b.hi.z);
-    };
-    std::sort(d.order.begin() + first, d.order.begin() + first + count,
-              [&](std::uint32_t a, std::uint32_t b) {
-                const double ma = middle(a);
-                const double mb = middle(b);
-                return ma != mb ? ma < mb : a < b;
-              });
-    const std::uint32_t half = count / 2;
-    const std::uint32_t left = grow(first, half);
-    const std::uint32_t right = grow(first + half, count - half);
-    d.nodes[index].child[0] = left;
-    d.nodes[index].child[1] = right;
-    return index;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-grow()]] - `calls` [EXTRACTED]
-- [[dot-run()_2]] - `calls` [EXTRACTED]
+- [[dot-centre()]] - `calls` [EXTRACTED]
+- [[dot-look()]] - `calls` [EXTRACTED]
+- [[dot-run()_3]] - `calls` [EXTRACTED]
+- [[dot-split()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[size_3]] - `calls` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_9

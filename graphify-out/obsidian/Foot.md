@@ -35,6 +35,6 @@ struct Foot {
 - [[kernel.h]] - `contains` [EXTRACTED]
 - [[normal_1]] - `defines` [EXTRACTED]
 - [[point_2]] - `defines` [EXTRACTED]
-- [[side]] - `defines` [EXTRACTED]
+- [[side_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_176

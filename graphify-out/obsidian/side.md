@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 176"
-location: "L89"
+community: "Community 103"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_103
 ---
 
 # side
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:89)
+in [[elements.h]] · [src/mesh/elements.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:30)
 
 ```cpp
-  Interval side;      // > 0: p lies on the side the surface normal points to. < 0: the other side
+  // BoxPart: -1, 0 or +1 per axis, the axes the part faces. Arc: which side of its centre it
+  // keeps to, away from the axis and along it (0: both).
+  signed char side[3] = {0, 0, 0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot]] - `defines` [EXTRACTED]
+- [[Element]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_103

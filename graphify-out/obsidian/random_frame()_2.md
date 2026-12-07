@@ -32,7 +32,6 @@ Frame3 random_frame(std::mt19937_64& rng, double reach) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[between()]] - `calls` [INFERRED]
-- [[cross()]] - `calls` [INFERRED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[mt19937_64_5]] - `references` [EXTRACTED]
 - [[random_case()]] - `calls` [EXTRACTED]

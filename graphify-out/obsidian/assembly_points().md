@@ -45,12 +45,12 @@ std::vector<Vec3> assembly_points(const std::vector<RefPart>& parts, std::mt1993
 
 ## Connections
 - [[RefPart]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[box_of()_1]] - `calls` [EXTRACTED]
 - [[mt19937_64_8]] - `references` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

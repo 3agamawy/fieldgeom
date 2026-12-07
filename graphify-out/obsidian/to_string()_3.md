@@ -38,7 +38,8 @@ const char* to_string(JobState s) noexcept {
 ## Connections
 - [[dot-finish()_2]] - `calls` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [INFERRED]
+- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 

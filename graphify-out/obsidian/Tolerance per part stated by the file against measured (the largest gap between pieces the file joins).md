@@ -17,31 +17,31 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:509-533](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:509)
 
 ```html
-  if (!s) return;
-  box.appendChild(el('div', 'Slice ' + s.axis + ' = ' + fmt(s.at) + ' mm: ' + s.nx + ' x ' + s.ny +
-                            ' samples, ' + fmt(s.width / (s.nx - 1)) + ' mm apart', 'dim'));
-  if (sliceView.layer === 'distance') {
-    swatch(box, INSIDE[1], 'inside (negative), darker with depth');
-    swatch(box, OUTSIDE[1], 'outside, darker with distance');
-    swatch(box, [255, 255, 255], 'the surface (distance 0)');
-    const open = notCertified(s);
-    if (open > 0) {
-      swatch(box, [96, 98, 106], 'chequered: not certified, so no distance is drawn. ' + open + ' of ' +
-                                 s.status.length + ' samples of this slice');
-    }
-    box.appendChild(el('div', 'A line every ' + fmt(sliceStep) + ' mm. Between samples the picture is interpolated.', 'dim'));
-  } else if (sliceView.layer === 'bound') {
-    [1e-16, 1e-13, 1e-10, 1e-6, 1e-3].forEach((b, k) => swatch(box, boundColour(b), b.toExponential(0) + ' mm' + (k === 4 ? ' and more' : '')));
-    swatch(box, [96, 98, 106], 'chequered: no bound, the value is not certified');
-  } else if (sliceView.layer === 'status') {
-    const n = [0, 0, 0];
-    for (const st of s.status) n[Math.min(2, st)] += 1;
-    STATUS.forEach((name, k) => swatch(box, STATUS_COLOUR[k], name + ':  ' + n[k]));
-  } else {
-    box.appendChild(el('div', 'One colour per nearest face and placement: ' + new Set(s.patch).size + ' in this slice.', 'dim'));
+  gl.bindVertexArray(surface.vao);
+  const all = surface.index.length, good = all - 3 * surface.suspect;
+  gl.enable(gl.DEPTH_TEST);
+  gl.depthFunc(gl.LEQUAL);
+  gl.uniform1f(surfaceUniforms.suspect, 0);
+  gl.drawElements(gl.TRIANGLES, good, gl.UNSIGNED_INT, 0);
+  if (good < all) {
+    gl.uniform1f(surfaceUniforms.suspect, 1);
+    gl.drawElements(gl.TRIANGLES, all - good, gl.UNSIGNED_INT, 4 * good);
   }
-}
-function showSlice() {  // after a change of axis, position or layer
+  if (sliceView.shown) {
+    // Where the cut goes through material, an odd number of surfaces lies behind it.
+    gl.disable(gl.DEPTH_TEST);
+    gl.enable(gl.STENCIL_TEST);
+    gl.stencilFunc(gl.ALWAYS, 0, 1);
+    gl.stencilOp(gl.KEEP, gl.KEEP, gl.INVERT);
+    gl.colorMask(false, false, false, false);
+    gl.drawElements(gl.TRIANGLES, all, gl.UNSIGNED_INT, 0);
+    gl.colorMask(true, true, true, true);
+    gl.stencilFunc(gl.EQUAL, 1, 1);
+    gl.stencilOp(gl.KEEP, gl.KEEP, gl.KEEP);
+    gl.enable(gl.DEPTH_TEST);
+    gl.depthFunc(gl.ALWAYS);
+    drawSlice(m);
+    gl.disable(gl.STENCIL_TEST);
 ```
 <!-- context:end -->
 

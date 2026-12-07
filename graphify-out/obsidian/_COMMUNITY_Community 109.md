@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 17
 ---
 
 # Community 109
 
-**Members:** 28 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_3]] - code
 - [[FaceCloud]] - code - tests/brep_support.h
 - [[FacePoint]] - code - tests/brep_support.h
-- [[LoopPoints]] - code - tests/brep_support.h
-- [[Model_2]] - code
 - [[NearestFace]] - code - tests/brep_support.h
-- [[Surface_1]] - code
-- [[chart()]] - code - tests/brep_support.h
 - [[cover]] - code - tests/brep_support.h
 - [[distance_1]] - code - tests/brep_support.h
 - [[face_2]] - code - tests/brep_support.h
-- [[face_4]] - code - tests/brep_support.h
-- [[face_cloud()]] - code - tests/brep_support.h
-- [[face_loops()]] - code - tests/brep_support.h
-- [[loop_points()]] - code - tests/brep_support.h
-- [[mt19937_64_2]] - code
+- [[face_3]] - code - tests/brep_support.h
+- [[mt19937_64]] - code
 - [[nearest_face()]] - code - tests/brep_support.h
 - [[normal]] - code - tests/brep_support.h
 - [[on_edge]] - code - tests/brep_support.h
@@ -37,11 +29,8 @@ Where its members come from:
 - [[point]] - code - tests/brep_support.h
 - [[points]] - code - tests/brep_support.h
 - [[solid_points()]] - code - tests/brep_support.h
-- [[surface_point()]] - code - tests/brep_support.h
-- [[to_boundary()]] - code - tests/brep_support.h
-- [[uint32_t_3]] - code
+- [[uint32_t_4]] - code
 - [[vector_5]] - code
-- [[winding()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,19 +40,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 48]]
-- 10 edges to [[_COMMUNITY_Community 34]]
-- 9 edges to [[_COMMUNITY_Community 74]]
-- 7 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 5 edges to [[_COMMUNITY_Community 154]]
+- 5 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[solid_points()]] - degree 14, connects to 8 communities
-- [[face_cloud()]] - degree 14, connects to 5 communities
-- [[winding()]] - degree 13, connects to 4 communities
-- [[FaceCloud]] - degree 11, connects to 4 communities
-- [[to_boundary()]] - degree 10, connects to 4 communities
+- [[solid_points()]] - degree 14, connects to 9 communities
+- [[FaceCloud]] - degree 11, connects to 5 communities
+- [[nearest_face()]] - degree 6, connects to 4 communities
+- [[FacePoint]] - degree 9, connects to 3 communities
+- [[NearestFace]] - degree 6, connects to 1 community

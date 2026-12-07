@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 18
 ---
 
 # Community 116
 
-**Members:** 7 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Criterion 23 passes the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused]] - concept - docs/reports/P2.md
-- [[H2 a number is written in the shortest form that reads back to the same float64, and minus zero as -0]] - rationale - docs/DECISIONS.md
-- [[H8 the shape file has no checksum; a changed digit gives another valid shape]] - rationale - docs/DECISIONS.md
-- [[Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one]] - concept - docs/reports/P2.md
-- [[P2 criterion 23 a saved shape reads back as the same shape]] - concept - docs/specs/P2.md
-- [[bit]] - concept
-- [[shape_test.cpp]] - code - tests/shape_test.cpp
+- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sample_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sheet]] - code - src/mesh/surface.cpp
+- [[count]] - code - src/mesh/surface.cpp
+- [[error_bound]] - code - include/fieldgeom/eval/evaluator.h
+- [[face_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[flat]] - code - src/mesh/surface.cpp
+- [[gradient]] - code - include/fieldgeom/eval/evaluator.h
+- [[instance_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[meet()]] - code - src/mesh/surface.cpp
+- [[n]] - code - src/mesh/surface.cpp
+- [[node_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[p]] - code - src/mesh/surface.cpp
+- [[patch_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[patch_2]] - code - src/mesh/surface.cpp
+- [[status_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[uint64_t_6]] - code
+- [[value_1]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +41,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 86]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[shape_test.cpp]] - degree 27, connects to 6 communities
-- [[bit]] - degree 4, connects to 3 communities
-- [[P2 criterion 23 a saved shape reads back as the same shape]] - degree 4, connects to 1 community
+- [[PatchId]] - degree 13, connects to 7 communities
+- [[Sample_1]] - degree 10, connects to 4 communities
+- [[meet()]] - degree 5, connects to 4 communities
+- [[Sheet]] - degree 11, connects to 3 communities

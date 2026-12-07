@@ -18,6 +18,7 @@ File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_te
 
 Recent commits:
 
+- 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
@@ -112,7 +113,7 @@ Opening comment:
 > TEST(Engine, HasAVersionAndReadsStep) {
 >   const auto engine = Engine::create();
 >   EXPECT_EQ(engine->version().major, 0);
->   EXPECT_EQ(engine->version().minor, 2);
+>   EXPECT_EQ(engine->version().minor, 3);
 >   const auto list = engine->importers().list();
 >   ASSERT_EQ(list.size(), 1u);
 >   EXPECT_EQ(list[0].name, "STEP");
@@ -479,8 +480,8 @@ Opening comment:
 
 ## Connections
 - [[P1 tests by module]] - `implements` [INFERRED]
-- [[Seen]] - `contains` [EXTRACTED]
-- [[TEST()_17]] - `contains` [EXTRACTED]
+- [[Seen_1]] - `contains` [EXTRACTED]
+- [[TEST()_19]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
@@ -494,7 +495,7 @@ Opening comment:
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
-- [[memory]] - `imports` [EXTRACTED]
+- [[memory_1]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
@@ -502,10 +503,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_14]] - `imports` [EXTRACTED]
+- [[span_16]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_67]] - `imports` [EXTRACTED]
+- [[string_69]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
-- [[vector_70]] - `imports` [EXTRACTED]
+- [[vector_73]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

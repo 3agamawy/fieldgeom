@@ -29,24 +29,10 @@
       }
     },
     {
-      "query": "tag:#community/Assembly_Reader",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
-      }
-    },
-    {
       "query": "tag:#community/Diagnostics_Test_Helpers",
       "color": {
         "a": 1,
         "rgb": 16752039
-      }
-    },
-    {
-      "query": "tag:#community/View_Page_Builder",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
       }
     },
     {
@@ -96,13 +82,6 @@
       "color": {
         "a": 1,
         "rgb": 15896107
-      }
-    },
-    {
-      "query": "tag:#community/Web_Stack_Licences",
-      "color": {
-        "a": 1,
-        "rgb": 12234924
       }
     },
     {

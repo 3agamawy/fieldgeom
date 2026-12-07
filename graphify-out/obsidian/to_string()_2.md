@@ -46,7 +46,7 @@ const char* to_string(SurfaceKind k) noexcept {
 ## Connections
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [INFERRED]
 - [[write_census()]] - `calls` [INFERRED]

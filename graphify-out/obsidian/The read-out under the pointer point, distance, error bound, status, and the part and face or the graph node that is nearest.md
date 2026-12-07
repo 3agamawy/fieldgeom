@@ -14,37 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:596-623](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:596)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:597-621](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:597)
 
 ```html
-// What the engine found at one sample: its own numbers, not the interpolated picture.
-function showProbe(hit) {
-  const box = $('slice-probe');
-  box.textContent = '';
-  delete document.body.dataset.fgProbe;
-  if (!hit) {
-    if (sliceView.shown) box.appendChild(el('div', 'Move the pointer over the slice to read a sample.', 'dim'));
-    return;
-  }
-  const s = hit.s, k = hit.j * s.nx + hit.i;
-  const x = -0.5 * s.width + hit.i * (s.width / (s.nx - 1)), y = -0.5 * s.height + hit.j * (s.height / (s.ny - 1));
-  const p = [0, 1, 2].map((c) => s.origin[c] + x * s.u[c] + y * s.v[c]);
-  const v = s.value[k], b = s.bound[k], st = Math.min(2, s.status[k]), patch = sliceData.patches[s.patch[k]];
-  const t = el('table');
-  const row = (name, text, cls) => { const tr = el('tr'); tr.appendChild(el('th', name)); tr.appendChild(el('td', text, cls)); t.appendChild(tr); };
-  row('Point', vec(p) + ' mm');
-  row(st === 0 ? 'Distance' : 'Distance (a guess)', String(v) + ' mm' + (v > b ? ', outside' : v < -b ? ', inside' : Number.isFinite(b) ? ', on the surface within the bound' : ', side not known'), 'mono');
-  row('Error bound', Number.isFinite(b) ? b.toExponential(2) + ' mm' : 'none');
-  row('Status', STATUS[st], st === 0 ? 'good' : st === 1 ? 'warn' : 'dim');
-  if (patch && patch.kind) {  // a primitive of the graph, not an imported solid
-    row('Nearest surface', patch.kind + (patch.name ? ' "' + patch.name + '"' : '') + ' (node ' + patch.node + ', face ' + patch.face + ')');
-  } else if (patch) {
-    row('Part', (patch.part || '(unnamed)') + (patch.path ? ',  placed by ' + patch.path : ''));
-    if (patch.id !== undefined) row('Nearest face', 'face ' + patch.face + ' (#' + patch.id + ' ' + patch.type + ', ' + patch.surface + ')');
-  }
-  box.appendChild(t);
-  document.body.dataset.fgProbe = String(v);
+  s.status = unpack(s.status);
+  s.value.forEach((v, k) => {
+    if (s.status[k] !== 0) return;
+    deepest = Math.min(deepest, v);
+    outermost = Math.max(outermost, v);
+    sliceReach = Math.max(outermost, -deepest);
+  });
 }
+function niceStep(x) {  // 1, 2 or 5 times a power of ten, near x
+  const p = Math.pow(10, Math.floor(Math.log10(x))), m = x / p;
+  return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p;
+}
+const sliceStep = sliceReach > 0 ? niceStep(sliceReach / 10) : 1;
+const STATUS = ['certified', 'bound-only', 'unknown'];
+const STATUS_COLOUR = [[70, 168, 116], [226, 170, 60], [112, 116, 126]];
+const INSIDE = [[150, 190, 250], [22, 52, 130]], OUTSIDE = [[250, 224, 184], [140, 58, 22]];
+const BOUND_STOPS = [[28, 44, 110], [38, 130, 160], [120, 190, 110], [240, 210, 80], [226, 80, 60]];
+const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+function distanceColour(d) {
+  const t = Math.sqrt(Math.min(1, Math.abs(d) / sliceReach));
+  return d < 0 ? mix(INSIDE[0], INSIDE[1], t) : mix(OUTSIDE[0], OUTSIDE[1], t);
+}
+function boundColour(b) {  // from 1e-15 mm (dark blue) to 1e-3 mm and more (red). Null: there is no bound
+  if (!Number.isFinite(b)) return null;
+  const t = Math.max(0, Math.min(1, (Math.log10(Math.max(b, 1e-300)) + 15) / 12)) * (BOUND_STOPS.length - 1);
 ```
 <!-- context:end -->
 

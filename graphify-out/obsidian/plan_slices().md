@@ -2,7 +2,7 @@
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
 community: "Community 162"
-location: "L61"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:61)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:68)
 
 ```cpp
 Slices plan_slices(const api::Scene& scene, unsigned per_axis, unsigned points) {

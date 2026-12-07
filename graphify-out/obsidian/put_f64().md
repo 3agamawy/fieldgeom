@@ -2,7 +2,7 @@
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
 community: "Community 149"
-location: "L41"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:41)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:42)
 
 ```cpp
 void put_f64(std::vector<unsigned char>& out, double v) {
@@ -27,7 +27,7 @@ void put_f64(std::vector<unsigned char>& out, double v) {
 
 ## Connections
 - [[put()]] - `calls` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 

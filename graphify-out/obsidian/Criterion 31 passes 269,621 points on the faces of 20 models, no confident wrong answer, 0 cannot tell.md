@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 25"
+community: "Community 120"
 location: "L360"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_120
 ---
 
 # Criterion 31 passes: 269,621 points on the faces of 20 models, no confident wrong answer, 0 "cannot tell"
@@ -29,4 +29,4 @@ Open in VS Code: [docs/reports/P2.md:360](vscode://file/C:/Users/3agamawy/fieldg
 - [[P2 criterion 31, in-trim a surface point is on the right side of such an edge; cannot tell is allowed, a confident wrong answer fails]] - `references` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_25
+#graphify/concept #graphify/EXTRACTED #community/Community_120

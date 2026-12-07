@@ -1,0 +1,29 @@
+---
+source_file: "src/mesh/surface.cpp"
+type: "code"
+community: "Community 9"
+location: "L640"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_9
+---
+
+# .size_of()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[surface.cpp]] · [src/mesh/surface.cpp:640](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:640)
+
+```cpp
+  double size_of(std::size_t corner) const { return unit_ * cells_[cell_of_[corner]].size; }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-place_corners()]] - `calls` [EXTRACTED]
+- [[Builder]] - `method` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_9

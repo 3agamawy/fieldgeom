@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 147"
-location: "L95"
+community: "Community 44"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_44
 ---
 
 # part
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:95](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:95)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:85)
 
 ```cpp
-  const io::Part* part = nullptr;
+  bool known = false;       // false: the patch does not belong to a solid of this scene
+  std::uint32_t part = 0;   // index into ImportResult::parts
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[PatchInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_44

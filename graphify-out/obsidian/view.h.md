@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h) · 62 lines
+File [apps/fg/view.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h) · 65 lines
 
 Recent commits:
 
+- 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
@@ -32,7 +33,7 @@ Opening comment:
 // the import result and nothing of the reader.
 ```
 
-> [!abstract]- Full source (62 lines)
+> [!abstract]- Full source (65 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -52,6 +53,7 @@ Opening comment:
 > #include "fieldgeom/eval/evaluator.h"
 > #include "fieldgeom/io/importer.h"
 > #include "fieldgeom/io/report.h"
+> #include "fieldgeom/mesh/surface.h"
 > #include "fieldgeom/query/query.h"
 >
 > namespace fg::cli {
@@ -88,8 +90,10 @@ Opening comment:
 >                      Slices& slices, std::string& why);
 > // The slices as the page holds them. Every value is stored with all its bits (little-endian
 > // float64 in base64), the error bounds as float32 rounded up, and each sample's surface as an
-> // index into a table that names the part, the face and the occurrence.
-> std::string view_slices_json(const api::Scene& scene, const Slices& slices);
+> // index into a table that names the part, the face and the occurrence. With `surface`, also the
+> // drawn surface of the shape: its corners as float32, for display only.
+> std::string view_slices_json(const api::Scene& scene, const Slices& slices,
+>                              const mesh::Surface* surface = nullptr);
 >
 > // The whole page. `slices_json` is what view_slices_json gave, or "null" for a page without.
 > std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, ViewStats& stats,
@@ -109,12 +113,13 @@ Opening comment:
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[memory]] - `imports` [EXTRACTED]
+- [[memory_1]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_67]] - `imports` [EXTRACTED]
-- [[vector_70]] - `imports` [EXTRACTED]
+- [[string_69]] - `imports` [EXTRACTED]
+- [[surface.h]] - `imports` [EXTRACTED]
+- [[vector_73]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 

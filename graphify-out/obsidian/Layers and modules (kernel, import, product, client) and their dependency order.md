@@ -29,7 +29,7 @@ tags:
 > | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 > | kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties | cache |
 > | kernel | feature (new, step 2c) | `fg::feature` | the state of every feature and the coverage of the surfaces, worked out from the field. The feature records themselves are in graph | eval |
-> | kernel | mesh (first version in P4) | `fg::mesh` | feature-preserving extraction | query |
+> | kernel | mesh (first version in step 3, for display) | `fg::mesh` | feature-preserving extraction | query |
 > | kernel | gpu (P3) | `fg::gpu` | CUDA backend | compile, eval, cache interfaces |
 > | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
 > | import | step (new, P1) | `fg::step` | ISO 10303-21 parser, mapping of AP203, AP214 and AP242 entities to B-rep data, units, assembly tree | core, brep, io |

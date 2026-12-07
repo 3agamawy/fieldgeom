@@ -15,10 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> Checked and excluded: Mongoose (an embedded web server), licensed under GPL version 2 or a
-> commercial licence.
+> | Component | Licence | Planned for | Reaches customers |
+> |---|---|---|---|
+> | OpenVDB with NanoVDB | Apache-2.0 | a candidate only. Compared with a hash grid at gate G1 | Only if chosen |
 
-Open in VS Code: [docs/DECISIONS.md:77](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:77)
+Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:76)
 <!-- context:end -->
 
 ## Connections

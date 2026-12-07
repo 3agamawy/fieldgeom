@@ -21,7 +21,7 @@ tags:
 > |---|---|---|
 > | P5 | **Each plan item gets a spec with pass criteria in plain language before it starts, and a report with every measured number when it ends** | Brief sections 5 and 8 |
 
-Open in VS Code: [docs/DECISIONS.md:121](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:121)
+Open in VS Code: [docs/DECISIONS.md:122](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:122)
 <!-- context:end -->
 
 ## Connections

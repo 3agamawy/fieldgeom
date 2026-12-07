@@ -23,7 +23,7 @@ tags:
 > same bytes, so files can be compared as text and `diff` can report added, removed and changed nodes
 > by id. Imported data is referenced by hash and stored beside it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1397](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1397)
+Open in VS Code: [docs/ARCHITECTURE.md:1398](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1398)
 <!-- context:end -->
 
 ## Connections

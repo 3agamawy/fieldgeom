@@ -1,0 +1,44 @@
+---
+source_file: "src/mesh/surface.cpp"
+type: "code"
+community: "Community 116"
+location: "L151"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_116
+---
+
+# Sheet
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[surface.cpp]] · [src/mesh/surface.cpp:151](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:151)
+
+```cpp
+// A surface that passes through a cell, as a plane.
+struct Sheet {
+  Vec3 n;
+  Vec3 p;
+  eval::PatchId patch;
+  bool flat = true;
+  std::uint32_t count = 0;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[Builder]] - `references` [EXTRACTED]
+- [[PatchId]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[count]] - `defines` [EXTRACTED]
+- [[flat]] - `defines` [EXTRACTED]
+- [[meet()]] - `references` [EXTRACTED]
+- [[n]] - `defines` [EXTRACTED]
+- [[p]] - `defines` [EXTRACTED]
+- [[patch_2]] - `defines` [EXTRACTED]
+- [[surface.cpp]] - `contains` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_116

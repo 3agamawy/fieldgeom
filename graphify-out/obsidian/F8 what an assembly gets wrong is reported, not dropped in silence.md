@@ -17,12 +17,12 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Imported solids, scene, queries and slices, as built in step 2a
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | F8 | **What an assembly gets wrong is reported, not dropped in silence: a use that closes a cycle or names a missing component is left out, a part that nothing places is kept at the root, and more than 200,000 placed solids are refused** | A small hostile file can otherwise expand without end | Cheap |
+> | F7 | **An import becomes one field (`api::Scene`): one `FaceSet` node per solid, a part is the union of its solids, a component the union of its part and one `Transform` per child occurrence over the child's shared node, the root the union of the root components** | The graph is the model. A part used many times is stored once | Moderate |
 
 Open in VS Code: [docs/DECISIONS.md:152](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:152)
 <!-- context:end -->
 
 ## Connections
-- [[Builder_1]] - `rationale_for` [INFERRED]
+- [[Builder_2]] - `rationale_for` [INFERRED]
 
 #graphify/rationale #graphify/INFERRED #community/Community_77

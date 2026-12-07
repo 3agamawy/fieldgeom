@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/part21.cpp"
+source_file: "src/graph/history.cpp"
 type: "code"
-community: "Community 0"
-location: "L38"
+community: "Community 57"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_57
 ---
 
 # .operator()()
@@ -14,18 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:38)
+in [[history.cpp]] · [src/graph/history.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/history.cpp:15)
 
 ```cpp
-  std::size_t operator()(std::string_view s) const noexcept {
-    return std::hash<std::string_view>{}(s);
+  std::string operator()(const SetParam& c) const {
+    if (shape.graph.find_param(c.id) == nullptr) {
+      return "there is no parameter #" + std::to_string(c.id.v);
+    }
+    if (!std::isfinite(c.value)) {
+      return "the new value is not a finite number";
+    }
+    shape.graph = shape.graph.with_param(c.id, c.value);
+    return {};
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NameHash]] - `method` [EXTRACTED]
-- [[size_t]] - `references` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[AddDatum]] - `references` [EXTRACTED]
+- [[AddNode]] - `references` [EXTRACTED]
+- [[Apply]] - `method` [EXTRACTED]
+- [[DeclareFeature]] - `references` [EXTRACTED]
+- [[RemoveDatum]] - `references` [EXTRACTED]
+- [[RemoveFeature]] - `references` [EXTRACTED]
+- [[RemoveNode]] - `references` [EXTRACTED]
+- [[SetFeature]] - `references` [EXTRACTED]
+- [[SetNode]] - `references` [EXTRACTED]
+- [[SetParam]] - `references` [EXTRACTED]
+- [[SetRoot]] - `references` [EXTRACTED]
+- [[SetSuppressed]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_57

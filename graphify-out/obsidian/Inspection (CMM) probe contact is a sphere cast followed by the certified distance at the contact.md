@@ -22,7 +22,7 @@ tags:
 > checked with the certified distance tier and not with the raw field value. Every triangle carries
 > its patch id into display and STL groups. P4 needs a first version for the viewer. M7 completes it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1421](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1421)
+Open in VS Code: [docs/ARCHITECTURE.md:1422](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1422)
 <!-- context:end -->
 
 ## Connections

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 69"
-location: "L66"
+community: "Community 34"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_34
 ---
 
 # at()
@@ -14,17 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:66)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:165](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:165)
 
 ```cpp
-inline Sample at(const Case& c, Vec3 p) { return fg::prim::eval(c.shape, c.k, IVec3(p)); }
+std::string at(const Case& c, Vec3 p) {
+  char text[200];
+  std::snprintf(text, sizeof text, " %s at (%.17g, %.17g, %.17g)", c.name.c_str(), p.x, p.y, p.z);
+  return text;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case]] - `references` [EXTRACTED]
-- [[Sample_11]] - `references` [EXTRACTED]
+- [[Case_1]] - `references` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[prim_support.h]] - `contains` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_34

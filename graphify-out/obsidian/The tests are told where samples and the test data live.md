@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:36)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:36)
 
 ```cmake
   report_test.cpp
   shape_test.cpp
   feature_test.cpp
+  mesh_test.cpp
   oracle_test.cpp
   cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)

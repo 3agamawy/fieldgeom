@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L41"
+community: "Community 138"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_138
 ---
 
 # x
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:41)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:35)
 
 ```cpp
-  Interval x;
+  double x, y, z;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IVec3]] - `defines` [EXTRACTED]
+- [[XV3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_138

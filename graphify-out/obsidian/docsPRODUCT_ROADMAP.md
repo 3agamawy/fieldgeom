@@ -1,11 +1,11 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "document"
-community: "Community 24"
+community: "Community 47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_47
 ---
 
 # docs/PRODUCT_ROADMAP.md
@@ -192,4 +192,4 @@ what lets a toolpath, a dimension or an inspection item say "my input changed" a
 - [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - `references` [EXTRACTED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_24
+#graphify/document #graphify/EXTRACTED #community/Community_47

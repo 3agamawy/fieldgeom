@@ -17,8 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_15]] - `references` [EXTRACTED]
-- [[block_with_hole()_2]] - `references` [EXTRACTED]
+- [[TEST()_17]] - `references` [EXTRACTED]
+- [[block_with_hole()_1]] - `references` [EXTRACTED]
 - [[one_of_everything()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_58

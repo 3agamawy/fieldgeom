@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/specs/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md) · 292 lines
+File [docs/specs/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md) · 311 lines
 
 Recent commits:
 
+- 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
 - 2026-12-05 · `acdc5849` · docs: part 2d, what it builds and its pass criteria 30 to 35 (U22)
 - 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
 - 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
@@ -316,6 +317,25 @@ is built until all pass.
 Reported without a gate: the time of a query near a face with B-spline edges against a plain
 face; the widest certified bound on the public folders; and for your two own files only the shares
 of slice samples that are certified, bound-only and unknown, before and after.
+
+##### 13. Step 3: finish the view
+
+`fg view` gets its legend, its layout and a speed check, and shape files get a shaded 3D surface:
+they have no edges, so until now only their slices could be seen. Started by you on 2026-12-06
+(`DECISIONS.md`, U23).
+
+| # | Criterion | In plain language | Pass |
+|---|---|---|---|
+| 36 | Legend | what a colour means can be read on the page | each of the four slice layers (distance, nearest face, error bound, status) has a legend with units and scale, and the read-out under the pointer says which layer is shown |
+| 37 | Layout | nothing covers anything else | at 1280 x 720 and at 1920 x 1080 no two panels overlap, checked by headless screenshots |
+| 38 | Speed on the largest file | it stays usable on a big part | the largest of the 1,588 public files: page size, load time and rotation speed are measured first, then the targets are set with you from those numbers |
+| 39 | Shaded view for shape files | a shape file can be looked at like a part | `fg view` on a shape file draws a lit 3D surface traced from the field, labelled display-only. Every point of the drawn surface that is probed lies within a stated tolerance of the true surface. It works on the demo block and on the RC chassis |
+
+**How 39 is checked.** A surface has endlessly many points, so "every point" means every point that
+is probed: the corners, the middles of the sides and the centre of every triangle while the
+surface is built, and 100,000 seeded points spread over the drawn area in the test. The reverse is
+tested too: seeded points of the true surface must lie near the drawn one, so that a hole or a rib
+cannot be missing.
 <!-- context:end -->
 
 ## Connections

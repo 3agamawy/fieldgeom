@@ -28,8 +28,8 @@ Where its members come from:
 - [[None_2]] - code - include/fieldgeom/graph/feature.h
 - [[Owns]] - code - include/fieldgeom/graph/feature.h
 - [[PatternOf]] - code - include/fieldgeom/graph/feature.h
-- [[Plane_3]] - code - include/fieldgeom/graph/feature.h
-- [[Point_6]] - code - include/fieldgeom/graph/feature.h
+- [[Plane_4]] - code - include/fieldgeom/graph/feature.h
+- [[Point_8]] - code - include/fieldgeom/graph/feature.h
 - [[RelationKind]] - code - include/fieldgeom/graph/feature.h
 - [[Ring_2]] - code - include/fieldgeom/graph/feature.h
 - [[Some]] - code - include/fieldgeom/graph/feature.h
@@ -41,11 +41,11 @@ Where its members come from:
 - [[found_name()]] - code - src/graph/feature.cpp
 - [[kind_rule()]] - code - src/graph/feature.cpp
 - [[relation_name()]] - code - src/graph/feature.cpp
-- [[string_39]] - code
-- [[string_view_23]] - code
-- [[uint64_t_19]] - code
+- [[string_43]] - code
+- [[string_view_20]] - code
+- [[uint64_t_22]] - code
 - [[validate()]] - code - src/graph/feature.cpp
-- [[vector_38]] - code
+- [[vector_44]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,8 +55,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 12 edges to [[_COMMUNITY_Community 31]]
 - 3 edges to [[_COMMUNITY_Community 18]]
 - 2 edges to [[_COMMUNITY_Community 80]]
 - 2 edges to [[_COMMUNITY_Community 84]]

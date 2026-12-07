@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 108"
-location: "L104"
+community: "Community 148"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_148
 ---
 
 # at
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:104)
+in [[view.h]] · [apps/fg/view.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:40)
 
 ```cpp
-  std::function<Vec3(double)> at;                // the curve by its definition
+  char axis = 'x';                    // the model axis the plane is at right angles to
+  double at = 0.0;                    // where it cuts that axis, mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ref]] - `defines` [EXTRACTED]
+- [[Slice]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_148

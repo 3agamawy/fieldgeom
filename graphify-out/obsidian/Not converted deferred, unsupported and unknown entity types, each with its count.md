@@ -17,31 +17,31 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:543-567](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:543)
 
 ```html
-    const img = paintSlice(s, sliceView.layer);
-    if (!sliceView.tex) sliceView.tex = gl.createTexture();
-    gl.bindTexture(gl.TEXTURE_2D, sliceView.tex);
-    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
-    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, img.w, img.h, 0, gl.RGBA, gl.UNSIGNED_BYTE, img.data);
-    const filter = img.smooth ? gl.LINEAR : gl.NEAREST;
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, filter);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, filter);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-    sliceView.texel = [1 / img.w, 1 / img.h];
+  const h = Math.max(1, Math.round(canvas.clientHeight * dpr));
+  if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+  gl.viewport(0, 0, w, h);
+  gl.clearColor(20 / 255, 23 / 255, 28 / 255, 1);
+  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT | gl.STENCIL_BUFFER_BIT);
+  gl.disable(gl.DEPTH_TEST);
+  gl.useProgram(program);
+  // Parallel projection: view = scale * rot * (p - target), in clip coordinates.
+  const r = cam.rot, t = cam.target;
+  const sx = 2 * cam.scale * dpr / w, sy = 2 * cam.scale * dpr / h, sz = 1 / (4 * cam.radius + 1e-9);
+  const m = new Float32Array(16);
+  for (let c = 0; c < 3; ++c) {
+    m[c * 4] = sx * r[c]; m[c * 4 + 1] = sy * r[3 + c]; m[c * 4 + 2] = -sz * r[6 + c];
   }
-  buildSliceLegend();
-  showProbe(null);
-  document.body.dataset.fgSlice = s ? s.axis + ' ' + sliceView.index + ' ' + sliceView.layer : 'off';
-  document.body.dataset.fgSliceOpen = s ? String(notCertified(s)) : '0';
-  draw();
-}
-function drawSlice(m) {  // called by draw() before the edges
-  const s = sliceView.shown;
-  if (!s || !sliceProgram || !sliceView.tex) return;
-  gl.useProgram(sliceProgram);
-  gl.enable(gl.BLEND);
-  gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
-  gl.bindVertexArray(sliceVao);
+  for (let row = 0; row < 3; ++row) {
+    m[12 + row] = -(m[row] * t[0] + m[4 + row] * t[1] + m[8 + row] * t[2]);
+  }
+  m[13] -= 2 * cam.shift * dpr / h;
+  m[15] = 1;
+  const cut = cutPlane(), solid = surface && surface.visible && surfaceProgram;
+  if (solid) drawSurface(m, cut); else drawSlice(m);  // first, so that the edges stand on it
+  gl.useProgram(program);
+  gl.uniform4fv(uniforms.cut, cut);
+  gl.uniform1f(uniforms.nearer, solid ? 0.0015 : 0);
+  gl.uniformMatrix4fv(uniforms.view, false, m);
 ```
 <!-- context:end -->
 

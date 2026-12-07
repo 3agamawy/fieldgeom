@@ -27,8 +27,8 @@ in [[scene.cpp]] · [src/api/scene.cpp:171](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[dot-component()]] - `calls` [EXTRACTED]
 - [[dot-count()_2]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
+- [[Builder_2]] - `method` [EXTRACTED]
 - [[Occurrence]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

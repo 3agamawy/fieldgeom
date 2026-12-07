@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 103"
-location: "L52"
+community: "Community 123"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_123
 ---
 
 # g
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:52)
+in [[program.h]] · [include/fieldgeom/compile/program.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:50)
 
 ```cpp
-  Graph g;
+  IAffine to_local;       // world -> the leaf's own frame
+  Interval stretch{1.0};  // a world distance is an own-frame distance times a factor in here
+  double g = 1.0;         // transpose(M) * M = g * (I + E), M the matrix of to_local, and
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Block]] - `defines` [EXTRACTED]
+- [[Placement]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_123

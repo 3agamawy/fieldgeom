@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "Community 24"
+community: "Community 38"
 location: "L54"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_38
 ---
 
 # Stopped after part 2d: step 3 needs the user's go, and before it the answer on Open CASCADE in tests (A5) with the BenchCAD score
@@ -15,7 +15,7 @@ tags:
 ## Context
 
 > [!quote] [[docsTASKS|docs/TASKS.md]] › Task list
-> - [x] 2d. Edges on B-spline curves, hyperbolas and parabolas (`reports/P2.md`, "Part 2d")
+> - [x] 2c. Feature layer (`reports/P2.md`, "Part 2c")
 
 Open in VS Code: [docs/TASKS.md:54](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md:54)
 <!-- context:end -->
@@ -23,4 +23,4 @@ Open in VS Code: [docs/TASKS.md:54](vscode://file/C:/Users/3agamawy/fieldgeom/do
 ## Connections
 - [[A5 an independent check against Open CASCADE, in tests only Recommendation yes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_24
+#graphify/concept #graphify/EXTRACTED #community/Community_38

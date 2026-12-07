@@ -25,6 +25,6 @@ tags:
 - [[Failed]] - `case_of` [EXTRACTED]
 - [[Ok]] - `case_of` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
-- [[Unsupported_2]] - `case_of` [EXTRACTED]
+- [[Unsupported_1]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_189

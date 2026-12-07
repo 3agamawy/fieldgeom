@@ -25,12 +25,12 @@ Where its members come from:
 - [[Sample_3]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
 - [[Shape_3]] - code
-- [[Status_4]] - code
-- [[TEST()_3]] - code - tests/feature_test.cpp
+- [[Status_5]] - code
+- [[TEST()_2]] - code - tests/feature_test.cpp
 - [[TheCatalogueHasEveryStandardKindOnce]] - code
 - [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - code
 - [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - code
-- [[block_with_hole()_1]] - code - tests/feature_test.cpp
+- [[block_with_hole()]] - code - tests/feature_test.cpp
 - [[compiled()]] - code - tests/feature_test.cpp
 - [[data()]] - code - tests/feature_test.cpp
 - [[must()]] - code - tests/feature_test.cpp
@@ -39,9 +39,9 @@ Where its members come from:
 - [[shared_ptr]] - code
 - [[status_of()]] - code - tests/feature_test.cpp
 - [[stored()]] - code - tests/feature_test.cpp
-- [[string_8]] - code
+- [[string_10]] - code
 - [[text_of()]] - code - tests/feature_test.cpp
-- [[vector_11]] - code
+- [[vector_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,19 +51,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 86]]
+- 10 edges to [[_COMMUNITY_Community 31]]
 - 2 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_File Header]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 156]]
 - 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[TEST()_3]] - degree 27, connects to 6 communities
+- [[TEST()_2]] - degree 27, connects to 6 communities
 - [[must()]] - degree 8, connects to 3 communities
-- [[block_with_hole()_1]] - degree 7, connects to 3 communities
+- [[block_with_hole()]] - degree 7, connects to 3 communities
 - [[compiled()]] - degree 5, connects to 2 communities
 - [[plate_with_two_holes()]] - degree 5, connects to 1 community

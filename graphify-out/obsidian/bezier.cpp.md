@@ -897,7 +897,7 @@ Opening comment:
 - [[point_at()_1]] - `contains` [EXTRACTED]
 - [[refuse()]] - `contains` [EXTRACTED]
 - [[restricted()]] - `contains` [EXTRACTED]
-- [[sign_of()_1]] - `contains` [EXTRACTED]
+- [[sign_of()]] - `contains` [EXTRACTED]
 - [[split()]] - `contains` [EXTRACTED]
 - [[start_of()_1]] - `contains` [EXTRACTED]
 - [[stationary()]] - `contains` [EXTRACTED]

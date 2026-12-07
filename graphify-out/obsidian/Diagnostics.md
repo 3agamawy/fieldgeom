@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 84"
+community: "Community 111"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_111
 ---
 
 # Diagnostics
@@ -75,7 +75,7 @@ class Diagnostics {
 - [[dot-read_header()]] - `references` [INFERRED]
 - [[dot-stopped()]] - `references` [INFERRED]
 - [[dot-total()]] - `method` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
 - [[Case_1]] - `references` [EXTRACTED]
 - [[CodeCount]] - `contains` [EXTRACTED]
 - [[Counts]] - `defines` [EXTRACTED]
@@ -98,27 +98,27 @@ class Diagnostics {
 - [[Readerremove_cycles()]] - `references` [INFERRED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[Solid_1]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `references` [INFERRED]
+- [[TEST()_21]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `references` [INFERRED]
 - [[all_messages()]] - `references` [EXTRACTED]
 - [[apply()]] - `references` [EXTRACTED]
 - [[check()]] - `references` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[codes()_1]] - `references` [EXTRACTED]
+- [[codes()]] - `references` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [INFERRED]
 - [[first()]] - `references` [EXTRACTED]
 - [[from_json()]] - `references` [EXTRACTED]
 - [[less]] - `references` [EXTRACTED]
-- [[map_3]] - `references` [EXTRACTED]
+- [[map]] - `references` [EXTRACTED]
 - [[max_per_code_]] - `defines` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [INFERRED]
-- [[size_t_15]] - `references` [EXTRACTED]
+- [[size_t_4]] - `references` [EXTRACTED]
 - [[string_57]] - `references` [EXTRACTED]
 - [[totals_]] - `defines` [EXTRACTED]
 - [[uint64_t_32]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_111

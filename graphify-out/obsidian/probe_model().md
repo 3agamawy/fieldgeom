@@ -83,6 +83,6 @@ void probe_model(fg::bench::Context& ctx, const char* file) {
 - [[dot-no_accuracy()]] - `calls` [INFERRED]
 - [[Context_3]] - `references` [EXTRACTED]
 - [[benchmain.cpp]] - `contains` [EXTRACTED]
-- [[main()_1]] - `calls` [EXTRACTED]
+- [[main()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

@@ -62,7 +62,7 @@ void run(const Program& program, std::vector<Slot>& slots, LeafFn&& leaf) {
 - [[neg_of()]] - `calls` [EXTRACTED]
 - [[offset_of()]] - `calls` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 - [[witness()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

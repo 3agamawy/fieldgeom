@@ -15,11 +15,6 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.4 Project model
-> - A project is saved as a small text file (the model, in canonical JSON) plus its resources, each
->   in a file named by its hash. The text file can be read, compared and versioned. The original CAD
->   file is kept as a resource, so a part can be re-imported by a newer reader.
-> - Toolpaths record the revision they were generated from. A toolpath whose inputs have changed
->   since is known to be stale without recomputing anything.
 > - The later blocks are sketched in `docs/PRODUCT_ROADMAP.md`. Nothing of them is built before its
 >   phase.
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 24
 ---
 
 # Community 72
 
-**Members:** 30 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Edge]] - code - include/fieldgeom/brep/model.h
-- [[Face_18]] - code
-- [[Model_13]] - code
-- [[Surface_10]] - code
+- [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - rationale - docs/DECISIONS.md
+- [[Face_19]] - code
+- [[Model_16]] - code
+- [[Surface_16]] - code
+- [[Two defects were found by the check on real files and fixed, each with a test of its own]] - concept - docs/reports/P2.md
 - [[conic_polyline()]] - code - src/brep/tessellate.cpp
-- [[curve_4]] - code - include/fieldgeom/brep/model.h
 - [[cut()]] - code - src/brep/tessellate.cpp
 - [[distance_to_chord()]] - code - src/brep/tessellate.cpp
 - [[edge_polyline()]] - code - src/brep/tessellate.cpp
@@ -32,18 +32,12 @@ Where its members come from:
 - [[point_at()_2]] - code - src/brep/tessellate.cpp
 - [[point_on()]] - code - src/brep/tessellate.cpp
 - [[reach_of()]] - code - src/brep/tessellate.cpp
-- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
-- [[source_8]] - code - include/fieldgeom/brep/model.h
 - [[spline_polyline()]] - code - src/brep/tessellate.cpp
 - [[steps_along()]] - code - src/brep/tessellate.cpp
 - [[stretch()]] - code - src/brep/tessellate.cpp
-- [[t0_5]] - code - include/fieldgeom/brep/model.h
-- [[t1_4]] - code - include/fieldgeom/brep/model.h
 - [[tessellate.cpp]] - code - src/brep/tessellate.cpp
 - [[usable()]] - code - src/brep/tessellate.cpp
-- [[v0_2]] - code - include/fieldgeom/brep/model.h
-- [[v1_2]] - code - include/fieldgeom/brep/model.h
-- [[vector_52]] - code
+- [[vector_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,23 +50,22 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_Community 41]]
 - 8 edges to [[_COMMUNITY_Community 56]]
 - 7 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 160]]
 - 4 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_View Page Builder]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 180]]
 - 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Edge]] - degree 21, connects to 7 communities
 - [[tessellate.cpp]] - degree 25, connects to 5 communities
+- [[point_on()]] - degree 11, connects to 3 communities
+- [[spline_polyline()]] - degree 10, connects to 3 communities
+- [[conic_polyline()]] - degree 8, connects to 3 communities
 - [[is_conic()]] - degree 5, connects to 3 communities
-- [[point_at()_2]] - degree 13, connects to 2 communities
-- [[point_on()]] - degree 11, connects to 2 communities

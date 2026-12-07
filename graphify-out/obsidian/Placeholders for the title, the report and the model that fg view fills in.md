@@ -25,9 +25,9 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:6-30
   html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text);
                font: 13px/1.45 "Segoe UI", system-ui, sans-serif; }
   #app { display: flex; height: 100%; }
-  #side { width: 400px; min-width: 300px; overflow-y: auto; overflow-x: hidden;
-          overflow-wrap: break-word; background: var(--panel);
-          border-right: 1px solid var(--line); padding: 14px 16px 40px; }
+  #left { width: 400px; min-width: 300px; display: flex; flex-direction: column; height: 100%;
+          background: var(--panel); border-right: 1px solid var(--line); overflow-wrap: break-word; }
+  #side { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; padding: 14px 16px 24px; }
   #stage { position: relative; flex: 1; min-width: 0; }
   canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; }
   h1 { font-size: 16px; margin: 0 0 2px; word-break: break-all; }

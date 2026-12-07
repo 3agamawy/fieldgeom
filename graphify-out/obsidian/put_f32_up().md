@@ -2,7 +2,7 @@
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
 community: "Community 149"
-location: "L47"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:47)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:54)
 
 ```cpp
 // As a float32 that is not below the number: a bound stays a bound.
@@ -30,7 +30,7 @@ void put_f32_up(std::vector<unsigned char>& out, double v) {
 
 ## Connections
 - [[put()]] - `calls` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 

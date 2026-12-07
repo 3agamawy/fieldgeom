@@ -38,6 +38,6 @@ void Diagnostics::add(Diagnostic d) {
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
 - [[string_3]] - `references` [EXTRACTED]
 - [[string_view_3]] - `references` [EXTRACTED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

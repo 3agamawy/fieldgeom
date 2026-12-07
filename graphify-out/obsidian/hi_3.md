@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "View Page Builder"
-location: "L59"
+community: "Community 27"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/View_Page_Builder
+  - community/Community_27
 ---
 
 # hi
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:59)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:20)
 
 ```cpp
-  double lo = 0.0;  // lo <= f(x) <= hi for every x in the box
-  double hi = 0.0;
+  Vec3 hi{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Range]] - `defines` [EXTRACTED]
+- [[Box3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/View_Page_Builder
+#graphify/code #graphify/EXTRACTED #community/Community_27

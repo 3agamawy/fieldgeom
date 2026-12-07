@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 144"
-location: "L41"
+community: "Community 195"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_195
 ---
 
 # Seen
@@ -14,26 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:41)
+`fg::mesh::Seen` · in [[elements.h]] · [src/mesh/elements.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:37)
 
 ```cpp
-// What a test importer did, seen from the test.
+// Where an element is, seen from a point.
 struct Seen {
-  std::promise<void> started;
-  std::atomic<bool> cancelled{false};
-  std::atomic<bool> finished{false};
+  double distance = 0.0;  // to the element, or less
+  Vec3 point;             // the nearest point of the element
+  Vec3 toward;            // unit vector from the seeing point to it
+  Vec3 normal;            // unit vector out of the material there
+  double radius = 0.0;    // the smallest radius of curvature there. Infinite for a flat piece
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-TestImporter()]] - `references` [EXTRACTED]
-- [[TestImporter]] - `references` [EXTRACTED]
-- [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[atomic]] - `references` [EXTRACTED]
-- [[cancelled]] - `defines` [EXTRACTED]
-- [[finished]] - `defines` [EXTRACTED]
-- [[promise]] - `references` [EXTRACTED]
-- [[started]] - `defines` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[distance_5]] - `defines` [EXTRACTED]
+- [[elements.h]] - `contains` [EXTRACTED]
+- [[normal_2]] - `defines` [EXTRACTED]
+- [[point_4]] - `defines` [EXTRACTED]
+- [[radius]] - `defines` [EXTRACTED]
+- [[toward]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_195

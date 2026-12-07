@@ -59,9 +59,8 @@ Brute brute_nearest(const Stretch& st, double t0, double span, const Vec3& p, in
 - [[Brute]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
 - [[expect_nearest()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[norm()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

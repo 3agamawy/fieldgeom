@@ -53,6 +53,6 @@ inline void collect(const Graph& g, NodeId id, const Frame3& frame, double scale
 - [[rotate()]] - `calls` [INFERRED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[to_world()]] - `calls` [INFERRED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

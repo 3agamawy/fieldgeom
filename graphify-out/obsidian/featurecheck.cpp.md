@@ -535,7 +535,7 @@ Opening comment:
 - [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[finite()]] - `contains` [EXTRACTED]
 - [[has_axis()]] - `contains` [EXTRACTED]
-- [[is_primitive()]] - `contains` [EXTRACTED]
+- [[is_primitive()_1]] - `contains` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
 - [[node_text()]] - `contains` [EXTRACTED]
 - [[nodes_under()]] - `contains` [EXTRACTED]
@@ -545,7 +545,7 @@ Opening comment:
 - [[rank()]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `contains` [EXTRACTED]
 - [[set_5]] - `imports` [EXTRACTED]
-- [[shape_of()]] - `contains` [EXTRACTED]
+- [[shape_of()_1]] - `contains` [EXTRACTED]
 - [[state_name()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 

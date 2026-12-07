@@ -14,10 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
+From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-63](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
 
 ```cmake
+  src/api/engine.cpp)
+add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 target_include_directories(fieldgeom PUBLIC include)
+target_compile_definitions(
+  fieldgeom
+  PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
+          FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
+fg_set_compiler_flags(fieldgeom)
 ```
 <!-- context:end -->
 
